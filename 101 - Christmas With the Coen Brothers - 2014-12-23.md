@@ -755,7 +755,7 @@ That's the Fifth Element.
 And managing to click through the screens to behind the scenes and watching the documentaries in German.
 
 [00:13:54] Will:  
-I just love the thing. I love about discs is the commentaries. So like Gina and I will put on commentaries for a movie that we've watched. This is why I have probably four different versions of Almost Famous because there's different commentaries on each one. Oh. And like
+The thing I love about discs is the commentaries. So like Gina and I will put on commentaries for a movie that we've watched. This is why I have probably four different versions of Almost Famous because there's different commentaries on each one. Oh. And like
 
 [00:14:06] Adam:  
 I've only listened to the Cameron Crowe one.

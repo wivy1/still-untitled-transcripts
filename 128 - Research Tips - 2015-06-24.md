@@ -338,7 +338,7 @@ Yeah.
 Or did. I still use it? I'm still loyal because I found so many things on it. For instance, when I was researching the Mecha Hand, there was a specific radio tube, and Flickr was where I realized, oh. There are radio tube junkies out there who do close up, beautiful photographs of every one, and I scrolled through about 600, and then I found the one that I was looking for.
 
 [00:13:12] Will:  
-Well, and Flickr was collecting images way earlier than everybody else. So one of the things that I found is that Google is amazing for everything that happened after Google came out, but for things that happened before Google came out, it's a real mixed bag. Uh huh. Right. Sometimes it's sometimes you're not so good.
+Well, and Flickr was collecting images way earlier than everybody else. So one of the things that I found is that Google is amazing for everything that happened after Google came out, but for things that happened before Google came out, it's a real mixed bag. Uh huh. Right. Sometimes you're not so good.
 
 [00:13:26] Adam:  
 And Flickr doesn't index on Google.

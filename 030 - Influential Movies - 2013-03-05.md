@@ -683,10 +683,10 @@ Maybe it's on the list.
 No, very. There you go.
 
 [00:20:59] Will:  
-Oh, I got to think about this list. This is there's a lot of pressure there.
+Oh, I got to think about this list. There's a lot of pressure there.
 
 [00:21:01] Adam:  
-So for me, influence has happened in a few different ways. There's a kind of a cultural influence where there are characters I love, like. The Philadelphia Story is another one of those films, like Pulp Fiction, that's absolutely like bang way up at the top. I again, I probably watch it every 18 months, and I'm talking Philadelphia Story. That's Jimmy Stewart, Katharine Hepburn, Cary Grant.
+So for me, influence has happened in a few different ways. There's a kind of a cultural influence where there are characters I love, like. The Philadelphia Story is another one of those films, like Pulp Fiction, that's absolutely like bang way up at the top. Again, I probably watch it every 18 months, and I'm talking Philadelphia Story. That's Jimmy Stewart, Katharine Hepburn, Cary Grant.
 
 [00:21:25] Will:  
 Oh, okay. I was thinking

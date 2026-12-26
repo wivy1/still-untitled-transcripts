@@ -620,7 +620,7 @@ Did you read the interview with Mark Hamill about he didn't think that they were
 He expected. It seemed like he expected Harrison to do.
 
 [00:13:09] Adam:  
-So here's my hope. Here's my secret hope: is that Han Solo is a major part of this movie. Han Solo taught me from a storytelling standpoint that in a movie as ridiculous as Star Wars, and I Star Wars is a ridiculous movie, right? It's ludicrous. It's a space opera. You need someone within the film making fun of the movie that you're watching, so that you're brought along.
+So here's my hope. Here's my secret hope: is that Han Solo is a major part of this movie. Han Solo taught me from a storytelling standpoint that in a movie as ridiculous as Star Wars, and Star Wars is a ridiculous movie, right? It's ludicrous. It's a space opera. You need someone within the film making fun of the movie that you're watching, so that you're brought along.
 
 [00:13:32] Will:  
 That was the thing that the prequels lacked.

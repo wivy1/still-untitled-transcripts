@@ -221,7 +221,7 @@ And JPL gets a really nice entrance gateway.
 Do they?
 
 [00:07:15] Norm:  
-In the opening shot, it's JPL. See the buildings in the back. It looks really nice. Those buildings.
+In the opening shot, it's JPL. You see the buildings in the back. It looks really nice. Those buildings.
 
 [00:07:20] Adam:  
 The trailer looks terrific.

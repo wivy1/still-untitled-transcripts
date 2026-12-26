@@ -563,7 +563,7 @@ You pump that up to the next to the genre subreddit.
 This would make who gets inducted into the Rock and Roll Hall of Fame look like child's play.
 
 [00:12:59] Norm:  
-Yeah, exactly. That talk about a great video podcast, the annual what gets inducted into the National Nerd Archive?
+Yeah, exactly. Talk about a great video podcast, the annual what gets inducted into the National Nerd Archive?
 
 [00:12:59] Adam:  
 Oh my gosh, Norm, I love this idea.
