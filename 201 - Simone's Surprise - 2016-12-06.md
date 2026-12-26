@@ -143,7 +143,7 @@ A GIF. Yeah.
 What?
 
 [00:03:50] Simone:  
-Yeah. It's like when whenever I build a project, [unclear: I think / I just… I think] GIF first.
+Yeah. It's like whenever I build a project, I think GIF first.
 
 [00:03:55] Unknown speaker:  
 [unclear: Oh / Oh, that’s…].
@@ -1310,7 +1310,7 @@ on your Instagram?
 On the what the in the wait a second.
 
 [00:33:28] Will:  
-[unclear: This is this is a this is some really compelling / This is a this is some really compelling] content.
+This is some really compelling content.
 
 [00:33:30] Adam:  
 Thrilling, yeah. This is content happening right in front of you. There we go. Yeah, that is the Chris Burden street lamp sculpture in the rain.
