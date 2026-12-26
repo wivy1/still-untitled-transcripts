@@ -242,7 +242,7 @@ All right. Save you a bunch of work.
 A friend of Tested Tom Lipton, who built one of the beautiful, most beautiful parts for the Apollo hatch last summer, gave me some counsel over the phone this weekend. And he's got a very he’s got a real old school make it work mentality, right? Like you ask him, what's the best chuck I could buy, and he's like, yeah, you could spend any amount of money you want, but here's the one, here's the thing is, here's the way to think about it, and it's a much more sort of like make work what you've got, because thousands of dollars only buys you a couple of thousandths of an inch of accuracy.
 
 [00:14:37] Norm:  
-And that's the hard part of making - but making any type of purchasing recommendation. You have to know the person asking the question as much as you know to really know what they need, and sometimes know what they what they're really asking for.
+And that's the hard part of making any type of purchasing recommendation. You have to know the person asking the question as much as you know to really know what they need, and sometimes know what they're really asking for.
 
 [00:14:51] Adam:  
 Right?

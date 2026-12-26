@@ -605,7 +605,7 @@ Oh, wow.
 There are 4K versions. I'm sure they are, but their post production workflow might be 2K. Westworld does have a 4K Blu-ray with HDR, but I believe that's an upconverted version. Whatever they stream over digital is only 2K.
 
 [00:30:29] Adam:  
-Hey, am I right that that HBO doesn't seem to have subtitles on West Wing at all?
+Hey, am I right that HBO doesn't seem to have subtitles on West Wing at all?
 
 [00:30:34] Norm:  
 Westworld. No, they do. They do.

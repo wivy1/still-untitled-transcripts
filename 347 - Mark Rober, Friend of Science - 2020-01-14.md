@@ -986,7 +986,7 @@ Yeah,
 like I won't even. I mean, sometimes if it gets into it, I'll say it, but like it's such a complicated thing to explain without sounding lame.
 
 [00:30:34] Adam:  
-And it's a very it's a there's a
+And there's a
 
 [00:30:37] Norm:  
 whole bunch of

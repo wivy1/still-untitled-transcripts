@@ -1457,10 +1457,10 @@ yeah buy out the theater,
 Exactly.
 
 [00:32:49] Will:  
-bring them all in. It's it is more. I'm gonna go see it again because Gina hasn't seen it yet either, and it's stupendous.
+bring them all in. It is more. I'm gonna go see it again because Gina hasn't seen it yet either, and it's stupendous.
 
 [00:32:56] Norm:  
-I am really curious from people out there yes, what when you think what you think about it, but also what the theater experience has been like. I think
+I am really curious from people out there yes, what you think about it, but also what the theater experience has been like. I think
 
 [00:33:03] Adam:  
 right.
