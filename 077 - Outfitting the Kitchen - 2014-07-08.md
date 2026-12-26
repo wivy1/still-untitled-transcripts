@@ -91,7 +91,7 @@ I have never listened to them. I've read all the books twice, but I've never lis
 [00:02:23] Will:  
 So it's you realize, like the gist of the whole thing is that Douglas they were writing those literally they were writing pages at the end of episodes as the beginnings of those episodes were being recorded on the soundstage. So yeah, so like they were
 
-[00:02:23] Adam:  
+[00:02:40] Adam:  
 That sounds about like broadcast television.
 
 [00:02:41] Will:  
@@ -1171,7 +1171,7 @@ Okay,
 [00:32:21] Adam:  
 you get you have to separately clamp for each of the four runs and be pretty precise, but you could do that in about an hour.
 
-[00:32:21] Will:  
+[00:32:29] Will:  
 Okay, that's not too bad.
 
 [00:32:30] Adam:  

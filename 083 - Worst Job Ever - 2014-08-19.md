@@ -190,7 +190,7 @@ I've never had a car run out of gas.
 [00:03:37] Adam:  
 It sputters, and then it just stops running. And the problem is, in a lot of cars, the fuel pump is cooled by the gas that it's pumping.
 
-[00:03:37] Will:  
+[00:03:47] Will:  
 Yeah. so you like burn up seals or something,
 
 [00:03:49] Adam:  
@@ -268,7 +268,7 @@ Yeah. I am still so madly in love with the throaty roar of my Abarth that -
 [00:05:13] Norm:  
 With the Teslas, you can they give you a CD or you can download one that we can switch between the sounds of all the different cars you want. You can drive a Veyron.
 
-[00:05:13] Will:  
+[00:05:21] Will:  
 Yeah. Does it go out or is it just inside? I want speakers under the hood.
 
 [00:05:26] Adam:  

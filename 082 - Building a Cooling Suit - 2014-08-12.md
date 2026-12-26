@@ -433,7 +433,7 @@ And in a controlled manner. Maybe we need to put the thermocouple on you, not in
 [00:15:31] Adam:  
 Just strap it to the center of my chest. So I think that we should build this as I want to build this as a tested project and then put back on the alien suit and go running around and see how it works.
 
-[00:15:31] Will:  
+[00:15:42] Will:  
 We can try. I mean, the neat thing is if we do it over the course of the year, I'm sure you'll have another space suit to wear at some point in the future.
 
 [00:15:47] Norm:  
@@ -766,7 +766,7 @@ very funny.
 [00:27:47] Will:  
 Very funny. Yeah, it's like the walk around costume is good. I always assume anybody that's in a walk around looking costume with just like normal normalish clothes and a mask, but a pretty good mask. Moderately good, maybe not too good. I always assume that's Robert Downey Jr. or Kevin Smith. If they're my size or bigger,
 
-[00:27:47] Adam:  
+[00:28:04] Adam:  
 I have heard Hayden Christensen also did it that way.
 
 [00:28:06] Will:  

@@ -667,7 +667,7 @@ But they've announced the casting, and of
 [00:15:45] Adam:  
 course the casting and the big reveal that we were all, I think, fairly confident of is that Harrison Ford, Carrie Fisher, and Mark Hamill. Are making a return as well as Kenny Baker as R2-D2, Anthony Daniels as C-3PO, and I'm very pleased about this. Peter Mayhew as Chewbacca.
 
-[00:15:45] Norm:  
+[00:16:06] Norm:  
 who is at the reading.
 
 [00:16:08] Adam:  
