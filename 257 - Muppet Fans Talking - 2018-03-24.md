@@ -233,7 +233,7 @@ Well, and this that's part of the estimation process. And then talked he showed 
 Oh, yeah, I can see that
 
 [00:06:02] Norm:  
-because there's two so flat.
+because it's so flat.
 
 [00:06:03] Adam:  
 It's so flat. You so there's two ways they can pick it up with a grasp or they can pick it up with a suction cup.

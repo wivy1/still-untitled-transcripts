@@ -998,7 +998,7 @@ Sorry, eleven, Mike.
 Yeah. No, I could have used more eleven in the first five episodes. That's the. I mean, and I don't know where this goes.
 
 [00:28:24] Adam:  
-I think that's the right amount of tension. Eleven so intrinsic to the first series,
+I think that's the right amount of tension. Eleven's so intrinsic to the first series,
 
 [00:28:30] Tom Spina:  
 right?
