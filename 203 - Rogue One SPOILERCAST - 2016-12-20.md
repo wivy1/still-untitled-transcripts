@@ -1214,7 +1214,7 @@ See, I didn't. I hadn’t thought through that
 this is not a common thought.
 
 [00:28:50] Adam:  
-No, apparently you're a little bit of a misanthrope. [unclear: Well / Will],
+No, apparently you're a little bit of a misanthrope. Well,
 
 [00:28:53] Will:  
 look, I've been to a few movies. Adam, I know how this works.

@@ -605,13 +605,13 @@ because the lesson is it's the trans the number of transactions. Not the amount 
 Oh, did I?
 
 [00:16:12] Unknown speaker:  
-[unclear: Okay / And].
+Okay.
 
 [00:16:12] Adam:  
 There's a lot to remember.
 
 [00:16:16] Will:  
-Well, but [unclear: the point the point was / the point The point was the point was] they can scan 50 things and 20 things in about the same amount of time, but actually swiping the card and signing the thing and all that stuff takes time. Yeah. And if God forbid you get somebody with a check
+Well, but the point was they can scan 50 things and 20 things in about the same amount of time, but actually swiping the card and signing the thing and all that stuff takes time. Yeah. And if God forbid you get somebody with a check
 
 [00:16:28] Adam:  
 we added that in occasionally.
@@ -1292,7 +1292,7 @@ No,
 it's great. And right out front, there's this. What do you? What is the collective noun for street lamps? A
 
 [00:32:58] Unknown speaker:  
-[unclear: um / there’s],
+Um,
 
 [00:33:00] Adam:  
 there's like 80 street lamps in this tight grid. It's a sculpture by Chris Burden, and it's really really cool. And you can almost not take a bad picture of it. I will show you guys a picture, and then because it's rude to do that without
@@ -1424,7 +1424,7 @@ Oh, thank you.
 Just in case anyone was wondering.
 
 [00:35:02] Simone:  
-[unclear: Thank you / No. Thank you].
+Thank you.
 
 [00:35:03] Adam:  
 You're welcome.

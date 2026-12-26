@@ -674,7 +674,7 @@ You should keep a little, just a little, some kind of hammer or knife. If that W
 Yeah, that's true. I need something. I this costume, unlike any other, I have so much room inside and both my hands free. It's kind of amazing. I almost want to put out a little tray so I could have like a sandwich and some fries and be like I put a GoPro mount so that we can have a GoPro covering my face. Because we really should have had interior shots of my journey as Totoro.
 
 [00:23:04] Norm:  
-[unclear: Let me / You may / …] lit up a little bit. You know what we need is. Have you seen the artist who does his cross sections of creatures?
+You may lit up a little bit. You know what we need is. Have you seen the artist who does his cross sections of creatures?
 
 [00:23:04] Adam:  
 Yes,
