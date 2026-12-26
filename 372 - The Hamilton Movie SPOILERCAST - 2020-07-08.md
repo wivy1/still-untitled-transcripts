@@ -149,7 +149,7 @@ Yes, yes. There was only a few shots of the overhead camera
 where you see it actually moving. See the
 
 [00:08:55] Norm:  
-counter-[unclear] the two turntables.
+counter-rotate the two turntables.
 
 [00:08:57] Adam:  
 The rest of the time, it is like that sort of that incredible. It's a part of the choreography, right?
