@@ -266,7 +266,7 @@ Well, speaking of autographs, we had quite a renowned guest in the shop yesterda
 Yes,
 
 [00:11:09] Adam:  
-he has a beautiful Third Man Records in Nashville and in Detroit. He's working on another space in another city. We were talking about yesterday, but he came by with a couple of his crew and [unclear: hung out with us for a couple hours / hung out with him and he was like, oh my God, I’m so excited to be here and he’s like oh, with us for a couple hours].
+he has a beautiful Third Man Records in Nashville and in Detroit. He's working on another space in another city. We were talking about yesterday, but he came by with a couple of his crew and hung out with us for a couple hours.
 
 [00:11:22] Kayte Sabicer:  
 It was a lovely day. Yeah.

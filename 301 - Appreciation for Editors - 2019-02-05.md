@@ -59,7 +59,7 @@ Oh man, it was brutal. I was loading some of Chico MacMurtrie's sculptures into 
 Was it like? Did was it? Let me ask. I have some new perspective on cold. That I gained this weekend.
 
 [00:01:18] Adam:  
-[unclear: ∅ / No], this was not nearly as when I went. It was not nearly as cold as it is this week. Okay, not at all.
+This was not nearly as when I went. It was not nearly as cold as it is this week. Okay, not at all.
 
 [00:01:22] Will:  
 So I left. I think the coldest it got while I was there was like negative teens, which meant let's see. If you breathe in through your nose and breathe out through your nose, the moisture that that condenses on your nose hair freezes on the next inhale.

@@ -425,7 +425,7 @@ you know what
 I kept thinking he was Biff Tanner
 
 [00:11:54] Adam:  
-that's it [unclear: that’s all my scatters / That’s all my scanners] like Biff Tanner no it's not Biff Tanner no it's not I am like going to be Biff Tanner
+that's it that’s all my scanners like Biff Tanner no it's not Biff Tanner no it's not I am like going to be Biff Tanner
 
 [00:11:59] Norm:  
 no he brings back Truman

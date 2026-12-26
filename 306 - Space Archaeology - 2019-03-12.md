@@ -83,7 +83,7 @@ It's like throwing a dart into a bush.
 Right.
 
 [00:04:45] Norm:  
-Can we get a little bit of like a history lesson? Like before this satellite imagery was available, how did traditionally archaeologists choose what sites to explore [unclear: and and and and / and, and, and / And where are those sites?] where are those places located relative to where you're finding places now?
+Can we get a little bit of like a history lesson? Like before this satellite imagery was available, how did traditionally archaeologists choose what sites to explore and where are those places located relative to where you're finding places now?
 
 [00:04:59] Sarah:  
 So so either archaeologists you know for the last couple hundred years they've you know they've been using things like the Bible or other written texts. You think about Heinrich Schliemann and how he found Troy, or you know they know local people tell them where sites are. But sometimes sites are found completely randomly. In Alexandria, Egypt, a donkey fell into a shaft, and this whole Greco-Roman period cemetery was discovered.

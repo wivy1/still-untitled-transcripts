@@ -728,7 +728,10 @@ Yeah.
 I was just going to say the I have no idea. You, Norm, you were saying something important.
 
 [00:21:31] Unknown speaker (Adam or Will):  
-[unclear: [Adam] No, no, no / [Will] Now say something good / [Will] No. You were saying something good].
+[unclear: No, no, no / No].
+
+[00:21:31] Will:  
+You were saying something good.
 
 [00:21:32] Norm:  
 I have a random tangent to go on.
