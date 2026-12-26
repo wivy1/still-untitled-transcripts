@@ -1025,7 +1025,7 @@ Because there's like the again his name escapes me, but there's this Aussie DP w
 Christopher Doyle.
 
 [00:32:00] Adam:  
-Who works with Wong Kar Wai, and if you don't know who Wong Kar Wai is, just any one of his movies. But * In the Mood for Love* is one of, it's one of the mu, it's one of the few movies I've ever seen in which watching it made me realize I didn't know anything about movies.
+Who works with Wong Kar Wai, and if you don't know who Wong Kar Wai is, just any one of his movies. But * In the Mood for Love* is one of the few movies I've ever seen in which watching it made me realize I didn't know anything about movies.
 
 [00:32:12] Norm:  
 He did * In the Mood for Love*. Yeah. He did * Hero* 2046.
@@ -1034,7 +1034,7 @@ He did * In the Mood for Love*. Yeah. He did * Hero* 2046.
 Yeah.
 
 [00:32:12] Norm:  
-And he is his collaboration with those directors makes those movies great. Yeah. I the reason I didn't remember, and I brought up * Hero* because I knew there was a connection there. But * Hero* in the Great Wall, same director.
+And his collaboration with those directors makes those movies great. Yeah. I the reason I didn't remember, and I brought up * Hero* because I knew there was a connection there. But * Hero* in the Great Wall, same director.
 
 [00:32:29] Adam:  
 Same director. It

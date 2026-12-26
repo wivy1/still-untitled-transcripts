@@ -416,7 +416,7 @@ It's on a small theater off of Union Square in New York, and it's called In and 
 what kind of magician is he.
 
 [00:11:32] Adam:  
-Well, he's. I don't. I'm not sure if I'm correct in saying this, but he's a magician that hates magic.
+Well, I'm not sure if I'm correct in saying this, but he's a magician that hates magic.
 
 [00:11:38] Norm:  
 I think… hates the routines, or hates the…

@@ -1160,7 +1160,7 @@ I want to come out when you take that thing out for flying. I want to see how it
 You wanted to talk about the good place.
 
 [00:27:44] Norm:  
-I did. I did. Let's wrap up by talking about this. Okay. So this is a show that, gosh, it's a show that if you guys haven't watched out there, we want to convince you to watch it, and we're going to use Will as our
+I did. I did. Let's wrap up by talking about this. Okay. So, gosh, it's a show that if you guys haven't watched out there, we want to convince you to watch it, and we're going to use Will as our
 
 [00:27:55] Will:  
 it's an NBC show.

@@ -1379,7 +1379,7 @@ Yeah.
 He’s absolutely not a replicant. Also,
 
 [00:39:18] Unknown speaker (Will or Norm):  
-he's totally replicant.
+he's totally a replicant.
 
 [00:39:18] Norm:  
 Let's talk about this now.
