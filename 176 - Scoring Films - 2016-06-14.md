@@ -188,7 +188,7 @@ It. So the thing I found most astonishing, and I guess I should have known this,
 People yell at you for that. I found.
 
 [00:05:51] Adam:  
-Sorry about that. Michael writes the score, and it's all these parts for a 90-piece orchestra, and they sit down and play it perfectly like the first time. I I did no I I had no, I guess I should have known that, but for some reason it hasn't it hasn't hit the portcullis of my knowledge.
+Sorry about that. Michael writes the score, and it's all these parts for a 90-piece orchestra, and they sit down and play it perfectly like the first time. I did no I had no, I guess I should have known that, but for some reason it hasn't it hasn't hit the portcullis of my knowledge.
 
 [00:05:51] Norm:  
 [unclear: Well, you think that / Well, you’d think].

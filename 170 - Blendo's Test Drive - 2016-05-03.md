@@ -185,7 +185,7 @@ Oh my god! Have you not heard about this?
 No.
 
 [00:04:36] Norm:  
-So there is a new company that started a trip down from San Francisco to L.A. and back, and I think it's like $60 or $70 each way. But it's basically it's it's a semi, but in the back they're all beds.
+So there is a new company that started a trip down from San Francisco to L.A. and back, and I think it's like $60 or $70 each way. But it's basically it's a semi, but in the back they're all beds.
 
 [00:04:53] Will:  
 Like you have a capsule hotel type situation.
@@ -581,7 +581,7 @@ I have also. Sorry, just to say, FabLab, MIT's FabLab, the machine that can make
 Okay,
 
 [00:17:16] Adam:  
-and it was Sonya Pryor-Jones that brought the first FabLab to Cleveland, and so they've they've been part of this. They've been looking at this solution for a long time.
+and it was Sonya Pryor-Jones that brought the first FabLab to Cleveland, and so they've been part of this. They've been looking at this solution for a long time.
 
 [00:17:35] Will:  
 Did you find that they were engaging? Like the, I know that there's a lot of like retired machinists and retired woodworkers and stuff like that that are out there, just kind of look looking, maybe not looking for stuff to do, but that are an incredible resource for people who are trying to get this stuff off the ground.

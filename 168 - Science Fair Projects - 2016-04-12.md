@@ -680,7 +680,7 @@ Your classic print dialogue of odds evens. Go for it, right? And it was like
 What does collate mean anyway?
 
 [00:21:27] Adam:  
-It's total nightmare. So then I’m I’m starting to think through this problem, and I realize this box is full of information. In fact, I could potentially write a. Script for that printer driver that says I want to print something double sided, and the printer will go okay, great. Feed through the odd pages first and go like this. So step number one, you feed them through. Then it will tell you pull those out of your printer, turn them upside down, turn them 180 degrees, put in, and print back to front. That's what we're about to do, and then it does it.
+It's total nightmare. So then I’m starting to think through this problem, and I realize this box is full of information. In fact, I could potentially write a. Script for that printer driver that says I want to print something double sided, and the printer will go okay, great. Feed through the odd pages first and go like this. So step number one, you feed them through. Then it will tell you pull those out of your printer, turn them upside down, turn them 180 degrees, put in, and print back to front. That's what we're about to do, and then it does it.
 
 [00:21:56] Will:  
 This is like the glowforge. So the glowforge, when you want to cut through a thing that's twice as thick as the laser can cut, it looks at the layout of the thing. You cut the one side, and then it says, okay, take it out and flip it this way, so that it knows what orientation it is on the other side.

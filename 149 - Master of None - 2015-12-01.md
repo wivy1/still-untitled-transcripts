@@ -809,7 +809,7 @@ So I think in planar forms, and as I've said before, laser cutting, sewing, weld
 2D objects and their 3D objects.
 
 [00:24:42] Adam:  
-Yeah, and that's I I I also when I first started playing with a laser cutter at ILM in '99, I felt like I was seeing an entirely new vista.
+Yeah, and that's I also when I first started playing with a laser cutter at ILM in '99, I felt like I was seeing an entirely new vista.
 
 [00:24:51] Will:  
 Yeah.

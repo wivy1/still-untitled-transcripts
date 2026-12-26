@@ -695,7 +695,7 @@ Okay. Okay, I'm gonna reach out. I'll commission Brad to draw a Totoro cross sec
 but with you and with your full harness inside. Yeah,
 
 [00:23:25] Adam:  
-and this would be my goal here is, and again, I'll say this in person. I said it on the in the comments, but I I the Totoro build video is my favorite build video we've yet done, and your editing and shooting is awesome. I watched the whole thing, and I don't watch all of my videos. I don't watch them all the way through. It was a longer one, but I found I really loved the pacing, and since I watch so many of other people's build videos online, and I love complaining that no one knows how to edit, it doesn't even matter because I just love watching people build shit. But I feel like that Totoro build is for my money, like the kind of builds I like to watch, a real gold standard, and so I'm hoping more people watch it and make their own Totoros.
+and this would be my goal here is, and again, I'll say this in person. I said it on the in the comments, but I the Totoro build video is my favorite build video we've yet done, and your editing and shooting is awesome. I watched the whole thing, and I don't watch all of my videos. I don't watch them all the way through. It was a longer one, but I found I really loved the pacing, and since I watch so many of other people's build videos online, and I love complaining that no one knows how to edit, it doesn't even matter because I just love watching people build shit. But I feel like that Totoro build is for my money, like the kind of builds I like to watch, a real gold standard, and so I'm hoping more people watch it and make their own Totoros.
 
 [00:24:08] Norm:  
 Yeah,

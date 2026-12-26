@@ -566,7 +566,7 @@ Well, no, no, no. So the that's $10,000 right there. Those are $100 chips. Yeah.
 Yes.
 
 [00:12:01] Adam:  
-And I've always wanted a set of rounder chips, and a few years ago, I I had a replica set manufactured.
+And I've always wanted a set of rounder chips, and a few years ago, I had a replica set manufactured.
 
 [00:12:06] Will:  
 It's one of Matt Damon's finest early films.
@@ -863,7 +863,7 @@ That was amazing. Being in Africa was the only time I've been was astounding and
 yeah, film set or production,
 
 [00:19:59] Adam:  
-I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on the original set of Star Wars. And it's The Shining is an interesting one, but I I might find myself more interested in visiting the set of 2001 simply because of this. I don't know.. That was the first thing that came to my mind.
+I mean, it'd be hard to pass up just wanting to visit the Millennium Falcon on the original set of Star Wars. And it's The Shining is an interesting one, but I might find myself more interested in visiting the set of 2001 simply because of this. I don't know.. That was the first thing that came to my mind.
 
 [00:20:18] Will:  
 I figured it would be a Kubrick, but I wasn't sure which one.
@@ -944,7 +944,7 @@ But it's totally understandable. I don't begrudge that model, but I like the. Yo
 Oh yeah,
 
 [00:23:55] Adam:  
-like 125 model. It's hard to build some one thing with that many people, and you can. It's it's a hard problem to throw money and people at.
+like 125 model. It's hard to build some one thing with that many people, and you can. It's a hard problem to throw money and people at.
 
 [00:24:03] Will:  
 Yeah,
@@ -1079,7 +1079,7 @@ I like to build that way. I build, yeah, I build very organically.
 Got a name for your book or a chapter? At least a chapter at the very obvious one day build.
 
 [00:28:19] Adam:  
-Oh, nice, nice. One thing that I did, I I wrote the outline at the time I was teaching advanced model making at the Academy of Art College in San Francisco in the late '90s and early 2000s, and teaching advanced model making taught me an amazing thing, which is that I needed to have an entire chapter devoted to sanding. Because I had no idea how hard most people found the concept of sanding, and you'd see people with a piece of sandpaper just jammed with material and almost smooth because it was so caked with stuff, and they're still sitting there and doing it. So I have a whole philosophy of sanding that I've written out into a chapter. In fact, a couple of different pieces that I wrote for that book have been articles that I ended up putting in Make Magazine, and that is a great harbinger of the way that book would look. And in fact, the design layout and methodical approach that Make takes to showing builds is to me the gold standard
+Oh, nice, nice. One thing that I did, I wrote the outline at the time I was teaching advanced model making at the Academy of Art College in San Francisco in the late '90s and early 2000s, and teaching advanced model making taught me an amazing thing, which is that I needed to have an entire chapter devoted to sanding. Because I had no idea how hard most people found the concept of sanding, and you'd see people with a piece of sandpaper just jammed with material and almost smooth because it was so caked with stuff, and they're still sitting there and doing it. So I have a whole philosophy of sanding that I've written out into a chapter. In fact, a couple of different pieces that I wrote for that book have been articles that I ended up putting in Make Magazine, and that is a great harbinger of the way that book would look. And in fact, the design layout and methodical approach that Make takes to showing builds is to me the gold standard
 
 [00:28:19] Unknown speaker:  
 It’s the gold standard.
@@ -1103,7 +1103,7 @@ From people that we have covered on the past, Norm. I know you talked to Zach fr
 Oh my gosh.
 
 [00:30:14] Will:  
-You put you screw belts into the edges, and it'll track back and forth. And you can you you can use it to make a huge giant router table that you can then use to break down a sheet of plywood. Wow, it is incredible. It's a little bit expensive. I think it's $3,000 or $4,000. But
+You put you screw belts into the edges, and it'll track back and forth. And you can you can use it to make a huge giant router table that you can then use to break down a sheet of plywood. Wow, it is incredible. It's a little bit expensive. I think it's $3,000 or $4,000. But
 
 [00:30:28] Adam:  
 we have to look into that.

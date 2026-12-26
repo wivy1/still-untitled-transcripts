@@ -506,7 +506,7 @@ But the thing about it is, so I, for a while when I was in Tennessee before I mo
 yeah,
 
 [00:15:17] Will:  
-and then almost got in trouble, right? Because I I got in and I played a couple of games and I was real real bad, and then it kind of the switch flipped back on, and I was like, okay, I can do this again, and the dude thought I was hustling him,
+and then almost got in trouble, right? Because I got in and I played a couple of games and I was real real bad, and then it kind of the switch flipped back on, and I was like, okay, I can do this again, and the dude thought I was hustling him,
 
 [00:15:29] Adam:  
 yeah,

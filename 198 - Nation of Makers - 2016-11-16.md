@@ -86,7 +86,7 @@ Well, and then like I had to figure out how to pay for it,
 Yeah. Yeah.
 
 [00:03:50] Will:  
-and we initially were going to go the venture capital route because that seemed to be the thing to do in San Francisco if you are starting a new technology company. And when I talked to a bunch of venture capitalists, it it seemed like not the right fit for where we were at the time. We might take venture capital money in the future. But as a small company with three people and no revenue, it seemed smarter to take a small amount of money from friends and family and and some angel investors.
+and we initially were going to go the venture capital route because that seemed to be the thing to do in San Francisco if you are starting a new technology company. And when I talked to a bunch of venture capitalists, it seemed like not the right fit for where we were at the time. We might take venture capital money in the future. But as a small company with three people and no revenue, it seemed smarter to take a small amount of money from friends and family and and some angel investors.
 
 [00:04:15] Adam:  
 That is really smart
