@@ -764,7 +764,7 @@ No problem. Do those exist anymore?
 Oh, yeah, there are a couple in San Francisco. There are a couple. Big
 
 [00:19:50] Adam:  
-West Portal. Does that one still [speaker unclear: Norm / Adam] [unclear: do? / completion absent in M].
+West Portal. Does that one still [speaker unclear: Norm / Adam] do camera work?
 
 [00:19:52] Norm:  
 No, action cameras. Not. I don't think that they're there anymore.
