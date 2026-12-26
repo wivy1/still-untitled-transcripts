@@ -499,7 +499,7 @@ Two television shows.
 [00:15:32] Norm:  
 Well,
 
-[00:15:32] Will:  
+[00:15:32] Norm:  
 one we're going to go into spoilers for.
 
 [00:15:34] Adam:  

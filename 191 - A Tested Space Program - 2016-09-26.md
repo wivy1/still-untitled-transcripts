@@ -502,7 +502,7 @@ I was hoping the way it's documented too. Yes, it's Facebook live stream, but ho
 [00:19:56] Adam:  
 absolutely
 
-[00:19:56] Norm:  
+[00:20:06] Norm:  
 and that type of filmed footage.
 
 [00:20:09] Adam:  
