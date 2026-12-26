@@ -689,7 +689,7 @@ Well, we vacuum bag it,
 okay,
 
 [00:26:18] Adam:  
-and then we freeze it, and we've pulled it out of the freezer and thawed it, and thrown it on a frying pan to use in banh mi or other cooking stuff. Up to a year later, it's fantastic. And David Chang confirmed for me that, yeah, it -
+and then we freeze it, and we've pulled it out of the freezer and thawed it, and thrown it on a frying pan to use in banh mi or other cooking stuff. Up to a year later, it's fantastic. And David Chang confirmed for me that, yeah, it's -
 
 [00:26:32] Will:  
 doesn't.
