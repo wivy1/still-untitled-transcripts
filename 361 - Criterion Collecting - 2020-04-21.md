@@ -143,7 +143,7 @@ Yeah, and I just wrote that down because that axiom would make a great T-shirt.
 Totally. Yeah. So yeah, I've got some stuff up there on the shelves. I've got you know, my office equipment.
 
 [00:10:39] Will:  
-Is that an old an electric typewriter over there, Adam?
+Is that an old electric typewriter over there, Adam?
 
 [00:10:42] Adam:  
 That is my IBM Selectric, which is on the fritz right now, and I'm talking to a technician. I think hopefully in the next couple of days to try and get it back up and running.

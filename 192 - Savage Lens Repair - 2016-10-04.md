@@ -149,7 +149,7 @@ actually, in the last tour, did I tell you? Did I talk about this on the last to
 You mean actually? I think it's pronounced Nawlins.
 
 [00:04:54] Adam:  
-Nawlins, New Orleans, and I got to the end of the show, and I have Jamie and I have a closing monologue, and it was I know the show really well because I wrote it, so I know it, and I got to the ending monologue, and I looked at Jamie, and I realized I don't have this in my head.
+Nawlins, New Orleans, and I got to the end of the show, and Jamie and I have a closing monologue, and it was I know the show really well because I wrote it, so I know it, and I got to the ending monologue, and I looked at Jamie, and I realized I don't have this in my head.
 
 [00:05:11] Norm:  
 Oh no!
@@ -161,7 +161,7 @@ Have I talked about this?
 Yeah, yeah, yeah. I remember. Yeah, you can, yeah.
 
 [00:05:16] Unknown:  
-[speaker unclear: Norm / Will] [unclear: And / onset absent in M],
+[speaker unclear: Norm / Will] And,
 
 [00:05:16] Will:  
 I don't think you talked about the podcast.
@@ -800,10 +800,10 @@ I have a digital one now. It’s on my laptop. I carry it with me everywhere. Ca
 Absolutely. Sure.
 
 [00:20:26] Will:  
-I this is a terrible segue. I apologize, but
+This is a terrible segue. I apologize, but
 
 [00:20:29] Adam:  
-no, no, no. I've been one. I wanted to get to this.
+no, no, no. I've been one. I wanted to get to this too.
 
 [00:20:30] Will:  
 Okay, so

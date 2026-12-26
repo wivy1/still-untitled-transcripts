@@ -299,10 +299,10 @@ dude. Check, we'll post this, but check out Mary Robinette Ford wearing the A Se
 That's great.
 
 [00:09:20] Will:  
-she was so happy. The sound, I still, I am still jealous because I don't know what sound the dome makes. I can't get my head in there; it's too big.
+she was so happy. The sound, I am still jealous because I don't know what sound the dome makes. I can't get my head in there; it's too big.
 
 [00:09:28] Norm:  
-Adam, that's also the first time I've seen someone with unironically use the portrait mode spotlight mono filter on their iPhone.
+Adam, that's also the first time I've seen someone unironically use the portrait mode spotlight mono filter on their iPhone.
 
 [00:09:37] Adam:  
 Oh, is that what that is?

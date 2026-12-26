@@ -491,7 +491,7 @@ yeah he's a little like Clarence in It's a Wonderful Life. Yeah, so he ends up f
 Figures, if she's German,
 
 [00:10:04] Adam:  
-right? And she's so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by Nicolas Cage.
+right? And so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by Nicolas Cage.
 
 [00:10:16] Norm:  
 Yes, okay. So we're on the same page. When you said City of Angels?
