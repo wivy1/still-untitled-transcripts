@@ -53,7 +53,7 @@ Exactly. I had the pleasure of showing my children the professional last night.
 That's a phenomenal film.
 
 [00:00:56] Adam:  
-I start I've I've started keeping a list on one of my stickies of things they haven't seen. They haven't seen the Sixth Sense yet, and they don't know anything.
+I start I've started keeping a list on one of my stickies of things they haven't seen. They haven't seen the Sixth Sense yet, and they don't know anything.
 
 [00:01:03] Norm:  
 No, impossible.
@@ -491,7 +491,7 @@ yeah he's a little like Clarence in It's a Wonderful Life. Yeah, so he ends up f
 Figures, if she's German,
 
 [00:10:04] Adam:  
-right? And she's so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by by Nicolas Cage.
+right? And she's so she's a circus performer. So they remade this film in America called City of Angels, where the angel role is played by Nicolas Cage.
 
 [00:10:16] Norm:  
 Yes, okay. So we're on the same page. When you said City of Angels?
@@ -767,7 +767,7 @@ I think someone said that Eyes Wide Shut might be the happiest ending or the mos
 I think of 2001 as being a fundamentally happy ending.
 
 [00:17:26] Will:  
-Yeah, I don't think 2001 is an unhappy ending. I mean, it's it's it is it is good for humanity, maybe bad for Dave.
+Yeah, I don't think 2001 is an unhappy ending. I mean, it is good for humanity, maybe bad for Dave.
 
 [00:17:33] Adam:  
 Have you seen Paths of Glory?
@@ -845,7 +845,7 @@ and bombs and the whole thing.
 Exactly, exactly. I also got to show my kids The Shining about three weeks ago.
 
 [00:20:00] Will:  
-Now that's that like The Shining is is a movie that scared the hell out of me
+Now that's that like The Shining is a movie that scared the hell out of me
 
 [00:20:04] Norm:  
 It's still terrifying.
@@ -887,7 +887,7 @@ right? And it's all the way to it was his Kubrick's reveal to the world that he 
 right, right,
 
 [00:21:03] Norm:  
-right, right. And there is the best thing is that okay, the the climax or the the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
+right, right. And there is the best thing is that okay, the climax or the central focus of the movie is at Room Room Two Three Seven, and there is a shot that goes on the key, and one guy goes, " Well, if you look at the key and the room, it says, you know, R O O M, and if you rearrange the letters, only thing that you could get with those letters is moon, and so that must be proof that it, that Kubrick faked the moon landing
 
 [00:21:27] Will:  
 these people are really bad at spelling
@@ -1016,7 +1016,7 @@ And they're both great, but they
 are both great. But the movie is far better than the book.
 
 [00:25:04] Will:  
-Yeah, I I can't. It's been so long since I've seen the read the book that I can't.
+Yeah, I can't. It's been so long since I've seen the read the book that I can't.
 
 [00:25:07] Adam:  
 I just I will point out that the two movies that Stephen I have read the two movies that Stephen King can't. And let me just give. I love Stephen King. Stephen King, if you ever hear this, I love you. I grew up reading everything, but I will say that if I've heard that he holds the opinion that Carrie and The Shining are the two worst adaptations of his books, and I think he's 100% off, 180 degrees off the mark.
@@ -1190,10 +1190,10 @@ So,
 so, so
 
 [00:29:08] Adam:  
-that Star Child is the one from 2001, because someone was telling me that the one in the exhibit was from 2010. But Landis maintained, no, no, no, it's absolutely the original one. That exhibit, I spent three and a half hours in it, actually, and I went back a second time to spend another couple of hours. It's it's an incredible exhibit. If you get a chance to go see it, I personally think I'll fly to Toronto to go see it.
+that Star Child is the one from 2001, because someone was telling me that the one in the exhibit was from 2010. But Landis maintained, no, no, no, it's absolutely the original one. That exhibit, I spent three and a half hours in it, actually, and I went back a second time to spend another couple of hours. It's an incredible exhibit. If you get a chance to go see it, I personally think I'll fly to Toronto to go see it.
 
 [00:29:30] Norm:  
-And you know why it's worth doing that? If you see photos of it being exhibited in Frankfurt, Berlin, and and in Sydney, the the museum curators they all arrange it and present the material in very, very different ways and very unique ways.
+And you know why it's worth doing that? If you see photos of it being exhibited in Frankfurt, Berlin, and in Sydney, the museum curators they all arrange it and present the material in very, very different ways and very unique ways.
 
 [00:29:43] Adam:  
 And in fact, in Los Angeles, I met. Oh, I wish I could remember her name, but we could call it up on the website. Is a female female production designer in L.A., a movie production designer who designed the layout of the Kubrick exhibit at LACMA.
@@ -1223,10 +1223,10 @@ It's linear, but then there are the little passageways
 cut
 
 [00:30:22] Adam:  
-through. So I'm very interested to see what what they'll do at other places to to lay it out because each one engenders a different way of looking at the material.
+through. So I'm very interested to see what what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
 
 [00:30:30] Will:  
-So so what kind of stuff like they I I didn't get to go unfortunately, but what kind of stuff did they what were you able to see there?
+So what kind of stuff like they I didn't get to go unfortunately, but what kind of stuff did they what were you able to see there?
 
 [00:30:35] Adam:  
 So they had things like obviously they had original movie posters, they had costumes and props from the films, but they also had things like Kubrick's handwriting on script pages and re edits and all of this laid out in front of you.
@@ -1253,7 +1253,7 @@ And then his unmade work, Napoleon.
 Well, Napoleon is the kind of incredible piece because in '68 he wanted to make this sweeping epic about Napoleon's life. He wanted to shoot it in many of the original locations of Napoleon's famous battles to talk about the topography of Napoleon's genius as a general. And one of the things in the exhibit that blew me away is he had a local Kubrick consulted extensively with Napoleon historians, and at this college in England, he had he these students spent weeks assembling a card catalog for Kubrick that cross referenced every recorded day of Napoleon's life.
 
 [00:31:58] Norm:  
-So it was a calendar, and everyone who would you could pick a day, and they they would have cards and and. And everyone who would be in the movie, what their mood and attitude was on that day, and what they were wearing, linear throughout the entire day.
+So it was a calendar, and everyone who would you could pick a day, and they would have cards and. And everyone who would be in the movie, what their mood and attitude was on that day, and what they were wearing, linear throughout the entire day.
 
 [00:32:11] Will:  
 Wow!
@@ -1352,7 +1352,7 @@ I had first heard about AI in the Christ in the mid '90s. I heard rumors about A
 Kubrick's sci, sci, science fiction masterpiece.
 
 [00:33:58] Adam:  
-So when in in 2000, when I actually got to work on it at Industrial Light and Magic, I could not have been more psyched. I I would love to have seen Kubrick's original vision for AI,
+So when in 2000, when I actually got to work on it at Industrial Light and Magic, I could not have been more psyched. I would love to have seen Kubrick's original vision for AI,
 
 [00:34:12] Norm:  
 and you know Spielberg maintains it is Kubrick's vision.
@@ -1373,7 +1373,7 @@ I
 I think it would have been a more challenging and difficult film from Kubrick.
 
 [00:34:49] Will:  
-We we've talked about this before, and that's that is a film that is on my list of things to go back and rewatch because I haven't seen it about 10 years, and I remember liking it a lot more than everybody else liked it at the time, despite some pretty serious flaws and some just generally weird stuff. But yeah, I I want to go back and revisit that.
+We we've talked about this before, and that's that is a film that is on my list of things to go back and rewatch because I haven't seen it about 10 years, and I remember liking it a lot more than everybody else liked it at the time, despite some pretty serious flaws and some just generally weird stuff. But yeah, I want to go back and revisit that.
 
 [00:35:07] Adam:  
 Maybe we should sit down and watch it and comment.
@@ -1544,7 +1544,7 @@ Yeah,
 we should. I'd like to watch that too because honestly, I remember the transfer I saw feeling quite, quite muted.
 
 [00:39:17] Will:  
-If the one that I I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame. kind of tall
+If the one that I have that and I bought that in that first Kubrick box set, the white one with 2001 and all the other, and that move that set was like half good transfers and half really garbage transfers. And Barry Lyndon got the and I think Full Metal Jacket also, which was a Full Metal Jacket was a weird framing as I remember. It's like a full frame. kind of tall
 
 [00:39:36] Adam:  
 There's a endless amount of internet debate about Stanley's preferred aspect ratio for all of his movies.

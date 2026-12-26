@@ -848,7 +848,7 @@ Or no, hint at Clark, him being Clark Kent, and not just Superman.
 Which is, I mean -
 
 [00:17:29] Will:  
-oh, so so he's not Clark Kent in this movie.
+oh, so he's not Clark Kent in this movie.
 
 [00:17:31] Norm:  
 He's not the reporter. Not until the very end. There's no reporter Clark Kent.
@@ -1028,7 +1028,7 @@ having having you know just having the tiniest limited experience I have with wr
 Well, or they leave you leave the line in that is specifically there so that they can say well this scene's a little bit long we need to cut this you know this doesn't add anything and then nobody ever complains about it.
 
 [00:21:12] Norm:  
-There's literally a line where Zod in a very dramatic moment he goes release the world engine or something. I'm like oh that's that's so such like a release the kraken like internet meme thing like you could have just said deploy the world engine.
+There's literally a line where Zod in a very dramatic moment he goes release the world engine or something. I'm like oh that's so such like a release the kraken like internet meme thing like you could have just said deploy the world engine.
 
 [00:21:27] Unknown speaker:  
 I'm the Juggernaut, bitch?
@@ -1550,7 +1550,7 @@ But you and you look at and you see the original characters, but you don't remem
 yeah.
 
 [00:30:10] Will:  
-It's just they're cast very well. They're they're making them their own.
+It's just they're cast very well. They're making them their own.
 
 [00:30:12] Adam:  
 Chris Pine now owns Kirk.
@@ -1595,7 +1595,7 @@ And he was on like some like teenage soap opera for a long time or something.
 Really, wasn't he? He was like he played the dad.
 
 [00:31:01] Adam:  
-I don't know. He's amazing in this in in Mad Men. He's he's got this really slick voice, and he is a weird enigma. He's almost like a kind of a Greek chorus type character.
+I don't know. He's amazing in this in Mad Men. He's got this really slick voice, and he is a weird enigma. He's almost like a kind of a Greek chorus type character.
 
 [00:31:10] Will:  
 Oh, that's fantastic.

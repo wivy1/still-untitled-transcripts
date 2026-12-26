@@ -110,7 +110,7 @@ Norm doesn't know what we're talking about here.
 I also had National Geographic. I recognize. I respect the yellow magazine. Build doll houses or small like. Miniature houses or miniature furniture around, and kids would love that. It's perfect for imagination.
 
 [00:03:02] Adam:  
-It is a long, unfinished project. I have around here somewhere a set of 1/24 scale blueprints of the house that I grew up in. That I I would like to build a half. So dollhouse is one twelfth scale.
+It is a long, unfinished project. I have around here somewhere a set of 1/24 scale blueprints of the house that I grew up in. That I would like to build a half. So dollhouse is one twelfth scale.
 
 [00:03:17] Will:  
 Okay, that's standard.
@@ -608,7 +608,7 @@ Yeah.
 probably impractical,
 
 [00:15:30] Adam:  
-right? But I mean, they put them on on gantries that are similar to what they transport the space shuttle on and the the Jupiter rockets on.
+right? But I mean, they put them on gantries that are similar to what they transport the space shuttle on and the Jupiter rockets on.
 
 [00:15:39] Norm:  
 Yeah, people are like looking at the helicopters that would drop them. Oh, the load capacity of that helicopter is 100 tons. Yeah, exactly. You need X number to actually carry that. They did some math.
@@ -821,7 +821,7 @@ I have no idea.
 Yeah. I saw. I got to see the black armor on the floor at Comic Con. It was in the corner of the Legacy booth, and I mean, it's just up close. Like a lot of times, you see the actual props and they don't hold up, and that stuff is so gorgeous.
 
 [00:23:14] Adam:  
-No, no, no. Those guys, yeah. Again, we spent some time with the guys from Legacy at at Comic Con Yeah. because they built that robot for Wired. The detail work that they do, that they put in, like you can't even see, but it really lends out of the corner of your eye just all this perfect industrial veracity to it.
+No, no, no. Those guys, yeah. Again, we spent some time with the guys from Legacy at Comic Con Yeah. because they built that robot for Wired. The detail work that they do, that they put in, like you can't even see, but it really lends out of the corner of your eye just all this perfect industrial veracity to it.
 
 [00:23:32] Will:  
 Well, and yeah, the thing that they said in the video with the robot will be up probably later this week. I would think maybe next week. I can't remember when we have it on the schedule, but like. Their goal is to make it look, make it real, make something that would work if it were real, even if it's a giant robot with a dude inside. So, yeah, it was it's pretty amazing. the movie you should go see the movie. Don't go in. Don't expect you're not going to see. It's not the Citizen Kane.

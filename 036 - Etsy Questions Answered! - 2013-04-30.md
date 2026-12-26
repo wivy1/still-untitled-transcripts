@@ -104,7 +104,7 @@ Oh, yeah.
 But how it - you can all - also watch it predict their trajectory based on their movement.
 
 [00:02:03] Will:  
-Well, so so this, the feedback from the, yeah, the feedback from the sensor, it looks like a something from a science fiction movie, basically.
+Well, so this, the feedback from the, yeah, the feedback from the sensor, it looks like a something from a science fiction movie, basically.
 
 [00:02:10] Norm:  
 Yeah, point graph.
@@ -161,7 +161,7 @@ I feel like the highway is probably easier because -
 Not the speed of the car and the amount of other cars, but - and the velocities.
 
 [00:03:36] Will:  
-I - there's less unpredictable stuff. There's no pedestrians on the freeway. The potential for failure is is much lower,
+I - there's less unpredictable stuff. There's no pedestrians on the freeway. The potential for failure is much lower,
 
 [00:03:42] Adam:  
 right?
@@ -197,7 +197,7 @@ So. Right now, well, first off, you should explain what you're doing for the peo
 Oh, I, I, sorry, I've gotten some new lovely little pieces of camera gear from Zacuto and they're for my camera, my FS700. And I'm knolling. I'm just knolling. That's -
 
 [00:05:12] Norm:  
-What is it about the brain that we we like like regular angles and straight lines and things that fit uniformly with other things?
+What is it about the brain that we like like regular angles and straight lines and things that fit uniformly with other things?
 
 [00:05:21] Adam:  
 I don't know, but I'll tell you, my intuition says it has something to do with the reason we love music too.
@@ -242,7 +242,7 @@ Uh, octopus.
 Octopus.
 
 [00:07:13] Adam:  
-My octopus cane and I I said, I get stuff on Etsy all the time. We've talked about it many, many times, and the Etsy community was very excited that I was talking about Etsy,
+My octopus cane and I said, I get stuff on Etsy all the time. We've talked about it many, many times, and the Etsy community was very excited that I was talking about Etsy,
 
 [00:07:24] Will:  
 yeah,
@@ -386,7 +386,7 @@ I - what I find is that the sorting by the highest price first. I don't do that 
 Right. If you if you're searching for camera stuff, then it'll be the screw that you use to hold the camera on the tripod.
 
 [00:11:45] Adam:  
-Exactly. So the noise to signal ratio, searching low to high, is is unfortunately -
+Exactly. So the noise to signal ratio, searching low to high, is unfortunately -
 
 [00:11:50] Will:  
 32 pages. You're at $5.
@@ -521,7 +521,7 @@ D A L. Yeah. I only know that -
 Is that the two-sided of the brain thing?
 
 [00:17:34] Adam:  
-I I'm not sure. I I know it as a as a word used in that wonderful fake GE turbo encabulator video. Oh, we should do a whole. We should do a whole.
+I I'm not sure. I know it as a word used in that wonderful fake GE turbo encabulator video. Oh, we should do a whole. We should do a whole.
 
 [00:17:44] Will:  
 We need to watch this.
@@ -659,7 +659,7 @@ To make you want more and eat as much as humanly possible. Yes,
 that's we got to talk about that too. I mean,
 
 [00:25:27] Adam:  
-We totally do. But it's not to say I'm anti mass production. I have been. I have worked in merchandising. I understand the process, and I think it has great benefits for humanity and society. But I think a proper balance of that with communities that you can walk through and things that you can buy from people that you know also is is is is a huge and important and vital. Public good.
+We totally do. But it's not to say I'm anti mass production. I have been. I have worked in merchandising. I understand the process, and I think it has great benefits for humanity and society. But I think a proper balance of that with communities that you can walk through and things that you can buy from people that you know also is a huge and important and vital. Public good.
 
 [00:25:53] Will:  
 So, like butter and fat, mass production is good in moderation.
@@ -941,7 +941,7 @@ Yeah, there's no oh shit moment. There's just
 well, that's kind of in a grim kind of way. That's comforting at least.
 
 [00:35:18] Adam:  
-But you know it's so that that can be nerve wracking. Making stuff or collecting stuff, really, it goes back and forth. They both they they both light up different pleasure centers in my brain.
+But you know it's so that that can be nerve wracking. Making stuff or collecting stuff, really, it goes back and forth. They both light up different pleasure centers in my brain.
 
 [00:35:29] Norm:  
 Would you associate collecting stuff with discovering new things that exists in the world?

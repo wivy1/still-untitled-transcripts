@@ -161,7 +161,7 @@ Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to wo
 Could have glued it to your face.
 
 [00:03:10] Adam:  
-We could have the first movie quality piece that I've commissioned in in the in the course of getting a costume made.
+We could have the first movie quality piece that I've commissioned in the course of getting a costume made.
 
 [00:03:17] Will:  
 Well, and in the write up for it, you described Ackbar as your second favorite non human character.
@@ -212,7 +212,7 @@ I mean, which is we were kind of in a hurry, so it was not so good. But like, th
 Yes,
 
 [00:04:48] Will:  
-was was like the big
+was like the big
 
 [00:04:50] Norm:  
 much less huggable,
@@ -269,7 +269,7 @@ In terms of actors, because when we have creature effects, it's a person in a su
 Yes.
 
 [00:06:31] Norm:  
-Who's I mean he he is championing him and Andy Serkis to some extent, championing people who are motion capture actors and and people in suits as they're legitimately acting.
+Who's I mean he is championing him and Andy Serkis to some extent, championing people who are motion capture actors and people in suits as they're legitimately acting.
 
 [00:06:42] Adam:  
 Yeah, absolutely, absolutely. And I when I was in L. A. A few weeks ago and got a tour of Rick Baker's shop, and he was extolling the virtues of actors, of performers he'd worked with, who you put them in a costume and they just did. Unbelievably beautiful things with the costume, and that it really it becomes clear that even for a movie like the Klumps when Rick is dressing up Eddie Murphy, that Eddie's ability to inhabit the costume that Rick has made for him, it is a real collaboration. The amount of humanity that Peter Mayhew brings to Chewbacca,
@@ -440,7 +440,7 @@ Like Batman II had a lot of miniatures too.
 Yes, no, no, no. They both did. I guess I'm specifically going towards the matte painting stuff because there weren't a lot of matte painting master shots in Brazil.
 
 [00:15:21] Will:  
-He did he did a ton of matte paintings in in the first Batman. I mean, all of Gotham was a matte painting,
+He did he did a ton of matte paintings in the first Batman. I mean, all of Gotham was a matte painting,
 
 [00:15:26] Adam:  
 and I mean, it's also because I also look. The other reason I go to bat for Brazil is while I think Anton Furst is a great production designer, he designed the first Batman film. I think that the design work on Gilliam's Brazil is so much better along the same lines.
@@ -635,7 +635,7 @@ Oh, yeah.
 is super fascinating. Like very clearly, people were figuring it out as they were going, and the results were real up and down.
 
 [00:22:24] Adam:  
-Well, and there's an amazing issue that came out in 2001 about 2001: A Space Odyssey, which of course was made 12 years before Cinefex was was started, and they had always wanted to do an issue about it. When they finally did, it's a stunning issue with tremendous amounts of information about the film and how they made it, how they put it together. A crazy bit of scholarship in there. There are specific issues about like Phil Tippett, about Industrial Light and Magic, about Stan Winston,
+Well, and there's an amazing issue that came out in 2001 about 2001: A Space Odyssey, which of course was made 12 years before Cinefex was started, and they had always wanted to do an issue about it. When they finally did, it's a stunning issue with tremendous amounts of information about the film and how they made it, how they put it together. A crazy bit of scholarship in there. There are specific issues about like Phil Tippett, about Industrial Light and Magic, about Stan Winston,
 
 [00:22:57] Will:  
 Harryhausen.
@@ -680,7 +680,7 @@ It is really, really good.
 Yeah.
 
 [00:24:08] Will:  
-There's pictures. There's Norm has a ton of photos on the site of it. I'm I'm sure by now.
+There's pictures. There's Norm has a ton of photos on the site of it. I'm sure by now.
 
 [00:24:15] Adam:  
 And I there will be other monsters in the future. I someday I'm going to walk around in this alien costume once I get the animatronics of the head finished.

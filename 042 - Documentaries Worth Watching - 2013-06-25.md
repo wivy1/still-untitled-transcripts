@@ -143,7 +143,7 @@ Yeah, we have to - I have to take them to a special place. Really, and then even
 I don't end up with too many, luckily.
 
 [00:02:31] Will:  
-You can just pour acetone on them and they'll make a a little glass cup full of plastic.
+You can just pour acetone on them and they'll make a little glass cup full of plastic.
 
 [00:02:35] Adam:  
 I guess you can pour gasoline and make napalm.
@@ -761,7 +761,7 @@ So and this is that's a great example of it. I recently watched the September is
 Oh, yeah.
 
 [00:19:05] Will:  
-It's something I I do not care about women's fashion at all. But I, we, Norm and I used to work -,
+It's something I do not care about women's fashion at all. But I, we, Norm and I used to work -,
 
 [00:19:18] Adam:  
 Oh, great.
@@ -1409,7 +1409,7 @@ see, I would feel like I'm not sure I would have a lot to talk about with Saling
 Okay.
 
 [00:30:37] Adam:  
-Then I I feel like I'd have some shit to talk about.
+Then I feel like I'd have some shit to talk about.
 
 [00:30:39] Will:  
 Gravity's Rainbow.

@@ -440,7 +440,7 @@ But at the same time,
 Well, but. oh, go ahead.
 
 [00:12:10] Adam:  
-I guess my thing is is that the idea of 20th century Fox coming in and shutting down these sites that make Jayne hats is is it's a great example of where to start talking about fair use and fan outreach. And one of the examples I'll give is Lucasfilm. Lucasfilm is a fantastic example of a company that really does understand its brand and its fans. They support the Artoo D2 Builders Group and the Stormtrooper, the 501st Legions. They don't support them by giving them things, but they understand that they're out there and they don't stop them from doing what they're doing.
+I guess my thing is is that the idea of 20th century Fox coming in and shutting down these sites that make Jayne hats is it's a great example of where to start talking about fair use and fan outreach. And one of the examples I'll give is Lucasfilm. Lucasfilm is a fantastic example of a company that really does understand its brand and its fans. They support the Artoo D2 Builders Group and the Stormtrooper, the 501st Legions. They don't support them by giving them things, but they understand that they're out there and they don't stop them from doing what they're doing.
 
 [00:12:51] Will:  
 Well, and they include them in official events, too. Like the 501st is charity stuffs and all sorts of things.
@@ -461,10 +461,10 @@ masters of licensing.
 Yeah,
 
 [00:13:40] Adam:  
-and I think that their approach is is very good. They have a there are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
+and I think that their approach is very good. They have a there are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
 
 [00:14:09] Will:  
-Well, so the internet rumor mill is is that there's one of two potential reasons that Fox could be doing this. One is that they want to control they want Google results for Jayne Hat because they're going to start selling Jayne hats because they look at it as a merchandising opportunity
+Well, so the internet rumor mill is that there's one of two potential reasons that Fox could be doing this. One is that they want to control they want Google results for Jayne Hat because they're going to start selling Jayne hats because they look at it as a merchandising opportunity
 
 [00:14:23] Adam:  
 Right.
@@ -485,7 +485,7 @@ Hey, they funded a movie. They we got a movie.
 Wow, and there's a lot that actually begrudgingly and kicking and screaming because of the fan outreach. I mean, that the idea that the that Serenity got made is one of my favorite. Things in the world until this Veronica Mars thing. I think those are both great examples of the fans really getting companies to wake up and see what's possible that they haven't thought of. But anyway, sorry, the internet rumor mill.
 
 [00:15:05] Will:  
-No, no, no. And then the other theory is that just some lawyer needed needed more work and wanted to justify his existence at, at Fox. The third theory that I I I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
+No, no, no. And then the other theory is that just some lawyer needed needed more work and wanted to justify his existence at, at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
 
 [00:15:23] Adam:  
 Right.
@@ -533,7 +533,7 @@ Like you call it something like a medium latte,
 Or red and orange space.
 
 [00:16:44] Adam:  
-No, no, no. Something the trick is is that the trick is is that you would the phrase itself would also refer to something else. So there is no way you could do a takedown. Of the stand-in phrase.
+No, no, no. Something the trick is that you would the phrase itself would also refer to something else. So there is no way you could do a takedown. Of the stand-in phrase.
 
 [00:16:57] Norm:  
 This is like the positive version of Santorum,
@@ -557,7 +557,7 @@ Yes. So you need the anti Santorum marker, so that all Jayne anyone looking for 
 This is a well because there's so many apple boxes being made today. And on that note,
 
 [00:17:28] Adam:  
-on that note I I think that the to me the lesson is is that one you can't ever leave interpretation of fair use to the corporations. That's one.
+on that note I think that the to me the lesson is that one you can't ever leave interpretation of fair use to the corporations. That's one.
 
 [00:17:40] Will:  
 Well, a little late for that, isn't it?

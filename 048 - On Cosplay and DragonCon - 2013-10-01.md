@@ -242,7 +242,7 @@ Because Artist's alley is the coolest part of Comic Con.
 It is, and you can just bring a couple hundred bucks in cash and buy prints, and
 
 [00:07:12] Adam:  
-go up and meet your heroes, have buy a print directly from them, signed to you. It's it's totally amazing.
+go up and meet your heroes, have buy a print directly from them, signed to you. It's totally amazing.
 
 [00:07:18] Norm:  
 Get a commission, even.
@@ -326,7 +326,7 @@ It goes on well, right? That's the other thing is that when you first get there,
 Wednesday.
 
 [00:09:12] Adam:  
-It starts on Wednesday, right? So I arrived Wednesday night this year, which is earlier than I've ever gone. And as the nights progress, as the week progresses, I I I do believe, and I don't mean any disrespect to the cosplayers because I am one of them, I am one of you, but things start to smell a little funky in the elevator on the third or fourth day because people aren't taking the costumes off and they're like they're walking around all day. It's Atlanta, it's Labor Day, so it's hot, and then everyone's standing up. I mean, the lobby of the hotel is is going twenty four seven, and the hotel lets that go on so that you're not partying in the rooms and keeping people awake.
+It starts on Wednesday, right? So I arrived Wednesday night this year, which is earlier than I've ever gone. And as the nights progress, as the week progresses, I do believe, and I don't mean any disrespect to the cosplayers because I am one of them, I am one of you, but things start to smell a little funky in the elevator on the third or fourth day because people aren't taking the costumes off and they're like they're walking around all day. It's Atlanta, it's Labor Day, so it's hot, and then everyone's standing up. I mean, the lobby of the hotel is going twenty four seven, and the hotel lets that go on so that you're not partying in the rooms and keeping people awake.
 
 [00:09:51] Norm:  
 I confess, and then there's a lot of partying goes in. I confess, one night I did stay up till 5:30. And it was still very busy in the atrium.
@@ -506,7 +506,7 @@ Nobody says that.
 Extremely gracious.
 
 [00:17:48] Adam:  
-It is is incredibly incredibly rare to run across any kind of negative response to that. I mean I see I saw it first on the RPF. You'd see somebody who's like a 14 year old kid in the Philippines who's got like you know $40 to spend on an Iron Man costume, and he's making it out of cardboard and meticulously doing it, and it might be crunchy. But everyone is encouraging the crap out of him because it's like good work, keep going. That looks great, and giving him reference and giving him guidelines, and that's the spirit of that whole community. And DragonCon is like 40,000 people strong with that kind of feeling.
+It is incredibly incredibly rare to run across any kind of negative response to that. I mean I see I saw it first on the RPF. You'd see somebody who's like a 14 year old kid in the Philippines who's got like you know $40 to spend on an Iron Man costume, and he's making it out of cardboard and meticulously doing it, and it might be crunchy. But everyone is encouraging the crap out of him because it's like good work, keep going. That looks great, and giving him reference and giving him guidelines, and that's the spirit of that whole community. And DragonCon is like 40,000 people strong with that kind of feeling.
 
 [00:18:21] Norm:  
 That's not to say that cosplayers can't be competitive
@@ -596,7 +596,7 @@ get great costume parts because people people will blow a bunch of dough on some
 Right,
 
 [00:22:47] Adam:  
-and then they want to unload it, and you can you you can benefit from their profligacy.
+and then they want to unload it, and you can benefit from their profligacy.
 
 [00:22:52] Norm:  
 Oh, that's a good tip. It's like I'm buying candy on November 1. I should be buying costumes.

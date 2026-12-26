@@ -698,7 +698,7 @@ wet naps.
 Wow, that's rough.
 
 [00:14:35] Will:  
-So so I didn't appreciate how small it was.
+So I didn't appreciate how small it was.
 
 [00:14:39] Adam:  
 Can you imagine what it smells like when they can bring it back?
@@ -713,7 +713,7 @@ I will tell you that we did an episode which will air this coming Thanksgiving a
 Farts and sweat.
 
 [00:15:05] Adam:  
-She says one of their hazing tricks they do to newbies who are bringing in the the gangway to the plane is they go now when you open the door, you have to be holding on to it, and they really they they engineer it so that the person's face is right there where the seal is broken, so they crack the door and get this face full of 200 people's farts.
+She says one of their hazing tricks they do to newbies who are bringing in the gangway to the plane is they go now when you open the door, you have to be holding on to it, and they really they engineer it so that the person's face is right there where the seal is broken, so they crack the door and get this face full of 200 people's farts.
 
 [00:15:30] Will:  
 Concentrated fart smell.
@@ -821,7 +821,7 @@ Yeah.
 Every day up there on the space station, to take those ingredients and put together something maybe more awesome.
 
 [00:17:18] Will:  
-So, but the pitch that we gave to NASA was basically, " Hey, or to the CSA actually, because we were working with with with them through Commander Hadfield, was that we wanted to do the Apollo 13 thing for space food. This is what you have,
+So, but the pitch that we gave to NASA was basically, " Hey, or to the CSA actually, because we were working with them through Commander Hadfield, was that we wanted to do the Apollo 13 thing for space food. This is what you have,
 
 [00:17:36] Adam:  
 right? Yes,
@@ -935,7 +935,7 @@ Right.
 The freeze-dried stuff was surprisingly good for the most part, and we were there with chefs, so they were very into trying. They were trying to mix different flavors and textures. And we tried a lot of the freeze-dried stuff that wasn't rehydrated, as well as some that had been rehydrated.
 
 [00:19:52] Norm:  
-So on the ISS, the the director of their food program, they've concocted up about 200 different items that they send up, including different types of beverages and and a mixture of the shelf stable, the MRE stuff and the freeze dried stuff. And we requested with the chefs sampling. So there was a whole part of that morning where Traci, David, Will, and I stood around having packages heated up and filled with water and opening them and just tasting them. Sometimes not heating them up, right? Sometimes not infusing them with water, and that was like the fun part of the day. Yeah. And it was really fun. These chefs who had the best food in the world and make some of the best food in the world, just give their honest opinion off camera about, oh man, that that's not bad. Yeah. Oh, that's so gross.
+So on the ISS, the director of their food program, they've concocted up about 200 different items that they send up, including different types of beverages and a mixture of the shelf stable, the MRE stuff and the freeze dried stuff. And we requested with the chefs sampling. So there was a whole part of that morning where Traci, David, Will, and I stood around having packages heated up and filled with water and opening them and just tasting them. Sometimes not heating them up, right? Sometimes not infusing them with water, and that was like the fun part of the day. Yeah. And it was really fun. These chefs who had the best food in the world and make some of the best food in the world, just give their honest opinion off camera about, oh man, that that's not bad. Yeah. Oh, that's so gross.
 
 [00:20:38] Will:  
 Well, the thing that Dave said was that a lot of times the freeze-dried stuff really concentrates the flavor. Yeah. So like he uses freeze-dried strawberries, like the astronaut strawberries you get at the gift shop at every space center in the country. Yeah. And he uses freeze-dried strawberries in ice cream to make them - to make it super strawberry flavored.
@@ -1070,7 +1070,7 @@ The thing about the shrimp was it hit your mouth and it kind of exploded into a 
 Traci was telling me about watching all of you guys like,
 
 [00:24:34] Will:  
-yeah, just the loss of moisture and the intensity of the fish food flavor was was real bad. It was like a put Tabasco in your mouth to kind of get things going again situation afterwards. So yeah, that and the tofu with hot mustard, which Dave ate on camera, or I think Traci ate that on camera.
+yeah, just the loss of moisture and the intensity of the fish food flavor was real bad. It was like a put Tabasco in your mouth to kind of get things going again situation afterwards. So yeah, that and the tofu with hot mustard, which Dave ate on camera, or I think Traci ate that on camera.
 
 [00:24:50] Adam:  
 Oh, it was awful.
@@ -1166,7 +1166,7 @@ They just go nuts for it.
 And yeah, even so, for the Russian flights, the Russians are in charge of that, so it's a completely different set of fresh foods. For the U.S. flights, basically, what they said is for the two weeks leading up to that, it's all the astronauts ask about is, "What have you put - what have you put in the fresh food basket?" And while the Russians are bringing in like whole onions and raw garlic and stuff like that and just chomping into the raw onion, by the time it gets there, usually even the Americans are like, "Yeah, give me one of those onions. I'll totally take - nom, nom, nom." So, so yeah, we - ton of great stuff coming out of that. I can't wait to see it. We haven't seen it yet. By the time -
 
 [00:27:21] Adam:  
-very exciting. It's it's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
+very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
 
 [00:27:32] Norm:  
 If, if you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and, and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.
@@ -1184,7 +1184,7 @@ Yeah, yeah, yeah.
 And they have so much insight, and they have stories, and even before we start shooting video, we had long conversations, and it was wonderful.
 
 [00:27:59] Will:  
-Yeah, I I wish. I mean, I know sometimes it's difficult to get people to talk in a kind of off the cuff way when you aim a camera at them, and I think that the next time we get to go do something with NASA folks, I am probably going to just roll the cameras the entire time, and then we'll have these massive, long, sprawling 40 minute conversations. So we just post and see what see people like.
+Yeah, I wish. I mean, I know sometimes it's difficult to get people to talk in a kind of off the cuff way when you aim a camera at them, and I think that the next time we get to go do something with NASA folks, I am probably going to just roll the cameras the entire time, and then we'll have these massive, long, sprawling 40 minute conversations. So we just post and see what see people like.
 
 [00:28:16] Adam:  
 Totally agree. I totally agree. I think that's a plan.

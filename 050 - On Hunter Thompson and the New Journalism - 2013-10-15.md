@@ -272,7 +272,7 @@ I
 but I love the Terry Gilliam movie.
 
 [00:04:40] Adam:  
-Yeah, yeah. So I I have a very similar experience with Thompson. I think I discovered him. My dad used to quote him, and he quote this one quote, which was. And it's a quote from Fear and Loathing, in which he says, " The Circus Circus Hotel and Casino is what all of America would be doing on Saturday nights if the Germans had won World War Two."
+Yeah, yeah. So I have a very similar experience with Thompson. I think I discovered him. My dad used to quote him, and he quote this one quote, which was. And it's a quote from Fear and Loathing, in which he says, " The Circus Circus Hotel and Casino is what all of America would be doing on Saturday nights if the Germans had won World War Two."
 
 [00:05:03] Will:  
 Yeah, that's exactly right. Have you ever stayed in the Circus Circus?
@@ -308,7 +308,7 @@ But it was it's terrifying now. I stayed there the first time I went to Vegas be
 right? Right,
 
 [00:05:31] Will:  
-and and we didn't even stay in the actual hotel. We stayed in the the cinderblock buildings out back.
+and we didn't even stay in the actual hotel. We stayed in the cinderblock buildings out back.
 
 [00:05:36] Adam:  
 Oh,
@@ -323,7 +323,7 @@ It's crazy.
 Yeah, bad things, man.
 
 [00:05:42] Adam:  
-So I I knew that Hunter Thompson existed. I knew that Fear and Loathing in Las Vegas was a famous book, and I think I probably picked it up at 19, 19 or 20.
+So I knew that Hunter Thompson existed. I knew that Fear and Loathing in Las Vegas was a famous book, and I think I probably picked it up at 19, 19 or 20.
 
 [00:05:52] Will:  
 It seems like the right age.
@@ -437,7 +437,7 @@ Wow.
 I mean, it's like the best.
 
 [00:08:39] Adam:  
-Right, and I mean, they couldn't be more different too, as authors, as chroniclers, and from everything I've ever heard, and I I have since met a bunch of people that knew Hunter. I never was able to meet him, which I'm sad about because he was really important to me. At a period of time, you know the way he wrote about politics was - I mean, you say unflinching. If you read it now, and if you listen to this, and you go read " Fear and Loathing on the Campaign Trail," you might think that some of what he writes is hyperbolic. But I can tell you that everybody who's ever talked about Hunter Thompson is like, no, the problem with him is he tells the unvarnished truth about what really goes on in politics, and it's much worse than anybody thinks it is.
+Right, and I mean, they couldn't be more different too, as authors, as chroniclers, and from everything I've ever heard, and I have since met a bunch of people that knew Hunter. I never was able to meet him, which I'm sad about because he was really important to me. At a period of time, you know the way he wrote about politics was - I mean, you say unflinching. If you read it now, and if you listen to this, and you go read " Fear and Loathing on the Campaign Trail," you might think that some of what he writes is hyperbolic. But I can tell you that everybody who's ever talked about Hunter Thompson is like, no, the problem with him is he tells the unvarnished truth about what really goes on in politics, and it's much worse than anybody thinks it is.
 
 [00:09:19] Will:  
 Well, it's it shaped my view on our entire political system,
@@ -491,7 +491,7 @@ but a total success in a completely different realm and opened up to him whole n
 What was the difference?
 
 [00:10:51] Adam:  
-If I remember correctly, he wanted it to be a much more surrealistic journey. And I think he was looking. I can't even remember what he said. He was originally attempting to capture, but he didn't get it. But I mean, by any metric, Fear and Loathing is is. I think it's his best book.
+If I remember correctly, he wanted it to be a much more surrealistic journey. And I think he was looking. I can't even remember what he said. He was originally attempting to capture, but he didn't get it. But I mean, by any metric, Fear and Loathing is. I think it's his best book.
 
 [00:11:10] Will:  
 It's one of the great books of the 20th century.
@@ -587,7 +587,7 @@ When he was on the campaign trail and was he was on the buses and planes with th
 Yeah, yeah,
 
 [00:15:08] Will:  
-and and the people from New York Times and the Washington Post and all the the real newspapers,
+and the people from New York Times and the Washington Post and all the real newspapers,
 
 [00:15:14] Adam:  
 yeah,
@@ -599,7 +599,7 @@ like what the fuck is this drug-addled asshole doing on the plane with us? Becau
 yeah,
 
 [00:15:31] Will:  
-which I I want to say was called Fear and Loathing in Kentucky Kentucky Derby, but I I don't think that was it.
+which I want to say was called Fear and Loathing in Kentucky Derby, but I don't think that was it.
 
 [00:15:36] Adam:  
 Yeah, I don't think that was it. And he goes there with Steadman, right?
@@ -668,7 +668,7 @@ Yeah, and I wore - I somebody gave me one of those shirts very graciously, and I
 Oh, really?
 
 [00:17:21] Adam:  
-Saying thank you for keeping the message alive, and I wrote back, " Are you kidding? Hunter was really important to me." And they ended up sending me just this wonderful box of of Hunter of Gonzo swag.
+Saying thank you for keeping the message alive, and I wrote back, " Are you kidding? Hunter was really important to me." And they ended up sending me just this wonderful box of Hunter of Gonzo swag.
 
 [00:17:31] Will:  
 Oh, that's awesome!
@@ -704,7 +704,7 @@ They were very close. Absolutely, they were very close. They were very they were
 Depp toured with him and shaved his head and
 
 [00:18:22] Will:  
-spent spent time learning how how he behaved. The I I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
+spent time learning how he behaved. The I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
 
 [00:18:36] Adam:  
 I think so. I think so.
@@ -851,7 +851,7 @@ and when Nixon died, he had a is this a respected villain? Is this a respected n
 Yeah,
 
 [00:21:33] Will:  
-and it's the Nixon like the other mirror image. Look in the mirror on one side is is Hunter Thompson. and the other side is Nixon.
+and it's the Nixon like the other mirror image. Look in the mirror on one side is Hunter Thompson. and the other side is Nixon.
 
 [00:21:41] Adam:  
 Well, and Nixon it's also Nixon's a complicated one. I swear to God, I'd vote for him today. The guy.
@@ -944,10 +944,10 @@ You strive to be Mike Doonesbury.
 I do. I do. But yeah, Hunter Thompson had his was saturated in our culture at the time that I was 19, 20 years old.
 
 [00:24:34] Will:  
-So this is something you may know. Is is the character Gonzo on Muppets?
+So this is something you may know. Is the character Gonzo on Muppets?
 
 [00:24:40] Adam:  
-I do not know. That's a great question, and I I have no idea. Even though I know Dave Goelz, who does has. Is Gonzo? Yeah, is the voice of Gonzo and the puppeteer. I've never asked him. I don't know why.
+I do not know. That's a great question, and I have no idea. Even though I know Dave Goelz, who does has. Is Gonzo? Yeah, is the voice of Gonzo and the puppeteer. I've never asked him. I don't know why.
 
 [00:24:54] Will:  
 We got to get to the bottom of this.

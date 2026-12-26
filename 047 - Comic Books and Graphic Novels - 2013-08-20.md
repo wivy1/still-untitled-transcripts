@@ -17,7 +17,7 @@ and I'm Norm.
 We're getting really good at that.
 
 [00:00:06] Will:  
-It's it's almost like we've done it 60 or 70 times right now. I wonder how many. I I don't number these episodes, so I have no idea how many we've done.
+It's almost like we've done it 60 or 70 times right now. I wonder how many. I don't number these episodes, so I have no idea how many we've done.
 
 [00:00:13] Adam:  
 Somebody knows,
@@ -65,7 +65,7 @@ Absolutely.
 I'm really glad that's. Yeah. I'm proud of that as a piece of content.
 
 [00:00:55] Norm:  
-And you know what? People actually called out because they they obviously enjoyed the seeing the the progression.
+And you know what? People actually called out because they obviously enjoyed the seeing the progression.
 
 [00:01:00] Adam:  
 Yeah.
@@ -80,7 +80,7 @@ Yes,
 they could spot the names like Vader, Vader. Tell me about that. We'll tell them about that some other time.
 
 [00:01:14] Adam:  
-Yeah, we should go on a tour of the costumes at some point. So this is part of a. Yeah, I I had pieces of costumes all over the place, just drifting here and there, and I didn't have a centralized way to store them. I had a clothing rack upstairs, but you know it rapidly gets filled, and then stuff falls through the cracks because a lot of costumes have props. Where do those props go? So that's me buying a bunch of nice, robust wardrobes with clear fronts on Amazon for about $10 a piece. I bought two cases of them, and I've been slowly just every time I find a costume part, I get on a ladder and throw it in the place that it goes. And eventually, my goal is to archive all of it and actually serial number it and note that what's in the collection. I have custom clothing labels I had printed up. Of the Adam Savage costume collection, with a space for a number and the item itemization, and then pictures of it, because you know I meticulously gathered that my V for Vendetta costume has a bunch of parts, and they're all super accurate. Many of them from the actual film, and so I want to. I'm the only one that knows what parts came from the real place and what parts are replicas.
+Yeah, we should go on a tour of the costumes at some point. So this is part of a. Yeah, I had pieces of costumes all over the place, just drifting here and there, and I didn't have a centralized way to store them. I had a clothing rack upstairs, but you know it rapidly gets filled, and then stuff falls through the cracks because a lot of costumes have props. Where do those props go? So that's me buying a bunch of nice, robust wardrobes with clear fronts on Amazon for about $10 a piece. I bought two cases of them, and I've been slowly just every time I find a costume part, I get on a ladder and throw it in the place that it goes. And eventually, my goal is to archive all of it and actually serial number it and note that what's in the collection. I have custom clothing labels I had printed up. Of the Adam Savage costume collection, with a space for a number and the item itemization, and then pictures of it, because you know I meticulously gathered that my V for Vendetta costume has a bunch of parts, and they're all super accurate. Many of them from the actual film, and so I want to. I'm the only one that knows what parts came from the real place and what parts are replicas.
 
 [00:02:25] Norm:  
 It's one of those things. The other cosplayers, some people assemble their costumes and sew everything, but I've always wanted to see like a like an exhibit.
@@ -92,7 +92,7 @@ Yes,
 like a bunch of mannequins.
 
 [00:02:35] Adam:  
-Well, so that is the other thing is I I want to do that at some point. Lord, I mean, what I've got here that I could just take to a gallery and put up,
+Well, so that is the other thing is I want to do that at some point. Lord, I mean, what I've got here that I could just take to a gallery and put up,
 
 [00:02:43] Norm:  
 right? And it'd be this meta exhibit because it's not like going to a like the cost like the props from the movie. It's like these are the costumes that you've made and you've worn. Yeah, everyone has such stories.
@@ -110,13 +110,13 @@ Well, so then I bought some of these cheap poseable mannequins, and the guy who 
 That's a lot.
 
 [00:03:30] Adam:  
-That's a lot. I'm I'm not going to buy a whole. bunch of these.
+That's a lot. I'm not going to buy a whole. bunch of these.
 
 [00:03:32] Will:  
 I mean, for $700, I'll just put the costume on and stand there.
 
 [00:03:35] Adam:  
-But I would really like more costumes standing here, and I I I think I'm going to take one of the poseables and hang the Rocketeer in full backpack mode here
+But I would really like more costumes standing here, and I think I'm going to take one of the poseables and hang the Rocketeer in full backpack mode here
 
 [00:03:46] Will:  
 in flight
@@ -230,7 +230,7 @@ Remember, Hey It's That Guy. Dot com.
 No.
 
 [00:05:52] Adam:  
-Oh yeah, it was hey, it's that guy. It was was part of fame tracker, two stars, one slot, and damn hell, Ass Kings. It was this whole web ring of movie self-reference. Hey, it's that guy. Dot com was be like they would point out that Joe Don Baker was the early. Hey, it's that guy who was in everything, and then after that it was J.D. Walsh,
+Oh yeah, it was hey, it's that guy. It was part of fame tracker, two stars, one slot, and damn hell, Ass Kings. It was this whole web ring of movie self-reference. Hey, it's that guy. Dot com was be like they would point out that Joe Don Baker was the early. Hey, it's that guy who was in everything, and then after that it was J.D. Walsh,
 
 [00:06:15] Will:  
 okay,
@@ -296,7 +296,7 @@ And that led me to. I have in my collection everything Frank Miller has ever wri
 even the new Holy War one.
 
 [00:08:25] Adam:  
-No, I am. I am. Holy Terror? I I updated about every about every year.
+No, I am. I am. Holy Terror? I updated about every about every year.
 
 [00:08:30] Will:  
 Okay.
@@ -314,7 +314,7 @@ which is done with Bill Sienkiewicz, and one of the best graphic novels ever wri
 There's a penchant for that around the table.
 
 [00:08:57] Adam:  
-So Frank Miller is I'm I'm huge on Frank Miller. Just I I love all of them
+So Frank Miller is I'm huge on Frank Miller. Just I love all of them
 
 [00:09:03] Unknown speaker:  
 All the Sin Cities.
@@ -335,7 +335,7 @@ Yeah. Sandman
 early adopter of Sandman.
 
 [00:09:08] Will:  
-Sandman was one of those things that when when I. I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and and like I just sit through, and I mean they're just gorgeous,
+Sandman was one of those things that when when I. I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and like I just sit through, and I mean they're just gorgeous,
 
 [00:09:25] Adam:  
 they're amazing. The compendium now the big
@@ -482,7 +482,7 @@ in late
 Mm-hmm.
 
 [00:12:01] Norm:  
-in in terms of the the tone of comics.
+in terms of the tone of comics.
 
 [00:12:04] Adam:  
 Right. Um.
@@ -506,7 +506,7 @@ Yeah, We in terms of popular culture, people weren't weren't aware of that at al
 Right, right.
 
 [00:12:22] Norm:  
-At the time, in the early '90s, when comics were flourishing and people were doing you know a million number ones and you'd sell 1 million issues on a comic book every month. That's insane. Batman doesn't sell 100,000 copies on on a good month. The kids, as I was back then, we read the Spider Mans and the Spawns, and and that was the world of comic books. And but it's like movies; you can go back and you can watch, read the classics, and have appreciation for this lineage and for the diversity of comics.
+At the time, in the early '90s, when comics were flourishing and people were doing you know a million number ones and you'd sell 1 million issues on a comic book every month. That's insane. Batman doesn't sell 100,000 copies on a good month. The kids, as I was back then, we read the Spider Mans and the Spawns, and that was the world of comic books. And but it's like movies; you can go back and you can watch, read the classics, and have appreciation for this lineage and for the diversity of comics.
 
 [00:12:54] Adam:  
 Yeah. Well, and my my sister gave me a lot of early advice about comics to read. She is an avid comic book reader. She manages a climbing gym in, in back east.
@@ -698,7 +698,7 @@ Anyway, that's all I was saying. Transmetropolitan is rad. You should totally re
 I will totally.
 
 [00:19:08] Will:  
-The other one that I I know falls in for me fell in the there'll be water if God wills it kind of way. They come when they come. Was Planetary.
+The other one that I know falls in for me fell in the there'll be water if God wills it kind of way. They come when they come. Was Planetary.
 
 [00:19:18] Norm:  
 Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A year like took it took fi-five years for
@@ -881,7 +881,7 @@ right?
 Who who write comic books and then also do TV shows and then have movies and stuff like that.
 
 [00:23:44] Will:  
-Well, it's it's it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
+Well, it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
 
 [00:23:59] Adam:  
 Yeah, it does seem to accommodate that quite well, and it's a. I think that the earlier I was saying about the translation between comic books and novels and movies, that comic books and movies are much more aligned in terms of a plot that's driven by both the visual and the written.
@@ -893,7 +893,7 @@ Right. You don't. You don't. In a novel, you can write what the character's thin
 Well, there is see that's actually where Elektra Assassin is
 
 [00:24:26] Norm:  
-There's the the classic box with with thoughts.
+There's the classic box with thoughts.
 
 [00:24:30] Adam:  
 Elektra Assassin. The main character Elektra speaks three words in the whole graphic novel.
