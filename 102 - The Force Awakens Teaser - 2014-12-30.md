@@ -980,7 +980,7 @@ There was no monster
 to see the other five.
 
 [00:25:07] Will:  
-You didn't show a monster, which is a J. J. Abrams like core.
+He didn't show a monster, which is a J. J. Abrams like core.
 
 [00:25:11] Adam:  
 Let's also talk about the lightsaber. I don't mind a guard on the lightsaber.
