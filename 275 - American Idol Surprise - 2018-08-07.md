@@ -1388,30 +1388,33 @@ Ah, okay.
 and they do the long shot as they're running away from the house, and they like do the and I think the Steadicam onto the lift over the fence and the whole thing. It's one. It's astounding.
 
 [00:32:19] Will:  
-Right, right. This is divisive. Like number four, best episode of television, fourth best episode of television of all time
+Right, right.
+
+[00:32:20] Norm:  
+This is divisive. Like number four, best episode of television, fourth best episode of television of all time
 
 [00:32:20] Adam:  
 in history.
 
-[00:32:20] Will:  
+[00:32:20] Norm:  
 In right. For a show that came out, what was this like five years ago?
 
-[00:32:30] Norm:  
+[00:32:30] Will:  
 This is real, real skewed toward the last 15 years.
 
-[00:32:32] Will:  
+[00:32:32] Norm:  
 And I think their argument for this is that this was the moment you felt like TV could be better, TV could be movies,
 
 [00:32:39] Adam:  
 right? Right.
 
-[00:32:40] Will:  
+[00:32:40] Norm:  
 The line between TV and movies really disappeared with something like that.
 
 [00:32:44] Adam:  
 What? Yeah.
 
-[00:32:45] Norm:  
+[00:32:45] Will:  
 That first season of True Detective was like it was all of the stuff that was interesting to me about Mad Men condensed into eight episodes instead of seven years.
 
 [00:32:54] Adam:  
