@@ -737,7 +737,7 @@ Jean Giraud
 and Moebius,
 
 [00:20:00] Adam:  
-the French comic artist whose work is he just effectively the production designer of the Fifth Element
+the French comic artist whose work is, he is effectively the production designer of the Fifth Element
 
 [00:20:06] Will:  
 yeah

@@ -437,7 +437,7 @@ weird room,
 Yeah, it was awesome.
 
 [00:09:12] Adam:  
-And were you around? We filmed a thing for Max Landis' his new film.
+And were you around? We filmed a thing for Max Landis' new film.
 
 [00:09:15] Norm:  
 Oh no, no.

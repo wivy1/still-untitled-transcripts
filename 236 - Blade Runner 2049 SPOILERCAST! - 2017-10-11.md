@@ -2450,10 +2450,10 @@ Prisoners. And then there's
 another one. Incendies.
 
 [01:11:25] Adam:  
-What's that? I
+What's that?
 
 [01:11:25] Will:  
-haven't seen that. I need to go see that.
+I haven't seen that. I need to go see that.
 
 [01:11:27] Adam:  
 But there’s another Jake Gyllenhaal film. In addition to Prisoners. Oh

@@ -896,7 +896,7 @@ Sword of destiny. Well done. That was because you were like, I don't know. Oh, a
 I would expect that a movie like that, probably done on a stricter budget, who knows? Netflix has, you know, their own banks probably, but that it would be done using a lot more computers than the originally used wires. Yeah,
 
 [00:28:43] Norm:  
-there's and there's a famous scene in the trailer for the new one where you can tell it's almost it's not great computer animation.
+and there's a famous scene in the trailer for the new one where you can tell it's almost it's not great computer animation.
 
 [00:28:51] Jeremy:  
 Okay,

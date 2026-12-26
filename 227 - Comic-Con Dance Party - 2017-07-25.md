@@ -140,7 +140,7 @@ It was dramatic interpretation,
 exactly.
 
 [00:04:11] Danica:  
-That whole scene called for.
+Which that whole scene called for.
 
 [00:04:15] Adam:  
 I think I recorded some of that. I hope.
@@ -200,7 +200,7 @@ Yeah, it was that was super crazy fun.
 All this is happening while we're waiting for the photo booth, which was its own magical experience.
 
 [00:05:29] Adam:  
-Syfy had a they had the Syfy Nerd HQ party had a bullet time photo booth. I had not seen that.
+The Syfy Nerd HQ party had a bullet time photo booth. I had not seen that.
 
 [00:05:36] Norm:  
 It was an array of cameras, DSLRs, all set up not to capture a animation, but a it was a single moment.

@@ -281,7 +281,7 @@ Mad Max the first one, which is much. Darker and really disturbing and upsetting
 more B movie.
 
 [00:08:04] Will:  
-It's Beyond Thunderdome is very similar to Army of Darkness for me, right? It's it is here is a cult thing that was in this case a foreign movie and did pretty well,
+Beyond Thunderdome is very similar to Army of Darkness for me, right? It is, here's a cult thing that was in this case a foreign movie and did pretty well,
 
 [00:08:11] Adam:  
 yeah,
