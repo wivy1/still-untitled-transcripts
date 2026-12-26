@@ -607,7 +607,7 @@ for a world that for a movie that had so much. World building, as much as the fi
 [00:17:58] Will:  
 That's true,
 
-[00:17:58] Norm:  
+[00:17:58] Will:  
 yeah. And it wasn't to save the world, although maybe it was. I don't know. We'll see.
 
 [00:18:02] Adam:  

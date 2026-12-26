@@ -1135,7 +1135,7 @@ And guess what? People do what they want, and make
 [00:37:23] Norm:  
 people do what they want. And that's what a lot of people wanted from the film. And that's not the force. So how about the ending? Let the big twist. The Luke fight at the end.
 
-[00:37:33] Adam:  
+[00:37:33] Will:  
 I don't think that was a big twist. The fucking name of the movie is The Last Jedi.
 
 [00:37:36] Norm:  
