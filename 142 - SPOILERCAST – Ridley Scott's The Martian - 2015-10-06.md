@@ -236,7 +236,7 @@ I mean, that was the appeal of the book to me.
 Yes, right, absolutely, right. It's the human. It the problem solving is a big part of it from an intellectual standpoint, and then from an emotional standpoint, one of the reasons you connect not only with. Mark Watney, but also the people of Earth, all of the people of Earth rallying behind him, is what connection means.
 
 [00:08:07] Adam:  
-It's also that there is the character. It's a terrific character, Watney. He's a specialist, but not a super specialist. He's he knows a little bit about a lot of things. He is, as Raymond Chandler would say, about the proper hero of a story. It wouldn't be an adventure if it did not happen to someone fit for adventure, and Watney is so ready for this challenge. Even he doesn't realize how ready he is. And I said this on the podcast before, but Chris Hadfield said there is no other fictional telling of space stuff that gets so perfectly the mind of an astronaut,
+It's also that there is the character. It's a terrific character, Watney. He's a specialist, but not a super specialist. He knows a little bit about a lot of things. He is, as Raymond Chandler would say, about the proper hero of a story. It wouldn't be an adventure if it did not happen to someone fit for adventure, and Watney is so ready for this challenge. Even he doesn't realize how ready he is. And I said this on the podcast before, but Chris Hadfield said there is no other fictional telling of space stuff that gets so perfectly the mind of an astronaut,
 
 [00:08:49] Norm:  
 the determination, which ends up being the theme of the movie. We'll get to that in a little bit, but from an adaptation standpoint, because it's not just internal monologue, which the book is, it’s the format. It's the
