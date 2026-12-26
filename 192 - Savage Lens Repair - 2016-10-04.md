@@ -503,7 +503,7 @@ Yeah, of course.
 And Norm and I both said the same thing, which was like, " Damn it, that was a great piece of content." But I also said to him, " I'm not sure I would have come up with the solution this fast with you and Joey in the room with you stressing out and Joey filming me."
 
 [00:13:47] Norm:  
-Do we want to explain the solution? Yeah, let's.
+Do we want to explain the solution? Yeah, let's talk about it.
 
 [00:13:49] Will:  
 We should. Yeah.
