@@ -68,7 +68,7 @@ Of course, it was about 200 attendees, 200 of the just some of the best people i
 You have assigned seating.
 
 [00:01:56] Adam:  
-You have assigned seating. So you always sit with, in my experience with Amazon events like this, and this is not the first one I've been to. You're always at your table. There's always someone and there's always someone you don't know.
+You have assigned seating. So you always sit with, in my experience with Amazon events like this, and this is not the first one I've been to. You're always at your table. There's always someone you know and there's always someone you don't know.
 
 [00:02:09] Will:  
 So it's like doing a wedding table chart or something, yeah.

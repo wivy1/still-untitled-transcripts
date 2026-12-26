@@ -1154,7 +1154,7 @@ Yeah.
 This is where it belongs but occasionally she'll ask for. So she specifically was like, " Totoro lives in the living room, right? " I was like, " Yes, absolutely. "
 
 [00:33:11] Simone:  
-That’s so nice. Yeah. That’s so nice. Yeah. I just got a male mannequin in my living room, and it's actually surprisingly unnerving. Yeah. No. freaks me out.
+That’s so nice. Yeah. That’s so nice. Yeah. I just got a male mannequin in my living room, and it's actually surprisingly unnerving. It freaks me out.
 
 [00:33:22] Adam:  
 Yeah. No. Totally. I've had figures in my living room that every time you walk past you go, " Holy crap! " You jump.
