@@ -566,7 +566,7 @@ identical films,
 so much better written and more fun.
 
 [00:16:05] Adam:  
-I that's the thing. I found it very entertaining. And oh speaking of Mission Impossible and Simon Pegg, I watched Man Up, the romantic comedy starring Simon Pegg and the unbelievably wonderful and beautiful Lake Bell. Lake Bell,
+That's the thing. I found it very entertaining. And oh speaking of Mission Impossible and Simon Pegg, I watched Man Up, the romantic comedy starring Simon Pegg and the unbelievably wonderful and beautiful Lake Bell. Lake Bell,
 
 [00:16:23] Unknown speaker:  
 who directed this?

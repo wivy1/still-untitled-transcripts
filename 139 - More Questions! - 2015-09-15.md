@@ -623,7 +623,7 @@ So the only problem with King Killer is it's going to ruin you for all other fan
 Thanks. I think is the response to that.
 
 [00:20:21] Will:  
-Yeah, yeah. So he gave me he gave me the look, and then I was like, and then I think I said, " I have a podcast." And and he looked at me. He was like, " Well, I would next time I'm in San Francisco, send me a note to this address, and we'd love to." And I was, and I never did. So, this is that thing you can't back out.
+Yeah, yeah. So he gave me the look, and then I was like, and then I think I said, " I have a podcast." And he looked at me. He was like, " Well, I would next time I'm in San Francisco, send me a note to this address, and we'd love to." And I was, and I never did. So, this is that thing you can't back out of.
 
 [00:20:37] Adam:  
 We were going to have Scalzi on here, but I screwed up the schedule.

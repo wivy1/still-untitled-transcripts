@@ -572,7 +572,7 @@ I totally do too. I totally do too.
 But I know that slight spoiler. I saw that he is going to be paired with. The nurse from what's the actress's name?
 
 [00:26:54] Adam:  
-Rosario Dawson. Right. Who was also in Daredevil. Yeah. She makes an appearance towards the end of this.
+Rosario Dawson. Right. Who was also in Daredevil, and she makes an appearance towards the end of this.
 
 [00:26:55] Rebecca:  
 Great.

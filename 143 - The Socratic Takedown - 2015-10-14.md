@@ -179,7 +179,7 @@ That's the bad one. But it's only bad when you're really hammering CPU.
 Okay,
 
 [00:04:10] Will:  
-which if you think about. How what happens when you use GPS?
+which if you think about. What happens when you use GPS?
 
 [00:04:13] Adam:  
 Yeah,
@@ -188,7 +188,7 @@ Yeah,
 then you're really hammering.
 
 [00:04:15] Adam:  
-Now, I might have a different one because I haven't had that experience, and I use the Waze GPS all the time. I love Force Touch, and you told me you have your set at even
+Now, I might have a different one because I haven't had that experience, and I use the Waze GPS all the time. I love Force Touch, and you told me you have yours set at even
 
 [00:04:26] Norm:  
 the lightest
