@@ -320,7 +320,7 @@ I know let’s just get to it.
 I finally saw Spider Verse this weekend.
 
 [00:10:22] Norm:  
-So sorry, Will. We're gonna talk about Spider Verse.
+I'm so sorry, Will. We're gonna talk about Spider Verse.
 
 [00:10:24] Adam:  
 I am sorry, Will. We can talk about it again when you are here because I want to hear your thoughts. Will saw it twice.

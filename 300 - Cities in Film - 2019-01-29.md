@@ -536,7 +536,7 @@ It's the
 he'll say I wasn't allowed to talk about it. I signed an NDA. You screwed me, Savage.
 
 [00:19:29] Norm:  
-It's like the there was a documentary that everybody loves Raymond, but the Russian version, right?
+It's like the there was a documentary about everybody loves Raymond, but the Russian version, right?
 
 [00:19:29] Jen:  
 What

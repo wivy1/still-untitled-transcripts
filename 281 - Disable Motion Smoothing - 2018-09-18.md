@@ -800,7 +800,7 @@ bought a movie,
 thought they bought a movie as
 
 [00:28:39] Will:  
-You bought a movie
+Everyone does.
 
 [00:28:41] Norm:  
 exactly, yeah. And then the movie iTunes lost the rights to deliver

@@ -1345,8 +1345,11 @@ Yeah,
 [00:31:58] Norm:  
 [unclear: yeah / the thoughts, yeah]
 
+[00:32:02] Norm:  
+It's a terrific -
+
 [00:32:02] Adam:  
-it's perfect. An amazing shift.
+An amazing shift.
 
 [00:32:04] Norm:  
 Yes, well,
