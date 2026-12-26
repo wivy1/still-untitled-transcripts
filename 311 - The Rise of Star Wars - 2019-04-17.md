@@ -94,16 +94,16 @@ and it was great to see him in the shop. He makes the space suits.
 [00:01:49] Will:  
 No, but were you guys making space suits?
 
-[00:01:50] Norm:  
+[00:01:51] Norm:  
 We were filming.
 
-[00:01:50] Will:  
+[00:01:51] Will:  
 Okay.
 
-[00:01:50] Norm:  
+[00:01:52] Norm:  
 Of some of his process.
 
-[00:01:50] Will:  
+[00:01:53] Will:  
 Okay.
 
 [00:01:54] Norm:  

@@ -1015,34 +1015,34 @@ yeah yeah yeah, which is a - They stay the same age?
 [00:17:43] Will:  
 He says it's afternoon on a Thursday, which means it's time for me to start drinking. And he sends him out to get beer, in the police interview. And then you like as that whole episode develops, you realize that there's more to the interview that's happening with them than otherwise. And there's southern corruption and the whole thing. It's really good.
 
-[00:17:43] Adam:  
+[00:18:02] Adam:  
 Oh, interesting.
 
-[00:17:43] Norm:  
+[00:18:03] Norm:  
 You're watching the mystery unfold in 1995 flashbacks.
 
-[00:17:43] Adam:  
+[00:18:07] Adam:  
 Right, right, right.
 
-[00:17:43] Norm:  
+[00:18:07] Norm:  
 Which is the telling that Woody Harrelson and Matthew McConaughey are telling these new detectives that you talked about in 2012. So there's a little bit of a you know there could be a lying narrator aspect to this because it's
 
-[00:17:43] Will:  
+[00:18:20] Will:  
 unreliable narrator.
 
-[00:17:43] Norm:  
+[00:18:21] Norm:  
 unreliable narrator.
 
-[00:17:43] Adam:  
+[00:18:23] Adam:  
 Right.
 
-[00:17:43] Norm:  
+[00:18:23] Norm:  
 So and you also while you watch this mystery unfold and get resolved theoretically, you also find out how they got to be where they got to be in 2012.
 
-[00:17:43] Adam:  
+[00:18:33] Adam:  
 Right.
 
-[00:17:43] Norm:  
+[00:18:34] Norm:  
 Because there's a another mystery happening in that present moment.
 
 [00:18:38] Will:  
@@ -1201,19 +1201,19 @@ Yeah,
 [00:22:38] Norm:  
 but the opening credits, which are incredible composites of faces and the landscape,
 
-[00:22:38] Adam:  
+[00:22:44] Adam:  
 it's like silhouettes of their faces with shots of Louisiana against it.
 
-[00:22:38] Norm:  
+[00:22:48] Norm:  
 And there's particularly one shot where you have some character. I don't know who, if they've revealed this character yet in the show, but It's like the highways across his face, and looks like snakes twisting, wrapping around his face. The show is this like like television shows a writer's medium. It's the vision of one writer. He wrote all eight episodes.
 
-[00:22:38] Adam:  
+[00:23:08] Adam:  
 Oh, really?
 
-[00:22:38] Will:  
+[00:23:09] Will:  
 Only I thought there was 10
 
-[00:22:38] Norm:  
+[00:23:10] Norm:  
 or 10 episodes of the season. He's the showrunner, lead writer, and so it's not like one of those shows. Like when you talk to Vince Gilligan they did at Writers' Room, they had their plot points and made stuff
 
 [00:23:21] Adam:  
@@ -1270,10 +1270,10 @@ Michelle Monaghan.
 [00:24:20] Will:  
 Michelle Moynahan? I never I always mix them up.
 
-[00:24:20] Adam:  
+[00:25:05] Adam:  
 Terrific.
 
-[00:24:20] Will:  
+[00:25:06] Will:  
 And I just looked over to Gina. I was like, I don't know how you come home, like how you come home and have a normal home life after being exposed to like horrors on a daily basis.
 
 [00:25:18] Norm:  

@@ -484,16 +484,16 @@ Right, right, yeah. Sometimes they read exactly the same. But one thing I wanted
 [00:22:58] Frank Ippolito:  
 Well, besides the fact that I don't agree with the judge, I think that Star Trek should have gotten it. That's beside the point. I think it's completely rude and completely wrong the way that this meme has popped up. They're putting this gorgeous like coral alien makeup next to Harley Quinn. I think a little bit more appropriate would be the coral alien next to Killer Croc because that makeup was gorgeous,
 
-[00:22:58] Adam:  
+[00:23:20] Adam:  
 right?
 
-[00:22:58] Frank Ippolito:  
+[00:23:21] Frank Ippolito:  
 And you and when you are talking about a makeup Oscar, it's not a prosthetics competition. So a lot of people go, " Oh, well, this had better prosthetics."
 
-[00:22:58] Adam:  
+[00:23:32] Adam:  
 [unclear: And so, there is so many / And as evident, Frank].
 
-[00:22:58] Frank Ippolito:  
+[00:23:34] Frank Ippolito:  
 There’s so many things that come into account when you are talking about a makeup Oscar. And the way that this happens, the way that these movies even get nominated, are the movies are submitted to the makeup branch of the Academy, and then the makeup branch picks like the top. It's like they go from seven down to three, and then those three go to the General Academy to vote. So they've already been sort of vetted by peers as to this is what's Oscar worthy. So. I don't care what you say. Like, if you're nominated for an Oscar, that's important because your peers have vetted you as these are some tough films or some technical achievements. And so, for people to be like boohooing Suicide Squad, I think that that's kind of rude. I mean, yeah, it's the internet. Who cares? But it's kind of unfair because there's a lot of other things that went into that movie. Like, it's not just smeared Harley Quinn makeup.
 
 [00:24:30] Norm:  

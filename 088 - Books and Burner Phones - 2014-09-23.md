@@ -1183,22 +1183,22 @@ No spoilers. He had a good time in Hawaii.
 [00:30:37] Adam:  
 Yeah. What was really fascinating was the difference in his experience. The thing I didn't realize the differences in his experience between the Maori natives on New Zealand and the Aboriginal natives on Australia. The Maori were very warlike. They were willing to trade. They had experienced some some Europeans before, but he was the discoverer of Australia. So the Aborigines he saw had never seen anybody, and they were totally disinterested.
 
-[00:30:37] Will:  
+[00:31:08] Will:  
 Really?
 
-[00:30:37] Adam:  
+[00:31:09] Adam:  
 they would like he'd see them. They'd get to a ridge. They'd see him, and they just keep on walking.
 
-[00:30:37] Will:  
+[00:31:13] Will:  
 Huh?
 
-[00:30:37] Adam:  
+[00:31:14] Adam:  
 It was like not. It was like, hmm, that's not something that I'm interested in. These giant three-masted square-rigged schooners going through, and they're just like, hmm, okay, that's something that's happening.
 
-[00:30:37] Will:  
+[00:31:24] Will:  
 Wow.
 
-[00:30:37] Adam:  
+[00:31:25] Adam:  
 Yeah, totally far out.
 
 [00:31:26] Will:  

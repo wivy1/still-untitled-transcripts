@@ -784,22 +784,22 @@ set up the pitch in the
 [00:18:54] Norm:  
 the these friends play have been playing this game of tag forever
 
-[00:18:54] Will:  
+[00:18:58] Will:  
 For decades.
 
-[00:18:54] Norm:  
+[00:18:59] Norm:  
 but of course in the real world that may be novel and fun but when you fictionalize it like There's so much more interesting fiction you can write. Now, the thing I will point out, completely unrelated to the plot, is at the very end of the movie, they to emphasize this is a true story because they're like, this story isn't really that great, but if you believe it was a true story, if you know, then then that was a cool thing. They show the Wall Street Journal front page in which the story appeared, and it's a fake Wall Street Journal.
 
-[00:18:54] Adam:  
+[00:19:27] Adam:  
 What?
 
-[00:18:54] Norm:  
+[00:19:28] Norm:  
 Because if you pull up from that day,
 
-[00:18:54] Will:  
+[00:19:30] Will:  
 It wasn’t on the front page.
 
-[00:18:54] Norm:  
+[00:19:31] Norm:  
 the story that it was not, it was, it technically was like a small paragraph, like you know, it was not the top story. So they had they photoshopped a Wall Street Journal to emphasize that it was on the quote unquote the front page.
 
 [00:19:43] Will:  

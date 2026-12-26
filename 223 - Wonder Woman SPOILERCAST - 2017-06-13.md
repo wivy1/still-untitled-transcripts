@@ -217,22 +217,22 @@ I tweeted out just a small selection. It is a giant collection. It was amazing. 
 [00:08:51] Norm:  
 well, I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew having read about it online. I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
 
-[00:08:51] Adam:  
+[00:09:09] Adam:  
 really,
 
-[00:08:51] Norm:  
+[00:09:09] Norm:  
 I just like I felt the missed opportunity, like the photos. Turned out okay,
 
-[00:08:51] Adam:  
+[00:09:14] Adam:  
 yeah, yeah, yeah.
 
-[00:08:51] Norm:  
+[00:09:14] Norm:  
 But they're not like close-ups, and you don't get different focal lengths, and you get only so much perspective, and it's complete. I don't know the phrase for FOMO, for not having your best gear to capture the experience the best way possible.
 
-[00:08:51] Adam:  
+[00:09:27] Adam:  
 Yeah.
 
-[00:08:51] Norm:  
+[00:09:30] Norm:  
 But it definitely changes when you have a DSLR, and we're in exhibit. Like I'm spending three times as much time at each item object to photograph, then to absorb, and then to rephotograph, and then to move on.
 
 [00:09:44] Adam:  

@@ -439,22 +439,22 @@ Yeah, absolutely. But let's talk about Comic Con. Let's download.
 [00:13:09] Will:  
 Oh man. Okay. So we started out doing a Comic Con podcast, and like as soon as we started rolling, I was like, " Wait, we made a mistake. There's an astronaut over here. We should really just be talking to him about flying airplanes and spaceships and going to space and all that." But yeah, like that morning conversation precipitated my favorite interaction of the weekend because I was walking down into a party later that afternoon.
 
-[00:13:09] Adam:  
+[00:13:32] Adam:  
 Yeah.
 
-[00:13:09] Will:  
+[00:13:32] Will:  
 And I realized that William Shatner was in front of me. Yeah. And I was like, " Oh man, I I know he doesn't like being bothered in public, so I'm not going to bother him." And I was a little sad about that. And then I was like, " Wait, I just spent like an hour talking to somebody who's actually commanded a real spaceship."
 
-[00:13:09] Adam:  
+[00:13:49] Adam:  
 Yes.
 
-[00:13:09] Will:  
+[00:13:49] Will:  
 I'm okay. I'm good.
 
-[00:13:09] Adam:  
+[00:13:51] Adam:  
 Yes.
 
-[00:13:09] Will:  
+[00:13:52] Will:  
 Wave at the back of Bill Shatner's head and move right on.
 
 [00:13:54] Adam:  
@@ -1318,16 +1318,16 @@ The interesting thing to me about the whole Star Wars versus Star Trek thing, th
 [00:40:02] Adam:  
 Actually, no, I'll go even further than that because I did an interview at the party, and I they asked me Star Trek versus Star Wars, and instantly, and this happens sometimes. I've been asked that question before, but this is the first time a genuine answer, a real answer, occurred to me because I love things about both universes.
 
-[00:40:02] Will:  
+[00:40:22] Will:  
 Yeah,
 
-[00:40:02] Adam:  
+[00:40:22] Adam:  
 but when the reporter asked me that question, I realized when I thought about it they supply two different satisfactions. They're apples and oranges. What I like about Star Trek is not what I like about Star Wars, and vice versa. What I like about Star Trek is the intellectual exercise, very much like the new Battlestar Galactica. Star Trek is a thinly veiled excuse for some very sophisticated social commentary.
 
-[00:40:02] Will:  
+[00:40:50] Will:  
 Yeah,
 
-[00:40:02] Adam:  
+[00:40:50] Adam:  
 across the entire span of the television series and the movies,
 
 [00:40:54] Norm:  

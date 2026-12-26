@@ -133,13 +133,13 @@ is that it is what do you call it? Stenographer type of thing. A court stenograp
 [00:02:28] Will:  
 It's chording.
 
-[00:02:28] Adam:  
+[00:02:42] Adam:  
 doing a shorthand that uses the word sounds.
 
-[00:02:28] Will:  
+[00:02:46] Will:  
 Right,
 
-[00:02:28] Adam:  
+[00:02:46] Adam:  
 and I have seen the mistakes that I have seen the syntactical mistakes on the television closed captioning live television is specifically oh you. I have a homonym there,
 
 [00:02:59] Will:  
@@ -595,22 +595,22 @@ And again, another example where the right idea, which is rent control, is execu
 [00:12:21] Will:  
 Well, and because a lot of times stuff like so, for example, the San Francisco rent control example is a great example because it was you know went into place in the what middle '80s, probably I mean initially probably in the '60s and then was updated in the '80s and then it's been static ever since. So rather than having rolling dates, for example, at the time I think the idea was that when something's been around for five or six years, it becomes rent controlled.
 
-[00:12:21] Adam:  
+[00:12:42] Adam:  
 Right.
 
-[00:12:21] Will:  
+[00:12:42] Will:  
 They just set a fixed start date of 1980 or '82 or something. Right.
 
-[00:12:21] Adam:  
+[00:12:45] Adam:  
 Yeah.
 
-[00:12:21] Will:  
+[00:12:45] Will:  
 And now anything that's built after that no longer is covered.
 
-[00:12:21] Adam:  
+[00:12:48] Adam:  
 Yeah.
 
-[00:12:21] Will:  
+[00:12:49] Will:  
 So I mean, it's just a real weird situation. It's a weird place to live.
 
 [00:12:53] Norm:  
@@ -766,22 +766,22 @@ Hold on, do you can you do auctioneer patter? A ball right now, and what do you 
 [00:17:03] Adam:  
 No, no, no, no. I do more like I had. I was running around fomenting bidding battles by adding sweeteners to the pot. Like if you, whoever wins now, I will record the outgoing message on your machine. Whoever wins now, you get 15 minutes of phone consultation with me about any project you're working on.
 
-[00:17:03] Will:  
+[00:17:20] Will:  
 Wow, that's great.
 
-[00:17:03] Adam:  
+[00:17:21] Adam:  
 Yeah, so I added lots of sweeteners.
 
-[00:17:03] Will:  
+[00:17:23] Will:  
 Okay,
 
-[00:17:03] Adam:  
+[00:17:24] Adam:  
 that's great. Like that, and it was great. We raised, I think, we raised more money than we'd ever raised before.
 
-[00:17:03] Will:  
+[00:17:30] Will:  
 That's fantastic.
 
-[00:17:03] Adam:  
+[00:17:30] Adam:  
 It was really.really fun.
 
 [00:17:31] Will:  

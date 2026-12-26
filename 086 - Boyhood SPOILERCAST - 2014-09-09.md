@@ -388,22 +388,22 @@ Monsters, those monsters.
 [00:08:28] Adam:  
 So I bought Julia her favorite movie poster, Bande à part.
 
-[00:08:28] Will:  
+[00:08:36] Will:  
 Okay.
 
-[00:08:28] Adam:  
+[00:08:37] Adam:  
 and then she bought me Bullitt because it's the Bullitt poster.
 
-[00:08:28] Will:  
+[00:08:41] Will:  
 It's so good.
 
-[00:08:28] Adam:  
+[00:08:42] Adam:  
 It’s so awesome.
 
-[00:08:28] Will:  
+[00:08:42] Will:  
 It’s the green Mustang. He's kind of walking away from it, right?
 
-[00:08:28] Adam:  
+[00:08:44] Adam:  
 No, no, no. This is that one really weird one of him like standing in his jacket with his turtleneck, and it's like there's not a just copy, and it's 1970s. There's not a lot of cops like Frank Bullitt around. You all, you need to do is see the turtleneck and the jacket to know he's up for trade. And I was like, " What is? I don't even know what that means."
 
 [00:09:06] Will:  

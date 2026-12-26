@@ -1039,31 +1039,31 @@ Yeah, I know about that because I hate it. But a lot of theaters that we play in
 [00:23:18] Norm:  
 Yeah. Because they want to rock them in the center. So the middle two rows are empty until the movie starts, basically.
 
-[00:23:18] Adam:  
+[00:23:23] Adam:  
 Yeah.
 
-[00:23:18] Norm:  
+[00:23:24] Norm:  
 All the actors and producers are still doing the red carpet
 
-[00:23:18] Adam:  
+[00:23:26] Adam:  
 quite late.
 
-[00:23:18] Norm:  
+[00:23:27] Norm:  
 And then that's how you know where you want to sit. You want to sit like maybe two rows right behind. That's the eyesight to Gary Oldman. There goes Jason Clarke. And then there's a nice introduction. The CEO of 20th Century Fox.
 
-[00:23:18] Adam:  
+[00:23:39] Adam:  
 Yeah.
 
-[00:23:18] Norm:  
+[00:23:39] Norm:  
 Entertainment presented the movie. Said fewer than 10 people had seen that cut. Of the movie,
 
-[00:23:18] Adam:  
+[00:23:44] Adam:  
 Okay.
 
-[00:23:18] Norm:  
+[00:23:44] Norm:  
 the director Matt Reeves
 
-[00:23:18] Adam:  
+[00:23:45] Adam:  
 He came out and talked about the making the film.
 
 [00:23:48] Norm:  
@@ -1351,28 +1351,28 @@ that's the best thing you can say about effects. Yeah,
 [00:31:13] Norm:  
 exactly. And you believe that this is a world that can exist where apes can talk.
 
-[00:31:13] Adam:  
+[00:31:16] Adam:  
 Totally
 
-[00:31:13] Norm:  
+[00:31:16] Norm:  
 right. It's not like oh, this is silly. Apes are talking. Like they acknowledge, oh my god, it's crazy. Apes are talking, but then you fall right into it. I like when we talked to Damon Lindelof when you interviewed him.
 
-[00:31:13] Adam:  
+[00:31:26] Adam:  
 Yeah.
 
-[00:31:13] Norm:  
+[00:31:27] Norm:  
 You talked about how movies should can be summed up. The theme of movies should be summed up in one word. Like Star Trek, the theme of the Star Trek movies is friendship above all. And I thought for this movie, leadership was the theme
 
-[00:31:13] Adam:  
+[00:31:39] Adam:  
 Yeah.
 
-[00:31:13] Norm:  
+[00:31:40] Norm:  
 throughout both on the ape side and the human side? Because you had the Jason Clarke and Gary Oldman
 
-[00:31:13] Adam:  
+[00:31:44] Adam:  
 Yeah.
 
-[00:31:13] Norm:  
+[00:31:44] Norm:  
 character, and the and I rewatched the trailer because the movie it's actually before the movie is out right now. The trailer is a little misleading.
 
 [00:31:52] Adam:  

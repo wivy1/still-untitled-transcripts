@@ -847,13 +847,13 @@ Yeah, Thank God he said yes. Because he could have said no.
 [00:20:10] Adam:  
 I know, but I mean, it's hard to overestimate Harrison Ford's importance as a screen star within the latter 20th century history of cinema. I mean, it's just it's you can't overstate it. And the fact is, he's played very different characters with very different personalities, and beautifully in ways that you really feel like you know them. And Han Solo is without a doubt one of my favorite both characters and conventions in that in a movie that really could be look Star Wars could have been as plodding and silly as Episode One, except for the fact that Han Solo is making fun of the movie while he's in it. He's making fun of all the conventions of the film while he's in it.
 
-[00:20:10] Will:  
+[00:20:53] Will:  
 But that's a thing that I don't think I'd seen. I mean, I obviously I hadn't seen it before because I was two. But going back and watching films that are older than Star Wars, I hadn't seen the wink and the nod that, for example, Joss Whedon applied with wonderful effect in The Avengers.
 
-[00:20:10] Adam:  
+[00:21:08] Adam:  
 Yes.
 
-[00:20:10] Will:  
+[00:21:09] Will:  
 And you know that started with, I think, Star Wars, probably maybe Jaws, because they kind of there's kind of a Jaws.
 
 [00:21:16] Adam:  
@@ -922,25 +922,25 @@ It’s not going to be like episode one.
 [00:23:20] Will:  
 No. No. No. No.
 
-[00:23:20] Adam:  
+[00:23:21] Adam:  
 Not at all.
 
-[00:23:20] Will:  
+[00:23:22] Will:  
 But I mean I'm just saying we've walked the path the casting the hype all of the building of the excitement culminating with me sitting in a line for 12 hours waiting to get into the movie on at midnight.
 
-[00:23:20] Adam:  
+[00:23:35] Adam:  
 Yeah.
 
-[00:23:20] Will:  
+[00:23:35] Will:  
 And I'm okay not doing that again. I've been there.
 
-[00:23:20] Adam:  
+[00:23:40] Adam:  
 Right.
 
-[00:23:20] Will:  
+[00:23:40] Will:  
 I'm going to go in. I find especially now the more hyped a movie is, the more I go in cold to that first showing, the happier I'm going to be because I don't have any preconceived notions. I can just go in and enjoy myself and have fun. And watch a movie, and whether that's Transformers with the dinosaurs, or the next Star Wars movie, or the third Star Trek movie, or what, I'm happy.
 
-[00:23:20] Adam:  
+[00:24:02] Adam:  
 Is there dinosaurs in the new Transformers?
 
 [00:24:04] Will:  
@@ -1267,19 +1267,19 @@ was it? It wasn’t just CG.
 [00:31:57] Norm:  
 It wasn't. No, no, practical arm,
 
-[00:31:57] Adam:  
+[00:31:59] Adam:  
 really,
 
-[00:31:57] Norm:  
+[00:31:59] Norm:  
 for many of the shots, and it was lightweight, and they, the way they chromed it, was all new.
 
-[00:31:57] Adam:  
+[00:32:03] Adam:  
 It's funny because I don't know if did Legacy Effects do it?
 
-[00:31:57] Norm:  
+[00:32:07] Norm:  
 It was. Yes.
 
-[00:31:57] Adam:  
+[00:32:07] Adam:  
 Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in for the pilots. And I got a tour of the armor trailer. So this full trailer of like you know 75 suits of armor that Legacy had built, and I walked in and I went, " Who? How did you chrome flexible rubber?" And Shane went, " Ah, someone who asks the right questions. They have built some amazing techniques in that shop.
 
 [00:32:53] Norm:  

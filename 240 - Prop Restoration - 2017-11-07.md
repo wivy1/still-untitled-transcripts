@@ -313,16 +313,16 @@ Oh yeah, no,
 [00:11:02] Tom Spina:  
 of times, yeah, no, there there are a lot of times where we're that able to take it take advantage or whatever, capitalize on the knowing these people, where you can say like. Oh, you know what? Jon Berg worked on that, or oh, Rick Baker made this. Like, I'll call Rick up. So, this is not necessarily relating to the restoration, but when we restored Muftak, which is the big furry, four-eyed, as Rick called him, spider guy from Star Wars, with the little sausage snout, so we did that for Bob and Kathy. One of my favorite things I've ever worked on, obviously. I'm a little bit of a cantina nut, if people don't already know this, but I look at the cost the costume, and it's that was in really rough shape. It was like on the verge of if we didn't do this when we did it, he could have just sort of crumbled apart because the foam inside of him it was just a poly foam, but it started to crumble, and the seams on the costume were starting to crumble because he was sort of being supported by the head weight, so the whole weight of the costume was on the neck, and yada yada yada Ah. But so we get the thing, and I look inside, and there's a shirt built into the costume as part of it.
 
-[00:12:08] Adam:  
+[00:12:14] Adam:  
 Yeah.
 
-[00:12:08] Tom Spina:  
+[00:12:15] Tom Spina:  
 And it's no longer a shirt. It's what happens if you took a shirt and threw it on a table in a pile, and then dumped a bucket of latex onto it. So it's a solid mass of latex.
 
-[00:12:08] Adam:  
+[00:12:27] Adam:  
 Right.
 
-[00:12:08] Tom Spina:  
+[00:12:27] Tom Spina:  
 So it's this weird latex shirt, and so I'm we're trying to figure out what it is, and then at some point somebody goes, " Why don't you ask Rick?" Like, " Oh yeah, why don't I ask?" Like, we should totally do that. So I email Rick, and I and he writes back almost immediately, and he's like, " I know exactly what that is." So they were shooting. I think he said it was like Entertainment Tonight or something at his studio, and this is mid '80s, and they had Muftak around the studio, and they put him up on top of the paint booth or something like that, just to be in the background. Have fun stuff. They finished the shoot, and he goes to get him down. Well, somebody put him on top of a five-gallon bucket of latex, and the lid wasn't on all the way. So when Rick pulled the thing down, the whole bucket of latex poured. Into Muftak and onto Rick's legs, and he said he was wearing shorts.
 
 [00:13:23] Unknown speaker:  

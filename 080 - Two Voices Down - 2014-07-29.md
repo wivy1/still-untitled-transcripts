@@ -457,19 +457,19 @@ she's amazing!
 [00:12:35] Will:  
 You could have stopped at Indiana Jones' outfit; I would have been great. But it gets better.
 
-[00:12:35] Adam:  
+[00:12:38] Adam:  
 So I showed her my indie costume, and she like felt the fabric and gave me the. Pat on the shoulder and told me stories about hat number one and jacket number one. She's finishing the jacket with wire brush and steel wool the night before the first shoot. I mean, and more than that talking about the obsession and the passion. Yeah, she said. So Deborah designed a magnificent and amazing costume exhibition for the Victoria and Albert Museum in London last year. That is coming to L.A. in October.
 
-[00:12:35] Will:  
+[00:13:12] Will:  
 Oh, cool!
 
-[00:12:35] Adam:  
+[00:13:13] Adam:  
 And I'm gonna go to the I want to go to the opening.
 
-[00:12:35] Will:  
+[00:13:17] Will:  
 Can we go? We should go cover that probably.
 
-[00:12:35] Norm:  
+[00:13:19] Norm:  
 It seems like a good thing. Is that the LACMA?
 
 [00:13:20] Adam:  
@@ -544,25 +544,25 @@ That was me. No, no, no. I yeah. So that's the thing. The only thing I wasn't su
 [00:15:58] Norm:  
 It's really interesting to see because throughout the night some people stuck around longer, and people had their own little groups. And as it got, we closed the party at two a.m. As it got to one a.m., most people had left. Where Adam, you had gone, and Will's at Skrillex came with his party. His it took a corner.
 
-[00:15:58] Will:  
+[00:16:13] Will:  
 Wait, I mean, just hold on. Let me ask you a question, Norm. Did you ever, when we started tested, think that there would be a tested party at Comic Con, much less a tested party at Comic Con that rock stars were like crashing?
 
-[00:15:58] Norm:  
+[00:16:24] Norm:  
 Oh yeah, the lead singer of Snow Patrol
 
-[00:15:58] Will:  
+[00:16:27] Will:  
 really?
 
-[00:15:58] Norm:  
+[00:16:28] Norm:  
 and wasn't on the list, and we had to Google image search his face to confirm that it was him because it's totally one of those things that like I remember that band, I like that band,
 
-[00:15:58] Will:  
+[00:16:38] Will:  
 I like Snow Patrol. yeah.
 
-[00:15:58] Norm:  
+[00:16:39] Norm:  
 I never knew what the lead singer. I could not tell you what he looked like.
 
-[00:15:58] Will:  
+[00:16:42] Will:  
 Yeah, the most I saw him was like a pixel. He was that far away on the stage.
 
 [00:16:44] Adam:  

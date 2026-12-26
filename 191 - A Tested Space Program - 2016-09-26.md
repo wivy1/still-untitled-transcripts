@@ -631,22 +631,22 @@ Wow!
 [00:24:40] Adam:  
 There were so many interesting things that they talked about. They did took questions from the audience, so Lost, like my one of my all time favorite movies, Once Upon a Time in the West. Every character in Lost had their own theme,
 
-[00:24:40] Norm:  
+[00:24:54] Norm:  
 Mm-hmm.
 
-[00:24:40] Adam:  
+[00:24:55] Adam:  
 and those themes weaved together in different ways. There was 121 hours of Lost, something like that, somewhere over 100 hours of the show.
 
-[00:24:40] Norm:  
+[00:25:06] Norm:  
 Yeah, that’s incredible.
 
-[00:24:40] Adam:  
+[00:25:07] Adam:  
 For that, Michael wrote. Over 50 hours of orchestral music.
 
-[00:24:40] Norm:  
+[00:25:12] Norm:  
 Wow!
 
-[00:24:40] Adam:  
+[00:25:12] Adam:  
 In six years, he's literally scoring shows for 22 to 25 weeks a year for six years with a full orchestra every week, back to back, no stopping. There was no time for the producers to come and block through where music should go. So Michael's just winging it, and they're just like writing and writing. They actually read some of the scripts for the audience, and one of them is, ah, ah. So they played. It's emotional. They played Charlie's. Spoiler alert: They played Charlie's death scene.
 
 [00:25:45] Norm:  

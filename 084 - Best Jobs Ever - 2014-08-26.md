@@ -286,13 +286,13 @@ and this is when you were this is when you learned to be a graphic designer.
 [00:07:43] Adam:  
 This is before I started. getting, This is before I got hired as a graphic designer. So about a year and a half, two years, and one of them was a guy named Bob Blechman. Now, back when we were kids, there were these commercials for Perrier. That was all these squiggly line animated commercials where this guy ran up and put a straw in the ground and drank the Perrier. That wow!
 
-[00:07:43] Norm:  
+[00:08:04] Norm:  
 Earthquaker truck.
 
-[00:07:43] Will:  
+[00:08:05] Will:  
 Garbage day.
 
-[00:07:43] Adam:  
+[00:08:06] Adam:  
 Oh right, and that that those animations were done by an illustrator, a wonderful illustrator named Bob Blechman, and he had an animation company in Midtown, actually in the Diamond District on 47th Street, called the Ink Tank. Still one of the great names for an animation company ever. Yeah, and his office was on the top floor of this 14-story building in the Diamond District, and he had when he rented it, it was drop ceiling and like drywall, and he knocked out the drywall to find all of this like wood wainscoting from the turn of the century and restored the office to its turn of the century glory.
 
 [00:08:45] Unknown speaker:  
@@ -496,16 +496,16 @@ I think it's really only in retrospect. I mean, I knew I worked with people that
 [00:14:58] Will:  
 And I mean, when you are 19 years old, or at least when I was 19 years old. I didn't have any sense of perspective.
 
-[00:14:58] Adam:  
+[00:15:04] Adam:  
 No,
 
-[00:14:58] Will:  
+[00:15:05] Will:  
 I didn't realize both how much more complex I thought everything was than I actually than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
 
-[00:14:58] Adam:  
+[00:15:38] Adam:  
 Yeah,
 
-[00:14:58] Will:  
+[00:15:38] Will:  
 and he ended up somehow in charge of facilities for the Department of Biology, which meant like building cabinets for labs.
 
 [00:15:46] Adam:  

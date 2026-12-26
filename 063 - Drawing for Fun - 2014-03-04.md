@@ -601,10 +601,10 @@ So stuff closer to you is bigger, and stuff further away is smaller. Yeah,
 [00:11:50] Adam:  
 okay. And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the Kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
 
-[00:11:50] Will:  
+[00:12:25] Will:  
 Yes.
 
-[00:11:50] Adam:  
+[00:12:26] Adam:  
 Along with this, because we can't just do this and show nothing. I think.
 
 [00:12:29] Will:  
@@ -703,19 +703,19 @@ It's the intent,
 [00:16:03] Adam:  
 the sort of semi shitty,
 
-[00:16:03] Will:  
+[00:16:23] Will:  
 not the actuality.
 
-[00:16:03] Norm:  
+[00:16:24] Norm:  
 What I like is that
 
-[00:16:03] Adam:  
+[00:16:25] Adam:  
 it makes it accessible to me.
 
-[00:16:03] Will:  
+[00:16:26] Will:  
 Yeah,
 
-[00:16:03] Adam:  
+[00:16:27] Adam:  
 you know, if it's if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
 
 [00:16:47] Norm:  

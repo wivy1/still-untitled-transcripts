@@ -1165,28 +1165,28 @@ What was your rent at the time, like $400 a month, or
 [00:31:08] Adam:  
 No, no, no, no? My rent was $800 a month at that point. I was living alone in an artist loft.
 
-[00:31:08] Will:  
+[00:31:15] Will:  
 Oh, in New York?
 
-[00:31:08] Adam:  
+[00:31:15] Adam:  
 So it was no, and here in San Francisco, it was expensive.
 
-[00:31:08] Will:  
+[00:31:18] Will:  
 That’s expensive.
 
-[00:31:08] Adam:  
+[00:31:18] Adam:  
 But it was I was scraping by. I was my mom was my parents were helping me out, and I got this inheritance, and I thought, oh, this is great. I can get a welder, and I can have some savings, and I can feel a little more comfortable. And I blew through the inheritance in a month.
 
-[00:31:08] Will:  
+[00:31:33] Will:  
 Wow.
 
-[00:31:08] Adam:  
+[00:31:34] Adam:  
 And I felt so terrible about it.
 
-[00:31:08] Will:  
+[00:31:37] Will:  
 Yeah.
 
-[00:31:08] Adam:  
+[00:31:37] Adam:  
 That I never asked my parents for money again. It was like that was the consciousness shift that I needed at that point in my life to be like, you got to just stop this screwing around and get get with it. And I never did. I never asked for another penny.
 
 [00:31:50] Will:  

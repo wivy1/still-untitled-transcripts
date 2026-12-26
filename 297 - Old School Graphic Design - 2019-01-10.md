@@ -583,19 +583,19 @@ From that perspective,
 [00:17:11] Will:  
 there was a really good. I wish I can't remember the name of it. I was looking for it a second ago, but there was a great like YouTube or Vimeo short that I watched the other day about the process of typesetting for newspapers before the presses were digital. When they had to literally make lead versions of each column in the newspaper every day, and then they would melt it down at the end of the night and do another one the next day.
 
-[00:17:11] Adam:  
+[00:17:34] Adam:  
 Oh my god!
 
-[00:17:11] Will:  
+[00:17:35] Will:  
 And just the sheer mechanics of that kind of typesetting work, and the fact that these poor guys are handling like I assume it's like a lead antimony, like something incredibly toxic on like three different levels,
 
-[00:17:11] Adam:  
+[00:17:48] Adam:  
 Yeah.
 
-[00:17:11] Will:  
+[00:17:49] Will:  
 alloy is is fascinating to make millions of copies of newspapers a day.
 
-[00:17:11] Adam:  
+[00:17:55] Adam:  
 Yeah.
 
 [00:17:56] Will:  

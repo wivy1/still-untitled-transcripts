@@ -793,16 +793,16 @@ like those
 [00:24:39] Adam:  
 as much as good as those are. I decided, yeah, let's watch this. And again, for all these reasons, I'm interested in the cultural exchange.
 
-[00:24:39] Unknown speaker:  
+[00:24:49] Unknown speaker:  
 Yeah.
 
-[00:24:39] Adam:  
+[00:24:50] Adam:  
 I've always loved the idea that the American Western sort of died in America. Went to Japan, became a whole different genre under Akira Kurosawa, paying homage to it and making it grow up, and then it goes to Italy where Sergio Leone brings it back to America through it. Like so, this idea of cultures moving and appropriating in an artistically reasonable way, parts of each other's culture that help us frame ourselves and understand ourselves. And again, I say this understanding that the debate about what is proper cultural appropriation and what is I can't remember the actual term of art right now is an important debate, and it's a reasonable debate to be having with all of this. And I wanted to see how the Great Wall did it.
 
-[00:24:39] Unknown speaker:  
+[00:25:40] Unknown speaker:  
 Yep.
 
-[00:24:39] Adam:  
+[00:25:41] Adam:  
 and the answer is cheesy.
 
 [00:25:44] Norm:  

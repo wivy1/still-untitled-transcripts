@@ -460,25 +460,25 @@ And transformed in a way that you identify with.
 [00:26:30] Melissa:  
 Yes, and they find their own reasons. I'm I love seeing how people use my stuff.
 
-[00:26:30] Adam:  
+[00:26:35] Adam:  
 Yeah,
 
-[00:26:30] Melissa:  
+[00:26:35] Melissa:  
 I don't want people to see it within my vision. And some people like, how do you want to see this? How do you want to see this in the shoot? I'm like, I want to see what you see, because I'm I don't want to be trapped within my own vision. Because there is a you know otherwise I feel like that I'll unintentionally create my own walls within my own mind of like this is the only way I can see my work. And I don't think that's I don't want to stop myself that way, so when I see I post so many images from so many different shoots, people various styles and professions, and seeing what they come up with, blows my mind.
 
-[00:26:30] Adam:  
+[00:27:04] Adam:  
 Yeah.
 
-[00:26:30] Melissa:  
+[00:27:05] Melissa:  
 And it's like, oh, I never thought about going that way, or I could say, well, it was never intended for that.
 
-[00:26:30] Adam:  
+[00:27:10] Adam:  
 Yeah.
 
-[00:26:30] Melissa:  
+[00:27:10] Melissa:  
 How dare you? And I think that's like, I guess that's what I learned from you. It's like you find, you know, when I grew up watching Mythbusters stuff, you find different tools, find new uses for them, and you just get creative.
 
-[00:26:30] Adam:  
+[00:27:23] Adam:  
 Yeah.
 
 [00:27:23] Melissa:  

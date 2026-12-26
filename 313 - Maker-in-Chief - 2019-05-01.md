@@ -262,40 +262,40 @@ Are you going to do different readings in each town, or what? Do you have a stra
 [00:06:34] Adam:  
 I haven't come up with one yet.
 
-[00:06:34] Will:  
+[00:06:36] Will:  
 Okay.
 
-[00:06:34] Adam:  
+[00:06:36] Adam:  
 I know that my favorite chapter to -. So I also recorded the audio book for this.
 
-[00:06:34] Will:  
+[00:06:41] Will:  
 Oh oh wow,
 
-[00:06:34] Adam:  
+[00:06:42] Adam:  
 which was an intense thing. It turns out
 
-[00:06:34] Will:  
+[00:06:44] Will:  
 How long does that take?
 
-[00:06:34] Adam:  
+[00:06:45] Adam:  
 well I average. A pretty good average of 25 pages an hour.
 
-[00:06:34] Will:  
+[00:06:51] Will:  
 Okay.
 
-[00:06:34] Adam:  
+[00:06:52] Adam:  
 So I think all in all, it was a six-hour day, and a two-hour day. So about 14, 15 hours.
 
-[00:06:34] Will:  
+[00:06:58] Will:  
 That's not too bad.
 
-[00:06:34] Adam:  
+[00:06:59] Adam:  
 No, it wasn't too bad. Your voice just starts to become unusable after six hours. My voice becomes unusable after six hours. It starts to get a little more gravelly. We also actually, Julia, my wife, alerted me to a couple of great audio books lately, and I listened to them. And I, I, so one is Jeff Tweedy's autobiography, which is really delightful, and he reads the audio book.
 
-[00:06:34] Will:  
+[00:07:23] Will:  
 Oh wow!
 
-[00:06:34] Adam:  
+[00:07:24] Adam:  
 Obviously, he's a singer. He's wonderful with his voice. It’s - You feel like you're just having a conversation with Jeff. And the other one is Elizabeth Gilbert's book, Big Magic. Elizabeth Gilbert famously wrote Eat, Pray, Love, but she also wrote one of my favorite books of the last five years, which is called a piece of fiction called The Signature of All Things, which is a jaw-droppingly beautiful book. And in Big Magic, she reads, and in a very Her audio book and Jeff's are almost an ASMR type. Like I'm really close to the mic. It's not like this blank sound space. It's more personal. And I went for that as a. I wanted it to feel more like we were in the room together rather than you're just listening to me pontificate on my history.
 
 [00:08:07] Norm:  

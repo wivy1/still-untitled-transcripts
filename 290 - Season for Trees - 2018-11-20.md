@@ -184,13 +184,13 @@ Kenji's Kenji López-Alt is going off on it on Twitter.
 [00:05:25] Will:  
 Well, so he said he's doing a pulled turkey recipe that I haven't looked at the recipe yet. But it seems it seemed interesting. It's like a slow cooked, and you end up with like essentially a pulled turkey, which I am fascinated by.
 
-[00:05:25] Adam:  
+[00:05:38] Adam:  
 Wow.
 
-[00:05:25] Will:  
+[00:05:39] Will:  
 But the spatchcocking, if you haven't done it, America's Test Kitchen redid Julia Child's spatchcock recipe from the '60s.
 
-[00:05:25] Adam:  
+[00:05:48] Adam:  
 Wow.
 
 [00:05:49] Will:  

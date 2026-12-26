@@ -88,37 +88,37 @@ So now the it's dumb for a couple of reasons.
 [00:01:10] Norm:  
 Well, taken to its logical extreme, we get all of our energy and life from the sun.
 
-[00:01:10] Adam:  
+[00:01:15] Adam:  
 Mm-hmm.
 
-[00:01:10] Norm:  
+[00:01:15] Norm:  
 And if you were to get a tiny fraction of that
 
-[00:01:10] Adam:  
+[00:01:18] Adam:  
 of its energy,
 
-[00:01:10] Norm:  
+[00:01:19] Norm:  
 of its energy, if you were to cover a solid sphere around that, you'd get all of it.
 
-[00:01:10] Will:  
+[00:01:23] Will:  
 And also, you'd have essentially infinitely more surface volume, livable surface volume.
 
-[00:01:10] Adam:  
+[00:01:29] Adam:  
 Right. Right.
 
-[00:01:10] Will:  
+[00:01:29] Will:  
 On the problem is there's not enough mass in the solar system.
 
-[00:01:10] Adam:  
+[00:01:32] Adam:  
 Right. Right.
 
-[00:01:10] Will:  
+[00:01:33] Will:  
 Unless we made like a aluminum foil thick layer, basically. The other problem is that clearly no one's ever done this because we don't see stars just turn off. So in theory, if we are in an infinite universe, we can look at hundreds and hundreds of thousands of stars. If people were building Dyson spheres out there, and there's any kind of like, and there's other people at the same civilization level or close,
 
-[00:01:10] Adam:  
+[00:01:53] Adam:  
 right?
 
-[00:01:10] Will:  
+[00:01:53] Will:  
 There would be stars that would just turn off all the time.
 
 [00:01:55] Adam:  
@@ -274,28 +274,28 @@ Nice, nice, well done.
 [00:04:25] Will:  
 Seamless. Well done.
 
-[00:04:25] Adam:  
+[00:04:35] Adam:  
 First rate.
 
-[00:04:25] Will:  
+[00:04:36] Will:  
 A couple of weeks ago, we were at South by Southwest,
 
-[00:04:25] Adam:  
+[00:04:38] Adam:  
 Yeah.
 
-[00:04:25] Will:  
+[00:04:38] Will:  
 And you gave a talk on the big stage.
 
-[00:04:25] Adam:  
+[00:04:40] Adam:  
 Yes.
 
-[00:04:25] Will:  
+[00:04:41] Will:  
 And then afterwards, we sat down and talked about like what the process is for speech writing, and when you are talking to a large crowd of people, because it's you know it's one of the more like if you look at the list of the most common fears, it's like fear of heights,
 
-[00:04:25] Adam:  
+[00:04:52] Adam:  
 yeah,
 
-[00:04:25] Will:  
+[00:04:52] Will:  
 and then fear of public speaking are usually tied for one and two.
 
 [00:04:55] Adam:  
@@ -559,7 +559,7 @@ Yeah,
 [00:14:16] Adam:  
 it is a universal human emotion, and it's almost never ever talked about.
 
-[00:14:16] Will:  
+[00:15:22] Will:  
 Well, the thing I told one of my business managers years ago, the guy who ran the business side of something I was doing at the time, was that everybody who creates stuff is maybe not cripplingly insecure, but insecure about what they do. And because he would come in and treat people not intentionally poorly, but as if he was working in a like sales room or something like that. It's like, dude, you can't do this. You are going to break these people. They'll be crippled and unable to continue working for the most part if you come in and swing swing the way you were swinging. So, but that knowing the room is important. That South by crowd is a crowd of people who make stuff. Yeah. And they're going and XO is the same way.
 
 [00:16:02] Adam:  

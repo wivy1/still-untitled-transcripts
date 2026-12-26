@@ -376,10 +376,10 @@ Get out of there while you can.
 [00:09:44] Adam:  
 Tomo from the Expanse and a bunch of his friends, and it was like I was with the Ents. They're all like six four and handsome professionally. I was like, I'm gonna have to go, you guys.
 
-[00:09:44] Danica:  
+[00:10:28] Danica:  
 I’m not gonna go there.
 
-[00:09:44] Adam:  
+[00:10:29] Adam:  
 I got something to do. Something around shorter people.
 
 [00:10:33] Norm:  

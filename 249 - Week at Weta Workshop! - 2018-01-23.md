@@ -184,16 +184,16 @@ If you didn't have to run the company, which of the 11 departments where would y
 [00:23:15] Richard:  
 That's really tricky, Norman. I think about that myself sometimes because I'm really scattergun. You mentioned at the beginning of this interview, or Norman said you've got 11 departments. It wasn't always like that. I understand what you were actually angling at. You were trying to draw in the other new technology departments. But from the day that my wife and I started our company, we were firing in every possible direction. We've got prosthetics, model making, creatures, puppets, and everything else in between. So we, I think, miniatures. I think miniatures because I love the interaction with the actors, which is what prosthetics give you. I love animatronics because it brings life to inanimate objects, but miniatures. The opportunity to build the architecturally impossible and realize places that you can never go on your own planet, and there's something super special about that.
 
-[00:23:15] Norm:  
+[00:24:21] Norm:  
 Yeah,
 
-[00:23:15] Richard:  
+[00:24:21] Richard:  
 I am deeply envious of the people working on Thunderbirds because they get to build those miniatures every day.
 
-[00:23:15] Norm:  
+[00:24:30] Norm:  
 Yeah,
 
-[00:23:15] Richard:  
+[00:24:31] Richard:  
 and imagine that as a glorious existence for those few short years. So, yeah,
 
 [00:24:37] Norm:  

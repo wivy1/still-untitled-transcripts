@@ -787,22 +787,22 @@ I'm also. I should explain. I have a little bias here in that I know and like Jo
 [00:25:09] Norm:  
 I mean, everyone with internet, everyone can have an opinion, right?
 
-[00:25:09] Ryan Kiser:  
+[00:25:12] Ryan Kiser:  
 And they do,
 
-[00:25:09] Norm:  
+[00:25:13] Norm:  
 and they do. And the other reason I wanted to bring this up was because over the weekend there was the announcement of the Joker film, right? Warner Brothers is talking about developing a Joker standalone movie as a spinoff from Suicide Squad, the Batman films, and likely being led by Jared Leto. And there was a lot of resistance, to put it mildly, on the internet. And really, one of our screenwriter friends initially tweeted something like, " I don't think this this this is a terrible idea," and then took it back and said he regretted messaging that because as a As someone who works in the creative process,
 
-[00:25:09] Adam:  
+[00:25:52] Adam:  
 there's no information.
 
-[00:25:09] Norm:  
+[00:25:52] Norm:  
 There's no information. All you have is this announcement, and to just poo-poo an idea at the inception of it,
 
-[00:25:09] Adam:  
+[00:25:58] Adam:  
 yeah,
 
-[00:25:09] Norm:  
+[00:25:58] Norm:  
 without seeing how it can be developed.
 
 [00:26:01] Adam:  

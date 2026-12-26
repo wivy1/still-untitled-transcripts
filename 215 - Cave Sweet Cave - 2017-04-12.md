@@ -583,28 +583,28 @@ Or like they're like the cosmonaut that you guys built a few years ago?
 [00:16:13] Norm:  
 They're all similar, yeah. So there is some that they're digital companies. So you see a mix of companies, people who are hobbyists who make their garage kits. They're going to make a dozen of them, and that's what they're going to sell. A little more expensive, but they're only going to be a dozen.
 
-[00:16:13] Adam:  
+[00:16:26] Adam:  
 Yeah,
 
-[00:16:13] Norm:  
+[00:16:26] Norm:  
 and then there are some companies up now that take ZBrush sculptures and then they turn them into 3D printed
 
-[00:16:13] Adam:  
+[00:16:33] Adam:  
 oh wow
 
-[00:16:13] Norm:  
+[00:16:34] Norm:  
 kits that you can buy and make castings of those.
 
-[00:16:13] Adam:  
+[00:16:37] Adam:  
 Huh.
 
-[00:16:13] Norm:  
+[00:16:37] Norm:  
 So it's really a mix. It's hard. It's when you walk through. I think a lot of people scoff, like, " Wow, why would you pay $40 for something unpainted?" One, there is a lot. It's like it's this is not something that's mass produced.
 
-[00:16:13] Adam:  
+[00:16:50] Adam:  
 No,
 
-[00:16:13] Norm:  
+[00:16:51] Norm:  
 there is no scale in that, and two, you are paying for the opportunity to contribute to this art and and.
 
 [00:16:58] Adam:  
@@ -760,16 +760,16 @@ like the what was someone tweeted? The it's funny that people raving about Get O
 [00:21:30] Will:  
 When I was in Chicago a few weeks ago,
 
-[00:21:30] Norm:  
+[00:21:32] Norm:  
 There's a -
 
-[00:21:30] Will:  
+[00:21:32] Will:  
 it's very true. Yeah,
 
-[00:21:30] Norm:  
+[00:21:33] Norm:  
 yeah.
 
-[00:21:30] Will:  
+[00:21:34] Will:  
 When I was in Chicago a few months ago, I saw a standup who did a really extended bit about kind of the soccer mom, the suddenly woke soccer soccer mom, that was just, it was just absolutely just devastating and brutal. It's like she's talking about me. I'm pretty sure she's talking about me. I'm not a soccer mom, but yeah, okay, and like. But all of that stuff helps because if you if it makes you understand when one of my friends says hey every time I pull get pulled over by a police officer I was thinking man how often do you get pulled I haven't been pulled over by a cop in 10 years 20 years and he's like every time I do that I take my wallet out and I put on the dashboard I put my hands out the window and I was like well that's fucking crazy why would you do that and then I realized that this is just I learned about that I learned about things like the little green book there was a great episode of 99 pi about that and like all of these cultural institutions that have come up in minority and especially black communities to deal with institutional racism and yeah as survival mechanisms really
 
 [00:22:38] Adam:  

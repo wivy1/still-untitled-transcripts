@@ -1003,22 +1003,22 @@ All right.
 [00:26:23] Will:  
 So, so there's a
 
-[00:26:23] Adam:  
+[00:26:24] Adam:  
 Go ahead.
 
-[00:26:23] Will:  
+[00:26:25] Will:  
 There's a moment. As the Hermes is coming back to Earth there is time delays through the whole thing, and actually Andy Weir wrote a program to help him manage both the astrophysics and the time delays,
 
-[00:26:23] Adam:  
+[00:26:35] Adam:  
 He did.
 
-[00:26:23] Will:  
+[00:26:35] Will:  
 and the relative time on Earth and Mars from the start to the finish, so all that stuff's right. He, when Hermes is close enough to Earth that they can have close to real time communications with their families, the Ares three crew, the people who you don't really you kind of know because Mark Watney talks about them a lot, but you don't know them because you don't spend that much time on Hermes, and they start talking to their families and talking about you know what goes wrong if the food resupply mission doesn't make it to the ship.
 
-[00:26:23] Adam:  
+[00:27:01] Adam:  
 Yeah.
 
-[00:26:23] Will:  
+[00:27:01] Will:  
 They all die. Well, they all die, but one presumably.
 
 [00:27:03] Adam:  

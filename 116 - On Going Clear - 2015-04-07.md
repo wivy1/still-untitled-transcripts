@@ -28,34 +28,34 @@ and I'm Norm.
 [00:00:10] Will:  
 Good evening and good night. Just before we start,
 
-[00:00:10] Adam:  
+[00:00:14] Adam:  
 yeah,
 
-[00:00:10] Will:  
+[00:00:14] Will:  
 we're using a new camera today. This is the Zoom Q8, which is their podcasters' camera. They sent it to us to test out. We have it before anybody else in the world.
 
-[00:00:10] Adam:  
+[00:00:23] Adam:  
 Nice,
 
-[00:00:10] Will:  
+[00:00:23] Will:  
 as far as I know.
 
-[00:00:10] Adam:  
+[00:00:24] Adam:  
 Yeah,
 
-[00:00:10] Will:  
+[00:00:25] Will:  
 it has two XLRs. We're gonna do a whole video on the site, and there'll be a post already on the site by the time you read this about our kind of early impressions with it.
 
-[00:00:10] Adam:  
+[00:00:32] Adam:  
 Yeah.
 
-[00:00:10] Will:  
+[00:00:32] Will:  
 But we didn't turn it on when
 
-[00:00:10] Adam:  
+[00:00:34] Adam:  
 Norm screwed up.
 
-[00:00:10] Will:  
+[00:00:35] Will:  
 Norm screwed up. Yeah, it was Norm. That Norm right there.
 
 [00:00:38] Adam:  
@@ -850,16 +850,16 @@ churches do that too.
 [00:23:00] Adam:  
 Churches ask to do that too, except, and they drive hard, but it's not a requirement to go to church.
 
-[00:23:00] Will:  
+[00:23:06] Will:  
 That’s true.
 
-[00:23:00] Adam:  
+[00:23:06] Adam:  
 It's not a requirement to go sit in Sunday service by any means. And there are hundreds of millions of people that get that are that receive huge benefits personally and in their community for doing that, and that is a real positive plus. Okay, I I totally agree with that. When you there are meditators who go seek a Buddhist meditation teacher, and they may find one in a foreign country. Those teachers don't ask for money. They may ask for donations to keep the center going, but they don't ask for money. When you get to a place like Scientology, where it costs to get to the higher levels hundreds of thousands of dollars, then I think it's time to get a little suspicious. And there's no greater money racket than being a church because all your property, all book sales, are tax free.
 
-[00:23:00] Will:  
+[00:23:53] Will:  
 Right,
 
-[00:23:00] Adam:  
+[00:23:54] Adam:  
 and also. Paying their laborers $0.40 an hour, $50 a week,
 
 [00:23:59] Will:  

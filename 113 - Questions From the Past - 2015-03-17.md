@@ -574,10 +574,10 @@ batter.
 [00:22:53] Adam:  
 It's going to even be slightly thinner than that.
 
-[00:22:53] Will:  
+[00:22:55] Will:  
 Okay.
 
-[00:22:53] Adam:  
+[00:22:57] Adam:  
 So what you do is you take your water and you start sprinkling powder into it, and you just keep on sifting it in. You're not putting in chunks. You want to sift it in a powder form. At a certain point, an island will form. That means at a certain point, the water is saturated enough with powder that it's no longer dissolving readily into the water, but an island forms in the middle and remains there. Not an island that disappears right away, but an island that remains there, probably and doesn't go away until you put your hand under and start to mix. When the island forms, you have the optimal relationship of powder to water. That's the shake and bake method. Then, okay. Once that island is formed, in order to minimize bubbles infused into the plaster, you stick your hand down at the bottom where you'll feel multi layers. You'll feel thicker plaster at the bottom, and you just move your fingers like that. For those who are listening, I am just oscillating my fingers like I'm tapping.
 
 [00:23:55] Will:  

@@ -1171,31 +1171,31 @@ Bring it on is a classic example of that. A masterpiece. Your easy A, your Mean 
 [00:30:01] Unknown speaker:  
 I think it’s more Twin Peaks then than those.
 
-[00:30:01] Will:  
+[00:30:09] Will:  
 So it's like Pretty Little Liars is kind of like Twin Peaks goes to high school, right?
 
-[00:30:01] Adam:  
+[00:30:13] Adam:  
 Okay.
 
-[00:30:01] Will:  
+[00:30:14] Will:  
 I mean, that's a gross, gross oversimplification and reductivist and all the bad things. This is very self-aware in a way that Pretty Little Liars kind of never was,
 
-[00:30:01] Adam:  
+[00:30:23] Adam:  
 Oh.
 
-[00:30:01] Will:  
+[00:30:24] Will:  
 and it's it is it takes these characters that you think you know really well and you do know really well, plays them entirely in the veins that you think, but like. I was blown away by the first episode, and I apologize. Yeah, like I was, I flipped. It popped up on my things you might like on Netflix. It had a high percentage, which is usually an okay sign, and I started it, and within like five minutes, I was hooked. I think we'll probably watch the whole season. It’s really good.
 
-[00:30:01] Adam:  
+[00:30:50] Adam:  
 Wow. Okay.
 
-[00:30:01] Will:  
+[00:30:51] Will:  
 It may fall off the rails. I have no idea.
 
-[00:30:01] Adam:  
+[00:30:52] Adam:  
 Yeah.
 
-[00:30:01] Will:  
+[00:30:53] Will:  
 But yeah.
 
 [00:30:54] Adam:  

@@ -319,7 +319,7 @@ in a kind of organized way.
 [00:06:30] Adam:  
 Right.
 
-[00:06:30] Will:  
+[00:06:32] Will:  
 Has scientifically shown been scientifically shown to change people's opinions
 
 [00:06:38] Adam:  

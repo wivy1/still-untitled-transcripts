@@ -637,22 +637,22 @@ That is awesome.
 [00:14:16] Norm:  
 Yeah, it was first first big rocket launch of any kind, and while you know everyone there, it's it's funny because they tell you the weather officer on the on the military base says we have a 20% chance of visibility,
 
-[00:14:16] Unknown speaker (Adam or Will):  
+[00:14:27] Unknown speaker (Adam or Will):  
 Mm-hmm.
 
-[00:14:16] Norm:  
+[00:14:28] Norm:  
 which is not good, and everyone's freaking out like, are they going to scrub it? Are they going to scrub it? Why? My hotel's only booked till tomorrow. Do I extend? You know how long can I stay? Because I have a month long window.
 
-[00:14:16] Unknown speaker (Adam or Will):  
+[00:14:36] Unknown speaker (Adam or Will):  
 Yeah.
 
-[00:14:16] Norm:  
+[00:14:36] Norm:  
 But all that means is that you know of many many checks and redundancies that they have. Seeing it as a safety is you know probably not possible, but everything was 98% optimal. So everyone, but everyone saw their gear set up. Hundreds of thousands of dollars worth of gear, long lenses. Everyone with the tripods, media, local media, national media, all set up on this gravel ridge, essentially, and we all saw the same thing. We were waiting there for like an hour and a half, and it was me. Ariel Waldman and my buddy Trace from Seeker, and we're just like, oh, we got an hour. It's really cold. We bought some beef jerky. Let's just put every camera, everything that we have with a camera that can take a picture, video on a tripod, and it's gaff tape. So we had 14 cameras set up, and
 
-[00:14:16] Unknown speaker (Adam or Will):  
+[00:15:20] Unknown speaker (Adam or Will):  
 Nice.
 
-[00:14:16] Norm:  
+[00:15:21] Norm:  
 our cheapest iPhone and GoPro took the exact same imagery as the $50,000 camera next to us, which was blackness.
 
 [00:15:28] Will:  
