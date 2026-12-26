@@ -563,7 +563,7 @@ No,
 it's worth going there just for that. It is one of the most beautiful exhibits, and the literally when you see the shuttle, you will burst into tears as I did because it is they have engineered your first view of it in such a beautiful way. It is a completely destination-worthy museum, and I only experienced like one tenth of it. In the few hours that we had,
 
 [00:21:54] Norm:  
-that was the whole thing. Every every museum that got a shuttle had to design it specific for their museum and to make that a unique experience. Because these are there are only so many of those relics.
+that was the whole thing. Every museum that got a shuttle had to design it specific for their museum and to make that a unique experience. Because these are there are only so many of those relics.
 
 [00:22:05] Will:  
 So

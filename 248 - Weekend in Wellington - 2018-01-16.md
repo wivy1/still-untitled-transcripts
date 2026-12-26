@@ -653,7 +653,7 @@ They don't have any time for us to slow them down.
 Yeah, no, there definitely we see people rolling carts of things around, and it's an organism.
 
 [00:24:37] Adam:  
-Oh, and people saw that I tweeted the other day that I got a helmet through security. I did bring the armor that I made with Terry English back in June of last year, in order to show it to Peter Jackson and to Richard Taylor, because the two of them, you know, that movie, the movie Excalibur, that that that Terry English made all the armor for, was a super important movie to both of them and for me. And they had to see it. They had to see it in person. I wanted them to lay their hands on it, and it was very fun. Like when I finally brought it up with Peter, I was like, " You want to see some armor?" And he was like, " Yes, please."
+Oh, and people saw that I tweeted the other day that I got a helmet through security. I did bring the armor that I made with Terry English back in June of last year, in order to show it to Peter Jackson and to Richard Taylor, because the two of them, you know, that movie, the movie Excalibur, that Terry English made all the armor for, was a super important movie to both of them and for me. And they had to see it. They had to see it in person. I wanted them to lay their hands on it, and it was very fun. Like when I finally brought it up with Peter, I was like, " You want to see some armor?" And he was like, " Yes, please."
 
 [00:25:15] Norm:  
 But you guys can speak it in language and familiarity.

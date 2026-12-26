@@ -311,7 +311,7 @@ that Transformers trailer before the movie was really garbage.
 I actually, I am going to say here that I loved Transformers trailers. I find the Transformers trailer to be far more interesting and more watchable than the movies themselves.
 
 [00:08:04] Norm:  
-Do you wonder if like the editors of the trailers know that they have? Well, they have to appease the people who want to want see Transformers film, but they it's like a personal challenge to turn it into something that has some coherence.
+Do you wonder if like the editors of the trailers know that they have? Well, they have to appease the people who want to see Transformers film, but they it's like a personal challenge to turn it into something that has some coherence.
 
 [00:08:17] Will:  
 So they cast somebody that looks like Megan Fox five years ago, and they cast somebody that's gonna look like Megan Fox in like eight years. Like I just

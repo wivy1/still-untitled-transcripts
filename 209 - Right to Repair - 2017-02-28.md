@@ -464,7 +464,7 @@ Yeah, and we've also been really heavily mod, not heavily modifying the show, bu
 I have to imagine that was a concern going into this because you guys - I mean, you've worked on the - you've been working on the show for a long time, but you haven't really spent a lot of time with each other and kind of don't, maybe didn't have each other's rhythms down necessarily, or has that not been a problem?
 
 [00:27:26] Adam:  
-We understood that we had a simpatico rhythm from the very first piece to camera we filmed. That that was really clear. The moment we watched the footage back from the first time we filmed, which was I think in Michael's new Vsauce space down in Los Angeles, we it was clear like, oh, we're we have very different senses of timing and rhythm, but they're super complementary and they augment each other in a really nice way. I mean, Norm, you saw. I mean, this, the Brachistochrone video. Like that was shot one to one. It's very little chaff and no retakes in there, and it just it came off as this really kind of lovely, lovely, lovely thing.
+We understood that we had a simpatico rhythm from the very first piece to camera we filmed. That was really clear. The moment we watched the footage back from the first time we filmed, which was I think in Michael's new Vsauce space down in Los Angeles, we it was clear like, oh, we're we have very different senses of timing and rhythm, but they're super complementary and they augment each other in a really nice way. I mean, Norm, you saw. I mean, this, the Brachistochrone video. Like that was shot one to one. It's very little chaff and no retakes in there, and it just it came off as this really kind of lovely, lovely, lovely thing.
 
 [00:28:11] Norm:  
 Yeah,
