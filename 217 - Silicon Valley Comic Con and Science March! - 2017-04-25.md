@@ -161,7 +161,7 @@ Well, I told him I was like we were talking backstage, and I was like I was stil
 But how have things been going down here?
 
 [00:11:57] Norm:  
-Things been going great. I mean, so much. That's the other thing. Like, there's so much going on in the Bay Area this weekend. For all the how powerful yesterday was, you're here today, Kishore, wearing a Mayor McCheese cosplay and
+Things have been going great. I mean, so much. That's the other thing. Like, there's so much going on in the Bay Area this weekend. For all the how powerful yesterday was, you're here today, Kishore, wearing a Mayor McCheese cosplay and
 
 [00:11:57] Kishore:  
 vote McCheese,

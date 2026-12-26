@@ -1244,7 +1244,7 @@ Well, you don't have to avoid Amazon, but you do want to avoid something like it
 Yeah,
 
 [00:23:46] Adam:  
-here in the Mission, they sell taxidermy, they sell crystals, minerals, mounted bugs, little sculptures, just wonderful, wonderful, weird store. Some scientific
+They’re in the Mission, they sell taxidermy, they sell crystals, minerals, mounted bugs, little sculptures, just wonderful, wonderful, weird store. Some scientific
 
 [00:24:36] Will:  
 weird Japanese radios.

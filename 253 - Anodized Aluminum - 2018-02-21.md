@@ -1283,10 +1283,10 @@ I, I. I just can't imagine working on anything over that kind of a timeline, lik
 I was asking Lee Unkrich after Coco what are you going to do next? And he's like, I have no idea.
 
 [00:33:03] Will:  
-He's going to Disneyland, Adam. That's what he does after. Yeah, I mean, what do you do after you worked on something for three or four years?
+He's going to Disneyland, Adam. That's what he does after. Yeah, I mean, what do you do after you've worked on something for three or four years?
 
 [00:33:11] Adam:  
-I think you freak out a little bit. You know, your life is radically changed because you eat, sleep, slept and breathe this thing for so long. Then it goes out into the world, and hopefully, you enjoy some success from that. But yeah, I think it's a modified version of what it goes through, what you go through with any like big life change, except as an animation director like that, you go through that with every movie.
+I think you freak out a little bit. You know, your life has radically changed because you eat, sleep, slept and breathe this thing for so long. Then it goes out into the world, and hopefully, you enjoy some success from that. But yeah, I think it's a modified version of what it goes through, what you go through with any like big life change, except as an animation director like that, you go through that with every movie.
 
 [00:33:32] Will:  
 I mean one of the things game developers are kind of on the same time frame a lot of times because they're anywhere from like 18 months to four or five years sometimes. And usually when you ask them what they want to get out of the thing that they're making right then, they tell you they say, look, we just want to sell enough of these that we get to do this again,
