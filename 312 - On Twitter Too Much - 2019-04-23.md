@@ -566,7 +566,7 @@ Yeah,
 and
 
 [00:23:01] Adam:  
-yeah. So I'm curious because we're in this what people keep calling the golden age of television. There's scripted, serialized plots are expanding in wonderful ways. And having worked on working worked in both the confines of film and the potential expansive, more expansive.
+yeah. So I'm curious because we're in this what people keep calling the golden age of television. There's scripted, serialized plots are expanding in wonderful ways. And having worked in both the confines of film and the potential expansive, more expansive.
 
 [00:23:18] Michael Green:  
 They're just different confines. Yeah.

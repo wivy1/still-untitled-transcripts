@@ -1901,7 +1901,7 @@ There were two trips. We made two trips for the pizza.
 Oh yeah.
 
 [00:42:28] Will:  
-Look, I. I would watch that conversation. People would. People would like that. The if you give it the room to breathe, people will like the conversation will be fascinating. And you break it up into a like a 10-episode podcast series.
+Look, I would watch that conversation. People would like that. The if you give it the room to breathe, people will like the conversation will be fascinating. And you break it up into, like, a 10-episode podcast series.
 
 [00:42:42] Adam:  
 Wow, I'm going to think about it. I'm slightly overwhelmed by the idea, but it sounds really cool.

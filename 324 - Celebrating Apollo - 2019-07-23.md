@@ -200,7 +200,7 @@ Yes,
 but the American History Museum, the Natural History Museum, the art museums, they're all
 
 [00:05:46] Adam:  
-we got some we got a little bit of a night tour of the Museum of Natural History.
+we got a little bit of a night tour of the Museum of Natural History.
 
 [00:05:46] Will:  
 Oh wow,

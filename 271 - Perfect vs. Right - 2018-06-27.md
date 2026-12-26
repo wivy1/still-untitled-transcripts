@@ -572,7 +572,7 @@ yeah. Things like the cloisters will be easier on a weekday than a weekend.
 Got it.
 
 [00:15:46] Adam:  
-I also I strongly recommend the Empire State Building if you've never been.
+I also strongly recommend the Empire State Building if you've never been.
 
 [00:15:51] Kishore:  
 Empire State Building is wonderful.

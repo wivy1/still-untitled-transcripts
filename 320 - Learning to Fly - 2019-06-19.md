@@ -1214,7 +1214,7 @@ Cubano truck, with John Leguizamo.
 Yeah,
 
 [00:30:35] Norm:  
-there's there goes your John Wick connection.
+There goes your John Wick connection.
 
 [00:30:38] Adam:  
 And there's Chef the movie has all this wonderful depiction of. Kitchen staff, Bobby Cannavale's in it, and Scarlett Johansson. It's all Favreau's friends,

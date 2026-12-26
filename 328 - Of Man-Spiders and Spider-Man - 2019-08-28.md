@@ -431,7 +431,7 @@ Like lost wax sculpting?
 That's awesome. That's rad. I love Silicon Valley Con. It's a. It is a delightful. It's lovely that it's homegrown, but I also the fan interactions just feel more and more. Like a long term friendship.
 
 [00:09:18] Will:  
-I was I had intended to come this year and was sad that I had to cancel, but next year I'll be there. It sounds like it's a really good time.
+I had intended to come this year and was sad that I had to cancel, but next year I'll be there. It sounds like it's a really good time.
 
 [00:09:24] Adam:  
 It was fabulous.
