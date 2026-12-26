@@ -317,7 +317,7 @@ Just Martin Freeman from Sherlock and
 Martin Freeman, Bilbo Baggins, and Tina Fey together again.
 
 [00:05:49] Will:  
-Oh yeah, I forgot Tina Fey was in the third Hobbit movie. Wow. Okay. I had heard really mixed mixed on that.
+Oh yeah, I forgot Tina Fey was in the third Hobbit movie. Wow. Okay. I had heard really mixed on that.
 
 [00:05:58] Adam:  
 It's this thing when you make a genreless movie. The last one I saw was probably American Ultra.

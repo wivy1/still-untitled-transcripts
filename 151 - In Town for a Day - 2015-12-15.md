@@ -905,7 +905,7 @@ I think the usability of this accessory is going to inform the design decisions 
 Right. Right. Right. Yeah, I totally agree. I wish. I have a little bit of problem with Apple's, I with their OS design on the iPad Pro. So the iPad Pro is giant.
 
 [00:29:08] Will:  
-Yeah. It's a. It's like a really really big iPhone.
+Yeah. It's like a really really big iPhone.
 
 [00:29:11] Adam:  
 And the icons. Are the size of a really big iPhone, so the icons are like an inch square.

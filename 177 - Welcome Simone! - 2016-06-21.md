@@ -359,7 +359,7 @@ From Taqueria Cancun.
 Ah, Cancun. Yeah. Okay.
 
 [00:10:14] Simone:  
-Okay. Ninth Mission and 19th. Yeah. Yeah. It was. It was a glorious experience. Good reunion of me and my burrito friend.
+Okay. Ninth Mission and 19th. Yeah. Yeah. It was a glorious experience. Good reunion of me and my burrito friend.
 
 [00:10:23] Adam:  
 I am a fan of. I'm particularly a fan of. El Farolito.

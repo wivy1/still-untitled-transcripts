@@ -527,7 +527,7 @@ Yeah,
 and
 
 [00:15:46] Will:  
-or or the the hooked together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
+or the hooked together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
 
 [00:16:01] Adam:  
 And the stakes at the end of the commercial breaks and all of those conventions I think it's reasonable to want to give people a reason to tune back in after the commercial break, but it doesn't have to be the end of the world.
@@ -539,13 +539,13 @@ I guess that's the difference between the structured and unstructured reality pr
 right? But at the same time, the producers still need to give a structure to everything.
 
 [00:16:22] Will:  
-The thing for me, the thing that I love about MythBusters, and I came to it late because I I didn't what you guys. I was the exactly the wrong age to be exposed to you guys. I was too old at the beginning and not enough kids until late.
+The thing for me, the thing that I love about MythBusters, and I came to it late because I didn't what you guys. I was exactly the wrong age to be exposed to you guys. I was too old at the beginning and not enough kids until late.
 
 [00:16:32] Adam:  
 Right, right.
 
 [00:16:32] Will:  
-But the thing that I love is like I. I never needed to know if you could put enough cornstarch in water to walk on it, but I learned interesting stuff. Enough interesting stuff along the way that it was really gratifying.
+But the thing that I love is like I never needed to know if you could put enough cornstarch in water to walk on it, but I learned interesting stuff. Enough interesting stuff along the way that it was really gratifying.
 
 [00:16:44] Adam:  
 Yeah,
