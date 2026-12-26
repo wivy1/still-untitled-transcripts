@@ -907,7 +907,7 @@ I mean - Just because he has dark hair and white light skin doesn't mean he's ki
 [00:22:54] Adam:  
 It's so funny when I read all that speculation. Personally, I understand the excitement and the desire to speculate. I look at that and I think, oh, cool. Eventually, I'll find out what those people are doing. I mean, then I literally move my brain to the next thing,
 
-[00:22:54] Will:  
+[00:23:08] Will:  
 and that's where I like. I went through the. We've done this before. Yeah. We have walked this path before, and we all know how that ended up.
 
 [00:23:16] Norm:  

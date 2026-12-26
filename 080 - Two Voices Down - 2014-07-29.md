@@ -568,7 +568,7 @@ Yeah, the most I saw him was like a pixel. He was that far away on the stage.
 [00:16:44] Adam:  
 I'd be remiss if I didn't also say that Deborah Nadoolman Landis' son, one of my closest friends, Max Landis, came with a bunch of. Oh, his and Max. I mean, if you don't know Max, he wrote Chronicle. You're gonna know about him because he's directed a new movie that's coming out soon, and he's an amazing writer and just an amazing guy. He was there. Yeah, the Dana, who was the manager at Sidebar, was like, " Skrillex called. He said he asked if he could come, and I'm like, 'Yes, yes, of course.”
 
-[00:16:44] Will:  
+[00:17:13] Will:  
 Yeah, that's fine. Yeah, that's okay. I’m not a big dubstep fan, but it's cool. Whatever.
 
 [00:17:19] Adam:  

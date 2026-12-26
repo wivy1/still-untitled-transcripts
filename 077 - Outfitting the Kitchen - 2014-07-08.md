@@ -1327,7 +1327,7 @@ It’s way too much work.
 [00:36:14] Adam:  
 No, no, no. Actually, I think I had a contest against one of my kids. They were making whipped cream, and they went and got the mixer with the attachments and everything at the same amount of time. I just got heavy cream and threw it in a bowl and started doing it. I won.
 
-[00:36:14] Will:  
+[00:36:29] Will:  
 The problem with the mixer and whipped cream is that you make butter half the time. Well, you can go too far.
 
 [00:36:33] Adam:  
