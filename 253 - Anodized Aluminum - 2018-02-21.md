@@ -545,7 +545,7 @@ That's really funny.
 Ton of fun.
 
 [00:15:29] Adam:  
-Hey, speaking of Black Panther, which we're not going to, which we're not going to talk about yet.
+Hey, speaking of Black Panther, which we're not going to talk about yet.
 
 [00:15:32] Will:  
 Somebody didn't see it, and it wasn't me for once.
@@ -788,7 +788,7 @@ They did a phenomenal job with foreshadowing,
 right?
 
 [00:22:06] Will:  
-Like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I took the wrong, the wrong fork in the path, and it's very good.
+Like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I took the wrong fork in the path, and it's very good.
 
 [00:22:18] Adam:  
 I'm so glad you're enjoying it. Season two gets very hairy and weird and wonderful.

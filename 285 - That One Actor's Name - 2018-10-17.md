@@ -566,7 +566,7 @@ it wasn't Pink supposed to be the Star is Born or
 no? Beyonce Beyonce was supposed to be
 
 [00:13:22] Adam:  
-That, that tracks.
+That tracks.
 
 [00:13:23] Norm:  
 And I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the stages up for one extra day and then get all your shots in

@@ -1232,7 +1232,7 @@ It could have the other side of this could have been Five Hundred Days of Summer
 And I thought Five Hundred Days of Summer was sweet, but a lot of I thought the script was terrible. Actually, I thought a lot of the dialogue was like first draft dialogue. It felt like to me.
 
 [00:34:11] Will:  
-It was trying to be that teen, that teen romance movie.
+It was trying to be that teen romance movie.
 
 [00:34:14] Adam:  
 I don’t mean to say the script was terrible. I actually, I really enjoyed Five Hundred Days of Summer. There were just a bunch of narrative beats in there. I thought, oh, you really could have spent some time and made that a little better.

@@ -368,7 +368,7 @@ And she went in and was like, " Right," and they're like, " Yeah."
 I loved like the visual design of the language. I thought was really really neat, like both in the way that the aliens constructed it, and the look of the symbols and the kind of. I mean, I assume that somebody did some backwork to make it at least structurally interesting and linguistically kind of sound, but I don't know. It was a and I thought the story was a lovely moving story.
 
 [00:20:37] Adam:  
-Plus, I think that their depiction of her as a scientist is one of the most. It felt so genuine. I actually know a scientist. She's known as the space archaeologist Sarah Parcak. I had dinner with her recently in Birmingham, and she. Being around Sarah, who's like a completely dedicated, passionate, nerdy, erudite, wonderful scientist, felt exactly like the character Amy Adams plays. Like that, that depiction is totally spot on, in my opinion.
+Plus, I think that their depiction of her as a scientist is one of the most. It felt so genuine. I actually know a scientist. She's known as the space archaeologist Sarah Parcak. I had dinner with her recently in Birmingham, and she. Being around Sarah, who's like a completely dedicated, passionate, nerdy, erudite, wonderful scientist, felt exactly like the character Amy Adams plays. Like that depiction is totally spot on, in my opinion.
 
 [00:21:19] Norm:  
 Yeah, and that the there are a couple stories out there, Will, about the visual design of that language, but definitely probably not going to be a conlang that you can pick up yourself.

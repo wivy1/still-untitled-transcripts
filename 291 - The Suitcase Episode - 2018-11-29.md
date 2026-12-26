@@ -713,7 +713,7 @@ Hey, 420 someplace.
 I'm all up in your planet.
 
 [00:19:54] Will:  
-I, uh, yeah. I mean, I, I feel.
+I, uh, yeah. I mean, I feel.
 
 [00:20:03] Adam:  
 I don't hope that he doesn't succeed. Yeah, I, I hope he's

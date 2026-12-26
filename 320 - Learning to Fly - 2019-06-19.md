@@ -179,7 +179,7 @@ What did you want to do in not doing it right that made it difficult?
 I wasn't letting my legs lift off the ground. I was had. You're trying to. It kind of requires leaning forward into almost a fall.
 
 [00:04:27] Will:  
-So, so is it like you're? So it's like you're leaning on like a handrail in front of you.
+So is it like you're? So it's like you're leaning on like a handrail in front of you.
 
 [00:04:27] Adam:  
 A little bit.

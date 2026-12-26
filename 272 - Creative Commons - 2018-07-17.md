@@ -908,7 +908,7 @@ I mean, there were cases in which people were being charged like $50 to get a $1
 Of course, you are right. Yeah,
 
 [00:28:22] Adam:  
-And that was because, and that, that was because we wanted to send everything insured, so that if something didn't arrive, we could resend it. Because we ran into some trouble early on with bags that didn't get where they were going. Yeah.
+And that was because, and that was because we wanted to send everything insured, so that if something didn't arrive, we could resend it. Because we ran into some trouble early on with bags that didn't get where they were going. Yeah.
 
 [00:28:32] Norm:  
 I mean, the ideal situation is that the person over there is you're able to send off whatever file to a local printer, and they pick up the plans at a local printer. Like then, it's still the physical object.
