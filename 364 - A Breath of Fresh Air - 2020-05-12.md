@@ -275,7 +275,7 @@ oh well, in fact, and I was totally aware of it, but I was also curious about my
 Of course.
 
 [00:17:00] Adam:  
-right, like the sheer there’s a sheer pleasure for me in the mental exercise of thinking about something that weighs 20 pounds and how to get it three thousandths, one sheet of paper more centered on a lathe spindle. Like that's real pleasure to me.
+right, like there’s a sheer pleasure for me in the mental exercise of thinking about something that weighs 20 pounds and how to get it three thousandths, one sheet of paper more centered on a lathe spindle. Like that's real pleasure to me.
 
 [00:17:20] Will:  
 Oh yeah.
