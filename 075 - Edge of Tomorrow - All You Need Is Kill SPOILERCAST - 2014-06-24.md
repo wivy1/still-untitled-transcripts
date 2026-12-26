@@ -788,7 +788,7 @@ What’s - The twist?
 The twist is that he finally gets to where he thinks the Omega is, and it's not there. And it turns out that the aliens are already hyped to his ability to reset the day, and they're trying to trick him.
 
 [00:18:04] Will:  
-Oh, the whole thing's a trap, right? And
+Oh, the whole thing's a trap, just to draw him out, right? And
 
 [00:18:05] Adam:  
 they're trying to get him to where he thinks the Omega is, and then they're going to keep him alive,
