@@ -1091,7 +1091,7 @@ I had a Luke Skywalker costume that was awesome. It was Return of the Jedi Luke 
 Capes are always cool.
 
 [00:25:39] Will:  
-And then my mom also dressed me up. Like I, I, I really liked Alice in Wonderland when I was a little kid, and she dressed me up as the Cheshire Cat. But it's hard to do a Cheshire Cat costume, so I was actually the tree that the Cheshire Cat was in, and she painted the Cheshire Cat with fabric paint on the torso in a hole. That was
+And then my mom also dressed me up. Like I really liked Alice in Wonderland when I was a little kid, and she dressed me up as the Cheshire Cat. But it's hard to do a Cheshire Cat costume, so I was actually the tree that the Cheshire Cat was in, and she painted the Cheshire Cat with fabric paint on the torso in a hole. That was
 
 [00:25:55] Norm:  
 on your belly.
