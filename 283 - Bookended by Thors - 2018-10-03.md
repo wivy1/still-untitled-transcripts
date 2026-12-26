@@ -1391,7 +1391,7 @@ somebody's yelling at the television at the computer screen right now.
 What about this character? I'm scrolling through the list, and I think we're good.
 
 [00:36:15] Unknown (Norm/Will):  
-[unclear: No / So now we're right].
+No.
 
 [00:36:15] Will:  
 I'll do

@@ -1067,7 +1067,7 @@ We'll do that right after the podcast.
 We'll get her on the horn.
 
 [00:33:09] Will:  
-On this, if people don't have the paper version of the catalog, I'm sure there's an online version. people can look at.
+On this, if people don't have the paper version of the catalog, I'm sure there's an online version people can look at.
 
 [00:33:14] Adam:  
 Prop Store of London.

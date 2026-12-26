@@ -551,7 +551,7 @@ and so I've I started. Well, I was again. I was inspired by Tom Sachs. I was loo
 And that was the second space program thing, right? Yeah.
 
 [00:09:56] Adam:  
-And he has these beautiful. Beautiful drawings he does, and I was looking at these drawings, and they were really kind of getting to me in the right way. I was thinking, Ah, right, I totally get. I get him drawing this. I get the need to illustrate the thing that you've been building and obsessing and looking at pictures of.
+And he has these beautiful drawings he does, and I was looking at these drawings, and they were really kind of getting to me in the right way. I was thinking, Ah, right, I totally get. I get him drawing this. I get the need to illustrate the thing that you've been building and obsessing and looking at pictures of.
 
 [00:10:14] Norm:  
 Isn't it the same need when you replicate something to drawing it is just another layer on top of that in terms of replicating it? but in a 2D form?
