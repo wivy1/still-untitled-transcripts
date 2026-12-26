@@ -475,9 +475,6 @@ Yeah.
 [00:12:23] Adam:  
 spoilers.
 
-[00:12:24] Unknown speaker:  
-You should just say,
-
 [00:12:24] Adam:  
 Put that on the title.
 

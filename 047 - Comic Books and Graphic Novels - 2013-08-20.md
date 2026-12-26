@@ -1115,7 +1115,7 @@ Who did?
 I love the production design of Constantine.
 
 [00:27:31] Adam:  
-I loved Hell. I loved that weird Frenchman from Fargo who plays the devil in Constantine.
+Yes, I loved Hell. I loved that weird Frenchman from Fargo who plays the devil in Constantine.
 
 [00:27:38] Norm:  
 Oh, he's also Minority Report. He, uh, no, no.
