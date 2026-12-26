@@ -227,9 +227,12 @@ Yeah a little bit darker glasses.
 So, John, what is your convention life like? How do you experience cons?
 
 [00:05:11] John Scalzi / Norm:  
-Well, for me. As an author?
+Well, for me.
 
-[00:05:15] John Scalzi:  
+[00:05:15] Norm:  
+As an author?
+
+[00:05:16] John Scalzi:  
 Oh wow! I mean, the thing for me is that it's slightly different as a than as a fan because you're part of the show.
 
 [00:05:25] Adam:  
