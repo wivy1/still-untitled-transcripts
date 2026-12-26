@@ -560,7 +560,7 @@ exactly
 interesting
 
 [00:13:33] Adam:  
-spoilers come [unclear: out / …].
+spoilers come out.
 
 [00:13:34] Norm:  
 But it's always fun to go back and watch how they marketed the films. And one of the best messages they got over the weekend and. It was from Joey, who did not know much about Rogue One going into it. He said, " Donnie Yen's in this movie."

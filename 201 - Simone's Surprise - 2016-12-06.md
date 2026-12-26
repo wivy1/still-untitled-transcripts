@@ -824,7 +824,7 @@ Wow, that sounds terrifying. That sounds like Sharknado. [unclear: terrifying / 
 [unclear: Yeah, it’s like / Yeah, it’s precisely like] Sharknado only worse.
 
 [00:21:21] Simone:  
-Only worse [unclear: and / than] real.
+Only worse than real.
 
 [00:21:22] Will:  
 You know when you blow your fireplace with the bellows and yeah, yeah, yeah, like that. Except for the fire's blowing across roads and stuff. So they lost like 150 structures plus tons and tons of vacation. So it's the good news is it's not heavily populated.
