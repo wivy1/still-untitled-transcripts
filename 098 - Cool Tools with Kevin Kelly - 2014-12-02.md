@@ -280,13 +280,13 @@ Yeah.
 [00:11:56] Will:  
 Holiday gift giving season is coming up, and I love.
 
-[00:11:56] Adam:  
+[00:12:02] Adam:  
 Wait, what?
 
-[00:11:56] Will:  
+[00:12:03] Will:  
 Yeah, I know it's well. It's after Halloween, so that means it's time for Valentine's Day already.
 
-[00:11:56] Adam:  
+[00:12:07] Adam:  
 I know. I think I saw Chris. I think I've seen people dressed as Christmas trees on Halloween.
 
 [00:12:11] Will:  

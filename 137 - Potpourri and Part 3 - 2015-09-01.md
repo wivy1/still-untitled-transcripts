@@ -31,28 +31,28 @@ for better or worse.
 [00:01:04] Will:  
 My love, our shared love. Actually, one of the first things we realized as a group was that we all love almost famous.
 
-[00:01:04] Adam:  
+[00:01:10] Adam:  
 Yes,
 
-[00:01:04] Will:  
+[00:01:10] Will:  
 which was originally called Untitled. You know, it was a story about about Cameron Crowe as a kid.
 
-[00:01:04] Adam:  
+[00:01:17] Adam:  
 God,
 
 [00:01:17] Norm:  
 I have a little bit of housekeeping.
 
-[00:01:17] Adam:  
+[00:01:18] Adam:  
 Yes,
 
-[00:01:17] Norm:  
+[00:01:19] Norm:  
 way back from Comic Con, I forgot to mention this when we recorded last. The Rocketeer buckle that you received.
 
-[00:01:17] Adam:  
+[00:01:25] Adam:  
 Yes,
 
-[00:01:17] Norm:  
+[00:01:25] Norm:  
 I misspoke the name of the guy who gave it to you. His name is Alex Scola, and he's a listener of this podcast. Obviously,
 
 [00:01:31] Adam:  

@@ -547,16 +547,16 @@ What was the room? I mean, was the room operating in real time with the two minu
 [00:13:48] Adam:  
 No, it was basically you were getting the real time update that was two minutes late.
 
-[00:13:48] Will:  
+[00:13:52] Will:  
 Wow.
 
-[00:13:48] Adam:  
+[00:13:52] Adam:  
 And so at each stage, things people were clapping. And I have footage of the actual final like 40 meters, 20 meters, three meters, touchdown, and just deathly silent until touchdown. I mean, just nobody moving at all.
 
-[00:13:48] Will:  
+[00:14:09] Will:  
 Sure.
 
-[00:13:48] Adam:  
+[00:14:09] Adam:  
 Because I went with Alan Eustace.
 
 [00:14:11] Norm:  

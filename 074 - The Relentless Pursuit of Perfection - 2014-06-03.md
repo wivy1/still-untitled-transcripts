@@ -352,16 +352,16 @@ We are totally in the latter right now, and it's not. I am actually I am spendin
 [00:10:54] Will:  
 So how do you keep? So I was working on a super simple project,
 
-[00:10:54] Adam:  
+[00:10:58] Adam:  
 right?
 
-[00:10:54] Will:  
+[00:10:58] Will:  
 You are working on stuff that's very complex. Has lots of pieces, has electronics, has lights, has you know all sorts of stuff that has to go together. How do you keep from getting If you're working on something you've been working on for 10 years, how do you keep from how do you dodge the perfect
 
-[00:10:54] Adam:  
+[00:11:13] Adam:  
 Oh, man.
 
-[00:10:54] Will:  
+[00:11:13] Will:  
 to get good enough?
 
 [00:11:14] Adam:  

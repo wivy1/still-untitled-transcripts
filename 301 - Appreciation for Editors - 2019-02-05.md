@@ -709,16 +709,16 @@ Yeah,
 [00:27:13] Will:  
 I just like I know enough about editing from editing videos on the internet to know that I can hack something together and make it look okay.
 
-[00:27:13] Adam:  
+[00:27:21] Adam:  
 Mm-hmm.
 
-[00:27:13] Will:  
+[00:27:21] Will:  
 But there's a big difference between that and making something that. Just evokes emotion with your cuts
 
-[00:27:13] Adam:  
+[00:27:28] Adam:  
 Yes.
 
-[00:27:13] Will:  
+[00:27:28] Will:  
 and your shot choices and stuff like that. It's incredible.
 
 [00:27:31] Adam:  

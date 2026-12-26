@@ -727,13 +727,13 @@ I watched it.
 [00:37:58] Norm:  
 A prequel to the film.
 
-[00:37:58] Will:  
+[00:37:59] Will:  
 Ooh.
 
-[00:37:58] Adam:  
+[00:38:00] Adam:  
 Prologue. Prologue.
 
-[00:37:58] Norm:  
+[00:38:02] Norm:  
 A prologue. That's what it is. Yes. Yes. Exactly. So kind of like for the Martian, where they had the featurette, the prologues, where it was before the crew, the Ares crew, went to Mars and went on their mission. This is before the crew of the Covenant goes into cryo sleep, and it's called the Last Supper. And I think it's a really good short.
 
 [00:38:23] Unknown speaker:  

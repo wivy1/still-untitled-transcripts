@@ -628,7 +628,7 @@ like it was. It is. I was skeptical when you said, " Hey, this is a thing we sho
 [00:17:39] Adam:  
 Yeah,
 
-[00:17:39] Will:  
+[00:17:54] Will:  
 because it's so like even when you mess up. You just kind of push on, and I mean, if there's anything that we've learned,
 
 [00:17:59] Adam:  

@@ -955,13 +955,13 @@ He’s an astronaut, Adam.
 [00:31:53] Norm:  
 Well, you get a little bit of that.
 
-[00:31:53] Will:  
+[00:31:54] Will:  
 He had a job to do then. Still, I mean, I'm serious. I agree with you. But the moment they caught that was when he's face to face with her in the suit.
 
-[00:31:53] Adam:  
+[00:32:00] Adam:  
 Yeah.
 
-[00:31:53] Will:  
+[00:32:01] Will:  
 And you think he's just going to say, " Oh my God, I never thought I was going to see another human again." And he said, " You have terrible taste in music," and it is it was one of the biggest laughs in the whole movie.
 
 [00:32:11] Norm:  
@@ -1330,16 +1330,16 @@ Oh yeah,
 [00:41:15] Norm:  
 the main characters.
 
-[00:41:15] Will:  
+[00:41:17] Will:  
 In Inside Out.
 
-[00:41:15] Norm:  
+[00:41:18] Norm:  
 They think they do,
 
-[00:41:15] Will:  
+[00:41:19] Will:  
 right?
 
-[00:41:15] Norm:  
+[00:41:19] Norm:  
 But they are just manifestations of the human actor. I mean, you can think of it two different ways. You can think of it as she has no the little girl has no agency.
 
 [00:41:29] Will:  

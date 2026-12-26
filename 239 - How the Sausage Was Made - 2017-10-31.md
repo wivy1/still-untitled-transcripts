@@ -901,10 +901,10 @@ Fester likes the show.
 [00:31:51] Norm:  
 And if you are doing something for Halloween, I know you people are very clever out there. Please share some of your photos with us of your costumes.
 
-[00:31:51] Adam:  
+[00:31:59] Adam:  
 Yep.
 
-[00:31:51] Norm:  
+[00:32:00] Norm:  
 I love going. I mean, just on Twitter, just so many clever, clever costumes I've seen this year. So please share those on the site, and we'll be back. I think one more week before you go on tour, Adam. Brain Candy Live kicks off November. 14th, I believe,
 
 [00:32:16] Adam:  

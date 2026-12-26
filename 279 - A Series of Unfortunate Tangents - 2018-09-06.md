@@ -1624,16 +1624,16 @@ Not good. You, it's too much for you, Norm. We need to. You need to give you a k
 [00:38:50] Norm:  
 Oh, I got one more thing.
 
-[00:38:50] Will:  
+[00:38:51] Will:  
 Oh yeah,
 
-[00:38:50] Norm:  
+[00:38:51] Norm:  
 I got recommendation. Searching, I watched in theaters. It's John Cho's new movie. It's people are calling it. You know how Cloverfield brought in this wave of found footage movies. This is a movie entirely done screen capture on a computer.
 
-[00:38:50] Will:  
+[00:39:08] Will:  
 Oh.
 
-[00:38:50] Norm:  
+[00:39:09] Norm:  
 Or multiple computers, like a Windows computer.
 
 [00:39:11] Will:  

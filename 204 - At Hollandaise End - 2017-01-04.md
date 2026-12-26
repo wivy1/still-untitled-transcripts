@@ -742,16 +742,16 @@ over three like three hour episodes,
 [00:16:32] Adam:  
 and it's confusing because it says part one, part two,
 
-[00:16:32] Norm:  
+[00:16:37] Norm:  
 yeah,
 
-[00:16:32] Adam:  
+[00:16:37] Adam:  
 three, but each part has like interior parts, chapters. So it's very. We actually screwed up, my wife and I, and we watched the last three hours first.
 
-[00:16:32] Norm:  
+[00:16:49] Norm:  
 Oh no!
 
-[00:16:32] Adam:  
+[00:16:50] Adam:  
 No wonder, and then we watched it.
 
 [00:16:52] Will:  

@@ -901,7 +901,7 @@ and talk about my the least interesting thing to me is me and my career. So now 
 [00:35:40] Unknown speaker (Adam or Michael Green):  
 That’s
 
-[00:35:40] Michael Green:  
+[00:36:07] Michael Green:  
 you know when something moves on without you.
 
 [00:36:09] Adam:  

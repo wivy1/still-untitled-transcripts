@@ -832,16 +832,16 @@ like that, is insane, and
 [00:21:16] Norm:  
 and also what the main characters' the roles are
 
-[00:21:16] Adam:  
+[00:21:19] Adam:  
 Right.
 
-[00:21:16] Norm:  
+[00:21:20] Norm:  
 in telling a dramatic story. You know, the main character who can't be expendable but must be hurt.
 
-[00:21:16] Will:  
+[00:21:25] Will:  
 Right?
 
-[00:21:16] Norm:  
+[00:21:26] Norm:  
 Why the captain and the bridge crew are on these away missions in the first place,
 
 [00:21:30] Will:  

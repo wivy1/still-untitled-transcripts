@@ -205,22 +205,22 @@ but it also has to kind of build a model of the object in order to determine tha
 [00:05:37] Norm:  
 like where the center of weight is,
 
-[00:05:37] Adam:  
+[00:05:39] Adam:  
 right?
 
-[00:05:37] Norm:  
+[00:05:39] Norm:  
 How much it weighs.
 
-[00:05:37] Adam:  
+[00:05:40] Adam:  
 Exactly.
 
-[00:05:37] Norm:  
+[00:05:41] Norm:  
 Because it knows its arm, but its arm has different strength profiles based on how far it's extended,
 
-[00:05:37] Adam:  
+[00:05:46] Adam:  
 yeah,
 
-[00:05:37] Norm:  
+[00:05:46] Norm:  
 and how it's grabbing
 
 [00:05:47] Will:  

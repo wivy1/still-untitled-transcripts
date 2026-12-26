@@ -1009,16 +1009,16 @@ So yeah, it's multiple and varied. There's also times when a project gets instig
 [00:36:21] Will:  
 Well, and not even that. The thing I'm excited - I mean, I've been doing 3D printing for a long time now. The thing I'm excited about is the stuff that you can do because of 3D printing, like lost PLA casting.
 
-[00:36:21] Adam:  
+[00:36:31] Adam:  
 Yeah.
 
-[00:36:21] Will:  
+[00:36:32] Will:  
 Super fascinating to me because
 
-[00:36:21] Adam:  
+[00:36:33] Adam:  
 yes,
 
-[00:36:21] Will:  
+[00:36:33] Will:  
 we should be able to then take things that would be impossible to make with anything other than the 3D printer and turn them into metal things that have all the structural strength of something that's been forged.
 
 [00:36:41] Adam:  

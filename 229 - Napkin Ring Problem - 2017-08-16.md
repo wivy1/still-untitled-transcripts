@@ -118,16 +118,16 @@ They went to [unclear: Europe session / your obsession] on the site, and
 [00:02:45] Will:  
 yeah. So it happened, and I said, " Hey, that's me," out loud. It's like room of 20 people while this guy's giving his talk, and he
 
-[00:02:45] Adam:  
+[00:02:54] Adam:  
 did they laugh? Did he get a laugh?
 
-[00:02:45] Will:  
+[00:02:54] Will:  
 He stopped. Well, we had to talk through it. Like we had to go through the whole thing, and I had to explain it. And then we talked about Birdly because everybody was curious about what that thing was,
 
-[00:02:45] Adam:  
+[00:03:02] Adam:  
 right?
 
-[00:02:45] Will:  
+[00:03:02] Will:  
 Which is still one of my all-time favorite VR experiences.
 
 [00:03:04] Adam:  

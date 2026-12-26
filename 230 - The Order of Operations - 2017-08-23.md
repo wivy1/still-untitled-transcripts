@@ -109,10 +109,10 @@ no, no,
 [00:02:25] Adam:  
 no, no. But I so I my sons and I watched a bunch of the eclipse from the roof of my house, and then and I actually took a selfie with them.
 
-[00:02:25] Norm:  
+[00:02:32] Norm:  
 Nice.
 
-[00:02:25] Adam:  
+[00:02:33] Adam:  
 And we Tweeted it wearing the welding masks, and then I rode back to the shop with all the welding helmets. And lo, as I pull up on the Onewheel, the whole tested crew is out front looking at the thing. So I handed out welding helmets, and Danica said that is maybe the most Adam Savage moment I've ever experienced.
 
 [00:02:50] Jeremy Williams:  
@@ -634,16 +634,16 @@ oh yes, yes,
 [00:20:52] Adam:  
 a young obese white woman who wants to be a rapper, and the actress they cast is so electrically, invigoratingly exciting to watch, and it is looks like kind of an amazing film.
 
-[00:20:52] Norm:  
+[00:21:05] Norm:  
 Great.
 
-[00:20:52] Adam:  
+[00:21:05] Adam:  
 I'm looking forward to seeing it.
 
-[00:20:52] Norm:  
+[00:21:06] Norm:  
 Yeah.
 
-[00:20:52] Adam:  
+[00:21:08] Adam:  
 Thing two and I watched Apocalypse Now last night
 
 [00:21:12] Jeremy Williams:  

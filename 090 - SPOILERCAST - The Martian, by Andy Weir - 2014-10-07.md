@@ -235,16 +235,16 @@ absolutely, but it actually made me think about that. I know I'm going off on an
 [00:05:44] Will:  
 I think. I think. I mean, here's the thing: it's written. It's first person written by a guy who is on the. Public is already losing interest in going to Mars. It's the third Mars mission.
 
-[00:05:44] Adam:  
+[00:05:54] Adam:  
 Yeah.
 
-[00:05:44] Will:  
+[00:05:55] Will:  
 Public's losing interest is fading, and then there's a mild disaster a few days into the trip.
 
-[00:05:44] Adam:  
+[00:06:00] Adam:  
 Yeah.
 
-[00:05:44] Will:  
+[00:06:00] Will:  
 And they have to abort, but he gets left behind.
 
 [00:06:04] Adam:  
@@ -1129,13 +1129,13 @@ You'd be bouncing back and forth for expositional purposes and for scope and sca
 [00:29:37] Will:  
 Yeah, because the challenge with a lot of the stuff that happens on Mars is that if you didn't have the text that Andy Weir does such a good job explaining, it wouldn't be believable.
 
-[00:29:37] Adam:  
+[00:29:47] Adam:  
 Right.
 
-[00:29:37] Will:  
+[00:29:47] Will:  
 Like, if all of a sudden the airlock just blows off for no reason, the hab depressurizes. You're gonna be like, " Well, that what what what caused that?"
 
-[00:29:37] Adam:  
+[00:29:53] Adam:  
 I wish. Right now, more than almost anything else, I want to see the art department's pre-production design for the
 
 [00:30:02] Norm:  

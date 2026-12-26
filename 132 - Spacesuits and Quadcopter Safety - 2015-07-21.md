@@ -919,16 +919,16 @@ It is. It is totally. I would be remiss if I didn't. I wanted to cover this. My 
 [00:26:04] Will:  
 I was gonna say usually we do a full video.
 
-[00:26:04] Adam:  
+[00:26:05] Adam:  
 Yes,
 
-[00:26:04] Will:  
+[00:26:06] Will:  
 that comes out with the walk, and just the schedule didn't work this year,
 
-[00:26:04] Adam:  
+[00:26:09] Adam:  
 right?
 
-[00:26:04] Will:  
+[00:26:09] Will:  
 So we couldn't get it done before with you being on tour and all the stuff that was going on and all the stuff that we were doing at the same time. There was literally not a day that we could get everybody here long enough once they were done to show them off in video. So we'll do a video where we explain all of that stuff.
 
 [00:26:24] Adam:  

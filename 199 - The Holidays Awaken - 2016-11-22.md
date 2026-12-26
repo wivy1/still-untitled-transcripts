@@ -1117,22 +1117,22 @@ you can't teleport back to before you were born.
 [00:22:10] Will:  
 I was born 1991. You were born.
 
-[00:22:10] Norm:  
+[00:22:12] Norm:  
 Okay, okay, yeah.
 
-[00:22:10] Will:  
+[00:22:12] Will:  
 Quantum leap rules totally apply.
 
-[00:22:10] Norm:  
+[00:22:13] Norm:  
 All right, Okay,
 
-[00:22:10] Will:  
+[00:22:14] Will:  
 you could probably jump in and be me.
 
-[00:22:10] Norm:  
+[00:22:17] Norm:  
 No.
 
-[00:22:10] Will:  
+[00:22:17] Will:  
 Oh boy.
 
 [00:22:18] Norm:  

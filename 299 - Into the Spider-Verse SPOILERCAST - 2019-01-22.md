@@ -898,16 +898,16 @@ Venom could have been an amazing one-act play with Tom Hardy playing Tom Hardy a
 [00:19:33] Ben:  
 The interesting thing about Venom is they got the hard parts right.
 
-[00:19:33] Will:  
+[00:19:35] Will:  
 Yeah,
 
-[00:19:33] Ben:  
+[00:19:36] Ben:  
 Like they justified Eddie Brock in a way that like we don't think of a washed-up journalist, right?
 
-[00:19:33] Adam:  
+[00:19:44] Adam:  
 Right,
 
-[00:19:33] Ben:  
+[00:19:45] Ben:  
 and that and that's hard. And like we buy, this is a guy who cares so passionately about this stuff that if you gave him a symbiote, he would do some shit.
 
 [00:19:54] Norm:  

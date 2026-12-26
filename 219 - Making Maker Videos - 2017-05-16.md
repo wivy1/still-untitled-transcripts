@@ -403,10 +403,10 @@ that comment.
 [00:19:23] Adam:  
 effing comment,
 
-[00:19:23] Norm:  
+[00:19:24] Norm:  
 right?
 
-[00:19:23] Adam:  
+[00:19:24] Adam:  
 And that's why I can't read that stuff because to me, I don't need to have. I need to not have that dialogue with some random randos in my head. If I'm going to be honest about the output, I want to not have it be sullied by that. I read all the tested comments because our tested community is really, even when we disagree, incredibly well spoken and civil, and that's really important.
 
 [00:19:48] Simone:  

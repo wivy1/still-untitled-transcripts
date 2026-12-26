@@ -415,16 +415,16 @@ Oh, that's awesome! That's awesome! I love these little galleries. They need you
 [00:15:25] Will:  
 And like it's okay to just go and look.
 
-[00:15:25] Adam:  
+[00:15:27] Adam:  
 Absolutely.
 
-[00:15:25] Will:  
+[00:15:28] Will:  
 My intimidation from art galleries always came from going in and feeling like if I was not there to buy something, then I was wasting their time.
 
-[00:15:25] Adam:  
+[00:15:34] Adam:  
 Oh.
 
-[00:15:25] Will:  
+[00:15:36] Will:  
 Which is, I think this is a throws back, like ties around to the retail thing, actually.
 
 [00:15:39] Adam:  

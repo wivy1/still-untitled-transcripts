@@ -82,16 +82,16 @@ It's shockingly large
 [00:02:26] Will:  
 because it's a the room is a really good size for it because it makes it feel I think probably a little bit bigger even than it is.
 
-[00:02:26] Adam:  
+[00:02:33] Adam:  
 Yeah.
 
-[00:02:26] Will:  
+[00:02:33] Will:  
 As opposed to like the Air and Space Museum where they have an actual backup LEM on display.
 
-[00:02:26] Adam:  
+[00:02:37] Adam:  
 Right.
 
-[00:02:26] Will:  
+[00:02:38] Will:  
 It's in a huge 150 foot high gallery, or something.
 
 [00:02:40] Adam:  

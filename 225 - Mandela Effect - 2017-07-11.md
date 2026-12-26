@@ -106,16 +106,16 @@ The lead is just ever so slightly too short, and for some reason, it slowly work
 [00:01:47] Jeremy:  
 One of the voice artists for Adventure Time actually saw the video and asked me to build him an identical electronic like situation for his chair.
 
-[00:01:47] Adam:  
+[00:01:56] Adam:  
 Nice,
 
-[00:01:47] Jeremy:  
+[00:01:56] Jeremy:  
 but I'm not sure that's going to happen. But we'll see.
 
-[00:01:47] Adam:  
+[00:01:58] Adam:  
 Well, it's a trip to L.A.
 
-[00:01:47] Jeremy:  
+[00:02:00] Jeremy:  
 It's a lot of work. If there's support issues, I can't come on his podcast and get the support call right away. So it's we'll see. Right,
 
 [00:02:07] Norm:  

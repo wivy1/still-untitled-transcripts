@@ -148,13 +148,13 @@ Yeah, that was Rick Berman.
 [00:01:59] Norm:  
 Controversial, regardless.
 
-[00:01:59] Will:  
+[00:02:00] Will:  
 Is is so they get Neil deGrasse Tyson because everybody loves him. To kind of counteract the Seth MacFarlane and Brent Ruggles,
 
-[00:01:59] Norm:  
+[00:02:07] Norm:  
 no, he's a recognizable face in science and astrophysics. And did you read the story?
 
-[00:01:59] Adam:  
+[00:02:13] Adam:  
 But also science communication. Neil deGrasse Tyson is. We have a plethora of great science communicators right now, but he is absolutely at the pinnacle.
 
 [00:02:24] Will:  
@@ -325,13 +325,13 @@ I didn't watch Lost. Never
 [00:07:34] Norm:  
 watched. Okay, Season three opener is.
 
-[00:07:34] Will:  
+[00:07:36] Will:  
 I watched the first half season.
 
-[00:07:34] Adam:  
+[00:07:37] Adam:  
 Yes, this is when you first meet Juliet. Yes. And then we watched the finale together, which it's funny, watching the finale again. What
 
-[00:07:34] Norm:  
+[00:07:47] Norm:  
 I like it. I like it now.
 
 [00:07:48] Adam:  
@@ -592,13 +592,13 @@ like so. So
 [00:12:58] Adam:  
 we this we had some people commenting that they wanted to hear more about it, but also the prop wish list.
 
-[00:12:58] Will:  
+[00:13:03] Will:  
 We'll do a. We should do it. At some point, we should do a video with like that and a couple of other small like things that maybe don't have a lot of depth.
 
-[00:12:58] Norm:  
+[00:13:09] Norm:  
 But the idea was that yeah, as I was holding it, we were talking about what are the things that are on your all time wish list for props from movies or TV shows to own.
 
-[00:12:58] Will:  
+[00:13:22] Will:  
 Because this was immediately added to your list when you do exist,
 
 [00:13:23] Adam:  

@@ -202,16 +202,16 @@ I loved the creator being so proud of the creation and like as soon as she said 
 [00:06:26] Norm:  
 And that's a perspective that you're gonna get from the writer in the writer's room and the fact that this was a selection of people who were writers, actors, creators, directors,
 
-[00:06:26] Adam:  
+[00:06:36] Adam:  
 Yeah.
 
-[00:06:26] Norm:  
+[00:06:37] Norm:  
 fans, but many different perspectives across. It's multi-dimensional, right?
 
-[00:06:26] Adam:  
+[00:06:41] Adam:  
 Yeah.
 
-[00:06:26] Norm:  
+[00:06:42] Norm:  
 different their relationships, different across different timelines.
 
 [00:06:45] Adam:  
@@ -865,16 +865,16 @@ What? What? Tell me, Will, what you have been up to?
 [00:21:58] Will:  
 So I can finally talk about all the stuff that I haven't been able to talk about for the last like six months.
 
-[00:21:58] Adam:  
+[00:22:02] Adam:  
 Awesome.
 
-[00:21:58] Will:  
+[00:22:02] Will:  
 We at Foo have got a couple things that just came out in the last few weeks. So one is we did a series of ads with GameStop
 
-[00:21:58] Norm:  
+[00:22:11] Norm:  
 Mm-hmm.
 
-[00:21:58] Will:  
+[00:22:11] Will:  
 using our animated characters and we put them in games using green screen technology and all sorts of interesting superimposition.
 
 [00:22:17] Norm:  

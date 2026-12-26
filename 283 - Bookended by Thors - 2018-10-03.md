@@ -382,16 +382,16 @@ The storytelling goes all the way down.
 [00:10:23] Norm:  
 Oh, I wonder because you know online, as people sometimes sell like digital assets, right? They'll model Greblies, and you can buy from a 3D modeler
 
-[00:10:23] Adam:  
+[00:10:33] Adam:  
 Mm-hmm.
 
-[00:10:23] Norm:  
+[00:10:33] Norm:  
 a pack of just random mechanical things that you can 3D print and put on your props or.
 
-[00:10:23] Adam:  
+[00:10:39] Adam:  
 Yeah.
 
-[00:10:23] Norm:  
+[00:10:39] Norm:  
 But do they do it for like signage? I would love just like decal sheets.
 
 [00:10:45] Adam:  

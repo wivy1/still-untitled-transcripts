@@ -1054,16 +1054,16 @@ that's been up for two weeks yeah
 [00:26:34] Adam:  
 right has my shop on it and I was just perusing it and I noticed that it was Winston was the project I had just finished when they came
 
-[00:26:34] Norm:  
+[00:26:42] Norm:  
 Wow really was that long ago?
 
-[00:26:34] Adam:  
+[00:26:44] Adam:  
 Sitting on the bench, yeah.
 
-[00:26:34] Will:  
+[00:26:45] Will:  
 Wow.
 
-[00:26:34] Adam:  
+[00:26:46] Adam:  
 Yeah, so so much has happened since then. I mean there’s a lot of new infrastructure in this shop since -
 
 [00:26:53] Will:  
@@ -1447,13 +1447,13 @@ Don't try and do everything, but go ahead and approach people who are wearing aw
 [00:33:12] Will:  
 Yeah.
 
-[00:33:12] Adam:  
+[00:33:18] Adam:  
 It really is. It’s part of a theater. And if you want to interact with somebody in a fun way, they’re totally down with it. That’s one of my favorite parts about the depth of the cosplay. Isn’t just look at me. It is come and play.
 
-[00:33:12] Will:  
+[00:33:31] Will:  
 Yeah.
 
-[00:33:12] Adam:  
+[00:33:31] Adam:  
 It really is.
 
 [00:33:31] Norm:  

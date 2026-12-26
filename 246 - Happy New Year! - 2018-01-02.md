@@ -790,10 +790,10 @@ Yeah,
 [00:19:10] Adam:  
 but frankly, it was important to Rian Johnson to shoot that live.
 
-[00:19:10] Norm:  
+[00:19:18] Norm:  
 Uh huh.
 
-[00:19:10] Adam:  
+[00:19:19] Adam:  
 And I agree with that choice. That was so clearly cold and wet and out there in the real, in a way that seems right now slightly unfakeable.
 
 [00:19:29] Norm:  

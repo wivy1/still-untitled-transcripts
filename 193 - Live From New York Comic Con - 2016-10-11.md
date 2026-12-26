@@ -349,16 +349,16 @@ yeah. So it's always cool when that happens.
 [00:09:32] Norm:  
 Speaking of your books, we're we did a spoiler cast of your book. I think it's the only one we've done a few books before, but we discussed Redshirts,
 
-[00:09:32] John Scalzi:  
+[00:09:39] John Scalzi:  
 yeah, yeah,
 
-[00:09:32] Norm:  
+[00:09:40] Norm:  
 on our podcast.
 
-[00:09:32] John Scalzi:  
+[00:09:41] John Scalzi:  
 Yeah, yeah,
 
-[00:09:32] Norm:  
+[00:09:41] Norm:  
 loved it. I feel like that book ties into this environment very well.
 
 [00:09:46] John Scalzi:  
@@ -562,13 +562,13 @@ Oh, and I was gonna say, and also the mashups, right?
 [00:15:09] Unknown speaker:  
 Yep.
 
-[00:15:09] John Scalzi:  
+[00:15:13] John Scalzi:  
 Where you have something from Minecraft plus something from Stranger Things,
 
-[00:15:09] Adam:  
+[00:15:18] Adam:  
 right?
 
-[00:15:09] John Scalzi:  
+[00:15:18] John Scalzi:  
 And you put it all together, and you're like, I would not have thought about that, but damn if that does not work.
 
 [00:15:23] Adam:  

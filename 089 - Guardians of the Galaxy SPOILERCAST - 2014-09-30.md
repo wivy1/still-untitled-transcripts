@@ -670,22 +670,22 @@ Absolutely, absolutely, they totally did. I mean, it's all part of the canon, bu
 [00:17:29] Norm:  
 or so learning how cynical a city is, and how you have to live, how you have to
 
-[00:17:29] Adam:  
+[00:17:32] Adam:  
 Right.
 
-[00:17:29] Norm:  
+[00:17:32] Norm:  
 and it's of a time you know before technology and gadgets,
 
-[00:17:29] Adam:  
+[00:17:35] Adam:  
 Right?
 
-[00:17:29] Norm:  
+[00:17:36] Norm:  
 It's the roots of Batman where you are just a vigilante,
 
-[00:17:29] Adam:  
+[00:17:38] Adam:  
 Yeah.
 
-[00:17:29] Norm:  
+[00:17:39] Norm:  
 and you can do that.
 
 [00:17:40] Will:  
@@ -796,16 +796,16 @@ So I obviously the thing I'm always most interested in talking about on the talk
 [00:19:54] Norm:  
 So that's Kevin Feige who does who I mean when you look about you talk about superhero movies and Marvel before Marvel Studios existed the first big superhero movie that brought in the early thousands Spider-Man
 
-[00:19:54] Will:  
+[00:20:06] Will:  
 Right.
 
-[00:19:54] Norm:  
+[00:20:07] Norm:  
 That was 2000 2001,
 
-[00:19:54] Will:  
+[00:20:10] Will:  
 One or two, yeah.
 
-[00:19:54] Norm:  
+[00:20:11] Norm:  
 and Avi Arad was the big producer.
 
 [00:20:13] Will:  
@@ -1174,16 +1174,16 @@ an epic battle, an epic. Really, still feel like you understand what’s going o
 [00:28:40] Will:  
 Exactly. Yeah. If you look at even okay, so the exception probably is the episode three at the beginning at the space battle when
 
-[00:28:40] Adam:  
+[00:28:48] Adam:  
 Yeah.
 
-[00:28:40] Will:  
+[00:28:48] Will:  
 Luke and I mean not Luke Darwin, Anakin and Obi-Wan are flying in toward Grievous's ship that is totally comprehensible. Super simple.
 
-[00:28:40] Adam:  
+[00:28:56] Adam:  
 Right.
 
-[00:28:40] Will:  
+[00:28:57] Will:  
 This is a
 
 [00:28:59] Adam:  

@@ -1633,13 +1633,13 @@ Well, so I saw a screening that Jared Leto was interviewed after, and he said th
 [00:48:47] Adam:  
 no, that was real.
 
-[00:48:47] Will:  
+[00:48:48] Will:  
 Oh my god! Like there were two parts of that that I loved. One was that the light came up through the water, and it made this just incredible, incredible scene in his hey, I'm God of this world office. The other part is that Luv’s space seems like it's on the other side of that water, underneath the water,
 
-[00:48:47] Adam:  
+[00:49:08] Adam:  
 right?
 
-[00:48:47] Will:  
+[00:49:09] Will:  
 Because the light, the water light for her comes down from the ceiling,
 
 [00:49:12] Adam:  

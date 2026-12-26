@@ -472,16 +472,16 @@ Yeah, I mean no.
 [00:12:32] Simone:  
 But there I am, so pumped, and then I realize that all I get to do is to stand, fake shop groceries, and stand in a freaking line.
 
-[00:12:32] Adam:  
+[00:12:42] Adam:  
 That's.
 
-[00:12:32] Simone:  
+[00:12:42] Simone:  
 And then I was just like, and at least I got to, because there were a lot of people who didn't even get to be in the store. At least I got to be in the store. I actually watched the episode a couple of weeks ago. I'm not anywhere in it.
 
-[00:12:32] Adam:  
+[00:12:51] Adam:  
 [unclear: You’re not going on it / You’re not possible in it]?
 
-[00:12:32] Simone:  
+[00:12:52] Simone:  
 No, which is a bummer.
 
 [00:12:53] Adam:  
@@ -1261,16 +1261,16 @@ in the LACMA was unbelievable.
 [00:32:02] Adam:  
 That exhibition was so beautiful. We you weren't here last week when we talked about it, but
 
-[00:32:02] Will:  
+[00:32:06] Will:  
 oh, I'm sorry.
 
-[00:32:02] Adam:  
+[00:32:07] Adam:  
 [unclear: No / It would No], it was really, really thrilling and beautiful. And [unclear: there’s a great book from it / there’s a great book There’s a great book from it].
 
-[00:32:02] Will:  
+[00:32:10] Will:  
 Yeah,
 
-[00:32:02] Adam:  
+[00:32:11] Adam:  
 it was not what I expected. I didn't realize how much of it would be on the inspiration. So really, a very small percentage was stuff from his films, and more of it was stuff that inspired his films.
 
 [00:32:23] Will:  

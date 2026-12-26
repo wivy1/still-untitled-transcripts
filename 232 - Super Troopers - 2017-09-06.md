@@ -388,16 +388,16 @@ Just so happy. Just so happy. I just even yeah.
 [00:12:25] Norm:  
 I think the only two things that we've exposed to that have that elicited that type of reaction it's Totoro and Wall-E, both those all ages hugs. People like they are real, manifest in life size.
 
-[00:12:25] Adam:  
+[00:12:38] Adam:  
 Yeah,
 
-[00:12:25] Norm:  
+[00:12:39] Norm:  
 it just does something to people
 
-[00:12:25] Adam:  
+[00:12:40] Adam:  
 totally.
 
-[00:12:25] Norm:  
+[00:12:41] Norm:  
 There was also Dragon Con this past weekend.
 
 [00:12:44] Adam:  

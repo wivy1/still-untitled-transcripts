@@ -70,16 +70,16 @@ yeah.
 [00:05:17] Adam:  
 So this is 1980-ish, right? That was, I think, roughly
 
-[00:05:17] Will:  
+[00:05:21] Will:  
 late '70s, early '80s.
 
-[00:05:17] Adam:  
+[00:05:22] Adam:  
 Yeah, yeah. So you know that at that point, I think the Muppet Show was one of the most expensive shows ever made for television.
 
-[00:05:17] Will:  
+[00:05:28] Will:  
 Are you kidding?
 
-[00:05:17] Adam:  
+[00:05:29] Adam:  
 No, not at all.
 
 [00:05:30] Will:  

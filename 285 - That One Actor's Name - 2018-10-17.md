@@ -280,16 +280,16 @@ Those were good times.
 [00:07:11] Adam:  
 It is. It's coming out on Election Day.
 
-[00:07:11] Will:  
+[00:07:13] Will:  
 Oh, great!
 
-[00:07:11] Adam:  
+[00:07:14] Adam:  
 It's coming out on Tuesday the 6th of November. It's fantastic.
 
-[00:07:11] Will:  
+[00:07:19] Will:  
 Oh, cool!
 
-[00:07:11] Adam:  
+[00:07:19] Adam:  
 If you like old political pot boilers like The Candidate, this is right up your alley. It is. First of all, the degree to which they nailed the '80s wriggling to the wall is phenomenal.
 
 [00:07:33] Norm:  
@@ -619,16 +619,16 @@ I've watched the video of Bradley Cooper and Lady Gaga singing " Shallow" like 2
 [00:15:43] Norm:  
 And that's not that may be the best song in the film, but it's like there are two other songs in the film that are just as good.
 
-[00:15:43] Adam:  
+[00:15:48] Adam:  
 Oh.
 
-[00:15:43] Norm:  
+[00:15:49] Norm:  
 and just as cathartic in the moment. Like even if you've listened to the soundtrack, which I think has like dialogue from the film, you kind of follow the. The thread of the film, like 20, like 26 tracks or something. Even if you've listened dozens of times, the film will still give you the feels.
 
-[00:15:43] Adam:  
+[00:16:03] Adam:  
 Can't wait!
 
-[00:15:43] Norm:  
+[00:16:03] Norm:  
 And
 
 [00:16:05] Will:  
@@ -1528,10 +1528,10 @@ I'm very hopeful,
 [00:40:59] Norm:  
 and we will be. There will be more coverage of First Man on Tested this weekend. Next, we have a video.
 
-[00:40:59] Adam:  
+[00:41:04] Adam:  
 Oh, cool.
 
-[00:40:59] Norm:  
+[00:41:05] Norm:  
 Yeah, so we have a video with Ryan Nagata, who brought up some of the actual costumes worn on the film that he made. Including the X15 suit that will be on the site later this week, and then early next we're filming an episode of Off World, which we'll be talking about it as well. So lots more. So you have a chance. We didn't go into full spoilers. Watch the film this week and enjoy our discussions of it in the coming weeks.
 
 [00:41:27] Will:  

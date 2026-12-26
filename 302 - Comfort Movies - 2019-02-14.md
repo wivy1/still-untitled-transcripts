@@ -91,13 +91,13 @@ Yeah, if you had it here and you wanted to be able to carry it around, you made 
 [00:01:52] Unknown speaker:  
 Mm-hmm.
 
-[00:01:52] Will:  
+[00:01:55] Will:  
 And watching you, like you would start out with what your basic measurements. Measurements would be, and then you'd start putting it together. It wouldn't fit right, and you'd be like, " Okay, I fixed this, and just run it through the bandsaw real quick." And but at the end, the box was right for the thing that it was supposed to hold.
 
-[00:01:52] Adam:  
+[00:02:10] Adam:  
 Right.
 
-[00:01:52] Will:  
+[00:02:11] Will:  
 But sometimes you were looking at it like, how is this going to work out? Okay, you'll get there.
 
 [00:02:15] Adam:  

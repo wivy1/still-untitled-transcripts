@@ -76,7 +76,7 @@ I said that Marvel villains have traditionally been very bad, and I was correct 
 [00:00:43] Adam:  
 Killmonger is insane.
 
-[00:00:43] Will:  
+[00:01:01] Will:  
 And yeah, so like
 
 [00:01:03] Adam:  
@@ -490,19 +490,19 @@ What [unclear: time did it / time of day was it?]
 [00:11:12] Will:  
 [unclear: come in? / Coming in, huh?]
 
-[00:11:12] Norm:  
+[00:11:13] Norm:  
 It was 4 a.m.
 
-[00:11:12] Unknown speaker (Will or Norm):  
+[00:11:14] Unknown speaker (Will or Norm):  
 Oh boy,
 
-[00:11:12] Unknown speaker (Adam, Norm or Will):  
+[00:11:15] Unknown speaker (Adam, Norm or Will):  
 Oh, man!
 
-[00:11:12] Norm:  
+[00:11:15] Norm:  
 They did tower rollback at at 10, 11 p.m., 11:30 p.m. and then they filled it up, and we got out there at 2 a.m. and the cold and the fog, and we saw nothing.
 
-[00:11:12] Adam:  
+[00:11:28] Adam:  
 No.
 
 [00:11:28] Will:  
@@ -559,13 +559,13 @@ That seems like that would be really cool.
 [00:13:08] Norm:  
 Yeah, so there's a that's on Instagram. I'll put a link in the comments below. But it was still exciting, like even though we didn't visually see it.
 
-[00:13:08] Will:  
+[00:13:15] Will:  
 Yeah.
 
-[00:13:08] Norm:  
+[00:13:16] Norm:  
 One of the reporters there, who's a geophysicist, she's like, " It's kind of like what the rover's doing. You can't visually confirm these things. You have to check them by inferring by like the the sound and the feel of the the shock waves and and so that was almost very appropriate. I still wish we would have saw it.
 
-[00:13:08] Will:  
+[00:13:32] Will:  
 Yeah,
 
 [00:13:33] Adam:  

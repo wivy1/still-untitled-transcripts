@@ -622,16 +622,16 @@ Maybe I don't even remember. I was a projectionist for that movie, and I don't r
 [00:11:39] Norm:  
 Wow, it’s like remember in Winter Soldier when in the beginning Sam Wilson the Falcon meets Captain America and gives him like, oh, you got to watch. Listen to these songs.
 
-[00:11:39] Adam:  
+[00:11:47] Adam:  
 Oh, yeah!
 
-[00:11:39] Norm:  
+[00:11:48] Norm:  
 And he has that notebook.
 
-[00:11:39] Adam:  
+[00:11:49] Adam:  
 Yeah.
 
-[00:11:39] Norm:  
+[00:11:49] Norm:  
 And you get one page of the notebook. I want to know what's on the other pages.
 
 [00:11:53] Adam:  
@@ -1126,13 +1126,13 @@ No,
 [00:22:47] Will:  
 okay,
 
-[00:22:47] Adam:  
+[00:22:48] Adam:  
 No, but he's got a studio on the beach that takes a while to get to. He's he said he's traveling around a ton.
 
-[00:22:47] Will:  
+[00:22:53] Will:  
 Yeah.
 
-[00:22:47] Adam:  
+[00:22:54] Adam:  
 He said that when he gets back, he gets to, he's, he'll spend two and a half months just alone on the beach working.
 
 [00:23:01] Will:  

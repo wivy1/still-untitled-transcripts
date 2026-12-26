@@ -937,16 +937,16 @@ and it doesn't feel like they're shoveling a lot of narrative past you and givin
 [00:28:49] Norm:  
 The best part is they also do it without going the logical way of telling you the guest perspective. They save that for episode two,
 
-[00:28:49] Adam:  
+[00:28:55] Adam:  
 right?
 
-[00:28:49] Norm:  
+[00:28:55] Norm:  
 When they walking through the guest orientation process, the way that you can just onboard information,
 
-[00:28:49] Adam:  
+[00:29:01] Adam:  
 yeah.
 
-[00:28:49] Norm:  
+[00:29:01] Norm:  
 That's not in the first episode,
 
 [00:29:03] Adam:  

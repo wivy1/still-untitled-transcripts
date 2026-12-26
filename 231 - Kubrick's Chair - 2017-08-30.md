@@ -1126,16 +1126,16 @@ Wow, and they have like a Dremel on the end that just like
 [00:29:23] Adam:  
 a 10-inch round-ended half-inch milling bit.
 
-[00:29:23] Will:  
+[00:29:27] Will:  
 Jesus.
 
-[00:29:23] Adam:  
+[00:29:28] Adam:  
 And it takes about a day to carve. And they actually, this is expanded polystyrene foam, like standard packing foam.
 
-[00:29:23] Will:  
+[00:29:36] Will:  
 Yeah.
 
-[00:29:23] Adam:  
+[00:29:36] Adam:  
 But they use like a more rigid polyurethane foam when they're doing mannequins for movie stars.
 
 [00:29:42] Will:  

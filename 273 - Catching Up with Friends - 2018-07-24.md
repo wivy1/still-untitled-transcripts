@@ -268,16 +268,16 @@ Yes, and a Zoya, the Destroyer from Glow. Okay. And those are the one thing.
 [00:07:40] Adam:  
 Last year was it? What was the big costume? Last year was Wonder Woman was the big costume. The previous year was Rey.
 
-[00:07:40] Norm:  
+[00:07:48] Norm:  
 Yeah.
 
-[00:07:40] Adam:  
+[00:07:49] Adam:  
 Right.
 
-[00:07:40] Norm:  
+[00:07:49] Norm:  
 Yeah.
 
-[00:07:40] Adam:  
+[00:07:49] Adam:  
 So have you noticed? Because I have done my cosplay walk, but I was staring through a sweat-soaked visor that was foggy, so I couldn't see much of anything. Is has a single costume stood out? No,
 
 [00:08:03] Norm:  

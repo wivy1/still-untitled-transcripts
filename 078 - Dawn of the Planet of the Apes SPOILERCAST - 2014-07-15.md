@@ -1456,16 +1456,16 @@ so
 [00:33:00] Will:  
 I just don't. I don't. I'm done with spoilers.
 
-[00:33:00] Adam:  
+[00:33:03] Adam:  
 What do you mean?
 
-[00:33:00] Will:  
+[00:33:03] Will:  
 I think spoilers are a bullshit excuse for people to bitch about something on the internet. You should go and enjoy something for what it is, not worrying. Plot is the least important thing in almost everything that we do.
 
-[00:33:00] Adam:  
+[00:33:14] Adam:  
 Ah, yeah. Interesting.
 
-[00:33:00] Will:  
+[00:33:15] Will:  
 We can talk about that later.
 
 [00:33:16] Adam:  

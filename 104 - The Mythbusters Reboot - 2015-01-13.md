@@ -625,16 +625,16 @@ at best.
 [00:22:07] Adam:  
 It's like in the beginning you hold stuff up. You're like, now this is a mechanic and the yeah you do like this. This is a mechanical thing, and the cameraman has to teach you in television. You have to go like this
 
-[00:22:07] Will:  
+[00:22:19] Will:  
 yeah,
 
-[00:22:07] Adam:  
+[00:22:19] Adam:  
 and you have to hold it close to your face.
 
-[00:22:07] Will:  
+[00:22:21] Will:  
 And it’s turned.
 
-[00:22:07] Adam:  
+[00:22:21] Adam:  
 Because no one wants it over here. You have to hold it close to your face, and you have to turn it so that you can see. I mean, it's all of these things that you learn.
 
 [00:22:27] Will:  

@@ -1003,19 +1003,19 @@ They do a show called Eleanor Amplified. That’s like a serialized radio drama 
 [00:27:36] Norm:  
 That’s really good to know.
 
-[00:27:36] Will:  
+[00:27:37] Will:  
 And she was like, " We got to the end of two seasons, and it ran out of episodes. Can we start again at the beginning, Dad? "
 
-[00:27:36] Norm:  
+[00:27:42] Norm:  
 Wow.
 
-[00:27:36] Will:  
+[00:27:43] Will:  
 So yeah, mad props, Eleanor Amplified, because that show is okay.
 
-[00:27:36] Norm:  
+[00:27:46] Norm:  
 Yeah,
 
-[00:27:36] Will:  
+[00:27:47] Will:  
 and they do like full foley work and everything. So it's and fully fully voice acted. So it's bonkers. It's really really funny.
 
 [00:27:52] Adam:  

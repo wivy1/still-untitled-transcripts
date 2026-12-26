@@ -370,10 +370,10 @@ And they're also one of the few shops that document. Everything meticulously. If
 [00:14:05] Unknown speaker:  
 Mm hmm.
 
-[00:14:05] Norm:  
+[00:14:18] Norm:  
 and the costumes they did most recently, Thor Ragnarok. There was a piece on that, but like they have a photo studio and video team here that are constantly archiving work.
 
-[00:14:05] Joey:  
+[00:14:28] Joey:  
 [unclear: Full time, yeah / Full time, yeah. Yeah, they do].
 
 [00:14:30] Adam:  

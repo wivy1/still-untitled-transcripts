@@ -49,10 +49,10 @@ Got it. Yeah,
 [00:00:40] Adam:  
 there you go.
 
-[00:00:40] Unknown speaker:  
+[00:00:41] Unknown speaker:  
 A little better.
 
-[00:00:40] Adam:  
+[00:00:42] Adam:  
 We had a Star Trek bit in the Jamie Hyneman Adam Savage touring show for a while, and my tour manager Gretchen said something about. I can't even. She didn't say Star Wars. She said, and I'm not sure she even said Star Trek. But it was like it was a level of remove from the cultural phenomenon of both Star Wars and Star Trek that was quite impressive.
 
 [00:01:06] Ryan:  

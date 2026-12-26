@@ -814,16 +814,16 @@ And that was the show with the takeout food, [unclear: right? / Right. Right.]
 [00:20:54] Norm:  
 Yeah, that was. And then they instead told they had the Laurence Fishburne character say, " Tell the audience a drowning man, you know, drags everyone down. A sinking man [unclear: … / drags / drowns], you know, he was drowning. Like, I don't need that told to me. Show it in more cases.
 
-[00:20:55] Will:  
+[00:21:09] Will:  
 Yeah.
 
-[00:20:55] Norm:  
+[00:21:09] Norm:  
 So the Nerdwriter video that Adam's referring to
 
-[00:20:55] Adam:  
+[00:21:12] Adam:  
 You’ll love this.
 
-[00:20:55] Norm:  
+[00:21:13] Norm:  
 posits that the film could potentially be okay salvage with a re-edit.
 
 [00:21:18] Will:  

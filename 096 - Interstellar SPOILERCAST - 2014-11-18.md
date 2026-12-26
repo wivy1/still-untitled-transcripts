@@ -883,16 +883,16 @@ Adam. Their
 [00:20:59] Norm:  
 explanation for that was because they had sent the probes in and they had found that the wormhole led to, possibly idealized planets, which most likely that's not a random occurrence.
 
-[00:20:59] Will:  
+[00:21:09] Will:  
 Right.
 
-[00:20:59] Norm:  
+[00:21:09] Norm:  
 But I did like that they had already sent the missions out. Right. That there wasn't like this wasn't the first mission.
 
-[00:20:59] Will:  
+[00:21:13] Will:  
 Yeah. Right.
 
-[00:20:59] Norm:  
+[00:21:14] Norm:  
 That this was the last chance.
 
 [00:21:15] Will:  

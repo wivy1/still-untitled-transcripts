@@ -469,16 +469,16 @@ seven hours, seven and a half. Ultimately, by the end of the day,
 [00:19:48] Will:  
 it was intense. Like there was a lot of tension there. It was fun. It was fun watching people watch Joey do his thing,
 
-[00:19:48] Adam:  
+[00:19:56] Adam:  
 right?
 
-[00:19:48] Will:  
+[00:19:56] Will:  
 Yeah, because like well, and you and Joey working together too. At this point, is really fascinating because like you know when you should do an aside to the camera and show something, so Joey's going to have the bit to connect the thing, and Joey knows. He needs the bit and what pieces to get to make that work.
 
-[00:19:48] Adam:  
+[00:20:09] Adam:  
 Yeah,
 
-[00:19:48] Will:  
+[00:20:09] Will:  
 and it was really fun watching it.
 
 [00:20:11] Adam:  

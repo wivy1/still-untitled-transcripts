@@ -931,16 +931,16 @@ Was this at the Phoenix Convention Center, the big one downtown?
 [00:26:13] Adam:  
 Not sure.
 
-[00:26:13] Will:  
+[00:26:15] Will:  
 Okay,
 
-[00:26:13] Adam:  
+[00:26:15] Adam:  
 I think so. I'm sorry. I get to these places and I'm in and out of my hotel room, and mostly it's like a whirlwind. The people were great. The people that we dealt with there was great. I got to spend a bunch of time in the green room. I did not approach Jeff Goldblum.
 
-[00:26:13] Will:  
+[00:26:30] Will:  
 What?
 
-[00:26:13] Adam:  
+[00:26:31] Adam:  
 I he's too important to me.
 
 [00:26:34] Will:  

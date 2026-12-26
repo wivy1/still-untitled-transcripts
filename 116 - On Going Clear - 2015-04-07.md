@@ -895,16 +895,16 @@ Oh, is it really dark? I haven't watched it.
 [00:24:23] Will:  
 Oh, we'll talk about it at the start of the next episode.
 
-[00:24:23] Adam:  
+[00:24:25] Adam:  
 Okay.
 
-[00:24:23] Will:  
+[00:24:26] Will:  
 If you like us, rate us on iTunes. That is the best thing you can do to help spread the word about the podcast. We always welcome your feedback on Facebook and YouTube and all the places. The comment section on Tested.
 
-[00:24:23] Adam:  
+[00:24:37] Adam:  
 Yes.
 
-[00:24:23] Will:  
+[00:24:37] Will:  
 And we will be back next Tuesday with another edition of Still Untitled. See you guys later.
 
 [00:24:42] Adam:  

@@ -175,16 +175,16 @@ every year on our anniversary, she texts me and says happy anniversary because t
 [00:03:50] Will:  
 Wow! Did you? We were at the new parents' table, I think.
 
-[00:03:50] Adam:  
+[00:03:54] Adam:  
 Yes,
 
-[00:03:50] Will:  
+[00:03:54] Will:  
 I definitely. I could walk around, and there were themes per table. I noticed.
 
-[00:03:50] Adam:  
+[00:03:58] Adam:  
 Yep.
 
-[00:03:50] Will:  
+[00:03:58] Will:  
 And we had some really fascinating good tips shared all around.
 
 [00:04:03] Adam:  

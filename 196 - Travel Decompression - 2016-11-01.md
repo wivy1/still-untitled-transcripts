@@ -874,16 +874,16 @@ They finished the Kubrick exhibit this yesterday. At the Jewish Contemporary Mus
 [00:28:28] Adam:  
 It goes back into its it goes back into its box, and I believe it goes to Mexico City.
 
-[00:28:28] Norm:  
+[00:28:35] Norm:  
 Okay,
 
-[00:28:28] Adam:  
+[00:28:35] Adam:  
 is the next place it's going? I could be wrong about that, but it is going to travel for another couple of years.
 
-[00:28:28] Norm:  
+[00:28:41] Norm:  
 Yeah,
 
-[00:28:28] Adam:  
+[00:28:41] Adam:  
 if I remember correctly,
 
 [00:28:42] Norm:  
