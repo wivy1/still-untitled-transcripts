@@ -1184,7 +1184,7 @@ a waddle of Totoro, Totoro. Yeah,
 but that doesn't include the emotional aspect of what it means to see. When I was walking by Byrite Ice Cream as Totoro two years ago on Halloween, the guy behind the counter lost his freaking mind.
 
 [00:36:38] Will:  
-Oh, I can't. I. I would love, like, on Halloween or something like when they're doing the they're doing a screening of Totoro at they do it every summer
+Oh, I can't. I. I would love on Halloween or something like when they're doing the they're doing a screening of Totoro at they do it every summer
 
 [00:36:49] Adam:  
 yeah
