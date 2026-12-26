@@ -290,13 +290,13 @@ But Apple and Google
 let us all try our.
 
 [00:06:28] Will:  
-Let's try it
+Let's try it right
 
 [00:06:28] Norm:  
 now.
 
 [00:06:30] Will:  
-Apple is not a. Apple is not in the business of making money for the networks.
+Apple is not in the business of making money for the networks.
 
 [00:06:35] Norm:  
 You are correct.
