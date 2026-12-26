@@ -14,16 +14,16 @@ I'm Adam,
 and I'm Norm.
 
 [00:01:06] Unknown:  
-[unclear: Welcome back.]
+Welcome back.
 
-[00:01:06] Adam:  
+[00:01:07] Adam:  
 Thank you.
 
-[00:01:06] Will:  
-[unclear: Welcome back.]
+[00:01:08] Will:  
+Welcome back.
 
-[00:01:06] Adam:  
-Welcome back [unclear: yourselves / yourself].
+[00:01:08] Adam:  
+Welcome back yourself.
 
 [00:01:09] Will:  
 Whoa! Whoa! Did you get desert sunglasses?
@@ -508,8 +508,8 @@ Yeah, something like that. I mean, it was three days to Calgary and then two day
 [00:16:51] Adam:  
 Oh wow, two days back - that's fast.
 
-[00:16:51] Unknown:  
-[unclear: Two days back.]
+[00:16:53] Unknown:  
+Two days back.
 
 [00:16:53] Norm:  
 One day to Salt Lake City from Calgary, and then Salt Lake City.

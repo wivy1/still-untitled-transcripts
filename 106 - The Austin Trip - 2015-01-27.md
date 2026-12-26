@@ -332,7 +332,7 @@ might be a Lincoln, but you know.
 Okay. Well, no, it wouldn't have been a Lincoln.
 
 [00:09:20] Adam:  
-[unclear: Yeah, yeah. Comments. / So I wish, I wish we’d show up in the comments.]
+I wish we’d show up in the comments.
 
 [00:09:21] Will:  
 Yeah, if only we had some way to find out.
