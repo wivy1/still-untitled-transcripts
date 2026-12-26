@@ -989,7 +989,7 @@ And it's Master of None and Louie, like this show I want to watch.
 Look, I think that the kind of stripping bare you have to do to be a great comedian, to be able to hear a crowd and bring your material and bring your game and interact with that crowd, I think by and large. Seems to me the best acting training there could be.
 
 [00:27:15] Norm:  
-Well, it's not just about being self deprecating, at all, no, no. That's that's just
+Well, it's not just about being self deprecating, no, no. That's that's just
 
 [00:27:19] Adam:  
 just being present.

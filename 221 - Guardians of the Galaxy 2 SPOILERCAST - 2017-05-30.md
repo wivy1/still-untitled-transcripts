@@ -158,7 +158,7 @@ the podcast.
 Turn off the podcast
 
 [00:02:46] Norm:  
-Until you've seen it.
+Unless you've seen it.
 
 [00:02:47] Will:  
 I like that we have a fourth chair.
