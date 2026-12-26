@@ -404,10 +404,16 @@ especially
 to bring stuff down
 
 [00:10:25] Will:  
-the first year. Yeah, after. That's less sweaty than you've been in the past.
+the first year. Yeah, after.
 
-[00:10:25] Norm:  
-Mm-hmm. So they had the plan was for them to leave Leo in the middle of the lobby of Comic Con. That's
+[00:10:26] Norm:  
+Mm-hmm.
+
+[00:10:27] Will:  
+That's less sweaty than you've been in the past.
+
+[00:10:29] Norm:  
+So they had the plan was for them to leave Leo in the middle of the lobby of Comic Con. That's
 
 [00:10:35] Will:  
 for Adam
