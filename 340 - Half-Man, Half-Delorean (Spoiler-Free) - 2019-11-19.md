@@ -725,10 +725,10 @@ An assassin droid.
 An assassin droid. Delightful characterization for a droid. The brand, like three new things. Right, the way his eyes move,
 
 [00:22:14] Will:  
-the way his hands move, the way he shoots, and his almost Asperger's way of talking is
+the way his hands
 
 [00:22:15] Adam:  
-super enjoyable. Like terrific character.
+move, the way he shoots, and his almost Asperger's way of talking is super enjoyable. Like terrific character.
 
 [00:22:22] Norm:  
 It's a little bit Drax-like in the way they take someone the literal interpretation, and that plays off a great comedic effect. I think he's also a director in one of the episodes, so that's another interesting thing. Even though it is a serialized story, they have this vision for you know at least one season. They bring in different directors to interpret their vision.
