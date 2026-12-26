@@ -502,8 +502,8 @@ Well, we had a couple of fill-in podcasts while I was gone.
 [00:12:05] Will:  
 That’s right.
 
-[00:12:01] Adam:  
-I was - I've been - I just got back into town on Friday after two weeks away.
+[00:12:06] Adam:  
+I just got back into town on Friday after two weeks away.
 
 [00:12:09] Unknown speaker:  
 Yeah,

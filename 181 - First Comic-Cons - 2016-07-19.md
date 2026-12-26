@@ -859,7 +859,7 @@ So she's just like, she's like, I really don't want to go back downstairs.
 [00:19:22] Rebecca:  
 Mm-hmm.
 
-[00:19:17] Adam:  
+[00:19:23] Adam:  
 Maybe Adam or somebody's in the room because there's always a lot of activity happening in my room. There's planning, so she's she knocks on the door and she's like, Knock, knock, knock. like this, " Fucking come on, somebody just come to the door! " And then the door opens and it's Jeff Bridges, and he's eating like a tortilla chip.
 
 [00:19:42] Unknown speaker:  
