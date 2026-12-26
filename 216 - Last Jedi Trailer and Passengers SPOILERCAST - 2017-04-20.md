@@ -1013,7 +1013,7 @@ And no, that's how the script ends. And the camera tracks inside.
 Oh, right. So everyone else dies, but they but
 
 [00:26:10] Norm:  
-[unclear: they / create new humanity].
+create new [unclear: humanity / things].
 
 [00:26:11] Will:  
 So you think it's going to be a twist ending? But the twist that you expect that the ship lands and it's empty and it's a ghost ship isn't the twist that they give you.

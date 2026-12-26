@@ -767,7 +767,7 @@ but all of my like the
 Ownership is dead.
 
 [00:27:56] Will:  
-Yeah, the funny thing is, all of the Blu-rays that I redeem the code for are now 4K on iTunes because they upgraded all their [unclear: 20 pieces / PC] to 4K without you doing anything.
+Yeah, the funny thing is, all of the Blu-rays that I redeem the code for are now 4K on iTunes because they upgraded all their 1080p stuff to 4K without you doing anything.
 
 [00:27:56] Unknown speaker:  
 It’s a weird world.
