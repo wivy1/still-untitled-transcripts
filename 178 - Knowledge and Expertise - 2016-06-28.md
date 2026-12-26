@@ -236,7 +236,7 @@ Adam.
 That was a perfect segue. Oh,
 
 [00:06:48] Simone:  
-perfect segue, because Norman and Adam were mocking me for not having seen Blade Runner.
+perfect segue, because Norm and Adam were mocking me for not having seen Blade Runner.
 
 [00:06:52] Unknown speaker (Adam or Norm):  
 No.
