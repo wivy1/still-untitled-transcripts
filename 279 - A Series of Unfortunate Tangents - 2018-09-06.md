@@ -1670,7 +1670,7 @@ I think we've covered a lot of ground today.
 There's a lot of stuff for people to yell at the radios.
 
 [00:39:44] Norm:  
-Unfortunate tangents.
+A series of unfortunate tangents.
 
 [00:39:46] Will:  
 Yeah. See you guys next week.
