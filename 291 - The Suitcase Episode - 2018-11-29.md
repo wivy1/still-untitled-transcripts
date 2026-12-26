@@ -52,7 +52,7 @@ There were like a million tweets and Reddit posts leading up to Thanksgiving, wh
 [00:01:46] Will:  
 Well, so yeah, I had a really good interaction with one of the people who's working my Safeway because like
 
-[00:01:46] Adam:  
+[00:01:51] Adam:  
 yeah, you always need something.
 
 [00:01:52] Will:  

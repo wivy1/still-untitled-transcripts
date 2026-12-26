@@ -379,7 +379,7 @@ I've done it three times and every time it's been radically different.
 [00:14:33] Will:  
 That's really cool. It's it was neat because she's done enough VR stuff that she's familiar now with VR and like it's not it's still she still loves it. It's novel and it's exciting. But this, she would have stayed in. Like, she stayed in until the battery ran out.
 
-[00:14:33] Greg:  
+[00:14:47] Greg:  
 Yeah, cool. That's awesome to hear.
 
 [00:14:48] Will:  

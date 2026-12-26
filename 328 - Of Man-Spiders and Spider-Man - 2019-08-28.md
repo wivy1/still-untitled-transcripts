@@ -403,7 +403,7 @@ Oh, man. Really?
 [00:08:24] Norm:  
 Oh, man. I think we bought a T-shirt from him. There was a tested fan who she paints animals in cosplay, so like corgis and owls.
 
-[00:08:24] Will:  
+[00:08:35] Will:  
 Oh, that's so good!
 
 [00:08:35] Unknown speaker:  

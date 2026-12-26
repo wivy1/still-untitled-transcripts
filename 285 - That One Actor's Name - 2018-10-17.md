@@ -967,7 +967,7 @@ Oh, that's amazing!
 [00:22:20] Adam:  
 In fact, the giant globe that hung above Jamie's machine shop was built for one of the looking back at the planet shots from Right Stuff.
 
-[00:22:20] Norm:  
+[00:22:28] Norm:  
 Really? Now, the framing of those two films, with Apollo 13 and the Right Stuff, are very different. Also, right? Right Stuff is about Mercury, and Apollo 13 is about one mission, and you can fill two hours, two and a half hours, with either of those. First Man is interesting in that it is not one mission or one program; it is one person's journey.
 
 [00:22:47] Adam:  

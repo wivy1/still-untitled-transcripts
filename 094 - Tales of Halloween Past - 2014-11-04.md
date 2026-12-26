@@ -679,7 +679,7 @@ Both comforting, and yet it ruins the illusion.
 [00:16:19] Will:  
 It's like I said, I like going to Disney World because it's a design. It's an amazing design place.
 
-[00:16:19] Norm:  
+[00:16:24] Norm:  
 Yeah. So would you never want to be an Imagineer?
 
 [00:16:27] Adam:  

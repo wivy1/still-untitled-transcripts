@@ -556,7 +556,7 @@ Did you get the extended warranty?
 [00:18:55] Adam:  
 Actually, the other part of this story is that as I bought that TV, it was the only time I have ever said, " Do you know who I am?"
 
-[00:18:55] Will:  
+[00:19:03] Will:  
 Wow. And this is an important lesson, Adam.
 
 [00:19:05] Adam:  
@@ -775,7 +775,7 @@ Well done. Yeah, we live about half a block from Tartine, and that was a great. 
 [00:27:42] Will:  
 The Netflix just put the first few seasons up, the ones that you couldn't get in the U.S. until recently.
 
-[00:27:42] Kayte:  
+[00:27:49] Kayte:  
 Yes, and I can't wait to do those.
 
 [00:27:49] Will:  

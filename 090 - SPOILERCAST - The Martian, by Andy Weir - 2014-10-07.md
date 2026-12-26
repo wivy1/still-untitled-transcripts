@@ -916,7 +916,7 @@ Yeah.
 [00:24:03] Norm:  
 so brilliant. Like to explain in a way where you can imagine NASA engineers not thinking about this because they were rushing.
 
-[00:24:03] Adam:  
+[00:24:11] Adam:  
 Right, and it's a very small thing, and
 
 [00:24:12] Will:  

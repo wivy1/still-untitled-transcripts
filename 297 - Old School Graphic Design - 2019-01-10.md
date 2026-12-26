@@ -1072,7 +1072,7 @@ My no no, I think that's about it.
 [00:33:15] Norm:  
 I would love to hear from people if they have favorite documentaries or books about type graphic design because that's something I totally collect and love love reading.
 
-[00:33:15] Adam:  
+[00:33:25] Adam:  
 Yeah. Well, so then there's all the design guides like the New York City subway, Massimo Vignelli subway design,
 
 [00:33:33] Will:  
