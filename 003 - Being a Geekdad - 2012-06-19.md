@@ -17,7 +17,7 @@ I'm Adam Savage. And I had a cold last week, so when I have a cold I'll wake up 
 Can you name that guy?
 
 [00:00:24] Adam:  
-I can. I love those guys. That, that video they did of all of them together was one of the, my favorite things that I've ever seen.
+I can. I love those guys. That video they did of all of them together was one of the, my favorite things that I've ever seen.
 
 [00:00:31] Will:  
 I haven't seen. I'll have to find that. The joke at the beginning of Tropic Thunder with the Ben Stiller trailers for that, where it's, "In a world," I don't know.
@@ -377,7 +377,7 @@ Yeah.
 Again, because the example of your kid not getting supervision. And if you are, no one's shown you how to use a knife, but you're using one in the corner, you're going to get into a lot of tr- you're going to have a bad time.
 
 [00:16:29] Will:  
-Yeah. Exactly. Exactly. So okay, so parents, if your kid has exhibited maker tendencies, and you want to know where to start what are some resources for? Because I know we have a lot of, we have a lot of guys who are our age in the audience who are listening, and they have five-, 10-year-old kids.
+Yeah. Exactly. Exactly. So okay, so parents, if your kid has exhibited maker tendencies, and you want to know where to start what are some resources for? Because I know we have a lot of guys who are our age in the audience who are listening, and they have five-, 10-year-old kids.
 
 [00:16:45] Adam:  
 Make magazine's phenomenal. Make again, you know what? I go back to, we did this a while back with the podcast of just choose a project to get started making.

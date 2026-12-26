@@ -44,7 +44,7 @@ Exactly.
 A moment clicks.
 
 [00:00:35] Will:  
-So, one thing that has been of conversation lately, since we've started posting videos from inside your workshop, is, is the idea of a man cave.
+So, one thing that has been of conversation lately, since we've started posting videos from inside your workshop, is the idea of a man cave.
 
 [00:00:42] Adam:  
 Yeah.
@@ -257,7 +257,7 @@ I was on - I taped an - I, sorry, I taped an episode of Craig Ferguson's show a 
 Wow!
 
 [00:09:27] Adam:  
-And they met in that room, so I do not think that it is lady repellent. I honestly - and this is - we're getting to something important here to me because the fact that I love these things and collect them so ardently is a little bit weird. I admit that, and I also think it's weird. And yet, again, I keep redounding to this, like in the Maker Faire talk, that, that, that love of having those things around and bringing them out and touching them occasionally is like - it's the engine of everything that I do.
+And they met in that room, so I do not think that it is lady repellent. I honestly - and this is - we're getting to something important here to me because the fact that I love these things and collect them so ardently is a little bit weird. I admit that, and I also think it's weird. And yet, again, I keep redounding to this, like in the Maker Faire talk, that love of having those things around and bringing them out and touching them occasionally is like - it's the engine of everything that I do.
 
 [00:10:00] Will:  
 I think that's, I think that that's - there's nothing abnormal about that, right?
@@ -266,7 +266,7 @@ I think that's, I think that that's - there's nothing abnormal about that, right
 No, there. Well, it, yeah. No, I don't think there is anything abnormal about that. But I recognize that is, in a way, indulging what seem like childhood passions, is a little strange. But it's also, I think, quite universal.
 
 [00:10:19] Will:  
-Well, yeah. If you think about, like, if you think about all the things that drive me, which is really the only person I can talk about it's things that I learned as a very young child. And we talked about Boy Scouts some last week, and things that I learned doing as a scout are things that carry through to this day. Making sure that I always have the things that I need to do, kind of whatever that thing happens to be, is, is very clearly a remnant of making sure you have the tools that you need.
+Well, yeah. If you think about, like, if you think about all the things that drive me, which is really the only person I can talk about it's things that I learned as a very young child. And we talked about Boy Scouts some last week, and things that I learned doing as a scout are things that carry through to this day. Making sure that I always have the things that I need to do, kind of whatever that thing happens to be, is very clearly a remnant of making sure you have the tools that you need.
 
 [00:10:45] Norm:  
 Well, they're touchstones. Everything -
@@ -347,7 +347,7 @@ Yeah.
 And those are all different categories of things with their import.
 
 [00:12:47] Will:  
-Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and be - that, that experience is done. I'm ready to move on.
+Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and be - that experience is done. I'm ready to move on.
 
 [00:12:55] Norm:  
 Yeah. And again, going back to the man cave thing, I mean, if books are what influenced things - those books, having those tangible objects in your cave, in where - in your space, in your office, are important for you to physically touch and see and remind you of who you are.
@@ -359,7 +359,7 @@ And also sharing that with other people. So one of the reasons that all the stuf
 Cool.
 
 [00:13:23] Adam:  
-Is - I love - the reason it's all in display cases is because I want to share it. I don't want to be the only one who enjoys these. So when people walk in here and they're like, “Oh my God, it's - oh hey, it's - oh wow, it's -” I get so excited for them, and like by extension, I get this empathic awesome from that from that experience.
+Is - I love - the reason it's all in display cases is because I want to share it. I don't want to be the only one who enjoys these. So when people walk in here and they're like, “Oh my God, it's - oh hey, it's - oh wow, it's -” I get so excited for them, and like by extension, I get this empathic awesome from that experience.
 
 [00:13:44] Will:  
 Well, and two different things can have two completely different senses of feeling for different people. I mean, if I pick them over and pick up one of the ILM models that you worked on when you were working at ILM -

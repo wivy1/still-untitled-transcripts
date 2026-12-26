@@ -44,7 +44,7 @@ One of the big questions that we get, and I'm sure you get as well, is I want - 
 Yeah.
 
 [00:00:29] Will:  
-I have the urge to make, but I don't know where to start. So what - what if you are somebody who doesn't know how to machine metal or fiberglass, or do vacuum forming or that kind of stuff, and maybe doesn't have a lot of money?
+I have the urge to make, but I don't know where to start. So what if you are somebody who doesn't know how to machine metal or fiberglass, or do vacuum forming or that kind of stuff, and maybe doesn't have a lot of money?
 
 [00:00:42] Adam:  
 Right.
@@ -104,7 +104,7 @@ And in machining, it's, well, it's all sorts of other stuff.
 Or machining and then welding. Yeah, machining you might use tap screws to join things with welding, with metalwork, with - I mean, all of these processes that I learned, they're all the same thing. And so I love the fact that sewing's in there. It took me a long time before I realized that I was good at sewing because it's effectively the same thing as carpentry.
 
 [00:04:48] Will:  
-It makes a ton of sense when you say it that way. Yeah. So okay, so you're a kid and you're starting out. You go get a bunch of corrugated cardboard. I know that there's a bunch of tools that, that teach you how to do paper folding, the kind of computerized aids that help you do that stuff. Like the Pepakura stuff and some of that. Like what, what's - what do you think the next step is?
+It makes a ton of sense when you say it that way. Yeah. So okay, so you're a kid and you're starting out. You go get a bunch of corrugated cardboard. I know that there's a bunch of tools that teach you how to do paper folding, the kind of computerized aids that help you do that stuff. Like the Pepakura stuff and some of that. Like what, what's - what do you think the next step is?
 
 [00:05:07] Adam:  
 Well it's a great time to be jumping into a pool like that because right now on the web it's a very deep pool. We have websites like Instructables, which are fantastic at giving step by step, often to me, slightly underambitious projects. Like sometimes I see an Instructable and I'm like, "Oh, I'd love to see two versions of this: the A level, and then once you've done that and you want to do it again, the B level."
@@ -206,7 +206,7 @@ But the thing is, is with the type of space heater he uses, it's effectively one
 Oh, okay.
 
 [00:09:22] Adam:  
-It's not a lot of parts to screw up with, but he makes basically a garbage can that's quite hot, and he takes this plastic stretched in a frame. That's the only part that's complicated to build, is the frame that holds the plastic, and sits it on top of the garbage can, and then he puts it on top of the form with a standard household vacuum cleaner and gets beautiful vacuum forms, even out of things as difficult to form as ABS plastic. Vacuum form is maybe even a too far of a leap. I think that there's simpler things like papier-mâché. I was one of the early ways I jumped into making more complicated forms. Papier-mâché covered with gesso and then covered with acrylic yields incredible things. God, I mean, Legos is almost like the ultimate entry level because it's absolutely a 2D, a 2D module.
+It's not a lot of parts to screw up with, but he makes basically a garbage can that's quite hot, and he takes this plastic stretched in a frame. That's the only part that's complicated to build, is the frame that holds the plastic, and sits it on top of the garbage can, and then he puts it on top of the form with a standard household vacuum cleaner and gets beautiful vacuum forms, even out of things as difficult to form as ABS plastic. Vacuum form is maybe even a too far of a leap. I think that there's simpler things like papier-mâché. I was one of the early ways I jumped into making more complicated forms. Papier-mâché covered with gesso and then covered with acrylic yields incredible things. God, I mean, Legos is almost like the ultimate entry level because it's absolutely a 2D module.
 
 [00:10:12] Will:  
 Well, but so when you're moving from Lego, when I think there's a big cognitive jump, though, from going out and buying an X-wing kit from Lego to buying a whole bunch of blocks and figuring out how to make something on your own.
@@ -332,7 +332,7 @@ Right.
 You absolutely need to know exactly how many thousandths of an inch or ten-thousandths of an inch tolerance you're actually making something to. But when you're making aesthetic things that are things you want to have around, you have to bridge. Sometimes they're going to have mechanical components, and then those you will need to play around. But again, even with mechanical components, you have to mock things up in cardboard to make sure the arm thing that you want to make. Even drawing it in 3D is actually not necessarily going to give you the clarity that you need.
 
 [00:16:17] Will:  
-So then, the last thing we should talk about maybe is, is where to get stuff because this is a hard thing, especially. I mean, we're lucky enough to live in San Francisco where we have access to everything from custom cut and shaped plastic -
+So then, the last thing we should talk about maybe is where to get stuff because this is a hard thing, especially. I mean, we're lucky enough to live in San Francisco where we have access to everything from custom cut and shaped plastic -
 
 [00:16:30] Adam:  
 Yes.
@@ -458,7 +458,7 @@ And then maybe they have a cool storage system. But it's, you don't need anythin
 You don't need Tony Stark's lab.
 
 [00:21:10] Adam:  
-No. Also, actually, I will also say this: flea markets are fantastic for entry-level tool purchasing. They got a lot of these crappy tools from China, which will not last for many iterations. However, if you're a 15-year-old kid and you need a crowbar or you need a cordless tool, you can go to a flea market, pick one up for like $12, and that is a fantastic, again, another entry level. Then you learn what you need learn what you need to know. We'd all like to have the best versions of every tool, but over the years, one of the things I did long before I had success with MythBusters or even in special effects was I would slowly, every couple times a year, invest in another good tool, and I still have all those tools.
+No. Also, actually, I will also say this: flea markets are fantastic for entry-level tool purchasing. They got a lot of these crappy tools from China, which will not last for many iterations. However, if you're a 15-year-old kid and you need a crowbar or you need a cordless tool, you can go to a flea market, pick one up for like $12, and that is a fantastic, again, another entry level. Then you learn what you need to know. We'd all like to have the best versions of every tool, but over the years, one of the things I did long before I had success with MythBusters or even in special effects was I would slowly, every couple times a year, invest in another good tool, and I still have all those tools.
 
 [00:21:55] Will:  
 So you're building a collection. I mean, the thing is, once you're in a place where you're buying stuff that's the best -
