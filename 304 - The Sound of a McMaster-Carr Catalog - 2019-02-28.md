@@ -614,7 +614,7 @@ I got a. I got a. I got a. I just want one of those costumes. I've got the dad b
 You'd have to Cesar Romero paint over the facial hair.
 
 [00:24:12] Adam:  
-Is that what they? I still always thought that shaving my beard would be an amazing thing to do for one of my cosplay walks. I mean, I have the last time I shaved it was [unclear: nineteen ninety / 1994]
+Is that what they? I still always thought that shaving my beard would be an amazing thing to do for one of my cosplay walks. I mean, I have the last time I shaved it was 1994
 
 [00:24:23] Norm:  
 How long does it take for you to grow back?

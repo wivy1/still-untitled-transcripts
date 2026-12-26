@@ -785,7 +785,7 @@ There's houseboats here.
 Yeah, I know, and it makes more sense to live on a houseboat here than in Sweden.
 
 [00:19:51] Will:  
-I think most of our boat houses here, so they're like floating tenements instead of boats.
+I think most of them are boat houses here, so they're like floating tenements instead of boats.
 
 [00:19:56] Adam:  
 Floating tenements. Speaking of Tennessee, do you? They've been going through some terrible things lately. Do you have friends and colleagues affected?

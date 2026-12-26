@@ -626,7 +626,7 @@ Oh, my flying spaghetti monster! I need to see this. Wow.
 Yeah,
 
 [00:32:09] Adam:  
-that was my tweet, my big tweet. Do you think we should convince them to do RoboCop next, Mark?
+that was my tweet, my big tweet. Do you think we should convince them to do RoboCop next month?
 
 [00:32:09] Kayte:  
 Please.

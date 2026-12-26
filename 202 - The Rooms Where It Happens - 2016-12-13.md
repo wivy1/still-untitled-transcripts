@@ -146,7 +146,7 @@ Didn't he host the White House Correspondents Dinner. The. Is that him?
 I don't know if he hosted it, but he played Luther behind Obama.
 
 [00:03:58] Norm:  
-Oh, that's what it was. Obama's anger counter. Yes, one of the best bits,
+Oh, that's what it was. Obama's anger counselor. Yes, one of the best bits,
 
 [00:04:02] Adam:  
 100
