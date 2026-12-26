@@ -272,10 +272,10 @@ enormous.
 Yeah,
 
 [00:08:29] Will:  
-and and like the the fit analysis of all of these things is all over the place. So like, Cady's uncomfortable. The thing we learned is that the people who are big are equally uncomfortable in different ways.
+and like the fit analysis of all of these things is all over the place. So like, Cady's uncomfortable. The thing we learned is that the people who are big are equally uncomfortable in different ways.
 
 [00:08:41] Adam:  
-Yeah, and and that like being in space is super. Like Kjell and and Don did a whole thing about how rough a spacewalk is.
+Yeah, and that like being in space is super. Like Kjell and Don did a whole thing about how rough a spacewalk is.
 
 [00:08:48] Will:  
 The fingernails was
@@ -419,7 +419,7 @@ Yeah.
 Taylor was telling me that that's the hardest way to do four balls.
 
 [00:13:09] Will:  
-That's the way I I like. I can't do four balls for like very long, and I have to be very lucky to get them going. But when I do, that's the way I do them. I didn't know there was an easier way.
+That's the way I like. I can't do four balls for like very long, and I have to be very lucky to get them going. But when I do, that's the way I do them. I didn't know there was an easier way.
 
 [00:13:17] Adam:  
 So she actually has some instruction on her channel for doing five, and I'm excited about that. I'm really glowing, and I'm still not caught up on my sleep.
@@ -809,7 +809,7 @@ It is. It is. It's intensely personal. It basically brings like a werewolf type 
 Yeah,
 
 [00:23:53] Will:  
-with with Tommy and Cory and Max and. Basically, it it crams like a werewolf type game into a five player, two person experience. So you can play that with just one other person, maybe not your partner. And then I also played Wavelength, which is I think the best party game I've ever played.
+with Tommy and Cory and Max and. Basically, it crams like a werewolf type game into a five player, two person experience. So you can play that with just one other person, maybe not your partner. And then I also played Wavelength, which is I think the best party game I've ever played.
 
 [00:24:11] Norm:  
 Really?
@@ -983,10 +983,10 @@ So
 where do people find more information about conferences like this?
 
 [00:29:01] Will:  
-So if you Google unconferences, there are several guides. I don't know if the one that That the ORD Camp folks have have used is public, but I'll find out, and if it is, I'll give you a sharing link. There's Foo Camp is the first one of these that I was aware of, and it's a Bay Area kind of Silicon Valley thing. It's a little different tenor. I've never actually been, but people who I know have been to both. It's like it's a little more Valley and a little bit less general nerd interest.
+So if you Google unconferences, there are several guides. I don't know if the one that That the ORD Camp folks have used is public, but I'll find out, and if it is, I'll give you a sharing link. There's Foo Camp is the first one of these that I was aware of, and it's a Bay Area kind of Silicon Valley thing. It's a little different tenor. I've never actually been, but people who I know have been to both. It's like it's a little more Valley and a little bit less general nerd interest.
 
 [00:29:26] Adam:  
-And I I think that you know I've talked in the podcast about MARS Conference extensively, and I think that Mars is deeply informed by the unconference in having only two hours of talks in the morning, and the rest of the entire conference is hanging out and doing activities with each other because that's where the meat of all the interesting stuff happens.
+And I think that you know I've talked in the podcast about MARS Conference extensively, and I think that Mars is deeply informed by the unconference in having only two hours of talks in the morning, and the rest of the entire conference is hanging out and doing activities with each other because that's where the meat of all the interesting stuff happens.
 
 [00:29:44] Will:  
 And the point of this isn't to go to the talks. I like some years I go, and if the talks don't grab me, I just stand in the halls and talk to people.

@@ -356,10 +356,10 @@ Yes.
 what they liked that we've done, what like share the things that they're interested because I found out about so much cool stuff talking to those people.
 
 [00:10:45] Adam:  
-Indeed, and that is that is one of the most satisfying parts about the tour. And people like you must be exhausted, and it's like, are you kidding? After playing for a sold out house. I'm I'm so wired that I need something to do for an hour afterwards.
+Indeed, and that is that is one of the most satisfying parts about the tour. And people like you must be exhausted, and it's like, are you kidding? After playing for a sold out house. I'm so wired that I need something to do for an hour afterwards.
 
 [00:10:58] Will:  
-Well, and and you kind of recharges you like it's it's a fun like going to PAX or going to Comic Con or whatever and getting to talk to people is always good.
+Well, and you kind of recharges you like it's a fun like going to PAX or going to Comic Con or whatever and getting to talk to people is always good.
 
 [00:11:06] Adam:  
 Completely,
@@ -653,7 +653,7 @@ Wow.
 So if you get there early, you can see the whole. You can stand there and just watch the whole process. It's being backstage for a movie production, and then you see a creature come to life.
 
 [00:18:35] Adam:  
-Oh, that's awesome. That's I I would love to go next time. [unclear: Yeah. Tested is going / just if it is going / Yes, it is going] to something like that.
+Oh, that's awesome. That's I would love to go next time. [unclear: Yeah. Tested is going / just if it is going / Yes, it is going] to something like that.
 
 [00:18:40] Norm:  
 Yes, we'll figure it out.
@@ -920,7 +920,7 @@ Sicario, I watched twice in one weekend, and I have to tell you, I'm ready to wa
 I feel like that. I probably there's probably I mean, there's no big twist or anything there. That movie's just amazing.
 
 [00:26:38] Adam:  
-Well, that's the movie where I realized that that Benicio del Toro and Brad Pitt are like twins.
+Well, that's the movie where I realized that Benicio del Toro and Brad Pitt are like twins.
 
 [00:26:38] Will:  
 Yeah,
@@ -1520,7 +1520,7 @@ Well, also when we talk about adaptations,
 It's a huge bummer.
 
 [00:42:34] Norm:  
-even reboots, what like the the thinking is that they the movie will find success, the machine will find success because of the the recognizability, the fandom, and without understanding of
+even reboots, what like the thinking is that they the movie will find success, the machine will find success because of the recognizability, the fandom, and without understanding of
 
 [00:42:34] Adam:  
 right

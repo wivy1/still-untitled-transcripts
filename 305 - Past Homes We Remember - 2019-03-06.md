@@ -185,7 +185,7 @@ oh man,
 It's been spun as a story about him trying to outs Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
 
 [00:03:30] Adam:  
-It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That that's the the linchpin that starts the ball rolling. Against Netflix, I I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
+It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That that's the linchpin that starts the ball rolling. Against Netflix, I I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
 
 [00:04:16] Norm:  
 right? Like that Spielberg, whatever the end goal is, or whatever whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because
@@ -194,7 +194,7 @@ right? Like that Spielberg, whatever the end goal is, or whatever whatever the w
 the way it's been raising in the last couple of years, hasn't it? I think overall movie tickets down, money's are up. Okay, all right, that's what's going on.
 
 [00:04:39] Norm:  
-Yeah, I mean, it's it's still around, and I think the the goal of getting people in the seats and preserving that, whatever that is evolving, because that definitely is not the same as it was 100 years ago. You know with IMAX and Dolby and 3D.
+Yeah, I mean, it's it's still around, and I think the goal of getting people in the seats and preserving that, whatever that is evolving, because that definitely is not the same as it was 100 years ago. You know with IMAX and Dolby and 3D.
 
 [00:04:52] Will:  
 I mean, it's not a people in a tent with a hand projector,
@@ -443,7 +443,7 @@ And the Academy is about celebrating that form.
 So there is a really interesting article I came across that talked about that. The very last time the studios, did I already talk about this on the podcast?, that the studios had a hostless Oscars was 1968, 69. At the very moment, the studio system was dying, and young, brash filmmakers like John Cassavetes and were bringing up films that were super cheap with amazing performances and amazing writing in them, and that engendered this whole radical shift in film into the early '70s. So that they pointed out that that happened at this pivot point in film.
 
 [00:12:23] Will:  
-So I was going to say the thing that hasn't happened as much with film as it has happened with online video and even TV to a lesser extent is that the democratization of the process hasn't gone down. And part of it is that is that you know with a podcast, the stuff that we have sitting on our desk would have cost $15,000 or $20,000 right 10 or 12 years ago. And now it's five less than $1,000 to get everything you need to have a three-person podcast in in your living room.
+So I was going to say the thing that hasn't happened as much with film as it has happened with online video and even TV to a lesser extent is that the democratization of the process hasn't gone down. And part of it is that is that you know with a podcast, the stuff that we have sitting on our desk would have cost $15,000 or $20,000 right 10 or 12 years ago. And now it's five less than $1,000 to get everything you need to have a three-person podcast in your living room.
 
 [00:12:46] Adam:  
 And this is why I love what Neill Blomkamp is doing with Oats Studio. I love that he is let's build a Roger Corman model where the quality now is 10 times what it was when Roger Corman was putting ships on sticks and filming them with cameras and makes them compelling stories.
@@ -659,7 +659,7 @@ Yeah. And I would have been probably more satisfied that way. So in that, I was 
 I mean, sometimes real life isn't satisfying. Doesn't conclude in the.
 
 [00:18:04] Norm:  
-But it was honest. The the characters were honest to themselves, and the portrayals were were amazing. It was you know,
+But it was honest. The characters were honest to themselves, and the portrayals were were amazing. It was you know,
 
 [00:18:12] Adam:  
 the what I kind of thought that they could have. Yeah, I thought they left money on the table. Obviously, I thought at the very end, I thought they left some money on the table.

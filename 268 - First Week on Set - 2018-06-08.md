@@ -125,7 +125,7 @@ So it's funny, like you say that you kind of calmly guide him through that. Ther
 Oh, yeah.
 
 [00:03:27] Will:  
-And how do I tell the owner that they're wrong? And the answer is the same every time. Somebody comes in, is like, " Look, if this is what this person's serving, they know that they're serving this. This is what they want to serve. You know, this is what their customers want. You you you are the new guy here. You either get with the program or you leave. And but the the point the larger point is, there's a million ways to make coffee, and then none of none of them are wrong. This is the same thing. There's a million ways to do a lot of this stuff, and it's all right if it gives you the right answer. It’s the result you want.
+And how do I tell the owner that they're wrong? And the answer is the same every time. Somebody comes in, is like, " Look, if this is what this person's serving, they know that they're serving this. This is what they want to serve. You know, this is what their customers want. You you you are the new guy here. You either get with the program or you leave. And but the point the larger point is, there's a million ways to make coffee, and then none of none of them are wrong. This is the same thing. There's a million ways to do a lot of this stuff, and it's all right if it gives you the right answer. It’s the result you want.
 
 [00:03:58] Kayte:  
 Totally.
@@ -350,7 +350,7 @@ Yeah,
 they're amazing. Like they're amazing communicators.
 
 [00:10:00] Will:  
-When when Norm and I started tested, you can go back and watch the old videos. Like the first three months, we were making videos every day, and they were all bad for like three or four months. Like it took us three or four months before we got to the point that we could have a a conversation that felt normal on camera. That that you know seems sincere and like it's a hard thing to do, and the fact that the kids are picking it up fast is really exciting.
+When when Norm and I started tested, you can go back and watch the old videos. Like the first three months, we were making videos every day, and they were all bad for like three or four months. Like it took us three or four months before we got to the point that we could have a conversation that felt normal on camera. That that you know seems sincere and like it's a hard thing to do, and the fact that the kids are picking it up fast is really exciting.
 
 [00:10:23] Adam:  
 Well, and you know they trust us, and that's really the most important part is to build that that environment. One one kid was doing a piece to camera yesterday or a couple days ago, and at the end the language was perfect, but he had to think through the language, so there were pauses between the beats. And at the end, I said that was absolutely great. He said, " Really?" I said, " Did you think the pauses were too long?" He said, " Yeah, I did." I said, " Okay, number one, the pauses feel long to you. They didn't sound long, but even more than that, we're not just going to be cutting the whole piece that you're saying into the show. There'll be overlay. You're talking about the build. We'll be cutting to that build while you're talking. We'll be pulling those pauses out if they do feel strange. So we're going to make this work to make you seem even better.
@@ -848,7 +848,7 @@ Yeah, yeah. For sure,
 you can. It's Marion when Marion goes down and looks up. Oh, she's holding half of her shoe. That's the one where you can see the that all this reflection going on.
 
 [00:24:04] Kayte:  
-You know when when you made the comment about Harrison Ford and all the the shots that they show of him, like in the throes of zeal. I was at that screening with my friend, and it wasn't like as soon as the lights came up, she just turned to me and was like, " I think that's Harrison Ford's hottest movie ever." And I think it's like it's the culmination of all those shots of like close up of him, just like so excited about everything.
+You know when when you made the comment about Harrison Ford and all the shots that they show of him, like in the throes of zeal. I was at that screening with my friend, and it wasn't like as soon as the lights came up, she just turned to me and was like, " I think that's Harrison Ford's hottest movie ever." And I think it's like it's the culmination of all those shots of like close up of him, just like so excited about everything.
 
 [00:24:27] Will:  
 Well, he's kind of sweaty and grimy the whole movie.

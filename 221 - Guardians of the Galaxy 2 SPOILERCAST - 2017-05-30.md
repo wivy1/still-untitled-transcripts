@@ -359,7 +359,7 @@ So back to Guardians.
 Yes,
 
 [00:10:13] Adam:  
-back to I think it's I think we should talk about some spoilers because the screenwriters whose name names escape me right now because I I'm dumb and I didn't do my homework but I believe it's a man and a woman.
+back to I think it's I think we should talk about some spoilers because the screenwriters whose name names escape me right now because I'm dumb and I didn't do my homework but I believe it's a man and a woman.
 
 [00:10:26] Will:  
 I'll look while you talk.
@@ -758,7 +758,7 @@ Great cameo and showing up to show everyone how it's done, right?
 Oh yeah.
 
 [00:21:12] Adam:  
-It's like when he's again another another, and for anyone who wants to denigrate Sly Stallone, I I I tell you to watch Cop Land.
+It's like when he's again another another, and for anyone who wants to denigrate Sly Stallone, I tell you to watch Cop Land.
 
 [00:21:25] Will:  
 Yeah, that's a good movie.
@@ -842,7 +842,7 @@ really well done
 yeah
 
 [00:23:01] Adam:  
-really like again the other thing that I and look I I'm I'm an unqualified fan of this film you know I I think if I watched again I might spot some things that I thought were clunky but I just enjoyed sitting through it and Being a passenger along for the ride,
+really like again the other thing that I and look I'm an unqualified fan of this film you know I think if I watched again I might spot some things that I thought were clunky but I just enjoyed sitting through it and Being a passenger along for the ride,
 
 [00:23:17] Will:  
 and I mean,
@@ -1025,7 +1025,7 @@ Okay, I completely forgot that.
 Totally.
 
 [00:26:40] Will:  
-Yeah that that movie that movie's okay. People should go see it.
+Yeah that movie that movie's okay. People should go see it.
 
 [00:26:47] Adam:  
 Go see that movie. I think that's a

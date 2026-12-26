@@ -236,7 +236,7 @@ Enabling is a great term.
 Right. Do you try to also make sure they appreciate that they, they're enabling them so they explore their interests to the fullest?
 
 [00:09:02] Adam:  
-I do, absolutely. I mean, I, I, you're totally right. I, people who have seen me actively parent have occasionally come, commented on the fact that I'm a much stricter parent than they thought I would be. I don't brook a lot of backtalk from my kids. I I ride them pretty hard. I want them to get good grades, and I want them to behave themselves and say please and thank you and be good kids. I get mad at them, and I yell at them, just like any other parent does. And you know, if I buy them something and they don't appreciate it or they trash it I'll totally-
+I do, absolutely. I mean, I, I, you're totally right. I, people who have seen me actively parent have occasionally come, commented on the fact that I'm a much stricter parent than they thought I would be. I don't brook a lot of backtalk from my kids. I ride them pretty hard. I want them to get good grades, and I want them to behave themselves and say please and thank you and be good kids. I get mad at them, and I yell at them, just like any other parent does. And you know, if I buy them something and they don't appreciate it or they trash it I'll totally-
 
 [00:09:31] Unknown speaker:  
 Right.

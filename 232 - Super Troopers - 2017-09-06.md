@@ -719,7 +719,7 @@ Oh God, what is it? I forget. I forget the name of the channel.
 What's that?
 
 [00:22:14] Norm:  
-I forget the name of the YouTube channel. It's it's one of those, another one of those like it's not honest trailers, but it's it's like them. It's like Cinema Sins.
+I forget the name of the YouTube channel. It's one of those, another one of those like it's not honest trailers, but it's like them. It's like Cinema Sins.
 
 [00:22:14] Adam:  
 Cinema Sins. There you go. And he felt like they were filling space with criticisms where they didn't have genuine criticisms, and I actually think that's a nice subtle note to give because look, we are as aware as anybody else of the tyranny of producing content, of needing to produce X minutes of content for a thing, and making sure that you are fully buttoned down, even though it seems like you know. were a bit of a shoestring operation, and by some metrics, we are. You still have to get all your camera angles. Your sound has to be good. Your editor needs all this stuff. There's a lot of support. There's titles. There's graphics. All of that has to be done. And a small place like Cinema Sins probably has the same. They've got all sorts of demands. They've got advertisers. They've got clients.
@@ -782,7 +782,7 @@ Yep.
 Right, like. No film is going. No film can be perfect because no film can be the same thing for everyone.
 
 [00:24:51] Adam:  
-I'm also. I should explain. I have a little bias here in that I know and like Jordan and his movie, and I have not watched either the Cinemasins or the Honest Trailer about Kong. So I I clearly have a little bit of a side in this, but I'm I'm taking a side, but it's not an educated position.
+I'm also. I should explain. I have a little bias here in that I know and like Jordan and his movie, and I have not watched either the Cinemasins or the Honest Trailer about Kong. So I clearly have a little bit of a side in this, but I'm taking a side, but it's not an educated position.
 
 [00:25:09] Norm:  
 I mean, everyone with internet, everyone can have an opinion, right?

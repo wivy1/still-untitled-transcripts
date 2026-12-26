@@ -590,7 +590,7 @@ And it's not it's interdimensional travel.
 Okay,
 
 [00:13:47] Norm:  
-is the the theme of Rick and Morty. So instead of Doc Brown and Marty McFly, it's Rick and Morty, and they're related. Rick is the grandfather of Morty, and their mannerisms have a little bit. They're a little bit of a version of Doc Brown and Marty McFly, but the show comes onto its own in the very second episode, and they go on these adventures. So it's very like Doctor Who, like you know how you have a super intelligent main character and his companion or her companion, and then they they travel and they go on misadventures. But really, the idea is: what if Doc Brown was a super brilliant, drunk, crazy, psychotic, mad scientist?
+is the the theme of Rick and Morty. So instead of Doc Brown and Marty McFly, it's Rick and Morty, and they're related. Rick is the grandfather of Morty, and their mannerisms have a little bit. They're a little bit of a version of Doc Brown and Marty McFly, but the show comes onto its own in the very second episode, and they go on these adventures. So it's very like Doctor Who, like you know how you have a super intelligent main character and his companion or her companion, and then they travel and they go on misadventures. But really, the idea is: what if Doc Brown was a super brilliant, drunk, crazy, psychotic, mad scientist?
 
 [00:14:26] Will:  
 Wow!

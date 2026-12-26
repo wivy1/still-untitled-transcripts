@@ -47,7 +47,7 @@ Yeah, it's sort of a celebration of what we can do when we really put our minds 
 Indeed,
 
 [00:01:02] Norm:  
-and it's across the scientific community, across the the museum community. There are science museums, art museums, institutions all over the country doing their own thing to to celebrate the occasion. And you guys are working with probably one of the most prestigious museums, the Smithsonian National Air and Space Museum.
+and it's across the scientific community, across the museum community. There are science museums, art museums, institutions all over the country doing their own thing to celebrate the occasion. And you guys are working with probably one of the most prestigious museums, the Smithsonian National Air and Space Museum.
 
 [00:01:22] Adam:  
 I've heard of it.
@@ -131,7 +131,7 @@ Yeah.
 Right.
 
 [00:05:43] Jen Schachter:  
-So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
+So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
 
 [00:06:30] Adam:  
 the cat! You specifically called that picture out to me a few weeks ago, and I I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.

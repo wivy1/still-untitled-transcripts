@@ -752,7 +752,7 @@ I have not finished the rest of the series.
 Let me tell you that the rest of the show gets better and better. And I don't know how they did it budgetarily, but the effects also get better and better as the season, as the 10 episode season arc progresses. So they do lots of like languorous. I think they really thought like, what if this was an oil rig platform? How would we shoot that? And then they just shot it like that. And so there's lots of contextual spatial shooting in terms of letting you understand the universe that they're in.
 
 [00:17:46] Norm:  
-Like I I interviewed the production designer for that show, and he said, for in terms of like stage space for TV show, it was one of the biggest he'd ever work on because there's so many different environments.
+Like I interviewed the production designer for that show, and he said, for in terms of like stage space for TV show, it was one of the biggest he'd ever work on because there's so many different environments.
 
 [00:17:56] Unknown speaker:  
 Oh, yeah.

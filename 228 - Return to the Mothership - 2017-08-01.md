@@ -239,7 +239,7 @@ Yeah,
 I wouldn't know.
 
 [00:07:21] Norm:  
-That that summed up Comic Con. It was fun.
+That summed up Comic Con. It was fun.
 
 [00:07:24] Simone:  
 Yeah, being a pretty girl.

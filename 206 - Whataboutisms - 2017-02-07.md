@@ -512,7 +512,7 @@ I just feel really bad because I feel that Stranger or Doctor Strange and the St
 Beyond, yeah.
 
 [00:19:56] Simone:  
-two like movies that kind of you the tested people are like Simone have to watch this and I've fallen asleep both times. I'm like I'm I'm a fraud.
+two like movies that kind of you the tested people are like Simone have to watch this and I've fallen asleep both times. I'm like I'm a fraud.
 
 [00:20:07] Norm:  
 You don't have to watch anything.

@@ -197,7 +197,7 @@ he was gender fluid before gender fluid was a thing.
 He was gender fluid and gave he was a. I've often enjoyed saying that I like to feel like in my best I can be a permission machine for a 10 year old me to go ahead and let the freak flag fly. Yeah, but Bowie's confidence at that fluidity - I think he announced that he was gay in 1973 as part of space as part of Ziggy Stardust. And there are some accounts that it was a cynical attempt to get more attention for the album, but really, in the arc of his life, none of that matters. He really was so weird and so bizarre. And so confident at it that he transcended any opinions you could have about it, because at the same time it was totally public. It was also completely personal, and it was his, and he owned it totally.
 
 [00:07:05] Rebecca:  
-Yeah, I I watched Man Who Fell to Earth in college, and I I remember thinking I've never been so bored by a movie that, while still finding the central protagonist so so completely captivating.
+Yeah, I I watched Man Who Fell to Earth in college, and I remember thinking I've never been so bored by a movie that, while still finding the central protagonist so so completely captivating.
 
 [00:07:22] Adam:  
 Well, and let's talk about you know I caught a bit of the Golden Globes last night. So Lady Gaga won for Best Comedy Actress for Best Actress for American Horror Story. Now I haven't seen the show. Friends of mine who've watched it have said she's unbelievably terrible, and I I but watching her speech, if you. She's often. I am bringing this up because Lady Gaga is often compared to David Bowie for like the weirdness and the you know the persona that goes way beyond music.
@@ -218,7 +218,7 @@ It was. It was just theater, and there was nothing personal really about it. The
 Hmm, Speaking. Oh, sorry. What did you say?
 
 [00:08:25] Rebecca:  
-I just wanted to offer a brief, wimpy defense of Lady Gaga, only in that I I enjoy her music as pop, and I enjoy her her outward presence. Like I enjoy the theatricality that she brings to things, and her. I like her particular viewpoint. On women, and on being thin, and on being a central character, you know, that she has to do. But I agree with you, on that I agree with you, but I also think that it's tough to live up to any comparison to somebody like David Bowie.
+I just wanted to offer a brief, wimpy defense of Lady Gaga, only in that I enjoy her music as pop, and I enjoy her outward presence. Like I enjoy the theatricality that she brings to things, and her. I like her particular viewpoint. On women, and on being thin, and on being a central character, you know, that she has to do. But I agree with you, on that I agree with you, but I also think that it's tough to live up to any comparison to somebody like David Bowie.
 
 [00:09:01] Adam:  
 Absolutely right. No, you are right. It's an unfair comparison, and to be clear, like I put paparazzi on repeat on my iPhone for months, and I love a ton of her music, and actually have enjoyed it immensely. But there is a point at which it feels a little like you are grinding the same mill wheel on my time, and that's what last night's speech felt like to me.
@@ -404,7 +404,7 @@ yeah,
 their sibling.
 
 [00:14:21] Rebecca:  
-It's it's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
+It's it's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
 
 [00:14:40] [unclear: Norm / Adam]:  
 [unclear: She / You] could just punch him,

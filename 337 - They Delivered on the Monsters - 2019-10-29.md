@@ -122,7 +122,7 @@ So, if you are in like these two places, two major places, right? It was Italy a
 Well, so this is the thing: is we spent four days in Barcelona, two days in Granada, then we drove from Granada to Seville, which is about a two and a half hour drive. We stopped at a wonderful little city called Antequera, which has like a 5,000 year old burial ground on the outskirts of town, and then we so we spent 12. Let's see. 10 days in Spain, and then three days in Rome.
 
 [00:04:11] Norm:  
-What is your vacation strategy when you are like blocking? Like, how is four days? Is is it a very impacted four days? Is it peaks and valleys?
+What is your vacation strategy when you are like blocking? Like, how is four days? Is it a very impacted four days? Is it peaks and valleys?
 
 [00:04:22] Adam:  
 I have to say, we yeah, this is really good question. We structured this vacation incredibly well.
@@ -194,7 +194,7 @@ And then, literally, you walk in, you look around, and then 5,000 people show up
 Yeah, all of it's amazing. But, like that five minutes.
 
 [00:07:38] Adam:  
-Oh, yeah, no, it's real. It's totally incredible. And the guides have all of this wonderful history. We spent in Granada. We went to the, what was it, the big castle over there? The Alhambra in Granada is incredible because it's literally been it's been there since the 12th century, and you get to see like all of these buildings that got built up. It was a Roman fort. Right, I mean, like the amount of history going on in Spain was was super thrilling, and the guides are all amazing at telling you the stories about what this room. We stood in a room in which Queen Isabella of Spain received Christopher Columbus in chains because he'd been arrested for his poor treatment of the colonies.
+Oh, yeah, no, it's real. It's totally incredible. And the guides have all of this wonderful history. We spent in Granada. We went to the, what was it, the big castle over there? The Alhambra in Granada is incredible because it's literally been it's been there since the 12th century, and you get to see like all of these buildings that got built up. It was a Roman fort. Right, I mean, like the amount of history going on in Spain was super thrilling, and the guides are all amazing at telling you the stories about what this room. We stood in a room in which Queen Isabella of Spain received Christopher Columbus in chains because he'd been arrested for his poor treatment of the colonies.
 
 [00:08:27] Norm:  
 Wow,
@@ -1121,7 +1121,7 @@ The City in the city
 given to me recently, recently a couple years ago, and I have not read that. Three moments from an explosion, something like that.
 
 [00:36:44] Will:  
-Yeah, the city in the city is is very much your business. It's like a it's very Yiddish Policeman's Union in ways that I don't want to get into
+Yeah, the city in the city is very much your business. It's like a it's very Yiddish Policeman's Union in ways that I don't want to get into
 
 [00:36:53] Adam:  
 Oh, cool.

@@ -161,7 +161,7 @@ It's about verbs.
 Yeah.
 
 [00:07:07] Will:  
-I mean, the the idea that we we always talk about when talking about VR stuff is that VR with hands, especially, is exciting because you go from having the verbs that you can map to a gamepad to triggers and sticks and buttons like shooting and jumping and running to things like picking up and grabbing and throwing and swiping and like the difference between swinging a sword in a controller video game is pulling a trigger,
+I mean, the idea that we always talk about when talking about VR stuff is that VR with hands, especially, is exciting because you go from having the verbs that you can map to a gamepad to triggers and sticks and buttons like shooting and jumping and running to things like picking up and grabbing and throwing and swiping and like the difference between swinging a sword in a controller video game is pulling a trigger,
 
 [00:07:07] Greg:  
 Yeah.

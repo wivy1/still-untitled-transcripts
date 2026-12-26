@@ -89,7 +89,7 @@ Right, it was actually very complicated.
 But as I was researching, as I was writing the story in, I thought, you know what? I should know [unclear: who he was having dinner with / who he was. who he was having dinner with]. Oh, okay. So let me look at Wikipedia. Oh, he was having dinner with Daniel Danny Hillis. Meanwhile, Danny's son was working for me in the shop that day. I was like, Asa, I didn't realize this is. Let's get your dad on the phone. I want to ask him about this.
 
 [00:03:38] Norm:  
-Small world. I think it's a problem that Google and search in general doesn't do well because they they your results are so much you know just feedback based on on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
+Small world. I think it's a problem that Google and search in general doesn't do well because they they your results are so much you know just feedback based on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
 
 [00:03:59] Adam:  
 Well, I think that each of us has also. I mean, I've definitely developed interesting techniques for filtering the information that I look at. For instance, if I want to understand, if I if there's a new object in the world and I'm thinking about obtaining it, I'll often go to eBay and search from the highest price, because that will help me understand the scope of the landscape of this object that I'm dealing with. What people consider it's worth. What are the various versions of it that exist? I have found sometimes by using Google with in incognito mode.
@@ -623,7 +623,7 @@ The last mile. Yeah.
 Yes, they have a great parking system for bikes there, and I highly recommend people do that.
 
 [00:26:45] Adam:  
-I I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
+I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
 
 [00:26:45] Unknown speaker (Kevin or unidentified speaker then Adam):  
 Oh my God.
@@ -635,7 +635,7 @@ Back here on Friday, and then next week it's the same. I'm going to Austin. I'm 
 And when you, I'm curious as an author just to hear your reply. When you have a book engagement and you have an audience, do you do a reading from it, or is it mostly Q and A?
 
 [00:27:15] Adam:  
-It's both. I I've been playing around with what I'm reading at the front end. I'd like to, ideally, my the format I'm really enjoying is reading for just about 20 minutes, doing an intro and read that takes about 20 minutes, and then spending 40 minutes answering questions from the audience.
+It's both. I've been playing around with what I'm reading at the front end. I'd like to, ideally, my the format I'm really enjoying is reading for just about 20 minutes, doing an intro and read that takes about 20 minutes, and then spending 40 minutes answering questions from the audience.
 
 [00:27:33] Kevin:  
 Have you considered actually giving a presentation with slides and things?

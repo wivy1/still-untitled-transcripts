@@ -743,7 +743,7 @@ Oh wow!
 And I think that I really enjoyed it. I think the ensemble acting was terrific. That that's first and foremost. I didn't realize James Franco was the captain for some reason that had somehow escaped me in all the work we'd done. All the stuff that I'd been paying attention to about Covenant. I also thought it was a return to form. You know that. Much of the crew interaction scenes in the original Alien were improvised. Ridley put his actors in situations and gave them broad guidelines, and that felt like a return to form. It felt like a very naturalistic kind of dinner setting, and then of course they have the John Hurt quote of someone seems to have some difficulty, and then of course you know that Michael Fassbender is plausibly an android, and he seems menacing for a second. I mean, all sorts of stuff about it was a harbinger that it had a real wink to the audience about what worked about Alien and where we're going with this. That I found very invigorating and exciting.
 
 [00:39:38] Will:  
-Do you guys? You might not be able to talk about this, but I know nothing about what you've seen so far. Is is this going to be like the Alien to Aliens jump, where there's kind of a genre or tone change from the first movie to this one, or do we know yet?
+Do you guys? You might not be able to talk about this, but I know nothing about what you've seen so far. Is this going to be like the Alien to Aliens jump, where there's kind of a genre or tone change from the first movie to this one, or do we know yet?
 
 [00:39:53] Adam:  
 That that we have no idea about, really none.

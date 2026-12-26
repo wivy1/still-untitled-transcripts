@@ -68,7 +68,7 @@ Oh my god,
 that's
 
 [00:03:25] Will:  
-terrible! Awesome. That that show, it's funny that the I started I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
+terrible! Awesome. That show, it's funny that the I started I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
 
 [00:03:39] Adam:  
 Okay.
@@ -365,7 +365,7 @@ Yeah,
 I wanted so bad, and I think it's kind of understood that basically his death and his abandonment was what allowed James Bond to be James Bond.
 
 [00:09:42] Will:  
-He was that was his his end was James Bond's origin story.
+He was that was his end was James Bond's origin story.
 
 [00:09:45] Adam:  
 Okay,

@@ -260,7 +260,7 @@ you're nailing it,
 straight neo business.
 
 [00:05:46] Adam:  
-I'm, I'm finding the the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
+I'm, I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
 
 [00:05:52] Will:  
 I'm I, I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm I'm just like it's just muscle memory where the bullets go now.
@@ -296,7 +296,7 @@ And the scene where it's just her, Jean Smart and Regina King sparring in her. H
 Wonderful. All three of those actresses bringing so much wonderful meat to the scene.
 
 [00:07:00] Will:  
-Yeah, I I would say that I haven't seen episode five yet, but episode three and four are like two of the best episodes. Most, maybe not best, but most dense, richest episodes of TV I think I've ever seen.
+Yeah, I would say that I haven't seen episode five yet, but episode three and four are like two of the best episodes. Most, maybe not best, but most dense, richest episodes of TV I think I've ever seen.
 
 [00:07:12] Adam:  
 Three, three. It felt like. Well, we talked about this last week. Three feels like old Alan Moore writing. It feels like like the real thing.
@@ -368,7 +368,7 @@ Comes back to it.
 Nice,
 
 [00:09:02] Will:  
-but yeah, it's a it is. So I I never really got into Lost. I watched most of the first season and kind of was like, I don't think they know where they're going with this. Turns out.
+but yeah, it's a it is. So I never really got into Lost. I watched most of the first season and kind of was like, I don't think they know where they're going with this. Turns out.
 
 [00:09:13] Norm:  
 This is very clear.
@@ -758,7 +758,7 @@ Each time the show really takes time. It takes time. There's some lovely moments
 You don't get that ever in Star Wars because everything is. I mean, unless you watch the Clone Wars stuff, but in live action Star Wars, you don't get quiet moments, and it is slower pace.
 
 [00:23:12] Adam:  
-And I I noted that the second episode was only about 33 minutes.
+And I noted that the second episode was only about 33 minutes.
 
 [00:23:16] Norm:  
 Yeah.
@@ -782,7 +782,7 @@ Well, it's the thing it hasn't gotten to do in the especially the new trilogy, t
 Doesn't always have to be force powers and lightsabers.
 
 [00:23:48] Will:  
-I mean, there's still time. Sure. I was a little bummed out by the first episode. Like I I I came straight from watching three or four episodes of Watchmen.
+I mean, there's still time. Sure. I was a little bummed out by the first episode. Like I came straight from watching three or four episodes of Watchmen.
 
 [00:23:59] Adam:  
 Right.
@@ -959,7 +959,7 @@ That sounds great.
 I can't wait.
 
 [00:27:40] Norm:  
-Imagineers about how Lincoln would spaz out. Lightning storms would cause all the circuits to to break before they debuted at the World's Fair. I was like, I was crying at the end of it. It's, it's so good.
+Imagineers about how Lincoln would spaz out. Lightning storms would cause all the circuits to break before they debuted at the World's Fair. I was like, I was crying at the end of it. It's, it's so good.
 
 [00:27:50] Adam:  
 Wow, amazing. I also want to give a shout out to His Dark Materials, oh, which is on -

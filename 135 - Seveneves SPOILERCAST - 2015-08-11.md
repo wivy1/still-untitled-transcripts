@@ -386,7 +386,7 @@ right
 without you know without gravity. So this is the place where my question is: Is the plan built by man by people on Earth designed by people on Earth a sinecure to Make the people that are going to get left behind not fall into chaos, or is this actually a good faith attempt to secure the future of humanity? And I think it's a sinecure.
 
 [00:13:03] Adam:  
-I think it's a little bit of both. I I think that if it's going to work, yeah. And he he addresses that
+I think it's a little bit of both. I think that if it's going to work, yeah. And he addresses that
 
 [00:13:11] Will:  
 kind of, but not not explicitly.
@@ -803,7 +803,7 @@ As my friend said about the movie Unstoppable, I'm pretty sure it's stoppable.
 Yeah,
 
 [00:24:02] Adam:  
-so you know this, but in in the in the book, you I I kept on wondering how are we going to get there from here? I know that this I knew as because everyone's been saying it: the moon blows up, the book spans 5,000 years. As soon as it starts, you know, a dozen years into the future or so, I realized, okay, at some point we're going to leap. I don't know when that leap is going to happen, and I don't know what it's going to look like. So you keep on wondering, and things just that whole part two, which is post destruction of the Earth, pre the leap 5,000 years. That whole part two is so stressful.
+so you know this, but in the book, you I kept on wondering how are we going to get there from here? I know that this I knew as because everyone's been saying it: the moon blows up, the book spans 5,000 years. As soon as it starts, you know, a dozen years into the future or so, I realized, okay, at some point we're going to leap. I don't know when that leap is going to happen, and I don't know what it's going to look like. So you keep on wondering, and things just that whole part two, which is post destruction of the Earth, pre the leap 5,000 years. That whole part two is so stressful.
 
 [00:24:33] Will:  
 It's the nadir. It's diving toward the collapse, and

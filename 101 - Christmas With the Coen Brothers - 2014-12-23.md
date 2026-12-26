@@ -230,7 +230,7 @@ Listen, I really don't. I don't need suggestions for what to do with them.
 Okay.
 
 [00:03:49] Adam:  
-I I just find it hilarious. I I also like taxidermy, so these will go fine on the bathroom wall here in the shop. But I'm sort of I was sort of gobsmacked to have them arrive and go. Oh yeah, the I have no idea what they're for.
+I just find it hilarious. I also like taxidermy, so these will go fine on the bathroom wall here in the shop. But I'm sort of I was sort of gobsmacked to have them arrive and go. Oh yeah, the I have no idea what they're for.
 
 [00:04:06] Will:  
 So. I used to have a friend who had a pretty substantial drinking problem. Who used to buy presents for his future self when he was drunk from Amazon and eBay.

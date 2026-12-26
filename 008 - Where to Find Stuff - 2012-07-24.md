@@ -182,7 +182,7 @@ Oh, okay. That’s - I’ve never I've never seen that before. I'll have to go c
 This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You decide what you want to do with it. It's $3.
 
 [00:06:59] Will:  
-I love this. I love that stuff because then somebody and and then then there’s a puzzle there too, right? Because you get to figure out what it was for. And that's fantastic.
+I love this. I love that stuff because then somebody and then there’s a puzzle there too, right? Because you get to figure out what it was for. And that's fantastic.
 
 [00:07:05] Adam:  
 So they'll sell they sell all kinds of great switches for. I mean there are certain kinds of switches like micro switches which are really quite expensive, about $12 if you bought them from DigiKey, whereas from American Science and Surplus they may be only $2 or $3, and that makes a big difference.

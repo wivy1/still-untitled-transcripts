@@ -542,10 +542,10 @@ Right, right,
 and The behavior that say Ed Harris exhibits in the first episode of the show, and even even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
 
 [00:15:15] Norm:  
-We're moving into spoiler territory as we talk about that character, but you're right. I think the, I, I think the producers, the showrunners, the writers of the show have have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
+We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
 
 [00:15:45] Will:  
-To to be clear, when you're when you're playing a game like Grand Theft Auto,
+To be clear, when you're when you're playing a game like Grand Theft Auto,
 
 [00:15:45] Adam:  
 right?
@@ -914,7 +914,7 @@ go on a murderous rampage? And it seems like that's inevitable if it's a a if it
 I think that's the point. Like they want to show the progress of these robots in two different ways: Thandie Newton, probably a violent revolution, and then for Dolores a more self realizing revolution in terms of how they liberate themselves.
 
 [00:27:35] Adam:  
-And Dolores, to be clear, is Evan Rachel Wood, and she's ostensibly the star of the show. She is the narrative linchpin that that that joins all the different narratives together so far.
+And Dolores, to be clear, is Evan Rachel Wood, and she's ostensibly the star of the show. She is the narrative linchpin that joins all the different narratives together so far.
 
 [00:27:45] Will:  
 With anyone else, with any other production side, I would say, yeah, that's absolutely going to be true. Oh, it could change. But HBO has a really long history of putting somebody on the poster and putting them front and center, and then killing them off the end of the first season.

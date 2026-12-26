@@ -512,7 +512,7 @@ Yeah, so it should be updated.
 Oh, that's great. So even the Freedom Tower, which is relatively new,
 
 [00:14:32] Adam:  
-yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on on little strings. It's it's. Gobsmacking to see it's something like 100 some 150,000 buildings.
+yeah, yeah, and so there is also there is little wires for planes that take off at LaGuardia and land at Kennedy on little strings. It's it's. Gobsmacking to see it's something like 100 some 150,000 buildings.
 
 [00:14:47] Kishore:  
 I've never seen this.
@@ -782,7 +782,7 @@ That is totally true, and I really appreciate Derren Brown being part of a long 
 I would just imagine you just like the whole time going through the thing, having like a big grin on your face, like you're going to experience something amazing.
 
 [00:28:35] Adam:  
-If I do a trick, I am nothing but just. A a litany of tells. I blink before I do the move. I do all sorts of crap. I'm just I'm terrible, but I you know it is that it is exactly that thing of of holding of hope like holding someone really tightly and doing giving them something really remarkable.
+If I do a trick, I am nothing but just. A litany of tells. I blink before I do the move. I do all sorts of crap. I'm just I'm terrible, but I you know it is that it is exactly that thing of of holding of hope like holding someone really tightly and doing giving them something really remarkable.
 
 [00:28:57] Kishore:  
 I think the other thing is he was doing that show in front of like whatever 2,000 people, and there was nothing more intimate than watching that moment one on one with one person on stage and that level of intimacy in an age where everything feels like the opposite of intimacy these days felt really special and kind.
@@ -917,7 +917,7 @@ So, yeah, the first film that got Steven - I'm going to tell a story that ties b
 Ultron.
 
 [00:34:39] Adam:  
-Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, " Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the the stuff that that becomes mine as as an artist to weave into what you've built. Yeah. And I I really loved the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
+Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, " Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the stuff that that becomes mine as an artist to weave into what you've built. Yeah. And I I really loved the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
 
 [00:35:37] Kishore:  
 Does your language change then too? Do you say this is my Falcon as opposed to the Falcon?

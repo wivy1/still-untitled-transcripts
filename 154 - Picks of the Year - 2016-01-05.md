@@ -635,7 +635,7 @@ Last decade, and a half.
 but it doesn't necessarily make you finish the film going, " Wow, Simon Pegg's a great actor," even though he is. It's not like he's terrible in it. He actually has a terrific range, but the he's got a much better. He's starting to show a deeply wonderful range, and I just I really I find that exciting. I'm for sure if Simon was listening to this. He'd be like starting to show. Fuck off! But go, I guess to me, it's not it would be strange. Like I think, oh, Simon Pegg in a romantic comedy - that's not what I would expect. And boy, does he deliver! It's great.
 
 [00:18:05] Will:  
-So I I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
+So I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
 
 [00:18:30] Adam:  
 yeah.
@@ -743,7 +743,7 @@ I did. I saw the roadshow cut at the Kabuki, and I don't want to talk about Hate
 We'll save it.
 
 [00:20:43] Adam:  
-I found it incredibly intense, more intense than I expected to, even though I'm a deep Tarantino fanatic. I want to see this movie again, maybe even two more times, to feel like I understand it. I think there's sub. I think there's subroutines going on in this film that are really important to talk about. And I, I I think it might have some flaws. But again, I need to see it again.
+I found it incredibly intense, more intense than I expected to, even though I'm a deep Tarantino fanatic. I want to see this movie again, maybe even two more times, to feel like I understand it. I think there's sub. I think there's subroutines going on in this film that are really important to talk about. And I think it might have some flaws. But again, I need to see it again.
 
 [00:21:12] Norm:  
 It merits a full spoiler cast. It's a lot of fun. We'll save it for that.
@@ -1034,7 +1034,7 @@ You got to be careful
 I’m done with them.
 
 [00:28:14] Will:  
-You got to be careful with that. You got to be careful with Chrome extensions. There's security risks, but we'll talk about that later. We'll We'll circle back in a future episode about that. I think Mario Maker is is really really super important, both in terms of video games, which everybody that's well established, but for people who like to make stuff, it gives you an interesting new way to think about how game construction works and what's fun.
+You got to be careful with that. You got to be careful with Chrome extensions. There's security risks, but we'll talk about that later. We'll We'll circle back in a future episode about that. I think Mario Maker is really really super important, both in terms of video games, which everybody that's well established, but for people who like to make stuff, it gives you an interesting new way to think about how game construction works and what's fun.
 
 [00:28:37] Adam:  
 Oh, nifty!
@@ -1064,7 +1064,7 @@ the late great Robin Williams, even
 when they're not shooting at you, yeah.
 
 [00:29:30] Will:  
-The the late great Robin Williams on Letterman. The first time I ever remember seeing a video game mentioned on like mainstream media was he was on Letterman right after, right at the start of the the CBS Letterman show.
+The the late great Robin Williams on Letterman. The first time I ever remember seeing a video game mentioned on like mainstream media was he was on Letterman right after, right at the start of the CBS Letterman show.
 
 [00:29:40] Adam:  
 No,

@@ -497,7 +497,7 @@ Um, yeah, that's an interesting question. So when you talk about stories, produc
 For television,
 
 [00:13:25] Adam:  
-that's right. Since I haven't started producing anything yet, it's an open question. For me. I'm always interested in the narrative that feels genuine. That's always been the one of the guiding lights of storylines and story direction on MythBusters. Is is this going to feel like it's a genuinely organic direction, or does it feel like we're overegging the pudding because we're not sure the audience is going to be interested at this point?
+that's right. Since I haven't started producing anything yet, it's an open question. For me. I'm always interested in the narrative that feels genuine. That's always been the one of the guiding lights of storylines and story direction on MythBusters. Is this going to feel like it's a genuinely organic direction, or does it feel like we're overegging the pudding because we're not sure the audience is going to be interested at this point?
 
 [00:13:57] Will:  
 One of the things we always found on tested is that people respond best to the stuff that is the most real.

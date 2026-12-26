@@ -440,7 +440,7 @@ No, so yes, it is terrible.
 It's Malkovich is the bad guy, right?
 
 [00:13:29] Adam:  
-Really, really really enjoyable. So I I was at a cocktail party. I might have told the story on the podcast years ago. I was at a cocktail party.
+Really, really really enjoyable. So I was at a cocktail party. I might have told the story on the podcast years ago. I was at a cocktail party.
 
 [00:13:36] Will:  
 We’ve never discussed Con Air before.

@@ -440,7 +440,7 @@ It was fascinating. Like I was sitting and watching.
 Oh, good, good, good. You watched it live.
 
 [00:17:34] Will:  
-Watching the first like couple hours in in a Discord with some other people who were tested fans, and we were just talking about it, and it was so fun to watch the live problem solving. It's it's a thing I've seen a million times doing one day builds here, right, in the shop, but they often don't come through on the video.
+Watching the first like couple hours in a Discord with some other people who were tested fans, and we were just talking about it, and it was so fun to watch the live problem solving. It's it's a thing I've seen a million times doing one day builds here, right, in the shop, but they often don't come through on the video.
 
 [00:17:53] Norm:  
 Well, hats off to the Smithsonian's team because the place they put you in was a stage where people can basically stand all around you, yeah, and they were filming it because they were projecting, they were broadcasting locally.
@@ -449,7 +449,7 @@ Well, hats off to the Smithsonian's team because the place they put you in was a
 So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, " So you guys got recorded a bunch of footage of there?" And they said, " Yeah." And they said, " Could we get maybe could we use that?" And he's like, " Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
 
 [00:18:29] Will:  
-I mean, whoever was doing the production on that did a really good job of keeping, like it's it's hard to to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.
+I mean, whoever was doing the production on that did a really good job of keeping, like it's it's hard to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.
 
 [00:18:39] Adam:  
 Here's the other thing about that construction, and I had some experience doing that with Jen for Rosie the Riveter, and also a couple of years ago at the Exploratorium, the three days I spent building the Strandbeest. There is an aspect to building live in front of people that is a completely different sort of performance theater than any other media I can imagine, because I'm able to sort of shut out that the crowd is there and just concentrate on the thing that's in front of me. And they're able to actually watch my process and our process happen for real, and the stakes are real. I was the only one who was confident that we were going to get done by the end of the day. Everyone else was kind of pooping bricks about it.
@@ -689,7 +689,7 @@ So my room was 80 degrees. I look, it
 It felt nice after being outside all day.
 
 [00:27:02] Adam:  
-It's here is my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and and that was my only issue. I didn't tweet their name when I was complaining about the the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
+It's here is my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and and that was my only issue. I didn't tweet their name when I was complaining about the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
 
 [00:27:35] Will:  
 Yeah, it's one of those situations where you yelling at people isn't going to make anything any better. It's just going to make everything worse.
@@ -914,7 +914,7 @@ I have not yet
 that movie's. I thoroughly enjoyed it.
 
 [00:33:36] Adam:  
-Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
+Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
 
 [00:33:36] Norm:  
 Aces,

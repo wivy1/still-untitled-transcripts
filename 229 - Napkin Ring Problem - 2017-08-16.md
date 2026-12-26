@@ -533,7 +533,7 @@ I assume it was something like they were measuring Doppler because they want to 
 Yeah. So Nicholas is full of wonderful stuff like that. We talked about the history of the spacesuit, the development, the design, how Hollywood's gotten it right and wrong. I would have loved to have had the Martian spacesuit there, still still being still working on it. But to me, it's I love pointing out to people that the spacesuit is the most futuristic part of the movie, The Martian.
 
 [00:15:31] Will:  
-Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of of spacesuits in film, like like from
+Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of spacesuits in film, like like from
 
 [00:15:31] Adam:  
 it's been a really good run
@@ -1175,7 +1175,7 @@ Anyway,
 yeah, the video that build video is full of anecdotes. I
 
 [00:25:38] Adam:  
-watched the whole thing. Look, I I don't watch all the videos that we produce all in their entirety.
+watched the whole thing. Look, I don't watch all the videos that we produce all in their entirety.
 
 [00:25:38] Will:  
 Yeah.

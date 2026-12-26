@@ -20,7 +20,7 @@ Hey, so Tom Sachs is is our, I guess, you’re our substitute Adam this week. Is
 I've got my. I am wearing my fedora.
 
 [00:00:51] Will:  
-Okay, very good. So, Tom, if you don't know Tom, Tom is a sculptor. He has made amazing art, and you kind of I I shall let you describe because I always feel like a jerk describing other people's work.
+Okay, very good. So, Tom, if you don't know Tom, Tom is a sculptor. He has made amazing art, and you kind of I shall let you describe because I always feel like a jerk describing other people's work.
 
 [00:01:06] Tom:  
 So so I have a, my name is Tom Sachs I'm a sculptor that's my priority is always sculpture but I investigate other cultures and amplify them to make them my own so I have my own space program and in 2007 we landed on the moon at Gagosian Gallery in Beverly Hills our two astronauts landed on the moon Jack hammered up the Richard Meier floor brought a sample back and tested it and found it we did petrographic analysis and found that in fact our moon rocks were made of concrete in 2012 we went to Mars at the Park Avenue Armory and we found life

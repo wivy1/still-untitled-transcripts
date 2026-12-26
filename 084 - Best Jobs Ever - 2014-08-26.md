@@ -293,7 +293,7 @@ Earthquaker truck.
 Garbage day.
 
 [00:07:43] Adam:  
-Oh right, and that that those animations were done by an illustrator, a wonderful illustrator named Bob Blechman, and he had an animation company in Midtown, actually in the Diamond District on 47th Street, called the Ink Tank. Still one of the great names for an animation company ever. Yeah, and his office was on the top floor of this 14-story building in the Diamond District, and he had when he rented it, it was drop ceiling and and like drywall, and he knocked out the drywall to find all of this like wood wainscoting from the turn of the century and restored the office to its turn of the century glory.
+Oh right, and that that those animations were done by an illustrator, a wonderful illustrator named Bob Blechman, and he had an animation company in Midtown, actually in the Diamond District on 47th Street, called the Ink Tank. Still one of the great names for an animation company ever. Yeah, and his office was on the top floor of this 14-story building in the Diamond District, and he had when he rented it, it was drop ceiling and like drywall, and he knocked out the drywall to find all of this like wood wainscoting from the turn of the century and restored the office to its turn of the century glory.
 
 [00:08:45] Unknown speaker:  
 Wow.
@@ -458,7 +458,7 @@ Yeah.
 Okay.
 
 [00:13:34] Adam:  
-And and in fact, my friend Dean Leonard, old one of my old old friends from New York, I think worked for JJ for a long time. So yeah, I I had this great job with these great animators and wonderful illustrators. The the prime, Bob Blechman didn't do his own animating. He hired an animator, this unbelievable Disney animator named Tissa David, who had worked on Snow White. She's a legendary Disney animator, one of the first women and female animators because Disney didn't right. That was a whole thing. And here is my one regret about this great job. Every Tuesday night, Tissa would have an animation class for free for the employees,
+And in fact, my friend Dean Leonard, old one of my old old friends from New York, I think worked for JJ for a long time. So yeah, I had this great job with these great animators and wonderful illustrators. The prime, Bob Blechman didn't do his own animating. He hired an animator, this unbelievable Disney animator named Tissa David, who had worked on Snow White. She's a legendary Disney animator, one of the first women and female animators because Disney didn't right. That was a whole thing. And here is my one regret about this great job. Every Tuesday night, Tissa would have an animation class for free for the employees,
 
 [00:14:14] Unknown speaker:  
 Wow.
@@ -641,7 +641,7 @@ and so it's not worth the investment because
 it's both.
 
 [00:20:31] Adam:  
-It's both sides, man. I think that I I don't know if I can possibly generalize. I will say that the that a bunch of my crew on MythBusters stays late. They work on their own stuff. They learn. They absorb. And we've got people on our crew everywhere from 22 all the way up to you know Jamie was like 90.
+It's both sides, man. I think that I don't know if I can possibly generalize. I will say that the that a bunch of my crew on MythBusters stays late. They work on their own stuff. They learn. They absorb. And we've got people on our crew everywhere from 22 all the way up to you know Jamie was like 90.
 
 [00:20:51] Norm:  
 and they stay there for a while.
@@ -695,7 +695,7 @@ We had like three floors of that building. I worked for them as head of R and D 
 But a startup or is it?
 
 [00:22:39] Adam:  
-Yeah, effectively. And then I I quit that job and I hounded ILM until they hired me and when I finally got up to Industrial Light and Magic, I wanted to make a splash, so I brought in my toolboxes, which were these insanely elaborate doctor's kits, and I that was about two months, and then the doctor's kits started to fail because there's just too many tools in them, so I remade them in aluminum, and I did that in one night, like one crazy night.
+Yeah, effectively. And then I quit that job and I hounded ILM until they hired me and when I finally got up to Industrial Light and Magic, I wanted to make a splash, so I brought in my toolboxes, which were these insanely elaborate doctor's kits, and I that was about two months, and then the doctor's kits started to fail because there's just too many tools in them, so I remade them in aluminum, and I did that in one night, like one crazy night.
 
 [00:23:06] Will:  
 Those one night. Like a good one night is is a wonderful thing.

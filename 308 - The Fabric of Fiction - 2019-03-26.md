@@ -1505,7 +1505,7 @@ Like your top 10 lists that you like to consult when you’re -
 Do you have like a notes app or something?
 
 [00:48:18] Adam:  
-It's all no, it's actually all in in hard copy on on in my sketchbook in pencil.
+It's all no, it's actually all in hard copy on in my sketchbook in pencil.
 
 [00:48:23] Will:  
 Do you take photos of the lists or anything?

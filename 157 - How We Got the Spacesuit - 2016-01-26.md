@@ -590,7 +590,7 @@ It's career ending.
 It’s a, yeah. That it's not always career ending, but it certainly is. Like if I knew someone that did that for something, look, I had yeah. I mean, you just when you have intellectual property, you want the people you hire who build and work on that to protect it. So no, no, no effects company is ever going to let you have that thing. It's just that's just not going to happen. It has to come through official channels. No, don’t get me wrong; there are plenty of places in which stuff gets auctioned, and that that you know that's one of the ways in which the RPF members and I all get that kind of stuff, get that kind of data. But as for reaching out directly to the effects company, that's not the that's they have no interest in helping you on that.
 
 [00:22:00] Will:  
-And so the studios have. So, so, and there's there's other ways to get stuff too. So, for example, we went to the hand prop museum a few years ago, where they rent stuff out for that that's not bespoke for a film. So, for example, if Quentin Tarantino wants a pipe for for a film, he'll call hand prop and look at 55 pipes and pick the one that he wants for for Christoph Waltz's character or whatever
+And so the studios have. So, so, and there's there's other ways to get stuff too. So, for example, we went to the hand prop museum a few years ago, where they rent stuff out for that that's not bespoke for a film. So, for example, if Quentin Tarantino wants a pipe for a film, he'll call hand prop and look at 55 pipes and pick the one that he wants for Christoph Waltz's character or whatever
 
 [00:22:20] Adam:  
 A big meerschaum, for instance.

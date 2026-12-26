@@ -287,7 +287,7 @@ the cuts are the heart. Like if you look at what came out of those Harry Potter 
 you wanted more songs
 
 [00:08:47] Will:  
-more song yeah and and where the fuck was Tom Bombadil man that Peter Jackson is an asshole no but the Harry Potter books and the movies like those those movies I watched after I read most of the books and they looked like I imagined that world because of the descriptions that Jo Rowling wrote in the books like they were incredibly faithful and and really really good I also really liked the Watchmen movie which I know is controversial amongst comic book fans but
+more song yeah and where the fuck was Tom Bombadil man that Peter Jackson is an asshole no but the Harry Potter books and the movies like those those movies I watched after I read most of the books and they looked like I imagined that world because of the descriptions that Jo Rowling wrote in the books like they were incredibly faithful and really really good I also really liked the Watchmen movie which I know is controversial amongst comic book fans but
 
 [00:09:37] Adam:  
 it's controversial because Moore hates it

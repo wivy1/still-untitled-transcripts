@@ -689,7 +689,7 @@ Not the Hamilton Beach, but the mixer.
 Yeah,
 
 [00:20:08] Adam:  
-yeah. And it it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, we we our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
+yeah. And it it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
 
 [00:20:27] Norm:  
 We've had this.

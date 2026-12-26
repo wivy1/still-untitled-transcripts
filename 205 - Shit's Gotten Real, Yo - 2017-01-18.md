@@ -833,7 +833,7 @@ Right. Because was he the bad guy? Yeah. That's right. That's before he was. Sam
 Badass.
 
 [00:33:40] Adam:  
-Yeah, it's that that that shot when the camera spins 360 back to him, and he's all like, " Shit's gotten real yo." Yeah. And you're like, " That's amazing."
+Yeah, it's that shot when the camera spins 360 back to him, and he's all like, " Shit's gotten real yo." Yeah. And you're like, " That's amazing."
 
 [00:33:49] Janet Varney:  
 Yeah, absolutely.

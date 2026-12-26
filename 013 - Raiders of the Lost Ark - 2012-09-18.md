@@ -128,7 +128,7 @@ Okay, I've heard you say that.
 And I have a very specific definition for that. So, I am a big film buff. We're all film buffs, and we often talk as film buffs do. What's your top 10? What's your top five? And one of the things I've discovered about film buffs is any film buff worth their salt has at least 30 movies in their top five.
 
 [00:02:31] Norm:  
-And you also asked the question: is is, is it - you are talking about your favorite movies or the best movies?
+And you also asked the question: is it - you are talking about your favorite movies or the best movies?
 
 [00:02:35] Adam:  
 Well, and so this actually, I have I think several categories. There's movies that are your favorites. Now, what is the definition of your favorite? So, there's movies you consider to be just like I am saying about Raiders, perfect movies. You can. There are perfect movies. There, there's not a flaw in them. You wouldn't change a thing.
@@ -143,7 +143,7 @@ That's a different category.
 That's a different category.
 
 [00:02:57] Adam:  
-See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a, film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those - those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
+See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a, film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those - those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
 
 [00:03:59] Will:  
 Dibs.
@@ -440,7 +440,7 @@ Horrible things.
 Good disclaimer. I cleaned my hat.
 
 [00:13:06] Will:  
-Anytime we go to Vegas. I mean, we always go in with a whole bunch of computers and cameras and stuff, and I always wonder what they think when we're rolling into a hotel room with with five camera bags and a bunch of lights and and six dudes.
+Anytime we go to Vegas. I mean, we always go in with a whole bunch of computers and cameras and stuff, and I always wonder what they think when we're rolling into a hotel room with five camera bags and a bunch of lights and six dudes.
 
 [00:13:18] Adam:  
 Right.
@@ -578,7 +578,7 @@ So you get this meta commentary on it, and Tarantino to me is the pinnacle of th
 If you go watch Vanishing Point and Death Proof one after the other, then it's things become real clear.
 
 [00:18:20] Adam:  
-Right? But at the same time, again, there's this gestalt of what the final product is, and it's wonderful. And I have, I I'm a huge Tarantino lover. I love everything he's done. I love Death Proof. I don't think it's too talky. I think -
+Right? But at the same time, again, there's this gestalt of what the final product is, and it's wonderful. And I have, I'm a huge Tarantino lover. I love everything he's done. I love Death Proof. I don't think it's too talky. I think -
 
 [00:18:33] Will:  
 Oh, I think it's fantastic. Yeah.

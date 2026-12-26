@@ -791,7 +791,7 @@ I think they might.
 I can't remember how it works.
 
 [00:27:36] Adam:  
-And then they get up and leave, and the I think I remember the camera leaving too. I am not even sure, but so there’s every frame of picture will not only talk about the the symbolism or the the execution of the film language within a specific film, but they'll also talk about it within relation to the history of film.
+And then they get up and leave, and the I think I remember the camera leaving too. I am not even sure, but so there’s every frame of picture will not only talk about the symbolism or the execution of the film language within a specific film, but they'll also talk about it within relation to the history of film.
 
 [00:27:55] Will:  
 There, there’s a language of film. This is the thing I was going to say is that there’s a language of film. Part of it is just you watch a ton of movies, but part of it is once you understand that a Dutch angle means that there should be some tension in the scene,

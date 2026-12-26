@@ -707,7 +707,7 @@ Okay.
 I think, or it could have been Seattle. I can't remember.
 
 [00:20:15] Norm:  
-It. I am curious, Adam. Why did you watch this movie? Because I, I've told people recently, I saw the Great Wall, and it's terrible. And
+It. I am curious, Adam. Why did you watch this movie? Because I've told people recently, I saw the Great Wall, and it's terrible. And
 
 [00:20:26] Adam:  
 people like, what
@@ -737,7 +737,7 @@ To cap it into that Con Air story, one of our listeners was the visual effects s
 Terrific.
 
 [00:21:01] Norm:  
-so he reached out and you know every film. The reason I watched The Great Wall, because I had extra two hours, and I I know that really talented people work behind the scenes of that film, and I wanted to appreciate their work.
+so he reached out and you know every film. The reason I watched The Great Wall, because I had extra two hours, and I know that really talented people work behind the scenes of that film, and I wanted to appreciate their work.
 
 [00:21:21] Adam:  
 Also, look, I wanted to. There's been a there has been a lot of important debate about the casting of people of color in Hollywood, consistently taking white actors and turning them Japanese, like Scarlett Johansson in Ghost in the Shell, or not even turning Japanese but changing the plot of Japanese stories to fit white actors, and these are important debates to have. And this came up with Matt Damon starring in The Great Wall, and
@@ -776,7 +776,7 @@ it was made for both? So I think it was done within the Chinese film industry. I
 It's a peculiar movie,
 
 [00:24:00] Norm:  
-and and the stars of the film. It's it's there's no denying Matt Damon is the star of the film. He is the hero of the story.
+and the stars of the film. It's there's no denying Matt Damon is the star of the film. He is the hero of the story.
 
 [00:24:00] Jeremy:  
 Right. Speaking English exclusively.
@@ -1034,7 +1034,7 @@ He did * In the Mood for Love*. Yeah. He did * Hero* 2046.
 Yeah.
 
 [00:32:12] Norm:  
-And he is his collaboration with those directors makes those movies great. Yeah. I the reason I didn't remember, and I I brought up * Hero* because I knew there was a connection there. But * Hero* in the Great Wall, same director.
+And he is his collaboration with those directors makes those movies great. Yeah. I the reason I didn't remember, and I brought up * Hero* because I knew there was a connection there. But * Hero* in the Great Wall, same director.
 
 [00:32:29] Adam:  
 Same director. It

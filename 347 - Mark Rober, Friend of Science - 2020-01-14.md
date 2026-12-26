@@ -29,7 +29,7 @@ Yeah, this is perfect. I love it. And we've been in the cave.
 That's also crazy. The first time we met wasn't at Simone's Christmas party a couple years ago, right? And we met before that.
 
 [00:00:22] Mark Rober:  
-Yeah, I think I I seen you when you did the Brain Candy tour. I came backstage with Michael, and we got to meet in the flesh.
+Yeah, I think I seen you when you did the Brain Candy tour. I came backstage with Michael, and we got to meet in the flesh.
 
 [00:00:27] Adam:  
 Oh, that's right. That's right.
@@ -170,7 +170,7 @@ Okay.
 I guess that's the difference. Maybe we're the same. You just have made so much more cool stuff than me.
 
 [00:04:33] Adam:  
-Well, I I am also a very profligate collector. This is also true.
+Well, I am also a very profligate collector. This is also true.
 
 [00:04:38] Norm:  
 Wall Street Journal had that story. I felt most seen when you have a box of cords that you will never use, right? Like a everyone has a bin of USB cords.
@@ -782,13 +782,13 @@ Yep. Yep.
 Especially as the ideas get bigger, more complex, I'm more. I'll say one because I'm pretty confident.
 
 [00:24:18] Norm:  
-Well, they they want to see the the Mark Rober. Implementation of an idea,
+Well, they want to see the Mark Rober. Implementation of an idea,
 
 [00:24:22] Mark Rober:  
 yeah, but also you lose if you're not the first to do it. It's harder to make it as impactful.
 
 [00:24:28] Adam:  
-It was very funny traveling around the country with Michael Stevens because the number of, I mean, obviously the over 25 set was my crowd, and the under 25 set was his crowd, very specifically split. But the the there was a a clear feeling from all the teenagers that loved Michael Stevens that they all thought he had a super easy job. That they were all like, man, he's just raking it in and not doing any work. And Michael, like in his Q and A, would be like, man, I'm just like you. I just work a lot harder. He didn't say it that arrogantly. I don't want to put words in his mouth, but I've met few people who work as hard as Michael Stevens.
+It was very funny traveling around the country with Michael Stevens because the number of, I mean, obviously the over 25 set was my crowd, and the under 25 set was his crowd, very specifically split. But the the there was a clear feeling from all the teenagers that loved Michael Stevens that they all thought he had a super easy job. That they were all like, man, he's just raking it in and not doing any work. And Michael, like in his Q and A, would be like, man, I'm just like you. I just work a lot harder. He didn't say it that arrogantly. I don't want to put words in his mouth, but I've met few people who work as hard as Michael Stevens.
 
 [00:25:04] Mark Rober:  
 Well, And that's the thing now. They do like polls for kids in school, and it's like, what do you want to be when you grow up? And it's like now, YouTuber is above astronaut.
@@ -977,7 +977,7 @@ No, no, no, no, no, no. You're a hundred. This is such a true thing, and this is
 You're a STEAM communicator.
 
 [00:30:15] Mark Rober:  
-Yeah, but yeah, yeah. I think like yeah. Generally, if like someone asks me on an airplane, I'll just be like I I do some science communication.
+Yeah, but yeah, yeah. I think like yeah. Generally, if like someone asks me on an airplane, I'll just be like I do some science communication.
 
 [00:30:27] Adam:  
 Yeah,
@@ -995,7 +995,7 @@ whole bunch of
 conversational trees that grow out of just the admission.
 
 [00:30:41] Mark Rober:  
-yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
+yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do
 
 [00:31:06] Norm:  
 science communication
@@ -1298,7 +1298,7 @@ You're reminding me of the guy I met at TED who has like a 5,000 square foot sho
 But yeah, so anyways that's a long way of saying like I think what you've done is really cool. You'll never really know the true impact, but like it could go on for generations and like hundreds of years.
 
 [00:40:16] Adam:  
-It always moves the needle. Yeah, you never, when you're doing your thing at your best, you're not thinking about how it will land. You're thinking about the story you want to tell and the structure of that, but you're never trying to like get a - elicit a specific response out of people. So when you get a really good one, as you know yourself, every single time someone tells you that it it moved the needle for them, it's powerful and it's it's humbling.
+It always moves the needle. Yeah, you never, when you're doing your thing at your best, you're not thinking about how it will land. You're thinking about the story you want to tell and the structure of that, but you're never trying to like get a - elicit a specific response out of people. So when you get a really good one, as you know yourself, every single time someone tells you that it moved the needle for them, it's powerful and it's it's humbling.
 
 [00:40:41] Mark Rober:  
 Yeah, yeah.

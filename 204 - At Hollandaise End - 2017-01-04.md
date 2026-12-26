@@ -53,7 +53,7 @@ Because it's
 Very cold.
 
 [00:01:01] Adam:  
-I should receive. I I’ve got some travel coming up for a client.
+I should receive. I’ve got some travel coming up for a client.
 
 [00:01:01] Will:  
 Okay.
@@ -1163,7 +1163,7 @@ Well, and they did it pretty cheaply, if I remember correctly.
 thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty thirty million
 
 [00:31:02] Adam:  
-thirty million is is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
+thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
 
 [00:31:13] Will:  
 Well, it’s but John Waters years ago wrote an essay about how it's impossible to get an $8 million movie made today. Yeah. The thing that I realized is that they the meta awareness of the people that created that film of what audiences expect at specific moments and because of specific setups and as our as the audiences
@@ -1232,7 +1232,7 @@ It could have the other side of this could have been Five Hundred Days of Summer
 And I thought Five Hundred Days of Summer was sweet, but a lot of I thought the script was terrible. Actually, I thought a lot of the dialogue was like first draft dialogue. It felt like to me.
 
 [00:34:11] Will:  
-It was trying to be that that teen, that teen romance movie.
+It was trying to be that teen, that teen romance movie.
 
 [00:34:14] Adam:  
 I don’t mean to say the script was terrible. I actually, I really enjoyed Five Hundred Days of Summer. There were just a bunch of narrative beats in there. I thought, oh, you really could have spent some time and made that a little better.

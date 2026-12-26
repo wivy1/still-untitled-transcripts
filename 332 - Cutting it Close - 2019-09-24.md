@@ -1061,7 +1061,7 @@ is, yeah. I mean, it's kind of the same character as Hudsucker Proxy. Yeah. But 
 they don't, they, it's yeah, well, it just wouldn't have been made that way today.
 
 [00:27:57] Will:  
-Well, the thing that I realized about that movie is it's like I I feel like they said it in like the late '70s when it was made in the mid '80s.
+Well, the thing that I realized about that movie is it's like I feel like they said it in like the late '70s when it was made in the mid '80s.
 
 [00:28:07] Adam:  
 Yeah,
@@ -1115,7 +1115,7 @@ Yeah,
 right. Those little moments. It earns all of its dramatic moments.
 
 [00:29:19] Will:  
-When Millie and Annie are working with Nuke pitching after the road, the failed road, like the road trip montage is is so good.
+When Millie and Annie are working with Nuke pitching after the road, the failed road, like the road trip montage is so good.
 
 [00:29:27] Adam:  
 Yeah.
@@ -1718,7 +1718,7 @@ I mean, look, there's a. We could argue that it is ripped straight from the head
 No, it's not. It's not tied to the comics, really. So
 
 [00:39:30] Adam:  
-they're they're totally continuing. I I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
+they're they're totally continuing. I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
 
 [00:39:43] Norm:  
 the deep
@@ -1886,7 +1886,7 @@ Ah, interesting. Okay,
 perfect exercise in adaptation.
 
 [00:42:35] Will:  
-Yeah, yeah. Anyway, I I think I'm probably good without any more Watchmen.
+Yeah, yeah. Anyway, I think I'm probably good without any more Watchmen.
 
 [00:42:40] Adam:  
 Oh, all right.
@@ -1928,7 +1928,7 @@ Yeah.
 in the last moments of that.
 
 [00:43:27] Adam:  
-And then you realize just how because I I figured that out about 10 minutes beforehand or whatever it was.
+And then you realize just how because I figured that out about 10 minutes beforehand or whatever it was.
 
 [00:43:32] Will:  
 My assumption when the two stories didn't match up was that there was a kid.

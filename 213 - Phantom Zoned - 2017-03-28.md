@@ -167,7 +167,7 @@ Wow, that's amazing.
 That's what I hear about his shows. Sometimes when he was not in Hollywood making TV shows or movies, and he was doing these secret shows, he doesn't allow filming. He's very adamant about that. No cell phones, but he apparently goes on for like three or four hours, which is a long, long time for any stand up comic.
 
 [00:06:30] Adam:  
-Yeah, it really is, and he loves that audience interaction, and it's different than simple crowd work. He is he. I've seen that a couple of times. That that conversation is something that's really important to him.
+Yeah, it really is, and he loves that audience interaction, and it's different than simple crowd work. He is he. I've seen that a couple of times. That conversation is something that's really important to him.
 
 [00:06:46] Will:  
 So this is a weird question, Adam. But we met you way after everybody would have known what MythBusters was. Yeah, how did you explain MythBusters when you were starting out?
@@ -209,7 +209,7 @@ It was funny. Joey sent a picture from New Orleans of three pounds of crawfish t
 Oh my God!
 
 [00:08:49] Norm:  
-Yeah, it was like three fifty a pound, and yeah. So so Adam, the tour it's you have like a week and a half left, right? It's coming to a close.
+Yeah, it was like three fifty a pound, and yeah. So Adam, the tour it's you have like a week and a half left, right? It's coming to a close.
 
 [00:09:00] Adam:  
 Just about two weeks. April 10 is when I get home. I'm actually going home tomorrow for 24 hours, just because it's been too long since I've been home.
@@ -272,7 +272,7 @@ Look, Norm. If you need anybody to hold a light or a microphone, whatever you ne
 I totally agree with that, Norm. I think that's a lovely idea because it really is an amazing achievement when one of these big shows with large set pieces, like The Lion King, and I mean all these shows that travel, are really complex organisms and complex machines, full of people and problem solving and improvisation, much more than you think. Exactly, actually happening, and I think that's really cool.
 
 [00:13:51] Will:  
-If you think about the mission of Tested as showing people who make cool things, like theatrical productions, are are these amazing pieces where there's millions of pieces working together. And and it's the output of a massive team of really smart people. It's always cool,
+If you think about the mission of Tested as showing people who make cool things, like theatrical productions, are these amazing pieces where there's millions of pieces working together. And it's the output of a massive team of really smart people. It's always cool,
 
 [00:13:51] Adam:  
 Totally.
@@ -395,7 +395,7 @@ Right.
 like they didn't deal nearly enough with how bad that's that scenario was.
 
 [00:22:58] Norm:  
-Right, and and it really called back to the scene in Contact. I think both those movies are are similar.
+Right, and it really called back to the scene in Contact. I think both those movies are similar.
 
 [00:23:06] Adam:  
 Yeah, I agree.

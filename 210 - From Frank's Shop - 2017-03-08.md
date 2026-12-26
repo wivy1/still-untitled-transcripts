@@ -143,7 +143,7 @@ That's so cool.
 Yeah. Pro tip for people out there: They also make some fantastic leather watch bands. So even if you can't afford the watch yet, the watch bands are amazing. I love them.
 
 [00:05:09] Adam:  
-I and I, sorry, I I'm in Pittsburgh right now. I had a day off in Pittsburgh yesterday, so Thing One and I went to the movies, and I want to talk about that in a second.
+I and I, sorry, I'm in Pittsburgh right now. I had a day off in Pittsburgh yesterday, so Thing One and I went to the movies, and I want to talk about that in a second.
 
 [00:05:19] Norm:  
 Yes.
@@ -356,7 +356,7 @@ okay,
 maybe get rid of like going into it a second time, having different expectations, knowing what the plot is going to be about, and just focusing on the choreography and the action. I think you might appreciate it a little differently.
 
 [00:15:32] Adam:  
-I I will tell you that thing one also found the movie to be a a basic mess, like I did.
+I will tell you that thing one also found the movie to be a basic mess, like I did.
 
 [00:15:37] Frank Ippolito:  
 Huh? Yeah, and I mean a movie like John Wick. All I want to see is Keanu like shooting people and very creative ways of like him shooting people, and that's it. That movie was wall to wall. I mean, there was no like kind of build to it. It all kind of felt like it just happened the whole way through. It wasn't like there was a crazy like, even though the end scene was kind of up, but it was all like the same level. But that's what I wanted. I just wanted to see a bunch of shooting, just like in Pacific Rim. I want to see robots punching monsters. That's it and I'm happy.

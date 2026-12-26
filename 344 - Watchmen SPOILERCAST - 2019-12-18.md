@@ -395,7 +395,7 @@ Yeah.
 And I, I'm, while some of the episodes captured me more than others, I still keep finding myself thinking, " Wait until the series airs and watch it again," because I think it'll it's going to feel different once I see them all.
 
 [00:08:21] Will:  
-I I mean,
+I mean,
 
 [00:08:22] Adam:  
 all of a piece because I I'm really enjoying the spit out of the series. I'm finding it a great world to visit.
@@ -404,7 +404,7 @@ all of a piece because I I'm really enjoying the spit out of the series. I'm fin
 My enjoyment is living and dying based on whether I enjoy the characters that are the other people in the episodes, and some of them I like. The Gina Carano episode was fantastic with the seven tenths.
 
 [00:08:39] Adam:  
-This most recent one with Bill Burr and Clancy Brown, I I enjoyed it. I enjoyed the. I won't spoil this for you, Norm, but I enjoyed the twist at the end.
+This most recent one with Bill Burr and Clancy Brown, I enjoyed it. I enjoyed the. I won't spoil this for you, Norm, but I enjoyed the twist at the end.
 
 [00:08:49] Will:  
 Oh, we have to talk about this in a spoiler cast. Yeah, I have a very different opinion of that twist at the end.
@@ -494,7 +494,7 @@ Tim Blake Nelson, Jeremy Irons, the that wonderful actress that plays Lady Trieu
 oh Hong Chau,
 
 [00:10:00] Adam:  
-so wonderful and wow! This episode I I enjoyed the spit out of this series. I think it's one of my favorite series I've seen from both a technical storytelling perspective. Like I loved all the characters. I loved how the world was built. I loved how much they didn't hold your hand because knowing early what knowing having read the Watchmen, so much is filled in for you. And if you haven't read the Watchmen, they don't fill a ton in, or there's some gaps. I felt like, or I wondered. Anyway, sorry, I'm getting ahead of myself. I love the spit out of it, and also I think as social commentary. A really, really powerful show.
+so wonderful and wow! This episode I enjoyed the spit out of this series. I think it's one of my favorite series I've seen from both a technical storytelling perspective. Like I loved all the characters. I loved how the world was built. I loved how much they didn't hold your hand because knowing early what knowing having read the Watchmen, so much is filled in for you. And if you haven't read the Watchmen, they don't fill a ton in, or there's some gaps. I felt like, or I wondered. Anyway, sorry, I'm getting ahead of myself. I love the spit out of it, and also I think as social commentary. A really, really powerful show.
 
 [00:10:50] Will:  
 It's one of the, it's not just one of the best series of TV I've watched in ever that I remember. Really, it is impactful in a way that a lot of this kind of TV isn't. Like you hear a superhero TV show, and you're like, oh well, I mean, there's there, like there's a bunch of superhero TV shows out there, but they're all pretty light. Or in the Netflix Marvel stuff, they were hyper violent, or they were there, the hook wasn't we're going to really make you think about a lot of things that aren't people in masks punching each other. Yeah, and that's I spent more time like this Damon Lindelof has been living in my head for the last nine weeks.
@@ -1145,7 +1145,7 @@ Will Reeves, yeah,
 that he and Doctor Manhattan always knew that the egg would be left there for Angela, and that she was the one, and that's what William is saying to Angela for all that
 
 [00:32:55] Will:  
-he could do, he didn't do enough. Yeah, yeah. I mean, so that's like that's why I asked, does plot matter in a story with Doctor Manhattan? Because You know the deus ex machina of the story is that Doctor Manhattan in Cal disguise before he lost his memory went to her grandfather and said, " Hey, you got to go do this in like 10 years," and gave him the whole rundown and told him exactly what to do and how to do it, and at that point you don't have. I mean I I don't think plot matters in a story with an omnipotent omniscient being. Although the making him giving amnesia kind of gives you the out on that.
+he could do, he didn't do enough. Yeah, yeah. I mean, so that's like that's why I asked, does plot matter in a story with Doctor Manhattan? Because You know the deus ex machina of the story is that Doctor Manhattan in Cal disguise before he lost his memory went to her grandfather and said, " Hey, you got to go do this in like 10 years," and gave him the whole rundown and told him exactly what to do and how to do it, and at that point you don't have. I mean I don't think plot matters in a story with an omnipotent omniscient being. Although the making him giving amnesia kind of gives you the out on that.
 
 [00:33:36] Adam:  
 The tachyon field.
@@ -1577,7 +1577,7 @@ It was a beautiful exhibit, and Joseph Becker took us through it. It was. Stunni
 That's cool.
 
 [00:47:19] Adam:  
-Yeah. We we are we got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a a ginormous year for Tested in all of the fronts that we play in, and I'm I'm really excited to start unveiling the different aspects.
+Yeah. We we are we got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a ginormous year for Tested in all of the fronts that we play in, and I'm I'm really excited to start unveiling the different aspects.
 
 [00:47:42] Will:  
 How long are the spacesuits at MoMA at SF MoMA?

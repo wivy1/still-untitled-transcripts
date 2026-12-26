@@ -131,7 +131,7 @@ Sure.
 You've had a lot of time to meditate.
 
 [00:03:04] Will:  
-I've had a lot of time to think about it, and I've had a lot of exposure. But yeah, like I I love movies. I love movies like that where you have this idea and you get to watch it propagate out through a network of fictional characters.
+I've had a lot of time to think about it, and I've had a lot of exposure. But yeah, like I love movies. I love movies like that where you have this idea and you get to watch it propagate out through a network of fictional characters.
 
 [00:03:04] Adam:  
 Totally.

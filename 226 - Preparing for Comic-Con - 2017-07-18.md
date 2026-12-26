@@ -635,7 +635,7 @@ Yeah, we'll see.
 Like back in,
 
 [00:15:49] Norm:  
-I, I'm bringing a camera.
+I'm bringing a camera.
 
 [00:15:51] Will:  
 Oh wow!
@@ -836,7 +836,7 @@ Just, just like that is a movie I could watch a scene dissection of almost every
 And strangely, I felt like a lot of the extra material stuff I saw about Kubo was unsatisfying because it didn't give me enough of that.
 
 [00:21:14] Will:  
-I like usually when I, I watch enough films, effects films at this point, and I know enough about how that stuff works,
+I like usually when I watch enough films, effects films at this point, and I know enough about how that stuff works,
 
 [00:21:14] Adam:  
 yeah,
@@ -869,7 +869,7 @@ and not to, I mean, not to say that their videos are bad, right? [unclear: And a
 Oh, I mean, let's talk about you know a film like Kubo is probably happening on 20 to 40 stages. Yeah, that means 20 to 40 separate animators animating on specific sets, animating single shots that maybe two or three seconds, and it's taking them weeks sometimes to achieve these shots.
 
 [00:22:32] Norm:  
-But I rarely find the standard. I think for these behind the scenes is the Lord of the Rings films and the behind the scenes documentaries, and I I've rarely seen a film reach a behind the scenes documentary and pieces reach that level of detail and comprehensiveness.
+But I rarely find the standard. I think for these behind the scenes is the Lord of the Rings films and the behind the scenes documentaries, and I've rarely seen a film reach a behind the scenes documentary and pieces reach that level of detail and comprehensiveness.
 
 [00:22:48] Adam:  
 It's problematic. I mean, if the studio is doing it, they're sending somebody in, and they don't want to send them in multiple times. It's exp- as we know, it's expensive to move a crew around.
@@ -1007,7 +1007,7 @@ Yeah,
 like just like as you're building, like having a GoPro on changes the way you build.
 
 [00:26:46] Will:  
-Well, or if you come in to if the person who comes in to change the the SD card bumps the the camera, the set, the light, literally anything.
+Well, or if you come in to if the person who comes in to change the SD card bumps the camera, the set, the light, literally anything.
 
 [00:26:46] Adam:  
 Yeah,

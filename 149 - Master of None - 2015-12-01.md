@@ -230,7 +230,7 @@ I grew up with Roger Moore. Spy Who Loved Me is the first Bond film I saw.
 Norm, I would guess, probably watched the Roger Moore Bond as a young adult and was like, " This is hot garbage. Why would anybody watch this?"
 
 [00:06:34] Norm:  
-No, with a full appreciation. I mean, I, I watched actually. Never say never again was my first Bond movie.
+No, with a full appreciation. I mean, I watched actually. Never say never again was my first Bond movie.
 
 [00:06:39] Will:  
 Well, no, it wasn't. No, it wasn't.
@@ -923,7 +923,7 @@ I think we can.
 he's pretty busy but yeah
 
 [00:29:19] Norm:  
-I don't know he likes telling stories he's he's not for the the conversational podcast
+I don't know he likes telling stories he's he's not for the conversational podcast
 
 [00:29:24] Adam:  
 well we'll make it yeah we could make that happen

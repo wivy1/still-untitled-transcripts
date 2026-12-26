@@ -71,7 +71,7 @@ And talk in a non-spoilery way,
 by all means,
 
 [00:01:01] Will:  
-and just - I, I mean - I just think we should say that hey, the movie is really good. It's not perfect by any means, but nothing ever is. I think it's definitely worth watching in the theater. The thing that I was most taken by in a non-spoilery way is that in that first teaser trailer, the tracking shot of the Millennium Falcon flying right by the old busted-up Star Destroyer that's on the planet surface.
+and just - I mean - I just think we should say that hey, the movie is really good. It's not perfect by any means, but nothing ever is. I think it's definitely worth watching in the theater. The thing that I was most taken by in a non-spoilery way is that in that first teaser trailer, the tracking shot of the Millennium Falcon flying right by the old busted-up Star Destroyer that's on the planet surface.
 
 [00:01:01] Adam:  
 That's right.
@@ -1070,7 +1070,7 @@ No, no. The third action thing, I think. Oh, also going back to what J. J. Abram
 Right.
 
 [00:29:37] Norm:  
-It's not like the the buildup of the the old series of Roddenberry.
+It's not like the buildup of the old series of Roddenberry.
 
 [00:29:37] Will:  
 Right.
@@ -1250,7 +1250,7 @@ or three days like to get from Tatooine to Alderaan.
 It's like there's that. It's like that bit in I think it's Empire when Leia said they don't happen often, but you have your moments, and she gives him a kiss on the cheek, and that's this moment of peace while they're waiting to get from one place to another. Which helps with that geography. That being said, Abrams takes a lot of moments in Force Awakens, and I really appreciated this to have moments of quiet, which I thought was great.
 
 [00:33:23] Will:  
-It was the kind of up and down. It was a really nice sine wave that that built gradually over the whole movie.
+It was the kind of up and down. It was a really nice sine wave that built gradually over the whole movie.
 
 [00:33:30] Norm:  
 In relation to the geography, I'm really glad he didn't go back to the names of the planets we knew. He didn't do Tatooine, Tatooine, Hoth, Coruscant. Even the Republic planet that gets blown up is not Coruscant.
@@ -1817,7 +1817,7 @@ Do you think Alec Guinness's family got points for that?
 Sure, somebody got a check. At any rate, still think it's shitty.
 
 [00:47:00] Adam:  
-The the one thing I know is that there'll be, the the next film is all going to be, as far as I'm concerned, about Rey and Kylo Ren coming into their full powers,
+The one thing I know is that there'll be, the next film is all going to be, as far as I'm concerned, about Rey and Kylo Ren coming into their full powers,
 
 [00:47:11] Will:  
 and maybe something with Finn.

@@ -236,7 +236,7 @@ So first of all, thank you, Will, for taking the reins of the podcast.
 [unclear: Of course. It was fun. I appreciate it]. I love the feedback. Was all great. Everybody loved everything that we did while you guys were gone. I think we should bring Tom back as a regular member of the cast whenever he's in San Francisco, because you know I feel like YouTube could really use [unclear: that. Yeah. It could use] some more art.
 
 [00:04:55] Adam:  
-Yes, indeed. It was very fun to watch all that happening from the road, and from the road, I I just endured the most energetic road trip I have ever undergone.
+Yes, indeed. It was very fun to watch all that happening from the road, and from the road, I just endured the most energetic road trip I have ever undergone.
 
 [00:05:08] Will:  
 So,
@@ -953,7 +953,7 @@ flat. My dad, my dad grew up in in Texas and said and really spent his whole lif
 Yeah.
 
 [00:22:49] Adam:  
-He said the movie is a wonderful movie starring Robert Duvall and Tess Harper called Tender Mercies, which is one of my family's favorite movies. And he said that movie communicates how beautiful that that giant sky really is.
+He said the movie is a wonderful movie starring Robert Duvall and Tess Harper called Tender Mercies, which is one of my family's favorite movies. And he said that movie communicates how beautiful that giant sky really is.
 
 [00:23:14] Will:  
 The first time I drove across the country was with a friend of mine from college, and we were bringing his car back from Arizona to Tennessee. We had. We're having fun in Phoenix, so we dilly dallied and dilly dallied, leaving, put it off and put it off. Had a crippling hangover, you know the normal stuff, and ended up with 36 hours to get back, which for a 2,400 mile drive or whatever it's 1,800-1,900 mile drive is was aggressive even for 23 year olds.
@@ -1250,7 +1250,7 @@ Fabulous.
 We'll see you guys next week. Thank you all for watching.
 
 [00:31:17] Adam:  
-I I look forward to reading your road trip, your your teenage road trip comments.
+I look forward to reading your road trip, your teenage road trip comments.
 
 [00:31:22] Will:  
 Yeah,

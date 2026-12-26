@@ -983,7 +983,7 @@ I also wanted to call out a few shots he does. He uses it a lot in this film wit
 Orson Welles and Hitchcock were both big fans of the split diopter.
 
 [00:23:31] Norm:  
-Yes, and it's it's a striking effect. It looks even better in in the film.
+Yes, and it's it's a striking effect. It looks even better in the film.
 
 [00:23:36] Adam:  
 It's a gorgeous looking film. I found it impressively hard to take. I was really I was surprised how difficult I found to take it, especially the very bleak ending.

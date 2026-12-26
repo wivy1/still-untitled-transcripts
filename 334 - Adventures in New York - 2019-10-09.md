@@ -236,13 +236,13 @@ no no no no? They would say, " Hey, Adam."
 Okay.
 
 [00:05:14] Adam:  
-And then I I enjoyed a really unique and singular experience on the Onewheel, which was I went to dinner on Thursday night with Molly Jong Fast.
+And then I enjoyed a really unique and singular experience on the Onewheel, which was I went to dinner on Thursday night with Molly Jong Fast.
 
 [00:05:28] Will:  
 Okay.
 
 [00:05:28] Adam:  
-One of my favorite people on Twitter. She's awesome, outspoken, and really super funny. We had a great dinner, and I I rode my Onewheel to dinner, and we were on the Upper East Side, and so to get back to Times Square, I went through Central Park, and this main loop road of Central Park is closed. I think it's closed all the time. It might just be at night. I'm not actually sure.
+One of my favorite people on Twitter. She's awesome, outspoken, and really super funny. We had a great dinner, and I rode my Onewheel to dinner, and we were on the Upper East Side, and so to get back to Times Square, I went through Central Park, and this main loop road of Central Park is closed. I think it's closed all the time. It might just be at night. I'm not actually sure.
 
 [00:05:51] Will:  
 I think it's closed all the time now. Yeah.
@@ -656,7 +656,7 @@ Absolutely, there's there are few greater exercises than copying as a way of edu
 Hmm.
 
 [00:18:30] Adam:  
-She said, " My fidelity at the desk is to write, and when I write out the work of people who admire writing that I love, that's important to me. I actually I do start to understand things about it that I don't get just from reading it, and that's real. and And I think that's it. I I like to joke that it took me five years of making sculptures that were kind of ripoffs of Giger's work in order to get Giger into my system enough to know what I needed and get the rest out of it.
+She said, " My fidelity at the desk is to write, and when I write out the work of people who admire writing that I love, that's important to me. I actually I do start to understand things about it that I don't get just from reading it, and that's real. and And I think that's it. I like to joke that it took me five years of making sculptures that were kind of ripoffs of Giger's work in order to get Giger into my system enough to know what I needed and get the rest out of it.
 
 [00:18:58] Will:  
 Yeah,
@@ -1190,7 +1190,7 @@ I'm a reasonable person.
 casual Hela,
 
 [00:31:50] Adam:  
-Yes, casual Hela, and perfect costume with silicone appliques over over the the cloth costume. But then she had this extra layer of like a a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, " Is this a fabric you bought with this texture on? She said, " No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
+Yes, casual Hela, and perfect costume with silicone appliques over the cloth costume. But then she had this extra layer of like a pill pattern, like a screen pattern on the fabric, and I'm not used to seeing this. And I said, " Is this a fabric you bought with this texture on? She said, " No, she used a Cricut machine to cut out the pattern out of a semi-gloss iron-on applique."
 
 [00:32:20] Will:  
 Wow, and then she lined it up,

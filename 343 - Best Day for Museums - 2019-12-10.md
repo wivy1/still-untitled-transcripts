@@ -53,7 +53,7 @@ and rather than travel on Thanksgiving weekend, which I am literally never going
 That's awesome.
 
 [00:00:29] Will:  
-And we went. I'm I shouldn't I shouldn't tell you guys this, but my sister, because of my sister's job, we had to have Thanksgiving on Tuesday, so we had our Thanksgiving dinner on Tuesday, and then she went back to to you know take care of her barn, and we went to museums on Thanksgiving Day.
+And we went. I'm I shouldn't I shouldn't tell you guys this, but my sister, because of my sister's job, we had to have Thanksgiving on Tuesday, so we had our Thanksgiving dinner on Tuesday, and then she went back to you know take care of her barn, and we went to museums on Thanksgiving Day.
 
 [00:00:45] Adam:  
 Oh, they're open.
@@ -188,7 +188,7 @@ We thanked everybody. Like we, I'm talking to security guards, and they're like,
 Oh, yes.
 
 [00:03:51] Will:  
-But the thing we noticed was in the afternoon, like a lot of people that live in DC. Rather than sit around and watch football on the TV, it seemed like they would come down to the museums because they were they they were not full, but they were more people there in the afternoon.
+But the thing we noticed was in the afternoon, like a lot of people that live in DC. Rather than sit around and watch football on the TV, it seemed like they would come down to the museums because they were not full, but they were more people there in the afternoon.
 
 [00:04:03] Adam:  
 Amazing!
@@ -380,7 +380,7 @@ And they talk about them. And so there's actually there's a great part in Dirty 
 Oh, wow.
 
 [00:08:17] Adam:  
-and they're pissed about it, and it's on camera. So that was actually you never quite get the inside baseball. Wow. So I I was grateful for that. It was they're very enjoyable candy like episodes.
+and they're pissed about it, and it's on camera. So that was actually you never quite get the inside baseball. Wow. So I was grateful for that. It was they're very enjoyable candy like episodes.
 
 [00:08:28] Norm:  
 Yeah, and I think for a lot of the making of stuff we do a lot of coverage of behind the scenes stuff, and a lot of times it's in promotion of the thing that's still out there, or people still have working relationships. And they there is to some degree a sugarcoating.
@@ -404,7 +404,7 @@ Wow, that's an alternate reality.
 Billy Zane was old enough to play Patrick Swayze's character then?
 
 [00:09:08] Adam:  
-In in the in the show, they go. The problem with Billy Zane is that he danced like he learned to dance at his bar mitzvah, and then you cut to a scene of Billy Zane dancing, and it's exactly that.
+In the show, they go. The problem with Billy Zane is that he danced like he learned to dance at his bar mitzvah, and then you cut to a scene of Billy Zane dancing, and it's exactly that.
 
 [00:09:22] Will:  
 Oh, they had the footage.
@@ -581,7 +581,7 @@ yeah it's all there
 amazing
 
 [00:12:14] Norm:  
-I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if if the clues aren't there for people to find out then you will feel cheated when the reveals happen
+I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if if the clues aren't there for people to find out then you will feel cheated when the reveals happen
 
 [00:12:42] Will:  
 that's what makes the reveal cheap
@@ -605,7 +605,7 @@ Oh yeah,
 we like somebody would blow through it all, and you wouldn't be able to look at Twitter until you watched all those episodes.
 
 [00:13:25] Adam:  
-So I am I'm really enjoying this moment in time. I just got this new television. We did we we did a breakdown, and we've talked about it. I've been watching a ton more television, a ton more movies. I watched half of Once Upon a Time in the West last night. It's a fantastic film, unbelievably great.
+So I am I'm really enjoying this moment in time. I just got this new television. We did a breakdown, and we've talked about it. I've been watching a ton more television, a ton more movies. I watched half of Once Upon a Time in the West last night. It's a fantastic film, unbelievably great.
 
 [00:13:39] Will:  
 The first half or the back half.
@@ -821,7 +821,7 @@ Highly recommended. It is.
 Did you and Danica dress up?
 
 [00:19:02] Norm:  
-I was the the time traveling photographer, so in modern day clothing, I was there to document the events. But she did, and it's it's one of those crowded places you'll be. But it's run by the same people who run ren fairs every year for like five weekends. They set up shop and turn this hangar space into essentially Victorian London, complete with shops and docks and
+I was the time traveling photographer, so in modern day clothing, I was there to document the events. But she did, and it's it's one of those crowded places you'll be. But it's run by the same people who run ren fairs every year for like five weekends. They set up shop and turn this hangar space into essentially Victorian London, complete with shops and docks and
 
 [00:19:22] Will:  
 Like storefronts and the whole thing, right?
@@ -1154,10 +1154,10 @@ Wow,
 And so that is unpacked.
 
 [00:26:46] Adam:  
-Fascinating. Oh my god, I can't, I I can't wait. Yeah, I can't wait.
+Fascinating. Oh my god, I can't, I can't wait. Yeah, I can't wait.
 
 [00:26:51] Norm:  
-it it is. I know we love both Mandalorian and and Watchmen, but I I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
+it it is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
 
 [00:27:05] Adam:  
 what Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
@@ -1205,7 +1205,7 @@ I like bottle.
 I don't mind. I'm not decrying bottle episodes. I'm just saying every now and then they show up like a sore thumb in certain shows.
 
 [00:28:26] Will:  
-Yeah. So like Mandalorian, you contrasted this Mandalorian. I've thought about this a lot because I really like Mandalorian, but I don't. It is something that washes off of me in the moment. The episodes. I'm like, I I barely even remember what the episode that I've seen that Adam hasn't seen yet is is about. But I remember watching it, and I remember enjoying it, and I remember thinking it was really pretty. Did you see how they're doing the scenery on that? By the way,
+Yeah. So like Mandalorian, you contrasted this Mandalorian. I've thought about this a lot because I really like Mandalorian, but I don't. It is something that washes off of me in the moment. The episodes. I'm like, I barely even remember what the episode that I've seen that Adam hasn't seen yet is about. But I remember watching it, and I remember enjoying it, and I remember thinking it was really pretty. Did you see how they're doing the scenery on that? By the way,
 
 [00:28:48] Adam:  
 no.

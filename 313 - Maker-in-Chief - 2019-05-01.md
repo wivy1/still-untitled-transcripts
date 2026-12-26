@@ -155,7 +155,7 @@ The tangible.
 actual thing.
 
 [00:01:58] Adam:  
-And then earlier this week, I started the interviews for the book tour. So I I went to Wired and I sat down with some folks from Wired on their podcast and talked about the book and they read it. So I haven't met anyone outside my inner circle who's read the book, and the idea of talking to someone who's read it is amazing.
+And then earlier this week, I started the interviews for the book tour. So I went to Wired and I sat down with some folks from Wired on their podcast and talked about the book and they read it. So I haven't met anyone outside my inner circle who's read the book, and the idea of talking to someone who's read it is amazing.
 
 [00:02:20] Will:  
 You so you started working this what a year and a half ago, two years ago,
@@ -251,7 +251,7 @@ Oh,
 interesting.
 
 [00:05:49] Will:  
-And it's like it's kind of. I've been reading your book with a headlamp at night because we like we live in a Kindle household, so we don't have any lights in the bedroom anymore. And yeah, it's been yeah. I I've enjoyed it. I've enjoyed what I've read from the galley so far. So I think. What where can people find out more?
+And it's like it's kind of. I've been reading your book with a headlamp at night because we like we live in a Kindle household, so we don't have any lights in the bedroom anymore. And yeah, it's been yeah. I've enjoyed it. I've enjoyed what I've read from the galley so far. So I think. What where can people find out more?
 
 [00:06:10] Adam:  
 They can find out more at AdamSavageBook dot com. That's where you can. I think there's some clickthroughs for preorders. There's a list of all the places I'm traveling around the country in the next couple of months and doing readings. Boston. There are still plenty of tickets. I don't know why people in Boston haven't heard that I'm coming there to read, but there are still tickets. Come on out, Boston! Boston.
@@ -812,7 +812,7 @@ Yeah, Andrew Coy was the was my colleague who, when I finished up, he carried on
 Absolutely.
 
 [00:32:08] Steph:  
-to carry on the torch, right? Is to to really continue to broaden broaden access to to the maker movement to make it more inclusive and things of that nature. So I'm really excited about that.
+to carry on the torch, right? Is to really continue to broaden access to the maker movement to make it more inclusive and things of that nature. So I'm really excited about that.
 
 [00:32:20] Will:  
 Very cool. I mean, I guess that's as good a place as any to wrap it up.

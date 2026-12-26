@@ -1106,7 +1106,7 @@ It's light. It's light. It's light, not in terms of narrative or dramatic sense,
 It's also like you know we were saying he doesn't take an easy way out. It's rigorous. I mean, he chooses. He figures out how to grid on top of this reality, and it's he rigorously holds to it.
 
 [00:28:57] Will:  
-Like like so, I was listening to the the Untitled Rothfuss podcast the other day, which just wrapped up. It's a wonderful wonderful show. If you haven't listened to it, they talked about what makes good science fiction, and part of it is that there's a logically consistent internal narrative.
+Like like so, I was listening to the Untitled Rothfuss podcast the other day, which just wrapped up. It's a wonderful wonderful show. If you haven't listened to it, they talked about what makes good science fiction, and part of it is that there's a logically consistent internal narrative.
 
 [00:28:57] Adam:  
 Yeah.
@@ -1292,7 +1292,7 @@ The conceit would be there, but not the exact story. I would love to see it as a
 Yeah,
 
 [00:32:02] Will:  
-like oh, yeah, or I, I mean, I, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I, I think that there is an interesting story about what it's like to live day to day in the future.
+like oh, yeah, or I, I mean, I, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
 
 [00:32:02] Adam:  
 Yeah,

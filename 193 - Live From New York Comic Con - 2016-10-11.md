@@ -89,7 +89,7 @@ And this summer, Adam was the bear from the Revenant at San Diego Comic Con.
 I remember that.
 
 [00:02:44] Adam:  
-And that that was not an easy cut. That wouldn't have been an easy costume to ship. We had to drive it to LA at an expense to get it to New York City in a box that would have to be four feet on the side and six feet tall.
+And that was not an easy cut. That wouldn't have been an easy costume to ship. We had to drive it to LA at an expense to get it to New York City in a box that would have to be four feet on the side and six feet tall.
 
 [00:02:55] Norm:  
 No. But in your build of the bear costume, you had done many revisions, and you had gotten to a point where it was you could teach people how to make it. It wouldn't be difficult. And we talked about that in the last video. And someone posted in our comments. Oh, I wonder if you could use this - the same technique that you would use to build a bear costume - to build a Totoro.
@@ -362,7 +362,7 @@ Yeah, yeah,
 loved it. I feel like that book ties into this environment very well.
 
 [00:09:46] John Scalzi:  
-Yes, it does. Well, I mean, because you know, it it does a couple things. It is the book is explicitly about you know the science fiction culture and how it permeates in ways that you don't expect.
+Yes, it does. Well, I mean, because you know, it does a couple things. It is the book is explicitly about you know the science fiction culture and how it permeates in ways that you don't expect.
 
 [00:09:46] Adam:  
 You really don't expect.
@@ -425,7 +425,7 @@ Right. Exactly.
 Have you seen any costumes here this weekend that have blown you away so far?
 
 [00:12:33] John Scalzi:  
-I have seen. Well, I saw a big. I saw a Big Hero Six costume, which I I just loved. Baymax. Yeah, Baymax, and it was just super large. And there's two things that hit me. Was one authenticity just looked perfect. Second of all, that person walking around here, somebody's got to be holding their hand.
+I have seen. Well, I saw a big. I saw a Big Hero Six costume, which I just loved. Baymax. Yeah, Baymax, and it was just super large. And there's two things that hit me. Was one authenticity just looked perfect. Second of all, that person walking around here, somebody's got to be holding their hand.
 
 [00:12:33] Adam:  
 Right.
@@ -761,7 +761,7 @@ I think that's a great place to wrap this podcast up. It's still a crazy, amazin
 Thank you.
 
 [00:22:24] Adam:  
-And we're going to have to get you back on. We we were going to have you on the podcast in in San Francisco a few months ago, but we couldn't make the schedule.
+And we're going to have to get you back on. We were going to have you on the podcast in San Francisco a few months ago, but we couldn't make the schedule.
 
 [00:22:24] Norm:  
 Right, right, right.

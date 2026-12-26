@@ -512,7 +512,7 @@ Well, and if you'd like to really experience it, there's a beautiful film that T
 You weren't pressing random buttons. You were pressing the buttons that you had to press at that moment, and it was life or death.
 
 [00:20:54] Adam:  
-And the same thing is happening here. And that that that leap from the pretend to the work being actually real, and thus the enthusiasm is is a very it's a much narrower gap than you think it is.
+And the same thing is happening here. And that leap from the pretend to the work being actually real, and thus the enthusiasm is a very it's a much narrower gap than you think it is.
 
 [00:21:05] Norm:  
 And both from the performance, from the astronauts who are on the mission to the people watching it mirrors everything that you would feel. What the astronauts would feel, or us watching NASA missions would feel.

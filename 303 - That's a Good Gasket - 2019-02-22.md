@@ -1091,7 +1091,7 @@ I blame Jad from Radio Lab because I I feel like the he's the one that invented 
 It's driving me crazy.
 
 [00:34:47] Will:  
-The the one that makes me I thought you were going to go a different direction. Is the thing that makes me crazy about everybody using the same three royalty free music libraries is that you'll be watching Top Chef and then there's a song I can't remember. There used to be a song that Joey used all the time in our videos that is literally the song that they played on Top Chef, like when the people are leaving their stations to go to the the stock room and grab stuff.
+The the one that makes me I thought you were going to go a different direction. Is the thing that makes me crazy about everybody using the same three royalty free music libraries is that you'll be watching Top Chef and then there's a song I can't remember. There used to be a song that Joey used all the time in our videos that is literally the song that they played on Top Chef, like when the people are leaving their stations to go to the stock room and grab stuff.
 
 [00:35:09] Adam:  
 Yeah,

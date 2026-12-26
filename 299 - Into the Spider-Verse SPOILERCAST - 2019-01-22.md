@@ -761,7 +761,7 @@ Okay. I mean, it was
 Call in.
 
 [00:13:46] Will:  
-Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and and she looked over. My my six year old was like, " This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
+Yeah. Don't worry. They'll let us know in the comments. I was really blown away, and and she looked over. My my six year old was like, " This movie looks really cool, Dad." And she was sitting on the edge of the seat, clapping. People were cheering when like different Spider Mans would appear. When Spider Gwen popped up for the first time, like the audience blew up. I was really really surprised. Like it's not a San Francisco movie audiences. I don't know if you've seen a lot of movies here, Ben.
 
 [00:13:46] Ben:  
 I haven't.
@@ -1454,7 +1454,7 @@ So much fun and such
 That’s so good.
 
 [00:34:24] Ben:  
-I think it was Jeff Parker, and I'm bad at at citing sources, but I think it was he tweeted a thing about when he writes Spider Man, and has he written Spider Man? I don't know. But the idea that if there's a crowd scene and Spider Man's in it and he's standing on the ground, do it again and have him in an angle. Like that's the perk of this character visually that that he should never just be like as Spider Man standing on the ground with everybody else.
+I think it was Jeff Parker, and I'm bad at citing sources, but I think it was he tweeted a thing about when he writes Spider Man, and has he written Spider Man? I don't know. But the idea that if there's a crowd scene and Spider Man's in it and he's standing on the ground, do it again and have him in an angle. Like that's the perk of this character visually that that he should never just be like as Spider Man standing on the ground with everybody else.
 
 [00:34:52] Norm:  
 That's why Spider Man in Central Park doesn't work. Right, you need the skyscrapers. You need

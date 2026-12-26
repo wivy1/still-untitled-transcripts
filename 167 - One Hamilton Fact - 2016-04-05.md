@@ -794,7 +794,7 @@ It's amazing.
 Those songs, I don't think, adequately prepare you.
 
 [00:21:14] Adam:  
-No. So the thing is, is that after the show, Julia is is now listening to Hamilton every day. Yeah. She's now in stage two Hamilton obsession, which is she's waking up every morning with a different song in her head.
+No. So the thing is, is that after the show, Julia is now listening to Hamilton every day. Yeah. She's now in stage two Hamilton obsession, which is she's waking up every morning with a different song in her head.
 
 [00:21:14] Unknown speaker:  
 Oh.
@@ -842,7 +842,7 @@ his Mozart giggle. The thing is, is that actor is so amazing on stage. Listening
 so what is it like? What if you had to pick one thing? What is it that that triggered the obsession on this? Is that it's? It feels like for me, Hamilton feels very, very deliberate, and I mean that in the best possible way, as in everything is to a purpose, and it feels.
 
 [00:24:01] Norm:  
-It's a story of of a man's life. I think that is deeply rooted in in the origins of our country.
+It's a story of a man's life. I think that is deeply rooted in in the origins of our country.
 
 [00:24:09] Adam:  
 Yeah, it takes. This is what it does. Is and Lin said that every time he. Every he tried to write everything political about the time through the personal. So the meeting where Ham where Hamilton decides to move the nation's capital from New York to the Potomac is a key moment in the book. But Lin couldn't figure out how it went into the musical until he showed it through Burr's eyes in the song " The Room Where It Happened." That's how he made the political personal, and he takes this unbelievable story of America's founding with a bunch. I mean, the founding fathers are each one of them is genius in their own right, and the hagiography of the founding fathers is not hyperbolic. It's they're really an amazing dynamic group of individuals, and Hamilton's import is so central. And the musical makes, while I recognize that there are historical inaccuracies and they moved some of the pieces of his life around for dramatic license, he makes. The politics of that time so personal and helps you understand how movements like that can grow out of individuals' nature. It's so inspiring, and then the fact that the entire cast is is people of color. It's such a beautiful show to watch. The dancers, the background dancers, are male and female, and take male and female roles indiscriminately.

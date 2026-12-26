@@ -185,7 +185,7 @@ Yeah.
 So that was six years ago.
 
 [00:04:49] Adam:  
-So I, I've got a lot to talk about. I've got a lot to tell you about things that I've been going on.
+So I've got a lot to talk about. I've got a lot to tell you about things that I've been going on.
 
 [00:04:53] Norm:  
 I want to hear it all. Let's start with. That's a segue led into.

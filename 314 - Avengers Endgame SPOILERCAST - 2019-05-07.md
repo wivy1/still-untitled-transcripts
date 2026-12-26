@@ -632,7 +632,7 @@ Family, yeah,
 that's right.
 
 [00:16:02] Adam:  
-I I also realized I. I always appreciate in sequels where the filmmakers take care to to reset your expectations at the beginning of the film, right? Like that is a it's a hard thing to do. You're often you're picking up where someone else left off,
+I I also realized I. I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like that is a it's a hard thing to do. You're often you're picking up where someone else left off,
 
 [00:16:20] Will:  
 especially when it picks up five. You know the moment of the end of the climax of the last.
@@ -1319,7 +1319,7 @@ they need a team. You got a team figured out, right? You get a great comedy mome
 You also get this line. Wait a minute. So you are telling me Back to Future? Back to the Future was just bullshit.
 
 [00:31:29] Will:  
-so, so the the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
+so, so the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
 
 [00:31:40] Adam:  
 Okay, so yeah, go ahead.
@@ -1619,7 +1619,7 @@ The pairing, it's very good. Pair the right people together.
 Yeah. Tilda Swinton. I mean, just being where he's like, " No, I'm going to take it." She's all like, " Let me explain what power looks like."
 
 [00:38:23] Norm:  
-Push you to the astral plane, and and then she does the Doc Brown chalkboard explanation of the the timeline.
+Push you to the astral plane, and and then she does the Doc Brown chalkboard explanation of the timeline.
 
 [00:38:26] Adam:  
 Yes.

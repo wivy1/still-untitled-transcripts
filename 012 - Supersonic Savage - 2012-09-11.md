@@ -449,7 +449,7 @@ No, it was a good hour for each flight, like 45, 50 minutes per flight.
 So were they the kind of thing that went really, really fast, and you were like, "Oh, I can't believe we're done already," or was it just so physically exhausting and mentally exhausting that it seemed like a really, really long time?
 
 [00:17:14] Adam:  
-So I think I did two flights on the first day and one flight on the second day, or was it the other way around? No, it was one flight on the first day and two flights on the second day, and it it's not like it goes incredibly fast. It's really beautiful, and the time does fly. I really was by the end of the second flight on the second day. I was really done and happy to get back,
+So I think I did two flights on the first day and one flight on the second day, or was it the other way around? No, it was one flight on the first day and two flights on the second day, and it's not like it goes incredibly fast. It's really beautiful, and the time does fly. I really was by the end of the second flight on the second day. I was really done and happy to get back,
 
 [00:17:39] Will:  
 Wrung out.

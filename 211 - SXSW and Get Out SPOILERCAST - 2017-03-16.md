@@ -215,7 +215,7 @@ That's like bananas.
 I did a search by album, and I was mystified by how to listen because it was all out of order. Why? I'm not exactly sure. Right. It doesn't even matter that there's probably a simple solution to this. It was not available or apparent to me with stabbing around for a few minutes, which again, but sorry, I digress. I digress into complaining. The AirPods. Are man, they really are worth the hype. They incredible sound, super wonderful user interface. In terms of like, they just work, and their little charging house that you put them back into, which charges them multiple times, is amazing.
 
 [00:13:16] Will:  
-So I, I was talking to a friend a few weeks ago who showed me his AirPods. He was like, " Look, I am going to show you the best thing about them," and then flipped the lid open and closed a few times.
+So I was talking to a friend a few weeks ago who showed me his AirPods. He was like, " Look, I am going to show you the best thing about them," and then flipped the lid open and closed a few times.
 
 [00:13:24] Adam:  
 Yeah.
@@ -398,10 +398,10 @@ Amazing, and it's totally deserved. And the thing that I found most surprising a
 much much scarier than I. So like I went into it. Yeah, I expected.
 
 [00:21:55] Adam:  
-So I I I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just. Don't pay attention to anything about and go see it. Turn off the podcast now.
+So I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just. Don't pay attention to anything about and go see it. Turn off the podcast now.
 
 [00:22:06] Will:  
-Yeah, I think that's. I think that's. If you have, it's it's definitely worth your your you know $20, whatever it costs to go to the movies now. And I would encourage you to turn off the podcast now and come back later.
+Yeah, I think that's. I think that's. If you have, it's definitely worth your your you know $20, whatever it costs to go to the movies now. And I would encourage you to turn off the podcast now and come back later.
 
 [00:22:17] Adam:  
 In fact, I'll even say, you know what, we should put in the paragraph that announces this podcast up on Tested. We should tell you that you can you listen to the podcast for the first like 18 or 19 minutes. I don't know exactly what the
@@ -866,7 +866,7 @@ No, it's totally true.
 Now I'm excited to hear the internet tell us what we got wrong. So
 
 [00:50:30] Adam:  
-yeah, I'm sure we got some things wrong. But I, I think that's. I think we've overstayed our welcome. I think that's a great place to end. Thanks for making the time today, Will.
+yeah, I'm sure we got some things wrong. But I think that's. I think we've overstayed our welcome. I think that's a great place to end. Thanks for making the time today, Will.
 
 [00:50:41] Will:  
 Of course,

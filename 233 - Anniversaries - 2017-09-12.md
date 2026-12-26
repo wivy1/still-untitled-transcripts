@@ -89,7 +89,7 @@ Except not having to worry about video and some of them you could do remotely.
 I did. I did about about half of them remotely, which wasn't as awesome as doing them direct.
 
 [00:01:44] Will:  
-Yeah, I I find like having done a lot of podcasts in the last year year and a half, guest spots and stuff. I really like going into a room where you can look people in the eye. There's something you can't.
+Yeah, I find like having done a lot of podcasts in the last year year and a half, guest spots and stuff. I really like going into a room where you can look people in the eye. There's something you can't.
 
 [00:01:44] Adam:  
 Makes a huge difference.

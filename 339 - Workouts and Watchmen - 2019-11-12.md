@@ -233,7 +233,7 @@ Yeah, have you tried turning off the auto aim and stuff?
 I have not yet. I've literally only just gotten through most of the levels on normal because going from easy to normal was surprisingly difficult.
 
 [00:04:34] Will:  
-I I can get through the very first one I think on hard, but I maybe just get almost to the end and then die. And and the thing that's interesting is
+I can get through the very first one I think on hard, but I maybe just get almost to the end and then die. And the thing that's interesting is
 
 [00:04:41] Adam:  
 I died with four seconds left on one of the levels.
@@ -269,7 +269,7 @@ And they did it in a really interesting way, which is they gave you points for a
 Correct. Yeah.
 
 [00:05:43] Adam:  
-Like you get the bricks, you can make it through all the the whole level of Beat Saber, and it might not be pretty, but it'll be done. And the the opening.
+Like you get the bricks, you can make it through all the the whole level of Beat Saber, and it might not be pretty, but it'll be done. And the opening.
 
 [00:05:50] Norm:  
 Awesome,

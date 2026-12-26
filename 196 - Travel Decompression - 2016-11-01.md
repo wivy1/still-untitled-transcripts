@@ -665,7 +665,7 @@ Yeah.
 Sometimes the wired connection is more reliable.
 
 [00:22:12] Adam:  
-Oh, to be clear, to be sure. But for right now, this this will work. I, I, you saw I, I fixed up the boot. So this is sometimes one of the things I do to relax. Is I'll take something that's already built and I'll just make it better and more refined and easier to work with.
+Oh, to be clear, to be sure. But for right now, this will work. I, you saw I fixed up the boot. So this is sometimes one of the things I do to relax. Is I'll take something that's already built and I'll just make it better and more refined and easier to work with.
 
 [00:22:30] Joey Fameli:  
 You should keep a little, just a little, some kind of hammer or knife. If that Wi-Fi connection fails, you could just in case of emergency, so you can see.

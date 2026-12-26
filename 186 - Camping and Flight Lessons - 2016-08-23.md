@@ -698,7 +698,7 @@ It's totally a different experience it's really hard to equate I think flying si
 Are you allergic to me?
 
 [00:17:58] Adam:  
-I'm not I I was playing around I was working in the shop here before you guys arrived and I stirred up a bunch of dust
+I'm not I was playing around I was working in the shop here before you guys arrived and I stirred up a bunch of dust
 
 [00:18:05] Rebecca:  
 I will say this I I was really into flight simulators as a kid and then for Christmas one- one year my parents gave my Brother, flight lessons, and he didn't want them. Oh, sorry. Oh, yeah. So, like six months later, I was like, " Are you going to use that?" He's like, " Eh." I was like, " Yoink!" So,

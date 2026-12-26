@@ -77,7 +77,7 @@ The video itself, the build was gorgeous, and I want one. But the video itself a
 Yeah, thank you. Well,
 
 [00:01:43] Simone:  
-I just to me, it's like I I watch Laura's videos when I feel that everything is wrong in the world, and I just want to feel like everything is the way it should be.
+I just to me, it's like I watch Laura's videos when I feel that everything is wrong in the world, and I just want to feel like everything is the way it should be.
 
 [00:01:52] Adam:  
 Well, it's why we make right
@@ -302,7 +302,7 @@ Yep,
 but that can go longer and that can go shorter. Do you find, Laura, that there's a specific amount of time that you try and hit, or is it different every time?
 
 [00:15:12] Laura Kampf:  
-It's usually between five and seven minutes because I try to make videos that I would consume myself, like that that would teach me personally. That's why I don't talk because I I don't listen.
+It's usually between five and seven minutes because I try to make videos that I would consume myself, like that that would teach me personally. That's why I don't talk because I don't listen.
 
 [00:15:22] Adam:  
 Yeah, yeah, yeah.
@@ -410,7 +410,7 @@ right?
 And that's why I can't read that stuff because to me, I don't need to have. I need to not have that dialogue with some random randos in my head. If I'm going to be honest about the output, I want to not have it be sullied by that. I read all the tested comments because our tested community is really, even when we disagree, incredibly well spoken and civil, and that's really important.
 
 [00:19:48] Simone:  
-I think that's. Too like to to me like I what what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
+I think that's. Too like to me like I what what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
 
 [00:19:48] Laura Kampf:  
 yeah

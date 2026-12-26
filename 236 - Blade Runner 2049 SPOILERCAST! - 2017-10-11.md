@@ -59,7 +59,7 @@ Reed Pop is the organizer, and front of house, back of house. It's a different f
 doesn't engulf the city because New York is much bigger, and so if we're on the way on the west side, there's nothing over there.
 
 [00:01:09] Norm:  
-It's subwayable. People travel from all over the five boroughs and and pop out, and then at night they they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
+It's subwayable. People travel from all over the five boroughs and pop out, and then at night they they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
 
 [00:01:19] Adam:  
 The diversity of the New York City Comic Con blows everything I've I've attended away. I mean,
@@ -1610,7 +1610,7 @@ In the screening, I got to see the very first one. I actually got to spend some 
 Yeah.
 
 [00:46:16] Adam:  
-And he also said that he's never [unclear: wielded / wheeled] his DP into a movie as deeply as he and and Deakins collaborated on this film. He said they spent weeks in in a room in Montreal storyboarding every frame of this movie,
+And he also said that he's never [unclear: wielded / wheeled] his DP into a movie as deeply as he and Deakins collaborated on this film. He said they spent weeks in a room in Montreal storyboarding every frame of this movie,
 
 [00:47:07] Will:  
 and you can feel yeah
@@ -1628,7 +1628,7 @@ as well. I loved that Vegas looked this. The set design looked a lot like the pl
 right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
 
 [00:48:31] Will:  
-Well, so I saw a screening that Jared Leto was interviewed after, and he said that a shocking amount of the stuff that they worked on was was actual practical sets. So I, I nobody asked him, I didn't get to talk to him afterwards, but I, I think he meant since he was mostly in that office set. Yeah,
+Well, so I saw a screening that Jared Leto was interviewed after, and he said that a shocking amount of the stuff that they worked on was actual practical sets. So I, I nobody asked him, I didn't get to talk to him afterwards, but I think he meant since he was mostly in that office set. Yeah,
 
 [00:48:47] Adam:  
 no, that was real.
@@ -2153,7 +2153,7 @@ Now.
 asking the questions.
 
 [01:03:30] Adam:  
-So in the in the making of of Blade Runner 2049, the book, they go into some detail about this baseline test, which I found one of the more chilling and intense scenes in the film.
+So in the in the making of Blade Runner 2049, the book, they go into some detail about this baseline test, which I found one of the more chilling and intense scenes in the film.
 
 [01:03:39] Will:  
 I mean, the only time you see it is you see it, what?
@@ -2300,7 +2300,7 @@ Okay. Because it helped them hide her.
 I do have to say it's another Ridley Scott. Produced movie about Jesus of Aliens or Jesus of Replicants or Jesus of AI or yeah so here we go look robot Jesus
 
 [01:09:03] Adam:  
-I think we should finish by I I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had they were on track they were tracking at 47 million and the film made 31 million domestic
+I think we should finish by I want to talk about my extreme disappointment at its difficult opening weekend that Blade Runner had they were on track they were tracking at 47 million and the film made 31 million domestic
 
 [01:09:16] Will:  
 so people not show up on Sunday
@@ -2438,7 +2438,7 @@ Yeah.
 Yeah, the biggest movie.
 
 [01:11:12] Will:  
-Yeah. So, so if you want more of this movie after you've seen this movie and you haven't seen Arrival or Sicario or I can't remember this. I always mess it up. It's either Prisoners or The
+Yeah. So if you want more of this movie after you've seen this movie and you haven't seen Arrival or Sicario or I can't remember this. I always mess it up. It's either Prisoners or The
 
 [01:11:21] Norm:  
 Prisoners. Prisoners.

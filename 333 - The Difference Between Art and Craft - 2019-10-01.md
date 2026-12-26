@@ -383,7 +383,7 @@ It's funny because it's it started to go the other way now too. Like when you go
 Yeah.
 
 [00:16:53] Will:  
-is off the charts, like unbelievable, and and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
+is off the charts, like unbelievable, and and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
 
 [00:17:06] Adam:  
 There is some old Matthew Broderick film. I can't remember which one it is, but it's really bad. Godzilla, in which the sword, it’s not even one of them.

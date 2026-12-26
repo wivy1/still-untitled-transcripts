@@ -686,7 +686,7 @@ I think the film shows no
 Yeah,
 
 [00:17:14] Adam:  
-in a hotel, it was somewhere, and I I only got up to the moment at which he decided to wake her up, and I was like, I can't watch anymore.
+in a hotel, it was somewhere, and I only got up to the moment at which he decided to wake her up, and I was like, I can't watch anymore.
 
 [00:17:14] Norm:  
 Well,
@@ -1046,7 +1046,7 @@ the other solution that I have and this is what I'm most happy with
 we gotta move on from this
 
 [00:26:51] Norm:  
-I know this is my last thing and I I I think it's the best possible solution is the end of the film she's given a choice to go back to sleep
+I know this is my last thing and I think it's the best possible solution is the end of the film she's given a choice to go back to sleep
 
 [00:26:59] Adam:  
 yeah
@@ -1121,7 +1121,7 @@ okay.
 I think we have spent as much time as we ought to on passengers.
 
 [00:27:55] Will:  
-Like I, I, I just I was so bummed out watching the movie because the script was so interesting and challenging. Like it was hard, and it's a it's so gorgeous. The ship is so gorgeous.
+Like I just I was so bummed out watching the movie because the script was so interesting and challenging. Like it was hard, and it's a it's so gorgeous. The ship is so gorgeous.
 
 [00:28:06] Norm:  
 Really, spacesuits

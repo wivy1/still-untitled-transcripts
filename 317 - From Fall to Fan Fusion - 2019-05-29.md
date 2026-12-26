@@ -1352,7 +1352,7 @@ So please check that out. It is the scratch building and kit bashing of a spaces
 There's already someone on Twitter who's done like a high end CG version of it. Super sweet.
 
 [00:35:49] Norm:  
-Yeah, and and same with you. Did a video a week and a half ago about Nilo's art with Brandon from Prop Store, and one of the the artists or one of the pieces that you liked, someone turned that into a model as well.
+Yeah, and and same with you. Did a video a week and a half ago about Nilo's art with Brandon from Prop Store, and one of the artists or one of the pieces that you liked, someone turned that into a model as well.
 
 [00:36:00] Adam:  
 I saw that, and they 3D printed it already.

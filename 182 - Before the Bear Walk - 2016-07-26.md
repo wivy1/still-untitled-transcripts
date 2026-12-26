@@ -425,7 +425,7 @@ That's you know that's why I love the storytellers, man. Yeah. Imbuing everythin
 And then the prop makers have to actually add that story because there's there's no film for any of that beforehand. So in their making of the prop, they actually they hear the story from the creative, and even though it'll never be explained. they actually have to put it in the prop.
 
 [00:16:54] Adam:  
-Now we should also talk because some folks who are listening to the podcast have not been following our our social feeds and and tested. We started out Comic Con Wednesday night. I went to the world premiere of Star Trek Beyond, a incredible world premiere because it's the first time there's ever been an outdoor IMAX performance with a full Philharmonic for world premiere of a film. It was incredible. Michael Giacchino's incredible score was played by the San Diego Philharmonic outdoors here on San Diego Harbor.
+Now we should also talk because some folks who are listening to the podcast have not been following our social feeds and tested. We started out Comic Con Wednesday night. I went to the world premiere of Star Trek Beyond, a incredible world premiere because it's the first time there's ever been an outdoor IMAX performance with a full Philharmonic for world premiere of a film. It was incredible. Michael Giacchino's incredible score was played by the San Diego Philharmonic outdoors here on San Diego Harbor.
 
 [00:17:26] Norm:  
 So the movie had no they had a cut of the movie without the score.
@@ -677,7 +677,7 @@ You should have held a bell out in front of him.
 You can ring the bell at any time. No, I can't. You can ring out.
 
 [00:25:12] Simone:  
-But but we were so we were riding down the harbor and and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car their car and I was like stop turn around and I don't like I very rarely get starstruck and for one like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo
+But we were so we were riding down the harbor and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car their car and I was like stop turn around and I don't like I very rarely get starstruck and for one like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo
 
 [00:25:49] Adam:  
 well you did you got a photo

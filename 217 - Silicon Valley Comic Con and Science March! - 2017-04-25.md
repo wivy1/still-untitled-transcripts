@@ -266,7 +266,7 @@ I think you're underselling the sense of scale. Like I was walking around as a c
 With the bowcaster. This is true. And I would be remiss if I didn't say that three PO was also complaining the entire time. And again, the three PO voice was also recorded by Gordon, who does a fantastic three PO impression. I included a Star Trek reference, where three PO says about every three minutes he says, " I'm a protocol droid, not a backpack."
 
 [00:17:10] Norm:  
-He McCoys it, yeah. And Gordon's fantastic as a three PO performer himself. We actually did an interview and a video with him once he puts on that that costume, which is not easy.
+He McCoys it, yeah. And Gordon's fantastic as a three PO performer himself. We actually did an interview and a video with him once he puts on that costume, which is not easy.
 
 [00:17:10] Adam:  
 Yeah,

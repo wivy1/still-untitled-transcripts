@@ -35,7 +35,7 @@ Hi, everybody.
 We're recording from the Tested offices.
 
 [00:01:03] Adam:  
-We are recording from the Tested offices. The fact was was that it was logistically just a little boring this afternoon for us to tromp over and set up in my shop. And Mel and Jen are over there furiously working and doing some research. So it was pointed out that everything's set up here, so we thought, let's just do it here.
+We are recording from the Tested offices. The fact was that it was logistically just a little boring this afternoon for us to tromp over and set up in my shop. And Mel and Jen are over there furiously working and doing some research. So it was pointed out that everything's set up here, so we thought, let's just do it here.
 
 [00:01:22] Will:  
 Well, also,
@@ -254,7 +254,7 @@ And are they talking about why they made the moves that they made?
 Precisely, not only talking about why they make the moves that they make, but oh, while it would seem to you natural for so and so to take the queen to take the bishop in this case, only five moves of prognostication show that that's the wrong move, and here's how this will go. And then they'll rewind and say, and this is the other thing that he could have done, but this is also why he didn't do that. And then this is why this is considered the best move. That anyone's ever made in chess,
 
 [00:06:06] Will:  
-it's fascinating because I I played chess every weekend with my grandmother as a kid growing up. Like, we played Sunday mornings until we both got tired of playing, and I never got to a point that I was able to see more than like a move or two ahead.
+it's fascinating because I played chess every weekend with my grandmother as a kid growing up. Like, we played Sunday mornings until we both got tired of playing, and I never got to a point that I was able to see more than like a move or two ahead.
 
 [00:06:18] Unknown speaker:  
 Right, right.
@@ -269,7 +269,7 @@ So the thing that hooked me on this YouTube channel, the chess website, is this 
 because he sees the return in five.
 
 [00:07:03] Adam:  
-Because what he sees is. The opponent's queen is is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move
+Because what he sees is. The opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move
 
 [00:07:24] Unknown speaker:  
 Oh, that's really cool.
@@ -437,7 +437,7 @@ Neither have I.
 We did five.
 
 [00:13:40] Adam:  
-Have Have you guys ever played Set?
+Have you guys ever played Set?
 
 [00:13:43] Norm:  
 No.
@@ -614,7 +614,7 @@ Well, and this is like everyone who does do couples therapy often uses the same 
 But it's also permission. Permission.
 
 [00:18:14] Adam:  
-But and look, when we're in relationships, we're all in long-term relationships. You you build these dynamics in those relationships, and even being able to see a dynamic and name it doesn't necessarily help you surmount or surpass it. And being going into a room in which somebody is there to provide a new way of looking at things, a safer way to talk about things, ways in which both both members of that couple will feel safe. Really important and wonderful introspection can happen in that room, in in my experience, and this show shows that really well.
+But and look, when we're in relationships, we're all in long-term relationships. You build these dynamics in those relationships, and even being able to see a dynamic and name it doesn't necessarily help you surmount or surpass it. And being going into a room in which somebody is there to provide a new way of looking at things, a safer way to talk about things, ways in which both both members of that couple will feel safe. Really important and wonderful introspection can happen in that room, in my experience, and this show shows that really well.
 
 [00:18:50] Norm:  
 I wonder if they cut like if they were selected and what they showed.
@@ -902,7 +902,7 @@ So the premise is there is a superhero team. It's all set in America, New York, 
 and you also have a building they live in, which is like Stark Tower, exactly, middle of New York.
 
 [00:26:37] Norm:  
-And and then, but the premise is the the boys. The name of the show is a reference to a covert team, in this case run by Billy Butcher, played by Karl Urban, that in the comic book was commissioned by the CIA to take the superheroes down a notch to. Put them in their place because they've been running reckless. And in the TV show, it's adapted where they have more of a vendetta with the superhero team. So they are working underground to try to break the system and show the world that these superheroes aren't as perfect because they're not.
+And then, but the premise is the the boys. The name of the show is a reference to a covert team, in this case run by Billy Butcher, played by Karl Urban, that in the comic book was commissioned by the CIA to take the superheroes down a notch to. Put them in their place because they've been running reckless. And in the TV show, it's adapted where they have more of a vendetta with the superhero team. So they are working underground to try to break the system and show the world that these superheroes aren't as perfect because they're not.
 
 [00:27:07] Will:  
 It's like Lex Luthor's ultimate plan in every Superman ever, basically.
@@ -1526,7 +1526,7 @@ It is so beautiful to read Dark Knight in a larger format. It is really, really 
 Well, it's actually, I mean, the thing is, you see the actual paint rather than the print, yeah,
 
 [00:42:28] Adam:  
-and and Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
+and and Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
 
 [00:42:39] Unknown speaker:  
 Okay,

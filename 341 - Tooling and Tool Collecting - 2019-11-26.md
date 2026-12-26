@@ -65,7 +65,7 @@ Yeah, no, it was great to go that transition between like, what are we going to 
 I it was something I got to experience on MythBusters a whole bunch, and I'm I would guess you in your career have also experienced is the that switch over from distrust to trust from a fellow engineer.
 
 [00:01:41] Zach:  
-It's it's yeah, you have to prove your competence. I mean, every time you walk in a room, there's a little bit of just moments of like, oh, okay, this person knows what they're doing, and we all do it. Yeah, just we we listen to the way people answer questions and talk and whatever. Yeah, no, absolutely.
+It's it's yeah, you have to prove your competence. I mean, every time you walk in a room, there's a little bit of just moments of like, oh, okay, this person knows what they're doing, and we all do it. Yeah, just we listen to the way people answer questions and talk and whatever. Yeah, no, absolutely.
 
 [00:01:53] Adam:  
 Well, we are you are here because we're talking about some exciting future tested projects.
@@ -110,7 +110,7 @@ It becomes real.
 And I mean, there's this one curved hallway which I couldn't post a picture of, but that like you could stand in the middle and can't see either end.
 
 [00:03:33] Norm:  
-Well, that was one of the cool things when we were in Sydney to cover Alien Covenant, and they had you know the the ship, the the Covenant there. They had one hallway, and they said they repurposed that hallway for like four different parts of the ship, and they do that a lot, just like lighting it differently, shooting it down behind this door, that door.
+Well, that was one of the cool things when we were in Sydney to cover Alien Covenant, and they had you know the ship, the the Covenant there. They had one hallway, and they said they repurposed that hallway for like four different parts of the ship, and they do that a lot, just like lighting it differently, shooting it down behind this door, that door.
 
 [00:03:52] Zach:  
 Put some extra smoke in, and it's a whole new place.
@@ -356,7 +356,7 @@ A little bit, yeah, yeah. They, I get weird, weird requests. Well, like laser ta
 It's a quartermaster for hire.
 
 [00:12:37] Zach:  
-Yeah, kind of. I do. I do. I do electronics and mechanical stuff, and I think the thing that's kind of unique about my shop is I can combine the two really quickly. And so, you know, if people want a works like or looks like prototype or a one off build, so I do just like people want a weird object. Much like what you do on a one day build. Yeah. If somebody else wants that but doesn't have the skills or a big shop to do it, I've got that, and I've got the, I I have an excuse to buy big tools. You know, the CNC routers and you know machine tools and stuff, and lasers and stuff. So I really love that. That's like that's what makes me happy. So
+Yeah, kind of. I do. I do. I do electronics and mechanical stuff, and I think the thing that's kind of unique about my shop is I can combine the two really quickly. And so, you know, if people want a works like or looks like prototype or a one off build, so I do just like people want a weird object. Much like what you do on a one day build. Yeah. If somebody else wants that but doesn't have the skills or a big shop to do it, I've got that, and I've got the, I have an excuse to buy big tools. You know, the CNC routers and you know machine tools and stuff, and lasers and stuff. So I really love that. That's like that's what makes me happy. So
 
 [00:13:07] Adam:  
 it's lovely to have a Swiss Army knife at your disposal.
@@ -392,7 +392,7 @@ And that's a nice thing about some of these things. It's like it's an incrementa
 Right.
 
 [00:14:26] Zach:  
-And then you kind of just go, " Oh, well, if I do that, then if I do tabs, and you you really think about things differently and how to put them together."
+And then you kind of just go, " Oh, well, if I do that, then if I do tabs, and you really think about things differently and how to put them together."
 
 [00:14:32] Adam:  
 There is a funny thing that you get to learn with the laser cutter, which is that the thickness of plexiglass is totally arbitrary.
@@ -1157,7 +1157,7 @@ I have I did this for Ryan Kiser, our production manager, before he went and saw
 Well, and the depth yeah, there is so much to every single song, and it's like, yeah, once you kind of get, oh, there is a lot going on, I actually need to listen to it at that level as opposed to, oh, this is a catchy tune,
 
 [00:36:53] Adam:  
-right? And that Angelica Eliza thing is one of those ones that is actually maybe the least historically accurate in terms of the timelines. Of of Hamilton's life, but the most important for understanding the arc of the character and his life.
+right? And that Angelica Eliza thing is one of those ones that is actually maybe the least historically accurate in terms of the timelines. Of Hamilton's life, but the most important for understanding the arc of the character and his life.
 
 [00:37:06] Zach:  
 Yeah, yeah.

@@ -113,7 +113,7 @@ Mm-hmm.
 Comprised to me some of the most important writing of my whole life. And I've read all of his books probably five or six times each.
 
 [00:03:14] Will:  
-And and you said you you literally have a cycle where you start every five years and kind of work your way through.
+And you said you literally have a cycle where you start every five years and kind of work your way through.
 
 [00:03:18] Adam:  
 Yeah, well, on average. So I just finished the little. I just read the Little Sister this weekend.
@@ -230,7 +230,7 @@ You know what I've been thinking about doing recently? I've been thinking about 
 Yeah.
 
 [00:10:03] Adam:  
-Which means that when you know when Idoru comes out, I I can't remember anything that happened in All Tomorrow's Parties.
+Which means that when you know when Idoru comes out, I can't remember anything that happened in All Tomorrow's Parties.
 
 [00:10:09] Will:  
 But they're not; they're only loosely connected. I mean, it's the secondary characters are kind of in the same universe.
@@ -299,7 +299,7 @@ Um.
 See, there's a bit.
 
 [00:11:32] Will:  
-It was the footnotes. It was the ridiculous opening footnotes. Seemed I I don't know.
+It was the footnotes. It was the ridiculous opening footnotes. Seemed I don't know.
 
 [00:11:37] Adam:  
 Yeah.
@@ -314,7 +314,7 @@ Yes.
 But I didn't like the book. So you gave me a recommendation a minute ago. I'll go back and hit that.
 
 [00:11:46] Adam:  
-I would also try and re-read it. I mean, look, I there's a lot of my favorite authors whose books, like I I've read a ton of Jonathan Lethem.
+I would also try and re-read it. I mean, look, I there's a lot of my favorite authors whose books, like I've read a ton of Jonathan Lethem.
 
 [00:11:53] Will:  
 Mm-hmm.
@@ -509,7 +509,7 @@ That is pretty much complete and total bullshit.
 Okay.
 
 [00:17:31] Adam:  
-But and there are a lot of people that are very mad about the fact that he represented that it was real, and I totally understand that. However, I will tell you that I think that there are beautiful books as allegories for existence, and I I really enjoyed the spit out of them in my early 20s, and strangely, so did Mister Hyneman. I did not realize that.
+But and there are a lot of people that are very mad about the fact that he represented that it was real, and I totally understand that. However, I will tell you that I think that there are beautiful books as allegories for existence, and I really enjoyed the spit out of them in my early 20s, and strangely, so did Mister Hyneman. I did not realize that.
 
 [00:17:51] Will:  
 Bizarre.
@@ -563,7 +563,7 @@ Yeah.
 Where you literally can post. Here's what I'm reading right now. Here's what I think about it. It's a little bit reductive for lack of a better word. Yeah, people usually say, oh it's there's a lot of I like this more than such and such, but -
 
 [00:20:29] Adam:  
-Well, this is so. Whenever I so whenever I read reviews on Amazon, like you can read reviews on Amazon of of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's it's not a format for them.
+Well, this is so. Whenever I so whenever I read reviews on Amazon, like you can read reviews on Amazon of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's it's not a format for them.
 
 [00:20:56] Will:  
 Well, Amazon reviews are for I mean. You should look at the reviews for Amazon on rechargeable batteries and rocket drills, and flashlights.
