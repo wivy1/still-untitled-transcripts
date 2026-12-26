@@ -238,16 +238,16 @@ But there were rituals, home rituals and shop rituals. Are you? Did you? Are you
 [00:07:32] Adam:  
 I'm still in the middle of it. I had a lot of packages to open because that's just the kind of person I am.
 
-[00:07:32] Will:  
+[00:07:37] Will:  
 Yes.
 
-[00:07:32] Adam:  
+[00:07:37] Adam:  
 We know that. I also had a lot of sorting to do. This shop had. I mean, I was doing a ton of production for Brain Candy before I left, so it was a real crap hole. So I did a couple of hours of cleaning yesterday, and then went back home and chilled out with my wife. And this morning I came in for another couple of hours, and then I just went with my wife, my sister in law, my niece. We got manicure. Pedicures,
 
-[00:07:32] Will:  
+[00:07:59] Will:  
 nice.
 
-[00:07:32] Adam:  
+[00:08:00] Adam:  
 Yeah,
 
 [00:08:00] Will:  
@@ -640,16 +640,16 @@ Yeah, yes, it's all fixable. It seems like almost almost all, I guess.
 [00:18:04] Norm:  
 Totally, totally. And then also watching the makeup demos,
 
-[00:18:04] Will:  
+[00:18:08] Will:  
 Oh, cool.
 
-[00:18:04] Norm:  
+[00:18:08] Norm:  
 like Different artist companies. There are, I think, at least a dozen more than probably two dozen makeup demos happening the whole weekend, where artists would spend three hours putting on appliances and doing a custom creature on an actor, and then they would walk around.
 
-[00:18:04] Will:  
+[00:18:26] Will:  
 Wow.
 
-[00:18:04] Norm:  
+[00:18:26] Norm:  
 So if you get there early, you can see the whole. You can stand there and just watch the whole process. It's being backstage for a movie production, and then you see a creature come to life.
 
 [00:18:35] Adam:  
@@ -727,16 +727,16 @@ he hadn't read it, and he just rejected it out of hand as any kind of document o
 [00:20:30] Norm:  
 Well, one of the things I found really interesting, like the book is deep, and the format of the book is it's a letter to his 15-year-old son. Because it was that format, listening to it, I felt invasive.
 
-[00:20:30] Adam:  
+[00:20:44] Adam:  
 Yeah.
 
-[00:20:30] Norm:  
+[00:20:44] Norm:  
 Like, yes, I'm. He obviously wrote as a book for people to read, but it's not for me, and I can try to grasp some of these things that he's talking about. But I will never grasp them.
 
-[00:20:30] Adam:  
+[00:20:57] Adam:  
 No,
 
-[00:20:30] Norm:  
+[00:20:57] Norm:  
 the way he's talking about it, the way it's meant to be understood,
 
 [00:20:59] Will:  
@@ -1090,16 +1090,16 @@ because she's in Japan. Why would she start speaking broken English to this rand
 [00:31:05] Norm:  
 And that's a perfectly that's a rational like plot hole,
 
-[00:31:05] Adam:  
+[00:31:09] Adam:  
 right?
 
-[00:31:05] Norm:  
+[00:31:10] Norm:  
 But that's thematically that's not even the biggest problem. The biggest problem is, and I I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the the character be Japanese and then put in this this body that's not hers.
 
-[00:31:05] Adam:  
+[00:31:28] Adam:  
 Right.
 
-[00:31:05] Norm:  
+[00:31:28] Norm:  
 That identity crisis is never explored. Never.
 
 [00:31:32] Will:  
@@ -1291,10 +1291,10 @@ that's a sick burn.
 [00:35:59] Adam:  
 And well, here's the problem. There's a wonderful analysis of Zack Snyder's filmmaking where he mistakes a cathartic visual for a cathartic moment.
 
-[00:35:59] Will:  
+[00:36:08] Will:  
 Yeah.
 
-[00:35:59] Adam:  
+[00:36:09] Adam:  
 Right. Superman with his cape flowing, without ever earning those dramatic moments, and Ghost in the Shell is rife with these. There are dozens and dozens of cityscape shots, big cityscape shots of modern, of the future cityscape, where holograms of people vacuuming and enjoying snacks. It's sort of you can tell that they were like, oh, let's take Blade Runner and bump it times a million. I can hear the wheels turning.
 
 [00:36:32] Will:  
@@ -1435,16 +1435,16 @@ Jeremy Renner
 [00:39:38] Will:  
 Jeremy Renner drive out to the spaceship and they're in the bunny suits and they're all freaking out. You have a palpable sense of dread. It's literally a shot of a valley in Montana with some cars driving through it,
 
-[00:39:38] Adam:  
+[00:39:51] Adam:  
 yes.
 
-[00:39:38] Will:  
+[00:39:51] Will:  
 And then a thing, an oval that they CG'd into the scene, and it's incredibly affecting.
 
-[00:39:38] Adam:  
+[00:39:56] Adam:  
 Yeah.
 
-[00:39:38] Will:  
+[00:39:57] Will:  
 Like you don't need to spend. I bet they developed those cityscapes. Programmatically,
 
 [00:40:01] Adam:  

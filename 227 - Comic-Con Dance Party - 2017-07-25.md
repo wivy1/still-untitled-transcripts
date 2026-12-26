@@ -1198,16 +1198,16 @@ Yeah, the subtlety in those performances that are so present are it really is so
 [00:34:46] Norm:  
 And that's not necessarily a credit to. It is a credit to the technology partly, but the technology can be used. They could use the same technology, and if an animation director or a CG director said, " Performance is great, but let's do it this way,"
 
-[00:34:46] Adam:  
+[00:34:58] Adam:  
 right,
 
-[00:34:46] Norm:  
+[00:34:58] Norm:  
 it could end it differently. So it's a credit to the team, the collaboration that they trusted the performances,
 
-[00:34:46] Adam:  
+[00:35:03] Adam:  
 yes,
 
-[00:34:46] Norm:  
+[00:35:03] Norm:  
 and then allowed the animators to use them honestly. Yeah, yeah, they tweak it, of course, and it is really the animators and the performance artists and the actors collaborating, even though they may never meet.
 
 [00:35:15] Adam:  

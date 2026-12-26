@@ -193,16 +193,16 @@ Yeah, of course. Yeah, legitimately hippies.
 [00:03:29] Adam:  
 I met Pete Seeger when I was a kid.
 
-[00:03:29] Will:  
+[00:03:31] Will:  
 Wow!
 
-[00:03:29] Adam:  
+[00:03:31] Adam:  
 Because the Hudson River Clearwater Festival, which Pete Seeger was a champion of, happened every year just a few miles north of where I grew up, and so we went there. We saw. Oh my gosh. God, not Crystal Gayle, but another singer. I'll remember it sometime during this podcast.
 
-[00:03:29] Will:  
+[00:03:53] Will:  
 Country singer?
 
-[00:03:29] Adam:  
+[00:03:54] Adam:  
 Yeah, Loretta Lynn's sister. Is that Crystal Gayle?
 
 [00:03:57] Will:  

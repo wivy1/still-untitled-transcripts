@@ -775,22 +775,22 @@ okay. Just I didn't want to before there was comments because I don't want I did
 [00:14:47] Jeremy:  
 no it doesn't sound like it
 
-[00:14:47] Will:  
+[00:14:49] Will:  
 No.
 
-[00:14:47] Jeremy:  
+[00:14:49] Jeremy:  
 No.
 
-[00:14:47] Will:  
+[00:14:49] Will:  
 No.
 
-[00:14:47] Jeremy:  
+[00:14:50] Jeremy:  
 so on to the new stuff
 
-[00:14:47] Will:  
+[00:14:51] Will:  
 yeah
 
-[00:14:47] Jeremy:  
+[00:14:51] Jeremy:  
 the new trailer the new teaser I went into it a little bit you know I guess optimistic because I I. Star Wars is a part of my childhood, and I'll always have that. And I want it to be good, but it didn't hit me like the first scene didn't grab me, whereas it did seem to grab everybody else. That scene in the desert.
 
 [00:15:09] Will:  

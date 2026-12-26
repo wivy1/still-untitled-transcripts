@@ -778,19 +778,19 @@ All right. So wait, I'll throw another random one out there. Did Anyone call Ken
 [00:23:24] Adam:  
 Oh, so let me tell you, this is a very interesting question. I'm gonna bookmark this.
 
-[00:23:24] Tom Spina:  
+[00:23:29] Tom Spina:  
 Yeah.
 
-[00:23:24] Adam:  
+[00:23:29] Adam:  
 Because I came across several phrases that I went and looked up.
 
-[00:23:24] Tom Spina:  
+[00:23:34] Tom Spina:  
 Yeah.
 
-[00:23:24] Adam:  
+[00:23:34] Adam:  
 I heard them say it's like a black hole, and I thought, huh, was black hole in common parlance back then? Right. As that means someplace that all and it turns out yes, we've
 
-[00:23:24] Tom Spina:  
+[00:23:45] Tom Spina:  
 Well, you had the movie The Black Hole.
 
 [00:23:46] Adam:  
@@ -1018,16 +1018,16 @@ Okay. good.
 [00:28:39] Adam:  
 And Millie Bobby Brown, again, I can't believe the Duffer Brothers would write something that so hinges on the acting ability of a 12 and now 14-year-old who turns out to be a genius.
 
-[00:28:39] Tom Spina:  
+[00:28:55] Tom Spina:  
 Right.
 
-[00:28:39] Adam:  
+[00:28:55] Adam:  
 Because Eleven, throughout the series, and again in the, does so much. Millie Bobby Brown does so much with just her face.
 
-[00:28:39] Tom Spina:  
+[00:29:05] Tom Spina:  
 Yeah.
 
-[00:28:39] Adam:  
+[00:29:05] Adam:  
 And there are so many ways it could have been overdone.
 
 [00:29:08] Tom Spina:  

@@ -109,16 +109,16 @@ And we saw that.
 [00:02:57] Will:  
 Yeah. So Norm and I, I mean, in Houston, we were at Johnson Space Center.
 
-[00:02:57] Adam:  
+[00:03:00] Adam:  
 Right, right.
 
-[00:02:57] Will:  
+[00:03:01] Will:  
 We went and did the full walk around because they have it laid down on its side with the building around it. And I mean, I'd seen the one in Huntsville before when I was a kid, but I didn't appreciate it.
 
-[00:02:57] Adam:  
+[00:03:09] Adam:  
 Yeah.
 
-[00:02:57] Will:  
+[00:03:09] Will:  
 It's it is. Like it is difficult to use words to describe how large those rockets are.
 
 [00:03:17] Adam:  

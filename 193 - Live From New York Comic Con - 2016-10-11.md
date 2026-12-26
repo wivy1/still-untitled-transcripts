@@ -703,16 +703,16 @@ And he does that because you know that the fans were like, I want to know more a
 [00:18:42] Adam:  
 And as people interested in esoterica and collecting information and stuff, we're I think all three of us completists, right? We get to start to learn something, and we tease out a bit of that thread, and we start to pull, and we just want to. Keep on pulling as long as that thread's going to afford it.
 
-[00:18:42] John Scalzi:  
+[00:19:00] John Scalzi:  
 Right, right, right,
 
-[00:18:42] Adam:  
+[00:19:01] Adam:  
 and that's what this is all about.
 
-[00:18:42] John Scalzi:  
+[00:19:02] John Scalzi:  
 Right,
 
-[00:18:42] Adam:  
+[00:19:03] Adam:  
 it's all about that. Like I'm going to need to read everything ever about this.
 
 [00:19:05] Norm:  

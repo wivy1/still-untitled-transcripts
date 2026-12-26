@@ -886,10 +886,10 @@ She goes to hide the floorboard, and she pulls up the floorboard, and there are 
 [00:26:46] Unknown:  
 Wow. Oh yeah,
 
-[00:26:46] Norm:  
+[00:26:53] Norm:  
 and then she realizes that you know it's futile. because like.
 
-[00:26:46] Will:  
+[00:26:56] Will:  
 I’ve been here before. So I mean, the, like at the core of it, this is about dehumanizing people and free will, right? The humans are clearly the monsters,
 
 [00:27:06] Adam:  

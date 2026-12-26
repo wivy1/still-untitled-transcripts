@@ -211,16 +211,16 @@ without ever crossing over the same material. Weta is this like Rabbit Warren of
 [00:04:51] Norm:  
 Right, and we have to clarify: this is Weta workshop. Because that's where we were embedded.
 
-[00:04:51] Adam:  
+[00:04:56] Adam:  
 Right.
 
-[00:04:51] Norm:  
+[00:04:56] Norm:  
 When you say something like ILM there are many different departments. There is Weta Digital,
 
-[00:04:51] Adam:  
+[00:05:01] Adam:  
 right?
 
-[00:04:51] Norm:  
+[00:05:01] Norm:  
 There is a lot of special the computer effects. But the place that we wanted to see was Weta Workshop, which is the all the fabricators who build the sets, the costumes,
 
 [00:05:11] Will:  
@@ -790,16 +790,16 @@ You need like 1,000 of them, probably.
 [00:24:20] Adam:  
 Yeah, I need hundreds and hundreds of them. So we made them here. But I got to make sure I have enough.
 
-[00:24:20] Will:  
+[00:24:26] Will:  
 Yeah.
 
-[00:24:20] Adam:  
+[00:24:27] Adam:  
 Because if I need an extra 20 and I don't have them, that could really bone me in terms of the ability for things to slip and slide past each other.
 
-[00:24:20] Will:  
+[00:24:34] Will:  
 Yeah.
 
-[00:24:20] Adam:  
+[00:24:35] Adam:  
 Wow. All of these things have to be worked out before I'm on site because I still have to build this thing once I'm on.
 
 [00:24:41] Will:  

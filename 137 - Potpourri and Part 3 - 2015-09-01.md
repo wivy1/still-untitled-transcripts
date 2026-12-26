@@ -301,16 +301,16 @@ I assume that the Onewheel with the big giant wheel and totally sealed body is p
 [00:09:21] Adam:  
 It’s made for off roading, so we are actually going up to Gold Country. I don't sure when this will air, but I'm heading up to Gold
 
-[00:09:21] Will:  
+[00:09:27] Will:  
 later today,
 
-[00:09:21] Adam:  
+[00:09:28] Adam:  
 tonight.
 
-[00:09:21] Will:  
+[00:09:28] Will:  
 Yeah.
 
-[00:09:21] Adam:  
+[00:09:28] Adam:  
 I'm heading up to Gold Country tonight, and I'm going to bring the skateboard, the Onewheel. The other thing I like about it is you can get five miles on a single charge. As far as I'm concerned, it's my last mile emergency vehicle in the Land Cruiser.
 
 [00:09:40] Will:  

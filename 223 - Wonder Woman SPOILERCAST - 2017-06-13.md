@@ -775,22 +775,22 @@ It doesn't. It's not 20 years. It's enough time to be a true warrior to read all
 [00:30:03] Adam:  
 that's actually. So when we're talking superpowers, I love that Diana's polyglot, that she can speak all the languages except for Native American, except for whatever the Native American
 
-[00:30:03] Danica:  
+[00:30:15] Danica:  
 chief,
 
-[00:30:03] Adam:  
+[00:30:16] Adam:  
 yeah, chief, whatever he's
 
-[00:30:03] Norm:  
+[00:30:17] Norm:  
 right.
 
-[00:30:03] Adam:  
+[00:30:18] Adam:  
 What was I don't know what the language he spoke was. I don't.
 
-[00:30:03] Norm:  
+[00:30:20] Norm:  
 I don’t know.
 
-[00:30:03] Adam:  
+[00:30:20] Adam:  
 I don't know if they listed in the film.
 
 [00:30:21] Norm:  

@@ -505,16 +505,16 @@ But in the essence, like it's reading someone's mind.
 [00:14:10] Adam:  
 And look, I suspect that you know I could find out. There's a couple probably ask Derek. Can he tell me? But I don't want to ask him.
 
-[00:14:10] Will:  
+[00:14:16] Will:  
 No,
 
-[00:14:10] Adam:  
+[00:14:16] Adam:  
 I like this is Julia Sweeney once said, " Magic is all us atheists have left." and I atheist is a I say agnostic. It's more scientifically pure, I think.
 
-[00:14:10] Will:  
+[00:14:28] Will:  
 Yeah,
 
-[00:14:10] Adam:  
+[00:14:29] Adam:  
 but yes, you sit in that theater and you watch that show happen, and some it's something remarkable, and it's only could happen in that room.
 
 [00:14:37] Will:  

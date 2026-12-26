@@ -61,16 +61,16 @@ It's. I love Sam Rockwell. I love Hitchhiker's Guide. I actually think the movie
 [00:01:12] Will:  
 The movie in a world where there weren't fifty million other adaptations of Hitchhiker's Guide to the Galaxy, that movie would be great.
 
-[00:01:12] Adam:  
+[00:01:20] Adam:  
 Yes,
 
-[00:01:12] Will:  
+[00:01:20] Will:  
 but that there is no way you can make a Hitchhiker. Douglas Adams was right that you can't make a Hitchhiker's Guide movie that's going to please the fans.
 
-[00:01:12] Adam:  
+[00:01:27] Adam:  
 I believe that he actually. Am I right that I read this that he actually wrote the first draft of the screenplay of the film we saw?
 
-[00:01:12] Will:  
+[00:01:34] Will:  
 Oh yeah, yeah, yeah. He was involved right up until the point of his untimely, early and tragic demise.
 
 [00:01:39] Adam:  

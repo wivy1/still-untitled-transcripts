@@ -667,16 +667,16 @@ Yeah, yeah, yeah, it looks like the kind of hard side dive suit that people use 
 [00:17:33] Adam:  
 apparently there was a stand in one of those that didn't actually function in Prometheus, and Ridley really liked that, and the FBFX Andrew Dow and Grant they decided to tackle this.
 
-[00:17:33] Unknown speaker:  
+[00:17:44] Unknown speaker:  
 Wow.
 
-[00:17:33] Adam:  
+[00:17:45] Adam:  
 And the cost of using real bearings like Kaydon 6 and 8 and 10 inch bearings prohibitive.
 
-[00:17:33] Will:  
+[00:17:51] Will:  
 Yeah.
 
-[00:17:33] Adam:  
+[00:17:51] Adam:  
 I mean, like a the six inch two six inch bearings that are in my Hellboy mecha glove over there. Are retail for over $600 a piece. Yeah. So when you think about like 25 bearings within a suit, it's impossible.
 
 [00:18:04] Will:  

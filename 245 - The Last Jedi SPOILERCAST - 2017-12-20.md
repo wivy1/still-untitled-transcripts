@@ -619,7 +619,7 @@ Right?
 [00:23:16] Adam:  
 Right, right.
 
-[00:23:16] Norm:  
+[00:23:17] Norm:  
 So John Scalzi wrote a piece on his blog, his impressions of the film, and he says like he doesn't care about plot holes and nitpicking, and there was plenty of nitpicking for fans to be have. Some people thrive on it. It's entire. I mean, if you treat Star Wars like a religion, you're going to do that. Like Star Wars is a myth, right? And you can view this film as this is a story from a long time ago, far far away, as told by. Now it's stories passed down, and even if you watch it through the lens of this is all told by C-3PO or R2 at the end of it all,
 
 [00:23:50] Adam:  

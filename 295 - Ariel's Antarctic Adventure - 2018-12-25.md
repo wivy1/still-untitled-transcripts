@@ -493,16 +493,16 @@ Are you sure this time? You told me that last time.
 [00:35:59] Norm:  
 I'm sure this time we got you on.
 
-[00:35:59] Will:  
+[00:36:00] Will:  
 Yeah.
 
-[00:35:59] Norm:  
+[00:36:01] Norm:  
 The final podcast. So have a happy new year, everyone. You'll be able to find most of our stuff next year on Tested.com. Of course, Will you can find online at Will Smith.
 
-[00:35:59] Will:  
+[00:36:10] Will:  
 Yeah.
 
-[00:35:59] Norm:  
+[00:36:11] Norm:  
 And at Ariel Waldman for Ariel as well. And we have a show called Off World Ariel does for us that you can find new episodes starting in the new year and subscribe to that as a podcast as well if you're a podcast listener, as we hope you are today. Thank you, everyone out there. Thank you, guys, both. And see you next time.
 
 [00:36:28] Will:  

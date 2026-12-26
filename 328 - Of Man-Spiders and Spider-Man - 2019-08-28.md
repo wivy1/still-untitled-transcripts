@@ -559,22 +559,22 @@ I was overachieving in high. I was fucking insufferable. I'm sure. Okay, Spider-
 [00:11:32] Adam:  
 I really, really enjoyed it.
 
-[00:11:32] Will:  
+[00:11:34] Will:  
 Yeah,
 
-[00:11:32] Adam:  
+[00:11:34] Adam:  
 I loved. I loved watching Jake Gyllenhaal and realizing and knowing that he insisted on a real physical IRL costume.
 
-[00:11:32] Norm:  
+[00:11:44] Norm:  
 Yeah,
 
-[00:11:32] Adam:  
+[00:11:45] Adam:  
 they offered him a digital costume.
 
-[00:11:32] Will:  
+[00:11:47] Will:  
 Oh,
 
-[00:11:32] Adam:  
+[00:11:47] Adam:  
 and he was like, " No, you got to. I want to wear something. I want something that glows. I want the thing." Yeah.
 
 [00:11:52] Norm:  

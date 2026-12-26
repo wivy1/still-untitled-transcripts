@@ -283,7 +283,7 @@ Yeah, yeah, yeah, yeah. It's beautiful. But I we filmed 12 episodes in two month
 [00:08:25] Adam:  
 Wow!
 
-[00:08:25] Simone:  
+[00:08:32] Simone:  
 So it was a lot of work, and it was a completely new series. And yeah we were kind of like the format is really fluffy in the sense that it's just like okay, we're just like playing around with fun things, which is really great. But it was a lot of work. So coming home to San Francisco from that, it's like I just like want to lay on my couch and watch sci-fi series all day.
 
 [00:08:57] Adam:  

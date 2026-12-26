@@ -376,16 +376,16 @@ And so I mean, so Dick Smith set a standard. I mean, in a way, just by being enc
 [00:09:23] Frank:  
 Well, it's some people follow. A lot of people follow. A lot of people are very helpful. It's kind of like your Ten Commandments of making: like share,
 
-[00:09:23] Adam:  
+[00:09:30] Adam:  
 Right.
 
-[00:09:23] Frank:  
+[00:09:30] Frank:  
 And like let everybody know. Because just because I tell you how I make a mold or something like that doesn't mean you can go take my job, but it does no harm to share that with somebody because you might find something that's a little trick, and you might go, Hey, I did this, but I did it different. It works better, and then that makes everybody better.
 
-[00:09:23] Adam:  
+[00:09:45] Adam:  
 Right.
 
-[00:09:23] Frank:  
+[00:09:46] Frank:  
 Some people are secretive, and that usually comes from insecurity, and artists are. Always insecure. So there's
 
 [00:09:51] Adam:  

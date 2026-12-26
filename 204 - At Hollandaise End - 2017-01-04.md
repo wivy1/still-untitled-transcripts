@@ -52,19 +52,19 @@ Because it's
 [00:01:01] Unknown speaker:  
 Very cold.
 
-[00:01:01] Adam:  
+[00:01:02] Adam:  
 I should receive. I’ve got some travel coming up for a client.
 
-[00:01:01] Will:  
+[00:01:06] Will:  
 Okay.
 
-[00:01:01] Adam:  
+[00:01:07] Adam:  
 Into some colder climes.
 
-[00:01:01] Will:  
+[00:01:08] Will:  
 Ooh.
 
-[00:01:01] Adam:  
+[00:01:10] Adam:  
 Soon, and I just purchased a. I think a Canada Canada Goose, not an expedition, but
 
 [00:01:18] Norm:  

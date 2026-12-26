@@ -124,16 +124,16 @@ like probably most of us have the shipping anxieties, tracking problems, or have
 [00:03:22] Adam:  
 Well, so I'm in the middle of this right now. A couple of weeks ago, I ordered two new outdoor nest cameras.
 
-[00:03:22] Will:  
+[00:03:28] Will:  
 Oh yeah,
 
-[00:03:22] Adam:  
+[00:03:29] Adam:  
 and it was. I was like, I chose the rapid shipping. Thursday comes around and it's like it's out. It's on its way to you. It doesn't arrive. No ticket. No thing. So Friday, I go look, and it's like, we're sorry, your package is late.
 
-[00:03:22] Will:  
+[00:03:46] Will:  
 Yeah.
 
-[00:03:22] Adam:  
+[00:03:46] Adam:  
 No, nothing but that. No, nothing in addition to that.
 
 [00:03:49] Will:  

@@ -619,13 +619,13 @@ No, no, no,
 [00:13:47] Norm:  
 12 years ago,
 
-[00:13:47] Adam:  
+[00:13:48] Adam:  
 2001, because he spent 12 years making it.
 
-[00:13:47] Will:  
+[00:13:52] Will:  
 Okay,
 
-[00:13:47] Adam:  
+[00:13:52] Adam:  
 and it's just come out. So, somewhere 2001, 2002, he started making it. He cast a. I mean, most people must know this story, but he cast a six-year-old boy as the lead, and it was the film was about him growing up. And so they got together every year for a couple of weeks with a cast that includes Patricia Arquette, Ethan Hawke. And Lorelei Linklater, Richard Linklater's daughter.
 
 [00:14:15] Norm:  
@@ -757,16 +757,16 @@ You internalize it, and Boyhood feels very similar. I think that Boyhood. I thin
 [00:17:52] Will:  
 That's amazing. Like if you look at people who like who've successfully cast at six years old to go across a long period of time, the only other time I can think of somebody doing that successfully was like Harry Potter. You look at Chris Columbus
 
-[00:17:52] Adam:  
+[00:18:05] Adam:  
 yeah that was for all three of them that was incredible casting.
 
-[00:17:52] Will:  
+[00:18:07] Will:  
 cast yeah like even all the even the supporting kids all turned out perfect like it worked out who knew
 
-[00:17:52] Norm:  
+[00:18:13] Norm:  
 Yeah.
 
-[00:17:52] Will:  
+[00:18:13] Will:  
 but yeah but this is a much more challenging thing I think than that because this kid essentially is carrying the movie right
 
 [00:18:20] Norm:  
@@ -835,16 +835,16 @@ I was so moved by this tiny little appearance of a character, and then the reapp
 [00:21:03] Norm:  
 And the only reason, and what augments that is the fact that it was shot so many years later.
 
-[00:21:03] Adam:  
+[00:21:09] Adam:  
 Right.
 
-[00:21:03] Norm:  
+[00:21:09] Norm:  
 The whole film could have been written like a traditionally and shot traditionally. That story could have been told, and it could have been cast with multiple parts for the kid,
 
-[00:21:03] Adam:  
+[00:21:18] Adam:  
 right,
 
-[00:21:03] Norm:  
+[00:21:18] Norm:  
 and then with makeup for the family. But this meta awareness of as you watch it, you realize that these are actors that have done things with their lives, and then also come back and to have the role right into it and to embody those characters immediately. Again,
 
 [00:21:32] Adam:  
@@ -1126,16 +1126,16 @@ Fuck you, Norm.
 [00:29:23] Norm:  
 I think that it's a story he wanted to tell. Obviously, so the way it's told is beautiful.
 
-[00:29:23] Adam:  
+[00:29:28] Adam:  
 Yeah.
 
-[00:29:23] Norm:  
+[00:29:30] Norm:  
 The boy, he gets very the last third. He gets very mired in. Being existential as young men are -
 
-[00:29:23] Will:  
+[00:29:39] Will:  
 that’s the right thing to happen when you're 17.
 
-[00:29:23] Norm:  
+[00:29:41] Norm:  
 It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 12th grade. Philosophy.
 
 [00:29:51] Will:  

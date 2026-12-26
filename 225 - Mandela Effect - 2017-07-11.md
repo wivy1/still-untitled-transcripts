@@ -286,16 +286,16 @@ Next gen, and then you finally get to season five, and they start to have real d
 [00:07:01] Adam:  
 I will tell you that on the set of the Expanse. In the spaceship, I was in the season finale because we haven't really talked about this on the podcast. I was in the season finale. I played a technician who dies who dies in the vacuum of space, and the set was the spaceship set. We had all these monitors, and every single one had buttons that you could push that did stuff.
 
-[00:07:01] Norm:  
+[00:07:22] Norm:  
 They did.
 
-[00:07:01] Adam:  
+[00:07:23] Adam:  
 No, everything. Everything in the set was. Have I already told you the story?
 
-[00:07:01] Norm:  
+[00:07:27] Norm:  
 No, no, no.
 
-[00:07:01] Adam:  
+[00:07:28] Adam:  
 You're smiling indulgently like I've told this story
 
 [00:07:30] Norm:  

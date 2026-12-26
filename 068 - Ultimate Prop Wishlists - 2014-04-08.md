@@ -61,25 +61,25 @@ The Truman Show?
 [00:00:28] Adam:  
 No,
 
-[00:00:28] Norm:  
+[00:00:29] Norm:  
 no. Oh, The podcast.
 
-[00:00:28] Adam:  
+[00:00:29] Adam:  
 I'm just talking about the beginning of this podcast.
 
-[00:00:28] Will:  
+[00:00:31] Will:  
 Yeah, it was a good. It was.
 
-[00:00:28] Adam:  
+[00:00:33] Adam:  
 It felt so young and naive back then.
 
-[00:00:28] Norm:  
+[00:00:35] Norm:  
 Have you guys seen Cosmos?
 
-[00:00:28] Adam:  
+[00:00:37] Adam:  
 I have not seen Cosmos,
 
-[00:00:28] Will:  
+[00:00:39] Will:  
 the one with Carl Sagan. Yeah, it was great.
 
 [00:00:41] Norm:  
@@ -724,22 +724,22 @@ Ah, yeah, those are beautiful.
 [00:15:23] Will:  
 With the medical one with the pop out thing,
 
-[00:15:23] Norm:  
+[00:15:24] Norm:  
 not the medical one. Okay, just the re- just the normal one because the top also has lights. The medical one with the thing that pops out.
 
-[00:15:23] Adam:  
+[00:15:30] Adam:  
 Yep.
 
-[00:15:23] Norm:  
+[00:15:31] Norm:  
 But I've seen those props in person.
 
-[00:15:23] Adam:  
+[00:15:33] Adam:  
 Yeah, they're amazing.
 
-[00:15:23] Norm:  
+[00:15:34] Norm:  
 And they're gorgeous.
 
-[00:15:23] Adam:  
+[00:15:35] Adam:  
 The LEDs are gorgeous. For less than the price of that, you can buy the Playmates one with an upgrade kit.
 
 [00:15:42] Norm:  
@@ -1285,7 +1285,7 @@ That’s going to happen, and that’s going to happen on.
 [00:28:52] Will:  
 camera. And you’re doing the TOS one. I see. I would go with the Picard.
 
-[00:28:52] Adam:  
+[00:29:14] Adam:  
 Oh, Picard is cool. because it is cool.
 
 [00:29:16] Will:  
@@ -1363,16 +1363,16 @@ Yeah,
 [00:30:53] Adam:  
 slightly used. Right. It's the Middle Earth Craigslist.
 
-[00:30:53] Will:  
+[00:30:57] Will:  
 You get that in the and the stump, right? You put them next to each other in a little case.
 
-[00:30:53] Adam:  
+[00:31:00] Adam:  
 Kriegsloos.
 
-[00:30:53] Will:  
+[00:31:01] Will:  
 right? Exactly. From Middle Earth.
 
-[00:30:53] Adam:  
+[00:31:05] Adam:  
 Those are costumes. Those are pretty close. Like I said, you know, the costumes, alien, the alien spacesuit. I’m always into Apollo era spacesuits. You know,
 
 [00:31:16] Will:  

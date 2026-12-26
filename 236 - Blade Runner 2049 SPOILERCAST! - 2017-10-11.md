@@ -769,16 +769,16 @@ Yeah.
 [00:22:26] Adam:  
 They cut dialogue into little bits and created new dialogue where it didn't exist to tell the story of a movie that you're not actually going to see.
 
-[00:22:26] Norm:  
+[00:22:36] Norm:  
 Right.
 
-[00:22:26] Adam:  
+[00:22:36] Adam:  
 And it spoils things in ways that are just lame.
 
-[00:22:26] Norm:  
+[00:22:40] Norm:  
 Yeah.
 
-[00:22:26] Adam:  
+[00:22:40] Adam:  
 So really, if you are going to see the movie, stay away from this because the colder you can go into it, I feel like the more affecting and the more emotionally involving it is.
 
 [00:22:50] Will:  

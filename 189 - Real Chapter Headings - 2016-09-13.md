@@ -310,16 +310,16 @@ Which was fantastic.
 [00:06:52] Will:  
 So Devil's Tower, I think we have to talk about Close Encounters at a different time.
 
-[00:06:52] Adam:  
+[00:06:55] Adam:  
 Yes.
 
-[00:06:52] Will:  
+[00:06:56] Will:  
 Because after you sent me those pictures and there was this text chain that went back and forth when you asked Tom to come be on the podcast with me, where we were talking about Devil's Tower, and I was like, man, I haven't watched Close Encounters since it was on ABC when I was a kid.
 
-[00:06:52] Adam:  
+[00:07:08] Adam:  
 Oh.
 
-[00:06:52] Will:  
+[00:07:09] Will:  
 And so I went and bought the Blu-ray, and it's in my queue to rewatch.
 
 [00:07:13] Adam:  

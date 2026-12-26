@@ -178,16 +178,16 @@ Oh, so you had to have a hypothesis.
 [00:04:36] Will:  
 So I grew yeah I had the whole thing the whole loop
 
-[00:04:36] Norm:  
+[00:04:39] Norm:  
 multiple controls
 
-[00:04:36] Will:  
+[00:04:40] Will:  
 and I had yeah a half dozen control plants a half dozen experimental plants of different concentrations of shot and they liked that they like that was received very well.
 
-[00:04:36] Adam:  
+[00:04:50] Adam:  
 Nice.
 
-[00:04:36] Will:  
+[00:04:50] Will:  
 So yeah, it was interesting because I, I, It's funny that you had the same thing.
 
 [00:04:55] Norm:  

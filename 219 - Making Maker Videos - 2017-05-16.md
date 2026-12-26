@@ -241,10 +241,10 @@ Do you do that too?
 [00:11:32] Laura Kampf:  
 Yeah, sometimes I start videos and then I scrap them in the middle of the project. I feel like that you, or at least it's my experience, if I am not super excited about it, and if I go to bed having trouble falling asleep and thinking about there was maybe the wrong material, it was the wrong story, I told it wrong, then it bothers me to a point where I. Cannot I don't know sleep or enjoy the rest of my life. So I have to change it. I have to start new again. So that's yeah. I actually I scrapped a lot of videos, at least the beginnings.
 
-[00:11:32] Simone:  
+[00:12:05] Simone:  
 Yes.
 
-[00:11:32] Laura Kampf:  
+[00:12:05] Laura Kampf:  
 Yeah.
 
 [00:12:06] Simone:  

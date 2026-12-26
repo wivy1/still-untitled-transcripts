@@ -703,7 +703,7 @@ But like it's there's a lot of love. People keep on coming back. There's always 
 [00:31:49] Unknown (Adam or Greg):  
 Yeah.
 
-[00:31:49] Greg:  
+[00:32:09] Greg:  
 Even though that art is commercial as a matter, it's like, and there's a team aspect to it as well. Almost like a sports-like sort of thing where you're all in it together making something.
 
 [00:32:18] Adam:  

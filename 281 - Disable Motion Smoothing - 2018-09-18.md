@@ -70,16 +70,16 @@ You could also just call your friends.
 [00:02:24] Will:  
 Well, but I mean, I think that there's this is something we talked about with the Idle Thumbs guys years ago. Like the mere act of them talking about making video games, they think has changed. Like it's made them better. Better, they make video games for a living.
 
-[00:02:24] Adam:  
+[00:02:38] Adam:  
 Right.
 
-[00:02:24] Will:  
+[00:02:38] Will:  
 It's made them better at communicating. They have a shared language of video games they've built up over many years of sitting and talking to each other for an hour or two at a time.
 
-[00:02:24] Adam:  
+[00:02:46] Adam:  
 Yeah.
 
-[00:02:24] Will:  
+[00:02:46] Will:  
 And as a result, they're better at making video games because when they say one thing, they all have the exact same mental picture of it now, which is a hard thing to do.
 
 [00:02:54] Adam:  

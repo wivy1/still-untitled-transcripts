@@ -451,16 +451,16 @@ So I think when you do the tour, they take you like through the main floor. They
 [00:14:13] Adam:  
 Yes, that's correct.
 
-[00:14:13] Will:  
+[00:14:14] Will:  
 Okay,
 
-[00:14:13] Adam:  
+[00:14:14] Adam:  
 And I did the tour too. I got, I saw the Oval Office and the looked at the door of the Situation Room. I mean it's so intense to see this building that has that so many different dedicated people have been stewards of for brief periods of time. It's really what you feel like, and to their credit, no one at the White House was talking about the transition unless you asked.
 
-[00:14:13] Will:  
+[00:14:37] Will:  
 Yeah,
 
-[00:14:13] Adam:  
+[00:14:37] Adam:  
 right. They're just they're hunkering down and they're doing their work and with as much good humor as they can bring.
 
 [00:14:44] Will:  

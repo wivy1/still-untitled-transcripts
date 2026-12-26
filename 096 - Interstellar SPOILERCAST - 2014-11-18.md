@@ -1123,10 +1123,10 @@ Oh.
 [00:25:23] Norm:  
 Wow. Last year, Gravity was nominated for Best Picture, and Gravity. I mean, a lot of people were pushing for it to be recognized in some way, and it was no way it was going to win against, you know, the big heartstring pulling dramas like Twelve Years a Slave.
 
-[00:25:23] Adam:  
+[00:25:37] Adam:  
 No.
 
-[00:25:23] Norm:  
+[00:25:37] Norm:  
 And this year, if you look at the pantheon of movies, that have come this year, nothing. There's no contenders. It's a really bleak year in terms of mass market movies that are both commercially successful and have emotional resonance, and I think. This was the movie that people had their hopes on, and it was his to lose. And I don't think it's worthy.
 
 [00:25:56] Adam:  

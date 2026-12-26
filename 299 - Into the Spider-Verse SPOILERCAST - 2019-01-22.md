@@ -1870,13 +1870,13 @@ Can I say what a crime it is that Keri Russell never won an Emmy for that role, 
 [00:42:29] Norm:  
 In rewatching it made me realize I forgot that so much. You remember, of course, things like the suitcase. You remember all the crazy kind of like grotesque spy stuff they have to do that you previously haven't seen on a spy show on basic cable. But really, it's because of their marriage and their partnership. That's the driving force of the show.
 
-[00:42:29] Adam:  
+[00:42:51] Adam:  
 Yeah.
 
-[00:42:29] Norm:  
+[00:42:52] Norm:  
 And it's hilarious that. It's about them not being able to communicate. Like the whole show, the conflict isn't the tension of whether they can get the spy thing right. It's that whether they're going to be together.
 
-[00:42:29] Will:  
+[00:43:02] Will:  
 Yeah.
 
 [00:43:03] Ben:  

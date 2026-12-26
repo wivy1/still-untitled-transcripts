@@ -250,16 +250,16 @@ You look funny with those white headphones.
 [00:04:04] Will:  
 I know they're my VR headphones.
 
-[00:04:04] Adam:  
+[00:04:07] Adam:  
 Ah.
 
-[00:04:04] Will:  
+[00:04:07] Will:  
 So you sit down in the recliner, and then when you want food or something, you write it down on a piece of paper, and you put it in a little thing, and they hold it up, and people bring you beverages and food during the film.
 
-[00:04:04] Adam:  
+[00:04:19] Adam:  
 Yeah.
 
-[00:04:04] Will:  
+[00:04:19] Will:  
 But they the best part is that the beginning of every film.
 
 [00:04:24] Adam:  
@@ -967,13 +967,13 @@ He's one of Brad Pitt's men. Yeah, Aldo Raine's men. And he told me that the pro
 [00:22:26] Will:  
 Well, but because this takes place mostly in this one room, there's a lot of time for the characters to be in the background. You know, [unclear: Noodling].
 
-[00:22:26] Adam:  
+[00:22:32] Adam:  
 noodling with something,
 
-[00:22:26] Will:  
+[00:22:33] Will:  
 or as part of a conversation, taking it out and looking at the like when Kurt Russell takes out his takes his spectacles out and puts them on to read the Lincoln letter in the carriage. It's just yeah, it's really really good. Like I'm gonna do a watch where I just go through and look at that's because it's unbelievable.
 
-[00:22:26] Adam:  
+[00:22:50] Adam:  
 Yeah, I agree.
 
 [00:22:51] Norm:  

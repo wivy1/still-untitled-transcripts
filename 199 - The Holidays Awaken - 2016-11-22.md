@@ -268,22 +268,22 @@ I just like Ryan Reynolds.
 [00:06:43] Will:  
 Did you see? So I watched Deadpool finally.
 
-[00:06:43] Adam:  
+[00:06:46] Adam:  
 Yeah.
 
-[00:06:43] Will:  
+[00:06:46] Will:  
 Which we haven't talked about.
 
-[00:06:43] Adam:  
+[00:06:48] Adam:  
 No.
 
-[00:06:43] Will:  
+[00:06:48] Will:  
 But I was I watched it twice. Once on a plane and once on a laptop because you know that's my life now.
 
-[00:06:43] Adam:  
+[00:06:54] Adam:  
 Yeah.
 
-[00:06:43] Will:  
+[00:06:54] Will:  
 And I really didn't like it on the plane. And the second time I watched it, because I was sitting around and I was like, " Well, I'll just put Deadpool on and go to sleep." I was thoroughly entertained.
 
 [00:07:02] Adam:  

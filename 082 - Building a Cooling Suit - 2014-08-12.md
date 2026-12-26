@@ -562,7 +562,7 @@ Oh. There we go.
 [00:20:35] Unknown speaker:  
 There you go.
 
-[00:20:35] Adam:  
+[00:20:52] Adam:  
 I brought it all back around.
 
 [00:20:53] Will:  
@@ -724,7 +724,7 @@ I did not wear the gloves.
 [00:26:49] Will:  
 Probably best.
 
-[00:26:49] Adam:  
+[00:27:02] Adam:  
 It was a buyer. It was a maker on Etsy who makes them out of South America, and it was very an incredibly comfortable mask, and it allowed me to walk in normal clothes, unmolested and unnoticed for a good several hours.
 
 [00:27:17] Norm:  

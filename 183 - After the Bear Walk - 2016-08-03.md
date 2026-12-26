@@ -232,13 +232,13 @@ you're on a trip.
 [00:05:40] Will:  
 A lot of time on the East Coast. The week of Comic Con, I was at my parents' house in Northern Virginia, and they live in again rural Northern Virginia. No, no DSL, no cable. You can get satellite internet. You can get microwave internet, which is blasted from a like it's like down here. But you have that line of sight,
 
-[00:05:40] Adam:  
+[00:05:58] Adam:  
 yeah.
 
-[00:05:40] Will:  
+[00:05:58] Will:  
 And the neighbor has a big tree right between their house and the tower.
 
-[00:05:40] Norm:  
+[00:06:02] Norm:  
 Oh my god! So, literal shade.
 
 [00:06:05] Will:  
@@ -628,16 +628,16 @@ and a better interviewer I have not met. He's incredible.
 [00:14:47] Will:  
 So I mean, I started listening to podcasts like many people with this podcast years and years ago, and like watching him turn that from a show that was just two dudes in the den in his office,
 
-[00:14:47] Adam:  
+[00:15:01] Adam:  
 yeah,
 
-[00:14:47] Will:  
+[00:15:01] Will:  
 and then the gradual evolution of that over the last it's got to be almost 10 years now or more.
 
-[00:14:47] Adam:  
+[00:15:05] Adam:  
 It's wonderful.
 
-[00:14:47] Will:  
+[00:15:06] Will:  
 This is incredible.
 
 [00:15:07] Norm:  

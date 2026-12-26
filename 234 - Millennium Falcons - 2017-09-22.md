@@ -685,22 +685,22 @@ In general, the systems of the car to keep you from doing that. The driving in t
 [00:30:41] Norm:  
 and it's the movie's not a Fast and the Furious movie. It's not all about driving.
 
-[00:30:41] Jeremy Williams:  
+[00:30:45] Jeremy Williams:  
 Right.
 
-[00:30:41] Norm:  
+[00:30:45] Norm:  
 The driving I think is a big part of it. I always tell people this is the movie that mainstream audiences thought they were going to see when they went to see Drive,
 
-[00:30:41] Adam:  
+[00:30:53] Adam:  
 Oh.
 
-[00:30:41] Norm:  
+[00:30:53] Norm:  
 and then they got the art film, which is great.
 
-[00:30:41] Unknown speaker (Adam or Norm):  
+[00:30:56] Unknown speaker (Adam or Norm):  
 Right, right, right.
 
-[00:30:41] Norm:  
+[00:30:56] Norm:  
 But this is that that movie that fulfilled.
 
 [00:31:00] Adam:  

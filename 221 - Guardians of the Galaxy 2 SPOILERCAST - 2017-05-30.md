@@ -859,13 +859,13 @@ Totally did.
 [00:23:18] Will:  
 It's terrible.
 
-[00:23:18] Norm:  
+[00:23:26] Norm:  
 It's dancing baby Groot. It's where the big action is all happening.
 
-[00:23:18] Will:  
+[00:23:29] Will:  
 Yeah, yeah, yeah.
 
-[00:23:18] Norm:  
+[00:23:30] Norm:  
 Where ILM tried to spend more money doing the background than the foreground, and it's all blurred out.
 
 [00:23:37] Will:  
