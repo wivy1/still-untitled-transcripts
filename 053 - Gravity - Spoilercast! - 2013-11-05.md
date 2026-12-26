@@ -1631,7 +1631,7 @@ and it was number two,
 Which I’ve heard is not bad.
 
 [00:43:46] Norm:  
-For Bad Grandpa made number one. It was the first movie to topple it. That's yeah. Do you think the success of this movie has? We'll see a rise of space movies in the next coming year.
+For Bad Grandpa made number one. It was the first movie to topple it. That's yeah. Do you think the success of this movie will see a rise of space movies in the next coming year?
 
 [00:44:01] Adam:  
 Um, Well, I know for one thing that Alfonso Cuarón will get to do whatever he wants on the next movie.

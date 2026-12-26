@@ -578,7 +578,7 @@ Unless you want some gold star mushrooms over there.
 Yeah, the first time we cooked it was my friend Carl came over with some mushrooms that had been picked in Marin that day, like a shopping bag full, and we made dinner for like 10 people.
 
 [00:14:06] Will:  
-Well, I mean, whether you put them under pizza, on the omelet or a scramble or whatever, it's always good.
+Well, I mean, whether you put them under pizza, or on the omelet or a scramble or whatever, it's always good.
 
 [00:14:09] Adam:  
 You give up meat for this. Like, they're so delicious.
