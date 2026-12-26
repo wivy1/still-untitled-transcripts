@@ -1301,7 +1301,7 @@ Yeah, yeah.
 So he's. He's working with them in some capacity. I don't think he's completely bought into the. They're obviously the bad guys,
 
 [00:33:47] Adam:  
-[unclear speaker/wording: “but you know” / “They’re programmed”]. But also, they have something to learn from him because he went in and came back out, whereas none of their people did. And
+[unclear speaker: “but you know”]. But also, they have something to learn from him because he went in and came back out, whereas none of their people did. And
 
 [00:33:52] Rebecca:  
 he has something to learn from them because the way he is, he probably does still want to save Eleven.

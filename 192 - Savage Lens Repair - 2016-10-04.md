@@ -68,7 +68,7 @@ right, which is totally valid too because it's language and we're communicating.
 Oh, yeah, Cinedouche."
 
 [00:02:17] Adam:  
-And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized [unclear: Cinecstasy New York, Cinecstasy New York. I get / Sinectiki, New York’s connected in the eye. I got it] and I and I said it's actually Synecdoche." And
+And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized Synecdoche, New York, Schenectady, New York. I get it. and I and I said it's actually Synecdoche." And
 
 [00:02:29] Norm:  
 as you were saying it, did you?
