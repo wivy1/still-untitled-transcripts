@@ -959,7 +959,7 @@ Monk.
 Silk Stalkings.
 
 [00:20:53] Norm:  
-The one - I - visual element is blue skies. It is a thing that they want to project.
+The one - I - visual element is blue skies. It is a thing that they wanted to project.
 
 [00:21:00] Adam:  
 Wow!
