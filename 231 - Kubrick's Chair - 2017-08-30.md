@@ -667,7 +667,7 @@ dude.
 [00:14:40] Norm:  
 now,
 
-[00:14:40] Adam:  
+[00:14:40] Norm:  
 but it was amazing just to meet. There are plenty of tested fans there,
 
 [00:14:40] Norm:  
