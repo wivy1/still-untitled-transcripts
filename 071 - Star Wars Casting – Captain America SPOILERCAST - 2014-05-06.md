@@ -191,7 +191,7 @@ I was in Connecticut with Chuck Klosterman.
 Okay,
 
 [00:04:22] Adam:  
-John, who's the ethicist of the New York Times? John Moe, who's
+John Moe, who's the ethicist of the New York Times? John Moe, who's
 
 [00:04:25] Will:  
 well, he's the is he the ethicist or is he the
@@ -242,7 +242,7 @@ Well, that's the joke on Archer.
 Oh right!
 
 [00:05:09] Will:  
-Character has ridiculously oversized hands.
+Her character has ridiculously oversized hands.
 
 [00:05:12] Adam:  
 She's just she's so awesome, and it's just great spending time with her.
