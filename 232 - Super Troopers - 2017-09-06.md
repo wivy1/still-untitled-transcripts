@@ -452,7 +452,7 @@ That's how you get that loyalty.
 Subcultures within subcultures can be built over the course of a Labor Day weekend. We weren't there, but I mean, the costumes that come out DragonCon are probably some of the best.
 
 [00:13:36] Adam:  
-DragonCon is. I'm I'm not going to say that it makes many other cons I've been to feel like amateur night because it totally doesn't. But there is a there is a saturation to the cosplay at DragonCon that is really unique. It is a it's a smaller con on average about 40,000 people go
+DragonCon is. I'm not going to say that it makes many other cons I've been to feel like amateur night because it totally doesn't. But there is a there is a saturation to the cosplay at DragonCon that is really unique. It is a it's a smaller con on average about 40,000 people go
 
 [00:13:56] Norm:  
 and it's a different type of structure.

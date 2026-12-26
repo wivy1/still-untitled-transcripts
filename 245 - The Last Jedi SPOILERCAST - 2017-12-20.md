@@ -299,7 +299,7 @@ Well, so. Like he knows why people love Luke, and he's been invested in owning L
 and they did that gesturally with the very first moment of the film.
 
 [00:12:44] Will:  
-Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomfiting to people.
+Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomfiting to people.
 
 [00:13:13] Norm:  
 So without going into spoilers, we can acknowledge that there is that this movie is divisive. Right, I mean, people out there.
@@ -350,7 +350,7 @@ Ah, okay.
 and so I would actually of those three movies, Brothers Bloom is the one that is best projects what the Last Jedi ends up. being.
 
 [00:15:35] Adam:  
-I just I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't didn't didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
+I just I would like to say you know I can't stand it when I read some random commentary where they're like oh you know Meryl Streep really brought her A game and you're like oh you understand what you're talking about and so like again I'm not a film director and so it sounds like I'm an asshole to say Rian Johnson's earlier work didn't make me prepared for how amazingly competent this was because that's not what I'm saying I guess I'm a it is just it's a beautifully made jewel of a film
 
 [00:16:03] Norm:  
 it's more than competent it's confident
@@ -413,7 +413,7 @@ because he's gonna you know things are gonna happen to him in the next movie.
 Yeah, yeah.
 
 [00:17:38] Will:  
-John Boyega is a little bit of Luke and a little bit of Han Solo, and Rey, we'll we'll see where she goes.
+John Boyega is a little bit of Luke and a little bit of Han Solo, and Rey, we'll see where she goes.
 
 [00:17:45] Adam:  
 And Daisy Ridley. So I had last year at Silicon Valley Comic Con, I had a lovely dinner with Peter Mayhew, who's a friend, and he said it was such a delight to be on The Force Awakens and watch Daisy Ridley develop from effectively a neophyte actress into a really confident actress. And he said I just think that the next movie she's going to be amazing. And
@@ -602,7 +602,7 @@ Well, so, and the thing about Star Wars is the Imperials, Darth Vader is scary a
 Yeah,
 
 [00:22:57] Will:  
-they're they're not great. Yeah, I mean they get lucky occasionally.
+they're not great. Yeah, I mean they get lucky occasionally.
 
 [00:23:01] Adam:  
 I still love that Reddit repost that makes it to the front page every few months of a bunch of stormtroopers standing there clean and says stormtroopers after paintball practice.
@@ -899,7 +899,7 @@ He's done that before, and so go sorry, go ahead, finish your thought.
 the expectation of Kylo Ren becoming good. Yeah, I think a lot of people had that in their hearts. It's about a redemption story. Is this about the hero's journey or the villain's journey? It turns out it's a villain's journey, and he is full on villain.
 
 [00:30:18] Will:  
-I got it. So this is this is the thing that I was really interested in, in terms of disturbing expectations. All of the Star Warses, except for Rogue One, have at this point been about Skywalkers,
+I got it. So this is the thing that I was really interested in, in terms of disturbing expectations. All of the Star Warses, except for Rogue One, have at this point been about Skywalkers,
 
 [00:30:29] Adam:  
 right, right,
@@ -932,7 +932,7 @@ right? Yeah, yeah, yeah. But and that Snoke sequence with the Snoke fight. I mea
 It's really beautiful. What a great little twist that we get to see that we get to understand Kylo's villainy. What we think is his heroism that turns out to be the extra layer of his villainy.
 
 [00:31:27] Norm:  
-And it's not a comp, it's not complex. It's it's more complex than just light or dark. It's not seduced. He is just a bad person.
+And it's not a comp, it's not complex. It's more complex than just light or dark. It's not seduced. He is just a bad person.
 
 [00:31:35] Will:  
 Well, but interesting. More interesting than that is it solves what I think is the main problem with all the Star Warses except for the first Star Wars, which is that you know you open on the Tantive IV, you see Darth Vader for the first time. He is clearly just an evil motherfucker, right? Like he is the worst guy in the universe. And then they immediately in the next movie introduce a bigger bad who maybe isn't as big and as bad, but and scary. But he is with Kylo Ren. They've written a character that is truly truly terrifying, really really scary. Like he's impulsive and he has a temper and he's destructive and he has no kind of filters and he's the actual first villain since Darth Vader that's good.
@@ -989,7 +989,7 @@ Ah.
 Like I had to go out and take a call this morning right before, and I was like, I gotta get back in time for the lightsabers.
 
 [00:32:52] Adam:  
-Oh my god, the Snoke's Snoke's samurai red guard - Ah, that is a costume. That is an amazing costume. I can't wait to see a whole crap ton of those at Comic Con,
+Oh my god, the Snoke's samurai red guard - Ah, that is a costume. That is an amazing costume. I can't wait to see a whole crap ton of those at Comic Con,
 
 [00:33:02] Will:  
 and they all have different, clearly like martial arts-inspired types of weapons. Is the chain sword?

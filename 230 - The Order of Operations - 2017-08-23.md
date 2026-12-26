@@ -458,7 +458,7 @@ the defiant ones
 that's excellent
 
 [00:16:15] Adam:  
-and there's there's a sequence in there that they released early of Eminem and Dre and Iovine talking about their first meeting and they have footage of Eminem freestyling in Dre's studio
+and there's a sequence in there that they released early of Eminem and Dre and Iovine talking about their first meeting and they have footage of Eminem freestyling in Dre's studio
 
 [00:16:29] Jeremy Williams:  
 yeah
@@ -545,7 +545,7 @@ Yes, but you think spatially and you draw stuff.
 I think spatially and I draw stuff. Wait, what was I going to say? Oh, I wanted to mention some television. I watched the pilot or the first episode. I guess you can't call them pilots anymore when they release a whole bunch at once.
 
 [00:18:51] Norm:  
-I mean, the pilot really is technically, actually, it's it's the it's the test episode. Sometimes the pilot isn't even the first episode.
+I mean, the pilot really is technically, actually, it's the test episode. Sometimes the pilot isn't even the first episode.
 
 [00:19:00] Adam:  
 So for a Netflix original series where they dump it all at once, there's not really a pilot. There is. They shoot them all at once.
@@ -617,7 +617,7 @@ I think Electric Sleep.
 Electric Sleep. Nice little allusion there that they did to get. Yeah. No, I had. I have not seen the trailer for that.
 
 [00:20:14] Norm:  
-It looks good, and I think this resurgence. I mean, there's there's Black Mirror, which is fantastic, but this resurgence of anthology series, anthology sci-fi,
+It looks good, and I think this resurgence. I mean, there's Black Mirror, which is fantastic, but this resurgence of anthology series, anthology sci-fi,
 
 [00:20:24] Adam:  
 which is super exciting because we, I grew up on the Twilight Zone and Tales of Ordinary Madness, Outer Limits, and it's really exciting that this is happening. If you want to feel better about the world, if you need that as a pill just to take, you should watch a trailer for a film called Patti Cake$.

@@ -29,7 +29,7 @@ Ah, shoot! It's my Tuesday T-shirt. Routines are important. Routines are really 
 I appreciate that,
 
 [00:00:21] Norm:  
-and it's not even like it's it's allocated as that day. I think it's just my brain is. That's what goes through the wash and dry cycle, and
+and it's not even like it's allocated as that day. I think it's just my brain is. That's what goes through the wash and dry cycle, and
 
 [00:00:30] Will:  
 yeah,
@@ -272,7 +272,7 @@ By the brazing compound, right? And it's like so we think we tend to think as we
 Well, the end result may be better, but the process is completely different. Is the point? Right.
 
 [00:13:26] Adam:  
-This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I'm in the process of re I've I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.
+This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I'm in the process of re I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.
 
 [00:13:45] Will:  
 It looks really good when you're wearing it. Like it looks like a spacesuit.
@@ -539,7 +539,7 @@ And to be honest, I watched Raiders all the way through maybe three weeks ago as
 Do you? I mean, everybody has gaps in their film knowledge. Do you have big stuff that you like? Wish you'd watched at this point, or you feel like you've got you've hit the high points?
 
 [00:28:31] Adam:  
-Oh God, no, no, no! There's a whole bunch of Cassavetes films I've never seen, which I know I ought to. There's there's chunks of Kurosawa's I haven't yet seen. I haven't seen Gone with the Freaking Wind.
+Oh God, no, no, no! There's a whole bunch of Cassavetes films I've never seen, which I know I ought to. There's chunks of Kurosawa's I haven't yet seen. I haven't seen Gone with the Freaking Wind.
 
 [00:28:49] Will:  
 Well, bad news, Adam.

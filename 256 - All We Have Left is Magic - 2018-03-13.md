@@ -491,7 +491,7 @@ Well,
 in a good way.
 
 [00:13:47] Adam:  
-Yeah, and it feels like that. It definitely feels like that. There's a there there's a mentalism trick in that show that I think I have a bead on how it works, but holy cow, is it mind blowing? And I'm still not positive.
+Yeah, and it feels like that. It definitely feels like that. There's a mentalism trick in that show that I think I have a bead on how it works, but holy cow, is it mind blowing? And I'm still not positive.
 
 [00:14:01] Norm:  
 Wow, that's like the kind of like pick a word. I know the word you're thinking of, kind of thing, or the
@@ -992,7 +992,7 @@ Yeah.
 One of the. Yeah. Japanese actors.
 
 [00:27:03] Will:  
-It's a like I think not a knock against what what's his name? Sorry, Norm.
+It's a like I think not a knock against what's his name? Sorry, Norm.
 
 [00:27:09] Norm:  
 Joel Kinnaman.

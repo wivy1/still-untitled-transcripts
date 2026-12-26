@@ -1379,7 +1379,7 @@ Okay, awesome.
 Yeah,
 
 [00:38:13] Will:  
-I guess that's a good place to wrap it up. As any, what's what's on the site this week, Norm?
+I guess that's a good place to wrap it up. As any, what's on the site this week, Norm?
 
 [00:38:17] Norm:  
 It's a lot of New York Comic Con stuff. The Incognito video should be going up soon, and those other videos, cosplay interviews, be rolling up after that.

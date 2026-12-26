@@ -503,7 +503,7 @@ So that's a technology problem.
 Yeah,
 
 [00:11:11] Will:  
-like that. That is very clearly a technology problem. And and the way I look at it is, I, I look at this, at what PopSci has changed, and they're they're saying hey one they're saying one thing. I think that I mean I'm not going to pretend to put words in people's mouth, but the excuse that they gave for killing comments doesn't hold up to it, and I think this is another example of the decades long battle of old school editorial and you know dead tree publications and the gravitas associated with each versus the kind of controlled semi controlled chaos of the web.
+like that. That is very clearly a technology problem. And and the way I look at it is, I, I look at this, at what PopSci has changed, and they're saying hey one they're saying one thing. I think that I mean I'm not going to pretend to put words in people's mouth, but the excuse that they gave for killing comments doesn't hold up to it, and I think this is another example of the decades long battle of old school editorial and you know dead tree publications and the gravitas associated with each versus the kind of controlled semi controlled chaos of the web.
 
 [00:11:46] Adam:  
 Right.
@@ -557,7 +557,7 @@ Yeah, yeah, Will McAvoy was very in season one. He was incensed by the comments 
 well, this is if you want to crawl back. I love Aaron Sorkin. If I am graced with enough like wonderfulness for you to actually listen to this podcast, I will say I love everything you've ever done. But Aaron Sorkin has a very complicated relationship to the World Wide Web, going all the way back to Sports Night, exemplified deeply in The West Wing.
 
 [00:13:23] Will:  
-So, so I mean, so what's what's the underlying problem with comments? Because the PopSci thing is just an example. It seems to me that there is a overall lack of civility that has arisen on the internet.
+So, so I mean, so what's the underlying problem with comments? Because the PopSci thing is just an example. It seems to me that there is a overall lack of civility that has arisen on the internet.
 
 [00:13:38] Adam:  
 Yeah, it's I equate it to people to the if someone cut in front of you in line, you wouldn't go, dude. You wouldn't do that. Maybe
@@ -800,7 +800,7 @@ Emoticons don't always convey the full emotion.
 And at one point, Cortex swooped into a debate on gender that was getting very heated, and she wrote a whole slew of comments going down this line have been deleted. If you want to keep your comment in this post, don't pre fuck them with this and that. And she listed these these. Parts of the argument that's not going to stay.
 
 [00:21:44] Will:  
-Well, and I mean, there's a there's a strong argument for that kind of visible upfront moderation. I mean, like there's a there's tons of different theories about what what good moderation is, whether it's kind of the invisible gentle hand.
+Well, and I mean, there's a strong argument for that kind of visible upfront moderation. I mean, like there's a there's tons of different theories about what what good moderation is, whether it's kind of the invisible gentle hand.
 
 [00:21:56] Adam:  
 I also assume cortex is a female, and I'm not sure. I could be wrong. Actually,

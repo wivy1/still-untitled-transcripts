@@ -500,7 +500,7 @@ Well, but Watchmen predates that by a few years, right?
 A few years, yeah. And Watchmen was the sea change. I think.
 
 [00:12:18] Norm:  
-Yeah, We in terms of popular culture, people weren't weren't aware of that at all.
+Yeah, We in terms of popular culture, people weren't aware of that at all.
 
 [00:12:22] Adam:  
 Right, right.
@@ -554,7 +554,7 @@ The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfuck
 Oh, that's fantastic.
 
 [00:14:36] Norm:  
-That that's actually very characteristic of these highly anticipated comic books, the like the event books now these days that some get delayed months and months. And but I also like that some series, some comic, some of the best ones are the this books that are only going to last a year. They're only going to be 12 issues.
+That's actually very characteristic of these highly anticipated comic books, the like the event books now these days that some get delayed months and months. And but I also like that some series, some comic, some of the best ones are the this books that are only going to last a year. They're only going to be 12 issues.
 
 [00:14:52] Adam:  
 Right, right, right.
@@ -608,7 +608,7 @@ And a lot of modern-day New Yorker artists, cartoonists, they have graphic novel
 Well, and last year, a couple of years ago, a friend of mine took me to the real Comic Con, which is there's a lot of famous people there, and there's a lot of big studios pushing a lot of big stuff. But the artists and the writers of comic books are still. There and you can go meet them all, and when they leave their booth, almost nobody knows who they are.
 
 [00:17:32] Will:  
-It's like chasing Amy. Like you walk in and there's there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch your book.
+It's like chasing Amy. Like you walk in and there's all the big spectacle stuff, and then there's at the end there's rows and rows of tables, and there's like one person sitting at each four foot area, and they'll sit there and sign and draw and sketch your book.
 
 [00:17:43] Norm:  
 Right. I mean, you buy a book, and the guy will say, " Hey, you like this? It's like, Yeah, I love the series." And the guy who wrote it and drew it's right down there.
@@ -1340,7 +1340,7 @@ All right. Superhero stuff,
 and I'm sure we're going to get a bunch of recommendations. from everybody.
 
 [00:32:59] Will:  
-Yeah, post stuff in the comments, and we'll we'll we'll grab some stuff, read it, come back and talk about it at some point in the future. I'm sure. And that'll do it for us this week. As always, if you like or dislike or just you know want to talk about something random, post a comment, leave a review on iTunes, whatever. All the iTunes stuff. I hate to ask for it every week, but the iTunes stuff is it like leaving a review on iTunes is the biggest way
+Yeah, post stuff in the comments, and we'll grab some stuff, read it, come back and talk about it at some point in the future. I'm sure. And that'll do it for us this week. As always, if you like or dislike or just you know want to talk about something random, post a comment, leave a review on iTunes, whatever. All the iTunes stuff. I hate to ask for it every week, but the iTunes stuff is it like leaving a review on iTunes is the biggest way
 
 [00:33:20] Unknown speaker:  
 It means the world to us.

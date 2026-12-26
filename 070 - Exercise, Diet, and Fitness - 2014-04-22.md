@@ -401,7 +401,7 @@ Yeah, Friday Night Lights creator, showrunner.
 That show is so good,
 
 [00:07:24] Adam:  
-so good. It's it's very exciting, but we were going to talk about extravaganza - exercise. Yes. I don't know why the original television thing. You just want.
+so good. It's very exciting, but we were going to talk about extravaganza - exercise. Yes. I don't know why the original television thing. You just want.
 
 [00:07:32] Will:  
 I stuttered and I thought Tweety. Beep beep beep beep. That's where it came from.

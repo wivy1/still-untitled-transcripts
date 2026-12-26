@@ -134,7 +134,7 @@ We’ve done so. We've done spoiler casts of two of the frontrunners, the two fr
 Boyhood, and Birdman. And I thought one of the reasons coming leading up to these Oscars, it will be at least the most one of the more interesting Oscars in recent memory was because it was such a top toss up.
 
 [00:03:39] Will:  
-Yeah, I was really surprised. So I watched. I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
+Yeah, I was really surprised. So I watched. I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
 
 [00:03:55] Adam:  
 But I also realized when Patricia Arquette won, I felt a pang because ah, Emma Stone's performance was so good. Emma Stone's going to win a couple of Oscars.
@@ -197,7 +197,7 @@ Yeah.
 But you're right. We'll talk about this for future time. A little review.
 
 [00:05:30] Adam:  
-And I thought Eddie Redmayne did an amazing performance as Hawking. It's it's an incredible performance. He really, really, I loved both of those movies. * Imitation Game*.
+And I thought Eddie Redmayne did an amazing performance as Hawking. It's an incredible performance. He really, really, I loved both of those movies. * Imitation Game*.
 
 [00:05:30] Norm:  
 It kind of balances out.
@@ -767,7 +767,7 @@ I was talking to Andy Ihnatko from the Chicago Sun Times on Twitter about this a
 Yeah, totally.
 
 [00:17:34] Will:  
-Like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the in the in the rafters, right?
+Like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the rafters, right?
 
 [00:17:55] Norm:  
 Right.
@@ -1130,7 +1130,7 @@ The -
 Kodak on Sunset, right?
 
 [00:26:41] Adam:  
-You've got me there. I'm I'm terrible about my geography. Yeah.
+You've got me there. I'm terrible about my geography. Yeah.
 
 [00:26:45] Will:  
 Anyway,

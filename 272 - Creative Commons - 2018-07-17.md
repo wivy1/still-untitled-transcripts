@@ -80,7 +80,7 @@ Oh no!
 Yeah, they were near Basalt, which is in the Aspen Valley and my friend Eric Mead lives there. I went to dinner at his house. I was like Eric, you know, the hill next to your house is on fire, and they were like, no. And within the next day, Eric and his family had like put all of their most important belongings in the car to ready to. They didn't have to evacuate. There were very few properties destroyed, but it shut down the Aspen airport for a long time. Yeah, it was a whole thing.
 
 [00:03:17] Will:  
-That that part, I, I've only been to that part of Colorado once, and it was when I was probably 10 or 12 years old, a family family trip. But I just remember everything being so sparse and gorgeous, and but green, unlike here.
+That that part, I've only been to that part of Colorado once, and it was when I was probably 10 or 12 years old, a family family trip. But I just remember everything being so sparse and gorgeous, and but green, unlike here.
 
 [00:03:29] Adam:  
 So amazing, and the revelation of the trip was pointed out by my wife, who came out for a couple of days. She actually took the time I was up there to take the train to meet me in Aspen, and then on to Chicago to stay with some friends of ours for a few days.

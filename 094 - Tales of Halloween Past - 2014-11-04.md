@@ -305,7 +305,7 @@ sitting I think it's very fascinating that they rent Segways to go through amuse
 oh no
 
 [00:08:10] Will:  
-there's There's a fabulous Segway tour through my new town, Pacifica.
+There's a fabulous Segway tour through my new town, Pacifica.
 
 [00:08:10] Adam:  
 Oh, really?
@@ -350,7 +350,7 @@ Were you wearing? Were you like fun? No, no.
 A propeller beanie?
 
 [00:08:47] Will:  
-I got to ask questions about this. No, but there's there's two Adam Savages that I see walking around San Francisco. There's like Adam Savage with the fedora and your jacket and like distinguishable Adam Savage.
+I got to ask questions about this. No, but there's two Adam Savages that I see walking around San Francisco. There's like Adam Savage with the fedora and your jacket and like distinguishable Adam Savage.
 
 [00:08:47] Adam:  
 Yes.
@@ -659,7 +659,7 @@ And. I was walking around. It's like movie bars. So you're walking around in thi
 Right.
 
 [00:15:12] Will:  
-And you're like, this is the like these are these. It's like an artifice of a thing from a movie. It's it's the same kind of level of artifice, except for it actually works. You can go and get drinks there.
+And you're like, this is the like these are these. It's like an artifice of a thing from a movie. It's the same kind of level of artifice, except for it actually works. You can go and get drinks there.
 
 [00:15:12] Adam:  
 Right.
@@ -683,7 +683,7 @@ It's like I said, I like going to Disney World because it's a design. It's an am
 Yeah. So would you never want to be an Imagineer?
 
 [00:16:27] Adam:  
-So don't don't get me wrong. I would love to be Imagineer. I know a bunch of Imagineers.
+So don't get me wrong. I would love to be Imagineer. I know a bunch of Imagineers.
 
 [00:16:32] Norm:  
 Dave Goldberg is an Imagineer.
@@ -695,7 +695,7 @@ Dave, yes,
 yeah, the guy who made the your Blade Runner stumos kit.
 
 [00:16:39] Adam:  
-Yeah, no, dude, it's it's beautiful, beautiful stuff, and beautiful design challenges that they that they confront. And I would love to go work with those guys in a heartbeat.
+Yeah, no, dude, it's beautiful, beautiful stuff, and beautiful design challenges that they that they confront. And I would love to go work with those guys in a heartbeat.
 
 [00:16:51] Norm:  
 Right, talk about makers at the most elite level.
@@ -932,7 +932,7 @@ Yeah.
 With a vinyl shirt that had the movie poster on it.
 
 [00:21:47] Will:  
-So that that was that was the default.
+So that was the default.
 
 [00:21:49] Adam:  
 That was the default for all costumes.

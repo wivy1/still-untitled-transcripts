@@ -221,7 +221,7 @@ yeah, yes.
 The thing from the trailer is how I always think of this. Yeah,
 
 [00:04:38] Adam:  
-but I'll I'll tell you that the seeing it all at once is phenomenal. Like it the movie the two movies breathe as one in a way that you don't really get when you watch them separately.
+but I'll tell you that the seeing it all at once is phenomenal. Like it the movie the two movies breathe as one in a way that you don't really get when you watch them separately.
 
 [00:04:51] Will:  
 That break at the end after, by the way, Kill Bill spoilers.
@@ -263,7 +263,7 @@ You don’t need it in a one movie.
 That’s such a great. No finishing line.
 
 [00:05:16] Adam:  
-It makes base even though you've seen the movie, it makes the reveal of the daughter at the end shocking because you don't know that she's still chasing the daughter. It's it's actually so much better.
+It makes base even though you've seen the movie, it makes the reveal of the daughter at the end shocking because you don't know that she's still chasing the daughter. It's actually so much better.
 
 [00:05:51] Norm:  
 This is something,
@@ -713,7 +713,7 @@ As an acting challenge,
 right?
 
 [00:15:59] Norm:  
-Because Boyhood, the kid is acting like a boy. He's he's growing up, but we're telling a Haley Joel Osment to be the robot,
+Because Boyhood, the kid is acting like a boy. He's growing up, but we're telling a Haley Joel Osment to be the robot,
 
 [00:15:59] Adam:  
 right?
@@ -785,7 +785,7 @@ So it's not unprecedented. What's unprecedented is the fiction of it, and in ter
 He said he understood the structure of the film when he first wrote it down. He knew what the first and last shots were going to be.
 
 [00:18:55] Will:  
-What What's the basic story? Like, is it? It's a family that starts out happy with a six year old kid to get divorced somewhere along the way.
+What's the basic story? Like, is it? It's a family that starts out happy with a six year old kid to get divorced somewhere along the way.
 
 [00:18:55] Adam:  
 No, no, no. Actually, you start out with a divorced family. Patricia is a single mom. She has two kids. They have to move early on. They struggle financially throughout the 12 years. Her estranged ex husband is played by Ethan Hawke, who is, fearless. I have always had this difficult relationship with Ethan Hawke because I just there's sometimes I love him, sometimes I hate him. Frankly, I now I'm a full Ethan Hawke convert. He's fearless.

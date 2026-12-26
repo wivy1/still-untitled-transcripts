@@ -695,7 +695,7 @@ Yep. Yeah. So I think I have what I have two days this week and three days next 
 my gosh!
 
 [00:20:06] Adam:  
-No, that that's plenty of time. That's absolutely plenty of time. If oh no, six vendors, right? If
+No, that's plenty of time. That's absolutely plenty of time. If oh no, six vendors, right? If
 
 [00:20:13] Unknown speaker (Adam or Will):  
 Oh, no.

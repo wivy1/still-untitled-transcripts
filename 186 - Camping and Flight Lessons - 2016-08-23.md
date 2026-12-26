@@ -335,7 +335,7 @@ It's a Cruise Lander.
 It's a Cruise Lander. I'm sorry, you guys.
 
 [00:05:57] Adam:  
-It's a ro- Rover Lander cruiser. Sorry.
+It's a Rover Lander cruiser. Sorry.
 
 [00:05:59] Rebecca:  
 Hashtag Jeep Cruiser.

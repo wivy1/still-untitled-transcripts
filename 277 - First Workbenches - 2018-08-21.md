@@ -41,7 +41,7 @@ Yes. Mister Big is in my hands.
 That's like a rite of passage for filmmakers and people who work in the effects business, isn't it?
 
 [00:00:50] Kayte Sabicer:  
-Oh, totally. Well, and it's it's always great when it's a complete surprise. Basically, I always said, " Oh, I want to look at this new, um, Cinefex. It just came out." And you said, " Oh, I have a copy."
+Oh, totally. Well, and it's always great when it's a complete surprise. Basically, I always said, " Oh, I want to look at this new, um, Cinefex. It just came out." And you said, " Oh, I have a copy."
 
 [00:00:59] Norm:  
 Did you have no rumblings at all?

@@ -230,7 +230,7 @@ It's a very cursy book.
 Oh well, I mean, I think the situation that Frank
 
 [00:05:33] Adam:  
-absolutely, but it actually made me think about that. I know I'm going off on another tangent, but it made me wonder about the movie because I'm I'm sure they're going to aim for a PG-13 on the movie when it really should be an R because everyone says fuck all over the place.
+absolutely, but it actually made me think about that. I know I'm going off on another tangent, but it made me wonder about the movie because I'm sure they're going to aim for a PG-13 on the movie when it really should be an R because everyone says fuck all over the place.
 
 [00:05:44] Will:  
 I think. I think. I mean, here's the thing: it's written. It's first person written by a guy who is on the. Public is already losing interest in going to Mars. It's the third Mars mission.
@@ -512,7 +512,7 @@ Also, there was a convention he did when he cuts to the third person, it's to sh
 which is a fantastic like
 
 [00:13:39] Adam:  
-way of giving you the scale and the scope of the way people, and that's really what the book does beautifully: is describe the scale and the scope of NASA's NASA's mission and how the people within it understand their roles,
+way of giving you the scale and the scope of the way people, and that's really what the book does beautifully: is describe the scale and the scope of NASA's mission and how the people within it understand their roles,
 
 [00:13:51] Norm:  
 the organizational behavior, logistics. So you have the culture of NASA, which isn't perfect. There are just real people  too,
@@ -557,7 +557,7 @@ I mean, talk about and to spend hundreds of millions to save one person. It's th
 Yeah.
 
 [00:15:00] Norm:  
-which talks about my journey. It's it's as much about survival as but why we why people united to do this.
+which talks about my journey. It's as much about survival as but why we why people united to do this.
 
 [00:15:15] Will:  
 Why we explore?
@@ -587,7 +587,7 @@ right? Well, and it's in 90-kilometer chunks. Isn’t that amazing, or less in m
 And he's as he's driving, he starts naming stuff that for himself. He's like, " Screw it! I'm the first one to see this. I'm calling this the Watney Triangle."
 
 [00:15:45] Will:  
-There's there's a couple of moments where he he's like, " Well, I guess this is the first time anybody's done this," and they just keep piling up, right? The idea, like the bit about him growing crops. So he realizes early on that he only has enough food to get through a couple hundred days, and he needs enough food to get almost 1,000 days. And because it's a long-term mission to see how things grow and explore soil science and stuff like that, they actually have packets of earth soil complete with all the flora and fauna.
+There's a couple of moments where he's like, " Well, I guess this is the first time anybody's done this," and they just keep piling up, right? The idea, like the bit about him growing crops. So he realizes early on that he only has enough food to get through a couple hundred days, and he needs enough food to get almost 1,000 days. And because it's a long-term mission to see how things grow and explore soil science and stuff like that, they actually have packets of earth soil complete with all the flora and fauna.
 
 [00:15:45] Adam:  
 Yeah, yeah.
@@ -1148,7 +1148,7 @@ the trailers, the hab, the terrain, the filling it up with the Pathfinder, filli
 And I imagine a lot of that in the screenwriting process gets transferred over back to NASA as they problem solve because they're in committee form. They will verbalize the stuff.
 
 [00:30:24] Adam:  
-So I'll I'll tell you that compressed. See, there's there's a thing about the book is that you keep on getting Watney's humor. Even when really bad stuff happens, and it's all actually happening after the fact, right? So you're always reading, " Well, that didn't work. I blew up the hab. Here I am, writing from the rover." But in the movie, it's all going to be as it's happening. It's actually going to be even more dramatic.
+So I'll tell you that compressed. See, there's a thing about the book is that you keep on getting Watney's humor. Even when really bad stuff happens, and it's all actually happening after the fact, right? So you're always reading, " Well, that didn't work. I blew up the hab. Here I am, writing from the rover." But in the movie, it's all going to be as it's happening. It's actually going to be even more dramatic.
 
 [00:30:48] Will:  
 So in the
@@ -1163,7 +1163,7 @@ Yeah,
 no, of course. I feel like it's going to end up feeling a little like touching the void, like almost, almost abusive in terms of like, Jesus, can anything else happen to this guy? But there's nothing unrealistic about what happens to him.
 
 [00:31:02] Will:  
-I think. I mean, in fact, actually, the narrative structure is more than that. It's, it's here's what I'm going to do, and then time passes, and then well, that doesn't work, right? Like it's so there's a lot of replication in the book from one one section to the next that that I think can be that will be condensed nicely.
+I think. I mean, in fact, actually, the narrative structure is more than that. It's here's what I'm going to do, and then time passes, and then well, that doesn't work, right? Like it's so there's a lot of replication in the book from one one section to the next that that I think can be that will be condensed nicely.
 
 [00:31:02] Adam:  
 Yes.
@@ -1235,7 +1235,7 @@ unlike Gravity.
 And I think the ending is going to need some epilogue or something more than how the book ends.
 
 [00:32:46] Will:  
-Let's let's talk about this because the book ends. It just hits a wall. It basically as soon as he's off Mars, the book ends, which means that the book is about his time on Mars.
+Let's talk about this because the book ends. It just hits a wall. It basically as soon as he's off Mars, the book ends, which means that the book is about his time on Mars.
 
 [00:32:54] Adam:  
 So,
@@ -1349,7 +1349,7 @@ It's not gratuitous. It's not gratuitous.
 A lot of people,
 
 [00:36:51] Adam:  
-but it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you couldn't have imagined that are totally feasible.
+but it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you couldn't have imagined that are totally feasible.
 
 [00:37:08] Norm:  
 He's a little faultless.

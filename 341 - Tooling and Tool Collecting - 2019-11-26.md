@@ -554,10 +554,10 @@ with regular tooling?
 Yeah, a little bit.
 
 [00:18:19] Norm:  
-I that's that's a world that eludes me completely. Like that. It's always these here. It's it's very expensive, like tens of thousands of dollars.
+I that's a world that eludes me completely. Like that. It's always these here. It's very expensive, like tens of thousands of dollars.
 
 [00:18:28] Zach:  
-Well, I mean, it depends. There's there's always different levels. You can do aluminum. You can do so. It's all how many you want to make, It’s how long the tool lasts,
+Well, I mean, it depends. There's always different levels. You can do aluminum. You can do so. It's all how many you want to make, It’s how long the tool lasts,
 
 [00:18:34] Adam:  
 how complex the tool is, how thick the part you're going to shoot in it. But you could start out with injection molding with a tool that costs you less than like $3,000.
@@ -605,7 +605,7 @@ So it can get really, really.
 And Is it factory specific? Like every factory does it their own way, and that's why you have to buy it from them. So they do the
 
 [00:19:45] Zach:  
-yeah. I mean, it depends on the machines that they have. So there's there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's there's extra bits and pieces that move in and out to give you those complex features, like you know the over over center kind of latches or you know living hinges and all these different things.
+yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over over center kind of latches or you know living hinges and all these different things.
 
 [00:20:04] Adam:  
 I worked for a company called Zoob, which has ball and socket joints. You remember that toy?
@@ -653,10 +653,10 @@ right?
 Yeah, yeah, no,
 
 [00:21:31] Adam:  
-it's exactly that. And it's it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
+it's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
 
 [00:21:37] Norm:  
-Oh, My God, that's that's a cool story right there. That's a that's a ripe for dramatization.
+Oh, My God, that's a cool story right there. That's a that's a ripe for dramatization.
 
 [00:21:40] Adam:  
 There was a mid Legendarily within the company, there was like a midnight. I can say all this because the company imploded. That tool is probably I.
@@ -776,7 +776,7 @@ Star Trek. I mean,
 Star Trek is the original, the OG. Battlestar Galactica's reboot is some of the most like important social commentary that's ever been filmed.
 
 [00:26:55] Zach:  
-There's there's a lot in there
+There's a lot in there
 
 [00:26:55] Adam:  
 To be honest, in terms of class warfare and what it is to be a person othering. What Watchmen is doing feels on a like a new level,
@@ -1115,7 +1115,7 @@ I will say that the travel, the holiday travel, seems to have started early beca
 That that and Burning Man
 
 [00:35:17] Adam:  
-yes, two my two favorite weekends in San Francisco. Out. So I'm I'm planning to drive all over San Francisco this week just to kind of get it out of my system.
+yes, two my two favorite weekends in San Francisco. Out. So I'm planning to drive all over San Francisco this week just to kind of get it out of my system.
 
 [00:35:23] Zach:  
 Traffic this morning was quite light, so wasn't it nice?

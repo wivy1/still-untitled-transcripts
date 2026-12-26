@@ -92,7 +92,7 @@ Well, and so Bayard Winthrop, who runs American Giant, makers of the incredible 
 wearing right now,
 
 [00:03:07] Adam:  
-and now plaid shirts. They're they're making the first plaid shirts to be built in the United States since the '80s.
+and now plaid shirts. They're making the first plaid shirts to be built in the United States since the '80s.
 
 [00:03:07] Will:  
 Wow.
@@ -209,7 +209,7 @@ Okay, so the phone lens is pretty straightforward because you know I was using a
 Right. No, seriously.
 
 [00:06:14] Will:  
-And um and yeah, so I'll be interested to see. The clothes were really like cheap. Like you can go to there’s plenty of tailors here I could go to and get custom stuff made, or I could go to Taylor Stitch or any number of other places. And yeah, well, I mean, we'll see. I'm I'm interested to see what a $50 white button down that's custom made for me looks like.
+And um and yeah, so I'll be interested to see. The clothes were really like cheap. Like you can go to there’s plenty of tailors here I could go to and get custom stuff made, or I could go to Taylor Stitch or any number of other places. And yeah, well, I mean, we'll see. I'm interested to see what a $50 white button down that's custom made for me looks like.
 
 [00:06:34] Adam:  
 I was in Mexico City earlier this year, and one of the things I noticed is that many more people in Mexico wear fitted clothing. You can just see, you can tell the difference, and it's very much the same as like in London and in Europe. You see the same thing. We Americans are very much an off the rack culture, and I really appreciate stuff that's been fitted. And
@@ -224,7 +224,7 @@ No, and my son found this out. I gave him an old jacket a few years ago, and he 
 and it makes the world think about your favorite pair of shoes or your favorite shirt and why it's your favorite shirt. It's probably because it fits well and because you think you look good in it. That feeling is kind of priceless. And when you think like you can turn any shirt or any piece of clothing that you get off the rack and make it feel like that, the $15 is worth it.
 
 [00:07:29] Will:  
-Well, it's it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, " Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes.
+Well, it's the same thing for shoes. There's a cobbler down just down the street from here. Again, this is one of the benefits of living in a big city. If you live in a smaller town, someplace you may not have quite accessible. Yeah, but but like I have a pair of shoes that I really love, and they had gotten damaged, and I took them down. He was like, " Yeah, okay, it'll be like three days, and it's going to be $15 to fix what was a $200 pair of shoes.
 
 [00:07:37] Adam:  
 Amazing.
@@ -863,7 +863,7 @@ Awesome.
 Yeah, it's really good.
 
 [00:26:54] Adam:  
-Fabulous. I have been. I've spent the last couple of weeks in fervid pre-production on a new show that I'm working on for the Science Channel. I can't tell you much more about it than that, but I will say the production team is firing on every cylinder, and we are bringing in some some some guests on this show that are pretty amazing, and it's it's working. Like people are having time to come participate and come play, and I'm really looking forward to reveal more details about this show. And of course, MythBusters Junior, which I shot this summer with six amazing new MythBusters. These kids airs on Wednesday, January 2, nine p.m. on the Science Channel. Please watch for it. Please watch it. It is such a beautiful show. The first episode is duct tape tires and duct tape parachute. The duct tape tires were inspired by an article on Jalopnik, and parachute came from one of my producers, Jax Marker. I thought we were all done with duct tape. I thought we'd done everything you could possibly do with duct tape, and the kids tested two brand new things to an incredible effect. Wait,
+Fabulous. I have been. I've spent the last couple of weeks in fervid pre-production on a new show that I'm working on for the Science Channel. I can't tell you much more about it than that, but I will say the production team is firing on every cylinder, and we are bringing in some some some guests on this show that are pretty amazing, and it's working. Like people are having time to come participate and come play, and I'm really looking forward to reveal more details about this show. And of course, MythBusters Junior, which I shot this summer with six amazing new MythBusters. These kids airs on Wednesday, January 2, nine p.m. on the Science Channel. Please watch for it. Please watch it. It is such a beautiful show. The first episode is duct tape tires and duct tape parachute. The duct tape tires were inspired by an article on Jalopnik, and parachute came from one of my producers, Jax Marker. I thought we were all done with duct tape. I thought we'd done everything you could possibly do with duct tape, and the kids tested two brand new things to an incredible effect. Wait,
 
 [00:27:59] Will:  
 did you throw the kids out of an airplane with a duct tape parachute?
@@ -935,7 +935,7 @@ Or are you guys going to be back?.
 I think so. I don't know. If Adam has time, we might do one more recording.
 
 [00:28:44] Adam:  
-Absolutely. Yeah. Yeah. We'll we'll see you in the new year.
+Absolutely. Yeah. Yeah. We'll see you in the new year.
 
 [00:28:45] Will:  
 Okay. We'll see you guys next year. Have a good one.

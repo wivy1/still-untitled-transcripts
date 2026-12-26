@@ -455,7 +455,7 @@ like you talk that that shows you how little the Natalie Portman character, who 
 Well, and just even from the trailer, if you watch the trailer, she says, " You're a man," with this kind of weird hungry look on her face, and he says, " Do I not look like one?" And there are I've thought about that line since that trailer came out. There's a lot of ways to read that line. And many of those, many of the interpretations along this chart you could graph, would involve some type of feeling like that was a commentary on one's masculinity. Masculinity, don't I look like one? And he has none of that in his delivery. He's genuinely curious. What about your interpretation of being a man is unique here? He's like it's a very very outside the box kind of delivery in my opinion.
 
 [00:19:29] Danica:  
-Yeah, it's so nuanced. It's not. It's it's amazing. Like, I although I do get, I'm very sick of hearing about how Chris Pine is the best part of that movie and that performance is everything. Like when I hear that in light of what Gal Gadot did, I just like we're right back there where it's just you have to make sure that you are exalting the male performance, and it was amazing.
+Yeah, it's so nuanced. It's not. It's amazing. Like, I although I do get, I'm very sick of hearing about how Chris Pine is the best part of that movie and that performance is everything. Like when I hear that in light of what Gal Gadot did, I just like we're right back there where it's just you have to make sure that you are exalting the male performance, and it was amazing.
 
 [00:19:52] Adam:  
 Yeah.
@@ -557,7 +557,7 @@ And not just for her character, but all the Amazons.
 The fight sequence with the Amazons with
 
 [00:24:10] Norm:  
-well, let's let's let's we got to end our story.
+well, let's we got to end our story.
 
 [00:24:10] Adam:  
 Yeah, let's okay.
@@ -770,7 +770,7 @@ Which is not explicitly said, but it's the one that yeah, and the one that feels
 Right.
 
 [00:29:34] Norm:  
-It doesn't. It's not 20 years. It's it's enough time to be a true warrior to read all these texts to learn all these languages, and
+It doesn't. It's not 20 years. It's enough time to be a true warrior to read all these texts to learn all these languages, and
 
 [00:30:03] Adam:  
 that's actually. So when we're talking superpowers, I love that Diana's polyglot, that she can speak all the languages except for Native American, except for whatever the Native American
@@ -908,7 +908,7 @@ Oh God, that scene.
 We gotta talk about the ending.
 
 [00:33:43] Adam:  
-Okay, actually, I also want to talk about a couple of the. There's there's three villains in this film. Danny Huston is the one who plays the general. He's the one most prominently featured in the trailer, and then there's the actress whose name escapes me who plays Doctor Poison with the mask, and she wears this creepy mask you've seen in the trailers. I love that mask. It has real historical precedents. There's a character from Boardwalk Empire.
+Okay, actually, I also want to talk about a couple of the. There's three villains in this film. Danny Huston is the one who plays the general. He's the one most prominently featured in the trailer, and then there's the actress whose name escapes me who plays Doctor Poison with the mask, and she wears this creepy mask you've seen in the trailers. I love that mask. It has real historical precedents. There's a character from Boardwalk Empire.
 
 [00:34:11] Danica:  
 My favorite character from Boardwalk Empire,
@@ -1229,7 +1229,7 @@ Yes.
 I really look forward to seeing what she does with this because, as far as I'm concerned, she belongs in the pantheon of excellent, awesome action directors.
 
 [00:43:29] Danica:  
-And she's she's created room to run. They should let her run. Hmm. I I feel like with the way they portrayed the Germans, which standing for Nazis, that that probably is going to preclude them doing a World War II episode with her. I wish they would, but I think that they kind of because Patty Jenkins wanted to do World War II, and it was an idea that you know she ended up trading it
+And she's created room to run. They should let her run. Hmm. I I feel like with the way they portrayed the Germans, which standing for Nazis, that that probably is going to preclude them doing a World War II episode with her. I wish they would, but I think that they kind of because Patty Jenkins wanted to do World War II, and it was an idea that you know she ended up trading it
 
 [00:43:29] Adam:  
 right

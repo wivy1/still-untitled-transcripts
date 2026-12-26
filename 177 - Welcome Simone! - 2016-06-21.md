@@ -206,7 +206,7 @@ Right, and the type, and the their workshop is their philosophy, and it's beauti
 Well, it's a developing philosophy, right? It changes over the years. I am sure the way you organize your space has changed over the years as you've. Gotten to understand yourself better.
 
 [00:03:55] Simone:  
-I've been kind of a workshop nomad, so I haven't had like my own workshop. Even the one I had in Stockholm, it was one of my friend's workshops, and I just tapped into that environment. But I really look forward to having it. But I mean, maybe that's the new thing with like mini housing or what's what's it called?
+I've been kind of a workshop nomad, so I haven't had like my own workshop. Even the one I had in Stockholm, it was one of my friend's workshops, and I just tapped into that environment. But I really look forward to having it. But I mean, maybe that's the new thing with like mini housing or what's it called?
 
 [00:04:08] Norm:  
 The tiny living.
@@ -725,7 +725,7 @@ Well, and I found it the first time I did David Letterman. I it felt in the end 
 But is it slowing down for you now? Like when you're on stage,
 
 [00:21:40] Adam:  
-it does. It is slow. It does, and yet yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that that's like one of the mechanisms in which I you know transparency is my.
+it does. It is slow. It does, and yet yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
 
 [00:22:00] Norm:  
 Your brain is very malleable, and I think it trains itself over time. I don't know if I've mentioned this, but when chatting with people on camera, I found that I have no track of time. You know how long things have gone, but at around exactly the six minute. Mark, the person's name comes back to me, and I know that's the six-minute mark. And I know I have two more questions, and that's it to get to around eight minutes.
@@ -899,7 +899,7 @@ Okay, go ahead.
 My grandfather was first generation Norwegian, and the Norwegians really hate the Swedes.
 
 [00:28:27] Simone:  
-Yeah, no, it's it's like a loving. It's almost like siblings. Like we hate each other, but we also love each other. Like whenever there's an international competition, we always vote for each other, and we're like, " Yeah, you're not that bad after all." But they're just a little bit too close for comfort, and a little bit too similar, I think.
+Yeah, no, it's like a loving. It's almost like siblings. Like we hate each other, but we also love each other. Like whenever there's an international competition, we always vote for each other, and we're like, " Yeah, you're not that bad after all." But they're just a little bit too close for comfort, and a little bit too similar, I think.
 
 [00:28:40] Adam:  
 Right. And so my grandfather, again, first generation, born in 1900,

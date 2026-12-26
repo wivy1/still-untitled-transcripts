@@ -326,7 +326,7 @@ I wrote to Dick Smith. I got the course when I was in high school, I believe.
 Can you explain what the course is for people who don't know?
 
 [00:07:52] Frank:  
-Yeah. The Dick Smith course is. Basically, like a telephone book size, how to how to do everything, and it's it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
+Yeah. The Dick Smith course is. Basically, like a telephone book size, how to how to do everything, and it's a little bit on the advanced side. So you would have to write into Dick Smith and show him photos of your work. And when he thought that you kind of did enough that you can comprehend this course,
 
 [00:08:07] Adam:  
 then he would actually sell it to you?
@@ -434,7 +434,7 @@ It really is.
 and everybody shares all of their different ways of doing things because there's never one way to do everything.
 
 [00:11:41] Norm:  
-So, what's what's the market like now in terms of TV shows using and hiring makeup artists and to do creature effects? Is are there still jobs like they were? Back in the late '90s,
+So, what's the market like now in terms of TV shows using and hiring makeup artists and to do creature effects? Is are there still jobs like they were? Back in the late '90s,
 
 [00:11:53] Frank:  
 and I don't know that there is any like real big creature shows going on now. I know that there is like American Horror Story. There is a lot of stuff, and Falling Skies is doing a great job. A guy named Todd Masters has a shop down here in LA and up in Vancouver, and they are actually doing a lot of the CG stuff along with it, like the blinking eyes and stuff like that, to augment their makeups. And I think that that's kind of a forward thinking approach to well, a lot of our makeups get CG augmented anyway, so why don't we provide that service so that way we at least have control over the final look of it?
@@ -605,7 +605,7 @@ I wish.
 Is this?
 
 [00:15:41] Frank:  
-I don’t know. I mean, nowadays there's there's this the CG company called Lola. That anytime you see Lola in the end credits, that means that they've touched up makeups or touched up actors. Wow, that company specifically. Fixes makeup and fixes actors.
+I don’t know. I mean, nowadays there's this the CG company called Lola. That anytime you see Lola in the end credits, that means that they've touched up makeups or touched up actors. Wow, that company specifically. Fixes makeup and fixes actors.
 
 [00:15:56] Adam:  
 We're a long way from the expensive digital fix of thickening Kevin Costner's hair from Waterworld.
@@ -872,7 +872,7 @@ That was awesome. Wow.
 Anyway, yes, that was the same thing. Will happen again this year.
 
 [00:20:33] Will:  
-Cool. It'll be on tested dot com slash podcast. We'll we'll tweet and post it and all that. Yes, yes, yes. You can find them on the site. Thank you for coming by, Frank.
+Cool. It'll be on tested dot com slash podcast. We'll tweet and post it and all that. Yes, yes, yes. You can find them on the site. Thank you for coming by, Frank.
 
 [00:20:39] Frank:  
 Thanks for having me. It's always fun over here.

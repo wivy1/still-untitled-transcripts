@@ -611,7 +611,7 @@ Make it into your daily use. Spartan's got a bunch of them. Spartan's got a whol
 He's just by him, by himself?
 
 [00:13:08] Adam:  
-Just Val by himself, and it's, it's kind of a surrealist masterpiece. At one point, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.
+Just Val by himself, and it's kind of a surrealist masterpiece. At one point, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.
 
 [00:13:29] Will:  
 Oh my God! It's a look in his psyche at that point of his career.
@@ -821,7 +821,7 @@ The Kevin Smith movies have great commentaries as a general rule.
 I would have no doubt about that.
 
 [00:17:29] Will:  
-Yeah, he's, he's just a - it's, it's like an episode of SModcast, but, you know, about that movie, and -
+Yeah, he's, he's just a - it's like an episode of SModcast, but, you know, about that movie, and -
 
 [00:17:34] Adam:  
 Right.

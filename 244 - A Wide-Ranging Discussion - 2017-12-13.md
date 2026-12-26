@@ -1058,7 +1058,7 @@ And the bit basically said, " Look, Rowan Atkinson originally in the script was 
 right?
 
 [00:29:08] Will:  
-But also would have completely ruined the movie if they made it really explicit and clear in the telling of the film. So anyway." So I watched Love Actually for the first time. It was I was I was entertained.
+But also would have completely ruined the movie if they made it really explicit and clear in the telling of the film. So anyway." So I watched Love Actually for the first time. It was I was entertained.
 
 [00:29:19] Norm:  
 That's your Christmas movie, alternative Christmas movie of choice.
@@ -1283,7 +1283,7 @@ Tommy Wiseau. Yes,
 I heard that. I've heard someone was just telling me maybe it was Ryan Kiser was saying that the Disaster Artist is not just a compendium of the shittiest movie ever made. That there's actually some real heart to it.
 
 [00:33:09] Norm:  
-I would say it's not even a good. It's not a compendium to the room. Like people who are fans of how bad that film is as a cult film. Probably won't be satisfied by a disaster artist, but it's like it's like a Bowfinger light, like Bowfinger.
+I would say it's not even a good. It's not a compendium to the room. Like people who are fans of how bad that film is as a cult film. Probably won't be satisfied by a disaster artist, but it's like a Bowfinger light, like Bowfinger.
 
 [00:33:22] Will:  
 Oh, Bowfinger is good at yeah.

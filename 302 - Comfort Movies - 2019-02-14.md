@@ -191,7 +191,7 @@ right?
 And sometimes you know everyone does a different style. The you record the picking up the phone. Does it make? Is it like dialing a person, or is it supposed to be like the in studio formal interview? And this is more that
 
 [00:04:49] Adam:  
-this was very much that, and very much look, Fresh Air is a it's a terrific machine for interviewing people and diving deep. And so in this one, the questions they asked were probing. The research they've done was extensive. That that's always a real delight when you're Talking to someone who's done a deep amount of homework. Not that I mind. I mean it's all just like it's all just talking about yourself, right? So it's not like this bandwidth is a fairly narrow one.
+this was very much that, and very much look, Fresh Air is a it's a terrific machine for interviewing people and diving deep. And so in this one, the questions they asked were probing. The research they've done was extensive. That's always a real delight when you're Talking to someone who's done a deep amount of homework. Not that I mind. I mean it's all just like it's all just talking about yourself, right? So it's not like this bandwidth is a fairly narrow one.
 
 [00:05:18] Will:  
 But it's fun, like having heard a lot of people interview you over the years. Like it's fun when they ask questions that are both new questions or new brand new questions or questions that approach from a different angle than you've ever heard before.
@@ -611,7 +611,7 @@ I can't remember. It's screenplay or something. I don't know. Gina wanted to wat
 Okay, if all the Academy Award nominated films
 
 [00:18:53] Will:  
-well, so a lot of them aren't aren't available so much yet. So
+well, so a lot of them aren't available so much yet. So
 
 [00:18:53] Norm:  
 yeah, that it's a good one.

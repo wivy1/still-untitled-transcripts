@@ -851,7 +851,7 @@ wow yep
 yeah Tide pods lots of Tide pod ads or something I don't know I didn't watch that. I was making food.
 
 [00:20:18] Norm:  
-So I'll I'll tell you this yeah even if you in terms of the ingenuity of commercials the big winner I think was Tide
+So I'll tell you this yeah even if you in terms of the ingenuity of commercials the big winner I think was Tide
 
 [00:20:24] Will:  
 yeah
@@ -1133,7 +1133,7 @@ yes so the common theme is usually that you have some a sequence of puzzles to s
 right?
 
 [00:27:06] Will:  
-But they require usually they require. Some kind of divide and conquering. So often you'll you'll solve an opening puzzle, and then that will open up 10 threads that you then have to unravel each thread.
+But they require usually they require. Some kind of divide and conquering. So often you'll solve an opening puzzle, and then that will open up 10 threads that you then have to unravel each thread.
 
 [00:27:19] Adam:  
 And each person, you divide up your team to.

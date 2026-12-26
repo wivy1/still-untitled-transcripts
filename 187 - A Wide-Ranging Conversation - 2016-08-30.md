@@ -29,7 +29,7 @@ So I have a, my name is Tom Sachs I'm a sculptor that's my priority is always sc
 I think you need to I think
 
 [00:01:53] Tom:  
-No, I'm, I'm leaving out some details
+No, I'm leaving out some details
 
 [00:01:54] Will:  
 I think we need to take a step back yeah because it's kind of it's what you do is it's kind of cargo cultish right
@@ -143,7 +143,7 @@ I don't think I have the right stuff,
 as in the right equipment.
 
 [00:09:09] Tom:  
-No, I think I'm too nervous. I don't think I'm I'm equipped to do it
+No, I think I'm too nervous. I don't think I'm equipped to do it
 
 [00:09:13] Simone:  
 mentally.

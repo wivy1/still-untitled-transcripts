@@ -26,7 +26,7 @@ Yes,
 they're adding lights to your attic. Not a euphemism.
 
 [00:00:19] Adam:  
-My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll we'll take a tour up there at some. point.
+My loft space, yes, my loft space is getting some fluorescent light to become a more viable storage place, and we'll take a tour up there at some. point.
 
 [00:00:26] Norm:  
 I've Never been up there.
@@ -941,7 +941,7 @@ It was. It went from it was like a traffic jam from New Orleans to Houston basic
 president's given the order evacuate the city. Right.
 
 [00:26:39] Adam:  
-Well, an hour later, let's let's trash it.
+Well, an hour later, let's trash it.
 
 [00:26:42] Will:  
 What's his name? And
@@ -971,7 +971,7 @@ Ron Perlman.
 Ron Perlman. Thank you,
 
 [00:27:13] Adam:  
-Ron Perlman. He's he's the muse. He has to be
+Ron Perlman. He's the muse. He has to be
 
 [00:27:15] Will:  
 Oh, he's so good. So good.

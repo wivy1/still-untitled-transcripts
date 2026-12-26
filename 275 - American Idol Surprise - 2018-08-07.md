@@ -869,7 +869,7 @@ yeah, yeah. But with the with enough preparation, the basis.
 The first person I want on the team is Will Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Will's gut reaction to stuff is always like a hot take that I want to know about.
 
 [00:22:19] Will:  
-So, you have to have somebody who's willing to traffic cop, right? Right. Somebody who's who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
+So, you have to have somebody who's willing to traffic cop, right? Right. Somebody who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
 
 [00:22:28] Adam:  
 moderator that can move it along. Absolutely,
@@ -1328,7 +1328,7 @@ and the right moment in time, and with internet,
 when the last time we saw him do stand up, he was like, " Man, that sketch has just ruined my life." He's like, " I walk down the street with my kids, and people keep calling. Maybe you could refrain from calling me bitch in front of my kids."
 
 [00:30:52] Will:  
-Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the of the stand up specials, but he's like, " If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
+Yeah, it's like the Eddie Murphy bit when he when he starts at the beginning of I can't remember which of the stand up specials, but he's like, " If you expect me to put on the buckwheat win, you are going to be really disappointed." Take your kids and get the fuck out right now.
 
 [00:31:06] Adam:  
 I will say, I heard a lovely thing from a friend of mine who's a comedy writer in LA, who said that Eddie Murphy. You'll be happy to know, even though he doesn't do stand up and isn't interested in doing stand up, is still the funniest guy you've ever met.
@@ -1430,7 +1430,7 @@ So should we guess what shows the three are?
 I'm not going to get anywhere close.
 
 [00:33:04] Will:  
-I bet that one of them is the Mad Men Hershey's Hershey's bar episode.
+I bet that one of them is the Mad Men Hershey's bar episode.
 
 [00:33:08] Adam:  
 Right, but if I was going to choose an episode of Mad, having just rewatched it, if I was going to choose an episode of Mad Men, I'm not sure that would be the one that I would choose.

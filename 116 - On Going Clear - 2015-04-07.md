@@ -1175,7 +1175,7 @@ Um. Well, I'm gonna go one one.
 Do you have a segue, Norm?
 
 [00:30:09] Norm:  
-No, no, no, no. I'm I'm worried because we're using a new camera.
+No, no, no, no. I'm worried because we're using a new camera.
 
 [00:30:09] Will:  
 Yeah.

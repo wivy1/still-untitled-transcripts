@@ -182,7 +182,7 @@ but they're the direct descendant of the best seamstresses at Playtex, which was
 Do you remember what it's called?
 
 [00:04:52] Adam:  
-I'll I'll have to be after this. Okay, we post it.
+I'll have to be after this. Okay, we post it.
 
 [00:04:54] Will:  
 Um.
@@ -1307,7 +1307,7 @@ That
 WD-40?
 
 [00:38:17] Adam:  
-WD-40. Your a basic machine oil like a three in one plus a can of spray WD-40. Those will get you out of a lot of jams. WD-40 isn't isn't really good for maintaining, let's say, your bicycle chain because it's mostly meant to get water out. It actually stands for water displacement.
+WD-40. Your a basic machine oil like a three in one plus a can of spray WD-40. Those will get you out of a lot of jams. WD-40 isn't really good for maintaining, let's say, your bicycle chain because it's mostly meant to get water out. It actually stands for water displacement.
 
 [00:38:35] Will:  
 Really?
@@ -1373,7 +1373,7 @@ Exactly.
 I'm sure there will be other suggestions that will be good.
 
 [00:39:47] Will:  
-Yeah, we'll we'll revisit at some point.
+Yeah, we'll revisit at some point.
 
 [00:39:49] Norm:  
 Absolutely. And we have to turn this into like a written story so people can.

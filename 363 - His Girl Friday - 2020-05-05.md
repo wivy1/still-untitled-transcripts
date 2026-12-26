@@ -65,7 +65,7 @@ Yeah.
 and just kind of hose yourself clean with air afterward. It's about the tool access, and looks like the apron you have has right in the center of your chest places for your Pica pens, your pencil. It's
 
 [00:02:20] Adam:  
-it's fantastic. I've got two loops for little thwackers that I can carry on my belt. I've got it's got a plethora of pockets, and I'm I'm really digging this one. Right here's my square. It was in the wrong pocket.
+it's fantastic. I've got two loops for little thwackers that I can carry on my belt. I've got it's got a plethora of pockets, and I'm really digging this one. Right here's my square. It was in the wrong pocket.
 
 [00:02:37] Norm:  
 Anyway, utility belt, utility apron.
@@ -200,7 +200,7 @@ Oh my god,
 It's 2020.
 
 [00:08:19] Norm:  
-Forever. It's 2000 in my head. That's that's that's how old we are when we think it's it's always
+Forever. It's 2000 in my head. That's how old we are when we think it's always
 
 [00:08:25] Adam:  
 forever. It's 2000 in my head is the lead single of Norm's boy band.
@@ -764,7 +764,7 @@ It's a good question. I've been wondering that because it's not like, yeah, I'm 
 Yeah, so if people who haven't seen it, right? That's the thing. It's in many ways there are parallels because it's Cary Grant kind of getting his way back with an ex-wife. But again,
 
 [00:33:59] Adam:  
-Cary Grant is, I submit, he is an ancillary character. He's not one of the protagonists. He's a supporting character to Jimmy Stewart and Katharine Hepburn. And there's there's a way in like My one of my favorite bits in the film is when Jimmy Stewart goes to the library. First, he meets the librarian who says, " What is the wish?" Which is, and then gets this smile on his face because he's like, " Wow, what universe am I in?" " Thank thou," he says, and then he looks down and he sees Katharine Hepburn, and she's reading his book. She's gone to the library to look him up, and she's reading his book. And now she drops all pretense and says, " What is this with you? You talk like that, and you write this. This is beautiful." And there's a way in which they see each other that I find super moving, because both of them are really have incredibly airtight personas that they go out in the world and express, and yet they each see through each other in a way that I find lovely.
+Cary Grant is, I submit, he is an ancillary character. He's not one of the protagonists. He's a supporting character to Jimmy Stewart and Katharine Hepburn. And there's a way in like My one of my favorite bits in the film is when Jimmy Stewart goes to the library. First, he meets the librarian who says, " What is the wish?" Which is, and then gets this smile on his face because he's like, " Wow, what universe am I in?" " Thank thou," he says, and then he looks down and he sees Katharine Hepburn, and she's reading his book. She's gone to the library to look him up, and she's reading his book. And now she drops all pretense and says, " What is this with you? You talk like that, and you write this. This is beautiful." And there's a way in which they see each other that I find super moving, because both of them are really have incredibly airtight personas that they go out in the world and express, and yet they each see through each other in a way that I find lovely.
 
 [00:34:56] Norm:  
 And it's a classical romanticized story in that they are never meant to be for each other, and they don't end up together because they're of different worlds. But in this one weekend. Where their spheres intersect, being of different worlds and different classes, they reveal to each other things they didn't know about each other, and they want it, but they also then take a step back and say, " This is not how things are supposed to be."

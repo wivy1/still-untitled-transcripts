@@ -224,7 +224,7 @@ He's been working out. Dan, Dan, Dan, Dan.
 I know.
 
 [00:04:14] Will:  
-It's Norm's pulling. He's, he's got the chains -
+It's Norm's pulling. He's got the chains -
 
 [00:04:17] Norm:  
 With the weights.
@@ -323,7 +323,7 @@ I agree.
 You think the level of attention paid to the trailer is way more than any particular [unclear: trailer]. A little bit.
 
 [00:06:25] Norm:  
-Yeah, the editing for the trailer, yeah, because it's got to be in two and a half minutes or three minutes. Yeah. It's, it's a little, it's, it's art form.
+Yeah, the editing for the trailer, yeah, because it's got to be in two and a half minutes or three minutes. Yeah. It's, it's a little, it's art form.
 
 [00:06:31] Adam:  
 I nonetheless, do you agree? I don't know if you agree with me, but I thought that the movie delivered what the trailer promised.
@@ -1499,7 +1499,7 @@ Right. Right. It's reminiscent of the Bond movie. The which one is one that he w
 I don't know. I don't know.
 
 [00:29:22] Will:  
-But there's there's that same thing along a canal.
+But there's that same thing along a canal.
 
 [00:29:24] Unknown speaker:  
 Right.

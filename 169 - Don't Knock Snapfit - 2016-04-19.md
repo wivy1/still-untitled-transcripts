@@ -62,7 +62,7 @@ It turns out Guillermo loves giant robots.
 Spoiler alert, explains a lot.
 
 [00:01:12] Norm:  
-Were influenced by the mecha anime craze in Japan, and I didn't know that there was like a difference. There's there's mecha, which is mechanical suits, which is what like Pacific Rim is,
+Were influenced by the mecha anime craze in Japan, and I didn't know that there was like a difference. There's mecha, which is mechanical suits, which is what like Pacific Rim is,
 
 [00:01:27] Unknown speaker:  
 It’s like armor.
@@ -566,7 +566,7 @@ What?
 I'm pretty sure that's probable
 
 [00:10:03] Will:  
-there's There's two, I think, that they made by hand, so they're the most expensive cheap Teslas ever. Wow! Because you know their process, right? They first they carve out the body shape with a giant industrial mill, and then they take all the components of one and build it by hand, like engineers not on the line, to make sure that it all goes together and works, and then do the road tests and stuff like that.
+There's two, I think, that they made by hand, so they're the most expensive cheap Teslas ever. Wow! Because you know their process, right? They first they carve out the body shape with a giant industrial mill, and then they take all the components of one and build it by hand, like engineers not on the line, to make sure that it all goes together and works, and then do the road tests and stuff like that.
 
 [00:10:25] Norm:  
 I'm sorry, I forced the segue. I want to continue talking about model the
@@ -1169,7 +1169,7 @@ We are actually this week down in L.A. for the film. Speaking of the killer robo
 The Battle Bots
 
 [00:24:00] Norm:  
-are filming this week. If you're in L.A., by the time this tickets might still be available. If you want to see a filming, they're doing it all this week in L.A. But we'll we'll be down there to check it out. So I'm in L.A. and then Monsterpalooza is this weekend also in L.A. So Frank and I will be there. Very. And if you're in that area, hope in Pasadena, hope to see you there.
+are filming this week. If you're in L.A., by the time this tickets might still be available. If you want to see a filming, they're doing it all this week in L.A. But we'll be down there to check it out. So I'm in L.A. and then Monsterpalooza is this weekend also in L.A. So Frank and I will be there. Very. And if you're in that area, hope in Pasadena, hope to see you there.
 
 [00:24:20] Will:  
 I have to say about the Battle Bots, Norm and I were there last year. I didn't think I was going to be super stoked about what is essentially robot wrestling.

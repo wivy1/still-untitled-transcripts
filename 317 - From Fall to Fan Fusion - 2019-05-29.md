@@ -245,7 +245,7 @@ yeah,
 he can still let that go.
 
 [00:07:38] Will:  
-Here's here's the thing, though this version of Akira is now entering its 20th year of development. I think. Well,
+Here's the thing, though this version of Akira is now entering its 20th year of development. I think. Well,
 
 [00:07:43] Adam:  
 and everyone’s been attached at some point:
@@ -455,7 +455,7 @@ It's kind of the problem with Mission Impossible,
 right? Thanos works because, yes, one, it is the universe at stake, and they hammer that in. But it's also very personal. It is their friendship, the friends that they lost.
 
 [00:12:04] Will:  
-It's Gamora's dad, right? Like there's, there's, there's all sorts of interesting stakes.
+It's Gamora's dad, right? Like there's all sorts of interesting stakes.
 
 [00:12:07] Adam:  
 That really sinks in more and more as the films progress, doesn't it?
@@ -1136,7 +1136,7 @@ You don't need to. But the thing I should. I'll give some new links to. Is after
 Yeah.
 
 [00:30:30] Norm:  
-each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a a
+each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a a
 
 [00:31:17] Will:  
 a vacuum form corpse mound,

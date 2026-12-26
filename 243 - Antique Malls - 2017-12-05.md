@@ -137,7 +137,7 @@ Well, one of my daughter's friends. Has a little. It's like that pocket snap Pol
 Yeah, it's totally amazing to me. I this is, it feels like I'm witnessing the ground level of some interesting cultural moment, and I don't know whether it's that everyone's sliding back towards analog. The fact is, is that of a standard kind of mid level point and shoot, this camera is as good. So I don't know. I mean, maybe people are holding on to older phones for longer, and the photo quality of those is annoying them, so they're investing $150 in a little point and shoot.
 
 [00:10:01] Will:  
-I mean, it could be that they want 4K video, and the phones aren't aren't super great at that yet. Maybe I don't know. That's really interesting.
+I mean, it could be that they want 4K video, and the phones aren't super great at that yet. Maybe I don't know. That's really interesting.
 
 [00:10:10] Norm:  
 Question: Do they are they using flash or no flash?
@@ -161,13 +161,13 @@ Huh.
 Huh. That's fascinating.
 
 [00:10:59] Will:  
-That's really interesting. I'm I'm like so for a while I carried that Nex R three. I can't remember what it is, but the R five. The we had the same mirrorless for a while. Norm had had one of them as well, and like I've carried that around off and on for five years now, and it's been a fabulous camera. But and I guess if I were coming to your show, that would like I bring it out for special occasions. So we went to Color Factory. I took the good camera. We went to the Museum of Ice Cream. We went to the zoo for lights or Halloween or whatever. Took the good camera. Yeah, it's interesting. It's an interesting observation.
+That's really interesting. I'm like so for a while I carried that Nex R three. I can't remember what it is, but the R five. The we had the same mirrorless for a while. Norm had had one of them as well, and like I've carried that around off and on for five years now, and it's been a fabulous camera. But and I guess if I were coming to your show, that would like I bring it out for special occasions. So we went to Color Factory. I took the good camera. We went to the Museum of Ice Cream. We went to the zoo for lights or Halloween or whatever. Took the good camera. Yeah, it's interesting. It's an interesting observation.
 
 [00:11:33] Norm:  
 I've actually. I've just done the opposite switch, where for the past couple years I've only wanted to carry a DSLR, and recently with the new iPhone X and being able to shoot raw photos on that with a third party app, it's been completely satisfactory, and I've been 100%. I don't feel like I'm missing out on the quality of images.
 
 [00:11:57] Will:  
-Speaking of iPhone X, Norm, did you did you were you the one that told me about the depth camera app? The one that lets you see the depth.
+Speaking of iPhone X, Norm, did you were you the one that told me about the depth camera app? The one that lets you see the depth.
 
 [00:12:04] Norm:  
 Yeah, Focos.
@@ -326,7 +326,7 @@ Is it is the stuff for sale or is it just like a showcase?
 No, all for sale.
 
 [00:22:05] Will:  
-Oh, fascinating! I got to go check this out. This sounds great, huh? What's what's what's your eating been like this trip, Adam? Any notable culinary experiences?
+Oh, fascinating! I got to go check this out. This sounds great, huh? What's your eating been like this trip, Adam? Any notable culinary experiences?
 
 [00:22:16] Adam:  
 Well, I got to enjoy some poutine in Toronto again.
@@ -395,7 +395,7 @@ Okay, that makes sense.
 How is San Francisco? What is the weather like there? I'm in Kansas City right now.
 
 [00:24:49] Will:  
-We've had a little bit of rain, and it's cold. It's it's San Francisco cold though. It's not really cold.
+We've had a little bit of rain, and it's cold. It's San Francisco cold though. It's not really cold.
 
 [00:24:54] Adam:  
 Can I tell you that it is humid and warm in Kansas City right now?

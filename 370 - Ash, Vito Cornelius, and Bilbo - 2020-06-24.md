@@ -707,7 +707,7 @@ oh, there's more than Macaulay and Kieran.
 There's multiple Culkins.
 
 [00:22:18] Adam:  
-Wow, there's there's more there's Culkin. This is as many Culkins as our cats, apparently.
+Wow, there's more there's Culkin. This is as many Culkins as our cats, apparently.
 
 [00:22:22] Will:  
 He is the brother of Shane Culkin, Dakota Culkin, Macaulay Culkin, Kieran Culkin, Quinn Culkin, and Christian Culkin. There are one, two, three, four, five, seven Culkins.
@@ -860,7 +860,7 @@ smoking wood. Yeah.
 Right, right, right.
 
 [00:27:12] Norm:  
-All your HEPA filters just clog up real quickly, so you can get longer life from that. And then also it works so quickly because of something you showed me years ago, which is acrylic cement. And I don't think that's used enough. Acrylic cement is works fast. It's it's like superglue.
+All your HEPA filters just clog up real quickly, so you can get longer life from that. And then also it works so quickly because of something you showed me years ago, which is acrylic cement. And I don't think that's used enough. Acrylic cement is works fast. It's like superglue.
 
 [00:27:27] Adam:  
 Yeah.

@@ -1040,7 +1040,7 @@ Can I ask you questions?
 By all means.
 
 [00:29:31] Max:  
-Okay. Here's I have on the topic of attention span length thing. I'm actually very I'm actually really interested in this. So I'm I'm a big fan. I've been following your career for a long time, and I watched MythBusters all boy. I mean, at least all through college, but if not before. And it really helped. It made it gave me a feeling of I could do it. I could just do it. That there were that there are these big things out. There are these big impossible things out there that are so huge in their ambition and so crazy and so dumb in some cases.
+Okay. Here's I have on the topic of attention span length thing. I'm actually very I'm actually really interested in this. So I'm a big fan. I've been following your career for a long time, and I watched MythBusters all boy. I mean, at least all through college, but if not before. And it really helped. It made it gave me a feeling of I could do it. I could just do it. That there were that there are these big things out. There are these big impossible things out there that are so huge in their ambition and so crazy and so dumb in some cases.
 
 [00:30:05] Adam:  
 Yeah, totally.
@@ -1145,7 +1145,7 @@ Max's DMs are open.
 Is that we've had that every episode is going to include a lot of that iterative. Failure or iterative, not think things not quite working until maybe they do, and you know that tension is much more extant in this because I consider that one of my favorite stories to tell.
 
 [00:35:45] Max:  
-There's a there's a book I really like. I think it's called " 99 Things I Learned in Architecture School," and it's like a design theory book. And he's there's a he has a list in there of things that are important to the creative process. And one of them that I think about all the time is part of becoming like creatively successful is learning to embrace as normal the anxiety of not knowing what to do next. And I think to people who I work with, I mean, I have many friends. I work with people who like they get an idea in their head and they're like, " What if I never have another idea? Like, this is it." Like, and part of it is part of it is no, is you have to be at peace with sometimes you don't know what to do next.
+There's a book I really like. I think it's called " 99 Things I Learned in Architecture School," and it's like a design theory book. And he's there's a he has a list in there of things that are important to the creative process. And one of them that I think about all the time is part of becoming like creatively successful is learning to embrace as normal the anxiety of not knowing what to do next. And I think to people who I work with, I mean, I have many friends. I work with people who like they get an idea in their head and they're like, " What if I never have another idea? Like, this is it." Like, and part of it is part of it is no, is you have to be at peace with sometimes you don't know what to do next.
 
 [00:36:19] Adam:  
 You know, when I was a graphic designer for a few years, and there was a point at which I decided to go take some classes in graphic design because I hadn't done that. I was I learned on a stat machine that was like ordering the [unclear: Sertronics / Sotronics] type. This is just before computers,
@@ -1304,7 +1304,7 @@ I do. I back up.
 You back up. Okay. Okay.
 
 [00:40:52] Adam:  
-So the first pass is photos. Just start. I start dumping every piece of reference material I can, and then if I'm on a plane and I can't download because the internet sucks, I'll start looking at the photos and I'll start thinking. Okay, at a certain point, I get the saturation of let's say 70 photos. Now it's time to start breaking the project into chunks. And what are the first chunks? Okay, well, there's the there's all the test tubes. There's like 11 test tubes on the thing. Okay, so let me just start to quantify those. So I'll make a document and I'll number them, and then I'll have a folder for each one, and I start and then I'll start taking larger photos and doing you know selecting. Test tube number four. So for the Blade Runner blimp, there's 24 antennae that go around the perimeter. I have a folder for every single one of those antennae, and I, in every shot I could find of it, I would grab. Oh, okay. So here's the A through D I can see on the front right. Here's the Z N through T on the bottom left, and I'll, I'll make broad folders, and then I'll start to hone them in until once it's time to actually do those, I had a box with 24 compartments in it with the etched brass that went in each one, and the light that went in each one, and the stock that went in each one,
+So the first pass is photos. Just start. I start dumping every piece of reference material I can, and then if I'm on a plane and I can't download because the internet sucks, I'll start looking at the photos and I'll start thinking. Okay, at a certain point, I get the saturation of let's say 70 photos. Now it's time to start breaking the project into chunks. And what are the first chunks? Okay, well, there's the there's all the test tubes. There's like 11 test tubes on the thing. Okay, so let me just start to quantify those. So I'll make a document and I'll number them, and then I'll have a folder for each one, and I start and then I'll start taking larger photos and doing you know selecting. Test tube number four. So for the Blade Runner blimp, there's 24 antennae that go around the perimeter. I have a folder for every single one of those antennae, and I, in every shot I could find of it, I would grab. Oh, okay. So here's the A through D I can see on the front right. Here's the Z N through T on the bottom left, and I'll make broad folders, and then I'll start to hone them in until once it's time to actually do those, I had a box with 24 compartments in it with the etched brass that went in each one, and the light that went in each one, and the stock that went in each one,
 
 [00:42:07] Will:  
 and they the
@@ -1373,7 +1373,7 @@ I something I really like about this organization of the photos, like I I am a p
 right?
 
 [00:43:48] Max:  
-Because that will be an excuse for me to be like, I wonder if Will's playing PUBG right now. It's like any little thing will sort of knock me off my horse, and I am very particular of like teeing myself up, right? So having your reference photos, like when you are ready to go, it is such a gift to yourself to have all the reference folders cataloged and be like, okay, I've I've helped myself here by organizing a little bit,
+Because that will be an excuse for me to be like, I wonder if Will's playing PUBG right now. It's like any little thing will sort of knock me off my horse, and I am very particular of like teeing myself up, right? So having your reference photos, like when you are ready to go, it is such a gift to yourself to have all the reference folders cataloged and be like, okay, I've helped myself here by organizing a little bit,
 
 [00:44:11] Adam:  
 and even more than that, it's such a value to me, even years later, to go, okay, Han Solo's DL-44, the scope knob, the different scope knobs between the different models, and I can go into my computer and immediately find that within two minutes, and when I can't, I literally spend a couple of hours the following day, like. Doing a search bracketing by the dates, I know that photo had to have been taken. I recently had a thing where what was the photo I was looking for? I had taken some pictures of a prop while I was on a trip, and I can't find those photos, and it's killing me that I can't find them.
@@ -1472,7 +1472,7 @@ And even though I have all this stuff digitally, when I'm actually working on a 
 Often we'll come in and there'll be like a million pieces of paper out on the pool table.
 
 [00:47:02] Adam:  
-And I mean, another thing that I often do is I'll print things in one one one to one scale. So I do a lot of Photoshop work, making sure that I've I've sized the photo so that when I have the hard copy, it's exactly the size of what I need to build.
+And I mean, another thing that I often do is I'll print things in one one one to one scale. So I do a lot of Photoshop work, making sure that I've sized the photo so that when I have the hard copy, it's exactly the size of what I need to build.
 
 [00:47:15] Max:  
 So when you're working on a project, you have your reference images, and you've kind of broken it into chunks in your just mentally in terms of knowing where you're going to start.
@@ -1529,7 +1529,7 @@ You're sensitive to speed.
 I keep trying to use the iPads for this, so I have the pencil, I have the iPad Pro. They're beautiful. I think the pencil's interface is a remarkable advancement in human engineering, and I still can't. And I draw. I like at least every two months, I'll try and do a drawing on an iPad, and it just doesn't have the same immediacy for me as a pencil on paper.
 
 [00:48:53] Max:  
-What's What's great about this if you get into the right productivity software, is like you can really dick around with that thing. I mean, it really beats work.
+What's great about this if you get into the right productivity software, is like you can really dick around with that thing. I mean, it really beats work.
 
 [00:48:59] Will:  
 It's a real real use of wasting time.

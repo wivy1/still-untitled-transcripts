@@ -473,7 +473,7 @@ Well, I just I thought that yeah, I thought that's a great you know we get a lot
 I bet yours is better than mine.
 
 [00:10:30] Adam:  
-But truly terrible jobs is is I mean we've we've all had to suffer some difficult employment.
+But truly terrible jobs is is I mean we've all had to suffer some difficult employment.
 
 [00:10:37] Will:  
 Okay, I'm gonna ask to ask a questionnaire.
@@ -743,7 +743,7 @@ Was this the kind of thing where they're like this was the entry level
 Yeah.
 
 [00:18:35] Will:  
-Into the mechanism of the? Because I can kind of like I’ve I’ve been in jobs like that before, where you’re like you pay your time, and then they bump you up to the good job, true better job,
+Into the mechanism of the? Because I can kind of like I’ve been in jobs like that before, where you’re like you pay your time, and then they bump you up to the good job, true better job,
 
 [00:18:50] Adam:  
 frankly. And if I knew more about what I wanted to do, I might have stuck it out. But to me, the oh the

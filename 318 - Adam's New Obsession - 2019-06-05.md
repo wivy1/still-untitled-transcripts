@@ -500,7 +500,7 @@ I keep bringing it with me because it travels really well. This guy cannot get e
 I. It's a really good game.
 
 [00:12:26] Adam:  
-I've got all whatever. I played all 25 songs that you can get right now for the Quest, Beat Saber, and I'm I'm excited to say I can get to the end of each level on hard.
+I've got all whatever. I played all 25 songs that you can get right now for the Quest, Beat Saber, and I'm excited to say I can get to the end of each level on hard.
 
 [00:12:37] Will:  
 That's good.

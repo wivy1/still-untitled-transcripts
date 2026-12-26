@@ -917,7 +917,7 @@ Right?
 They suggested, " How about let's bring in this and let's bring in this line and condensed it in these four lines to lay the foundation."
 
 [00:22:53] Adam:  
-Brilliant. It's really, really. I mean, they're just they're they're hitting on all the cylinders. So back to Guardians.
+Brilliant. It's really, really. I mean, they're just they're hitting on all the cylinders. So back to Guardians.
 
 [00:22:53] Norm:  
 Yeah.
@@ -1037,7 +1037,7 @@ Oh yeah, yeah, like well that stuff. One of the things I've loved about these mo
 Yeah.
 
 [00:25:58] Will:  
-And some of those like it doesn't really have that. Like it doesn't have. There's nothing there that doesn't need to be there to move the story forward, move the plot forward, move the characters forward. And like at every, they did a really lovely job making smart, well, multiple levels of jokes. There's there's plenty of real dumb jokes in that movie.
+And some of those like it doesn't really have that. Like it doesn't have. There's nothing there that doesn't need to be there to move the story forward, move the plot forward, move the characters forward. And like at every, they did a really lovely job making smart, well, multiple levels of jokes. There's plenty of real dumb jokes in that movie.
 
 [00:26:17] Adam:  
 Totally, and but a lot of them are on a Bugs Bunny level. Depending on how old you are, it'll mean a different thing to you.
@@ -1220,7 +1220,7 @@ And you go watch this movie. You'll you'll enjoy it.
 Yeah, the ensemble. You find yourself wondering after seeing the trailer when you're in the film. How are these guys going to start to work together? It's they're setting it up as very very opposed to each other all over the place, and yet it ends up being a very natural progression.
 
 [00:30:10] Will:  
-I mean, that that's a wonderful point because the first time they meet each other on the planet of Glenn Close. They're literally all trying to kill each other,
+I mean, that's a wonderful point because the first time they meet each other on the planet of Glenn Close. They're literally all trying to kill each other,
 
 [00:30:10] Adam:  
 Right?
@@ -1235,7 +1235,7 @@ And also, I think that I thought that there were times, and it's hard to say wit
 You think so?
 
 [00:30:35] Adam:  
-Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It is a. It's hard. It's it it's it's really extra impressive when the editors got that comic timing. That tight.
+Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It is a. It's hard. It's really extra impressive when the editors got that comic timing. That tight.
 
 [00:31:04] Will:  
 the visual there, I feel like that's a movie that you can watch multiple times because there are going to be a lot of visual gags.

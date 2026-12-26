@@ -170,7 +170,7 @@ Cyborgs? I love like that's the kind of job.
 Samantha Morton sitting there
 
 [00:03:16] Will:  
-like. That that's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
+like. That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
 
 [00:03:16] Adam:  
 Right,
@@ -191,7 +191,7 @@ that's a good question.
 Auctioneer?
 
 [00:03:47] Will:  
-It's like, right. Who's who's the hardest of hardcore garbage men in the world? Who does that job? Like who has the worst garbage man job? Is it the Antarctica garbage man?
+It's like, right. Who's the hardest of hardcore garbage men in the world? Who does that job? Like who has the worst garbage man job? Is it the Antarctica garbage man?
 
 [00:03:57] Adam:  
 I was thinking about garbage men this morning because we were talking about whether or not there is a story in the trash compactor scene from Star Wars. Whether it's something testable, and there really isn't. The problem is, is because it's a fictional trash compactor, and they don't actually even stop it from working.
@@ -206,7 +206,7 @@ no, right? So
 It just stops.
 
 [00:04:14] Adam:  
-So there's there's nothing for us to test. It's just something that moves, right?
+So there's nothing for us to test. It's just something that moves, right?
 
 [00:04:17] Will:  
 Well, could the monster live in there?
@@ -1043,7 +1043,7 @@ Okay.
 Did you get to visit the gallery where they had Drew Struzan and Frazetta?
 
 [00:22:01] Norm:  
-I didn’t. Oh, so there are two big galleries in Austin. The one you were talking about, a special exhibit curated by Robert Rodriguez, with Frazetta. He he's the guy. He did all the Conan, right? And
+I didn’t. Oh, so there are two big galleries in Austin. The one you were talking about, a special exhibit curated by Robert Rodriguez, with Frazetta. He's the guy. He did all the Conan, right? And
 
 [00:22:14] Adam:  
 Right. That’s Frazetta.

@@ -410,7 +410,7 @@ It was pretty cool. That backstage at the Nokia, like we've seen a handful. Oh, 
 Yeah,
 
 [00:08:32] Will:  
-it is un like it's it's like a it's it's like it's institutional. It's like a school.
+it is un like it's like a it's like it's institutional. It's like a school.
 
 [00:08:37] Adam:  
 Yeah.
@@ -455,7 +455,7 @@ by after we recorded, and he's working on a new film. Oh, I
 need to hear about this.
 
 [00:09:24] Adam:  
-It's very cool. I can't tell you about it on the on the podcast, but I'll tell you afterwards. And it's it's Max is awesome.
+It's very cool. I can't tell you about it on the on the podcast, but I'll tell you afterwards. And it's Max is awesome.
 
 [00:09:30] Frank Ippolito:  
 He’s
@@ -470,7 +470,7 @@ One of my favorite people.
 So okay, so it seems like also the kind of that theater that you could do like some sort of enormous benefit concert with like 300 people appearing and all that kind of stuff too. And
 
 [00:09:42] Adam:  
-look, normally we were selling between 2,000 and 3,000 tickets out on the tour, and to be honest, our sales at the Nokia weren't close to filling the joint. But the I forget this every time I perform there. That is, it's a terrific hall because even when it's not full, it feels full. Like, and that that's good theater design, and that's also good seating arrangement by the house itself. We stood there on stage, and it sounded and looked like we were playing to a full house.
+look, normally we were selling between 2,000 and 3,000 tickets out on the tour, and to be honest, our sales at the Nokia weren't close to filling the joint. But the I forget this every time I perform there. That is, it's a terrific hall because even when it's not full, it feels full. Like, and that's good theater design, and that's also good seating arrangement by the house itself. We stood there on stage, and it sounded and looked like we were playing to a full house.
 
 [00:10:11] Will:  
 Well, we were sitting fairly back in the audience. It looked like a full house because they had spaced everybody out really, really nicely. They
@@ -770,7 +770,7 @@ That was the place where we went for Halloween, right?
 Yes.
 
 [00:19:39] Will:  
-That's one of my favorite museums. It's it's wonderful too.
+That's one of my favorite museums. It's wonderful too.
 
 [00:19:41] Adam:  
 And you know we've talked about the fact that they have adult nights on Thursday nights. So does the Exploratorium now. It turns out.
@@ -899,7 +899,7 @@ Turns out that's where he lived.
 Yeah, and then I saw a good friend of mine. Hung out with a good friend of mine, and then that evening hung out with more friends of mine, the [unclear: Curbys] We had a lovely meal right up until it was time for the bus to leave. I saw lots and lots of close friends in Philly. I saw Len. Sorry, in Cleveland I saw Len. In Philly I saw Paul of Paul and Storm. In DC I saw Storm of Paul and Storm. In Philly in the evening I saw my friend Jill. I it's you have to find your level with touring. And the first time I toured, I didn't leave the bus and I didn't talk to or like hang out with anybody. I was just sort of super occupied. And the second time I made sure to leave the bus every day, but I didn't necessarily drop in on people in every city. This tour, I dropped in on everybody I knew in almost every city I was in, and it was fantastic.
 
 [00:23:15] Will:  
-Well, I mean, it's it's got to be. You're by the by the end of the first or second week of the tour, I have to imagine the show's pretty dialed in. You're making small changes, but it's not like you're spending hours every day thinking about what you're going to do that night.
+Well, I mean, it's got to be. You're by the by the end of the first or second week of the tour, I have to imagine the show's pretty dialed in. You're making small changes, but it's not like you're spending hours every day thinking about what you're going to do that night.
 
 [00:23:28] Adam:  
 Yeah.
@@ -968,7 +968,7 @@ A month? They sent They send a container over there, and then yeah,
 yeah, it's got to leave like eight weeks beforehand.
 
 [00:24:49] Frank Ippolito:  
-Yeah, I've I've helped them pack those containers before. Wow,
+Yeah, I've helped them pack those containers before. Wow,
 
 [00:24:51] Adam:  
 that's a thing.

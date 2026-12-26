@@ -497,7 +497,7 @@ right would would put that on, set it to a price. He'd dial it on the side
 two ninety seven,
 
 [00:16:36] Will:  
-and then he'd he'd look at all the frosted flakes on the shelf and he'd just go, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom. Yeah, and tag them all.
+and then he'd look at all the frosted flakes on the shelf and he'd just go, boom, boom, boom, boom, boom, boom, boom, boom, boom, boom. Yeah, and tag them all.
 
 [00:16:41] Unknown speaker:  
 Tick, tick, tick, tick, tick, tick, tick, tick.

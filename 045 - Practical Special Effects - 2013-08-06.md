@@ -413,7 +413,7 @@ You know there is.
 Like that, would it would cost about the same, and it would look so unique.
 
 [00:14:00] Adam:  
-I'm very interested to see what's going to happen because there's a bunch of Kickstarter projects right now. Frank was telling me about this, and I've been hearing it from others. A backlash to go back and make more practical effects films, and there's a lot of Kickstarter projects to do everything with miniatures. Guillermo, there's there's several miniature shots in Pacific Rim. I got to be on set for one of them when the hand goes all the way through the office and then ticks the Newton's cradle at the end.
+I'm very interested to see what's going to happen because there's a bunch of Kickstarter projects right now. Frank was telling me about this, and I've been hearing it from others. A backlash to go back and make more practical effects films, and there's a lot of Kickstarter projects to do everything with miniatures. Guillermo, there's several miniature shots in Pacific Rim. I got to be on set for one of them when the hand goes all the way through the office and then ticks the Newton's cradle at the end.
 
 [00:14:26] Unknown speaker:  
 Oh, really?

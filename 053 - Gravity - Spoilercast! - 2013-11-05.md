@@ -857,7 +857,7 @@ it's
 it's cheaper. I mean, for an $80 million movie, to get her as a great actress to do that than to do effect shots over and over again.
 
 [00:24:26] Adam:  
-Yeah yeah it, it's totally astonishing. I’ll also say something else I really liked about her casting was you know there are some other nitpicks that some people had
+Yeah yeah it's totally astonishing. I’ll also say something else I really liked about her casting was you know there are some other nitpicks that some people had
 
 [00:24:34] Will:  
 like she wasn't wearing a diaper man
@@ -1151,7 +1151,7 @@ the WALL-E,
 the using of that to
 
 [00:32:14] Norm:  
-Ri- right out of WALL-E.
+Right out of WALL-E.
 
 [00:32:15] Adam:  
 It's so great.

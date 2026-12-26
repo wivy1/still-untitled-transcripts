@@ -1028,7 +1028,7 @@ Oh yeah,
 loves working on that show. Stephen couldn't be nicer.
 
 [00:31:28] Will:  
-What's What's the when you go in to do a segment like that? Do you come in with a bit and then kind of sit down with the writers and work through it?
+What's the when you go in to do a segment like that? Do you come in with a bit and then kind of sit down with the writers and work through it?
 
 [00:31:36] Norm:  
 It's definitely not day of.

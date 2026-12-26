@@ -1292,7 +1292,7 @@ Oh, right,
 right, right. So you think that last scene where he puts the waffles in the box is him like his him paying his penance, like his showing respect, like he he sacrificed her.
 
 [00:33:28] Rebecca:  
-Well, no, I think that he does know that she's alive, and I do think that there's there's something else going on. But remember, he gets into that car, that black car.
+Well, no, I think that he does know that she's alive, and I do think that there's something else going on. But remember, he gets into that car, that black car.
 
 [00:33:38] Adam:  
 Yeah, yeah.

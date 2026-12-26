@@ -188,7 +188,7 @@ yeah that seems right it was when we were at Maximum PC still, back Norm.
 just the best writing and that's been a very happy place for us
 
 [00:12:36] Will:  
-there's there's that even that first episode when Like I never, I don't think I watched the first season because I came onto it late. I was a Studio 60 guy, not a 30 Rock guy, at the beginning of the of that weird split.
+there's that even that first episode when Like I never, I don't think I watched the first season because I came onto it late. I was a Studio 60 guy, not a 30 Rock guy, at the beginning of the of that weird split.
 
 [00:12:48] Adam:  
 Me too.
@@ -248,7 +248,7 @@ Can roll out the entire floor of a house.
 I was fascinated. I was watching. It would actually take more than my house to roll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a bat, massive batch of Lego, and they I forgot that Lego builders sort by color.
 
 [00:15:28] Will:  
-Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in bins. We've talked to a couple people about this. It's a it's a personal preference.
+Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in bins. We've talked to a couple people about this. It's a personal preference.
 
 [00:15:37] Adam:  
 Norm. When society comes back again, we got to bring Angus MacLane back to finish that to finish the build that we'd started with him.

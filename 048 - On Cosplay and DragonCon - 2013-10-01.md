@@ -608,7 +608,7 @@ But the main thing I think what you are alluding to is that the community is inc
 Now you've worked in film production on the model making side, but not on the costuming side. Do you think that someone like a costume designer on a film today is aware of that community or maybe designs with that partially in mind? Because it's all it's almost like free publicity if you design a costume.
 
 [00:24:01] Adam:  
-I don't. I don't. I can't imagine a costume designer is trying to design with that in mind. I really don't think so. But I do think that they are. Hyper aware of that community. One because I know that that community tries to reach out to great designers like Janty Yates from Prometheus, and I know Deborah Nadoolman, who's an amazing costume designer, John Landis' wife. She she's the I would call the grand poohbah of the costume parade at Comic Con every year. So she completely knows that community and really appreciates the amount of work and effort and exactitude that goes into that. Because I mean, a costumer. It's funny we think of model makers as being hyper exact, but man, when I've sat down and talked to film costumers, sometimes I feel like I don't know where it's at because these these folks will go to every degree to get they'll they'll have stuff custom printed and woven like different types of cotton weave done in India and printed with special dyes to be super accurate to the film. And that's in the movies. That's not a cosplayer. That's a you know a film going to that length.
+I don't. I don't. I can't imagine a costume designer is trying to design with that in mind. I really don't think so. But I do think that they are. Hyper aware of that community. One because I know that that community tries to reach out to great designers like Janty Yates from Prometheus, and I know Deborah Nadoolman, who's an amazing costume designer, John Landis' wife. She she's the I would call the grand poohbah of the costume parade at Comic Con every year. So she completely knows that community and really appreciates the amount of work and effort and exactitude that goes into that. Because I mean, a costumer. It's funny we think of model makers as being hyper exact, but man, when I've sat down and talked to film costumers, sometimes I feel like I don't know where it's at because these these folks will go to every degree to get they'll have stuff custom printed and woven like different types of cotton weave done in India and printed with special dyes to be super accurate to the film. And that's in the movies. That's not a cosplayer. That's a you know a film going to that length.
 
 [00:25:09] Norm:  
 Yeah, it's this weird symbiotic relationship between the fans and the content creators and the IP owners.
@@ -662,7 +662,7 @@ We'll be back next week. Subscribe. Put your comments up on. We really appreciat
 Well, I know Ben Affleck doesn't do it.
 
 [00:26:45] Adam:  
-No, and I generally don't do it. I don't do it on the MythBuster forums, but I do do it on the Tested forums because I feel like the community is really, really. It's a great community, and there's nobody. There's there's no trolling going on out there, and I really appreciate it. So I read those. We read those comments on iTunes. It really matters.
+No, and I generally don't do it. I don't do it on the MythBuster forums, but I do do it on the Tested forums because I feel like the community is really, really. It's a great community, and there's nobody. There's no trolling going on out there, and I really appreciate it. So I read those. We read those comments on iTunes. It really matters.
 
 [00:27:04] Norm:  
 I also want to give one last shout out. We have the Inventern competition going right now. We're looking for your next assistant to work with you on a special project. The official deadline is October 7, so it's about a week left. All information
@@ -677,7 +677,7 @@ Yeah, they're blowing us away every day. All you have to do is record a five-min
 Absolutely, enthusiasm is a plus.
 
 [00:27:39] Norm:  
-And that'll that'll be it for this week's. Still Untitled. We'll be back next week. We'll see you next time.
+And that'll be it for this week's. Still Untitled. We'll be back next week. We'll see you next time.
 
 [00:27:44] Adam:  
 Bye, guys.

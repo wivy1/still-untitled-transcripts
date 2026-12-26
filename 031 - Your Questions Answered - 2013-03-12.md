@@ -164,7 +164,7 @@ No, yeah.
 Rule 34 applies.
 
 [00:03:35] Will:  
-Yeah, I'm going to do the worst segue ever here and say let's let's talk. We've got questions.
+Yeah, I'm going to do the worst segue ever here and say let's talk. We've got questions.
 
 [00:03:39] Adam:  
 Okay, let's answer some questions. Questions from the viewers.
@@ -308,7 +308,7 @@ Oh, professionals,
 yeah, yeah, yeah, because they'll actually the guys I know do it much faster than I could, and then it'll be here and it'll be lit.
 
 [00:09:47] Will:  
-What about stuff you do you've done that you absolutely love, and you you've it's I mean, sets you so deep down the path that you ended up learning like what what's the other side of this?
+What about stuff you do you've done that you absolutely love, and you you've it's I mean, sets you so deep down the path that you ended up learning like what's the other side of this?
 
 [00:09:56] Adam:  
 Well, the other side of this is the Blade Runner gun, or even like the Blade Runner gun case, right? Like that case is incredibly successful to me from a standpoint of going past my own intention of what I wanted when I built it to coming out with something different than I expected. So I look at it, and it's - I don't - I, you know, the best stuff that you make when you're done with it, you can't quite remember how you knew how to make it like that.
@@ -479,7 +479,7 @@ And I learned to work on cars on that car. That that was the car that taught me.
 Oh, cool!
 
 [00:15:52] Adam:  
-It is from it's from New Zealand, so it's right hand drive. It's beautiful. And I had it fully restored from the studs on up, except for the engine, which is dying. And not only is it dying, this thing is a beast. It's a beautiful Land Cruiser. There's pictures of it in my Twitter feed. I'll I'll send you guys some to post on the site for this. And it's gorgeous. And it'll climb a muddy wall in the rain.
+It is from it's from New Zealand, so it's right hand drive. It's beautiful. And I had it fully restored from the studs on up, except for the engine, which is dying. And not only is it dying, this thing is a beast. It's a beautiful Land Cruiser. There's pictures of it in my Twitter feed. I'll send you guys some to post on the site for this. And it's gorgeous. And it'll climb a muddy wall in the rain.
 
 [00:16:20] Will:  
 Oh yeah.
@@ -776,7 +776,7 @@ And here is, and here this is, and once again, the caveat is that I'm giving adv
 Well, it's the thing you go to college, and you always want to go. You wish you could have gone later in life.
 
 [00:25:25] Adam:  
-Well I, yeah. To me, I, I just, I, I'm a little bit shamefaced at what an arrogant little sod I was back then.
+Well I, yeah. To me, I, I just, I'm a little bit shamefaced at what an arrogant little sod I was back then.
 
 [00:25:32] Will:  
 Well, we didn't know you back then.

@@ -359,7 +359,7 @@ Yeah.
 Right. Like you just get to that at a certain point. You're like, I know the tune. I know the tune. I know the tune, and I understand where it fits in the narrative. And then I went and saw it, and Groff. It's really hard, even for the film version, to communicate just what a rock Groff is in that first song, that first appearance of King George, when he stands up there and he does not move. A millimeter, and then at a certain point late in the song, he moves his shoulders to the beat. And in the theater, it was so funny; you had trouble breathing. That's how how well he held that movement in reserve to release it like a weapon. It was incredible.
 
 [00:17:18] Norm:  
-And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
+And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
 
 [00:17:41] Adam:  
 and you could see the spit in the theater too. It was super visible in the theater. My wife is actually wondering; she thought that they sprayed him down before he went out to make him especially sweaty.
@@ -407,7 +407,7 @@ Oh, I mean, there are so many things. You know, when they switch from you know "
 right?
 
 [00:19:56] Norm:  
-Yeah, there's there's. I think that's those are the rhymes. Those little parts were things that we appreciated a lot more because we had, and maybe it's the second time you're watching because you know you're going to watch it more than once on the streaming service, and maybe it's you know one of the future times to turn on the captions. I think it's it's worth the exercise. We also made the decision to turn on just the bare, like the first of three levels of motion smoothing on our television.
+Yeah, there's there's. I think that's those are the rhymes. Those little parts were things that we appreciated a lot more because we had, and maybe it's the second time you're watching because you know you're going to watch it more than once on the streaming service, and maybe it's you know one of the future times to turn on the captions. I think it's worth the exercise. We also made the decision to turn on just the bare, like the first of three levels of motion smoothing on our television.
 
 [00:20:25] Adam:  
 How come?
@@ -443,7 +443,7 @@ And I think so many people don't realize how much of the main character he is.
 Yeah,
 
 [00:22:00] Norm:  
-and it's it's called Hamilton. It's you know it's it's Lin-Manuel Miranda's show, but He Burr opens the show and basically closes it,
+and it's called Hamilton. It's you know it's Lin-Manuel Miranda's show, but He Burr opens the show and basically closes it,
 
 [00:22:09] Adam:  
 Yeah.
@@ -503,7 +503,7 @@ Yes, where he throws the lines back at them, and one of the things he does is th
 that's the thing that that's the thing I found really interesting and noticed this time for the first time is that the last song of Act One feels almost like a reverse overture because it incorporates pieces and lines and musical themes from the entire first act boiled into here is why we've been going through all this and now we're on to the next stage
 
 [00:24:35] Norm:  
-and it's it's all internalized in Hamilton the character as a way and you see all these words in new meaning because he's again throwing back you know look around look around
+and it's all internalized in Hamilton the character as a way and you see all these words in new meaning because he's again throwing back you know look around look around
 
 [00:24:48] Adam:  
 yeah yeah
@@ -620,7 +620,7 @@ I agree.
 Oh, it has always been better every time, even in memory. And then two, watch early, right? It is two hours. Think of it as going to theater. Go start it. I think eight p.m. is like the latest you probably want to start it eight 8:30 because it go it's a long time. Pee beforehand.
 
 [00:31:05] Adam:  
-You guys are so rigorous. No pee breaks. That's I'm really impressed. That that's incredible. I appreciate the dedication.
+You guys are so rigorous. No pee breaks. That's I'm really impressed. That's incredible. I appreciate the dedication.
 
 [00:31:14] Norm:  
 Lights off, curtains out. You know, it was gonna be the whole as true to that experience as we could.

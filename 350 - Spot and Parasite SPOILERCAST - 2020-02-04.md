@@ -200,7 +200,7 @@ That's really really exciting, and we could bring a robot.
 I know
 
 [00:04:22] Adam:  
-that was a good segue. Wasn't wasn't on purpose?
+that was a good segue. Wasn't on purpose?
 
 [00:04:26] Norm:  
 No, it was on purpose. Come on,
@@ -557,7 +557,7 @@ It's been spectacularly successful for them, and
 oh, good,
 
 [00:16:49] Adam:  
-yeah, it has. It's been really, really stunning. And seriously, if you're wondering whether you should sign up for Criterion, you do. It's a stunning film education in a channel with beautiful prints. Really like it's just great. It's like I'm I'm just cracking the surface of it now.
+yeah, it has. It's been really, really stunning. And seriously, if you're wondering whether you should sign up for Criterion, you do. It's a stunning film education in a channel with beautiful prints. Really like it's just great. It's like I'm just cracking the surface of it now.
 
 [00:17:07] Will:  
 I didn't know it was live yet, so I'm going to go sign up as soon as we go as soon as I get home.
@@ -761,7 +761,7 @@ May I point out
 there's a lot of ambiguity in this film.
 
 [00:22:17] Adam:  
-There's no. There's there's not even a ton to suggest that they're actually related. These four.
+There's no. There's not even a ton to suggest that they're actually related. These four.
 
 [00:22:24] Will:  
 I that was unclear to me for a pretty substantial part of the film.
@@ -1046,7 +1046,7 @@ Okay. So if you're at all interested in seeing Parasite, turn this off now. The 
 Oh, of course. The second time is.
 
 [00:29:32] Adam:  
-So I'm I'm really looking forward to seeing Parasite a second time, but. The like so, Parasite starts off like any normal film. You're meeting somebody; they're having a conversation with somebody else, and a young guy, a young man, gets a job tutoring a kid. That's how it begins. And he goes. So the young man is of the Kim family.
+So I'm really looking forward to seeing Parasite a second time, but. The like so, Parasite starts off like any normal film. You're meeting somebody; they're having a conversation with somebody else, and a young guy, a young man, gets a job tutoring a kid. That's how it begins. And he goes. So the young man is of the Kim family.
 
 [00:29:52] Norm:  
 Yep.
@@ -1112,7 +1112,7 @@ The Kim family lives in this dingy apartment that is literally below street leve
 where they're you know they're stealing Wi-Fi.
 
 [00:31:10] Will:  
-There's there's a moment in the beginning when he says the street fumigator guys coming around, and they're like, " Hey, the fumigator guys coming. Should we shut the windows?" And the father says, " No, we'll get free fumigation if we leave the windows open." And they're folding pizza boxes and coughing and holding their breath, and it is it's horrifying.
+There's a moment in the beginning when he says the street fumigator guys coming around, and they're like, " Hey, the fumigator guys coming. Should we shut the windows?" And the father says, " No, we'll get free fumigation if we leave the windows open." And they're folding pizza boxes and coughing and holding their breath, and it is it's horrifying.
 
 [00:31:26] Adam:  
 It is maybe some of the I was five minutes into the movie and I thought this is some of the most efficient character building I have ever seen. A friend of mine who's a screenwriter, he his favorite character building sequence. Is the scene in Grosse Pointe Blank when John Cusack goes to his father's grave and empties a bottle of scotch on it.
@@ -1520,7 +1520,7 @@ Yeah.
 I mean that's literally where this film sort of gets to with the point of view.
 
 [00:41:28] Norm:  
-The heavy rain scene where you have, you know, the Parks come back from their trip because it's it's raining and they're talking about oh how great it is that you know it's going to clean you know everything's going to come back smelling so fresh in their backyard. At the same time, the Kim family is scrambling because their entire street is flooded and they're being buried in this flood.
+The heavy rain scene where you have, you know, the Parks come back from their trip because it's raining and they're talking about oh how great it is that you know it's going to clean you know everything's going to come back smelling so fresh in their backyard. At the same time, the Kim family is scrambling because their entire street is flooded and they're being buried in this flood.
 
 [00:41:45] Adam:  
 And this is the scene of the post their escape from the ridiculous confluence of events back at the house during the dinner in which they left the big mess. And it is their descent. They literally descend from the castle on high to their basement hovel, which is underwater, and they're drowning in their house.

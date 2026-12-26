@@ -56,7 +56,7 @@ Okay, it's almost. They're almost. It's and it's the same exact song. And you se
 No.
 
 [00:00:51] Adam:  
-Okay, totally worth going to see, like finding on YouTube and watching. It's like 15 minutes long. It's amazing. First of all, he can sing and he can dance as well or better than all of the supporting dancers that he's with. Right, so he's one of them. He's not just the star that's being well supported. Second of all, he's super generous with all of them. So they bring on more and more dancers. That's kind of the point of this routine: is that it starts off really personal and becomes this elaborate showpiece. But everyone's in like work. Clothes and normal street clothes. He is so charismatic. It is. It makes you just feel good about the world when you're done with this thing. And I've I've watched it three times.
+Okay, totally worth going to see, like finding on YouTube and watching. It's like 15 minutes long. It's amazing. First of all, he can sing and he can dance as well or better than all of the supporting dancers that he's with. Right, so he's one of them. He's not just the star that's being well supported. Second of all, he's super generous with all of them. So they bring on more and more dancers. That's kind of the point of this routine: is that it starts off really personal and becomes this elaborate showpiece. But everyone's in like work. Clothes and normal street clothes. He is so charismatic. It is. It makes you just feel good about the world when you're done with this thing. And I've watched it three times.
 
 [00:02:05] Will:  
 Oh, that's awesome.
@@ -173,7 +173,7 @@ dad cried in front of me.
 I so one point we're moving stuff back and forth all weekend. Yeah, the whole weekend was about this move, and at one point I am like, I am getting, I am pissed off, and I am not yelling, but I am super mad, and my son goes, I don't understand why you are being so irrational because you are being irrational right now, and I said, I am freaked out that you are leaving, and he went, Oh, okay.
 
 [00:04:19] Will:  
-Yeah, I mean, It's it's one of those things they don't
+Yeah, I mean, It's one of those things they don't
 
 [00:04:45] Norm:  
 have that perspective. It's a great new adventure for them.
@@ -182,7 +182,7 @@ have that perspective. It's a great new adventure for them.
 Yeah,
 
 [00:04:48] Will:  
-yeah, I mean, it's it's a moment that they've been working toward. Like I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
+yeah, I mean, it's a moment that they've been working toward. Like I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
 
 [00:04:58] Adam:  
 You and me both.
@@ -203,7 +203,7 @@ No, he drove himself.
 That's even worse. Yeah, you had the help of the moving. You facilitated.
 
 [00:05:14] Adam:  
-I facilitated some of the moving out of San Francisco. I was really clear that I did not want to help with the move. I'm I'm a schmuck. I hate moving. I hate helping people move.
+I facilitated some of the moving out of San Francisco. I was really clear that I did not want to help with the move. I'm a schmuck. I hate moving. I hate helping people move.
 
 [00:05:23] Will:  
 It's the reason, right?
@@ -410,7 +410,7 @@ Simply in my wheelhouse.
 I didn't know that.
 
 [00:10:03] Will:  
-But they like it was such a unexpectedly sweet and lovely and heartfelt and real film, and they handled like there's there's a turn at the end where they could have done the Hollywood thing and made like every romantic comedy ever.
+But they like it was such a unexpectedly sweet and lovely and heartfelt and real film, and they handled like there's a turn at the end where they could have done the Hollywood thing and made like every romantic comedy ever.
 
 [00:10:20] Adam:  
 Yeah. No. Right. Something in the kiss in the rain.

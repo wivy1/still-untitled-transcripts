@@ -14,7 +14,7 @@ I'm Adam,
 and I'm Norm.
 
 [00:00:05] Will:  
-Once again, we're doing this weird three head roadcast thing. We don't see it the way it's going to look right now, so hopefully it all works out in the end. We're putting our hands in the our fate in the hands of Joey Fameli, who's who's a talented and brilliant man who you guys might not see behind the scenes a lot, but he's here all the time and does. Norm vogued.
+Once again, we're doing this weird three head roadcast thing. We don't see it the way it's going to look right now, so hopefully it all works out in the end. We're putting our hands in the our fate in the hands of Joey Fameli, who's a talented and brilliant man who you guys might not see behind the scenes a lot, but he's here all the time and does. Norm vogued.
 
 [00:00:24] Norm:  
 I'm framing myself because the
@@ -299,7 +299,7 @@ It is a tricky piece of clothing. But let me ask you some questions as the owner
 I like something that's good for any occasion, but something that I'd wear sport coats. I'm okay pulling out the kind of nice end of the spectrum, going to dinner where I'd wear jeans and a shirt, all the way down to wearing to work for t shirt with t shirts and sweatshirts and stuff like that. I a lot of pockets. Like I your traditional kind of army style jacket with the exterior pouch pockets. I a waxed canvas. I'm okay with leather. Not a huge fan. You know, something that I can wear in the rain, but also in the dry. Yeah. What else? That's is really specific.
 
 [00:11:57] Norm:  
-That's a really specific and yet diverse selection of options. I don't know if maybe someone out there can can help pick a jacket. I'll I'll tell you this: San Francisco's weather is so varied, also with our microclimates, that I don't think you are going to find one jacket that's going to fit all of our weather.
+That's a really specific and yet diverse selection of options. I don't know if maybe someone out there can can help pick a jacket. I'll tell you this: San Francisco's weather is so varied, also with our microclimates, that I don't think you are going to find one jacket that's going to fit all of our weather.
 
 [00:12:15] Will:  
 I had one waxed cotton one for years that had a zip out liner that was perfect.
@@ -443,7 +443,7 @@ Yeah.
 unless it's today.
 
 [00:16:47] Will:  
-Yeah, it, it is. Just to be clear, it was so cold my battery didn't didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
+Yeah, it, it is. Just to be clear, it was so cold my battery didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
 
 [00:17:00] Adam:  
 Amazing.
@@ -788,7 +788,7 @@ the breast separately and butterflied it and all that stuff.
 I did the deconstructed turkey and like deboned the thighs and stuffed them and cooked that cooked everything separately. Brined the breast alone, didn't brine the thighs, and cooked it all on a bed of stuffing. So I got the equivalent of about three times as much stuffing as you can safely pack into the turkey's ass. It was amazing. It was a fantastic turkey. Highly recommend it. So
 
 [00:35:01] Adam:  
-I, I'm not sure if " ass packed" is the way people like to describe stuffing, but it is effective as a descriptive.
+I'm not sure if " ass packed" is the way people like to describe stuffing, but it is effective as a descriptive.
 
 [00:35:07] Will:  
 Butt, butt stuffing is the best stuffing, Adam.

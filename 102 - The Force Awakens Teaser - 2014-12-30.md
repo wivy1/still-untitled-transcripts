@@ -620,7 +620,7 @@ Did you read the interview with Mark Hamill about he didn't think that they were
 He expected. It seemed like he expected Harrison to do.
 
 [00:13:09] Adam:  
-So here's my hope. Here's my secret hope: is that Han Solo is a major part of this movie. Han Solo taught me from a storytelling standpoint that in a movie as ridiculous as Star Wars, and I Star Wars is a ridiculous movie, right? It's it's ludicrous. It's a space opera. You need someone within the film making fun of the movie that you're watching, so that you're brought along.
+So here's my hope. Here's my secret hope: is that Han Solo is a major part of this movie. Han Solo taught me from a storytelling standpoint that in a movie as ridiculous as Star Wars, and I Star Wars is a ridiculous movie, right? It's ludicrous. It's a space opera. You need someone within the film making fun of the movie that you're watching, so that you're brought along.
 
 [00:13:32] Will:  
 That was the thing that the prequels lacked.
@@ -860,7 +860,7 @@ Yeah, I'm dubious about that. When he said it's a practical droid, I'm quite sur
 It looks like a spheroid with a thing on top.
 
 [00:22:14] Adam:  
-Yeah, I did. But that that's the one part that bugged me. But again,
+Yeah, I did. But that's the one part that bugged me. But again,
 
 [00:22:17] Frank:  
 oh, I was going to say I had heard that there was. It's like a it's like got a an arm or something that that controls it, and that arm gets painted out, so it is like practically no. But it's still augmented by something

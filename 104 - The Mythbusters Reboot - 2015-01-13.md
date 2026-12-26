@@ -230,7 +230,7 @@ No, let's put this one up. Okay, let's put this one up tomorrow.
 Okay, so then we're not going to.
 
 [00:06:49] Adam:  
-So this is two. You're you're hearing us talk about this
+So this is two. You're hearing us talk about this
 
 [00:06:52] Will:  
 24 hours later. Yeah,
@@ -407,7 +407,7 @@ He was on Octoberkast 2013. I think.
 Yeah, I came here. Willie Nail, who also started with us as a runner. He's our second camera, and Duncan Clark, who also started as an intern. We have a real farm team on MythBusters,
 
 [00:13:06] Will:  
-but it's good. That's that's a great way to hire people,
+but it's good. That's a great way to hire people,
 
 [00:13:08] Adam:  
 There’s nothing better, yeah, right? Because they've gotten to really get the whole thing from the ground up, and they've become such great storytellers with camera, and more than that, they're super inspired. So on any given weekend, you could go in and find Scott, like all those little MythBusters interstitials before the commercials where the cars are on the fake highway. Like Scott just goes and does that on the weekends, and Duncan is like he brings that octocopter no matter where we go, and as frequently we don't bring it out during the day.
@@ -722,7 +722,7 @@ yeah.
 And again, that cinematic feel to it.
 
 [00:25:07] Will:  
-Are you guys using those Blackmagic cameras? Like, like I mean, because I know you kind of use the GoPros. Like they're they're not exactly disposable, but they're kind of disposable.
+Are you guys using those Blackmagic cameras? Like, like I mean, because I know you kind of use the GoPros. Like they're not exactly disposable, but they're kind of disposable.
 
 [00:25:13] Adam:  
 We're not using the Blackmagic's in place where we expect bad things to happen. But again, we also have camera housings that we've built for stuff, padded camera housings, and Blackmagic's. There's a there's an aluminum over case you can buy for them. All of ours have are heavily armored for this. But yeah, we so let's see, process the camera work, the camera look. The extra time to put in, the more facts, more supporting material that helps the audience understand. I mean, for us, it's not like it's not at all like we've been chomping at the bit to make the show this way. It's more like you get used to making something in a certain way, and that's not always good. You can get vanilla, you can get comfortable.
@@ -968,7 +968,7 @@ Yeah.
 Right. And
 
 [00:34:19] Adam:  
-well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and I got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? Where do we? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That that's the mental work is has doubled to make the show for me.
+well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and I got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? Where do we? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That's the mental work is has doubled to make the show for me.
 
 [00:35:02] Will:  
 I think that's about it. I think this is as good a place as any to wrap up.

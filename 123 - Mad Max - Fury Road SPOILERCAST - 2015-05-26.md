@@ -293,7 +293,7 @@ and then got a big release in the U.S. and then they made a third one Hollywood 
 These movies made Mel Gibson, and they deserved to because Mel is amazing in them. He is an incredible. He is such an incredible action hero and a brand new kind of one.
 
 [00:08:28] Will:  
-But the neat thing about Mad Max has always been that it's not like I guess in the first one the story is about him and his journey, but the second and third movies are very much he's just kind of the camera. He's he's a framing story.
+But the neat thing about Mad Max has always been that it's not like I guess in the first one the story is about him and his journey, but the second and third movies are very much he's just kind of the camera. He's a framing story.
 
 [00:08:38] Adam:  
 He's your witness, yeah,
@@ -857,7 +857,7 @@ With the milk, Yeah. It was so.
 It's hilarious.
 
 [00:23:23] Will:  
-So the thing that I that took me that struck me as I was watching the movie is that both Charlize Theron and Max are are Furious and Max are both very pragmatic. So there's, there's a couple of scenes where. The one that comes to mind immediately is the one where where he's taking the shots with the rifle. They only have a couple of bullets left. He takes two shots, misses both, and she's like, " Why don't you let me do that?"
+So the thing that I that took me that struck me as I was watching the movie is that both Charlize Theron and Max are are Furious and Max are both very pragmatic. So there's a couple of scenes where. The one that comes to mind immediately is the one where where he's taking the shots with the rifle. They only have a couple of bullets left. He takes two shots, misses both, and she's like, " Why don't you let me do that?"
 
 [00:23:47] Adam:  
 She doesn't even say it.

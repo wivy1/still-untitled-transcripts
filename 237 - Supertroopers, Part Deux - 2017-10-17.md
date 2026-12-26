@@ -410,7 +410,7 @@ For three.
 All right. I'm going to make this happen this week, just to clarify, because I'm really tired of not knowing what's going on with this movie.
 
 [00:14:43] Adam:  
-Now, speaking of great movies, I was lucky enough, and I'm allowed to talk about it. Luckily, I was lucky enough to go to the wrap party for Coco, the new Pixar film directed by Lee Unkrich, and it is. I'm here to tell you. Coco is amazing. Like it is an incredible film. I don't, I don't want to spoil anything about it. It has to do deeply with Mexican culture and Dia de Muertos and how Mexican culture thinks about their dead and remembers them. It's also deeply about family, and like any good Pixar film, family plays this super important role. And it was hard to see the last half hour through my tears of joy. I'm not kidding. It's one of these like, so the films, like again, no spoilers. I promise, no spoilers at all. I will say that the film sets up things at the beginning where you think, oh, I bet that's gonna happen, and it subverts most of the things that you think.
+Now, speaking of great movies, I was lucky enough, and I'm allowed to talk about it. Luckily, I was lucky enough to go to the wrap party for Coco, the new Pixar film directed by Lee Unkrich, and it is. I'm here to tell you. Coco is amazing. Like it is an incredible film. I don't want to spoil anything about it. It has to do deeply with Mexican culture and Dia de Muertos and how Mexican culture thinks about their dead and remembers them. It's also deeply about family, and like any good Pixar film, family plays this super important role. And it was hard to see the last half hour through my tears of joy. I'm not kidding. It's one of these like, so the films, like again, no spoilers. I promise, no spoilers at all. I will say that the film sets up things at the beginning where you think, oh, I bet that's gonna happen, and it subverts most of the things that you think.
 
 [00:14:43] Norm:  
 That's good,
@@ -608,7 +608,7 @@ And if you are in San Francisco, end of next week is tested live show Saturday, 
 Tested deconstructed.
 
 [00:25:00] Norm:  
-Yeah, and so we're doing lots of builds in the office this week with the team. Something's happening in our studio right now, so we'll we'll hopefully see some of you there.
+Yeah, and so we're doing lots of builds in the office this week with the team. Something's happening in our studio right now, so we'll hopefully see some of you there.
 
 [00:25:10] Adam:  
 It's really I love it when this place when our co offices become hives of activity. Because there's people over in the makerspace and the tested offices, and then we'll drift over here for supplies and advice and ideas, and it just that feverish intensity of those kind of builds makes me very happy.

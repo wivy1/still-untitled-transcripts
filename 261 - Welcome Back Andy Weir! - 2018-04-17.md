@@ -227,7 +227,7 @@ Yes, both of his incarnations. Yes, they're like avatars of James S. A. Corey.
 Right, right, right,
 
 [00:07:14] Andy:  
-yeah. I mean, the expanse is great, but they're they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
+yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
 
 [00:07:14] Unknown speaker (Adam or Andy):  
 Are you talking about

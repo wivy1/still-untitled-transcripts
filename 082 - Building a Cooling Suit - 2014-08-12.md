@@ -92,10 +92,10 @@ We talk about cosplay. We talked a little about this when we did the Comic Con p
 right?
 
 [00:01:39] Norm:  
-Because it's both of it. It's it's from a engineering of the costume standpoint, and also who do they look like? So, like. Right, my friend Keith, he came up, said, " Does covered his eyes, like red mist? Can you see red mist here? Cover his face? No, it's all in the eyes. It's all in the eyes." And so it's really interesting that process of you know when you watch a movie, I can do that.
+Because it's both of it. It's from a engineering of the costume standpoint, and also who do they look like? So, like. Right, my friend Keith, he came up, said, " Does covered his eyes, like red mist? Can you see red mist here? Cover his face? No, it's all in the eyes. It's all in the eyes." And so it's really interesting that process of you know when you watch a movie, I can do that.
 
 [00:02:12] Will:  
-Well, it's tough. That's that's like that's one of the things that's always stopped me. Is you know there's not a lot of dudes with beards.
+Well, it's tough. That's like that's one of the things that's always stopped me. Is you know there's not a lot of dudes with beards.
 
 [00:02:18] Adam:  
 That is a trouble. That's why I haven't done a Batman cosplay, even though Batman is one of my all-time favorite superheroes. I don't have the chin for it.
@@ -143,7 +143,7 @@ Joker with the mustache works though. Okay, so we posted the video of you walkin
 Yes.
 
 [00:03:15] Will:  
-And we get a lot of feedback on videos, but usually it's all over the place. There's there's people that are angry with us for something. There's people that like it. On that alien, the alien suit cosplay walk, which was interesting, because the other walk you did, which will be up soon on the site,
+And we get a lot of feedback on videos, but usually it's all over the place. There's people that are angry with us for something. There's people that like it. On that alien, the alien suit cosplay walk, which was interesting, because the other walk you did, which will be up soon on the site,
 
 [00:03:15] Adam:  
 yes,
@@ -794,7 +794,7 @@ That’s perfect.
 Bryan Cranston wearing the Bryan Cranston.
 
 [00:28:21] Adam:  
-Yeah, Bryan wearing the Bryan Cranston mask. Oh, I want one of those masks. Can't afford it. It's it's crazy expensive.
+Yeah, Bryan wearing the Bryan Cranston mask. Oh, I want one of those masks. Can't afford it. It's crazy expensive.
 
 [00:28:29] Will:  
 Okay,

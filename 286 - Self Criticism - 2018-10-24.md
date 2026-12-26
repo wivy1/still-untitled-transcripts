@@ -632,7 +632,7 @@ You'd be exhausted. He talks about it so much.
 We can't take the workload.
 
 [00:28:04] Will:  
-I, speaking of people who can't make decisions, I've I've gotten all the way through season two of The Good Place,
+I, speaking of people who can't make decisions, I've gotten all the way through season two of The Good Place,
 
 [00:28:10] Adam:  
 Yeah.
@@ -887,7 +887,7 @@ I have no doubt. Like, yeah, yeah. But she's
 a terrific actress.
 
 [00:34:55] Will:  
-Like the moment there was, there was a video that went around the internet around the time her first or second album came out of her when she was at like a conservatory school playing, just playing the piano on stage, no makeup, nothing, and just playing and singing, and it's it's riveting. Yeah. And
+Like the moment there was a video that went around the internet around the time her first or second album came out of her when she was at like a conservatory school playing, just playing the piano on stage, no makeup, nothing, and just playing and singing, and it's riveting. Yeah. And
 
 [00:35:11] Adam:  
 like, she's a remarkable thing. She's a remarkable thing. She's not a thing. She's a person.
@@ -911,7 +911,7 @@ Yes. I'm reading Scalzi's new book. The follow-up to the collapsing empire, whic
 And I haven't yet read collapsing empire.
 
 [00:35:28] Will:  
-Now you can go back to back, and you'll want to. It's good. It picks up where it left off. It's it's a delight.
+Now you can go back to back, and you'll want to. It's good. It picks up where it left off. It's a delight.
 
 [00:35:35] Adam:  
 He was here recently.
@@ -1103,7 +1103,7 @@ Yeah,
 we could lose you at any moment. We
 
 [00:38:06] Norm:  
-will. Yeah, I know. We'll we'll get some other third seats to fill in.
+will. Yeah, I know. We'll get some other third seats to fill in.
 
 [00:38:10] Adam:  
 We will, Kishore and I have been working on some special guests.
@@ -1163,7 +1163,7 @@ Oh, we started. I'm Norm.
 No, we don't have to. I was just.
 
 [00:38:49] Adam:  
-Let's try. Let's let's dry run. Let's do another one.
+Let's try. Let's dry run. Let's do another one.
 
 [00:38:50] Will:  
 He's going to put this in, so I'm like a dumbass again.

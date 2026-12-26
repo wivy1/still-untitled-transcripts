@@ -104,7 +104,7 @@ And, um...
 Some of the crazy new process, right?
 
 [00:01:37] Adam:  
-No, no, no, no. It's, it's an old process. You actually - there's only a few places that do it because it's hard, but it's basically getting an actual metal coating on resin.
+No, no, no, no. It's an old process. You actually - there's only a few places that do it because it's hard, but it's basically getting an actual metal coating on resin.
 
 [00:01:37] Will:  
 Okay.
@@ -395,7 +395,7 @@ And it ended up absolutely - I mean, they had to do it very quickly because we g
 Awesome.
 
 [00:07:21] Will:  
-But it didn't hide the mistakes. So we, I'm, I'm curious. It had more straight edges.
+But it didn't hide the mistakes. So we, I'm curious. It had more straight edges.
 
 [00:07:25] Adam:  
 Well, when you're covering with Mylar, there's definitely - it definitely did hide a bunch of the mistakes. Okay. I did build a spaceship. I got to build a spaceship for Episode I when I first showed up. I was doing some stuff, and they gave me, as a new hire - yeah. They put me under the wing of a guy who'd been there for a long time, the wonderful and sweet Larry Tan, who'd been on since, I think, Empire, and Larry's just - super, super nice. He had built the main structure of Nute and Rune's shuttle, the racist Federation representatives.
@@ -605,7 +605,7 @@ Which was one of the most - yeah, it was the heavyweight championship bout, and 
 It is. It's a shocking and amazing, beautiful document about a beautiful human. I really will just say that Ali is a beautiful man and just inside and out.
 
 [00:12:25] Will:  
-Do you see him in a way that you - because he was - I'm, I'm old enough that I remember the end when I was a kid. We saw the last couple of Muhammad Ali fights. They were still on TV. Maybe they were throwing them on Wide World of Sports on Sunday morning or something. But I remember you'd occasionally see him fight, and Dad would always come in. Like, my father didn't watch TV during the day, and when there was a Muhammad Ali fight on, he came in and we'd watch TV during the day. But he was very kind of outspoken.
+Do you see him in a way that you - because he was - I'm old enough that I remember the end when I was a kid. We saw the last couple of Muhammad Ali fights. They were still on TV. Maybe they were throwing them on Wide World of Sports on Sunday morning or something. But I remember you'd occasionally see him fight, and Dad would always come in. Like, my father didn't watch TV during the day, and when there was a Muhammad Ali fight on, he came in and we'd watch TV during the day. But he was very kind of outspoken.
 
 [00:12:57] Adam:  
 Ali was -
@@ -680,7 +680,7 @@ Right.
 Oh, sorry.
 
 [00:15:06] Adam:  
-But it doesn't mean that I can't appreciate people who speak from a moving standpoint about their religion and about what it does for them. I'm, I'm a crazy huge fan of - of course. Everyone is a fan. Ridiculous. Martin Luther King is a very important figure in my personal makeup. It's things that he said and things that he's written, and, you know, the stuff I've read about him, his religion doesn't - the fact that I don't agree with him doesn't diminish him in any way in my mind because of how much of a force for good he was. And -
+But it doesn't mean that I can't appreciate people who speak from a moving standpoint about their religion and about what it does for them. I'm a crazy huge fan of - of course. Everyone is a fan. Ridiculous. Martin Luther King is a very important figure in my personal makeup. It's things that he said and things that he's written, and, you know, the stuff I've read about him, his religion doesn't - the fact that I don't agree with him doesn't diminish him in any way in my mind because of how much of a force for good he was. And -
 
 [00:15:39] Will:  
 Just because someone has faith doesn't mean you're necessarily opposed to them.
@@ -731,7 +731,7 @@ Yeah, it's like hitting a wall.
 Right. Foreman is punching this heavy bag, and you can see that he's made a fist-sized dent, about the size of a half a basketball, in the heavy bag. And this is what Ali goes and faces off against.
 
 [00:17:41] Will:  
-And, well, and it's, and it's, it's one of those situations that, because I've seen the fight -
+And, well, and it's, and it's one of those situations that, because I've seen the fight -
 
 [00:17:45] Adam:  
 Right.
@@ -1232,7 +1232,7 @@ Yes, " Man on Wire" is great. Beautiful.
 Yeah, absolutely beautiful.
 
 [00:26:38] Will:  
-Both, but there's two versions of " Man on Wire," so you got to be careful. There's an animated. There's there's one that tells the story of Man on Wire
+Both, but there's two versions of " Man on Wire," so you got to be careful. There's an animated. There's one that tells the story of Man on Wire
 
 [00:26:45] Adam:  
 Oh.
@@ -1400,7 +1400,7 @@ Like when you meet in the last year, we've met many more interesting people in p
 Yeah,
 
 [00:30:20] Will:  
-But meeting JD Salinger at a party would be like a would be a like what do you say? Like what what's the conversation? The you know,
+But meeting JD Salinger at a party would be like a would be a like what do you say? Like what's the conversation? The you know,
 
 [00:30:29] Adam:  
 see, I would feel like I'm not sure I would have a lot to talk about with Salinger, but if I ran into, let's say Thomas Pynchon.

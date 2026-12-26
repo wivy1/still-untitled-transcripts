@@ -317,7 +317,7 @@ Yes.
 Yeah.
 
 [00:16:34] Adam:  
-Yeah. It's a whole experience. It's coming home. It's gonna. This one gets curated into my home office. It's it's so beautiful, and also, I mean, honestly, if it was here in the cave, it would get torn to shreds. It is such a delicate model. I'm not even sure how I'm going to transfer it the few blocks from here to home.
+Yeah. It's a whole experience. It's coming home. It's gonna. This one gets curated into my home office. It's so beautiful, and also, I mean, honestly, if it was here in the cave, it would get torn to shreds. It is such a delicate model. I'm not even sure how I'm going to transfer it the few blocks from here to home.
 
 [00:16:52] Kayte:  
 Not on your Onewheel, right?
@@ -392,7 +392,7 @@ You made a short film
 with the folks from Weta and Peter Jackson and Richard Taylor.
 
 [00:19:44] Norm:  
-Yep. And then and then went back to chat with Peter Jackson about Mortal Engines. It's I mean, like I don’t think because I mean I don’t think I think I'm putting you in spot a little bit, but like going back, I think if you look at photos of the cave. At the beginning of the year, like these spacesuits weren't here.
+Yep. And then went back to chat with Peter Jackson about Mortal Engines. It's I mean, like I don’t think because I mean I don’t think I think I'm putting you in spot a little bit, but like going back, I think if you look at photos of the cave. At the beginning of the year, like these spacesuits weren't here.
 
 [00:19:57] Adam:  
 No, no, it became a much. So I knew this at the beginning of '18 that spacesuits were going to become more prominent because we're entering 2019, the 50th anniversary of Apollo 11. NASA is very near and dear to my heart. First man came out this year. Ryan Nagata and his incredible work are showcased in that film, as well as Chris Gilman from Global Effects, and I have some of their pieces here. We also went to three cons. We did Silicon Valley Comic Con, San Diego Comic Con, and New York Comic Con. All three really unique cons with different cultures. It's it has been a terrific from a tested standpoint. It has been a terrific year on the politics front. It's been an absolute shit show. It's stressful for everyone. I don't care what side of the aisle you are on. It's been a stressful year for us. But like the making aspect of you know reaching out, encouraging people to make has felt really like it's been a great saturated year for that.

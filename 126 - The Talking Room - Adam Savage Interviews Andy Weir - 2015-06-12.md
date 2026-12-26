@@ -149,7 +149,7 @@ Like I mean, I grew up with this stuff.
 About like so, work it out on a napkin is a genuine family value.
 
 [00:05:55] Andy Weir:  
-Oh sure, and he would always encourage me to do all this stuff, and my mom, a electrical engineer, also encouraged me to you know although I'm terrible at that. So I'm I'm really I'm awful at electronics. I can't do it at all. I'm also pretty bad at chemistry. So everything in the book that had to do with electronics and chemistry was tons of research for me.
+Oh sure, and he would always encourage me to do all this stuff, and my mom, a electrical engineer, also encouraged me to you know although I'm terrible at that. So I'm really I'm awful at electronics. I can't do it at all. I'm also pretty bad at chemistry. So everything in the book that had to do with electronics and chemistry was tons of research for me.
 
 [00:06:13] Adam:  
 Okay.
@@ -191,7 +191,7 @@ He's basically well, okay. So he's his personality is all of my good parts and n
 Sure.
 
 [00:07:58] Andy Weir:  
-Right. So we've all got we've all got good traits and bad traits. I've I've got plenty of downsides that I did not put into Mark.
+Right. So we've all got we've all got good traits and bad traits. I've got plenty of downsides that I did not put into Mark.
 
 [00:08:06] Adam:  
 Did you set out when you wrote this? The thing that I found most exciting about it was. It might be the first science fiction, and I'm not even sure this qualifies as science fiction because everything in it is pretty much doable with today's technology. Did you set out to make it all absolutely that way, or I mean, was a challenge like I don't want to make any leap of technology to something that's not currently feasible?
@@ -236,7 +236,7 @@ I do. I do. I do.
 So I'm interested in that.
 
 [00:09:35] Adam:  
-Yeah, yeah, yeah. It's it's pretty crunchy. His - compared to my other spacesuits.
+Yeah, yeah, yeah. It's pretty crunchy. His - compared to my other spacesuits.
 
 [00:09:37] Andy Weir:  
 Yeah, well, it sounds awesome. And I want to see it. But the okay, so his spacesuit is is like kind of a next gen spacesuit. One thing that, as a spacesuit buff, I'm sure is that it's practically impossible to put on a spacesuit by yourself.
@@ -593,7 +593,7 @@ I've seen the screenplay, or I've seen a version of the screenplay from a long t
 Are you going to get to visit the set?
 
 [00:25:09] Andy Weir:  
-They haven't invited me. Well, so here's here's another thing people like to point out. So I'm afraid of flying.
+They haven't invited me. Well, so here's another thing people like to point out. So I'm afraid of flying.
 
 [00:25:16] Adam:  
 Ah.
@@ -770,7 +770,7 @@ what would I do.
 Right.
 
 [00:31:49] Andy Weir:  
-Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
+Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
 
 [00:32:28] Adam:  
 right?
@@ -1055,13 +1055,13 @@ it's in the very beginning.
 Yeah, he mentioned like we get one f word. We're using it in the first 30 seconds.
 
 [00:41:51] Adam:  
-Yeah, exactly. That's great. I'm I'm glad to know because it belongs there.
+Yeah, exactly. That's great. I'm glad to know because it belongs there.
 
 [00:41:56] Andy Weir:  
 Belongs there. Yeah, his language alone would push it into R territory, but that's okay. They're just gonna soften it up a little bit.
 
 [00:42:03] Adam:  
-Well, and it really it that's one of the things that also feels genuinely real about it is that when you understand Watney's Watney's particular character quirks that make him the ideal member of the crew to go through this ordeal on a whole host of levels. Did you try any of stuff like this? Like, did you try growing potatoes or eating them for a bunch of days?
+Well, and it really it that's one of the things that also feels genuinely real about it is that when you understand Watney's particular character quirks that make him the ideal member of the crew to go through this ordeal on a whole host of levels. Did you try any of stuff like this? Like, did you try growing potatoes or eating them for a bunch of days?
 
 [00:42:25] Andy Weir:  
 No, no, no, I didn't. Although what's funny is there is a There's a YouTube video online out there. R.C. Bray, who did the audio book, who is the narrator of the audio book,

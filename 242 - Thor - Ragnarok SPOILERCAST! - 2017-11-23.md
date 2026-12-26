@@ -404,7 +404,7 @@ Years ago, I got a rickshaw bag that was made out of their sailcloth equivalent.
 Did the process of coming up with this bag and going through the prototypes, because there were many iterations of, and some of which will show on the site when you get back in the cave, does that change how you look at bags and like make you more of a product designer?
 
 [00:24:20] Adam:  
-I'm not. That's a good question. There's there's a lot of water under the bridge in the bag world. There are some amazing bag makers, local U.S. bag makers, international makers, and I've obviously we all have dozens and up in my loft I've got over 100 different bags that I've used over the years. This really is like this was a need that I personally had and fulfilled. And as far as me being a bag designer, I'm still trying to hold on to that exact thing. What are the needs that that that I have that can be universalized into a certain kind of utility? So it might be that I don't go near the laptop bag because it's a space that is so crowded already, and there's a level of complexity required for a laptop bag that might render them completely unaffordable. I'm not sure. I'm going to talk to Marcos about this, but that may be a zone in which it's just not reasonable for me to dive in because so many people have been working on this problem for so long. But that begs the question of what are the other parts of retrievability and utility that I can bring to the EDC system.
+I'm not. That's a good question. There's a lot of water under the bridge in the bag world. There are some amazing bag makers, local U.S. bag makers, international makers, and I've obviously we all have dozens and up in my loft I've got over 100 different bags that I've used over the years. This really is like this was a need that I personally had and fulfilled. And as far as me being a bag designer, I'm still trying to hold on to that exact thing. What are the needs that that that I have that can be universalized into a certain kind of utility? So it might be that I don't go near the laptop bag because it's a space that is so crowded already, and there's a level of complexity required for a laptop bag that might render them completely unaffordable. I'm not sure. I'm going to talk to Marcos about this, but that may be a zone in which it's just not reasonable for me to dive in because so many people have been working on this problem for so long. But that begs the question of what are the other parts of retrievability and utility that I can bring to the EDC system.
 
 [00:25:34] Will:  
 Your bag holds a laptop though. It's big enough to fit a 15 inch MacBook, right?
@@ -419,7 +419,7 @@ Cool, that's awesome.
 So, have you like how is your the bag that you carry every day? Like, have you put cubes or anything in the bottom to kind of give you some like nooks and crannies, or is just one big dumping grounds in there?
 
 [00:26:23] Adam:  
-It is one big dumping ground, but I do have. So, a few weeks ago, a few months ago, Marcos made me a pencil case out of sailcloth and a more larger size. Basically, I mean, there's nothing ornament. There's there's no ornament to this at all. It's literally a sack with a zipper on top, and I really like this size in my bag. It works really well, and I know where all the important things are, and they end up kind of sitting on either side of my laptop, keeping it centered. I think I'm playing around with this design right now to see what kinds of functionality I want to add to it, and also I'm coming through because there's a specific piece of NASA kit that I'm obsessed with that I think I can dovetail with this bag. It's it all goes back to NASA. Everything goes back to the Apollo days, and the you know someone on Twitter pointed out rightfully that it also seems inspired by the stowage bags from the ISS, of which I own one, and they show up on eBay from time to time, and they're totally right. That's also part of the inspiration.
+It is one big dumping ground, but I do have. So, a few weeks ago, a few months ago, Marcos made me a pencil case out of sailcloth and a more larger size. Basically, I mean, there's nothing ornament. There's no ornament to this at all. It's literally a sack with a zipper on top, and I really like this size in my bag. It works really well, and I know where all the important things are, and they end up kind of sitting on either side of my laptop, keeping it centered. I think I'm playing around with this design right now to see what kinds of functionality I want to add to it, and also I'm coming through because there's a specific piece of NASA kit that I'm obsessed with that I think I can dovetail with this bag. It's it all goes back to NASA. Everything goes back to the Apollo days, and the you know someone on Twitter pointed out rightfully that it also seems inspired by the stowage bags from the ISS, of which I own one, and they show up on eBay from time to time, and they're totally right. That's also part of the inspiration.
 
 [00:27:31] Will:  
 They're so so cool. So okay, a couple other things. You did the spring steel. Did you talk about the spring steel opening? Because I thought that was really neat.
@@ -437,7 +437,7 @@ You calling Adam a one hit wonder?
 [unclear: No, he’s no neither / No, he’s a no-negotiator]. It's a it's really simple.
 
 [00:28:44] Adam:  
-I could be a one hit wonder. You never know. Listen, if this ends up being the only thing I ever like sell a reasonable number of, that's fine. This is this it's it's been a lovely journey and. The going through all the interstices, even down to like making sure I've worked up a privacy policy that I want to adhere to. I get to now write those things like we're not going to use your email for anything other than emailing you about these, and if you unsubscribe, we will forget you in the best way, in the right way, in the way you've asked us to forget you.
+I could be a one hit wonder. You never know. Listen, if this ends up being the only thing I ever like sell a reasonable number of, that's fine. This is this it's been a lovely journey and. The going through all the interstices, even down to like making sure I've worked up a privacy policy that I want to adhere to. I get to now write those things like we're not going to use your email for anything other than emailing you about these, and if you unsubscribe, we will forget you in the best way, in the right way, in the way you've asked us to forget you.
 
 [00:28:44] Norm:  
 So, Adam, you're
@@ -449,7 +449,7 @@ oh, go ahead, Norm.
 You're having both your book year in terms of you're writing a book with Drew Curtis and your bag year in the same year.
 
 [00:29:28] Adam:  
-It's true. I'm I'm I might be. Am I taking up too much space? Should I should I scale it back a little bit?
+It's true. I'm I might be. Am I taking up too much space? Should I should I scale it back a little bit?
 
 [00:29:33] Norm:  
 No, no, that's great. It's like these are personal journeys and so satisfactory.

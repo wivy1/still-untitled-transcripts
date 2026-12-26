@@ -173,7 +173,7 @@ Yeah, well, there's two parts. There's one part that's less cool, and then there
 Traveling Joey, traveling with Joey - that's less cool.
 
 [00:03:05] Will:  
-Joey's great. Joey's, Joey's one of my all-time favorite traveling companions.
+Joey's great. Joey's one of my all-time favorite traveling companions.
 
 [00:03:09] Adam:  
 I would imagine he is relatively unflappable.
@@ -872,7 +872,7 @@ I think that, I mean, we could do that for that 2001. I think there's a lot of i
 Oh yeah, 2001 would be amazing.
 
 [00:25:42] Will:  
-Yeah, well, we'll, we'll, we'll, we'll see what we can do and make sure we're not going to get sued. Thank you as always, Adam.
+Yeah, well, we'll see what we can do and make sure we're not going to get sued. Thank you as always, Adam.
 
 [00:25:48] Adam:  
 Thank you, Will.

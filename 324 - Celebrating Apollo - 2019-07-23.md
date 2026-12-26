@@ -233,7 +233,7 @@ or arrowheads or nails from a ship that got dug up. Yeah. I will say in getting 
 You could tell the sneakerheads in the Twitter replies on that thread. Oh, really? Right? Because they're like, " Those are moon. Those are those are Mars Yard Moon boots. " It's very good.
 
 [00:07:54] Adam:  
-I got. I wore Tom's Tom's regular Mars Yard shoes the whole week, and the two times people noticed it was like young men on the street, like, " Hey, man, nice sneaks."
+I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times people noticed it was like young men on the street, like, " Hey, man, nice sneaks."
 
 [00:08:05] Will:  
 One of the things from the build was I heard somebody on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
@@ -446,7 +446,7 @@ Watching the first like couple hours in a Discord with some other people who wer
 Well, hats off to the Smithsonian's team because the place they put you in was a stage where people can basically stand all around you, yeah, and they were filming it because they were projecting, they were broadcasting locally.
 
 [00:18:04] Adam:  
-So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, " So you guys got recorded a bunch of footage of there?" And they said, " Yeah." And they said, " Could we get maybe could we use that?" And he's like, " Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
+So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, " So you guys got recorded a bunch of footage of there?" And they said, " Yeah." And they said, " Could we get maybe could we use that?" And he's like, " Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
 
 [00:18:29] Will:  
 I mean, whoever was doing the production on that did a really good job of keeping, like it's hard to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.

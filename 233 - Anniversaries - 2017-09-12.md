@@ -329,7 +329,7 @@ It's a muscle. It's like anything else. The more you do it, the better you get a
 Right.
 
 [00:11:17] Will:  
-And like it's it's hard to. It's one of the reasons I started doing the game streams is so I have like just keep that going. Right. Yeah. Anyway, that sounds that sounds great.
+And like it's hard to. It's one of the reasons I started doing the game streams is so I have like just keep that going. Right. Yeah. Anyway, that sounds that sounds great.
 
 [00:11:39] Adam:  
 It's September 11th.
@@ -461,7 +461,7 @@ Yeah. Wow, that's a lot of 11 days.
 yeah, 27 and a half years is 1 billion seconds.
 
 [00:14:23] Will:  
-Yeah, yeah. I'm I'm not going to see my I mean my second billion. I got 10 years on, still 12 years on.
+Yeah, yeah. I'm not going to see my I mean my second billion. I got 10 years on, still 12 years on.
 
 [00:14:28] Norm:  
 I like counting the days and seconds because if you count them in days, like how long your life is in days, it's not that many.
@@ -503,7 +503,7 @@ well, but I think that there's actually an SI measurement for a second that has 
 And it's similar enough to our second.
 
 [00:15:37] Will:  
-So yeah, it's it's an actual like it. They found the they probably found the thing that vibrated the right speed to make it the second.
+So yeah, it's an actual like it. They found the they probably found the thing that vibrated the right speed to make it the second.
 
 [00:15:37] Unknown speaker:  
 Right?
@@ -650,7 +650,7 @@ Qua quaffective. No,
 I don't think there's a gambling. Is there a word?
 
 [00:18:35] Will:  
-Yeah, you can you can bet on which four things come in in the right.
+Yeah, you can bet on which four things come in in the right.
 
 [00:18:35] Adam:  
 Look, there's a way.
@@ -899,7 +899,7 @@ Yeah, you could tell from the animation, right? It's very Foo esque.
 How How was it working on an actual commercial production?
 
 [00:22:29] Will:  
-So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and. Shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
+So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and. Shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
 
 [00:22:52] Adam:  
 still a very tiny crew for commercials.

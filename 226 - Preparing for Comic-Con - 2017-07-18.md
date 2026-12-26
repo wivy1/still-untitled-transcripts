@@ -998,7 +998,7 @@ and as a result, like he was able to say, " Look, New Line, you're betting your 
 It's great. I mean, I think it's a I would like to see more of that. And even again, I was saying before about the animators. It's really hard to film an animator while they're doing their work. It is incredibly intense, mentally intensive, backbreaking, exhausting work, and you don't want a camera crew going. So tell me what you're doing now. Right now, I'm doing a newspaper flying across the street. Leave me alone. Yeah,
 
 [00:26:38] Norm:  
-E- even the presence of a camera that you know is on.
+Even the presence of a camera that you know is on.
 
 [00:26:38] Adam:  
 Yeah,
@@ -1127,7 +1127,7 @@ It's troubling. Danica couldn't finish it because there's. Animal abuse thing in
 I'm good then. So thanks, good recommendation, Norm.
 
 [00:29:08] Norm:  
-But it is a film that ha- half of it is set in Korea and half of it’s set in the U S. And there is English and Korean mixed logically, and
+But it is a film that half of it is set in Korea and half of it’s set in the U S. And there is English and Korean mixed logically, and
 
 [00:29:08] Adam:  
 amazing.

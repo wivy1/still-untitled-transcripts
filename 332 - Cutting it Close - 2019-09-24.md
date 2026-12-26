@@ -233,7 +233,7 @@ The worst ones are the ones in which you are pre-recorded and the person asking 
 Oh, with you?
 
 [00:07:05] Adam:  
-Yeah, so it'll be like you'll be like some soundbite news story on a show. So there's there's this one guy in the Midwest who every time I do that show, and it's been years, but every time I did that show, it was the same one. He'd get in and he'd go, " Oh, all right, well, okay, if you're ready to start recording, " and you go, " Yeah," and he goes, " All right, so, yeah, tell me about the show. "
+Yeah, so it'll be like you'll be like some soundbite news story on a show. So there's this one guy in the Midwest who every time I do that show, and it's been years, but every time I did that show, it was the same one. He'd get in and he'd go, " Oh, all right, well, okay, if you're ready to start recording, " and you go, " Yeah," and he goes, " All right, so, yeah, tell me about the show. "
 
 [00:07:27] Norm:  
 You keep giving you nothing.
@@ -812,7 +812,7 @@ No, it's
 okay. Don't don't. I don't.
 
 [00:22:21] Norm:  
-That's it. Really, all I want to say. Nothing. That's that's it. Go watch it. Highly recommended.
+That's it. Really, all I want to say. Nothing. That's it. Go watch it. Highly recommended.
 
 [00:22:24] Adam:  
 J Lo is one of my heroes.
@@ -1712,13 +1712,13 @@ Um.
 Well maybe the most Upsetting, intense commentary on today.
 
 [00:39:15] Will:  
-I mean, look, there's a. We could argue that it is ripped straight from the headlines for 40 percent of the country. No, it was. It's it's fascinating. They ended it. Is that's how the comic? I haven't read the entire.
+I mean, look, there's a. We could argue that it is ripped straight from the headlines for 40 percent of the country. No, it was. It's fascinating. They ended it. Is that's how the comic? I haven't read the entire.
 
 [00:39:26] Norm:  
 No, it's not. It's not tied to the comics, really. So
 
 [00:39:30] Adam:  
-they're they're totally continuing. I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
+they're totally continuing. I was really impressed, and I was surprised by how upsetting the scene in which the townie rapes Aquaman. That's
 
 [00:39:43] Norm:  
 the deep
@@ -1763,7 +1763,7 @@ unbelievable.
 Yep.
 
 [00:40:28] Will:  
-The speech, the kind of turning point of the whole series for me was when she's standing at the evangelical conference and she's like getting ready to do the rah rah speech. She's like, no, fuck it. I'm telling. I mean, here's here's the truth.
+The speech, the kind of turning point of the whole series for me was when she's standing at the evangelical conference and she's like getting ready to do the rah rah speech. She's like, no, fuck it. I'm telling. I mean, here's the truth.
 
 [00:40:40] Adam:  
 Yeah.

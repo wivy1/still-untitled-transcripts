@@ -305,7 +305,7 @@ Yeah, and then yesterday morning, it all came crashing through. I started seeing
 I I saw it on on Wednesday night and was like, " This can't, this can't be happening. this this can't possibly be the whole story," because you know sometimes you see these things and it's like somebody's good at social media and like there's another side to the story that maybe you're not getting all of. Oh, I don't think that's the case this time.
 
 [00:08:00] Adam:  
-Well, so let's let's go through. Because if you're on the internet listening to this and somehow you've missed it, which is would be astonishing.
+Well, so let's go through. Because if you're on the internet listening to this and somehow you've missed it, which is would be astonishing.
 
 [00:08:05] Will:  
 I think that's. I mean, it's possible though, because we live in a circle filled with people who make stuff, and
@@ -1112,7 +1112,7 @@ Like so, I was listening to the Untitled Rothfuss podcast the other day, which j
 Yeah.
 
 [00:28:57] Will:  
-And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world. Is the fun of the book, right? Is a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's, it's you're kind of taking apart this puzzle.
+And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world. Is the fun of the book, right? Is a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's you're kind of taking apart this puzzle.
 
 [00:29:30] Adam:  
 It's like a different part of your brain is activated.

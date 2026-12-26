@@ -563,7 +563,7 @@ gets nasty. We, I remember Norm. Remember in early days of Tested, we first star
 Why?
 
 [00:17:45] Will:  
-So then you would play that, and then the film on another tab, and you'd you'd play the film that goes with the audio and speed up the audio so it wouldn't get content IDed. Wow. So you could like watch a movie on YouTube, but you had to do all these ridiculous hoops.
+So then you would play that, and then the film on another tab, and you'd play the film that goes with the audio and speed up the audio so it wouldn't get content IDed. Wow. So you could like watch a movie on YouTube, but you had to do all these ridiculous hoops.
 
 [00:17:58] Adam:  
 That is the biggest workaround. But yeah, okay. But so
@@ -806,7 +806,7 @@ the flip side is much more common, which is the spaceship from the movie will be
 Yeah, in a garage kit, you've probably already you've already sent them all out. You're already done. You're just not going to sell anymore. Right. So you've already won.
 
 [00:26:43] Adam:  
-Yeah, and nobody's nobody's getting rich on garage kits. They're expensive to produce. They're hard to make right. And anyone who's buying garage kits and then recasting them with bubbles and crap on eBay just deserves to be beaten about the head and neck with like a wet noodle.
+Yeah, and nobody's getting rich on garage kits. They're expensive to produce. They're hard to make right. And anyone who's buying garage kits and then recasting them with bubbles and crap on eBay just deserves to be beaten about the head and neck with like a wet noodle.
 
 [00:26:59] Norm:  
 Wait, and there's a whole level of buyer beware there.

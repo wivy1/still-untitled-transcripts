@@ -224,7 +224,7 @@ You love ephemera from a film,
 right? Is it a fetishization of, the gun, the i the prop as a gun, or the prop, or is it no different than that being an iconic prop, just the way Captain America's shield is as well.
 
 [00:08:34] Will:  
-For me, the iconic is iconic. It’s that it's an icon of the film, like right, like it's it's a it's a thing from a thing that I saw in a theater, and wanted to have my own.
+For me, the iconic is iconic. It’s that it's an icon of the film, like right, like it's a thing from a thing that I saw in a theater, and wanted to have my own.
 
 [00:08:47] Adam:  
 Look, Jim, I think that there's also something that's compelling to. It tends to be gendered, but it's not necessarily. But the action at a distance that a gun provides is like a magical power for human beings. Jim Jefferies, in his amazing like 20 minute stand up about American gun gun culture, and boy, you should go look at it because it's brilliant. He says, " Look, there's only one really good argument for guns, and it's boy, I really like guns." And he goes, " And that's a reasonable argument. I get it, and I get it. I totally get that." So I think it's twofold. I think it's multifold. I think there is the to me the Blade Runner blaster is my favorite weapon from a film because it feels so different and weird compared to what we normally have, yet it doesn't feel so fantastical like a ray gun from Lost in Space.

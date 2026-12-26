@@ -197,7 +197,7 @@ Oh yeah, sure, and he's got no grounds for complaint. He's going to have to suff
 Right.
 
 [00:09:35] Johnny Fraser-Allen:  
-The only other situation I've I've heard of where the artist was focused on directing the build and performed the character was Ron Mueck as Ludo in Labyrinth. I think I can't think of another situation where. Where a main character in a movie that's a creature feature,
+The only other situation I've heard of where the artist was focused on directing the build and performed the character was Ron Mueck as Ludo in Labyrinth. I think I can't think of another situation where. Where a main character in a movie that's a creature feature,
 
 [00:09:51] Adam:  
 yeah,
@@ -281,7 +281,7 @@ Well, can I just explain for a moment? One of the reasons that I purchased that 
 And it is a virtuous cycle, right? Like Jamie knew, I didn't know that he knew this, but Jamie knew that letting me come in on weekends and have access to the shop to try stuff out made me more valuable to him. It was a direct exchange.
 
 [00:20:33] Johnny Fraser-Allen:  
-That's the comment that I was going to say. That's the comment that really resonated to me because I'm I'm now art directing a big project for Richard and Weta that you've seen, and but so the reason Richard thought of me to art direct that is because I had made my own world of The Gloaming and Wandering Woods and Hagglethorn Hollow. I was able to do those. I was able to find my feet as an artist on those projects because of the opportunity Richard and Weta had presented me. Had they not presented those opportunities to me, I wouldn't have been the right fit to art direct this project for Weta. And
+That's the comment that I was going to say. That's the comment that really resonated to me because I'm now art directing a big project for Richard and Weta that you've seen, and but so the reason Richard thought of me to art direct that is because I had made my own world of The Gloaming and Wandering Woods and Hagglethorn Hollow. I was able to do those. I was able to find my feet as an artist on those projects because of the opportunity Richard and Weta had presented me. Had they not presented those opportunities to me, I wouldn't have been the right fit to art direct this project for Weta. And
 
 [00:21:12] Adam:  
 and this is why it's so important as a young person. I don't even think to limit it to creative enterprise, but to when you're starting out in your career, to point to the things that you want to know about and tell. If your boss doesn't realize that that's a value, then they're not a good boss. Because anytime one of your employees says, " I'm curious about this thing," that means they're going to get really good at that if you give them that opportunity.
@@ -320,7 +320,7 @@ Right.
 Right. It's huge responsibility when someone really does ask for no holds barred. Tell me the real thing, and giving someone that perspective, like you like to work in chaos, like okay, that is a thing, and is that does that match with all the other ways in which I want to work? And maybe it does, and maybe it doesn't.
 
 [00:23:52] Richard Taylor:  
-When I get to meet a lot of people that have done creative things and they want to share them with me, and I will ask them. Would you like me to look at this with you and give compliment, or would you like feedback? And I always ask because you need to check because for some people it's their life blood has flowed into it, and they're not here to get critical feedback. They are here to have acknowledgement for what they've achieved. But those that do ask for critical feedback, then will get a very thoughtful but very honest appraisal of the object or the sculpture or so on. I interview people in this room at the far end of this table and do a great deal, a great number of people every year. And I just jump back for a moment, Adam, to something that you mentioned when you were talking about what creativity and the ability to make or you know means to you and I say to a number of people that come in every year who say, " I'd love to work at Weta, but I've never done anything." And I said, " Have you ever done some macrame? You call it macrame, I think, or do you, do you do felting, or maybe you make bedspreads, or you know, what? There's got to be something." And invariably, the person, of course, has some craft that they didn't think was worthy of showing because it wasn't this.
+When I get to meet a lot of people that have done creative things and they want to share them with me, and I will ask them. Would you like me to look at this with you and give compliment, or would you like feedback? And I always ask because you need to check because for some people it's their life blood has flowed into it, and they're not here to get critical feedback. They are here to have acknowledgement for what they've achieved. But those that do ask for critical feedback, then will get a very thoughtful but very honest appraisal of the object or the sculpture or so on. I interview people in this room at the far end of this table and do a great deal, a great number of people every year. And I just jump back for a moment, Adam, to something that you mentioned when you were talking about what creativity and the ability to make or you know means to you and I say to a number of people that come in every year who say, " I'd love to work at Weta, but I've never done anything." And I said, " Have you ever done some macrame? You call it macrame, I think, or do you do felting, or maybe you make bedspreads, or you know, what? There's got to be something." And invariably, the person, of course, has some craft that they didn't think was worthy of showing because it wasn't this.
 
 [00:25:30] Adam:  
 Yeah,
@@ -464,7 +464,7 @@ That is a universal gesture in almost every culture for trying to sense the esse
 Right, I'm rubbing my fingers, my two fingers against my thumb.
 
 [00:36:20] Richard Taylor:  
-Yeah, John Howe does it when he's trying to capture the moment. When I'm with Chinese creatives, which I work with frequently up in China, they'll they'll feel the moment between their fingers, and I see it commonly in people that are trying to find that moment. And I wonder if there's something in it.
+Yeah, John Howe does it when he's trying to capture the moment. When I'm with Chinese creatives, which I work with frequently up in China, they'll feel the moment between their fingers, and I see it commonly in people that are trying to find that moment. And I wonder if there's something in it.
 
 [00:36:41] Adam:  
 I know it's totally true. It's also the universal symbol for money, right? But or value,
@@ -488,7 +488,7 @@ we're also feeling for that that tiny little. It's like those of us who work and
 Of course,
 
 [00:37:33] Adam:  
-we're looking for that tiny little thread, that little thing that tells us, " Oh, something's happened here." And again, it's it's pulling on those threads until they're ropes, and pulling on those until something.
+we're looking for that tiny little thread, that little thing that tells us, " Oh, something's happened here." And again, it's pulling on those threads until they're ropes, and pulling on those until something.
 
 [00:37:43] Richard Taylor:  
 When I was a child we didn't have cotton sheets on our beds. We had these horrible synthetic sheets that had been handed down and. And that was one of the worst sensations. And you get into bed, and every little nick that you got off your craft knife and your would catch on these synthetic sheets and say the same thing.

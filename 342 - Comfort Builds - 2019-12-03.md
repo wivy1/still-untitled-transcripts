@@ -179,7 +179,7 @@ you want it to be broken up.
 Yeah.
 
 [00:04:36] Adam:  
-Who uses colored lights on a tree? I mean, I'm I'm traditional. I use the white.
+Who uses colored lights on a tree? I mean, I'm traditional. I use the white.
 
 [00:04:41] Norm:  
 Yeah. Well, it's the holidays officially. Last time we had you on the podcast, Jen, you had just moved to San Francisco. You guys, of course, had worked on Project Egress together. That was the big thing. And how have things been?
@@ -203,7 +203,7 @@ Alcatraz is totally worth doing.
 highly recommended. Book early because you, if you're going to be here for the weekend and you haven't booked tickets, you probably won't be able to get tickets. But now that you live here, what are the things that you like or that you found that you want to do in San Francisco?
 
 [00:05:51] Jen Schachter:  
-It's interesting because I've I've been coming here for a long time. Like I visited family out here like 15 years ago, and I've been coming. So I've done things like. Coit Tower, and we never did Alcatraz actually, but we did like Muir Woods, and oh gosh, City Lights Books is still one of my favorite places in the whole city. So I've got a little bit of the tourist stuff under my belt already. I'm trying to think if there's anything that I really wanted to do that I have not done yet. Let's see, we did like fireworks up on Twin Peaks for Fourth of July, and you can see out over the whole city, it was foggy up there. It was really dramatic, and of course, there's a ton of stuff going on around the Mission around that time. Yeah, I missed the Day of the Dead festival that goes on right after Halloween. That's here in the Mission. That's just like really phenomenal. Have you guys been to that?
+It's interesting because I've been coming here for a long time. Like I visited family out here like 15 years ago, and I've been coming. So I've done things like. Coit Tower, and we never did Alcatraz actually, but we did like Muir Woods, and oh gosh, City Lights Books is still one of my favorite places in the whole city. So I've got a little bit of the tourist stuff under my belt already. I'm trying to think if there's anything that I really wanted to do that I have not done yet. Let's see, we did like fireworks up on Twin Peaks for Fourth of July, and you can see out over the whole city, it was foggy up there. It was really dramatic, and of course, there's a ton of stuff going on around the Mission around that time. Yeah, I missed the Day of the Dead festival that goes on right after Halloween. That's here in the Mission. That's just like really phenomenal. Have you guys been to that?
 
 [00:06:39] Adam:  
 Yeah, yeah, yeah. Oh
@@ -233,7 +233,7 @@ I don't know why you would. I know driving here is awful.
 Exactly, it is. So to get to the Marin Headlands, or get to Pacifica, or get to Santa Cruz, you require the car.
 
 [00:08:31] Adam:  
-Now you guys were both out of town, but I want to tell you that the last 10 days of San Francisco have been so empty of cars. It has felt like San Francisco in 1992. It's just been glorious. We've we've been driving just because.
+Now you guys were both out of town, but I want to tell you that the last 10 days of San Francisco have been so empty of cars. It has felt like San Francisco in 1992. It's just been glorious. We've been driving just because.
 
 [00:08:46] Jen Schachter:  
 Let's just get out and see the streets we can't normally go.
@@ -494,7 +494,7 @@ Well, there's. It's not. It's not like docudrama style. Like it's. It's very muc
 scripted
 
 [00:15:15] Jen Schachter:  
-scripted narrative. But there's a lot of stuff. I mean, they, the various different cultures around at that time, you see where they encounter each other. Like there's one scene where the vikings invade a monastery and they've never seen paper before because there's all these illuminated manuscripts and they're just like having a blast setting fire to all the paper. But they're also like they just discovered paper. Like they've never seen paper before. Wow. There's there's some really neat stuff. And the lead female character is this Norse woman from the sagas, Lagertha, and she's like my hands down my favorite female character in anything I've ever seen. Really. I cannot give a bigger endorsement. She's incredible. The acting, the writing, like. It's incredible.
+scripted narrative. But there's a lot of stuff. I mean, they, the various different cultures around at that time, you see where they encounter each other. Like there's one scene where the vikings invade a monastery and they've never seen paper before because there's all these illuminated manuscripts and they're just like having a blast setting fire to all the paper. But they're also like they just discovered paper. Like they've never seen paper before. Wow. There's some really neat stuff. And the lead female character is this Norse woman from the sagas, Lagertha, and she's like my hands down my favorite female character in anything I've ever seen. Really. I cannot give a bigger endorsement. She's incredible. The acting, the writing, like. It's incredible.
 
 [00:15:54] Adam:  
 Ooh, that sounds awesome.
@@ -701,7 +701,7 @@ No.
 They augment it.
 
 [00:20:39] Adam:  
-Oh, not only do they augment it. There's there's only one reflective material hood on the set, and that's just for reference, from what I understand.
+Oh, not only do they augment it. There's only one reflective material hood on the set, and that's just for reference, from what I understand.
 
 [00:20:47] Norm:  
 Tracking markers.
@@ -782,7 +782,7 @@ Yeah.
 Okay, so we've talked a little bit about science fiction. I want to go back to what you guys ate on Thanksgiving. So, Jen, yeah, what was your Thanksgiving meal, the dinner like?
 
 [00:25:55] Jen Schachter:  
-It was it was pretty traditional. I went over. We have a Friendsgiving every year in Baltimore, and I went back to go do Friendsgiving.
+It was pretty traditional. I went over. We have a Friendsgiving every year in Baltimore, and I went back to go do Friendsgiving.
 
 [00:26:02] Adam:  
 Oh, nice!
@@ -938,7 +938,7 @@ It was weird because normally I do a lot of like I sketch everything out before 
 so satisfying
 
 [00:31:24] Jen Schachter:  
-place for it, and drawers and the mats hang on the side. But yeah, I'll I'll draw something up now that it's been made with measurements and all that.
+place for it, and drawers and the mats hang on the side. But yeah, I'll draw something up now that it's been made with measurements and all that.
 
 [00:31:31] Adam:  
 That's it's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
@@ -1097,7 +1097,7 @@ If you want to draw it out, sketch it out, post it on Twitter, that'd be really 
 Know that yeah, I thought about this box for years. I thought about a container for chips for years before alighting on this, and I didn't just for as a tease. I didn't travel too far afield. I'll just say it that way.
 
 [00:39:46] Jen Schachter:  
-I'm curious because there's I I've witnessed this kind of happen. Where like I'll come in after the weekend, and you're. Like pulled something out that you are working on that that you are like I haven't touched this in 10 years. That what causes you to pick up a project that you've had in the back of your mind? Like, do you see a movie or you hear something? Like, what's what's the catalyst to pick something up that you've been thinking about for a long time?
+I'm curious because there's I I've witnessed this kind of happen. Where like I'll come in after the weekend, and you're. Like pulled something out that you are working on that that you are like I haven't touched this in 10 years. That what causes you to pick up a project that you've had in the back of your mind? Like, do you see a movie or you hear something? Like, what's the catalyst to pick something up that you've been thinking about for a long time?
 
 [00:40:05] Adam:  
 It's really it's for the poker chips. It starts. I can only give this. I'll give this specific example, and then I'll give a general example. For this, we're we've been my boys have left the house in the last couple of years, and so there’s been a set of stages of kind of reclaiming the part of the house they lived in for us and for guests. So we've been kind of moving through that part of our house and sorting basically, getting rid of closets full of trash and kids' stuff, and organizing parts of our house. And my wife and I played. We had a hold a Texas Hold'em game for about three or four years. Back in the early 2000s, when we were first together, we played every Sunday with the same group of friends for years, and we played so seriously. I actually had a full set of poker chips made for our game called Sunday Night, and they had different delineations on them. I chose colors very specifically, and I had 1,000 poker chips for that. And they sat in this big case. When you buy a 1,000 poker chip case, it's not the best made case, and this one is now 14 years old, and it's really long in the tooth, and it's heavy and dumb. So I bought a better poker chip carrier for it. And when I did, and I got it, I was like, " Oh, this is a nice design. It's nicer than I thought it was. Ah, maybe it's time for me to revisit the Rounders box." So that was the first part, and then was like flipping through the movies yesterday. Oh, so that's the specific answer. That's how I got to being interested in this. But then on the weekends. I try not to make a lot of plans on the weekends. They really are time for me and Julia and the dogs to just chill in the house or take the dogs to the park. I spend a lot of time on the weekends having downtime, but that also means that there might be times in the weekend where we're just sort of hanging out and I feel like going to the shop and just looking around. And so I did that yesterday. I came to the shop and I started something, and there was too many problems to solve with the thing that I was thinking I wanted to work on, and ended up putting everything back away and went back to the house after like 40 minutes. And then we were watching some television. We made some dinner, made an early dinner, and then I put on the television. And as I was flipping through stuff to watch, I came across Rounders, which I had watched half of about six months ago, and I watched the finale of Rounders, and I was like, " What would Teddy store his Chips in. Ah, it was like it's usually a question that elicits a story in my head. Once I have a question that elicits a whole levels levels of stories, what would Teddy store his chips in? What? How would they get used? How would they move? How would they be cataloged? Who would need to know? What is the infrastructure? This is a part of. That's where I get excited, and then I came back and knocked out this poker chip carrier in like three hours flat.
@@ -1112,7 +1112,7 @@ I'd say about 75%. Okay, and so then I sit there, and when I'm working on a proj
 Yeah,
 
 [00:43:34] Adam:  
-while thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've we've we've we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue, and the finish is great. As you see, just matte black spray paint that looks really great.
+while thinking about the problems I don't. So the chips sit on the thing. Okay, they sit on the thing. Okay, they're going to sit this high. I don't know how high that's going to be, so I'm just going to make it overly long, and then I'll sort of pare it down. And it was this process of doing that, and it's all. All plywood construction. So now in the shop, as you've seen, Jen, we've gone with using every thickness of super high quality plywood. So I have like sixteenth inch that's like five ply, and eighth inch that's like 11 ply, and that allows me a freedom of construction because everything's going to be really rigid and easy to attach, easy to glue, and the finish is great. As you see, just matte black spray paint that looks really great.
 
 [00:44:18] Jen Schachter:  
 Yeah,

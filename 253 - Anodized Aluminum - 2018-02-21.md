@@ -305,7 +305,7 @@ It is.
 If you're machining, like replica gun parts or
 
 [00:09:33] Adam:  
-or or I could even take it's it's less expensive than I thought it was. It's not cheap, but it's less expensive than I thought it was. And it occurred to me to take some of the things I've machined to be custom pieces for machines I have to take those parts out and send them out and have them anodized, and then they're much more durable.
+or or I could even take it's less expensive than I thought it was. It's not cheap, but it's less expensive than I thought it was. And it occurred to me to take some of the things I've machined to be custom pieces for machines I have to take those parts out and send them out and have them anodized, and then they're much more durable.
 
 [00:09:48] Will:  
 Or I mean, there are machined pieces on the front of like your your fifth element blaster, the the Zorg ZF1, right?
@@ -329,7 +329,7 @@ the real one isn't anodized. The real one is done precisely the way I did it.
 That makes more sense given that it's a prop. Yeah,
 
 [00:10:10] Adam:  
-exactly, exactly. Yeah. So that's that's that was that was my morning.
+exactly, exactly. Yeah. So that's that was my morning.
 
 [00:10:14] Will:  
 Hey, Norm, can we talk about the thing that you showed me last week when I was here, right before we did the podcast?
@@ -770,7 +770,7 @@ Look, it goes once you get it going; it goes. Yeah,
 they're little nuggets. Yeah, they are 20, like
 
 [00:21:44] Will:  
-23 minutes. Yeah, that knowing the big spoiler, we're not going to spoil it again. But if you didn't listen to the back half of last week because you didn't want to spoil the show, you're probably okay. Like I can safely say, I think that I'm I'm really enjoying watching this show, knowing what's coming.
+23 minutes. Yeah, that knowing the big spoiler, we're not going to spoil it again. But if you didn't listen to the back half of last week because you didn't want to spoil the show, you're probably okay. Like I can safely say, I think that I'm really enjoying watching this show, knowing what's coming.
 
 [00:21:44] Adam and Will:  
 [Adam] It’s a spoiler. [Will] Because they did a. [Adam] Spoiler proof.
@@ -1277,7 +1277,7 @@ I was asking Lee Unkrich after Coco what are you going to do next? And he's like
 He's going to Disneyland, Adam. That's what he does after. Yeah, I mean, what do you do after you worked on something for three or four years?
 
 [00:33:11] Adam:  
-I think you freak out a little bit. You know, your life is radically changed because you eat, sleep, slept and breathe this thing for so long. Then it goes out into the world, and hopefully, you enjoy some success from that. But yeah, I think I think it's a modified version of what it goes through, what you go through with any like big life change, except as an animation director like that, you go through that with every movie.
+I think you freak out a little bit. You know, your life is radically changed because you eat, sleep, slept and breathe this thing for so long. Then it goes out into the world, and hopefully, you enjoy some success from that. But yeah, I think it's a modified version of what it goes through, what you go through with any like big life change, except as an animation director like that, you go through that with every movie.
 
 [00:33:32] Will:  
 I mean one of the things game developers are kind of on the same time frame a lot of times because they're anywhere from like 18 months to four or five years sometimes. And usually when you ask them what they want to get out of the thing that they're making right then, they tell you they say, look, we just want to sell enough of these that we get to do this again,
@@ -1355,7 +1355,7 @@ One of the things I realized is that you people don't sell birch beer on the Wes
 Oh,
 
 [00:35:34] Will:  
-that's a thing that I always had when I was a kid growing up because you got it in DC. It's like it's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
+that's a thing that I always had when I was a kid growing up because you got it in DC. It's like a little spicier root beer, right? Like it’s, it’s got a little more nutmeg
 
 [00:35:47] Adam:  
 sarsaparilla is one branch of root beer and birch beer is another branch.

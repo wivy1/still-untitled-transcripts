@@ -749,7 +749,7 @@ Because those like in the timeline, those are basically one after the other, rig
 Right, right, right.
 
 [00:28:11] Will:  
-Sequentially, and they're like they're shot like they color graded the film in The Post to feel like a 1970s era. It's it's an amazing like I love all the Presidents Men.
+Sequentially, and they're like they're shot like they color graded the film in The Post to feel like a 1970s era. It's an amazing like I love all the Presidents Men.
 
 [00:28:23] Adam:  
 One of my favorite movies.
@@ -1235,7 +1235,7 @@ This is people shouldn't live here. This is not a good place. Of course, everybo
 Right.
 
 [00:39:43] Will:  
-" Ah, it's not that bad. It's you know, it's it's a little colder than normal right now, but it's not that. " And like you sneak up on them when they're talking to each other, like, " Jeez, it's so effing cold. I can't. Why? Why does anybody live here? This is terrible. " Anyway, stay safe.
+" Ah, it's not that bad. It's you know, it's a little colder than normal right now, but it's not that. " And like you sneak up on them when they're talking to each other, like, " Jeez, it's so effing cold. I can't. Why? Why does anybody live here? This is terrible. " Anyway, stay safe.
 
 [00:40:33] Adam:  
 Stay safe.

@@ -209,7 +209,7 @@ yes, yes, yes. We announced this at Silicon Valley Comic Con, but I have signed 
 Cool,
 
 [00:07:51] Adam:  
-and me. And we will be busting myths. And yeah, I'm I'm right back in.
+and me. And we will be busting myths. And yeah, I'm right back in.
 
 [00:07:58] Will:  
 Are you putting all these kids into some sort of arena? And at the end of the day, one kid will remain.
@@ -458,7 +458,7 @@ Anyway, yeah. So Kishore was delightful. Also, he's laughing at every single ins
 Okay.
 
 [00:14:00] Adam:  
-And I'm I'm at sea when it comes to the level of depth to which he knows this. This plot.
+And I'm at sea when it comes to the level of depth to which he knows this. This plot.
 
 [00:14:06] Norm:  
 You also went in cold.
@@ -512,7 +512,7 @@ And calling my buddy Davey and I said he's like what did you think and I was lik
 Gina and I literally walked left the IMAX for that and turned around and went and bought tickets and went back and watched it again
 
 [00:15:22] Adam:  
-and this so I really enjoyed this bit out of watching this movie like sitting through it as a viewer holy hell it does not let up it is a rare case where it really is significant that you know what's what's what has gone before it
+and this so I really enjoyed this bit out of watching this movie like sitting through it as a viewer holy hell it does not let up it is a rare case where it really is significant that you know what's what has gone before it
 
 [00:15:37] Norm:  
 yeah and I think
@@ -866,7 +866,7 @@ Yes. But a rocket is on Earth.
 It is on Earth.
 
 [00:25:55] Norm:  
-But what's what's interesting is the trailers. So the things that you didn't get, Adam, from watching trailers, so many of the trailers led you to believe that it would be either Captain America or Iron Man who would be giving the sacrifice.
+But what's interesting is the trailers. So the things that you didn't get, Adam, from watching trailers, so many of the trailers led you to believe that it would be either Captain America or Iron Man who would be giving the sacrifice.
 
 [00:26:08] Will:  
 Oh wow!
@@ -1316,7 +1316,7 @@ I read on Twitter someone said, and I really agree with this analogy, and it's n
 So, and part of that spectacle that Marvel has always gotten right is the emotional aspect of the spectacle. And you're right; the whole Gamora Thanos centerpiece of Thanos has to give up something he loves, and that's when his daughter finds out that he loves her is as he kills her.
 
 [00:37:18] Will:  
-I mean that that was that was an amazing twist because she's sitting there, she's like, " Well, I'm totally safe now. You're boned, you lose here." And he's like, " No." And he cries
+I mean that was an amazing twist because she's sitting there, she's like, " Well, I'm totally safe now. You're boned, you lose here." And he's like, " No." And he cries
 
 [00:37:25] Adam:  
 completely delivered.
@@ -1736,7 +1736,7 @@ Yeah.
 Do you want pastrami?
 
 [00:50:20] Will:  
-Exactly. It's it's a I don't know it's a it's a stupendous film.
+Exactly. It's a I don't know it's a stupendous film.
 
 [00:50:24] Adam:  
 What do you think? I'm curious what Josh Brolin wears for the mocap sessions. Is he wearing Thanos armor? Is he in like a onesie?
@@ -1826,7 +1826,7 @@ We'll see you next year. For part two,
 yeah, that was my first reaction. Is holy crap! I gotta wait until next May.
 
 [00:51:35] Adam:  
-I that's that that's not so bad.
+I that's not so bad.
 
 [00:51:37] Will:  
 I mean, Empire to Jedi was what three four years?
@@ -1889,7 +1889,7 @@ You're aware of different stuff now than you are then.
 Yeah, it's a totally different culture.
 
 [00:52:51] Will:  
-But yeah, I'm I'm I can't even like this is the first time I've had a chance to have that feeling right in a theater.
+But yeah, I'm I can't even like this is the first time I've had a chance to have that feeling right in a theater.
 
 [00:52:58] Adam:  
 Right, right.

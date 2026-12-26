@@ -1148,7 +1148,7 @@ We will have a few more. You're going to be gone for a little while. We're going
 But we're also going to try and do some from the road.
 
 [00:30:01] Will:  
-We're going to learn how to do them from the road. Yeah. So we'll we'll see you guys next week. If you like us, rate us, leave comments, all the love and stuff applies. Yeah. See you guys later.
+We're going to learn how to do them from the road. Yeah. So we'll see you guys next week. If you like us, rate us, leave comments, all the love and stuff applies. Yeah. See you guys later.
 
 [00:30:10] Adam:  
 Bye, guys.

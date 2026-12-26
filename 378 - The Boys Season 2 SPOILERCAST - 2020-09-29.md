@@ -35,7 +35,7 @@ Hmm. So it's visibility. It's not.
 Yeah.
 
 [00:01:09] Norm:  
-Well, It's it's the tinting of the sky, even the subtlest tinting.
+Well, It's the tinting of the sky, even the subtlest tinting.
 
 [00:01:14] Adam:  
 Yeah.
@@ -485,7 +485,7 @@ Oh,
 it's going to be I think on a college campus with Supes in and Supes in school. I think a younger Supes, so it's definitely something that Amazon investing in, and they're putting the money on the screen.
 
 [00:31:56] Adam:  
-Well, we know our people at Amazon. Can hey Amazon, can you embed us for season three of The Boys? We - Tested wants to go. I want to. I'll I'll make my own superhero costume without guilt. Without guilt.
+Well, we know our people at Amazon. Can hey Amazon, can you embed us for season three of The Boys? We - Tested wants to go. I want to. I'll make my own superhero costume without guilt. Without guilt.
 
 [00:32:10] Norm:  
 Yes, yes, yes.

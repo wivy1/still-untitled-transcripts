@@ -1391,7 +1391,7 @@ We have the technology, let's just.
 We have the technology.
 
 [00:35:19] Will:  
-Let's, let's lock it down.
+Let's lock it down.
 
 [00:35:18] Adam:  
 I've got pieces of AI sets, over, over behind me. Yeah.
@@ -1478,7 +1478,7 @@ Cartier-Bresson. Yeah, Cartier-Bresson. And Bresson does photography, street pho
 Yeah.
 
 [00:37:19] Norm:  
-So he'll he'll put his camera there, and he has. I mean, you can get composition, you get lighting right, but he finds the perfect moment by waiting for it. Apparently, Kubrick staged his moments.
+So he'll put his camera there, and he has. I mean, you can get composition, you get lighting right, but he finds the perfect moment by waiting for it. Apparently, Kubrick staged his moments.
 
 [00:37:29] Adam:  
 Yeah.

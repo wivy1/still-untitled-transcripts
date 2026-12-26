@@ -881,7 +881,7 @@ The opening of the Pacific Rim?
 but he does not necessarily. It's always at a different service. The Shape of Water. The voiceover is never really explaining the movie. It's just lending some extra depth emotionally to what's going on. And Jenkins' voice is magnificent. Like just even in the trailer, that trailer where you hear him
 
 [00:21:46] Will:  
-I'm going to go see it this week. I like. We'll, we'll bust out.
+I'm going to go see it this week. I like. We'll bust out.
 
 [00:21:50] Norm:  
 that's not a full spoiler cast. We'll
@@ -1187,7 +1187,7 @@ Yeah.
 Wow.
 
 [00:29:57] Will:  
-Yeah. It's it's one of those things. Like, there's a large movement in the tech space right now to actually start talking about what people are paid. You know, something that that we've always been told not to do.
+Yeah. It's one of those things. Like, there's a large movement in the tech space right now to actually start talking about what people are paid. You know, something that that we've always been told not to do.
 
 [00:30:09] Adam:  
 Yeah.

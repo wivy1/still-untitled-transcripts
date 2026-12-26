@@ -314,7 +314,7 @@ Is that supposed to be something?
 It's a food for prostitutes.
 
 [00:05:07] Adam:  
-It's like the common. It's it's like the commoner's pasta. Yeah.
+It's like the common. It's like the commoner's pasta. Yeah.
 
 [00:05:09] Will:  
 Right.
@@ -983,7 +983,7 @@ Oh wow.
 So yeah, and this is something that's interesting to note about the pro level high speed cameras is they'll say we can shoot up to 100,000 frames per second. Yeah. But the critical data that you want to know is what's the highest frame rate you can shoot full frame broadcast quality, and on the Phantom we own, I think it's like 7,000.
 
 [00:22:17] Will:  
-Yeah. That's that's really good.
+Yeah. That's really good.
 
 [00:22:19] Adam:  
 No, it's really good.

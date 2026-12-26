@@ -1196,7 +1196,7 @@ and I don't know if you've seen this, but Jon Favreau did a movie called Chef,
 which is a wonderful little movie.
 
 [00:30:18] Norm:  
-It's, it's so delightful. It's it's about you know a very successful traditional you know French style cooking chef who then goes on a road trip with his son.
+It's so delightful. It's about you know a very successful traditional you know French style cooking chef who then goes on a road trip with his son.
 
 [00:30:28] Adam:  
 He has a falling out with his benefactor.
@@ -1568,7 +1568,7 @@ he's a wonderful look. Every performance in it. But again, I'm really curious ab
 I don't,
 
 [00:41:22] Adam:  
-but I believe there's a purpose behind that, and I'm I'm curious about what it might be.
+but I believe there's a purpose behind that, and I'm curious about what it might be.
 
 [00:41:36] Will:  
 I mean, if you think about it, the people that have names. The people that don't have names have titles that are self-descriptive, right? So you know, her dad is her dad, her godmother is her godmother/

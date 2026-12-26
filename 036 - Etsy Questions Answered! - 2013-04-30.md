@@ -110,7 +110,7 @@ Well, so this, the feedback from the, yeah, the feedback from the sensor, it loo
 Yeah, point graph.
 
 [00:02:11] Adam:  
-Yeah, exactly. It's really really cool. I, I, I'm - it's, it's gorgeous. I'm very excited about the Google, about the autonomous car. I think that our kids, I think that in 20 or 30 years most major currently congested downtowns of major cities won't allow non-autonomous cars.
+Yeah, exactly. It's really really cool. I, I, I'm - it's gorgeous. I'm very excited about the Google, about the autonomous car. I think that our kids, I think that in 20 or 30 years most major currently congested downtowns of major cities won't allow non-autonomous cars.
 
 [00:02:32] Will:  
 Yeah.
@@ -497,7 +497,7 @@ Because of the way we shoot the show, it's very seat of the pants, and it works 
 So this is a little maybe we'll ask him later if he's around. But Calliope Designs wants to know what Jamie thinks of Etsy. If you know,
 
 [00:17:03] Adam:  
-I what Jamie thinks of anything is a mystery to him. He'll he'll probably go, ah, sure.
+I what Jamie thinks of anything is a mystery to him. He'll probably go, ah, sure.
 
 [00:17:12] Will:  
 Etsy.

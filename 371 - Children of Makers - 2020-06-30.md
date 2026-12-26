@@ -413,7 +413,7 @@ and it's the thing that I keep saying. Both of my kids are cold callers. They ca
 Yeah, that's cool.
 
 [00:24:53] Adam:  
-They're the only people in my life who do it, and it always is like, oh, I cold calling is so weird, but I don't complain at all because there'll be a moment in which they stop doing it, and I'm going to want them to call. So I'm I'm just taking each one as it comes.
+They're the only people in my life who do it, and it always is like, oh, I cold calling is so weird, but I don't complain at all because there'll be a moment in which they stop doing it, and I'm going to want them to call. So I'm just taking each one as it comes.
 
 [00:25:08] Will:  
 Yeah, yeah. Enjoy it. The it's easy to get hooked up hooked stuck on what the future is going to be like, and not just enjoy like one of my favorite favorite days that we spent when my daughter was about the same age as Avery was. I had been down. We'd been recording it at Tested, and I was like, I'm I'm going to skip out early. Gina brought her down, and she went to go do something in the city, and I just strapped her into the chest carrier thing, and we just walked down Valencia, and like if she pointed at a shop window, we walked into the shop and looked at what was inside, and like where she could touch stuff, she touched stuff, and where she couldn't, she didn't. And we got an ice cream and shared an ice cream cone, and like it was just she was just excited to. Be hanging out, literally hanging off of me. Yeah. But yeah, it was a like that. That enjoy those times. Enjoy all of it.

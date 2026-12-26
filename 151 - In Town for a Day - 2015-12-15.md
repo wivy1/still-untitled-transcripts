@@ -248,7 +248,7 @@ Who's this production team? I mean, I know obviously it's a Marvel, Marvel.
 it's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.
 
 [00:08:12] Norm:  
-Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's it's not like Daredevil at all. It doesn't need to
+Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's not like Daredevil at all. It doesn't need to
 
 [00:08:32] Adam:  
 no
@@ -533,7 +533,7 @@ Or we need to spoil it all.
 I guess I don't think we need to spoil that much. People should watch the show to get a sense of you know what they like about it. Production value. I think it's great for cable television.
 
 [00:17:25] Adam:  
-The production value is terrific, and the space stuff. I mean, look, I you know I notice certain things about, and this is common to television, where the animation's just not awesome or not as crisp as it could be. But frankly, that's secondary to the fact that the action is usually really quite clearly laid out, and this is a big deal to me. You know, the best effects in the world don't don't help if the director loses the audience in space.
+The production value is terrific, and the space stuff. I mean, look, I you know I notice certain things about, and this is common to television, where the animation's just not awesome or not as crisp as it could be. But frankly, that's secondary to the fact that the action is usually really quite clearly laid out, and this is a big deal to me. You know, the best effects in the world don't help if the director loses the audience in space.
 
 [00:17:52] Will:  
 You're talking about the Michael Bay situation,
@@ -713,7 +713,7 @@ No, no, no. So earlier this week Apple announced and released a case for the iPh
 not the six plus.
 
 [00:23:31] Norm:  
-Uh, not the six plus, and it's partially maybe to address the concerns that a lot of people have that their iPhone sixes don't have the new ones. Sixes don't don't last as long. People are obviously using their phones more. It's a crowded market. You can get the Mophie. It's a very popular battery. case.
+Uh, not the six plus, and it's partially maybe to address the concerns that a lot of people have that their iPhone sixes don't have the new ones. Sixes don't last as long. People are obviously using their phones more. It's a crowded market. You can get the Mophie. It's a very popular battery. case.
 
 [00:23:46] Adam:  
 There's many, many, many. Yeah,
@@ -1286,7 +1286,7 @@ Okay.
 I like scaring the crap out of people like that.
 
 [00:35:28] Will:  
-Yeah. The I'm I'm I'm super stoked. I'm going on Thursday night.
+Yeah. The I'm super stoked. I'm going on Thursday night.
 
 [00:35:33] Adam:  
 I have tickets for Sunday because I'm out of town on Thursday night, and I've got a performance on Friday.
@@ -1307,7 +1307,7 @@ I don't think that's one of my days off. Okay. Is that the 17th?
 Seven. 18th.
 
 [00:35:54] Adam:  
-Oh no, I'm I'm in.
+Oh no, I'm in.
 
 [00:35:56] Norm:  
 Your day off is the 17th.
@@ -1487,7 +1487,7 @@ So, and I think we're in the past through most of the rest of this year, right?
 I think so.
 
 [00:38:55] Will:  
-We accidentally recorded a boatload of podcasts. We'll see you guys next week a- as always keep on testing. And if you like the show, like us on YouTube or Facebook or iTunes. Give us a review. Tell your friends and if we don't talk to you again before the end of the year, have a good holiday.
+We accidentally recorded a boatload of podcasts. We'll see you guys next week as always keep on testing. And if you like the show, like us on YouTube or Facebook or iTunes. Give us a review. Tell your friends and if we don't talk to you again before the end of the year, have a good holiday.
 
 [00:39:12] Adam:  
 Have a happy new year and a good holiday.

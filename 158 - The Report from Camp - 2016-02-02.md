@@ -635,7 +635,7 @@ So the it it's a very personal story told in a on both the immediate pre and imm
 All right, I'm definitely going to grab that.
 
 [00:18:13] Will:  
-It's it's up there. Yeah, it's it's like Seveneves.
+It's up there. Yeah, it's like Seveneves.
 
 [00:18:18] Adam:  
 Oh, nice. Kind of. Okay. All right.

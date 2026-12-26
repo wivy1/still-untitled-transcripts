@@ -149,7 +149,7 @@ Paperclip to a house, right? Except it's more the journey of the object itself.
 [unclear: Sure, yeah / Yeah, of course],
 
 [00:07:13] Norm:  
-it's the gnome that travels the world. In that respect, but New York. All right, let's let's try to recap as best we can because we're in the post convention glow where we had so much fun.
+it's the gnome that travels the world. In that respect, but New York. All right, let's try to recap as best we can because we're in the post convention glow where we had so much fun.
 
 [00:07:25] Adam:  
 I don't want to. I don't want to be the buzzkill at the end of this. So at the beginning of this, I'm going to say personally, while New York Comic Con was amazing and I saw a lot of my favorite people in the world and got to hang out with most of them and even threw a little party in my room and that was awesome. Saturday, the day that Brett Kavanaugh, Supreme Court Justice, was confirmed and voted on, was a really rough day for me. I was very upset about that. I'm unhappy about that appointment, and you may be happy, and that's your prerogative. But I found Saturday kind of. I was my buzz was killed on Saturday.
@@ -218,7 +218,7 @@ Yeah,
 big shout outs to Alicia and our handlers Matt and yeah,
 
 [00:11:04] Adam:  
-amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, " Do you have a car waiting for you?" I'm like, " No." They're like, " You're just going to walk out there in the street?" I'm like, " Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, " Whoa!"
+amazing, wonderful, wonderful folks. Can't wait to see them next year. So as I'm leaving, they were like, " Do you have a car waiting for you?" I'm like, " No." They're like, " You're just going to walk out there in the street?" I'm like, " Yeah." And the thing that I've learned, and maybe I shouldn't give this away, is that no one's looking for me leaving the place. If everyone's leaving and I'm leaving with them, people aren't looking to see who's next to them. So frequently, as I'm leaving, every time I’m leaving New York Comic Con, it’s happened all three years, I'll be like a block and a half away walking with a group of people, and one of them will turn around and be like, " Whoa!"
 
 [00:11:38] Kishore:  
 And this con is timed right for those special New York nights where it's like beautiful out. It's real walkable weather. It was like 70 degrees. We're walking down the street at like 11, 12.

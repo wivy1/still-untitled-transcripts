@@ -365,7 +365,7 @@ F, F the -
 Technology is your friend in this department.
 
 [00:08:46] Will:  
-Yeah and that's pretty much it. I mean, I've, I've been doing a lot of cooking, so breakfast food. I want to ask about breakfast food.
+Yeah and that's pretty much it. I mean, I've been doing a lot of cooking, so breakfast food. I want to ask about breakfast food.
 
 [00:08:53] Adam:  
 Oh, okay.
@@ -479,7 +479,7 @@ And then I put some more avocados on top of it. And I served it for a friend of 
 Norm, breakfast?
 
 [00:11:47] Norm:  
-Breakfast? I don't eat breakfast. Oh, for dinner? No, I don't like breakfast for dinner that much. I'll, I'll eat the waffle or bacon. Bacon.
+Breakfast? I don't eat breakfast. Oh, for dinner? No, I don't like breakfast for dinner that much. I'll eat the waffle or bacon. Bacon.
 
 [00:11:54] Adam:  
 So if I'm in a diner though, and it's time to have breakfast for dinner, it's waffles. I -
@@ -764,7 +764,7 @@ Bent curved wood and all that.
 Yeah.
 
 [00:21:11] Adam:  
-Absolutely. And you know, the other thing is I love local design, right? I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, we do a video about the shelves here I'll, I'll tell you the designer.
+Absolutely. And you know, the other thing is I love local design, right? I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, we do a video about the shelves here I'll tell you the designer.
 
 [00:21:29] Will:  
 The shelves in back I think are my favorite thing in this room, and that's really saying something.
@@ -809,7 +809,7 @@ Joseph Campbell wrote. Oh, that's Joseph Heller.
 Campbell, Campbell. Oh my God! I can't believe I can't remember the guy who did the little boxes. It is Joseph Campbell, isn't it?
 
 [00:23:03] Will:  
-All right, I'll, I'll, I'll fact check.
+All right, I'll fact check.
 
 [00:23:05] Adam:  
 Hold on, fact check me while we're talking here. And sorry, Marcel Duchamp, perhaps my favorite artist of the 20th century. Marcel Duchamp is the -
@@ -860,7 +860,7 @@ Your kitchen's ready to cook in. We, I mean, we can put a camera on one side. It
 Absolutely.
 
 [00:25:43] Will:  
-We'll, we'll come back to that.
+We'll come back to that.
 
 [00:25:44] Adam:  
 Okay.

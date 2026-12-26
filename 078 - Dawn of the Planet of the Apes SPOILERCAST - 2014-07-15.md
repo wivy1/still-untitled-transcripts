@@ -974,7 +974,7 @@ Oh yes. When people oh they're wearing whatever their L A whatever their on came
 shirt and a blazer.
 
 [00:20:49] Will:  
-That's good. That's, that's very casual, but up.
+That's good. That's very casual, but up.
 
 [00:20:52] Norm:  
 So in the theater it's like a mid-sized theater. I would say maybe 800 people or so.

@@ -197,7 +197,7 @@ No,
 And apparently it's amazing. Oh, I know The look on your face tells us exactly what's the look on my face as I was reading it, but I kind of wonder if I should try it. I don't have a waffle iron currently.
 
 [00:07:37] Will:  
-I have a waffle iron. I'll, I'll report back.
+I have a waffle iron. I'll report back.
 
 [00:07:39] Adam:  
 Buying a waffle iron just to try this thing once, but
@@ -428,7 +428,7 @@ You should take a look tonight before this goes up tomorrow.
 Yeah, we'll ruin the market tomorrow.
 
 [00:20:24] Adam:  
-I remember I bought my first Curta organ grinder coffee grinder calculator. I hadn't bought one. I've been ogling them for years, and then Wired asked me to do a column on things that I'd always wanted that I hadn't yet obtained, and I wrote 1,000 words on the Curta. And before it came out, I was like. Ah, I'm gonna bump the eBay price a few bucks. I better. I'm just gonna buy one now. I don't know what's my -. I don't know what the long tail of this is gonna be, but just in case this makes the this increases the market value, I'm I'm gonna buy one.
+I remember I bought my first Curta organ grinder coffee grinder calculator. I hadn't bought one. I've been ogling them for years, and then Wired asked me to do a column on things that I'd always wanted that I hadn't yet obtained, and I wrote 1,000 words on the Curta. And before it came out, I was like. Ah, I'm gonna bump the eBay price a few bucks. I better. I'm just gonna buy one now. I don't know what's my -. I don't know what the long tail of this is gonna be, but just in case this makes the this increases the market value, I'm gonna buy one.
 
 [00:21:00] Will:  
 It's funny that stuff happens in such unexpected places. I remember there was, like every once in a while there'll be a video game that will let you root a console or something like that, and it's almost always some terrible like movie license tie-in like some kids title like Barbie Horse Adventures or something like that, and then the news of the hack gets released, and all of a sudden you know whether it's a Blu-ray disc that lets you hack a Blu-ray player or drive or whatever those things they go off the you know they get really expensive really fast. So
@@ -464,7 +464,7 @@ spoilers.
 Where are you, Norm?
 
 [00:22:04] Norm:  
-I'm all caught up. I'm there's only one episode left in the third season, which is next Sunday, and that's I'm I'm all caught up. So let's go in reverse. Let's go. Will you're just into it, right?
+I'm all caught up. I'm there's only one episode left in the third season, which is next Sunday, and that's I'm all caught up. So let's go in reverse. Let's go. Will you're just into it, right?
 
 [00:22:16] Will:  
 Yeah, yeah. So I'm on like I'm. I probably have one episode left in the maybe two episodes left in the first season. Some the man and things have come to light with Man in Black this is the first time I've watched this because I made it. I got honestly I got to the Maeve - the first Maeve episode the first watch through and it was so horrifically violent over and over and over again. I just I tapped out. And I'm glad I pushed through this time because it's there's a. There's a lot to think about. I'm kind of bummed that I didn't that I wasn't paying attention when it first came out when people were talking about it because I think it would have been fun to be part of that zeitgeist. But it's just it's funny. The thing that I realize as I get further into the first season, you guys are going to laugh because you know what happens. But it seems like the opening credits tell the whole story, right? Like the with the player piano and the whole thing.
@@ -485,7 +485,7 @@ Do they change each season?
 They do change somewhat. I think there's some. Shots that carry over, but there's some different iconography, and I feel like, and I haven't fully down and unpacked it. I feel like who the player piano represents is actually changing season to season.
 
 [00:23:51] Will:  
-Oh, interesting. I assume there's there's perspective characters on each episode, and then you get different perspectives. I assume on the season as we as because it seems like something big is about to happen. I don't know. End of the season, whatever. Who knows?
+Oh, interesting. I assume there's perspective characters on each episode, and then you get different perspectives. I assume on the season as we as because it seems like something big is about to happen. I don't know. End of the season, whatever. Who knows?
 
 [00:24:06] Adam:  
 Well, so I'm almost done with season two in prep for season three, and I'm having I'm actually having a lot of fun with the season two. I've heard from a lot of people that they felt it was uneven. I am not finding that. I'm finding season two to be really kind of exciting, and each episode, I'm super psyched to find out what happens next. I have no spoilers here because there's some easy things I could say that would be very spoilery. Suffice to say, Evan Rachel Wood is. A bloody national treasure. Been a fan of hers since, since Once and Again, and the amazing movie Thirteen, which if you haven't seen is an one of the more brutal coming of age stories I can think of. I just love that film. She's always been amazing. She's just phenomenal in this movie. But so is James Marsden.
@@ -578,7 +578,7 @@ and with him, you realize, you know, it again it plays with that idea of free wi
 It's wonderful. It's really great television. I'm really liking the second season way better than the first. And by the way, all the money is on the screen.
 
 [00:29:36] Will:  
-Yeah. Oh. Like. I mean. It's it's the thing Norman and I said after we saw the Game of Thrones exhibition years and years ago, when when like you see these those the costumes that they were making and the attention that they put into those costumes.
+Yeah. Oh. Like. I mean. It's the thing Norman and I said after we saw the Game of Thrones exhibition years and years ago, when when like you see these those the costumes that they were making and the attention that they put into those costumes.
 
 [00:29:50] Unknown speaker (Adam or Will):  
 Yeah.
@@ -635,7 +635,7 @@ No, no, no, No.
 At all. I have no reason to believe me. I'll just call you in the next couple of days.
 
 [00:31:10] Will:  
-Look, let's let's shoot for Knives Out.
+Look, let's shoot for Knives Out.
 
 [00:31:12] Norm:  
 No, no, no. Let Let's do Mikey and Nicky. I will send text reminders throughout the week if that's if it's not too offensive.
@@ -695,13 +695,13 @@ And he gets placed into like the host apartment as this single woman who's Japan
 later in his career?
 
 [00:33:03] Will:  
-It's it's later. It's it's it's. I mean, it's set. It's probably 1960, 65 somewhere in there. And it was probably the first Cary Grant movie I saw because it used to be on cable in the afternoons. And I I yeah, I don't know. Maybe we should just cut this part out.
+It's later. It's it's it's. I mean, it's set. It's probably 1960, 65 somewhere in there. And it was probably the first Cary Grant movie I saw because it used to be on cable in the afternoons. And I I yeah, I don't know. Maybe we should just cut this part out.
 
 [00:33:19] Norm:  
 Feels like a, uh, not peak Cary Grant.
 
 [00:33:22] Will:  
-It is. It is definitely not peak Cary Grant, but you see the things that make Cary Grant Cary Grant. Like it's Cary Grant. It's it's like late stage Bruce Willis, where Bruce Willis is playing Bruce Willis playing a character in a movie.
+It is. It is definitely not peak Cary Grant, but you see the things that make Cary Grant Cary Grant. Like it's Cary Grant. It's like late stage Bruce Willis, where Bruce Willis is playing Bruce Willis playing a character in a movie.
 
 [00:33:33] Norm:  
 Got it.

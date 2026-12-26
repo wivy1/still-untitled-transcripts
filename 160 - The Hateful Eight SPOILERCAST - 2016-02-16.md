@@ -53,7 +53,7 @@ bunch of colors.
 Can you program the colors you want, or is it just a cycle?
 
 [00:00:50] Adam:  
-I don't know. There's there's a whole website. There's a little video on their website about how. Other features apparently you can also change the sound profile, and I haven't explored that yet because I've just been out here in the shop just like smacking.
+I don't know. There's a whole website. There's a little video on their website about how. Other features apparently you can also change the sound profile, and I haven't explored that yet because I've just been out here in the shop just like smacking.
 
 [00:01:04] Will:  
 Audio listeners will love this segment.
@@ -971,7 +971,7 @@ Well, but because this takes place mostly in this one room, there's a lot of tim
 noodling with something,
 
 [00:22:26] Will:  
-or as part of a conversation, taking it out and looking at the like when Kurt Russell takes out his takes his spectacles out and puts them on to read the Lincoln letter in the carriage. It's it's just yeah, it's it's really really good. Like I'm I'm gonna do a watch where I just go through and look at that's because it's unbelievable.
+or as part of a conversation, taking it out and looking at the like when Kurt Russell takes out his takes his spectacles out and puts them on to read the Lincoln letter in the carriage. It's just yeah, it's really really good. Like I'm gonna do a watch where I just go through and look at that's because it's unbelievable.
 
 [00:22:26] Adam:  
 Yeah, I agree.

@@ -551,7 +551,7 @@ I
 still, still doing it for you.
 
 [00:26:23] Adam:  
-Oh my God! Like, even though the material is tough, I find that film so beautiful, and the performances so moving, and feel so real. And to be honest, as a, I'm not a filmmaker, but as a storyteller in visual mediums that that are film adjacent, it's hard for me to turn off the button that wants to look for the cuts. And so, actually, in successive viewings, I'm I'm more able to. This is like the third time I've watched it. I'm more able to sort of give up that stuff and really glory in how precise the pacing of the storytelling is, given that they shot it completely, perfectly, linearly. It's bizarre.
+Oh my God! Like, even though the material is tough, I find that film so beautiful, and the performances so moving, and feel so real. And to be honest, as a, I'm not a filmmaker, but as a storyteller in visual mediums that that are film adjacent, it's hard for me to turn off the button that wants to look for the cuts. And so, actually, in successive viewings, I'm more able to. This is like the third time I've watched it. I'm more able to sort of give up that stuff and really glory in how precise the pacing of the storytelling is, given that they shot it completely, perfectly, linearly. It's bizarre.
 
 [00:27:09] Norm:  
 The editor has said he'll they'll never. Reveal how many cuts, but I wonder if over time, let's say a decade from now, two decades from now, some retrospective, if they'll do a commentary or show an image of their timeline to finally show where the cuts are, or if that's something we want to hold tight.

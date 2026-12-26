@@ -140,7 +140,7 @@ Well, let’s just.
 Being social.
 
 [00:02:47] Adam:  
-We can be totally clear. Let's let's just explicate. I was at TED.
+We can be totally clear. Let's just explicate. I was at TED.
 
 [00:02:53] Will:  
 Yeah,
@@ -920,7 +920,7 @@ Really?
 Yeah. Lot of satur-, lots of saturation, and I just ordered the sequel, so I could read that.
 
 [00:33:37] Will:  
-I'm I'm going to pick that up after we after we talk about this one. So.
+I'm going to pick that up after we after we talk about this one. So.
 
 [00:33:40] Adam:  
 Awesome.

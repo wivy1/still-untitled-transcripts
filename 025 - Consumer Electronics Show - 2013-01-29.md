@@ -155,7 +155,7 @@ No way.
 More than that.
 
 [00:02:33] Will:  
-Yeah. There's, there's one hall that's like Hall A to H with another identical version of it stacked directly above it.
+Yeah. There's one hall that's like Hall A to H with another identical version of it stacked directly above it.
 
 [00:02:39] Adam:  
 Crazy.
@@ -284,7 +284,7 @@ Yeah.
 So what, is there anything this year?
 
 [00:05:03] Norm:  
-Let's go through all three of those categories. Yeah. Okay. Let's, let's go with the big stuff. Yeah. So in the big stuff, you had your 4K TVs.
+Let's go through all three of those categories. Yeah. Okay. Let's go with the big stuff. Yeah. So in the big stuff, you had your 4K TVs.
 
 [00:05:09] Will:  
 Hey, Norm, was there a really big TV there?
@@ -314,7 +314,7 @@ They look gorgeous. They released one TV that was 84 inches late in November, I 
 That's $24,500 more than I want to pay for a TV.
 
 [00:05:53] Will:  
-Exactly. That's, that's the right, that's the right response.
+Exactly. That's the right, that's the right response.
 
 [00:05:55] Norm:  
 Yeah. And you know what? It's not worth $24,500 more in terms of your enjoyment.
@@ -704,7 +704,7 @@ No, I was looking at my new Sony camera has a I got a FS700, and it's 3K compati
 Oh yeah, yeah. Well, it's like -
 
 [00:13:37] Norm:  
-It's like the salt. It's, it's the separate attachment.
+It's like the salt. It's the separate attachment.
 
 [00:13:38] Adam:  
 The solid state.
@@ -917,7 +917,7 @@ The off-the-shelf sensors that are even the high-precision ones used for things 
 Yeah.
 
 [00:17:38] Will:  
-Weren't, weren't suitable for this because the thing that they found from those early VR failures of the mid-'90s that we all laugh about now, was that there's a lot of other stuff going on with your perception. Like, there's, there's actually, as you move your eyes, there's split-second hitches. It's one of the reasons that you get like finger tracks.
+Weren't suitable for this because the thing that they found from those early VR failures of the mid-'90s that we all laugh about now, was that there's a lot of other stuff going on with your perception. Like, there's actually, as you move your eyes, there's split-second hitches. It's one of the reasons that you get like finger tracks.
 
 [00:17:55] Adam:  
 Right, right, right.

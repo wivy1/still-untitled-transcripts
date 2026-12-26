@@ -332,7 +332,7 @@ Maybe we'll get you to New York this fall.
 But You guys went.
 
 [00:12:31] Will:  
-We went. We were there. We got a lot of we got a lot of people said they missed you. We saw some pretty amazing. Like one of the things that I love about Maker Faire is that they've they've done a really good job in the last few years of kind of mixing up, especially the big stuff, but even the small stuff. So for a while you'd see that mousetrap every year, and the mousetrap is great.
+We went. We were there. We got a lot of we got a lot of people said they missed you. We saw some pretty amazing. Like one of the things that I love about Maker Faire is that they've done a really good job in the last few years of kind of mixing up, especially the big stuff, but even the small stuff. So for a while you'd see that mousetrap every year, and the mousetrap is great.
 
 [00:12:31] Adam:  
 Yeah,
@@ -413,7 +413,7 @@ Fire sword. The let's see, the what else did we see? We saw
 I saw the thing on on the the mech warrior.
 
 [00:14:34] Norm:  
-That's that. That's that's the mega mega bots.
+That's that. That's the mega mega bots.
 
 [00:14:36] Adam:  
 The mega bots.

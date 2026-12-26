@@ -143,7 +143,7 @@ A GIF. Yeah.
 What?
 
 [00:03:50] Simone:  
-Yeah. It's like it's it's like when whenever I build a project, [unclear: I think / I just… I think] GIF first.
+Yeah. It's like when whenever I build a project, [unclear: I think / I just… I think] GIF first.
 
 [00:03:50] Unknown speaker:  
 [unclear: Oh / Oh, that’s…].
@@ -752,7 +752,7 @@ there are a lot of issues around that. I mean, especially because I always, I me
 I like the rocking, but you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
 
 [00:18:42] Simone:  
-vibrate. Yeah, it's it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
+vibrate. Yeah, it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
 
 [00:19:11] Will:  
 Is it metal hull?
@@ -899,7 +899,7 @@ yeah,
 [unclear: and I got / Oh], You’re a good draw.
 
 [00:23:17] Simone:  
-I don't know. I try. [unclear: You should be / …]. I've done it once before. [unclear: It’s fun / It’s, It’s fun], but um, but I'm I'm excited because I got like a woodworker slash space nerd.
+I don't know. I try. [unclear: You should be / …]. I've done it once before. [unclear: It’s fun / It’s, It’s fun], but um, but I'm excited because I got like a woodworker slash space nerd.
 
 [00:23:17] Will:  
 Mm-hmm. [unclear: And / Mm-hmm / …]. That's pretty good.
@@ -1049,7 +1049,7 @@ And what really matters is that people out there are excited about this thing th
 Yeah,
 
 [00:27:03] Will:  
-which is the super cool thing, and I've never really done like I've never been in a position to do that before, so it's it's really exciting.
+which is the super cool thing, and I've never really done like I've never been in a position to do that before, so it's really exciting.
 
 [00:27:03] Adam:  
 That's cool. Congratulations! I can’t wait to see how how it goes.
@@ -1121,7 +1121,7 @@ We have a pretty good plan of attack, and we have a like the Kickstarter has kno
 That’s good.
 
 [00:27:47] Will:  
-which is a good place to be. Yeah, it's a little terrifying, but yeah, like I'm I'm we're confident that we can deliver what we've promised. We had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
+which is a good place to be. Yeah, it's a little terrifying, but yeah, like I'm we're confident that we can deliver what we've promised. We had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
 
 [00:28:23] Adam:  
 It's gonna go great. So it's
@@ -1244,7 +1244,7 @@ Just can't even. Was do you do like cattywampus? Yeah,
 no, [unclear: I look like Quasimodo. My hair / I look like Quasimodo. I look like you’re / I put a cloth of Moda on it. It’s terrible. It’s] melting off my face.
 
 [00:31:16] Will:  
-What's what's going on in Toronto and Washington? Anything you can talk about?
+What's going on in Toronto and Washington? Anything you can talk about?
 
 [00:31:18] Adam:  
 [unclear: Let’s see / Uh, uh, uh, uh, uh, let’s see. Um]. In Washington, I am meeting some amazing people, some colleagues, about some future plans, both for nation of makers, and for some other future plans about making, moving forward, and getting kids interested in making and building infrastructures for that sort of thing. And in Toronto, I'll be doing. I think I'll be seeing Guillermo del Toro under the auspices of a new potential venture. So I'm going to be interviewing him, and that interview should be available to the public after the next few months.

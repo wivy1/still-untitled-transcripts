@@ -38,7 +38,7 @@ That’s right.
 The CTO. So you oversee. Can you give like a little explanation of what you do and what you oversee?
 
 [00:02:04] Dave Miller:  
-Well, when I first arrived, they told me it's an up and out organization, and I had no clue what that meant. But it really means that it's we focus. I focus on long term strategy and things like technology transfer, how we interact with the with other companies and transfer the technology we do. We also track emerging space, but probably the oh we also roadmap the various technologies we're going to do. But probably the most important is advising the administrator on all things technology. There's a good sort of comparison I can make from who's who's seen the Martian.
+Well, when I first arrived, they told me it's an up and out organization, and I had no clue what that meant. But it really means that it's we focus. I focus on long term strategy and things like technology transfer, how we interact with the with other companies and transfer the technology we do. We also track emerging space, but probably the oh we also roadmap the various technologies we're going to do. But probably the most important is advising the administrator on all things technology. There's a good sort of comparison I can make from who's seen the Martian.
 
 [00:02:36] Adam:  
 Oh yeah.
@@ -263,10 +263,10 @@ Next summer. Okay.
 There's the person that knows everything. Feeds me information.
 
 [00:13:00] Will:  
-But then after that, there's there's we don't have anything planned.
+But then after that, there's we don't have anything planned.
 
 [00:13:03] Dave Miller:  
-We have things in extended mission as well. Like New Horizons is now has a new target. It probably goes by some numerical name that I don't don't know, but it's heading out into the Kuiper Belt to see to explore new new objects. The James Webb Space Telescope, which is going to look In the infrared, six meters in diameter, are going to unfold out at Earth's Sun L2. Launches in 2018, and is going to see back to about first light, sort of ignition in the universe.
+We have things in extended mission as well. Like New Horizons is now has a new target. It probably goes by some numerical name that I don't know, but it's heading out into the Kuiper Belt to see to explore new new objects. The James Webb Space Telescope, which is going to look In the infrared, six meters in diameter, are going to unfold out at Earth's Sun L2. Launches in 2018, and is going to see back to about first light, sort of ignition in the universe.
 
 [00:13:32] Will:  
 So hold on, it can see back to the Big Bang?
@@ -344,7 +344,7 @@ So high pressure under the wing, low pressure on top of the wing, and at the tip
 So does it increase like efficiency or something?
 
 [00:15:41] Dave Miller:  
-Yes, increase efficiency. Have you been looking at some of the jet engines coming out, and on the back of the cowling, there's sort of this serrated edge. Looks cool, right? But it's more than that. It's it's actually for noise reduction.
+Yes, increase efficiency. Have you been looking at some of the jet engines coming out, and on the back of the cowling, there's sort of this serrated edge. Looks cool, right? But it's more than that. It's actually for noise reduction.
 
 [00:15:53] Will:  
 Really?
@@ -362,7 +362,7 @@ This is all NASA.
 I imagine this technology is trickle down and feedback. Consumer technologies also go back.
 
 [00:16:02] Dave Miller:  
-Oh, that's right. Yeah, there's a lot of tablets and things on station, and there were on shuttle as well. So there's there's a nice sort of feedback there. Let me give you another example: agriculture. Probably in the old days, the farmer would wake up and go milk the cows. Now they log on; they can get remote sensing data about what part of their farm, what actually down to subsections on each field, where they need more moisture, where they might need. Less fertilizer, things like that, so they can really plan out their efficiently how to take care of their crops. A lot of the seeding and harvesting machines are now automatic and run by GPS and can run day and night. There's a mission called GRACE, and I think there's a GRACE 2 coming up, which are two satellites that they fly around, and when they change their distance slightly, it's in response to variations in the Earth's magnetic field, and they can measure because of that motion. This is mind-boggling because of that motion. They can measure the depth of the aquifer in the San Joaquin Valley to like a centimeter.
+Oh, that's right. Yeah, there's a lot of tablets and things on station, and there were on shuttle as well. So there's a nice sort of feedback there. Let me give you another example: agriculture. Probably in the old days, the farmer would wake up and go milk the cows. Now they log on; they can get remote sensing data about what part of their farm, what actually down to subsections on each field, where they need more moisture, where they might need. Less fertilizer, things like that, so they can really plan out their efficiently how to take care of their crops. A lot of the seeding and harvesting machines are now automatic and run by GPS and can run day and night. There's a mission called GRACE, and I think there's a GRACE 2 coming up, which are two satellites that they fly around, and when they change their distance slightly, it's in response to variations in the Earth's magnetic field, and they can measure because of that motion. This is mind-boggling because of that motion. They can measure the depth of the aquifer in the San Joaquin Valley to like a centimeter.
 
 [00:17:06] Adam:  
 What wow!
@@ -533,7 +533,7 @@ So that checks out, right? He was totally right.
 Oh, he's totally right. Okay, just throw a rope over the other person's spaceship and you got it. It's yours. Okay. Yeah.
 
 [00:25:23] Will:  
-Arr. I assume part of your job is to find stuff that's off the shelf and technologies that off the shelf consumer stuff that you can then apply. I mean, one of the things we were surprised by when we started working with folks that are working on orbit on occasion is how much off the shelf computer and camera gear and it's not like they're shooting with custom Hasselblads up there anymore. It's Nikon's and Canons and DSLRs that you have here. What what's the most like what's the most unusual thing that you've worked with Qualifying to go to space.
+Arr. I assume part of your job is to find stuff that's off the shelf and technologies that off the shelf consumer stuff that you can then apply. I mean, one of the things we were surprised by when we started working with folks that are working on orbit on occasion is how much off the shelf computer and camera gear and it's not like they're shooting with custom Hasselblads up there anymore. It's Nikon's and Canons and DSLRs that you have here. What's the most like what's the most unusual thing that you've worked with Qualifying to go to space.
 
 [00:25:58] Dave Miller:  
 So I'm going to use a communication trick. I'm going to give you one answer while I try to think about that one.
@@ -542,7 +542,7 @@ So I'm going to use a communication trick. I'm going to give you one answer whil
 That’s perfect.
 
 [00:26:01] Dave Miller:  
-The you know space station when we when space station first became was put together and permanently occupied back 15 years ago. You know to get hardware up on station, you had to go through arduous procedures, made sure everything was just right, and really made it custom. Where right now, actually in the last five years, we've been putting things that are up there much more as is from terrestrial research laboratories, and that that's really helped a lot because researchers are used to using microscopes and whatever glove boxes and so forth in their labs on the ground. Might as well just get those up in space so that we can get them up quicker, get the research done, and that the researchers are used to using that kind of equipment.
+The you know space station when we when space station first became was put together and permanently occupied back 15 years ago. You know to get hardware up on station, you had to go through arduous procedures, made sure everything was just right, and really made it custom. Where right now, actually in the last five years, we've been putting things that are up there much more as is from terrestrial research laboratories, and that's really helped a lot because researchers are used to using microscopes and whatever glove boxes and so forth in their labs on the ground. Might as well just get those up in space so that we can get them up quicker, get the research done, and that the researchers are used to using that kind of equipment.
 
 [00:26:44] Will:  
 Is it just making sure it's qualified for like the fire safety and all that stuff?

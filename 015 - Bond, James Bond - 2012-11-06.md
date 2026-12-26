@@ -233,7 +233,7 @@ Yes.
 Yes. It's one of my favorite openings ever.
 
 [00:03:55] Norm:  
-Yes. It's, it's a cold open. Hilarious.
+Yes. It's a cold open. Hilarious.
 
 [00:03:57] Adam:  
 It's brilliant.
@@ -392,7 +392,7 @@ Yeah. I just think I think Daniel Craig is so head and shoulders more. Oh yeah, 
 It's unnecessarily violent, and -
 
 [00:07:25] Norm:  
-I think there's, there's one scene in the opening, because Casino Royale also has a cold open, and the one scene where he's chasing the parkour guy -
+I think there's one scene in the opening, because Casino Royale also has a cold open, and the one scene where he's chasing the parkour guy -
 
 [00:07:33] Will:  
 Right.
@@ -725,7 +725,7 @@ Yeah.
 Just as a way to help us steer cars. We were actually talking about it just this morning, and it's so difficult to transmit video over a radio signal over a smartphone, over a significant distance under any kind of duress, like an - with a car engine running nearby, and then to steer without being able to see what direction you're going in.
 
 [00:13:00] Will:  
-Well, and you're, you're used to having a 160-degree field of vision, and you're cut down to about 35 on a - even on a wide angle -
+Well, and you're used to having a 160-degree field of vision, and you're cut down to about 35 on a - even on a wide angle -
 
 [00:13:06] Adam:  
 Yeah.
@@ -776,7 +776,7 @@ Yeah, we actually have a pair of new 3D goggles coming that do wide field of vis
 I would like to try those.
 
 [00:13:50] Will:  
-Well, they're supposed to be here in December, so we'll, we'll bring them over.
+Well, they're supposed to be here in December, so we'll bring them over.
 
 [00:13:52] Adam:  
 Let's do a - I'd like to be part of that product.

@@ -155,7 +155,7 @@ but it's you don't notice the first let's say time or two you watch it.
 But there's this point at which, in the middle of like the triple cross, Ordell just closes his. He's like, " Why did that happen? Why did that happen?" And he closes his eyes and he opens it up and he goes, " Is that Jackie Brown?" And you're like, " Oh man, he's smarter than I thought he was. This is scary." That stuff is great. Pam Grier is amazing. Robert Forster. I mean, I want to tell you, Jackie Brown is a masterpiece. I say that about a lot of things, but really, I'm usually right.
 
 [00:04:20] Will:  
-You have you have pretty good taste, it turns out. You know, if I had to pick favorites, it's Pulp Fiction and Jackie Brown and Kill Bill
+You have pretty good taste, it turns out. You know, if I had to pick favorites, it's Pulp Fiction and Jackie Brown and Kill Bill
 
 [00:04:31] Adam:  
 Kill Bill
@@ -197,7 +197,7 @@ Oh man, I would totally go to that.
 Yeah, and it was really worth the weekend.
 
 [00:05:55] Will:  
-That that's supposed to be coming out on Blu-ray, something.
+That's supposed to be coming out on Blu-ray, something.
 
 [00:05:57] Adam:  
 Really?
@@ -1124,7 +1124,7 @@ You can bleep that part out. It was great. It was a wonderful show. Wonderful ni
 excellent.
 
 [00:34:39] Adam:  
-Let's let's end there. Hey, also. Billy and his band are the house band at Madison Square Garden.
+Let's end there. Hey, also. Billy and his band are the house band at Madison Square Garden.
 
 [00:34:45] Will:  
 Really?

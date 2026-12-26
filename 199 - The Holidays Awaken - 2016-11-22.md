@@ -443,7 +443,7 @@ I don't know why I wasted all your time telling that story.
 You were hanging out the projectionist.
 
 [00:09:59] Will:  
-Normal life. I took my. We were at my parents' house, and my sister. We wanted to go see a movie, so we're like, " Hey, let's go see the the Lord of the Rings movie." And I said, and she said, " Well, I haven't seen the first one." So it's okay. They'll they'll they'll they'll absolutely do the what happened so far at the beginning of the movie. You'll totally be caught up. It’s no big deal.
+Normal life. I took my. We were at my parents' house, and my sister. We wanted to go see a movie, so we're like, " Hey, let's go see the the Lord of the Rings movie." And I said, and she said, " Well, I haven't seen the first one." So it's okay. They'll absolutely do the what happened so far at the beginning of the movie. You'll totally be caught up. It’s no big deal.
 
 [00:10:17] Adam:  
 Previously on Lost.
@@ -941,7 +941,7 @@ I don't want to curate anything.
 Opt out, opt in.
 
 [00:18:48] Adam:  
-Sorry. So that that's enough of my romantic comedy commentary.
+Sorry. So that's enough of my romantic comedy commentary.
 
 [00:18:56] Norm:  
 Where oh, sorry. I just want to talk about Thanksgiving and gift giving because

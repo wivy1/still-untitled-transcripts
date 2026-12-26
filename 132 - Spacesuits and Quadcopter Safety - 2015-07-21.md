@@ -689,7 +689,7 @@ We didn't talk about on this.
 We were sitting together watching it, and it was on a little tiny phone. Don't be a killjoy. Joey called middle of the thing, and you were like, " No, I can't talk to Joey." Boom.
 
 [00:20:18] Adam:  
-Yes, I did watch Batman vs Superman trailer. I'm I'm very excited about Batman's armor.
+Yes, I did watch Batman vs Superman trailer. I'm very excited about Batman's armor.
 
 [00:20:24] Will:  
 But the armor was on the floor, and it's gorgeous, and
@@ -827,7 +827,7 @@ And they use that as a plot device.
 I mean, but
 
 [00:23:37] Norm:  
-but and it wasn't obviously not planned ahead of time. Like they didn't make Man of Steel and say, " Oh, this would be a great way to bring Batman into it." No, they said, " Oh, people didn't like that at the end. Maybe let's let's turn that into a plot point, and this is how we can have Batman in the movie.
+but and it wasn't obviously not planned ahead of time. Like they didn't make Man of Steel and say, " Oh, this would be a great way to bring Batman into it." No, they said, " Oh, people didn't like that at the end. Maybe let's turn that into a plot point, and this is how we can have Batman in the movie.
 
 [00:23:51] Will:  
 " But I mean, this is this illustrates what that what Warner Brothers and DC are trying to do with their films. Versus what Marvel's doing with their films, Marvel is making light, kind of fluffy for the most part, light kind of popcorn fare.
@@ -1262,7 +1262,7 @@ transport a little bit of antimatter
 that. They've done that. Yeah. Strategy wise. Yeah.
 
 [00:37:52] Adam:  
-There's there's there's a million reasons, but. Basically in the Star Wars universe, these are planes with effectively machine guns strapped to them. It's very World War II technology, and it's well known if you watch things like Everything's a Remix that George Lucas borrowed heavily from films about World War II and actual World War II dogfight footage to lay out the cutting sequences of his Tie Fighter X Wing battles in Star Wars.
+There's a million reasons, but. Basically in the Star Wars universe, these are planes with effectively machine guns strapped to them. It's very World War II technology, and it's well known if you watch things like Everything's a Remix that George Lucas borrowed heavily from films about World War II and actual World War II dogfight footage to lay out the cutting sequences of his Tie Fighter X Wing battles in Star Wars.
 
 [00:38:18] Will:  
 Dun dun dun dun. With the swoops and the yeah,
@@ -1313,7 +1313,7 @@ You are just walking in the steps of the millions of people that have made these
 right? And I don't mind wading into the debate and contributing my uninformed opinion.
 
 [00:39:49] Will:  
-The interesting thing to me about the whole Star Wars versus Star Trek thing, this is one of the dumbest things that's ever come up on the internet, is that on the macro scale, it's pretty clearly in favor of Star Trek, but on the micro scale, on the hu- human scale, Force wins.
+The interesting thing to me about the whole Star Wars versus Star Trek thing, this is one of the dumbest things that's ever come up on the internet, is that on the macro scale, it's pretty clearly in favor of Star Trek, but on the micro scale, on the human scale, Force wins.
 
 [00:40:02] Adam:  
 Actually, no, I'll go even further than that because I did an interview at the party, and I they asked me Star Trek versus Star Wars, and instantly, and this happens sometimes. I've been asked that question before, but this is the first time a genuine answer, a real answer, occurred to me because I love things about both universes.

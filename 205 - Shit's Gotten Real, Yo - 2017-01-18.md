@@ -47,10 +47,10 @@ And then there's stuff in the summer.
 Then we do stuff in the summer. We do stuff that's off season. I selfishly like doing that stuff because it gives me a reason to come up here. So anytime there's an opportunity, someone's like, " Well, we do have the opportunity." Like, I'm great. Sounds good.
 
 [00:01:50] Will:  
-Well, it's become kind of one of San Francisco's premier cultural like festivals. We don't have a lot of music. I mean, we have. We have some music festivals in the summer, but it's nothing that kind of goes on for a long time. And this is like, it's a month of just awesome stuff. It seems like every night, but I know it's not. It's not quite that. But it's it's fabulous, and it's about it's about comedy for the most part.
+Well, it's become kind of one of San Francisco's premier cultural like festivals. We don't have a lot of music. I mean, we have. We have some music festivals in the summer, but it's nothing that kind of goes on for a long time. And this is like, it's a month of just awesome stuff. It seems like every night, but I know it's not. It's not quite that. But it's fabulous, and it's about comedy for the most part.
 
 [00:02:08] Janet Varney:  
-Yeah, yeah. We've. I mean, we started with just sketch because that was what we were doing at the time as performers, and there weren't really that many places to perform sketch in San Francisco 16 years ago. And so we ended up partnering with five other groups that we had met in the year that we had been performing sketch, and said, " Would you guys be open to us renting a theater? We could share the cost, but we could split the profits, and then we none of us would have to do like a month long show, which is not, you know, we're not. It's not the Fantastics. You're not like we really. I think we're going to start getting really solid in week two. It's like you do your sketch set five times in a row over two weeks, and you're like, I hate this. I hate all of this. So you sort of want. We wanted to do fewer performances and then give the opportunity. To the groups that we had met to share audiences because they were all really different and there wasn't a whole lot of crossover. In you know, Kasper Hauser had its hardcore Kasper Hauserins, but because there wasn't this sort of like UCB environment, yeah, there just wasn't a place where people were like, I like all sketch or I like to check out, you know, and see what I like. It was just sort of like you found your audience and then good luck to you. Yeah. So it was it was kind of a chance to do that, and then it went so well that we started branching out. And then over the years, we've we've really found ways to just jam in stuff that I'm not even sure is comedy anymore. Like I start having ideas of doing tributes for people that I can't even name a comedy they've done, but I'm like, I'm sure we could make it work. They're probably funny in person.
+Yeah, yeah. We've. I mean, we started with just sketch because that was what we were doing at the time as performers, and there weren't really that many places to perform sketch in San Francisco 16 years ago. And so we ended up partnering with five other groups that we had met in the year that we had been performing sketch, and said, " Would you guys be open to us renting a theater? We could share the cost, but we could split the profits, and then we none of us would have to do like a month long show, which is not, you know, we're not. It's not the Fantastics. You're not like we really. I think we're going to start getting really solid in week two. It's like you do your sketch set five times in a row over two weeks, and you're like, I hate this. I hate all of this. So you sort of want. We wanted to do fewer performances and then give the opportunity. To the groups that we had met to share audiences because they were all really different and there wasn't a whole lot of crossover. In you know, Kasper Hauser had its hardcore Kasper Hauserins, but because there wasn't this sort of like UCB environment, yeah, there just wasn't a place where people were like, I like all sketch or I like to check out, you know, and see what I like. It was just sort of like you found your audience and then good luck to you. Yeah. So it was kind of a chance to do that, and then it went so well that we started branching out. And then over the years, we've really found ways to just jam in stuff that I'm not even sure is comedy anymore. Like I start having ideas of doing tributes for people that I can't even name a comedy they've done, but I'm like, I'm sure we could make it work. They're probably funny in person.
 
 [00:03:41] Will:  
 Well, and my wife yesterday, yesterday the day before went to the most comedy event I think you have, which was the West Wing Weekly, which they did live here. I think for the first time.
@@ -404,7 +404,7 @@ and so on some level and I do I feel the same way. I'm more interested in connec
 right.
 
 [00:19:17] Janet Varney:  
-But ultimately it for me was like someone said Kim Kardashian was running for president. Like that was the connection I had to it. I was like I don't they're both. Moguls. They're they're both magnates. They both have this somehow have managed to capture the industry, the industry, their respective industries
+But ultimately it for me was like someone said Kim Kardashian was running for president. Like that was the connection I had to it. I was like I don't they're both. Moguls. They're both magnates. They both have this somehow have managed to capture the industry, the industry, their respective industries
 
 [00:20:10] Adam:  
 And aspirational zeitgeist.
@@ -494,7 +494,7 @@ Is this just that somehow the video feed is just cut off? Yeah. And that's the f
 Yeah, but like coming in and putting term limits in place for Congress is, I think, a actionable good thing that he wants to do, and is and would be better for the republic.
 
 [00:24:25] Janet Varney:  
-Well, that's what I. I mean, that's that's a lot of the other kind of rumblings among friends of mine who are maybe less afraid on some level and are thinking provocatively on another is like, what if he does a bunch of really great stuff?
+Well, that's what I. I mean, that's a lot of the other kind of rumblings among friends of mine who are maybe less afraid on some level and are thinking provocatively on another is like, what if he does a bunch of really great stuff?
 
 [00:24:41] Will:  
 No, this is this
@@ -686,7 +686,7 @@ I have no idea.
 Oh, that's. Great.
 
 [00:30:37] Will:  
-I've I've done that in Vegas before, but never had the whole like that's amazing.
+I've done that in Vegas before, but never had the whole like that's amazing.
 
 [00:30:43] Adam:  
 And the flip side of that is a comic con a few years ago. I've told the story in the podcast, but you haven't heard it. So

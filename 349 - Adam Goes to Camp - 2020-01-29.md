@@ -254,7 +254,7 @@ No pressure.
 actually did a significant amount of talking about what it's like to wear spacesuits.
 
 [00:07:24] Will:  
-Well, so this is the beautiful thing: is often you'll put something up that you're like moderately interested in, or you know a little bit about, and somebody with true expertise will be there and be like, " Okay, well," and then and then you just do the session together, right? So it's it's like a total communal grow-your-own conference.
+Well, so this is the beautiful thing: is often you'll put something up that you're like moderately interested in, or you know a little bit about, and somebody with true expertise will be there and be like, " Okay, well," and then you just do the session together, right? So it's like a total communal grow-your-own conference.
 
 [00:07:39] Adam:  
 So there was this one point at which someone I I I love exactly this specific intersection of that kind of crowd who doesn't know the Playtex ILC Dover soft versus hard one size fits all versus custom bespoke story of the NASA. Spacesuit, and I love telling that story to a crowd that doesn't know it because it's a lot of oohs and ahs, right? And I am halfway through the story, and I am like, " Tell me if I am getting anything wrong." And Don Pettit goes, " No, it's good."
@@ -1136,7 +1136,7 @@ Yes.
 Yeah. By all means, it's just very excited. I'm very excited at the response to it.
 
 [00:33:20] Norm:  
-And um, yeah, we'll we'll dive into that. Other stuff going up this week. We had a friend, a new friend in the effects business, Ben Eadie came by and he makes chainmail out of foam.
+And um, yeah, we'll dive into that. Other stuff going up this week. We had a friend, a new friend in the effects business, Ben Eadie came by and he makes chainmail out of foam.
 
 [00:33:33] Adam:  
 Yeah, he's got a beautiful, beautiful, simple chainmail hack.

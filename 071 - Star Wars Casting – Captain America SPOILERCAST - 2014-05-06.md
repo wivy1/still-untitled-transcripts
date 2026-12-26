@@ -29,7 +29,7 @@ That’s fine. I don't think that's. I don't think we're leaving you hanging. I 
 I think that's pretty good. Yeah, yeah, that's not bad.
 
 [00:00:33] Adam:  
-I have I have a collection of palindromes.
+I have a collection of palindromes.
 
 [00:00:35] Will:  
 Really?
@@ -59,7 +59,7 @@ Oh yeah, no, it's there's it's paragraphs. It's really long.
 Wow. Is it nonsense or does it make? Is it?
 
 [00:00:46] Adam:  
-It makes a little bit of sense. It’s very long. It makes some sense. You’re you’re giving them a big pass on. On sensibility because -
+It makes a little bit of sense. It’s very long. It makes some sense. You’re giving them a big pass on. On sensibility because -
 
 [00:00:46] Norm:  
 It’s poetry. At some point.
@@ -599,7 +599,7 @@ It sells out.
 rivaling Comic Con in the actual size.
 
 [00:14:22] Will:  
-Last year we got we usually get there a couple hours early so that we can because they'll they'll sneak us in we can walk around kind of scout out where we want to shoot and set up times and stuff with people and last year we were there and the part the main parking lot was already almost full by the time you know an hour and a half two hours before the gates opened on Saturday morning it's bananas
+Last year we got we usually get there a couple hours early so that we can because they'll sneak us in we can walk around kind of scout out where we want to shoot and set up times and stuff with people and last year we were there and the part the main parking lot was already almost full by the time you know an hour and a half two hours before the gates opened on Saturday morning it's bananas
 
 [00:14:22] Adam:  
 Crazy.

@@ -107,7 +107,7 @@ Like how big is that? Like is it when you say market,
 Is it a city block?
 
 [00:02:48] Simone:  
-huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of the place and being able to see a little bit of everything. But it's just it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
+huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of the place and being able to see a little bit of everything. But it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
 
 [00:03:15] Norm:  
 Bins full of buttons,

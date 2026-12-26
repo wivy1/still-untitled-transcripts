@@ -908,7 +908,7 @@ They have. They don't have the full Discovery.
 I mean, that's got to be a hard one, right?
 
 [00:22:46] Adam:  
-It's it's exhausting because it's. I think even if the if the ball is this wide, yeah, it's like 10 feet long.
+It's exhausting because it's. I think even if the if the ball is this wide, yeah, it's like 10 feet long.
 
 [00:22:46] Will:  
 Yeah, it's ridiculous.
@@ -1103,7 +1103,7 @@ Wow! I just like he did the score for Inside Out, which is I think my favorite s
 Well, and John Landis is John Landis says the Incredibles is the best James Bond score that's ever been
 
 [00:28:02] Will:  
-Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia score, it's it's just outstanding.
+Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia score, it's just outstanding.
 
 [00:28:10] Norm:  
 [unclear: Also / Did you use Zootopia also]?

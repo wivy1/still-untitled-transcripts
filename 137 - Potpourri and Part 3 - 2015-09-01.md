@@ -110,7 +110,7 @@ like in the South and the Northeast as a kid, and just by osmosis, you get the f
 Yes,
 
 [00:04:42] Will:  
-so it's it's a it's a weird weird business.
+so it's a weird weird business.
 
 [00:04:45] Adam:  
 It is, and actually. A wonderful, wonderful book. Which neither of you have read, The Goldfinch,
@@ -473,7 +473,7 @@ I gotta try one of those boards.
 Yes. Well, well. I know. I have an email to the founder, and we'll get you.
 
 [00:12:51] Adam:  
-Let's let's get one over here. I’m gonna ride it around.
+Let's get one over here. I’m gonna ride it around.
 
 [00:12:53] Will:  
 We'll bring Jeremy over. We'll race. You guys can race.
@@ -698,7 +698,7 @@ And and [unclear: I,/-] it's been a while since I read this, Ada. Was she Ieda? 
 and it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]
 
 [00:18:14] Will:  
-[unclear: It/Well, it] was racism. Yeah, I mean, it was look, it was unabashed racism. Yeah, these people are opportunists. These people help everyone. These people. Yeah, and that that's like I found that part. Well, first off, I loved the idea that they had spent a significant portion of the last 5,000 years blasting comets back onto the surface and doing things, reseeding it to make Earth habitable, making these doing these massive engineering projects on a multi generational scale.
+[unclear: It/Well, it] was racism. Yeah, I mean, it was look, it was unabashed racism. Yeah, these people are opportunists. These people help everyone. These people. Yeah, and that's like I found that part. Well, first off, I loved the idea that they had spent a significant portion of the last 5,000 years blasting comets back onto the surface and doing things, reseeding it to make Earth habitable, making these doing these massive engineering projects on a multi generational scale.
 
 [00:18:41] Adam:  
 And if you're going to jump 5,000 years. In the future, [unclear: I/Yeah. Right.] you're going to wonder, well, how how do these things progress? At what point do they reach the kind of point of no return of the ring around Earth? Because when they jump 5,000 years in the future, humanity still living 99.9% of it in space in a ring that.
@@ -734,7 +734,7 @@ It doesn't. It doesn't wrap up all the threads. The first two parts of the book,
 Oh, he's I mean the most. Optimistic disaster novel ever written. Actually, because it, because of the big reveal at the end.
 
 [00:19:48] Norm:  
-Yes, and when you think of it, the reveal being 5,000 years later, humanity is one. We've if we have survived for 5,000 years and repopulated a point, any measure. If you look, we've we've had more than our current civilization. Have we're talking about 3000 BC to 2000 AD now? It could have ended just there. We made it. We did.
+Yes, and when you think of it, the reveal being 5,000 years later, humanity is one. We've if we have survived for 5,000 years and repopulated a point, any measure. If you look, we've had more than our current civilization. Have we're talking about 3000 BC to 2000 AD now? It could have ended just there. We made it. We did.
 
 [00:19:48] Will:  
 Yeah.

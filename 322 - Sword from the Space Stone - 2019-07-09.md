@@ -593,7 +593,7 @@ What is it on? Is it Netflix? I
 Amazon.
 
 [00:13:07] Adam:  
-Amazon. I bought it on Amazon. Oh, and there's, yeah, there's there's the lead actress in this the moll the girlfriend of the villain, the poor this poor actress is basically scantily clad in almost every scene. It’s basi- basically she’s the phys- her costumes are the physical equivalent of side boob for the entire series, and I just kept thinking she's got to be cold. Like,
+Amazon. I bought it on Amazon. Oh, and there's, yeah, there's the lead actress in this the moll the girlfriend of the villain, the poor this poor actress is basically scantily clad in almost every scene. It’s basi- basically she’s the phys- her costumes are the physical equivalent of side boob for the entire series, and I just kept thinking she's got to be cold. Like,
 
 [00:13:35] Will:  
 no, it's Cairo, man.
@@ -1097,7 +1097,7 @@ and there are so many different designs that are really, really beautiful. NASA 
 Yeah.
 
 [00:30:21] Adam:  
-Oh yeah. Oh yeah. It's it's really really really cool. Holly, Space Girl. Yeah, that's
+Oh yeah. Oh yeah. It's really really really cool. Holly, Space Girl. Yeah, that's
 
 [00:30:28] Will:  
 not Astro. No, she's she works she worked in Mission Control on ISS.
@@ -1388,7 +1388,7 @@ I yeah, I love Tom Holland.
 I also love the fact that Jake Gyllenhaal got super into his costume. I heard, I read all about that.
 
 [00:37:44] Norm:  
-Really into. He's he's a character.
+Really into. He's a character.
 
 [00:37:46] Adam:  
 Oh, good, good, good, good.

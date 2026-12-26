@@ -38,7 +38,7 @@ Woo! Shout out to Morristown, New Jersey.
 Absolutely.
 
 [00:01:46] Will:  
-What's what's what's so you're on tour, I assume?
+What's so you're on tour, I assume?
 
 [00:01:49] Adam:  
 I am. This is the third day of Brain Candy Live tour. We started out in Providence, Rhode Island. Last night, we were in New Brunswick, New Jersey. Today, it's Morristown. The crowds have been lovely. It's just starting off. Both Michael Stevens and I were a little bit. Shocked by how much material there was to remember, so the first rehearsal was a little bit rough. But then, once we got into the tech Q to Q rehearsal, it all came crashing back. So it's been very fun, like getting back on a bicycle.
@@ -65,7 +65,7 @@ Oh, nice! That's awesome. I always kind of wondered about that. That was one of 
 Sometimes in the past, we've also showed up in a theater that's in the same town, but a smaller rehearsal space. The first time we did Brain Candy, we were actually in a warehouse, and so we blocked out the entire show in the warehouse before we got to a theater.
 
 [00:03:27] Will:  
-So while you're in Providence, do you eat? Do you have pizza with clams on it? What do you? What do you? What's What's the food like in Rhode Island? I've never actually been there.
+So while you're in Providence, do you eat? Do you have pizza with clams on it? What do you? What do you? What's the food like in Rhode Island? I've never actually been there.
 
 [00:03:34] Adam:  
 Actually, I was working so much, I only had time to have one meal at the hotel next to our venue with my lovely sister, Chris.
@@ -236,7 +236,7 @@ No, I’m, I completely agree that I mean it's we try to think of films as purel
 Also, this is a film where they had a ton of reshoots. They brought in Joss Whedon after Zack Snyder had to leave, and I'm sure there were. I mean, I'm sure the. I'm quite positive that the demands on production were exorbitant. That because of Whedon coming in and doing a bunch of reshoots and all the stuff had to be integrated with what they already shot, that there must have been a tremendous amount of people working very hard to get this to meet the deadline.
 
 [00:13:50] Will:  
-Oh no doubt, and a movie like this, there's thousands or tens of thousands of effects shots, right? With like probably six or seven companies all working on different bits and pieces. You know, if it's like the Marvel movies, then you look at the VFX reel at the end of that, and there's there's a half dozen companies at least on any one of those films. So it's a big undertaking.
+Oh no doubt, and a movie like this, there's thousands or tens of thousands of effects shots, right? With like probably six or seven companies all working on different bits and pieces. You know, if it's like the Marvel movies, then you look at the VFX reel at the end of that, and there's a half dozen companies at least on any one of those films. So it's a big undertaking.
 
 [00:14:12] Adam:  
 Digg had that classic link that they usually do for big blockbusters. Busters like this, which is the what are the reviews overall saying about Justice League? And I clicked on it because I tend to like that aggregate that they do. But on my mobile phone, I could not get past whatever pop up ad they had. It would show up and just take over the whole screen, and there was no way to get rid of it or scroll past it without signing up for some bullshit ref. So I just was like, nah, never mind. See you later.
@@ -350,7 +350,7 @@ So good.
 Here is the thing: I also really loved is that the movie sets up some premises, and you think they're going to lead in a certain direction, and you are like, " Oh, I think I figured this movie out," and then it confounds most of your expectations and gives you something so much better.
 
 [00:19:09] Will:  
-Oh, that's so good. That that's kind of my. Oh, go ahead. Sorry,
+Oh, that's so good. That's kind of my. Oh, go ahead. Sorry,
 
 [00:19:13] Adam:  
 I was just going to say it's also now the highest-grossing film that was ever released in Mexico.
@@ -362,7 +362,7 @@ Take that, Avengers!
 On the yeah, and on Twitter, I'm seeing tons of responses from people from Mexico saying that it talks deeply to the culture and the history of Mexico and Dia de Muertos. It's just I love that they for a big studio to do a film that that is that culturally specific is a gamble, and it speaks well of Disney and Pixar to have tried it. And of course, at Pixar, everything's about story, and this story is magnificent.
 
 [00:19:53] Norm:  
-And I don't think that should push people who aren't part of that culture away from the film either. I think that was definitely a concern. Like if I don't specifically relate to the aspects of that culture, which they treated very well and showed off beautifully, I think one of the things that Pixar does well with all of their films, whether it's you know Brave or even you know things like Good Dinosaur, which wasn't so well received, is that They have universal themes that everyone can relate to, and it's it's surprising how often they come up with new universal themes of the human experience, of the familial experience. So it's not just you know the same Finding Nemo father son theme over and over again.
+And I don't think that should push people who aren't part of that culture away from the film either. I think that was definitely a concern. Like if I don't specifically relate to the aspects of that culture, which they treated very well and showed off beautifully, I think one of the things that Pixar does well with all of their films, whether it's you know Brave or even you know things like Good Dinosaur, which wasn't so well received, is that They have universal themes that everyone can relate to, and it's surprising how often they come up with new universal themes of the human experience, of the familial experience. So it's not just you know the same Finding Nemo father son theme over and over again.
 
 [00:20:33] Adam:  
 Yeah, exactly, and that universality of the family theme. Coco is deeply about family, and specifically from a Mexican cultural perspective, which is unique. It's different than ours, and that's as it should be. That's what culture is. It's the way different peoples encompass and encounter and interpret the world. And Coco gives you a brand new vantage point on that, and that's really wonderful.
@@ -434,7 +434,7 @@ And we talked about a little bit a few weeks ago. I just wanted to plug that aga
 It's well, it's a permanent. So people should know it's a permanent exhibition, and it is an intimate one. It is in a. It's in a. I don't like to say it's in a small space because it doesn't feel like it's in a small space. Architecturally, it's put in just a few rooms, but narratively, it really moves you through Henson's incredible creativity and deep history. In a way that I found super moving. There's a point at which you turn around and see a classic Muppet, and I caught my breath at seeing Rowlf. I realized he's one of my all-time favorite Muppets, and maybe the only Muppet without any kind of neuroses.
 
 [00:23:24] Will:  
-Rowlf's Rowlf's scene in the Muppet movie with Steve, where Steve Martin in the restaurant is my favorite Muppet scene ever. He's just so soulful. Rowlf is the most human of the Muppets. I think the least Muppetty.
+Rowlf's scene in the Muppet movie with Steve, where Steve Martin in the restaurant is my favorite Muppet scene ever. He's just so soulful. Rowlf is the most human of the Muppets. I think the least Muppetty.
 
 [00:23:37] Adam:  
 I Totally agree.
@@ -455,7 +455,7 @@ I think I saw a traveling exhibition of stuff at maybe Disney World at MGM 15 20
 So I'll tell you something that Dave Goelz told me. Dave Goelz, the Muppeteer who has performed Gonzo since the beginning, and also Dr. Bunsen Honeydew and all sorts of amazing characters. First of all, I got to see Dave Goelz as Gonzo sing. I am going to go back there someday to Michael Giacchino at his birthday party in England. God, the most amazing thing about that is, as soon as Gonzo goes on Dave's hand, Gonzo's there. It's not Dave performing Gonzo; it's Gonzo. And then Dave told me about performing Gonzo for a bunch of school kids at one point. And after he left, apparently, the teacher said, " Oh, just after he finished the performance, the teacher said, 'Let's give a hand to Dave.'" And the students were like, " Who's Dave?" They like barely even register that there was a person underneath the puppet. They just engage, and you do it. It is those puppeteers are such masters at character and storytelling that as soon as the puppet goes on their hand, you just forget that there is a person behind it.
 
 [00:25:51] Will:  
-Well, so at the museum, at the at the museum exhibition, do they show how the like do they show cross sections of the puppets or anything that's truly like? Because they're relatively simple puppets, right? Like compared to, yeah, like Jabba the Hutt, who's an incredibly complex puppet.
+Well, so at the museum, at the museum exhibition, do they show how the like do they show cross sections of the puppets or anything that's truly like? Because they're relatively simple puppets, right? Like compared to, yeah, like Jabba the Hutt, who's an incredibly complex puppet.
 
 [00:26:06] Adam:  
 Yeah, they're very simple.

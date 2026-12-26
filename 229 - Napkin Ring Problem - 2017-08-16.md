@@ -140,7 +140,7 @@ Yeah. You were on tour, I think, when we did that. Maybe or away someplace.
 I missed it by a couple of hours. Yeah, like I could have if I'd flown back home and run to do it, but I couldn't quite do it.
 
 [00:03:15] Will:  
-But anyway, yeah. So what's what's been up to this last few weeks?
+But anyway, yeah. So what's been up to this last few weeks?
 
 [00:03:19] Adam:  
 Well, we got back from Comic Con. We had a lovely time there.
@@ -236,7 +236,7 @@ and it was more about the recording.
 It was more about the soul of the recording and his stance, which is lovely and poetic, is that when the needle never lifts, you are getting something much more directly. Akin to what was being recorded,
 
 [00:05:59] Will:  
-I and look, I can see that, right? You like you're at some point. It's it's the what's the prob- what's the logic problem where you have to walk half the distance to the thing and you're not.
+I and look, I can see that, right? You like you're at some point. It's the what's the prob- what's the logic problem where you have to walk half the distance to the thing and you're not.
 
 [00:05:59] Adam:  
 Oh, you [unclear: can walk / can’t do]. Nothing ever hits the ground.
@@ -263,7 +263,7 @@ But it's also the fact that you're recording directly to a master. There's no ed
 with previous analog
 
 [00:06:33] Norm:  
-recordings, you could take that, you digitize it, you can edit it. There's there's something at stake here when you're recording directly.
+recordings, you could take that, you digitize it, you can edit it. There's something at stake here when you're recording directly.
 
 [00:06:41] Adam:  
 There's a mistake in my recording, and we chose the take with the mistake.
@@ -365,7 +365,7 @@ I just the space in which microphones pick up, like the volume.
 Yeah. It
 
 [00:09:14] Norm:  
-was perfectly. It's it's not like they're not going to get any interference, but I didn't know that you could have mics directional in that form factor.
+was perfectly. It's not like they're not going to get any interference, but I didn't know that you could have mics directional in that form factor.
 
 [00:09:22] Will:  
 Well, that's an old timey kind of mic, too, right? Yeah. Like this is it was probably designed specifically for the problem of hey we need somebody who's playing a string instrument at their waist and singing at their mouth. Well, and they didn't have super cardioid condenser mics at that point.

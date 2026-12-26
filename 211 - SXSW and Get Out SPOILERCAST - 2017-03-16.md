@@ -32,7 +32,7 @@ Well, we will be back and doing it next week. And I'm sorry again we're late thi
 Oh, cool! What did you do in South by this year?
 
 [00:01:39] Adam:  
-I did a panel on Monday afternoon with Sonya Pryor-Jones director of Fab Lab outreach around the country a good friend of mine, and somebody I met through my association with the White House Office of Science and Technology Policy and Andrew Coy, former senior director of Making under President Obama. Senior advisor for making, and we had a wonderful hour-long panel that I'm I'm really pleased about because it really it gave a really great perspective about where the maker movement is currently, where it's going, what the possibilities are, and why it's important. And then I also visited a couple of makerspaces yesterday, Tuesday. That may not be yesterday when you're listening to this, but on Tuesday of this week, I visited a couple of makerspaces to do some videos about what they're doing and what they're working on.
+I did a panel on Monday afternoon with Sonya Pryor-Jones director of Fab Lab outreach around the country a good friend of mine, and somebody I met through my association with the White House Office of Science and Technology Policy and Andrew Coy, former senior director of Making under President Obama. Senior advisor for making, and we had a wonderful hour-long panel that I'm really pleased about because it really it gave a really great perspective about where the maker movement is currently, where it's going, what the possibilities are, and why it's important. And then I also visited a couple of makerspaces yesterday, Tuesday. That may not be yesterday when you're listening to this, but on Tuesday of this week, I visited a couple of makerspaces to do some videos about what they're doing and what they're working on.
 
 [00:02:40] Will:  
 Cool. Anything? So you so you did Joey come with you? Did you get somebody?
@@ -110,7 +110,7 @@ Well, I mean, you realize actually, I it seemed sort of. Incongruous at first wh
 That's so that's probably a little old. My daughter's just four, so probably a couple of years for that. You think, or is that getting close?
 
 [00:07:31] Adam:  
-Wow, I think it's you're pretty close because it's it's super cartoony, and yeah, I it's been a long time because my boys are now adults, but yeah. So South by was super fun. I did not get enough sleep. I was out with good friends every night, and so it was it was exactly as that sort of thing should be memorable, sleep deprived, and crazy fun.
+Wow, I think it's you're pretty close because it's super cartoony, and yeah, I it's been a long time because my boys are now adults, but yeah. So South by was super fun. I did not get enough sleep. I was out with good friends every night, and so it was exactly as that sort of thing should be memorable, sleep deprived, and crazy fun.
 
 [00:07:57] Will:  
 Well, so since since we last spoke, I've seen. A bunch of I went to GDC. I've seen a bunch of movies. I finally saw John Wick two, which I think you guys talked about last week. Which I, so I won't get into it too much. Although I will say that I think that they kind of they did the thing I was worried about, and they overexplained. Right? They there was too much. I wanted less of the world and more of John Wick just being a badass.
@@ -149,7 +149,7 @@ like and that that whole sequence when he's preparing when he's covering his ass
 Yeah.
 
 [00:09:56] Will:  
-Yeah. But yeah, I don't know. I enjoyed it. I thought it was good. I'll I'll see the third one.
+Yeah. But yeah, I don't know. I enjoyed it. I thought it was good. I'll see the third one.
 
 [00:09:56] Adam:  
 Okay. Yeah. No. I will totally see the third one. I before we started talk before we start to talk about another movie that you and I both want to get to. I want to tell you that I've had a couple of lovely headphone experiences on this tour.
@@ -221,7 +221,7 @@ So I was talking to a friend a few weeks ago who showed me his AirPods. He was l
 Yeah.
 
 [00:13:25] Will:  
-And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
+And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
 
 [00:13:48] Adam:  
 oh wow,
@@ -371,7 +371,7 @@ That's awesome. That's so good to hear.
 Yeah.
 
 [00:20:41] Will:  
-Um. Well, so okay, so you said you sent a text to Normie the other day and said, " Hey, you guys need to go see Get Out. It's it's like go see Get Out, basically.
+Um. Well, so okay, so you said you sent a text to Normie the other day and said, " Hey, you guys need to go see Get Out. It's like go see Get Out, basically.
 
 [00:20:52] Adam:  
 Yes, yes. And the thing that so you saw it, yes.
@@ -410,7 +410,7 @@ In fact, I'll even say, you know what, we should put in the paragraph that annou
 twenty two. I think twenty ish.
 
 [00:22:30] Adam:  
-22 minutes, and then we go to spoilers. So let's let's head into spoiler land.
+22 minutes, and then we go to spoilers. So let's head into spoiler land.
 
 [00:22:35] Will:  
 Yeah,

@@ -239,7 +239,7 @@ But you know the fake actually, and Tom Cruise's Twitter profile, I love running
 It is the most Generic two people posing in armor behind a dramatically lit backdrop.
 
 [00:05:37] Adam:  
-Yes, but let's let's talk about Edge of Tomorrow, the movie.
+Yes, but let's talk about Edge of Tomorrow, the movie.
 
 [00:05:39] Norm:  
 Okay,
@@ -449,7 +449,7 @@ No,
 no. Oh, because the book. Oh, by the way, spoiler in the book too.
 
 [00:09:23] Norm:  
-Okay, well, we’ll get to the ending, and yeah, that’s that’s a that’s a point of weakness of the movie. She’s -
+Okay, well, we’ll get to the ending, and yeah, that’s a point of weakness of the movie. She’s -
 
 [00:09:27] Adam:  
 tried everything except that. So you think that that you think the loop is specific to one entity per battle?
@@ -512,7 +512,7 @@ she can grimace.
 Resting bitch face, Norm.
 
 [00:11:04] Norm:  
-That that's a thing.
+That's a thing.
 
 [00:11:05] Adam:  
 No, bitchy resting face. Sure.
@@ -989,7 +989,7 @@ Well, so yeah, I'll tell you something: is the opening of the movie, the first 1
 Tom Cruise is unlikable. He’s a coward, but I think it’s a meta-awareness.
 
 [00:23:15] Adam:  
-But he's not even he's he's not even interestingly not likable. It feels like someone. It feels like well, this is the best we can do with this, but we don't want to make him too unlikable because we want you to like him later. And it was it just was it felt a little look. I, you know, it always feels a little bit disingenuous to be picking apart a movie like this from the outside. These are hundreds of millions of dollars spent on some of the most expensive humans on the planet to make a gargantuan circus of a film. So all sorts of shit can go wrong. But you got to get the audience in the first five minutes, or you don't have a movie.
+But he's not even interestingly not likable. It feels like someone. It feels like well, this is the best we can do with this, but we don't want to make him too unlikable because we want you to like him later. And it was it just was it felt a little look. I, you know, it always feels a little bit disingenuous to be picking apart a movie like this from the outside. These are hundreds of millions of dollars spent on some of the most expensive humans on the planet to make a gargantuan circus of a film. So all sorts of shit can go wrong. But you got to get the audience in the first five minutes, or you don't have a movie.
 
 [00:23:15] Will:  
 Yeah.
@@ -1199,7 +1199,7 @@ What’s that?
 You’re saying they’re attractive people?
 
 [00:27:41] Adam:  
-Yeah, but I mean I mean, if you've ever met like a movie star in real life, yeah, they're usually twice as attractive in person. I mean, it's like, look. I met Rick Santorum, and he's handsome.
+Yeah, but I mean, if you've ever met like a movie star in real life, yeah, they're usually twice as attractive in person. I mean, it's like, look. I met Rick Santorum, and he's handsome.
 
 [00:27:52] Norm:  
 Look, I’ve met directors who are twice as attractive as you expect them to be, right?

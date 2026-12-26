@@ -725,7 +725,7 @@ No, it's true, but there's a balance for me, and Ocean's Eleven strikes it perfe
 No, it feels like it’s at stake.
 
 [00:16:26] Adam:  
-That that's what it gets me.
+That's what it gets me.
 
 [00:16:28] Norm:  
 What is stake in Ocean's
@@ -1118,7 +1118,7 @@ What's that? Titus Welliver.
 It's a deep cut, Norm.
 
 [00:27:02] Adam:  
-That is, I'm, I'm really impressed.
+That is, I'm really impressed.
 
 [00:27:04] Norm:  
 this is why I go on the wikis after watching everything.

@@ -125,7 +125,7 @@ That's pretty rough.
 I never understood why they call it Pulp Fiction, and then it all makes sense now, of course.
 
 [00:02:18] Will:  
-Yeah, 20 years later. So, so do we like Django? What's what's the feeling around the table?
+Yeah, 20 years later. So, so do we like Django? What's the feeling around the table?
 
 [00:02:23] Adam:  
 I love Django.
@@ -161,7 +161,7 @@ Yes. So I thought it was quite good. Yeah, thoroughly enjoyed.
 Now I'm a. When I'm a fan of somebody, I'm a big fan, and Tarantino is my favorite living filmmaker right now.
 
 [00:02:52] Will:  
-There's a shelf back there with, well, I mean, I I'm afraid to touch this cable because it's gonna make a bad noise.
+There's a shelf back there with, well, I mean, I'm afraid to touch this cable because it's gonna make a bad noise.
 
 [00:02:58] Adam:  
 But we've got an airsoft version of Vince's pistol there, or Jules's pistol. This is Jules's pistol. Yes. Mr. Nine Millimeter here.
@@ -290,7 +290,7 @@ Right.
 Yeah, well, Nash Bridges is some fine work. Don't, don't talk smack about Nash Bridges, Chan.
 
 [00:07:17] Adam:  
-So I have to say I'm, I'm, I'm fascinated by the film. I'm fascinated by the conversation it engenders internally among the view, in the viewer about race and America's history. I am wary of, I'm wary of talking about it from the position of a privileged white dude from freaking White Plains, New York. Not really. I'm from Tarrytown, but -
+So I have to say I'm fascinated by the film. I'm fascinated by the conversation it engenders internally among the view, in the viewer about race and America's history. I am wary of, I'm wary of talking about it from the position of a privileged white dude from freaking White Plains, New York. Not really. I'm from Tarrytown, but -
 
 [00:07:45] Will:  
 White Plains is much funnier in this context. Yeah.
@@ -533,7 +533,7 @@ So this is another criticism that's often leveled at him, and people can obvious
 And the producer of Django was Reginald Hudlin, the creator of the BET network, and I mean, so many people were involved.
 
 [00:17:39] Adam:  
-There's, I don't think that there's any traction in somehow calling Tarantino a racist of any stripe. I don't think there's any traction there whatsoever. I think that the questions that he brings up, I'm not even sure he's consciously bringing them up as he's writing the scenes and building the characters. I think as he's putting those together, things are crystallizing for him. And I'm, I'm really looking forward to watching this film in a year and seeing how I feel about it. Watching the extra materials, looking at some uncut scenes, I always learn so much about his process. Looking at the scenes he cuts out, in fact, now whenever I watch Pulp Fiction, I have in my memory the whole conversation that Vince and Mia have about being an Elvis dude versus being a Beatles dude.
+There's, I don't think that there's any traction in somehow calling Tarantino a racist of any stripe. I don't think there's any traction there whatsoever. I think that the questions that he brings up, I'm not even sure he's consciously bringing them up as he's writing the scenes and building the characters. I think as he's putting those together, things are crystallizing for him. And I'm really looking forward to watching this film in a year and seeing how I feel about it. Watching the extra materials, looking at some uncut scenes, I always learn so much about his process. Looking at the scenes he cuts out, in fact, now whenever I watch Pulp Fiction, I have in my memory the whole conversation that Vince and Mia have about being an Elvis dude versus being a Beatles dude.
 
 [00:18:25] Will:  
 And that's all. Right. I'm disappointed it's not in the movie.
@@ -545,7 +545,7 @@ But it is. It's in my head. Well -
 The, fair enough.
 
 [00:18:29] Adam:  
-And, and it's there. It's, it's there in the sophistication of the, his realization that all she has to say is, "An Elvis dude like yourself," and bang, she, you know that whole conversation has happened.
+And, and it's there. It's there in the sophistication of the, his realization that all she has to say is, "An Elvis dude like yourself," and bang, she, you know that whole conversation has happened.
 
 [00:18:38] Will:  
 Oh, that's absolutely. But the thing about his movies for me is that they stand up to repeated viewing more than anybody else of this era.
@@ -710,7 +710,7 @@ When you see in the first shot and it's super still, and then the second shot it
 Django is, yes, it is worth seeing. It's important. It's really difficult to watch in many places. It is concerning and confusing. And I, I, I think it's, I think we're better that it exists.
 
 [00:24:23] Norm:  
-But I'm, I'm so glad that Jamie Foxx, who I was skeptical of the role because originally it was -
+But I'm so glad that Jamie Foxx, who I was skeptical of the role because originally it was -
 
 [00:24:26] Adam:  
 Will Smith.
@@ -752,7 +752,7 @@ It was, yeah, it was very strange.
 Wow. I think the teleprompter might have been it seemed like the teleprompter broke like three times.
 
 [00:25:41] Adam:  
-But I'm, I'm a big fan of Foxx, and I have been for a long time. I think -
+But I'm a big fan of Foxx, and I have been for a long time. I think -
 
 [00:25:44] Norm:  
 He really owns the role.
@@ -845,7 +845,7 @@ It is a. It is a. It was a hard turn. I mean, it's not, not recommended. Not a g
 All right.
 
 [00:26:55] Will:  
-Yeah, we'll, we'll see you guys next week.
+Yeah, we'll see you guys next week.
 
 [00:26:56] Adam:  
 All right.

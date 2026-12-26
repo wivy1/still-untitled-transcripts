@@ -554,7 +554,7 @@ Oh, Wow.
 His specific collection thing is non-standard layout key typewriters from like the late...
 
 [00:12:16] Will:  
-We should introduce Mar- Marcin to this guy because they would have interesting things to talk about. I bet.
+We should introduce Marcin to this guy because they would have interesting things to talk about. I bet.
 
 [00:12:16] Adam:  
 Yeah.
@@ -914,7 +914,7 @@ Well, then pattern recognition, whatever the middle ones called.
 Spook country.
 
 [00:22:17] Will:  
-Spook country, and tho- those three. Those are my favorites. The Cayce Pollard ones are amazing.
+Spook country, and those three. Those are my favorites. The Cayce Pollard ones are amazing.
 
 [00:22:28] Adam:  
 There is a device in that trilogy,
@@ -1400,7 +1400,7 @@ and you find out she figures it out on her own at the end of the season, on the 
 I mean, it makes sense you’d want to placate rather than entomb them,
 
 [00:33:10] Adam:  
-and it's part of a brand new pro. I'll leave it at that. But you, so you've met Janet, the Siri of the Good Place, right? When say Janet, she shows up, she becomes a hu- much more highly developed character, and the best part is, is hell, the bad place also has a Janet, but it's bad Janet, and so bad bad Janet is dressed in black leather, has long blonde hair, and is never not looking at her phone while she talks to you. And so when you go bad Janet, and she shows up, you’re like, Oh, my God. and you go, can you bring me some burgers? And she'll say, Why don't you roll off your mom and do it yourself. I love bad Janet so much. Bad Ja- Janet, and bad Janet
+and it's part of a brand new pro. I'll leave it at that. But you, so you've met Janet, the Siri of the Good Place, right? When say Janet, she shows up, she becomes a hu- much more highly developed character, and the best part is, is hell, the bad place also has a Janet, but it's bad Janet, and so bad bad Janet is dressed in black leather, has long blonde hair, and is never not looking at her phone while she talks to you. And so when you go bad Janet, and she shows up, you’re like, Oh, my God. and you go, can you bring me some burgers? And she'll say, Why don't you roll off your mom and do it yourself. I love bad Janet so much. Bad Janet, and bad Janet
 
 [00:33:57] Will:  
 curse, and she can't do any of the things that she enjoys.

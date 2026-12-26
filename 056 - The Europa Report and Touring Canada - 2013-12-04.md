@@ -182,7 +182,7 @@ If you've ever fixed a marine toilet, you know what a masticator is, and you'd w
 Do you know? I tell you, if you want some fun on the next podcast with Jamie, ask him about his attempts to improve upon the marine toilet when he lived on a boat in the Bahamas. He has got he's got a half hour of storytelling that is solid gold.
 
 [00:09:37] Will:  
-Oh, we'll we'll definitely get into that. I like I when I was in college, I was looking at buying a houseboat because for what I would rent an apartment for, I could buy a shitty old houseboat, live on the water for a year.
+Oh, we'll definitely get into that. I like I when I was in college, I was looking at buying a houseboat because for what I would rent an apartment for, I could buy a shitty old houseboat, live on the water for a year.
 
 [00:09:48] Adam:  
 Right.
@@ -266,7 +266,7 @@ but that's not to say that you know. I guess when we think low budget, often we 
 I think Capricorn One. You know.
 
 [00:13:39] Adam:  
-Yeah, or I guess Apollo 18. I haven't either, but this is what I've heard. So we think of low budget as meaning like you know someone bangs into the set and it moves like cardboard. This film doesn't suffer from any of that. It is very well constructed. There's there's a lot of action on the set, and when they're - there's action, the whole set moves. They really built a set, and they can you know jiggle it and move it. The weightless stuff that they do and the simulated gravity stuff that they do is really well thought out. They use their money incredibly wisely. So I got to give them huge props for a film that looks fantastic and not. I don't think. It would be obvious to a ton of people how low the budget probably was, and the acting like I said was great.
+Yeah, or I guess Apollo 18. I haven't either, but this is what I've heard. So we think of low budget as meaning like you know someone bangs into the set and it moves like cardboard. This film doesn't suffer from any of that. It is very well constructed. There's a lot of action on the set, and when they're - there's action, the whole set moves. They really built a set, and they can you know jiggle it and move it. The weightless stuff that they do and the simulated gravity stuff that they do is really well thought out. They use their money incredibly wisely. So I got to give them huge props for a film that looks fantastic and not. I don't think. It would be obvious to a ton of people how low the budget probably was, and the acting like I said was great.
 
 [00:14:24] Norm:  
 They wrote the movie so they could work around the low budget. Like you said, there is simulated gravity, and they designed it in a way their ship,
@@ -410,7 +410,7 @@ Oh, I haven't seen that. That's on my list. I did watch This Is the End with.
 I thought that was great. Seth Rogen and
 
 [00:19:27] Adam:  
-Mi- Michael Cera is my new hero.
+Michael Cera is my new hero.
 
 [00:19:30] Norm:  
 Did you see? So This Is the End also was the last movie rented at a blockbuster. That movie

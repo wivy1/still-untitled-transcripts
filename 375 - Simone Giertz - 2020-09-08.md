@@ -140,7 +140,7 @@ Yeah. Well, get a puppy that's not housebroken, and you'll have to leave the hou
 How about? I know you said you've been bad at posting to social media, but has your interactions with fans changed, or the type of responses you've been getting from your viewers changed over the lockdown?
 
 [00:07:58] Simone:  
-I mean, I feel like there's there's people who are still hanging in there, and I'm hoping to get into a better groove. I mean, I've mostly just been talking to people on Patreon. To be honest, that's like the only place I'm trying to be really diligent about updating things. And also, a big thing is that most of the communication has been around the Every Day Calendar, which is this Kickstarter project that I did two years ago. We finally shipped it to backers. You were one of them, Adam. Yeah.
+I mean, I feel like there's people who are still hanging in there, and I'm hoping to get into a better groove. I mean, I've mostly just been talking to people on Patreon. To be honest, that's like the only place I'm trying to be really diligent about updating things. And also, a big thing is that most of the communication has been around the Every Day Calendar, which is this Kickstarter project that I did two years ago. We finally shipped it to backers. You were one of them, Adam. Yeah.
 
 [00:08:29] Adam:  
 It is so beautiful, Simone. I just like this object just radiates care and attention.
@@ -260,7 +260,7 @@ Can we talk about the big drive that you're about to make?
 I bought a house. I get the keys in a week. Yeah. So yeah, I bought a house in L. A. And I'm moving down to L. A. , which I am so excited about.
 
 [00:24:19] Adam:  
-That's super exciting. I'm gonna miss you, but I get down. I'll I'll come down to L. A. And I will see you. And I'm I'm sad that you're leaving San Francisco. I'm so excited for you.
+That's super exciting. I'm gonna miss you, but I get down. I'll come down to L. A. And I will see you. And I'm I'm sad that you're leaving San Francisco. I'm so excited for you.
 
 [00:24:29] Simone:  
 I I'm too. I mean, I really. It's been hard to leave because I'm so comfortable here, and I have so many good things going, and so many good friends. But I've been looking to move down for a long time, and I've just been waiting for the right something to feel right, and yeah, and I just found this like magical house that I could kind of afford, and that has a really big workshop in the back. So yeah, we've just been packing up things. Actually I've decided the weird. Concoctions that I have from being savage or Savage Builds, the episode that I was on, I still have the like scorpion tail and the weird spike stars that were on my car.
@@ -386,7 +386,7 @@ Now it's packed up in boxes, so but yeah, maybe later I will happily send it to 
 I've been I've you've been giving me little hints of the build as it's been going. I can't wait to see the finished thing. The finished thing.
 
 [00:29:55] Simone:  
-It's it's weird. It might be. I mean, this is it's it's a long list of things, but it might be one of the weirdest things I built.
+It's weird. It might be. I mean, this is it's a long list of things, but it might be one of the weirdest things I built.
 
 [00:30:04] Adam:  
 I'm super glad for that.
@@ -443,7 +443,7 @@ oh, I want to be Jesse Jesse Pinkman from the end of Breaking Bad. In his head, 
 Do you have in your head some inkling of an idea about the next product you want to make? Is
 
 [00:32:24] Simone:  
-I have two things in the pipeline that I'm working on, and I've kind of I just had tunnel vision with the Every Day Calendar and getting it out to our Kickstarter backers. So I hadn't I haven't really let myself in like indulge in other ideas because I know also if I fall in love with something else, I'll just go in that direction. But there's two projects that I have in the pipeline and that I'm really excited about. One of them is a maker kit, but that actually ends up being something really pretty, which I'm excited about because I feel like maker kits are usually like look really hacky or are for kids, and I feel like there's this. Category of like craft where people actually buy kits and make things that are really beautiful end products, but it's never it never has like electronic components. Really, it's more like carve a spoon or do like paint by numbers or something like that. So yeah, I'm, I'm excited to lure people in with a really finished or pretty finished product, but then they had I trick them. They need to build things.
+I have two things in the pipeline that I'm working on, and I've kind of I just had tunnel vision with the Every Day Calendar and getting it out to our Kickstarter backers. So I hadn't I haven't really let myself in like indulge in other ideas because I know also if I fall in love with something else, I'll just go in that direction. But there's two projects that I have in the pipeline and that I'm really excited about. One of them is a maker kit, but that actually ends up being something really pretty, which I'm excited about because I feel like maker kits are usually like look really hacky or are for kids, and I feel like there's this. Category of like craft where people actually buy kits and make things that are really beautiful end products, but it's never it never has like electronic components. Really, it's more like carve a spoon or do like paint by numbers or something like that. So yeah, I'm excited to lure people in with a really finished or pretty finished product, but then they had I trick them. They need to build things.
 
 [00:33:28] Unknown speaker (Simone or Adam):  
 Yeah.
@@ -473,7 +473,7 @@ Yeah, it turns out to be a lot more tenuous than we thought.
 Yeah.
 
 [00:34:23] Adam:  
-Well, Simone, thank you so much for joining us today. It's so good to see you, my friend. Good luck on the move to LA, and let's let's let's have you back on the podcast in three months and check in and see how it's going.
+Well, Simone, thank you so much for joining us today. It's so good to see you, my friend. Good luck on the move to LA, and let's have you back on the podcast in three months and check in and see how it's going.
 
 [00:34:33] Simone:  
 Oh yeah. Oh my god, I can't even imagine where I will have turned 30. I turned 30 soon, or November 1, so soonish. But yeah, there's just so many things happening.

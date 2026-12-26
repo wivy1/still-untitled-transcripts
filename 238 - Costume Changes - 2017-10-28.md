@@ -122,7 +122,7 @@ Ripley’s one.
 [unclear: Maggie’s / ] still pretty spry. Right.
 
 [00:02:00] Adam:  
-Yeah, she's she's a she's a what do you call it? She's calming down in her old age.
+Yeah, she's a what do you call it? She's calming down in her old age.
 
 [00:02:06] Will:  
 It's good. Yeah, Chloe was. We called her Chloe Bananas for years and years because she's bananas, and she's now just grumpy Chloe now instead of Chloe Bananas.
@@ -368,7 +368,7 @@ I had a dresser. I had a dresser back there. Young Max, son of one of the attend
 Right.
 
 [00:08:38] Adam:  
-So let's just make it fully absurd. Go out in a costume, and I'm I'm not there to take up any time, just to move things along and kind of
+So let's just make it fully absurd. Go out in a costume, and I'm not there to take up any time, just to move things along and kind of
 
 [00:09:02] Will:  
 kill time if you need between setups or whatever.
@@ -764,7 +764,7 @@ Yeah, but that film in general, like I think you can pop into kind of any scene 
 Totally, totally. Yeah, I love the line. Dating you is like dating a Stairmaster.
 
 [00:19:43] Will:  
-Danny Danny Boyle is the only person I can think of that's kind of this kind of similar. I mean, like he's he's always working cross genre,
+Danny Danny Boyle is the only person I can think of that's kind of this kind of similar. I mean, like he's always working cross genre,
 
 [00:19:43] Adam:  
 Mm-hmm.
@@ -866,7 +866,7 @@ Holy shit balls!
 I met her at South by like the year Twitter came out.
 
 [00:22:27] Norm:  
-What's What's the podcast about?
+What's the podcast about?
 
 [00:22:29] Adam:  
 It is so there's like 120 episodes, 120 hours of this now, and it's all about the history of film.

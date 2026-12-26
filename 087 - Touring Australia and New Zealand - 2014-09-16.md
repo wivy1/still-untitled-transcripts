@@ -212,7 +212,7 @@ But how how did they let the other people know that they were driving poorly? It
 was it was a really really a great grand tour of Australia.
 
 [00:05:25] Norm:  
-So let's let's do chronological. What was the first city you went in? What did you do in that city?
+So let's do chronological. What was the first city you went in? What did you do in that city?
 
 [00:05:29] Adam:  
 So
@@ -659,7 +659,7 @@ Yes, no, seems like a good, fantastic show, and he's a wonderful, wonderful host
 Seems like a charming man.
 
 [00:18:17] Adam:  
-He is. I've I've spent an afternoon with him once.
+He is. I've spent an afternoon with him once.
 
 [00:18:17] Will:  
 Oh, cool!
@@ -845,7 +845,7 @@ Yeah.
 and the city was actually decked out to celebrate the success of those movies and the cultural phenomenon. I think in the middle of one square they had a giant 30 foot statue of an orc or a troll or something. Was that city also in full Hobbit mode?
 
 [00:23:44] Adam:  
-No no no no. But everywhere you went in New Zealand, Everybody, I can't say it would be wrong to say that everyone laid their claim on Peter Jackson, but it's really clear that the entire country takes a great pride in having played such a central and important role in such a great series of movies. I mean, the Lord of the Rings films are just so important and so beautiful. And New Zealand, in all of its ecosystems, it's an astonishing country for the breadth of climates that it encompasses. And so, I mean, so just to continue on, and we'll we'll cover Weta the Weta visit in another podcast. But that night that I was finished, I spent about seven hours at Weta over all told, and that after that, I took the cab back to the hotel, got in a car with Julia, and we drove north about three hours, three and a half hours to the southern end of a the biggest lake in the southern hemisphere, Lake Taupo. It's the big body of water right in the middle of the North Island of New Zealand. Sadly, we did not get to the South Island, which is apparently a whole its own unbelievable thing.
+No no no no. But everywhere you went in New Zealand, Everybody, I can't say it would be wrong to say that everyone laid their claim on Peter Jackson, but it's really clear that the entire country takes a great pride in having played such a central and important role in such a great series of movies. I mean, the Lord of the Rings films are just so important and so beautiful. And New Zealand, in all of its ecosystems, it's an astonishing country for the breadth of climates that it encompasses. And so, I mean, so just to continue on, and we'll cover Weta the Weta visit in another podcast. But that night that I was finished, I spent about seven hours at Weta over all told, and that after that, I took the cab back to the hotel, got in a car with Julia, and we drove north about three hours, three and a half hours to the southern end of a the biggest lake in the southern hemisphere, Lake Taupo. It's the big body of water right in the middle of the North Island of New Zealand. Sadly, we did not get to the South Island, which is apparently a whole its own unbelievable thing.
 
 [00:24:58] Will:  
 It’s a completely different ecosystem, or is it?
@@ -884,7 +884,7 @@ So it's, but I mean, both Australia and New Zealand are kind of sparsely populat
 no, no, no, there's the same number of people in Australia as in California,
 
 [00:27:11] Will:  
-right? And New Zealand is like what 16 million people or something. It's it's very small.
+right? And New Zealand is like what 16 million people or something. It's very small.
 
 [00:27:15] Adam:  
 4.5 million people.
@@ -908,7 +908,7 @@ I'm really hungry, I’m interested.
 So many different amazing hamburgers in one place. This food truck place in Auckland, they cut up beets and put them into the burger patty.
 
 [00:28:36] Will:  
-Okay, I'm I'm feeling this so far.
+Okay, I'm feeling this so far.
 
 [00:28:38] Adam:  
 It was phenomenal. It was like bloody right. It looked bloody. Oh, fantastic!
@@ -935,7 +935,7 @@ Things were good.
 What do most people do there?
 
 [00:29:17] Adam:  
-There's well, it depends upon the city you're in. There's there's big cosmopolitan cities like Sydney and Brisbane where it's like you know they have all sorts of things that you'd have in a city.
+There's well, it depends upon the city you're in. There's big cosmopolitan cities like Sydney and Brisbane where it's like you know they have all sorts of things that you'd have in a city.
 
 [00:29:28] Will:  
 Normal city jobs,
@@ -956,7 +956,7 @@ It's the thing that I found the last time I went to Canada is something as simpl
 Yeah.
 
 [00:30:22] Will:  
-the Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I if I start walking, even though I could totally make it."
+the Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I start walking, even though I could totally make it."
 
 [00:30:47] Adam:  
 Yeah, there was a lot of that.

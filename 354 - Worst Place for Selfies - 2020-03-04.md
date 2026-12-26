@@ -890,7 +890,7 @@ Yeah,
 everyone else will die. It's Logan's Run, but extremely. Everyone's gem is blinking.
 
 [00:24:33] Will:  
-Well, they're not going to the 12-year-olds aren't going to die when they turn 13. It's just right; they'll they'll grow old like normal people presumably.
+Well, they're not going to the 12-year-olds aren't going to die when they turn 13. It's just right; they'll grow old like normal people presumably.
 
 [00:24:39] Norm:  
 So everyone's trying to save the civilization.
@@ -962,7 +962,7 @@ Oh, yeah, she's wonderful. Yeah,
 she's terrific.
 
 [00:26:04] Norm:  
-She's well. I don't want to spoil. She's she's villainous.
+She's well. I don't want to spoil. She's villainous.
 
 [00:26:07] Will:  
 Oh, okay. She's that. Okay.
@@ -989,7 +989,7 @@ it's definitely not like hey, we're going to go out and have an adventure every 
 right?
 
 [00:26:38] Will:  
-But I'm I'm I'm quite enjoying it.
+But I'm quite enjoying it.
 
 [00:26:42] Adam:  
 That's awesome.
@@ -1100,7 +1100,7 @@ Yeah, and it's one of those that because it's based on a true story. If you know
 Yeah,
 
 [00:28:01] Norm:  
-There's gonna be a high point. There's a low point. It's gonna be maybe tragedy toward the end. But then when you connect the dots, and it's like, oh man, this was these were real people, then you feel that extra weight of it. Because it's one of those like amazing stories that happen in the world. Yeah. Jay, what's what's name the guy from Shane from Walking Dead? He plays Lee Iacocca, and he's really great in this.
+There's gonna be a high point. There's a low point. It's gonna be maybe tragedy toward the end. But then when you connect the dots, and it's like, oh man, this was these were real people, then you feel that extra weight of it. Because it's one of those like amazing stories that happen in the world. Yeah. Jay, what's name the guy from Shane from Walking Dead? He plays Lee Iacocca, and he's really great in this.
 
 [00:28:24] Adam:  
 Oh.

@@ -206,7 +206,7 @@ But the thing is, is with the type of space heater he uses, it's effectively one
 Oh, okay.
 
 [00:09:22] Adam:  
-It's not a lot of parts to screw up with, but he makes basically a garbage can that's quite hot, and he takes this plastic stretched in a frame. That's the only part that's complicated to build, is the frame that holds the plastic, and sits it on top of the garbage can, and then he puts it on top of the form with a standard household vacuum cleaner and gets beautiful vacuum forms, even out of things as difficult to form as ABS plastic. Vacuum form is maybe even a too far of a leap. I think that there's, there's simpler things like papier-mâché. I was one of the early ways I jumped into making more complicated forms. Papier-mâché covered with gesso and then covered with acrylic yields incredible things. God, I mean, Legos is almost like the ultimate entry level because it's absolutely a 2D, a 2D module.
+It's not a lot of parts to screw up with, but he makes basically a garbage can that's quite hot, and he takes this plastic stretched in a frame. That's the only part that's complicated to build, is the frame that holds the plastic, and sits it on top of the garbage can, and then he puts it on top of the form with a standard household vacuum cleaner and gets beautiful vacuum forms, even out of things as difficult to form as ABS plastic. Vacuum form is maybe even a too far of a leap. I think that there's simpler things like papier-mâché. I was one of the early ways I jumped into making more complicated forms. Papier-mâché covered with gesso and then covered with acrylic yields incredible things. God, I mean, Legos is almost like the ultimate entry level because it's absolutely a 2D, a 2D module.
 
 [00:10:12] Will:  
 Well, but so when you're moving from Lego, when I think there's a big cognitive jump, though, from going out and buying an X-wing kit from Lego to buying a whole bunch of blocks and figuring out how to make something on your own.
@@ -317,7 +317,7 @@ Yes, exactly.
 And going back step before you do the model, then you do the drawing. So even if, you know, you're not ready to cut the cardboard yet, draw.
 
 [00:15:11] Adam:  
-I actually draw often. I'm not very good at drawing, but I draw as a mode of putting something into my head. I'm like, "You know what? I've got six hours on the plane here. I'm just going to sit and draw all five of these pieces." I don't know what shape they are, but I'll, I'll get close, and then I'll machine. Sometimes, sometimes I will actually machine interim pieces of things just to get the shape in my head, and I know it's going to be wrong, but I need to know how wrong.
+I actually draw often. I'm not very good at drawing, but I draw as a mode of putting something into my head. I'm like, "You know what? I've got six hours on the plane here. I'm just going to sit and draw all five of these pieces." I don't know what shape they are, but I'll get close, and then I'll machine. Sometimes, sometimes I will actually machine interim pieces of things just to get the shape in my head, and I know it's going to be wrong, but I need to know how wrong.
 
 [00:15:36] Will:  
 So that goes against one of the, one of those cardinal rules, like you should know exactly how many thousandths of an inch you're going to carve away on everything when you're doing that machining stuff.

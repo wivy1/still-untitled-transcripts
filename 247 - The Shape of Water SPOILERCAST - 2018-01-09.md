@@ -425,7 +425,7 @@ Yeah.
 Right.
 
 [00:08:59] Will:  
-Yeah, that that's a whole different thing.
+Yeah, that's a whole different thing.
 
 [00:09:00] Adam:  
 They would have to have all the agency in the implementation of that technology.
@@ -479,7 +479,7 @@ But they know that that's a thing that you do.
 They do. I've been very open and upfront with them about that.
 
 [00:10:59] Will:  
-I mean, my wife and I turn that on for each other so that. Like it's just, yeah. Like that's a time saving thing too. It's it's hey, instead of me texting you and saying hey, are you blah blah blah.
+I mean, my wife and I turn that on for each other so that. Like it's just, yeah. Like that's a time saving thing too. It's hey, instead of me texting you and saying hey, are you blah blah blah.
 
 [00:11:09] Norm:  
 I tell you that is a bad thing for relationships.
@@ -587,7 +587,7 @@ Okay,
 no, we talking about Shape of Water.
 
 [00:12:32] Will:  
-I said I was going to go see it last weekend, and then I canceled because I'm a lame person. So let's let's talk about this.
+I said I was going to go see it last weekend, and then I canceled because I'm a lame person. So let's talk about this.
 
 [00:12:37] Adam:  
 Well, it is Monday morning after the Golden Globes, so congratulations to Andre Desplat, the composer of the score for Shape of Water, and to Guillermo del Toro for winning Best Director against an absolute murderers row of directors,
@@ -689,7 +689,7 @@ I really hope it gets a second, second breath of legs for this because it's an a
 So yeah, it's fine. We can spoil away.
 
 [00:14:27] Norm:  
-Well, let's let's do a couple minutes of non-spoilery talk. It's been so the background for The Shape of Water. Guillermo del Toro. It's his 10th film. He has done you know previous to this. I think his last two films were Crimson Peak and then Pacific Rim. And this is apparently an idea that he had festering in his head while the making of Pacific Rim, kind of like the Universal monster movie he's always wanted to make.
+Well, let's do a couple minutes of non-spoilery talk. It's been so the background for The Shape of Water. Guillermo del Toro. It's his 10th film. He has done you know previous to this. I think his last two films were Crimson Peak and then Pacific Rim. And this is apparently an idea that he had festering in his head while the making of Pacific Rim, kind of like the Universal monster movie he's always wanted to make.
 
 [00:14:53] Adam:  
 He said it to me. It was his version of. Creature from the Black Lagoon,
@@ -1037,7 +1037,7 @@ from what it could do to have that hard R. But there's a point at which Octavia 
 Oh boy,
 
 [00:25:29] Adam:  
-and it's beautiful. It's a beautiful pantomime, and the look on her face as she's doing this while thinking about it - it is one of these really gorgeously honest moments. And it's it's almost what you're looking at is her. I mean, I guess you are. You're watching her coming of age as a woman.
+and it's beautiful. It's a beautiful pantomime, and the look on her face as she's doing this while thinking about it - it is one of these really gorgeously honest moments. And it's almost what you're looking at is her. I mean, I guess you are. You're watching her coming of age as a woman.
 
 [00:25:46] Norm:  
 See, I think that's a little different than I think the film succeeds in not infantilizing her.
@@ -1265,7 +1265,7 @@ Right, right, right. No, no, no. I took ASL in college.
 Oh, okay.
 
 [00:31:59] Will:  
-I was bad at it. It was really phenomenally hard. But yeah, like there's there's English and Spanish, and yeah, everybody has a different kind of flavor.
+I was bad at it. It was really phenomenally hard. But yeah, like there's English and Spanish, and yeah, everybody has a different kind of flavor.
 
 [00:32:10] Norm:  
 It is a film that I think watch it to absorb all the feelings and all the imagery. Read about it, read the interviews, and then watch it again. And there's so many nuances.
@@ -1322,7 +1322,7 @@ Yeah.
 Give it your go see it in the theater. It is super worth seeing in the theater.
 
 [00:33:22] Norm:  
-I'll I'll give one more thing. This is something that I didn't realize. I had to read about it, but I want to share it. I thought it was special. The movie poster is of them embracing in the water,
+I'll give one more thing. This is something that I didn't realize. I had to read about it, but I want to share it. I thought it was special. The movie poster is of them embracing in the water,
 
 [00:33:22] Adam:  
 Mm-hmm.

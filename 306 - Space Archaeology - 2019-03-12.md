@@ -740,7 +740,7 @@ I thought that Ellen Page was amazing, and I thought the guy that played the dru
 He’s great.
 
 [00:38:14] Adam:  
-Was, en- enraged me. I was so tired of his scenery chewing in the first episode.
+Was, enraged me. I was so tired of his scenery chewing in the first episode.
 
 [00:38:19] Unknown speaker:  
 Oh

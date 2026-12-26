@@ -89,7 +89,7 @@ Yeah, right. I myself have been taking pictures. I've been i've built every day 
 fourth day,
 
 [00:02:13] Adam:  
-fourth day. I've I've I want to build something every every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
+fourth day. I've I want to build something every every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
 
 [00:02:27] Norm:  
 There's a psychology to the streak. of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
@@ -170,7 +170,7 @@ My schedule has changed radically, and many plans are being made.
 Going from having basically no free time. I mean, I thought I had no free time for a long time. Then I met you, and I realized you really had no free time. But. Like just anytime the amount of free time you have expands, even if it comes with a decrease in the amount of available funds, it turns out you can do some constructive stuff with it.
 
 [00:05:11] Adam:  
-Absolutely, I'm I'm I'm just opening my head up to building things over. So over the last three days, for instance, I've been making a piece of Apollo hardware with my new sewing machine. I'll end up doing a piece on tested about it. We'll shoot that next week. But it was just it's been liberating just to come in here for two or three hours and do something, and then go back home and chill out, take the dogs down to the park, have a latte,
+Absolutely, I'm just opening my head up to building things over. So over the last three days, for instance, I've been making a piece of Apollo hardware with my new sewing machine. I'll end up doing a piece on tested about it. We'll shoot that next week. But it was just it's been liberating just to come in here for two or three hours and do something, and then go back home and chill out, take the dogs down to the park, have a latte,
 
 [00:05:34] Will:  
 spend some time with your kids, 
@@ -401,7 +401,7 @@ and she writes about San Francisco history.
 She writes a lot about about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
 
 [00:12:13] Will:  
-I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's [unclear: Shi Shen Lu / Shixian Lu / Shishen Liu] C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's it's in the same way that Murakami books
+I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's [unclear: Shi Shen Lu / Shixian Lu / Shishen Liu] C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's in the same way that Murakami books
 
 [00:12:41] Adam:  
 Oh, nice.
@@ -749,7 +749,7 @@ I found it incredibly intense, more intense than I expected to, even though I'm 
 It merits a full spoiler cast. It's a lot of fun. We'll save it for that.
 
 [00:21:16] Will:  
-I'll, I'll, I'll go watch it between now and the next time we convene.
+I'll go watch it between now and the next time we convene.
 
 [00:21:19] Adam:  
 If I'll let you know when I'm going because I might go to a matinee.
@@ -899,7 +899,7 @@ if I remember correctly. That's his editor going. Here's what we should do. Ever
 It builds an incredible amount of tension early in the film that you don't even realize is there until the credits pop.
 
 [00:25:57] Adam:  
-And also, Vera Farmiga, it's it's like it's like he's grabbed a. A new Faye Dunaway out of the ether and put her in this movie. She's so amazing.
+And also, Vera Farmiga, it's like he's grabbed a. A new Faye Dunaway out of the ether and put her in this movie. She's so amazing.
 
 [00:26:07] Norm:  
 Have you ever seen Boardwalk Empire?
@@ -1034,7 +1034,7 @@ You got to be careful
 I’m done with them.
 
 [00:28:14] Will:  
-You got to be careful with that. You got to be careful with Chrome extensions. There's security risks, but we'll talk about that later. We'll We'll circle back in a future episode about that. I think Mario Maker is really really super important, both in terms of video games, which everybody that's well established, but for people who like to make stuff, it gives you an interesting new way to think about how game construction works and what's fun.
+You got to be careful with that. You got to be careful with Chrome extensions. There's security risks, but we'll talk about that later. We'll circle back in a future episode about that. I think Mario Maker is really really super important, both in terms of video games, which everybody that's well established, but for people who like to make stuff, it gives you an interesting new way to think about how game construction works and what's fun.
 
 [00:28:37] Adam:  
 Oh, nifty!

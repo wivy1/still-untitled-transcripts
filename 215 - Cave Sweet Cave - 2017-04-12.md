@@ -65,7 +65,7 @@ Michael Stevens and our director Michael Weber, the three of us, just we built s
 And it's never. It's not really built at the start of the show. It's built at the end of the tour.
 
 [00:02:01] Adam:  
-I'm not even sure that's correct, Norm. It's more like the entire time it tours, it just keeps on modifying and refining, and we change things up here and there as we feel like maybe we're leaving something on the table here. Let's let's goose this. The fall tour, I think, will feel quite different than the spring tour, even though the content's going to be very similar. I think we all have some ideas about ways to plus it, as they say at Disney World.
+I'm not even sure that's correct, Norm. It's more like the entire time it tours, it just keeps on modifying and refining, and we change things up here and there as we feel like maybe we're leaving something on the table here. Let's goose this. The fall tour, I think, will feel quite different than the spring tour, even though the content's going to be very similar. I think we all have some ideas about ways to plus it, as they say at Disney World.
 
 [00:02:25] Will:  
 Is that what they say at Disney World?
@@ -338,7 +338,7 @@ the past, the
 Rules of the road.
 
 [00:09:33] Adam:  
-Also, we have to load in the show. It's a full day of loading in the show, so the crew needs time to do that. And it's amazing the alchemy of how they do it, right? Because they're also choosing cities we've played well in before, cities that have expressed demand, and we're working out deals with different theaters for their availability. It's just, it's I'm I'm amazed that it works.
+Also, we have to load in the show. It's a full day of loading in the show, so the crew needs time to do that. And it's amazing the alchemy of how they do it, right? Because they're also choosing cities we've played well in before, cities that have expressed demand, and we're working out deals with different theaters for their availability. It's just, it's I'm amazed that it works.
 
 [00:09:53] Will:  
 Do you still like when you first did this and you first went out on the tour and you were in the bus and you were driving around the country? We talked about almost famous a lot, as I recall. And do you still feel kind of like a rock star when you are tooling around the country and like you get places and there is a big crowd and they're all excited to see you?
@@ -1307,7 +1307,7 @@ I know, but so these cityscape shots were very very labor intensive. I can tell 
 And it all says something. Blade Runner says that is the world that has L. A. Has become. It's unfamiliar, but there are parts that are familiar.
 
 [00:37:09] Adam:  
-And so what I felt with Ghost in the Shell was I'm looking at cityscapes in which they've just they've they've decided on a set of visual visual markers and they just keep on showing you, but no one's actually asking how is this long extended shot going to push your sense of the plot forward.
+And so what I felt with Ghost in the Shell was I'm looking at cityscapes in which they've just they've decided on a set of visual visual markers and they just keep on showing you, but no one's actually asking how is this long extended shot going to push your sense of the plot forward.
 
 [00:37:24] Will:  
 Well, at the end of when you watch the first five minutes of Blade Runner, it's really it was really clear to me that that was not a world that I wanted to inhabit.

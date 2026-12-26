@@ -308,7 +308,7 @@ Very different. They speak about each other very differently, even how they part
 Yeah, it's well over 100 people here, spread across the departments that we typically have covered on Tested in terms of sculpting mold making, casting. But these are big, big departments working on multiple projects at once,
 
 [00:11:28] Adam:  
-with large amounts of output required at high degrees of perfection. You know, if they're they're working on some a whole bunch of weapons downstairs, there are stunt weapons, background weapons, foreground weapons, hero weapons, all being finished in different degrees of perfection. Yeah, it's a it's a humming machine,
+with large amounts of output required at high degrees of perfection. You know, if they're they're working on some a whole bunch of weapons downstairs, there are stunt weapons, background weapons, foreground weapons, hero weapons, all being finished in different degrees of perfection. Yeah, it's a humming machine,
 
 [00:11:46] Norm:  
 and it's not one giant warehouse. Some some shops are we've seen in LA are just very big empty spaces. Here it's
@@ -725,7 +725,7 @@ Stay tuned.
 And follow us on, follow you on social media for some pictures.
 
 [00:27:54] Adam:  
-And we'll, we'll, we'll trust that what we do here will be on YouTube, but it will also be part of Tested Premium content. There'll be a little bit of both.
+And we'll trust that what we do here will be on YouTube, but it will also be part of Tested Premium content. There'll be a little bit of both.
 
 [00:28:01] Norm:  
 Yep. Awesome.

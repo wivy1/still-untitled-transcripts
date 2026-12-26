@@ -272,7 +272,7 @@ But it's just like LCDs jammed into these places where CRTs used to be.
 Right. So it burns cooler.
 
 [00:06:19] Will:  
-Yeah, it's cooler in there, and they're not hooked up to mainframes or anything anymore. They're all hooked up to PCs. But it is, it's not taking advantage of the form factors that we have available today. So they've, they've designed this new thing called 21MCC. Is that it?
+Yeah, it's cooler in there, and they're not hooked up to mainframes or anything anymore. They're all hooked up to PCs. But it is, it's not taking advantage of the form factors that we have available today. So they've designed this new thing called 21MCC. Is that it?
 
 [00:06:33] Norm:  
 For 21st century -
@@ -479,7 +479,7 @@ Put me in a coffin and bury it. Yeah, be fine.
 Just don't, don't need to scratch your nose.
 
 [00:10:13] Adam:  
-No, yeah, I, I, I really, I'm, I'm good with that stuff.
+No, yeah, I, I, I really, I'm good with that stuff.
 
 [00:10:16] Will:  
 So we talked. We got -
@@ -908,7 +908,7 @@ Oh, wow!
 Only in the vacuum on the shade side, and there is a module on ISS where you - experiments where organic life and stuff is - they're all exposed to the vacuum. It's on the Japanese module, but no, there's no - space shuttle had refrigeration. ISS, because the power requirements would be too much.
 
 [00:19:02] Will:  
-Right, right, right. So they're running off of like four megawatts or something like that, and with the with all the other stuff that goes on, it's just it was too much of a load. They have a little bit of a chiller that you can put a thing of water in, and it'll it'll make it cool so that after they finish working out, they can drink a cold beverage. But no refrigeration space, so it all has to be shelf stable, which means it has to survive at ambient temperature, ambient room temperature for the length of time it takes to get there, and then 12 months afterwards thereabouts. So
+Right, right, right. So they're running off of like four megawatts or something like that, and with the with all the other stuff that goes on, it's just it was too much of a load. They have a little bit of a chiller that you can put a thing of water in, and it'll make it cool so that after they finish working out, they can drink a cold beverage. But no refrigeration space, so it all has to be shelf stable, which means it has to survive at ambient temperature, ambient room temperature for the length of time it takes to get there, and then 12 months afterwards thereabouts. So
 
 [00:19:30] Adam:  
 that's a rough requirement.
@@ -1109,7 +1109,7 @@ astronauts also are encouraged to walk through supermarkets and find things they
 Did you find out any cool stuff about what personal items the astronauts have up there in terms of culinary?
 
 [00:25:35] Will:  
-So she said that pretty much every restaurant in the greater Houston area that has packets of sauce - those things get bundled up into zip locks and sent up to the station because they'll, they'll bring, whether it's the crappy taco sauce from Taco Bell -
+So she said that pretty much every restaurant in the greater Houston area that has packets of sauce - those things get bundled up into zip locks and sent up to the station because they'll bring, whether it's the crappy taco sauce from Taco Bell -
 
 [00:25:48] Adam:  
 Right.

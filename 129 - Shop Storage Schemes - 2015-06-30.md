@@ -440,10 +440,10 @@ It's all good. Nobody's checking. It's the internet. They don't care about the m
 What this started out was I wanted in any advanced shop, you don't just have drill indices. You actually have what are called Drill, drill, drill bit drawers. I think they're called Huot dispensers. Is the main main maker of them. You can buy them on Amazon. They're not cheap. These drawers are about $100 a piece. These sets of drawers.
 
 [00:17:00] Will:  
-It's like a tall. It's it's like a three and a half or four foot tall.
+It's like a tall. It's like a three and a half or four foot tall.
 
 [00:17:04] Adam:  
-No, no, no, no. They're they're individuals.
+No, no, no, no. They're individuals.
 
 [00:17:05] Will:  
 Oh.
@@ -581,7 +581,7 @@ I'm going to make another rolling rack. I'm definitely going to get rid of the d
 It seems like screwdrivers could fill another rack about the size of the one you have now.
 
 [00:22:46] Adam:  
-They could do the entire top of a rack, and I really would probably paint the top of that rack. Red and blue, so you knew that red was Flatheads and blue was Phillips, right? They don't need to be perfectly sorted, but you do want to see the tips. That's that's a tricky one. I still haven't worked it out in my head. And then there’s hand saws, and the problem with hand saws over nippers and grabbers is that they all have different form factors, right? I've got Japanese saws, I've got flush cut saws, I've got hand saws, then I've got coping saws. It's like, its drawers turn out to be perfect for that category of thing. I've got chisels galore; those belong much more in a drawer than they do out in the open, banging against stuff.
+They could do the entire top of a rack, and I really would probably paint the top of that rack. Red and blue, so you knew that red was Flatheads and blue was Phillips, right? They don't need to be perfectly sorted, but you do want to see the tips. That's a tricky one. I still haven't worked it out in my head. And then there’s hand saws, and the problem with hand saws over nippers and grabbers is that they all have different form factors, right? I've got Japanese saws, I've got flush cut saws, I've got hand saws, then I've got coping saws. It's like, its drawers turn out to be perfect for that category of thing. I've got chisels galore; those belong much more in a drawer than they do out in the open, banging against stuff.
 
 [00:23:24] Will:  
 But how often do you use the chisels anyway?

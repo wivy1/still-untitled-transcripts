@@ -344,7 +344,7 @@ right,
 a serious actor, and wants to, and now they want to cast him in the dude getting his revenge, who's expert at killing.
 
 [00:06:27] Adam:  
-This is this is how I this is my fantasy. If I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
+This is how I this is my fantasy. If I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
 
 [00:06:35] Norm:  
 That's what I am saying.
@@ -926,7 +926,7 @@ Willem Dafoe doesn't miss.
 No, exactly.
 
 [00:21:40] Will:  
-Yeah. Well, and but that's another playing with expectations, right? You see, Willem Dafoe, he's he's a he's a monstrous looking man. You expect him
+Yeah. Well, and but that's another playing with expectations, right? You see, Willem Dafoe, he's a monstrous looking man. You expect him
 
 [00:21:50] Adam:  
 It's a born villain,
@@ -1061,7 +1061,7 @@ Sean Penn's coming out with one, directed by the guy who did Taken. It's called 
 I'm totally ready.
 
 [00:25:21] Norm:  
-And your what's what's your save the cat moment? What's going to be your very special skill?
+And your what's your save the cat moment? What's going to be your very special skill?
 
 [00:25:26] Adam:  
 Oh, I think I'll be pretty good at being like. I think I have a. I think I could be the likable guy who who wreaks havoc.

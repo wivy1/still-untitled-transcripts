@@ -767,7 +767,7 @@ Okay.
 Nice. I see what you did there.
 
 [00:25:05] Adam:  
-This is coming out, so it's it's half instructional, half autobiographical. It's subtitle is " Life is What You Make It," and it's about my history of making. The title " Every Tool's a Hammer" comes from one of my old ILM colleagues, the sadly late Mark Buck, was the best motorcyclist I ever knew. He got killed on his motorcycle a few years back, tragically. I believe at an intersection on 19th Avenue, side side blindsided. But Mark used to say, " In every tool, there is a hammer." And it's to me one of the greatest maker axioms there there is. You can always use a tool for a purpose it was not intended in a pinch. And so that comes out on May 7.
+This is coming out, so it's half instructional, half autobiographical. It's subtitle is " Life is What You Make It," and it's about my history of making. The title " Every Tool's a Hammer" comes from one of my old ILM colleagues, the sadly late Mark Buck, was the best motorcyclist I ever knew. He got killed on his motorcycle a few years back, tragically. I believe at an intersection on 19th Avenue, side side blindsided. But Mark used to say, " In every tool, there is a hammer." And it's to me one of the greatest maker axioms there there is. You can always use a tool for a purpose it was not intended in a pinch. And so that comes out on May 7.
 
 [00:25:57] Will:  
 Oh, awesome!
@@ -935,7 +935,7 @@ No, no, no, no, no. It's Lauren Bacall.
 Oh, this is the black and white.
 
 [00:29:03] Norm:  
-No, no, no. It's color. It's it's made in the '70s. But
+No, no, no. It's color. It's made in the '70s. But
 
 [00:29:06] Adam:  
 isn't Peter Ustinov play Hercule Poirot?
@@ -1220,7 +1220,7 @@ Small world.
 We should reach out to Gail.
 
 [00:34:06] Will:  
-What what’s your media diet like when you’re doing late night feedings and stuff, Norm? What do you watch with the with
+What’s your media diet like when you’re doing late night feedings and stuff, Norm? What do you watch with the with
 
 [00:34:11] Norm:  
 music.
@@ -1379,7 +1379,7 @@ send us suggestions.
 I’m gonna try to see it this week.
 
 [00:36:49] Will:  
-If you want to go see it again, I'm I'm down to go again.
+If you want to go see it again, I'm down to go again.
 
 [00:36:51] Adam:  
 Oh, cool. I will. Yes,

@@ -158,7 +158,7 @@ We're constantly in a state of falling and just putting the foot out to catch us
 And there's this whole thing I can't remember the specifics of it that came out of Cal a long time ago about how all bipedal beings walk in this sort of reverse pendulum mode where you're falling and then you're it's that balance between potential and kinetic energy as you move.
 
 [00:04:44] Will:  
-Yeah, there's there's a it's all in the hips.
+Yeah, there's a it's all in the hips.
 
 [00:04:47] Adam:  
 It turns out it's all in the hips.
@@ -302,7 +302,7 @@ Yeah.
 Yeah.
 
 [00:07:30] Adam:  
-really, really amazing. And so there were talks, there were dinners, but also there's all this after hours stuff, and there's there's there's activities to go to. So there's just tons of time to have these conversations that are literally mind blowing with the people. So at one point, I'm talking to this guy, and he's a Kiwi, and he says, " I'm a rocket scientist, and you know, I'm from New Zealand. " I'm getting his accent terrible. Sorry. And he says, " I said, oh, I was just there. I love your country. I was just there in January." He says, " Oh, I launched my rocket in January. We stopped the whole country." And I'm like, " You stopped the whole country? I think I heard something about that." He's like, " Well, now you're just being polite." And I was like, " No, I don't think so. I think I heard about it." And he's like, " Well, I did add a very special payload to my rocket." I'm like, " Oh, you're the disco ball guy." And he was like, " I'm the disco ball guy." So he launched at the top of his. First of all, his name is Peter Beck, and he established a treaty between the U.S. and New Zealand to allow him a spot on the east coast of New Zealand where he can launch a rocket every 72 hours. He has a greater launch capacity in his one site, New Zealand, than the United States has. And he builds these composite rockets with 3D printed electric motors, and he can launch microsatellites into the into into orbit.
+really, really amazing. And so there were talks, there were dinners, but also there's all this after hours stuff, and there's activities to go to. So there's just tons of time to have these conversations that are literally mind blowing with the people. So at one point, I'm talking to this guy, and he's a Kiwi, and he says, " I'm a rocket scientist, and you know, I'm from New Zealand. " I'm getting his accent terrible. Sorry. And he says, " I said, oh, I was just there. I love your country. I was just there in January." He says, " Oh, I launched my rocket in January. We stopped the whole country." And I'm like, " You stopped the whole country? I think I heard something about that." He's like, " Well, now you're just being polite." And I was like, " No, I don't think so. I think I heard about it." And he's like, " Well, I did add a very special payload to my rocket." I'm like, " Oh, you're the disco ball guy." And he was like, " I'm the disco ball guy." So he launched at the top of his. First of all, his name is Peter Beck, and he established a treaty between the U.S. and New Zealand to allow him a spot on the east coast of New Zealand where he can launch a rocket every 72 hours. He has a greater launch capacity in his one site, New Zealand, than the United States has. And he builds these composite rockets with 3D printed electric motors, and he can launch microsatellites into the into into orbit.
 
 [00:08:51] Will:  
 Is he the guy that's in? No, he's not the guy that's in trouble for launching the unsolicited.
@@ -557,7 +557,7 @@ People are showing up.
 Yeah, and they're not just you want to take all my guns. No, I don't.
 
 [00:16:35] Will:  
-Yeah, I mean, it's well, it's I mean, the work that they're doing is empowering other people that have been doing this for a longer time too. Like if you look at the number of people showing up to Moms Demand Chapter meetings around the country, like there there's there's something happening
+Yeah, I mean, it's well, it's I mean, the work that they're doing is empowering other people that have been doing this for a longer time too. Like if you look at the number of people showing up to Moms Demand Chapter meetings around the country, like there's something happening
 
 [00:16:35] Adam:  
 exactly.
@@ -683,7 +683,7 @@ but if you look at what like the technological advances that we have now versus 
 Really?
 
 [00:22:25] Will:  
-Yeah, they're like eight feet across most of them. It's it's it is, like is before they had the big, you know, the big the big intro with like the massive grid of all the Muppets in the on the green screen shoots and all that stuff composited together.
+Yeah, they're like eight feet across most of them. It is, like is before they had the big, you know, the big the big intro with like the massive grid of all the Muppets in the on the green screen shoots and all that stuff composited together.
 
 [00:22:25] Adam:  
 Yeah,
@@ -974,7 +974,7 @@ not yet. No, no. We're mostly making cartoons.
 I've been listening to Lovett or Leave It, and I love their. Little theme song.
 
 [00:28:32] Will:  
-If you want to jam out some ukulele Foo Show theme real quick, I'll I'll bust out the phone recorder. We'll drop it in the next one.
+If you want to jam out some ukulele Foo Show theme real quick, I'll bust out the phone recorder. We'll drop it in the next one.
 
 [00:28:37] Norm:  
 Awesome. I think that does it for this week. Adam, you're going to be at the march in San Francisco. The march is going around all over the country.

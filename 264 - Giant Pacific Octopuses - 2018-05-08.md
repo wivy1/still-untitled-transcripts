@@ -830,7 +830,7 @@ Yeah.
 I mean, kind of jaw-dropping.
 
 [00:19:34] Will:  
-It's it's the kind of thing you watch and you turn around, you watch it again, and you turn around and watch it again. You're like, I think I think I like I feel this makes me feel ways that I didn't didn't expect music videos to make me feel.
+It's the kind of thing you watch and you turn around, you watch it again, and you turn around and watch it again. You're like, I think I think I like I feel this makes me feel ways that I didn't didn't expect music videos to make me feel.
 
 [00:19:47] Adam:  
 He is, yeah. He's I mean, he's commenting into culture like a lightning bolt is what it felt like. And I'm watching him shirtless, playing with his charisma and his acting and his comedy and. All of these things coming out. I mean, look, it's we are ill-equipped to discuss this in this podcast right now. But I watched it twice in a row, and it blew my freaking mind.
@@ -1106,7 +1106,7 @@ It's like, what is this?
 I'm. This is fascinating to me.
 
 [00:26:32] Adam:  
-It's, it's mind blowing because there's a real intelligence there. It's looking at you. It's, it's literally doing this, like.
+It's mind blowing because there's a real intelligence there. It's looking at you. It's literally doing this, like.
 
 [00:26:40] Will:  
 Well, it only has one eye, right? Or no, that's squid. Two eyes, okay.

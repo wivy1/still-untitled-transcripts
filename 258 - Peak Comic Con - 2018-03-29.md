@@ -866,7 +866,7 @@ Oh, you'll be the one on the backpack.
 Yeah,
 
 [00:20:40] Norm:  
-you'll you'll be riding a Chewie. That'd be cool.
+you'll be riding a Chewie. That'd be cool.
 
 [00:20:43] Will:  
 Norm's Chewie, you're a C3PO, it's perfect,

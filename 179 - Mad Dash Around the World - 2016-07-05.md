@@ -446,7 +446,7 @@ Yeah.
 Oh, that's amazing.
 
 [00:12:38] Adam:  
-So there's, there's, we're going to be parceling out the coverage we did at Weta for months.
+So there's, we're going to be parceling out the coverage we did at Weta for months.
 
 [00:12:38] Norm:  
 Yeah,
@@ -722,7 +722,7 @@ And I can bring in a welder, and I can bring in people that help in the Explorat
 This is some kind of performance art that you're doing the assembly of this on site.
 
 [00:21:33] Adam:  
-And can I tell you, I don't like working when people are watching me. Well, I mean, I it's not that I it's just a yeah. Come on in. It's disconcerting. It can be disconcerting because I get self conscious, right? I mean I'm solving problems. I haven't figured them all out, and it's I'm I'm putting I'm making myself a little vulnerable, and so that's also part of the stress. Is I'm not sure. I'm literally not sure how this is going to go, right?
+And can I tell you, I don't like working when people are watching me. Well, I mean, I it's not that I it's just a yeah. Come on in. It's disconcerting. It can be disconcerting because I get self conscious, right? I mean I'm solving problems. I haven't figured them all out, and it's I'm putting I'm making myself a little vulnerable, and so that's also part of the stress. Is I'm not sure. I'm literally not sure how this is going to go, right?
 
 [00:22:03] Norm:  
 And it speaks to how you build.
@@ -839,7 +839,7 @@ Okay, okay.
 So my Land Cruiser will be part of this build. I'm going to bring my shop in it, but it's literally going to. Could be Ma and Pa Kettle. I'm trying to get there, like coughing up every.
 
 [00:25:51] Will:  
-As an adult, yeah. Do you still get the dread? Because like I've I've had I've driven unreliable cars before, and do you have the fear when you pull into the like the left turn lane and you're thinking is it going to start again when it's time to go? Do you does that still happen to you? Are you okay with it now? You're comfort confident in blocking traffic. Should your car not not serve you?
+As an adult, yeah. Do you still get the dread? Because like I've had I've driven unreliable cars before, and do you have the fear when you pull into the like the left turn lane and you're thinking is it going to start again when it's time to go? Do you does that still happen to you? Are you okay with it now? You're comfort confident in blocking traffic. Should your car not not serve you?
 
 [00:26:09] Adam:  
 I'm okay with that. I did once have the worst possible case scenario in which I'm driving through the mission about 15 years ago now, driving through the mission district. Yeah, about 16 years ago, and I'm making a left onto my street. I used to live on Bartlett Street, and I'm behind one of these big lowriders. You know, the big lifted back end and everything. And I, as I'm turning, I accidentally hit my horn, and my horn got stuck on.

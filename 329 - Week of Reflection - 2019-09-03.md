@@ -443,7 +443,7 @@ often fit into the same slot that like Bad Arnold and Sly Stallone movies fit in
 Indeed, look, Demolition Man or The Running Man, like bad movies.
 
 [00:12:31] Will:  
-Now let's let's step back from this precipice,
+Now let's step back from this precipice,
 
 [00:12:34] Adam:  
 dude.
@@ -794,7 +794,7 @@ Okay,
 like taking. The device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
 
 [00:24:13] Norm:  
-has its own rules. It's the pace is it's it's a slow movie for children, but perfectly paced for adults.
+has its own rules. It's the pace is it's a slow movie for children, but perfectly paced for adults.
 
 [00:24:20] Will:  
 Can I watch it with the six year old?

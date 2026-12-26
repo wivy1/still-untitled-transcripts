@@ -56,7 +56,7 @@ wow,
 who's giving them hundreds of acres in the middle of the city to develop sustainable housing that's being built by its residents?
 
 [00:02:49] Will:  
-That, that's amazing. You need to go to NYC Resistor sometime, Adam. Because Norm and I went there years. It was one of the first you know makerspaces we went to, and it is. Trust me, you'll feel right at home. It's, it is dense and rich, and it has the detritus of 1,000 in-progress projects, kind of strewn throughout.
+That's amazing. You need to go to NYC Resistor sometime, Adam. Because Norm and I went there years. It was one of the first you know makerspaces we went to, and it is. Trust me, you'll feel right at home. It's, it is dense and rich, and it has the detritus of 1,000 in-progress projects, kind of strewn throughout.
 
 [00:03:10] Ian:  
 Yeah. And I think a lot of times the amount of stuff on the wall is also often related to how long the space has been together.
@@ -65,7 +65,7 @@ Yeah. And I think a lot of times the amount of stuff on the wall is also often r
 I agree.
 
 [00:03:18] Ian:  
-Right. There's there's sort of it ends up being almost a historian function to use the walls to show those things.
+Right. There's sort of it ends up being almost a historian function to use the walls to show those things.
 
 [00:03:26] Adam:  
 And well, so this one plan I've been meaning to talk to you about, this Norm, is that I wanted to go and you know how like you go to those restaurants in LA and there's all the pictures of the famous people on the walls.
@@ -368,7 +368,7 @@ There I'm really interested in mobile makerspaces right now. So we've you know w
 Norm. You and I talked to some folks years ago who run a bicycle company. They make carbon fiber bicycles out of Santa Cruz, and then a couple of months a year they ship mobile makerspaces in shipping containers. And they basically bring like it's just it's the bicycle equivalent of a hardware the hardware burrito for a RepRap, but they ship enough of those that they can make hundreds of bikes and they bring a flat table and all the epoxy and the bike hardware they need and then they take bamboo and I think baobab bark that they wrap in a that they use in place of so they normally make carbon fiber bikes and they use the tree bark with the epoxy to make the bamboo bikes and they're these incredibly high end bikes and they're you know they're perfectly true and all like it was really fascinating and they did it all out of like two shipping containers or something like that and spend two months building but teaching people how to build bikes and then leave the hardware behind when they're done
 
 [00:14:47] Ian:  
-yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
+yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
 
 [00:15:07] Norm:  
 Yeah, some of the more spectacular things. They're in the big expo hall. There's a guy Eric Harrell who who replicates engines.
@@ -512,7 +512,7 @@ There was we, I, I finally I've always seen the people making the giant bubbles 
 I totally agree. It's really good. That is my obviously my favorite too. Yeah, you know the sharing of the information and those tiny little pieces of institutional knowledge which radically improve your experience.
 
 [00:18:48] Ian:  
-Well, I think the thing about you know Bay Area and New York, especially because they draw people from all over, is you have this sort of you know big exciting weekend, but now all that information disseminates back to all the places. And then we'll we'll end up back at the local maker faires, and it's just really exciting to see it spread.
+Well, I think the thing about you know Bay Area and New York, especially because they draw people from all over, is you have this sort of you know big exciting weekend, but now all that information disseminates back to all the places. And then we'll end up back at the local maker faires, and it's just really exciting to see it spread.
 
 [00:19:08] Norm:  
 Does Make have demographic information about who travels in? Because the first couple of years of Maker Faire, it is it felt more Bay Area.
@@ -620,7 +620,7 @@ Or raining,
 and there's tens of thousands of people coming through the gate every hour, and it is just the type of sweet atmosphere that I find really engenders that sort of cross discussion and cross inspiration.
 
 [00:24:04] Will:  
-And over the last few years, especially, they've they've evolved that the Bay Area one a lot, so it's much more humane. Like if you went five years ago and you found it was really crowded in the inside areas, or was too loud in the dark space, or they've done it. They made some tough decisions, like getting rid of onsite parking and making everybody take shuttles in, which I know had to be like I know they had to talk about that stuff at length. They reduced the amount of booth space in the big interior areas so that the aisles are wider and you're not you know you're no longer feel claustrophobic and like that stuff isn't easy. I know, and the fact that they did it made it a much better event for everybody. And then they kind of counteracted a lot of the lost space by by using the parking lots for tents and more outdoor areas.
+And over the last few years, especially, they've evolved that the Bay Area one a lot, so it's much more humane. Like if you went five years ago and you found it was really crowded in the inside areas, or was too loud in the dark space, or they've done it. They made some tough decisions, like getting rid of onsite parking and making everybody take shuttles in, which I know had to be like I know they had to talk about that stuff at length. They reduced the amount of booth space in the big interior areas so that the aisles are wider and you're not you know you're no longer feel claustrophobic and like that stuff isn't easy. I know, and the fact that they did it made it a much better event for everybody. And then they kind of counteracted a lot of the lost space by by using the parking lots for tents and more outdoor areas.
 
 [00:24:04] Adam:  
 Yeah,
@@ -734,7 +734,7 @@ Support your local maker faire. Support your local makers.
 And if you know, if you make something amazing, consider taking that thing on vacation with you and take it to another place where you haven't been, because we love seeing people from other parts of the country as well.
 
 [00:28:20] Adam:  
-When I was a younger maker in the early '90s, and I wanted to take stuff out, and we were looking for opportunities, showing in group shows and building galleries to show your work. One of the strangest, most rewarding experiences I had was taking this giant gun I'd built, whose title is literally a work of fiction. Like it's like a 1,000-word work of fiction is the title of this piece. I'll, I'll put it up on the site at some point. And I won second prize at the California State Fair with it.
+When I was a younger maker in the early '90s, and I wanted to take stuff out, and we were looking for opportunities, showing in group shows and building galleries to show your work. One of the strangest, most rewarding experiences I had was taking this giant gun I'd built, whose title is literally a work of fiction. Like it's like a 1,000-word work of fiction is the title of this piece. I'll put it up on the site at some point. And I won second prize at the California State Fair with it.
 
 [00:28:20] Ian:  
 Nice.

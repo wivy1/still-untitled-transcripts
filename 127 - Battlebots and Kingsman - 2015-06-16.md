@@ -836,7 +836,7 @@ I mean, there is a big difference between
 [unclear sequence: Adam: in a film./Norm: Having in a film.]
 
 [00:26:59] Norm:  
-[unclear: What type of world/What’s also type of world] I mean, it's a rated R movie, so it's you know at that point you don't know what the ending is. It doesn't follow the exact same. Yeah, it's R. Yeah, let's doesn't doesn't follow the same formula.
+[unclear: What type of world/What’s also type of world] I mean, it's a rated R movie, so it's you know at that point you don't know what the ending is. It doesn't follow the exact same. Yeah, it's R. Yeah, let's doesn't follow the same formula.
 
 [00:27:10] Adam:  
 I'd like to talk about something that I bet annoyed the hell out of you, and I found it wasn't a deal breaker, but it was one of the film's weakest point was the villain. Sam Jackson plays the villain.

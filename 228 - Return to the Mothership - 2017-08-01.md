@@ -152,7 +152,7 @@ Oh, that's a good question. It was definitely that one. It was definitely the sp
 really is that breathable?
 
 [00:03:18] Adam:  
-Yeah, it's it's lightweight. The whole thing weighs like 18 or 19 pounds. It's it's not that.
+Yeah, it's lightweight. The whole thing weighs like 18 or 19 pounds. It's not that.
 
 [00:03:23] Simone:  
 Really, I've not touched it. I don't dare to touch things here.
@@ -701,7 +701,7 @@ That’s cool. I mean, it's what motion roller coasters are sometimes doing too,
 The chairs will move.
 
 [00:22:28] Norm:  
-They'll they'll take old roller coasters and sync up a VR experience with it,
+They'll take old roller coasters and sync up a VR experience with it,
 
 [00:22:32] Adam:  
 right, right,
@@ -848,7 +848,7 @@ Yeah, yeah, yeah.
 Because he. Aziz and his sort of regular cast of players explore some really amazing character arcs, some modes of storytelling. In the second season, starts you right off the bat, showing you that you're in a very different zone. And to me, it's really exciting. In this, I guess we're you know the post television age when a show like this can live and breathe, where each episode is radically different. And the second season of Master of None is some of the best television I've ever seen.
 
 [00:26:53] Simone:  
-Okay, okay, I'll I'll stick in there.
+Okay, okay, I'll stick in there.
 
 [00:26:55] Adam:  
 Yeah,

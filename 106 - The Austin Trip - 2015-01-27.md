@@ -887,7 +887,7 @@ You can't play well.
 No,
 
 [00:25:45] Will:  
-I mean I'm I'm in. I didn't even mean the MythBuster privilege.
+I mean I'm in. I didn't even mean the MythBuster privilege.
 
 [00:25:47] Adam:  
 I do recognize that it exists.

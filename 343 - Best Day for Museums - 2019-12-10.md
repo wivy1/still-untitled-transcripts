@@ -821,7 +821,7 @@ Highly recommended. It is.
 Did you and Danica dress up?
 
 [00:19:02] Norm:  
-I was the time traveling photographer, so in modern day clothing, I was there to document the events. But she did, and it's it's one of those crowded places you'll be. But it's run by the same people who run ren fairs every year for like five weekends. They set up shop and turn this hangar space into essentially Victorian London, complete with shops and docks and
+I was the time traveling photographer, so in modern day clothing, I was there to document the events. But she did, and it's one of those crowded places you'll be. But it's run by the same people who run ren fairs every year for like five weekends. They set up shop and turn this hangar space into essentially Victorian London, complete with shops and docks and
 
 [00:19:22] Will:  
 Like storefronts and the whole thing, right?

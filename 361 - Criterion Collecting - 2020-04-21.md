@@ -29,7 +29,7 @@ Well, I think it's because people feel like they have you pinned down somewhere.
 Yeah, you can't say no to this. Yeah, just he needs a webcam.
 
 [00:00:57] Adam:  
-Yeah, so I'm trying to allocate at least a couple days a week that I don't schedule any meetings so that I can get some unbroken periods of time to build, and that that that's working well for me.
+Yeah, so I'm trying to allocate at least a couple days a week that I don't schedule any meetings so that I can get some unbroken periods of time to build, and that's working well for me.
 
 [00:01:10] Will:  
 I've noticed the same thing, and you my normal day job is quiet to dead right now, so I've been doing other stuff instead, just because I like I need to feel like I'm doing something. So like we I help help with school in the morning, and then you know do maintenance on day job stuff, and then I fire up a stream or go build something or work on some project that's been sitting ignored at the house for the last you know two to five years. And I've gotten a lot of I've changed a lot of light switches. It's been very exciting, really really thrilling stuff.
@@ -62,7 +62,7 @@ We didn't. We just had to do it on one of our little laptops. We had to do the w
 Oh boy.
 
 [00:03:32] Norm:  
-Yeah. I feel like I'm getting a little bit of that Zoom anxiety. Like I we're now four five weeks into this, and I think the first three weeks we definitely joked about it. People using different backgrounds, all the novel ways people were making use of this new, basically, like you said, a social media network. It's it's a whole platform that people they didn't expect to become. And then we've done like the Zoom cocktail hours and chatting with friends. And what I realized is. I don't usually go out to see these people and hang out with them in a bar, anyway. And if I do, I usually have a way out, and there's no easy way to end those things. It just like kind of peters off.
+Yeah. I feel like I'm getting a little bit of that Zoom anxiety. Like I we're now four five weeks into this, and I think the first three weeks we definitely joked about it. People using different backgrounds, all the novel ways people were making use of this new, basically, like you said, a social media network. It's a whole platform that people they didn't expect to become. And then we've done like the Zoom cocktail hours and chatting with friends. And what I realized is. I don't usually go out to see these people and hang out with them in a bar, anyway. And if I do, I usually have a way out, and there's no easy way to end those things. It just like kind of peters off.
 
 [00:04:09] Will:  
 Norm, you have a kid. You have the perfect oh, the baby's crying. We got to go.
@@ -146,7 +146,7 @@ Totally. Yeah. So yeah, I've got some stuff up there on the shelves. I've got yo
 Is that an old an electric typewriter over there, Adam?
 
 [00:10:42] Adam:  
-That is my IBM Selectric, which is on the fritz right now, and I'm I'm talking to a technician. I think hopefully in the next couple of days to try and get it back up and running.
+That is my IBM Selectric, which is on the fritz right now, and I'm talking to a technician. I think hopefully in the next couple of days to try and get it back up and running.
 
 [00:10:52] Will:  
 Is it the one with the macro knob, or is it the secretary model, or is it just the typer?
@@ -251,7 +251,7 @@ I think that's Skype only, Adam. My depth of field looks nice. Because I'm using
 Oh wow! It's not an effect.
 
 [00:16:18] Norm:  
-No, it's an actual. It's it's an actual Canon lens.
+No, it's an actual. It's an actual Canon lens.
 
 [00:16:22] Will:  
 Next week, I'm going to make a video and blur out the background for you. So,
@@ -455,7 +455,7 @@ That's bonkers.
 Yeah,
 
 [00:26:54] Will:  
-I really love the depiction of San Francisco. The first movie that was shot in San Francisco, there was a San Francisco movie after we moved here in 2000 that I saw was the Wedding Planner, which is not a great film. It's it's good J Lo and bad everyone else.
+I really love the depiction of San Francisco. The first movie that was shot in San Francisco, there was a San Francisco movie after we moved here in 2000 that I saw was the Wedding Planner, which is not a great film. It's good J Lo and bad everyone else.
 
 [00:27:08] Adam:  
 You guys love J-Lo.
@@ -545,7 +545,7 @@ The actual route for the car chase is all over the place, right?
 It's impossible. Yeah, yeah, it skips. No, no, it's impossible.
 
 [00:30:19] Norm:  
-Yeah, the Guadalupe Canyon is the most famous one that people know, and a lot of people have shot on. That's the one, the mountain between Daly City and South San Francisco, Brisbane, and there's there's a long stretch you can go down, very quickly.
+Yeah, the Guadalupe Canyon is the most famous one that people know, and a lot of people have shot on. That's the one, the mountain between Daly City and South San Francisco, Brisbane, and there's a long stretch you can go down, very quickly.
 
 [00:30:34] Will:  
 It's open to the north. It's you. You can see in that shot what the Cow Palace was like. What I assume apartments that they tore down to build the Cow Palace were there before they built the Cow Palace, which is really funny.
@@ -722,7 +722,7 @@ Awesome! Well, I can't wait.
 Will, what are you? What's coming up?
 
 [00:35:33] Will:  
-We've got this week on the TechPod. Brad and I talked about projects that we've been doing while we've been sheltering in place. So, Brad is building a MiSTer, which is an FPGA-based, like old video game hardware emulator. So, it basically reconfigures the FPGA, which is a CPU that you can make reconfigure the circuitry inside, and it mimics a SNES or Genesis or all the way through like modern, more modern arcade systems and stuff like that. I talked about lighting and doing fixing the lights. I had LEDs dimmed to the point that I had to replace them, which is the way I didn't realize, but the way LED bulbs die is Over time, they just gradually decrease in luminance until eventually you're standing in your kitchen trying to chop stuff, and you're like, " Man, it's dark in here. What the hell's going on?" And I replaced one of the bulbs. I was like, " Oh shit, these are 10 years old now, so probably it's about time." And yeah, and that that turned out to be the problem. So really exciting stuff. But and then we got into some other stuff as well. So there's there's a bunch of good projects and stuff in there.
+We've got this week on the TechPod. Brad and I talked about projects that we've been doing while we've been sheltering in place. So, Brad is building a MiSTer, which is an FPGA-based, like old video game hardware emulator. So, it basically reconfigures the FPGA, which is a CPU that you can make reconfigure the circuitry inside, and it mimics a SNES or Genesis or all the way through like modern, more modern arcade systems and stuff like that. I talked about lighting and doing fixing the lights. I had LEDs dimmed to the point that I had to replace them, which is the way I didn't realize, but the way LED bulbs die is Over time, they just gradually decrease in luminance until eventually you're standing in your kitchen trying to chop stuff, and you're like, " Man, it's dark in here. What the hell's going on?" And I replaced one of the bulbs. I was like, " Oh shit, these are 10 years old now, so probably it's about time." And yeah, and that that turned out to be the problem. So really exciting stuff. But and then we got into some other stuff as well. So there's a bunch of good projects and stuff in there.
 
 [00:36:42] Adam:  
 Fabulous.

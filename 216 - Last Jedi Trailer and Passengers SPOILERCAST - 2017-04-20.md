@@ -566,7 +566,7 @@ Okay, so what was the original direction the script went in?
 Okay,
 
 [00:14:36] Norm:  
-so let's let's let's talk about the movie shows first. Okay, the basic premise of the movie. Okay. It's a it's
+so let's talk about the movie shows first. Okay, the basic premise of the movie. Okay. It's a it's
 
 [00:14:43] Will:  
 It's Titanic meets Guardians of the Galaxy.
@@ -698,7 +698,7 @@ so so
 It made me so upset.
 
 [00:17:28] Will:  
-But so there's there's there's two things that they were clearly they clearly knew this was going to be a problem,
+But so there's two things that they were clearly they clearly knew this was going to be a problem,
 
 [00:17:28] Adam:  
 right?
@@ -1274,7 +1274,7 @@ it is. Norm, you've played it's they built a world. They did the thing. Open wor
 Wow,
 
 [00:30:59] Will:  
-it's it's it is a mass. It is it is one of the most incredible video games I've ever played.
+it's it is a mass. It is one of the most incredible video games I've ever played.
 
 [00:31:39] Adam:  
 Josh, my lighting guy on the tour, was playing it every every single day.
@@ -1292,7 +1292,7 @@ Hi, Adam's mom.
 Hi, mom. I she sometimes complains that the microphone hides my pretty face and she wants to see us.
 
 [00:32:03] Will:  
-We've we've all seen enough of your pretty face. Let's be real.
+We've all seen enough of your pretty face. Let's be real.
 
 [00:32:07] Adam:  
 I'm just saying about my mom. She's my biggest fan. She's amazing. I'm going to see her in a few weeks. She's going to come out here to San Francisco. But I know that she's listening, so I want to say, Mom, I love you.

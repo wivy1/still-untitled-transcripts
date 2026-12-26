@@ -245,7 +245,7 @@ Do you have a shared TV? Like, if you and Julia and the kids want to watch a mov
 We do in the living room behind a cabinet. There is a television. It's a big one, and I mean, big one. It's like 50 inches.
 
 [00:04:53] Will:  
-It's it's a it's a big one for the 2000s. It's not a big one for the 2010s.
+It's a big one for the 2000s. It's not a big one for the 2010s.
 
 [00:04:56] Adam:  
 And We'll sit. I mean, actually, now we finally got our couch back from the
@@ -863,7 +863,7 @@ So I, I, like when -
 Only if I really hate a book, do I leave it behind. Because if I did, because I'll ship it back. Because if it's good, I want to give it to somebody.
 
 [00:19:59] Will:  
-Fair enough. That, that's the thing I miss. So I went. I switched to digital books years ago.
+Fair enough. That's the thing I miss. So I went. I switched to digital books years ago.
 
 [00:19:59] Adam:  
 Yeah.
@@ -998,7 +998,7 @@ walking cross country.
 There's no danger with. I mean. I mean, there is danger. There's more danger than sitting in your house watching TV, reruns on TV. But I mean, if you're prepared and you know going on a long, so the longest trip I've ever done was about two weeks [unclear: by bike / by that] which is kind of depending on how you pack. Like I pack, that's as far as I can go without having to stop and get food along the way.
 
 [00:25:12] Adam:  
-Right, right. That's that's a pretty reasonable two weeks of food is a lot of weight.
+Right, right. That's a pretty reasonable two weeks of food is a lot of weight.
 
 [00:25:16] Will:  
 It's a lot of weight. Like by the end of that trip, I was really excited because the last two days were super easy because I'd eaten most of the weight.
@@ -1070,7 +1070,7 @@ Yeah.
 I think I'd like to do a month and then take some time off or you know rent an Airbnb someplace and then get back on the trail at the end of that two weeks or.
 
 [00:26:53] Adam:  
-But also maybe even do it with your family. I've been. I bought the boys packs because I figured, you know, this is a good age. 15, they get some camping and some hiking. And now and then when they leave home in a few years, which will be like that, they'll have a pack for life. They'll they'll have the skills to do that. Every hike we did in Australia, New Zealand, Julia and I were thinking and talking about Wild because it's so powerful. The way she writes about how the isolation is both liberating and claustrophobic. How how her feelings about the trail and her isolation on it change over the course of 100 days. How she changes.
+But also maybe even do it with your family. I've been. I bought the boys packs because I figured, you know, this is a good age. 15, they get some camping and some hiking. And now and then when they leave home in a few years, which will be like that, they'll have a pack for life. They'll have the skills to do that. Every hike we did in Australia, New Zealand, Julia and I were thinking and talking about Wild because it's so powerful. The way she writes about how the isolation is both liberating and claustrophobic. How how her feelings about the trail and her isolation on it change over the course of 100 days. How she changes.
 
 [00:27:38] Norm:  
 You change day to day.

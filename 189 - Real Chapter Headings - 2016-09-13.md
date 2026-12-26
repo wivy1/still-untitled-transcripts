@@ -821,7 +821,7 @@ did you go see Thomas Edison's last breath while you were in Detroit?
 I did not.
 
 [00:17:40] Will:  
-But it's the it's it's the centerpiece of Detroit culture
+But it's the centerpiece of Detroit culture
 
 [00:17:44] Norm:  
 in a jar.

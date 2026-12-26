@@ -329,7 +329,7 @@ Spartan and Ronin are a good combo too, right?
 Ronin, I can't give any -
 
 [00:22:52] Norm:  
-You don't like Ronin? That's that's the Mamet film that you don't like?
+You don't like Ronin? That's the Mamet film that you don't like?
 
 [00:22:55] Adam:  
 Ronin, Ronin does Ronin commits this. This cardinal sin, which is the I have a friend who can't abide movies that have the title of the movie in the movie.

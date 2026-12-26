@@ -155,7 +155,7 @@ Right, Blowout, The Howling, Thief, Chariots of Fire, Quest for Fire. A great mo
 Arthur. Wow.
 
 [00:06:10] Adam:  
-Yeah. Oh, the Beyond. What a messed up movie that is. Dinner with Andre. The only movie that Roger Ebert ever said was a genreless film. That that's all 1981.
+Yeah. Oh, the Beyond. What a messed up movie that is. Dinner with Andre. The only movie that Roger Ebert ever said was a genreless film. That's all 1981.
 
 [00:06:21] Norm:  
 The even the first six of those you could say are like seminal films in
@@ -656,7 +656,7 @@ And I, when I saw it, I got tickets sort of last minute, and I was sitting near 
 Frank Oz directed in and of itself.
 
 [00:18:28] Kishore:  
-He's just watching the show, and what I thought was so magical about it is after the show, there's there's things that happen in the show with people in the audience. Is people don't just leave; they hang out. And they're talking about the show, and there's some people that are trying to figure it out. But I managed to run into one of the people that was kind of in the show, and we talked, and we ended up talking for like an hour, just about all these personal stories. So there was this weird way where it just like took strangers, put them in a cauldron, and out came out the other side. I felt like I knew these people afterwards, and that was the magic.
+He's just watching the show, and what I thought was so magical about it is after the show, there's things that happen in the show with people in the audience. Is people don't just leave; they hang out. And they're talking about the show, and there's some people that are trying to figure it out. But I managed to run into one of the people that was kind of in the show, and we talked, and we ended up talking for like an hour, just about all these personal stories. So there was this weird way where it just like took strangers, put them in a cauldron, and out came out the other side. I felt like I knew these people afterwards, and that was the magic.
 
 [00:19:08] Norm:  
 And it wasn't a it's not a big theater because I'm looking for tickets.
@@ -839,7 +839,7 @@ I know you're well ahead of your normal schedule, but I get how you're out of ti
 This has happened before. The alien spacesuit. When I made that, I was finished effectively a month before Comic Con, and it sat in the shop. And all I was in full production at that point. So I came by the shop every morning at like seven in the morning with a cup of coffee and sort of tossed a little on it just to dirty it up and kind of weather it in.
 
 [00:30:54] Kishore:  
-And the excitement of unveiling it doesn't doesn't wane in the fact that you have this period.
+And the excitement of unveiling it doesn't wane in the fact that you have this period.
 
 [00:31:00] Adam:  
 Not at all. In fact, I'm already thinking about how to display this year's San Diego costume here in my shop so that I can like imbibe it and imbue it. There's there is some aspects of a cooling system which I'll probably add when I get back. But yes, this weekend I'm heading up to Anderson Ranch to finally foundry the Maltese Falcon, and I just showed you the old one next to the new one.

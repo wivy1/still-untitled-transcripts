@@ -401,7 +401,7 @@ Reverse image searching Will's face.
 What's that?
 
 [00:14:47] Will:  
-If you reverse image search me, it gets real weird these days because of all the Oculus badness. Poor Norm. Norm's Norm's easily most most spread photograph. I think is a dumb picture of me wearing a pair of virtual reality goggles
+If you reverse image search me, it gets real weird these days because of all the Oculus badness. Poor Norm. Norm's easily most most spread photograph. I think is a dumb picture of me wearing a pair of virtual reality goggles
 
 [00:15:05] Adam:  
 that's accidentally labeled Norm.
