@@ -641,7 +641,7 @@ drudge or Breitbart.
 In my mind, he looks a lot like John Stossel or Geraldo Rivera.
 
 [00:16:13] Will:  
-Oh, see, [unclear: I I thought because/I, I, I thought] Breitbart or one of those guys was what my where I initially went.
+Oh, see, I thought Breitbart or one of those guys was what my where I initially went.
 
 [00:16:18] Norm:  
 Oh, he was Doob's friend in the beginning.
