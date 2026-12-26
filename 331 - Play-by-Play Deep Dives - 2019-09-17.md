@@ -749,7 +749,7 @@ Yeah, it's summer baseball camp, right?
 Born, and then they check in every year.
 
 [00:23:48] Adam:  
-If someone's [unclear: 'hearing thing'] that they were listening to this podcast on broke right now, they go download that. And be upset.
+If someone's hearing thing that they were listening to this podcast on broke right now, they go download that. And be upset.
 
 [00:23:58] Will:  
 So it's based on a notoriously violent graphic novel or comic book series. I'm not sure which.
