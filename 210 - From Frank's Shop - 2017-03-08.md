@@ -449,7 +449,7 @@ Well, he's saying he's retired for this.
 Do we get a short Wolverine now?
 
 [00:20:45] Norm:  
-I don't know. Yeah, he's pretty tall. Yeah, Logan highly would highly recommend that as well.
+I don't know. Yeah, he's pretty tall. Yeah, Logan, would highly recommend that as well.
 
 [00:20:50] Adam:  
 I can't wait. I can't wait. It's on our plans to go see a matinee. We may see a matinee of that today because I. I talked to a friend of mine who's a screenwriter in New York, and I said, " Is it going to be good?" And he goes, " Are you kidding? It's the easiest movie in the world to write. Of course, it's going to be amazing."

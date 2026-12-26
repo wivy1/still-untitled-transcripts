@@ -431,7 +431,7 @@ I have a six gallon tub of cables. I'm going to bring down here, put in Logjam C
 So you've said that this is not the first mission space program comes down. What happens to this? Does it all become part of like a museum, just like NASA puts their LEM and replicas in museums? What happens to this playset?
 
 [00:16:51] Adam:  
-I think it's entirely possible that the LEM and large parts of space program could be acquired by a museum, by an art museum for display. In the meantime he did his first. I think the first performance was. Excuse me, the first mission was at the. Gagosian Gallery, and then there was a mission at the Armory in New York, where they actually carved up the floor of the Armory with chainsaws.
+I think it's entirely possible that the LEM and large parts of space program could be acquired by a museum, by an art museum for display. In the meantime he did his first. I think the first performance was in. Excuse me, the first mission was at the Gagosian Gallery, and then there was a mission at the Armory in New York, where they actually carved up the floor of the Armory with chainsaws.
 
 [00:17:16] Will:  
 I thought the Gagosian was where they carved up the floor.
