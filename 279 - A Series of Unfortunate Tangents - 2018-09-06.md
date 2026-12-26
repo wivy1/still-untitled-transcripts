@@ -187,7 +187,7 @@ Is the Loki helmet new?
 [00:04:06] Norm:  
 No,
 
-[00:04:06] Unknown speaker:  
+[00:04:07] Unknown speaker:  
 I never saw that one before.
 
 [00:04:08] Norm:  
