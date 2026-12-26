@@ -713,7 +713,7 @@ last year.
 You’re gonna put on your T Rex head, just walk around with that on your shoulders.
 
 [00:17:11] Adam:  
-No, last year I was casual Rocketeer, and I think [unclear: no, no, no / no, no / You’ve done that before. No], not last year. This was like five years ago. I was casual Rocketeer, so I just wore a suit jacket and a Rocketeer helmet. And I think Chris Hardwick tweeted about seeing. I just saw a casual Rocketeer, and I texted him back, " Dude, that was me."
+No, last year I was casual Rocketeer, and I think no, no, no, not last year. This was like five years ago. I was casual Rocketeer, so I just wore a suit jacket and a Rocketeer helmet. And I think Chris Hardwick tweeted about seeing. I just saw a casual Rocketeer, and I texted him back, " Dude, that was me."
 
 [00:17:26] Will:  
 Well, that was the year that you that was, I think, the first year you and I went.
@@ -752,7 +752,7 @@ Mark Setrakian. Wow, and he's an old friend of mine. I've known him for over 20 
 It must have been last year.
 
 [00:18:19] Adam:  
-Last year. Okay, so last year I did Kylo Ren, and I had since I came down with two or three Kylo Ren helmets. I wore one as the casual walkaround helmet, and I'm standing at the Weta booth because I'm about to say hi to Richard Taylor and Greg Broadmore and my friends from Weta, and I see Setrakian and his wife, and I look over at them. Setrakian pauses and goes, " Hey, Adam." And to this day, I have no idea how he knew. He just [unclear: could / couldn’t] tell from the way I was standing, like that is a that is that was an amazing bit of Sherlock Holmes detective level.
+Last year. Okay, so last year I did Kylo Ren, and I had since I came down with two or three Kylo Ren helmets. I wore one as the casual walkaround helmet, and I'm standing at the Weta booth because I'm about to say hi to Richard Taylor and Greg Broadmore and my friends from Weta, and I see Setrakian and his wife, and I look over at them. Setrakian pauses and goes, " Hey, Adam." And to this day, I have no idea how he knew. He just couldn’t tell from the way I was standing, like that is a that is that was an amazing bit of Sherlock Holmes detective level.
 
 [00:18:57] Norm:  
 Or like every magician, he just said that to everyone, and it paid off.

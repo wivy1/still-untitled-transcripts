@@ -1301,7 +1301,7 @@ Right. Superman with his cape flowing, without ever earning those dramatic momen
 It's look, it's Blade Runner meets.
 
 [00:36:35] Adam:  
-I know, but so these cityscape shots were very very labor intensive. I can tell they probably spent millions of dollars in [unclear: totem / total] for all of them because it's tremendous amounts of work, and almost none of the cityscapes gave me a sense of place about where I was, and like look at the opening like five shots of Blade Runner. I have a sense of where I am, and in it all just felt like oh fancy stuff you're driving through.
+I know, but so these cityscape shots were very very labor intensive. I can tell they probably spent millions of dollars in totem for all of them because it's tremendous amounts of work, and almost none of the cityscapes gave me a sense of place about where I was, and like look at the opening like five shots of Blade Runner. I have a sense of where I am, and in it all just felt like oh fancy stuff you're driving through.
 
 [00:37:01] Norm:  
 And it all says something. Blade Runner says that is the world that has L. A. Has become. It's unfamiliar, but there are parts that are familiar.

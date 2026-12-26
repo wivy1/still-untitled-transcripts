@@ -602,7 +602,7 @@ that's like probably 80 thou.
 I got it
 
 [00:17:10] Adam:  
-right, and so then I know that aluminum is strong enough to use as a wrench, and I needed a material on either side of the fully hardened alloy. What do you call it? Ring of the filter that is also anodized, so it's very rigid. And if I'm 180 degrees offset, I'm balancing the load. So then it's just a matter of holding on to the lens carefully, which is better with hands than any vise. So yeah, I if you saw, I didn't come. There wasn't zero margin of error. There literally was like the thickness of a paper match, which from a machining standpoint is like scads. And I I [unclear: couldn’t / can] go very.
+right, and so then I know that aluminum is strong enough to use as a wrench, and I needed a material on either side of the fully hardened alloy. What do you call it? Ring of the filter that is also anodized, so it's very rigid. And if I'm 180 degrees offset, I'm balancing the load. So then it's just a matter of holding on to the lens carefully, which is better with hands than any vise. So yeah, I if you saw, I didn't come. There wasn't zero margin of error. There literally was like the thickness of a paper match, which from a machining standpoint is like scads. And I I can go very.
 
 [00:17:54] Jeremy:  
 I'd forgotten. So I was imagining you were actually cutting it off.

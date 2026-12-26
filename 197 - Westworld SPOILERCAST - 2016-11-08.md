@@ -416,7 +416,7 @@ They had to do reshoots shot a lot in Utah, so on location.
 I can tell you, it's I recognize. I've been, I've stood in many of the locations that it was shot when we filmed Duct Tape Canyon, because if you want to film that type of landscape, you can't go to the Grand Canyon. It's incredibly protected and you just you're not allowed to hurt that landscape at all, which is great. Moab, Utah, which is where we filmed Duct Tape Canyon, and it's Monument Valley and some really some of the most beautiful scenery I've ever seen in my whole life. And yeah, I've stood in several of the main locations in the [unclear: in] Westworld.
 
 [00:10:49] Norm:  
-so the money shows like it's an idea the conceit of a immersive amusement park like run by robots. You could do that on a network show. You could do it on basic cable, but they put money on this, [unclear same-position phrase: “and so it's a it's a grand scale” / “Simpsons did it. It's a grand scale”] with. We're not in spoiler territory yet, but can we say the one big thematic difference between this show and the movie in that who the protagonists are?
+so the money shows like it's an idea the conceit of a immersive amusement park like run by robots. You could do that on a network show. You could do it on basic cable, but they put money on this, and so it's a grand scale with. We're not in spoiler territory yet, but can we say the one big thematic difference between this show and the movie in that who the protagonists are?
 
 [00:11:16] Will:  
 I don't know entirely that well. From what I've seen so far, that's not clear.
