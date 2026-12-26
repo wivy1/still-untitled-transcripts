@@ -478,7 +478,7 @@ Lovely, lovely,
 [00:23:20] Kayte:  
 Yeah.
 
-[00:23:19] Adam:  
+[00:23:21] Adam:  
 which is still standing, luckily, despite the best efforts of nature and global warming.
 
 [00:23:25] Kayte:  

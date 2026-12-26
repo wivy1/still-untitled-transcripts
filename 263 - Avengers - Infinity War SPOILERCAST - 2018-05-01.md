@@ -1375,7 +1375,7 @@ The only thing that offends are people who want completed box sets because they'
 [00:38:56] Will:  
 Yeah,
 
-[00:38:55] Norm:  
+[00:38:56] Norm:  
 it's like I'm waiting for. the last one.
 
 [00:38:57] Adam:  

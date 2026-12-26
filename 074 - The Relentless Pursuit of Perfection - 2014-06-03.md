@@ -451,7 +451,7 @@ Now there are some doors you can come back through, and some doors you can't. Ri
 [00:14:13] Unknown speaker:  
 Mm-hmm.
 
-[00:14:00] Adam:  
+[00:14:14] Adam:  
 and glue is a door you can't come. Actually, you can come back through the glue door, but it is a giant pain in the ass.
 
 [00:14:20] Will:  

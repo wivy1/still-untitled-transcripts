@@ -19,7 +19,7 @@ and we have a fourth guest here today.
 [00:00:52] Adam:  
 We do,
 
-[00:00:51] Will:  
+[00:00:53] Will:  
 Mister Spacesuit Man,
 
 [00:00:54] Adam:  
@@ -292,7 +292,7 @@ So you guys didn't see? I actually I saw.
 [00:06:41] Will:  
 Did you see it?
 
-[00:06:40] Norm:  
+[00:06:42] Norm:  
 I saw it was at about 6:20. I was driving over the Bay Bridge, going to the Hornet, the USS Hornet, for a birthday party, and we saw it was. It looked like a helicopter. I mean, looked as low as because the way it was moving across the sky. I mean, the thing you deduce is, while it's a really bright light, it looked like a spotlight,
 
 [00:06:59] Will:  
@@ -364,7 +364,7 @@ If I can see something that people in Southern California can see, there is an e
 [00:08:17] Adam:  
 Of holy crap.
 
-[00:08:12] Will:  
+[00:08:18] Will:  
 of the unusual and
 
 [00:08:19] Norm:  

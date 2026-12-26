@@ -136,7 +136,7 @@ no
 [00:02:11] Unknown speaker:  
 on stage
 
-[00:02:18] Will:  
+[00:02:11] Will:  
 on stage
 
 [00:02:12] Ben:  
@@ -1102,7 +1102,7 @@ oh, nice. And that was appropriate casting, and yeah. Going back to the idea tha
 [00:24:59] Ben:  
 Right. I'm just saying, doesn't that?
 
-[00:25:06] Unknown speaker:  
+[00:25:02] Unknown speaker:  
 Doesn't it cheapen the brand?
 
 [00:25:04] Ben:  

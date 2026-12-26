@@ -154,7 +154,7 @@ I was reading yet another delightful news story about the incredibly honest, fan
 [00:04:41] Max:  
 Buttigieg.
 
-[00:04:40] Unknown (Adam or Max):  
+[00:04:41] Unknown (Adam or Max):  
 Buttigieg.
 
 [00:04:42] Adam:  
@@ -943,7 +943,7 @@ Ooh!
 [00:27:10] Adam:  
 So we went and saw. We talked about this on a podcast last week. We went and saw Captain Marvel,
 
-[00:27:19] Will:  
+[00:27:16] Will:  
 okay,
 
 [00:27:16] Adam:  
@@ -1393,7 +1393,7 @@ Google will do that, but you have to give them to them, and that bothers me phil
 [00:45:05] Will:  
 So, you're licensing the way the at least when I signed up for Google Photos, the way the Google Photos license is that they can use them in a way that lets them use them to learn how to machine recognize what's in pictures.
 
-[00:45:19] Adam:  
+[00:45:16] Adam:  
 Yeah,
 
 [00:45:16] Will:  

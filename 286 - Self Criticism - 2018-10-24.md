@@ -817,10 +817,10 @@ yeah.
 [00:33:45] Will:  
 Have you watched American Vandal yet?
 
-[00:33:44] Adam:  
+[00:33:46] Adam:  
 No,
 
-[00:33:44] Will:  
+[00:33:47] Will:  
 you've got to watch American Vandal.
 
 [00:33:48] Adam:  
@@ -895,13 +895,13 @@ like, she's a remarkable thing. She's a remarkable thing. She's not a thing. She
 [00:35:16] Will:  
 She's a person.
 
-[00:35:15] Adam:  
+[00:35:16] Adam:  
 She's a remarkable. She's a remarkable cultural event.
 
-[00:35:15] Will:  
+[00:35:19] Will:  
 Talent.
 
-[00:35:15] Adam:  
+[00:35:19] Adam:  
 Talent.
 
 [00:35:20] Will:  

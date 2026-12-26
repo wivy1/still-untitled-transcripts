@@ -166,7 +166,7 @@ You had an interesting day yesterday, as I understand it,
 [00:02:10] Adam:  
 I had.
 
-[00:02:07] Will:  
+[00:02:10] Will:  
 or well, for us it was yesterday. For people listening, it was like a week and a day ago.
 
 [00:02:14] Norm:  

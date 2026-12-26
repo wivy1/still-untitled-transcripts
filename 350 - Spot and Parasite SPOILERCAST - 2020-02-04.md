@@ -340,7 +340,7 @@ We are. I mean, one of the lovely things about producing a series like we are cu
 [00:09:23] Norm:  
 And then Spot in the wild, which is something we haven't shown. Like you were able, like you've walked the streets of the mission.
 
-[00:09:31] Adam:  
+[00:09:30] Adam:  
 Yeah.
 
 [00:09:30] Norm:  

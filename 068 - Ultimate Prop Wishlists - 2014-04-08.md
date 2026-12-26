@@ -1051,7 +1051,7 @@ And They'll sell what 5,000 of them at most.
 [00:22:06] Unknown speaker:  
 Right.
 
-[00:22:05] Adam:  
+[00:22:06] Adam:  
 It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
 
 [00:22:52] Norm:  
@@ -1177,22 +1177,22 @@ That that actually seems like a it’s expensive
 [00:25:58] Adam:  
 price.
 
-[00:25:46] Will:  
+[00:25:59] Will:  
 Seems like a reasonable price
 
-[00:25:46] Adam:  
+[00:26:00] Adam:  
 since the Enigma movie came out with Kate Winslet.
 
-[00:25:46] Will:  
+[00:26:02] Will:  
 Oh yeah,
 
-[00:25:46] Adam:  
+[00:26:03] Adam:  
 and then just more interest in that kind of old stuff. They’re more now. I’d say more in the $25,000 to $35,000 range now. Never say never. I might pick find one in a thrift store in Vale someday. Who knows? So that’s objects, right? Like old cray.
 
-[00:25:46] Norm:  
+[00:26:21] Norm:  
 And old -
 
-[00:25:46] Will:  
+[00:26:21] Will:  
 ejection seats.
 
 [00:26:21] Adam:  
@@ -1387,7 +1387,7 @@ Right I love those orange, the orange jumpsuit, the pressure suits that they use
 [00:31:30] Unknown speaker:  
 The emergency pressure suits for, yeah.
 
-[00:31:26] Will:  
+[00:31:32] Will:  
 Those are great.
 
 [00:31:32] Adam:  

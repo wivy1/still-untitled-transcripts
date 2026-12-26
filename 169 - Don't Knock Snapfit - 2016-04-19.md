@@ -61,7 +61,7 @@ It turns out Guillermo loves giant robots.
 [00:01:15] Unknown speaker:  
 Spoiler alert, explains a lot.
 
-[00:01:12] Norm:  
+[00:01:16] Norm:  
 Were influenced by the mecha anime craze in Japan, and I didn't know that there was like a difference. There's mecha, which is mechanical suits, which is what like Pacific Rim is,
 
 [00:01:27] Unknown speaker:  
@@ -349,7 +349,7 @@ Yeah, that's a deep cut.
 [00:06:40] Will:  
 Yeah.
 
-[00:06:37] Norm:  
+[00:06:41] Norm:  
 His voice acting credits.
 
 [00:06:41] Unknown speaker:  
@@ -445,7 +445,7 @@ babies. Here you go, baby.
 [00:08:05] Will:  
 Well, no.
 
-[00:08:04] Adam:  
+[00:08:05] Adam:  
 Here's some small parts. Don't put them up your nose.
 
 [00:08:08] Norm:  
@@ -1099,7 +1099,7 @@ Human spaceflight.
 [00:23:00] Will:  
 Yeah.
 
-[00:22:59] Norm:  
+[00:23:01] Norm:  
 , where it can be as routine as launching a satellite in space.
 
 [00:23:06] Adam:  

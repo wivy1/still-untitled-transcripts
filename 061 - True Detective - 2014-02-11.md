@@ -1255,19 +1255,19 @@ Mm-hmm.
 [00:24:30] Norm:  
 Mm-hmm. In the very first episode, he walks out of a car and he looks around Louisiana like this like strip mall, and he talks about how it looks like the memory of a town. This it looks like the memory of how someone will remember a town,
 
-[00:24:20] Will:  
+[00:24:43] Will:  
 but the interaction with him and Woody Harrelson when he gets in his darkest places is brilliant.
 
-[00:24:20] Norm:  
+[00:24:47] Norm:  
 Right. Um.
 
-[00:24:20] Will:  
+[00:24:48] Will:  
 The thing at in the first episode, you are introduced to the first crime scene. And they cut immediately to that to Woody Harrelson going home to his wife, who is played I think by Bridget Moynahan. Is that right? Or
 
-[00:24:20] Norm:  
+[00:25:02] Norm:  
 Michelle Monaghan.
 
-[00:24:20] Will:  
+[00:25:03] Will:  
 Michelle Moynahan? I never I always mix them up.
 
 [00:25:05] Adam:  

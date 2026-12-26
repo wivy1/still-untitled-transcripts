@@ -583,10 +583,10 @@ Who got his first big start as Basquiat in an amazing Julian Schnabel film, whic
 [00:16:40] Norm:  
 You may recognize him also in the Bond films, the most recent Bond, who plays Felix. He also
 
-[00:16:43] Adam:  
+[00:16:45] Adam:  
 Okay.
 
-[00:16:40] Norm:  
+[00:16:45] Norm:  
 in Source Code plays a very similar computer scientist with the glasses.
 
 [00:16:50] Adam:  

@@ -370,7 +370,7 @@ Right, right, right. And then from a storytelling perspective you can extrapolat
 [00:13:08] Will:  
 Right.
 
-[00:12:54] Norm:  
+[00:13:08] Norm:  
 And that. And then, what does it mean if we can colonize Mars and we can, you know, colonize an asteroid and mine an asteroid? What type of cultural implications does that have? And I think that's the super
 
 [00:13:19] Adam:  
@@ -574,7 +574,7 @@ and we're seeing a lot of internal strife in the U.S. right now, even, and a lot
 [00:19:54] Adam:  
 Yeah.
 
-[00:19:31] Will:  
+[00:19:54] Will:  
 and and you know, the the last war on terrorism.
 
 [00:19:58] Adam:  

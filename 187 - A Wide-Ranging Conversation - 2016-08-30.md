@@ -487,10 +487,10 @@ Hmm.
 [00:25:23] Will:  
 And then you're just like, no, I'm good.
 
-[00:25:21] Tom:  
+[00:25:25] Tom:  
 I stopped.
 
-[00:25:21] Will:  
+[00:25:26] Will:  
 Yeah,
 
 [00:25:27] Simone:  

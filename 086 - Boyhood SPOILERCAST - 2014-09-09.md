@@ -607,7 +607,7 @@ Hopefully, you'll be able to watch it on iTunes.
 [00:13:41] Will:  
 Yeah.
 
-[00:13:37] Adam:  
+[00:13:42] Adam:  
 It's called Boyhood. He started making it in 2003,
 
 [00:13:46] Will:  

@@ -502,7 +502,7 @@ I just I love seeing a variety of ships. I love seeing a massive flotilla,
 [00:11:42] Unknown speaker:  
 Totally.
 
-[00:11:38] Will:  
+[00:11:42] Will:  
 and I love seeing it executed in a way that didn't look like a CG cartoon and looked like it could have been done with just an unbelievable amount of model work.
 
 [00:11:50] Adam:  

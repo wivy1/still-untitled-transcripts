@@ -466,7 +466,7 @@ yes yes so very well attended super well attended we're gonna have videos all th
 [00:13:34] Unknown speaker:  
 oh yeah
 
-[00:13:32] Norm:  
+[00:13:45] Norm:  
 they make the silicone masks and he did a incredibly surreal rendition of Ren and Stimpy
 
 [00:13:51] Adam:  

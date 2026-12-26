@@ -178,7 +178,7 @@ So because you got in on Thursday this year, you didn't get a chance to walk the
 [00:03:46] Adam:  
 No.
 
-[00:03:42] Norm:  
+[00:03:46] Norm:  
 And we have so much stuff going on that it's tough to get a sense of maybe like even 10% of what goes on at Comic Con. It is. It's still going on right now as we're recording this. Have you guys read online, seen what news has come out, or what? What are the big things?
 
 [00:04:01] Will:  
@@ -361,7 +361,7 @@ The reason we're talking about it is because we're sitting in the shop
 [00:10:57] Adam:  
 Yeah.
 
-[00:10:55] Will:  
+[00:10:58] Will:  
 before a show, and we're like, " Hey, what should we talk about today?" And you are like, " Oh, we just we're good. We just talked about it. Let's let's let's let's go deeper on this."
 
 [00:11:07] Adam:  

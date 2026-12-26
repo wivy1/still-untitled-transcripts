@@ -868,13 +868,13 @@ Yeah.
 [00:27:09] Will:  
 This is post Alias.
 
-[00:27:07] Adam:  
+[00:27:10] Adam:  
 She's terrific actress.
 
-[00:27:07] Will:  
+[00:27:10] Will:  
 She's great.
 
-[00:27:07] Adam:  
+[00:27:11] Adam:  
 Absolutely, I totally love her.
 
 [00:27:12] Norm:  

@@ -679,7 +679,7 @@ Sword in the Stone.
 [00:22:29] Adam:  
 Sword in the Stone.
 
-[00:22:28] Will:  
+[00:22:30] Will:  
 that was kind of a dark time for Disney those movies aren't awesome Robin Hood is pretty good
 
 [00:22:35] Adam:  

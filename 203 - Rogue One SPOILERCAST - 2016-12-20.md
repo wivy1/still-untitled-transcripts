@@ -826,7 +826,7 @@ major character,
 [00:20:20] Adam:  
 Yeah.
 
-[00:20:19] Norm:  
+[00:20:20] Norm:  
 an antagonist to the antagonist, which is as a conceptual, like you had the villain of the film have his own nemesis. 
 
 [00:20:28] Unknown speaker:  
@@ -1363,7 +1363,7 @@ flying around, and it's the same effect, right?
 [00:32:36] Adam:  
 Yeah.
 
-[00:32:33] Norm:  
+[00:32:36] Norm:  
 I remember watching that in theaters and people going crazy when Yoda cheered when Yoda brought out a lightsaber,
 
 [00:32:41] Unknown speaker:  

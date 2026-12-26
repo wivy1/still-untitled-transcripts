@@ -100,7 +100,7 @@ back then it was also 26, 24 to 26 episodes
 [00:04:06] Will:  
 Yeah.
 
-[00:04:03] Norm:  
+[00:04:06] Norm:  
 season. That's a lot of stories.
 
 [00:04:08] Adam:  

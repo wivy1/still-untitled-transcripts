@@ -952,7 +952,7 @@ well. It's not the stereotype that you expect from that from that.  show.
 [00:25:44] Will:  
 Okay.
 
-[00:25:25] Adam:  
+[00:25:44] Adam:  
 I think it's the seventh episode where he has a kind of a showdown with some kids in a diner that they threaten to beat him up, and he backs down, and his date sort of ditches him after that. Super complicated, really amazing episode. I felt watching Atlanta the same thing, like the oh, this is something really interesting and important.
 
 [00:26:04] Will:  
@@ -1141,16 +1141,16 @@ So it's a question of whether she'll be engaged.
 [00:30:35] Will:  
 Spirited Away. She wasn't super engaged with.
 
-[00:30:40] Norm:  
+[00:30:38] Norm:  
 Yeah.
 
 [00:30:38] Will:  
 She likes the Incredibles.
 
-[00:30:38] Adam:  
+[00:30:40] Adam:  
 Yeah.
 
-[00:30:38] Will:  
+[00:30:40] Will:  
 But it's bright colors and okay.
 
 [00:30:42] Norm:  

@@ -67,7 +67,7 @@ Wait, You're talking about like the villain
 [00:01:38] Rebecca:  
 Yeah, the villain.
 
-[00:01:37] Norm:  
+[00:01:39] Norm:  
 who cooks the candy,
 
 [00:01:40] Rebecca:  
@@ -256,7 +256,7 @@ Such a powerful book, and also I was surprised at how you know I come from a com
 [00:05:38] Adam:  
 Prince.
 
-[00:05:12] Rebecca:  
+[00:05:38] Rebecca:  
 Prince, yeah, and people at the service are
 
 [00:05:42] Adam:  
@@ -703,7 +703,7 @@ It's a great, great party. I like particularly that he has the party in a room i
 [00:16:27] Norm:  
 Oh my God.
 
-[00:16:20] Adam:  
+[00:16:27] Adam:  
 from noise complaints. So he has buffer rooms.
 
 [00:16:30] Unknown speaker:  
@@ -931,13 +931,13 @@ But that is the kind of thing that happens at Comic Con
 [00:20:37] Rebecca:  
 Yeah.
 
-[00:20:35] Adam:  
+[00:20:37] Adam:  
 of late. The green room hasn't been as much of a spectacular star-spotting place as it used to be.
 
 [00:20:43] Rebecca:  
 Mm.
 
-[00:20:35] Adam:  
+[00:20:44] Adam:  
 It used to be like for your panel, you'd get to the green room early because like, the whole cast of heroes would walk in.
 
 [00:20:49] Rebecca:  
@@ -979,7 +979,7 @@ Yes, yes. I introduced Lucky Yates to Terry Gilliam, and it was maybe like one o
 [00:21:23] Adam:  
 Wow.
 
-[00:21:15] Rebecca:  
+[00:21:23] Rebecca:  
 I was like, " Oh, Lucky, have you met Terry?" And he's like, " Fuck you.
 
 [00:21:29] Adam:  
@@ -991,7 +991,7 @@ Where'd you meet Terry at Dragon Con?
 [00:21:33] Adam:  
 Nice.
 
-[00:21:29] Rebecca:  
+[00:21:34] Rebecca:  
 and later we hung out all night. And the next day, Ken Plume told me that Ken took Terry Gilliam to the airport, and on the way, Terry mentioned me and said, " And I quote." She's a pistol.
 
 [00:21:50] Adam:  

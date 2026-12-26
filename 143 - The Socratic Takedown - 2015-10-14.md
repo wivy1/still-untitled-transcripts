@@ -814,7 +814,7 @@ Yeah,
 [00:21:37] Will:  
 wow!
 
-[00:21:35] Adam:  
+[00:21:37] Adam:  
 Yeah, so the book is packed with this kind of information. Right now, I'm in the Yellowstone wolf pack chapter, which is totally amazing, covering the amazing wolves that were reintroduced to Yellowstone from Canada and how they thrived with a tremendous food bounty, but also how the groups. Split apart. How different wolves were great leaders, and other wolves weren't great leaders. It's riveting, absolutely riveting,
 
 [00:22:05] Norm:  

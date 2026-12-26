@@ -724,7 +724,7 @@ Topher Grace, that recut all three of them so that they're one movie.
 [00:15:07] Norm:  
 Yeah.
 
-[00:15:03] Adam:  
+[00:15:07] Adam:  
 And apparently it's great.
 
 [00:15:08] Unknown speaker:  
@@ -901,7 +901,7 @@ He went to do -
 [00:17:57] Will:  
 That sounds the same.
 
-[00:17:54] Norm:  
+[00:17:59] Norm:  
 He went to do like another one of those Borgias, Rome.
 
 [00:18:02] Will:  
@@ -1228,10 +1228,10 @@ Total Killer.
 [00:24:47] Unknown speaker:  
 Look how young he is.
 
-[00:24:46] Will:  
+[00:24:48] Will:  
 Look how much hair he has.
 
-[00:24:48] Adam:  
+[00:24:49] Adam:  
 I know. Carole King, Tapestry.
 
 [00:24:51] Unknown speaker:  

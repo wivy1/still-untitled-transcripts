@@ -1375,7 +1375,7 @@ Yeah, this collection's from this guy named James Comisar.
 [00:41:03] Adam:  
 Yeah,
 
-[00:41:00] Norm:  
+[00:41:03] Norm:  
 and he, over the past 30 years since 1989, has collected just television memorabilia.
 
 [00:41:09] Adam:  

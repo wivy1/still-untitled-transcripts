@@ -823,13 +823,13 @@ not an active government icebreaker.
 [00:18:38] Will:  
 Okay.
 
-[00:18:36] Norm:  
+[00:18:39] Norm:  
 Yeah, at least from the Russian government and the Russian crew, Russian captain,
 
 [00:18:43] Will:  
 Mm-hmm.
 
-[00:18:36] Norm:  
+[00:18:43] Norm:  
 but the rooms were converted. We had like fancy meals, not buffets, but like we had like you know we had fish or lamb and duck and
 
 [00:18:52] Adam:  
@@ -874,7 +874,7 @@ So, people usually go on these trips are you know rich people, old people,
 [00:19:18] Adam:  
 Yeah, yeah.
 
-[00:19:12] Norm:  
+[00:19:18] Norm:  
 not very young people. I think the youngest person one person in their 30s. I think aside from our group, two people in their 30s. They usually do not interact a lot with the crew, like with the help, the service. So the people working the ship, we made friends with them, and we got to hang out with the Russians.
 
 [00:19:36] Adam:  
@@ -1165,7 +1165,7 @@ Okay. Yeah. I guess there's no point. Like, there's a local intranet where like 
 [00:24:46] Will:  
 You get the email?
 
-[00:24:37] Norm:  
+[00:24:46] Norm:  
 but you have the fake what the local website. Just clicking refresh, get your daily updates. Yeah.
 
 [00:24:52] Will:  
@@ -1183,7 +1183,7 @@ Yeah, oh, definitely. It was also really humbling to be with a really Amazing gr
 [00:25:08] Adam:  
 Mm-hmm.
 
-[00:25:03] Norm:  
+[00:25:09] Norm:  
 so musicians and amazing photographers and videographers, some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
 
 [00:25:36] Adam:  

@@ -847,10 +847,10 @@ He really took it back to primal fear.
 [00:33:52] Will:  
 It's the name of the episode now.
 
-[00:33:56] Adam:  
+[00:33:53] Adam:  
 Shit’s real yo.
 
-[00:33:52] Will:  
+[00:33:54] Will:  
 Shit’s gotten real yo.
 
 [00:33:56] Janet Varney:  

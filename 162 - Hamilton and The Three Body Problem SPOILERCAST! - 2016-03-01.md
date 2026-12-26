@@ -667,7 +667,7 @@ Well, again, though, there's a there's so it's this is the first book of a trilo
 [00:23:31] Will:  
 Neither did I.
 
-[00:23:25] Adam:  
+[00:23:31] Adam:  
 I was thrilled. There's a second book that's already out.
 
 [00:23:34] Will:  
@@ -961,7 +961,7 @@ Yeah. So that'll do it for us this week.
 [00:30:23] Adam:  
 That will.
 
-[00:30:21] Will:  
+[00:30:24] Will:  
 Norman Chan. Anything on tested? You want to talk about?
 
 [00:30:27] Norm:  

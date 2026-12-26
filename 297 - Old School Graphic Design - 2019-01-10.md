@@ -661,7 +661,7 @@ Yeah. So I saw everything I know about Vices contained in what I saw in the Gold
 [00:23:08] Adam:  
 Oh.
 
-[00:23:03] Will:  
+[00:23:08] Will:  
 which consisted of me learning that it was about George Bush and Dick Cheney. Me thinking, oh man, wow! They really made Christian Bale look like George Bush. He looks almost like Sam Rockwell in this movie. And then me being said, being wait, is Dick Cheney? Is Christian Bale Dick Cheney? Oh wow!
 
 [00:23:24] Adam:  

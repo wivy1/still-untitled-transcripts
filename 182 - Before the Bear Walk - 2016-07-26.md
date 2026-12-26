@@ -67,7 +67,7 @@ a row.
 [00:01:42] Adam:  
 Mm-hmm.
 
-[00:01:41] Simone:  
+[00:01:42] Simone:  
 You haven't missed any of them.
 
 [00:01:43] Adam:  
@@ -559,7 +559,7 @@ The Segway. The Mini Pro.
 [00:21:50] Unknown:  
 Yes.
 
-[00:21:49] Simone:  
+[00:21:50] Simone:  
 Yeah, you were rocking Starbucks on that Segway.
 
 [00:21:53] Unknown:  

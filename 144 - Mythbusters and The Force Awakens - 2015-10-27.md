@@ -55,7 +55,7 @@ Frequent flyer miles.
 [00:02:07] Will:  
 Wow!
 
-[00:02:04] Norm:  
+[00:02:08] Norm:  
 All the hotel plans, ever rewards plan ever.
 
 [00:02:11] Will:  
@@ -190,7 +190,7 @@ There's just a there's a couple of stories that I would have loved to have done.
 [00:09:39] Will:  
 Okay.
 
-[00:09:31] Adam:  
+[00:09:40] Adam:  
 I mean, I don't know that it's ever going to come up again. I don't know if Discovery I don't know what's going to happen, but I can't stop collecting myths. And it's not like I'm going to start to reboot MythBusters because I'm not. We're finished with this show. But it's still in my nature. Every time I see a news story that has something testable in it, to put that on a list, and so it still goes on. Four things went on in the last few days.
 
 [00:10:07] Norm:  

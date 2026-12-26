@@ -946,7 +946,7 @@ and Tom's orange is specifically I believe comes from two two places. One is off
 [00:23:58] Will:  
 Right? Yeah,
 
-[00:23:51] Adam:  
+[00:23:58] Adam:  
 he cuts apart Hermès boxes to build other things.
 
 [00:24:02] Will:  

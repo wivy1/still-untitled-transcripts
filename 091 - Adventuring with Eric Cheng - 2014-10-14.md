@@ -856,7 +856,7 @@ And so I'm going for that launch there in the south of France.
 [00:22:30] Unknown speaker:  
 Cool.
 
-[00:22:17] Eric Cheng:  
+[00:22:30] Eric Cheng:  
 So I’m going to bring one of these and fly. And someone was arrested in Paris recently for flying, so I will not be flying in pop in the super touristy areas.
 
 [00:22:40] Norm:  

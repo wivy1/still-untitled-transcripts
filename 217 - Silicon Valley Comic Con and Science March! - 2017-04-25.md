@@ -358,13 +358,13 @@ Yes.
 [00:20:58] Kishore:  
 Yeah.
 
-[00:20:56] Adam:  
+[00:20:59] Adam:  
 and put it on her head.
 
-[00:20:56] Norm:  
+[00:21:00] Norm:  
 Yes, yes.
 
-[00:20:56] Kishore:  
+[00:21:01] Kishore:  
 This is the most Simone thing ever. But
 
 [00:21:03] Adam:  

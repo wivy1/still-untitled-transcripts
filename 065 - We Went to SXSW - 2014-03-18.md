@@ -1165,7 +1165,7 @@ Direct.
 [00:24:28] Norm:  
 No.
 
-[00:24:27] Adam:  
+[00:24:29] Adam:  
 Speaking of art, there is this beautiful coffee table book out called " Cabinet of Curiosities," which is Guillermo's. Guillermo's,
 
 [00:24:38] Will:  

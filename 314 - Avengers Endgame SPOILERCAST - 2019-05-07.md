@@ -337,10 +337,10 @@ Endgame,
 [00:08:09] Will:  
 Endgame.
 
-[00:08:08] Norm:  
+[00:08:09] Norm:  
 yeah,
 
-[00:08:08] Will:  
+[00:08:10] Will:  
 than in Captain Marvel, and they talked about that. It was really fascinating. It was interesting because they also made it clear that the actors, the performers, are allowed to own a lot of the look and feel of the characters,
 
 [00:08:17] Norm:  

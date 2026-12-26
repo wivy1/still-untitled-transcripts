@@ -1048,7 +1048,7 @@ Joey sent me the links for all the parts, and I got to watch them.
 [00:31:47] Unknown speaker:  
 Isn't it awesome?
 
-[00:31:44] Will:  
+[00:31:47] Will:  
 It's very good. I have never been happier than when for a person that I've been watching just a video on YouTube or on the internet of. Like when Zoe got that first drift, and she was like, the first time she felt it, and was like, " I was like, yeah,
 
 [00:32:02] Adam:  

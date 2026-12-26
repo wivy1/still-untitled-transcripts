@@ -706,13 +706,13 @@ that is the -
 [00:16:29] Will:  
 Oh, that’s the R2-D2 box?
 
-[00:16:23] Adam:  
+[00:16:30] Adam:  
 That’s the R2-D2 crate from ILM.
 
-[00:16:23] Will:  
+[00:16:32] Will:  
 Wow.
 
-[00:16:23] Adam:  
+[00:16:32] Adam:  
 It’s actually Annie Leibovitz took some photos of R2 in that crate for Vanity Fair for one of the prequel -
 
 [00:16:38] Will:  

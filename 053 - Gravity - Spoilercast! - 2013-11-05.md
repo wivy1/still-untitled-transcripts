@@ -19,7 +19,7 @@ I am.
 [00:00:08] Will:  
 Hey guys.
 
-[00:00:07] Adam:  
+[00:00:09] Adam:  
 I was.
 
 [00:00:09] Will:  
@@ -280,7 +280,7 @@ Yeah, the bombing scene where blood ends up on the camera lens, and that was a m
 [00:05:46] Norm:  
 Ah.
 
-[00:05:43] Adam:  
+[00:05:46] Adam:  
 That was actually a happenstance that Cuarón really loved and utilized to a great effect in Gravity. And this is all of a long way of saying that Cuarón feels he's not doing long shots just for a long shot's sake. It's not just I'm going to do my Touch of Evil or the beginning of The Player type of shot. He is was very specific about Gravity being worth watching in 3D and using 3D in a way that other people haven't. And one of the things that he feels. Is that rapid cutting in 3D pulls you out of the 3D experience because we don't see the world in edited cuts. So he wants those protracted takes because it makes it more of an immersive experience for us, the viewer.
 
 [00:06:26] Norm:  
@@ -781,7 +781,7 @@ Yeah, I know. I know they did that, but I don't know if they, if the astronauts'
 [00:19:33] Unknown speaker:  
 I don't know about that.
 
-[00:19:29] Adam:  
+[00:19:34] Adam:  
 But the rig that they put the actors in to shoot their faces was totally amazing because everything about the film is where they are in space, and I don't mean just space, space. I mean what is the visual logic of the film, and where are people in relation to each other, and their levels of safety and danger. And that's something that good directors are really excellent at, like Spielberg, and there are directors like Michael Bay who really don't give a shit about where you are in space. It's just cut, cut, cut, cut, cut, and your mind kind of assembles its own space. So because that was so important in this, and because Cuarón likes the extended shots. He knew that the if they filmed the actors' faces to put them in the spacesuits, the light on them had to be very specific. Earth is over here, and the sun's over here, and reflection and bounce. So they built this film, this light box inspired by a Peter Gabriel show that they went to, where they saw these two foot LED panels that were addressable, so you could put video on them or any color temperature of light you wanted out of them. And they built a nine by I think like 12 foot box lined with these panels. So one, they could put any color temperature they wanted on the actor's face. Two, they could actually put bands of the color, so you could light half their face, or you could actually move the band, so it looked like the actors spinning when they're not. And then inside that box, a robotic camera, which does the camera moves around these actors' faces, match moved to the already rendered CG astronauts in the shots. It gets better. Because the panels were fully addressable, if Sandra Bullock is looking at Earth over here, the space station here, and Clooney's here, in addition to the lights, they can actually put those in the box so she has eye lines to look at.
 
 [00:21:17] Will:  
@@ -1033,7 +1033,7 @@ Yeah, I totally did. Yeah, because I fire on the space station.
 [00:29:50] Will:  
 That's real bad.
 
-[00:29:46] Adam:  
+[00:29:51] Adam:  
 I’m no expert, but that equals bad.
 
 [00:29:52] Will:  

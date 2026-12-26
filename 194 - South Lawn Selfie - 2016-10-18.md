@@ -118,7 +118,7 @@ and it was rainy and crappy,
 [00:03:29] Norm:  
 Sorry.
 
-[00:03:26] Will:  
+[00:03:29] Will:  
 but still really good. Like it was wet and it wasn't it wasn't you know it wasn't springtime in New York, which is the best New York.
 
 [00:03:37] Adam:  
@@ -262,7 +262,7 @@ And that was a very visceral reaction that you had, and also as a performer, and
 [00:07:30] Adam:  
 Yes.
 
-[00:07:20] Norm:  
+[00:07:31] Norm:  
 and there's some tangible aspect to those characters.
 
 [00:07:34] Adam:  

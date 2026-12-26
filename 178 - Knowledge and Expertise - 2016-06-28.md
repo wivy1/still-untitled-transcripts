@@ -160,7 +160,7 @@ and also like people just being guides there because it is a very. I mean, if yo
 [00:04:45] [unclear speaker]:  
 You need a guide.
 
-[00:04:40] Simone:  
+[00:04:45] Simone:  
 yeah. If you have a set list of what you're, I mean, I was just like walking around and kind of seeing what there was, but if you have like, okay, I actually need to find these parts, then you need a guide.
 
 [00:04:54] Norm:  
@@ -934,7 +934,7 @@ In fact, actually, a dime. I'll tell you. Oh, pop tarts are great.
 [00:30:41] [unclear speaker]:  
 They're great.
 
-[00:30:39] Adam:  
+[00:30:42] Adam:  
 specifically strawberry pop tarts.
 
 [00:30:43] Simone:  

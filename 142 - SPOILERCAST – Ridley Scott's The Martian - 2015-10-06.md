@@ -1180,13 +1180,13 @@ Yeah.
 [00:37:42] Will:  
 in almost every scene, ranging from exhaustion to frustration to anger to fear. And he did a really lovely job with it. The scene where he sends the message to Lewis, while he, I mean, I don't think he's actually sending the message to Lewis. He's sitting looking over the hill, but he sends the message to Lewis and asks her to go talk to his parents if he doesn't make it.
 
-[00:37:36] Adam:  
+[00:38:02] Adam:  
 Yeah,
 
-[00:37:36] Will:  
+[00:38:02] Will:  
 is unbelievable.
 
-[00:37:36] Adam:  
+[00:38:03] Adam:  
 Yeah,
 
 [00:38:04] Norm:  

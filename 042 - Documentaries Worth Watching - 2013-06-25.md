@@ -172,7 +172,7 @@ On Tested.com from a talk I went to at Maker Faire.
 [00:02:49] Adam:  
 Yeah.
 
-[00:02:46] Norm:  
+[00:02:50] Norm:  
 A bunch of the old ILM guys including your friend Fon Davis -
 
 [00:02:54] Adam:  
@@ -226,7 +226,7 @@ No, no, no, for the pod racing.
 [00:03:38] Will:  
 Yeah, yeah.
 
-[00:03:37] Norm:  
+[00:03:39] Norm:  
 So it wasn't all CG because they made a miniature of the stadium, and for the crowd, they use Q-tips.
 
 [00:03:45] Adam:  
@@ -757,10 +757,10 @@ Right. Right.
 [00:19:05] Will:  
 So and this is that's a great example of it. I recently watched the September issue, which is something.
 
-[00:18:57] Adam:  
+[00:19:12] Adam:  
 Oh, yeah.
 
-[00:19:05] Will:  
+[00:19:13] Will:  
 It's something I do not care about women's fashion at all. But I, we, Norm and I used to work -,
 
 [00:19:18] Adam:  
@@ -1243,7 +1243,7 @@ in a short. That is like a 14 minute animated short that was it was nominated or
 [00:26:53] Adam:  
 Hmm.
 
-[00:26:52] Will:  
+[00:26:53] Will:  
 But the full length story, it, just so Man on Wire is the story of
 
 [00:26:59] Adam:  

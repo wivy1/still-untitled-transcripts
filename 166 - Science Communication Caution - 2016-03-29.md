@@ -88,7 +88,7 @@ Will I don't know if I'll really.
 [00:01:39] Adam:  
 Trash panda.
 
-[00:01:38] Norm:  
+[00:01:40] Norm:  
 So I don't know if I'll be able to go to Shenzhen.
 
 [00:01:41] Adam:  
@@ -106,7 +106,7 @@ Yes, so twenty about half an hour outside Hong Kong.
 [00:01:49] Will:  
 Yeah.
 
-[00:01:46] Norm:  
+[00:01:49] Norm:  
 is those giant one of the biggest electronics markets in the world.
 
 [00:01:52] Adam:  
@@ -544,7 +544,7 @@ So, like the same last digit.
 [00:11:42] Adam:  
 Mm-hmm.
 
-[00:11:40] Will:  
+[00:11:43] Will:  
 So you won't have two, three prime numbers, right? In a row.
 
 [00:11:45] Adam:  

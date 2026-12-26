@@ -529,7 +529,7 @@ It was funny when I was a little kid. When I was a really little kid, I was like
 [00:13:37] Adam:  
 Right, yeah.
 
-[00:13:21] Will:  
+[00:13:37] Will:  
 and a Spider Man, and some other like people. A lot of people wearing spandex, but like the fact that somebody had a real enough looking Darth Vader costume that, as an eight year old, I saw it was like, I'm too scared to get my picture taken with Darth Vader, Mom.
 
 [00:13:52] Adam:  
@@ -952,13 +952,13 @@ yeah, and it's not like jump cuts. Everything is really, really, really clear
 [00:28:44] Will:  
 Hmm.
 
-[00:28:38] Adam:  
+[00:28:44] Adam:  
 and perfectly done. I mean, really, really wonderful. So Lee Child is an author. I'm. I guarantee you, he's completely inspired by Raymond Chandler.
 
 [00:28:53] Norm:  
 Hmm.
 
-[00:28:38] Adam:  
+[00:28:53] Adam:  
 Jack Reacher is. I've heard that not all the novels are first person. No, no, no. Sorry, I guess the two I read are third person. I think some of them. I think he changes the.
 
 [00:29:05] Will:  
@@ -1060,7 +1060,7 @@ It's it is literally. Not worth it. It is definitely not worth the fuck the hot 
 [00:31:46] Adam:  
 Wow.
 
-[00:31:35] Will:  
+[00:31:47] Will:  
 So flipping Wi-Fi off on my phone and hitting speed test gives me a better result than using the free Wi-Fi that you get.
 
 [00:31:51] Adam:  

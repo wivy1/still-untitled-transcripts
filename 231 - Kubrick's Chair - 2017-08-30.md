@@ -628,7 +628,7 @@ Oh, sorry, it sounded like that. It's like
 [00:14:00] Adam:  
 we went to
 
-[00:13:58] Will:  
+[00:14:00] Will:  
 wait a second.
 
 [00:14:01] Adam:  

@@ -421,10 +421,10 @@ No,
 [00:13:04] Will:  
 I mean you can, but it doesn't do anything.
 
-[00:12:58] Adam:  
+[00:13:06] Adam:  
 Yeah,
 
-[00:12:58] Will:  
+[00:13:06] Will:  
 if you want to make a difference, call your local representative, your House member, your two senators. Call the chairman of the FCC's office. There's a voicemail box that you can leave a message in. You leave your name, your hometown, and zip code, and tell them how you feel about net neutrality.
 
 [00:13:22] Adam:  
@@ -1312,10 +1312,10 @@ Yeah.
 [00:33:31] Norm:  
 and filmmaking.
 
-[00:33:28] Adam:  
+[00:33:32] Adam:  
 All right,
 
-[00:33:28] Norm:  
+[00:33:32] Norm:  
 through this weird lens,
 
 [00:33:34] Adam:  

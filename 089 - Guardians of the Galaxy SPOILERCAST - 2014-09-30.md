@@ -748,7 +748,7 @@ And you realize that he has a lot of threat, and then they pay off that threat i
 [00:18:47] Adam:  
 Yeah.
 
-[00:18:41] Will:  
+[00:18:48] Will:  
 with the whistling whistling sword knife thing,
 
 [00:18:50] Adam:  

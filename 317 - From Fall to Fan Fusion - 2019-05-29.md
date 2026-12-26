@@ -1102,10 +1102,10 @@ Oh, really?
 [00:30:03] Norm:  
 Still.
 
-[00:30:00] Will:  
+[00:30:04] Will:  
 Really,
 
-[00:30:00] Norm:  
+[00:30:04] Norm:  
 it's all HBO is owned by Oh yeah, AT and T now.
 
 [00:30:09] Will:  
@@ -1255,7 +1255,7 @@ I haven't considered.
 [00:34:04] Adam:  
 I always make sure I have one Sabrett’s hot dog at least
 
-[00:34:01] Will:  
+[00:34:07] Will:  
 Yeah, okay.
 
 [00:34:07] Adam:  

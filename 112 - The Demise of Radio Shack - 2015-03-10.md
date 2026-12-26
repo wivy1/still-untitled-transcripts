@@ -445,7 +445,7 @@ diapers. They built. They pulled out of the diaper thing
 [00:20:51] Adam:  
 Really?
 
-[00:20:49] Will:  
+[00:20:51] Will:  
 three weeks in.
 
 [00:20:52] Adam:  

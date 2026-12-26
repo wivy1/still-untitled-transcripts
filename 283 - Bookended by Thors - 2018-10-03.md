@@ -892,7 +892,7 @@ Are you going to? Are you just going to list them?
 [00:28:03] Will:  
 We're gonna.
 
-[00:28:02] Adam:  
+[00:28:04] Adam:  
 and then we're going to rank them out later?
 
 [00:28:05] Norm:  
@@ -1018,13 +1018,13 @@ Don't want to say sucks.
 [00:29:47] Norm:  
 Exactly.
 
-[00:29:46] Adam:  
+[00:29:48] Adam:  
 I love Ken Branagh.
 
-[00:29:46] Norm:  
+[00:29:48] Norm:  
 Exactly.
 
-[00:29:46] Adam:  
+[00:29:49] Adam:  
 I think he’s. I mean, he’s one of my heroes.
 
 [00:29:50] Norm:  

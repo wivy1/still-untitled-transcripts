@@ -220,7 +220,7 @@ And JPL gets a really nice entrance gateway.
 [00:07:15] Adam:  
 Do they?
 
-[00:07:11] Norm:  
+[00:07:15] Norm:  
 In the opening shot, it's JPL. See the buildings in the back. It looks really nice. Those buildings.
 
 [00:07:20] Adam:  

@@ -1024,7 +1024,7 @@ On the audio.
 [00:27:50] Adam:  
 Yes.
 
-[00:27:49] Will:  
+[00:27:51] Will:  
 like I used the power of the Kindle to switch from the book that I was reading to the you know audio book, which that still feels like magic. And that the reading is really good. The I don't know if you've listened to the audio book, but I've been zipping back and forth between the two, and it's it is a really delightful presentation. And I finally got. Sometimes Stephenson books start a little slow, as we all know. This is definitely one of those, and I finally got to the part where it got to the big idea, and I was like, " Oh, I've got to, I," every waking moment is going to be contained inside this book now. Yeah, it's astounding. It's truly like it. It is. It became clear about halfway through this that either he backed into the premise that he's been trying to write toward for the last 20 years. Oh, which I don't think happened
 
 [00:28:33] Adam:  

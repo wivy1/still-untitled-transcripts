@@ -106,7 +106,7 @@ Yep, I have the book. It's also an audio book on Audible.
 [00:03:53] Adam:  
 We want to do a -
 
-[00:03:50] Norm:  
+[00:03:54] Norm:  
 31 hours.
 
 [00:03:55] Adam:  
@@ -685,7 +685,7 @@ Yeah, iFixit.
 [00:27:07] Will:  
 He went to China.
 
-[00:27:06] Adam:  
+[00:27:07] Adam:  
 Those were OEM certified, so you couldn't buy them unless you were a listed OEM, and they came with a serial number, and you had to sign a form. I tried; you couldn't get them. Like I even have those in that drawer in a special location.
 
 [00:27:21] Will:  

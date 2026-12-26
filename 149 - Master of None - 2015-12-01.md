@@ -214,7 +214,7 @@ I value the opportunity.
 [00:06:04] Unknown speaker:  
 cost.
 
-[00:06:03] Adam:  
+[00:06:04] Adam:  
 you're an angry elf.
 
 [00:06:05] Norm:  

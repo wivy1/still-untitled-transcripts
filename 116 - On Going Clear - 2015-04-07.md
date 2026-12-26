@@ -358,13 +358,13 @@ to hold his own against a film where Seymour Hoffman shot 65 millimeters,
 [00:07:16] Adam:  
 Yeah.
 
-[00:07:11] Norm:  
+[00:07:16] Norm:  
 Where you get full face taking up.
 
-[00:07:11] Adam:  
+[00:07:18] Adam:  
 Oh yeah,
 
-[00:07:11] Norm:  
+[00:07:18] Norm:  
 a giant screen
 
 [00:07:19] Adam:  
@@ -604,7 +604,7 @@ the basic the maple syrup thing
 [00:16:42] Norm:  
 Yeah.
 
-[00:16:40] Will:  
+[00:16:42] Will:  
 Yeah, the basic precept that That there's an there's aliens from outer space that came here and did the stuff is fundamentally. I'm going to really offend people here, and I apologize in advance. But like, though there are parallels in every in every mainstream religion, right? Like, there's nothing fundamentally different between the concept that you know there was a guy that was dead and then his body disappeared, so he came back to life, maybe, but we don't know. Like, like all of this stuff, there's all stuff that's unbelievable in most of the religions I'm familiar with,
 
 [00:17:09] Norm:  
@@ -1039,7 +1039,7 @@ People were talking about like Finland and having to like my favorite story actu
 [00:27:07] Adam:  
 Right.
 
-[00:26:52] Will:  
+[00:27:07] Will:  
 And teach you how to oversteer and understeer.
 
 [00:27:10] Norm:  
@@ -1228,7 +1228,7 @@ That's why
 [00:30:31] Will:  
 I -
 
-[00:30:30] Norm:  
+[00:30:32] Norm:  
 I checked. Not my camera. Not
 
 [00:30:33] Will:  

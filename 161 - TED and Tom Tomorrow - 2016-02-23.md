@@ -646,7 +646,7 @@ There's my life, yeah, and oh well, probably more because I did a lot of extra w
 [00:22:13] Adam:  
 Right, right, right.
 
-[00:22:08] Dan:  
+[00:22:13] Dan:  
 on top of the weekly cartoon, and continue to do so. Yeah, no, I've been for various reasons that it's not yet time to go into. I've been kind of thinking about the storytelling process because in the cartoon I have this whole cast of characters, I have this whole sort of world going on, but that's always subservient to making a political point. And I've been actually kind of starting to explore turning that around and playing with the actual narrative and playing with the actual characters,
 
 [00:22:46] Adam:  

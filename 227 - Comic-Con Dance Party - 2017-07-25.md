@@ -226,7 +226,7 @@ like this in front of you,
 [00:06:05] Norm:  
 Yeah.
 
-[00:06:03] Adam:  
+[00:06:06] Adam:  
 If you don't know what bullet time is, you should go to Google and look up the. You should go to Wiki and look up bullet time because this is a technique developed by a couple of special effects geniuses for John Gaeta during the first Matrix film, and it's a. This is the shot where Trinity jumps up, and as the camera pans around her, she's floated in midair before she kicks that cop in the teeth.
 
 [00:06:30] Danica:  

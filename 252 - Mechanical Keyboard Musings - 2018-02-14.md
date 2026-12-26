@@ -67,7 +67,7 @@ I had I've had two spectacularly good customer service interactions lately.
 [00:01:34] Adam:  
 Really?
 
-[00:01:29] Will:  
+[00:01:35] Will:  
 Yeah. One Virgin America's frequent flyer program is no more,
 
 [00:01:40] Adam:  
@@ -619,7 +619,7 @@ No, Firm, gentle hands. Yeah. They also had firm, gentle hands. Okay. Good. Yeah
 [00:14:00] Will:  
 Good. Good. Good.
 
-[00:13:57] Adam:  
+[00:14:00] Adam:  
 It was a lovely, lovely evening. He's a genuinely lovely man, and. a real science nerd. I mean, that's the most fun, right? We just literally talked about science nerdy stuff for a couple of hours.
 
 [00:14:14] Norm:  
@@ -697,7 +697,7 @@ We watched a lot of curling.
 [00:15:37] Adam:  
 Oh,
 
-[00:15:36] Will:  
+[00:15:38] Will:  
 it's very it's captivating.
 
 [00:15:39] Adam:  
@@ -892,7 +892,7 @@ Mona Lisa Overdrive, and then Virtual Light, Idoru, and All Tomorrow's Parties.
 [00:22:11] Will:  
 Yeah,
 
-[00:22:06] Adam:  
+[00:22:11] Adam:  
 Are those, is that the second trilogy.
 
 [00:22:13] Will:  
@@ -922,13 +922,13 @@ There is a device in that trilogy,
 [00:22:30] Will:  
 yes,
 
-[00:22:28] Adam:  
+[00:22:31] Adam:  
 where two people meet in a warehouse, and one of them pulls out a pelican case and turns a switch, and the other one says, " What's that?" He says, " That's our cone of silence." I'm not getting the dialogue correct, but effectively, it's a box that jams everything from VHF all the way up to short wave.
 
 [00:22:49] Will:  
 That's,
 
-[00:22:28] Adam:  
+[00:22:49] Adam:  
 and it's just a whole bunch of jammers.
 
 [00:22:51] Will:  
@@ -946,13 +946,13 @@ Yeah, you can’t. You can’t, FCC makes it totally illegal.
 [00:23:00] Will:  
 Yeah.
 
-[00:22:57] Adam:  
+[00:23:01] Adam:  
 There's a guy who's driving up and down, and he got pissed off with people using their cell phones on a turnpike in Florida, and was pulling up next to people and jamming their signals.
 
 [00:23:09] Will:  
 Wow.
 
-[00:22:57] Adam:  
+[00:23:10] Adam:  
 Oh. No, it's a totally the FCC. They could see it happening. They can see these spots happening on the cell tower triangulation, and they could they figured out that he was commuting, and it took them something like the investigation was months long, and they staked out for him, and eventually caught him.
 
 [00:23:25] Norm:  
@@ -964,7 +964,7 @@ yeah, they can see it when someone turns a jammer on. They can see that that bla
 [00:23:38] Will:  
 Huh.
 
-[00:23:28] Adam:  
+[00:23:39] Adam:  
 But I want a Pelican case that can jam all the signals.
 
 [00:23:44] Will:  
@@ -985,7 +985,7 @@ the rela- the relationship between the two of them.
 [00:24:02] Will:  
 Yeah,
 
-[00:23:53] Norm:  
+[00:24:02] Norm:  
 it's one of the dogs going to a door, not being able to open it, and then another one opening it. And yes, it's all scripted animated, but
 
 [00:24:09] Will:  
@@ -994,7 +994,7 @@ It's actually not scripted.
 [00:24:10] Norm:  
 Animated.
 
-[00:24:09] Will:  
+[00:24:10] Will:  
 That's why it's interesting.
 
 [00:24:12] Norm:  
@@ -1153,7 +1153,7 @@ I can't wait. Yeah, the well, they're shipping in two weeks, so get your order i
 [00:27:38] Norm:  
 Okay,
 
-[00:27:35] Will:  
+[00:27:39] Will:  
 I want to come out when you take that thing out for flying. I want to see how it works.
 
 [00:27:42] Adam:  
@@ -1351,7 +1351,7 @@ I mean, the first so like the first 10 minutes of the first episode was like I d
 [00:32:29] Adam:  
 Right.
 
-[00:32:25] Will:  
+[00:32:29] Will:  
 because it’s, this is going to be treacly and awful and touched by an angel.
 
 [00:32:32] Norm:  
@@ -1375,7 +1375,7 @@ She's the best.
 [00:32:50] Will:  
 Yeah,
 
-[00:32:49] Adam:  
+[00:32:50] Adam:  
 I love her.
 
 [00:32:51] Norm:  
@@ -1393,7 +1393,7 @@ Okay. The good place is not the good place. She's in hell.
 [00:33:00] Unknown speaker:  
 Oh,
 
-[00:32:55] Adam:  
+[00:33:01] Adam:  
 and you find out she figures it out on her own at the end of the season, on the season finale of season one.
 
 [00:33:08] Will:  
@@ -1426,7 +1426,7 @@ You really so nothing nothing will be as you expect.
 [00:34:24] Will:  
 Okay,
 
-[00:34:20] Adam:  
+[00:34:24] Adam:  
 it is really surprising. like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
 
 [00:34:33] Will:  
@@ -1585,7 +1585,7 @@ laptops.
 [00:37:49] Will:  
 Yeah. Okay.
 
-[00:37:48] Adam:  
+[00:37:49] Adam:  
 Right. So this is these are laptops that they're using, and this one has like silver inlaid with turquoise and semi precious stones, and it turns out to come from this American Native American. Compound in the Southwest called the Sandbenders that hand cast computer bodies for putting in your components. And yes, I would love to make a sandbender computer body.
 
 [00:38:11] Will:  

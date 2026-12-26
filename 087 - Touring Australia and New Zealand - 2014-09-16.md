@@ -1204,7 +1204,7 @@ Very inexpensive morale.
 [00:38:08] Will:  
 Yeah.
 
-[00:38:07] Adam:  
+[00:38:08] Adam:  
 When you consider the overall thing, so
 
 [00:38:11] Will:  

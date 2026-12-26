@@ -1003,7 +1003,7 @@ Yeah. Yeah, to be fair, but to Andrew Garfield who played the last film and the 
 [00:23:11] Adam:  
 Yeah.
 
-[00:23:04] Norm:  
+[00:23:11] Norm:  
 in the last movie.
 
 [00:23:11] Will:  
@@ -1018,7 +1018,7 @@ Amazing Spider-Man Two.
 [00:23:15] Will:  
 I have not watched either of them.
 
-[00:23:13] Norm:  
+[00:23:16] Norm:  
 There's a lot of the wisecracking, and that's I think Marvel's understood that about Spider-Man. What they Brought in about Spider-Man in this movie was how naive and young he is, and like he all he like Paul Rudd, both were great comedic relief because they played the parts of the audience. They were both excited to be there.
 
 [00:23:33] Adam:  
@@ -1132,7 +1132,7 @@ Where he's doing all these tracked camera shots, you have no idea where the actu
 [00:27:07] Unknown speaker:  
 Within space, yeah.
 
-[00:27:01] Will:  
+[00:27:07] Will:  
 and like Spider Man's doing those same movements, Iron Man and Iron Patriot and Falcon are doing the same movements.
 
 [00:27:16] Norm:  
@@ -1336,7 +1336,7 @@ And when everyone said, " Oh, they're doing Civil War the movie. Oh, they have t
 [00:32:32] Adam:  
 They didn’t use it that way.
 
-[00:32:26] Norm:  
+[00:32:33] Norm:  
 They didn't because it was more of a cameo role to just bring him. in to even out the sides.
 
 [00:32:37] Adam:  
@@ -1414,7 +1414,7 @@ What a brilliant piece of writing, though. To I mean, the idea that he's learnin
 [00:33:54] Adam:  
 Right, it’s a Data moment.
 
-[00:33:49] Norm:  
+[00:33:55] Norm:  
 Yeah, it totally. He plays a great wearing a sweater.
 
 [00:33:58] Will:  

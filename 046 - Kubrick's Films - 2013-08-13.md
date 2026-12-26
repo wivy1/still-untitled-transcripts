@@ -79,7 +79,7 @@ John Landis has a story about seeing the Sixth Sense in the movies. He was lovin
 [00:01:19] Norm:  
 Mm-hmm.
 
-[00:01:18] Adam:  
+[00:01:20] Adam:  
 He's totally loving it. But his wife, Deborah, is a costumer.
 
 [00:01:24] Will:  
@@ -298,7 +298,7 @@ You are giving us a lot of openings for the topic here, and a lot of framing and
 [00:05:14] Unknown speaker:  
 Yes, yes.
 
-[00:05:13] Norm:  
+[00:05:14] Norm:  
 There is a lot of potential segues.
 
 [00:05:16] Will:  
@@ -373,7 +373,7 @@ If you show someone Hidden Fortress before Star Wars or all those all the Japane
 [00:06:46] Adam:  
 Yeah.
 
-[00:06:45] Norm:  
+[00:06:47] Norm:  
 and how that would mold someone, I guess, to make them kind of a movie snob.
 
 [00:06:50] Adam:  
@@ -406,7 +406,7 @@ Yeah, just double check that the door's locked. So John was telling me, we were 
 [00:07:23] Unknown speaker:  
 Mm-hmm.
 
-[00:07:22] Adam:  
+[00:07:23] Adam:  
 And I mean just how gobsmackingly astonishing it is as a film.
 
 [00:07:27] Norm:  
@@ -715,7 +715,7 @@ See, I actually would submit that Tom Cruise is perfectly cast in that movie. Li
 [00:16:11] Will:  
 Oh, okay.
 
-[00:16:10] Adam:  
+[00:16:12] Adam:  
 which I think is actually might be Tom's best movie ever.
 
 [00:16:15] Will:  
@@ -874,7 +874,7 @@ It's well, the movie is a weird documentary because it's not about the movie. It
 [00:20:43] Adam:  
 Right.
 
-[00:20:42] Norm:  
+[00:20:43] Norm:  
 with The Shining, and it goes through I think five different interpretations of people who have watched The Shining hundreds of times and have their own. Interpretations from a very academic sense. So, yeah, from a filmmaking sense,
 
 [00:20:54] Adam:  
@@ -898,7 +898,7 @@ right? No, it's room number with N O,
 [00:21:32] Adam:  
 Oh.
 
-[00:21:31] Norm:  
+[00:21:32] Norm:  
 so R O O M N O. It's like if you take those letters,
 
 [00:21:35] Adam:  
@@ -922,7 +922,7 @@ Based on a real lodge.
 [00:21:53] Adam:  
 Yeah.
 
-[00:21:52] Norm:  
+[00:21:54] Norm:  
 But if you look study the shots, people walk into like one room, and then they in this other same shot.
 
 [00:22:01] Adam:  
@@ -940,7 +940,7 @@ Yeah, and so people exit rooms, and then later on, you come in through that exit
 [00:22:11] Norm:  
 Right, yeah.
 
-[00:22:10] Adam:  
+[00:22:11] Adam:  
 And that's part of the great tension of the film. Also on the new DVD, I guess I think I had have a Blu-ray. There's all of this behind-the-scenes footage shot by Kubrick's daughter.
 
 [00:22:23] Norm:  
@@ -1393,7 +1393,7 @@ We have the technology.
 [00:35:19] Will:  
 Let's lock it down.
 
-[00:35:18] Adam:  
+[00:35:20] Adam:  
 I've got pieces of AI sets, over behind me. Yeah.
 
 [00:35:21] Will:  

@@ -259,7 +259,7 @@ Aside from them being, I think, from a watching standpoint, the most boring and 
 [00:04:21] Will:  
 They're always the most boring.
 
-[00:04:20] Adam:  
+[00:04:22] Adam:  
 they are really all they absolutely we're talking about small increments here. But I found last night's to be surpassingly boring. I was really like, I just didn't care. I enjoyed Chris Rock and Steve Martin making some jokes up at the front. And I thought some of the speeches were wonderful, and I'm very happy with a lot of the winners last night, actually. But I found the actual broadcast itself, you know what it needs? It needs a host. It needs someone with a point of view.
 
 [00:04:51] Will:  

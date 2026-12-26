@@ -607,7 +607,7 @@ Yeah, I don't think that was it. And he goes there with Steadman, right?
 [00:15:39] Will:  
 Yeah.
 
-[00:15:38] Adam:  
+[00:15:39] Adam:  
 Yeah, he picks up because I remember if I remember correctly, Ralph Steadman at the end of the Kentucky Derby story is left shoeless in Grand Central Station.
 
 [00:15:48] Will:  

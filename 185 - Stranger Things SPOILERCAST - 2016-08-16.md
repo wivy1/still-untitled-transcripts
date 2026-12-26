@@ -730,7 +730,7 @@ I loved her boldness. and there is that incredible episode pairing of the end of
 [00:19:16] Rebecca:  
 Mm-hmm.
 
-[00:19:06] Adam:  
+[00:19:17] Adam:  
 Again, we're
 
 [00:19:18] Rebecca:  
@@ -778,7 +778,7 @@ Well, and I mean, of course, that's obviously what the whole thing is a metaphor
 [00:20:35] Rebecca:  
 Yeah.
 
-[00:20:18] Adam:  
+[00:20:36] Adam:  
 And feeling those feelings in himself, and his friends seeing it. I, it all, like every one of those beats, I found was great. I thought in some of the kids' scenes, there was just a little too much yelling, like it almost got a little monotonous at a couple points.
 
 [00:20:49] Rebecca:  
@@ -1072,7 +1072,7 @@ Jean-Ralphio.
 [00:29:02] Norm:  
 Steve.
 
-[00:29:01] Rebecca:  
+[00:29:02] Rebecca:  
 Okay. Do you guys not watch Parks and Recreation?
 
 [00:29:05] Norm:  
