@@ -131,7 +131,7 @@ So, I think the easy solution next time we need a bunch of costumes on mannequin
 Frankly, would be a lot easier.
 
 [00:03:27] Will:  
-I mean, because we then you just hand them the clothes and say, " Go get dressed. We'll fix it when you are back."
+I mean, because then you just hand them the clothes and say, " Go get dressed. We'll fix it when you are back."
 
 [00:03:32] Adam:  
 Right, exactly.

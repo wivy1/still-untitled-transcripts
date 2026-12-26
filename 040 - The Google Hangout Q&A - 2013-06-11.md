@@ -284,7 +284,7 @@ Uh, yeah, it's - it's Blade Runner. Let's see. Yeah, see, it's - it's Blade Runn
 Oh, yeah, sure enough.
 
 [00:16:05] Adam:  
-There's - there's a - there's some text. "It's the year 2019. Man has constructed the perfect simile," right? The perfect replicant. Yeah, that's all I can read. It's my crappy knowledge of French that allows me to not quite read that.
+There's some text. "It's the year 2019. Man has constructed the perfect simile," right? The perfect replicant. Yeah, that's all I can read. It's my crappy knowledge of French that allows me to not quite read that.
 
 [00:16:22] Will:  
 Romance languages. Homeless person wants to know, "How does one go about getting into the CG industry for films? I live in Europe, Northern Europe. Do I have to relocate to the U.S. or is there a way to get started out here?"

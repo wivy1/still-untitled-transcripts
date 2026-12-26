@@ -623,13 +623,13 @@ I was driving. So there's a monologue of hers where she yells at her dad. That l
 Her eye-to-head ratio, yeah, is enormous. Yeah,
 
 [00:14:35] Adam:  
-it's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of? That is this good? That is holding this frame, just in a like a chokehold of great acting, and then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
+it's like two to one to two. And I'm watching her go, and I actually had this thought: How do I not know who this actress is? Who is this actress that I have not heard of? That is this good? That is holding this frame, just in like a chokehold of great acting, and then she has all these scenes with Ed Norton, who's one of my favorite actors alive. Everything between them is just completely electric. Am I right?
 
 [00:15:01] Norm:  
 Yes, yeah,
 
 [00:15:01] Adam:  
-totally electric on screen.
+It's totally electric on screen.
 
 [00:15:03] Will:  
 I think we need to take. Well, I assume that everybody's here has watched the movie, but me probably. I mean, out there too. Okay. But what's Birdman?
