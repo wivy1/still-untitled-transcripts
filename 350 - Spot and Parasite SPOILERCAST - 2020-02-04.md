@@ -728,7 +728,7 @@ And Snowpiercer. and he plays with all of your expectations all the time you mee
 there are two families in the film let's talk about the main protagonist family the
 
 [00:22:01] Adam:  
-the main protagonist family is a husband and a wife and their son and their adult son and adult daughter
+the main protagonist family is a husband and a wife and their son and their adult son and adult daughter, who are
 
 [00:22:06] Norm:  
 Yes.

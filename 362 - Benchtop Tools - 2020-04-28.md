@@ -647,7 +647,7 @@ I'm gonna rewatch on Sunday, I think. So I'm fresh because it's been a little bi
 Absolutely.
 
 [00:31:25] Norm:  
-In addition to Westworld, I've been watching a lot of the Criterion Collection and going back to the old '40s and late '30s movies, and I watch both Philadelphia Story. And His Girl Friday.
+In addition to Westworld, I've been watching a lot of the Criterion Collection and going back to the old '40s and late '30s movies, and I watched both Philadelphia Story. And His Girl Friday.
 
 [00:31:38] Adam:  
 Perfect movies.
