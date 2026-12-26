@@ -479,7 +479,7 @@ Oh my gosh, we got to spend an entire day talking and visiting with the Meow Wol
 Oh wow.
 
 [00:14:00] Steph:  
-We got to do a behind the scenes tour, which was pretty incredible. We
+They gave us a behind the scenes tour, which was pretty incredible. We
 
 [00:14:04] Adam:  
 saw what was it like an 8 by 16 foot laser cutter etcher that can cut steel.

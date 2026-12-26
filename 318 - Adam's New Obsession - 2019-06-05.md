@@ -671,7 +671,7 @@ I noticed. I noticed people are doing things like buying USB C power packs, tapi
 Put in your pocket. Yep.
 
 [00:16:46] Adam:  
-Extra power, which I think is nifty. I think the handsets are every bit as responsible. Sorry, every bit as responsive as I would want them to be, and I really like that.
+To get extra power, which I think is nifty. I think the handsets are every bit as responsible. Sorry, every bit as responsive as I would want them to be, and I really like that.
 
 [00:16:57] Will:  
 They're really good. Have you? Are you finding the edges of the visible limit playing Beat Saber? or not really.
