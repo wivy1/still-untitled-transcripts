@@ -580,7 +580,7 @@ I did actually at one point throw a card so hard I gave my cameraman a cut on hi
 [00:19:17] Jeremy:  
 Really?
 
-[00:19:17] Unknown speaker (Norm or Jeremy):  
+[00:19:17] Norm:  
 Was it at the lens like you’re doing?
 
 [00:19:19] Adam:  

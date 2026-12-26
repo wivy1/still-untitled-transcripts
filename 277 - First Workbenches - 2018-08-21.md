@@ -196,8 +196,14 @@ Whoa!
 [00:08:02] Adam:  
 And it started. It started with maybe the greatest Craigslist find ever, which is I guess this is probably now about 10, 12 years ago. I do a lot of regular eBay searches, but every now and then I port my eBay searches over to Craigslist, and most of the time I don't find stuff. But if you can hold, I found someone selling issues, Cinefex issues 1 through 15, for like $250.
 
-[00:08:27] Unknown speaker (Norm or Norm then Adam or Adam then Norm):  
-Wow! I know that sounds like a lot. Sounds like a lot.
+[00:08:27] Unknown speaker:  
+Wow!
+
+[00:08:28] Norm:  
+I know that sounds like a lot.
+
+[00:08:30] Unknown speaker:  
+Sounds like a lot.
 
 [00:08:30] Norm:  
 If you have that eBay search, there is lots.
