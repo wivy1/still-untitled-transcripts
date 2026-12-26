@@ -1307,7 +1307,7 @@ He's
 too cool for it.
 
 [00:30:47] Will:  
-He's not in the right window. He's he's got like three more years before he gets in the window where Halloween is. Well, maybe he's not. I mean, I don't know what socially.
+He's not in the right window. He's got like three more years before he gets in the window where Halloween is. Well, maybe he's not. I mean, I don't know what socially.
 
 [00:30:54] Norm:  
 Oh my God.

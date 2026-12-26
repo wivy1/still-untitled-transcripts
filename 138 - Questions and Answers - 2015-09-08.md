@@ -86,7 +86,7 @@ This is true. But when you're getting an assful,
 yes, and you're
 
 [00:03:29] Adam:  
-seeing that, it feels like it's it's necessary. So, but my mom's my mom's birthday is in October, so there was a period of time where every single time she came to San Francisco, it was during the Folsom Street Fair.
+seeing that, it feels like it's necessary. So, but my mom's my mom's birthday is in October, so there was a period of time where every single time she came to San Francisco, it was during the Folsom Street Fair.
 
 [00:03:42] Will:  
 Oh yeah,

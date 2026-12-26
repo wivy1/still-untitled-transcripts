@@ -65,7 +65,7 @@ These are these these make the mirrored sunglasses worn by Tom Cruise in let's s
 They're CG.
 
 [00:01:58] Adam:  
-And the thing is, is I'm I'm. I have. Everyone knows I'm pale. I don't like the sun, and I spend an inordinate amount of time out in the sun, and because of that, I have a large collection of sunglasses.
+And the thing is, is I'm. I have. Everyone knows I'm pale. I don't like the sun, and I spend an inordinate amount of time out in the sun, and because of that, I have a large collection of sunglasses.
 
 [00:02:08] Will:  
 It says it's blue-eyed people. Yes, have real problems with this.
@@ -455,7 +455,7 @@ Yeah.
 Where you're just like, I just want to sit inside and drink water all day. I'll see you.
 
 [00:15:58] Adam:  
-Well, and let's be clear, like there's a difference between living in a hot city where you work in an air conditioned office and doing what I do, which is go to a hot place and work outside all day. And really, you you have to learn how to give over to the heat. It will slow you down, but it doesn't have to stop you. And as long as you're cool, as long as you're staying relatively okay about it,
+Well, and let's be clear, like there's a difference between living in a hot city where you work in an air conditioned office and doing what I do, which is go to a hot place and work outside all day. And really, you have to learn how to give over to the heat. It will slow you down, but it doesn't have to stop you. And as long as you're cool, as long as you're staying relatively okay about it,
 
 [00:16:19] Norm:  
 and hydrated.

@@ -1208,7 +1208,7 @@ like push it up. You're like, this is so dumb.
 Really, that's your plan?
 
 [00:29:28] Will:  
-Yeah, yeah, yeah. We all joined together. It's like the last Starfighter. Oh, okay, that worked for them, right? Yeah, I really I liked it so much that I I went I snuck out one night after the baby had gone to bed, and I was like, Hey, I'm gonna go see a movie. I'll see you in two hours. She's like, I'm gonna be asleep, and sent her the, I was like, Gina, you got to go on Saturday morning. I'll I'll baby, and I'll go noodle around.
+Yeah, yeah, yeah. We all joined together. It's like the last Starfighter. Oh, okay, that worked for them, right? Yeah, I really I liked it so much that I went I snuck out one night after the baby had gone to bed, and I was like, Hey, I'm gonna go see a movie. I'll see you in two hours. She's like, I'm gonna be asleep, and sent her the, I was like, Gina, you got to go on Saturday morning. I'll I'll baby, and I'll go noodle around.
 
 [00:29:28] Adam:  
 Yeah.
@@ -1244,7 +1244,7 @@ the visual there, I feel like that's a movie that you can watch multiple times b
 Absolutely.
 
 [00:31:11] Will:  
-And I thought like, you know what it reminded me of the bit in. Avengers, when it's it's you know the Hulk grabs Loki. Loki's trying to negotiate with Hulk. He's like, " I'm gonna, you have no idea who I am." And then the Hulk just grabs him, just whams him back and forth.
+And I thought like, you know what it reminded me of the bit in. Avengers, when it's you know the Hulk grabs Loki. Loki's trying to negotiate with Hulk. He's like, " I'm gonna, you have no idea who I am." And then the Hulk just grabs him, just whams him back and forth.
 
 [00:31:27] Norm:  
 Crowd pleasing, unexpected.

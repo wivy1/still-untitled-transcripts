@@ -689,7 +689,7 @@ the R2 guys.
 Yeah.
 
 [00:20:30] Norm:  
-Seeing that remote control system. I mean, the way they're piling it. You're you're when you're walk when you see an R2, I instinctively look for the driver.
+Seeing that remote control system. I mean, the way they're piling it. You're when you're walk when you see an R2, I instinctively look for the driver.
 
 [00:20:37] Adam:  
 Yeah.
