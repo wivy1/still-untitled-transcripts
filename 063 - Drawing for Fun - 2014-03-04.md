@@ -673,7 +673,7 @@ Like I have to imagine, like R2D2 is a project that is of similar or greater com
 [00:14:32] Adam:  
 Yeah, I didn't do very, very many sketches of R2. It was more like pictures with callouts. It was more like so. Yeah.
 
-[00:14:32] Will:  
+[00:14:38] Will:  
 So you took frame grabs and pictures.
 
 [00:14:39] Adam:  

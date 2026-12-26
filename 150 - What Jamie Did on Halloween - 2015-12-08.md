@@ -25,7 +25,7 @@ Yes, it's old news to all of you, but to us,
 [00:00:59] Adam:  
 it just happened this morning. That the Force Awakens Japanese international trailer came out this morning with all sorts of extra new footage.
 
-[00:00:59] Adam:  
+[00:01:07] Adam:  
 But it's such a
 
 [00:01:08] Norm:  

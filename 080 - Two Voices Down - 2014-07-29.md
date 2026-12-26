@@ -214,7 +214,7 @@ it's a shirt with a EL pad in the yeah, wear a battery pack.
 [00:06:18] Will:  
 So, so like from that all the way up to there were people like you said that were in I think Mass Effect armor that they made out of like hard. floor mats. Yeah, it was amazing.
 
-[00:06:18] Adam:  
+[00:06:28] Adam:  
 Totally beautiful that couple.
 
 [00:06:29] Will:  
