@@ -380,7 +380,7 @@ Yeah,
 right. Yeah, that's my new go to.
 
 [00:06:53] Adam:  
-And for just personally for me, they're like [unclear: five blocks from my house / five minutes, and I’m like oh my god, I’m gonna watch that movie, five blocks from my house],
+And for just personally for me, they're like five blocks from my house,
 
 [00:06:57] Will:  
 and the tickets were cheap too.

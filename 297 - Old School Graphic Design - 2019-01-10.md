@@ -212,10 +212,13 @@ So I worked for this amazing woman, Laura Torrisi, in New York City. I she might
 Wow.
 
 [00:05:38] Adam:  
-They were awesome. Not that not to say that like they it was a fantastic situation. No,
+They were awesome. Not that not to say that like they it was a fantastic situation.
 
-[00:05:59] Will:  
-[unclear: it was not / Witch’s switch situation in there?].
+[00:05:58] Will:  
+Witches of Eastwick situation in there?
+
+[00:05:59] Unknown speaker:  
+No, it was not.
 
 [00:06:00] Adam:  
 It was they were so lovely. I learned so much in that shop. But their big business was annual reports, and that was the sweet jobs to get in graphic design back then was annual reports because big public companies had to put them out. They were packed with information that had to be precisely laid out, and often the companies would allocate a real budget for these. And so designers, like all the top designers, got all the top companies and would cut loose on the design. Like there was a famous Minneapolis design firm called the Duffy Group that kind of established that. If you might be too young to remember, but in the mid '80s, there was this big return to a kind of a mid century boys' life sort of aesthetic.

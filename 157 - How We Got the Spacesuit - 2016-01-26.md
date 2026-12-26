@@ -755,7 +755,7 @@ Yeah.
 Yeah. But we got more cons this year.
 
 [00:28:52] Norm:  
-Yes. [unclear: So more more opportunities / There’s more cons]. And it's you're not just building that. There are things you're building that we're not talking about.
+Yes. So there's more opportunities. And it's you're not just building that. There are things you're building that we're not talking about.
 
 [00:28:52] Unknown speaker:  
 Yep.

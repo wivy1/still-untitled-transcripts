@@ -461,7 +461,7 @@ I want an inflatable Baymax costume. I bought one. It's kind of translucent. It 
 Right.
 
 [00:13:13] Adam:  
-But also, I know Scott Adsit, who did the voice of Baymax, who [unclear: would record / had recorded] some maybe custom things for me to say.
+But also, I know Scott Adsit, who did the voice of Baymax, who would record some maybe custom things for me to say.
 
 [00:13:19] John Scalzi:  
 Right. Right. Well, that would be the way you do it. And then I saw, as I was walking around, it's got a mecha of some sort or another.

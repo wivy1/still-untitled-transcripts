@@ -274,8 +274,8 @@ Yeah.
 [00:13:21] Will:  
 maybe three years ago.
 
-[00:13:21] Tom:  
-[unclear: Been working on it / Been working on it for a couple of years].
+[00:13:26] Tom:  
+I've been working on it.
 
 [00:13:28] Will:  
 Well, but the sorting screws. You talked about something. You bring people. So you have a fairly large studio in New York, where you have what 15 or 20 people working at any time.

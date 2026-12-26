@@ -197,7 +197,7 @@ You used to be really, really bad about that when you were doing interviews. It 
 all the time, and there are words I know that
 
 [00:06:27] Unknown:  
-[unclear: Norm: “At the end of phases” - Adam: “The” / Adam: “At the end of somebody” / unnamed speaker: “At the end of somebody”] interviewing someone from New Orleans, he'd be like, " Oh, Cher."
+At the end of somebody interviewing someone from New Orleans, he'd be like, " Oh, Cher."
 
 [00:06:29] Will:  
 [unclear: He’d say - / onset absent in Q/W]. He sounds like Gambit, basically.

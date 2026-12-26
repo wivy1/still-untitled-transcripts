@@ -881,7 +881,7 @@ This is this long pause, and Julia goes, " I think I got the wrong room." And he
 I mean, I'm just going to put this out there.
 
 [00:20:06] Adam:  
-[unclear: I didn’t mention / I did mention].
+I did mention.
 
 [00:20:06] Rebecca:  
 I'm going to put this out there. Your wife is a, she's a good-looking lady.
