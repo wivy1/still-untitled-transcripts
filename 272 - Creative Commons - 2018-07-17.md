@@ -445,7 +445,7 @@ Well, it sounds like you know when we talk about a thing like in and of itself, 
 [00:12:17] Adam:  
 And many times, some of the most interesting explorations of an art form happened at its margins, and this is absolutely in that case. And she has it's a fascinating routine because she's a wonderful comedian. She really knows how to take a joke and set it up and deliver the punchline and nail it and move the audience around and all of that. But she also is an incredible storyteller with a really powerful and Upsetting story to tell, and it's an important story. And I found it. Some of the ways in which she tells that story involve repetitive, rhetorical phrases that feel quite mannerist, and yet they're super moving. So on an intellectual level, I'm like, I heard that already, and it's a little. And then just part of me, I'm just like, ugly crying.
 
-[00:13:04] Unknown speaker (Will or Norm):  
+[00:13:04] Will:  
 I'll have to watch this.
 
 [00:13:05] Will:  
