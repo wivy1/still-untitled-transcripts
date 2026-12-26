@@ -188,7 +188,7 @@ It's been spun as a story about him trying to oust Netflix from contention for t
 It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
 
 [00:04:16] Norm:  
-right? Like that Spielberg, whatever the end goal is, or whatever whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because of the way.
+right? Like that Spielberg, whatever the end goal is, or whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because of the way.
 
 [00:04:33] Adam:  
 Actually, it's been raising in the last couple of years, hasn't it? I think overall movie tickets down, money's are up. Okay, all right, that's what's going on.

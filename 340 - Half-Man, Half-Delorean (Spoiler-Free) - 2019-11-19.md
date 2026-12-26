@@ -68,7 +68,7 @@ and so that's an on-time event.
 So it's already happening. I sneak in from the back, and I'm like feeling kind of crappy because I'm late. Luckily, a whole bunch of people showed up after me. But as I'm sitting down, I look all the way across the temple, and there's Wil and Anne Wheaton looking over and giving me a little bit of a wave. And I was like, Oh, I don't feel so bad. There's my friends. So yeah, and I caught up on some TV.
 
 [00:01:52] Norm:  
-Nice. Well, we're going to talk about some of that TV today. It's. I don't think we should go full spoiler cast. So let's be clear. You talk about. You set up TV. We have Disney Plus now. Disney Plus launched last week, and the big flagship show is The Mandalorian.
+Nice. Well, we're going to talk about some of that TV today. It's. I don't think we should go full spoiler cast. So let's be clear. You talk. You set up TV. We have Disney Plus now. Disney Plus launched last week, and the big flagship show is The Mandalorian.
 
 [00:02:06] Will:  
 The Mandalorian,

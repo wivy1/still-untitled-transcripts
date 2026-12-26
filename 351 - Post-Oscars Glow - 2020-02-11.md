@@ -305,7 +305,7 @@ That was genius.
 that was really really good
 
 [00:05:41] Adam:  
-that was amazing. Sorry. And Will Ferrell did the one of like the cinematographers get you the coffee in the morning that that kind of thing.
+that was amazing. Sorry. And Will Ferrell did the one of like the cinematographers get you the coffee in the morning, that kind of thing.
 
 [00:05:50] Will:  
 yeah yeah.

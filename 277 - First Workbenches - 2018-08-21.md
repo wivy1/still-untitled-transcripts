@@ -518,7 +518,7 @@ Like a friend of mine was telling me, I introduced him to the idea of a strip he
 You are going to forget all about it. And that's the other thing that I like is, and I am sure you've done this a lot, is you find one tool or one new material that gets you excited, and then that inspires you to build your collection of tools, and then all of a sudden you have a storage issue or an organization issue that you didn't need to think about before. You are like, well, I didn't have any acrylic stuff, so now I have to reimagine the whole shop.
 
 [00:23:50] Adam:  
-So that I was showing you this morning, I made a new leather working toolbox out of some makeup cases. And that was because I've been slowly gathering more leatherworking tools, and I had them in one part of a drawer, and then I had them in their own little drawer, and then I had them in their own little case, and now it's like no, now when I do, I was and I was pulling stuff from four different drawers to do any leatherworking, and it was like at a certain point I reached this tipping point where it was time to just make a toolbox.
+So that I was showing you this morning, I made a new leather working toolbox out of some makeup cases. And that was because I've been slowly gathering more leatherworking tools, and I had them in one part of a drawer, and then I had them in their own little drawer, and then I had them in their own little case, and now it's like no, now when I do, I was pulling stuff from four different drawers to do any leatherworking, and it was like at a certain point I reached this tipping point where it was time to just make a toolbox.
 
 [00:24:15] Kayte Sabicer:  
 Critical mass, all right, it gets its own category.

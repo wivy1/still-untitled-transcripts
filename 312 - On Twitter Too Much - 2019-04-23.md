@@ -317,7 +317,7 @@ So oh, you had to take them on. of course.
 I have to take those things on, and well. You know, my joke about Blade Runner is you know Rick Deckard he's Schrodinger's cop, like he has to be both replicant and human in every moment because you can't just it's not one shouldn't decide.
 
 [00:11:35] Adam:  
-Well, so this actually brings up an interesting point because I remember the first time I saw 2049, I was lucky enough because I had visited the set that they I got to see it in a very small Dolby small theater down there in L A. And I remember thinking,
+Well, so this actually brings up an interesting point because I remember the first time I saw 2049, I was lucky enough because I had visited the set that I got to see it in a very small Dolby small theater down there in L A. And I remember thinking,
 
 [00:11:52] Michael Green:  
 oh yeah, that's where I saw it for the first time all the way through too.

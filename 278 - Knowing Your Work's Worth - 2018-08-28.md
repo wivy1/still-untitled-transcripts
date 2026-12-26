@@ -1091,7 +1091,7 @@ Yeah, yeah, yeah, yeah. Yeah, 3D modeling is awesome.
 It's like it's the realization that the digital skill that we all grew up assuming it would just stay in the computer has so many implications. I mean, people working in CNC know this, right? In the real world.
 
 [00:35:26] Adam:  
-Well, and it's still. I mean, companies like Autodesk are still working hard to collapse the CAD CAM pipeline to make it more intuitive because the lack of its intuitive interfaces for 2D to 3D to 2D to 3D is still a real barrier.
+Well, and it's still. I mean, companies like Autodesk are still working hard to collapse the CAD CAM pipeline to make it more intuitive because the lack of intuitive interfaces for 2D to 3D to 2D to 3D is still a real barrier.
 
 [00:35:43] Bill:  
 It is. It's. It is definitely getting a lot better. We did some CAD CAM stuff for a premium video a while back using Fusion. Using Fusion and That's once it gets into CAM, is where I'm like, all right, let's take our time here. It's a it's a steep hill to climb, but I am making good good baby steps towards learning CAM, and that's that's another you unlock that skill. It's like here's another world of possibilities.

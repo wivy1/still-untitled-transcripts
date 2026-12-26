@@ -578,7 +578,7 @@ absolutely
 that isn't a kids film necessarily. Yeah, I mean Totoro is a kids film, but it also is very much not a kids film.
 
 [00:16:41] Adam:  
-Completely, it's not like it plays on multiple levels. It plays on this level that it that goes to everybody.
+Completely, it's not like it plays on multiple levels. It plays on this level that goes to everybody.
 
 [00:16:47] Unknown speaker (Will and Norm boundary):  
 Yeah.
@@ -677,7 +677,7 @@ MTV was doing Liquid Television, which was a profound influence for me.
 Yeah. Æon Flux.
 
 [00:20:01] Will:  
-Yeah. Well, I mean, so all that all the Liquid Television stuff is on archive.org now, and you can just go watch it.
+Yeah. Well, I mean, so all the Liquid Television stuff is on archive.org now, and you can just go watch it.
 
 [00:20:08] Adam:  
 Oh wow! I did not realize that.
