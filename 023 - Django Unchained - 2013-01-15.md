@@ -215,7 +215,7 @@ We didn't all go see this movie, so we could just talk about the high points.
 Skirt around the edges.
 
 [00:05:21] Adam:  
-The first big laugh, the first humongous laugh, is, is, is Django's Blue Boy costume.
+The first big laugh, the first humongous laugh, is Django's Blue Boy costume.
 
 [00:05:26] Will:  
 The Blue Boy costume.

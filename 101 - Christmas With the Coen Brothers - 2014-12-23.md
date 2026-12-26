@@ -824,10 +824,10 @@ Finally released, $166. I believe they did. How many episodes?
 It's like four years worth, right?
 
 [00:15:16] Norm:  
-Yeah, four seasons worth of episodes. Five maybe. Finally released. They figured out all the contract stuff.
+Yeah, four seasons worth of episodes. Five maybe. Finally released because they figured out all the contract stuff.
 
 [00:15:21] Will:  
-And they did a film restoration, right? So it's actually super high resolution. Looks amazing.
+And they did a film restoration, right? So it's actually super high resolution. It looks amazing.
 
 [00:15:25] Adam:  
 Oh wow!

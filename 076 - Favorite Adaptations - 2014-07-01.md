@@ -647,7 +647,7 @@ Now you're talking about remakes, though. That's a little different when there's
 You're right.
 
 [00:20:57] Norm:  
-Versus versus literary source.
+Versus literary source.
 
 [00:21:04] Adam:  
 I was just getting excited about adaptation.

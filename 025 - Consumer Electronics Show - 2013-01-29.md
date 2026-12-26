@@ -932,7 +932,7 @@ Right.
 Um.
 
 [00:18:04] Adam:  
-Your brain actually fills in the movement.
+Your brain actually fills in the movement post.
 
 [00:18:07] Will:  
 Exactly. Yeah.
