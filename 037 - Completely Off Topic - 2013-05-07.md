@@ -959,7 +959,7 @@ I'm scrolling down the list of the best of all time. The philosophers and critic
 So what about we start with director's cuts and saying some director's cuts were shorter and some were longer, and -
 
 [00:22:15] Adam:  
-I particularly liked the final version of Blade Runner.
+I particularly like the final version of Blade Runner.
 
 [00:22:19] Norm:  
 Oh.

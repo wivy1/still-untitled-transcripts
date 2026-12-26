@@ -545,7 +545,7 @@ It's literally like, yeah, I mean it's the same thing. It's just -
 And I submit, if you look at - Cinefex did a contest, a questionnaire years ago, and I think that the shot of the police spinner turning clockwise as the camera is turning counterclockwise as the spinner is landing on the roof of the Los Angeles Police Department is considered one of the like two or three most beautiful effects sequences in all of film. I mean, it. And I totally agree.
 
 [00:17:45] Will:  
-It's so - I watched after we started working with you last year, and we started talking about Blade Runner again. I hadn't watched the movie since it probably came out on DVD 10 years ago, and I went back and I got the Blu-ray and I sat down and I guess I got the Blu-ray. Maybe I just watched the DVD. I get - it doesn't matter. The upshot is, I sat down and watched the movie again for the first time since I was probably 25 or 26, and the effects in that movie hold up in a level at which nothing other than maybe Aliens and Alien and Star Wars from that era -
+It's so - I watched after we started working with you last year, and we started talking about Blade Runner again. I hadn't watched the movie since it probably came out on DVD 10 years ago, and I went back and I got the Blu-ray and I sat down and I guess I got the Blu-ray. Maybe I just watched the DVD. I get - it doesn't matter. The upside is, I sat down and watched the movie again for the first time since I was probably 25 or 26, and the effects in that movie hold up in a level at which nothing other than maybe Aliens and Alien and Star Wars from that era -
 
 [00:18:16] Adam:  
 Yeah.

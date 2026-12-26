@@ -974,13 +974,13 @@ Building kit.
 You have one week from the time we record this to buy as much as you want.
 
 [00:36:51] Adam:  
-Right, right. And I found this new thing, and I can't wait for it to arrive. And I've got a place on the shelf all set up.
+Right, right. And I found this new thing, and I can't wait for it to arrive. And I've got a place on the shelf all set up for it.
 
 [00:36:59] Will:  
 Is it going to go with the bit and the byte?
 
 [00:37:00] Adam:  
-Yeah, and yeah, exactly. And for me, the collecting stuff. There's a bunch of different satisfactions from that. There's the there's having it in my collection as part of this, you know, that cacophony in my shop that feeds me. There's also being able to show it to other people and getting them excited about it. I had some Apple engineers over at the shop a couple of weeks ago, and they went nuts over the bit and byte and the giant gigabyte. They thought that was awesome, and their reaction to that also gives me like a super amount of pleasure because if there's one thing I love about my obsession with objects, it's spreading it to other people.
+Yeah, and yeah, exactly. And for me, the collecting stuff. There's a bunch of different satisfactions from that. There's the there's having it in my collection as part of this, you know, that cacophony in my shop that feeds me. There's also being able to show it to other people and getting them excited about it. And I had some Apple engineers over at the shop a couple of weeks ago, and they went nuts over the bit and byte and the giant gigabyte. They thought that was awesome, and their reaction to that also gives me like a super amount of pleasure because if there's one thing I love about my obsession with objects, it's spreading it to other people.
 
 [00:37:34] Will:  
 That's deeply.
@@ -995,7 +995,7 @@ Everyone has, they're gonna contribute.
 Yeah, absolutely.
 
 [00:37:38] Will:  
-So then, it's a tie, a mixed bag, is what you're saying?
+So then, it's a tie. It's a mixed bag, is what you're saying?
 
 [00:37:44] Adam:  
 Yeah. Well look, when I'm in a hotel in the middle of nowhere, it's all about the looking at things to collect or to actually I do both. So I look for things to collect and I look for things to add to the collection. But I also do work with projects that I've got on the burner, sorting photos and sub-sorting subfolders of things I want to build or contract out.
