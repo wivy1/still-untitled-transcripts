@@ -398,7 +398,7 @@ Well, I mean, that's the thing that that's like that's the tech shop secret,
 right?
 
 [00:10:58] Will:  
-Is it's the same thing that. What was the hackerspace we went to in New York, Norm?
+It's the same thing that. What was the hackerspace we went to in New York, Norm?
 
 [00:11:06] Norm:  
 Resistor.
@@ -413,19 +413,19 @@ right?
 And then let them experiment and let them fail and support them.
 
 [00:11:18] Adam:  
-It's amazing. They've built software so that when you go up to laser cutter and put yourself on the list, you put your phone number and it texts you when you're close to being ready.
+It's amazing. They've built software so that when you go up to the laser cutter and put yourself on the list, you put your phone number and it texts you when you're close to being ready.
 
 [00:11:28] Norm:  
 I mean that's advanced and that's for a facility that has you know $50 million and set up from the ground up to be that purpose
 
 [00:11:33] Adam:  
-to be that purpose and is free to the public.
+to be that purpose and it's free to the public.
 
 [00:11:36] Will:  
-Wow, like residents of is like library rules, residents of Cleveland or is
+Wow, like residents of is it like library rules, residents of Cleveland or is it?
 
 [00:11:40] Adam:  
-I know it's open and
+I know it's open and free.
 
 [00:11:41] Will:  
 just go. That's awesome.

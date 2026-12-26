@@ -329,7 +329,7 @@ That's awesome.
 " The other part was the Revenant part of it.
 
 [00:08:32] Adam:  
-The other part was the Revenant part of it. So, I the bear came first, and the bear came about. I realized I didn't real I didn't remember this until I was at the Academy of Sciences hosting their big picture exhibition last week. Was that in their green room, which I spent some time in January for Sketchfest and several times before that? They have some pictures of a bear photo studio. Shots of a bear sitting down against a white cyclorama,
+The other part was the Revenant part of it. So, the bear came first, and the bear came about. I realized I didn't remember this until I was at the Academy of Sciences hosting their big picture exhibition last week. Was that in their green room, which I spent some time in January for Sketchfest and several times before that? They have some pictures of a bear photo studio. Shots of a bear sitting down against a white cyclorama,
 
 [00:08:56] Will:  
 like a live bear.
@@ -353,7 +353,7 @@ I will, and I'll get it to you because I have them on my computer.
 Great, great, great.
 
 [00:09:05] Adam:  
-And we'll post it at the end of this. The feet are the place where I started. I literally started from the ground up, and then I started designing and drawing the bear. I thought, how could I make the feet? And then I thought about the legs. And then once I got to the head, I realized, oh, maybe this should be the Revenant bear. So I made a actually really viable Leo DiCaprio dummy. That was
+And we'll post it at the end of this. The feet are this place where I started. I literally started from the ground up, and then I started designing and drawing this bear. I thought, how could I make the feet? And then I thought about the legs. And then once I got to the head, I realized, oh, maybe this should be the Revenant bear. So I made a actually really viable Leo DiCaprio dummy. That was
 
 [00:09:27] Will:  
 That was pretty good. Yeah.

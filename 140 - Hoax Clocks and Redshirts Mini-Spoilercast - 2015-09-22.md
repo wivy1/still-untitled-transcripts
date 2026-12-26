@@ -998,13 +998,13 @@ I mean, in Star Trek IV, they go back to 1986, the year the movie was written.
 Exactly.
 
 [00:25:22] Adam:  
-Right. Right. Right. Yeah. There. The. The. And so all of this, once they get back to Hollywood, they have to explain this.
+Right. Right. Right. Yeah. There. The. And so all of this, once they get back to Hollywood, they have to explain this.
 
 [00:25:30] Will:  
 They have to convince them.
 
 [00:25:31] Adam:  
-They have to convince them. But Scalzi doesn't waste a lot of your time with people being inordinately stupid. One of the things I like about Scalzi is he, all his characters find their intelligence. He likes smart people, and I love that. Like I love Vince Gilligan. You know.
+They have to convince them. But Scalzi doesn't waste a lot of your time with people being inordinately stupid. One of the things I like about Scalzi is all his characters find their intelligence. He likes smart people, and I love that. Like I love Vince Gilligan. You know.
 
 [00:25:47] Will:  
 You rarely have the moment where somebody makes a dumb decision, and that's what the hinge that the plot turns.
