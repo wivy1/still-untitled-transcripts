@@ -1364,7 +1364,7 @@ Yes,
 blonde Karl
 
 [00:28:41] Adam:  
-Urban. Karl Urban, mark my words. Karl Urban is a he's a major talent, and he's always hidden in movies. He plays Bones in Star Trek.
+Urban. Karl Urban, mark my words. Karl Urban is a major talent, and he's always hidden in movies. He plays Bones in Star Trek.
 
 [00:28:50] Will:  
 He's like Bruce Willis. He's like old Bruce Willis. No, but he has no. He's like '80s Bruce Willis.

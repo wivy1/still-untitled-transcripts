@@ -653,10 +653,10 @@ Right. I think you're totally right, and I think that's great. It's a great kick
 Well, you end up seeing
 
 [00:19:40] Adam:  
-they didn't want to pay the full budget for a giant budget right?
+they didn't want to pay the full budget for a giant budget, you know, I don't know. Right?
 
 [00:19:43] Will:  
-$200 million, hundred and fifty film. Yeah, I mean, but the thing that happens is you end up seeing things like Ex Machina that are really, really low budget that that retain the R's,
+$200 million, hundred and fifty film. Yeah, I mean, but the thing that happens is you end up seeing things like Ex Machina that are really, really low budget that retain the R's,
 
 [00:19:43] Adam:  
 Yes.

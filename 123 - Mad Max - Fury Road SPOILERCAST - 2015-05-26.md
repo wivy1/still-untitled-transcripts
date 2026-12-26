@@ -404,7 +404,7 @@ Wait, he did Happy Feet too.
 The same guy that directed Babe and Happy Feet directed The Road Warrior. So wrap your freaking head around that.
 
 [00:11:20] Norm:  
-Think about I I need to imagine
+Think about it. It's like
 
 [00:11:21] Will:  
 Danny Boyle, right?

@@ -701,13 +701,13 @@ I will totally.
 The other one that I know falls in for me fell in the there'll be water if God wills it kind of way. They come when they come. Was Planetary.
 
 [00:19:18] Norm:  
-Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A year like took it took fi-five years for
+Same writer. So Warren Ellis, 26 issues, and that's the one that came out. A year like it took five years for
 
 [00:19:25] Adam:  
 wow
 
 [00:19:25] Norm:  
-came out come out and the idea is that it's set in this like a universe that where other superheroes live
+it to come out, come out and the idea is that it's set in this like a universe that where other superheroes live
 
 [00:19:33] Will:  
 it's a meta, metaverse kind of yeah
