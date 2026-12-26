@@ -1049,7 +1049,7 @@ And Anathem is - it's unclear what Anathem is about, but I quite enjoy it.
 Yeah.
 
 [00:28:52] Will:  
-And this seems like it's the dawn of the you know the post singularity. What happens beyond?
+And this seems like it's the dawn of you know the post singularity. What happens beyond?
 
 [00:28:58] Adam:  
 Right.

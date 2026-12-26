@@ -689,7 +689,7 @@ That's really cool.
 That's the what is the other one? Agnes of God, right? Like that's that would be another really.
 
 [00:19:47] Will:  
-If I mean, if you think about it, though, would Alien be an R-rated movie today?
+I mean, if you think about it, though, would Alien be an R-rated movie today?
 
 [00:19:50] Adam:  
 Oh yeah,

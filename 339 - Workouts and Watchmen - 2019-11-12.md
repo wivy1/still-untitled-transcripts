@@ -1100,7 +1100,7 @@ It has, yeah, and they're like
 that was released at the Castro in '93. Yeah, I saw it in the theater.
 
 [00:30:39] Will:  
-So it's like this, like the notes are this is this narration is terrible. The you know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
+So it's like this, like the notes are this is this narration is terrible. You know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
 
 [00:30:59] Adam:  
 I'm super psyched for the fourth episode of Watchmen. Like I said, I'm going to watch it in just a couple of hours when I get home.

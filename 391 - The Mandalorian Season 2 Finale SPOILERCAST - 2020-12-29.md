@@ -122,7 +122,7 @@ And what I see in the filmmaking is none of that. Like their master shots feel a
 I mean, I think last time we. Sorry, what did I [unclear]?
 
 [00:05:18] Norm:  
-Oh, I'm saying I'm wondering if they if the volume is dynamic enough now, where it doesn't necessarily always have to be 360. If they're not doing a you know a mid shot with conversation where you need to have a camera going around like three people, right? If they're just doing, if can they have a wall further out,
+Oh, I'm saying I'm wondering if they if the volume is dynamic enough now, where it doesn't necessarily always have to be 360. If they're not doing you know a mid shot with conversation where you need to have a camera going around like three people, right? If they're just doing, if can they have a wall further out,
 
 [00:05:35] Joey:  
 fly out a wall?

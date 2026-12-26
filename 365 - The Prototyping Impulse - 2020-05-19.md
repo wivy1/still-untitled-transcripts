@@ -326,7 +326,7 @@ yeah
 makes the whole thing feel
 
 [00:16:16] Adam:  
-the shot from the behind the scenes stuff that blew my mind is the um the Michelle Yeoh episode. Ah, no,
+the shot from the behind the scenes stuff that blew my mind is um the Michelle Yeoh episode. Ah, no,
 
 [00:16:25] Norm:  
 Ming-Na,

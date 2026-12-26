@@ -752,7 +752,7 @@ Oh God, that last - I got back from DesignerCon at like 12:30 a.m. last night, a
 it is. There are levels of cultural intersection of talking about important issues that television can do in a way that is way deeper than films can do because you can carry things across long arcs like. Breaking Bad,
 
 [00:26:18] Zach:  
-well, and the timescale is much shorter from you know from production to actually showing it
+well, and the timescale is much shorter you know from production to actually showing it
 
 [00:26:22] Norm:  
 exactly, and the timescale for people enjoying the content is much longer rather than the first opening weekend being the most important thing. DVR binging Netflix,

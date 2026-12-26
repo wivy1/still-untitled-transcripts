@@ -770,7 +770,7 @@ oh yeah,
 he's plugged in, and yeah.
 
 [00:17:39] Will:  
-The I mean the big look if we want to get to the thing that is the unearned thing that made me like I was with the movie right up until about the last 10 minutes, and then we got to the bit where the Emperor - Rey does the business with the Force and the lightsabers, and I'm like, fuck yeah, kill the Emperor with his own. Bad force juice, and then she dies,
+I mean the big look if we want to get to the thing that is the unearned thing that made me like I was with the movie right up until about the last 10 minutes, and then we got to the bit where the Emperor - Rey does the business with the Force and the lightsabers, and I'm like, fuck yeah, kill the Emperor with his own. Bad force juice, and then she dies,
 
 [00:17:57] Unknown speaker:  
 Force juice.

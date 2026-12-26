@@ -1049,7 +1049,7 @@ Big trouble in China.
 No, no, I don't want that. But I want like again. We will do a show and tell about this because I want to do a call to action to our Russian-speaking contingent because I'm really curious about this. Teddy KGB is an amazing character. I know that his accent is ridiculous, and yet it's very evocative and delightful.
 
 [00:38:13] Norm:  
-Well, you're playing the production designer tasked with you know with building a prop after reading the script.
+Well, you're playing the production designer tasked you know with building a prop after reading the script.
 
 [00:38:18] Adam:  
 I am making a canon. I'm making a piece that is from the canon that's not from the film.
