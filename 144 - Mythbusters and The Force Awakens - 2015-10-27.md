@@ -1097,7 +1097,7 @@ My guess is her parents are dead.
 You think?
 
 [00:33:31] Unknown speaker:  
-[unclear: Unreal. No / Not true. Oh, no.]
+[unclear: Unreal / Not true / Not for real]. Oh, no.
 
 [00:33:33] Adam:  
 That's what you do. You've got to orphan your hero right off the bat.

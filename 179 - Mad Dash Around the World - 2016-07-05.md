@@ -497,7 +497,7 @@ It's off the coast. I want to say of Italy, where they have several hundred New 
 devastating battle. And by the way, actually, before you talk about the exhibit, this is a famous and amazing film by Peter Weir called Gallipoli, starring a very young Mel Gibson. In fact, if you when people often talk about iconic film moments, they talk about William. Sorry, not Willem Dafoe. Tom Barron, no Willem Dafoe, getting shot in platoon, right?
 
 [00:15:07] Unknown:  
-[speaker unclear: Will / Adam] [unclear: Oh, it’s the one where he’s yeah, yeah / Running with his arms crossed],
+[speaker unclear: Will / Adam] Oh, it’s the one where he’s, yeah, yeah,
 
 [00:15:08] Adam:  
 but he's dying to Adagio for Strings.
