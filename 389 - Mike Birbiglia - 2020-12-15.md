@@ -95,7 +95,7 @@ It's true. It really is.
 Yeah.
 
 [00:06:08] Adam:  
-So can you tell? It seems like all of those cameras you have set up around the office. Are to replace what you can't have right now, which is an audience.
+So can you talk? It seems like all of those cameras you have set up around the office. Are to replace what you can't have right now, which is an audience.
 
 [00:06:20] Mike Birbiglia:  
 Yep.
