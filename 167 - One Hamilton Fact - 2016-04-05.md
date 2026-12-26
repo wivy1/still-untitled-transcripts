@@ -527,7 +527,7 @@ They are planning to do more, and Tom is the first.
 Oh, that's awesome!
 
 [00:13:30] Adam:  
-Yeah, it's it was amazing.
+Yeah, it was amazing.
 
 [00:13:32] Will:  
 Is it a cargo? Another kind of like he's kind of got a cargo cult thing going a lot of times, right?

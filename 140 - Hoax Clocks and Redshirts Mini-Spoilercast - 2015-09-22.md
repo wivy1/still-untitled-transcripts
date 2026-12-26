@@ -1274,7 +1274,7 @@ I think our work is done here. Yeah, get out and make Redshirts, people.
 What?
 
 [00:31:47] Norm:  
-Well, it was gonna be FX show. It was gonna be. They we're gonna turn it into a TV series on FX, and I don't know. I mean,
+Well, it’s gonna be FX show. It was gonna be. They were gonna turn it into a TV series on FX, and I don't know. I mean,
 
 [00:31:53] Adam:  
 I don't know how you'd turn that into a...?

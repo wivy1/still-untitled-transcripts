@@ -770,7 +770,7 @@ We don't get enough screen time, and I am never one who's I like I'm like well t
 Yeah.
 
 [00:28:04] Adam:  
-But I I don't want to pad and do a dumb experiment just to make sure that we're covered. And pretty much almost every time something goes wrong anyway and there's this wonderful double edged sword where something goes wrong and we're like damn it something's gone wrong but it's like oh but it went wrong in a really cool way so now I know we're home free today and sometimes that happens at eleven in the morning but sometimes it doesn't happen until three p.m. and like we've had days where we show up to do something and it worked perfectly on the first try and we're like oh. Crap! We now don't have enough footage for the third act of the show.
+But I don't want to pad and do a dumb experiment just to make sure that we're covered. And pretty much almost every time something goes wrong anyway and there's this wonderful double edged sword where something goes wrong and we're like damn it something's gone wrong but it's like oh but it went wrong in a really cool way so now I know we're home free today and sometimes that happens at eleven in the morning but sometimes it doesn't happen until three p.m. and like we've had days where we show up to do something and it worked perfectly on the first try and we're like oh. Crap! We now don't have enough footage for the third act of the show.
 
 [00:28:38] Will:  
 Yeah, you can't do a 36 minute episode of a 43 minute show. It turns out

@@ -1031,7 +1031,7 @@ I watched it about five years ago, and it's still really riveting and incredible
 Okay, so what are your takeaways going into the final push for the Star Wars stuff? Do you think JJ is going to pull a Star Trek Into Darkness
 
 [00:32:01] Adam:  
-reboot universe?
+reboot the universe?
 
 [00:32:02] Will:  
 No, no. Here you see him. Here you don't. He's not going to reboot the universe. He can't do that.
@@ -1055,7 +1055,7 @@ Oh yeah, yeah, yeah.
 The Cumberbatch one clearly was Khan, and then he flipped the ending of Search for of Wrath of Khan.
 
 [00:32:21] Adam:  
-Right. No, I you know I feel like I look. I have no idea. Obviously, I think it's hilarious to speculate from a trailer on the plot of a movie that isn't hasn't come out yet. And I'm I've I'm only doing it on this one because I'm so freaking excited that it's coming out. JJ is brilliant. Larry Kasdan is one of my favorite screenwriters. Silverado, woo.
+Right. No, I you know I feel like I look. I have no idea. Obviously, I think it's hilarious to speculate from a trailer on the plot of a movie that isn't hasn't come out yet. And I'm only doing it on this one because I'm so freaking excited that it's coming out. JJ is brilliant. Larry Kasdan is one of my favorite screenwriters. Silverado, woo.
 
 [00:32:47] Will:  
 Should I see Silverado?

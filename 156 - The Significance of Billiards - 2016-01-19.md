@@ -689,13 +689,13 @@ Color of Money is yeah. I mean, it's hard to beat Color of Money.
 I don't think. I mean, there hasn't been another modern pool movie in the last....
 
 [00:23:33] Adam:  
-Well, The Hustler, and The Color of Money, which are The Color of Money is a sequel to Paul Newman's The Hustler, and The Hustler is beautiful. I love The Color of Money.
+Well, The Hustler, and The Color of Money, which are The Color of Money is the sequel to Paul Newman's The Hustler, and The Hustler is beautiful. I love The Color of Money.
 
 [00:23:42] Will:  
 The Color of Money is Tom Cruise before he realized how famous he was going to be, and it is so good.
 
 [00:23:47] Adam:  
-And Paul Newman and Mary Elizabeth Mastrantonio. It's directed by Martin Scorsese. So Martin Scorsese. I Martin Scorsese did two movies back then, After Hours and The Color of Money, to prove to the studios that he could make a movie on budget and deliver it and make money with it. This was a sort of a focus thing to get, from what I understand, to gain back studio confidence, so he could make The Last Temptation of Christ, which still took several years after that. But After Hours with Griffin Dunne and Color of Money with Newman and Cruise are both terrific, just really, really solidly crafted, like pieces of carpentry, solidly crafted films. And The Color of Money is gorgeous.
+And Paul Newman and Mary Elizabeth Mastrantonio. It's directed by Martin Scorsese. So Martin Scorsese did two movies back then, After Hours and The Color of Money, to prove to the studios that he could make a movie on budget and deliver it and make money with it. This was a sort of a focus thing to get, from what I understand, to gain back studio confidence, so he could make The Last Temptation of Christ, which still took several years after that. But After Hours with Griffin Dunne and Color of Money with Newman and Cruise are both terrific, just really, really solidly crafted, like pieces of carpentry, solidly crafted films. And The Color of Money is gorgeous.
 
 [00:24:30] Will:  
 It's one of those things that it's from a period and it's a type of movie that you would think would be paced poorly. It wouldn't have aged well, and when you watch it again today, it is every bit as riveting as it was when I saw it in 1990 the first time.

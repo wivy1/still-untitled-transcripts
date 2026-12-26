@@ -38,7 +38,7 @@ That’s right.
 The CTO. So you oversee. Can you give like a little explanation of what you do and what you oversee?
 
 [00:02:04] Dave Miller:  
-Well, when I first arrived, they told me it's an up and out organization, and I had no clue what that meant. But it really means that it's we focus. I focus on long term strategy and things like technology transfer, how we interact with the with other companies and transfer the technology we do. We also track emerging space, but probably the oh we also roadmap the various technologies we're going to do. But probably the most important is advising the administrator on all things technology. There's a good sort of comparison I can make from who's seen the Martian.
+Well, when I first arrived, they told me it's an up and out organization, and I had no clue what that meant. But it really means that it's we focus. I focus on long term strategy and things like technology transfer, how we interact with other companies and transfer the technology we do. We also track emerging space, but probably the oh we also roadmap the various technologies we're going to do. But probably the most important is advising the administrator on all things technology. There's a good sort of comparison I can make from who's seen the Martian.
 
 [00:02:36] Adam:  
 Oh yeah.

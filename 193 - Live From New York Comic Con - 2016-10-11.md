@@ -503,10 +503,10 @@ Well, I like the more inventive ones. This was a guy wearing the wall.
 He was wearing Winona Ryder's wall.
 
 [00:13:52] Norm:  
-Right. With letters.
+Right. With the letters.
 
 [00:13:52] Adam:  
-With letters and Christmas lights on it.
+With the letters and Christmas lights on it.
 
 [00:13:55] John Scalzi:  
 And there's, I do know, I did see a Winona Ryder around here with a phone. Right.
@@ -515,7 +515,7 @@ And there's, I do know, I did see a Winona Ryder around here with a phone. Right
 You know, that's so good.
 
 [00:13:55] John Scalzi:  
-And that's and that's one of the really cool things is that. Just the fact that people, whether it is they're wearing just a simple red shirt or they're building a Jaeger in their house and bringing it to the Javits Center in the middle of New York, which is not a simple thing to do.
+And that's one of the really cool things is that. Just the fact that people, whether it is they're wearing just a simple red shirt or they're building a Jaeger in their house and bringing it to the Javits Center in the middle of New York, which is not a simple thing to do.
 
 [00:14:19] Adam:  
 But look, even look over here,
@@ -536,7 +536,7 @@ They needed to do something,
 right.
 
 [00:14:28] Adam:  
-And that need, when it's even when it's just crayons and construction paper, even especially when it's crayons and construction paper, inspires me when I see people doing it.
+And that need, even when it's just crayons and construction paper, even especially when it's crayons and construction paper, inspires me when I see people doing it.
 
 [00:14:38] John Scalzi:  
 Right. It says I am part of this too. Right. You know, this is what I identify with. Where right now somebody is walking around with a Walking Dead bat.

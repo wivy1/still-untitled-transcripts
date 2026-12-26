@@ -848,7 +848,7 @@ right. Or Blade Runner or Casablanca or I mean, you know, if you choose a movie 
 Wow.
 
 [00:30:27] Adam:  
-I know, but when I did, I bought the DVD, I watched Casablanca, and then I immediately watched it again with Roger Ebert's incredible commentary.
+I know. Well, when I did, I bought the DVD, I watched Casablanca, and then I immediately watched it again with Roger Ebert's incredible commentary.
 
 [00:30:36] Will:  
 Oh, yeah.

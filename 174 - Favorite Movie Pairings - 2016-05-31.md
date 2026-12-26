@@ -1028,7 +1028,7 @@ oh, there's a whole central framework that has to be incredibly rigid. He talked
 like a little skitter sideways or something.
 
 [00:20:36] Adam:  
-I don't even know. But he's yeah. So he has a long term experience with ways in which these fail because he's made a lot that don't work. And it's I'm just I'm very excited about building. I've always wanted to make one. It's going to be human powered. Mine.
+I don't even know. But he's yeah. So he has a long term experience with ways in which these fail because he's made a lot that don't work. And it's I'm just I'm very excited about building this. I've always wanted to make one. It's going to be human powered. Mine.
 
 [00:20:49] Will:  
 Cool.
@@ -1040,7 +1040,7 @@ Yes.
 Don't give away more. Any more than that.
 
 [00:20:51] Will:  
-That's it. That's it. I mean, I'm just I'm interested. It's neat to me because he originally built them and they walked on the sand, which is a completely different
+That's it. That's it. I mean, I'm just interested. It's neat to me because he originally built them and they walked on the sand, which is a completely different
 
 [00:20:51] Adam:  
 yes,

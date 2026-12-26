@@ -833,7 +833,7 @@ Norm's got one. Yeah. Pretty sassy.
 And the pencil. So,
 
 [00:26:32] Will:  
-does the pencil smart? Right.
+The pencil’s smart, right?
 
 [00:26:34] Norm:  
 Well, the, well, I'll take before we talk about functionality. I'll talk about how botched the launch it was, just in terms of delivering it production. Then they released the iPad Pro, which the best feature I think is its compatibility with this new accessory, the pencil, and the pencil.
@@ -863,7 +863,7 @@ But the pencil is one of the best digital styluses ever made.
 It's amazing. It's truly amazing. I bought this because a friend of mine at Pixar told me that the latency on the iPad Pro is incredibly low, and that the pencil's functionality was phenomenal. And this is someone who has extensively used all the other products out there and written custom drivers for them. Holy cow, he was he's right. It is the functionality of it is incredible. I'm really really loving the drawing and in Apple's notes, right? So it's their root drawing tools that they've just put in their SDK, I guess.
 
 [00:27:40] Norm:  
-Built into OS,
+Built into the OS,
 
 [00:27:40] Adam:  
 right? Are fantastic. Really, the pencil when you draw in pencil and then you zoom in and it's got a pencil texture and it feels it really feels like you're drawing.
