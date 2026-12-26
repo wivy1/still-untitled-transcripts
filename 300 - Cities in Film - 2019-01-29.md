@@ -146,7 +146,7 @@ Yeah, from my visit to San Francisco, like almost 15 years ago.
 That's fantastic.
 
 [00:04:54] Norm:  
-I think I do envy tourists. I envy that ephemeral nature of like their visit and the perspective they see. I know when a lot of people travel, they want to live like a local, but it never is the case, right? Like I, I. I read the online blogs and like how to live not the touristy part of town, get an Airbnb, but still it's still the facsimile of the experience, because my eyes are still kind of wide open and I'm still I'm pursuing the experience a little differently than I would be.
+I think I do envy tourists. I envy that ephemeral nature of like their visit and the perspective they see. I know when a lot of people travel, they want to live like a local, but it never is the case, right? Like I read the online blogs and like how to live not the touristy part of town, get an Airbnb, but still it's still the facsimile of the experience, because my eyes are still kind of wide open and I'm still I'm pursuing the experience a little differently than I would be.
 
 [00:05:23] Adam:  
 Well, and there's also so much of San Francisco to take in. If you're going to stay in an Airbnb in the Mission, that's one experience. Glen Park is another. Pacific Heights is another. Laurel Village. I mean, all of these different places would give you completely different impressions of the city. I talked to a Kiwi in New Zealand a few months ago who had visited San Francisco, and they had walked the length of Polk Street because the hotel they got online was on Polk, and they walked up and down Polk Street, and they were like, " San Francisco is the ugliest city I've ever seen."
