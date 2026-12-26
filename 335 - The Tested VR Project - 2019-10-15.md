@@ -548,7 +548,7 @@ it can feel a little bit off. Um, uh, yeah, and but I think this whole space mov
 There's an so right now. I'd like to just ask the audience something, which is if you guys have specific questions about this process, these technologies, I'd love you guys to put them in the comments, and then we can come back in a month or two and answer some of these questions because we still have our own questions about this. Again, this is sort of brand new territory, and I like the idea of starting a dialogue because, as far as I'm concerned, I want to make a ton more of these.
 
 [00:38:22] Norm:  
-And we hear a lot from people who watched who like not only people who've watched that are makers that would love to have their own stuff filmed, and that's really kind of opened the floodgates in terms of the creative side and coming up with ideas, but also people who want to experiment filming, and it's not difficult. To buy something for a couple hundred dollars off the shelf and start at least getting good quality at 180 VR.
+And we hear a lot from not only people who've watched that are makers that would love to have their own stuff filmed, and that's really kind of opened the floodgates in terms of the creative side and coming up with ideas, but also people who want to experiment filming, and it's not difficult. To buy something for a couple hundred dollars off the shelf and start at least getting good quality at 180 VR.
 
 [00:38:46] Adam:  
 Sorry, before I forget, there's a build I know I want to do if we do another one of these, and I'm going to write it down.

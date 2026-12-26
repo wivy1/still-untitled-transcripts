@@ -428,7 +428,7 @@ Yeah,
 yeah.
 
 [00:17:37] Adam:  
-But, And there's also some really like beautifully efficient character development within the script and the performance. When Rosalind Russell, the first shot is her walking into the newsroom. You watch her walking in, saying hello to everybody, and right away you're on her side. You see that everyone really likes her. You see that they like her for the right reasons. That There's all these hardened reporters, and she's wearing some couture weirdness, with like stripes and stuff, and
+But, And there's also some really like beautifully efficient character development within the script and the performance. When Rosalind Russell, the first shot is her walking into the newsroom. You watch her walking in, saying hello to everybody, and right away you're on her side. You see that everyone really likes her. You see that they like her for the right reasons. There's all these hardened reporters, and she's wearing some couture weirdness, with like stripes and stuff, and
 
 [00:18:05] Will:  
 the made for black and white movies striped jacket. Yeah.

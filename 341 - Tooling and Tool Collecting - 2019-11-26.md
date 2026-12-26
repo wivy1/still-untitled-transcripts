@@ -332,7 +332,7 @@ and then they find a way to then manufacture that. Yeah. That’s amazing. I thi
 Zach, where have you been recently?
 
 [00:11:46] Zach:  
-Oh man, where have I been? Lake Tahoe. I've been Chicago, all over the place. Nothing as cool as you. I don't get invited to movie sets or. Yeah, no, it's fine. This is a busy time of year and also a slow time of year. So I get to work on some of my shop stuff, and mostly it's like this is the time. This is I don't get spring cleaning because that's when I'm really busy. It's mostly winter cleaning. So I've been going through old stuff and trying to get my shop in a little bit more of an order. But
+Oh man, where have I been? Lake Tahoe. I've been Chicago, all over the place. Nothing as cool as you. I don't get invited to movie sets or. Yeah, no, it's fine. This is a busy time of year and also a slow time of year. So I get to work on some of my shop stuff, and mostly it's like this is the time. I don't get spring cleaning because that's when I'm really busy. It's mostly winter cleaning. So I've been going through old stuff and trying to get my shop in a little bit more of an order. But
 
 [00:12:11] Norm:  
 and for people who don't know, Zach's shop, you run a company called Build Cool Stuff.

@@ -638,7 +638,7 @@ right
 Seven Samurai
 
 [00:41:24] Norm:  
-seven exactly. And she her approach as a new director was to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and then you cut from there, then you're going to get something great.
+seven exactly. And her approach as a new director was to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and then you cut from there, then you're going to get something great.
 
 [00:41:45] Adam:  
 It's a great. It's lovely. You're reminding me that one of the things Sigourney Weaver said she got out of making Alien which was her first film, was you can't. She said, " I realized I can't worry about the full arc of the film's narrative. I have to play each scene." In and of itself, for the scene, I the director's job is to make it all work together. My job is to make each scene work, and again, that's like that that level of consciousness about how each of these pieces fits together is really amazing to watch happen. I love that we live in an age where we get so much granularity from the creatives in this process about how it works for them.

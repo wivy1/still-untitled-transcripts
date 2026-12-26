@@ -392,13 +392,13 @@ Well, the Academy tweeted out its own predictions, and they were right too.  Did
 They said he's going to win both the foreign language. Oh.
 
 [00:07:12] Norm:  
-This was a. It was a. It was such a bad thing that happened on Twitter. It was a week ago. The Academy opened up this whole form that you could fill out online for your predictions, and it generates a little scorecard for like what you think for your bingo night.
+It was such a bad thing that happened on Twitter. It was a week ago. The Academy opened up this whole form that you could fill out online for your predictions, and it generates a little scorecard for like what you think for your bingo night.
 
 [00:07:27] Adam:  
 Yeah.
 
 [00:07:27] Norm:  
-And somehow one of the submissions someone else put in, or so they say, was tweeted out as by the Academy Twitter account as my Oscar predictions. So the Academy's Oscar predictions were tweeted out with Parasite as Best Picture, and people were freaking out.
+And somehow one of the submissions someone else put in, or so they say, was tweeted out by the Academy Twitter account as my Oscar predictions. So the Academy's Oscar predictions were tweeted out with Parasite as Best Picture, and people were freaking out.
 
 [00:07:46] Will:  
 Yeah,
