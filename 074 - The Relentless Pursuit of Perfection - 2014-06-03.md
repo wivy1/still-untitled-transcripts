@@ -410,7 +410,7 @@ At any rate so it is only through hard won experience that I know I can't do it 
 Oh no, does the order of operations also inform you where? Like, if you cheat in one side, in one direction, then the, we're at the end. As opposed to going the other way around, then you can you can hide more crimes in in one place.
 
 [00:13:14] Adam:  
-Exactly, exactly. The order of operations is almost everything. It is really the key thing, and it's really difficult. That just takes a sense where you kind of build it in your head, wondering how am I screwing up? How am I screwing up? And you just build it. And You're like, oh, okay. If I do that first, and I don't have this properly cut, I'm going to need to build it once, then take it all the way apart to fit that, and then build it again. And you're like I'm lazy. I don't want to do that.
+Exactly, exactly. The order of operations is almost everything. It is really the key thing, and it's really difficult. That just takes a sense where you kind of build it in your head, wondering how am I screwing up? How am I screwing up? And you just build it, build it, build it. And you're like, oh, okay. If I do that first, and I don't have this properly cut, I'm going to need to build it once, and then take it all the way apart to fit that, and then build it again. And you're like I'm lazy. I don't want to do that.
 
 [00:13:14] Will:  
 Right.

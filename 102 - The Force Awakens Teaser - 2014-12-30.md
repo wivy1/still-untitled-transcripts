@@ -863,7 +863,7 @@ It looks like a spheroid with a thing on top.
 Yeah, I did. But that's the one part that bugged me. But again,
 
 [00:22:17] Frank:  
-oh, I was going to say I had heard that there was. It's like a it's like got a an arm or something that that controls it, and that arm gets painted out, so it is like practically no. But it's still augmented by something
+oh, I was going to say I had heard that there was. It's like a it's like got a an arm or something that controls it, and that arm gets painted out, so it is like practically no. But it's still augmented by something
 
 [00:22:28] Will:  
 To make that
