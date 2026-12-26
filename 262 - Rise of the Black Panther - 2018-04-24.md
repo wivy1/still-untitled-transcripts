@@ -323,7 +323,7 @@ Yeah. He won an Oscar for those of us, those of y'all who may not necessarily kn
 Wow!
 
 [00:31:16] Evan:  
-You're like, wait a minute, this guy is is not trustworthy. We don't even know what Harris, what Deckard is talking about if he's telling the truth or not. Like, but is is you can make out the most. Meanwhile you think about K's memories, the way they're lit, smoky, hazy, all that stuff is hard to make out. But it turns out to be emotionally truer than some of those other experiences.
+You're like, wait a minute, this guy is not trustworthy. We don't even know what Harris, what Deckard is talking about if he's telling the truth or not. Like, but is is you can make out the most. Meanwhile you think about K's memories, the way they're lit, smoky, hazy, all that stuff is hard to make out. But it turns out to be emotionally truer than some of those other experiences.
 
 [00:31:41] Adam:  
 And the same thing that the story, the memory writer says is that real memories are an absolute mess.

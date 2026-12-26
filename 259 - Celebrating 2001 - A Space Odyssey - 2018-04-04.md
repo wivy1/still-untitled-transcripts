@@ -566,7 +566,7 @@ and it will be awesome. And we don't want to,
 yes, yeah, spoil it right now. But it was a lot of downtime. We were in the desert, and during that downtime, almost everyone learned a little bit of riding the Onewheel.
 
 [00:14:51] Adam:  
-Yeah, I brought my Onewheel, and Margie, Margie,
+Yeah, I brought my Onewheel, and Margie,
 
 [00:14:51] Norm:  
 who helps on Tested,

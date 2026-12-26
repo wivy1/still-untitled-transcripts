@@ -824,7 +824,7 @@ It would be Ridley Scott's final cut.
 The final, final, final cut.
 
 [00:25:20] Adam:  
-The thing I was most surprised about about watching that final cut because I watched the original with Harrison Ford's stilted narration at least 10 times in theaters in New York in the '80s and the '90s, is when someone's not talking at you, how much more you see.
+The thing I was most surprised about watching that final cut because I watched the original with Harrison Ford's stilted narration at least 10 times in theaters in New York in the '80s and the '90s, is when someone's not talking at you, how much more you see.
 
 [00:25:37] Jeremy Williams:  
 Hmm.

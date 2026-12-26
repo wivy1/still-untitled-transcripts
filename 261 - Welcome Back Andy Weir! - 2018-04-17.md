@@ -440,7 +440,7 @@ yes.
 That's exciting.
 
 [00:12:40] Andy:  
-So you can build the idea is now now instead of just like you know a couple of meters of like you know throwing dirt on top of your city.
+So you can build the idea is now instead of just like you know a couple of meters of like you know throwing dirt on top of your city.
 
 [00:12:48] Adam:  
 Well, wait, you could explain why you need a couple of meters of dirt on top of your moon city.
