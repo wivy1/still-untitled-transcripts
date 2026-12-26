@@ -359,7 +359,7 @@ Yeah.
 Right. Like you just get to that at a certain point. You're like, I know the tune. I know the tune. I know the tune, and I understand where it fits in the narrative. And then I went and saw it, and Groff. It's really hard, even for the film version, to communicate just what a rock Groff is in that first song, that first appearance of King George, when he stands up there and he does not move. A millimeter, and then at a certain point late in the song, he moves his shoulders to the beat. And in the theater, it was so funny; you had trouble breathing. That's how well he held that movement in reserve to release it like a weapon. It was incredible.
 
 [00:17:18] Norm:  
-And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
+And what did this fractal choice too? Because it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
 
 [00:17:41] Adam:  
 and you could see the spit in the theater too. It was super visible in the theater. My wife is actually wondering; she thought that they sprayed him down before he went out to make him especially sweaty.

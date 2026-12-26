@@ -272,7 +272,7 @@ Oh, that's lovely.
 It was really really nice.
 
 [00:10:50] Unknown speaker:  
-[unclear: It was really nice. It's really -]
+[unclear: It's really -]
 
 [00:10:50] Norm:  
 Murmuring of information.

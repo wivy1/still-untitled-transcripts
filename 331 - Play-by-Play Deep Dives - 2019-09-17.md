@@ -127,9 +127,6 @@ Yeah.
 [00:02:52] Adam:  
 But we don't have them on the top floor.
 
-[00:02:54] Unknown speaker:  
-You didn't bother putting it on the top because you didn't need it.
-
 [00:02:55] Adam:  
 Steam heat. There's no. It's a dot-commer actually, put steam heat in.
 
