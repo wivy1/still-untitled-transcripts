@@ -536,7 +536,7 @@ That takes some of what he's done on the blog and then adds a couple movies.
 Oh, nice!
 
 [00:16:20] Norm:  
-[unclear: Is in there / Playmate’s in there]. 2001.
+Blade Runner’s in there. 2001.
 
 [00:16:25] Adam:  
 He's a good friend of Wally.

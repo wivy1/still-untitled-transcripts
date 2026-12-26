@@ -353,7 +353,7 @@ I had a question for you? Well, I mentioned Frank Oz this morning, and then you 
 at like 11 o'clock on many nights. Frank Oz will just blast out a retweet.
 
 [00:09:22] Norm:  
-[unclear: Yoda thought / Yoda Thos].
+Yoda Thoughts.
 
 [00:09:22] Adam:  
 Wait, by the way,
