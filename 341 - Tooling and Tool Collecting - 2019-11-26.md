@@ -551,7 +551,7 @@ with regular tooling?
 Yeah, a little bit.
 
 [00:18:19] Norm:  
-I that's a world that eludes me completely. Like that. It's always these here. It's very expensive, like tens of thousands of dollars.
+That's a world that eludes me completely. Like that. It's always these here. It's very expensive, like tens of thousands of dollars.
 
 [00:18:28] Zach:  
 Well, I mean, it depends. There's always different levels. You can do aluminum. You can do so. It's all how many you want to make, It’s how long the tool lasts,

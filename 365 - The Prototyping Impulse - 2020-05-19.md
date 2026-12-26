@@ -35,7 +35,7 @@ Okay.
 That's the biggest achievement. The other stuff to do with the individual bins, like separate out the plates, the tiles from the bricks, that I'm not that concerned about.
 
 [00:00:54] Norm:  
-Yeah, it's a it's an almost an impossible challenge because you can go no matter what your Organizational metric, right? And your paradigm that you start out with, and we're giving a little bit of away because the video that's going out, the build that's going out this week is you embarking on this adventure and the fabrication process of the bins and everything. But it's like you can start off with an idea of okay, I have X many pounds of Lego and I want to have it sorted out. But as you go, you have to make decisions.
+Yeah, it's almost an impossible challenge because you can go no matter what your Organizational metric, right? And your paradigm that you start out with, and we're giving a little bit of away because the video that's going out, the build that's going out this week is you embarking on this adventure and the fabrication process of the bins and everything. But it's like you can start off with an idea of okay, I have X many pounds of Lego and I want to have it sorted out. But as you go, you have to make decisions.
 
 [00:01:27] Adam:  
 Oh, so many decisions!

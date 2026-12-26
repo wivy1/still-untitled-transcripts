@@ -275,7 +275,7 @@ I can't tell you how good it feels like. I can feel the level of precision in th
 Yeah, and for people listening to the audio, the vise is it's on a screw, and every part of it, from the clamp part to the mount on the screw to the handle, is something you machined.
 
 [00:13:16] Adam:  
-Yeah, every-everything on it was just a raw chunk of metal when I began. And now it will be a hold down vise for a cool little tool I'm about to make. Awesome.
+Yeah, everything on it was just a raw chunk of metal when I began. And now it will be a hold down vise for a cool little tool I'm about to make. Awesome.
 
 [00:13:26] Will:  
 That's awesome. Hey, Adam, do you have opinions? I saw there was a conversation in one of the discords I'm in the other day about like desk lathes, like little like they're not like desk wood lathes, but a desk metal lathe for making small, but not like clock small parts, but for like in between stuff. Yeah, like is that yeah?

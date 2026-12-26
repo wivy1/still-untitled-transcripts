@@ -767,7 +767,7 @@ Yeah. Don't worry. They'll let us know in the comments. I was really blown away,
 I haven't.
 
 [00:13:46] Will:  
-Usually not that vocal. It's usually a pretty quiet, reserved. And people were really excited when I saw it in the theater. And I don't blame. I mean, I was I walked out and was like, could have turned around and gone back into the movie again.
+Usually not that vocal. It's usually a pretty quiet, reserved. And people were really excited when I saw it in the theater. And I don't blame. I mean, I walked out and was like, could have turned around and gone back into the movie again.
 
 [00:14:28] Adam:  
 It's awesome. I'm dying to see it again.

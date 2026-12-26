@@ -638,7 +638,7 @@ Back here on Friday, and then next week it's the same. I'm going to Austin. I'm 
 And when you, I'm curious as an author just to hear your reply. When you have a book engagement and you have an audience, do you do a reading from it, or is it mostly Q and A?
 
 [00:27:15] Adam:  
-It's both. I've been playing around with what I'm reading at the front end. I'd like to, ideally, my the format I'm really enjoying is reading for just about 20 minutes, doing an intro and read that takes about 20 minutes, and then spending 40 minutes answering questions from the audience.
+It's both. I've been playing around with what I'm reading at the front end. I'd like to, ideally, my the format I'm really enjoying is reading for just about 20 minutes, doing an intro and a read that takes about 20 minutes, and then spending 40 minutes answering questions from the audience.
 
 [00:27:33] Kevin:  
 Have you considered actually giving a presentation with slides and things?
