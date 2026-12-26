@@ -1175,7 +1175,7 @@ Well, and you can't ever like casting one of those characters that someone spent
 Yeah,
 
 [00:28:37] Adam:  
-it's just it's a better movie than it is a Jack Reacher.
+it's just a better movie than it is a Jack Reacher.
 
 [00:28:39] Norm:  
 Chris McQuarrie talks about how the fan service he did in that movie goes completely unappreciated. Like, there's a scene where Tom Cruise has changed out of his clothes, and every scar is a from a scar from an old Jack Reacher book.
