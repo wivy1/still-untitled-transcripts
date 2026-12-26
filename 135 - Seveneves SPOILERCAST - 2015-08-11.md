@@ -392,7 +392,7 @@ I think it's a little bit of both. I I think that if it's going to work, yeah. A
 kind of, but not not explicitly.
 
 [00:13:14] Adam:  
-Well, I think that there are some people who realize it's sinecure, and then there's some people like the Elon Musk character who is like, screw it. There's only one way this is going to work,
+Well, I think that there are some people who realize that it's a sinecure, and then there's some people like the Elon Musk character who is like, screw it. There's only one way this is going to work,
 
 [00:13:23] Will:  
 right?

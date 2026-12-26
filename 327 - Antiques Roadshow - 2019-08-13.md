@@ -409,13 +409,13 @@ Well there's there's less blood and guts involved. We have a lovely crowd of peo
 [00:17:30] Unknown speaker (Sam Farrell or Will):  
 Okay.
 
-[00:16:18] Sam Farrell:  
+[00:17:30] Sam Farrell:  
 Would you mind sitting down over there? And somebody will come and see you, hopefully soon.
 
 [00:17:36] Unknown speaker (Sam Farrell or Will):  
 Okay.
 
-[00:16:18] Sam Farrell:  
+[00:17:36] Sam Farrell:  
 And they wait, and a producer such as myself or my boss, Marcia or Jill, will come along and will interview the guest and interview the appraiser and say to the appraiser, " Well, what makes this so special? You know, I've seen a million swords. You know, what's so great about this?" And you interview the guest, and how did you get it, and all the rest of it, and what do you know about it? And we find out information, and then we build a story in our minds, and we say, " Okay, all right. Well, that's good." Or, you know, it was so nice of you to wait behind. The appraiser will now give you his appraisal. But if we want to record them, they off off they go to the green room. Which is, in the convention centers, it was always blue, but now the green room is you know the children's lunch room at a museum or something like that, and they'll sit there do some paperwork and wait for us to come and get them to take them.
 
 [00:18:33] Norm:  

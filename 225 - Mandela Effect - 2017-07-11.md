@@ -785,10 +785,10 @@ Right. Speaking English exclusively.
 Speaking English exclusively,
 
 [00:24:11] Adam:  
-with the Chinese actors, and look, I just thought I'm in a hotel room in Seattle. I've got I can't sleep, and I'm scrolling through the movies, and I'm thinking, what do I have energy for, right? So, there was like a lot of emotional movies, and I'm there. Right. I'm away from home. I don't want to watch something that's going to make me sad about the world. I need some escapism, and I don't want to watch another Jason Sudeikis comedy. So, which seems
+with the Chinese actors, and look, I just thought I'm in a hotel room in Seattle. I've got I can't sleep, and I'm scrolling through the movies, and I'm thinking, what do I have energy for, right? So, there was like a lot of emotional movies, and I'm there. Right. I'm away from home. I don't want to watch something that's going to make me sad about the world. I need some escapism, and I don't want to watch another Jason Sudeikis comedy. So, which seems to be
 
 [00:24:38] Norm:  
-to be like those
+like those
 
 [00:24:39] Adam:  
 as much as good as those are. I decided, yeah, let's watch this. And again, for all these reasons, I'm interested in the cultural exchange.

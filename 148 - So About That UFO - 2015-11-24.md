@@ -347,7 +347,7 @@ I for one welcome our new ant overlords.
 A coordinated stunt, you know, a coordinated stunt for some promotion thing, right?
 
 [00:07:59] Will:  
-That's JJ Abrams must be involved. Hold on, that's a sad state of affairs when something amazing and miraculous happens. You are like, well, probably the marketing people at 20th Century Fox.
+That's JJ Abrams must be involved. Hold on, that's a sad state of affairs when something amazing and miraculous happens. You're like, well, it's probably the marketing people at 20th Century Fox.
 
 [00:08:08] Norm:  
 It wasn't miraculous.

@@ -83,7 +83,7 @@ I'm not sure about that.
 Okay,
 
 [00:01:21] Adam:  
-I'm not sure I can speak from mathematician standpoint about this formula, but apparently that's true. 0.99 infinite. Series of nines equals one.
+I'm not sure I can speak from a mathematician's standpoint about this formula, but apparently that's true. 0.99 infinite. Series of nines equals one.
 
 [00:01:33] Norm:  
 And I think it says more. Maybe it says more about a way we do math than it does what the definitive, what those numbers mean, or something about infinity. I don't know.
@@ -454,11 +454,8 @@ yeah, that was sad.
 [00:10:20] Will:  
 Yeah,
 
-[00:10:20] [unclear: Norm / Will / Adam]:  
-we'll talk
-
-[00:10:20] [unclear: Adam / Norm]:  
-about that.
+[00:10:20] Adam:  
+we'll talk about that.
 
 [00:10:22] Norm:  
 Yes, but there's also another story. This is because I was talking with a Kishore Hari, who's our who's our science correspondent, and he's a science educator, and he said, totally agree that you know it's it's kind of wild and inconceivable that there's societies that believe this proven scientific fact, but the way Neil deGrasse Tyson went about it to make it almost like a shaming to have the mic drop, he felt that that was too much.
