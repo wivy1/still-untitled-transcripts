@@ -68,7 +68,10 @@ The stuff that crumbles that they used to put Big Macs in.
 Yep.
 
 [00:02:37] Unknown speaker:  
-How? It's fast time, fast, good, and
+How?
+
+[00:02:38] Norm:  
+It's fast time, fast, good, and
 
 [00:02:41] Will:  
 cheap,

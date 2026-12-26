@@ -643,11 +643,11 @@ I haven't.
 [00:21:30] Adam:  
 I was shocked by how much better it was than I remembered. The Big Short is nothing short of a masterpiece, and I feel like Adam McKay is. Like someone said to him at a party.
 
-[00:22:12] Will:  
-[unclear: No, I feel / Austin Powers].
+[00:22:13] Will:  
+Austin Powers.
 
 [00:22:14] Adam:  
-like Adam McKay is like someone said to him at a party. It’s unfilmable. Credit default swaps, and he said, " I'll take that bet." And then someone else said, " You know, it was an impossible subject to make a movie out of the monster Dick Cheney," and he said, " I'll take that bet."
+No, I feel like Adam McKay is like someone said to him at a party. It’s unfilmable. Credit default swaps, and he said, " I'll take that bet." And then someone else said, " You know, it was an impossible subject to make a movie out of the monster Dick Cheney," and he said, " I'll take that bet."
 
 [00:22:29] Norm:  
 Is it too real, or can you distance yourself from the reality of the events?

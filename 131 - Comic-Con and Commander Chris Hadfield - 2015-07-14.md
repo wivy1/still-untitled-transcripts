@@ -415,7 +415,7 @@ If only. If only
 [00:13:01] Adam:  
 we could get them. I think this is a replica. It has this little Christmas tree on it, and it has been identified as a German company. Chris, you want to take a look at that and tell me what you think?
 
-[00:13:17] Unknown speaker:  
+[00:13:17] Adam:  
 I figure, with all the aircraft you have flown over the years, you might have encountered one of these.
 
 [00:13:23] Chris Hadfield:  

@@ -113,13 +113,7 @@ long sequences.
 I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I got sometimes I just feel like I have everything I need out of that first viewing.
 
 [00:02:26] Adam:  
-I know that you. I also kind of felt like that.
-
-[00:02:26] Unknown speaker:  
-I felt like that for the longest time.
-
-[00:02:26] Adam:  
-but I was on a plane on a cross country flight, and I had the time, so I watched it. And I must tell you, it's not as brutal. It's not as brutalist as I remembered from the first time, and Chiwetel Ejiofor is amazing.
+I know that you. I also kind of felt like that for the longest time, but I was on a plane on a cross country flight, and I had the time, so I watched it. And I must tell you, it's not as brutal. It's not as brutalist as I remembered from the first time, and Chiwetel Ejiofor is amazing.
 
 [00:02:47] Norm:  
 Julianne Moore.

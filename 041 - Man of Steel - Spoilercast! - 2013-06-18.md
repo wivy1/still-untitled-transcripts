@@ -1156,11 +1156,8 @@ Yes.
 [00:23:20] Adam:  
 I want to show you what I picked up at a garage sale the other day. This is. This is an astonishing collection of vinyl that my kids and I picked up at a garage sale.
 
-[00:23:29] Unknown speaker:  
-I'll scooch this off to the side. Yeah, scooch in the middle.
-
 [00:23:28] Will:  
-Here, Scooch it to the middle. Yeah, yeah, I'll scooch the laptop over.
+Here, scooch it to the middle. Yeah, I'll scooch the laptop over.
 
 [00:23:32] Adam:  
 So, check this out. I have a record player at the man cave.

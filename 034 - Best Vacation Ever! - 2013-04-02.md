@@ -574,9 +574,6 @@ Oh, sorry, Tony Bourdain. No,
 [00:17:15] Adam:  
 go to YouTube. Okay. Go to YouTube and search city, Bourdain Seattle. Yeah. Ah. That's it. It's really that's my wife's technique,
 
-[00:17:22] Unknown speaker:  
-and she's going to be in the
-
 [00:17:23] Adam:  
 and it has never steered us wrong, man.
 
