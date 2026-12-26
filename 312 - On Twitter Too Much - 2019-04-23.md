@@ -389,7 +389,7 @@ And the character of Joi, especially, we can talk about.
 Yeah,
 
 [00:13:49] Norm:  
-that we had so many discussions after watching the movie about how that character would be perceived, the how realized that character was, and and even like from a male female perspective, different takes on is this this does this character is is it a real character?
+that we had so many discussions after watching the movie about how that character would be perceived, the how realized that character was, and even like from a male female perspective, different takes on is this this does this character is is it a real character?
 
 [00:14:05] Michael Green:  
 Where did you land?

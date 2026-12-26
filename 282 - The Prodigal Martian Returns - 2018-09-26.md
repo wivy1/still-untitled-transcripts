@@ -662,7 +662,7 @@ Well, I mean, it's one of those things that I mean, we should have been thinking
 exactly, exactly.
 
 [00:18:36] Will:  
-And and it's becoming apparent that the cost is is coming to bear on some of those choices that our our forebears have made.
+And and it's becoming apparent that the cost is is coming to bear on some of those choices that our forebears have made.
 
 [00:18:42] Adam:  
 Yeah.

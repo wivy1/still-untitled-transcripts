@@ -833,7 +833,7 @@ It's important for all VR stuff.
 Really?
 
 [00:22:24] Will:  
-Like if you need if if you need people to do something other than look straight ahead, then 3D sound is. Maybe you can also do like some light blurs around the edges.
+Like if you need people to do something other than look straight ahead, then 3D sound is. Maybe you can also do like some light blurs around the edges.
 
 [00:22:34] Adam:  
 I have some of those Bose in-ear headphones.

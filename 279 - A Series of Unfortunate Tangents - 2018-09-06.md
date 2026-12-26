@@ -842,7 +842,7 @@ Yeah, she's great in Crazy Rich Asians.
 Also, just chews the scenery, but like * Hells Bells*, I would hire Rihanna to chew the scenery anywhere. She's super compelling.
 
 [00:18:47] Norm:  
-one of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to to do these heists. So much of it's like the woman who made the the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, " We let you do that. That was on purpose."
+one of the best things I love about those films is a lot of like the tech conceit and like they have more money than they stole to do these heists. So much of it's like the woman who made the dress. Is in on the heist, like these public figures? But it's about outsmarting. It's outsmarting the viewer and letting the viewer feel like they're catching up to the story, and then saying, " We let you do that. That was on purpose."
 
 [00:19:10] Adam:  
 Yeah. And I would love to retire the " I put a film of the camera in front of the camera so that you were looking at the wrong feed." I'm so tired of that one. It’s,

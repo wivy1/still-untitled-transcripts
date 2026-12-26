@@ -773,7 +773,7 @@ and the thing that they do is magic. Like if you want to smile a lot, I have. Th
 yeah.
 
 [00:24:40] Will:  
-And then, then like the the hit that they get from kids and adults too, but mostly kids.
+And then, then like the hit that they get from kids and adults too, but mostly kids.
 
 [00:24:46] Adam:  
 What they want to give you is is the experience of engaging with the droid.
