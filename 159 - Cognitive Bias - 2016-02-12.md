@@ -740,7 +740,7 @@ Yeah, you're not allowed to take part of public school if unless you've been vac
 And I think that's great. I think that's absolutely right.
 
 [00:20:03] Norm:  
-Fewer mic drops. I think the mic drop itself is kind of. [unclear: It’s really fun to do / I mean]. I know it's fun, and it's but it's for impact.
+Fewer mic drops. I think the mic drop itself is kind of, I mean, I know it's fun, and it's but it's for impact.
 
 [00:20:03] Adam:  
 Right.

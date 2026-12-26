@@ -290,10 +290,10 @@ Oh, okay. So you're under the average then.
 But I'd have to go through the whole list. I really have married like 15 or 20 couples.
 
 [00:06:10] Rebecca:  
-Because if you if you're if you want to pitch your services to future couples, right, you need to show.
+Because if you if you're if you want to pitch your services to future couples, right, you need to show a history of success.
 
 [00:06:15] Adam:  
-[unclear onset/boundary: “Look, if you think” / “a history of success. If you think”] if you think your marriage is predicated on who's marrying you, you're already in trouble.
+If you think your marriage is predicated on who's marrying you, you're already in trouble.
 
 [00:06:19] Rebecca:  
 Look, I'm taking responsibility.

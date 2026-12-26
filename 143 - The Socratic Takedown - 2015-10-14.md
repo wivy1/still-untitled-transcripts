@@ -1070,7 +1070,7 @@ Ed Harris.
 Perfect.
 
 [00:27:04] Adam:  
-Oh my god, he was born to play a robot. I don't mean that as any [unclear: admiration / administrative - / admin].
+Oh my god, he was born to play a robot. I don't mean that as any admin.
 
 [00:27:08] Will:  
 We love Ed Harris here.

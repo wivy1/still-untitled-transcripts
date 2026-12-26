@@ -314,7 +314,7 @@ Yeah, that was the weird because people in Southern California saw it too.
 Right, right, right. And then you are like, wait a minute,
 
 [00:07:38] Norm:  
-for not to be a localized thing was the strangest thing to have the [unclear: record / recognition / recognize]
+for not to be a localized thing was the strangest thing to have the record
 
 [00:07:42] Adam:  
 because it looked so local. to you.

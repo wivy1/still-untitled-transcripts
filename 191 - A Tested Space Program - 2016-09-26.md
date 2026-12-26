@@ -149,7 +149,7 @@ So when you're saying a replica spacesuit, is it like the replicas you have, or 
 It's made in the materials of Tom's project. So it's Tyvek and it's resin and it's gaffer tape. The yeah. Here is one of the helmets. This is foam core and epoxy resin and
 
 [00:05:35] Will:  
-looks like there's a fiberglass shell inside, maybe. Oh no, it's the [unclear: gold foam / gold].
+looks like there's a fiberglass shell inside, maybe. Oh no, it's the gold.
 
 [00:05:38] Adam:  
 Oh wow! It's fiberglass outside and a gold visor that you can actually kind of see through if you really needed to.
