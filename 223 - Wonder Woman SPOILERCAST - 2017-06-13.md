@@ -178,10 +178,10 @@ It's extraordinary.
 [00:06:43] Norm:  
 Yeah, the Musée d'Orsay in Paris has Degas dancers as well as his sculptures of those dancers working in multiple mediums, and then the buildings, the scaled. I mean in America we're lucky if we have things that are over 100 years old in the cities that we live in, and Yes. and you're standing in you know at 11 p.m. in the center of the Louvre, and everything's well lit. Yeah. So like all their massive. Monuments and museums are lit at night, and people are walking around, engulfed by what looks like buildings for giants. Yeah.
 
-[00:06:43] Adam:  
+[00:07:15] Adam:  
 Yeah, so
 
-[00:06:43] Norm:  
+[00:07:16] Norm:  
 in London there is a film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
 
 [00:07:29] Danica:  
