@@ -512,7 +512,7 @@ I do.
 As I recall.
 
 [00:16:01] Adam:  
-the. Brazil came out very close to the same, if not the same year, that the first Batman movie came out. Tim Burton's Batman
+Brazil came out very close to the same, if not the same year, that the first Batman movie came out. Tim Burton's Batman
 
 [00:16:10] Norm:  
 '89.

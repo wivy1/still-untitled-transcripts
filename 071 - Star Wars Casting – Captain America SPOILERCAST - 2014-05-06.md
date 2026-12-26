@@ -554,7 +554,7 @@ yes. And by the time people listen to this, if they're in the Bay Area, you'll a
 I will also be at Maker Faire, speaking on Sunday in the middle of the day. I'm not sure exactly which time, but Sunday in the middle of the day.
 
 [00:13:54] Will:  
-And will there'll be details at Maker Faire? If you're at Maker Faire, there'll be details. Where you can find out where you'll be and when,
+And there'll be details at Maker Faire. If you're at Maker Faire, there'll be details. Where you can find out where you'll be and when,
 
 [00:14:01] Norm:  
 and we'll have

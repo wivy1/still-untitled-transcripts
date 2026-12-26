@@ -1484,7 +1484,7 @@ Probably.
 Yeah. If back in the back dark recesses of your mind, there’s the slightest thought. Yes, you are.
 
 [00:33:55] Adam:  
-exactly, but yeah, there's that that that it is a theater. It is absolutely a theater, and it's an a completely different kind of theater than you've ever experienced.
+exactly, but yeah, it is a theater. It is absolutely a theater, and it's a completely different kind of theater than you've ever experienced.
 
 [00:34:04] Will:  
 And something I learned from going to Comic Con with you, Norm, is that people who are in costume, if you want a picture, ask them for a picture, and they'll give you their pose. They'll give you an awesome picture. Don't just take a creeper shot from across the room.

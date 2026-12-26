@@ -626,7 +626,7 @@ It's like -
 that's I mean that's really cool about Comic Con. I love that.
 
 [00:17:55] Will:  
-Well, and a lot of Comic Cons are like that. Somebody I saw I can't remember Darick Robertson who drew Trans, Trans, Transmetropolitan, which is one of my all time favorites. It's a
+Well, and a lot of Comic Cons are like that. Somebody I saw I can't remember Darick Robertson who drew Transmetropolitan, which is one of my all time favorites. It's a
 
 [00:18:04] Adam:  
 I don't know it.
