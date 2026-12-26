@@ -797,7 +797,7 @@ Spoilers start now.
 Spoilers start now. If you want to read redshirts, don't listen further.
 
 [00:20:15] Norm:  
-At one point in the book, the big turn is that they reference they're on a ship called Intrepid and the whatever Universal Union or something, which is clearly analogous to the Federation. There is a character in the book who then does the research and realize that they refer to Star Trek, and that is like they're actually aware of the television show Star Trek,
+At one point in the book, the big turn is that they reference they're on a ship called Intrepid and the whatever Universal Union or something, which is clearly analog to the Federation. There is a character in the book who then does the research and realize that they refer to Star Trek, and that is like they're actually aware of the television show Star Trek,
 
 [00:20:15] Adam:  
 right?

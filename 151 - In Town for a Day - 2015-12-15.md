@@ -1196,7 +1196,7 @@ Then you should watch all the Rocky movies except number five, and then watch Cr
 So you know that. Did you see the figure now that Sylvester Stallone is currently older than Burgess Meredith was in the original Rocky?
 
 [00:33:43] Will:  
-Well, Luke Campbell, Mark Hamill, is as old as Alec Guinness was in Star Wars.
+Well, Luke Hamill, Mark Hamill, is as old as Alec Guinness was in Star Wars.
 
 [00:33:48] Adam:  
 I also will tell you that I mentioned the signature of all things by Elizabeth Gilbert in the, one of our podcasts. I finished it; it's phenomenal.
@@ -1208,7 +1208,7 @@ Oh, good!
 It's really really beautiful.
 
 [00:33:57] Will:  
-Gene is reading that right now.
+Gina’s reading that right now.
 
 [00:33:59] Adam:  
 It's I was blown away. I really enjoyed the spit out of it.
@@ -1247,7 +1247,7 @@ Uh, no, 720.
 720.
 
 [00:34:42] Norm:  
-This past weekend, one of our friends who runs Robo Games, he screened Star Wars for his daughter for the first time. Six year old daughter rented out a full theater, invited her entire first grade class, oh, and ran and played the Despecialized version. Wow. There were four adults there who had also not seen Star Wars.
+This past weekend, one of our friends who runs Robo Games, he screened Star Wars for his daughter for the first time. Six year old daughter rented out a full theater, invited her entire first grade class, oh, and ran and played the Despecialized version. Wow. And there were four adults there who had also not seen Star Wars.
 
 [00:35:01] Will:  
 Wow.

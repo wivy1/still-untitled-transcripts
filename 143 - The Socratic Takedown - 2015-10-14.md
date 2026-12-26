@@ -686,7 +686,7 @@ okay oh boy Adam's just walking off now
 No, I’m coming back
 
 [00:16:41] Will:  
-I was going to say the other thing yeah we talked about have we talked about the show on USA Mr Robot yet
+I was going to say the other thing yeah have we talked about the show on USA Mr Robot yet
 
 [00:16:47] Adam:  
 no but I'm dying to watch it
