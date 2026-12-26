@@ -647,7 +647,7 @@ I did laugh at the. There is a point in the movie in which he figures it out, an
 Oh my god!
 
 [00:21:31] Adam:  
-Says calculations correct.
+That says calculations correct.
 
 [00:21:34] Will:  
 Oh, there were so many of those.
