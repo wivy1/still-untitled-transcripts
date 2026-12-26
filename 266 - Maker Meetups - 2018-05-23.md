@@ -785,7 +785,7 @@ Yeah,
 like what could be? When I built the R2, my best friend was like, " Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
 
 [00:24:56] Will:  
-And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, " Yeah, exactly." It's it is
+And that's exactly it. Like like they're little kids and they see him and they're shy at first and they kind of look and then they're like, and then they walk up to him, look at him. He turns and looks and beeps at them and they're like, " Yeah, exactly." It's it is
 
 [00:24:56] Adam:  
 awesome.

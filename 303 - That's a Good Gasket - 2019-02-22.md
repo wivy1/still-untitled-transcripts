@@ -1208,7 +1208,7 @@ It's ab it's abidingly weird.
 Wookieerotica.
 
 [00:37:26] Adam:  
-I just thought you guys. I wanted. I wanted you guys to see that before we wrap up.
+I just thought you guys. I wanted you guys to see that before we wrap up.
 
 [00:37:31] Will:  
 This ad on the back is pretty good. Some things are worth holding onto, and it's a wampa arm holding onto a bottle of vodka. Smurth. This is shockingly well thought out.

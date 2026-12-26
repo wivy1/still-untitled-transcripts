@@ -287,7 +287,7 @@ There is a Comic Con in New York.
 You're going to be in New York twice in two weeks.
 
 [00:05:13] Adam:  
-I know. I know. I had a lovely. I had a lovely breakfast the other day with Mr. John Hodgman, one of my favorite humans on the planet. Dinner the night before with a bunch of my Nation of Makers board members, my friend Adam Foss, John Scalzi, Jen Schachter. It was awesome. Big meal. Yeah. So I was in and out. I mean, for New York Comic Con, I think I was in for a total of 16 hours.
+I know. I know. I had a lovely breakfast the other day with Mr. John Hodgman, one of my favorite humans on the planet. Dinner the night before with a bunch of my Nation of Makers board members, my friend Adam Foss, John Scalzi, Jen Schachter. It was awesome. Big meal. Yeah. So I was in and out. I mean, for New York Comic Con, I think I was in for a total of 16 hours.
 
 [00:05:38] Norm:  
 Maker Faire, yeah.

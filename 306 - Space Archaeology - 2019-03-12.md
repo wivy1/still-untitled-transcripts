@@ -623,7 +623,7 @@ Yeah, no
 because they’re. We’ll go into spoilers.
 
 [00:35:12] Adam:  
-We will go into spoilers. Okay, so we'll park. We'll park this right now. But Captain Marvel is terrific, and I
+We will go into spoilers. Okay, so we'll park this right now. But Captain Marvel is terrific, and I
 
 [00:35:19] Will:  
 probably it'll be a couple of weeks. Before we revisit with a spoiler cast, I want to watch it again before we do a spoiler cast.

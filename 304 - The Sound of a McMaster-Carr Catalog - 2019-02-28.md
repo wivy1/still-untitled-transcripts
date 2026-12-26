@@ -95,7 +95,7 @@ It's totally happening. Yeah, I so we I know you guys love it when we tease you 
 That's what's funny about places that get really cold when it just gets a little bit warmer. Everybody gets sandals out, shorts. It's summer.
 
 [00:03:03] Adam:  
-Years ago, MythBusters filmed in. In Alaska, and it was 30 below. Wow! Where we were filming, 30 below. It was so cold you would get a a headache moving from the van into the hotel. Just that like 100 foot walk, but it was also during prom weekend that we were filming there. So we're like, we're like huddling up like we're on hoth to make it from the car to the hotel. Meanwhile, there's like girls in miniskirts climbing out of limos with their boyfriends and like just taking it all in stride.
+Years ago, MythBusters filmed in. In Alaska, and it was 30 below. Wow! Where we were filming, 30 below. It was so cold you would get a a headache moving from the van into the hotel. Just that like 100 foot walk, but it was also during prom weekend that we were filming there. So we're like huddling up like we're on hoth to make it from the car to the hotel. Meanwhile, there's like girls in miniskirts climbing out of limos with their boyfriends and like just taking it all in stride.
 
 [00:03:38] Joey:  
 There was a moment when Norm and I were just in New York and it was starting to snow there. It was getting really cold, and we're kind of outside waiting to get into our car. And I'm looking around like, oh look at the snow! It's so cold. I'm looking at Norm like, we were in the Arctic. Why am I? What am I complaining about?

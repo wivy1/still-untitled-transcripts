@@ -614,7 +614,7 @@ Brian Tallerico from ebert. Com and a bunch of other places
 showing a Die Hard,
 
 [00:21:57] Will:  
-Die Hard on HBO. It's like it's. I mean, I have the pictures here. It's a. It's a first. You see the Blu-ray, and it's the 2.39 to one original aspect ratio of the film, and there's bars above and below, and then you scroll over and you see what Netflix looks like or HBO now looks like. And it's a crop.
+Die Hard on HBO. It's like it's. I mean, I have the pictures here. It's a first. You see the Blu-ray, and it's the 2.39 to one original aspect ratio of the film, and there's bars above and below, and then you scroll over and you see what Netflix looks like or HBO now looks like. And it's a crop.
 
 [00:22:13] Adam:  
 It's appalling.
