@@ -1052,7 +1052,7 @@ I particularly loved. I've spent my life hiding among my enemies. I'd be honored
 Gamora.
 
 [00:26:35] Adam:  
-Gamora says that, and I was like, I was actually like, I'm a little mad. I haven't heard that line before. It's a great line. Of course, it's a beautiful. This is where the movie kicks into Act Three,
+Gamora says that, and I was like, I was actually like, I'm a little mad. I haven't heard that line before. It's a great line. Of course, it's a beautiful. This is where the movie kicks into Act Three moment.
 
 [00:26:47] Norm:  
 and then Nebula from Doctor Who. Karen
@@ -1076,7 +1076,7 @@ is the sister.
 Yeah, the blue Gamora.
 
 [00:26:57] Adam:  
-She's that's terrifying. Yeah,
+That's terrifying. Yeah,
 
 [00:26:59] Norm:  
 and she's from Doctor Who, the redhead.

@@ -1025,7 +1025,7 @@ Right.
 So would Mary Poppins win best animated? Probably not.
 
 [00:24:58] Norm:  
-Not different distribution. I don't think you could say look at the Lego movie and not say that's an animated feature. That is very clearly an animated feature.
+That different distribution. I don't think you could say look at the Lego movie and not say that's an animated feature. That is very clearly an animated feature.
 
 [00:25:04] Adam:  
 Fascinating. Yeah, this is
@@ -1091,7 +1091,7 @@ Excuse me.
 The Blu-ray for Big Hero Six comes tomorrow, so I'm very excited.
 
 [00:26:00] Norm:  
-Anyway, it's it was a I think it was a fair celebration of movies, and I think people, whether or not you like the Oscars as an institution, you can appreciate that after watching it, you want to watch more movies.
+Anyway, I think it was a fair celebration of movies, and I think people, whether or not you like the Oscars as an institution, you can appreciate that after watching it, you want to watch more movies.
 
 [00:26:10] Adam:  
 It’s totally true. I completely agree. It is always funny to me after they award Best Picture how quickly they shut that show down. Like the host goes, " Thanks, everybody."
@@ -1109,7 +1109,7 @@ that’s the show close. I gotta
 be at Jimmy Kimmel and then I gotta go to parties. Elton John’s party.
 
 [00:26:25] Will:  
-Think think of those hangovers this morning.
+Think of those hangovers this morning.
 
 [00:26:27] Adam:  
 Oh man, yeah, I was thinking about that. This yeah, so so much emotion that's got to go on throughout Los Angeles last night.

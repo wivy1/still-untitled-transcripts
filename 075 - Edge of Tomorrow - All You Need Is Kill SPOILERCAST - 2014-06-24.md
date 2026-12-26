@@ -1094,7 +1094,7 @@ Oh, okay.
 YA.
 
 [00:25:58] Adam:  
-but anyway, I so I think the girl in Oblivion was fantastic and really lovely.
+but anyway, so I think the girl in Oblivion was fantastic and really lovely.
 
 [00:26:02] Norm:  
 And she's a Bond girl,

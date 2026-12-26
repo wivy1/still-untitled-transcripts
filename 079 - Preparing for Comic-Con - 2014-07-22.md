@@ -197,7 +197,7 @@ Not by yet. I can tell you not yet.
 We’re. This is airing during Comic Con. Right?
 
 [00:03:16] Will:  
-Yeah, so we’re recording during the in the past.
+Yeah, so we’re recording in the past.
 
 [00:03:16] Adam:  
 Yes.
@@ -245,7 +245,7 @@ Yeah, and you’re on your way.
 I’m on my way. That's right.
 
 [00:03:43] Will:  
-And this point, you're a veteran of probably what seven or eight Comic Cons,
+And at this point, you're a veteran of probably what seven or eight Comic Cons,
 
 [00:03:48] Adam:  
 something like that. I can't remember the first one, but yeah, something like that.
