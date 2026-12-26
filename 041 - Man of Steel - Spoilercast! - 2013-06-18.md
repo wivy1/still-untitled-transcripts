@@ -794,7 +794,7 @@ Yeah.
 Well, and you just restart that. Maybe -
 
 [00:16:26] Adam:  
-I just felt that the [unclear: constant] that they, that the balance was slightly off at the end of Superman, even though I enjoyed the spit out of it. And what it did was it ended up throwing the off the final moment. Hold on, that's a package. Hold on.
+I just felt that the balance was slightly off at the end of Superman, even though I enjoyed the spit out of it. And what it did was it ended up throwing the off the final moment. Hold on, that's a package. Hold on.
 
 [00:16:41] Will:  
 Okay, we're gonna keep rolling.

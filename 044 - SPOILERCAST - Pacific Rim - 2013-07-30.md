@@ -1064,7 +1064,7 @@ Let me know how that is.
 Yeah, it's apparently it's not like the whole theater is D box. It's just like a row or two of seats.
 
 [00:29:14] Unknown speaker:  
-[unclear: D-Beats] in their D-Box.
+in their D-Box.
 
 [00:29:16] Norm:  
 Those people are having a lot more fun than us.

@@ -1402,10 +1402,16 @@ What's that?
 [00:38:02] Will:  
 Have you registered?
 
-[00:38:03] Unknown speaker:  
-[unclear speaker sequence: Will “No”; Adam “I have”; Norm “not yet. Not yet.” / Adam “No”; Will “I have not”; Norm “Not yet.”].
+[00:38:02] Unknown speaker (Adam or Will):  
+No.
+
+[00:38:03] Unknown speaker (Adam or Will):  
+I have not.
 
 [00:38:03] Norm:  
+Not yet.
+
+[00:38:04] Norm:  
 You can't do it yet. People are sending us photos of the maze, which I believe your shining maze is in Korea right now.
 
 [00:38:11] Adam:  
