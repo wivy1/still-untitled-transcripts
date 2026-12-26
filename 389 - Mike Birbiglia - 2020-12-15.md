@@ -71,7 +71,7 @@ Yes, and when we do the live streams, that's what I'm using, Adam.
 Love it.
 
 [00:04:12] Norm:  
-When I have my cobbled laptops and cables and DSLR and clamps, all of that is so we can do that fancy fade that Mike just showed.
+When I have my cobble of laptops and cables and DSLR and clamps, all of that is so we can do that fancy fade that Mike just showed.
 
 [00:04:22] Mike Birbiglia:  
 Oh, we have the fancy fade, by the way. Check this out. Here we go. The fancy fade, the fade to black on the Blackmagic Switcher is a thing of beauty. Now we're now we've become a Blackmagic Switcher ad.
