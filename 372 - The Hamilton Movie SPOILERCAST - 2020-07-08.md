@@ -308,7 +308,7 @@ Okay, so here's a question. I found several things even more moving in this vers
 He is, yes,
 
 [00:14:15] Adam:  
-and I, I, I kept on finding myself moved to tears in a couple of different ways. One, I get moved to tears by the show by the incredible emotion built into the narrative. When Philip dies, I'm a wreck. Eliza's last song and the duel that precedes it.
+and I kept on finding myself moved to tears in a couple of different ways. One, I get moved to tears by the show by the incredible emotion built into the narrative. When Philip dies, I'm a wreck. Eliza's last song and the duel that precedes it.
 
 [00:14:34] Norm:  
 that when she does the piano, like yeah, yeah, the riffing.
@@ -626,7 +626,7 @@ You guys are so rigorous. No pee breaks. That's I'm really impressed. That that'
 Lights off, curtains out. You know, it was gonna be the whole as true to that experience as we could.
 
 [00:31:21] Adam:  
-That's I, I appreciate your rigor, Norm. That's awesome.
+That's I appreciate your rigor, Norm. That's awesome.
 
 [00:31:24] Norm:  
 We'd love to hear what people think. You know, if it was the first time they saw, we know that it is also a time capsule of its time in 2016. The world is very different in 2020 in terms of you know our relationship with American history and of Black Lives Matter, and so it is it that also kind of creates a distance between this as a piece of art versus and as a cultural touchstone, right? In this in today's world.

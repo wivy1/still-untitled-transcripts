@@ -1052,7 +1052,7 @@ It was violent. I like. I so I fell asleep the first night watching it because w
 Yeah.
 
 [00:31:31] Will:  
- And I picked back up and I was trying to figure out where I was. I was like, oh, I'll watch this again. I was like, no, actually, I'm not going to watch this this part again. It's it it was 
+ And I picked back up and I was trying to figure out where I was. I was like, oh, I'll watch this again. I was like, no, actually, I'm not going to watch this part again. It's it it was 
 
 [00:31:31] Adam:  
 Brutal.
@@ -1085,7 +1085,7 @@ Yeah,
  it was going on, and then explains you that was the villain's plot, and that's what made Sam Jackson so diabolical.
 
 [00:32:14] Adam:  
-Yeah, yeah, I agree. I totally agree. So very enjoyable film in many ways, hugely problematic in many other ways. It's polarizing. I and I I don't disagree with any of your problems with it.
+Yeah, yeah, I agree. I totally agree. So very enjoyable film in many ways, hugely problematic in many other ways. It's polarizing. I and I don't disagree with any of your problems with it.
 
 [00:32:28] Norm:  
 You also mentioned Man from Uncle. 
@@ -1106,7 +1106,7 @@ Matthew Vaughn's director of Kingsman, is Matthew Vaughn. He was mentored by Guy
 Days of Future Past
 
 [00:32:42] Norm:  
-First Class. First class, and um, and so, but he's a British director. But he was under the Guy Ritchie School of directing. Guy Ritchie, who did also the Sherlock Holmes movies, and of of course
+First Class. First class, and um, and so, but he's a British director. But he was under the Guy Ritchie School of directing. Guy Ritchie, who did also the Sherlock Holmes movies, and of course
 
 [00:32:53] Unknown:  
 [unclear sequence: Norm: Lock Stock and; Adam: Barrel and Snatch,/Will: Lock, Stock and Snatch. Adam: And Snatch.]

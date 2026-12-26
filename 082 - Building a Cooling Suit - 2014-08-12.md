@@ -626,7 +626,7 @@ Yeah.
 And then go walk see if it sticks. And maybe you get out there, you don't like it at all.
 
 [00:23:12] Adam:  
-And out there on eBay and on Etsy and a lot of other places, there are great costumes you can get made. You can take stuff that that's cheaply made, buy some slightly better fabric, and pay your pay a seamstress to make it. It's not that expensive. My V shirt, my V for Vendetta costume, right? Everyone has a very difficult time with that costume finding the fabric. I found a fabric that was very close. It was expensive. The fabric was expensive, like something like $75 a yard.
+And out there on eBay and on Etsy and a lot of other places, there are great costumes you can get made. You can take stuff that's cheaply made, buy some slightly better fabric, and pay your pay a seamstress to make it. It's not that expensive. My V shirt, my V for Vendetta costume, right? Everyone has a very difficult time with that costume finding the fabric. I found a fabric that was very close. It was expensive. The fabric was expensive, like something like $75 a yard.
 
 [00:23:12] Will:  
 Wow.
@@ -680,7 +680,7 @@ tchotchkes and -
 it's. I mean, it's still there's still a huge amount of saturation marketing, but I think the culture felt a little bit the overall Comic Con felt a little bit less. We are marketing at you, and a little more like this is our thing.
 
 [00:25:44] Will:  
-Well, and and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less. Hey, here is what this year's movie is going to be amazing, and here is some stuff that we think you you guys think will think is awesome that we pulled from the vaults.
+Well, and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less. Hey, here is what this year's movie is going to be amazing, and here is some stuff that we think you guys think will think is awesome that we pulled from the vaults.
 
 [00:25:44] Adam:  
 It was crazy.

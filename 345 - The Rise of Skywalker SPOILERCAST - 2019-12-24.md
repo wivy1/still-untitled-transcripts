@@ -254,7 +254,7 @@ I yeah, it was fine. There were so.
 You were disappointed.
 
 [00:03:51] Will:  
-I was disappointed. Yeah, I I felt like I mean I look, I felt like I I was one of the people that really liked the Last Jedi. I watched it. I watched it probably a dozen times at this point.
+I was disappointed. Yeah, I felt like I mean I look, I felt like I was one of the people that really liked the Last Jedi. I watched it. I watched it probably a dozen times at this point.
 
 [00:04:01] Norm:  
 Well known.
@@ -419,7 +419,7 @@ No, I. So look, did it's we talked about sticking the landing last week with Wat
 Mm-hmm.
 
 [00:09:16] Will:  
-and I I didn't want I I wasn't expecting a landing to be stuck. It's too much to ask for Watchmen and Endgame and 15 other things that came out this year to stick the landing. What I was hoping for was a resolution that felt just and right. And I don't think I can talk about why I'm disappointed in that without getting into spoilers.
+and I didn't want I wasn't expecting a landing to be stuck. It's too much to ask for Watchmen and Endgame and 15 other things that came out this year to stick the landing. What I was hoping for was a resolution that felt just and right. And I don't think I can talk about why I'm disappointed in that without getting into spoilers.
 
 [00:09:35] Adam:  
 Sure. No, that's and we can get there. We can get there in a second.
@@ -485,7 +485,7 @@ Yeah. In every
 that's a good name for a podcast.
 
 [00:11:12] Will:  
-Somebody's making a podcast about that. In each of the two predecessors to this film, Force Awakens and Rise and Last Jedi, like I I missed the spectacle. You know, the Return of the Jedi spectacle, the big space battle, the attack of the sorry, the Revenge of the Sith spectacle of the that that cold open in Revenge of the Sith. This is my favorite Star Wars space battle.
+Somebody's making a podcast about that. In each of the two predecessors to this film, Force Awakens and Rise and Last Jedi, like I missed the spectacle. You know, the Return of the Jedi spectacle, the big space battle, the attack of the sorry, the Revenge of the Sith spectacle of the that that cold open in Revenge of the Sith. This is my favorite Star Wars space battle.
 
 [00:11:30] Adam:  
 Is it really? I find it so overwhelming. I can't stand it.
@@ -542,7 +542,7 @@ So I was less disappointed about the reveal than the execution of it, which soun
 That's the thing, yeah.
 
 [00:12:48] Norm:  
-Like him, his motivations are very clear. He. He's he's a toxic bitter person who hates Kylo Ren, right? And and I have no trouble believing that he would.
+Like him, his motivations are very clear. He. He's he's a toxic bitter person who hates Kylo Ren, right? And I have no trouble believing that he would.
 
 [00:12:58] Adam:  
 He's the Moff Tarkin.
@@ -899,7 +899,7 @@ and the studio was against him on that, and. We all agreed after seeing that. I 
 They're human. It makes them human.
 
 [00:22:16] Adam:  
-Yeah, and I I wanted some of that because this movie felt like a pod race in the just unending stream of relentless
+Yeah, and I wanted some of that because this movie felt like a pod race in the just unending stream of relentless
 
 [00:22:25] Norm:  
 barrels along.
@@ -926,7 +926,7 @@ or that they would turn into a video game,
 right?
 
 [00:23:12] Will:  
-Right. Like, like if you look at the the prequels, where you had the sequence, the platforming sequence where R2-D2 flies through the droid factory and has to rescue.
+Right. Like, like if you look at the prequels, where you had the sequence, the platforming sequence where R2-D2 flies through the droid factory and has to rescue.
 
 [00:23:20] Adam:  
 Yep. Yep.
@@ -935,7 +935,7 @@ Yep. Yep.
 Yeah, they made a whole game about the pod racing,
 
 [00:23:24] Adam:  
-right? Yeah, exactly. So I I tend to find that much more with the Star Wars universe films than with the Marvel universe films.
+right? Yeah, exactly. So I tend to find that much more with the Star Wars universe films than with the Marvel universe films.
 
 [00:23:33] Will:  
 One thing I absolutely loved,
@@ -1292,7 +1292,7 @@ But Endgame ended amazingly, and then had its extended epilogue that lay the see
 Yep, yep.
 
 [00:29:21] Norm:  
-right? All these like things, and and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the the Final Order are gone? Right? It was a great place.
+right? All these like things, and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the the Final Order are gone? Right? It was a great place.
 
 [00:29:39] Will:  
 10,000 years of peace. They're cool. Everything's good.
@@ -1301,7 +1301,7 @@ right? All these like things, and and I felt like we know Star Wars isn't going 
 It could have been a good place to lay some cool seeds in.
 
 [00:29:45] Adam:  
-I think that's being done on the set of The Mandalorian, and I I am super ecstatic about that. I hear what you are saying. I think it's reasonable to take a period of some a break.
+I think that's being done on the set of The Mandalorian, and I am super ecstatic about that. I hear what you are saying. I think it's reasonable to take a period of some a break.
 
 [00:29:58] Norm:  
 Yeah,
@@ -1469,7 +1469,7 @@ right.
 Like you know, what were the moments that people gasped, or and what was it? Did it feel like at the end?
 
 [00:33:08] Will:  
-Like at the end of Last Jedi, when we saw it, people cheered. People when when Rey lifts up the rocks and and they're rescued and they're flying away, they people cheered in my theaters. Yeah, yeah. And then like they were somber. Well, but when you realize that the entirety of the rebellion is in the Millennium Falcon at the end of that movie, people were somber. It was a quiet walkout.
+Like at the end of Last Jedi, when we saw it, people cheered. People when when Rey lifts up the rocks and they're rescued and they're flying away, they people cheered in my theaters. Yeah, yeah. And then like they were somber. Well, but when you realize that the entirety of the rebellion is in the Millennium Falcon at the end of that movie, people were somber. It was a quiet walkout.
 
 [00:33:21] Unknown speaker:  
 Yeah.

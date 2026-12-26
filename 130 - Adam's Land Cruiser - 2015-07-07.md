@@ -491,13 +491,13 @@ they're cruising through the universe that's it's really good world building the
 A to - beautiful world building I give it that that the script was bizarre and weird but the world building was amazing
 
 [00:10:25] Will:  
-I I feel I watched the movie and I felt at the end of it I was like man I feel like if there were a couple more establishing shots for that whole B story the the whole what's happening in space story
+I feel I watched the movie and I felt at the end of it I was like man I feel like if there were a couple more establishing shots for that whole B story the whole what's happening in space story
 
 [00:10:25] Norm:  
 yeah
 
 [00:10:25] Will:  
-like I it could have made the reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I I don't know I I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
+like I it could have made the reason I compare it to the Matrix is because for the first hour you're kind of going okay there's a story about this woman that's cleaning toilets and then huh because it kept cutting back and forth between these two places. Totally. You’re like, what the hell's going on I don't know I thought it was I was not disappointed that I watched it and I thought it was quite fun even though it was incomprehensible I probably watch it again
 
 [00:10:58] Adam:  
 All right, [unclear: Yeah], I, I should watch it again I I don't have a segue but I wanted to talk a little bit about this week about a rekindling of an old love for me

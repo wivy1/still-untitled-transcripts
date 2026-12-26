@@ -752,7 +752,7 @@ Do they actually repeat? Like, are they reshooting each day? Or is it that they 
 They do. They do a very - good job at letting you know you're seeing the same day again, without ever letting you be bored at seeing the same scene again.
 
 [00:16:59] Will:  
-Like the book was like one of the things I love. So I love kind of like I I don't know enough about where this book falls in Japanese fiction, but I kind of assume it's in the same place as like the battle royale novel, which if you've never read, you've only seen the movie is is a fascinating exercise in how do you make a kind of shitty movie off of a an amazing book
+Like the book was like one of the things I love. So I love kind of like I don't know enough about where this book falls in Japanese fiction, but I kind of assume it's in the same place as like the battle royale novel, which if you've never read, you've only seen the movie is is a fascinating exercise in how do you make a kind of shitty movie off of a an amazing book
 
 [00:16:59] Adam:  
 Right. interesting.
@@ -761,7 +761,7 @@ Right. interesting.
 And it's kind of like kind of pop fiction is what I assume. Is it's not something that's it's not like Murakami where you know you're reading this and you're feeling enlightened. This is just a trashy action novel.
 
 [00:17:34] Adam:  
-Well, I think that I I also think the film does well with the twist
+Well, I think that I also think the film does well with the twist
 
 [00:17:40] Norm:  
 at the end.
@@ -845,7 +845,7 @@ In the movie,
 What was the ending in the book?
 
 [00:18:36] Will:  
-The ending in the book is she realizes that she she's outside of his loop, right? She lives so she meets him every day for the first time, like 50 first dates or Groundhog Day.
+The ending in the book is she realizes that she's outside of his loop, right? She lives so she meets him every day for the first time, like 50 first dates or Groundhog Day.
 
 [00:18:36] Adam:  
 Yeah.

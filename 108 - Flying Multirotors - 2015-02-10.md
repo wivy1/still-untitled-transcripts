@@ -263,7 +263,7 @@ Is it kind of like Monty Python?
 Right. You wonder what it's going to be like to get them all in the same room.
 
 [00:06:26] Will:  
-Well, and and the the added layer that there's that they're a rock band, they're a faux rock band, so they could come out and just decide to be dicks during the interview with you because that's the thing that rock bands do.
+Well, and the added layer that there's that they're a rock band, they're a faux rock band, so they could come out and just decide to be dicks during the interview with you because that's the thing that rock bands do.
 
 [00:06:36] Adam:  
 So so, in addition to all this, the Nourse is right around the corner from Traci Des Jardins’ restaurant Jardinière, so I offered to buy them dinner, and I really that was pro forma. I didn't think they would accept because I thought these three cranky old guys they've been in show business forever they don't want to go out to dinner with their moderator.

@@ -230,7 +230,7 @@ Cinephile was the name of it. It was a celebration of film, our favorite films.
 Now to give some backstory, this party started six or seven years ago. Of just as it started as a way for me to make sure I got to see my favorite people at Comic Con. So Discovery was renting me. Discovery was bringing us to Comic Con back then. They would rent me a hospitality suite, and I'd have as many of my friends as the hotel would allow, usually between 40 and 70. And then that party has grown. We rented a restaurant downstairs at the hotel after a few years, and then last year we were at Club in the Gaslight. We had about 250 people. This year was at Fluxx in the Gaslight. We were at capacity at 903.
 
 [00:06:06] Will:  
-Yeah, yeah, it was full all night. It was. It's the kind of party that quite. I mean. So here's the thing I love about the party we do. This is the second year we've done it. It's the kind of party that I can't get into normally. So like it it was you know you always hear about Comic Con parties and it's always like oh that's for other people. We try to like premium members are all welcome. You have to RSVP, but come on in. And it's just a it's a lovely event. Yes, we have a good time. And yeah, I'll actually watch this one.
+Yeah, yeah, it was full all night. It was. It's the kind of party that quite. I mean. So here's the thing I love about the party we do. This is the second year we've done it. It's the kind of party that I can't get into normally. So like it was you know you always hear about Comic Con parties and it's always like oh that's for other people. We try to like premium members are all welcome. You have to RSVP, but come on in. And it's just a it's a lovely event. Yes, we have a good time. And yeah, I'll actually watch this one.
 
 [00:06:37] Adam:  
 You know how much people loved the five minutes of
@@ -596,7 +596,7 @@ So, okay, so they know the suit. They know the suit by now. So let's talk about 
 When people see 2001 spacesuits, they think of the red one or the yellow one, the Frank Poole or the David Bowman or David Bowman suit that he disables HAL in, which is both orange and green because it's from pieces from the bay. But the one that no one's ever replicated is the Clavius suit. It's what Heywood Floyd rides to Tycho Crater in when he's on his way to investigate the magnetic anomaly.
 
 [00:22:01] Will:  
-And you you've been working on this for what two three five years at this point?
+And you've been working on this for what two three five years at this point?
 
 [00:22:06] Adam:  
 I think four or five years, yeah. Assembling the parts, I commissioned the soft parts and the front pack was made by a friend of mine, and then the backpack was was first sculpted by my friend John Goodson, who's a model maker at ILM. I did all the machining of all the parts and the dials. The cooling units come. Basically, the cool shirts are from a company called Cool Shirt. They make cooling systems for race car drivers. Oh, and the submersible pumps are a standard cooling system submersible pump for getting people back from being having heat stroke. Like ambulance drivers would have the system in their trucks. What else? And the boots of the Clavius suit are in fact the original boots are Tebbutt and Hall firemen's boots, which is a British company from the '50s and '60s. You can't find them. They're actually suede on the outside, but there is a boot that looks almost precisely like it. And

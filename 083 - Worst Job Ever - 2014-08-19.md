@@ -608,7 +608,7 @@ What's that?
 What were the signs?
 
 [00:14:18] Adam:  
-So one of them was in in the West Village of New York on West 4th Street, right near right near God, what is the name of the place? Anyway, on West 4th Street in the village in New York, there used to be this poster store that sold all these movie posters,
+So one of them was in the West Village of New York on West 4th Street, right near right near God, what is the name of the place? Anyway, on West 4th Street in the village in New York, there used to be this poster store that sold all these movie posters,
 
 [00:14:38] Will:  
 like the kind of stuff that people get at college. On your first day of school?
@@ -626,7 +626,7 @@ By Down by Law, right? These giant posters of that kind.
 Yes. Yes. Yes.
 
 [00:14:40] Adam:  
-So, so I I I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
+So, so I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
 
 [00:14:40] Will:  
 Oh wow!
@@ -707,7 +707,7 @@ This was when it was just like plaid shirts.
 Oh, okay. So this is before the porn catalog.
 
 [00:16:52] Will:  
-Yeah, yeah, yeah. This was when you could just get like cargo shorts and plaid shirts. There was like grunge attire for the mall crowd. Copy. Um, yeah. So I I punched out of that. I didn't walk out without. I've only quit one job in a rage.
+Yeah, yeah, yeah. This was when you could just get like cargo shorts and plaid shirts. There was like grunge attire for the mall crowd. Copy. Um, yeah. So I punched out of that. I didn't walk out without. I've only quit one job in a rage.
 
 [00:17:06] Norm:  
 You should put that on your LinkedIn.

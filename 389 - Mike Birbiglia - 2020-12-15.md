@@ -161,7 +161,7 @@ You can probably get rid of it.
 Okay. Okay, as long as you can't hear it, let me know if you start to hear it.
 
 [00:11:20] Adam:  
-Okay I, I mean, I also imagine that you're excited about the challenge. Look, I watched Thank God for Jokes. I think three separate times.
+Okay I mean, I also imagine that you're excited about the challenge. Look, I watched Thank God for Jokes. I think three separate times.
 
 [00:11:30] Mike Birbiglia:  
 Oh my gosh!

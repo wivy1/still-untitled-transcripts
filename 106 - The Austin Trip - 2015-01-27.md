@@ -389,7 +389,7 @@ So we go to this parking lot that's right next door to the hotel, and we do a co
 Mm-hmm.
 
 [00:11:26] Adam:  
-and at some point we realize, oh man, we're flying back on a 5 p.m. flight. We want to be home. We don't want to wait around all day. Like Austin's great, and we're really happy, but also we we like to travel and we also like to get home. Yeah. So we checked, and there's an 8 a.m. flight, so we we booked it. We changed our seats. We booked the 8 a.m. flight. So now it's like 12:30 at night, and I know Tom and everybody is still hanging out in the bar.
+and at some point we realize, oh man, we're flying back on a 5 p.m. flight. We want to be home. We don't want to wait around all day. Like Austin's great, and we're really happy, but also we like to travel and we also like to get home. Yeah. So we checked, and there's an 8 a.m. flight, so we booked it. We changed our seats. We booked the 8 a.m. flight. So now it's like 12:30 at night, and I know Tom and everybody is still hanging out in the bar.
 
 [00:11:50] Will:  
 Yeah.

@@ -101,7 +101,7 @@ Ah, several, several points.
 I'd love to hear about one of those. I mean, to me, that's always it's always about the three quarter mark for me in a build is the point at which I'm like making progress, but it's not fast enough, and I'm pretty sure it's not going to be what I want, and I think this is a total disaster. Every single build. So where did that occur for you?
 
 [00:07:56] Jen:  
-Ah, the two, the one, the main one that sticks out is there was a point when I had to start gluing. So I had all these pieces cut, and I was pinning it all. I was pinning it into the foam into into the head. And I, it just wasn't. It didn't read to me, and it - I think it's because the layering and the seams were not. They weren't reading as a total thing. It just looked like a bunch of mishmash. But I was like, I have to start gluing it. It has to be attached somehow. So that point where I was like, I don't trust that this is going to look like what I'm imagining in the end. And then I struggled with the paint. Like I, I used Plasti Dip on this for the first time, and that's totally different than any other spray paint I've used. It's - it goes on. You have to put on really thick, and it was bubbling. Like it was getting all these little air bubbles from the foam pores. Yeah, there was a point at like 9 or 10 o'clock at night one time. I was painting in my alleyway, and it was bubbling up. And I'm painting practically in the dark. And I, I brought it inside, and I was like, Oh, I've ruined it. I've totally ruined this. I actually messaged Bill. I was like, How do I get myself out of this? I painted this whole thing. The paint looks like crap. I can't sand. I mean, I - it's hair. I can't sand it off. He was like, Just add more. Add more layers, heat heat gun. So, a lot of doctoring up, a lot of detail fudged stuff that you can't see on camera where you are. But yeah, there was a lot of like, oh, what have I done?
+Ah, the two, the one, the main one that sticks out is there was a point when I had to start gluing. So I had all these pieces cut, and I was pinning it all. I was pinning it into the foam into into the head. And I, it just wasn't. It didn't read to me, and it - I think it's because the layering and the seams were not. They weren't reading as a total thing. It just looked like a bunch of mishmash. But I was like, I have to start gluing it. It has to be attached somehow. So that point where I was like, I don't trust that this is going to look like what I'm imagining in the end. And then I struggled with the paint. Like I used Plasti Dip on this for the first time, and that's totally different than any other spray paint I've used. It's - it goes on. You have to put on really thick, and it was bubbling. Like it was getting all these little air bubbles from the foam pores. Yeah, there was a point at like 9 or 10 o'clock at night one time. I was painting in my alleyway, and it was bubbling up. And I'm painting practically in the dark. And I brought it inside, and I was like, Oh, I've ruined it. I've totally ruined this. I actually messaged Bill. I was like, How do I get myself out of this? I painted this whole thing. The paint looks like crap. I can't sand. I mean, I - it's hair. I can't sand it off. He was like, Just add more. Add more layers, heat heat gun. So, a lot of doctoring up, a lot of detail fudged stuff that you can't see on camera where you are. But yeah, there was a lot of like, oh, what have I done?
 
 [00:09:16] Adam:  
 When I'm working with a new material, there's frequently like when I start to when I take a look at that first aesthetic assembly, that's when it is so far from what I was intending that I'm like I don't even know where to begin with how crappy I've made this thing. Is that sort of like what you're describing, pulling it in from there?
@@ -233,7 +233,7 @@ Amazing! It looks stunning. I can't wait to watch this video.
 Thanks.
 
 [00:18:19] Adam:  
-I have seen various executions of foam wigs. People have done it on superhero costumes at Comic Con, but I don't think I've ever seen one quite that large. It's just, I, I feel like you almost want to hold some sort of, you know, the Pope carries that staff, the what's called a crozier.
+I have seen various executions of foam wigs. People have done it on superhero costumes at Comic Con, but I don't think I've ever seen one quite that large. It's just, I feel like you almost want to hold some sort of, you know, the Pope carries that staff, the what's called a crozier.
 
 [00:18:39] Jen:  
 Huh.
@@ -284,7 +284,7 @@ We have. It's all baby oriented.
 Yeah, of course.
 
 [00:19:45] Norm:  
-Baby's been sick. Yeah, and so like last year we did Jurassic Park themes. Actually, I, I think it's really funny because I was the BD Wong character from Jurassic Park. We had a dinosaur costume for the baby, but Danica was the DNA strand
+Baby's been sick. Yeah, and so like last year we did Jurassic Park themes. Actually, I think it's really funny because I was the BD Wong character from Jurassic Park. We had a dinosaur costume for the baby, but Danica was the DNA strand
 
 [00:20:01] Jen:  
 Ah.
@@ -332,7 +332,7 @@ So that I would be protected, and I could just go to the store, dressed in my sp
 Yep. I mean, sorry. Go ahead.
 
 [00:21:38] Norm:  
-No, as I say, it's just - Halloween's just a social event, and that you know costumes are meant to attract and you know build a sense of interaction and community and photos, and that's I, I don't know if that's what will happen or if that's what people want to do.
+No, as I say, it's just - Halloween's just a social event, and that you know costumes are meant to attract and you know build a sense of interaction and community and photos, and that's I don't know if that's what will happen or if that's what people want to do.
 
 [00:21:53] Adam:  
 I know it's very curious. I'm. I'm kind of. I'm kind of interested to see how it plays out here in San Francisco, which is a very famously celebratory town for Halloween.

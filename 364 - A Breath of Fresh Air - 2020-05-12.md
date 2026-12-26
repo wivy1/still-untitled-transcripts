@@ -269,7 +269,7 @@ Yeah, well, no, look, I - it’s like it's. I mean, very specifically for all of
 Well, but I mean, the thing that the thing that's interesting about what happened to you is you were looking at a at what you perceived as a number, and you're like, " This number is not where that number should be." So rather than identifying a problem when you were using the tool you were like the number, and it's it is an easy thing to do. I'm glad it happens to you too. I always thought that was just me, and, uh, yeah, everyone else. So
 
 [00:16:50] Adam:  
-oh well, in, in fact, and I - and I was totally aware of it, but I was also curious about my ability to eliminate the -
+oh well, in fact, and I - and I was totally aware of it, but I was also curious about my ability to eliminate the -
 
 [00:17:00] Will:  
 Of course.

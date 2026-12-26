@@ -1109,7 +1109,7 @@ Brutal, brutal, and then picks up the thing and you see the blue glow.
 When she's like, " Baby, I, I know we, we knew this was going to have to happen." And he's like, " What the fuck are you talking about?"
 
 [00:25:27] Adam:  
-And it is a. I mean, I, I, I think I clapped at the television.
+And it is a. I mean, I think I clapped at the television.
 
 [00:25:32] Will:  
 I was all like, " Oh!" I literally, I went like this on the airplane, and Gina looked at me like, " You're going to get us. The air marshal's going to come."

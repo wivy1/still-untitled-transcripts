@@ -473,7 +473,7 @@ that's a yeah
 okay. How about that? I could start a story like that. Rick Baker told me that they showed him a list of actors they were thinking about casting for Apes for Planet of the Apes, and he said, " All these guys are fine. Please, please, please, for the love of God, do not cast Tim Roth. His nose is too big, and I won't be able to deal with it in ape makeup. Boom! They cast him as the lead ape, and he's like, I don't know what to do with him. I don't know what to do with him. And actually, uh, uh, that makeup is amazing. The way it moves on his face is incredible.
 
 [00:09:33] Will:  
-That that movie has the best supporting materials because when you go and watch the DVD for that movie, which I own, yeah it goes through the whole ape school that they sent everybody to. Tim Roth and Hella, they all learned how to move like the appropriate kind of apes, and the movie was still really bad.
+That movie has the best supporting materials because when you go and watch the DVD for that movie, which I own, yeah it goes through the whole ape school that they sent everybody to. Tim Roth and Hella, they all learned how to move like the appropriate kind of apes, and the movie was still really bad.
 
 [00:09:33] Adam:  
 Yeah,

@@ -113,7 +113,7 @@ It used to be very funny, and then somebody complained, and Southwest had to sto
 There was like a Wired or a Business Insider article about the process. It was like a multi-year process to get that Virgin America the first one, the first video.
 
 [00:02:08] Adam:  
-Listen, I, I wrote to because the Lord of the Rings people did what do you call it?
+Listen, I wrote to because the Lord of the Rings people did what do you call it?
 
 [00:02:17] Will:  
 The New Zealand
@@ -212,7 +212,7 @@ It does. It yeah.
 It seems like you guys. It's like going to camp almost.
 
 [00:04:19] Adam:  
-It is warm and fuzzy. And we walk through, and there's all sorts of amazing things going on, and there in a special effects shop, I, I can't talk about a lot of what we saw because a lot of it's proprietary for different projects that Weta is working on. But I will say that there are a few places more entertainingly absurd than an effects shop in mid-production, because you will see just like lines of the most bizarre things you could imagine, whether it's babies or giant light bulbs, neither of which were at Weta, but you know that kind of thing.
+It is warm and fuzzy. And we walk through, and there's all sorts of amazing things going on, and there in a special effects shop, I can't talk about a lot of what we saw because a lot of it's proprietary for different projects that Weta is working on. But I will say that there are a few places more entertainingly absurd than an effects shop in mid-production, because you will see just like lines of the most bizarre things you could imagine, whether it's babies or giant light bulbs, neither of which were at Weta, but you know that kind of thing.
 
 [00:04:53] Will:  
 I remember one time Norm and I went into a shop, and we just saw a line of heads in various states of exploding for a stop motion thing. Right, right. It's like the same head in frame one, frame two, frame three, frame four. It's like

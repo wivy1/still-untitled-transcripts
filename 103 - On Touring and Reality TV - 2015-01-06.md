@@ -1091,7 +1091,7 @@ Interesting.
 And so before they turn into monsters, but after they're able to handle knives and stuff like that.
 
 [00:27:53] Adam:  
-The the two youngest, these two girls, Abby and Oona, they're just super crazy, adorable, and so smart and so genuine. And and that's the thing is, you see this other side. If you watch the BBC versions of Gordon Ramsay's show, you actually get to see him be a much nicer guy.
+The the two youngest, these two girls, Abby and Oona, they're just super crazy, adorable, and so smart and so genuine. And that's the thing is, you see this other side. If you watch the BBC versions of Gordon Ramsay's show, you actually get to see him be a much nicer guy.
 
 [00:28:12] Frank Ippolito:  
 The BBC versions of any competition shows are much nicer.

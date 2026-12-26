@@ -203,7 +203,7 @@ It's since since TiVo was a thing, I, my wife was like, " Hey, you got to get on
 Right.
 
 [00:03:37] Will:  
-But like TV has become a thing that I do on a schedule. Right. But it's my schedule. Like I I watch an hour of TV twice a week, and then that's it. No, it's not something I just have on.
+But like TV has become a thing that I do on a schedule. Right. But it's my schedule. Like I watch an hour of TV twice a week, and then that's it. No, it's not something I just have on.
 
 [00:03:59] Adam:  
 That whole thing where people are when we were kids, where you used to watch. I mean, I remember the early '90s with Thursday night on NBC. Man,
@@ -1082,7 +1082,7 @@ What's that?
 You can change day to day.
 
 [00:27:40] Adam:  
-Absolutely, absolutely. And walking through the Mojave Desert as opposed to walking on exposed ridges of Oregon mountain range. You know, where there's snow, but it's still 95 degrees, and you're blistering at the same time as you know the moment there's shade, it's freezing. It's a terrific read, and I I really can't recommend it enough. Definitely check that. Given that the movie's coming out, like go get it.
+Absolutely, absolutely. And walking through the Mojave Desert as opposed to walking on exposed ridges of Oregon mountain range. You know, where there's snow, but it's still 95 degrees, and you're blistering at the same time as you know the moment there's shade, it's freezing. It's a terrific read, and I really can't recommend it enough. Definitely check that. Given that the movie's coming out, like go get it.
 
 [00:28:05] Will:  
 Get out in front of that. You don't want to. Terrific. The movie comes out bad. You don't want to be. Plus,

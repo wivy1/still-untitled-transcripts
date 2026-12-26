@@ -539,7 +539,7 @@ Oh my goodness!
 Oh, I thought that was music playing us out.
 
 [00:15:39] Will:  
-That was me. No, no, no. I yeah. So that that's the thing. The only thing I wasn't sure about was that we had the umph umph music, and it was a little bit loud, but it was. I like. I think they couldn't do one area softer than the other, whatever. And you need music in a party like that, so you know it's a party, right?
+That was me. No, no, no. I yeah. So that's the thing. The only thing I wasn't sure about was that we had the umph umph music, and it was a little bit loud, but it was. I like. I think they couldn't do one area softer than the other, whatever. And you need music in a party like that, so you know it's a party, right?
 
 [00:15:58] Norm:  
 It's really interesting to see because throughout the night some people stuck around longer, and people had their own little groups. And as it got, we closed the party at two a.m. As it got to one a.m., most people had left. Where Adam, you had gone, and Will's at Skrillex came with his party. His it took a corner.
@@ -623,7 +623,7 @@ What were the things that you saw?
 Right, right, right. Yes. I Chronicles Cain robot that they're producing from Phil Tippett's original master. The villain robot from RoboCop two, not the best movie, but one of my all time favorite robots in movie history.
 
 [00:18:54] Will:  
-Like as a movie, as we we went over to Tippett's studio and saw both the Cain robot and the one to one. Version and the the original puppets, a couple of the original puppets, and as a kid when I watched RoboCop two, I didn't appreciate the amount of work that went into Cain.
+Like as a movie, as we went over to Tippett's studio and saw both the Cain robot and the one to one. Version and the original puppets, a couple of the original puppets, and as a kid when I watched RoboCop two, I didn't appreciate the amount of work that went into Cain.
 
 [00:19:10] Adam:  
 Yeah,

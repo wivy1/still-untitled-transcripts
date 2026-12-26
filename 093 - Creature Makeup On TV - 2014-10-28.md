@@ -188,7 +188,7 @@ Well, there you go. That was the first time I got to see anything I worked on.
 Wait. So how was that? Right. So you worked on it.
 
 [00:04:15] Frank:  
-It was the coolest thing ever. Like it was my first time on set. on real set. It was my first time working with a lot of these really big makeup artists, like Joel Harlow and Todd McIntosh, and I met a lot of really great guys that really helped me out a lot in the beginning of my career, and that was the that was pretty cool, and I I still think Buffy's a pretty you know epic show as far as like creature of the week kind of stuff.
+It was the coolest thing ever. Like it was my first time on set. on real set. It was my first time working with a lot of these really big makeup artists, like Joel Harlow and Todd McIntosh, and I met a lot of really great guys that really helped me out a lot in the beginning of my career, and that was the that was pretty cool, and I still think Buffy's a pretty you know epic show as far as like creature of the week kind of stuff.
 
 [00:04:37] Adam:  
 Buffy is amazing. Buffy was really amazing. They had a lot of fun with their makeup. They had a lot of fun within their budget, and because the drama was so good and the writing was so good, you often didn't mind that sometimes the makeups were a little bit crunchy.
@@ -545,7 +545,7 @@ So when you're watching a movie or a TV show, what are the things you look for a
 The first I'm just saying as a layperson on this, I always notice if the hair is bad, and it's really one of those weird like some people spend a lot on the makeup and then not a lot on the hair, and you're like, " What the hell are you guys doing?"
 
 [00:14:40] Frank:  
-A lot of that comes from producers and stuff. If you you know you you build a makeup. Let's say a makeup for a movie might cost $8,000 or $10,000 to make, like just to build it, right?
+A lot of that comes from producers and stuff. If you you know you build a makeup. Let's say a makeup for a movie might cost $8,000 or $10,000 to make, like just to build it, right?
 
 [00:14:48] Will:  
 And that's a dozens of hours or hundreds of hours depends.

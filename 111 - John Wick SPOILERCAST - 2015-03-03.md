@@ -431,7 +431,7 @@ The invention of the smart, self-aware action movie over the last say 15 years, 
 yes.
 
 [00:08:10] Will:  
-And I I'm trying. I've been looking for a while to try to figure out what the starting point for this was. I kind of want to think it was Mission Impossible three, somewhere around there. But the self-aware script for an action movie that that culminated with like the Avengers and Guardians of the Galaxy, where the whole thing is kind of a wink and a nod to the audience,
+And I'm trying. I've been looking for a while to try to figure out what the starting point for this was. I kind of want to think it was Mission Impossible three, somewhere around there. But the self-aware script for an action movie that that culminated with like the Avengers and Guardians of the Galaxy, where the whole thing is kind of a wink and a nod to the audience,
 
 [00:08:28] Adam:  
 right,
@@ -524,7 +524,7 @@ He always knows what's going on at every part part of the ice,
 every player on the ice, and what their trajectories are. And it watching John Wick shoot through that movie, watching Keanu's character shoot through the movie, is like that. It's like everywhere he goes, he knows exactly where everyone is.
 
 [00:10:47] Will:  
-And so, part of the thing that appealed to me is that because they know that we're familiar with this form, this is a form that is well established, and we have expectations. They they're toying with your expectations in ways that you aren't normally that that that wouldn't work if they didn't know you already know the form. So the chair scene is a good example of that, right? Like he's, he you know he's going to get caught, and he's going to have a bad time in Casino Royale when Bond get caught.
+And so, part of the thing that appealed to me is that because they know that we're familiar with this form, this is a form that is well established, and we have expectations. They're toying with your expectations in ways that you aren't normally that that that wouldn't work if they didn't know you already know the form. So the chair scene is a good example of that, right? Like he's, he you know he's going to get caught, and he's going to have a bad time in Casino Royale when Bond get caught.
 
 [00:11:14] Adam:  
 I got caught while you were scratching my balls.

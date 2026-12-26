@@ -209,7 +209,7 @@ Yeah.
 He has the perspective to know this.
 
 [00:06:30] Adam:  
-He has. It turns out he knows this sort of thing. But the thing that that really separated The Martian for us as a book, and the reason I read it twice and listened to the audio book once, and by the way, the audio book I'll stump for it again is phenomenal.
+He has. It turns out he knows this sort of thing. But the thing that really separated The Martian for us as a book, and the reason I read it twice and listened to the audio book once, and by the way, the audio book I'll stump for it again is phenomenal.
 
 [00:06:45] Will:  
 Really good.

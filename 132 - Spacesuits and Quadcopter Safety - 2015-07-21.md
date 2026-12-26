@@ -437,7 +437,7 @@ yeah. So this will be it'll be fun to be back.
 Yeah, absolutely. But let's talk about Comic Con. Let's download.
 
 [00:13:09] Will:  
-Oh man. Okay. So we started out doing a Comic Con podcast, and like as soon as we started rolling, I was like, " Wait, we made a mistake. There's an astronaut over here. We should really just be talking to him about flying airplanes and spaceships and going to space and all that." But yeah, like that that morning conversation precipitated my favorite interaction of the weekend because I was walking down into a party later that afternoon.
+Oh man. Okay. So we started out doing a Comic Con podcast, and like as soon as we started rolling, I was like, " Wait, we made a mistake. There's an astronaut over here. We should really just be talking to him about flying airplanes and spaceships and going to space and all that." But yeah, like that morning conversation precipitated my favorite interaction of the weekend because I was walking down into a party later that afternoon.
 
 [00:13:09] Adam:  
 Yeah.
@@ -881,7 +881,7 @@ So I was looking at caricatures, and I liked all of them except for kind of iron
 Yeah. I mean, and Viola Davis just amazing, right? Just wonderful characterization, and from what I've been reading, that's very faithful to the character that she's playing, but. We've become attuned to trailers and what they might be communicating, and such a lack of plot tells me that I feels like there might not be something there.
 
 [00:25:07] Will:  
-I thought it was more of a teaser than a trailer, and I I was expecting glimpses of what's to come. Not here's what the plot of this film is.
+I thought it was more of a teaser than a trailer, and I was expecting glimpses of what's to come. Not here's what the plot of this film is.
 
 [00:25:13] Adam:  
 Also, can we please stop having like teenagers in short skirts as villains or as Harley Quinn? I mean, that just again, it's another like she
@@ -914,7 +914,7 @@ Right. Oh, and I didn't think much of Jared Leto's Joker.
 I like Jared Leto's Joker. That's a tough. That's a tough thing to walk into.
 
 [00:25:44] Adam:  
-It is. It is totally. I would be remiss if I didn't. I wanted to cover this. My the 2001 suits that that Hadfield and I wore at Comic Con. People wanted to know where they came from and what their provenance is. The helmets and silver soft suits.
+It is. It is totally. I would be remiss if I didn't. I wanted to cover this. My the 2001 suits that Hadfield and I wore at Comic Con. People wanted to know where they came from and what their provenance is. The helmets and silver soft suits.
 
 [00:26:04] Will:  
 I was gonna say usually we do a full video.
@@ -953,7 +953,7 @@ Really.
 Yeah. So they're and they're fiberglass. They're just really real, real works of art. He did the sewing for the all the sewing and assembly for the soft part, and he did the front pack. My contribution was all the machining and construction and mold making for the backpack. And the coolant internals. But Mike did the rest. I'd say 90%. It's just beautiful work.
 
 [00:27:31] Will:  
-It's the the helmet. Like I think you talked about this in the video. I can't remember if I made the cut or not. But when you put the helmet on and you start breathing, you realize that the sound of Dave Bowman breathing at the end of the movie in the spacesuit is literally just a person in the spacesuit mic'd, because it it sounds exactly the same.
+It's the helmet. Like I think you talked about this in the video. I can't remember if I made the cut or not. But when you put the helmet on and you start breathing, you realize that the sound of Dave Bowman breathing at the end of the movie in the spacesuit is literally just a person in the spacesuit mic'd, because it sounds exactly the same.
 
 [00:27:46] Adam:  
 And how cool was it that Hadfield was saying that that's also what you feel in space - that you're alone out there with just the sound of your breath, like scuba diver.

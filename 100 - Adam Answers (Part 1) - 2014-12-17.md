@@ -818,7 +818,7 @@ However, it made the interns. It made everywhere when that happened. We could ju
 And the problem is, is that because some people were actually getting shit tons of free labor out of their interns, and that's not good. I don't think that's right.
 
 [00:28:58] Will:  
-No, no, absolutely. I mean, but but at the same time, at the time we were at a magazine, and I mean, Norm was an intern before he he started working at the magazine.
+No, no, absolutely. I mean, but at the same time, at the time we were at a magazine, and I mean, Norm was an intern before he started working at the magazine.
 
 [00:29:08] Adam:  
 Yeah. And that's a great way to actually. It's a great internship. Is a great way to build a farm team
@@ -947,7 +947,7 @@ right? Any effects house. The fact is, is that if you are going to want pictures
 Right. Don't post them on your Instagram.
 
 [00:34:22] Adam:  
-I mean I I was frankly lucky and smart at the beginning. I have pictures of all of my prop making going back to 1993. I even took film. I have film. I have slides of original stuff that I built for Jamie in the early '90s.
+I mean I was frankly lucky and smart at the beginning. I have pictures of all of my prop making going back to 1993. I even took film. I have film. I have slides of original stuff that I built for Jamie in the early '90s.
 
 [00:34:38] Will:  
 Don't let him know that.

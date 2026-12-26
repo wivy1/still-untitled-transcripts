@@ -614,7 +614,7 @@ I was chatting with a friend the other day, and he told me this dream that he ha
 Awesome. Well, that was a lot of things covered. I think, gosh, I wish I knew you watched the West Wing live special. I would have wanted to talk more about that. But yeah,
 
 [00:40:04] Adam:  
-talk about that in more detail, perhaps. But I, I think that the next spoiler cast has to be the Mandalorian. Yeah. We'll be a month in, yes, in four weeks. So let's plan for our next spoiler cast to be talking about the Mandalorian.
+talk about that in more detail, perhaps. But I think that the next spoiler cast has to be the Mandalorian. Yeah. We'll be a month in, yes, in four weeks. So let's plan for our next spoiler cast to be talking about the Mandalorian.
 
 [00:40:19] Norm:  
 Absolutely.

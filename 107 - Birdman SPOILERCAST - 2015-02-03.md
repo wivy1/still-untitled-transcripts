@@ -116,7 +116,7 @@ I have.
 You guys have both seen. You told me, like Boyhood, it's a movie that spoilers don't matter because the act of watching the movie is satisfying in and of itself.
 
 [00:02:51] Adam:  
-I will agree that that that is an event movie in the same way that that
+I will agree that that is an event movie in the same way that that
 
 [00:02:51] Will:  
 Boyhood.
@@ -428,7 +428,7 @@ Yeah. Sorry guys, we do talk outside of the podcast.
 We had a wet space conversation.
 
 [00:08:53] Will:  
-Meat space. Meat space. Wet space is completely different. Those are for special times. The the basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time. Which, if you think about the the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
+Meat space. Meat space. Wet space is completely different. Those are for special times. The the basically the upshot is that she had each individual group of people or main character. And then she showed what they were doing at any given time. Which, if you think about the climaxes of some of those books, there are sometimes like 10 or 12 groups of people, and she just literally had a piece of like notebook paper where she had boxes across the top that had the groups of people, and then time was going down the left side, and what they were doing was filling in the blocks along the way. It was amazing,
 
 [00:09:23] Adam:  
 And that's actually the same thing that Kubrick did with the file cabinet about Napoleon.

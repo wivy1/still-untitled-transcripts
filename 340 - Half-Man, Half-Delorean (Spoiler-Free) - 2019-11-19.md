@@ -440,7 +440,7 @@ Yeah.
 However, all eight scripts for Animatrix are better than the second and third Matrix films.
 
 [00:11:17] Will:  
-So I, I still stand by the fact if you take the second and third Matrix films and cut them down to one film, I think there's probably a good like if they were two and a half hours of film, I think there's probably a good film there.
+So I still stand by the fact if you take the second and third Matrix films and cut them down to one film, I think there's probably a good like if they were two and a half hours of film, I think there's probably a good film there.
 
 [00:11:28] Adam:  
 You're probably right. You're probably right. We got to get Topher Grace to cut it together.

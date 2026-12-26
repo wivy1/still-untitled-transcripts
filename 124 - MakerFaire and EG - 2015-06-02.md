@@ -926,7 +926,7 @@ I think so. That sounds. I'm so. I really wish I could have seen the R2 stuff. A
 That sounds. That thing. That thing. Like it was. It was. And just to be clear, it's not like an exosuit. It is a giant plodding vertical tank of the kind that absolutely is a terrible idea on a real battlefield, but is awesome for science fiction.
 
 [00:26:14] Adam:  
-This is. So what you're reminding me of is just as a closer, this is something that that happened. I I've said this before that when I and I may have told this story in the podcast, but when I finish projects, I put them often on my bedside table.
+This is. So what you're reminding me of is just as a closer, this is something that that happened. I've said this before that when I and I may have told this story in the podcast, but when I finish projects, I put them often on my bedside table.
 
 [00:26:14] Will:  
 Yeah.

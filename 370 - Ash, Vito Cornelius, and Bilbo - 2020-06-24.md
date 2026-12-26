@@ -899,7 +899,7 @@ Yeah.
 Yeah.
 
 [00:28:23] Norm:  
-Yeah. I mean, I, I don't want to cut. It's so much of a hassle to try to cut something thicker on a laser, at least a home home size.
+Yeah. I mean, I don't want to cut. It's so much of a hassle to try to cut something thicker on a laser, at least a home home size.
 
 [00:28:31] Will:  
 It takes forever.

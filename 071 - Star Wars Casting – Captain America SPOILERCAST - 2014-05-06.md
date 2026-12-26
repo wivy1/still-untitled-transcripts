@@ -446,7 +446,7 @@ That’s amazing.
 Yeah, with the pop-out chips.
 
 [00:11:34] Will:  
-See, I I know of I know all of my Six Million Dollar Man knowledge, much like my Buck Rogers knowledge, is from watching the going to visit my grandparents in DC as a kid in the summer, and they had instead of just the normal three channels, they had some other channels that just bought like pre-TBS kind of rerun channels, so they would buy old shows.
+See, I know of I know all of my Six Million Dollar Man knowledge, much like my Buck Rogers knowledge, is from watching the going to visit my grandparents in DC as a kid in the summer, and they had instead of just the normal three channels, they had some other channels that just bought like pre-TBS kind of rerun channels, so they would buy old shows.
 
 [00:11:34] Adam:  
 Wow.
@@ -731,7 +731,7 @@ Andy Serkis.
 in a role yet to be determined.
 
 [00:16:44] Adam:  
-I, you know, the thing that that a lot of people fail to understand because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with. Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
+I, you know, the thing that a lot of people fail to understand because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with. Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
 
 [00:17:08] Norm:  
 Caesar in Planet
@@ -1217,7 +1217,7 @@ The second unit director was also the fight coordinator, which is I can't rememb
 Yeah,
 
 [00:30:36] Adam:  
-he was both directing them and choreographing them. They really had. I mean, I I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
+he was both directing them and choreographing them. They really had. I mean, I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
 
 [00:30:36] Will:  
 It’s like MTV.
@@ -1280,7 +1280,7 @@ It's funny because I don't know if did Legacy Effects do it?
 It was. Yes.
 
 [00:31:57] Adam:  
-Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in for the pilots. And I got a tour of the armor trailer. So this full trailer of like you know 75 suits of armor that that Legacy had built, and I walked in and I went, " Who? How did you chrome flexible rubber?" And Shane went, " Ah, someone who asks the right questions. They have built some amazing techniques in that shop.
+Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in for the pilots. And I got a tour of the armor trailer. So this full trailer of like you know 75 suits of armor that Legacy had built, and I walked in and I went, " Who? How did you chrome flexible rubber?" And Shane went, " Ah, someone who asks the right questions. They have built some amazing techniques in that shop.
 
 [00:32:53] Norm:  
 It looks so

@@ -359,7 +359,7 @@ Yeah, I want to say is in terms of encouraging people to work, it was really lov
 cosplays, art projects, helmets, yeah, art projects. I know it's lovely. I feel very fortunate that we can actually offer people that environment, and then there's people such as David Tremont, of course, who you've kindly supported so significantly with your comments on his books and so on. Who is always in here because that is literally the lifeblood that flows through him. If he's not touching the tools and he's at the materials building something, then he's not feeling fulfilled. And I am here at pretty extreme hours, as you can imagine. And David is never not at his desk. Come New Year's Day, Christmas Day, his birthday, he'll be there at the desk building, and that that's neat.
 
 [00:29:48] Johnny Fraser-Allen:  
-Yeah, I trick myself into that. I'm taking a break because. Saturdays is my break day, and I use Saturday to build a Star Wars spaceport in my garage. But that still work, and I'm still like I'm, and I, I probably stress over that more than the stuff I should be doing because it needs to be perfect or whatever. But that's my weekend treat to myself. But I'm still going to be doing something.
+Yeah, I trick myself into that. I'm taking a break because. Saturdays is my break day, and I use Saturday to build a Star Wars spaceport in my garage. But that still work, and I'm still like I'm, and I probably stress over that more than the stuff I should be doing because it needs to be perfect or whatever. But that's my weekend treat to myself. But I'm still going to be doing something.
 
 [00:30:09] Adam:  
 It's your refueling.

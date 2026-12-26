@@ -767,7 +767,7 @@ I was talking to Andy Ihnatko from the Chicago Sun Times on Twitter about this a
 Yeah, totally.
 
 [00:17:34] Will:  
-Like, like they could have cut it any time after the the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the in the in the rafters, right?
+Like, like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the in the in the rafters, right?
 
 [00:17:55] Norm:  
 Right.
@@ -944,7 +944,7 @@ Well, and they made Iceland look like another planet, and they made whatever the
 yeah, Gargantua, the beautiful, the the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
 
 [00:22:53] Will:  
-I mean, if you look at the work that they did with makeup and effect, and and the the prosthetic arm on Winter Soldier alone,
+I mean, if you look at the work that they did with makeup and effect, and the prosthetic arm on Winter Soldier alone,
 
 [00:22:53] Adam:  
 oh yeah,

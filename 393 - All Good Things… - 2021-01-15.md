@@ -14,7 +14,7 @@ And I'm Norm. Hey, Adam.
 And that's just, just the two of us today.
 
 [00:00:08] Norm:  
-It is. So, if you've looked at the title of this podcast, you, you may notice that we have some stuff to talk about and a thing to announce, which is, well, we're, we're wrapping up the show.
+It is. So, if you've looked at the title of this podcast, you may notice that we have some stuff to talk about and a thing to announce, which is, well, we're, we're wrapping up the show.
 
 [00:00:22] Adam:  
 This is the current cessation of the Adam Savage Project Tested podcast. We're still doing other Tested podcasts, but for right now, this one, we're putting it to bed, and we'll talk about that today. We were saying goodbye.

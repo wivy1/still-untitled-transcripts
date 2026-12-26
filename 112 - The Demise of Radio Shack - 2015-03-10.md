@@ -86,7 +86,7 @@ Well, and so like I am here because of screwdriver shops,
 right?
 
 [00:04:15] Will:  
-Like I I learned how to build PCs in those places and then I found Boot Magazine, which led to me getting a job writing about technology on the internet, and then I ended up writing at the successor to Boot, which was Maximum PC, for almost 10 years.
+Like I learned how to build PCs in those places and then I found Boot Magazine, which led to me getting a job writing about technology on the internet, and then I ended up writing at the successor to Boot, which was Maximum PC, for almost 10 years.
 
 [00:04:27] Adam:  
 That's so fun.
@@ -140,7 +140,7 @@ Yeah, I mean like for a while when I would go into Radio Shack in the '90s and b
 Right.
 
 [00:06:43] Will:  
-I would give them grief about it, and then I talked to one of the guys who's like, " Look, they make us ask for the batteries. This is this is this was the moment that I realized the the the bad retail experience isn't usually because of the person working retail. Sometimes it is, but a lot of times it's institutional." And asking for your phone number when you buy batteries is a perfect example of that.
+I would give them grief about it, and then I talked to one of the guys who's like, " Look, they make us ask for the batteries. This is this is this was the moment that I realized the bad retail experience isn't usually because of the person working retail. Sometimes it is, but a lot of times it's institutional." And asking for your phone number when you buy batteries is a perfect example of that.
 
 [00:07:02] Adam:  
 Nobody needs your phone number. They're just gonna build their mailing list. No, of course not. And I always, I've been saying, actually, my dad said that I was 15 and I was buying something with him, and I said, " And what's your address?" And my dad said, " You don't need that." And they were like, " Okay." And they, I mean, it's it's not their fight; they're not going to die on that hill. So I've been saying that ever since. The thing about the the the institutionalization is that it's just it makes me so mad. Was it Circuit City that fired all their older salesmen?
@@ -215,7 +215,7 @@ Totally reasonable as long as they have what you need. So you're right. What is 
 in the internet age? I mean, that's scary if it's such a case because there's a lot of edge businesses.
 
 [00:11:25] Adam:  
-Look, I I feel like I mean we it's a very it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
+Look, I feel like I mean we it's a very it's a difficult time because you have a lot of people. What do you call that when they go and look at the item in the store and then order it online?
 
 [00:11:34] Will:  
 Show Showrooming.
@@ -272,7 +272,7 @@ I mean, maybe the so two things. One, one somebody who's writing about RadioShac
 Right,
 
 [00:13:20] Will:  
-right. They all have a 12 or 20 25 year lifespan at most. The other thing that that comes to mind is what Amazon is doing in New York, which is they're stocking the most commonly ordered things in locations in Midtown, that then they can do put on a bike courier or a one hour courier and do one hour delivery for. Yeah. Which, for my purposes, like one hour delivery to where I am is much better than going to the store.
+right. They all have a 12 or 20 25 year lifespan at most. The other thing that comes to mind is what Amazon is doing in New York, which is they're stocking the most commonly ordered things in locations in Midtown, that then they can do put on a bike courier or a one hour courier and do one hour delivery for. Yeah. Which, for my purposes, like one hour delivery to where I am is much better than going to the store.
 
 [00:13:47] Adam:  
 Absolutely.
@@ -314,7 +314,7 @@ do you think so
 I think we'll have
 
 [00:15:28] Adam:  
-that's really nicely optimistic but I I I feel like that solution like the ideal application of that which is being able to sort of wander it wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized again this is that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
+that's really nicely optimistic but I feel like that solution like the ideal application of that which is being able to sort of wander it wander the aisles of a virtual store where you know hell hell's bells like you probably put something in your basket and all the shelves you start to look at are different because they've prioritized again this is that's problematic to me even though it probably seems like well first of all it seems like 20 years away.
 
 [00:15:53] Norm:  
 So you're saying the permanence of space and the our brains being able to sort and analyze and inventory
@@ -326,7 +326,7 @@ could be
 Well, because when you look at a search results page, you only see the 10 things that you that were that the recommendation engine thinks you want to see.
 
 [00:16:07] Adam:  
-And there's a, it's the accidental occurrence that that a store environment or catalog gives you that I would love to see. Well, I mean, I'd love to see McMaster try it on their catalog. Like, flip, flip, flip, stop. What is that? I mean, you know that that those accidents have yielded so many really interesting solutions for me in the making of things.
+And there's a, it's the accidental occurrence that a store environment or catalog gives you that I would love to see. Well, I mean, I'd love to see McMaster try it on their catalog. Like, flip, flip, flip, stop. What is that? I mean, you know that those accidents have yielded so many really interesting solutions for me in the making of things.
 
 [00:16:30] Will:  
 The the fundamental problem with online purchasing versus catalogs or retail, and and it's funny I hadn't thought about catalogs. I always thought about catalogs as being closer to online. But I think you're probably right because you jam at least in like a McMaster-Carr situation, you're jamming so many things. Or Campmor, you're jamming so many things on one page because every inch of space is valuable.

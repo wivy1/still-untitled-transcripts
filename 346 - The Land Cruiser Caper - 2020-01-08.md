@@ -719,7 +719,7 @@ I have listened to the original cast recording. I don't know Spotify would proba
 Okay, so that to me that's the best way to see it.
 
 [00:15:48] Will:  
-It was like the thing. It was beautiful because I was able to pay attention to what was happening on stage and the staging and the sets and the costumes and not have to worry about following the plot because I I thought I knew the plot and I knew the high points, but there was definitely stuff that I missed only having seen the cast recording.
+It was like the thing. It was beautiful because I was able to pay attention to what was happening on stage and the staging and the sets and the costumes and not have to worry about following the plot because I thought I knew the plot and I knew the high points, but there was definitely stuff that I missed only having seen the cast recording.
 
 [00:16:05] Adam:  
 Well, and there is one part of the libretto that's not in the cast recording, which is the death of John Laurens, which is super sad.
@@ -752,7 +752,7 @@ Well, I mean, that's there is so much,
 yeah.
 
 [00:17:03] Will:  
-And and King George makes appearances up in the eaves to mock at key moments throughout. The I wasn't prepared for how dynamic having the the turntables. Would make the performance and have them able to do walk and talks and things like that, and how they shift from two perspectives of the story as they go.
+And King George makes appearances up in the eaves to mock at key moments throughout. The I wasn't prepared for how dynamic having the turntables. Would make the performance and have them able to do walk and talks and things like that, and how they shift from two perspectives of the story as they go.
 
 [00:17:21] Adam:  
 It's a remarkable piece of choreography on its whole, and also when you get into the libretto, I find the King George songs tend to be ones you skip over first because
@@ -932,7 +932,7 @@ I watched Jojo Rabbit.
 I have not yet seen it, but I got a screener, so I want to see it soon.
 
 [00:22:02] Will:  
-It is you. You should sit down and watch that. It is hilarious. It is a lovely, very funny, incredible. Like I, I loved it. I'm probably fine never watching it again.
+It is you. You should sit down and watch that. It is hilarious. It is a lovely, very funny, incredible. Like I loved it. I'm probably fine never watching it again.
 
 [00:22:13] Unknown (Adam or Will):  
 Yeah, there are moments. Oh, really?
@@ -1184,7 +1184,7 @@ Yes.
 So
 
 [00:26:14] Adam:  
-and and Timothée Chalamet, this this decade's it boy. I mean, come on, really? I mean, he's definitely
+and Timothée Chalamet, this this decade's it boy. I mean, come on, really? I mean, he's definitely
 
 [00:26:21] Norm:  
 well. They were
@@ -1823,7 +1823,7 @@ Of they already made a joke during the prison episode where Bill Burr goes, " He
 Yeah.
 
 [00:44:39] Adam:  
-Which, as someone pointed out, and I I can't remember who it was, someone pointed out that the presence of Bill Burr in the show implies that there's some kind of space Boston somewhere.
+Which, as someone pointed out, and I can't remember who it was, someone pointed out that the presence of Bill Burr in the show implies that there's some kind of space Boston somewhere.
 
 [00:44:50] Will:  
 Yeah, it's on the outer rim.

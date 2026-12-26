@@ -218,7 +218,7 @@ Yep, yep. Mea culpa, mea maximum.
 They call that a podcast.
 
 [00:05:59] Will:  
-That's I look. I make that joke every year, multiple times. It is a good joke. To, to a much more diverse group of
+That's I look. I make that joke every year, multiple times. It is a good joke. To a much more diverse group of
 
 [00:06:07] Adam:  
 it was about as diverse is one of the more diverse environments I've spent time in since I spent a lot of time working with the Obama White House. Like that was it was a really remarkable group. I walk into the conference and I am I'm sidled up next to someone who's walking next to me and we say good morning and we have never met before and we start chatting and I say what brings you to ORD Camp, which is a much nicer thing than what do you do?

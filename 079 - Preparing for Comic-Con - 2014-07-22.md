@@ -647,7 +647,7 @@ I was holding a drink and I just beelined in.
 Chat and cut. Yeah.
 
 [00:16:51] Frank:  
-Yeah. I just beelined in like I was supposed to be in there, and we got in. But like at at that point, like EW had just released the cast for Face Off, so I'm in their magazine,
+Yeah. I just beelined in like I was supposed to be in there, and we got in. But like at that point, like EW had just released the cast for Face Off, so I'm in their magazine,
 
 [00:17:02] Norm:  
 Right, you’re in the magazine.
@@ -1412,7 +1412,7 @@ Oh, Contagion! You know what I love about Contagion is Jennifer Ehle. I know thi
 Jennifer Ehle.
 
 [00:32:25] Adam:  
-She plays the scientists in the lab, the brunette female scientists in the lab figuring stuff out. She's most famous for playing the lead in the BBC six-hour version of Pride and Prejudice, which we talked about a couple of weeks ago on the adaptation podcast. Yeah. Jennifer Ehle, I just I I heart Jennifer Ehle. She's a great actress.
+She plays the scientists in the lab, the brunette female scientists in the lab figuring stuff out. She's most famous for playing the lead in the BBC six-hour version of Pride and Prejudice, which we talked about a couple of weeks ago on the adaptation podcast. Yeah. Jennifer Ehle, I just I heart Jennifer Ehle. She's a great actress.
 
 [00:32:46] Will:  
 Um. From -

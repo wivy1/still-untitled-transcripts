@@ -224,7 +224,7 @@ Yeah,
 which to me is just like that's just dumb. I mean, look, I'll I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
 
 [00:09:28] Will:  
-So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I, I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not. prepared.
+So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not. prepared.
 
 [00:09:41] Norm:  
 We've all. Everyone in this room has done Comic Con. We've done big pop culture conventions. We've done in terms of video games. We've done like PAX and E3 and. But it is a different flavor of convention.

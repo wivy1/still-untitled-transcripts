@@ -77,7 +77,7 @@ It's the same thing we've been learning in the American workplaces that this rem
 Yeah. Exactly.
 
 [00:05:14] Adam:  
-I hope it lasts. I also hope you know some cons are doing a terrible job at the virtual idea, and some are doing an amazing job, and I, I appreciate the experimentation. I hope we don't immediately codify into one way of doing it.
+I hope it lasts. I also hope you know some cons are doing a terrible job at the virtual idea, and some are doing an amazing job, and I appreciate the experimentation. I hope we don't immediately codify into one way of doing it.
 
 [00:05:26] Beverly:  
 Yeah. Well i think that with this new tech, well, what, the technology that is very new to a lot of people, the whole the Zoom conferencing and having to have like some form of microphone and like being able to connect with people online and being comfortable with that level of technology, we're all having to do that right now. So hopefully that will just become another normal part of attending a convention.

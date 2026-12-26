@@ -116,7 +116,7 @@ It does.
 Can we talk about it at all?
 
 [00:05:51] Mary Roach:  
-We I, I asked my publicist. She's like, please, please hold off till February.
+We I asked my publicist. She's like, please, please hold off till February.
 
 [00:05:57] Adam:  
 Okay,
@@ -362,7 +362,7 @@ created this lovely tension, not in a don't go down there way, but just a whoop,
 Well, there's a I and I thought that was the single best thing the show did with the book was really make that relationship feel real and substantive. I was because you finish the book and you're like wow the mom was an alcoholic and she taught her daughter how to be an alcoholic and a drug addict and that was kind of the way she loved her. Yeah, and we all have our crosses to bear, and the show got you right to that same point.
 
 [00:22:40] Mary Roach:  
-Yeah, yeah, it was a very it was well nuanced. Is that horrible word everybody uses about portrayals? But anyway, it was that that word. It was really well. Yeah, it's really it was interesting. It wasn't cliche. It wasn't predictable. And it's the other thing that's amazing to me about that show and about my brain is how much that I, I read the book two years ago and I kept turning to Ed and going because he read the book too, going, " Hey, that wasn't in the book. I don't think that was in the book." He's like, " You know what? I think it was. Like, I think it stuck fairly closely to the to the book. I just forgot.
+Yeah, yeah, it was a very it was well nuanced. Is that horrible word everybody uses about portrayals? But anyway, it was that that word. It was really well. Yeah, it's really it was interesting. It wasn't cliche. It wasn't predictable. And it's the other thing that's amazing to me about that show and about my brain is how much that I read the book two years ago and I kept turning to Ed and going because he read the book too, going, " Hey, that wasn't in the book. I don't think that was in the book." He's like, " You know what? I think it was. Like, I think it stuck fairly closely to the to the book. I just forgot.
 
 [00:23:15] Adam:  
 Oh no,
@@ -467,7 +467,7 @@ I love that page.
 I do. I do too. It's just this weird throwback. Somebody in the publishing world said, " Yes, we're going to do a whole page dedicated to the typeface." I mean, I love it.
 
 [00:31:15] Adam:  
-When we were working on when Simon and Schuster and I were working on my book, and they said, " Do you have ideas about fonts?" and I'm like, " Oh, do I?" And I told them my two favorite fonts, and they, I said, " So if you did the cover in sans serif and a serif font, let's do Futura medium medium bold and Caslon. Those are my two favorite sans serif and serif font." And so they did it, and I, I got the cover treatment from them, and I was like, " The kerning on this lettering is really weird. Could you send me the Photoshop file so I could check out the layer?" And they're like, " Oh, no, we don't share. We only share PDFs." So I took their PDF into my Photoshop. Overlaid the, and they had gotten Caslon right, but they had swapped Futura for some bullshit
+When we were working on when Simon and Schuster and I were working on my book, and they said, " Do you have ideas about fonts?" and I'm like, " Oh, do I?" And I told them my two favorite fonts, and they, I said, " So if you did the cover in sans serif and a serif font, let's do Futura medium medium bold and Caslon. Those are my two favorite sans serif and serif font." And so they did it, and I got the cover treatment from them, and I was like, " The kerning on this lettering is really weird. Could you send me the Photoshop file so I could check out the layer?" And they're like, " Oh, no, we don't share. We only share PDFs." So I took their PDF into my Photoshop. Overlaid the, and they had gotten Caslon right, but they had swapped Futura for some bullshit
 
 [00:32:04] Mary Roach:  
 Bastards!
@@ -674,7 +674,7 @@ yeah, no, I, I, there were years when I was on the road for like four months, w-
 Oh my god!
 
 [00:41:10] Mary Roach:  
-Back in the, um, well, not so much these days. I think it was back in my 20s and 30s when I had less of a home life to come back to. I think about the relationship I was in. It's like there is kind of a reason maybe I was always on the road. I am not quite so eager to get home, I guess. But, yeah, I, I, I miss it. It doesn't have to be exotic. I am not looking at. I mean, beaches and loveliness is great, but kind of boring compared for me to being in somebody's lab.
+Back in the, um, well, not so much these days. I think it was back in my 20s and 30s when I had less of a home life to come back to. I think about the relationship I was in. It's like there is kind of a reason maybe I was always on the road. I am not quite so eager to get home, I guess. But, yeah, I miss it. It doesn't have to be exotic. I am not looking at. I mean, beaches and loveliness is great, but kind of boring compared for me to being in somebody's lab.
 
 [00:41:44] Adam:  
 Oh no, I remember you saying that one of your favorite things to do is to look out the window of a plane and go, " What is that? Oh my god, I want to go there!"
@@ -716,7 +716,7 @@ television. Yeah, but um, uh, yeah, I just I want to keep I want to go to those 
 And you've been to Antarctica like more than a few times, right?
 
 [00:42:52] Mary Roach:  
-Yeah, I've been four or five times. Yeah, I know I love that place, and it used to be the government would pay for it. It was the most amazing thing in the world. The polar programs. And National Science Foundation has, has the polar programs, and they had a press trip budget where they would they and it. And in the beginning, it was kind of like a junket where they you know send a group of people down, and it's almost like a tour around, and you got a little time with the researchers that you needed. But in the later years, they're like, " Do you need to go out to where they're searching for meteorites in the middle of nowhere in a tent camp?" I'm like, " Yes, I do. I need to go there. I desperately need to go there for this story." And it was just amazing. Or you could go like at the dry valleys. I need to go to the dry valley, and you'd get the helicopter or the Twin Otter that would just that would take you there and drop you off, and you'd stay for a few days and report your story. It was so great. It was amazing. Or is there, or sometimes it was on one of the research vessels, Nathaniel Palmer. I was out for two weeks when they were doing mud coring.
+Yeah, I've been four or five times. Yeah, I know I love that place, and it used to be the government would pay for it. It was the most amazing thing in the world. The polar programs. And National Science Foundation has the polar programs, and they had a press trip budget where they would they and it. And in the beginning, it was kind of like a junket where they you know send a group of people down, and it's almost like a tour around, and you got a little time with the researchers that you needed. But in the later years, they're like, " Do you need to go out to where they're searching for meteorites in the middle of nowhere in a tent camp?" I'm like, " Yes, I do. I need to go there. I desperately need to go there for this story." And it was just amazing. Or you could go like at the dry valleys. I need to go to the dry valley, and you'd get the helicopter or the Twin Otter that would just that would take you there and drop you off, and you'd stay for a few days and report your story. It was so great. It was amazing. Or is there, or sometimes it was on one of the research vessels, Nathaniel Palmer. I was out for two weeks when they were doing mud coring.
 
 [00:43:57] Adam:  
 Yeah.
@@ -803,7 +803,7 @@ Well, now, given that we've been able to bracket this podcast by talking about p
 Oh God, likewise, always, always, always a treat. Great to see you, and great to meet you, Norm.
 
 [00:47:12] Adam:  
-And I, I, I hope we get to dine soon when we're back to normal. It would be great to see you. Please give Ed my regards.
+And I hope we get to dine soon when we're back to normal. It would be great to see you. Please give Ed my regards.
 
 [00:47:18] Mary Roach:  
 Oh, likewise give my regards to Julia. And wonderful to see you. And thank you so much for having me on. It's so much fun.
