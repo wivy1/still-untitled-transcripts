@@ -187,8 +187,20 @@ That's Ironhead, isn't it?
 [00:03:56] Norm:  
 I don't think it was Ironhead, but it's definitely someone else.
 
-[00:03:59] Will and Adam:  
-Yeah, like right now, I think of spacesuit design in films as either super small helmets like Interstellar, [unclear actor: Adam / Will] Yeah. [Will] Where I'm like, I don't know how this doesn't fog up the whole time, but okay. [unclear actor: Adam / Will] Or giant. [Will] Giant Prometheus slash Martian slash whatever bubble domes.
+[00:03:59] Will:  
+Yeah, like right now, I think of spacesuit design in films as either super small helmets like Interstellar,
+
+[00:04:03] Unknown speaker (Adam or Will):  
+Yeah.
+
+[00:04:04] Will:  
+Where I'm like, I don't know how this doesn't fog up the whole time, but okay.
+
+[00:04:07] Unknown speaker (Adam or Will):  
+Or giant.
+
+[00:04:08] Will:  
+Giant Prometheus slash Martian slash whatever bubble domes.
 
 [00:04:12] Adam:  
 Exactly.
