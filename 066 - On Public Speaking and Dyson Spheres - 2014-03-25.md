@@ -34,31 +34,31 @@ Transport them so that they untransport them, and without the problem.
 [00:00:21] Will:  
 Yeah, there was a TNG episode where they met the people that uploaded too. The post post singularity people.
 
-[00:00:21] Norm:  
+[00:00:27] Norm:  
 Well,
 
-[00:00:21] Will:  
+[00:00:28] Will:  
 didn't they?
 
-[00:00:21] Norm:  
+[00:00:28] Norm:  
 Oh no, I don't know about
 
-[00:00:21] Will:  
+[00:00:29] Will:  
 Is that right?
 
-[00:00:21] Norm:  
+[00:00:29] Norm:  
 TNG. There was definitely you’re talking about transporters. Two big transport episodes in Star Trek: The Next Generation. One where they brought Scotty back. He kept himself alive indefinitely.
 
-[00:00:21] Will:  
+[00:00:39] Will:  
 In a transporter buffer.
 
-[00:00:21] Norm:  
+[00:00:40] Norm:  
 Transporter buffer.
 
-[00:00:21] Will:  
+[00:00:41] Will:  
 Yeah,
 
-[00:00:21] Norm:  
+[00:00:41] Norm:  
 in a cycling transporter buffer.
 
 [00:00:43] Will:  
