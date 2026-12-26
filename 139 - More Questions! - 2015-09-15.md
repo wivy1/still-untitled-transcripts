@@ -647,7 +647,7 @@ Is that it? You want to let me see?
 What else we got?
 
 [00:20:49] Will:  
-Yeah, you here. You take the lead. Okay, I'll just cut here.
+Yeah, you here. You take the look. Okay, I'll just cut here.
 
 [00:20:52] Adam:  
 We don't have to cut here. Everyone can watch this happening in real time.
