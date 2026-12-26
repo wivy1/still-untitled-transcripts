@@ -1292,7 +1292,7 @@ But Endgame ended amazingly, and then had its extended epilogue that lay the see
 Yep, yep.
 
 [00:29:21] Norm:  
-right? All these like things, and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the the Final Order are gone? Right? It was a great place.
+right? All these like things, and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the Final Order are gone? Right? It was a great place.
 
 [00:29:39] Will:  
 10,000 years of peace. They're cool. Everything's good.

@@ -743,7 +743,7 @@ Where you fake mess something up and then you call it back.
 It's so good, and
 
 [00:19:04] Will:  
-but she's fucking with with Jon's omnipotence too, presumably. Like, does he see the he sees the entire joke at the same time? He knows that there's no joke. She knows that there's no point to telling him the joke, and she does it anyway purely for her own edification and and because she wants to fuck with Jon.
+but she's fucking with with Jon's omnipotence too, presumably. Like, does he see the he sees the entire joke at the same time? He knows that there's no joke. She knows that there's no point to telling him the joke, and she does it anyway purely for her own edification and because she wants to fuck with Jon.
 
 [00:19:21] Adam:  
 And there's this point in the joke, I guess, at about the 70% mark of the joke, where she says, " And now the last hero steps up, and God cracks his knuckles." And again, she. My wife was walking by while I was watching this. She hasn't jumped into Watchmen with me yet, but she looked and she went, " Oh, Jean Smart," and I was like, " Yeah," and she was like, " How's she doing?" And I'm like. Oh man, she's really bringing every all the crap.

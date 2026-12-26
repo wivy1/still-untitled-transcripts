@@ -143,7 +143,7 @@ And I was just like, hey, that can't possibly be it. And then you go and look at
 right? Right,
 
 [00:02:17] Will:  
-and it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with with one the other hand.
+and it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with one the other hand.
 
 [00:02:25] Adam:  
 Yeah,

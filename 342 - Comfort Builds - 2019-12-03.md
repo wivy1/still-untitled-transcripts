@@ -74,7 +74,7 @@ My recommendation is the fake tree.
 So, yeah. Do you have one?
 
 [00:00:59] Norm:  
-I have a fake tree, and It is the tree for life. That is it. Get one, and and here I do have a regret. If you're going to get the fake tree, and the Wirecutter has a great recommendation for the the company that makes a really great fake tree, I say get the one with the built-in LED lights.
+I have a fake tree, and It is the tree for life. That is it. Get one, and here I do have a regret. If you're going to get the fake tree, and the Wirecutter has a great recommendation for the company that makes a really great fake tree, I say get the one with the built-in LED lights.
 
 [00:01:14] Jen Schachter:  
 Really,
