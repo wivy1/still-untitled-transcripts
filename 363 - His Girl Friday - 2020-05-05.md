@@ -149,7 +149,7 @@ Yeah, and this is '40.
 Yeah, this is '40. Yeah, this is 1940. Do you know how old Cary Grant was when he made this?
 
 [00:07:19] Will:  
-Looks like he was like 27,
+He looked like he was like 27,
 
 [00:07:20] Adam:  
 36. He's 36.

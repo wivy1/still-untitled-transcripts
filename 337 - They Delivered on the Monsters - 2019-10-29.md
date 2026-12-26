@@ -86,13 +86,13 @@ It is almost unwatchable. That's a
 Woody Allen.
 
 [00:02:20] Adam:  
-Yeah, it's Woody Allen. It's Javier Bardem, Penelope Cruz, Scarlett Johansson, and a bunch of wonderful bit players. Everyone, and it's just fine. It's really funny to see, like Scarlett Johansson. I think she's become a much better actress over the years, and I love her performances. She, it's very funny to see this movie where I like Javier Bardem and Penelope Cruz are so amazing,
+Yeah, it's Woody Allen. It's Javier Bardem, Penelope Cruz, Scarlett Johansson, and a bunch of wonderful bit players. Everyone in it's just fine. It's really funny to see, like Scarlett Johansson. I think she's become a much better actress over the years, and I love her performances. She, it's very funny to see this movie where I like Javier Bardem and Penelope Cruz are so amazing,
 
 [00:02:49] Norm:  
 and they have the chemistry.
 
 [00:02:50] Adam:  
-Then they have so much chemistry that actually Scarlett Johansson ends up a little bit like overshadowed by them, which is kind of impressive to see.
+And they have so much chemistry that actually Scarlett Johansson ends up a little bit like overshadowed by them, which is kind of impressive to see.
 
 [00:02:59] Will:  
 I don't know that I've ever actually seen. That movie?

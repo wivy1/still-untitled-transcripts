@@ -359,7 +359,7 @@ the proscenium.
 Yeah, proscenium. So that concept is really well understood, and I think. Part of this, the you know, this development of storytelling in a new medium is about understanding what happens when you break through that frame framing.
 
 [00:27:01] Joey Fameli:  
-And I was going to ask, how has your experience been with? Because this is something that I find I cannot explain to people. I have to put this headset on them. Whereas oh media throughout the years, you can kind of show people pretty easily. This you and explain it, but this you really have to put this headset onto people. How's your experience been with this? Have you had luck kind of, I don't know, wrapping people's minds around it in easier way than just showing it to them?
+And I was going to ask, how has your experience been with? Because this is something that I find I cannot explain to people. I have to put this headset on them. Whereas oh media throughout the years, you can kind of show people pretty easily. This you and explain it, but this you really have to put this headset onto people. How's your experience been with this? Have you had luck kind of, I don't know, wrapping people's minds around it in an easier way than just showing it to them?
 
 [00:27:28] Eric Cheng:  
 I think there's no replacement for showing to someone in headset. But I think maybe the closest thing would be a 3D Omnimax film dome theater that's 3D. Some people have been in those. It tends to be documentaries at you know science museums and stuff like that. But 3D films and IMAX are probably similar.

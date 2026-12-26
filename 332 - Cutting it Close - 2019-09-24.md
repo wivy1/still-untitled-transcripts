@@ -698,13 +698,13 @@ The chapters that Chris Hadfield answered, where he asked Chris Hadfield questio
 Well, that was the best part of the interview. Is his going through like he said he called Chris Hadfield with the goal to get Chris Hadfield to hang up on him by asking him ever more absurd aviation questions, and so he opened with, " If you had to land a plane and there's no roads and there's no parking lots and no flat land around you, is there a crop that is better than others?" And not only did he take this. Question seriously, but Chris had actual protocols in his head about which crops are better to land in at which times of year. Like corn is good, but only until May, right? Like, and it got it went nuts from there. Like, there was no question too absurd for Chris not to have considered it already as part of surviving in the air. Like
 
 [00:19:34] Will:  
-the moments that we had with Chris, like at the green room at Comic Con and stuff like that, we had an hour, and I was just grilling him. I was like, " Am I asking too many questions?" It's like I don't care how many times I'm going to get to talk to him. It's he's it's it captures that. Randall did a really amazing job of capturing that kind of access.
+the moments that we had with Chris, like at the green room at Comic Con and stuff like that, we had like an hour, and I was just grilling him. I was like, " Am I asking too many questions?" It's like I don't care how many times I'm going to get to talk to him. It's he's it's it captures that. Randall did a really amazing job of capturing that kind of access.
 
 [00:19:50] Adam:  
 He also, I must say, as an as a regular interviewer of people, there's also a wonderful earlier a couple years ago. Randall interviewed Chris as part of a thing, and it went online. And his opening question was, " When you were on the ISS, do you get to know and be familiar with parts of Earth that you see down to that you didn't expect and I'm not sure I'm getting the question exactly right, but Chris said, " Wow, I've never gotten that question before." And I'm thinking, this guy gets interviewed like every other day of his whole life, and that's a brand new question. That's pretty amazing. That's Randall's also an amazing interviewer, as well as being a great interviewee.
 
 [00:20:34] Norm:  
-I think about Chris a lot this weekend because I saw Ad Astra.
+I was thinking about Chris a lot this weekend because I saw Ad Astra.
 
 [00:20:36] Adam:  
 How was it?

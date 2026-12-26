@@ -197,7 +197,7 @@ Yeah.
 Um. Okay, those are all the things I wanted to say. Pre-spoiler.
 
 [00:14:09] Norm:  
-Yes, it's on Apple TV Plus. If you haven't seen it, so we're going to talk about spoilers. We're not going episode by episode, but we'll talk about our favorite characters and favorite moments. I think. Let's do. Let's start with characters. Okay, so we talk about Ted Lasso himself a bunch, and he's on the team. One of my favorite characters is the team captain. He's the veteran player.
+Yes, it's on Apple TV Plus. If you haven't seen it, so we're going to talk about spoilers. We're not going episode by episode, but we'll talk about our favorite characters and favorite moments. I think. Let's do it. Let's start with characters. Okay, so we talk about Ted Lasso himself a bunch, and he's on the team. One of my favorite characters is the team captain. He's the veteran player.
 
 [00:14:34] Adam:  
 He's the veteran player. He's a veteran champion, right?
