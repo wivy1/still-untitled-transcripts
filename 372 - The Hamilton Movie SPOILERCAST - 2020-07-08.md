@@ -599,7 +599,7 @@ This is one of those things, and what's interesting about this, the film, which 
 I can't wait. I'm sure they're they got to do it. I they. There's one other thing I want to say, and I know that in the description for this, it's called a spoiler cast, and it certainly is. But there's one thing that I won't spoil, and that's the very ending, which you. There's no way to get how the show ends from listening to the soundtrack, and that if you've been listening to the soundtrack, there's a key aspect to the ending, yeah, right, that is so powerful and so subtle that it - that's the one thing I won't that we won't spoil in this podcast because it's really worth sitting through all two and a half hours to get to that point.
 
 [00:29:45] Norm:  
-Yeah, I almost wanted the intermission to be longer so it could be a real pee break. [unclear: "We actually pause it" / "but you could pause it"].
+Yeah, I almost wanted the intermission to be longer so it could be a real pee break. We actually pause it.
 
 [00:29:52] Adam:  
 Oh, really? We paused. We actually paused and took a day because it was so late. It was like 10:30 at night when we finished Act One, and we're like, we have the Act Two is longer. I think

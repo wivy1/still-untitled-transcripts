@@ -41,7 +41,7 @@ You guys really dropped the ball on this one.
 We really did.
 
 [00:00:55] Will:  
-It’s awesome. [unclear: It’s only been a thousand episodes or something / It’s all we’ve done a thousand episodes / I don’t think we’ve done a thousand episodes or something].
+It’s only been a thousand episodes.
 
 [00:00:59] Adam:  
 So I think we first.
