@@ -41,7 +41,7 @@ So we've talked about Thanksgiving a lot. I think
 over the years.
 
 [00:00:29] Will:  
-Yeah, over the years, it's one of my favorite holidays. I I'm going to go back to the Julia Child's turkey. People have already been asking on Twitter. The deconstructed, reconstructed from America's Test Kitchen.
+Yeah, over the years, it's one of my favorite holidays. I'm going to go back to the Julia Child's turkey. People have already been asking on Twitter. The deconstructed, reconstructed from America's Test Kitchen.
 
 [00:00:39] Adam:  
 It's an amazing turkey.
@@ -278,7 +278,7 @@ Yeah, it's the Halloween candy analysis. You look at the house, you look at the 
 maybe not. Yeah,
 
 [00:06:29] Will:  
-I’m, I'm a little weird about eating. When when we we get people send us food all the time at Tested, and for a long time we just ate it without thinking about it. Then somebody was like, Are you out of your fucking mind?
+I’m, I'm a little weird about eating. When we get people send us food all the time at Tested, and for a long time we just ate it without thinking about it. Then somebody was like, Are you out of your fucking mind?
 
 [00:06:42] Adam:  
 And then every now, and, yeah, yeah, yeah, thinking about it, all of a sudden you ask a question that cannot be unasked.
@@ -290,7 +290,7 @@ Yeah.
 So I wanted to talk a little bit about it. You know the folks at home can't see this, but my pool table, which is one of my central sort of staging tables. It’s for prop constructions, I like I lay stuff out to be able to see it all, has been clear for several weeks now.
 
 [00:07:04] Will:  
-We we've done a lot of videos on the pool table.
+We've done a lot of videos on the pool table.
 
 [00:07:05] Adam:  
 Yeah,
@@ -362,7 +362,7 @@ Well, I know that he went to some of the legendary pool halls like Toots Shor’
 no, he would have been. He was in World War II, so he would have grown up in the '30s
 
 [00:08:38] Adam:  
-'30s and '40s. Yeah. So the the maybe the most famous pool hall back then was Toots Shor’s, and Jackie Gleason was an absolute regular. Jackie Gleason, who famously played Minnesota Fats in the the original Hustler film, and from which the famous pool player Minnesota Fats took his name, because Minnesota Fats, the pool player's original name was New York Fats. But when he saw the movie, he was like, " They based that movie on me," and he changed his name to Minnesota Fats.
+'30s and '40s. Yeah. So the maybe the most famous pool hall back then was Toots Shor’s, and Jackie Gleason was an absolute regular. Jackie Gleason, who famously played Minnesota Fats in the original Hustler film, and from which the famous pool player Minnesota Fats took his name, because Minnesota Fats, the pool player's original name was New York Fats. But when he saw the movie, he was like, " They based that movie on me," and he changed his name to Minnesota Fats.
 
 [00:09:07] Will:  
 That's amazing! I had no idea.
@@ -377,13 +377,13 @@ Well, so the thing, the nice thing about pool is it's an application of practice
 Thinking through the table, thinking through, yeah,
 
 [00:09:33] Will:  
-yeah, yeah, and it is like it it is a sport. I mean, there's a conversation.
+yeah, yeah, and it is like it is a sport. I mean, there's a conversation.
 
 [00:09:39] Adam:  
 There's a physicality to it, right? No, there's a definite physicality. to it.
 
 [00:09:42] Will:  
-Muscle control matters, but it is something that anyone can learn. And so he taught me when I was probably 14 years old, 13 years old, and we every time we went over at his house, we would play for a few hours, and and I mean, we would actually play until he was kind of sick of playing. He'd be like, " Well, I'm going to go do something else now. You guys can keep playing if you want."
+Muscle control matters, but it is something that anyone can learn. And so he taught me when I was probably 14 years old, 13 years old, and we every time we went over at his house, we would play for a few hours, and I mean, we would actually play until he was kind of sick of playing. He'd be like, " Well, I'm going to go do something else now. You guys can keep playing if you want."
 
 [00:10:00] Adam:  
 Well, I grew up with a pool table. My parents bought my parents. I'm sure I've said this before. They were part of the first exodus of Bohemians out of New York in the early '70s to parts outside. So they moved us an hour north into Tarrytown, where in this neighborhood I grew up in, Philipse Manor, which is now in Sleepy Hollow, New York. Philipse Manor was actually gridded out by Rockefeller, whose property was effectively next door, and they built five houses by the same architect for executives within the Rockefellers' organization.
@@ -755,10 +755,10 @@ My one more thing. It's a funny story. I was sitting in a bar playing pool, and 
 I have one more story, which is many of my best nights at pool had been when I lost, but so spectacularly that I got the respect of the room,
 
 [00:27:13] Will:  
-like like a a theatrical failing.
+like a theatrical failing.
 
 [00:27:15] Adam:  
-Theatrical failing. I had one in which I I had one in which in a game of eight ball in a nightclub I cleared the entire table, including spotting a pair of balls per... touching but perpendicular to the pocket, and did a two bank kick shot to sink one in the corner, and the crowd went bananas. That I called what looked like a ball wedged into the middle of a stack right into the corner, and then through literally no fault of my own scratched on the eight ball. I mean, it was one of those no one could have seen it, but the rest of the night as I walked up to the table, people would clear. For me, and there was one night. There was this bar in New York called MK. Back in the mid '80s, it was the place, and they had a top room full of glass fronted cabinets filled with bones, which is an early inspiration for this room. And they had this big gold pool table in the middle of the room, and you put quarters up to play. And I used to go there alone. I had a friend who got me on the list of the nightclub a lot, and I would go and play alone. I was a weird kid, but one night I'm playing, and I’m on the eight ball. And the eight ball is right in front of a corner, and I'm just about to sink it for the game when the guy I'm playing says, " No, no, no, no, no, no, we're playing last pocket." And last pocket is a variant of eight ball, which means that your eight ball has to go into the pocket that the that you sunk your last ball in. It just so happens that the last ball I'd sunk was in the opposite corner pocket, and the eight ball I'll remind you is nearly wedged into the corner pocket. And he goes last pocket, and I'm like. Fuck you, last pocket. He's like, no, last pocket, and the rest of the crowd's like, yeah, last pocket. And I'm like, you are all. I can tell you don't want me here. And I, I did a kick shot banking off the horn of the corner with the cue ball.
+Theatrical failing. I had one in which in a game of eight ball in a nightclub I cleared the entire table, including spotting a pair of balls per... touching but perpendicular to the pocket, and did a two bank kick shot to sink one in the corner, and the crowd went bananas. That I called what looked like a ball wedged into the middle of a stack right into the corner, and then through literally no fault of my own scratched on the eight ball. I mean, it was one of those no one could have seen it, but the rest of the night as I walked up to the table, people would clear. For me, and there was one night. There was this bar in New York called MK. Back in the mid '80s, it was the place, and they had a top room full of glass fronted cabinets filled with bones, which is an early inspiration for this room. And they had this big gold pool table in the middle of the room, and you put quarters up to play. And I used to go there alone. I had a friend who got me on the list of the nightclub a lot, and I would go and play alone. I was a weird kid, but one night I'm playing, and I’m on the eight ball. And the eight ball is right in front of a corner, and I'm just about to sink it for the game when the guy I'm playing says, " No, no, no, no, no, no, we're playing last pocket." And last pocket is a variant of eight ball, which means that your eight ball has to go into the pocket that the that you sunk your last ball in. It just so happens that the last ball I'd sunk was in the opposite corner pocket, and the eight ball I'll remind you is nearly wedged into the corner pocket. And he goes last pocket, and I'm like. Fuck you, last pocket. He's like, no, last pocket, and the rest of the crowd's like, yeah, last pocket. And I'm like, you are all. I can tell you don't want me here. And I did a kick shot banking off the horn of the corner with the cue ball.
 
 [00:29:07] Will:  
 Okay.

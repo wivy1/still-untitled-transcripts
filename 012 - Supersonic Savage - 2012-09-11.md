@@ -326,7 +326,7 @@ And not and in just like you know about as easily as you could turn a piece of p
 And when you were in the chase plane, you were documenting this. You were -
 
 [00:10:59] Adam:  
-Yeah. So I was trying to get we had a few shots we needed to get for coverage of things happening. So I was trying to film part of the ground. I was trying to film the other plane, and I, I think I ended up with maybe three good shots out of the whole thing because it's very hard.
+Yeah. So I was trying to get we had a few shots we needed to get for coverage of things happening. So I was trying to film part of the ground. I was trying to film the other plane, and I think I ended up with maybe three good shots out of the whole thing because it's very hard.
 
 [00:11:13] Will:  
 I can imagine.

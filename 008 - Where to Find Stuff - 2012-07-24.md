@@ -179,7 +179,7 @@ I will also say that there are a couple of great places to look for electronics 
 Oh, okay. That’s - I’ve never I've never seen that before. I'll have to go check it out.
 
 [00:06:23] Adam:  
-This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You decide what you want to do with it. It's $3.
+This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You decide what you want to do with it. It's $3.
 
 [00:06:59] Will:  
 I love this. I love that stuff because then somebody and then there’s a puzzle there too, right? Because you get to figure out what it was for. And that's fantastic.

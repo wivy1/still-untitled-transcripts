@@ -155,7 +155,7 @@ How? Not crops, crops you could just do with a razor.
 Right,
 
 [00:04:09] Will:  
-so so the thing, Norm, you grew up in a digital,
+so the thing, Norm, you grew up in a digital,
 
 [00:04:09] Adam:  
 Yeah.
@@ -173,7 +173,7 @@ Yeah, I started. Oh God, I started magazines in 2000, and it was right as we wer
 Photos of pages.
 
 [00:04:30] Will:  
-So we would, you know, at first they would do things like like tape cut and tape the columns with scotch tape and glue them on a pasteboard and then put them up in front of the camera and shoot that and send the film via FedEx
+So we would, you know, at first they would do things like tape cut and tape the columns with scotch tape and glue them on a pasteboard and then put them up in front of the camera and shoot that and send the film via FedEx
 
 [00:04:30] Adam:  
 Yeah.
@@ -182,7 +182,7 @@ Yeah.
 to the press.
 
 [00:04:43] Adam:  
-And so so so when you wanted type of a specific font and a specific size, you ordered it from a [unclear: Sutronics / Sotronics / Citronix] printer, and there was some guy with a cigarette sitting at this gigantic, it was like a giant pipe organ sized thing, and he would type in and then he would pump out left justified, right justified, center justified.
+And so when you wanted type of a specific font and a specific size, you ordered it from a [unclear: Sutronics / Sotronics / Citronix] printer, and there was some guy with a cigarette sitting at this gigantic, it was like a giant pipe organ sized thing, and he would type in and then he would pump out left justified, right justified, center justified.
 
 [00:05:06] Will:  
 It's a typewriter for type.
@@ -200,7 +200,7 @@ the blue lines disappear when you photograph it.
 Oh, right.
 
 [00:05:24] Adam:  
-If you want, and if you wanted big areas of black, you'd use Rubylith because red shows up as black. My first my my first job was as a photostat operator. My second job was as a type speccer. So one of the
+If you want, and if you wanted big areas of black, you'd use Rubylith because red shows up as black. My first job was as a photostat operator. My second job was as a type speccer. So one of the
 
 [00:05:37] Will:  
 what's a typespecker do? I don't know that one.
@@ -383,10 +383,10 @@ Well, I don’t know that company. Is it. Are they still around?
 Corel bought them, I think, years ago. They I mean, they, that, that, that, it's a sad story for a different kind of podcast. But that transition was really, really difficult, and it was marked by OS X, the transition to OS X, because Quark was slow to support OS X, and Adobe was right on it, and as a result, they own the world now.
 
 [00:11:39] Adam:  
-I mean, I never thought that Quark was was perfect software, but it did operate precisely how I thought. Everything I needed was where I thought it ought to be.
+I mean, I never thought that Quark was perfect software, but it did operate precisely how I thought. Everything I needed was where I thought it ought to be.
 
 [00:11:48] Will:  
-So, so the thing about that is, you probably weren't working in that world anymore when that transition happened. So,
+So, the thing about that is, you probably weren't working in that world anymore when that transition happened. So,
 
 [00:11:48] Adam:  
 no, it wasn't.
@@ -404,7 +404,7 @@ Yeah, it's like I spent over the holidays. I did a project that required that I 
 Right, I'm right there with less menus.
 
 [00:12:11] Will:  
-Yeah. So I, I I got a friend who is very good at Illustrator and lasering stuff to walk me through it, and she spent 30 minutes on the phone with me one afternoon and made a world of difference in my ability to use that. Just like she gave me enough of the basic stuff that I could then move forward, and like a lot of that is for people who like to learn stuff on their own instead of going and sitting down taking a boring class or something, which I think we're probably all in that category.
+Yeah. So I got a friend who is very good at Illustrator and lasering stuff to walk me through it, and she spent 30 minutes on the phone with me one afternoon and made a world of difference in my ability to use that. Just like she gave me enough of the basic stuff that I could then move forward, and like a lot of that is for people who like to learn stuff on their own instead of going and sitting down taking a boring class or something, which I think we're probably all in that category.
 
 [00:12:36] Adam:  
 Yeah.
@@ -467,7 +467,7 @@ to a pure digital infrastructure.
 I couldn't even parse it.
 
 [00:14:19] Will:  
-Yeah, and and as a result, InDesign is a much more powerful tool than those versions. I mean, plus 20 years, but but it was a painful process for all the people mired in the old.
+Yeah, and as a result, InDesign is a much more powerful tool than those versions. I mean, plus 20 years, but it was a painful process for all the people mired in the old.
 
 [00:14:30] Adam:  
 Moving a text box and wrapping around a photo is - I don't know how to do it. I mean, I'll figure it out at some point.
@@ -968,7 +968,7 @@ Yeah, yeah, yeah. So it's a slower movie than than you think.
 But at the like, I reached there's a point at the hour at the end of the first hour where he starts to put things together. I was like, well, that that wrapped up quicker than I expected.
 
 [00:29:35] Adam:  
-Well, I mean, and he the way he shows up is like, who's Jack Reacher? I'm Jack Reacher. What? I mean, it gets a little silly. And to be clear, I've read all the Jack Reacher novels, and anybody out there who's read them, I I I don't disagree with you that Tom Cruise does not physically match Jack Reacher.
+Well, I mean, and he the way he shows up is like, who's Jack Reacher? I'm Jack Reacher. What? I mean, it gets a little silly. And to be clear, I've read all the Jack Reacher novels, and anybody out there who's read them, I don't disagree with you that Tom Cruise does not physically match Jack Reacher.
 
 [00:29:52] Will:  
 Six eight,
@@ -995,7 +995,7 @@ I found it utterly charming.
 The fight scene with the five guys - one of my favorite fight scenes in movies.
 
 [00:30:19] Will:  
-It it's one of those ones that it does the thing that Hollywood movies do in fight scenes, where there's cuts away after the hits and stuff like that. But it also doesn't look like they cheated.
+It's one of those ones that it does the thing that Hollywood movies do in fight scenes, where there's cuts away after the hits and stuff like that. But it also doesn't look like they cheated.
 
 [00:30:28] Adam:  
 No, and you feel like you understand spatially everything that's happening.
@@ -1013,7 +1013,7 @@ when he gets out of the car, walks over and just stands there, puts the hat on. 
 Yeah, and Herzog is a wonderfully scary, awful villain.
 
 [00:30:50] Will:  
-Yeah. So so and the thing. So I went back and watched. Watched Fallout a few weeks ago again, second time, and I wanted to see kind of this path because Chris McQuarrie is started as. Working with Chris Nolan, right?
+Yeah. So and the thing. So I went back and watched. Watched Fallout a few weeks ago again, second time, and I wanted to see kind of this path because Chris McQuarrie is started as. Working with Chris Nolan, right?
 
 [00:31:03] Norm:  
 Chris McQuarrie wrote script for Usual Suspects.
@@ -1031,7 +1031,7 @@ but they're buffoons.
 They are buffoons, and the close quarters fighting is almost absurd, but feels very realistic.
 
 [00:31:52] Will:  
-And I think that like I I I love Robert Duvall. Robert Duvall is one of the all time greats.
+And I think that like I love Robert Duvall. Robert Duvall is one of the all time greats.
 
 [00:31:52] Adam:  
 Totally.
@@ -1145,7 +1145,7 @@ They did the
 no. They didn't leave it.
 
 [00:35:46] Norm:  
-They they've once it was revealed. The changes they proposed are now in effect.
+They've once it was revealed. The changes they proposed are now in effect.
 
 [00:35:46] Will:  
 Okay,

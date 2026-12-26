@@ -128,7 +128,7 @@ very intimate. And some really radical and beautiful stuff gets exhibited. Peopl
 like a amuse-bouche.
 
 [00:05:14] Adam:  
-Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
+Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
 
 [00:06:03] Norm:  
 when did you realize this?
@@ -152,13 +152,13 @@ Oh yeah.
 Oh no.
 
 [00:06:09] Adam:  
-So so I got up and I I opened with this. Michael neglected to tell me that my childhood hero jugglers would be in the audience. I said so. Let me be clear, the bit about juggling I'm about to do is about how shitty a juggler I am. And one of them yelled out, " That's our routine too.” So
+So I got up and I opened with this. Michael neglected to tell me that my childhood hero jugglers would be in the audience. I said so. Let me be clear, the bit about juggling I'm about to do is about how shitty a juggler I am. And one of them yelled out, " That's our routine too.” So
 
 [00:06:28] Will:  
 oh, they took that from you too.
 
 [00:06:31] Adam:  
-So then I I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out. They were there for our routine, and then I realized I'm being heckled. Oh,
+So then I start off the bit juggling three beanbags, and the first beanbag I threw, I dropped, and it's largely because and this sometimes happens a bank of lights right in my eyes, right at the apex of where my tosses were happening. So I said, " Could we maybe lower the lights?" And one of the Karamazov brothers yells out. They were there for our routine, and then I realized I'm being heckled. Oh,
 
 [00:06:58] Will:  
 that's the piece
@@ -323,7 +323,7 @@ and I that was all he said, and I said. I know. I'm really sorry. I had one day 
 That’s amazing. That’s great.
 
 [00:12:12] Adam:  
-It really warmed my heart. I I'm very sad I didn't make it. The signing autographs for kids at Maker Faire is the you know the talks that I do. I really enjoy doing talks at Maker Faire, but it's that autograph line and taking pictures with kids who go. I'm really sorry I wasn't there this year.
+It really warmed my heart. I'm very sad I didn't make it. The signing autographs for kids at Maker Faire is the you know the talks that I do. I really enjoy doing talks at Maker Faire, but it's that autograph line and taking pictures with kids who go. I'm really sorry I wasn't there this year.
 
 [00:12:29] Will:  
 Maybe we'll get you to New York this fall.
@@ -389,7 +389,7 @@ You talked to a school teacher who came back with a garbage bag and loaded him u
 Yeah, and he’s been here to the cave.
 
 [00:14:12] Will:  
-Yeah, I he said he'd been over. He he's a super interesting guy. I met him at ORD Camp, I guess, earlier this year.
+Yeah, I he said he'd been over. He's a super interesting guy. I met him at ORD Camp, I guess, earlier this year.
 
 [00:14:21] Adam:  
 He gave me the fire sword.
@@ -599,7 +599,7 @@ it's amazing. It was pretty cool.
 How many people were there this year?
 
 [00:18:16] Will:  
-It's tough to say. We were there on Saturday, and it was cloudy. It was kind of crappy. Like it was great weather for us shooting because it means we didn't get super hot and sweaty, and but it wasn't a pretty day. And they had parking like they shut off, like they they've closed all the parking lots to the public now. So in order to get there, you either take public transit, park in the mall, or take park in one of the shuttle lots. And they had shuttles that ran right very regularly,
+It's tough to say. We were there on Saturday, and it was cloudy. It was kind of crappy. Like it was great weather for us shooting because it means we didn't get super hot and sweaty, and but it wasn't a pretty day. And they had parking like they shut off, like they've closed all the parking lots to the public now. So in order to get there, you either take public transit, park in the mall, or take park in one of the shuttle lots. And they had shuttles that ran right very regularly,
 
 [00:18:38] Adam:  
 but still, that's a fairly heavy. I mean it's a huge strain on San Mateo.

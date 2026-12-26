@@ -263,7 +263,7 @@ Gesundheit.
 Excuse me.
 
 [00:08:01] Will:  
-But so so that's interesting because one of the things that you did that I don't think you would have done before is when you built a scale model of the toy of the three toilets. So yeah, it was Simpsons myths. Spoilers, by the way.
+But so that's interesting because one of the things that you did that I don't think you would have done before is when you built a scale model of the toy of the three toilets. So yeah, it was Simpsons myths. Spoilers, by the way.
 
 [00:08:12] Adam:  
 Spoilers, yes. If you haven't seen it, spoilers. But come on, I'm just going to talk about it.
@@ -347,7 +347,7 @@ That was rad.
 Yeah,
 
 [00:10:17] Will:  
-I mean that was super good. And I I feel like that's another one of those things that wouldn't have been shown, or maybe would have just been in the background.
+I mean that was super good. And I feel like that's another one of those things that wouldn't have been shown, or maybe would have just been in the background.
 
 [00:10:31] Adam:  
 Well, we were also thinking about. We went back and forth. We had the ability to buy something and just fill it with concrete. There are things we could buy. And Jamie, again, thinking through the model from this new perspective of like, oh, we could actually cover a complicated build enough to tell the very interesting story. And Jamie's like, all right, let me think of a really weird and cool way to make a concrete ball. We could do it this way, and once Jamie gets excited.
@@ -461,7 +461,7 @@ They are not toys, not at all.
 So Norm alluded to you. You guys, you've changed the way you're shooting the show. You're showing a
 
 [00:14:22] Adam:  
-oh right sorry so that's when we talked about the camera crew. One of the things that we we went to them and said you know what what kind of things could we do to get a different look, and understand if camera is your passion, you're reading and inculcating yourself with your favorite cameraman, your favorite movies. So they wanted and we wanted to give the show a different look, and the look was much more cinematic. And by that I mean specifically more bokeh, more depth of field, and that means where the foreground elements are in focus and the background isn't. Now that's anathema to standard reality television, where those Sony cameras those guys wear over their hold on their shoulders. The lens is more expensive than the camera. It's like a $50,000 lens, and it's that expensive because it's incredibly good in low light, fast focus, fast iris change, and you want that. You don't want something to happen in the background, and then you've got to zoom in, focus, and iris to get it right. It automates stuff like that for you. But on MythBusters, where we're setting up shots of the car driving by, we don't have to use infinite focus GoPros and those a cameras. We can use Blackmagics with primes. We can use much more.
+oh right sorry so that's when we talked about the camera crew. One of the things that we went to them and said you know what what kind of things could we do to get a different look, and understand if camera is your passion, you're reading and inculcating yourself with your favorite cameraman, your favorite movies. So they wanted and we wanted to give the show a different look, and the look was much more cinematic. And by that I mean specifically more bokeh, more depth of field, and that means where the foreground elements are in focus and the background isn't. Now that's anathema to standard reality television, where those Sony cameras those guys wear over their hold on their shoulders. The lens is more expensive than the camera. It's like a $50,000 lens, and it's that expensive because it's incredibly good in low light, fast focus, fast iris change, and you want that. You don't want something to happen in the background, and then you've got to zoom in, focus, and iris to get it right. It automates stuff like that for you. But on MythBusters, where we're setting up shots of the car driving by, we don't have to use infinite focus GoPros and those a cameras. We can use Blackmagics with primes. We can use much more.
 
 [00:15:32] Will:  
 FS700 or
@@ -536,7 +536,7 @@ And then you gotta make sure you gotta do some good claps.
 Yes.
 
 [00:18:54] Will:  
-So, so the thing that's interesting to me about that is you guys are doing the same thing that we do on a much larger scale because when we the reason we can produce as much video as we do is that when we're walking around shooting stuff, Joey is editing it in his head as he's shooting it, so he's he is shooting it in a way that it is easy to edit and fast, and you guys are doing that to a different end to tell stories across continents and
+So the thing that's interesting to me about that is you guys are doing the same thing that we do on a much larger scale because when we the reason we can produce as much video as we do is that when we're walking around shooting stuff, Joey is editing it in his head as he's shooting it, so he's he is shooting it in a way that it is easy to edit and fast, and you guys are doing that to a different end to tell stories across continents and
 
 [00:19:16] Adam:  
 well, and let's talk that that editing is interesting because
@@ -818,7 +818,7 @@ And makes it. I don't think that was missing before, but I think that there are 
 And it's always two-ish.
 
 [00:29:11] Adam:  
-It's always two-ish, and it might be 2.3. You know, a smaller, a small, small story, but for the most part, we have trouble making small stories. We tend to get interested, and things get fat really quickly. But that extra time to tell the story has has felt a little like a luxury because, again, that story can get deeper and deeper.
+It's always two-ish, and it might be 2.3. You know, a smaller, a small, small story, but for the most part, we have trouble making small stories. We tend to get interested, and things get fat really quickly. But that extra time to tell the story has felt a little like a luxury because, again, that story can get deeper and deeper.
 
 [00:29:29] Will:  
 I was really surprised by the Simpsons episode, like the by the outcome of the Homer.

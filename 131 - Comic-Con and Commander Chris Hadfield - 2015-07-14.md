@@ -209,7 +209,7 @@ amazing
 to watch the San Diego Philharmonic play Star Wars. I don't know if it's because John Williams was there, Harrison Ford was there, and they had fireworks.
 
 [00:04:56] Will:  
-I got the scoop. It was John Williams. John Williams wasn't there. He he came in by video conference. He basically said, " Look, this is my favorite stuff that I've done for Star Wars over the years. This is my this is my all time faves." And rolled through it all, and it was just - it's open with the Imperial March. Yeah, it was. Yeah, super good.
+I got the scoop. It was John Williams. John Williams wasn't there. He came in by video conference. He basically said, " Look, this is my favorite stuff that I've done for Star Wars over the years. This is my this is my all time faves." And rolled through it all, and it was just - it's open with the Imperial March. Yeah, it was. Yeah, super good.
 
 [00:05:16] Adam:  
 So good.
@@ -497,7 +497,7 @@ right? tubs, circular.
 And you could go to them and ask them for old tubs, and they would as soon as they were empty of ice cream, they'd wash them out and keep them in back. And at least three years in a row, between like the ages of six and eight, I would get the tub and I'd cut out a shield and use my dad's animation acetate and make myself a space helmet.
 
 [00:15:45] Will:  
-I I'm completely unsurprised. You made you turned a closet into a spaceship.
+I'm completely unsurprised. You made you turned a closet into a spaceship.
 
 [00:15:51] Adam:  
 I did actually. My parents' bedroom closet was about five feet wide by about 12 feet long, and I took some cardboard and built a spaceship cockpit. But I I did it dropped away from the back wall, which I painted black with a star field and a fluorescent light, so I could sit in my cockpit and look at space.
@@ -509,7 +509,7 @@ My brother and I had adjoining beds in a shared bedroom, but at night, when ligh
 So, in the cramped space of any vehicle, space vehicles or any vehicle you've flown through the air or in space, have you ever had a sense memory that took you back to the blankets?
 
 [00:16:43] Chris Hadfield:  
-Yeah, it it's funny. I don't know what triggered it. I think it might have been the Soyuz because I hadn't thought about that in years and years. And then when I was training a few years ago to fly the Russian spaceship, it is so cramped inside.
+Yeah, it's funny. I don't know what triggered it. I think it might have been the Soyuz because I hadn't thought about that in years and years. And then when I was training a few years ago to fly the Russian spaceship, it is so cramped inside.
 
 [00:16:54] Adam:  
 Yeah,
@@ -599,7 +599,7 @@ When people see 2001 spacesuits, they think of the red one or the yellow one, th
 And you've been working on this for what two three five years at this point?
 
 [00:22:06] Adam:  
-I think four or five years, yeah. Assembling the parts, I commissioned the soft parts and the front pack was made by a friend of mine, and then the backpack was was first sculpted by my friend John Goodson, who's a model maker at ILM. I did all the machining of all the parts and the dials. The cooling units come. Basically, the cool shirts are from a company called Cool Shirt. They make cooling systems for race car drivers. Oh, and the submersible pumps are a standard cooling system submersible pump for getting people back from being having heat stroke. Like ambulance drivers would have the system in their trucks. What else? And the boots of the Clavius suit are in fact the original boots are Tebbutt and Hall firemen's boots, which is a British company from the '50s and '60s. You can't find them. They're actually suede on the outside, but there is a boot that looks almost precisely like it. And
+I think four or five years, yeah. Assembling the parts, I commissioned the soft parts and the front pack was made by a friend of mine, and then the backpack was first sculpted by my friend John Goodson, who's a model maker at ILM. I did all the machining of all the parts and the dials. The cooling units come. Basically, the cool shirts are from a company called Cool Shirt. They make cooling systems for race car drivers. Oh, and the submersible pumps are a standard cooling system submersible pump for getting people back from being having heat stroke. Like ambulance drivers would have the system in their trucks. What else? And the boots of the Clavius suit are in fact the original boots are Tebbutt and Hall firemen's boots, which is a British company from the '50s and '60s. You can't find them. They're actually suede on the outside, but there is a boot that looks almost precisely like it. And
 
 [00:23:01] Will:  
 unfortunately,

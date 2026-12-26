@@ -365,7 +365,7 @@ And I was going to ask, how has your experience been with? Because this is somet
 I think there's no replacement for showing to someone in headset. But I think maybe the closest thing would be a 3D Omnimax film dome theater that's 3D. Some people have been in those. It tends to be documentaries at you know science museums and stuff like that. But 3D films and IMAX are probably similar.
 
 [00:27:46] Adam:  
-At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm I'm guiding their focus. I'm telling a story, and there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
+At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm I'm guiding their focus. I'm telling a story, and there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
 
 [00:29:02] Norm:  
 I mean, sorry, I made the yell.
@@ -425,7 +425,7 @@ I mean, because there was all a lot of new data. You having to stitch things tog
 right. Editing itself requires a massive sort of dump into your head and wrapping your head around all this material, and then you're doing that at the same time as you're using technology that's brand new and some of it's buggy and not necessarily perfect.
 
 [00:32:16] Joey Fameli:  
-Right. Yeah. I mean, just getting getting to the edit suite, I think, was was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
+Right. Yeah. I mean, just getting getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
 
 [00:32:41] Adam:  
 So did you have to keep uploading sample videos up to the headset to watch them, or does can it be part of the pipeline?
@@ -635,7 +635,7 @@ Yeah, and I think that's one of the things that we're looking forward to going f
 Right.
 
 [00:41:13] Eric Cheng:  
-and we are the sensors are just being integrated at a slower pace in this in this smaller area. But the newer cameras we're seeing are are very good in low light, and they're also shooting at 60 frames a second. So we may not want to get into motion and 30 frames a second, 60 you know headset refresh rates in this discussion. But motion is another one of these issues, not just camera motion, but the subject motion. You know, if you're shooting at 30 frames a second and you walk across, the you know the walk next to the camera very close, people will see that as a stutter, and that's something that 60 frames a second helps with a lot.
+and we are the sensors are just being integrated at a slower pace in this in this smaller area. But the newer cameras we're seeing are very good in low light, and they're also shooting at 60 frames a second. So we may not want to get into motion and 30 frames a second, 60 you know headset refresh rates in this discussion. But motion is another one of these issues, not just camera motion, but the subject motion. You know, if you're shooting at 30 frames a second and you walk across, the you know the walk next to the camera very close, people will see that as a stutter, and that's something that 60 frames a second helps with a lot.
 
 [00:41:49] Norm:  
 Especially if we can't adjust the shutter, because we had no ND on.
@@ -647,7 +647,7 @@ Yeah, you can't adjust the shutter, but that was how you were essentially contro
 We can't lock our shutter and say our ideal shutter. Yeah. Frame rate. Yeah.
 
 [00:42:00] Joey Fameli:  
-Yeah. Wait. So the the K the the second camera has bigger sensor, 30 super 35.
+Yeah. Wait. So the the K the second camera has bigger sensor, 30 super 35.
 
 [00:42:06] Eric Cheng:  
 It's the same size sensor, it's an updated sensor, but it has dual native ISO, so right yeah 2500, which is great. And it also has you can put any lens on, so you can choose a lens with adjustable aperture.
@@ -701,7 +701,7 @@ Yeah, you drag the microphone in the middle and it plays.
 I put feedback loops in my speakers, and I get whatever I want out of them. And this sounds like digitally, the same thing is happening.
 
 [00:44:46] Eric Cheng:  
-Yeah, I mean, so what I said was was a simplification, but the important thing is that it happens automatically for most of these. So they're all of these cameras ship with some free tool that just converts what comes out of camera to a half-equirectangular format, which is the standard for this in this space, and that gets pulled into Premiere, and Premiere can it connects to a headset, and you can view it in you know Oculus Rift, any connected headset in real time. So you can actually edit from headset.
+Yeah, I mean, so what I said was a simplification, but the important thing is that it happens automatically for most of these. So they're all of these cameras ship with some free tool that just converts what comes out of camera to a half-equirectangular format, which is the standard for this in this space, and that gets pulled into Premiere, and Premiere can it connects to a headset, and you can view it in you know Oculus Rift, any connected headset in real time. So you can actually edit from headset.
 
 [00:45:12] Adam:  
 Wow! Wow! From headset.

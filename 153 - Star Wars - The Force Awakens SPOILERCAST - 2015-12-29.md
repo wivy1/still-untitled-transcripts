@@ -59,7 +59,7 @@ I tried to stick it in the table, but it landed on the floor.
 Underhand. This is going to be a spoiler cast for Episode Seven: The Force Awakens.
 
 [00:00:51] Will:  
-Yeah, and and I think this week we shouldn't. Okay, we should, as we usually do, we should take a a brief moment.
+Yeah, and I think this week we shouldn't. Okay, we should, as we usually do, we should take a brief moment.
 
 [00:00:57] Adam:  
 Yes.
@@ -92,7 +92,7 @@ And I'll tell you, if you're going to watch in theaters, I've seen it twice in I
 Oh, really? So this - oh, I didn't realize that.
 
 [00:01:50] Will:  
-This was, and it wasn't shot. They they're showing it in 3D. Almost all of the screenings here are in 3D. It wasn't. It's post 3D, right?
+This was, and it wasn't shot. They're showing it in 3D. Almost all of the screenings here are in 3D. It wasn't. It's post 3D, right?
 
 [00:01:58] Norm:  
 It is post 3D. There are actually about 40 percent of the income for this movie is 2D screening. So 2D did very well for this. So there are lots of 2D. I will say that if you're not watching in IMAX, 2D is a great way to watch it.
@@ -815,7 +815,7 @@ Oh, so good,
 really, really good. And love, I love a strong, wonderful directed female character.
 
 [00:23:10] Norm:  
-So no, not a lot of lens flare in this, but I think the way that J.J. just in terms of his his direction of action, the ways he made it his own, which I found so much pleasure in. One X-wing destroying Tie fighters and Tie fighters falling apart in pieces, not just nebulous explosions, but being chunks falling off,
+So no, not a lot of lens flare in this, but I think the way that J.J. just in terms of his direction of action, the ways he made it his own, which I found so much pleasure in. One X-wing destroying Tie fighters and Tie fighters falling apart in pieces, not just nebulous explosions, but being chunks falling off,
 
 [00:23:10] Will:  
 crumbling,
@@ -1187,10 +1187,10 @@ Chewbacca is funny.
 Chewbacca’s funny?
 
 [00:31:33] Norm:  
-is so funny when he gets the medical attention. Oh, you're so brave. Like his nods, his his interactions with Han.
+is so funny when he gets the medical attention. Oh, you're so brave. Like his nods, his interactions with Han.
 
 [00:31:40] Will:  
-The yeah the Han the no this isn't like the I'll just talk my way out of it that line on the freighter was was amazing.
+The yeah the Han the no this isn't like the I'll just talk my way out of it that line on the freighter was amazing.
 
 [00:31:47] Adam:  
 It was now
@@ -1316,7 +1316,7 @@ it's he's just so nice.
 He's a terrific characterization and a lovely like. First of all, thank you for not giving us too much C-3PO.
 
 [00:34:30] Norm:  
-Oh, his his cameo, and I would call it a cameo,
+Oh, his cameo, and I would call it a cameo,
 
 [00:34:33] Adam:  
 perfect, perfect length. But BB-8 as a as an update of R2, of a cute robotic character with a real personality,
@@ -1505,7 +1505,7 @@ Well, of course,
 like they just didn't hit. As far as I could tell, the first time I saw it, there wasn't a wrong moment in the film. Then I started to think about some of the things that might have been weak here and there. But frankly, God damn, what a fun
 
 [00:40:04] Will:  
-so. My my sorry my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
+so. My sorry my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
 
 [00:40:25] Adam:  
 well maybe they're gonna earn it in the next film
@@ -1784,7 +1784,7 @@ It could be a legend.
 What if Rey was cloned off of his hand?
 
 [00:46:14] Norm:  
-So so here goes. I think Obi Wan connection to Obi Wan could be really appropriate.
+So here goes. I think Obi Wan connection to Obi Wan could be really appropriate.
 
 [00:46:14] Adam:  
 Yeah,

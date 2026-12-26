@@ -128,13 +128,13 @@ Oh wow!
 Uncommon and rare.
 
 [00:02:30] Melissa:  
-And yeah, so tier three is rare. Four is legendary. Two is like masterwork. One is basic. Sorry. But but what I I think is important it's not it's not less than the other tiers. I want them to stand on their own.
+And yeah, so tier three is rare. Four is legendary. Two is like masterwork. One is basic. Sorry. But what I think is important it's not it's not less than the other tiers. I want them to stand on their own.
 
 [00:02:30] Adam:  
 Yeah.
 
 [00:02:30] Melissa:  
-But I also was very aware of like the response. I know that people have very different tastes and interests and purposes, and I want I I wanted to see how you know I could contribute to those different needs.
+But I also was very aware of like the response. I know that people have very different tastes and interests and purposes, and I want I wanted to see how you know I could contribute to those different needs.
 
 [00:02:57] Adam:  
 Yeah.
@@ -167,7 +167,7 @@ So we recently sent a crew to your space to do some filming, which will be revea
 Yeah,
 
 [00:03:45] Adam:  
-and I I think it's a really great object lesson for listeners of Tested anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is is tight and difficult to work in a way
+and I think it's a really great object lesson for listeners of Tested anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is is tight and difficult to work in a way
 
 [00:04:16] Melissa:  
 that's uncomfortable.
@@ -197,13 +197,13 @@ Because, I mean, I'm I'm fortunate that I love
 Yeah.
 
 [00:04:30] Melissa:  
-designing these things, but I'm also fortunate that I I found what I loved along the way.
+designing these things, but I'm also fortunate that I found what I loved along the way.
 
 [00:04:30] Adam:  
 Yeah.
 
 [00:04:30] Melissa:  
-Even though I started this like a couple years ago, I I don't feel like a lot of people get that that chance, and I feel like I'm grateful for that. But also the people who have you know showed me these great things out there for me to you know find my way into art again.
+Even though I started this like a couple years ago, I don't feel like a lot of people get that that chance, and I feel like I'm grateful for that. But also the people who have you know showed me these great things out there for me to you know find my way into art again.
 
 [00:05:34] Adam:  
 Yeah.
@@ -449,10 +449,10 @@ Yeah. Okay.
 When I say this, I stretch myself thin because I think, well, I need to do as much as I can because I have this opportunity. But at the same time, then you pull yourself into like burnout so much faster, and. I don't know where I was going with that.
 
 [00:25:01] Adam:  
-Well, I think it's easy sometimes to feel like when you're doing stuff that gives you deep amounts of pleasure, that you're somehow being indulgent. That is absolutely a very real thing. I remind myself that one of the other things I do that gives me great pleasure is sharing my work with others, hearing their stories, trumpeting their stories. I mean, this this is my job. My whole life is devoted to not just making the weird props that I want to have because I don't have one yet. It is also about spreading that joy and spreading that love, and in sharing the stuff that you're doing and sharing also. Look, there's a lot of people in your position who would hold their their techniques secret, and that is a way of walling off the world that I think would make you feel worse. Because you're sharing that stuff, you are opening up lines of possibility for others, and that is a real, a distinct value out in the world.
+Well, I think it's easy sometimes to feel like when you're doing stuff that gives you deep amounts of pleasure, that you're somehow being indulgent. That is absolutely a very real thing. I remind myself that one of the other things I do that gives me great pleasure is sharing my work with others, hearing their stories, trumpeting their stories. I mean, this this is my job. My whole life is devoted to not just making the weird props that I want to have because I don't have one yet. It is also about spreading that joy and spreading that love, and in sharing the stuff that you're doing and sharing also. Look, there's a lot of people in your position who would hold their techniques secret, and that is a way of walling off the world that I think would make you feel worse. Because you're sharing that stuff, you are opening up lines of possibility for others, and that is a real, a distinct value out in the world.
 
 [00:25:57] Melissa:  
-I mean, I think in the end, what I what I'm learning as I'm you know getting into just creating things I I love and enjoy is that I hope it makes other people feel happy. And even just when I was in L. A. Again before I came over San Francisco someone asked, " Oh, are you happy with this?" I'm really happy seeing that you're so thrilled just to wear these things, and that you feel like a maybe I hate to say it like this like a better version of yourself, or just something that makes you feel uplifted and in your own unique way.
+I mean, I think in the end, what I what I'm learning as I'm you know getting into just creating things I love and enjoy is that I hope it makes other people feel happy. And even just when I was in L. A. Again before I came over San Francisco someone asked, " Oh, are you happy with this?" I'm really happy seeing that you're so thrilled just to wear these things, and that you feel like a maybe I hate to say it like this like a better version of yourself, or just something that makes you feel uplifted and in your own unique way.
 
 [00:26:29] Adam:  
 And transformed in a way that you identify with.
@@ -500,7 +500,7 @@ Yeah.
 We share the uncertainty, and it's more than just sharing it within the build, but also sharing the way in which it makes you feel, can make you feel shitty about yourself, make you feel like you have no idea what you're doing. Those are really important stories to share, and so much like YouTube is amazing. Want to figure out how to replace the toner in this printer or fix this car? Someone has taken the time to show you, but so little shows you how grueling a simple project can get when you're just like you've stripped out your fourth IKEA screw and you have no idea how to get this thing together. And those are really important ways in which I think we help encourage others is being honest about that.
 
 [00:28:30] Kayte:  
-I find that aside from sharing with people the knowledge and the skills that I've gathered, I also like to share all my failures and the struggle that it took me to get there. Like there are so many ways. Obviously, this is a big topic in which something like social media and YouTube only presents the. Best side of things, and I mean, and I've participated in that myself. I think at one point I posted a picture of me like sipping pina coladas in Mexico when really I was sick in on the toilet, and I'm like, no, look, I'm having a great time right now. So it's like everybody's presenting this good side, but there's also something like I I think I've talked about this with the blimp. It was look at this amazing finished product, but you also didn't see the like week that I spent like crying in a ball on the floor because I couldn't get the electronics to work, and I just thought like this is the end. But it's funny. I just really like to share that with other people because I think someone at home might be thinking, oh, I'm not as good as that. I'm struggling much more, and so there's something wrong. And I'm like, no, we're all doing it right. Like we're all struggling this much. It's just you're only seeing my end result.
+I find that aside from sharing with people the knowledge and the skills that I've gathered, I also like to share all my failures and the struggle that it took me to get there. Like there are so many ways. Obviously, this is a big topic in which something like social media and YouTube only presents the. Best side of things, and I mean, and I've participated in that myself. I think at one point I posted a picture of me like sipping pina coladas in Mexico when really I was sick in on the toilet, and I'm like, no, look, I'm having a great time right now. So it's like everybody's presenting this good side, but there's also something like I think I've talked about this with the blimp. It was look at this amazing finished product, but you also didn't see the like week that I spent like crying in a ball on the floor because I couldn't get the electronics to work, and I just thought like this is the end. But it's funny. I just really like to share that with other people because I think someone at home might be thinking, oh, I'm not as good as that. I'm struggling much more, and so there's something wrong. And I'm like, no, we're all doing it right. Like we're all struggling this much. It's just you're only seeing my end result.
 
 [00:29:40] Melissa:  
 It's okay. We're all crying in a ball.
@@ -695,7 +695,7 @@ For the theater nerds
 and the shop. Yeah.
 
 [00:34:04] Adam:  
-Look, I I feel like there's a place for tested to. The next high school that wants to make a version of Alien, I would like to go help them.
+Look, I feel like there's a place for tested to. The next high school that wants to make a version of Alien, I would like to go help them.
 
 [00:34:13] Kayte:  
 Me too. I'm in.
@@ -740,7 +740,7 @@ Find a bunch of students.
 Yes.
 
 [00:34:38] Adam:  
-So this is another thing, a place that I go when I'm suffering self-doubt and I'm suffering because my shop is not right now. I'm in production and my shop is not my shop. Right. None of my tools are here, so it's very hard to use this. But I, I get so much out of the interaction with other makers. I get that out of my social media. I get that out of the projects that I'm planning for the future. I get that out of seeing you guys here in the cave. We spent some time talking. We'll spend some more time talking. Maybe we'll go out for some pupusas. All that is like all that's food to me. It's mental and emotional food for inspiration. And especially like when the last big public event they had at the Obama White House was called South by South Lawn. And the day before South by South Lawn, Jen Schachter designed and I helped her build the S X S L letters for the lawn. And we did it with 50 kids from the Digital Harbor Foundation in Baltimore. And there was this point at which this young girl had to paint the backside of this letter twice because we had her paint it too early, and then we made it all dirty, and it needed more black paint. And she was like painting black paint over black paint, and she was super annoyed. And she was like, " Yo, is this what work is like?" And I was like, " Yeah." Yeah, this is exactly what work is like. What a great lesson to get! And I'm like so thrilled at this whole experience of the tedium and the exhaustion, and we've been going for 10 hours, and yet there's the camaraderie. We're slamming pizza and coke, and it's just like so much fun.
+So this is another thing, a place that I go when I'm suffering self-doubt and I'm suffering because my shop is not right now. I'm in production and my shop is not my shop. Right. None of my tools are here, so it's very hard to use this. But I get so much out of the interaction with other makers. I get that out of my social media. I get that out of the projects that I'm planning for the future. I get that out of seeing you guys here in the cave. We spent some time talking. We'll spend some more time talking. Maybe we'll go out for some pupusas. All that is like all that's food to me. It's mental and emotional food for inspiration. And especially like when the last big public event they had at the Obama White House was called South by South Lawn. And the day before South by South Lawn, Jen Schachter designed and I helped her build the S X S L letters for the lawn. And we did it with 50 kids from the Digital Harbor Foundation in Baltimore. And there was this point at which this young girl had to paint the backside of this letter twice because we had her paint it too early, and then we made it all dirty, and it needed more black paint. And she was like painting black paint over black paint, and she was super annoyed. And she was like, " Yo, is this what work is like?" And I was like, " Yeah." Yeah, this is exactly what work is like. What a great lesson to get! And I'm like so thrilled at this whole experience of the tedium and the exhaustion, and we've been going for 10 hours, and yet there's the camaraderie. We're slamming pizza and coke, and it's just like so much fun.
 
 [00:36:06] Kayte:  
 I love that.

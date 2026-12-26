@@ -56,7 +56,7 @@ Well, and yeah, exactly.
 I see. I understand the mythology now.
 
 [00:00:39] Will:  
-His his relentless grip on the city of San Francisco never stops.
+His relentless grip on the city of San Francisco never stops.
 
 [00:00:42] Adam:  
 Ah, not in my neighborhood. Not here in the Mission.
@@ -182,7 +182,7 @@ I'm just going to jump right into it. The first one is Ben wants to know. My que
 Ah.
 
 [00:04:00] Will:  
-And Ben's a young filmmaker, and as a result he he's in a situation a lot of times where he's learning all sorts of new stuff, and sometimes he makes dollies, and that turned out great. And sometimes he made a shoulder rig, and that was useless and a big waste of money and made him crazy.
+And Ben's a young filmmaker, and as a result he's in a situation a lot of times where he's learning all sorts of new stuff, and sometimes he makes dollies, and that turned out great. And sometimes he made a shoulder rig, and that was useless and a big waste of money and made him crazy.
 
 [00:04:12] Norm:  
 And obviously, you're a special case because you're time constrained, 
@@ -260,7 +260,7 @@ Yeah.
 And you can learn by directing them. You can learn by asking their opinion. I mean, so to me, I'd say so. There's two things about drawing the line. One is try everything once, and then find other people that do it better than you, and learn from watching them do it. Maybe you end up being an editor, right I know editors that didn't intend to end up that way. I know DPs that didn't intend to end up there, but they found that they loved it after doing it.
 
 [00:08:32] Will:  
-Well, I mean, a lot of times, I, I didn't intend to end up doing what I do today.
+Well, I mean, a lot of times, I didn't intend to end up doing what I do today.
 
 [00:08:35] Adam:  
 Yeah.
@@ -329,7 +329,7 @@ The ineffable. It's the how do you?
 No, you can't quantify it. Yeah.
 
 [00:10:46] Adam:  
-It's the other. I refer to it in my head as the other, and it it's a lovely thing because the pieces that I've I have pieces in this shop that I made 25 years ago, and they're still teaching me about the way I think about making things because they have so much of that in it.
+It's the other. I refer to it in my head as the other, and it's a lovely thing because the pieces that I've I have pieces in this shop that I made 25 years ago, and they're still teaching me about the way I think about making things because they have so much of that in it.
 
 [00:11:00] Will:  
 Well, and then the other, the third category is the stuff that the equipment to do would be prohibitively expensive or unattainable. So, like painting or vacuum metallization or stuff like that, you don't necessarily do because yeah,
@@ -473,7 +473,7 @@ The smell of European polymer chains being slowly destroyed by the sun.
 This is a cologne you need to get.
 
 [00:15:36] Adam:  
-And I learned to work on cars on that car. That that was the car that taught me. That was what the Wired article was about. I have a car which has has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
+And I learned to work on cars on that car. That that was the car that taught me. That was what the Wired article was about. I have a car which has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
 
 [00:15:52] Will:  
 Oh, cool!

@@ -257,7 +257,7 @@ So do it with your eyes open.
 [unclear: I would / You] vomit immediately.
 
 [00:07:51] Will:  
-Yeah. So so this is the interesting thing. She said some people are way more sensitive to one than others, to the point that like she said, she can only do one of them like a half a turn before she's like, " I don't want to do this anymore. This is bad."
+Yeah. So this is the interesting thing. She said some people are way more sensitive to one than others, to the point that like she said, she can only do one of them like a half a turn before she's like, " I don't want to do this anymore. This is bad."
 
 [00:08:01] Adam:  
 [unclear: ∅ / Right], Because I mean, you're gone if you get nauseous. That's the next. Two hours,
@@ -299,7 +299,7 @@ So you hit the hairs. It's it seems like you can maybe tolerate it more if you a
 Is it the kind of thing where everyone has to present?
 
 [00:09:27] Will:  
-No, you don't. So so they have the way they do the actual scheduling is at the they have an opening session where they kind of say hey here's why you're here to the new people and then they let usually different groups go. This year I think they picked even number birthdays first, so you get like half the people out there at once. And they have these big boards that have all the rooms that are available, all the spaces that are available, and hour long time slots in each one. So people take a big three by five post it card, post it note, write their pitch idea on it, smack it up on the board, and then over the next like two or three hours, people will come by and stick little little those little dots, those little paper dots on the ones so you can kind of move the ones to indicate that they're interested in this session. And what that does is lets the organizers kind of move the ones that have more interest into the bigger rooms and the ones that have less.
+No, you don't. So they have the way they do the actual scheduling is at the they have an opening session where they kind of say hey here's why you're here to the new people and then they let usually different groups go. This year I think they picked even number birthdays first, so you get like half the people out there at once. And they have these big boards that have all the rooms that are available, all the spaces that are available, and hour long time slots in each one. So people take a big three by five post it card, post it note, write their pitch idea on it, smack it up on the board, and then over the next like two or three hours, people will come by and stick little little those little dots, those little paper dots on the ones so you can kind of move the ones to indicate that they're interested in this session. And what that does is lets the organizers kind of move the ones that have more interest into the bigger rooms and the ones that have less.
 
 [00:09:27] Adam:  
 Oh wow!
@@ -347,7 +347,7 @@ Yeah,
 and I was like, " Oh, buddy, I am so glad to welcome you to the club."
 
 [00:11:54] Will:  
-Well, so so and so one of the things that Fitz and Zach do at the beginning is they say, " Look, everybody's here because for a reason, right? If you were invited to come here, your or your application was accepted, you are interesting and you have something to add, whether it's in terms of presenting or sharing something that you know, or just." Asking questions or listening and being generally interesting, right? Like there's no right or wrong, and everybody contributes, and it's a lovely weekend. So
+Well, so and so one of the things that Fitz and Zach do at the beginning is they say, " Look, everybody's here because for a reason, right? If you were invited to come here, your or your application was accepted, you are interesting and you have something to add, whether it's in terms of presenting or sharing something that you know, or just." Asking questions or listening and being generally interesting, right? Like there's no right or wrong, and everybody contributes, and it's a lovely weekend. So
 
 [00:12:24] Norm:  
 I have a variation on that.
@@ -596,7 +596,7 @@ layer in all that super graphics, and it was it. Added so much dimensionality. T
 It's one of the reasons that like shows like No Reservations when Bourdain was doing was so good because they took that very seriously and every episode was like edited and shot differently and they experimented with the formats.
 
 [00:23:42] Adam:  
-And you felt the Guillermo del Toro. I I asked him, " How do you run a an art department with 75 people? How do you tell each one of them what to draw? How is that possible? " And he said, " You got to give everyone a completely free rein within a very narrow bandwidth. " And it's a great way to talk about working with a team because you want people's ideas. You want them to bring their creativity and their point of view to your project. It's going to make it better when you have that diversity, all those diverse viewpoints.
+And you felt the Guillermo del Toro. I asked him, " How do you run a an art department with 75 people? How do you tell each one of them what to draw? How is that possible? " And he said, " You got to give everyone a completely free rein within a very narrow bandwidth. " And it's a great way to talk about working with a team because you want people's ideas. You want them to bring their creativity and their point of view to your project. It's going to make it better when you have that diversity, all those diverse viewpoints.
 
 [00:24:17] Will:  
 It's funny. There was a post yesterday. I wish I could remember who did it, but basically they said, " Look. We all know that * Phantom Menace* is a terrible movie, but it's a terrible movie with incredible art direction. And if you look at like the diversity of the sets, like when you when and then they posted a series of stills, and it was like Naboo above water, Naboo below water, Coruscant, all the different places. You know, the Senate Chambers, which is the first place you saw that. Natalie Portman's costumes and like it is it is there. If you look at those stills, you're like, " Good God, man! This movie is amazing."
@@ -749,7 +749,7 @@ Because those like in the timeline, those are basically one after the other, rig
 Right, right, right.
 
 [00:28:11] Will:  
-Sequentially, and they're like they're shot like they color graded the film in The Post to feel like a 1970s era. It's it's an amazing like I I love all the Presidents Presidents Men.
+Sequentially, and they're like they're shot like they color graded the film in The Post to feel like a 1970s era. It's it's an amazing like I love all the Presidents Men.
 
 [00:28:23] Adam:  
 One of my favorite movies.
@@ -782,7 +782,7 @@ And I seem to remember I couldn't remember if it was Tony or not. I forgot to go
 yes, when he's in the institution, and it's the last time you see Midge. I think she walks out from the institution, and then he talks about how he's obsessed.
 
 [00:29:17] Adam:  
-But, but this this whole scene is involves all these camera angles, and Hitchcock is doing all of the storytelling by the choice of angles and the way he's cutting and pacing the scene. And I was trying, I was watching at Foreign Cinema last night, and trying [unclear: ∅ / to] remember who had done a piece because I wanted to go watch that again.
+But, this whole scene is involves all these camera angles, and Hitchcock is doing all of the storytelling by the choice of angles and the way he's cutting and pacing the scene. And I was trying, I was watching at Foreign Cinema last night, and trying [unclear: ∅ / to] remember who had done a piece because I wanted to go watch that again.
 
 [00:29:31] Will:  
 It's distracting when they play a movie that's too good at Foreign Cinema.
@@ -941,7 +941,7 @@ not great. It's not good.
 Not great.
 
 [00:33:32] Will:  
-After you get past the first five episodes, it gets it they like I so far of the first 10 episodes, which I've watched, they've had maybe two episodes that feel like classic Trek, and then the rest of them feel like a war movie. It feels a little bit like a submarine movie a lot from like like S '60s like Run Silent, Run Deep, or no older than that.
+After you get past the first five episodes, it gets it they like I so far of the first 10 episodes, which I've watched, they've had maybe two episodes that feel like classic Trek, and then the rest of them feel like a war movie. It feels a little bit like a submarine movie a lot from like S '60s like Run Silent, Run Deep, or no older than that.
 
 [00:33:52] Adam:  
 Older than that,

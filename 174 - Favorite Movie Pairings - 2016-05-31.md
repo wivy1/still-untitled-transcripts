@@ -806,7 +806,7 @@ and Pine did it his own. I mean, with just a wonderful amount of swagger. I love
 Yeah,
 
 [00:14:42] Will:  
-the the thing that they did is they they may did it without making it karaoke. Right, right. Like that was the danger: is that it would be really easy to go out and do Kirk Spock bones karaoke.
+the thing that they did is they may did it without making it karaoke. Right, right. Like that was the danger: is that it would be really easy to go out and do Kirk Spock bones karaoke.
 
 [00:14:52] Adam:  
 He did it with. I feel like the two things he grabbed were the swagger and the bedroom eyes. Right there's a way and way.
@@ -881,7 +881,7 @@ Soda bottles.
 Yeah.
 
 [00:16:37] Will:  
-Well, so so. The neat thing about the Strandbeest work is you can make them walk by just pushing them.
+Well, so. The neat thing about the Strandbeest work is you can make them walk by just pushing them.
 
 [00:16:41] Adam:  
 Right? You can make them walk by just pushing them. But he puts them on the beach and uses sails that are adjustable in terms of their pressure, profile to let them walk down the beach. And so he did this at the beach at Crissy Field.
@@ -1067,7 +1067,7 @@ right, right,
 right, and then they will then expend the energy to run away from the wave.
 
 [00:21:34] Adam:  
-So I, I found a couple of things really surprising. One is he uses a kind of PVC which is not readily available in the U.S. It's a narrower gauge and a narrower; it's much smaller.
+So I found a couple of things really surprising. One is he uses a kind of PVC which is not readily available in the U.S. It's a narrower gauge and a narrower; it's much smaller.
 
 [00:21:44] Will:  
 It looks almost like bamboo, like like the kind of bamboo that they make [unclear: lattice / ladder / …]. It's the same size as that they they make scaffolding out of in the East.
@@ -1136,7 +1136,7 @@ Yeah.
 He said that when he gets back, he gets to, he's, he'll spend two and a half months just alone on the beach working.
 
 [00:23:01] Will:  
-He's kind of having a moment as as artist. I mean, it seems like I it's one of those things like there’s some things over the years that you’ve introduced us to, or that we've introduced you to on occasion, but more often the other way that then starts to pop up and and I've I've been seeing more friends that aren't associated with us.
+He's kind of having a moment as artist. I mean, it seems like I it's one of those things like there’s some things over the years that you’ve introduced us to, or that we've introduced you to on occasion, but more often the other way that then starts to pop up and I've been seeing more friends that aren't associated with us.
 
 [00:23:01] Adam:  
 Yeah.

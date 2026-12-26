@@ -23,7 +23,7 @@ I can. I love those guys. That, that video they did of all of them together was 
 I haven't seen. I'll have to find that. The joke at the beginning of Tropic Thunder with the Ben Stiller trailers for that, where it's, "In a world," I don't know.
 
 [00:00:41] Norm:  
-It used to be just be one guy. I, I think he passed away, unfortunately, but it was- I mean, that whole trailer style was just a, a thing of the '90s.
+It used to be just be one guy. I, I think he passed away, unfortunately, but it was- I mean, that whole trailer style was just a thing of the '90s.
 
 [00:00:49] Adam:  
 Yes.
@@ -116,7 +116,7 @@ Because it's a really interesting one of the things to me walking around Maker F
 Yes.
 
 [00:02:52] Will:  
-Because it's just, oh, every year we get to go to this place and there's these things, and, and I think that opens up a whole new way of looking at the world for, for kids that are that age.
+Because it's just, oh, every year we get to go to this place and there's these things, and I think that opens up a whole new way of looking at the world for kids that are that age.
 
 [00:03:01] Adam:  
 I totally agree.
@@ -197,10 +197,10 @@ And it went even farther than that. By the time I was, I guess, 14, 15, I think.
 Oh yeah.
 
 [00:07:24] Adam:  
-These being mine, and that I could do whatever I wanted with them. I could not believe this, and I, I still remember the feeling. I built 10 of everything for that assignment. I think I built the MTV logo. I built a full-size guitar. I built a turntable. I built a toaster. I built a something I could wear. I mean, all of this out of corrugated cardboard. And yeah, so my parents were very, very clear that my interests had were a priority to them.
+These being mine, and that I could do whatever I wanted with them. I could not believe this, and I still remember the feeling. I built 10 of everything for that assignment. I think I built the MTV logo. I built a full-size guitar. I built a turntable. I built a toaster. I built a something I could wear. I mean, all of this out of corrugated cardboard. And yeah, so my parents were very, very clear that my interests had were a priority to them.
 
 [00:07:55] Will:  
-Well, and when you're talking about kids, especially kids that, I mean, there's a- I remember how kind of, I don't want to say attention deficit because that's probably wrong, but I was a very flighty kid. So I would be into something, and if I didn't either pick it up, or I, I would try it out. If I liked it, then I would stick with it, and if I didn't, then I would let it go two weeks later.
+Well, and when you're talking about kids, especially kids that, I mean, there's a- I remember how kind of, I don't want to say attention deficit because that's probably wrong, but I was a very flighty kid. So I would be into something, and if I didn't either pick it up, or I would try it out. If I liked it, then I would stick with it, and if I didn't, then I would let it go two weeks later.
 
 [00:08:15] Adam:  
 Yeah.
@@ -224,7 +224,7 @@ Or whatever.
 Look, it's- I ride that line also. It's quite difficult for me to ride. It's, what's interesting is that what, you know, that your profession is based on, as alighting on a subject, learning enough about it to communicate it, and then moving on to the next one.
 
 [00:08:41] Will:  
-Right? Yeah, it worked out pretty well. I mean, I, I think if I hadn't found this, I'd, I'd probably I don't know what I would be doing right now, actually. But, so I, yeah-
+Right? Yeah, it worked out pretty well. I mean, I think if I hadn't found this, I'd, I'd probably I don't know what I would be doing right now, actually. But, so I, yeah-
 
 [00:08:49] Norm:  
 So when you're, you know, when you're enabling your kids-
@@ -233,7 +233,7 @@ So when you're, you know, when you're enabling your kids-
 Enabling is a great term.
 
 [00:08:53] Norm:  
-Right. Do you try to also make sure they appreciate that they, they're enabling them so they explore their interests to the fullest?
+Right. Do you try to also make sure they appreciate that they're enabling them so they explore their interests to the fullest?
 
 [00:09:02] Adam:  
 I do, absolutely. I mean, I, I, you're totally right. I, people who have seen me actively parent have occasionally come, commented on the fact that I'm a much stricter parent than they thought I would be. I don't brook a lot of backtalk from my kids. I ride them pretty hard. I want them to get good grades, and I want them to behave themselves and say please and thank you and be good kids. I get mad at them, and I yell at them, just like any other parent does. And you know, if I buy them something and they don't appreciate it or they trash it I'll totally-
@@ -500,7 +500,7 @@ He was on the jock side, I assume.
 Yeah, but one of the things that I came to at the end of this discussion was that there- it's a false dichotomy, because you take Michael Jordan and you talk to him about basketball, and he will sound every bit as nerdy as the kid who's seen Star Wars 150 times. Every tiny bit of minutiae is important to him in that sport.
 
 [00:22:45] Will:  
-The rise of fantasy football and fantasy baseball have, have totally proven that sports nerds are just as nerdy as the rest of us.
+The rise of fantasy football and fantasy baseball have totally proven that sports nerds are just as nerdy as the rest of us.
 
 [00:22:51] Adam:  
 Absolutely.

@@ -38,10 +38,10 @@ Working on a secret project.
 We are. We are working on a secret project. It was a good meeting this morning.
 
 [00:00:23] Will:  
-Yeah, it was very good. It was a little bit unusual, but good. Yeah. So we, we've been off for a couple of weeks. You guys were off doing some other secret projects,
+Yeah, it was very good. It was a little bit unusual, but good. Yeah. So we've been off for a couple of weeks. You guys were off doing some other secret projects,
 
 [00:00:33] Adam:  
-right? Yes, yes, yes. I tweeted a picture the other day of me, and I, I warned people that it has nothing to do, that nothing in the picture had anything to do with the episode we were shooting. It was me at the edge of one of the canyons in Monument Valley, wearing a tuxedo, holding a golf club.
+right? Yes, yes, yes. I tweeted a picture the other day of me, and I warned people that it has nothing to do, that nothing in the picture had anything to do with the episode we were shooting. It was me at the edge of one of the canyons in Monument Valley, wearing a tuxedo, holding a golf club.
 
 [00:00:50] Norm:  
 Did you just have the tuxedo? Like, use?
@@ -53,7 +53,7 @@ I can't say.
 Oh my goodness! Oh, the view is gorgeous.
 
 [00:00:57] Adam:  
-That, that. I took so many panoramas, and it was so. I've, I love panoramas. I've been stitching panoramas since the mid '90s, and I, I love the process. I love the view. I always want to see everything.
+That, that. I took so many panoramas, and it was so. I've, I love panoramas. I've been stitching panoramas since the mid '90s, and I love the process. I love the view. I always want to see everything.
 
 [00:01:11] Will:  
 Yeah.
@@ -116,7 +116,7 @@ I use a piece of software called PanoEdit on occasion. So one day I walked out o
 Yeah.
 
 [00:02:37] Will:  
-And it was one of those nights that the sky was all pink and crazy. So I, I pulled out the NEX-5N and just started taking pictures without thinking about what I was going to do with them because the normal swipe thing wouldn't have done anything near.
+And it was one of those nights that the sky was all pink and crazy. So I pulled out the NEX-5N and just started taking pictures without thinking about what I was going to do with them because the normal swipe thing wouldn't have done anything near.
 
 [00:02:50] Adam:  
 Right.
@@ -485,7 +485,7 @@ Hey, they funded a movie. They we got a movie.
 Wow, and there's a lot that actually begrudgingly and kicking and screaming because of the fan outreach. I mean, that the idea that the that Serenity got made is one of my favorite. Things in the world until this Veronica Mars thing. I think those are both great examples of the fans really getting companies to wake up and see what's possible that they haven't thought of. But anyway, sorry, the internet rumor mill.
 
 [00:15:05] Will:  
-No, no, no. And then the other theory is that just some lawyer needed needed more work and wanted to justify his existence at, at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
+No, no, no. And then the other theory is that just some lawyer needed needed more work and wanted to justify his existence at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
 
 [00:15:23] Adam:  
 Right.

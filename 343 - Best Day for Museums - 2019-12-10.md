@@ -581,7 +581,7 @@ yeah it's all there
 amazing
 
 [00:12:14] Norm:  
-I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if if the clues aren't there for people to find out then you will feel cheated when the reveals happen
+I mean I think they've said it before and again I recommend the official Watchmen podcast where Lindelof and Craig Mazin discuss the decisions that go into writing the show and the writers room and all the stuff and they say there's this balance between confusion and mystery where you want there to be mystery but you don't want necessarily it is a fine line to walk because if the clues aren't there for people to find out then you will feel cheated when the reveals happen
 
 [00:12:42] Will:  
 that's what makes the reveal cheap
@@ -668,7 +668,7 @@ indeed. And it, those little details all come from bins and boxes and bags of st
 [Kind of functioning - unclear].
 
 [00:15:11] Adam:  
-for a rainy day that turns out to be this day. So bits of lamp parts and old pieces of mechanics and other ideas and things that I mean, I'm like going through the shelves and like, oh yes, that's what I, I've been saving this for that reason. Yeah, it's and like I my favorite part is that everyone at tested keeps looking at it. It's really large, and they're like, where is it gonna live?
+for a rainy day that turns out to be this day. So bits of lamp parts and old pieces of mechanics and other ideas and things that I mean, I'm like going through the shelves and like, oh yes, that's what I've been saving this for that reason. Yeah, it's and like I my favorite part is that everyone at tested keeps looking at it. It's really large, and they're like, where is it gonna live?
 
 [00:15:42] Will:  
 This is the third question I ask. I think
@@ -1157,7 +1157,7 @@ And so that is unpacked.
 Fascinating. Oh my god, I can't, I can't wait. Yeah, I can't wait.
 
 [00:26:51] Norm:  
-it it is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
+it is. I know we love both Mandalorian and Watchmen, but I think when you watch them side by side, you see how one is just candy and one is [I digest - unclear]
 
 [00:27:05] Adam:  
 what Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
@@ -1217,7 +1217,7 @@ I know we said we weren't going to talk about anything after the Watchmen
 That's all right.
 
 [00:28:51] Will:  
-bit, but they they're building the scenery in Unreal and they're putting the actors on the outside stages in front of LCD LED TVs, big high resolution ones, and then they're tracking the position of the camera and they're perspective warping the 2D image on these scenes so it looks three dimensional.
+bit, but they're building the scenery in Unreal and they're putting the actors on the outside stages in front of LCD LED TVs, big high resolution ones, and then they're tracking the position of the camera and they're perspective warping the 2D image on these scenes so it looks three dimensional.
 
 [00:29:10] Adam:  
 Oh my god!

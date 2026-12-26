@@ -503,7 +503,7 @@ And so, frankly, I think that my keynote address at XOXO conference a couple of 
 it's on the site, by the way. If you want to check it out,
 
 [00:11:13] Adam:  
-yeah, no, I, I've watched it a couple of times. I think the South by One, while I went through it a little quick, and I think that there are there’s a couple of good reasons for that. One is that halls like that are really dead, and I mean, sound wise, I can't hear the audience at all.
+yeah, no, I've watched it a couple of times. I think the South by One, while I went through it a little quick, and I think that there are there’s a couple of good reasons for that. One is that halls like that are really dead, and I mean, sound wise, I can't hear the audience at all.
 
 [00:11:28] Will:  
 You don't get feedback.
@@ -611,7 +611,7 @@ yeah, Adam radio, Adam podcast voice, Adam stage voice, Adam sitting in the shop
 All the same, which is great.
 
 [00:17:13] Adam:  
-Um, well, I mean, I, I think that's a little hard-won from being on MythBusters for so long. I, I'm sure that there was more of a dichotomy back when I was first doing it before MythBusters. But after having watched myself for so many weirdly large number of hours from MythBusters, I'm really clear that my brand is me. My stock and trade is being as me as I can be, as natural.
+Um, well, I mean, I think that's a little hard-won from being on MythBusters for so long. I'm sure that there was more of a dichotomy back when I was first doing it before MythBusters. But after having watched myself for so many weirdly large number of hours from MythBusters, I'm really clear that my brand is me. My stock and trade is being as me as I can be, as natural.
 
 [00:17:38] Will:  
 One of the things you did at the South by Talk that I've not seen you do before was a bunch of. You did slides.

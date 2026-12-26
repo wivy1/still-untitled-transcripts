@@ -218,7 +218,7 @@ We do.
 You have one for this whole year.
 
 [00:04:39] Adam:  
-For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to. Really interesting problems that we might not have even encountered yet, and I I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed when I see it.
+For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to. Really interesting problems that we might not have even encountered yet, and I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed when I see it.
 
 [00:05:21] Will:  
 You're trying to get on the good side of the robots before they come for us.
@@ -488,7 +488,7 @@ I will say, having a Samsung television, it was hard to get the Criterion Channe
 Can we talk about this for a sec?
 
 [00:14:20] Adam:  
-Yeah, I'm going to tell you what my fix was. If you have a Samsung TV, here's what works. It it's not enough to just sign up for the Roku app on the Samsung apps. You actually have to get an external Roku stick.
+Yeah, I'm going to tell you what my fix was. If you have a Samsung TV, here's what works. It's not enough to just sign up for the Roku app on the Samsung apps. You actually have to get an external Roku stick.
 
 [00:14:36] Will:  
 What?
@@ -707,7 +707,7 @@ So it is a hat on a hat, though. Which is the convention to say that you know th
 Yeah.
 
 [00:21:13] Norm:  
-Like. Also, they live under people, but and and writers they he he wrote it you know and embrace that and it it's heavy handed enough
+Like. Also, they live under people, but and and writers they he he wrote it you know and embrace that and it's heavy handed enough
 
 [00:21:25] Adam:  
 yeah
@@ -728,7 +728,7 @@ And Snowpiercer. and he plays with all of your expectations all the time you mee
 there are two families in the film let's talk about the main protagonist family the
 
 [00:22:01] Adam:  
-the main protagonist family is a husband and a wife and their son and their their adult son and adult daughter
+the main protagonist family is a husband and a wife and their son and their adult son and adult daughter
 
 [00:22:06] Norm:  
 Yes.
@@ -1115,7 +1115,7 @@ where they're you know they're stealing Wi-Fi.
 There's there's a moment in the beginning when he says the street fumigator guys coming around, and they're like, " Hey, the fumigator guys coming. Should we shut the windows?" And the father says, " No, we'll get free fumigation if we leave the windows open." And they're folding pizza boxes and coughing and holding their breath, and it is it's horrifying.
 
 [00:31:26] Adam:  
-It is maybe some of the I I was five minutes into the movie and I thought this is some of the most efficient character building I have ever seen. A friend of mine who's a screenwriter, he his favorite character building sequence. Is the scene in Grosse Pointe Blank when John Cusack goes to his father's grave and empties a bottle of scotch on it.
+It is maybe some of the I was five minutes into the movie and I thought this is some of the most efficient character building I have ever seen. A friend of mine who's a screenwriter, he his favorite character building sequence. Is the scene in Grosse Pointe Blank when John Cusack goes to his father's grave and empties a bottle of scotch on it.
 
 [00:31:46] Will:  
 It's so good, yes.
@@ -1154,7 +1154,7 @@ Right. I'm thinking, oh, this is gonna this is like a heist that's gonna wrap ar
 right? They're gonna somehow weasel away in and replace the family.
 
 [00:32:42] Adam:  
-Yeah, and so so that goes on for a little while, and then they manage to get rid of the sister. Manages to get no, they get rid of the chauffeur.
+Yeah, and so that goes on for a little while, and then they manage to get rid of the sister. Manages to get no, they get rid of the chauffeur.
 
 [00:32:51] Norm:  
 Chauffeur first, yeah,
@@ -1322,7 +1322,7 @@ And this is where everything from her ringing the doorbell, like already watchin
 You're waiting for something to happen, and then the doorbell rings, and it gets much worse.
 
 [00:36:24] Adam:  
-And the doorbell rings, and it's the housekeeper. Like, what does the housekeeper do? And then she goes downstairs, and it turns out that downstairs there's a secret door, and her husband's been living underground in this house for a a decade?
+And the doorbell rings, and it's the housekeeper. Like, what does the housekeeper do? And then she goes downstairs, and it turns out that downstairs there's a secret door, and her husband's been living underground in this house for a decade?
 
 [00:36:35] Will:  
 Four years, five years
@@ -1520,7 +1520,7 @@ Yeah.
 I mean that's literally where this film sort of gets to with the point of view.
 
 [00:41:28] Norm:  
-The heavy rain scene where you have, you know, the the Parks come back from their trip because it's it's raining and they're talking about oh how great it is that you know it's going to clean you know everything's going to come back smelling so fresh in their backyard. At the same time, the Kim family is scrambling because their entire street is flooded and they're being buried in this flood.
+The heavy rain scene where you have, you know, the Parks come back from their trip because it's it's raining and they're talking about oh how great it is that you know it's going to clean you know everything's going to come back smelling so fresh in their backyard. At the same time, the Kim family is scrambling because their entire street is flooded and they're being buried in this flood.
 
 [00:41:45] Adam:  
 And this is the scene of the post their escape from the ridiculous confluence of events back at the house during the dinner in which they left the big mess. And it is their descent. They literally descend from the castle on high to their basement hovel, which is underwater, and they're drowning in their house.
@@ -1592,7 +1592,7 @@ Where's the fab
 and the ways in which it turns out? You remember the Apple memory leak where the bus was talking to the buffer memory, and that was where the password was being exposed. It's like that problem exists in everything we own across the entire world times a gazillion. It's terrifying. I'm glad you're talking about best practices for security.
 
 [00:44:16] Will:  
-Well, so the upshot is, I I as a result of this hack, the update that we'll go into the next time we record probably is that I'm going to start doing two factor hardware, so with like USB key type that that stuff. For at least, like a primary account that is the end-all catch-all of all the other accounts.
+Well, so the upshot is, I as a result of this hack, the update that we'll go into the next time we record probably is that I'm going to start doing two factor hardware, so with like USB key type that that stuff. For at least, like a primary account that is the end-all catch-all of all the other accounts.
 
 [00:44:34] Adam:  
 Yeah.

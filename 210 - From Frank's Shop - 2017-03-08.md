@@ -29,7 +29,7 @@ and it's a little messy right now because it's busy down here.
 It's very busy down here. It's always fun. I'm down here a couple times a month. We shoot with Frank for a bunch of videos that you see on the site, and we're working on some cool projects for some conventions, upcoming conventions this week. But you have a lot of stuff here, Frank.
 
 [00:00:53] Frank Ippolito:  
-Yeah. Well, it's it it's Not as impressive as Adam's man cave, but it's my own little man cave.
+Yeah. Well, it's Not as impressive as Adam's man cave, but it's my own little man cave.
 
 [00:00:58] Adam:  
 But well, I'm look. I'm seeing some things to covet. I see a Eames chair in the background there, which I love.
@@ -89,7 +89,7 @@ I also got some lovely gifts from one of the local R2D2 builders clubs here on t
 Nice.
 
 [00:01:58] Adam:  
-I gave a bunch of free tickets to Replica Prop Forum members. So on many nights, I I have a couple of RPF members coming through the meet and greet. It's been very sweet.
+I gave a bunch of free tickets to Replica Prop Forum members. So on many nights, I have a couple of RPF members coming through the meet and greet. It's been very sweet.
 
 [00:02:08] Frank Ippolito:  
 That's oh, and thank you for giving tickets to my cousin in Cleveland.
@@ -122,7 +122,7 @@ Oh my goodness! I've been in a lot of places. We went back to the Carolinas to p
 Oh. Did they do any funky, funky pressings with different colors or materials?
 
 [00:03:48] Adam:  
-Oh yeah, no, no, no. I'm not going to spoil anything because they're doing some radically cool stuff over there. Suffice to say, tested. We we will visit there and and go cover the amazing thing they're doing in the Cass in Detroit. And then I went next door to Shinola, and I bought myself a Shinola watch because it was time.
+Oh yeah, no, no, no. I'm not going to spoil anything because they're doing some radically cool stuff over there. Suffice to say, tested. We will visit there and go cover the amazing thing they're doing in the Cass in Detroit. And then I went next door to Shinola, and I bought myself a Shinola watch because it was time.
 
 [00:04:12] Norm:  
 The lightning bolt. Did you get to go behind the scenes and see where they assemble the watches?
@@ -149,7 +149,7 @@ I and I, sorry, I'm in Pittsburgh right now. I had a day off in Pittsburgh yeste
 Yes.
 
 [00:05:20] Adam:  
-But because Thing One has been getting into photography, and I've lent him some of my old equipment to to play with, and he's a really wonderful photographer, we went. He found a photography store near our hotel in Pittsburgh yesterday, so we went to Bernie's Photo, which is over on East Ohio Street in Pittsburgh. Norm, you know what you and I are wishing for when we walk into a photography store? We don't we don't just want them to have a bunch of Canon lenses. We want them to have some stuff for videos, some stuff for digital, some stuff for film, and some archival stuff. Bernie's is full stop the best photography store I've ever wandered into in my whole life.
+But because Thing One has been getting into photography, and I've lent him some of my old equipment to play with, and he's a really wonderful photographer, we went. He found a photography store near our hotel in Pittsburgh yesterday, so we went to Bernie's Photo, which is over on East Ohio Street in Pittsburgh. Norm, you know what you and I are wishing for when we walk into a photography store? We don't we don't just want them to have a bunch of Canon lenses. We want them to have some stuff for videos, some stuff for digital, some stuff for film, and some archival stuff. Bernie's is full stop the best photography store I've ever wandered into in my whole life.
 
 [00:06:06] Frank Ippolito:  
 Wow!
@@ -197,7 +197,7 @@ That's so. I lived in Pittsburgh for a couple of years around my college age, an
 You know, what's really interesting is in that mid 20th century, as these 8 millimeter cameras were becoming home video cameras, as opposed to just film production cameras. The ephemera, the manuals and the guidebooks they used to be people used to sell books about how to film for home video because it was a whole new medium, and that informs so much of the style of home movies that we see when we get the see archival footage. That piece of ephemera; those are also wonderful reads because just like we have, we were over 100 years into filmmaking, but back then for home movies, it was a whole new frontier.
 
 [00:09:52] Adam:  
-Yeah. Yeah, I love I I like you also really love reading into that ephemera and realizing that. You know, this is the 1930s. There were teams of people putting together these brochures by hand and typesetting them in order to promote these brands and to promote this lifestyle. It's really cool.
+Yeah. Yeah, I love I like you also really love reading into that ephemera and realizing that. You know, this is the 1930s. There were teams of people putting together these brochures by hand and typesetting them in order to promote these brands and to promote this lifestyle. It's really cool.
 
 [00:10:11] Norm:  
 Yeah. Well, speaking of some films, you did get a chance to go to some movies yesterday.
@@ -332,7 +332,7 @@ She's fantastic.
 Oh my god, she as I mean, just as a Like a,
 
 [00:15:01] Frank Ippolito:  
-I like the the way that they they developed her character.
+I like the way that they developed her character.
 
 [00:15:03] Norm:  
 Bond villain.
@@ -452,7 +452,7 @@ Do we get a short Wolverine now?
 I don't know. Yeah, he's pretty tall. Yeah, Logan highly would highly recommend that as well.
 
 [00:20:50] Adam:  
-I can't wait. I can't wait. It's on our plans to go see a matinee. We may see a matinee of that today because I. I I talked to a friend of mine who's a screenwriter in New York, and I said, " Is it going to be good?" And he goes, " Are you kidding? It's the easiest movie in the world to write. Of course, it's going to be amazing."
+I can't wait. I can't wait. It's on our plans to go see a matinee. We may see a matinee of that today because I. I talked to a friend of mine who's a screenwriter in New York, and I said, " Is it going to be good?" And he goes, " Are you kidding? It's the easiest movie in the world to write. Of course, it's going to be amazing."
 
 [00:21:07] Norm:  
 What was the thing that Neil Gaiman tweeted lately recently? He said, " With any, you can write, you can make any story better if your second sentence is, and then the murders began."
@@ -545,7 +545,7 @@ again. But I mean, I would have picked Star Trek. But Suicide Squad is not like 
 Mm-hmm.
 
 [00:27:18] Adam:  
-Right, right, right, right, right. Okay, I I'll buy that.
+Right, right, right, right, right. Okay, I'll buy that.
 
 [00:27:23] Norm:  
 Yeah, and it's also one of those categories. Like people say, how sci-fi films will never win Best Picture because that's not what people want to recognize. On makeup, it is. It feels like it's the opposite, where people like they want to see the flashy thing win, or they want to see the most the thing that the most transformative thing win.

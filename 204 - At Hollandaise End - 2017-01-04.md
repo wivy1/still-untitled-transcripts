@@ -533,7 +533,7 @@ No, no. Tell me, that's not what you say either. You say, " Hey, I don't think t
 Right, and does yeah,
 
 [00:12:14] Will:  
-like that is if you want a piece of advice and you have to work with people who make things, that is the single best thing I've ever learned that helped me be better at at not making people angry at me all the time.
+like that is if you want a piece of advice and you have to work with people who make things, that is the single best thing I've ever learned that helped me be better at not making people angry at me all the time.
 
 [00:12:26] Adam:  
 Well, and as a problem solver, if you come to me with a base problem, there's nothing I love more than being like, " Oh, great,
@@ -830,7 +830,7 @@ And all of that. You may get pieces of that, but it’s. you’ve this encapsula
 the story of Los Angeles, the story of racial relations in Los Angeles, and by extension in America. The police they go I, the interviews they get. Mark Fuhrman, the cop who was such a lightning rod during the trial, really sits down and talks for hours. Marcia Clark, wow, I mean, I love everyone. Everyone comes off. It's impressive how balanced the filmmakers tell the story in what a balanced way they tell the story. Because even the people you don't like come across as people, and I'm that's not quite the best way to phrase that sentence.
 
 [00:19:46] Will:  
-But with human foibles and human like they they if they you you feel empathy for them because you feel like they made mistakes whether they admit that they made mistakes or not,
+But with human foibles and human like they if they you feel empathy for them because you feel like they made mistakes whether they admit that they made mistakes or not,
 
 [00:19:54] Adam:  
 and you feel like they're trying to be honest. That's maybe the thing is that sometimes you watch a documentary and you feel like this guy's putting one over on me, and this time you watch it and Fuhrman, who's a really Complex and complicated dude, and I like I don't like that dude. Let's I'll state state that outright. But you know what? He's sitting there in this interview, and I can see that he's really trying to be honest, and he is delving. And the filmmakers are to be commended, and so is he for sitting there and trying to unpack this shit.
@@ -1040,10 +1040,10 @@ I didn't think you could make that kind of movie anymore. And I realized that I 
 right?
 
 [00:28:08] Will:  
-And I, I definitely like the former more than the latter, and I, I never realized that before.
+And I definitely like the former more than the latter, and I never realized that before.
 
 [00:28:34] Adam:  
-Well, what's funny is is that the former is more, um, the the former is more mannerist.
+Well, what's funny is is that the former is more, um, the former is more mannerist.
 
 [00:28:34] Will:  
 I don't know what mannerist is.
@@ -1067,7 +1067,7 @@ I am now going to sing instead of we're all agreeing we're in this world where p
 The world where everybody’s singing,
 
 [00:29:02] Adam:  
-Yeah, and you’re in this campy, awesome, crazy. And I, I, I agree with you. And it's actually a lot more like Singing in the Rain, which I think was one of its biggest,
+Yeah, and you’re in this campy, awesome, crazy. And I agree with you. And it's actually a lot more like Singing in the Rain, which I think was one of its biggest,
 
 [00:29:02] Unknown speaker:  
 Yeah.
@@ -1127,7 +1127,7 @@ It's your heart's right there, and it pulls all those strings. And as a love let
 Ah I have never never seen the artist. I ought to. I have a screener for it from years ago.
 
 [00:30:04] Will:  
-So, so the thing, there's a couple of things that I loved. I loved the cinematography where they use that that kind of technique with we’re dropping the lights down on everything except for the one thing you're supposed to be paying attention to. It's a very kind of musically thing, but they integrated that with modern technology in a really interesting way. The gimbal shot at the beginning on that opening dance number on the side of the freeway was unbelievable because I think that was one. I wasn't paying attention till it was too late to say, but it seemed like it was one long take.
+So the thing, there's a couple of things that I loved. I loved the cinematography where they use that that kind of technique with we’re dropping the lights down on everything except for the one thing you're supposed to be paying attention to. It's a very kind of musically thing, but they integrated that with modern technology in a really interesting way. The gimbal shot at the beginning on that opening dance number on the side of the freeway was unbelievable because I think that was one. I wasn't paying attention till it was too late to say, but it seemed like it was one long take.
 
 [00:30:31] Norm:  
 Yeah, they had a few like you know

@@ -290,13 +290,13 @@ The Chewie isn't bad because the all the hair of the fur suit is latch hooked on
 Yeah, the great anticipation we have is when you take off the mask at the end. How sweaty is Adam, and how soon can we get him a water? Yeah, it's exhausting.
 
 [00:18:23] Adam:  
-So you know that I love putting together the kits, and and we covered the the dressing. We have a one day build about the three PO, and one of the things I realized I forgot was a towel. A towel has to be a key part of every cosplaying kit.
+So you know that I love putting together the kits, and we covered the dressing. We have a one day build about the three PO, and one of the things I realized I forgot was a towel. A towel has to be a key part of every cosplaying kit.
 
 [00:18:38] Norm:  
 How so?
 
 [00:18:38] Adam:  
-Well, just so that I can towel off at the end of the at the end of the run, I I need to be able to sit down and just sort of cool down again.
+Well, just so that I can towel off at the end of the at the end of the run, I need to be able to sit down and just sort of cool down again.
 
 [00:18:46] Norm:  
 I mean, there are different priorities for different cosplayers. Just even between the two Totoros, you and the other Adam, your rig, which we will have in the video, is completely upgraded. You had Two iPhones inside.
@@ -329,7 +329,7 @@ So one iPhone is wirelessly looking at the through the GoPro that's on my head, 
 and illuminating his face
 
 [00:19:44] Adam:  
-and illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he meant, he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So, so I can make sounds.
+and illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he meant, he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So I can make sounds.
 
 [00:19:44] Unknown speaker:  
 [unclear: Roar! / I can roar.]

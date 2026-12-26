@@ -173,7 +173,7 @@ It might be third. At any rate, one of the nice things that's happening with New
 There's a lot more Midtown New York than there is Gaslamp District of San Diego.
 
 [00:03:20] Adam:  
-Oh, there certainly is. But the fact was was that as I was riding my Onewheel around, oh yeah, I meant to mention,
+Oh, there certainly is. But the fact was that as I was riding my Onewheel around, oh yeah, I meant to mention,
 
 [00:03:26] Will:  
 you took your Onewheel to New York Comic Con.
@@ -656,7 +656,7 @@ Absolutely, there's there are few greater exercises than copying as a way of edu
 Hmm.
 
 [00:18:30] Adam:  
-She said, " My fidelity at the desk is to write, and when I write out the work of people who admire writing that I love, that's important to me. I actually I do start to understand things about it that I don't get just from reading it, and that's real. and And I think that's it. I like to joke that it took me five years of making sculptures that were kind of ripoffs of Giger's work in order to get Giger into my system enough to know what I needed and get the rest out of it.
+She said, " My fidelity at the desk is to write, and when I write out the work of people who admire writing that I love, that's important to me. I actually I do start to understand things about it that I don't get just from reading it, and that's real. And I think that's it. I like to joke that it took me five years of making sculptures that were kind of ripoffs of Giger's work in order to get Giger into my system enough to know what I needed and get the rest out of it.
 
 [00:18:58] Will:  
 Yeah,
@@ -734,7 +734,7 @@ Yeah, no, no, no, no, no.
 Re-releasing a PG-13 version of Alien.
 
 [00:20:27] Adam:  
-But I do find it funny when I I've been recently watching some movies from the '80s, like I watched Roadhouse.
+But I do find it funny when I've been recently watching some movies from the '80s, like I watched Roadhouse.
 
 [00:20:31] Will:  
 Yeah,
@@ -1319,7 +1319,7 @@ Yeah,
 and it's yeah, it's just another tool. It's all just another tool.
 
 [00:36:31] Adam:  
-And I, the generosity is something that just it seeps through every pore of the cosplay community, and especially since I'd spent the last weekend in San Diego at TwitchCon hosting the costume judging for that. And again, every one of these folks was super open. You'd hold a sword, and they would rapid fire download to you like, " I made this thing in MDF, and then I cut it in this, and then I put it in this, and I put it in rubber, and then this didn't act with that, so I had to redo this, and then I did this out of this kind of resin, and I found this kind of resin, and then the lights work, but the lights didn't go out." So then I, I'm never happier when I'm getting that like feverish download of all the pathways that got burned to get to the right solution.
+And I, the generosity is something that just it seeps through every pore of the cosplay community, and especially since I'd spent the last weekend in San Diego at TwitchCon hosting the costume judging for that. And again, every one of these folks was super open. You'd hold a sword, and they would rapid fire download to you like, " I made this thing in MDF, and then I cut it in this, and then I put it in this, and I put it in rubber, and then this didn't act with that, so I had to redo this, and then I did this out of this kind of resin, and I found this kind of resin, and then the lights work, but the lights didn't go out." So then I'm never happier when I'm getting that like feverish download of all the pathways that got burned to get to the right solution.
 
 [00:37:10] Will:  
 It was always one of the most fun parts of a tested event when people would come in costume and you could ask them how what they did it because well how that how they made it because the stories are always great and you always learn something new because somebody in their garage they're like people are figuring out new stuff all the time
@@ -1415,7 +1415,7 @@ and I just jammed the Joule in there.
 It's a massive heating elements.
 
 [00:39:08] Adam:  
-So so that blow mold that roto molded like eight foot diameter swimming pool that you got at the toy store. I grew up having that every summer.
+So that blow mold that roto molded like eight foot diameter swimming pool that you got at the toy store. I grew up having that every summer.
 
 [00:39:16] Will:  
 We had one of those every summer. We had one when my daughter was young too.

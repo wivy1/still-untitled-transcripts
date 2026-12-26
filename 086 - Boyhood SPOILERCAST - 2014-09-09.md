@@ -1235,13 +1235,13 @@ It's funny.
 Yeah, it's genuine. There's some laughs that you don't expect, and some sad things that you also don't expect. But I mean, the laughs feel totally genuine, like family camping trip laughs that are absurd and tired and stupid and wonderful.
 
 [00:33:02] Will:  
-Yeah, well, and and if you build that relationship over that period of time, you you get the family in jokes, right?
+Yeah, well, and if you build that relationship over that period of time, you get the family in jokes, right?
 
 [00:33:02] Adam:  
 Yeah, yeah, exactly.
 
 [00:33:02] Will:  
-In a way that's not quite as as easy to set up as as fake as well. Here's the setup for the joke in Act One, and here's the payoff for the joke at the end of Act Two.
+In a way that's not quite as easy to set up as as fake as well. Here's the setup for the joke in Act One, and here's the payoff for the joke at the end of Act Two.
 
 [00:33:02] Adam:  
 Exactly.

@@ -89,7 +89,7 @@ Yeah, yeah. It's yet another one of the reasons that you know not being able to 
 dude.
 
 [00:20:18] Norm:  
-And it's yeah, it's reminder to try to reach out to your various connections, and and it's like you said, you guys shared these multiple connections and paths together, and we had friends in the R2 Builders Club, right? When we'd see photos on social media of them working on droids together at Fonco,
+And it's yeah, it's reminder to try to reach out to your various connections, and it's like you said, you guys shared these multiple connections and paths together, and we had friends in the R2 Builders Club, right? When we'd see photos on social media of them working on droids together at Fonco,
 
 [00:20:40] Adam:  
 and we started that Grant and Fon and John Duncan and a few others of us at ILM started that group in '99, and we called it the Romeo Delta Group, R R D. And I mean, Grant was still working on his R2 a few weeks ago. Fon had it behind him in the shop last night. Um. Yeah. I mean that again. Such a joyful geek. Now, one of my favorite things to do would be to make super esoteric movie and comic and animated comic book geek references, and then look across the room to notice Grant being the only one who got the joke, and like share a little bit of that across the room.

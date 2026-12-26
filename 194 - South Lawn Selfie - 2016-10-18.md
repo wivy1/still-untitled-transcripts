@@ -119,7 +119,7 @@ and it was rainy and crappy,
 Sorry.
 
 [00:03:26] Will:  
-but still really good. Like like it was wet and it wasn't it wasn't you know it wasn't springtime in New York, which is the best New York.
+but still really good. Like it was wet and it wasn't it wasn't you know it wasn't springtime in New York, which is the best New York.
 
 [00:03:37] Adam:  
 Well, no, I see. New York has these two periods, and it's in April and it's in October, and those two seasons, if you will New York is like it's this perfect temperature. Everyone, I mean, I just I love New York. I lived there, I grew up there. I and going back there in October and taking my kid and his girlfriend. Was just thrilling to watch them become intoxicated with Manhattan,
@@ -713,7 +713,7 @@ Oh my gosh! So does the Vegas thing where everything seems close. But it takes a
 It actually isn't that big, though. I think it take it took the like the walking path is a little bit long to get down because I intentionally I think they want to keep the tourists from going down onto the main floor.
 
 [00:24:09] Adam:  
-I I'm gobsmacked. I didn't know about this. I can't believe I didn't go.
+I'm gobsmacked. I didn't know about this. I can't believe I didn't go.
 
 [00:24:12] Will:  
 Well, it just opened in March.
@@ -725,7 +725,7 @@ Okay,
 so it's new.
 
 [00:24:13] Adam:  
-I I was there for like four days. I'm I'm a total idiot.
+I was there for like four days. I'm a total idiot.
 
 [00:24:17] Will:  
 Oh, I'm so sorry. I
@@ -770,7 +770,7 @@ Yeah. That's not bad.
 to live in the future.
 
 [00:25:03] Adam:  
-Well, I mean, When I was when I lived I I for a portion of my time in New York, Grand Central was part of my daily commute.
+Well, I mean, When I was when I lived for a portion of my time in New York, Grand Central was part of my daily commute.
 
 [00:25:10] Will:  
 Oh man,
@@ -785,7 +785,7 @@ So I stayed in the Hyatt in Grand Central this time.
 Oh yeah, yeah.
 
 [00:25:15] Will:  
-I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I I mean, what an amazing thing to walk like to walk through the main concourse of Grand Central is it's just I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
+I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I mean, what an amazing thing to walk like to walk through the main concourse of Grand Central is it's just I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
 
 [00:25:36] Adam:  
 Yeah, yeah, yeah.
@@ -884,7 +884,7 @@ You might not agree with our politics, and I know that some of you don't, which 
 Look, it takes. Well,
 
 [00:27:48] Norm:  
-if our infrastructure was set up to, to make it more easier then, then yes,
+if our infrastructure was set up to make it more easier then, then yes,
 
 [00:27:52] Will:  
 But in states like Ohio, where they intentionally obstruct and make it take six hours to vote, I would be against penalizing people for not.

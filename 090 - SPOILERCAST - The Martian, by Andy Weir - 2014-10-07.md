@@ -413,7 +413,7 @@ There's chemistry. There's material science.
 Using the airlocks and using the different parts of the pieces to hack themselves and give them fake readings, so that they'll do things they're not designed to do.
 
 [00:10:52] Will:  
-So, so in the fiction, he's a engineer. Yes. Multiple roles on a ship.
+So in the fiction, he's a engineer. Yes. Multiple roles on a ship.
 
 [00:10:57] Adam:  
 Right. They’re sending on a multi-year Mars mission. They make sure that every crew member does double duty at least. And so he is both the botanist and the
@@ -482,7 +482,7 @@ Yeah.
 Well, it's fine.
 
 [00:12:38] Will:  
-I thought I I actually like that. I the bit when he finds when he's when he because he part of it is he has a lot of dead time too. Like he does a lot of hard work and then has a lot of time where he has to just wait for stuff to happen. Right,
+I thought I actually like that. I the bit when he finds when he's when he because he part of it is he has a lot of dead time too. Like he does a lot of hard work and then has a lot of time where he has to just wait for stuff to happen. Right,
 
 [00:12:49] Adam:  
 and sit for 12 hours waiting for his batteries to charge.
@@ -503,7 +503,7 @@ yeah, '70s TV.
 Yeah, '70s TV. Disco.
 
 [00:12:59] Norm:  
-He ends a chapter with like his his missives about '70s TV and disco and stuff like that, which I think is okay.
+He ends a chapter with like his missives about '70s TV and disco and stuff like that, which I think is okay.
 
 [00:13:06] Adam:  
 Also, there was a convention he did when he cuts to the third person, it's to show you what's going on Earth about the fact that an astronaut turns out to be alive when they thought he was dead, and you know they cut to the NASA's PR person and she's thinking, I'm going to have to make this announcement, and everyone in the world will see this, so the language has to be good. In fact, every documentary that will ever air about this occurrence. Will include my first statement at this press conference,
@@ -650,7 +650,7 @@ like where does he find the actual physical area to grow mathematically enough f
 It's really every bit of it is thrilling. Even having read it and listening to it only a month later, I'm just On the edge of my seat. I've been listening to it every time I've been driving over the past week.
 
 [00:17:31] Will:  
-Well, and so then the other thing that I thought was was wonderful is the there's a period of time where there where there's no contact. He doesn't know that they know he's alive, which actually I thought was one of the problems with the book. I wouldn't have imagined. I would imagine that if like he explains it away, I feel like if NASA had lost somebody on the surface, the first thing they're going to do is bring the overhead. If they have any kind of satellite that can do overhead photography, they're going to look at the site of the accident.
+Well, and so then the other thing that I thought was wonderful is the there's a period of time where there where there's no contact. He doesn't know that they know he's alive, which actually I thought was one of the problems with the book. I wouldn't have imagined. I would imagine that if like he explains it away, I feel like if NASA had lost somebody on the surface, the first thing they're going to do is bring the overhead. If they have any kind of satellite that can do overhead photography, they're going to look at the site of the accident.
 
 [00:17:57] Adam:  
 But they were  looking at the site.
@@ -1100,7 +1100,7 @@ It’s a great choice.
 They would have to get rid of the dude who doesn't get laid. Bit at the end,
 
 [00:28:32] Adam:  
-funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I, I, I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
+funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
 
 [00:29:03] Will:  
 but so much of it happens in his head. I think you just you remove the number of disasters on Mars, cut those down, and
@@ -1244,7 +1244,7 @@ So,
 which you know, it starts when he's left behind, and it finishes when he leaves the planet and successfully gets on the ship.
 
 [00:33:00] Adam:  
-The ultimate, to me, the takeaway from the book is the tenacity of life, right? That is the repeated refrain from the bacteria that survives the hab's depressurization and freezing to his never ever giving up, even when he's in an airlock 120 meters from the hab that's already deflated and he has no idea how he's going to survive this with a broken faceplate. His tenacity, and so I I think you are right. An epilogue might show him, like frankly, for all of its campiness, I love the epilogue in Saving Private Ryan
+The ultimate, to me, the takeaway from the book is the tenacity of life, right? That is the repeated refrain from the bacteria that survives the hab's depressurization and freezing to his never ever giving up, even when he's in an airlock 120 meters from the hab that's already deflated and he has no idea how he's going to survive this with a broken faceplate. His tenacity, and so I think you are right. An epilogue might show him, like frankly, for all of its campiness, I love the epilogue in Saving Private Ryan
 
 [00:33:37] Norm:  
 The reunion. Yes, yes, yes.
@@ -1349,7 +1349,7 @@ It's not gratuitous. It's not gratuitous.
 A lot of people,
 
 [00:36:51] Adam:  
-but it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you you couldn't have imagined that are totally feasible.
+but it's honest and it's for a first book. It's dramatically remarkable how much he throws at his character, and then it's it's like I love writers who paint their characters into corners, and then they pull themselves out in ways you couldn't have imagined that are totally feasible.
 
 [00:37:08] Norm:  
 He's a little faultless.
@@ -1514,7 +1514,7 @@ Yeah,
 interesting.
 
 [00:40:11] Norm:  
-So, what about the the people back on Earth? Because there are a lot of big personalities. There's the the flight director,
+So, what about the people back on Earth? Because there are a lot of big personalities. There's the flight director,
 
 [00:40:18] Will:  
 Ed Harris. You mean Ed Harris is too old to play that now?

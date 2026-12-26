@@ -245,7 +245,7 @@ Oh wow, I didn't know about that.
 And it's a great, like everything. Like he is the Superman, and everything. It's a great science fiction story told in the superhero context. This is that for contact, the Carl Sagan story. Contact instead of the first person hearing extraterrestrials and interacting with them being Jodie Foster and Little Ellie, what if it was someone, a woman who grew up in the Cultural Revolution and had a unique perspective that way, and that changes, of course, the history of man.
 
 [00:10:32] Adam:  
-Absolutely, and the the book, the book does a couple of things I really, really enjoyed. Again, I won't get too spoilery here until
+Absolutely, and the book, the book does a couple of things I really, really enjoyed. Again, I won't get too spoilery here until
 
 [00:10:39] Will:  
 we're probably close to time.
@@ -524,10 +524,10 @@ depending on different areas.
 Okay, yeah.
 
 [00:19:04] Norm:  
-But I completely agree with you, Will. Where the the beauty of narrative is how he this this the main character, one of the main characters, is exposed to the world of Trisolarians, and it's through this video game.
+But I completely agree with you, Will. Where the beauty of narrative is how he this this the main character, one of the main characters, is exposed to the world of Trisolarians, and it's through this video game.
 
 [00:19:14] Will:  
-Because because you're you're the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that that sells this incredibly high concepts high high science fiction concept. The Sophon,
+Because you're the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that that sells this incredibly high concepts high high science fiction concept. The Sophon,
 
 [00:19:25] Norm:  
 it's a very very great unpacking, and there's a great Star Trek episode.
@@ -551,7 +551,7 @@ entire memory,
 yeah,
 
 [00:19:44] Norm:  
-of of a man's life and the sole member of a of a
+of a man's life and the sole member of a of a
 
 [00:19:48] Adam:  
 Dead culture.
@@ -578,7 +578,7 @@ You are wondering why this is happening. Like it makes it's totally a side note 
 It's like the third time you go to the video game, I am like, really, we're going back to this? And then the fourth time, I am like, when can we get back to this?
 
 [00:20:33] Norm:  
-Exactly, because the moment he unravels the three body solution, and and he intuits the idea that oh, the world of the video game is supposed to represent a world not like Earth. It's a world where there are three suns, and he solves that problem. And as a reader, you solve the problem along with him. The the then you become invested as he does in that world.
+Exactly, because the moment he unravels the three body solution, and he intuits the idea that oh, the world of the video game is supposed to represent a world not like Earth. It's a world where there are three suns, and he solves that problem. And as a reader, you solve the problem along with him. The the then you become invested as he does in that world.
 
 [00:20:51] Will:  
 The problem is literally so. The problem works through basic physics. And mirrors ancient cultures, moves forward each each time with Earth's ancient cultures, and then the moment you realize around that third or fourth time that oh they're trying to solve this because they want to know they want to be able to predict you know when the third sun is going to come up that's going to fry their what fry you know raise the heat I mean they all have to hibernate and not because I think the bit the biological bit we haven't talked about and people who read the book know is that if you don't if they don't dehydrate properly if the sun comes out before they dehydrate properly then they all die
@@ -599,7 +599,7 @@ or they all freeze to death.
 Yeah.
 
 [00:21:29] Norm:  
-so it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first the the first interactions between that civilization and Cultural Revolution in China
+so it's an alien civilization that they are doomed civilization because they live in a system with three suns they are doomed in the sense that they technologically progress very linearly which matches the storytelling of the video game and they now have this opportunity to communicate with Earth and that's where The first interactions between that civilization and Cultural Revolution in China
 
 [00:21:56] Adam:  
 on both sides shocking that interaction absolutely blew my mind. So she writes back, "
@@ -608,7 +608,7 @@ on both sides shocking that interaction absolutely blew my mind. So she writes b
 Come come destroy us."
 
 [00:22:03] Adam:  
-So so what happens is is they're sending messages out to space from this Japanese radar station,
+So what happens is is they're sending messages out to space from this Japanese radar station,
 
 [00:22:09] Will:  
 the Chinese
@@ -698,7 +698,7 @@ Yeah.
 Oh my goodness, I can't wait.
 
 [00:23:41] Will:  
-So, so the thing for me about this I got to the end of this book and I was so satisfied by it. I literally was a little bit bummed when I found out that there was a sequel because I was like, I'm actually like, it sets up the end of the book sets up the sequel. Earth knows that this is happening, or at least a secret cabal of Earth nations knows that this is happening. They know about the Sophons, I think.
+So the thing for me about this I got to the end of this book and I was so satisfied by it. I literally was a little bit bummed when I found out that there was a sequel because I was like, I'm actually like, it sets up the end of the book sets up the sequel. Earth knows that this is happening, or at least a secret cabal of Earth nations knows that this is happening. They know about the Sophons, I think.
 
 [00:24:04] Adam:  
 Yeah,
@@ -728,7 +728,7 @@ that we can't see or detect and they can
 And then maybe, I don’t know, that they can, we can. Well I'm going to read the book I think
 
 [00:24:31] Will:  
-I mean I'll read it but I'm I I would have been
+I mean I'll read it but I'm I would have been
 
 [00:24:33] Adam:  
 dubious
@@ -803,7 +803,7 @@ No, no, but I mean, it's.
 I know what you mean.
 
 [00:26:23] Will:  
-It's. It happened shortly after she betrayed the entire human race. The betraying the human race was not a particularly impactful moment for me. The moment when she makes the decision to kill her husband because she has to kill her boss was incredibly moving to me. And and I don't know. I I thought I I. It was a lovely translation of what I assume is a really good book. I didn't read the original, and
+It's. It happened shortly after she betrayed the entire human race. The betraying the human race was not a particularly impactful moment for me. The moment when she makes the decision to kill her husband because she has to kill her boss was incredibly moving to me. And I don't know. I thought I. It was a lovely translation of what I assume is a really good book. I didn't read the original, and
 
 [00:26:45] Norm:  
 I want to go back again to the Sophons and the presentation and the explanation of the Sophons, which I think is a chapter in itself. If you. Have no interest in reading the book, but you want to get what Adam is getting at in terms of how impressive that explanation is. Just read that one chapter where the Trisolarans - it's explained how the Trisolarans develop the computer, the proton
@@ -824,7 +824,7 @@ The failures explained to you.
 Yeah,
 
 [00:27:15] Will:  
-the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed. I'm going to read the next one, even though I I kind of I wish that it wasn't necessary.
+the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed. I'm going to read the next one, even though I kind of I wish that it wasn't necessary.
 
 [00:27:29] Norm:  
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
@@ -893,7 +893,7 @@ it doesn't cheat.
 It doesn't cheat with the science.
 
 [00:29:14] Adam:  
-I so I I think that's a great place to wrap it up.
+I so I think that's a great place to wrap it up.
 
 [00:29:17] Will:  
 Yeah, I think so.

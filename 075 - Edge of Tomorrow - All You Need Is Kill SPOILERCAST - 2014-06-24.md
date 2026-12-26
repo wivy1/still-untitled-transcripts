@@ -23,7 +23,7 @@ Yeah, somebody's been busy. Some of us have been not cutting off their fingers i
 You get one guess as to who’s been busy. Who's the busiest?
 
 [00:00:21] Adam:  
-Do you know? I so two things. One is I've decided to stop saying I'm busy. It's not that I'm not busy. It's just that who cares, right? It's like my friends know that I'm busy. Why do I need to bellyache about it all the time? It's like we should all have such problems. And I, I've chosen all the things around me, so it's it sounds like a complaint, and it's not. The trick is how to manage it. And if I can't manage it, then it's time to get less busy.
+Do you know? I so two things. One is I've decided to stop saying I'm busy. It's not that I'm not busy. It's just that who cares, right? It's like my friends know that I'm busy. Why do I need to bellyache about it all the time? It's like we should all have such problems. And I've chosen all the things around me, so it's it sounds like a complaint, and it's not. The trick is how to manage it. And if I can't manage it, then it's time to get less busy.
 
 [00:00:49] Will:  
 There's a whole there's a book about time management that's like you should never say you're busy.
@@ -35,7 +35,7 @@ Yeah,
 yeah.
 
 [00:00:54] Adam:  
-Well, I I came to that on my own, and the other one I heard was. A Buddhist that I had breakfast with recently said, "
+Well, I came to that on my own, and the other one I heard was. A Buddhist that I had breakfast with recently said, "
 
 [00:01:03] Will:  
 You had a Buddhist for breakfast?
@@ -293,7 +293,7 @@ Yeah.
 Who has survived more campaigns than anyone else except for -
 
 [00:06:17] Adam:  
-oh no, well he's the one that he he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
+oh no, well he's the one that he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
 
 [00:06:17] Will:  
 Yeah.
@@ -662,7 +662,7 @@ So they set her up as the big badass, right? They have like she's the war hero, 
 Well, but the point -
 
 [00:14:31] Norm:  
-Sorry. To to learn all those abilities.
+Sorry. To learn all those abilities.
 
 [00:14:33] Adam:  
 Yeah.
@@ -671,7 +671,7 @@ Yeah.
 To your point that she doesn’t get to show off those abilities, I think there are some montage scenes. I don’t think she needs to be rescued so much as without that power, she’s just a normal grunt.
 
 [00:14:45] Adam:  
-Well, but right, but that's problematic, right? It is slightly problematic. I just. I recognize you can talk. One can talk their way out of that, but I also you know it it is a classic Hollywood thing
+Well, but right, but that's problematic, right? It is slightly problematic. I just. I recognize you can talk. One can talk their way out of that, but I also you know it is a classic Hollywood thing
 
 [00:15:00] Norm:  
 to not make them equal.
@@ -1061,7 +1061,7 @@ It’s all right.
 But itself, yeah.
 
 [00:25:08] Adam:  
-But actually, I also the there's a new kind of starlet coming out over the past few years, and it's the the girl in Oblivion is absolutely beautiful, but not in not in that sort of perfect porcelain Nicole Kidman mold, but more in sort of like Shailene Woodley mold, right? This is like, I mean,
+But actually, I also the there's a new kind of starlet coming out over the past few years, and it's the girl in Oblivion is absolutely beautiful, but not in not in that sort of perfect porcelain Nicole Kidman mold, but more in sort of like Shailene Woodley mold, right? This is like, I mean,
 
 [00:25:35] Norm:  
 It’s so funny you mentioned Shailene Woodley because it was her movie that destroyed Tom Cruise's The Edge of Tomorrow.
@@ -1094,7 +1094,7 @@ Oh, okay.
 YA.
 
 [00:25:58] Adam:  
-but anyway, I so I I think the girl in Oblivion was fantastic and really lovely.
+but anyway, I so I think the girl in Oblivion was fantastic and really lovely.
 
 [00:26:02] Norm:  
 And she's a Bond girl,

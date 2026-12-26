@@ -197,7 +197,7 @@ Foam. Following this a lot, I really dig it.
 Yeah, one of my parents' friends has a prosthetic arm, and she just. She doesn't like to wear it because it's uncomfortable and it sucks. And I see the new things that are coming out now, and yeah.
 
 [00:07:02] Adam:  
-Well, I I was lucky enough to spend a. I don't know if I mentioned this on the podcast, but a year ago, I was lucky enough to spend a full day at Walter Reed Hospital, specifically in their prosthetics department, and seeing how they mix the old and the new technology. Really old technology, yeah. Because there are some things that for the fitting and the customization and the comfort have to be just completely done by hand, and other things where they're using the latest technology. It's really cool.
+Well, I was lucky enough to spend a. I don't know if I mentioned this on the podcast, but a year ago, I was lucky enough to spend a full day at Walter Reed Hospital, specifically in their prosthetics department, and seeing how they mix the old and the new technology. Really old technology, yeah. Because there are some things that for the fitting and the customization and the comfort have to be just completely done by hand, and other things where they're using the latest technology. It's really cool.
 
 [00:07:26] Will:  
 So you have some news as well. I believe.
@@ -479,7 +479,7 @@ like eight years now, probably.
 And I have stopped watching trailers because at some point last year I was really excited about a movie and I'd watched all the trailers and the movie was such a piece of shit and I can't even remember what it was. I've rejected it out of my brain. That I've stopped watching trailers for movies I'm excited about, and I literally have seen, had seen nothing about Infinity War.
 
 [00:14:34] Will:  
-So I, I've been doing the no. I'm not. I'm not as like Joey. If you go see a movie with Joey, he puts his head down, covers his ears during the trailers before the movie. I don't go to that quite quite that far, but I I came in cold to this as well. And if I see a trailer in the theater, that's great. Otherwise, I kind of just don't seek them out. And it was I was really pleased. It was a good experience.
+So I've been doing the no. I'm not. I'm not as like Joey. If you go see a movie with Joey, he puts his head down, covers his ears during the trailers before the movie. I don't go to that quite quite that far, but I came in cold to this as well. And if I see a trailer in the theater, that's great. Otherwise, I kind of just don't seek them out. And it was I was really pleased. It was a good experience.
 
 [00:14:52] Norm:  
 Rating out of 10.

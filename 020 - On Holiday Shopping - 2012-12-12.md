@@ -68,7 +68,7 @@ It's totally true.
 Because it's it's it is it is a hysterical skit and it gets funnier every time.
 
 [00:00:46] Adam:  
-But here's the thing about the Schweddy balls thing is that I I thought it was funny, but I thought it was a little overdone when I first heard it. But here's the reason, because here in San Francisco, we have the largest listener base for NPR in the country.
+But here's the thing about the Schweddy balls thing is that I thought it was funny, but I thought it was a little overdone when I first heard it. But here's the reason, because here in San Francisco, we have the largest listener base for NPR in the country.
 
 [00:01:05] Will:  
 Yeah.
@@ -542,7 +542,7 @@ And -
 A real person wrote that.
 
 [00:11:04] Will:  
-Yeah, I I'm sure that there's a real person somewhere that's banging away on the keyboard.
+Yeah, I'm sure that there's a real person somewhere that's banging away on the keyboard.
 
 [00:11:08] Adam:  
 A real person wrote fortune cookies too.
@@ -839,7 +839,7 @@ Oh, that's criminal.
 It's been a long time.
 
 [00:18:37] Will:  
-They, they're riding the coattails of our popularity. It was yeah. So that's like sometimes you get an easy thing.
+They're riding the coattails of our popularity. It was yeah. So that's like sometimes you get an easy thing.
 
 [00:18:44] Adam:  
 Yeah.
@@ -935,7 +935,7 @@ Yeah.
 And one got a bass and one got a really nice guitar.
 
 [00:20:17] Will:  
-So I mean, with kids, it's funny because sometimes kids ask for really unusual things. Like I, I remember when my kid sister was six years old, all she wanted in the world was an electric typewriter. Like she thought an electric typewriter was the coolest thing ever.
+So I mean, with kids, it's funny because sometimes kids ask for really unusual things. Like I remember when my kid sister was six years old, all she wanted in the world was an electric typewriter. Like she thought an electric typewriter was the coolest thing ever.
 
 [00:20:31] Adam:  
 I still think that the IBM Selectric.
@@ -992,7 +992,7 @@ And it was a massive time saver because it was -
 Oh, yeah.
 
 [00:21:22] Will:  
-I'm sure it was all mechanical, like a it was all an electrical, some weird. I, I'd be thrilled to know how that works.
+I'm sure it was all mechanical, like a it was all an electrical, some weird. I'd be thrilled to know how that works.
 
 [00:21:26] Adam:  
 I wonder how it even stored memory.
@@ -1010,7 +1010,7 @@ Yeah.
 Yeah. A friend of mine's daughter only wants some little stuffed dog that actually poops.
 
 [00:21:41] Will:  
-Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the. I just wanted the racket because I didn't really work out the whole mechanism. I, I just assumed that once you had your own racket, badminton would find you wherever you went.
+Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the. I just wanted the racket because I didn't really work out the whole mechanism. I just assumed that once you had your own racket, badminton would find you wherever you went.
 
 [00:21:53] Norm:  
 I think don't get people don't get kids what they want. Get them things that they don't know they want.

@@ -380,7 +380,7 @@ Is the fiction section, which is sorted alphabetically by author, and the two ha
 Now, Delicious, you can just take a picture of the cover, and if Amazon has that that that edition anywhere in there, if it's not more than 40 years old,
 
 [00:14:30] Adam:  
-well, so, so I do have a fair number that are.
+well, so I do have a fair number that are.
 
 [00:14:32] Will:  
 that might work. It might help a little bit.
@@ -659,10 +659,10 @@ A
 video series. So,
 
 [00:23:45] Will:  
-so, so the thing I was going to say is that just talking to people about it or listening to people talk about it is the thing that helped me more than anything else.
+so the thing I was going to say is that just talking to people about it or listening to people talk about it is the thing that helped me more than anything else.
 
 [00:23:51] Adam:  
-Absolutely, and talking to your friends about it. I mean, look, I, I, I am I'm in a business where I'm around filmmakers, and I am always we're always talking about film. And please don't think that it comes that it necessarily comes easily. I'm going to tell a story.
+Absolutely, and talking to your friends about it. I mean, look, I'm in a business where I'm around filmmakers, and I am always we're always talking about film. And please don't think that it comes that it necessarily comes easily. I'm going to tell a story.
 
 [00:24:09] Will:  
 Yeah.

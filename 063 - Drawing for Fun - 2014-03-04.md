@@ -95,7 +95,7 @@ It was a very different pace than normal Oscars.
 Faster or slower?
 
 [00:01:09] Adam:  
-I, I'm not even sure either. Except that there was not a huge terrible musical number. There were several pretty okay musical numbers. John Travolta butchered Idina Menzel's name.
+I'm not even sure either. Except that there was not a huge terrible musical number. There were several pretty okay musical numbers. John Travolta butchered Idina Menzel's name.
 
 [00:01:22] Norm:  
 Yes, I don't. I can't pronounce it. He sure couldn't. He

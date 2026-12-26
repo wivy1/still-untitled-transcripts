@@ -44,7 +44,7 @@ Yeah. So he it's not only the tone, but he actually is able to speak in the type
 doesn't have the verbal tics. He's trained himself away from the verbal tics that everyone else has. The ums and the ahs and.
 
 [00:02:16] Adam:  
-And I I watched a talk I did recently, and aside from being, I'm not going to say which talk it is, but it's a little. It's I felt like it was a little overly long. But what really got to me was I had a verbal tic in it, which I generally don't have.
+And I watched a talk I did recently, and aside from being, I'm not going to say which talk it is, but it's a little. It's I felt like it was a little overly long. But what really got to me was I had a verbal tic in it, which I generally don't have.
 
 [00:02:31] Norm:  
 Say the tic.
@@ -956,7 +956,7 @@ All all good meetings have pants.
 Our last question comes from Andy I, and he says, " You guys have all spoken of ideas for things to build that were percolating your minds for ages before you actually started the project. What's the usual tipping point that moves you from 'I want to do this sometime' to 'I'm going to start ordering stuff and building it right now'? Can you identify a point of no return when you realize that you're now absolutely committed to finishing something?
 
 [00:32:54] Adam:  
-Wow. No, it's not. It's not specific. It's very random. Sometimes it could be as simple. I I've started working on my 32 inch Millennium Falcon. I did that because Comic Con. What I finished, like I finished two long-term projects for Comic Con, but I also mostly finished two other long-term projects, which we're going to reveal later on this year, or maybe even early next year. At this point, so like a whole bunch that had been sitting on the benches and on shelves got went into deep storage because I didn't need to work on it anymore. So I looked around for the first time in years and thought, what would I like to work on? And the 32-inch Falcon was sitting there on top of my vacuum former, and I pulled it down and started playing.
+Wow. No, it's not. It's not specific. It's very random. Sometimes it could be as simple. I've started working on my 32 inch Millennium Falcon. I did that because Comic Con. What I finished, like I finished two long-term projects for Comic Con, but I also mostly finished two other long-term projects, which we're going to reveal later on this year, or maybe even early next year. At this point, so like a whole bunch that had been sitting on the benches and on shelves got went into deep storage because I didn't need to work on it anymore. So I looked around for the first time in years and thought, what would I like to work on? And the 32-inch Falcon was sitting there on top of my vacuum former, and I pulled it down and started playing.
 
 [00:33:36] Will:  
 You've had it for a long time, right?
@@ -1028,7 +1028,7 @@ That's really thrilling.
 Which is, if you know anybody in the Bay Area who does lost PLA casting, will@tested.com. Please introduce me. I'm looking for someone. So.
 
 [00:36:51] Adam:  
-Um. Yeah. It it's taken me years to realize how social that trigger that positive trigger is for me. Other people's interest is something I I get a lot from.
+Um. Yeah. It's taken me years to realize how social that trigger that positive trigger is for me. Other people's interest is something I get a lot from.
 
 [00:37:00] Will:  
 Okay. Norm. Any?

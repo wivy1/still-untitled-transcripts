@@ -266,7 +266,7 @@ Is, is one of my favorites, and Tom had a retrospective of his boom boxes going 
 So I'm not familiar with the boom boxes. We talked about his Le Corbusier stuff and all that, but
 
 [00:07:41] Adam:  
-so so he has been making custom boom boxes for over for 15 years,
+so he has been making custom boom boxes for over for 15 years,
 
 [00:07:47] Will:  
 like parting out old boom boxes and then putting them in new cases or?

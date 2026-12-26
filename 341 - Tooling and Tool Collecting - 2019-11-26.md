@@ -365,7 +365,7 @@ it's lovely to have a Swiss Army knife at your disposal.
 Absolutely, and every every extra blade in my Swiss Army knife, I get new new skills and new you know design techniques. As we were talking a little bit before the show, like that. Totally, just adds to your arsenal of you know what, how you think about design and all those sorts of things.
 
 [00:13:24] Adam:  
-Well, and I, I've talked about this on the podcast before, but one of my first really important building trainings was building paper models of famous landscapes in this series called " The World at Your Feet," which is a set of architectural models of all these world landmarks: the Taj Mahal, the Chrysler Building, the Brooklyn Bridge, all out of paper. Where it wasn't die cut or embossed, you literally had to cut and score everything yourself.
+Well, and I've talked about this on the podcast before, but one of my first really important building trainings was building paper models of famous landscapes in this series called " The World at Your Feet," which is a set of architectural models of all these world landmarks: the Taj Mahal, the Chrysler Building, the Brooklyn Bridge, all out of paper. Where it wasn't die cut or embossed, you literally had to cut and score everything yourself.
 
 [00:13:51] Zach:  
 This is pre-Pepakura.
@@ -434,7 +434,7 @@ right? And the cast smells worse.
 Does it really?
 
 [00:15:36] Zach:  
-When you cut it. Yeah, no, there's a weird difference in smell. So yeah, there's always weird things when you actually do it enough, and you're like, oh yeah, yeah. But anyways, yeah, all all of those fun things that you learn, and but oh yeah, and then again you think about these processes so different, and then you go, oh, well, you get used to you know laser cutter, and then oh, well, I’ll do something bigger than my bed, which is only you know 12 by 24. So so you get a big you know CNC router. Then all of the stuff that you kind of got familiar with is all out the window. Now you have a kerf that's you know big,
+When you cut it. Yeah, no, there's a weird difference in smell. So yeah, there's always weird things when you actually do it enough, and you're like, oh yeah, yeah. But anyways, yeah, all all of those fun things that you learn, and but oh yeah, and then again you think about these processes so different, and then you go, oh, well, you get used to you know laser cutter, and then oh, well, I’ll do something bigger than my bed, which is only you know 12 by 24. So you get a big you know CNC router. Then all of the stuff that you kind of got familiar with is all out the window. Now you have a kerf that's you know big,
 
 [00:16:02] Unknown speaker (Adam or Norm):  
 Right, right.

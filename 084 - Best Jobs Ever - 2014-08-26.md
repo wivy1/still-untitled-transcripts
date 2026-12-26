@@ -173,7 +173,7 @@ we can't the terrible jobs. Like, I had jobs that I didn't stay in because I did
 right?
 
 [00:03:32] Will:  
-But I, I've never like I've never suffered in jobs. I've never had like jobs where you have to jam your arm into animals, or
+But I've never like I've never suffered in jobs. I've never had like jobs where you have to jam your arm into animals, or
 
 [00:03:32] Adam:  
 right, right,
@@ -242,7 +242,7 @@ Who's Retaining, yes.
 Well, this is we're six weeks in the past from that now. This is a distant future podcast.
 
 [00:05:22] Adam:  
-But I was thinking about that. I was actually specifically thinking about that because I read that redditors, the former Comcast employee redditors' response to it, saying, " No, no, no. You know, this is an egregious example, but the the culture, corporate culture of the retention specialist actually foments this kind of behavior because this guy is going to lose his job or lose money for his whole team by losing this customer, etc. But wait, yeah, you're right. We should have talked about that call. But I wanted to talk about
+But I was thinking about that. I was actually specifically thinking about that because I read that redditors, the former Comcast employee redditors' response to it, saying, " No, no, no. You know, this is an egregious example, but the culture, corporate culture of the retention specialist actually foments this kind of behavior because this guy is going to lose his job or lose money for his whole team by losing this customer, etc. But wait, yeah, you're right. We should have talked about that call. But I wanted to talk about
 
 [00:05:50] Will:  
 good jobs.
@@ -278,7 +278,7 @@ that was my dad.
 Okay,
 
 [00:07:15] Adam:  
-totally.  So he had a tremendous amount of contacts. When I was 18 and dropped out of 18 19, dropped out of college and wanted to get some work, he we opened up the real directory, and he was like, " Okay, that guy used to be my assistant. That guy's an old friend. That guy's and and I just started calling them, and I called a bunch of different guys, and several of them gave me work. Like,
+totally.  So he had a tremendous amount of contacts. When I was 18 and dropped out of 18 19, dropped out of college and wanted to get some work, he we opened up the real directory, and he was like, " Okay, that guy used to be my assistant. That guy's an old friend. That guy's and I just started calling them, and I called a bunch of different guys, and several of them gave me work. Like,
 
 [00:07:40] Will:  
 and this is when you were this is when you learned to be a graphic designer.
@@ -326,7 +326,7 @@ Yeah. So in 1980. In 1986, Christmas of 1986, Bob, I had called him and he calle
 How is he an animator?"
 
 [00:09:54] Adam:  
-I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " I, I, your father gave me my first job in the business. That's why I am bringing you in. I, I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you. It's a great thing to say. And and what I realized was wrapping the presents was my interview.
+I know he's a wonderful illustrator and an incredible sense of design and story. It was really, really amazing. But he said, " I, I, your father gave me my first job in the business. That's why I am bringing you in. I, I don't know where you went to school. I don't really care. All I care about is if you have an eye, and if you have an eye, I can use you. It's a great thing to say. And what I realized was wrapping the presents was my interview.
 
 [00:10:18] Will:  
 Oh, right,
@@ -518,7 +518,7 @@ All The electronic stuff, all the mechanical stuff, all the woodworking stuff.
 Being a lab maintenance guy is one of my secret favorite jobs.
 
 [00:15:56] Will:  
-So, so I didn't get to do the carpentry stuff. Yeah, we just had one guy who right all year round. Making cabinets. It was and
+So I didn't get to do the carpentry stuff. Yeah, we just had one guy who right all year round. Making cabinets. It was and
 
 [00:16:05] Adam:  
 can I say that sometimes that sounds blissful to me.
@@ -572,7 +572,7 @@ But you end up you do end up using it somewhere. I mean, it goes into your brain
 intangibles, externalities, all the human aspect.
 
 [00:17:51] Adam:  
-Yes, and the amount that I brought to jobs where I when I was allowed to breathe a little bit and go out and learn stuff, what I brought back to those jobs was a hundredfold. And actually, this is I didn't think we were going to go here, but I I didn't think forward about going here, but I realized that one of the best jobs I had for the for a while was working for Jamie Hyneman.
+Yes, and the amount that I brought to jobs where I when I was allowed to breathe a little bit and go out and learn stuff, what I brought back to those jobs was a hundredfold. And actually, this is I didn't think we were going to go here, but I didn't think forward about going here, but I realized that one of the best jobs I had for the for a while was working for Jamie Hyneman.
 
 [00:18:16] Will:  
 This is pre MythBusters.
@@ -779,7 +779,7 @@ Oh Jesus!
 You got to tell the you
 
 [00:25:27] Norm:  
-you. No, I I, I don't know. I work for myself a lot. I started started little things with friends in school, in college, and I sold t-shirts in college
+you. No, I don't know. I work for myself a lot. I started started little things with friends in school, in college, and I sold t-shirts in college
 
 [00:25:39] Adam:  
 that you designed.
@@ -791,7 +791,7 @@ Uh, Yes, and
 which t-shirts were they, Norm?
 
 [00:25:43] Norm:  
-They were they they were the t-shirts of a failed American Idol contestant, and we sold like 20,000 of them.
+They were the t-shirts of a failed American Idol contestant, and we sold like 20,000 of them.
 
 [00:25:43] Adam:  
 Whoa!
@@ -983,7 +983,7 @@ It's absolutely true.
 We're flying blind here.
 
 [00:31:07] Adam:  
-But I, I, one of the particular things I like is crazy bosses who who you realize later were awesome.
+But I, one of the particular things I like is crazy bosses who who you realize later were awesome.
 
 [00:31:15] Will:  
 Oh, that's all. That's a good. That's a. It sounds like a TV cliche, but it's actually a good thing.

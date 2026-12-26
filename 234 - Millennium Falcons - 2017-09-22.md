@@ -137,7 +137,7 @@ right. Yeah.
 And there is there are fewer there are few phrases that I could sink my teeth into deeper than that one because I it's my whole life is based upon that on that principle and that understanding.
 
 [00:04:00] Norm:  
-Yeah, and and you know they so eloquently said that it's what what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
+Yeah, and you know they so eloquently said that it's what what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
 
 [00:04:12] Adam:  
 And it also subverts this dominant idea that a creator comes up with an idea, and that's the hard part, and then they implement it, and that's somehow just the fait accompli. And it's famously exemplified by the idea that we have in the Western culture of Michelangelo going, well, I just took away all the parts of marble that didn't look like David, and then I created. And it's like, no, no, no, no, no, no. We actually have a sculpture of Michelangelo's mid-process, and we can see him changing the move the position of the head and the position of one of the arms. It is a organic process, and the reason we as creators and makers go Towards it is because we never end up where we think we're going to end up.
@@ -155,7 +155,7 @@ Right, and like we're in the business of documenting process. That's what we do 
 Yeah,
 
 [00:05:55] Norm:  
-I mean, when you have conversations with the pieces that you're researching, when when you know for for Renaissance paintings, when they X-ray into behind the paintings, that is the most interesting part. Yeah, there's the painting on top. There's the surface layer. There's the finished work, but what goes into it is so much more interesting.
+I mean, when you have conversations with the pieces that you're researching, when when you know for Renaissance paintings, when they X-ray into behind the paintings, that is the most interesting part. Yeah, there's the painting on top. There's the surface layer. There's the finished work, but what goes into it is so much more interesting.
 
 [00:06:29] Adam:  
 Absolutely, and we'd be well served. It falls into the same category to me of thinking of science as an uncreative endeavor, and as we know, scientists, every scientist I know loves their job because of how deeply creative it is.
@@ -191,7 +191,7 @@ No, actually, so understand that he signed that contract or whatever that deal g
 Yeah.
 
 [00:07:34] Adam:  
-And so we sat down at dinner before the interview, and I said, " You want to bring it up, or should we let the audience bring it up?" He's like, " Let's let the audience bring it up." And I totally agree with that. That's that's the organic way to to to let that happen.
+And so we sat down at dinner before the interview, and I said, " You want to bring it up, or should we let the audience bring it up?" He's like, " Let's let the audience bring it up." And I totally agree with that. That's the organic way to let that happen.
 
 [00:08:02] Norm:  
 I was. Okay.
@@ -203,7 +203,7 @@ I beg to differ about that. There's no story there. I mean, there is the myth of
 Twice in a life. Yeah. Once. A twice in a lifetime chance.
 
 [00:08:24] Adam:  
-Look, I, I have, and I have an interesting theory about why he said one and done. Because I I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it, which makes all the sense in the world. And I, you know, I I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
+Look, I have, and I have an interesting theory about why he said one and done. Because I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it, which makes all the sense in the world. And I, you know, I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
 
 [00:09:14] Jeremy Williams:  
 Yeah,
@@ -218,7 +218,7 @@ Yes,
 right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
 
 [00:09:38] Adam:  
-So so so don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million year contract with Paramount
+So don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million year contract with Paramount
 
 [00:09:38] Norm:  
 Right.
@@ -311,7 +311,7 @@ The pithy pedantic. The pithy pedantic. It’s a new children’s book.
 I'm more than happy to watch, and other people who have since bought the set because I think you can buy it overseas now. I enjoy watching their videos too of them building. There's some really really great ones out there. People are like just meticulous in how they made like they've done stop motion videos really. Beautiful, like it's relaxing to watch people assemble Lego.
 
 [00:12:50] Adam:  
-And finishing that beautiful, it was about 33 inches long. It's a large, yeah, it's a large model. Got me to pull down my DeAgostini Falcon. I've been a subscriber to the net to the DeAgostini Millennium Falcon. It's 100 separate steps, a separate issues. You get four per month for two years, and it's $50 a month. So I, I guess I paid just under $1,000 for this thing, which is honestly for a 32 inch model kit of the Millennium Falcon, which is the size of the studio scale one for Empire Strikes Back. It's pretty damn good deal.
+And finishing that beautiful, it was about 33 inches long. It's a large, yeah, it's a large model. Got me to pull down my DeAgostini Falcon. I've been a subscriber to the net to the DeAgostini Millennium Falcon. It's 100 separate steps, a separate issues. You get four per month for two years, and it's $50 a month. So I guess I paid just under $1,000 for this thing, which is honestly for a 32 inch model kit of the Millennium Falcon, which is the size of the studio scale one for Empire Strikes Back. It's pretty damn good deal.
 
 [00:13:27] Jeremy Williams:  
 I didn't know it was the same size.
@@ -326,7 +326,7 @@ Wow.
 Well, they had the five foot model for
 
 [00:13:33] Adam:  
-the five foot model was for Star Wars, and that is full stop one of the most beautiful models ever built for effects. But for Empire, where they needed much more acrobatics out of the Falcon, they built a 32 inch, which they could motion control more easily. That's I mean I I that's been a holy grail forever and it's sitting on my bench right now waiting to get full fully repainted
+the five foot model was for Star Wars, and that is full stop one of the most beautiful models ever built for effects. But for Empire, where they needed much more acrobatics out of the Falcon, they built a 32 inch, which they could motion control more easily. That's I mean I that's been a holy grail forever and it's sitting on my bench right now waiting to get full fully repainted
 
 [00:13:54] Norm:  
 and that's not to say because viewers have to know that Will and I started our own DeAgostini almost a year and a half now we're gonna continue working on that we have the boxes but Adam I mean these are this is one of your like projects that you just when you find yourself in the shop you're just working on
@@ -401,7 +401,7 @@ Yeah,
 are you gonna? Are you inspired to?
 
 [00:17:01] Norm:  
-Oh yeah, no, no. We we inventory our boxes since we moved into our, our new office last year. But I believe we have all the boxes, and I've been trying to. You watching you build it over the past couple months. You've learned lessons to make our build efficient, more efficient.
+Oh yeah, no, no. We inventory our boxes since we moved into our new office last year. But I believe we have all the boxes, and I've been trying to. You watching you build it over the past couple months. You've learned lessons to make our build efficient, more efficient.
 
 [00:17:16] Adam:  
 I can totally make your build much more efficient. Here would be my first recommendation, and I came to this late. Is the first half of the issues like the first 50 or so? There's 100 issues total. Are a lot of the frame and superstructure, and only after you get a bunch of that done do you start putting on that the finer detailing. And it's hilarious because I'm noticing, DeAgostini, injection molded parts that are replicas of model kit parts that I'm familiar with that go on the outside of the Falcon. Like, oh, this is a Tamiya Flakvierling universal greeblie. Oh, here's a spool from a Panzer tank, and here's some tank treads
@@ -431,7 +431,7 @@ That is satisfying too. Yeah, the sorting and
 yes,
 
 [00:18:48] Norm:  
-the the organization. Because I know they they ship it one month at a time, but having it all there, having it all laid before you.
+the organization. Because I know they ship it one month at a time, but having it all there, having it all laid before you.
 
 [00:18:57] Adam:  
 Now that they've shipped all 100 issues, every now and then on the RPF, someone will be selling the full ride.
@@ -515,7 +515,7 @@ To change gears for just a little bit, I actually remember
 I didn't give you a natural segue, sorry.
 
 [00:22:07] Norm:  
-No, no, it's okay. And talk about crunchiness and and lived in worlds. The thing that the thing, another thing that came on the past week that I think we missed not to talk about is we revealed you revealed that you had a a cameo in the short film promoting Blade Runner 2049.
+No, no, it's okay. And talk about crunchiness and lived in worlds. The thing that the thing, another thing that came on the past week that I think we missed not to talk about is we revealed you revealed that you had a a cameo in the short film promoting Blade Runner 2049.
 
 [00:22:23] Adam:  
 I did. Yes i we I spent some I spent a week on set in Budapest.
@@ -755,7 +755,7 @@ the jokes are slower in that movie,
 right? Exactly.
 
 [00:31:52] Adam:  
-And the mood is weirder, and it's harder. Like that's one of the things that makes it so great. It it's not leading you by the hand as much as many of his later films.
+And the mood is weirder, and it's harder. Like that's one of the things that makes it so great. It's not leading you by the hand as much as many of his later films.
 
 [00:32:03] Norm:  
 It's more angsty.
@@ -764,7 +764,7 @@ It's more angsty.
 It is more angsty. So yeah, both my kids were like, " Don't get it."
 
 [00:32:08] Norm:  
-Yeah, there's a new trailer for his his his new film.
+Yeah, there's a new trailer for his new film.
 
 [00:32:10] Adam:  
 I saw that this morning. I have not watched it.
@@ -785,7 +785,7 @@ I would be remiss if I didn't say that I feel it is very strong. It's important 
 And yeah, watch Jimmy Kimmel videos because he's impassioned about this. And yeah, I know he's a comedian and he's like a late night talk show host, but he is informed.
 
 [00:33:08] Adam:  
-Actually, his his all of his statements have been fact checked and found to be almost entirely true, almost entirely accurate in terms of his assessment of what this bill means and what it will do for people. And by the way, they're trying to pass this in the CBO, the Congressional Budget Office, has yet to give it a score.
+Actually, his all of his statements have been fact checked and found to be almost entirely true, almost entirely accurate in terms of his assessment of what this bill means and what it will do for people. And by the way, they're trying to pass this in the CBO, the Congressional Budget Office, has yet to give it a score.
 
 [00:33:25] Norm:  
 Yeah.
@@ -803,7 +803,7 @@ Also, I’m also going to appear in a staged reading of Plan Nine from Outer Spa
 Wow!
 
 [00:33:50] Adam:  
-Yeah, I am so I I do nothing at those things but be intimidated by how brilliant everybody else is. That's my job at those things.
+Yeah, I am so I do nothing at those things but be intimidated by how brilliant everybody else is. That's my job at those things.
 
 [00:34:12] Norm:  
 Awesome!

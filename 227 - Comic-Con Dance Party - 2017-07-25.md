@@ -386,7 +386,7 @@ I got something to do. Something around shorter people.
 The party is top of mind, but it's been quite a week. Also at Comic Con, you had a panel before the party with some special guests. I thought it was a really great panel. We'll have the video, of course, on the site soon enough. But yeah, great audience questions.
 
 [00:10:51] Adam:  
-Audience questions were phenomenal. So it's always like an interesting conversation with the audience when I do my panel at Comic Con. Yesterday, I brought two friends: Aaron Douglas, who played Chief on Battlestar Galactica, and Wes Chatham, who plays Amos on. The Expanse, and we didn't even get to this. Wes Chatham plays. I love the whole. Sorry, I love the whole cast of The Expanse. They are awesome. They are family like all of the people I know from Battlestar Galactica. They are like a deeply connected television show family. But when Wes Chatham auditioned for the part of Amos, he didn't know who he was reading for, but he had read the books, and his his favorite character was Amos. So he got to play a character he had already identified with in books he loved before he auditioned for the show, based on them
+Audience questions were phenomenal. So it's always like an interesting conversation with the audience when I do my panel at Comic Con. Yesterday, I brought two friends: Aaron Douglas, who played Chief on Battlestar Galactica, and Wes Chatham, who plays Amos on. The Expanse, and we didn't even get to this. Wes Chatham plays. I love the whole. Sorry, I love the whole cast of The Expanse. They are awesome. They are family like all of the people I know from Battlestar Galactica. They are like a deeply connected television show family. But when Wes Chatham auditioned for the part of Amos, he didn't know who he was reading for, but he had read the books, and his favorite character was Amos. So he got to play a character he had already identified with in books he loved before he auditioned for the show, based on them
 
 [00:11:44] Danica:  
 so sweet.
@@ -413,7 +413,7 @@ Aaron Douglas's comment about the shoes - that he had in his closet for. Eight y
 Totally,
 
 [00:12:20] Norm:  
-and and there were some characters also in line. the the guy who asked I think was the last question.
+and there were some characters also in line. the guy who asked I think was the last question.
 
 [00:12:26] Adam:  
 The Oogie
@@ -575,7 +575,7 @@ no, he has not.
 Yeah,
 
 [00:17:45] Adam:  
-he has not, and he has been. I know, because we. It seems like he's been there because the w00tstock, the backstage at w00tstock, which is a regular part of our Comic Con Thursday night. That scene is all of our mutual friends. It's so many people we both know and love. And same thing last night, but I'm sorry, the same thing Thursday night. But John was there. John did a set at w00tstock, a beautiful set where he finished by singing a Modern Lovers song on the ukulele. It was super amazing, just lovely. He did. He he's been developing a one man show and book, and they're kind of a similar thing. And the book is coming out soon called Vacationland. And he did kind of a piece from Vacationland, talking about the first time he learned that he owned a septic tank and how those worked in his house in Western Massachusetts. That was awesome. So yeah, Hodgman put on the raccoon makeup, and he and I walked the floor as Wookiees. And people were like, " Minds blown." They were like, " Wookiee couple."
+he has not, and he has been. I know, because we. It seems like he's been there because the w00tstock, the backstage at w00tstock, which is a regular part of our Comic Con Thursday night. That scene is all of our mutual friends. It's so many people we both know and love. And same thing last night, but I'm sorry, the same thing Thursday night. But John was there. John did a set at w00tstock, a beautiful set where he finished by singing a Modern Lovers song on the ukulele. It was super amazing, just lovely. He did. He's been developing a one man show and book, and they're kind of a similar thing. And the book is coming out soon called Vacationland. And he did kind of a piece from Vacationland, talking about the first time he learned that he owned a septic tank and how those worked in his house in Western Massachusetts. That was awesome. So yeah, Hodgman put on the raccoon makeup, and he and I walked the floor as Wookiees. And people were like, " Minds blown." They were like, " Wookiee couple."
 
 [00:18:52] Norm:  
 Why would they both have bandoliers? I guess that's just the garb they wear. Yeah.
@@ -650,7 +650,7 @@ It's a constant melee.
 Yeah, we're kind of in our own bubble of doing the things, doing the panels you're doing, seeing the things we do. I did some see some [unclear: posters / cool stuff] Do you have a chance to walk the floor a little bit?
 
 [00:21:15] Adam:  
-No, no, I have not yet had a chance to walk the floor. That's that's where this may come in. My my rocketeer helmet has in the past given me a casual walk around kind of ability.
+No, no, I have not yet had a chance to walk the floor. That's that's where this may come in. My rocketeer helmet has in the past given me a casual walk around kind of ability.
 
 [00:21:26] Norm:  
 Mm-hmm.
@@ -959,7 +959,7 @@ most of what they spent was on that model, right? And there, it's somewhere in t
 Fell off the back of a truck. That that is so hard to believe. Yeah, I,
 
 [00:27:17] Adam:  
-I, I'm terrified every time I ship something.
+I'm terrified every time I ship something.
 
 [00:27:20] Norm:  
 I know. Yeah.

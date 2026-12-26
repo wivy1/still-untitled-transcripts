@@ -92,7 +92,7 @@ Those bins were amazing because each antenna. It wasn't just like, oh, it uses t
 Well, and so here's a question for you. I have found personally that when I'm building, I need printouts of the thing. It's great that I have a computer and I have all these files in the computer. How do you feel about working from a digital versus paper reference?
 
 [00:04:35] Kayte:  
-I am 100% a physical person. If it's not spread out in front of me, I I not only need to have the one picture in front of me, I need to have all of the other pictures because I need to have a frame of reference at all times.
+I am 100% a physical person. If it's not spread out in front of me, I not only need to have the one picture in front of me, I need to have all of the other pictures because I need to have a frame of reference at all times.
 
 [00:04:48] Adam:  
 Yes.
@@ -257,7 +257,7 @@ Oh, you think it was like a stop sign? That perfect reflection.
 It might have been three M material. It might have just been a white card. Frankly, a good DP could work with either.
 
 [00:12:06] Kayte:  
-When you when you see the photos of the original model, you can tell that they actually have this really. Great fine mesh as as your screen that's right on there, and I love that texture and that look.
+When you when you see the photos of the original model, you can tell that they actually have this really. Great fine mesh as your screen that's right on there, and I love that texture and that look.
 
 [00:12:15] Adam:  
 That mesh is something that I want to have done in etched brass and put over ours. That’s the last finishing touch to make our screen look more pixelated.
@@ -545,7 +545,7 @@ Yeah. So share what you've made this year.
 Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, " Do you know about these guys? You know about these guys? You know about this person?" And it's just the best.
 
 [00:26:51] Kayte:  
-Well, and hearing from, I know that we've done a few garage kit builds this year, and hearing about the plight of some of them, the guys who make them, who a lot of people are are making copies and recasting, and this is their livelihood. So it's been really nice to be able to buy the kits straight from these guys, put them together. Showcase it and help them get some more business as well.
+Well, and hearing from, I know that we've done a few garage kit builds this year, and hearing about the plight of some of them, the guys who make them, who a lot of people are making copies and recasting, and this is their livelihood. So it's been really nice to be able to buy the kits straight from these guys, put them together. Showcase it and help them get some more business as well.
 
 [00:27:15] Adam:  
 Absolutely, some of these there's some beautiful things being made out there by people who are only making 20 or 30 of something.

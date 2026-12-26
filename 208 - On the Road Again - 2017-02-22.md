@@ -278,7 +278,7 @@ Go ahead.
 No, while while you are out there in the world, do you have a bucket list for this or this tour? These 48 cities of things have you ever had? Have you had chance to think about it?
 
 [00:15:08] Adam:  
-Oh yeah, absolutely, absolutely. So I don't want to give away too much because I am going to cover each of these on social and with some photo essays and stuff. But there are some aircraft boneyards that are in some of the cities that I will be touring through, and I I plan to make it to a couple of those. There are a couple of so I always also check Atlas Obscura, the website Atlas Obscura, for cool things to do in various cities. And I've been making a list. I've been keeping an ongoing list. I also I've got some stuff. We're going to do some tested coverage while I'm out on the road. I'll be at South by Southwest. I'm going to do some storytelling for getting kids interested in making. We're going to visit some cities to see what they're doing in that regard. So it's I've actually got a very full dance card on this tour. Some tours don't do a lot. Other tours, it's just thrift shopping. This one is a mix of everything.
+Oh yeah, absolutely, absolutely. So I don't want to give away too much because I am going to cover each of these on social and with some photo essays and stuff. But there are some aircraft boneyards that are in some of the cities that I will be touring through, and I plan to make it to a couple of those. There are a couple of so I always also check Atlas Obscura, the website Atlas Obscura, for cool things to do in various cities. And I've been making a list. I've been keeping an ongoing list. I also I've got some stuff. We're going to do some tested coverage while I'm out on the road. I'll be at South by Southwest. I'm going to do some storytelling for getting kids interested in making. We're going to visit some cities to see what they're doing in that regard. So it's I've actually got a very full dance card on this tour. Some tours don't do a lot. Other tours, it's just thrift shopping. This one is a mix of everything.
 
 [00:16:10] Will:  
 So this is the first. Well, I guess you went out with Jamie for a short tour after the show ended, right?
@@ -617,10 +617,10 @@ There’s Hellboy news?
 Well, the news is there's no news. The news is the there's no not going to ever be any more Hellboy news, which is the project is totally dead, and they really can't get it going.
 
 [00:34:18] Norm:  
-He made his good faith effort. I think he he polled on Twitter how many people would want to see it, and when it reached a certain amount of likes and retweets, and it far surpassed his benchmark. He met with all the principals, everyone that would be involved, and and it just it wasn't meant to be. So it's a good reason to go back and rewatch the two Hellboys that we did get to appreciate the fact that we got those movies.
+He made his good faith effort. I think he polled on Twitter how many people would want to see it, and when it reached a certain amount of likes and retweets, and it far surpassed his benchmark. He met with all the principals, everyone that would be involved, and it just it wasn't meant to be. So it's a good reason to go back and rewatch the two Hellboys that we did get to appreciate the fact that we got those movies.
 
 [00:34:40] Will:  
-I I actually rewatched those recently, and they they are they hold up spectacularly.
+I actually rewatched those recently, and they are they hold up spectacularly.
 
 [00:34:45] Adam:  
 They really hold up spectacularly, and I want to give a special shout out to Luke Goss, who plays the villain in Hellboy Two. He plays Prince Nuada. He also played the villain in Blade Two, which is Guillermo's first. Was it his first or second? No, he did Mimic first, I think.

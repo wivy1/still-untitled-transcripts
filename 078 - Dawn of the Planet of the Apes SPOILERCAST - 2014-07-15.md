@@ -161,7 +161,7 @@ right? There was no dissent. The Aereo thing, there was a dissent. It was a four
 Was that Robert Scalia Thomas?
 
 [00:03:44] Will:  
-I think Thomas was on the other side. I can't remember. Okay, I, I don't remember what the breakdown was, so I don't want to say. But the dissent was actually really even the majority said, " Look, we want this. This is a ruling about copyright and and paying for broadcast rights of copyrighted material,
+I think Thomas was on the other side. I can't remember. Okay, I don't remember what the breakdown was, so I don't want to say. But the dissent was actually really even the majority said, " Look, we want this. This is a ruling about copyright and paying for broadcast rights of copyrighted material,
 
 [00:03:44] Adam:  
 Right.
@@ -581,7 +581,7 @@ It's like a black box theater,
 right? And it's just it's really pure. And they can, because you don't have 75 people around holding shit up so that everything can happen perfectly. The actors can really concentrate and watch the performances and say, " I want to tweak this one, want to get this better, I want to do this right." And he said that you know that from a collaboration process, the actors found that really liberating.
 
 [00:12:11] Will:  
-So, so I mean, the argument for me in favor of making Andy what Andy Serkis does just and just go ahead and calling it acting,
+So I mean, the argument for me in favor of making Andy what Andy Serkis does just and just go ahead and calling it acting,
 
 [00:12:11] Adam:  
 yeah,
@@ -1082,7 +1082,7 @@ I don't think so. Yeah.
 And then all the actors stood up and waved and took a bow and it was.
 
 [00:24:00] Adam:  
-I will say for the record, I, this is the second time I've been within three feet of Andy Serkis and still did not have the guts to go up and say hello. I just I I really really I love that guy.
+I will say for the record, I, this is the second time I've been within three feet of Andy Serkis and still did not have the guts to go up and say hello. I just I really really I love that guy.
 
 [00:24:12] Will:  
 You just stand behind me quietly, going precious,
@@ -1091,7 +1091,7 @@ You just stand behind me quietly, going precious,
 precious.
 
 [00:24:16] Adam:  
-Well, I I did.
+Well, I did.
 
 [00:24:17] Norm:  
 [unclear: You want to -]

@@ -218,7 +218,7 @@ Something, something you can two hand if you want, but it's a one hand optional.
 It's not the local Jedi association.
 
 [00:03:57] Adam:  
-Yes, yeah, yeah. So I, I recognize we're going to get a lot. Oh wait, I wanted to talk about this just for a second. I noticed in the comments about the last podcast, people were complaining that it was a little short.
+Yes, yeah, yeah. So I recognize we're going to get a lot. Oh wait, I wanted to talk about this just for a second. I noticed in the comments about the last podcast, people were complaining that it was a little short.
 
 [00:04:07] Will:  
 Was it?
@@ -560,7 +560,7 @@ I'm not seeing anything. I know Adam can be a dick. I don't want to keep watchin
 It’s the Kevin Smith problem. Like now that now they're wildly successful beyond their all imagining. So how do they write about the schlubs in New Jersey?
 
 [00:09:43] Adam:  
-Yeah, I know. So I I'm not sure that. Well, yeah, that's an interesting and open question. I just I think that the dramatic arc of Girls might have been more fitting to the BBC than to American cable, where it's an endless series of seasons.
+Yeah, I know. So I'm not sure that. Well, yeah, that's an interesting and open question. I just I think that the dramatic arc of Girls might have been more fitting to the BBC than to American cable, where it's an endless series of seasons.
 
 [00:09:57] Norm:  
 Now that's Great, because there is a trend now for series in America, where the writer can write just one season. Yes, television is a writer's medium, as Vince Gilligan.
@@ -1151,7 +1151,7 @@ well Special Victims
 right yeah
 
 [00:21:35] Norm:  
-yeah I mean that's yeah. That's how. That's the PG, the Dick Wolf way to talk about that topic. In True Detective, that stuff, I I don't think I don't know if it's in the episode you watch, but there was a Fincher-esque montage where you see a lot of photos and stuff.
+yeah I mean that's yeah. That's how. That's the PG, the Dick Wolf way to talk about that topic. In True Detective, that stuff, I don't think I don't know if it's in the episode you watch, but there was a Fincher-esque montage where you see a lot of photos and stuff.
 
 [00:22:03] Adam:  
 Well, I thought the credits are amazing.

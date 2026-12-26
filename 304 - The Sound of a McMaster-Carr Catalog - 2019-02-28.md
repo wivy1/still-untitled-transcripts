@@ -161,10 +161,10 @@ No one else can complain about people not recognizing Clark Kent as Superman bec
 exactly
 
 [00:05:52] Norm:  
-he's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the the plot changed, the direction of the show felt like it changed every two episodes.
+he's super nerdy." That show, I'm really the first two seasons. I felt like I had a natural like. Arc to it, and with all its twists and turns, third season to me felt like they were exploring a little bit the weirdness, a little bit, and there wasn't like every the plot changed, the direction of the show felt like it changed every two episodes.
 
 [00:06:14] Adam:  
-The whole pace changes. Yeah, and I I really appreciate that. I imagine, I mean, I know I I know some of the performers on the show. I'm a big fan of several of the writers in the writers' room. I imagine that that also keeps it interesting for them.
+The whole pace changes. Yeah, and I really appreciate that. I imagine, I mean, I know I know some of the performers on the show. I'm a big fan of several of the writers in the writers' room. I imagine that that also keeps it interesting for them.
 
 [00:06:30] Norm:  
 Yeah,
@@ -587,7 +587,7 @@ Yes, we got to see him make something and perform.
 Oh, nice, nice, nice!
 
 [00:23:31] Norm:  
-Yeah, so that's puppetry work, of course. Rick Lyon, Rick being the the guy who designed and fabricated all the puppets for Avenue Q.
+Yeah, so that's puppetry work, of course. Rick Lyon, Rick being the guy who designed and fabricated all the puppets for Avenue Q.
 
 [00:23:39] Adam:  
 Yeah, a wonderful man, a wonderful performer.
@@ -749,7 +749,7 @@ Yeah, notes to compare.
 Norm, what's what's coming up on the site this week?
 
 [00:27:55] Norm:  
-We actually just before we were able to shoot this, we're back at our studio, and we had a visit. We we're deep in the toys. Last week was New York Toy Fair. It was so funny. We were both in New York.
+We actually just before we were able to shoot this, we're back at our studio, and we had a visit. We're deep in the toys. Last week was New York Toy Fair. It was so funny. We were both in New York.
 
 [00:27:55] Adam:  
 Oh right,
@@ -761,10 +761,10 @@ During New York Toy Fair, and we didn't get to go, and I didn't get to go, and s
 Really cool.
 
 [00:27:55] Norm:  
-Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the. Boxes of of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
+Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the. Boxes of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
 
 [00:28:48] Adam:  
-Many years ago, when I was doing toy prot, when I was a model maker, I often took extra freelance work, and one of the things I did for a while was toy prototyping for Galoob. So I did prototypes of four Star Wars ships for Galoob back in around 2000 2001, and they asked me to if I would do some test photographs of them in situ, and so I I took some of Galoob's toys and photographed them in miniature sets that looked like Naboo or Beggars Canyon.
+Many years ago, when I was doing toy prot, when I was a model maker, I often took extra freelance work, and one of the things I did for a while was toy prototyping for Galoob. So I did prototypes of four Star Wars ships for Galoob back in around 2000 2001, and they asked me to if I would do some test photographs of them in situ, and so I took some of Galoob's toys and photographed them in miniature sets that looked like Naboo or Beggars Canyon.
 
 [00:29:18] Norm:  
 Yeah, yeah,

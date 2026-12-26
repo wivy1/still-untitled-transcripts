@@ -134,7 +134,7 @@ You approach cosplay like people approach Pokemon. They try to trade them, accum
 But this is what in Contact. Why make it's America the most American thing you can do? Why make one? Why make you make two?
 
 [00:06:08] Adam:  
-But it's also it's about for me. Obviously, I make objects, and this space is a cathedral to devoted to objects and the stories that they tell. And for me, when I, I don't, I'm not interested in making something and just transacting to exchange it for money to somebody else. But when we trade, a story gets attached to both objects in the trade, and that just makes those objects even better. Last week, I gave Simone. Simone inherited my first bandsaw. She set up her shop here in San Francisco, and I said, " Well, you know, I've got some tools, and so I've been sending some tools over to her, and she got my first bandsaw, and I traded that bandsaw for a gold watch and a stuffed iguana."
+But it's also it's about for me. Obviously, I make objects, and this space is a cathedral to devoted to objects and the stories that they tell. And for me, when I don't, I'm not interested in making something and just transacting to exchange it for money to somebody else. But when we trade, a story gets attached to both objects in the trade, and that just makes those objects even better. Last week, I gave Simone. Simone inherited my first bandsaw. She set up her shop here in San Francisco, and I said, " Well, you know, I've got some tools, and so I've been sending some tools over to her, and she got my first bandsaw, and I traded that bandsaw for a gold watch and a stuffed iguana."
 
 [00:06:55] Kishore:  
 This is like what that episode of Deep Space Nine. This is just for you, where they like barter their way up until they acquire just like one of the most precious things that that is available.
@@ -233,7 +233,7 @@ Let's talk about the experiences.
 [unclear: Yeah. Yes. Okay / Yes, yes / in that con, okay].
 
 [00:12:06] Norm:  
-So what's interesting, something we did differently this year is, yes, we had your big incognito walk, in which again the video will be out later this week with the ACES costume. But the first day that we were all on the floor there, we decided to let you actually try to experience the floor because, as as we know, the incognito walk is its own thing and it was born out of the idea that you would get to actually enjoy the convention. So we we put on a Deathstroke mask that Kristen found for you and
+So what's interesting, something we did differently this year is, yes, we had your big incognito walk, in which again the video will be out later this week with the ACES costume. But the first day that we were all on the floor there, we decided to let you actually try to experience the floor because, as we know, the incognito walk is its own thing and it was born out of the idea that you would get to actually enjoy the convention. So we put on a Deathstroke mask that Kristen found for you and
 
 [00:12:34] Adam:  
 I was genuinely incognito. No one suspected at all. It was me. Why would it be me?
@@ -254,7 +254,7 @@ Yeah.
 So anything catch your eye? You only had one eye exposed.
 
 [00:12:53] Adam:  
-We only had one eye exposed. And frankly, the Deathstroke mask that I had was a left eye open, which is difficult for me because I'm right eye dominant. So my I kept on banging into people, and I kept on apologizing. People were very nice. They were like, " It's I was like, sorry." They’re like, " It’s Comic Con." Look, I I continue. I noticed that New York this year. I noticed that New York has a much stronger superhero theme. There's a lot more focus on superheroes specifically over San Diego Comic Con, but there's also a lot of great superhero mashups. I saw a couple of female M'Baku's, which I thought was a really great a great mashup there, a gender gender bent costume. I love the really weird like I love the pink Darth Vaders. I love you know that kind of stuff.
+We only had one eye exposed. And frankly, the Deathstroke mask that I had was a left eye open, which is difficult for me because I'm right eye dominant. So my I kept on banging into people, and I kept on apologizing. People were very nice. They were like, " It's I was like, sorry." They’re like, " It’s Comic Con." Look, I continue. I noticed that New York this year. I noticed that New York has a much stronger superhero theme. There's a lot more focus on superheroes specifically over San Diego Comic Con, but there's also a lot of great superhero mashups. I saw a couple of female M'Baku's, which I thought was a really great a great mashup there, a gender gender bent costume. I love the really weird like I love the pink Darth Vaders. I love you know that kind of stuff.
 
 [00:13:43] Kishore:  
 Does any part of you get jaded after going to so many Comic Cons about just like the wealth of costumes?
@@ -311,7 +311,7 @@ It was totally different to see it through that lens because then, like all the 
 Yeah,
 
 [00:16:47] Kishore:  
-she would. She was always like, " I don't know what that is. This is amazing. Like, and and oftentimes she would ask me what what this character is. I'm like, I don't know either. Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
+she would. She was always like, " I don't know what that is. This is amazing. Like, and oftentimes she would ask me what this character is. I'm like, I don't know either. Like, and like thinking about it in that context of just like appreciating the human story that's behind this is how I think she was looking at it, and it was amazing.
 
 [00:17:06] Norm:  
 Well, it's curious.
@@ -341,7 +341,7 @@ The walk up is fun when you're like walking up to the entrance, especially at th
 yeah.
 
 [00:19:32] Kishore:  
-So I, I thought it was was sort of fascinating the diversity, both geography and in the kinds of people you see there, was absolutely fascinating.
+So I thought it was sort of fascinating the diversity, both geography and in the kinds of people you see there, was absolutely fascinating.
 
 [00:19:43] Norm:  
 Yeah, I'm digging. I'm trying to dig up the Instagrams of some of the cosplayers I met, but I, as I was taking some photos on Sunday morning, I met a Killmonger whose amazing foam Killmonger mask.
@@ -407,7 +407,7 @@ and it was awesome because there was a moment when I was going to take a photo o
 You pointed out the scarf was really well thought through and draped,
 
 [00:23:32] Adam:  
-and actually every last bit of her costume - from the bullet belt to the leather jacket and the way it was tucked in - you're absolutely right. She had crawled over every last detail, and that that just it never gets old. I met Jane. I met one of my favorite humans. I met Jenny Slate. In the green room upstairs, you might know Jenny Slate from Marcel the Shell. My wife and I are big fans of a film she made a few years ago called Obvious Child. A really amazing. If you want, if you think the romantic comedy is dead because, well, we haven't had a good one in a long time, I I would exhort you to watch Obvious Child. It is a an affecting, and intense, and beautiful, and really sweet romantic comedy. And I got to see her and say, " I love you. I think you're amazing. All success to you. Okay, bye." I didn't even ask for a selfie.
+and actually every last bit of her costume - from the bullet belt to the leather jacket and the way it was tucked in - you're absolutely right. She had crawled over every last detail, and that that just it never gets old. I met Jane. I met one of my favorite humans. I met Jenny Slate. In the green room upstairs, you might know Jenny Slate from Marcel the Shell. My wife and I are big fans of a film she made a few years ago called Obvious Child. A really amazing. If you want, if you think the romantic comedy is dead because, well, we haven't had a good one in a long time, I would exhort you to watch Obvious Child. It is a an affecting, and intense, and beautiful, and really sweet romantic comedy. And I got to see her and say, " I love you. I think you're amazing. All success to you. Okay, bye." I didn't even ask for a selfie.
 
 [00:24:24] Kishore:  
 I wonder, does she have like a project that's like in the Comic Con realm?
@@ -446,10 +446,10 @@ It’s Excalibur, and they my Twitter followers were very correct in pointing ou
 as the resident Hellboy fan here in the office. Are you psyched about this reboot?
 
 [00:25:28] Adam:  
-I am psyched about this reboot. I am very psyched about it. I absolutely, obviously Hellboy one and two, Guillermo's films are super important to me. I think David Harbour is a fantastic choice for Hellboy. I met him a couple of years ago at Comic Con, and he was very, very sweet. He's a wonderful actor, and he's Just perfect for that, and I I really liked and appreciated when I read all about the panel with Mike Mignola and him and the ways in which they were looking at approaching the character a little differently than Ron Perlman's and they you know they're doing this in a great way they're so paying great respect to Guillermo's films and Ron Perlman's incredible characterization and calling it iconic and saying that they're really not looking to usurp it they want a universe in which you can love all of these movies you don't have to choose oh this reboot or that reboot it was very cool
+I am psyched about this reboot. I am very psyched about it. I absolutely, obviously Hellboy one and two, Guillermo's films are super important to me. I think David Harbour is a fantastic choice for Hellboy. I met him a couple of years ago at Comic Con, and he was very, very sweet. He's a wonderful actor, and he's Just perfect for that, and I really liked and appreciated when I read all about the panel with Mike Mignola and him and the ways in which they were looking at approaching the character a little differently than Ron Perlman's and they you know they're doing this in a great way they're so paying great respect to Guillermo's films and Ron Perlman's incredible characterization and calling it iconic and saying that they're really not looking to usurp it they want a universe in which you can love all of these movies you don't have to choose oh this reboot or that reboot it was very cool
 
 [00:26:22] Kishore:  
-for me it was I I missed the panel but it was Jodie Whittaker coming out about Doctor Who which premiered yesterday and I watched it I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
+for me it was I missed the panel but it was Jodie Whittaker coming out about Doctor Who which premiered yesterday and I watched it I'm a huge Jodie Whittaker fan from her work on Broadchurch and like
 
 [00:26:34] Norm:  
 Attack the Block
@@ -491,7 +491,7 @@ Oh right, there's a musical number in the middle of it, right?
 There's a lot of missteps. It took, and then Venom's back in theaters, so I guess, yes. I don't know. I have to think about that one.
 
 [00:27:54] Adam:  
-There's too many superheroes. I I'm not even sure that I've seen Spider-Man three.
+There's too many superheroes. I'm not even sure that I've seen Spider-Man three.
 
 [00:28:00] Unknown speaker (Kishore then Norm, or Norm, or Kishore):  
 It's really bad.
@@ -683,7 +683,7 @@ started his Kickstarter. So I want to give a shout out. If you Google a Haggleth
 dude, we covered this on Tested, and it's mind blowing.
 
 [00:33:36] Norm:  
-These are this is the height the detailed scenery for tabletop gaming, and they they've met their goal. And but they're 17 days to go, and if you want to get in on the first run of sets,
+These are this is the height the detailed scenery for tabletop gaming, and they've met their goal. And but they're 17 days to go, and if you want to get in on the first run of sets,
 
 [00:33:47] Adam:  
 you want to get in on this run.

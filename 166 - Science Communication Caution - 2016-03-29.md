@@ -368,7 +368,7 @@ my friends and I were stumbling at two a.m. We wandered in this place. The servi
 Yeah,
 
 [00:07:00] Will:  
-yeah, yeah. So, so I, I, I, Rotten Tomatoes is for things that are popular. It's going to be a good rating, whether it's good or not.
+yeah, yeah. So, Rotten Tomatoes is for things that are popular. It's going to be a good rating, whether it's good or not.
 
 [00:07:08] Norm:  
 But that was the whole point with the Netflix, the challenge,
@@ -536,7 +536,7 @@ right? And not five,
 never five,
 
 [00:11:08] Adam:  
-right? So, so when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
+right? So when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
 
 [00:11:40] Will:  
 So, like the same last digit.
@@ -758,7 +758,7 @@ As many, many, many, many people, including biologists, pointed out to Neil,
 [unclear: it is undisputed / it is in dispute] Like that observable science is he's wrong there, but it's a thought he had and he tweeted it. But I think it brings about more.
 
 [00:18:42] Adam:  
-He got it enough, so let me just state as as a tweeting science communicator, he he got in trouble enough to make me nervous
+He got it enough, so let me just state as a tweeting science communicator, he got in trouble enough to make me nervous
 
 [00:18:53] Will:  
 about saying things on Twitter.
@@ -779,7 +779,7 @@ You do have to have a different standard when it's a public conversation. I, 100
 Oh, oh, never mind. Okay,
 
 [00:19:49] Adam:  
-no, no, no. I just mean there's no formula here. But one of the, I, I came across this on Metafilter. I found this out, and the Metafilter discussion goes into some fairly deep stuff about you know about patriarchy, about seeing this only from a man, a male scientist's point of view, and all that is totally valid. All of that is absolutely, and other people are like, look, isn't he just a kind of a semi fool making some dad jokes? And that's Also true,
+no, no, no. I just mean there's no formula here. But one of the, I came across this on Metafilter. I found this out, and the Metafilter discussion goes into some fairly deep stuff about you know about patriarchy, about seeing this only from a man, a male scientist's point of view, and all that is totally valid. All of that is absolutely, and other people are like, look, isn't he just a kind of a semi fool making some dad jokes? And that's Also true,
 
 [00:20:18] Will:  
 yeah. I mean, will you get this right? I'm sure when you post something about politics, which you don't do that often anymore, then you get a horde of people saying, " Hey, I don't follow you for politics stuff. Keep it to the topic."
@@ -851,7 +851,7 @@ Well, these are this is the challenge of Twitter, right? Twitter gives us a uniq
 right?
 
 [00:22:41] Will:  
-So, so this is a problem that literally when Carl Sagan was doing the same thing in the '70s and early '80s, there was no. This wasn't an issue for him because there was no venue for this kind of communication.
+So this is a problem that literally when Carl Sagan was doing the same thing in the '70s and early '80s, there was no. This wasn't an issue for him because there was no venue for this kind of communication.
 
 [00:22:51] Adam:  
 No, but he was yeah, he was very considered. You know, this is the most shit I ever got for a single tweet was when I tweeted I thought uncontroversially about the how ghosts were fictional.
@@ -941,7 +941,7 @@ Yeah, I think you're right. I think you're right. Has he responded to the fracas
 No, he actually. I think he doubled down a little bit.
 
 [00:26:36] Will:  
-He kind of has done that in the past when people have criticized him. I can't remember the specific example, but I I exactly I definitely remember there being a brouhaha about something that was I think probably more minor than this.
+He kind of has done that in the past when people have criticized him. I can't remember the specific example, but I exactly I definitely remember there being a brouhaha about something that was I think probably more minor than this.
 
 [00:26:45] Adam:  
 I guess if you're going to be a black astrophysicist, you're going to have a pretty thick skin.
@@ -986,7 +986,7 @@ Yeah. Um. Well, that's a grim place to wrap it up.
 I mean, it's a conversation that that bears having, and we want to make a conversation, so we all want to hear your thoughts in the comments below.
 
 [00:28:10] Adam:  
-Look, I that's exactly right, and I I've been finding the comment section of Tested to be full of some more vigorous debate lately, and I really enjoy it. I think it's it seems to be largely civil. I don't know what sort of shooting down of the uncivil posts that I am not privy to.
+Look, I that's exactly right, and I've been finding the comment section of Tested to be full of some more vigorous debate lately, and I really enjoy it. I think it's it seems to be largely civil. I don't know what sort of shooting down of the uncivil posts that I am not privy to.
 
 [00:28:27] Will:  
 I don't do any of that.

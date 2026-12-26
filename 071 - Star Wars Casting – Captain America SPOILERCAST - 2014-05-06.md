@@ -23,7 +23,7 @@ and I'm Norm.
 You did the contractions again. Like you guys leave me hanging with the contractions. I say I'm, and then you go with I am, and I am. And I'm just out here.
 
 [00:00:10] Adam:  
-That’s fine. I don't think that's. I don't think we're leaving you hanging. I think we're just exploring a meter. If you said I'm Will, and I said I'm Adam, that's a regular way of doing it. And I, I mean, actually, I toyed this time with the idea of saying, " Madam, I'm Adam," which is the first palindrome.
+That’s fine. I don't think that's. I don't think we're leaving you hanging. I think we're just exploring a meter. If you said I'm Will, and I said I'm Adam, that's a regular way of doing it. And I mean, actually, I toyed this time with the idea of saying, " Madam, I'm Adam," which is the first palindrome.
 
 [00:00:31] Will:  
 I think that's pretty good. Yeah, yeah, that's not bad.
@@ -38,7 +38,7 @@ Really?
 You write them? It's a big list word document.
 
 [00:00:38] Adam:  
-Yeah, I, I, I have 17,000 of them.
+Yeah, I have 17,000 of them.
 
 [00:00:41] Will:  
 That is a lot of palindromes.
@@ -119,7 +119,7 @@ just removed ambiguity from basic characters.
 Every Every letter was reduced to its critical line.
 
 [00:02:32] Will:  
-Yeah, and and there was no uppercase lowercase distinction. You just swiped up beforehand to indicate that you wanted uppercase, and and I mean it worked. It worked pretty good, reasonably well.
+Yeah, and there was no uppercase lowercase distinction. You just swiped up beforehand to indicate that you wanted uppercase, and I mean it worked. It worked pretty good, reasonably well.
 
 [00:02:32] Norm:  
 It’s like pager code for nerds,
@@ -791,7 +791,7 @@ Well, not only is he really great in Girls, but like lest you think that that's 
 Is that Noah Baumbach?
 
 [00:18:09] Adam:  
-Frances Ha is Noah Baumbach’s new film with Greta Gerwig. They wrote it together. It's beautiful, and frankly, having kind of growing up in New York, this is a perfect depiction of the total self-centeredness of the early 20s and growing up in New York. But Adam Driver has a bit part in it, and he's totally different than his character in Girls, and really excellent. So I, I am, I think he's a wonderful actor.
+Frances Ha is Noah Baumbach’s new film with Greta Gerwig. They wrote it together. It's beautiful, and frankly, having kind of growing up in New York, this is a perfect depiction of the total self-centeredness of the early 20s and growing up in New York. But Adam Driver has a bit part in it, and he's totally different than his character in Girls, and really excellent. So I am, I think he's a wonderful actor.
 
 [00:18:42] Norm:  
 Wonderful. I mean, there's the speculation now is exactly who these people may be playing,
@@ -986,7 +986,7 @@ I'm going to see it again. I'm going to take my kids to see it. I got to take my
 I think it's amazing to me because the last cycle with the leading up to the Avengers with the first Captain America, the first Thor, and the second Iron Man, I thought Captain America and Thor were both better than the Iron. I mean, obviously they're better than the Iron Man. This time it's happened again. Both the Thor movie and the Captain America movie are both better than Iron Man three.
 
 [00:24:59] Adam:  
-See, I thought the first Thor, even though I've seen it a couple times, I I think it's real. I think it's really trashy.
+See, I thought the first Thor, even though I've seen it a couple times, I think it's real. I think it's really trashy.
 
 [00:25:04] Will:  
 It's a little low budge.
@@ -1151,7 +1151,7 @@ Yeah,
 yeah.
 
 [00:28:40] Adam:  
-No, he didn't. Yeah. What about that nurse and the thing? I don't know about that. You know, the the dialogue between him, him and and Scarlett Johansson, Black Widow. All of it. Pithy, sweet, funny.
+No, he didn't. Yeah. What about that nurse and the thing? I don't know about that. You know, the dialogue between him and Scarlett Johansson, Black Widow. All of it. Pithy, sweet, funny.
 
 [00:28:51] Will:  
 Sets up,
@@ -1298,7 +1298,7 @@ How did they get the actor to let him cut their cut his arm off? That's the ques
 and letting great people helm the stuff, like letting Joss Whedon run the Marvel universe, and putting great directors in charge of the individual films.
 
 [00:33:15] Will:  
-Well, and and but but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but they. It seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
+Well, and but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but they. It seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
 
 [00:33:15] Adam:  
 Yes.

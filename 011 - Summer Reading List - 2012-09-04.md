@@ -80,7 +80,7 @@ That had not been sullied by any kind of intellectual critical theory, and he al
 Okay.
 
 [00:02:06] Adam:  
-He never published it. It was just an exercise, and then he began developing his his character, who had become his main character, Philip Marlowe. He developed him under several different names in a bunch of stories that were printed in the pulp magazines at the time, like Black Mask, and eventually published his first novel, which is The Big Sleep.
+He never published it. It was just an exercise, and then he began developing his character, who had become his main character, Philip Marlowe. He developed him under several different names in a bunch of stories that were printed in the pulp magazines at the time, like Black Mask, and eventually published his first novel, which is The Big Sleep.
 
 [00:02:31] Will:  
 Okay.
@@ -158,7 +158,7 @@ Well, that's where it started for me. That's the seed.
 So you mentioned Chabon and other writers. You said are influenced by Chandler and even directors. What are good examples of that?
 
 [00:07:24] Adam:  
-Well, I, I, I feel like when I watch any Tarantino film, that he's a big admirer of Chandler. I know that one of my all time favorite writers, Haruki Murakami, is a big Chandler fan. I think the great Sheep Chase is a an homage in its entirety to Chandler. And I like I did a talk a few years ago at DragonCon called "One Hundred Wishes," and one of them was I would love someday to sit down over some drinks and talk to Murakami about Chandler. In fact, if I could, I'd go in a time machine and drive through 1950s Los Angeles with him,
+Well, I feel like when I watch any Tarantino film, that he's a big admirer of Chandler. I know that one of my all time favorite writers, Haruki Murakami, is a big Chandler fan. I think the great Sheep Chase is a an homage in its entirety to Chandler. And I like I did a talk a few years ago at DragonCon called "One Hundred Wishes," and one of them was I would love someday to sit down over some drinks and talk to Murakami about Chandler. In fact, if I could, I'd go in a time machine and drive through 1950s Los Angeles with him,
 
 [00:07:57] Will:  
 With Murakami. So, so let's let's give a reading list,
@@ -209,7 +209,7 @@ Well, I'll, I'll see that this fall when everyone else does.
 He has some descriptions of Oakland and Berkeley that are shocking, just wonderful.
 
 [00:09:28] Will:  
-I'm really looking forward to that as a it's one of the first. It's not often that you get to read about the city that you live in while the book is current. Because I, I read the William Gibson San Francisco books 20 years afterwards, before I moved here,
+I'm really looking forward to that as a it's one of the first. It's not often that you get to read about the city that you live in while the book is current. Because I read the William Gibson San Francisco books 20 years afterwards, before I moved here,
 
 [00:09:41] Adam:  
 Yes.
@@ -242,7 +242,7 @@ Yeah, sort of. Except that I remember I read Neuromancer, I read
 And Count Zero.
 
 [00:10:19] Adam:  
-Count Zero, and Mona Lisa Overdrive all back to back, and that felt really important to me. And I, I wanted to see if well, I mean, I love Spook Country so much, and there's a new one, right?
+Count Zero, and Mona Lisa Overdrive all back to back, and that felt really important to me. And I wanted to see if well, I mean, I love Spook Country so much, and there's a new one, right?
 
 [00:10:28] Will:  
 All three of those are out, so it's Pattern Recognition, Spook Country, and then I can't remember the last one.
@@ -599,7 +599,7 @@ I'm not sure I have time for a new thing.
 Seems like it's not that much time. Not not worth that much time. And I guess that really will do us this time.
 
 [00:21:51] Adam:  
-All right. Yeah. If if you have recommendations for other things that we might like based on what you've heard us talk about, I'd love to know about them.
+All right. Yeah. If you have recommendations for other things that we might like based on what you've heard us talk about, I'd love to know about them.
 
 [00:21:58] Will:  
 Yeah, I mean it's funny because I think between the three of us, we have very different reading habits.

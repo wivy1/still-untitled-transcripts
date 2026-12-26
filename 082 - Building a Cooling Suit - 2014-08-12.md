@@ -62,7 +62,7 @@ Well, so the thing that As we were going, Joey and I, when we got back, talked, 
 Oh, I think most people understood that it was Jamie.
 
 [00:01:08] Will:  
-Oh, definitely most, but there were definitely some that were like, " Oh man, that is awesome!" And and I think they thought we were a bad Adam Savage and a really good Jamie Hyneman. It's like that John Travolta Sam Jackson.
+Oh, definitely most, but there were definitely some that were like, " Oh man, that is awesome!" And I think they thought we were a bad Adam Savage and a really good Jamie Hyneman. It's like that John Travolta Sam Jackson.
 
 [00:01:20] Unknown speaker:  
 Oh, my God, that’s hilarious,
@@ -80,7 +80,7 @@ Oh, how about the Pulp Fiction dudes?
 Yeah, you see those guys; they were so good.
 
 [00:01:27] Adam:  
-Apparently, they they do this a fair bit. They they showed up on Reddit from a con from a few years ago.
+Apparently, they do this a fair bit. They showed up on Reddit from a con from a few years ago.
 
 [00:01:32] Will:  
 I wasn't. I looked at the Sam Jackson. Was like, man, that looks a lot like Sam Jackson. Maybe I am just a little racist.
@@ -155,7 +155,7 @@ was a, I think you said one of the more comfortable walks you've ever done.
 Absolutely.
 
 [00:03:41] Will:  
-We we'll we'll talk about that later.
+We'll talk about that later.
 
 [00:03:41] Adam:  
 Yeah.
@@ -434,7 +434,7 @@ yeah. So apparently, the method that works, if I remember correctly, is the hand
 And in a controlled manner. Maybe we need to put the thermocouple on you, not in the water loop.
 
 [00:15:31] Adam:  
-Just strap it to the center of my chest. So I think that we should build this as I I want to build this as a tested project and then put back on the alien suit and go running around and see how it works.
+Just strap it to the center of my chest. So I think that we should build this as I want to build this as a tested project and then put back on the alien suit and go running around and see how it works.
 
 [00:15:31] Will:  
 We can try. I mean, the neat thing is if we do it over the course of the year, I'm sure you'll have another space suit to wear at some point in the future.

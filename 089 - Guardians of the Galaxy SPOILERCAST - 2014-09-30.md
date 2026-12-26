@@ -104,7 +104,7 @@ Yeah,
 Yeah.
 
 [00:01:24] Will:  
-So, so that's it. It’s Tested: the show. Now on to the regular podcast where we spoil the hell out of Guardians of the Galaxy.
+So that's it. It’s Tested: the show. Now on to the regular podcast where we spoil the hell out of Guardians of the Galaxy.
 
 [00:01:30] Adam:  
 Woohoo!
@@ -152,7 +152,7 @@ This will happen. Yeah,
 this will be in the past.
 
 [00:02:24] Adam:  
-But I'm so I'm still not quite positive what I'm going to say, and this is frequent with me and talks. Right, I I so I tend to leave these things until late, and I gestate, I think about them for a long time, and then I write them down a few hours before the talk. Many times I do that, and with this one, I'm not really sure what to do because if these are people that have given between $1,000 and $10,000 to the ASPCA, they agree with me wholeheartedly that everyone should go get rescue dogs and please have your dog neutered or spayed, and that there's way too many there's way more dogs out there who need homes and love. than there are homes and love, and so please stop adding to it by getting pure breed dogs, and go get a rescue dog.
+But I'm so I'm still not quite positive what I'm going to say, and this is frequent with me and talks. Right, I so I tend to leave these things until late, and I gestate, I think about them for a long time, and then I write them down a few hours before the talk. Many times I do that, and with this one, I'm not really sure what to do because if these are people that have given between $1,000 and $10,000 to the ASPCA, they agree with me wholeheartedly that everyone should go get rescue dogs and please have your dog neutered or spayed, and that there's way too many there's way more dogs out there who need homes and love. than there are homes and love, and so please stop adding to it by getting pure breed dogs, and go get a rescue dog.
 
 [00:03:10] Will:  
 Or if you want a pure breed dog, there's pure breed rescues for all breeds.
@@ -281,7 +281,7 @@ We managed to pry the cat off the hot and moist pad. And my friend lies down. My
 Oh my god!
 
 [00:07:58] Adam:  
-So so monkeys aren't the only ones that use tools.
+So monkeys aren't the only ones that use tools.
 
 [00:08:02] Will:  
 The thing is, when the dog when you get an eyeball of the dog's ass. It's just because the dog is trying to get in a more comfortable position and is unaware of the social aspects of baring its its nethers.
@@ -455,7 +455,7 @@ this is obscene we ended up spending it was the three it was. Like $18 or someth
 Still cheaper than here.
 
 [00:12:12] Adam:  
-Well, We ended up paying for for the four of us to go see this this movie. I was going to say stupid movie, but it wasn't a stupid movie. But that's like I want to see the stupid movie. Was we ended up spending like $190.
+Well, We ended up paying for the four of us to go see this movie. I was going to say stupid movie, but it wasn't a stupid movie. But that's like I want to see the stupid movie. Was we ended up spending like $190.
 
 [00:12:22] Will:  
 Oh no! Oh no!
@@ -836,7 +836,7 @@ and
 I’m impressed.
 
 [00:20:27] Norm:  
-for studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who's who has had the vision since Iron Man, the first Iron Man with with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
+for studios back then. I mean, there was no one unified structure. You had producers who championed their projects, directors who had their vision, and but Kevin Feige of Marvel is the guy who's who has had the vision since Iron Man, the first Iron Man with Jon Favreau, and you credit both those guys for being fans who had the foresight to seed in the things then then to explore and tap into you know rich tapestry of characters.
 
 [00:20:54] Will:  
 But I thought that all the I thought that the great Avengers initiative, not the one in the movie, but the thing that resulted in Thor and Captain America and then Avengers, and then I thought that was all a result of the massive success of Iron Man. I thought that I thought the massive success of Iron Man made this what seemed like at the time an insane. Multi-year. Plan.
@@ -1007,7 +1007,7 @@ Oh my God.
 It’s so good.
 
 [00:24:53] Adam:  
-I was like wow that's like it's like four three levels to that it's so fucking brilliant oh my god I I I wanted to pause the movie just to enjoy that moment for an extra like 40 seconds
+I was like wow that's like it's like four three levels to that it's so fucking brilliant oh my god I wanted to pause the movie just to enjoy that moment for an extra like 40 seconds
 
 [00:25:06] Norm:  
 and the fact they got it you know they could have got the Rock they could have got any well known big dude. They got an unknown.
@@ -1130,7 +1130,7 @@ Lee Pace as a villain as the Ronan. I mean, a little bit of a black and white vi
 Who's Lee Pace?
 
 [00:27:41] Norm:  
-He he's in. You see the television show Pushing Daisies. Also, he's in the new Hobbit movie, the last Hobbit movie. He plays the lead elf.
+He's in. You see the television show Pushing Daisies. Also, he's in the new Hobbit movie, the last Hobbit movie. He plays the lead elf.
 
 [00:27:47] Adam:  
 Right, right,
@@ -1235,7 +1235,7 @@ And also, I think that I thought that there were times, and it's hard to say wit
 You think so?
 
 [00:30:35] Adam:  
-Well, I just think that there were. I I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It is a. It's hard. It's it it's it's really extra impressive when the editors got that comic timing. That tight.
+Well, I just think that there were. I don't have specific examples. I’ll have to watch the film again. But at the same time, that kind of worked for his character, for his characterization, and the film's comic timing. Like the film is beautifully edited with the jokes and the payoffs delivered both visually and orally all over the place at just the most perfect timing. Yeah. It is a. It's hard. It's it it's it's really extra impressive when the editors got that comic timing. That tight.
 
 [00:31:04] Will:  
 the visual there, I feel like that's a movie that you can watch multiple times because there are going to be a lot of visual gags.
@@ -1244,13 +1244,13 @@ the visual there, I feel like that's a movie that you can watch multiple times b
 Absolutely.
 
 [00:31:11] Will:  
-And I I thought like, you know what it reminded me of the the bit in. Avengers, when it's it's you know the Hulk grabs Loki. Loki's trying to negotiate with Hulk. He's like, " I'm gonna, you have no idea who I am." And then the Hulk just grabs him, just whams him back and forth.
+And I thought like, you know what it reminded me of the bit in. Avengers, when it's it's you know the Hulk grabs Loki. Loki's trying to negotiate with Hulk. He's like, " I'm gonna, you have no idea who I am." And then the Hulk just grabs him, just whams him back and forth.
 
 [00:31:27] Norm:  
 Crowd pleasing, unexpected.
 
 [00:31:28] Will:  
-Right, and and they clearly took that aesthetic and kind of yeah, it still feels like a comic book movie in a very good way, and and yeah, it was a lovely film.
+Right, and they clearly took that aesthetic and kind of yeah, it still feels like a comic book movie in a very good way, and yeah, it was a lovely film.
 
 [00:31:39] Adam:  
 According to John Knoll, one of the hardest shots to film in Avengers
@@ -1409,7 +1409,7 @@ It's Vin Diesel's voice.
 Oh, meister Groot, that's good. I remember seeing this thing where Eddie Izzard complained that he spent all this. He was going to do a bunch of shows in France, and so he worked very hard on his Sean Connery impression, speaking French. Only to realize that French people have never heard Sean Connery speak. So, speaking French as Sean Connery just no fun at all.
 
 [00:34:33] Will:  
-Well, it's hard. Like that's a tough character. He has one line, right? And and this was like you. They delivered the line both with comedic. It was used for comedic and dramatic, and and a
+Well, it's hard. Like that's a tough character. He has one line, right? And this was like you. They delivered the line both with comedic. It was used for comedic and dramatic, and and a
 
 [00:34:44] Adam:  
 Trivia question. This is not the first animated character Vin Diesel's played.
@@ -1544,7 +1544,7 @@ Likable.
 The cat, the whole cast, just absolutely stunning. But he is a terrific one to lead it, and really unexpected choice, I think.
 
 [00:37:56] Will:  
-It's at the end of that movie. I told you, and it's the same thing that happened at the end of the first of the Star Wars reboot, J J Abrams' first Star Wars Star Trek movie. Sorry, where I I saw it, and I just wanted I wanted to see what the adventures. I want to see those adventures.
+It's at the end of that movie. I told you, and it's the same thing that happened at the end of the first of the Star Wars reboot, J J Abrams' first Star Wars Star Trek movie. Sorry, where I saw it, and I just wanted I wanted to see what the adventures. I want to see those adventures.
 
 [00:37:56] Adam:  
 Yes.
@@ -1556,7 +1556,7 @@ I want to see them every week on television. I want to be entertained on a. More
 Chris Pine really owned Kirk, didn't he?
 
 [00:38:18] Will:  
-So, so did Zachary Quinto.
+So did Zachary Quinto.
 
 [00:38:19] Adam:  
 Yeah, yeah.

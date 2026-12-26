@@ -98,7 +98,7 @@ We have strong, well-faced SEO.
 Yeah. Like, look, if you want pictures of white guys in Oculus Rifts tested, has you covered.
 
 [00:02:29] Adam:  
-I was look, I I didn't even log in my head what the search term was, but I was searching for something like Apollo suit connector.
+I was look, I didn't even log in my head what the search term was, but I was searching for something like Apollo suit connector.
 
 [00:02:29] Will:  
 Yeah.
@@ -140,7 +140,7 @@ Yeah. You were on tour, I think, when we did that. Maybe or away someplace.
 I missed it by a couple of hours. Yeah, like I could have if I'd flown back home and run to do it, but I couldn't quite do it.
 
 [00:03:15] Will:  
-But anyway, yeah. So, so what's what's been up to this last few weeks?
+But anyway, yeah. So what's what's been up to this last few weeks?
 
 [00:03:19] Adam:  
 Well, we got back from Comic Con. We had a lovely time there.
@@ -236,7 +236,7 @@ and it was more about the recording.
 It was more about the soul of the recording and his stance, which is lovely and poetic, is that when the needle never lifts, you are getting something much more directly. Akin to what was being recorded,
 
 [00:05:59] Will:  
-I and and look, I I can see that, right? You like you're at some point. It's it's the what's the prob- what's the logic problem where you have to walk half the distance to the thing and you're not.
+I and look, I can see that, right? You like you're at some point. It's it's the what's the prob- what's the logic problem where you have to walk half the distance to the thing and you're not.
 
 [00:05:59] Adam:  
 Oh, you [unclear: can walk / can’t do]. Nothing ever hits the ground.
@@ -269,7 +269,7 @@ recordings, you could take that, you digitize it, you can edit it. There's there
 There's a mistake in my recording, and we chose the take with the mistake.
 
 [00:06:46] Will:  
-Well, so so they're recording live, and they're not doing mastery on like a on like reel to reel tapes or anything like that.
+Well, so they're recording live, and they're not doing mastery on like a on like reel to reel tapes or anything like that.
 
 [00:06:52] Adam:  
 Also recorded on a reel to reel, but the recording that we did was cut directly onto a record lathe. Wow. Not to a reel to reel, and then to a record lathe. And by the way, we have
@@ -422,7 +422,7 @@ in San Francisco, and
 Well, Space Fest was last weekend up in Napa. Okay, so Al Worden, who visited the shop here earlier this year, and our friend Ryan Nagata was up there showing off some stuff. That was really cool. But the Thursday before Space Fest,
 
 [00:11:36] Norm:  
-the Exploratorium did one of their after dark events, and it was all space themed. And and you brought spacesuits among other types of suits to to have on display that evening. But want to give people who even weren't who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
+the Exploratorium did one of their after dark events, and it was all space themed. And you brought spacesuits among other types of suits to have on display that evening. But want to give people who even weren't who even were there what they didn't see, which is that you spent the Two days before that, rebuilding stands for your spacesuits.
 
 [00:11:56] Adam:  
 I spent more than two days before that. But when you collect costumes and you want to display them, you want to display them in ways that feel right, that look good, and that is a thorny and complicated issue.
@@ -470,7 +470,7 @@ So. I have gotten better at mounting my costumes. I have learned more about what
 Nice.
 
 [00:12:56] Adam:  
-Because I I think these things all have a lineage to each other. Humans desire to build ourselves a protective shell. And on stage at the Exploratorium, I brought my friend Nicholas de Monchaux, who literally wrote the book on spacesuits. He wrote the book called " Spacesuits" about the history and the development of NASA's.
+Because I think these things all have a lineage to each other. Humans desire to build ourselves a protective shell. And on stage at the Exploratorium, I brought my friend Nicholas de Monchaux, who literally wrote the book on spacesuits. He wrote the book called " Spacesuits" about the history and the development of NASA's.
 
 [00:13:54] Will:  
 Seems like an apropos.
@@ -533,7 +533,7 @@ I assume it was something like they were measuring Doppler because they want to 
 Yeah. So Nicholas is full of wonderful stuff like that. We talked about the history of the spacesuit, the development, the design, how Hollywood's gotten it right and wrong. I would have loved to have had the Martian spacesuit there, still still being still working on it. But to me, it's I love pointing out to people that the spacesuit is the most futuristic part of the movie, The Martian.
 
 [00:15:31] Will:  
-Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of spacesuits in film, like like from
+Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of spacesuits in film, like from
 
 [00:15:31] Adam:  
 it's been a really good run
@@ -548,7 +548,7 @@ Interstellar, Passengers, even
 lovely suits in that.
 
 [00:15:48] Will:  
-Yeah, and and kind of like break down what what is potentially what is real now, what's potentially real in the future, and what is pure science fiction.
+Yeah, and kind of like break down what is potentially what is real now, what's potentially real in the future, and what is pure science fiction.
 
 [00:15:55] Adam:  
 Moon also has some really lovely designs,
@@ -1379,7 +1379,7 @@ Weird Party favor for children
 every hour. Like, here is a crossbow for you, and a crossbow for you.
 
 [00:29:17] Adam:  
-Yeah, I, I will tell you that as far as television goes, I've been rewatching the first season of Master of None, Aziz Ansari, and the second season is so good, it made me want more, and made us go back and rewatch the first season, which is even better than I remember.
+Yeah, I will tell you that as far as television goes, I've been rewatching the first season of Master of None, Aziz Ansari, and the second season is so good, it made me want more, and made us go back and rewatch the first season, which is even better than I remember.
 
 [00:29:34] Norm:  
 Oh,

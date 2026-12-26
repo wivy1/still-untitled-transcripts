@@ -92,7 +92,7 @@ because we can have total control over these three or four square feet in front 
 Yeah. Exactly. I try to make the videos the way I see the materials and I see the tools. So that's what I think about when filming them is to find the thing that's right now interesting to me. Is it, you know, the wood that's really it has this nice figure, or just the tool that is new to me? So that's what I try to keep in mind when filming. And apparently, I'm I'm better at explaining and expressing myself via video than just talking about it. So I'm really happy that I found YouTube and that I found Simone.
 
 [00:02:31] Simone:  
-That YouTube found you. Yeah, it's it's a kind of funny story how we met. Because I I was doing a tour through Europe and Cologne was just like the stop where I was going to be on two TV shows, but I was there for four days and was just like, what the heck am I supposed to do with myself? And it was at the end of a long trip, and I was just like really like you get tired of just walking around alone in a city. And I think I posted on Instagram that I was there, and somebody was just like, oh, you should hang out with Laura. And I just sent you. I I just wrote you on some platform, and you invited me to your workshop. And that was also when Donald Trump happened to win the U.S. presidency. So we were like both pretty fired up about it, and just like kind of really upset, and felt that we wanted to do something, and had the idea for the pussy grabs back machine, which we just whipped out in like an afternoon.
+That YouTube found you. Yeah, it's it's a kind of funny story how we met. Because I was doing a tour through Europe and Cologne was just like the stop where I was going to be on two TV shows, but I was there for four days and was just like, what the heck am I supposed to do with myself? And it was at the end of a long trip, and I was just like really like you get tired of just walking around alone in a city. And I think I posted on Instagram that I was there, and somebody was just like, oh, you should hang out with Laura. And I just sent you. I just wrote you on some platform, and you invited me to your workshop. And that was also when Donald Trump happened to win the U.S. presidency. So we were like both pretty fired up about it, and just like kind of really upset, and felt that we wanted to do something, and had the idea for the pussy grabs back machine, which we just whipped out in like an afternoon.
 
 [00:03:23] Laura Kampf:  
 Yeah, that was funny because we met in the morning and just to grab a coffee, and I wanted to show you Cologne and try to make I don't know something nice that day because we were pretty pretty sad about the whole Trump situation, and we were actually in the cathedral when we thought you know we could probably build this pussy grabs back machine with a mouse trap
@@ -179,7 +179,7 @@ Is that true?
 And so it's about like what what's the story you want to tell? Like you're going to get different types of enjoyment from watching Simone's video versus one of your videos. It's all about the same like variants of a process. But I mean, a lot of people I think out there who want to start making videos for YouTube or different platforms and show the things they're making have to go through these the same steps.
 
 [00:07:59] Adam:  
-Well, and I love Simone's videos, and I love your videos, Laura. And it wouldn't occur to me to try and imitate them, right? Like, there's this, and it's not even like I'm trying to hit a certain style. I have a rhythm with the folks that I work with, and you guys do too. And I I know that having traveled around the country with Michael Stevens from Vsauce, there's a lot of teenagers, and I'm sure you get this, who ask questions of him because it's clear in their mind they're thinking, " Oh man, making videos for YouTube has to be the easiest lifestyle there is." And the answer is, holy hell, it is a tremendous gargantuan volume of work. And when you want to do it right, and when you want to do it with quality, it's like it takes everything you have.
+Well, and I love Simone's videos, and I love your videos, Laura. And it wouldn't occur to me to try and imitate them, right? Like, there's this, and it's not even like I'm trying to hit a certain style. I have a rhythm with the folks that I work with, and you guys do too. And I know that having traveled around the country with Michael Stevens from Vsauce, there's a lot of teenagers, and I'm sure you get this, who ask questions of him because it's clear in their mind they're thinking, " Oh man, making videos for YouTube has to be the easiest lifestyle there is." And the answer is, holy hell, it is a tremendous gargantuan volume of work. And when you want to do it right, and when you want to do it with quality, it's like it takes everything you have.
 
 [00:08:45] Laura Kampf:  
 Absolutely, and I think it's very important. I’m sorry, Simone, you go,
@@ -188,10 +188,10 @@ Absolutely, and I think it's very important. I’m sorry, Simone, you go,
 go for it. You go for it.
 
 [00:08:50] Laura Kampf:  
-I think it's very important to to find your own style because it would be even more work if you wanted to copy somebody. If I wanted to copy Simone's videos or the one day builds, this would take me like. Probably 200% of the time that it takes me to make my own videos. So I'm very fluent in my own language, but to copy somebody else's language is even more work. So it's it's not even possible.
+I think it's very important to find your own style because it would be even more work if you wanted to copy somebody. If I wanted to copy Simone's videos or the one day builds, this would take me like. Probably 200% of the time that it takes me to make my own videos. So I'm very fluent in my own language, but to copy somebody else's language is even more work. So it's it's not even possible.
 
 [00:09:12] Simone:  
-I think that my biggest struggle with YouTube is like the constant. I feel like all social media platforms are like a tamagotchi, and they just die if you don't feed them. And now, when I'm shooting a TV show in Sweden, and I can't like I I just don't have the time to make videos for YouTube. I feel so bad. It feels like constantly in the back of my head, I can hear it screaming, and it's just like.
+I think that my biggest struggle with YouTube is like the constant. I feel like all social media platforms are like a tamagotchi, and they just die if you don't feed them. And now, when I'm shooting a TV show in Sweden, and I can't like I just don't have the time to make videos for YouTube. I feel so bad. It feels like constantly in the back of my head, I can hear it screaming, and it's just like.
 
 [00:09:42] Adam:  
 So I feel when I come in here, like I came in on Monday, and we weren't filming anything, and I just built two things in about four hours just to kind of like get my hands working. And we didn't. I didn't film them, and I felt guilty. Right,
@@ -200,7 +200,7 @@ So I feel when I come in here, like I came in on Monday, and we weren't filming 
 and I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all. Because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
 
 [00:10:12] Adam:  
-But at the same time it's like I'm I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
+But at the same time it's like I'm I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
 
 [00:10:43] Laura Kampf:  
 Yeah,
@@ -239,7 +239,7 @@ and it's okay to throw things away. Yeah, it's okay.
 Do you do that too?
 
 [00:11:32] Laura Kampf:  
-Yeah, sometimes I start videos and then I I scrap them in the middle of the project. I feel like that you, or at least it's my experience, if I am not super excited about it, and if I go to bed having trouble falling asleep and thinking about there was maybe the wrong material, it was the wrong story, I I told it wrong, then it bothers me to a point where I. Cannot I don't know sleep or enjoy the rest of my life. So I have to change it. I have to start new again. So that's yeah. I actually I scrapped a lot of videos, at least the beginnings.
+Yeah, sometimes I start videos and then I scrap them in the middle of the project. I feel like that you, or at least it's my experience, if I am not super excited about it, and if I go to bed having trouble falling asleep and thinking about there was maybe the wrong material, it was the wrong story, I told it wrong, then it bothers me to a point where I. Cannot I don't know sleep or enjoy the rest of my life. So I have to change it. I have to start new again. So that's yeah. I actually I scrapped a lot of videos, at least the beginnings.
 
 [00:11:32] Simone:  
 Yes.
@@ -344,7 +344,7 @@ no, but I mean, thinking about it, I think I have less offensive comments in Ger
 Do you? Do you read them?
 
 [00:17:11] Laura Kampf:  
-Not, yeah, yeah, I read all of them. I try to answer most of them, at least on the first day. Yeah, I mean, of course, it hits you. You know, if you get a bad comment, it's not the best thing. Like, especially because of the time difference, I I have a different sleeping rhythm
+Not, yeah, yeah, I read all of them. I try to answer most of them, at least on the first day. Yeah, I mean, of course, it hits you. You know, if you get a bad comment, it's not the best thing. Like, especially because of the time difference, I have a different sleeping rhythm
 
 [00:17:11] Adam:  
 Sure.
@@ -485,7 +485,7 @@ Yeah, for sure, it's the best. I can show you a picture later of a girl wearing 
 I think it's to me like especially even though I like suppress liking having kids watch my videos because it's a constant battle with parents. I think it's always like when you have kids write you that and you're just like I'm such a good person. That is all I can feel. I'm just like wow, this is really amazing. I'm so good.
 
 [00:24:20] Adam:  
-So recently, we'll take it where we can find it, Simone. I recently was on Twitter and someone suggested that I make a Saturday morning building show. And I in America on Saturday mornings when I was growing up, we had cartoons and it was like specific television programming for waking up as a kid. So that your parents could sleep in, and this doesn't really exist anymore. Like kids are watching all sorts of platforms. But I still, I I always appreciated that one of the reasons for MythBuster's success is that we weren't talking down to children. But I do feel like there's a lot of fertile territory in maybe making some videos directed right towards kids. And I get, I started making some notes about it because I get really excited about that idea of going right for that that demographic.
+So recently, we'll take it where we can find it, Simone. I recently was on Twitter and someone suggested that I make a Saturday morning building show. And I in America on Saturday mornings when I was growing up, we had cartoons and it was like specific television programming for waking up as a kid. So that your parents could sleep in, and this doesn't really exist anymore. Like kids are watching all sorts of platforms. But I still, I always appreciated that one of the reasons for MythBuster's success is that we weren't talking down to children. But I do feel like there's a lot of fertile territory in maybe making some videos directed right towards kids. And I get, I started making some notes about it because I get really excited about that idea of going right for that that demographic.
 
 [00:25:12] Laura Kampf:  
 For sure, I just filmed the TV show in Germany where we took kids to a junkyard and they had like three hours to. Well, they had a challenge. You have to build a raft or soapbox car. They had to pick their stuff, and then we took all the stuff back to my workshop, and they had three hours to in two teams to build their.
@@ -575,7 +575,7 @@ But the thing is, I made it myself, and I can reproduce it if yeah if I want to.
 yeah. Building a skill,
 
 [00:29:40] Simone:  
-isn't there? Yeah, I I feel like recently there's been this like irony for me personally where it's like the thing I did on YouTube where it started off from building a lot of stuff and the busier and busier I get and the more and more it's grown, the less time I have to build. And now when I'm shooting a TV show, even though it's a build show, we have a build team who make a lot of the machines and stuff like that. And it's like today we built a Rube Goldberg machine, so I've been like roaming around with a glue gun. But other than that, it's like I've now I have like no time to build stuff, and it really pains me because that's like at the core of why I love doing what I do.
+isn't there? Yeah, I feel like recently there's been this like irony for me personally where it's like the thing I did on YouTube where it started off from building a lot of stuff and the busier and busier I get and the more and more it's grown, the less time I have to build. And now when I'm shooting a TV show, even though it's a build show, we have a build team who make a lot of the machines and stuff like that. And it's like today we built a Rube Goldberg machine, so I've been like roaming around with a glue gun. But other than that, it's like I've now I have like no time to build stuff, and it really pains me because that's like at the core of why I love doing what I do.
 
 [00:30:20] Laura Kampf:  
 Yeah.

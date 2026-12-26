@@ -95,7 +95,7 @@ Right, right, right.
 Yeah, and it's not only reflective of the people who've come and gone in history, but also the all the tools have changed. You can say things 10 years ago were mostly not made with, you know, the CNC machines we have now and laser cutters and the rapid prototyping machines.
 
 [00:04:11] Ian:  
-so so kind of riffing off that idea of bringing the photo. The photo is neat, but what if you sort of carried a number of small, very strange parts?
+so kind of riffing off that idea of bringing the photo. The photo is neat, but what if you sort of carried a number of small, very strange parts?
 
 [00:04:11] Norm:  
 Yep.
@@ -107,7 +107,7 @@ And you left behind, like I think of some of the amazing salvage places I've bee
 the belt punches.
 
 [00:04:31] Adam:  
-Right. Yeah. Well, and I have, I, I, I actually have a collection here and there in these cases. I'm trying to see if I can see one right now. I love buying tools that have clearly they were used to do something, but what they were meant for is a mystery.
+Right. Yeah. Well, and I have, I actually have a collection here and there in these cases. I'm trying to see if I can see one right now. I love buying tools that have clearly they were used to do something, but what they were meant for is a mystery.
 
 [00:04:47] Will:  
 Well, that was always my favorite part of Cook's Illustrated.
@@ -137,7 +137,7 @@ Oh my goodness! I thought things cut in half was my favorite subreddit, but this
 That's a good one.
 
 [00:05:20] Will:  
-That is a very good one. So so speaking of bringing people around from all over the world into maker spaces and connecting people, this weekend in San Francisco was Bay Area Maker Faire,
+That is a very good one. So speaking of bringing people around from all over the world into maker spaces and connecting people, this weekend in San Francisco was Bay Area Maker Faire,
 
 [00:05:23] Ian:  
 the big one.
@@ -158,7 +158,7 @@ I have long long said it is my favorite weekend of the year. That has only becom
 Yeah,
 
 [00:05:45] Will:  
-but it's it is it's always exceptional, and I, I'm sure you're in town partly for that, among other things.
+but it's it is it's always exceptional, and I'm sure you're in town partly for that, among other things.
 
 [00:05:45] Ian:  
 I am,
@@ -266,7 +266,7 @@ Okay, that's incredible.
 Fascinating.
 
 [00:08:31] Adam:  
-Yeah, absolutely gorgeous. Those guys, I, I, they have an entire like facility where they do their performances and they build these things. And I, I met the two guys yesterday, not for the last time. I want to go to France.
+Yeah, absolutely gorgeous. Those guys, I, I, they have an entire like facility where they do their performances and they build these things. And I met the two guys yesterday, not for the last time. I want to go to France.
 
 [00:08:45] Unknown speaker:  
 You want to go?
@@ -305,7 +305,7 @@ I view Maker Faire now from two lenses. We're the entity that produces Maker Fai
 We know some people, were you in town? Did you go to the Pin-a-Go-Go?
 
 [00:11:17] Ian:  
-I did not. They were like, " You've got to," and I I couldn't make the scheduling work.
+I did not. They were like, " You've got to," and I couldn't make the scheduling work.
 
 [00:11:21] Norm:  
 Yeah, big pinball convention, Dixon.
@@ -362,13 +362,13 @@ Yeah, they're massive.
 Crazy. Was there something specific at Maker Faire that that stood out for you?
 
 [00:13:19] Ian:  
-There I, I'm really interested in mobile makerspaces right now. So we've you know we have we've got some great spaces in Orlando if people will come to the space. Yeah. And I think the next phase for us from an outreach, especially from a getting out to neighborhoods where they can't come to us, is going to be a mobile makerspace. And I think it was the I want to say it was a San Jose library had this fantastic space, and the woman who ran it was just super helpful in explaining their philosophies and how they built it. Really neat,
+There I'm really interested in mobile makerspaces right now. So we've you know we have we've got some great spaces in Orlando if people will come to the space. Yeah. And I think the next phase for us from an outreach, especially from a getting out to neighborhoods where they can't come to us, is going to be a mobile makerspace. And I think it was the I want to say it was a San Jose library had this fantastic space, and the woman who ran it was just super helpful in explaining their philosophies and how they built it. Really neat,
 
 [00:13:56] Will:  
 Norm. You and I talked to some folks years ago who run a bicycle company. They make carbon fiber bicycles out of Santa Cruz, and then a couple of months a year they ship mobile makerspaces in shipping containers. And they basically bring like it's just it's the bicycle equivalent of a hardware the hardware burrito for a RepRap, but they ship enough of those that they can make hundreds of bikes and they bring a flat table and all the epoxy and the bike hardware they need and then they take bamboo and I think baobab bark that they wrap in a that they use in place of so they normally make carbon fiber bikes and they use the tree bark with the epoxy to make the bamboo bikes and they're these incredibly high end bikes and they're you know they're perfectly true and all like it was really fascinating and they did it all out of like two shipping containers or something like that and spend two months building but teaching people how to build bikes and then leave the hardware behind when they're done
 
 [00:14:47] Ian:  
-yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they they go from there.
+yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
 
 [00:15:07] Norm:  
 Yeah, some of the more spectacular things. They're in the big expo hall. There's a guy Eric Harrell who who replicates engines.
@@ -428,7 +428,7 @@ Do you remember the guy who did that beautiful 3D printed jet engine?
 Mm-hmm. Yeah.
 
 [00:15:43] Adam:  
-That had all the yeah. That that stuff just I I want it. I want to eat it. It's just like it's so exciting.
+That had all the yeah. That that stuff just I want it. I want to eat it. It's just like it's so exciting.
 
 [00:15:54] Norm:  
 It's like growing up, and you see the you get the cutaway models that you can buy and put together. But this is a functional version that you can download a file for free and print at home. And with an FDM printer, you get for $400, you have the tolerances to make something work.
@@ -452,7 +452,7 @@ God, it's like they were letting kids fly it, so my or pilot it. So we sat and t
 How how is it for driving?
 
 [00:16:21] Will:  
-Um, well, you'd have to ask my daughter. She did most of the driving, but she was she picked it up like she drives RC cars around the house, and she picked it up really quickly which is but it it's way faster than the last one, so they can take it places where there's current that would have precluded the earlier ones from going in. I think it's like a couple of meters a second or something.
+Um, well, you'd have to ask my daughter. She did most of the driving, but she was she picked it up like she drives RC cars around the house, and she picked it up really quickly which is but it's way faster than the last one, so they can take it places where there's current that would have precluded the earlier ones from going in. I think it's like a couple of meters a second or something.
 
 [00:16:21] Unknown speaker:  
 Nice.
@@ -479,7 +479,7 @@ It's a basically think of like an easel, and you can put a four by eight on ther
 A sheet of plywood,
 
 [00:17:26] Norm:  
-A sheet of plywood, full sheet of plywood, three quarter inch, and and then you have a a chain system basically triangulates your carriage and put a router,
+A sheet of plywood, full sheet of plywood, three quarter inch, and then you have a chain system basically triangulates your carriage and put a router,
 
 [00:17:34] Ian:  
 [unclear: and you can route / Oh]
@@ -524,7 +524,7 @@ Well, certainly is now. With the number of people arriving,
 yeah.
 
 [00:19:15] Adam:  
-But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique. Neat place and yeah, I'm I I was looking around the crowd and thinking about how far and wide this group had come from.
+But it was curious to me on those on that regard to compare Maker Faires to Comic Cons. We were thinking along same lines, I guess, because San Diego Comic Con, where we've been going for 10 years now, is amazing. But when we went to New York Comic Con last year for the very first time, I was astonished at the level of diversity of the New York Comic Con. Put every other con I've ever been to shame, and I real and talking to one of the organizers, they're like, because most of the New York Comic Con is coming from the five boroughs. It's coming from one of the most diverse cities in the world, right? So this is they have the large number of locals to draw from, and that's great that New York pulls that, but it's quite a unique. Neat place and yeah, I'm I was looking around the crowd and thinking about how far and wide this group had come from.
 
 [00:20:07] Will:  
 We had the same response when we went to New York Maker Faire the first time. I remember walking around thinking, oh, right, clearly there's a lot more robots here because the East Coast tech schools are all around and people bring their projects and you know the high schools have programs that associate with those schools and yeah.
@@ -533,7 +533,7 @@ We had the same response when we went to New York Maker Faire the first time. I 
 I went to Kansas City a few years ago, and one of the things I remember most was they had a local car club that does the sort of hydraulic you know bouncing cars all behind you know. There's Maker Faire and there's this row of cars going up and down, and my you know my sons and I were like, hydraulics, how does this work? Let's go learn. And so that regional flavor that you get, you don't necessarily get that at Bay Area and New York as much because so many people travel. But when you get down to the smaller featured Maker Faires and the mini Maker Faires, you get kind of a lot more sense of what that region makes.
 
 [00:20:56] Adam:  
-So I I did my usual shtick. This year, as I gave a my Sunday talk at around noon, and I signed autographs for a couple of hours. And it was wonderful. But I there was a trend this time. Well, I started a thing where I started asking everyone, " What are you making? What are you working on?" And you know, whether you're 8 or 80, I didn't. The answers were always really interesting.
+So I did my usual shtick. This year, as I gave a my Sunday talk at around noon, and I signed autographs for a couple of hours. And it was wonderful. But I there was a trend this time. Well, I started a thing where I started asking everyone, " What are you making? What are you working on?" And you know, whether you're 8 or 80, I didn't. The answers were always really interesting.
 
 [00:21:18] Will:  
 It's always interesting,
@@ -629,7 +629,7 @@ Yeah,
 it's really good. It's a phenomenal event, and it's really well run, and those guys do awesome work.
 
 [00:24:52] Ian:  
-Yeah, they they had a great program this year. I don't know if it's the first year, but they they had producers from the other regional fairs come in and work as crew.
+Yeah, they had a great program this year. I don't know if it's the first year, but they had producers from the other regional fairs come in and work as crew.
 
 [00:25:01] Will:  
 That's so smart.
@@ -641,7 +641,7 @@ That's genius.
 So yeah, and I think it's good because I think there's this really bi-directional learning, which I think feels good for the producers that are from other places because you know they're picking up things and trying new things. But I think they also bring something back to that crew. And to your point about that calm, I can tell you that what we experience is we're there for everyone, not just to be entertained. We're not that you know that is our reward. Most of the producers do this because they get from helping those other people. So it really is a great thing. And yeah, you're dealing with issues that come up, but it's a very rewarding thing, and that's why most are doing it. So I think it makes it a little easier to. To take it in and enjoy it in the moment.
 
 [00:25:50] Adam:  
-Well, and I look, I I've run big crews and small crews, and I have no idea how they do what they do. It blows my mind. And we've experienced you go to San Diego Comic Con, you deal with one type of organization, and those folks are lovely, and they run it in a specific way, which we've gotten used to, and we know how to work around some of the difficulties of the city and the infrastructure. And then we go to New York, and we find a con that has just a completely other aesthetic to the organization and how things are running. And it's kind, it's fascinating. It's a fascinating thing to get catch the glimpse to the inside of.
+Well, and I look, I've run big crews and small crews, and I have no idea how they do what they do. It blows my mind. And we've experienced you go to San Diego Comic Con, you deal with one type of organization, and those folks are lovely, and they run it in a specific way, which we've gotten used to, and we know how to work around some of the difficulties of the city and the infrastructure. And then we go to New York, and we find a con that has just a completely other aesthetic to the organization and how things are running. And it's kind, it's fascinating. It's a fascinating thing to get catch the glimpse to the inside of.
 
 [00:26:25] Will:  
 It's a different part of design than we usually see, right?
@@ -773,7 +773,7 @@ we have this we have an artist that that comes to our event every year. His name
 That's pretty good, yeah.
 
 [00:31:00] Ian:  
-He caught me one day after after one of the fairs, and he said, " I have to tell you, he says I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and and that's a you know that that's what it's about.
+He caught me one day after after one of the fairs, and he said, " I have to tell you, he says I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and that's a you know that that's what it's about.
 
 [00:31:40] Will:  
 It's awesome. Well, thank you so much for coming by.

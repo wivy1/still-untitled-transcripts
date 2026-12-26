@@ -587,10 +587,10 @@ Okay,
 B Y L. [unclear: I’m not even pronouncing / I’m pronouncing] it wrong.
 
 [00:13:30] Adam:  
-Really, really, really enjoyable. And if you like, if there's like, there's a bunch of filmmakers in his series that he's made series about, and if you're like a Fincher addict like me, it's just a, just like like eating candy. It’s delicious.
+Really, really, really enjoyable. And if you like, if there's like, there's a bunch of filmmakers in his series that he's made series about, and if you're like a Fincher addict like me, it's just a, just like eating candy. It’s delicious.
 
 [00:13:45] Will:  
-I had no idea that was Fincher. I'm really, but infinitely more because like like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than than we all saw in theaters.
+I had no idea that was Fincher. I'm really, but infinitely more because like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than than we all saw in theaters.
 
 [00:13:58] Adam:  
 We all remember, yeah,
@@ -779,7 +779,7 @@ Bollywood.
 Bollywood musical. Yeah, I'm. It's just you don't often see that. A lot of time people people get into like a genre, and Fincher definitely tends to like true crime and kind of gritty, real.
 
 [00:20:11] Adam:  
-Well, and I I appreciated. Did you see the story this week about Fincher having said that he? I I'm not sure if he was offered to direct one of the Star Wars movies.
+Well, and I appreciated. Did you see the story this week about Fincher having said that he? I'm not sure if he was offered to direct one of the Star Wars movies.
 
 [00:20:20] Norm:  
 Yes,
@@ -887,7 +887,7 @@ her and her background is in film history.
 Yeah, but she's a film historian, and has always come at her work from a real point of love like love of the medium.
 
 [00:23:20] Adam:  
-Yeah, and a love of the audience. There's a way in which she's. I have a second podcast to recommend, but and both of them. This she has a lovely way of speaking in a very measured, balanced, again deliberate cadence, which I find very reassuring after several episodes. It's like this. It's like you going back to that place. Like oh, it's comfortable here. The other podcast I want to mention is Cameron Esposito's podcast, Queery Q U E E R Y, and it is about intersectionality regarding gender issues. Namely, about that she talks to lots of different people. But Cameron is a comedian in L.A. She's very well known in comedy circles. She's brilliant. She and her partner Rhea Butcher have did did stuff with w00tstock a couple years back. That's where I first met them. But she has an amazing way of interviewing people that is, again, super accessible and loving and intelligent. And the conversations she has with people, like her hairdresser or with Evan Rachel Wood, and the places they get to in talking about their personal experiences and ways in which to illuminate aspects of gender issues and issues of identity, is it's a really amazing listen. And if you have like just dive in anywhere, and it's an amazing, amazing podcast.
+Yeah, and a love of the audience. There's a way in which she's. I have a second podcast to recommend, but and both of them. This she has a lovely way of speaking in a very measured, balanced, again deliberate cadence, which I find very reassuring after several episodes. It's like this. It's like you going back to that place. Like oh, it's comfortable here. The other podcast I want to mention is Cameron Esposito's podcast, Queery Q U E E R Y, and it is about intersectionality regarding gender issues. Namely, about that she talks to lots of different people. But Cameron is a comedian in L.A. She's very well known in comedy circles. She's brilliant. She and her partner Rhea Butcher have did stuff with w00tstock a couple years back. That's where I first met them. But she has an amazing way of interviewing people that is, again, super accessible and loving and intelligent. And the conversations she has with people, like her hairdresser or with Evan Rachel Wood, and the places they get to in talking about their personal experiences and ways in which to illuminate aspects of gender issues and issues of identity, is it's a really amazing listen. And if you have like just dive in anywhere, and it's an amazing, amazing podcast.
 
 [00:24:45] Will:  
 I have something a little lighter to recommend. We there's a game, a trivia game, right now that runs live on iOS, an app. Called HQ. It runs twice a day on weekdays and once on weekends, and it's hosted. It's a live video of a guy standing in front of a green screen asking you questions and kind of. It's do you remember? Do you remember? You don't know Jack.

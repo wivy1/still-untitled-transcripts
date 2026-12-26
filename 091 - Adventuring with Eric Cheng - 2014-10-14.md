@@ -56,7 +56,7 @@ It’s here. Yeah. Anyway,
 depends who you ask. I think.
 
 [00:00:52] Will:  
-But there's other stuff that that you you're kind of an adventurer, and I say kind of, but I really mean you're an adventurer, and you go around, [unclear: you go around] the world to different places. And shoot video of stuff that is amazing that I can't imagine seeing in person.
+But there's other stuff that you're kind of an adventurer, and I say kind of, but I really mean you're an adventurer, and you go around, [unclear: you go around] the world to different places. And shoot video of stuff that is amazing that I can't imagine seeing in person.
 
 [00:01:06] Eric Cheng:  
 Yeah, yeah. Actually, I mean, the last one was this volcano thing, which is one of my favorites.
@@ -95,7 +95,7 @@ Yeah, it's like well, with the connection, with the right, the proper connection
 12 to 15-hour drive.
 
 [00:02:19] Eric Cheng:  
-Well, it's not that big. You can drive around it in in not too long, but this is in the middle of the country on a glacier, so you have to you have to get there the right way, and then there are no roads leading to it at the end, so you have to go off roading for four hours.
+Well, it's not that big. You can drive around it in not too long, but this is in the middle of the country on a glacier, so you have to you have to get there the right way, and then there are no roads leading to it at the end, so you have to go off roading for four hours.
 
 [00:02:31] Norm:  
 So this is a 24 hour journey that you have to be there in two days.
@@ -116,7 +116,7 @@ Yeah. And luckily, I've been so busy, I was still pretty much packed from the la
 and I want to talk about that in a second.
 
 [00:02:56] Eric Cheng:  
-Yeah, we can talk about that. And so so I basically took those cases and and stuck them on a plane. I left the next morning and and flew there. I got in. Very early in the morning, and basically got in a car. We bought gas masks and some other stuff.
+Yeah, we can talk about that. And so so I basically took those cases and stuck them on a plane. I left the next morning and flew there. I got in. Very early in the morning, and basically got in a car. We bought gas masks and some other stuff.
 
 [00:03:10] Will:  
 Oh, right! Because that's the thing.
@@ -284,7 +284,7 @@ Yeah, I, I they were all relatively well rested because they live there.
 Right.
 
 [00:08:53] Eric Cheng:  
-the guy who drove anyway, and so I I slept for three hours on the way there, and the rest was really just adrenaline fueled
+the guy who drove anyway, and so I slept for three hours on the way there, and the rest was really just adrenaline fueled
 
 [00:08:53] Adam:  
 Because it’s so crazy cool what you're getting to do.
@@ -293,7 +293,7 @@ Because it’s so crazy cool what you're getting to do.
 I mean, there's a Volcano there.
 
 [00:09:08] Adam:  
-Yeah, no, I know, I, I get that. I just, it’s, like there's, it's just you still, still something you have to manage. Your energy is one of the things you have to manage.
+Yeah, no, I know, I get that. I just, it’s, like there's, it's just you still, still something you have to manage. Your energy is one of the things you have to manage.
 
 [00:09:16] Eric Cheng:  
 Absolutely.
@@ -689,7 +689,7 @@ Yeah.
 I thought that this year would have been the year.
 
 [00:18:26] Eric Cheng:  
-I did too, and they last year I think was was maybe the year so far for drone footage.
+I did too, and they last year I think was maybe the year so far for drone footage.
 
 [00:18:26] Will:  
 2013.
@@ -1043,7 +1043,7 @@ Oh.
 oh my God!
 
 [00:25:14] Eric Cheng:  
-We, we’d driven to this. We’d driven to see the flow, and there's all this beautiful steam coming off the flow. And I had this Sony A7S, which shoots in darkness. So I was shooting these like these beautiful kind of steam with red, the red glow in the background. And then in the footage, you can see the Northern Lights appear. And I was taking a time lapse sequence. And then the other car started honking. We gotta go. You know, it was just everyone was so tired. I mean, totally understandable.
+We’d driven to this. We’d driven to see the flow, and there's all this beautiful steam coming off the flow. And I had this Sony A7S, which shoots in darkness. So I was shooting these like these beautiful kind of steam with red, the red glow in the background. And then in the footage, you can see the Northern Lights appear. And I was taking a time lapse sequence. And then the other car started honking. We gotta go. You know, it was just everyone was so tired. I mean, totally understandable.
 
 [00:25:40] Adam:  
 Yeah.
@@ -1058,7 +1058,7 @@ but Northern Lights showed up. Oh no. I mean, at the end of. They always show up
 They always show up late.
 
 [00:25:47] Will:  
-At at at the end of a day like that, I have to assume you feel great. You feel great. You feel great. You get in the car and you're unconscious.
+At the end of a day like that, I have to assume you feel great. You feel great. You feel great. You get in the car and you're unconscious.
 
 [00:25:54] Eric Cheng:  
 Well, actually, our the bumper got fell off of the car on the way back. So
@@ -1091,7 +1091,7 @@ Yeah, actually, that would have been great. I was just taking pictures, to be ho
 Right, right, right.
 
 [00:26:23] Eric Cheng:  
-And so if you look at the video, the behind the scenes, I I looked terrible. Like I just looked so tired because that was excuse me, that was like the next morning.
+And so if you look at the video, the behind the scenes, I looked terrible. Like I just looked so tired because that was excuse me, that was like the next morning.
 
 [00:26:23] Adam:  
 Yeah.

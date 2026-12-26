@@ -212,7 +212,7 @@ Fringe benefits. So we went last Wednesday to the. Is this going up tomorrow?
 Yes,
 
 [00:05:27] Adam:  
-yeah. So last Wednesday we went to the White House Christmas party, and I am here to tell you it was an incredibly bittersweet and intense experience. More than that, I have been working obviously with the OSTP at the White House and people like Tom Kalil, Andrew Coy, in pushing the Maker agenda and Maker movement forward. We put videos up online on on tested over the past few months in in regards to that. So there were lots of meetings. We had the first board meeting for Nation of Makers, which we announced recently. There were some brainstorming sessions for future projects that I am working on with some of the lovely, amazing people I've met through the White House. So I spent. Pretty much all day Monday and all day Tuesday at the White House in meetings.
+yeah. So last Wednesday we went to the White House Christmas party, and I am here to tell you it was an incredibly bittersweet and intense experience. More than that, I have been working obviously with the OSTP at the White House and people like Tom Kalil, Andrew Coy, in pushing the Maker agenda and Maker movement forward. We put videos up online on tested over the past few months in regards to that. So there were lots of meetings. We had the first board meeting for Nation of Makers, which we announced recently. There were some brainstorming sessions for future projects that I am working on with some of the lovely, amazing people I've met through the White House. So I spent. Pretty much all day Monday and all day Tuesday at the White House in meetings.
 
 [00:06:11] Will:  
 Do you have the red A badge?
@@ -377,7 +377,7 @@ right? And in the Eisenhower Building, there were people had their offices. In T
 there. You go.
 
 [00:12:26] Adam:  
-Yeah, I mean, it's all happening. I saved I I saved the best for last. We also got to spend about an hour in the White House wood shop.
+Yeah, I mean, it's all happening. I saved I saved the best for last. We also got to spend about an hour in the White House wood shop.
 
 [00:12:36] Will:  
 What?
@@ -554,7 +554,7 @@ Yeah, so they built some from San Francisco east, and some from St. Louis, I gue
 A lot of Ticket to Ride.
 
 [00:17:33] Will:  
-I played a lot of Ticket to Ride. A train board game. So, so
+I played a lot of Ticket to Ride. A train board game. So
 
 [00:17:38] Norm:  
 you skipped over GDT.
@@ -683,7 +683,7 @@ It was like, yeah, a couple years ago.
 Yeah. Here is the thing about Ken Plume. Is when Ken says, " Oh, I'll introduce you to someone more than any other person you've ever met." Ken really means it, so he said, " Come to DragonCon. This is my first time. Come DragonCon. Terry Gilliam is coming. I'll introduce you." I'm like, " All right, we'll see if that happens." I fly and I arrive at 6 a.m. I get to my room. 8 a.m. He texts me, " Hey, coming up to the 34th floor. I'm having breakfast with Terry. I'm sit there and have breakfast with Terry and his daughter."
 
 [00:22:43] Will:  
-I. There are. I generally am pretty well behaved in situations with people that I admire or have have great fame or impact on my life. I don't think I could have a conversation with Terry Gilliam. Like I don't think I'm capable of mustering thoughts and turning them into words.
+I. There are. I generally am pretty well behaved in situations with people that I admire or have great fame or impact on my life. I don't think I could have a conversation with Terry Gilliam. Like I don't think I'm capable of mustering thoughts and turning them into words.
 
 [00:23:00] Unknown speaker:  
 She said, thank, thank him. And that's it. Thank him. Appreciate the work. And yes.
@@ -701,7 +701,7 @@ and Brazil specifically, as just it's so important, and we've talked about it. W
 Right.
 
 [00:23:15] Will:  
-The thing that I found because I I find myself talking to people who are in the creative fields a lot more often these days and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work we were talking about putting a picture of a physical picture on top of an avatar in what I do
+The thing that I found because I find myself talking to people who are in the creative fields a lot more often these days and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work we were talking about putting a picture of a physical picture on top of an avatar in what I do
 
 [00:23:15] Adam:  
 yeah

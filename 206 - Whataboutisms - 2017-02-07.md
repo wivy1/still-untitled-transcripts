@@ -122,7 +122,7 @@ Oh,
 10 years ago. Yeah.
 
 [00:03:29] Adam:  
-So, so I know that there is a word that they have that means like that specifically means like that warm feeling you have when you're with family at the holidays. All of Amsterdam feels like that word the windows. There's no curtains on the windows. It's just inside of every house. You can see this warm tableau of European domesticity. Of
+So I know that there is a word that they have that means like that specifically means like that warm feeling you have when you're with family at the holidays. All of Amsterdam feels like that word the windows. There's no curtains on the windows. It's just inside of every house. You can see this warm tableau of European domesticity. Of
 
 [00:03:47] Norm:  
 is there something in the air?
@@ -314,7 +314,7 @@ I take it on faith that the majority of people who disagree with me still have t
 And so much of it is emotional, and that's why so much of arguing is is not about the substance, but about the feeling.
 
 [00:11:30] Adam:  
-It feels like the stakes are really high. It genuinely feels like the stakes are really high, and at the point that I was tweeting, I was sitting there in my hotel room in London, unable to sleep from like two a.m. to six a.m. Alternatively, getting choked up and totally worked up. Anyway, suffice to say, I, I feel an important need to find a balance, and I have been really working on that balance over the past few couple of weeks to. Continue to tweet about the stuff that I love, just like people building stuff that's awesome to them, but also engaging.
+It feels like the stakes are really high. It genuinely feels like the stakes are really high, and at the point that I was tweeting, I was sitting there in my hotel room in London, unable to sleep from like two a.m. to six a.m. Alternatively, getting choked up and totally worked up. Anyway, suffice to say, I feel an important need to find a balance, and I have been really working on that balance over the past few couple of weeks to. Continue to tweet about the stuff that I love, just like people building stuff that's awesome to them, but also engaging.
 
 [00:12:04] Simone:  
 I think it's really difficult not to let it get to you. Like I, I've had nightmares like every night of the week,
@@ -434,7 +434,7 @@ Well, and to be specific, let's just be really clear here. Within the prop colle
 So I've come to this conflict where I feel like I'm doing something similar, but with laser cutting. Because I bought a model kit, and I bought the one model kit, and I wanted it in a different material, so I scanned it and traced it in Illustrator. And as I was doing it, I was like, " Is this the same as recasting?"
 
 [00:17:58] Adam:  
-I disagree. I look. I if it's for your personal use, I I I don't. I don't see a problem with that. You're not making it available to other people.
+I disagree. I look. I if it's for your personal use, I don't. I don't see a problem with that. You're not making it available to other people.
 
 [00:18:07] Norm:  
 I'm not selling it. No, no, no.
@@ -452,7 +452,7 @@ jump in before. That's the worst. That makes me really angry.
 Yeah.
 
 [00:18:14] Adam:  
-But I, I, if it's for your personal use and you want to see something made in a different material, I think that's totally reasonable.
+But I, if it's for your personal use and you want to see something made in a different material, I think that's totally reasonable.
 
 [00:18:27] Simone:  
 As like a creator, if I were to make something and make a kit, and I could see that other people were excited about it and they wanted to build on top of it and make it like develop it or build it in other materials, that would probably just make me happy. And I feel that that's like such an intricate or like big part of the maker community of sharing it and not being like, no, this is the end product and this is what you're supposed to do with it. I can't see it in my mind.
@@ -593,7 +593,7 @@ Not people.
 What did you make?
 
 [00:21:59] Simone:  
-But I I made a staircase. So I got a new loft bed. I moved into a new house. So I made a staircase for the loft. That also doubles as like a shelf system. I made a shelf for my projector. I made a coffee table. I don't know. I've just been, yeah. I've just been doing random stuff. It's like a good way to kind of shut your brain off.
+But I made a staircase. So I got a new loft bed. I moved into a new house. So I made a staircase for the loft. That also doubles as like a shelf system. I made a shelf for my projector. I made a coffee table. I don't know. I've just been, yeah. I've just been doing random stuff. It's like a good way to kind of shut your brain off.
 
 [00:22:21] Adam:  
 I totally agree. It's a, it's meditative.
@@ -629,10 +629,10 @@ It is, yeah. I feel like I'm gonna hurt myself one one day badly because you're 
 Yourself,
 
 [00:23:03] Simone:  
-and it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it it's like leaning on like two 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
+and it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it's like leaning on like two 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
 
 [00:23:42] Adam:  
-I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.
+I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.
 
 [00:23:42] Simone:  
 Yeah, it's also like it is. Extra satisfying because you're like, no, I did it myself. Yeah, I just like lowered it. You figure it out how to do it. I mean, it's a sweaty process because I got these really strong. What are those like cable? No,
@@ -692,7 +692,7 @@ What's the song?
 This is this has nothing to do with anything. Can you do the Adventure Time intro?
 
 [00:27:00] Adam:  
-Oh. I I'll take a look.
+Oh. I'll take a look.
 
 [00:27:03] Simone:  
 Yeah,
@@ -701,7 +701,7 @@ Yeah,
 I'll look into it.
 
 [00:27:04] Simone:  
-Yeah, I okay. So I got really disappointed and sad because I I have a very active bucket list, and I always looking for new things to put in there because I always do stuff, and I'm like, fuck it, I forgot to put that on my bucket list, and now I can't cross it off and feel accomplished. But one of the things was I'd really want to do a voiceover for Adventure Time, which is one of my favorite cartoons of all time. And then I realized they're
+Yeah, I okay. So I got really disappointed and sad because I have a very active bucket list, and I always looking for new things to put in there because I always do stuff, and I'm like, fuck it, I forgot to put that on my bucket list, and now I can't cross it off and feel accomplished. But one of the things was I'd really want to do a voiceover for Adventure Time, which is one of my favorite cartoons of all time. And then I realized they're
 
 [00:27:29] Norm:  
 discontinuing the show. They just recorded,
@@ -830,7 +830,7 @@ What else has been going on?
 Oh gosh,
 
 [00:30:27] Adam:  
-Let’s see. I I keep getting wonderful pictures of people's tiny workshops. I I never tire of seeing the ingenuity people have in small spaces.
+Let’s see. I I keep getting wonderful pictures of people's tiny workshops. I never tire of seeing the ingenuity people have in small spaces.
 
 [00:30:35] Simone:  
 Have you seen my workshop?
@@ -965,7 +965,7 @@ I am leaving in half an hour. Roger that, Simone. I'll power up the smoke machin
 Yeah, no, that that'd be great. I feel that there needs to be more smoke machines in everyday life.
 
 [00:33:55] Adam:  
-Okay I I can hook you up. I have a couple of extras here.
+Okay I can hook you up. I have a couple of extras here.
 
 [00:33:59] Norm:  
 Yeah, and since Adam's been gone, we've been doing a lot of build projects in the office. Things that will be unveiled on the site. Sean and Jeremy, things I want to tell everyone they work. They're working on a new video series for us. It's called Bits to Atoms. Their first project we just unveiled last week was a Mame cabinet. They turned a Coleco old school. Like Donkey Kong style, small tabletop arcade cabinet into an arcade Mame machine, and it's all 3D printed. Um, well, you'll be pleased. Sean was able to model and 3D print dovetails into his

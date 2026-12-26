@@ -335,7 +335,7 @@ Well,
 today's trivia minute is brought to you by.
 
 [00:07:47] Adam:  
-So so anyway so this is the original film is effectively a long termin-, you're right it's the proto Terminator and it's thrilling it's great Yul Brynner is terrifying as a robot cowboy murder as a murderous robot. Robot cowboy
+So anyway so this is the original film is effectively a long termin-, you're right it's the proto Terminator and it's thrilling it's great Yul Brynner is terrifying as a robot cowboy murder as a murderous robot. Robot cowboy
 
 [00:08:01] Norm:  
 who doesn't have to do much but say draw
@@ -347,7 +347,7 @@ yes
 and be met and be imposing which also pulls upon his role in the Magnificent Seven. For that gunslinger persona.
 
 [00:08:11] Will:  
-So, so for me though, the old the original movie is more. It's almost as if a robot amusement park met like one of the old west kind of tourist destinations it’s like Tombstone or Central City or something like that. It there's no, they aren't trying to make a realistic experience. They're trying to make a real world. They're trying to make a they're trying to make an amusement park ride. Whereas the modern incarnation of Westworld feels much more
+So for me though, the old the original movie is more. It's almost as if a robot amusement park met like one of the old west kind of tourist destinations it’s like Tombstone or Central City or something like that. It there's no, they aren't trying to make a realistic experience. They're trying to make a real world. They're trying to make a they're trying to make an amusement park ride. Whereas the modern incarnation of Westworld feels much more
 
 [00:08:37] Norm:  
 fully immersive.
@@ -425,7 +425,7 @@ I don't know entirely that well. From what I've seen so far, that's not clear.
 Will, you’re in episode two. You're still kind of figuring. They're still introducing main themes, like even main basic themes at that point.
 
 [00:11:28] Will:  
-Yeah, I mean, I I would say let's talk about more generally than get into that stuff later because I've read some of the episode recaps and stuff for the later episodes.
+Yeah, I mean, I would say let's talk about more generally than get into that stuff later because I've read some of the episode recaps and stuff for the later episodes.
 
 [00:11:34] Norm:  
 Well, I think I mean I think the it wouldn’t be a spoiler to say that this show is deeper than the movie in that you don't just see the story from a singular perspective from the guest perspective.
@@ -527,7 +527,7 @@ like including.
 And if you want to think on that one, like if you have a world populated by very realistic robots and you can do whatever you want, how how the show has a fairly dim view of humanity because what the guests do to the hosts is appalling.
 
 [00:14:37] Will:  
-Well, so so I am friends with a lot of game developers, and this is a thing. I think, as people who played a lot of video games, Norm and I probably have a different perspective on this than you.
+Well, so I am friends with a lot of game developers, and this is a thing. I think, as people who played a lot of video games, Norm and I probably have a different perspective on this than you.
 
 [00:14:48] Adam:  
 Yes,
@@ -542,7 +542,7 @@ Right, right,
 and The behavior that say Ed Harris exhibits in the first episode of the show, and even even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
 
 [00:15:15] Norm:  
-We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
+We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
 
 [00:15:45] Will:  
 To be clear, when you're playing a game like Grand Theft Auto,
@@ -704,7 +704,7 @@ Oh, okay.
 William and Logan are the names. Sorry,
 
 [00:21:02] Will:  
-Sorry. But, but between that and in the first episode, the the there is a rape presumed rape scene with Ed Harris and Rachel Wood. And like at that point, I wasn't sure whether I was watching a show that was about the sexualization of violence in media, which is what it seems like it's probably going to be,
+Sorry. But between that and in the first episode, the the there is a rape presumed rape scene with Ed Harris and Rachel Wood. And like at that point, I wasn't sure whether I was watching a show that was about the sexualization of violence in media, which is what it seems like it's probably going to be,
 
 [00:21:02] Adam:  
 right?
@@ -890,7 +890,7 @@ Wow. Oh yeah,
 and then she realizes that you know it's futile. because like.
 
 [00:26:46] Will:  
-I’ve been here before. So, so I mean, the, like at the core of it, this is about dehumanizing people and free will, right? The humans are clearly the monsters,
+I’ve been here before. So I mean, the, like at the core of it, this is about dehumanizing people and free will, right? The humans are clearly the monsters,
 
 [00:27:06] Adam:  
 right?
@@ -908,7 +908,7 @@ and then the question is, are the robots in a position that they're going to dev
 Consciousness, yeah.
 
 [00:27:19] Will:  
-go on a murderous rampage? And it seems like that's inevitable if it's a a if it's a one season show.
+go on a murderous rampage? And it seems like that's inevitable if it's a one season show.
 
 [00:27:24] Norm:  
 I think that's the point. Like they want to show the progress of these robots in two different ways: Thandie Newton, probably a violent revolution, and then for Dolores a more self realizing revolution in terms of how they liberate themselves.
@@ -1217,7 +1217,7 @@ Even though I still don't want this to be true, it would posit that his so Willi
 he's the troll. He’s the online troll.
 
 [00:33:59] Adam:  
-They describe to you. They describe to you the two the two polar ends of of the visitor's morality. William is the one who has a moral compass and doesn't want to just. Rape or kill everything. Logan is the one who does and actively does kill lots and like screws every guy.
+They describe to you. They describe to you the two the two polar ends of the visitor's morality. William is the one who has a moral compass and doesn't want to just. Rape or kill everything. Logan is the one who does and actively does kill lots and like screws every guy.
 
 [00:34:15] Will:  
 He's the reason that team damage is not on by default in online shooters, and
@@ -1376,13 +1376,13 @@ Yes.
 Yeah. Bernard. Okay.
 
 [00:37:03] Adam:  
-And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of of narrative complexity and malevolence and and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
+And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
 
 [00:37:51] Norm:  
 absolutely.
 
 [00:37:52] Will:  
-So, so the other thing from the second episode that I wanted to go back and watch again is the scene with Anthony Hopkins and the young boy,
+So the other thing from the second episode that I wanted to go back and watch again is the scene with Anthony Hopkins and the young boy,
 
 [00:37:52] Norm:  
 yeah,
@@ -1499,7 +1499,7 @@ Me absolutely. I’m the same.
 I still haven't watched Lost. Don't tell Lloyd. The is there anything else? Anything else on TV new this fall that you guys have watched that's been good?
 
 [00:40:13] Adam:  
-I watched I, I watched again the Netflix special Ali Wong Baby Cobra, which is comedian Asian American comedian Ali Wong did her her her special her first comedy special. She's been stand up comedian for 15 years
+I watched again the Netflix special Ali Wong Baby Cobra, which is comedian Asian American comedian Ali Wong did her special her first comedy special. She's been stand up comedian for 15 years
 
 [00:40:28] Norm:  
 from San Francisco.

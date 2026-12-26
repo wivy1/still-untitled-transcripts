@@ -317,7 +317,7 @@ Yeah.
 with the graphic overlays, rewinding back.
 
 [00:09:54] Adam:  
-That's great. If you can point me to that, I'd love to look at that because I so I I never watch sports except for golf for some reason. I love watching golf, but and Michael
+That's great. If you can point me to that, I'd love to look at that because I so I never watch sports except for golf for some reason. I love watching golf, but and Michael
 
 [00:10:04] Will:  
 [unclear: 'That's one of the round ball,' right?]
@@ -710,7 +710,7 @@ No.
 Okay.
 
 [00:22:15] Adam:  
-I will tell you. So, it's it definitely has a positive effect for me. Like to watch it, and it I I like watching people working to solve their own problems in a loving and supportive way. Like that's thrilling.
+I will tell you. So, it's it definitely has a positive effect for me. Like to watch it, and it I like watching people working to solve their own problems in a loving and supportive way. Like that's thrilling.
 
 [00:22:31] Will:  
 It's nice to know that your experience as a human is not unique.
@@ -896,7 +896,7 @@ We won't spoil yet. We'll have some conversing about it in general.
 Why should I watch the boys, Adam and Norm?
 
 [00:26:18] Norm:  
-So the premise is there is a superhero team. It's all set in America, New York, and so there's a superhero team that's very much like the Justice League. So you have your your stalwarts your your Superman figure, your Batman figure, your Aquaman figure,
+So the premise is there is a superhero team. It's all set in America, New York, and so there's a superhero team that's very much like the Justice League. So you have your stalwarts your Superman figure, your Batman figure, your Aquaman figure,
 
 [00:26:33] Adam:  
 and you also have a building they live in, which is like Stark Tower, exactly, middle of New York.
@@ -1526,7 +1526,7 @@ It is so beautiful to read Dark Knight in a larger format. It is really, really 
 Well, it's actually, I mean, the thing is, you see the actual paint rather than the print, yeah,
 
 [00:42:28] Adam:  
-and and Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
+and Dark Knight, which is Lynn Varley, is the colorist, right? Such an important colorist to Miller's drawing. And layout, really. That's the other thing. Is yeah, that layout.
 
 [00:42:39] Unknown speaker:  
 Okay,

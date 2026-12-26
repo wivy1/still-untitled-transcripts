@@ -260,7 +260,7 @@ Aside from them being, I think, from a watching standpoint, the most boring and 
 They're always the most boring.
 
 [00:04:20] Adam:  
-they are really all they absolutely we're talking about small increments here. But I found last night's to be surpassingly boring. I was really like, I just didn't care. I enjoyed Chris Rock and Steve Martin making some jokes up at the front. And I thought some of the speeches were wonderful, and I I'm very happy with a lot of the winners last night, actually. But I found the actual broadcast itself, you know what it needs? It needs a host. It needs someone with a point of view.
+they are really all they absolutely we're talking about small increments here. But I found last night's to be surpassingly boring. I was really like, I just didn't care. I enjoyed Chris Rock and Steve Martin making some jokes up at the front. And I thought some of the speeches were wonderful, and I'm very happy with a lot of the winners last night, actually. But I found the actual broadcast itself, you know what it needs? It needs a host. It needs someone with a point of view.
 
 [00:04:51] Will:  
 Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny, but went on like, you know, it went on a real long time.
@@ -812,7 +812,7 @@ The ways in which those radii intersect with the parallel lines describes a sine
 I still think it's the simulation. You can tell me this all you want, but you know.
 
 [00:19:32] Adam:  
-so it was delightful. Matt Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands? That you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has. Been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
+so it was delightful. Matt Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands? That you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has. Been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
 
 [00:20:26] Norm:  
 And that wasn't the last thing that you guys did together, so there will be more to come.
@@ -1286,7 +1286,7 @@ Okay.
 Okay.
 
 [00:32:47] Adam:  
-I'm. I I'm dying to go.
+I'm. I'm dying to go.
 
 [00:32:49] Norm:  
 We'll find. We'll find. We'll find a way. Life will find a way to get you in a Galaxy's Edge, even if it means staying at a themed non-cruise hotel.

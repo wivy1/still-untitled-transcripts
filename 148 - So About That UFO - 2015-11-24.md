@@ -179,7 +179,7 @@ And
 Wake up, sheeple!
 
 [00:04:34] Norm:  
-The the bad astronomer was his live blogging throughout and explanations was fascinating because at at the time before the government confirmed it, it was just speculation everywhere. So did you guys see it?
+The bad astronomer was his live blogging throughout and explanations was fascinating because at the time before the government confirmed it was just speculation everywhere. So did you guys see it?
 
 [00:04:46] Will:  
 What? No,
@@ -266,7 +266,7 @@ debunker of bunk, but lover of mystery. Phil did an amazing talk at TAM a few ye
 We don't know anything about Venus. It turns out.
 
 [00:06:19] Adam:  
-Oh, and his his finish was the universe that we currently can see in our neighborhood is still so mysterious. It's a bunch of crap. We have no idea why it's the way it is, and that's so much more interesting than making up crap about it.
+Oh, and his finish was the universe that we currently can see in our neighborhood is still so mysterious. It's a bunch of crap. We have no idea why it's the way it is, and that's so much more interesting than making up crap about it.
 
 [00:06:33] Norm:  
 It’s just true.

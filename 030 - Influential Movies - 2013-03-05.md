@@ -230,7 +230,7 @@ So Pulp Fiction. Pulp Fiction's way up at the top of my list. You know the thing
 Yeah, the real 10.
 
 [00:07:16] Adam:  
-Yeah, the real 10. It it's so vital. It's so unique. Tarantino's the formula he's been playing with for Inglourious Basterds and for Django, which is take somebody or take a group of people, take these characters who are super badass and put them in the worst situation imaginable. I love the simplicity of that as an exercise, but Pulp Fiction is a totally different plot, right?
+Yeah, the real 10. It's so vital. It's so unique. Tarantino's the formula he's been playing with for Inglourious Basterds and for Django, which is take somebody or take a group of people, take these characters who are super badass and put them in the worst situation imaginable. I love the simplicity of that as an exercise, but Pulp Fiction is a totally different plot, right?
 
 [00:07:43] Will:  
 I mean, three.

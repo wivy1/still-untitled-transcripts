@@ -56,7 +56,7 @@ Okay.
 [unclear: 6.9, 6.7 / 6.0, 6.0]?
 
 [00:01:35] Adam:  
-I watched him look like a deer in the headlights for just a second, and then he was like, " Well, let's do this." Welcome to, and he he did.
+I watched him look like a deer in the headlights for just a second, and then he was like, " Well, let's do this." Welcome to, and he did.
 
 [00:01:45] Will:  
 got the head swirl and everything. [unclear: That's good. Yeah / Yeah, he did a little bit. Oh].
@@ -86,7 +86,7 @@ guidelines.
 [unclear: His name was / The person’s name is] James Patterson, and they live at [unclear: 13th Road / thirteen rude / 13 Rood].
 
 [00:02:29] Will:  
-It was Dan Brown, and then he went on to write a whole series of books, and everybody lived happily ever. No, it was about like so. When you work at a publication with a bunch of people, you have to have a style guide, and that's how you ensure that. Well, in the old days when you did magazines, now everyone just writes their own thing and it works out because it's all blogs and nobody gives a shit. But in the old days, you would have a style guide, and that determined like what your voice for the magazine is, and how you use language, and and what words are appropriate, what words aren't, and even all the way down to things like formatting, like when you submit a review, you you know you use this is the capitalization format we use. We use the AP style guide. How many spaces between paragraphs? Stuff like that.
+It was Dan Brown, and then he went on to write a whole series of books, and everybody lived happily ever. No, it was about like so. When you work at a publication with a bunch of people, you have to have a style guide, and that's how you ensure that. Well, in the old days when you did magazines, now everyone just writes their own thing and it works out because it's all blogs and nobody gives a shit. But in the old days, you would have a style guide, and that determined like what your voice for the magazine is, and how you use language, and what words are appropriate, what words aren't, and even all the way down to things like formatting, like when you submit a review, you know you use this is the capitalization format we use. We use the AP style guide. How many spaces between paragraphs? Stuff like that.
 
 [00:03:08] Simone:  
 They use the Oxford comma incorrectly.
@@ -182,13 +182,13 @@ Yeah.
 How does it all wrap back around and come come in on people?
 
 [00:04:48] Adam:  
-Well, so so on weirdly, I think it was like Business Insider or something like that
+Well, so on weirdly, I think it was like Business Insider or something like that
 
 [00:04:48] Unknown speaker:  
 Oh, yeah.
 
 [00:04:48] Adam:  
-[unclear: asked Jerry Seinfeld / asked Jerry Seinfeld… asked Jerry Seinfeld], " How do you write a joke?" And he had this lovely thing he said, which was, " Well, when I go to the pool, he says I like to hold my breath and stand under water as long as possible. It's like my favorite thing to do." And he says, " When I write a joke, I do the opposite. I I take the punchline and I want to keep it up in the air as long as possible." And and this is to illustrate this even further. In the beginning days of my friendship with Bill Prady, who's one of the co-creator of Big Bang Theory, and Steve Molaro over there, who's now the showrunner, I was hanging out on set, and Bill Prady was complaining to me that we had done an episode about ninjas. He's like, " There are 
+[unclear: asked Jerry Seinfeld / asked Jerry Seinfeld… asked Jerry Seinfeld], " How do you write a joke?" And he had this lovely thing he said, which was, " Well, when I go to the pool, he says I like to hold my breath and stand under water as long as possible. It's like my favorite thing to do." And he says, " When I write a joke, I do the opposite. I I take the punchline and I want to keep it up in the air as long as possible." And this is to illustrate this even further. In the beginning days of my friendship with Bill Prady, who's one of the co-creator of Big Bang Theory, and Steve Molaro over there, who's now the showrunner, I was hanging out on set, and Bill Prady was complaining to me that we had done an episode about ninjas. He's like, " There are 
 
 [00:05:13] Will:  
 no ninjas." You had done an episode
@@ -296,7 +296,7 @@ Anyway,
 so there was a segue in there somewhere.
 
 [00:08:45] Adam:  
-We promised. We promised last week that Simone would tell a story, and let me just preface this story by saying I I found Simone's amazing videos online, and then we started corresponding, and you became part of the tested family, and then you moved to San Francisco, and you were here for like two months before you revealed to me this story. Which I found astounding that you could keep it to yourself for that long.
+We promised. We promised last week that Simone would tell a story, and let me just preface this story by saying I found Simone's amazing videos online, and then we started corresponding, and you became part of the tested family, and then you moved to San Francisco, and you were here for like two months before you revealed to me this story. Which I found astounding that you could keep it to yourself for that long.
 
 [00:09:16] Simone:  
 I was worried I was going to insult you. You
@@ -308,7 +308,7 @@ never know.
 Were you like following him down the mission one day or something?
 
 [00:09:24] Simone:  
-No, that too. But okay. But so prior to coming to Tested and actually starting like the whole Queen of Shitty Robot stuff, I I was obviously a huge MythBusters fan, as anyone. I actually got a Facebook memory a couple of weeks ago where it was six years ago, and I was like, if I could only have one wish, it would be to become a MythBuster. Hey,
+No, that too. But okay. But so prior to coming to Tested and actually starting like the whole Queen of Shitty Robot stuff, I was obviously a huge MythBusters fan, as anyone. I actually got a Facebook memory a couple of weeks ago where it was six years ago, and I was like, if I could only have one wish, it would be to become a MythBuster. Hey,
 
 [00:09:24] Will:  
 nice job.
@@ -323,7 +323,7 @@ Wow!
 When you moved to the Bay Area. This was before a couple of years ago. You lived here for a couple of years.
 
 [00:10:21] Simone:  
-Yeah, so. This was three years ago that I moved, and I started doing like Shitty Robots one and a half years ago. So it was prior to that, but right before I was going to move from the Bay Area, I I got a spot, and I was so excited. And I don't have a driver's license, so I had to get up at five a.m. to like do public transportation.
+Yeah, so. This was three years ago that I moved, and I started doing like Shitty Robots one and a half years ago. So it was prior to that, but right before I was going to move from the Bay Area, I got a spot, and I was so excited. And I don't have a driver's license, so I had to get up at five a.m. to like do public transportation.
 
 [00:10:21] Unknown speaker:  
 Oh my god!
@@ -389,7 +389,7 @@ That sounds like a nightmare.
 [unclear: Totally nightmare / That was a total, total nightmare].
 
 [00:11:22] Simone:  
-Yeah, and I did not volunteer in that episode. But I was anyway. I was so excited, and I was like, " We're gonna." I mean, I know you don't do explosions when volunteers are there, but I was like, " We're gonna do some cool stuff." And I get there, there was like 150 people on set, and and just majority volunteers. And turns out that the myth that we're busting, because they don't tell you that beforehand, was to see which type of line you perceive takes the longest.
+Yeah, and I did not volunteer in that episode. But I was anyway. I was so excited, and I was like, " We're gonna." I mean, I know you don't do explosions when volunteers are there, but I was like, " We're gonna do some cool stuff." And I get there, there was like 150 people on set, and just majority volunteers. And turns out that the myth that we're busting, because they don't tell you that beforehand, was to see which type of line you perceive takes the longest.
 
 [00:11:49] Will:  
 Was it the one for the finale?
@@ -500,7 +500,7 @@ I did take a photo with Jamie. He was very grumpy.
 That was the last time anyone saw him.
 
 [00:13:04] Simone:  
-He was right about to go to the restroom, and I was like, Jamie, please. Can I take a photo? And he was like, " Okay, it's a terrible photo." And and I remember at the end of it, I was like, " At least I'm going to get some sweet swag. Like I can get like a Mythbusters t-shirt or whatever." All I got was a pen.
+He was right about to go to the restroom, and I was like, Jamie, please. Can I take a photo? And he was like, " Okay, it's a terrible photo." And I remember at the end of it, I was like, " At least I'm going to get some sweet swag. Like I can get like a Mythbusters t-shirt or whatever." All I got was a pen.
 
 [00:13:21] Adam:  
 I think I've got a Mythbusters t-shirt upstairs for you if you want one.
@@ -629,7 +629,7 @@ like I'm so baffled here in the States. I'd never written a check prior to movin
 Yeah.
 
 [00:16:30] Simone:  
-And it's still like when I was working in Sweden and I I would freelance for some American magazines and they would send me a check and I'm like this is going to be just like $50 to my bank to process.
+And it's still like when I was working in Sweden and I would freelance for some American magazines and they would send me a check and I'm like this is going to be just like $50 to my bank to process.
 
 [00:16:30] Adam:  
 Right.
@@ -662,7 +662,7 @@ Look,
 You’ve gotten soft, man.
 
 [00:17:02] Adam:  
-I know. I know. It's. I am. I have gotten soft, but look, it. I just I I don't leave the house with enough clothes to as a bulwark against 40 degree weather, and it feels quite cold.
+I know. I know. It's. I am. I have gotten soft, but look, it. I just I don't leave the house with enough clothes to as a bulwark against 40 degree weather, and it feels quite cold.
 
 [00:17:14] Simone:  
 Yeah. What type of heating do you have in here?
@@ -710,16 +710,16 @@ Like when I was living on a houseboat in Stockholm.
 Oh my god.
 
 [00:17:43] Simone:  
-I mean, that was like I I used to have frost on the inside of my windows.
+I mean, that was like I used to have frost on the inside of my windows.
 
 [00:17:43] Will:  
 Did it get frozen in?
 
 [00:17:43] Simone:  
-Yeah, it got yeah totally gets frozen in. And also, like I I came to a point when I realized it was colder in my kitchen than in my [unclear: refrigerator / ref- refrigerator]. So I realized I could just turn 
+Yeah, it got yeah totally gets frozen in. And also, like I came to a point when I realized it was colder in my kitchen than in my [unclear: refrigerator / ref- refrigerator]. So I realized I could just turn 
 
 [00:17:43] Adam:  
-it off. The refrigerator was was a heater.
+it off. The refrigerator was a heater.
 
 [00:18:04] Simone:  
 Yeah, the refrigerator was definitely a heater.
@@ -752,7 +752,7 @@ there are a lot of issues around that. I mean, especially because I always, I me
 I like the rocking, but you were describing to us in one of our early phone calls back at the beginning of our association. You were saying we're frozen in right now, and if you think it's quiet, you said we're hearing these cracks in the ice moving across the river that are making the whole boat
 
 [00:18:42] Simone:  
-vibrate. Yeah, it's it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
+vibrate. Yeah, it's it's either that. I mean, sometimes you can hear it. Almost sounds like whales because the ice gets these cracks and it's, but then as soon as it starts cracking up, it's just like scraping against a hull, and it's actually really loud.
 
 [00:19:11] Will:  
 Is it metal hull?
@@ -887,7 +887,7 @@ Wow.
 Yeah. Anything else going on [unclear: and / in that / in the] exciting for you guys?
 
 [00:23:10] Simone:  
-I'm excited. I I'm participating in the Reddit Secret Santa.
+I'm excited. I'm participating in the Reddit Secret Santa.
 
 [00:23:14] Will:  
 Ooh,
@@ -899,7 +899,7 @@ yeah,
 [unclear: and I got / Oh], You’re a good draw.
 
 [00:23:17] Simone:  
-I don't know. I try. [unclear: You should be / …]. I've done it once before. [unclear: It’s fun / It’s, It’s fun], but um, but I'm I'm excited because I got like a a woodworker slash space nerd.
+I don't know. I try. [unclear: You should be / …]. I've done it once before. [unclear: It’s fun / It’s, It’s fun], but um, but I'm I'm excited because I got like a woodworker slash space nerd.
 
 [00:23:17] Will:  
 Mm-hmm. [unclear: And / Mm-hmm / …]. That's pretty good.
@@ -1013,7 +1013,7 @@ of those I’ve read. But so first, I have to say that. I had no idea how diffic
 So, in what ways is it more work? Like, what were the surprising parts?
 
 [00:25:30] Will:  
-So, so the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic [unclear: what the / what, what the] Kickstarter folks described as a classic Kickstarter Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
+So the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic [unclear: what the / what, what the] Kickstarter folks described as a classic Kickstarter Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
 
 [00:26:01] Adam:  
 Yeah, yeah,
@@ -1049,7 +1049,7 @@ And what really matters is that people out there are excited about this thing th
 Yeah,
 
 [00:27:03] Will:  
-which is the the super cool thing, and I've never really done like I've never been in a position to do that before, so it's it's really exciting.
+which is the super cool thing, and I've never really done like I've never been in a position to do that before, so it's it's really exciting.
 
 [00:27:03] Adam:  
 That's cool. Congratulations! I can’t wait to see how how it goes.
@@ -1121,7 +1121,7 @@ We have a pretty good plan of attack, and we have a like the Kickstarter has kno
 That’s good.
 
 [00:27:47] Will:  
-which is a good place to be. Yeah, it's a little terrifying, but but yeah, like I'm I'm we're confident that we can deliver what we've promised. We we had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
+which is a good place to be. Yeah, it's a little terrifying, but yeah, like I'm I'm we're confident that we can deliver what we've promised. We had it was a modest promise. We're only doing five episodes, so I feel pretty good about it. And we're really excited that people people yeah like it's fun to be on the other side of that. Yeah, and terrifying for after covering Kickstarter stuff since the very beginning.
 
 [00:28:23] Adam:  
 It's gonna go great. So it's

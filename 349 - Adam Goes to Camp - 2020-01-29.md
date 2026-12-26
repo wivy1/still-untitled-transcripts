@@ -146,7 +146,7 @@ No silence. No, no talking.
 There are bean bags. There are pianos. There are quiet corners everywhere, and I said to several people in different conversations, " Yeah, I'm introvert extrovert, right? Like, I love being out and talking to people, but I also need a lot of quiet time to recoup. " And that is, you're right. It's a conference full of introvert extroverts.
 
 [00:03:39] Will:  
-So, so yeah, I mean, the tracks are the main thing. The whole idea of the unconference is to recreate the interesting hallway conversations that you have at a good conference with like interesting people,
+So yeah, I mean, the tracks are the main thing. The whole idea of the unconference is to recreate the interesting hallway conversations that you have at a good conference with like interesting people,
 
 [00:03:48] Adam:  
 which are the only truly interesting parts of most conferences. Is the hallway conversations? Yeah,
@@ -167,7 +167,7 @@ Oh, interesting.
 Or exiting.
 
 [00:04:02] Will:  
-Well, so so you go, you pick some sessions you want to go talk. See, usually I recommend that people find a mix of things that they're really, really interested in, and then like a couple of things that you would never think you'd be into, and you always will learn something interesting. But also, like everybody's so Fitz, who's a friend of the site and used to work at Google, now runs this site thing called Tock, has always introduced the idea of the Pac-Man rule when you're having a conversation.
+Well, so you go, you pick some sessions you want to go talk. See, usually I recommend that people find a mix of things that they're really, really interested in, and then like a couple of things that you would never think you'd be into, and you always will learn something interesting. But also, like everybody's so Fitz, who's a friend of the site and used to work at Google, now runs this site thing called Tock, has always introduced the idea of the Pac-Man rule when you're having a conversation.
 
 [00:04:30] Adam:  
 Pac-Man rule for conversation is so freaking awesome. I mean, I didn't
@@ -875,7 +875,7 @@ The range you're aiming for is like a 5% chunk of the overall semicircle. Oh
 wow, that's awesome.
 
 [00:25:33] Will:  
-It's a it is like I so I I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
+It's a it is like I so I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
 
 [00:25:41] Norm:  
 Best People play games with

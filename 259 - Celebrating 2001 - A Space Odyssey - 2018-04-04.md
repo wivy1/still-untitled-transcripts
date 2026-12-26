@@ -320,7 +320,7 @@ And in the smartphone era, it's really, really a bad game to play.
 Yeah.
 
 [00:09:30] Will:  
-Because you, you like, like when it was when Google was just about searching and ad preferences, it was a fun game because you load up that page about what Google knows about you.
+Because you like when it was when Google was just about searching and ad preferences, it was a fun game because you load up that page about what Google knows about you.
 
 [00:09:30] Adam:  
 Right.
@@ -425,7 +425,7 @@ I just I wanted to announce that tomorrow night at 7 p.m. at the piano fight in 
 Piano fight is a great venue for Quiz-o-Tron.
 
 [00:12:02] Adam:  
-I have not been there, and Rebecca, just one of my favorite humans, and every single time she's invited me to do Quiz-o-Tron, I have not been able to do it, and this time she invited me a couple weeks ago, and Frankly, I I looked at my calendar and was like, " Oh, I can do it." And then something shiny distracted me, and I forgot to respond. So this last night, she texted me, " I can take a hint," and I was like, " Oh, no, no, no, no, I can do it." Oh,
+I have not been there, and Rebecca, just one of my favorite humans, and every single time she's invited me to do Quiz-o-Tron, I have not been able to do it, and this time she invited me a couple weeks ago, and Frankly, I looked at my calendar and was like, " Oh, I can do it." And then something shiny distracted me, and I forgot to respond. So this last night, she texted me, " I can take a hint," and I was like, " Oh, no, no, no, no, I can do it." Oh,
 
 [00:12:28] Norm:  
 surprise guest!
@@ -491,7 +491,7 @@ Have you seen? I mean, did you see the somebody? Yes, yesterday was pointed out 
 Really.
 
 [00:13:40] Will:  
-And it's it's just like I mean they they are they could not be going for it more. But yeah, it's
+And it's it's just like I mean they are they could not be going for it more. But yeah, it's
 
 [00:13:57] Norm:  
 good writing.
@@ -1124,7 +1124,7 @@ right?
 I don't want to know that.
 
 [00:30:51] Will:  
-Well, so so that's one of those things.
+Well, so that's one of those things.
 
 [00:30:52] Adam:  
 That's actually one of the more realistic reasons that an AI could.
@@ -1172,7 +1172,7 @@ In the theater?
 yeah.
 
 [00:31:44] Will:  
-And his his director commentaries are usually very interesting and definitely worth listening to, so I’m excited.
+And his director commentaries are usually very interesting and definitely worth listening to, so I’m excited.
 
 [00:31:53] Norm:  
 he should record those in binaural audio, so it sounds like he's sitting next to you.

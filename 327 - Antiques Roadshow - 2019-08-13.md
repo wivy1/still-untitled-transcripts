@@ -509,7 +509,7 @@ because he can't hang up. Yeah, it's like a telemarketing thing.
 Totally amazing how effective that is.
 
 [00:25:05] Sam Farrell:  
-Yeah, so so we get that, and we also have. I mean, I have to say, everybody is is almost 100% wonderful, and we
+Yeah, so we get that, and we also have. I mean, I have to say, everybody is is almost 100% wonderful, and we
 
 [00:25:13] Adam:  
 obviously. But I just wonder: is there someone whose picture you have on the wall of the van that says, " Don't let this guy in"?
@@ -521,13 +521,13 @@ Funnily enough, the UK show - I think I can tell this story. The UK show has pic
 That's really
 
 [00:25:39] Sam Farrell:  
-funny. But we we occasionally get people. We have a fabulous security guy, Sean, who's a ex New York narcotics detective.
+funny. But we occasionally get people. We have a fabulous security guy, Sean, who's a ex New York narcotics detective.
 
 [00:25:47] Adam:  
 Oh, there you go.
 
 [00:25:48] Sam Farrell:  
-Okay. And Sean takes care of us, and he likes to think it's his show. We we let him think that. But he keeps us safe, and and if there are really crazy people, and we've had one or two people who've had to be escorted out.
+Okay. And Sean takes care of us, and he likes to think it's his show. We let him think that. But he keeps us safe, and and if there are really crazy people, and we've had one or two people who've had to be escorted out.
 
 [00:26:02] Will:  
 Yeah, I have to imagine the Antiques Roadshow audience is less likely to require bouncing than you know your whatever more you know less PBS reality shows are. Maybe.
@@ -554,7 +554,7 @@ Yes, people are changing, and one of the sad things I think is sad, and I don't 
 Yeah,
 
 [00:27:27] Sam Farrell:  
-but but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
+but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
 
 [00:28:07] Adam:  
 So how how many weeks a year are you guys in production, pre-production, and production?
@@ -686,13 +686,13 @@ So I can become immediately that much more clever than I would be in a store, an
 Right, right.
 
 [00:35:56] Sam Farrell:  
-So so I get to cheat a lot on that, and I think if you left me alone in an antique store, I would fail miserably every time.
+So I get to cheat a lot on that, and I think if you left me alone in an antique store, I would fail miserably every time.
 
 [00:36:04] Unknown speaker (Adam or Will):  
 That's hilarious.
 
 [00:36:04] Will:  
-So I I think one of my as many people did, I started watching the show with my parents 20 years ago because they're really into like Appalachian frontier era furniture from like the early 1800s, late 1700s, stuff like that. And they used to watch it like fast forwarding through to get to those bits, which made me crazy. But that's all a different story. And one of the things that my mom loves is when, and I think is fabulous, is when somebody finds something that's a fake that was made in an interesting period of time that's still incredibly old. So a lot of times people will have what were you know 80 year later reproductions of furniture that was made in the you know early 1800s, but that was made like the post Civil War basically.
+So I think one of my as many people did, I started watching the show with my parents 20 years ago because they're really into like Appalachian frontier era furniture from like the early 1800s, late 1700s, stuff like that. And they used to watch it like fast forwarding through to get to those bits, which made me crazy. But that's all a different story. And one of the things that my mom loves is when, and I think is fabulous, is when somebody finds something that's a fake that was made in an interesting period of time that's still incredibly old. So a lot of times people will have what were you know 80 year later reproductions of furniture that was made in the you know early 1800s, but that was made like the post Civil War basically.
 
 [00:36:50] Adam:  
 Well, there's that famous case of the sideboard in which they'd stripped off the original fake mahogany lacquer. It was on your show.
@@ -926,7 +926,7 @@ Well, as a representative of Antiques Roadshow, I'm I'm probably going to demur.
 Oh, well, and I don't mean to put you on the spot.
 
 [00:45:07] Sam Farrell:  
-No, but that's okay. But I I have a suspicion that your glee around this is is it's something more than just a curiosity.
+No, but that's okay. But I have a suspicion that your glee around this is is it's something more than just a curiosity.
 
 [00:45:15] Adam:  
 It is, in fact, if you were a woman, what I understand is, and is if you were, I think this is Japanese, and if you were a woman who went to the doctor in the 19th century, you'd never be so untoward as to mention body parts or. Talk about your body, but if you had an ailment, this reclining figure and the way it's posed allows you to point to where it hurts without having to be so uncouth as to say the words.
@@ -956,7 +956,7 @@ I am not an expert. This doesn't look to me like anything other than a decorativ
 Oh, okay.
 
 [00:45:59] Sam Farrell:  
-So so I but I know exactly the person you need to talk to.
+So I but I know exactly the person you need to talk to.
 
 [00:46:04] Adam:  
 Fabulous. That's awesome. I would love to if you give me the download, we'll we'll post it in the comments here.

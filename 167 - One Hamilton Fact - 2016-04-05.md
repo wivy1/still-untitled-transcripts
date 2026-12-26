@@ -68,7 +68,7 @@ Oh wow, I didn't know.
 Right, he doesn't sell the whole staff; he just sells. the cane top.
 
 [00:02:06] Adam:  
-No, no, no, he does sell a whole staff, absolutely. But he had one cast in stainless, and I bought one from him. And then I I just bought the head because I wanted to turn it.
+No, no, no, he does sell a whole staff, absolutely. But he had one cast in stainless, and I bought one from him. And then I just bought the head because I wanted to turn it.
 
 [00:02:16] Will:  
 And did you weather it up so it's a little little grungy as you do?
@@ -143,7 +143,7 @@ Yes, so I go back and forth between Ritual and Stanza on 16th Street. And at Rit
 Well, that is that has never happened.
 
 [00:03:09] Adam:  
-I was like, " You got any questions?" I actually didn't say that, but random dude at at Ritual listening to the podcast, welcome.
+I was like, " You got any questions?" I actually didn't say that, but random dude at Ritual listening to the podcast, welcome.
 
 [00:03:17] Will:  
 Cool.
@@ -356,7 +356,7 @@ We have not. This is the YouTube exclusive.
 That's fantastic.
 
 [00:06:57] Will:  
-So, what we built, what we're building, is a framework for creating. Lightly interactive television like content that that lives in VR. It's 3D rendered that you can interact with. There’s video, people have captured some videos, so you can go look at them. But the first show is the Foo Show. It's featuring me, and I interview people who make cool things, as we have in the past. And the first people I talked to are these guys, Jake Rodkin and Sean Vanaman from Campo Santo. They made a little adventure game. It's not they made an indie adventure game called Firewatch. And in Firewatch, you are this guy who's kind of running away from problems in his life, and he goes to be a fire watch guy in the Wyoming woods in the late '80s. So, so like you spend a lot of time in this watchtower that's a little 14 by 14 foot box on the top of a really high stilts, and you walk around this environment. You it's basically you walk in the woods, and then sometimes mysterious stuff happens in the woods.
+So, what we built, what we're building, is a framework for creating. Lightly interactive television like content that that lives in VR. It's 3D rendered that you can interact with. There’s video, people have captured some videos, so you can go look at them. But the first show is the Foo Show. It's featuring me, and I interview people who make cool things, as we have in the past. And the first people I talked to are these guys, Jake Rodkin and Sean Vanaman from Campo Santo. They made a little adventure game. It's not they made an indie adventure game called Firewatch. And in Firewatch, you are this guy who's kind of running away from problems in his life, and he goes to be a fire watch guy in the Wyoming woods in the late '80s. So like you spend a lot of time in this watchtower that's a little 14 by 14 foot box on the top of a really high stilts, and you walk around this environment. You it's basically you walk in the woods, and then sometimes mysterious stuff happens in the woods.
 
 [00:07:52] Adam:  
 I heard about this game. It sounds fascinating.
@@ -713,7 +713,7 @@ he stands out as having maybe I think one of the more difficult tasks to always 
 Oh, I'm getting chills because I'm thinking of the song where he sings about his daughter,
 
 [00:16:51] Adam:  
-Ah Theodosia, and the room where it happens is amazing. I really the actor brings a precision to the role of Burr that I found shocking to watch. Daveed Diggs, who plays the Marquis de Lafayette. And Jefferson, my wife, I think on many days since we've seen Hamilton, has just said to herself, " Ah, Daveed, he is so charismatic and so amazing in both roles. The costumes are incredible. We get we got to go backstage. I took pictures of the costumes hanging on the racks. Oh, it was just it was amazing. And I I want to go see it again. I'll see it when it comes out here. They are carefully building the traveling companies. Like I said, there are people who are like, oh, I'm nervous that it'll come out here and I'll see it with a different cast. Don't worry. I saw a different Washington. Chris Jackson wasn't there that night. I saw it with a different actor, and he was amazing. I saw a different Angelica. She was incredible. They seem to have a an axiom of the actor has to the the understudy has to hit their marks, but also they bring their own thing to it. Well, and they really do. They really make it.
+Ah Theodosia, and the room where it happens is amazing. I really the actor brings a precision to the role of Burr that I found shocking to watch. Daveed Diggs, who plays the Marquis de Lafayette. And Jefferson, my wife, I think on many days since we've seen Hamilton, has just said to herself, " Ah, Daveed, he is so charismatic and so amazing in both roles. The costumes are incredible. We get we got to go backstage. I took pictures of the costumes hanging on the racks. Oh, it was just it was amazing. And I want to go see it again. I'll see it when it comes out here. They are carefully building the traveling companies. Like I said, there are people who are like, oh, I'm nervous that it'll come out here and I'll see it with a different cast. Don't worry. I saw a different Washington. Chris Jackson wasn't there that night. I saw it with a different actor, and he was amazing. I saw a different Angelica. She was incredible. They seem to have a an axiom of the actor has to the understudy has to hit their marks, but also they bring their own thing to it. Well, and they really do. They really make it.
 
 [00:18:04] Norm:  
 So my fear, and when we talked about this last time, you talked about Hamilton. Was do you listen to the soundtrack before you watch it? Because then you build up expectations, like the blocking and the performance, in your head. And if you watch it, and it’s not exactly as it is. Then, what does that change the experience?

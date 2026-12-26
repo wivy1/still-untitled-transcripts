@@ -251,7 +251,7 @@ So Raiders for me fits in almost every category. I can watch it repeatedly from 
 Yeah.
 
 [00:06:45] Adam:  
-That are in those. They all have exactly the right amount of flavor in Raiders, and the performances, the acting is great. Marion, my God, Marion defines my perfect woman. And my wife is actually, if you you know, my wife is not that radically different than Marion. My my best friend and I, David in New York, he gave me this great term. He said the perfect woman is a girl you can throw the gun to, and Marion. And I would also add, my wife are women you can throw the gun to.
+That are in those. They all have exactly the right amount of flavor in Raiders, and the performances, the acting is great. Marion, my God, Marion defines my perfect woman. And my wife is actually, if you you know, my wife is not that radically different than Marion. My best friend and I, David in New York, he gave me this great term. He said the perfect woman is a girl you can throw the gun to, and Marion. And I would also add, my wife are women you can throw the gun to.
 
 [00:07:24] Will:  
 Good to know.

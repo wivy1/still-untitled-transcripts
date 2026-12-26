@@ -116,7 +116,7 @@ Well, I know. Sure, it doesn't occur to me that that should be something that's 
 oh, because they stack them right. They combine or take out songs, and That’s no good.
 
 [00:07:11] Adam:  
-I have no idea what the hell is going on. The fact is, is that I I think that I'm relatively smart. I am not a digital native, you know. That's not my generation. But I I having used Macs, having been an Apple guy since the early '90s, I really feel like it shouldn't be this difficult for a user like me to figure out how to put music on his effing phone.
+I have no idea what the hell is going on. The fact is, is that I think that I'm relatively smart. I am not a digital native, you know. That's not my generation. But I having used Macs, having been an Apple guy since the early '90s, I really feel like it shouldn't be this difficult for a user like me to figure out how to put music on his effing phone.
 
 [00:07:33] Norm:  
 Adam. You know how I know you're not a digital native because you use the phrase " digital native."
@@ -248,7 +248,7 @@ Me. I have. I've made my own astronaut training program.
 Yes. I know it's awesome.
 
 [00:11:52] Simone:  
-Yeah. I yeah, because I I really want to go to space, but I'm ridiculously underqualified, and nobody would have me. So I was like, I'll just have myself, which is also the reason I'm self-employed. So I yeah I I did three episodes. It was all funded by Google's making and science team, and in the last episode I got to go on a zero G flight. So I got to be weightless and go on the vomit comet. And I know that you've done it too, Adam.
+Yeah. I yeah, because I really want to go to space, but I'm ridiculously underqualified, and nobody would have me. So I was like, I'll just have myself, which is also the reason I'm self-employed. So I yeah I did three episodes. It was all funded by Google's making and science team, and in the last episode I got to go on a zero G flight. So I got to be weightless and go on the vomit comet. And I know that you've done it too, Adam.
 
 [00:12:18] Adam:  
 You're not allowed to call it the vomit comet.
@@ -269,7 +269,7 @@ Yeah, to lead with that, yeah.
 I'll just say this: that even if you throw up, it's still totally fun. the vomiting does not. It's just like flying in an F-18 Hornet. I can tell you from experience, the vomiting does not detract from the enjoyment.
 
 [00:13:03] Simone:  
-I feel that no, but I I I disagree with you there. No. Not that I did. I mean, I know that maybe you threw up. I did not throw up, but I was because you get to get back in your seat, and I just saw these people sitting there with like their hands on their foreheads and just being like trying to go into their like mental room of sitting on a mountain and not be like trapped on this airplane going up and down.
+I feel that no, but I disagree with you there. No. Not that I did. I mean, I know that maybe you threw up. I did not throw up, but I was because you get to get back in your seat, and I just saw these people sitting there with like their hands on their foreheads and just being like trying to go into their like mental room of sitting on a mountain and not be like trapped on this airplane going up and down.
 
 [00:13:22] Norm:  
 So the idea is that if you throw up, that's it for you, the trip.
@@ -500,13 +500,13 @@ That's got to be exhausting in and of itself.
 Exactly. Right. Right. Well, can't wait to hear what your thoughts on that are. What have you? Where have you been? You're now on the West Coast. I think since we talked to you last, you were at least in the Midwest.
 
 [00:23:54] Adam:  
-I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of, of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell. Sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's it's an inspire. You guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
+I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell. Sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's it's an inspire. You guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
 
 [00:24:48] Norm:  
 I didn't realize when you visit an airplane boneyard, you can. They have like a like an outlet or a depot where you can buy stuff.
 
 [00:24:55] Adam:  
-Sometimes. Sometimes, some not always, and and the the big boneyard in Tucson actually is where the military parks its old stuff. So no, there is no outlet. They auction stuff off occasionally, and there are some local places that buy that stuff and sell it. But those were all closed over the weekend.
+Sometimes. Sometimes, some not always, and the big boneyard in Tucson actually is where the military parks its old stuff. So no, there is no outlet. They auction stuff off occasionally, and there are some local places that buy that stuff and sell it. But those were all closed over the weekend.
 
 [00:25:11] Norm:  
 Ah, and a lot of those local places. I've walked in a lot of shops that. Repurpose a lot of airplane parts, but they always turn them into like furniture, like propellers that become coffee tables. There's a great one that Kishore and I actually saw, walked into Paris. Ends up being really expensive too when you buy something that's then been turned into a piece of art or furniture.
@@ -533,7 +533,7 @@ Lift a airplane wing.
 Well, fly, fly a Cessna.
 
 [00:26:03] Simone:  
-Yeah, I, I'm working on getting a driver's license first, but I'm leveling up after that.
+Yeah, I'm working on getting a driver's license first, but I'm leveling up after that.
 
 [00:26:09] Adam:  
 You can have a pilot's license and not have a driver's license.
@@ -551,7 +551,7 @@ I think so. I'm not sure if I have any friends that are below the age of 21.
 because honestly thing thing thing two, my son, he's a really excellent driver. I'm sure he'd be happy to teach you.
 
 [00:26:47] Simone:  
-I don't know if my dignity can do that. I mean, as much as I your kids I mean, yeah, maybe. I had so many friends who were like really sweet and Simone. Like, if you want to practice driving, I'll take you. And I I don't know. I just need to get it over with. I'm 26. It's about time.
+I don't know if my dignity can do that. I mean, as much as I your kids I mean, yeah, maybe. I had so many friends who were like really sweet and Simone. Like, if you want to practice driving, I'll take you. And I don't know. I just need to get it over with. I'm 26. It's about time.
 
 [00:27:06] Norm:  
 I like that when Simone came into the office with the permit. It's the exact permit that I got like 17 years ago. They still print it on that large rectangular blue sheet of paper. The DMV that that has not changed.

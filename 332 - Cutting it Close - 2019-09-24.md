@@ -299,7 +299,7 @@ Need more cowboy, cowboy for that voice. Well,
 how are you guys? I was actually in Tennessee last week for a couple of days. Am
 
 [00:09:24] Will:  
-I everyone that I went to high school with and still lives there? Let me know. Yeah, you went to you went to as as Jay Leno said. I can't believe that there's a place called Johnson City. You were in Johnson City. Right?
+I everyone that I went to high school with and still lives there? Let me know. Yeah, you went to you went to as Jay Leno said. I can't believe that there's a place called Johnson City. You were in Johnson City. Right?
 
 [00:09:38] Adam:  
 I was in Johnson City. I flew into the Tri Cities Airport.
@@ -1841,7 +1841,7 @@ I'm tepid on it. I'm kind of, yeah. I think the boys kind of took away that exci
 I watched the trailer last night and I was super chuffed about it.
 
 [00:42:02] Will:  
-So I, I really like. I know this is controversial, but I like the Zack Snyder kind of devoid of. Subtext beyond the visuals,
+So I really like. I know this is controversial, but I like the Zack Snyder kind of devoid of. Subtext beyond the visuals,
 
 [00:42:11] Adam:  
 Watchmen.

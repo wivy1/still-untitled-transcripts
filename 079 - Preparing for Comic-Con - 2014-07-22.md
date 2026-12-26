@@ -1508,7 +1508,7 @@ Yeah, I was just thrown into that. I'm I'm not a performer.
 Now you are.
 
 [00:34:36] Will:  
-But when you put the mask on, kind of it it's freeing, right?
+But when you put the mask on, kind of it's freeing, right?
 
 [00:34:40] Frank:  
 Yeah, yeah, you're not yourself anymore, so you can just kind of goof around, and nobody knew I was in there except for you know you guys. So

@@ -200,7 +200,7 @@ Well, it was another Tom Wolfe. Yeah,
 yeah, that's another.
 
 [00:03:26] Will:  
-It could have been Bauhaus to Our House, yeah, but I think it was probably Right Stuff. Okay, and then she said, " Hey, I'm not going to give you this officially. If if your parents complain, I'm going to deny everything."
+It could have been Bauhaus to Our House, yeah, but I think it was probably Right Stuff. Okay, and then she said, " Hey, I'm not going to give you this officially. If your parents complain, I'm going to deny everything."
 
 [00:03:36] Adam:  
 Brilliant. I like her already.

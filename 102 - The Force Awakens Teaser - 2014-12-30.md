@@ -476,7 +476,7 @@ It's eight completely out of context shots.
 Was the story good?
 
 [00:08:36] Will:  
-We don't know. We don't know. When we saw eight shots of of the of episode one, it looked that first teaser trailer looked amazing. It had good music. The the robots come down. It looks really good.
+We don't know. We don't know. When we saw eight shots of of the of episode one, it looked that first teaser trailer looked amazing. It had good music. The robots come down. It looks really good.
 
 [00:08:48] Adam:  
 You can't tell anything.
@@ -614,7 +614,7 @@ Well, I think
 I don't think that he has any control over what he puts in and how he puts it in. I mean, he's just bottle raised on these movies, and he's going to put in the stuff that he likes, and he's proven time and again that what he likes is really really fun to watch. I will say also, the idea that Mark Hamill and Carrie Fisher and Harrison Ford are in this one makes me more excited than I've been for any movie, let alone a franchise reboot, in a decade.
 
 [00:12:57] Norm:  
-Did you read the interview with Mark Hamill about he didn't think that they were going to do it? They're all given outs. If if one of them, one of the three, couldn't do it, none of them were going to be in it. And he thought Harrison was going to be the one.
+Did you read the interview with Mark Hamill about he didn't think that they were going to do it? They're all given outs. If one of them, one of the three, couldn't do it, none of them were going to be in it. And he thought Harrison was going to be the one.
 
 [00:13:07] Will:  
 He expected. It seemed like he expected Harrison to do.
@@ -638,7 +638,7 @@ There was no self awareness. Han Solo is the one going. Can you believe all this
 I'm just the guy you picked up at the bar to ferry you to some other place.
 
 [00:13:45] Adam:  
-And I'll give you another example along similar lines: is Starship Troopers. Whose source material is also totally ludicrous, and yet what Verhoeven does is instead of having anyone in the movie make fun of of the movie, the movie itself makes fun of itself.
+And I'll give you another example along similar lines: is Starship Troopers. Whose source material is also totally ludicrous, and yet what Verhoeven does is instead of having anyone in the movie make fun of the movie, the movie itself makes fun of itself.
 
 [00:13:59] Will:  
 Would you like to know more?
@@ -692,7 +692,7 @@ And from at least from his work on Girls, it seems like he's completely fearless
 I totally would agree,
 
 [00:15:42] Will:  
-Which I think is super important because like this is the kind of like those kinds of roles are the ones that if you do badly, could come off really silly and goofy or leaden and and boring. Yeah. And if he really leans into it hard and and you know lets himself go. Who knows what will happen? It could be amazing.
+Which I think is super important because like this is the kind of like those kinds of roles are the ones that if you do badly, could come off really silly and goofy or leaden and boring. Yeah. And if he really leans into it hard and you know lets himself go. Who knows what will happen? It could be amazing.
 
 [00:15:56] Adam:  
 The other thing that we've been following is the construction of the full-size Millennium Falcon out there. Is it at Elstree or Pinewood?
@@ -725,7 +725,7 @@ in the shuttles, so so they could film it because there's a lot of things that y
 If there was a slow-moving vehicle like a Death Star, then I absolutely believe that's a practical prop. But when we talk about fast-moving, yeah, maybe that's now. As someone who worked on in the art department for a Star Wars movie before, what did you think of the art design for the vehicles, the helmets, the guns, the uniforms?
 
 [00:17:17] Adam:  
-Look, I Star Wars, the Star Wars franchise has this long history of having great designers and then not quite giving them the credit they deserve. I mean, like Ralph McQuarrie is the production designer of Star Wars, but he's not credited as he's more like the concept artist, right? And Doug Chiang also, his paintings are what drove, and his his design and direction is what drove the prequels, and he has an incredible eye. I think the design of most of what goes on in the prequels is gorgeous. I think that
+Look, I Star Wars, the Star Wars franchise has this long history of having great designers and then not quite giving them the credit they deserve. I mean, like Ralph McQuarrie is the production designer of Star Wars, but he's not credited as he's more like the concept artist, right? And Doug Chiang also, his paintings are what drove, and his design and direction is what drove the prequels, and he has an incredible eye. I think the design of most of what goes on in the prequels is gorgeous. I think that
 
 [00:17:50] Norm:  
 Those silver ships are unbelievable.
@@ -800,10 +800,10 @@ It doesn't look possible, right? Like when you think about painting, you're like
 I just assumed those were CG.
 
 [00:19:35] Adam:  
-No. Well, sorry. Most of the time they were, but in order to give the CG the CG guys the painting reference, they very frequently would even paint something full scale for lighting reference on set, so that you had something and you knew what it was supposed to look like in in situ.
+No. Well, sorry. Most of the time they were, but in order to give the CG the CG guys the painting reference, they very frequently would even paint something full scale for lighting reference on set, so that you had something and you knew what it was supposed to look like in situ.
 
 [00:19:55] Will:  
-So, so the interesting thing to me about The fact that J. J. Abrams is doing this, he's saying he's committed to doing practical effects is where possible and where it makes sense.
+So the interesting thing to me about The fact that J. J. Abrams is doing this, he's saying he's committed to doing practical effects is where possible and where it makes sense.
 
 [00:20:03] Adam:  
 Sorry about this. A B-12 bomber is starting up right outside the shop.
@@ -851,7 +851,7 @@ It's like the WALL-Es, right? The WALL-Es that Mike Senna and Mike McMaster made
 Yeah, yeah, yeah, yeah.
 
 [00:21:59] Norm:  
-So that's why the the droid, the rolling ball droid, Mark Hamill also said that there was a a real one on set.
+So that's why the droid, the rolling ball droid, Mark Hamill also said that there was a real one on set.
 
 [00:22:04] Adam:  
 Yeah, I'm dubious about that. When he said it's a practical droid, I'm quite sure that there was one on set, but I don't think that clip we're looking at is a practical.
@@ -914,7 +914,7 @@ I've plotted that that that movie that that scene already. Like, I think that. O
 Norm breaking the movie's head.
 
 [00:23:43] Norm:  
-Yes, I I love doing this. From my study of teaser trailers, I find that because the way post-production works and the way footage comes out from a shoot and how early many times scenes from a teaser do come from a sequence, a, one part of the movie, not just just All from one part, but I think that the Tatooine stuff shown in the teaser possibly connected, and I think that it is he's going to be much like a callback to Luke and Han wearing the stormtrooper outfit.
+Yes, I love doing this. From my study of teaser trailers, I find that because the way post-production works and the way footage comes out from a shoot and how early many times scenes from a teaser do come from a sequence, a, one part of the movie, not just just All from one part, but I think that the Tatooine stuff shown in the teaser possibly connected, and I think that it is he's going to be much like a callback to Luke and Han wearing the stormtrooper outfit.
 
 [00:24:11] Adam:  
 I wonder.
@@ -1019,7 +1019,7 @@ There is no such thing as midi chlorians.
 And then millions of people around the galaxy start here is little baby jedis.
 
 [00:25:56] Adam:  
-Here is what I find fascinating, and I just want to point this out to the folks who are out on the web. Arguing in boards about what the various clips of the trailer means, we have clearly here four completely different ideas about what those shots mean and where they fit. And guess what? It doesn't matter one bit what we think or what we imagine because we have no freaking idea. Yeah, I, I will say Frank and I are both party to certain pieces of information which we can't reveal because we know some folks. You know,
+Here is what I find fascinating, and I just want to point this out to the folks who are out on the web. Arguing in boards about what the various clips of the trailer means, we have clearly here four completely different ideas about what those shots mean and where they fit. And guess what? It doesn't matter one bit what we think or what we imagine because we have no freaking idea. Yeah, I will say Frank and I are both party to certain pieces of information which we can't reveal because we know some folks. You know,
 
 [00:26:25] Frank:  
 we have friends.

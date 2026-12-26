@@ -428,7 +428,7 @@ She says stop.
 Yeah, extracts.
 
 [00:34:47] Johnny Fraser-Allen:  
-Yeah. It's that kind of instinct thing. The best thing I've learned from my own work in the last couple of years was I love drawing with pencil and stuff, but. I, I've learned to not now draw for the finished illustration, especially when I'm designing a character. I don't worry about rub out marks or anything. I just draw it as fast and as fluent as I can, and then that piece of art is what informs the finished thing. But I come up with, and if I try to replicate that, well, those are some cool things. And I try to redraw it properly or whatever, what have you.
+Yeah. It's that kind of instinct thing. The best thing I've learned from my own work in the last couple of years was I love drawing with pencil and stuff, but. I've learned to not now draw for the finished illustration, especially when I'm designing a character. I don't worry about rub out marks or anything. I just draw it as fast and as fluent as I can, and then that piece of art is what informs the finished thing. But I come up with, and if I try to replicate that, well, those are some cool things. And I try to redraw it properly or whatever, what have you.
 
 [00:35:20] Unknown speaker, likely Richard Taylor:  
 Yeah, yeah.

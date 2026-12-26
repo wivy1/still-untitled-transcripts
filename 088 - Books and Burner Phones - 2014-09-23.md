@@ -53,7 +53,7 @@ It's 28 pounds.
 28 pounds.
 
 [00:00:28] Will:  
-So, so as it cuts across here, I'm going to switch it to another side. I didn’t want to knock my microphone.
+So as it cuts across here, I'm going to switch it to another side. I didn’t want to knock my microphone.
 
 [00:00:32] Norm:  
 Brace yourself mentally already. Oh, right,
@@ -170,7 +170,7 @@ We had to go out and do stuff. We couldn't watch cartoons. We couldn't watch TV 
 Yeah.
 
 [00:03:13] Adam:  
-We had to go out and do something. And that, those are I I agree with those restrictions. And we've always had those television restrictions for the boys. And now the digital stuff is it's been very fascinating.
+We had to go out and do something. And that, those are I agree with those restrictions. And we've always had those television restrictions for the boys. And now the digital stuff is it's been very fascinating.
 
 [00:03:23] Will:  
 I kind of assume that the TV stuff isn't a problem anymore.
@@ -395,13 +395,13 @@ There was after.
 Okay.
 
 [00:08:50] Adam:  
-Because I, I at that point, I had 40,000 Twitter followers.
+Because I at that point, I had 40,000 Twitter followers.
 
 [00:08:50] Will:  
 Yeah. I have, I'm in that neighborhood. So powerful number of Twitter followers.
 
 [00:08:58] Adam:  
-So I, I tweeted. I tweeted something along the lines of " The hell with AT&T." I just got a $12,000 bill for surfing in Canada. hashtag Something like " Screw AT&T."
+So I tweeted. I tweeted something along the lines of " The hell with AT&T." I just got a $12,000 bill for surfing in Canada. hashtag Something like " Screw AT&T."
 
 [00:08:58] Will:  
 Screw AT&T.
@@ -701,7 +701,7 @@ I appreciate that technology that's only good for one person in one place.
 Yeah. that's great, but the swatch internet time is that for everyone.
 
 [00:15:36] Adam:  
-So at at at any rate, we it was weird not being able to look stuff up on the internet
+So at any rate, we it was weird not being able to look stuff up on the internet
 
 [00:15:43] Will:  
 immediately. Yeah,
@@ -740,7 +740,7 @@ Well -
 That and it's such an opportunity to ream them to the tune of $12,500.
 
 [00:16:32] Adam:  
-The thing that really gets me is how complicated it is to turn off all the proper stuff on your phone internationally, right? Like there's like five different slider buttons of voice and data, data, cellular data, and it's like I I'm pretty savvy, and I don't know where the crossover is for some of that, and how it’ll directly affect. And it's like, come on. This is a screen that displays text. Can't you show me what each of these things does and why I'd want to click them?
+The thing that really gets me is how complicated it is to turn off all the proper stuff on your phone internationally, right? Like there's like five different slider buttons of voice and data, data, cellular data, and it's like I'm pretty savvy, and I don't know where the crossover is for some of that, and how it’ll directly affect. And it's like, come on. This is a screen that displays text. Can't you show me what each of these things does and why I'd want to click them?
 
 [00:17:02] Will:  
 But this is it's Apple's in charge of that. They sell phones to dozens and or hundreds of carriers probably around the world, and the carriers it's not in the carrier's best interest to be transparent about that.
@@ -773,7 +773,7 @@ Nobody's done that yet because of reasons that I don't understand.
 Yeah, I don't understand that either.
 
 [00:17:47] Will:  
-But I I am I'm continuing to be sad about the state of Telecoms in the U.S. So, okay,
+But I am I'm continuing to be sad about the state of Telecoms in the U.S. So, okay,
 
 [00:17:55] Adam:  
 it is a sad situation.
@@ -788,7 +788,7 @@ and we come back to our rooms and use Wi Fi in the hotel
 in the hotel
 
 [00:18:04] Adam:  
-rooms. Wi Fi all over Australia was was frequently free in the hotels
+rooms. Wi Fi all over Australia was frequently free in the hotels
 
 [00:18:10] Will:  
 in nice hotels.
@@ -869,7 +869,7 @@ Fair enough. That, that's the thing I miss. So I went. I switched to digital boo
 Yeah.
 
 [00:19:59] Will:  
-And it was, I think, right before my honeymoon, the Kindle came out. So I, we were going for like 10 days or two weeks or something like that, and I, I'm a fast reader.
+And it was, I think, right before my honeymoon, the Kindle came out. So I, we were going for like 10 days or two weeks or something like that, and I'm a fast reader.
 
 [00:19:59] Adam:  
 Yeah.
@@ -1247,7 +1247,7 @@ Read it,
 and
 
 [00:32:42] Will:  
-and yeah. Let's say we we'll do it three episodes from now.
+and yeah. Let's say we'll do it three episodes from now.
 
 [00:32:42] Adam:  
 Perfect.

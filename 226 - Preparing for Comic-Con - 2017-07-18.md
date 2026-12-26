@@ -983,7 +983,7 @@ Documenting the behind the scenes, and so often the stuff that goes in the makin
 Like you don't want to see the drama of the day that the guy blew glitter on the on the set, right? Like that that's that's lost all time.
 
 [00:25:31] Adam:  
-Yeah, but I I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.
+Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.
 
 [00:25:58] Will:  
 But I mean, that's that is a rare example of a time that Peter Jackson. Knew he was making something that was he was trying to make something for the ages, and I think in large part succeeded.
@@ -1133,7 +1133,7 @@ But it is a film that ha- half of it is set in Korea and half of it’s set in t
 amazing.
 
 [00:29:08] Norm:  
-I I think it's it's a really interesting cinematic achievement.
+I think it's a really interesting cinematic achievement.
 
 [00:29:23] Adam:  
 I will see how much of it I can make it through.

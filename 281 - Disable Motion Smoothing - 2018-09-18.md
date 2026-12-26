@@ -59,7 +59,7 @@ I, as part of my new life as the dad of a kindergartner, I spend a lot of time t
 right?
 
 [00:01:34] Will:  
-Because it's what they people. It's the default question. Sure. Well, I I run a VR company where we make cartoons and also I podcast some. Yeah. And they're like, oh, I want to start a podcast. I'm like, I think that's a great idea. Here's what you need to do, and I can send you some links. Yeah. But seriously, like I was talking to some people the other day who want to do a podcast about. Like their life experiences and some really specific, really personal stuff, and I was like, " Look, you know, what? Why do you want to do this?" She's like, " I want to talk. I want to have a. I want to have a constructed reason to talk about it with a person who's important to me on a regular basis." So I was like, " That is exactly the right reason to start a podcast."
+Because it's what they people. It's the default question. Sure. Well, I run a VR company where we make cartoons and also I podcast some. Yeah. And they're like, oh, I want to start a podcast. I'm like, I think that's a great idea. Here's what you need to do, and I can send you some links. Yeah. But seriously, like I was talking to some people the other day who want to do a podcast about. Like their life experiences and some really specific, really personal stuff, and I was like, " Look, you know, what? Why do you want to do this?" She's like, " I want to talk. I want to have a. I want to have a constructed reason to talk about it with a person who's important to me on a regular basis." So I was like, " That is exactly the right reason to start a podcast."
 
 [00:02:21] Adam:  
 Absolutely.
@@ -89,7 +89,7 @@ Look, I'll tell you, talking about stuff is completely useful. There are many of
 and when it's for the public, there are some stakes to it, and you're definitely in a different frame of mind.
 
 [00:03:14] Adam:  
-Yeah, and you you know you you want to explain something. Something happens off the cuff, and you're like, oh my god, that's deeply true. Hold on, that actually changes the way I think about making this show, and that's like I love that process.
+Yeah, and you know you want to explain something. Something happens off the cuff, and you're like, oh my god, that's deeply true. Hold on, that actually changes the way I think about making this show, and that's like I love that process.
 
 [00:03:25] Will:  
 Well, and I mean that's one of those things. It's often when you see, I think when you see a sophomore slump in a show, like True Detective is a great example. We all watch True Detective.
@@ -98,7 +98,7 @@ Well, and I mean that's one of those things. It's often when you see, I think wh
 That was a sophomore slump.
 
 [00:03:34] Will:  
-Well, no, no, but I I mean we watched that first season, and I think everybody, I think the audience had a completely different idea of what was magical and amazing about that season of TV than maybe the creators did, and they went they took the other path, and we were all wanting them to take the take a different path.
+Well, no, no, but I mean we watched that first season, and I think everybody, I think the audience had a completely different idea of what was magical and amazing about that season of TV than maybe the creators did, and they went they took the other path, and we were all wanting them to take the take a different path.
 
 [00:03:52] Adam:  
 Yeah,
@@ -260,10 +260,10 @@ Oh, he's wonderful. He's fantastic. But I really appreciate that RuPaul's been t
 I mean,
 
 [00:07:35] Adam:  
-this is a category I I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
+this is a category I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
 
 [00:07:57] Will:  
-It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is because like it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But but when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
+It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is because like it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
 
 [00:08:19] Adam:  
 Yeah. No, it's so one of the weirdest days I ever spent as a as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
@@ -338,7 +338,7 @@ I want to do this show.
 Oh, I know, but the I want you to say that because like you're campaigning. Clearly,
 
 [00:10:21] Adam:  
-I am. I want to be on this show, and I I I'm ready. I'm ready. I you know at least
+I am. I want to be on this show, and I'm ready. I'm ready. I you know at least
 
 [00:10:26] Will:  
 don't touch your eyes.
@@ -386,7 +386,7 @@ Yes, back to the Emmys. Emmys like every award show. When we talk about like the
 No, no, no. It is small groups of peers for each of the categories in general, and then there are several categories that are voted on by the entire
 
 [00:11:26] Will:  
-the big the the big categories, right?
+the big categories, right?
 
 [00:11:26] Norm:  
 Yeah. But and in the general public, I think that's not as transparent as it always can be because the assumption the public way it's presented these big awards is that these are the definitive ranking. Like this is like it will stand the test of time.
@@ -410,7 +410,7 @@ right
 for Tested, the submission process. There's so much stuff to watch, right? A lot of times, it's what's submitted for the panel to vote on. Is it? It's your best foot forward, but it's the one foot, not necessarily the entire path you took.
 
 [00:12:25] Adam:  
-Well, and the other problem while we're talking about Emmy stuff is that we we're living this amazing age of television where things are happening that are deeper than comedy or drama.
+Well, and the other problem while we're talking about Emmy stuff is that we're living this amazing age of television where things are happening that are deeper than comedy or drama.
 
 [00:12:39] Will:  
 Yeah,
@@ -539,7 +539,7 @@ Murch is
 Walter Murch, the amazing sound designer for the Conversation, director of Return to Oz, and. Yeah, he did direct Return to Oz. Amazing, legendary, legendary film guy, and he would not watch his film on the projector they had at state because it was too overscan. He's like, " This isn't this isn't the movie I made. Oh, I we will not watch it on this medium."
 
 [00:19:17] Will:  
-Well, so so motion smoothing is the latest in a long line of features that TV manufacturers have turned on to make their TV look awesome when it's on the wall at Best Buy and you are sitting there going, " Well, this one looks a little bit brighter than that one. I should that you know." And that's how people make their decision sometimes. And to
+Well, so motion smoothing is the latest in a long line of features that TV manufacturers have turned on to make their TV look awesome when it's on the wall at Best Buy and you are sitting there going, " Well, this one looks a little bit brighter than that one. I should that you know." And that's how people make their decision sometimes. And to
 
 [00:19:34] Adam:  
 be clear, often the ones on the wall are way over tuned to
@@ -671,10 +671,10 @@ That's really good point.
 Well, and there is 15 years, 15 or 20 years of history of those those people saying, " Hey, look, man! Like, remember anamorphic DVDs? People were like, 'Hey, if we squinched the pixels, then you'll get an extra 20 lines of resolution on either side, and it looks better on a 16:9 television.'"
 
 [00:24:30] Adam:  
-Look, I I think that you should be watching the film at home with whatever black bars gets you to the correct aspect ratio that the DP was looking through the eyepiece to frame for.
+Look, I think that you should be watching the film at home with whatever black bars gets you to the correct aspect ratio that the DP was looking through the eyepiece to frame for.
 
 [00:24:40] Will:  
-Well, that's not even always accurate because sometimes the DP would shoot full frame and then they they'd mat it in post.
+Well, that's not even always accurate because sometimes the DP would shoot full frame and then they'd mat it in post.
 
 [00:24:45] Adam:  
 Whatever the so you know whatever whatever the filmmaker.
@@ -695,7 +695,7 @@ right? 2001?
 Actually, I don’t remember.
 
 [00:25:12] Will:  
-70 mil. It's super. Anyway, but yeah. So so this is like the interesting thing is now we're at a point with televisions: a turn off motion smoothing. B don't don't be the person that goes to people's houses and turns off motion smoothing for them. Have a conversation, but don't be a shitbag about it.
+70 mil. It's super. Anyway, but yeah. So this is like the interesting thing is now we're at a point with televisions: a turn off motion smoothing. B don't don't be the person that goes to people's houses and turns off motion smoothing for them. Have a conversation, but don't be a shitbag about it.
 
 [00:25:34] Adam:  
 Look, also, let's just be. I think there is a complacency right now because most people aren't buying the disc. I think there is a complacency right now to imagine. Oh well, it's all online anyway. And the thing that I think has been becoming much more clear, and it is for me as a researcher, as for you guys, understand this: the internet is not the repository of all knowledge. It's the index of the repository of all knowledge. It's not all out there.
@@ -707,7 +707,7 @@ It holds everything popular.
 It holds everything popular, and then it holds arrows to a lot of other stuff. But it's really important if there are movies that aren't that you love. Make your voice heard to the film services that you pay for that you want to see these and how you want to watch them.
 
 [00:26:16] Will:  
-I I have to imagine that big services like Netflix and Hulu and Amazon and Filmstruck and stuff like that are using search the search results of hey I searched for Bridge over the River Kwai and it's not on the service
+I have to imagine that big services like Netflix and Hulu and Amazon and Filmstruck and stuff like that are using search the search results of hey I searched for Bridge over the River Kwai and it's not on the service
 
 [00:26:16] Adam:  
 right
@@ -890,7 +890,7 @@ You got to Google this on YouTube. It's maybe a 15 or 20 year old ad, and it's a
 yeah,
 
 [00:30:13] Norm:  
-and says, " Oh, what movies you have on? You know, what one things can I can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and and well, legal problems. We have the nightmare version of that.
+and says, " Oh, what movies you have on? You know, what one things can I can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and and well, legal problems. We have the nightmare version of that.
 
 [00:31:02] Will:  
 I mean, look,
@@ -902,7 +902,7 @@ the dystopia.
 We're working toward the dystopia on all fronts now.
 
 [00:31:04] Adam:  
-Okay, I, I, I want to move off of this like this while we're
+Okay, I want to move off of this like this while we're
 
 [00:31:08] Unknown speaker:  
 all we're all
@@ -1004,7 +1004,7 @@ he's from the UK.
 You've seen his stuff,
 
 [00:32:52] Norm:  
-his videos, his very his his take on puppeteering on Facebook and YouTube. Check out, subscribe to his channel.
+his videos, his very his take on puppeteering on Facebook and YouTube. Check out, subscribe to his channel.
 
 [00:32:59] Adam:  
 Really Largely self invented,

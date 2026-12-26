@@ -353,7 +353,7 @@ Yeah,
 you were there Thursday, Friday.
 
 [00:07:59] Adam:  
-I went down there to participate in the TCA's Television Critics Association. So in April in New York is the upfronts. That's where networks trot out their their upcoming stuff to the advertisers. And in July, in the mid in mid year, in Los Angeles, and maybe it's in other places, but there's a TCA where we do it for the television critics. And so the young, the six young MythBusters, and I traveled down to L. A. And did the dog and pony show for MythBusters Junior. But this was the first unveiling of them to the world.
+I went down there to participate in the TCA's Television Critics Association. So in April in New York is the upfronts. That's where networks trot out their upcoming stuff to the advertisers. And in July, in the mid in mid year, in Los Angeles, and maybe it's in other places, but there's a TCA where we do it for the television critics. And so the young, the six young MythBusters, and I traveled down to L. A. And did the dog and pony show for MythBusters Junior. But this was the first unveiling of them to the world.
 
 [00:08:35] Norm:  
 Is it similar to the upfronts where there's a stage and then you can sit in the stage?
@@ -635,7 +635,7 @@ right? Right.
 During and back then it would have been 30 or 40 probably.
 
 [00:17:22] Adam:  
-So so so when I got the tickets, we didn't tell the boys; we made it a surprise.
+So when I got the tickets, we didn't tell the boys; we made it a surprise.
 
 [00:17:22] Will:  
 Oh man!
@@ -701,7 +701,7 @@ It's where the Oscars are.
 Yeah, no,
 
 [00:18:44] Will:  
-no. The Oscars are at at Highland and West at the Kodak Theater.
+no. The Oscars are at Highland and West at the Kodak Theater.
 
 [00:18:49] Norm:  
 Oh, Kodak Theater. Okay,
@@ -869,7 +869,7 @@ yeah, yeah. But with the with enough preparation, the basis.
 The first person I want on the team is Will Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Will's gut reaction to stuff is always like a hot take that I want to know about.
 
 [00:22:19] Will:  
-So, so you have to have somebody who's willing to traffic cop, right? Right. Somebody who's who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
+So, you have to have somebody who's willing to traffic cop, right? Right. Somebody who's who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
 
 [00:22:28] Adam:  
 moderator that can move it along. Absolutely,
@@ -896,7 +896,7 @@ That was the loveliest thing about becoming friends with Hodgman was I remember 
 Wow. Well, so then you also need somebody who's willing to [unclear: start the pop / 13 years ago] You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
 
 [00:23:05] Adam:  
-you you need a couple of you. I I think you'd want a couple of like really professional critics.
+you need a couple of you. I think you'd want a couple of like really professional critics.
 
 [00:23:05] Norm:  
 Yeah,
@@ -1019,7 +1019,7 @@ Oh yeah, that's a good pilot.
 I've never watched the OC in any way.
 
 [00:25:09] Will:  
-Oh man. So so the pilot. Oh
+Oh man. So the pilot. Oh
 
 [00:25:12] Adam:  
 man. Really? That's supposedly better than Ozymandias.
@@ -1208,7 +1208,7 @@ Richard Hatch.
 Richard Hatch, exactly. We've all heard it. Richard Hatch. But
 
 [00:28:13] Will:  
-and his his nemesis, that woman, the woman who was the truck driver.
+and his nemesis, that woman, the woman who was the truck driver.
 
 [00:28:16] Norm:  
 I'm sorry. Right. But Sue. Sue. So they have -
@@ -1238,7 +1238,7 @@ about how he double crossed her,
 right? About like like she. This is about Mother Nature, and you're the snake, and you went after the prey, and at the end, it's about the snake eating the rat, and like, and it's all [unclear: exuberantius / superannious] and
 
 [00:28:58] Will:  
-it's so like that show has has drafted on that moment for 20 years,
+it's so like that show has drafted on that moment for 20 years,
 
 [00:29:03] Adam:  
 and you know that if you want some Schadenfreude, do you remember that he got in huge trouble for not paying taxes on that $1 million? And his response was his response. Way back when Steve Martin was a stand-up comedian before he's a movie star, and he had a monologue: " You can get $1 million and never pay taxes. You can have $1 million and never pay taxes. First, get $1 million, then."
@@ -1412,7 +1412,7 @@ The line between TV and movies really disappeared with something like that.
 What? Yeah.
 
 [00:32:45] Norm:  
-That first season of True Detective was was like it was all of the stuff that was interesting to me about Mad Men condensed into eight episodes instead of seven years.
+That first season of True Detective was like it was all of the stuff that was interesting to me about Mad Men condensed into eight episodes instead of seven years.
 
 [00:32:54] Adam:  
 Amazing. Yeah. And boy, that second season of True Detective just really disappointed me. Yeah.

@@ -941,7 +941,7 @@ Do we discern anything from this piece of information?
 Guess what, Adam? I don't know if you are aware, but they might. It's been a little tumultuous, tumultuous over in Han Solo land.
 
 [00:22:07] Adam:  
-So I I had this idea. I was thinking about. I was thinking about when is Infinity War?
+So I had this idea. I was thinking about. I was thinking about when is Infinity War?
 
 [00:22:17] Norm:  
 That that is also May.
@@ -1070,7 +1070,7 @@ Absolutely, yeah, right. Yeah, like the starter projects are the interesting is 
 It's yeah, and it's like I just find something I'm obsessed with and start to try and use this new process to implement it.
 
 [00:25:20] Will:  
-I I would love to see you spend like 45 minutes a day with Medium, the Oculus, the the kind of Z Z JV ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four four pane CAD interface, which to me makes it much more accessible.
+I would love to see you spend like 45 minutes a day with Medium, the Oculus, the kind of Z Z JV ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four four pane CAD interface, which to me makes it much more accessible.
 
 [00:25:37] Adam:  
 That sounds really cool.
@@ -1118,7 +1118,7 @@ That's exactly it. The production value, the theming,
 yeah, yeah.
 
 [00:26:49] Norm:  
-So maybe we'll put a group together and we'll do do one of those. But you've done plenty of escape rooms, Bill, right?
+So maybe we'll put a group together and we'll do one of those. But you've done plenty of escape rooms, Bill, right?
 
 [00:26:54] Will:  
 Done a ton, yeah.

@@ -251,7 +251,7 @@ It seems like New York City, yeah.
 Newspaper editor, and like he is he's the Rupert Murdoch, not Rupert Murdoch, but he's like the big time publisher of the paper, and she's like his lead reporter.
 
 [00:09:49] Will:  
-He he's J. Jonah Jameson. He's the editor of the paper.
+He's J. Jonah Jameson. He's the editor of the paper.
 
 [00:09:51] Adam:  
 Yeah,
@@ -272,7 +272,7 @@ giving her the kind of the prompts that she needs to get the taste back for the 
 Right.
 
 [00:10:35] Will:  
-Yeah. It it's like there the script in this thing. It's so I can only imagine what the reviews were like when these movies first when Howard Hawks movies first came out and you started seeing characters talking over each other in film because I'm sure that it was incredibly discomfiting for the audience in a way that it like. We're used to that now, but this doesn't have as much of the cadence that a modern a Coen brother Coen brothers movie is very intentional. And when they're talking over each other like that, there is a cadence, and they come in at really specific cues, and they go out specific cues. So it's a little bit lyrical, and there is kind of an up and down. And with this, that that happened in places, but it feels like it was more of a happy accident than intentional.
+Yeah. It's like there the script in this thing. It's so I can only imagine what the reviews were like when these movies first when Howard Hawks movies first came out and you started seeing characters talking over each other in film because I'm sure that it was incredibly discomfiting for the audience in a way that it like. We're used to that now, but this doesn't have as much of the cadence that a modern a Coen brother Coen brothers movie is very intentional. And when they're talking over each other like that, there is a cadence, and they come in at really specific cues, and they go out specific cues. So it's a little bit lyrical, and there is kind of an up and down. And with this, that that happened in places, but it feels like it was more of a happy accident than intentional.
 
 [00:11:19] Adam:  
 Well, again, I am not so so. Hang on, hey, mom, do you want to come in? My mom, mom, mom, and I watched it last night. Here,
@@ -410,7 +410,7 @@ Okay.
 As he's meeting the fiance and pretending he's mistaking the fiance for somebody else, he's doing all of these levels of stuff. They're both having like two conversations each, and then there's two other characters that are attempting to speak. And Cary, both Cary Grant and Rosalind Russell's complete mastery of every little beat. I've been watching 30 Rock, and one of my favorite things about 30 Rock is watching how well actors like Alec Baldwin hit every comedy note with just the perfect amount of inflection, like Yo-Yo Ma. And watching Cary Grant and Rosalind Russell going back and forth, having these conversations at a speed which seems impossible. One of the things I was grateful for, Norm, was that you told me to turn on subtitles, and
 
 [00:16:46] Will:  
-Yes. So, so I didn't turn on subtitles. My favorite scene was the when Cary Grant comes to the press room in the Hall of Justice.
+Yes. So I didn't turn on subtitles. My favorite scene was the when Cary Grant comes to the press room in the Hall of Justice.
 
 [00:16:54] Adam:  
 Yeah.
@@ -476,7 +476,7 @@ Right.
 I think okay. So they were saying
 
 [00:19:44] Adam:  
-also. So let's talk about this darkness for a minute because the movie goes from the newsroom to the Hall of Justice, where the story really is at. There's a man going to be hanged the following morning. Cary Grant's trying to get Rosalind Russell to cover the story because he knows that when she covers it. The the public will will swing to his side of the story, and in the middle of all the action, the whole of justice, the whole second half of the movie is in the Hall of Justice. A woman who's a character runs through the room and jumps out a window and kills herself in the middle of the film.
+also. So let's talk about this darkness for a minute because the movie goes from the newsroom to the Hall of Justice, where the story really is at. There's a man going to be hanged the following morning. Cary Grant's trying to get Rosalind Russell to cover the story because he knows that when she covers it. The public will swing to his side of the story, and in the middle of all the action, the whole of justice, the whole second half of the movie is in the Hall of Justice. A woman who's a character runs through the room and jumps out a window and kills herself in the middle of the film.
 
 [00:20:16] Will:  
 Well,
@@ -629,7 +629,7 @@ When you see them all, like you were saying, Norman, when you see them all jump 
 Well, but there's also these wonderful moments where they're all rattling off the stories as fast as they can, and one of them hears out of the corner of his ear one of the other guys drop a line. He's like, " Oh, I got to put that one in," and he drops it in the end of his line. It's mercenary in a way that's really really charming. So,
 
 [00:26:41] Norm:  
-I asked you guys did did you want did you were you rooting for them were you rooting for Cary Grant's character to succeed in wooing her back, [no / and], convincing her?
+I asked you guys did you want did you were you rooting for them were you rooting for Cary Grant's character to succeed in wooing her back, [no / and], convincing her?
 
 [00:26:50] Adam:  
 Hold on, you answer this. I'm going to answer my front door.
@@ -704,13 +704,13 @@ Also, when the girl who eventually commits suicide is asking for their sympathy,
 Yeah,
 
 [00:30:29] Will:  
-I mean that that gives a really good contrast to the way they they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but
+I mean that that gives a really good contrast to the way they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but
 
 [00:30:45] Unknown speaker (Adam or Karen):  
 she's pretty.
 
 [00:30:46] Adam:  
-There's, I think this all serves to talk about something that's kind of interesting, which is like we often think of black and white movies, movies from the '30s, '20s, '30s, '40s, '50s, as Quaint portions of our culture, right? With with easy plots and and simplistic and nothing could be further from the truth. There are some surpassing, obviously, there are some surpassingly beautiful films, dark films, crazy stuff. I remember being shocked at how moved I was watching Gilda. Right, right. Like I didn't know a black and white movie could make me feel that way when I first watched it. I was probably 20 or something like that. And there's just this within film history, this rich mine of real bizarre strangeness, and I had no idea what I was in for in watching this film.
+There's, I think this all serves to talk about something that's kind of interesting, which is like we often think of black and white movies, movies from the '30s, '20s, '30s, '40s, '50s, as Quaint portions of our culture, right? With easy plots and simplistic and nothing could be further from the truth. There are some surpassing, obviously, there are some surpassingly beautiful films, dark films, crazy stuff. I remember being shocked at how moved I was watching Gilda. Right, right. Like I didn't know a black and white movie could make me feel that way when I first watched it. I was probably 20 or something like that. And there's just this within film history, this rich mine of real bizarre strangeness, and I had no idea what I was in for in watching this film.
 
 [00:31:43] Norm:  
 And most of those are character studies. I mean, not a lot happens because the effects weren't there, and you can only have so many sets, and so it all had to be on the characterizations and the dialogue.
@@ -758,7 +758,7 @@ Ralph Bellamy. I've gotten it wrong three times now. So.
 And they end up exactly back where they start, where they're going to go on a honeymoon, but you know she falls in the same trap of not having a real honeymoon, and so it's like that in the way you know a Shakespearean play ends. It's a farce that ends exactly where it started. Right, Adam. Why does Philadelphia story get you?
 
 [00:33:12] Adam:  
-It's a good question. I've been wondering that because it's not like, yeah, I, I'm not sure. Except that there's a way in which Macaulay, the character played by Jimmy Stewart, the way he and Tracy Lord, the character played by Katharine Hepburn, the way they see each other, and thus we get to see them, the way they see each other's depth because they're the two main characters of that film.
+It's a good question. I've been wondering that because it's not like, yeah, I'm not sure. Except that there's a way in which Macaulay, the character played by Jimmy Stewart, the way he and Tracy Lord, the character played by Katharine Hepburn, the way they see each other, and thus we get to see them, the way they see each other's depth because they're the two main characters of that film.
 
 [00:33:49] Norm:  
 Yeah, so if people who haven't seen it, right? That's the thing. It's in many ways there are parallels because it's Cary Grant kind of getting his way back with an ex-wife. But again,

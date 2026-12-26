@@ -59,13 +59,13 @@ Ah, so having not actually read the comments about why it's controversial, I'm g
 Yeah.
 
 [00:00:56] Adam:  
-Okay, right. It's sort of gender specific, and yeah, I, I don't want to perpetrate the idea that a man should have a cave and a woman should somehow, I don't know, be sweeping the entrance to the cave or something like that.
+Okay, right. It's sort of gender specific, and yeah, I don't want to perpetrate the idea that a man should have a cave and a woman should somehow, I don't know, be sweeping the entrance to the cave or something like that.
 
 [00:01:07] Will:  
 Yeah, cooking the brontosaurus burger outside.
 
 [00:01:09] Adam:  
-No, yes, precisely. Just don't order the ribs that are really big, because otherwise your car will tip over. Um, no I don't love the term man cave, but I, I started - I was just going to call this my shop. I've called everything my shop. I've had rooms like this. I've had 15 of them in my life so far, and I, I've called them shops, and I have always referred to them. I've always referred to all of my shops as possibility engines.
+No, yes, precisely. Just don't order the ribs that are really big, because otherwise your car will tip over. Um, no I don't love the term man cave, but I, I started - I was just going to call this my shop. I've called everything my shop. I've had rooms like this. I've had 15 of them in my life so far, and I've called them shops, and I have always referred to them. I've always referred to all of my shops as possibility engines.
 
 [00:01:37] Norm:  
 That's very Reed Richards of you. Yeah.
@@ -101,7 +101,7 @@ That sounds like Steve Jobs.
 Yeah.
 
 [00:02:03] Adam:  
-So I, I was calling this a shop and then a couple years ago I met Guillermo del Toro at Comic-Con, and it turned out that we were big mutual fans of each other and we, as Guillermo said it so articulately, we started a grand conversation in the middle.
+So I was calling this a shop and then a couple years ago I met Guillermo del Toro at Comic-Con, and it turned out that we were big mutual fans of each other and we, as Guillermo said it so articulately, we started a grand conversation in the middle.
 
 [00:02:21] Will:  
 Okay.
@@ -119,7 +119,7 @@ And he said, he calls his - he has this beautiful gothic mansion for all of his 
 Yeah, right.
 
 [00:02:44] Adam:  
-But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I, I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is, is not gender specific at all, and nor do I believe that it should be. So I'm, I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
+But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is, is not gender specific at all, and nor do I believe that it should be. So I'm, I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
 
 [00:03:15] Will:  
 Yeah, I think possibility engine is probably worse. Adam, I don't want to judge, but -
@@ -134,10 +134,10 @@ To supercharge your lawnmower.
 Right, and look, my family is my whole focus in life. One of the things I'm most grateful for on MythBusters is that even though we shoot a really crazy, grueling schedule, I've never missed dinner. You know, my kids know me, and I'm home every day by six, and that's really important to me. And actually, finding a balance of shop life to home life was something that took me years to do. And in a way, it's as simple as when I'm here, I am not escaping from my family. I am - they're never out of my mind. I'm just - this is just a space where I regroup and where I refuel.
 
 [00:04:18] Will:  
-Well, and, and part of the thing about living in San Francisco is even if you have - no matter where you live in San Francisco, there's not a space that's this big in, in most normal people's houses that you could devote to putting a lathe and putting a couple of mills and having disc grinders and then having just space to hang 25 lightsabers.
+Well, and part of the thing about living in San Francisco is even if you have - no matter where you live in San Francisco, there's not a space that's this big in most normal people's houses that you could devote to putting a lathe and putting a couple of mills and having disc grinders and then having just space to hang 25 lightsabers.
 
 [00:04:34] Adam:  
-Well, I, I need for, for my creative process, I need a, a visual cacophony. All of my shops, which I'm working on an article for Tested right now -
+Well, I need for my creative process, I need a visual cacophony. All of my shops, which I'm working on an article for Tested right now -
 
 [00:04:45] Norm:  
 Oh, awesome.
@@ -149,7 +149,7 @@ Of a tour of my shops through the year.
 You said you had 15 of them. That's very specific. Like -
 
 [00:04:50] Adam:  
-Well, I, I think that, I think I've counted 15. I think I have pictures of seven of them.
+Well, I think that, I think I've counted 15. I think I have pictures of seven of them.
 
 [00:04:50] Norm:  
 Okay.
@@ -275,7 +275,7 @@ Well, they're touchstones. Everything -
 Yeah.
 
 [00:10:47] Adam:  
-They're total touchstones. And you, I, I gave the commencement address at Sarah Lawrence recently, and one of the things that occurred to me to say to the kids is, “Look around at these friends that you've made in the last four years. No one in your whole life will know you like these people know you.”
+They're total touchstones. And you, I gave the commencement address at Sarah Lawrence recently, and one of the things that occurred to me to say to the kids is, “Look around at these friends that you've made in the last four years. No one in your whole life will know you like these people know you.”
 
 [00:11:02] Will:  
 Yeah.
@@ -284,7 +284,7 @@ Yeah.
 You will have more intimate relationships than people like this here, but these people will know you in a specific way because they knew you when you were forming. And that same thing about, you know, the movies that came out when we were 12 and 13. For me, it's Raiders and Star Wars and Close Encounters and things like that. Those were so primordially important to just the whole way that I think from a cultural level and from the fantasy life that I enjoy.
 
 [00:11:29] Will:  
-Do, do you think that those movies? Because see, the thing that's interesting to me is you're just a few years older than I am. I think like five or six years older than I am.
+Do you think that those movies? Because see, the thing that's interesting to me is you're just a few years older than I am. I think like five or six years older than I am.
 
 [00:11:35] Adam:  
 Turning 45 this year.
@@ -332,7 +332,7 @@ Oh, yeah.
 Yeah, because that to you is the only movie.
 
 [00:12:14] Adam:  
-It is. That's - I, I, I will have a longer discussion about movies, but one of the things I discovered when trying to answer what are my top 10 favorite movies is actually there's three or four categories of favorite movies because there's movies that I could sit and watch right now.
+It is. That's - I will have a longer discussion about movies, but one of the things I discovered when trying to answer what are my top 10 favorite movies is actually there's three or four categories of favorite movies because there's movies that I could sit and watch right now.
 
 [00:12:29] Will:  
 Yeah, over and over again.
@@ -413,7 +413,7 @@ She was wondering if I had the pinball machine as well.
 so, so yeah. I mean, so the man cave. I think that part of the reaction to man cave is that it has turned into bro-y place where bros go to watch football on Saturday morning and drink beer and -
 
 [00:15:21] Adam:  
-And again, and escape their wives and families. That is the cultural idea of what men want to do, and I, I don't have an experience of that. I - this is a different kind of space. So if people feel like that's what's being communicated by the word man cave, should know that that's not -
+And again, and escape their wives and families. That is the cultural idea of what men want to do, and I don't have an experience of that. I - this is a different kind of space. So if people feel like that's what's being communicated by the word man cave, should know that that's not -
 
 [00:15:38] Will:  
 Look in the mirror.

@@ -287,7 +287,7 @@ and that was wonderful. And then in addition to that for people who got to see t
 Yes.
 
 [00:13:34] Norm:  
-version of that song versus the the like the the resilience and
+version of that song versus the like the resilience and
 
 [00:13:39] Adam:  
 absolutely
@@ -359,7 +359,7 @@ Yeah.
 Right. Like you just get to that at a certain point. You're like, I know the tune. I know the tune. I know the tune, and I understand where it fits in the narrative. And then I went and saw it, and Groff. It's really hard, even for the film version, to communicate just what a rock Groff is in that first song, that first appearance of King George, when he stands up there and he does not move. A millimeter, and then at a certain point late in the song, he moves his shoulders to the beat. And in the theater, it was so funny; you had trouble breathing. That's how how well he held that movement in reserve to release it like a weapon. It was incredible.
 
 [00:17:18] Norm:  
-And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's it's a flamboyant song, right? And and listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
+And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
 
 [00:17:41] Adam:  
 and you could see the spit in the theater too. It was super visible in the theater. My wife is actually wondering; she thought that they sprayed him down before he went out to make him especially sweaty.
@@ -407,7 +407,7 @@ Oh, I mean, there are so many things. You know, when they switch from you know "
 right?
 
 [00:19:56] Norm:  
-Yeah, there's there's. I think that's those are the the rhymes. Those little parts were things that we appreciated a lot more because we had, and maybe it's the second time you're watching because you know you're going to watch it more than once on the streaming service, and maybe it's you know one of the future times to turn on the captions. I think it's it's worth the exercise. We also made the decision to turn on just the bare, like the first of three levels of motion smoothing on our television.
+Yeah, there's there's. I think that's those are the rhymes. Those little parts were things that we appreciated a lot more because we had, and maybe it's the second time you're watching because you know you're going to watch it more than once on the streaming service, and maybe it's you know one of the future times to turn on the captions. I think it's it's worth the exercise. We also made the decision to turn on just the bare, like the first of three levels of motion smoothing on our television.
 
 [00:20:25] Adam:  
 How come?
@@ -524,7 +524,7 @@ the way each of those phrases changes depending on who's saying it under what ci
 Sure. Yeah, yeah.
 
 [00:25:11] Adam:  
-Because I I I didn't know about that until Ben Acker texted me about it, and then I mentioned it to you, and of course you were like, " I'm all over it. I know about it."
+Because I didn't know about that until Ben Acker texted me about it, and then I mentioned it to you, and of course you were like, " I'm all over it. I know about it."
 
 [00:25:20] Norm:  
 So is it death or destiny? I think this is the actress who performs, and one of the
@@ -605,13 +605,13 @@ Yeah, I almost wanted the intermission to be longer so it could be a real pee br
 Oh, really? We paused. We actually paused and took a day because it was so late. It was like 10:30 at night when we finished Act One, and we're like, we have the Act Two is longer. I think
 
 [00:30:02] Norm:  
-it is hour and 40 minutes. We we looked the timestamp, the tips. So for people, if you haven't seen it, right, I do think it's worth listening to the the sound the score first as a way, and that's a personal choice if you hadn't listened to it, right?
+it is hour and 40 minutes. We looked the timestamp, the tips. So for people, if you haven't seen it, right, I do think it's worth listening to the sound the score first as a way, and that's a personal choice if you hadn't listened to it, right?
 
 [00:30:19] Adam:  
 Well, we've always been advocates of knowing the libretto because it's super dense. And we're here to say, knowing it better makes the show better. You don't have to play so much pickup. Getting to understand what they're saying,
 
 [00:30:32] Norm:  
-and and that's not to say you need to obsess over and and memorize it. Just even like once or twice, so you know the general beat, so you can kind of then form in your own head how you think the performance will take, and then to see that contrast. And it's gonna, it's always better. That's the thing.
+and that's not to say you need to obsess over and memorize it. Just even like once or twice, so you know the general beat, so you can kind of then form in your own head how you think the performance will take, and then to see that contrast. And it's gonna, it's always better. That's the thing.
 
 [00:30:47] Adam:  
 I agree.
@@ -659,7 +659,7 @@ Wow! And from the thing to Once Upon a Time in the West and Once Upon a Time in 
 yeah,
 
 [00:33:41] Norm:  
-and there is no easy through line for what makes a Morricone score his score, but the it's the swelling of emotion is in every you know ecstasy of gold is forever something. I I know today it's like associated with beer commercials and car commercials, right? Ripped on so many times, and and even filmmakers like Tarantino, but to watch it in the original context, like
+and there is no easy through line for what makes a Morricone score his score, but the it's the swelling of emotion is in every you know ecstasy of gold is forever something. I know today it's like associated with beer commercials and car commercials, right? Ripped on so many times, and even filmmakers like Tarantino, but to watch it in the original context, like
 
 [00:34:08] Adam:  
 well, and that's something everyone should do. That the I didn't know this until I was reading on him last night that he wrote the score for Once Upon a Time in the West, my personal favorite western, before they shot the movie that more that that Leone was playing the score for the actors so they could hear how their themes would play in the theater.

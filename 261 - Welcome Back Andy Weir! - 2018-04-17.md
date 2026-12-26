@@ -98,10 +98,10 @@ Right.
 It's like the expectations are really high, and I didn't want to release a stinker.
 
 [00:02:41] Adam:  
-Well, so was was Artemis bouncing around in the back of your head while you were writing it? Was it another idea?
+Well, so was Artemis bouncing around in the back of your head while you were writing it? Was it another idea?
 
 [00:02:46] Andy:  
-Yeah, I actually had like two other ideas, and between them, I I actually wrote chapter one of both of those books.
+Yeah, I actually had like two other ideas, and between them, I actually wrote chapter one of both of those books.
 
 [00:02:52] Norm:  
 Oh, interesting.
@@ -662,7 +662,7 @@ I'm a nerd.
 No, I'm totally. So you mean like the economics of the world that they're writing about?
 
 [00:21:24] Andy:  
-the world that they're in? So it's like I I I can't think of examples off the top of my head, but I'm like, wait a minute, how does that work? Like why?
+the world that they're in? So it's like I can't think of examples off the top of my head, but I'm like, wait a minute, how does that work? Like why?
 
 [00:21:32] Adam:  
 How does that work as an economy?

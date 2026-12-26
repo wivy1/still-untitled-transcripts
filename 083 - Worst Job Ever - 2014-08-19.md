@@ -62,7 +62,7 @@ Oh yeah.
 You do the math as you’re driving.
 
 [00:00:55] Adam:  
-Yeah, and I I'm I'm bad enough at it that I've actually run out of gas twice.
+Yeah, and I'm bad enough at it that I've actually run out of gas twice.
 
 [00:00:59] Norm:  
 So how far past empty does?
@@ -353,7 +353,7 @@ Oh no, no, no. I sorry. Yeah, no, I bought it. My parents gave me money to buy t
 Yeah, that's amazing.
 
 [00:07:41] Adam:  
-And I I spent every penny of it on this Volvo, which you know that was a good car, 14 years old back then.
+And I spent every penny of it on this Volvo, which you know that was a good car, 14 years old back then.
 
 [00:07:49] Will:  
 So this is funny. Sorry, I don't mean to interrupt, but 1991 is when you bought this car.
@@ -371,7 +371,7 @@ Really?
 Yeah. Well, I grew up in rural America, so I needed a car, or else I wouldn't be able to get to school.
 
 [00:07:58] Adam:  
-Yeah. So I was I I didn't need a car living in New York City.
+Yeah. So I was I didn't need a car living in New York City.
 
 [00:07:58] Will:  
 Yeah, of course.
@@ -392,7 +392,7 @@ Well, so my father and I went out and bought a CJ three, like the '50s era one f
 What’s a CJ?
 
 [00:08:28] Will:  
-It’s a Jeep. Oh, right. A three speed, three speed two seat with a back Jeep, and we we fixed it, and then we drove it once. He was like, “Well, you’re never going to drive this again.”
+It’s a Jeep. Oh, right. A three speed, three speed two seat with a back Jeep, and we fixed it, and then we drove it once. He was like, “Well, you’re never going to drive this again.”
 
 [00:08:28] Adam:  
 Why?
@@ -626,7 +626,7 @@ By Down by Law, right? These giant posters of that kind.
 Yes. Yes. Yes.
 
 [00:14:40] Adam:  
-So, so I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
+So I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
 
 [00:14:40] Will:  
 Oh wow!
@@ -1010,7 +1010,7 @@ College football games.
 Were customers difficult?
 
 [00:25:27] Norm:  
-Eh - The college football fans. I rolled hot dogs and made nachos at at 14 years old.
+Eh - The college football fans. I rolled hot dogs and made nachos at 14 years old.
 
 [00:25:35] Adam:  
 That's not. That's sort of bad. Were the people that hired you jerks?

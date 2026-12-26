@@ -107,7 +107,7 @@ it's nice to vacate. I think, but Peter Rabbit, I would say, is probably a hard 
 Well, I enjoyed the Oscars last night. I, you know, it is often a grind, and this year was no no no difference. But at the same time, a lot of great stuff was deservedly awarded for its excellence.
 
 [00:02:41] Will:  
-Like the they looking at the list of winners, I I got I have very few complaints, which is unusual,
+Like the they looking at the list of winners, I got I have very few complaints, which is unusual,
 
 [00:02:47] Norm:  
 isn't it? I mean, leading up to the Oscars past couple years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?
@@ -155,7 +155,7 @@ I don't know. I mean,
 as an institution, it is just - I don't think any more valid than you know the SAG Awards or Independent Spirit Awards. It's just the one that's the most well-known.
 
 [00:04:04] Will:  
-Well, it's they've been doing it for 90 years, and and the Academy Motion Picture Arts and Sciences is like, I mean they're they're movies.
+Well, it's they've been doing it for 90 years, and the Academy Motion Picture Arts and Sciences is like, I mean they're they're movies.
 
 [00:04:13] Norm:  
 Ah, now I know you didn't see this because you didn't watch it, but Adam, did you see the commercial for the museum? That was the riff on the shining.
@@ -179,7 +179,7 @@ I see a, DVR, DVR.. I see a bunch of shots clearly from the shining, and I go, "
 We did the same thing.
 
 [00:04:45] Adam:  
-I gotta, I'm sorry, but I I think I actually didn't even respond. I was like, " It's already happening. It's starting. I don't need to have this argument because we're about to watch something from the shining," and it turned out to be for
+I gotta, I'm sorry, but I think I actually didn't even respond. I was like, " It's already happening. It's starting. I don't need to have this argument because we're about to watch something from the shining," and it turned out to be for
 
 [00:04:58] Norm:  
 the Academy Museum. Yeah, they're opening.
@@ -422,7 +422,7 @@ Best song too. Yeah. I mean, Coco in this year's Best Animated Field was like if
 You saw Boss Baby.
 
 [00:10:50] Will:  
-I saw. Oh, believe me, let me tell you, I've seen some Boss Baby. It's Alex Baldwin's finest role. So that's not true. Yeah. No, it's like Coco. We watched Coco again this weekend, and it it is an astounding film.
+I saw. Oh, believe me, let me tell you, I've seen some Boss Baby. It's Alex Baldwin's finest role. So that's not true. Yeah. No, it's like Coco. We watched Coco again this weekend, and it is an astounding film.
 
 [00:11:03] Adam:  
 It's so good.
@@ -461,7 +461,7 @@ yeah, unbelievable? I love this shit out of it. What's that?
 You had gone into it relatively cold.
 
 [00:12:01] Adam:  
-I so we're we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
+I so we're we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
 
 [00:12:32] Will:  
 I mean, look,
@@ -623,7 +623,7 @@ and then how it goes back full circle to the very end, the very last scene nails
 Yeah, it's the very last scene. It's been a while since I saw it. The very last scene is when Killmonger.
 
 [00:18:09] Norm:  
-No, no, it's in,. In in when they go back to Oakland.
+No, no, it's in,. In when they go back to Oakland.
 
 [00:18:12] Will:  
 Oh,
@@ -701,10 +701,10 @@ Extremely efficient and competent in its action and its sequences. There is a gr
 Okay.
 
 [00:20:20] Norm:  
-They have, they they run through the sequence, and then they have screenshots of the sequence, and he literally draws with a pen and and annotates what's going on.
+They have, they run through the sequence, and then they have screenshots of the sequence, and he literally draws with a pen and annotates what's going on.
 
 [00:20:30] Adam:  
-Oh, that's great! I I've been avoiding all that stuff since I'm psyched to jump in..
+Oh, that's great! I've been avoiding all that stuff since I'm psyched to jump in..
 
 [00:20:33] Norm:  
 Totally should watch it for Black Panther and for this action sequence, which is just in the casino where it's you know the three of them in the room, and then the with Andy Serkis's character, and then when the fight breaks out, even the beats of that and their positioning and the colors that they're wearing, everything is so thoughtful.
@@ -890,7 +890,7 @@ in the context of this film.
 Okay,
 
 [00:24:15] Will:  
-and I thought I I thought it was lovely.
+and I thought I thought it was lovely.
 
 [00:24:18] Adam:  
 Um.
@@ -959,7 +959,7 @@ Oh, it's entirely meditative. I, no longer at this point in my life mind looking
 It makes a ton of sense. You can muck something up in about three tenths of a second with a Dremel.
 
 [00:28:16] Adam:  
-Right, and so I'm now like I did some Dremel work on this today to kind of play around with one of the dragon heads, and I I put it on one of its lowest settings so I could just sit there and really have the gentle control.
+Right, and so I'm now like I did some Dremel work on this today to kind of play around with one of the dragon heads, and I put it on one of its lowest settings so I could just sit there and really have the gentle control.
 
 [00:28:30] Will:  
 Do you ever vise the Dremel and go the other way? That's that was the thing somebody showed me once. Is you put it you put the Dremel in a bench vise, and then you can kind of come at the blade from the side.

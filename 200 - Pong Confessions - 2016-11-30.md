@@ -44,7 +44,7 @@ It's this bizarre phenomenon. I don't really know what it is. I've just seen the
 or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping. Bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
 
 [00:02:55] Simone:  
-And It's really like when you watch it; it's like really, it's it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.
+And It's really like when you watch it; it's like really, it's it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.
 
 [00:03:12] Adam:  
 That's, have you been having trouble falling asleep?
@@ -101,7 +101,7 @@ How did you guys celebrate it,
 our American holiday?
 
 [00:04:10] Simone:  
-It was I I I asked my American friends that I celebrated with. Am I an American girl now, just like Pinocchio? Am I a real girl now? But no, it was nice. I celebrated with some of my like the swing community. So some of the people that I danced with. So we were just like playing music. I was playing the washboard, which I've never done before. Yeah, yeah, it was a lot of fun. We’re just singing and eating food and.
+It was I asked my American friends that I celebrated with. Am I an American girl now, just like Pinocchio? Am I a real girl now? But no, it was nice. I celebrated with some of my like the swing community. So some of the people that I danced with. So we were just like playing music. I was playing the washboard, which I've never done before. Yeah, yeah, it was a lot of fun. We’re just singing and eating food and.
 
 [00:04:36] Norm:  
 I didn't know you did swing. Is this the swing community? That's the Golden Gate Park swing dancing.
@@ -452,7 +452,7 @@ People die. Six people went to see it. Six members of my family. Six completely 
 Really?
 
 [00:13:58] Adam:  
-I mean, radically, like not like I liked it. I didn't. It was like I liked this and I didn't like that. I mean, I personally, I loved it. I thought that, I, I thought that there was just one character thing that didn't quite mesh with me, but for the most part, I really dug it. One of the smartest movies in years, and thank goodness someone like Denis Villeneuve is making smart science fiction. And boy, is he the right person to take Blade Runner on, which is what he's doing right now.
+I mean, radically, like not like I liked it. I didn't. It was like I liked this and I didn't like that. I mean, I personally, I loved it. I thought that, I thought that there was just one character thing that didn't quite mesh with me, but for the most part, I really dug it. One of the smartest movies in years, and thank goodness someone like Denis Villeneuve is making smart science fiction. And boy, is he the right person to take Blade Runner on, which is what he's doing right now.
 
 [00:14:33] Norm:  
 What I've said always about his films, and he has his oeuvre is getting bigger and the diverse. Is he loves giving you a gut punch?
@@ -467,7 +467,7 @@ and some time in the film, some part in the film.
 Did you get any gut punches?
 
 [00:14:45] Adam:  
-Um, yeah, no. There's definitely some parts that I I got weepy at. I'm a crier. I found it really moving, and so so we were down in L.A. We had a lovely Thanksgiving dinner. My mom was there. My 82-year-old mom, who none of us can keep up with, she is just a lightning bolt. And I went and saw. I went to LACMA the L.A. County Museum of Art, where I went to see the Guillermo exhibit, only to find out that it was sold out. So I went again. So I went to LACMA twice.
+Um, yeah, no. There's definitely some parts that I got weepy at. I'm a crier. I found it really moving, and so we were down in L.A. We had a lovely Thanksgiving dinner. My mom was there. My 82-year-old mom, who none of us can keep up with, she is just a lightning bolt. And I went and saw. I went to LACMA the L.A. County Museum of Art, where I went to see the Guillermo exhibit, only to find out that it was sold out. So I went again. So I went to LACMA twice.
 
 [00:15:14] Norm:  
 Wait, they sell out of it? You can?
@@ -521,7 +521,7 @@ So there's only so many they can have it there at once. This is an exhibit that 
 Yeah, yeah, yeah.
 
 [00:16:21] Adam:  
-because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I I go to LA like once a week, [unclear: and then… / and then I go to the store, and then] for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
+because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I go to LA like once a week, [unclear: and then… / and then I go to the store, and then] for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
 
 [00:17:23] Norm:  
 It's from his cave.
@@ -590,7 +590,7 @@ it's not about living there.
 Yeah, I just wouldn't want to live there.
 
 [00:20:26] Adam:  
-Oh no, I I will at some point.
+Oh no, I will at some point.
 
 [00:20:28] Simone:  
 Yeah,
@@ -725,7 +725,7 @@ Wow!
 It's such an amazing thing to see the inner workings of people's brains. I mean, it's the same with your sketches when you do costumes and seeing what you actually do, and kind of because you only get to see the end product, but actually seeing the working that goes into it.
 
 [00:23:36] Adam:  
-It's really, uh, yeah, it's very illuminating, and you feel it's why I like releasing the drawings and tweeting pictures of the drawings because. It it's inclusive. You get to see that there were problems to solve, and there was a point of un…. There were many points of uncertainty.
+It's really, uh, yeah, it's very illuminating, and you feel it's why I like releasing the drawings and tweeting pictures of the drawings because. It's inclusive. You get to see that there were problems to solve, and there was a point of un…. There were many points of uncertainty.
 
 [00:23:51] Simone:  
 Hmm.
@@ -1085,7 +1085,7 @@ Cleveland. Cleveland is my fake American city.
 What do you mean?
 
 [00:31:57] Simone:  
-Whenever I tell, sometimes just for the fuck of it, I I tell people that I'm American, and when they ask me where I come from, I say Cleveland, Ohio.
+Whenever I tell, sometimes just for the fuck of it, I tell people that I'm American, and when they ask me where I come from, I say Cleveland, Ohio.
 
 [00:32:07] Norm:  
 Oh, nice. Do you have like facts, Cleveland facts that you can drop?

@@ -290,7 +290,7 @@ Precisely that.
 That's incredible.
 
 [00:11:05] Adam:  
-Yeah, and again. Part of I think you know I I don't mean to speak for Tom but I think part of his aesthetic is the barely controlled chaos, right? It is trying to grab order out of chaos constantly, and the space program is a way of creating a system that is semi-chaotic that requires problem solving on the fly, and that was what it was exemplified times 100. It was really really thrilling to be a part of it.
+Yeah, and again. Part of I think you know I don't mean to speak for Tom but I think part of his aesthetic is the barely controlled chaos, right? It is trying to grab order out of chaos constantly, and the space program is a way of creating a system that is semi-chaotic that requires problem solving on the fly, and that was what it was exemplified times 100. It was really really thrilling to be a part of it.
 
 [00:11:36] Norm:  
 That’s awesome. Now in the lead up to this mission, you also visited Tom in his studio in New York. You wrote a big feature story for Wired magazine
@@ -377,7 +377,7 @@ Well, and like the power like so. His power buses are power strips that have a t
 So they can troubleshoot very efficiently.
 
 [00:14:27] Will:  
-Yeah, like like it's. I mean, I assume that that's the the restroom.
+Yeah, like it's. I mean, I assume that that's the restroom.
 
 [00:14:41] Adam:  
 No, this is water check and liquor check.
@@ -506,7 +506,7 @@ absolutely
 and that type of filmed footage.
 
 [00:20:09] Adam:  
-Well, and if you'd like to really experience it, there's a beautiful film that Tom made with Van Neistat called. A space program that is the Armory Show, and it encompasses parts of Ten Bullets. It encompasses the space training. It encompasses the. It it's going to sound facetious for me to say that they attack this as if it's life and death, but they really do. And the fact is, is that when you were a kid and you were pressing button, when I was a kid and I was pressing buttons on my mission control briefcase, I was fully invested in what that felt like and the responsibility given to me by the fiction I was creating.
+Well, and if you'd like to really experience it, there's a beautiful film that Tom made with Van Neistat called. A space program that is the Armory Show, and it encompasses parts of Ten Bullets. It encompasses the space training. It encompasses the. It's going to sound facetious for me to say that they attack this as if it's life and death, but they really do. And the fact is, is that when you were a kid and you were pressing button, when I was a kid and I was pressing buttons on my mission control briefcase, I was fully invested in what that felt like and the responsibility given to me by the fiction I was creating.
 
 [00:20:49] Will:  
 You weren't pressing random buttons. You were pressing the buttons that you had to press at that moment, and it was life or death.
@@ -752,7 +752,7 @@ Yeah, but that'll get more comments than space program.
 If we can talk about art. Yeah, no, no. It's what else? Anything else you want to get off your chest? Do you feel like the moon landings were a hoax?
 
 [00:30:15] Adam:  
-So I I want to go back to one of the things I talked about in my TED talk this year was that I built a spaceship in my mom's closet when I was 10 years old, and how important that was in the makeup of my play and how I created the realities that gave me succor as a lonely kid. And I'm here, and it feels like a culmination. Yeah, like this is the culmination of every kid playing in their closet and like sort of imagining other worlds and other realities.
+So I want to go back to one of the things I talked about in my TED talk this year was that I built a spaceship in my mom's closet when I was 10 years old, and how important that was in the makeup of my play and how I created the realities that gave me succor as a lonely kid. And I'm here, and it feels like a culmination. Yeah, like this is the culmination of every kid playing in their closet and like sort of imagining other worlds and other realities.
 
 [00:30:47] Will:  
 I want to go stand at the window with my arms on the armrests and look out from the Buzz Buzz Aldrin side.
