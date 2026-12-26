@@ -331,11 +331,11 @@ You get a good callback in there. Yeah. Yeah. Woohoo!
 [00:05:26] Will:  
 Did you get a big cheer from that?
 
-[00:05:26] Adam:  
-I did.
+[00:05:27] Adam:  
+I did get a good laugh from the family.
 
-[00:05:26] Will:  
-The like did you get a good laugh from the family? That’s good.
+[00:05:30] Will:  
+That's good.
 
 [00:05:30] Adam:  
 Yeah.
