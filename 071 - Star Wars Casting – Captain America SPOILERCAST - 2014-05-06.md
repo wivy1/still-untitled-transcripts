@@ -121,7 +121,7 @@ Every letter was reduced to its critical line.
 [00:02:32] Will:  
 Yeah, and there was no uppercase lowercase distinction. You just swiped up beforehand to indicate that you wanted uppercase, and I mean it worked. It worked pretty good, reasonably well.
 
-[00:02:32] Norm:  
+[00:02:41] Norm:  
 It’s like pager code for nerds,
 
 [00:02:42] Will:  
