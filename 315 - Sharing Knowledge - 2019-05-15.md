@@ -749,7 +749,7 @@ Yeah, and that's the place where they do a lot of where kids can go and just sit
 Right. Exactly.
 
 [00:32:11] Adam:  
-I love the exposing. I love how much exposure there is at Maker Faire to just every possible execution of objects from a bench from any kind of bench you can imagine.
+I love how much exposure there is at Maker Faire to just every possible execution of objects from a bench from any kind of bench you can imagine.
 
 [00:32:23] Kevin:  
 Yeah,

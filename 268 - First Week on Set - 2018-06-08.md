@@ -236,7 +236,7 @@ it's clobbering time.
 Wasn't Coulson part of the design committee for this? He should know better.
 
 [00:06:41] Adam:  
-Well, he was for the. He was part of the design committee for the spangly, the worst Captain America costume.
+Well, he was part of the design committee for the spangly, the worst Captain America costume.
 
 [00:06:47] Will:  
 The Avenger, the Captain America Winter Soldier one.

@@ -1691,7 +1691,7 @@ and The Matrix too, right? He did the back two Matrix movies and Oh, did he real
 they watchable when you do that?
 
 [00:38:02] Will:  
-I don't know, but like, yeah, I would watch a fan. I would watch a fan edit of like the 20 episodes of Lost that I need to see. Anyway,
+I don't know, but like, yeah, I would watch a fan edit of like the 20 episodes of Lost that I need to see. Anyway,
 
 [00:38:12] Adam:  
 probably more than 20. Actually, more than 20. Okay, but it's stunning. It's stunning. It's and there are some, yeah, there are some really magical and amazing things moments in that series that I still treasure. Yeah. Okay,

@@ -500,7 +500,7 @@ No, I'm going to show it to you on my laptop right after this podcast. You'll se
 oh yeah, okay, I'll take several hours.
 
 [00:13:29] Norm:  
-It's a couple. It's a couple reveals. There's going to be that which I know. Law. We've all been waiting for.
+It's a couple reveals. There's going to be that, which I know a lot, we've all been waiting for.
 
 [00:13:34] Adam:  
 It's this is the first time I've seen any footage from what we've been filming for the last couple months.

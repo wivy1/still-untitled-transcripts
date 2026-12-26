@@ -920,7 +920,7 @@ He was here recently.
 Oh really?
 
 [00:35:35] Adam:  
-He was yeah. He was here doing. He was here as part of the book tour.
+He was yeah. He was here as part of the book tour.
 
 [00:35:39] Will:  
 Oh, that makes sense.

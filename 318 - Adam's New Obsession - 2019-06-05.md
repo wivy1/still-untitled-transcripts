@@ -542,7 +542,7 @@ But I don't. I don't.
 He has a Millipede machine. in the -.
 
 [00:13:17] Adam:  
-That's it. That's the only. Millipede is the only game I've ever played.
+That's it. Millipede is the only game I've ever played.
 
 [00:13:20] Will:  
 I'm just saying, it's an arcade game.

@@ -92,7 +92,7 @@ and when it's for the public, there are some stakes to it, and you're definitely
 Yeah, and you know you want to explain something. Something happens off the cuff, and you're like, oh my god, that's deeply true. Hold on, that actually changes the way I think about making this show, and that's like I love that process.
 
 [00:03:25] Will:  
-Well, and I mean that's one of those things. It's often when you see, I think when you see a sophomore slump in a show, like True Detective is a great example. We all watch True Detective.
+Well, and I mean that's one of those things. It's often, I think, when you see a sophomore slump in a show, like True Detective is a great example. We all watch True Detective.
 
 [00:03:33] Adam:  
 That was a sophomore slump.
