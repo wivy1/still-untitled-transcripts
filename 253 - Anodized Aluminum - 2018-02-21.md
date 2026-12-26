@@ -473,7 +473,7 @@ It is, but it's got multiple. It's got more plies than average plywood, so it is
 And the grain there's no like there there's
 
 [00:13:59] Norm and Will:  
-[Norm] No voids in it. [Will] There’s no voids. [Norm] And knots, yeah.
+[Norm] No knots in it. [Will] There’s no voids. [Norm] And knots, yeah.
 
 [00:14:01] Will:  
 Okay.

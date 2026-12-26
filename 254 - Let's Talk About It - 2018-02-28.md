@@ -55,11 +55,11 @@ Wait, there's a brick wall.
 [00:01:58] Adam:  
 Yeah, exactly.
 
-[00:02:01] Adam and Will:  
-[Adam] Oh. [Will] [Adam] How
+[00:02:01] Adam:  
+Oh.
 
 [00:02:02] Adam:  
-are you guys this week?
+How are you guys this week?
 
 [00:02:03] Will:  
 Doing good.

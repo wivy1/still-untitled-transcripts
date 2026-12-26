@@ -361,8 +361,11 @@ This is the first time you've seen a rocket launch?
 [00:08:50] Norm:  
 is the first time I've seen a-
 
-[00:08:52] Adam / Norm:  
-[Adam] Or been present for a rocket launch? [Norm] Yes, absolutely.
+[00:08:52] Adam:  
+Or been present for a rocket launch?
+
+[00:08:53] Norm:  
+Yes, absolutely.
 
 [00:08:54] Adam:  
 So explain what happened.
@@ -724,10 +727,10 @@ course, it was controversial.
 [00:17:07] Adam:  
 It was. Yeah, we got to see a talk that he gave at the Mars conference.
 
-[00:17:07] Norm / Will:  
+[00:17:11] Norm / Will:  
 Oh, cool!
 
-[00:17:07] Adam:  
+[00:17:12] Adam:  
 Pretty remarkable.
 
 [00:17:13] Will:  
