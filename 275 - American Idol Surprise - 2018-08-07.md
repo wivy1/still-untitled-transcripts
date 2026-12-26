@@ -1028,7 +1028,7 @@ man. Really? That's supposedly better than Ozymandias.
 According to this,
 
 [00:25:17] Will:  
-[unclear: what’s it already? I’m already all drama back / What’s the argument that it brought you about getting all drama back?]
+What's the argument that it brought young adult drama back?
 
 [00:25:20] Norm:  
 Exactly. It is the thing that showed that teenagers and tweens will consume soap opera style drama on broadcast television. We're talking about very early.
