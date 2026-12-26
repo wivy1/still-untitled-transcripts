@@ -59,9 +59,9 @@ Yes,
 it comes out this Friday.
 
 [00:01:02] Adam:  
-Go see it. That's the most.
+Go see it.
 
-[00:01:05] Norm:  
+[00:01:05] Adam:  
 That's the most important thing to say.
 
 [00:01:06] Will:  
