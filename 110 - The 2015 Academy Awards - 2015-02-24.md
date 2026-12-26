@@ -827,10 +827,10 @@ And he directed a film over 12 years.
 Yeah, man,
 
 [00:19:31] Norm:  
-that’s not an
+Is that not an
 
 [00:19:32] Adam:  
-achievement. Can you imagine?
+achievement? Can you imagine?
 
 [00:19:33] Will:  
 So, I think that that might have hurt him because I mean, if you're a 70 year old white guy who's voting for Oscars, it just looks like a stunt.
