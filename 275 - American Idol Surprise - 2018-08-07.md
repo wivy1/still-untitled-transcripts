@@ -779,7 +779,7 @@ There is, yes.
 I mean, it has to be right.
 
 [00:20:18] Norm:  
-So, what I'm talking about is I got obsessed yesterday with this list the Ringer put out, where their editorial team compiled the best 100 episodes of television, most important episodes of television, for one reason or another. And you can qualify those in all sorts of ways, from favorites to greatest to impactful in the history of television. Right, television being at this. Point
+So, what I'm talking about is I got obsessed yesterday with this list the Ringer put out, where their editorial team compiled the best 100 episodes of television, most important episodes of television, for one reason or another. And you can qualify those in all sorts of ways, from favorite to greatest to impactful in the history of television. Right, television being at this. Point
 
 [00:20:40] Will:  
 like the one, the most watched episode, or yeah,

@@ -770,7 +770,7 @@ yes, she was over here back.
 That has I didn't realize that hadn't come out yet.
 
 [00:32:16] Norm:  
-No, we've been busy, but I think she'll actually be in town.
+No, it's been busy, but I think she'll actually be in town.
 
 [00:32:22] Adam:  
 I do. I believe we might be slated to do another one-day build later on this month.

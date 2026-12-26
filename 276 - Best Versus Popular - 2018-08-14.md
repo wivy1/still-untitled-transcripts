@@ -116,7 +116,7 @@ Critical thing. Deconstruct.
 any assertion gets combed over.
 
 [00:03:14] Will:  
-Well, it's the thing that we lose going from a monthly publication, and Norman and I both started at monthly publications. Going from a monthly publication down to hey, how fast can we get this on the web and out there for the hot takes?
+Well, it's the thing that we lose going from a monthly publication, and Norm and I both started at monthly publications. Going from a monthly publication down to hey, how fast can we get this on the web and out there for the hot takes?
 
 [00:03:26] Adam:  
 The number of the number basically every article I read today is missing critical words in the middle of sentences because someone's dictation software. And by the way, I feel like almost everyone writing on the web is using dictation software at this point.
