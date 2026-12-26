@@ -511,10 +511,10 @@ from Kevin Kelly, friend of the show, last night. Sent Norman and I an email yes
 [00:17:37] Adam:  
 Which is so. This to be clear, this is like you buy a brand new television from Best Buy and bring it home and put a DVD player in and watch an old movie in it, and it's going to look crisper than you often.
 
-[00:17:37] Will:  
+[00:17:51] Will:  
 Yeah,
 
-[00:17:37] Adam:  
+[00:17:52] Adam:  
 it will look crisper than you ever saw it before, and will almost look like soap opera video in its overscanned look. It doesn't have that 24 frame per second sort of lull that normal film does. It doesn't have grain that's been taken out by the deinterlacing and whatever stuff they're doing. It drives me absolutely batty.
 
 [00:18:12] Norm:  

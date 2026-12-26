@@ -541,10 +541,10 @@ What happened?
 [00:10:18] Norm:  
 I don't know what happened. Well, what happened there was a lot of stuff. Like if there was a celebration to be at, I don't think I think this was the one, the big one to be at since the one right before Force Awakens, because unlike with the last two Star Wars films, and you guys know this, you guys were probably following it online, but unlike for Last Jedi and the Force Awakens, there was no footage, was no name even announced for the film until Celebration. Previously, they had done sizzle reels at Comic Con.
 
-[00:10:18] Will:  
+[00:10:45] Will:  
 That’s true.
 
-[00:10:18] Norm:  
+[00:10:45] Norm:  
 That behind the scenes, making up, getting people excited. This
 
 [00:10:48] Will:  

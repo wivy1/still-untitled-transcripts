@@ -475,10 +475,10 @@ And good context.
 [00:13:08] Adam:  
 Derek reached out to Frank a few years ago and said, " I have this show I want to do. You need to direct it. If you won't direct it, it won't happen."
 
-[00:13:08] Will:  
+[00:13:17] Will:  
 Wow.
 
-[00:13:08] Adam:  
+[00:13:18] Adam:  
 And they've talked, and so this is a show. It's not just like they wrote it and put it up, and now it's been running. They are always working on it. They're always refining it and tightening it, and thinking about its overall trajectory. And I have to say, it's really like what's happening off Broadway is so much different and even deeper and stranger and cooler than the Geffen show.
 
 [00:13:41] Will:  

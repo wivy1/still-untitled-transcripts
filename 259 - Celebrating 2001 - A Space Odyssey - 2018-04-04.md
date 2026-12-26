@@ -994,7 +994,7 @@ so the movie's on Jupiter and the book is on Saturn. So the book they flip flop 
 [00:26:34] Adam:  
 I know
 
-[00:26:34] Will:  
+[00:26:55] Will:  
 He did a genre like people didn't do genre films like serious directors didn't do genre films like that so it's a fascinating film
 
 [00:27:04] Adam:  

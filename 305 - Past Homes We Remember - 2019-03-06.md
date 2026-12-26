@@ -256,10 +256,10 @@ That’s why we have the webbies
 [00:07:03] Adam:  
 put more movies into me. And it is a totally different consciousness. takes a you know it takes a specific amount of time, and I devote a certain portion of my brain to it.
 
-[00:07:03] Norm:  
+[00:07:15] Norm:  
 Put your phone down.
 
-[00:07:03] Adam:  
+[00:07:15] Adam:  
 And when companies like Netflix are, and this is a dumb word, but it applies here, really disrupting the standard way films have been made, I think ultimately that's a net good because you end up with a lot more experimentation, and the studios aren't doing experimentation. I so we talked about Bull Durham last week.
 
 [00:07:37] Will:  
