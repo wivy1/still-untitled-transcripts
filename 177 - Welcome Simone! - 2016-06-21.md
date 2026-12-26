@@ -554,7 +554,7 @@ Yeah, it was. very weird.
 Aren't Colbert's people just the nicest group.
 
 [00:14:19] Simone:  
-They were so nice. Like I was just, can I just befriend all of you? Because they were, yeah, and they were like really making sure. I mean, it is a kind of nerve-wracking experience, and I was there for a full 10 hours. So I flew over. I did the red eye. I learned that it was called. I didn't know that before. And yeah, so I flew in overnight from Vancouver to New York. I landed six a.m. I went to the studio at ten a.m. and then I was there until eight p.m.
+They were so nice. Like I was just, can I just befriend all of you? Because they were, yeah, and they were like really making sure. I mean, it is a kind of nerve-wracking experience, and I was there for a full 10 hours. So I flew over. I did the red eye. I learned that it was called. I didn't know that before. And yeah, so I flew in overnight from Vancouver to New York. I landed at six a.m. I went to the studio at ten a.m. and then I was there until eight p.m.
 
 [00:14:44] Adam:  
 Yeah, that's
@@ -581,7 +581,7 @@ Did you meet the prop master Eddie?
 Maybe, but I can't remember.
 
 [00:15:05] Adam:  
-He's a. He's a. It's actually I dealt with him a lot when I was on Colbert back in January, January, February.
+He's a. It's actually I dealt with him a lot when I was on Colbert back in January, January, February.
 
 [00:15:11] Norm:  
 Yeah, yeah, yeah,

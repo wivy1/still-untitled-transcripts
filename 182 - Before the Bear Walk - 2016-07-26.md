@@ -734,7 +734,7 @@ because, as I mean, as a person who hasn't been to Comic Con before, I'm like, t
 Oh, they tried.
 
 [00:28:49] Simone:  
-and then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you how you prove how much you want this. But maybe that is a part. I mean, maybe it's the part of the experience.
+and then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you prove how much you want this. But maybe that is a part. I mean, maybe it's a part of the experience.
 
 [00:29:01] Adam:  
 It is, and it's the earning of the thing. It's the you know

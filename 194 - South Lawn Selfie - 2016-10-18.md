@@ -404,7 +404,7 @@ Oh, that's awesome!
 All it's a huge collaboration.
 
 [00:13:07] Adam:  
-7 to 17, unbelievable. Like I actually had as much or more fun in Baltimore building that sign than I did at the South by South Lawn event. These kids were incredible. I mean, there was this, ah, it like the number of ways in which it was thrilling are too many to count. But there's one moment where this young girl is like 13 years old. We're painting the back of this sign and painting it black so it disappears, and you just see the you know sign in the photos. And she's like repainting this footprint black, and she's like, " Yo, is this what your job is like?" And I was like, " Yes, it is, honey. I swear, like 90% of everything you'll ever do is drudgery, and if you do that really well, the 10% you get to do is really cool. And that's how life works. And it was like you know, and we're just talking. We were making that sign for 11 straight hours.
+7 to 17, unbelievable. Like I actually had as much or more fun in Baltimore building that sign than I did at the South by South Lawn event. These kids were incredible. I mean, there was this, ah, it like the number of ways in which it was thrilling are too many to count. But there's one moment where this young girl is like 13 years old. We're painting the back of this sign and painting it black so that it disappears, and you just see the you know sign in the photos. And she's like repainting this footprint black, and she's like, " Yo, is this what your job is like?" And I was like, " Yes, it is, honey. I swear, like 90% of everything you'll ever do is drudgery, and if you do that really well, the 10% you get to do is really cool. And that's how life works. And it was like you know, and we're just talking. We were making that sign for 11 straight hours.
 
 [00:14:01] Norm:  
 Yeah,
@@ -416,7 +416,7 @@ so the Kids being freaked out by me being there - that disappeared very quickly 
 It was like a pop-up makerspace.
 
 [00:14:14] Adam:  
-It was, and kudos to the Digital Harbor Foundation for having such having 50 kids they can call at the drop of hat. I mean, and they asked me that morning. They were like, " Do you think you have enough work for 50 kids?" And I was like, " I have no idea. I've never built anything with this many people."
+It was, and kudos to the Digital Harbor Foundation for having 50 kids they can call at the drop of a hat. I mean, and they asked me that morning. They were like, " Do you think you have enough work for 50 kids?" And I was like, " I have no idea. I've never built anything with this many people."
 
 [00:14:29] Will:  
 What do you do with 50 kids?

@@ -635,7 +635,7 @@ Last decade, and a half.
 but it doesn't necessarily make you finish the film going, " Wow, Simon Pegg's a great actor," even though he is. It's not like he's terrible in it. He actually has a terrific range, but the he's got a much better. He's starting to show a deeply wonderful range, and I just I really I find that exciting. I'm for sure if Simon was listening to this. He'd be like starting to show. Fuck off! But go, I guess to me, it's not it would be strange. Like I think, oh, Simon Pegg in a romantic comedy - that's not what I would expect. And boy, does he deliver! It's great.
 
 [00:18:05] Will:  
-So I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
+So I think my two favorite films of last year are both big movies that everybody's seen. But I really really loved Inside Out. Like I thought Inside Out was the best thing that Pixar has done. Probably, I mean, everything Pixar does is good. Wave. I think that it's the best thing that they've done since The Incredibles in terms of like the thing that spoke to me, and I had the benefit of watching it through a kid's eyes,
 
 [00:18:30] Adam:  
 yeah.
