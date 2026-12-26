@@ -730,10 +730,10 @@ No, no, no. I know.
 [00:14:32] Will:  
 One thing that so I accidentally saw it three times because I went with my alone and with my wife and my daughter all separately, which not three three times is too many for Far From Home. But the thing that I loved is that they did the prototypical " Hey, we're going on a trip to Europe."
 
-[00:14:32] Adam:  
+[00:14:45] Adam:  
 Yeah.
 
-[00:14:32] Will:  
+[00:14:45] Will:  
 Thing where every time they did an establishing shot in a new location, they had the prototypical establishing shot for that. Like in Venice, they're riding in a gondola. Right. In Holland, they're in a field of tulips. In England, they're in front of the Tower Bridge.
 
 [00:15:00] Adam:  
