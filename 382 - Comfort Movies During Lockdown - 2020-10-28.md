@@ -68,7 +68,7 @@ It's funny they call people who. If you are in the club quote unquote I'm using 
 The Eternity Club.
 
 [00:01:05] Norm:  
-The Eternity Club. That's like it's something you'll you'll you'll be able to live on that forever.
+The Eternity Club. That's like it's something you'll be able to live on that forever.
 
 [00:01:14] Adam:  
 So about probably seven or eight years ago, I had I have two very good friends who are both tenured professors at Cal, and they're both super crazy smart. I mean, when I'm around them, I'm just trying to keep up. But they also tended to sometimes be, as you could imagine, somewhat ignorant of popular culture. So at one point, they were like, " We've become fascinated with this thing called Reddit. Are you aware of it?" I said, " Yeah, I am," and they're like, " Good, because you seem to be their uncrowned king." This is like peak of MythBusters when I was showing up on the front page of Reddit like every other week, and my friends were just like, " What is Adam doing over here?"
@@ -188,7 +188,7 @@ No, you guys shot Lord of the Rings. You tell us.
 Exactly.
 
 [00:10:53] Adam:  
-We're literally shooting next to the tree. Frodo hid from the Ringwraith under. Well, I'll kick off. So I've I've had a regular film that shows up in my mind about every month or so that I just need to see some frames from, and it's Alien. It's I watched it early on in COVID, and then I watched like Cameron's whole oeuvre, and I watched a bunch more Ridley Scott. But I keep coming back to Alien as in my head, an almost maybe the most perfect science fiction movie for me for what I like out of them. And the scene I watched the other day is Brett's death scene, Harry Dean Stanton. And like I said going back into film, the things you see that you don't notice. I remember when Blade Runner, when the final director's cut came out, and there's no narration. And I was sitting at the Embarcadero Theater watching it. I was totally amazed by how much more movie I was seeing because no one was talking at me. Like once I didn't have narration filling my head with plot, I was like, " Are these new cityscape scenes?" And they weren't. I've been, I've seen, I had seen them like 50 times, but I didn't notice them until I saw it this way. And so, watching Alien the other day, watching Brett's death scene, and it begins with Brett Parker and Ripley missing the cat, and then Brett's got to go find the cat, and he walks you walk slowly through several portals to get to the cooling tower of the Nostromo, and each one is like a bigger. And you realize this is Ridley Scott's second film, and as I'm, I start ignoring the plot and just looking at the rooms that they're filming in, those sets look like an Egyptian temple almost. Like there's this incredible iconography to the way Ridley Scott sets up these repeating refrains, and then clearly goes on to just by accident inspire all of the music videos from the '80s, right? From Jamie's got a gun with the chains hanging down to the all of these looks of the light casting through windows and being a visible beam through the dust and all of that, like it's so much of it is established right there. And I never get tired of the reveal of that alien's tail. And this time, I noticed that there's a orchestra beat on the tail coming through. There's like a there's a groan, kind of like a low piano note or something that corresponds with that first tail to give you that shiver.
+We're literally shooting next to the tree. Frodo hid from the Ringwraith under. Well, I'll kick off. So I've had a regular film that shows up in my mind about every month or so that I just need to see some frames from, and it's Alien. It's I watched it early on in COVID, and then I watched like Cameron's whole oeuvre, and I watched a bunch more Ridley Scott. But I keep coming back to Alien as in my head, an almost maybe the most perfect science fiction movie for me for what I like out of them. And the scene I watched the other day is Brett's death scene, Harry Dean Stanton. And like I said going back into film, the things you see that you don't notice. I remember when Blade Runner, when the final director's cut came out, and there's no narration. And I was sitting at the Embarcadero Theater watching it. I was totally amazed by how much more movie I was seeing because no one was talking at me. Like once I didn't have narration filling my head with plot, I was like, " Are these new cityscape scenes?" And they weren't. I've been, I've seen, I had seen them like 50 times, but I didn't notice them until I saw it this way. And so, watching Alien the other day, watching Brett's death scene, and it begins with Brett Parker and Ripley missing the cat, and then Brett's got to go find the cat, and he walks you walk slowly through several portals to get to the cooling tower of the Nostromo, and each one is like a bigger. And you realize this is Ridley Scott's second film, and as I'm, I start ignoring the plot and just looking at the rooms that they're filming in, those sets look like an Egyptian temple almost. Like there's this incredible iconography to the way Ridley Scott sets up these repeating refrains, and then clearly goes on to just by accident inspire all of the music videos from the '80s, right? From Jamie's got a gun with the chains hanging down to the all of these looks of the light casting through windows and being a visible beam through the dust and all of that, like it's so much of it is established right there. And I never get tired of the reveal of that alien's tail. And this time, I noticed that there's a orchestra beat on the tail coming through. There's like a there's a groan, kind of like a low piano note or something that corresponds with that first tail to give you that shiver.
 
 [00:13:28] Joey:  
 So wait, just to go through the blocking of this, if I remember right, it's he's walking through, and then we see like an opening with some rain or moisture coming down.
@@ -326,7 +326,7 @@ Sorkin, for sure. What's his name? Shane Black. Oh, man. In those movies, and ye
 Yeah, Kiss Kiss Bang Bang. Nice Guys, absolutely.
 
 [00:23:09] Adam:  
-Yeah. Kiss Kiss Bang Bang is so good. Yeah. So there's there's in theater what you'd say what I think you could say about Mamet is it's Brechtian and Brecht was famous in theater for making theater that was about the making of theater, right? The machinations were all on display and part of the display. So it's that it's all it's that meta commentary where you're not trying to like take people away. You're showing them that you're taking them away, but we're all clear that we're in this together. So it's a kind of a mannerist, obvious way of playing with the jokes and Shane. Like almost nobody's better at that than Shane Black, who's like my favorite jokes in movies are always when A character in the film says precisely what I'm thinking as a viewer, like when the guy in you know when the guy sees that thing,
+Yeah. Kiss Kiss Bang Bang is so good. Yeah. So there's in theater what you'd say what I think you could say about Mamet is it's Brechtian and Brecht was famous in theater for making theater that was about the making of theater, right? The machinations were all on display and part of the display. So it's that it's all it's that meta commentary where you're not trying to like take people away. You're showing them that you're taking them away, but we're all clear that we're in this together. So it's a kind of a mannerist, obvious way of playing with the jokes and Shane. Like almost nobody's better at that than Shane Black, who's like my favorite jokes in movies are always when A character in the film says precisely what I'm thinking as a viewer, like when the guy in you know when the guy sees that thing,
 
 [00:24:01] Joey:  
 right?
@@ -467,7 +467,7 @@ All right. I think that's a South Park special.
 Right, chin diapers. Oh, I don't even want to think what South Park would do with that joke.
 
 [00:31:42] Joey:  
-There's there's actually a really huge production happening just on the street from where I live. It's been going on for about three weeks now and I kind of run through there or [unclear] by every now and then. And they actually have. Ah. It looks like they have check-in departments, so like the crew and cast come in, or the cast come out of their starwagons, and then you have like point A, and then you start there. You get your temperature, you get all that stuff, and then you go to point B and like clean or get whatever equipment you need that's been sanitized. And so that, I mean, I don't know what, it looks like a feature film, but it looks like you know, it looks like there is extra stops and extra trailers and stuff that are dedicated to just making sure people are being safe because that's a pretty big crew and a lot of people to kind of be responsible for.
+There's actually a really huge production happening just on the street from where I live. It's been going on for about three weeks now and I kind of run through there or [unclear] by every now and then. And they actually have. Ah. It looks like they have check-in departments, so like the crew and cast come in, or the cast come out of their starwagons, and then you have like point A, and then you start there. You get your temperature, you get all that stuff, and then you go to point B and like clean or get whatever equipment you need that's been sanitized. And so that, I mean, I don't know what, it looks like a feature film, but it looks like you know, it looks like there is extra stops and extra trailers and stuff that are dedicated to just making sure people are being safe because that's a pretty big crew and a lot of people to kind of be responsible for.
 
 [00:32:25] Norm:  
 Yeah, yeah, crazy. Well, production's still happening, and we see especially in TV shows when they have to do you know lots of lots and lots of shooting, many hours of shooting. And we heard that you know some of the TV shows that we like watching are moving on to you know like the Star Trek Discovery moving on to season four production. I think you know Disney said Mandalorian is moving into season three production at some point. And speaking of which at the end of this week, if you listen to this, speaking of. Comfort shows and content. You have Mandalorian season two coming out.
@@ -476,7 +476,7 @@ Yeah, yeah, crazy. Well, production's still happening, and we see especially in 
 Yeah.
 
 [00:32:57] Norm:  
-I didn't even watch that last trailer because I don't - [but you / I (unclear)] need to. Yeah, like I'm sold on the show. We're we're on board, Joey. Finally.
+I didn't even watch that last trailer because I don't - [but you / I (unclear)] need to. Yeah, like I'm sold on the show. We're on board, Joey. Finally.
 
 [00:33:05] Adam:  
 Have we talked about the West Wing special on HBO?
@@ -629,7 +629,7 @@ Totally. Is it a weekly show?
 Yeah.
 
 [00:40:35] Norm:  
-Yeah. Yeah. Yeah. I'm I'm happy for it. I don't need to binge right now.
+Yeah. Yeah. Yeah. I'm happy for it. I don't need to binge right now.
 
 [00:40:40] Joey:  
 Yeah.
@@ -650,7 +650,7 @@ All right, well, good to see you, Joey.
 Yeah, good to see you guys.
 
 [00:41:14] Norm:  
-And yeah, we'll we'll reconvene in a month's time and talk about the Mandalorian. And folks out there, if you're listening, let us know what are your comfort movies and shows are. What are the scenes that you always go back to, and the things that you notice, and the favorite movies that we all love and watch.
+And yeah, we'll reconvene in a month's time and talk about the Mandalorian. And folks out there, if you're listening, let us know what are your comfort movies and shows are. What are the scenes that you always go back to, and the things that you notice, and the favorite movies that we all love and watch.
 
 [00:41:29] Adam:  
 And Joey, I was just going to say I said this before the podcast, but I always, I keep expecting I'm going to see your face reflected in the mirror behind you in the room there, Joey. That I'm going to end up being unwittingly in a Joey Fameli horror show.
@@ -671,7 +671,7 @@ Oh my gosh,
 vote, everybody, vote, vote, vote, vote.
 
 [00:41:54] Norm:  
-Take care, and we'll we'll see you next week.
+Take care, and we'll see you next week.
 
 [00:41:56] Joey:  
 Bye, everyone.

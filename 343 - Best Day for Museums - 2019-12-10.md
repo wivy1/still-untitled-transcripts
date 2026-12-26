@@ -1058,7 +1058,7 @@ That episode with the flashback to her parents dying in Vietnam because of a bom
 yeah,
 
 [00:24:16] Will:  
-was i- intense.
+was intense.
 
 [00:24:16] Unknown speaker:  
 [Yeah. Yeah. Yeah. Yeah. Yeah. - repetition count uncertain]

@@ -41,7 +41,7 @@ So I think it's the same thing, where it's a slow creep. Where I saw the word " 
 Still under, still on probation. Apple TV.
 
 [00:01:55] Norm:  
-Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
+Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
 
 [00:02:22] Joey:  
 it was a hybrid between like a sitcom and a one camera drama. HBO,
@@ -209,7 +209,7 @@ Yes.
 Played in the he's one of the best. Like he's at one point, everyone had posters of him in their room. He's like that kind of legend.
 
 [00:14:45] Norm:  
-That's right, and he's clearly at the end of his career, and he's distanced himself from everything. He's above it all. But I love there's there's an episode where you know he's with his niece and he's reading a book and he's reading a Wrinkle in Time, and the hard ass the smooth transition from hard ass to loving uncle is so funny.
+That's right, and he's clearly at the end of his career, and he's distanced himself from everything. He's above it all. But I love there's an episode where you know he's with his niece and he's reading a book and he's reading a Wrinkle in Time, and the hard ass the smooth transition from hard ass to loving uncle is so funny.
 
 [00:15:11] Adam:  
 Well, it's not quite loving uncle because he's reading her Madeleine L’Engle, and he finishes this part of the book that's about leadership, but he realizes it's about him and sitting with seven year old niece. He goes, " Fuck!"
@@ -359,7 +359,7 @@ Go ahead. Yeah.
 Well, you can easily see in any like a show doing the next episode where it shows like a flashback of them too when they come to that that thing where they work together and like
 
 [00:26:47] Adam:  
-totally. It the show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what what's going on.
+totally. It the show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.
 
 [00:26:57] Norm:  
 And you find that toward the end, the conflict of the show ends up not being whether they're going to win, but whether they can trust in their system. And where Ted wants to believe in Roy's ability to step back and so that they can win. And Coach Beard has to tell him, you know, it is about winning for these people. And even though their whole mantra has been to let the people grow, and the more important thing is to let the players grow as people.
@@ -395,7 +395,7 @@ Yeah, yeah, and it rocks him. And he's not a saint either, right? He takes the j
 Yep, yep. And actually, so there is this other thing which is you get to watch Rupert and Rebecca's dynamic. They're exes. She owns his sports team now. That's where their thing is. And he's remarkably good as Brits can be at saying something truthful that's also devastatingly awful at the same time. This is very much an Anglo-Saxon skill. But when you get to see Rebecca's real, like she finds it crushing to be around Rupert because he's so awful. At the end of that episode, what does Ted do? You don't get to see him give Rupert a comeuppance, but he turns to Rebecca and he basically says, " You might feel like you're the only one who sees him for who he truly is, but you're not." And what he's doing is he's saying, " I bear witness to the thing that you can see, and you're not alone, and you're not gaslit, which is what most of Rupert's awfulness is. It's this kind of gaslighting shittiness." And Ted just says, " I see it," which again is like, I mean, look, I think the what do you call it? The caricature holds true. Men really like we like solving problems, and you want that scene to involve a solution to a problem. But what Ted is doing is just providing a little bit of emotional support to Rebecca and saying, " I see what you see," which is amazing.
 
 [00:31:07] Joey:  
-And also, I mean, we haven't talked about it at all, but Ted's Ted's personal life, what Ted's going through, right? Like, there is no solution to that problem, and we have to like, you have to like, he has to come to terms with that. They're like, he can't fix this thing, even though you know he's trying to give her the space by going to. Where he's at her coming up, like at some point, it was heartbreaking for me just watching this, like him realize this isn't this is over, and I can't do anything about this, and it's unhealthy to try at this point.
+And also, I mean, we haven't talked about it at all, but Ted's personal life, what Ted's going through, right? Like, there is no solution to that problem, and we have to like, you have to like, he has to come to terms with that. They're like, he can't fix this thing, even though you know he's trying to give her the space by going to. Where he's at her coming up, like at some point, it was heartbreaking for me just watching this, like him realize this isn't this is over, and I can't do anything about this, and it's unhealthy to try at this point.
 
 [00:31:37] Adam:  
 It is that is a really intense thing to witness his emotional landscape. Again, he is not a he's not perfect in any by any metric by any stretch of the imagination, but he's also okay with himself in a way that I have met few people who are that okay with themselves. You know,

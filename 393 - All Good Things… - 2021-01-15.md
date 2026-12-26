@@ -14,7 +14,7 @@ And I'm Norm. Hey, Adam.
 And that's just, just the two of us today.
 
 [00:00:08] Norm:  
-It is. So, if you've looked at the title of this podcast, you may notice that we have some stuff to talk about and a thing to announce, which is, well, we're, we're wrapping up the show.
+It is. So, if you've looked at the title of this podcast, you may notice that we have some stuff to talk about and a thing to announce, which is, well, we're wrapping up the show.
 
 [00:00:22] Adam:  
 This is the current cessation of the Adam Savage Project Tested podcast. We're still doing other Tested podcasts, but for right now, this one, we're putting it to bed, and we'll talk about that today. We were saying goodbye.
@@ -68,7 +68,7 @@ And like Adam said, I'm still doing it. I'm still doing This Is Only a Test with
 Oh yes, 100%. Done. I'm in. I'm in. I'm in.
 
 [00:05:56] Norm:  
-We'll have that opportunity as well. But really, this is to make sure that the episode numbers aren't just hanging in your subscription feed. Stay subscribed because who knows what'll happen. And we'll see you on the YouTube channel. And once again, thank you for listening. Especially we hear from some of you who, who've listened through the entire catalog of this podcast multiple times, which I couldn't bear to do that myself. I couldn't listen to myself.
+We'll have that opportunity as well. But really, this is to make sure that the episode numbers aren't just hanging in your subscription feed. Stay subscribed because who knows what'll happen. And we'll see you on the YouTube channel. And once again, thank you for listening. Especially we hear from some of you who've listened through the entire catalog of this podcast multiple times, which I couldn't bear to do that myself. I couldn't listen to myself.
 
 [00:06:28] Adam:  
 But there is something that I noticed, which is the first time I met Ira Glass, which was about 15 years ago. I was so starstruck meeting Ira Glass, and I told him that I had spent a year working on the Matrix films on - at a computer listening to the entire back catalog of This American Life, and he was like, his eyes got way open, right? Like, whoa! And I thought, wow, he's really impressed that I listened to the whole back catalog. I mean, he made the show. But now I get that. Like I hear people have listened to the whole thing. I'm like, wow, that's a thing.

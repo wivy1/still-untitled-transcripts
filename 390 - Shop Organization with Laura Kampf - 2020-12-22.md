@@ -206,7 +206,7 @@ Yeah, yeah, yeah. That's meditation meditation work. I call it. Yeah.
 So are you? Oh, go ahead.
 
 [00:12:01] Laura:  
-No, I think it's also interesting because my screw system so far, I had that I had all my screws in different tobacco boxes. So it was an infinitive, infinitive storage system. Because or what is it, finitive? What's what's when it's ending?
+No, I think it's also interesting because my screw system so far, I had that I had all my screws in different tobacco boxes. So it was an infinitive, infinitive storage system. Because or what is it, finitive? What's when it's ending?
 
 [00:12:18] Adam:  
 It's finite.
@@ -293,7 +293,7 @@ Yeah.
 But yeah, still or again, I'm one of the lucky people who can work and who can make a living with that. So I don't want to complain.
 
 [00:18:44] Adam:  
-No, I'm I'm I'm also curious if it's changed your shop practice, if it's changed your relationship to working in the shop.
+No, I'm also curious if it's changed your shop practice, if it's changed your relationship to working in the shop.
 
 [00:18:51] Laura:  
 Yes, it's everything is more relaxed because I have more time. Before COVID, I was traveling a lot and I had a lot of side projects. So my videos, I would probably have two to three days to work on the videos. And now I have seven days. That makes a big difference. I thought about making more content, but I luckily decided not to, and just take more time also for myself, relaxing a little bit more. The walks with my dog are a little bit longer, and everything is a little bit more relaxed. And after five years of YouTube, I could really use that. So I'm, yeah. On one side, I'm happy.

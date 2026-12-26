@@ -404,7 +404,7 @@ Because it’s.
 And I was taught that lesson myself. We were working on a TV commercial 30 years ago for Folgers coffee beans, and these two brilliant model makers that had built this rock face that the actor was going to climb up was in there with tiny brushes, tickling away like this. And the art director, a guy called Rick Kofoed, just walked in, picked up a bucket of paint, and just threw it like this all over their paint job. Literally, like as exactly as I describe it, just chucked the paint, and it was like this huge intake of. And these two guys were somewhat taken aback. But of course, over the next three or four minutes, the paint settled and ran, and I was like, boy, there's a life lesson in model making right there. So when I aged my G scale railway carriages and locomotives, same thing. I put the pigments on spritzes with methylated spirits, and then Don't touch it. Just let the world do what the world does.
 
 [00:33:59] Adam:  
-You and I shared the experience that, like most of my best paint jobs, are ha- happen as I'm trying to scrape off my worst paint job.
+You and I shared the experience that, like most of my best paint jobs, are happen as I'm trying to scrape off my worst paint job.
 
 [00:34:06] Richard Taylor:  
 Yeah, Fix a bad paint job. No. Yes, I think we've all. The trick is to know that you're actually making it better as you try and fix it.

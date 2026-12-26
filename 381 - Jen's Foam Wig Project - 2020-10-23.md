@@ -38,7 +38,7 @@ I wish I had known because I have here in my camera department a fake resin news
 Um,
 
 [00:01:12] Norm:  
-and Jen, you've been embarking on a bunch of projects as people are listening to this because there's a video on Tested right now on our YouTube channel. Hopefully, they've they've watched it, but if not, go ahead and watch it after listening to this - It’s a podcast of the project that you spent the past couple of weeks deep in. It's your first big foam fabrication project. Yeah, in time for Halloween, can you talk about the mannequin you have next to you and that wig?
+and Jen, you've been embarking on a bunch of projects as people are listening to this because there's a video on Tested right now on our YouTube channel. Hopefully, they've watched it, but if not, go ahead and watch it after listening to this - It’s a podcast of the project that you spent the past couple of weeks deep in. It's your first big foam fabrication project. Yeah, in time for Halloween, can you talk about the mannequin you have next to you and that wig?
 
 [00:01:40] Jen:  
 Yeah, this is it. This is what I've been completely absorbed with for the past. I mean, probably the past month. I've never worked with EVA foam ever, so I wanted. I was like, this is the year. Every year I do, you know, a different handmade costume, and I was like, this is the year I'm going to learn about EVA foam. So I researched. I read Bill's book. I watched all the videos, and I got some foam, and I made this wig, this Marie Antoinette. Wig, it's rather large. It's very big.
@@ -89,7 +89,7 @@ yeah I think I felt like instead of trying to mimic hair and like individual str
 yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?
 
 [00:07:11] Jen:  
-Yeah, yeah, and I'm I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it's it sort of flattens out all the texture that I put in there. So yeah,
+Yeah, yeah, and I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it's it sort of flattens out all the texture that I put in there. So yeah,
 
 [00:07:31] Adam:  
 was there a point in the build or more than one at which you felt like you were losing hope?
@@ -125,7 +125,7 @@ So I was worried that I was starting to get that, but once I don't know, I figur
 It totally reads, and things like the flowers too, like those little accents. We filmed you in at the tested studio with the full reveal for this, and those things like the accessories you made just like they pop and they hide any. I couldn't tell that you had made any mistakes or to go back at any point.
 
 [00:10:55] Adam:  
-Well, there's there's this aspect of what you're talking about the gestures, which is the way I always think of these things. Is it never ceases to surprise me that I'll begin a build like that and think, well, there's all sorts of curls, so I add tons of curls, and then I look and like you said. There's way too many. It doesn't actually say curled to me when I look at it from a distance. And then you might end up pulling off a bunch and just adding one that is really clearly curly, and then your brain goes curls.
+Well, there's this aspect of what you're talking about the gestures, which is the way I always think of these things. Is it never ceases to surprise me that I'll begin a build like that and think, well, there's all sorts of curls, so I add tons of curls, and then I look and like you said. There's way too many. It doesn't actually say curled to me when I look at it from a distance. And then you might end up pulling off a bunch and just adding one that is really clearly curly, and then your brain goes curls.
 
 [00:11:24] Jen:  
 Yeah.
@@ -209,10 +209,10 @@ Yeah, she felt like an appropriate villain for the times. You know,
 amazing.
 
 [00:16:10] Norm:  
-Was there a part of working with EVA foam end to end, from you know making the cap to the painting, that you found that you liked? That that's the part of the working with foam you liked the most?
+Was there a part of working with EVA foam end to end, from you know making the cap to the painting, that you found that you liked? That's the part of the working with foam you liked the most?
 
 [00:16:21] Jen:  
-I think it reminds me a little bit of working with clay because it's so it's additive and it's subtractive. Like there, I felt like there wasn't any point that I did something that I couldn't undo because it's you can keep layering or you can carve away from it. Like it's so malleable and soft. So I real, I mean, I haven't worked with other other types of EVA foam. Like this particular brand was, it's smooth, it sands really nicely. So I felt like it was very forgiving to try as a new medium and to manipulate in all the ways. And a lot of it was like, I'd I'm I'm working with a two millimeter sheet good and trying to make it have life and movement in a way that looks like hair. So I was almost I was trying to let the material dictate, so I would carve these lines in, and then I'd heat it and start to bend it, and then as you know, like as a crease wanted to form, I was like, oh, okay, good, it wants to do that, and then keep pushing it in that direction. So, as almost like as a sculptor, that was really fun quality of the material to work with.
+I think it reminds me a little bit of working with clay because it's so it's additive and it's subtractive. Like there, I felt like there wasn't any point that I did something that I couldn't undo because it's you can keep layering or you can carve away from it. Like it's so malleable and soft. So I real, I mean, I haven't worked with other other types of EVA foam. Like this particular brand was, it's smooth, it sands really nicely. So I felt like it was very forgiving to try as a new medium and to manipulate in all the ways. And a lot of it was like, I'd I'm working with a two millimeter sheet good and trying to make it have life and movement in a way that looks like hair. So I was almost I was trying to let the material dictate, so I would carve these lines in, and then I'd heat it and start to bend it, and then as you know, like as a crease wanted to form, I was like, oh, okay, good, it wants to do that, and then keep pushing it in that direction. So, as almost like as a sculptor, that was really fun quality of the material to work with.
 
 [00:17:24] Adam:  
 And because you're letting the material dictate the visual movement, you're getting what feels like much more natural visual movement. It's not like you sculpted a monolithic wig that was just perfect and then cast it.
@@ -440,7 +440,7 @@ In a space that's inspiring you, right as you operate in, yeah,
 yeah, yeah. That's totally key. I really like being inspired by the space that I live in, and it's not always right. Like you come. I just got back from a trip, and like lots needed a little bits of adjusting to make it home again. Jen, it is a wonderful achievement that Marie Antoinette wig, and it's even more impressive given that it's your first time working with that EVA foam. It's just gorgeous.
 
 [00:30:41] Jen:  
-Thank you. Thanks so much. I'm I'm very excited about it, and I got I got bit by the bug, so there'll be more. There'll be more EVA foam creations.
+Thank you. Thanks so much. I'm very excited about it, and I got I got bit by the bug, so there'll be more. There'll be more EVA foam creations.
 
 [00:30:49] Adam:  
 And also, full marks for being willing to try out a new material on camera for the first time, and all of the resulting potential trauma that can result from that.

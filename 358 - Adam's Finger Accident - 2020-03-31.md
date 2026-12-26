@@ -53,7 +53,7 @@ For their desk.
 The reason I don't like those chairs is I don't like armrests either. Oh. I like a stool because I can cross my legs. I can move around. Like the armrest, it gets in the way.
 
 [00:01:48] Will:  
-Yeah, I need the armrest. I got to have it. I've got a Steelcase Gesture, and I've got full arm articulation. They go up, they go down, they go in, they go out, they pivot. I can lean back. I can lean forward. It's it's all the look. It's a command station here.
+Yeah, I need the armrest. I got to have it. I've got a Steelcase Gesture, and I've got full arm articulation. They go up, they go down, they go in, they go out, they pivot. I can lean back. I can lean forward. It's all the look. It's a command station here.
 
 [00:02:04] Adam:  
 Too much range of motion. Too many. Too many notes.
@@ -683,7 +683,7 @@ of some new actors. They bring in Kristin Chenoweth who's wonderful and lovely. 
 He's there at the end of the fourth season. Yeah.
 
 [00:33:50] Norm:  
-Yeah, I don't want to spoil if you haven't seen the show, but it's one of those things that as we're getting close to the end of the series, like a lot of these ensemble shows, you grow with these characters or you come to know them over 100 and something episodes, and you really fall in love with them, and it's really hard to say goodbye. I don't know. It's like reading a book, and you're getting to the last chapter or so, and especially like a show like Mad Men, right? You're at the last season, you see how far someone like Peggy's gone Roger and everyone, and the last like three or four episodes, you're like kind of savoring every scene because they're wrapping up all the stories, and you're finding out you'll you'll never know where these characters are after the show ends. That you know, the door is closed to your window, right into their world. And the West Wing does something interesting, where in the beginning of the last season, the very opening scene of season seven is a flash forward to three years later, and so they give you this tiny five minute glimpse into three years later as to who's married, who lives where, and so you get that little peek into where they are. And it's very if you're a sentimental person,
+Yeah, I don't want to spoil if you haven't seen the show, but it's one of those things that as we're getting close to the end of the series, like a lot of these ensemble shows, you grow with these characters or you come to know them over 100 and something episodes, and you really fall in love with them, and it's really hard to say goodbye. I don't know. It's like reading a book, and you're getting to the last chapter or so, and especially like a show like Mad Men, right? You're at the last season, you see how far someone like Peggy's gone Roger and everyone, and the last like three or four episodes, you're like kind of savoring every scene because they're wrapping up all the stories, and you're finding out you'll never know where these characters are after the show ends. That you know, the door is closed to your window, right into their world. And the West Wing does something interesting, where in the beginning of the last season, the very opening scene of season seven is a flash forward to three years later, and so they give you this tiny five minute glimpse into three years later as to who's married, who lives where, and so you get that little peek into where they are. And it's very if you're a sentimental person,
 
 [00:34:57] Adam:  
 do Donna and Christian Slater end up together? That's what I want to know.
@@ -752,7 +752,7 @@ Seasons of non-Sorkin. Sorry, plus after three seasons of non-Sorkin writing. Yo
 right? And it's all Sorkin, exactly.
 
 [00:37:14] Will:  
-Well, I mean, there's there's a thing that West Wing did that a lot of shows miss. You know, the second year, a lot of times with a sequel or a second season, the people who are making the show and the people who are watching the show like two completely different things about. Like, feel like the thing that's important is are two completely different things. And West Wing didn't exactly like West Wing landed that pretty well, but Lost is the is a classic example of like that second season being not exactly what the first season was. What I liked about the first season.
+Well, I mean, there's a thing that West Wing did that a lot of shows miss. You know, the second year, a lot of times with a sequel or a second season, the people who are making the show and the people who are watching the show like two completely different things about. Like, feel like the thing that's important is are two completely different things. And West Wing didn't exactly like West Wing landed that pretty well, but Lost is the is a classic example of like that second season being not exactly what the first season was. What I liked about the first season.
 
 [00:37:45] Adam:  
 But I mean, so apparently, from what I understand of some of the inside baseball in Lost, that was also because within the structure of the people putting the show together, there were disagreements about whether season to season there were disagreements about whether it was a soap opera or a science fiction drama.
@@ -875,7 +875,7 @@ Yeah.
 So. All right. But I will try and read this week, Norm, so we can talk about.
 
 [00:44:40] Norm:  
-Yeah, yeah. Let us know what you're reading. We'll, we'll talk about it next week, and then you know we'll be doing this for at least a couple more weeks, and maybe we can pick a book and share with people out there. Book
+Yeah, yeah. Let us know what you're reading. We'll talk about it next week, and then you know we'll be doing this for at least a couple more weeks, and maybe we can pick a book and share with people out there. Book
 
 [00:44:50] Will:  
 club and finally do that third episode of the Three Body Problem.

@@ -323,7 +323,7 @@ Yeah,
 That’s nifty. I'm those are cur. I'm curious about those. I’m light curious.
 
 [00:04:50] Will:  
-I was going to say, there's a guy in the well. They've gotten they've they've reduced in price dramatically each year they've been out so far. So like next year or the year after, they'll be affordable for more people. Well,
+I was going to say, there's a guy in the well. They've gotten they've reduced in price dramatically each year they've been out so far. So like next year or the year after, they'll be affordable for more people. Well,
 
 [00:04:59] Adam:  
 then the question is, can you use them for cosplay?
@@ -815,7 +815,7 @@ Except for when she burns the letter, that one obviously is real. But there's a 
 Dude, electronic candles. I mean, I know we just did my one day build with the flame bulb, but electronic candles is something we haven't covered, and they're amazing.
 
 [00:18:44] Will:  
-There's there's so much cool work happening in everything from like those tea lights that IKEA sells for like $0.75 each.
+There's so much cool work happening in everything from like those tea lights that IKEA sells for like $0.75 each.
 
 [00:18:51] Adam:  
 Yeah,
@@ -968,7 +968,7 @@ No, I know, and this is the thing. I was like, we were going to go see it, and m
 It's not a slapstick,
 
 [00:23:02] Adam:  
-but that's that's definitely what the trailer implies. And I said, " Baby, I totally get you. I can't see how it could possibly work. I'm kind of curious to see how you thread that needle." And we ended up getting derailed by a sick dog at that point. Because it was over the holidays and we haven't gotten to see it, but now I got a screener. I'm going to watch it.
+but that's definitely what the trailer implies. And I said, " Baby, I totally get you. I can't see how it could possibly work. I'm kind of curious to see how you thread that needle." And we ended up getting derailed by a sick dog at that point. Because it was over the holidays and we haven't gotten to see it, but now I got a screener. I'm going to watch it.
 
 [00:23:24] Norm:  
 The supporting cast: so Sam Rockwell's in there. He’s great. Scarlett Johansson is going to get a nomination for. I think her role she plays his mother.
@@ -1214,7 +1214,7 @@ Okay,
 really worth seeing. Actually, great. Joel Edgerton plays Falstaff.
 
 [00:26:42] Will:  
-Okay, okay, I'm I'm into this.
+Okay, okay, I'm into this.
 
 [00:26:45] Norm:  
 One thing that's interesting with Little Women because it is an adaptation is that it's the way she not only does it non-linearly, a lot of it in flashbacks and pairing scenes together in ways that if you read the book chronologically, you don’t often see.

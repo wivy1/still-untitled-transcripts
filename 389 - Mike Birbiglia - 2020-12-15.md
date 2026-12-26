@@ -83,7 +83,7 @@ I love it. If I had notes, Mike, it would just be to maybe increase the distance
 yeah. No, I think you're absolutely right, and I think that that's something we can consider down the road. I mean, the fun, the funny thing, and I'm sure you deal with this a lot too, is like it's also our office. So like, there has to be a functionality. It's like there's C-stands everywhere, and lights, and all these things, and it's like. And then we have to show up to work and ship books. Like this is not a joke. Like I'm signing like hundreds of copies of my book today, and I know you've dealt with this with your book before, where you sign all these copies at once.
 
 [00:05:24] Adam:  
-And it there's there's moments during it where I got tired and was like, ah, do I have to do this? And I just kept on thinking of each person opening it up and seeing a signature and being like, oh,
+And it there's moments during it where I got tired and was like, ah, do I have to do this? And I just kept on thinking of each person opening it up and seeing a signature and being like, oh,
 
 [00:05:37] Mike Birbiglia:  
 yes, no, it is like there is something pleasant about like even like the there's these this children's author named Grace Lin, and she writes these beautiful children's books and my daughter that I read to my daughter and it's signed she signed it at Books Are Magic and in our neighborhood in Brooklyn, and like there is something very special about a signed book from an author.
@@ -140,7 +140,7 @@ So, the surfing of it all is not there, or it is delayed. It is delayed. I, surf
 I've never done that.
 
 [00:09:58] Mike Birbiglia:  
-So but I have done standup, and I and I've I've lived the experience of um, well Seinfeld always said that I think his analogy was surfing, and it was I, in the interviews I've heard him say that the laugh. It's like a it's like this. It's like the laugh goes up, and then when it starts to go down is when you go into the next setup.
+So but I have done standup, and I and I've lived the experience of um, well Seinfeld always said that I think his analogy was surfing, and it was I, in the interviews I've heard him say that the laugh. It's like a it's like this. It's like the laugh goes up, and then when it starts to go down is when you go into the next setup.
 
 [00:10:30] Adam:  
 Right.
@@ -488,7 +488,7 @@ Right.
 And at a certain point, I feel like what happened in my life where I was like, " There's no such thing as the Mike Birbiglia persona. It's just whatever I do is that." And so I started to take more risks with that, and I'm I feel like, I mean, even like the toys thing we're talking about is like that. I've never had a prop in a show like that.
 
 [00:41:11] Adam:  
-You've you've outdone Carrot Top now.
+You've outdone Carrot Top now.
 
 [00:41:13] Mike Birbiglia:  
 That's right. Yeah. Yeah. Yeah.
@@ -503,7 +503,7 @@ I did safely distanced outdoor shows this summer,
 Ooh.
 
 [00:41:34] Mike Birbiglia:  
-and in Connecticut and some places where numbers were really low and people wore masks and it was very, it was you know small crowds and small groups and that kind of thing. It was really fun. I mean, I think there is a way to do it safely. Certainly not this winter, prob you know probably not this spring, but maybe in the summer or fall. It's definitely made me. It's funny. I was talking on my podcast the other day with Jack Antonoff, who's who's a musician in Bleachers and he contributed to the new Taylor Swift albums and everything, and it was a writer on those and He was saying this interesting thing, which is the pandemic has made you realize which performers wanted to be performers and which ones were just doing it because it was part of the job.
+and in Connecticut and some places where numbers were really low and people wore masks and it was very, it was you know small crowds and small groups and that kind of thing. It was really fun. I mean, I think there is a way to do it safely. Certainly not this winter, prob you know probably not this spring, but maybe in the summer or fall. It's definitely made me. It's funny. I was talking on my podcast the other day with Jack Antonoff, who's a musician in Bleachers and he contributed to the new Taylor Swift albums and everything, and it was a writer on those and He was saying this interesting thing, which is the pandemic has made you realize which performers wanted to be performers and which ones were just doing it because it was part of the job.
 
 [00:42:26] Adam:  
 Right.
