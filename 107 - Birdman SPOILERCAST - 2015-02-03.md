@@ -659,7 +659,7 @@ And so it is about the previews for that Broadway show on Broadway and leading u
 And Zach Galifianakis plays his agent. Ed Norton and Naomi Watts are. Two of the actors, the third actress is her name escapes me.
 
 [00:16:08] Norm:  
-[unclear: Andrea Riseborough], who is in Oblivion, she is
+Andrea Gainsborough, who is in Oblivion, she is
 
 [00:16:12] Adam:  
 she's incredible.

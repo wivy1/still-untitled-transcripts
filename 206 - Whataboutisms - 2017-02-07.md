@@ -299,7 +299,7 @@ Yeah,
 and it's
 
 [00:10:41] Norm:  
-just really [unclear: the / And people take it the] wrong way.
+just really. And people take it the wrong way.
 
 [00:10:42] Adam:  
 And
