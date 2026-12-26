@@ -1303,11 +1303,11 @@ and there's a long pan that goes all the way around, and that's the only time it
 [00:32:31] Adam:  
 It's just on sticks. Wow. I also really appreciated the family sequences, the way in which the movie treats children. The children aren't in the movie for much more than like maybe five or eight minutes of screen time all told.
 
-[00:32:47] Unknown speaker (Will or Adam):  
-They're present, but they're
+[00:32:47] Will:  
+They're present,
 
 [00:32:49] Adam:  
-present throughout the whole film in a way that feels really natural and has a lot of veracity to it.
+but they're present throughout the whole film in a way that feels really natural and has a lot of veracity to it.
 
 [00:32:56] Will:  
 Well, a lot of the storytelling about the relationship with the astronauts and their families happens in the context of. Yeah, we're working six days a week on this crash program to beat the Russians.

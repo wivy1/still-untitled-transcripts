@@ -1588,8 +1588,11 @@ Yeah, I would say that like Civil War stands right up there with you know Doctor
 [00:40:38] Norm:  
 I would agree with that.
 
-[00:40:38] Unknown speaker (Adam or Norm):  
-This is not to make the full list. This is maybe to get the top five.
+[00:40:38] Norm:  
+This is not to make the full list.
+
+[00:40:39] Adam:  
+This is maybe to get the top five.
 
 [00:40:40] Adam:  
 But I think that Winter Soldier stands toe to toe against Black Panther.

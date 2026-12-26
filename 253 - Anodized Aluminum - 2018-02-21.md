@@ -100,8 +100,11 @@ No,
 [00:02:15] Norm:  
 you know what's real hot? The thing you are holding right now in your hand.
 
-[00:02:15] Unknown speaker (Adam or Norm):  
-Yes, yes, that's a hot shite.
+[00:02:18] Unknown speaker (Adam or Norm):  
+Yes, yes.
+
+[00:02:18] Norm:  
+That's a hot shite.
 
 [00:02:20] Adam:  
 Well, king of the transitions.
