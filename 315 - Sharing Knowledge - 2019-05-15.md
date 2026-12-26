@@ -497,7 +497,7 @@ right?
 And I know you worked on. The Whole Earth Catalog, with Stewart and Wired. And I love the fact that these exercises of yours are always to me. They always sort of give me a wider picture of the world of the possible.
 
 [00:21:14] Kevin:  
-Yes, [unclear: ∅ / And] that is actually the subtitle for Cool Tools, which is a catalog of possibilities. And I think part of what you guys are doing here with Tested is is opening up the possible, saying, " Look, you know, you don't know it, but you too, you could make a suit of armor. You can make something, you know, a new variety of materials that doesn't even exist now. You, 12-year-old girl out in the audience, that's something that you are capable of. [unclear: ∅ / Yeah]. Here are some tools that would allow you to do that. And the thing about tools, since we're talking about tools, is that even if you don't own it, knowing that it exists,
+Yes, [unclear: ∅ / And] that is actually the subtitle for Cool Tools, which is a catalog of possibilities. And I think part of what you guys are doing here with Tested is opening up the possible, saying, " Look, you know, you don't know it, but you too, you could make a suit of armor. You can make something, you know, a new variety of materials that doesn't even exist now. You, 12-year-old girl out in the audience, that's something that you are capable of. [unclear: ∅ / Yeah]. Here are some tools that would allow you to do that. And the thing about tools, since we're talking about tools, is that even if you don't own it, knowing that it exists,
 
 [00:21:55] Norm:  
 its name, yeah,
