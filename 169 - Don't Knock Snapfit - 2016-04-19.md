@@ -1028,7 +1028,7 @@ was so amazing. That and the Blue Origin. Did you see the Blue Origin landing to
 yeah,
 
 [00:20:49] Will:  
-and and so here's a fun game. If you have Kerbal Space Program, which is a video game that mimics the the way rockets work, it's a rocket simulator, basically. You can try this.
+and and so here's a fun game. If you have Kerbal Space Program, which is a video game that mimics the way rockets work, it's a rocket simulator, basically. You can try this.
 
 [00:21:00] Adam:  
 Oh, really?

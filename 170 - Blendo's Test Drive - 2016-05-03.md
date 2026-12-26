@@ -185,7 +185,7 @@ Oh my god! Have you not heard about this?
 No.
 
 [00:04:36] Norm:  
-So there is a new company that started a a trip down from San Francisco to L.A. and back, and I think it's like $60 or $70 each way. But it's basically it's it's a semi, but in the back they're all beds.
+So there is a new company that started a trip down from San Francisco to L.A. and back, and I think it's like $60 or $70 each way. But it's basically it's it's a semi, but in the back they're all beds.
 
 [00:04:53] Will:  
 Like you have a capsule hotel type situation.
@@ -338,7 +338,7 @@ Hello, Cleveland.
 Hello, Cleveland. To get a day long tour of how Cleveland is addressing Cleveland's problems with maker spaces and open access to making at Every possible level for kids.
 
 [00:08:09] Will:  
-Cleveland is one of those cities that has been hit hard by the manufacturing, the the loss of manufacturing jobs, and and all that.
+Cleveland is one of those cities that has been hit hard by the manufacturing, the loss of manufacturing jobs, and and all that.
 
 [00:08:15] Adam:  
 Right. Cleveland was the city hit hardest by the mortgage crisis. They lost more buildings than any other. And we were talking to them about this and like Philly or something. There's all these abandoned buildings. All Detroit. The difference is is that in Philly and Detroit, a lot of those buildings are brick, so they're not taken down because it's really expensive. In Cleveland, yeah, it's just empty lots everywhere.
@@ -590,7 +590,7 @@ Did you find that they were engaging? Like the, I know that there's a lot of lik
 Yeah.
 
 [00:17:35] Will:  
-To to bring them in, and and then you have a multi generational thing too. which has some positives.
+To to bring them in, and then you have a multi generational thing too. which has some positives.
 
 [00:17:54] Adam:  
 Yeah, no, it's a great question.

@@ -203,7 +203,7 @@ John Slattery,
 John Slattery, Stanley Tucci,
 
 [00:04:20] Adam:  
-Stanley Tucci. Oh my God! Every single one of these actors does something that is not quite expected. Like Stanley Tucci's character, it takes a while to to meet him. He's a he's a lawyer named Garabedian, and many people are like, " Have you met Garabedian? Garabedian? He's a bit of a character. There's a lot of that sort of exposition, and when you meet him, it's not a Stanley Tucci, I'm chewing the scenery type of thing.
+Stanley Tucci. Oh my God! Every single one of these actors does something that is not quite expected. Like Stanley Tucci's character, it takes a while to meet him. He's a he's a lawyer named Garabedian, and many people are like, " Have you met Garabedian? Garabedian? He's a bit of a character. There's a lot of that sort of exposition, and when you meet him, it's not a Stanley Tucci, I'm chewing the scenery type of thing.
 
 [00:04:42] Norm:  
 Hunger Games, not him in Hunger Games.

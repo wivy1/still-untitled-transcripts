@@ -212,7 +212,7 @@ But then
 yeah,
 
 [00:07:03] Adam:  
-you'll have like. Justin will be like, " Hey, when the blah blah blah does the blah blah blah? Can the strings be a little more like dent dent dent?" And and Michael go, " Yeah." And then he'll push a button and be like, " On 87, I want the strings to go mezzo forte," right? Like this whole language, and that's all he needs to say to say, and like the the strings will all reach out and make a little tick mark on their scores, and then they get it right the next time.
+you'll have like. Justin will be like, " Hey, when the blah blah blah does the blah blah blah? Can the strings be a little more like dent dent dent?" And and Michael go, " Yeah." And then he'll push a button and be like, " On 87, I want the strings to go mezzo forte," right? Like this whole language, and that's all he needs to say to say, and like the strings will all reach out and make a little tick mark on their scores, and then they get it right the next time.
 
 [00:07:29] Will:  
 So is he is, but he's not like standing up in front of the

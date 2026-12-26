@@ -125,7 +125,7 @@ is done.
 And if you don’t see it today, check tomorrow.
 
 [00:04:54] Will:  
-Yeah, and you can always follow me on Twitter, and and we'll have lots of stuff about the Kickstarter there, including like videos. We have, it. We've announced one episode, which is the Brendon Chung Quadrilateral Cowboy episode.
+Yeah, and you can always follow me on Twitter, and we'll have lots of stuff about the Kickstarter there, including like videos. We have, it. We've announced one episode, which is the Brendon Chung Quadrilateral Cowboy episode.
 
 [00:05:06] Norm:  
 Yep.

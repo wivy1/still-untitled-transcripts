@@ -719,7 +719,7 @@ He responds and like he has conversations. The whole thing, yeah.
 And his tweets are full of his personality. Sometimes they're very sarcastic. I know he's very pedantic sometimes with minute details of things like movies.
 
 [00:17:04] Will:  
-The classic one is the is the the New Year's tweet where he says, " Well, another completely arbitrary denotation of a revolution around the sun or whatever." Like,
+The classic one is the is the New Year's tweet where he says, " Well, another completely arbitrary denotation of a revolution around the sun or whatever." Like,
 
 [00:17:13] Adam:  
 well, that's every Thanksgiving I always. Tweet. Remember, kids, all human progress is behind a vanguard of homicidal maniacs.

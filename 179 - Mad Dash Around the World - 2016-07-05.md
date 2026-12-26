@@ -698,7 +698,7 @@ Yeah.
 Even with the maze, you had. I mean, you had iteration, but you had the idea. But this one, you don't have that.
 
 [00:20:13] Adam:  
-Well, it's not that I don't have it. It's just that there are so many parts. There's 12 legs. Each of those legs has a linkage to a cam. Each of those legs is in a pair. So each of those six pairs is attached to a cam that's offset by 120 degrees from its neighbor. Et cetera, et cetera, et cetera. So these are things facts I understand, but in terms of how the central structure grabs the legs and what gets in the way of what, basically, you're exactly right. I don't have. I can't right now yet put this whole machine in my head. I've got it. I I busted ass on this yesterday, which was my first day, full day back, all day, and I got myself to like 90%. But what I the the problem is is if there's a blank spot, that's a place where you could lose everything.
+Well, it's not that I don't have it. It's just that there are so many parts. There's 12 legs. Each of those legs has a linkage to a cam. Each of those legs is in a pair. So each of those six pairs is attached to a cam that's offset by 120 degrees from its neighbor. Et cetera, et cetera, et cetera. So these are things facts I understand, but in terms of how the central structure grabs the legs and what gets in the way of what, basically, you're exactly right. I don't have. I can't right now yet put this whole machine in my head. I've got it. I I busted ass on this yesterday, which was my first day, full day back, all day, and I got myself to like 90%. But what I the problem is is if there's a blank spot, that's a place where you could lose everything.
 
 [00:20:13] Norm:  
 Yeah.

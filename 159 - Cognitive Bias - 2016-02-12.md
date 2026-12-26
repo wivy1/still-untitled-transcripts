@@ -245,7 +245,7 @@ oh is there a signal signal
 we should really get a light starts flashing when it's time for Norm to segue
 
 [00:05:57] Norm:  
-it's the the sentiment that the the Earth is flat. Which apparently people still believe.
+it's the the sentiment that the Earth is flat. Which apparently people still believe.
 
 [00:06:03] Will:  
 Wait, what?

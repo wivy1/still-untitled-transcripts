@@ -440,7 +440,7 @@ relaying, but
 they were yeah,
 
 [00:10:51] Norm:  
-but the security and and they. Rightly so, they were concerned about the the fire hazard. What
+but the security and they. Rightly so, they were concerned about the fire hazard. What
 
 [00:10:57] Adam:  
 the hell are you doing?

@@ -743,7 +743,7 @@ and it didn't need to wrap it didn't have wrapped up nicely because
 no no
 
 [00:24:39] Norm:  
-and I'm happy that it didn't because the message at the end that the the police chief and the the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
+and I'm happy that it didn't because the message at the end that the police chief and the the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
 
 [00:24:53] Adam:  
 I loved that take on it
