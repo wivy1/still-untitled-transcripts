@@ -284,7 +284,7 @@ Dark Knight Strikes Again.
 Yeah.
 
 [00:07:57] Adam:  
-Sorry. Um. Yeah, I too. I you know I read some of the horror comics that you could get back in the '70s, and you know had that kind of stuff. But it wasn't until I was 18, living in New York, and my best friend David introduced me to The Dark Knight.
+Sorry. Um. Yeah, I too. You know I read some of the horror comics that you could get back in the '70s, and you know had that kind of stuff. But it wasn't until I was 18, living in New York, and my best friend David introduced me to The Dark Knight.
 
 [00:08:14] Will:  
 Yeah,

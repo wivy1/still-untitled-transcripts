@@ -653,10 +653,16 @@ Yeah, yeah, no,
 it's exactly that. And it's something that weighs like 150 pounds and it's $1 million worth of worth of effort.
 
 [00:21:37] Norm:  
-Oh, My God, that's a cool story right there. That's a that's a ripe for dramatization.
+Oh, My God, that's a cool story right there. That's a ripe for
 
 [00:21:40] Adam:  
-There was a mid Legendarily within the company, there was like a midnight. I can say all this because the company imploded. That tool is probably I.
+There was a mid-
+
+[00:21:41] Norm:  
+dramatization.
+
+[00:21:41] Adam:  
+Legendarily within the company, there was like a midnight. I can say all this because the company imploded. That tool is probably I.
 
 [00:21:49] Zach:  
 It's somebody’s doorstop right now.

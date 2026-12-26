@@ -1325,7 +1325,7 @@ God, it's so good!
 Because it's universal acclaim; it deserves it. He deserves all the praise for that. And I hope that Disney and Lucasfilm take a look at his work, take a step back after, of course, all this * Rise of Skywalker* stuff, and say, " I think people are going to get really excited about Rian Johnson taking something and doing something different, and the expectation is not being it being a * Star Wars* Episode X
 
 [00:30:33] Will:  
-Yeah, yeah. movie." Well, I mean, it's - I mean, look, movie executives should pay less attention to YouTube and more, more to the work, right? Like, look at look at the work.
+Yeah, yeah. movie." Well, I mean, it's - I mean, look, movie executives should pay less attention to YouTube and more, more to the work, right? Like, look at the work.
 
 [00:30:45] Adam:  
 I am look at the work and look at specifically the prop that I wanted to make from this movie, the Sith Wayfinder.

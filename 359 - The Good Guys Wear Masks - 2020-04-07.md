@@ -245,7 +245,7 @@ It's funny because my wife asked me this morning to bring Lego home from the cav
 Can roll out the entire floor of a house.
 
 [00:15:08] Adam:  
-I was fascinated. I was watching. It would actually take more than my house to roll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a bat, massive batch of Lego, and they I forgot that Lego builders sort by color.
+I was fascinated. I was watching. It would actually take more than my house to knoll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a massive batch of Lego, and they I forgot that Lego builders sort by color.
 
 [00:15:28] Will:  
 Mm-hmm. It depends. They don't all, but most of them do. Some put parts in bins. We've talked to a couple people about this. It's a personal preference.

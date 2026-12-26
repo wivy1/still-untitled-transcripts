@@ -740,7 +740,7 @@ Yeah, and if you, I swear, if you want a PhD in 20th century film special effect
 Yeah.
 
 [00:22:11] Adam:  
-Just read all 137 issues of Cinefex and you will have it. I've read them all. I love them. I - it's a great magazine. It was one of my sad - I - I've done okay. So you don't have to feel sorry for me, but I was a little sad that I finished my tenure at Industrial Light and Magic, and I had never gotten my picture in Cinefex.
+Just read all 137 issues of Cinefex and you will have it. I've read them all. I love them. It's a great magazine. It was one of my sad - I - I've done okay. So you don't have to feel sorry for me, but I was a little sad that I finished my tenure at Industrial Light and Magic, and I had never gotten my picture in Cinefex.
 
 [00:22:31] Will:  
 Well there's still time.

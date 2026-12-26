@@ -494,7 +494,7 @@ And stretch that out?
 And I have to tell you, I stretched it on a wooden frame, and I have to tell you, it looked 99% as good as a four thousand -
 
 [00:10:03] Will:  
-We're going to do the backyard movie theater in the spring, Norm. It's, we have to do the backyard movie theater.
+We're going to do the backyard movie theater in the spring, Norm. We have to do the backyard movie theater.
 
 [00:10:06] Norm:  
 Yeah, totally. And you can buy paint to paint on.

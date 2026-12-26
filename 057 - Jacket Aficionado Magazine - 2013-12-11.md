@@ -461,10 +461,10 @@ And where to get good.
 Do they ask you questions about like what you like and what you're into and all that?
 
 [00:17:29] Norm:  
-You can ask all the questions you want, and someone really informed will, will basically give you great advice and tailor something to you.
+You can ask all the questions you want, and someone really informed will basically give you great advice and tailor something to you.
 
 [00:17:37] Will:  
-There was a movie, I guess it was Crazy, Crazy Stupid Love, where Ryan Gosling basically tells Steve Carell, " Hey, look, you need 16 pieces of clothes to completely change your wardrobe.
+There was a movie, I guess it was Crazy Stupid Love, where Ryan Gosling basically tells Steve Carell, " Hey, look, you need 16 pieces of clothes to completely change your wardrobe.
 
 [00:17:46] Norm:  
 Arbitrary number.

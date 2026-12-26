@@ -662,7 +662,7 @@ This is the way.
 And as such, you have an actor, Pedro Pascal, who has to do the performance. At like mask work, right? Totally inside an armored costume, and he does an amazing job. But then you spend a tremendous amount of time on the series looking at this helmet because it's the head of the main character.
 
 [00:19:02] Norm:  
-And in any other context, it would be silly to have a lead character in a drama have dramatic dialogue exchanges while all they're doing is the physical movements of tilting, nodding their head.
+And in any other context, it would be silly to have a lead character in a drama have dramatic dialogue exchanges while all they're doing is the physical movements of tilting and nodding their head.
 
 [00:19:15] Adam:  
 Well, and famously one of the most famous cases of this is the portrayal of V in V for Vendetta.

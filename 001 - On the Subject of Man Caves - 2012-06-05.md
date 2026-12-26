@@ -347,10 +347,10 @@ Yeah.
 And those are all different categories of things with their import.
 
 [00:12:47] Will:  
-Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and be - that experience is done. I'm ready to move on.
+Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and that experience is done. I'm ready to move on.
 
 [00:12:55] Norm:  
-Yeah. And again, going back to the man cave thing, I mean, if books are what influenced things - those books, having those tangible objects in your cave, in where - in your space, in your office, are important for you to physically touch and see and remind you of who you are.
+Yeah. And again, going back to the man cave thing, I mean, if books are what influenced things - those books, having those tangible objects in your cave, in your space, in your office, are important for you to physically touch and see and remind you of who you are.
 
 [00:13:10] Adam:  
 And also sharing that with other people. So one of the reasons that all the stuff arrayed around here, and I'm about to actually bring in a friend of mine who's a set designer to help rejigger this whole midsection of the shop space -
