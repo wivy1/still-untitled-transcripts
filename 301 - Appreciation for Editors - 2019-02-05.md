@@ -512,7 +512,7 @@ and Captain Marvel. Berman is her name.
 Yes,
 
 [00:17:56] Norm:  
-and it was exactly what you're talking about, but for film, and I didn’t realize that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io nine. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
+and it was exactly what you're talking about, but for film, and I realized that also applied to TV shows. And it's with interview I think with Charles Pulliam-Moore, totally worth reading on io nine. But the insights what people say about film is true. Films are made multiple times when it's written, when it's shot, and when it's edited. And from her perspective as an editor, she said she edits a film without having it's almost like being dropped into the kitchen when the meal’s already been half cooked, but she's cooking it then her way, like without any of the direction of the director.
 
 [00:18:34] Adam:  
 She was saying she does the first cut pass without talking, not without talking to anybody, but as a totally fresh pair of eyes.

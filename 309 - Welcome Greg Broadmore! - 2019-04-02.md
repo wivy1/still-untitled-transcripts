@@ -704,7 +704,7 @@ But like it's there's a lot of love. People keep on coming back. There's always 
 Yeah.
 
 [00:32:09] Greg:  
-Even though that art is commercial as a matter, it's like, and there's a team aspect to it as well. Almost like a sports-like sort of thing where you're all in it together making something.
+Even though that art is commercial, doesn't matter, it's like, and there's a team aspect to it as well. Almost like a sports-like sort of thing where you're all in it together making something.
 
 [00:32:18] Adam:  
 Well, a year or two ago, and I actually can't remember whether it's one or two years ago, when we came to shoot the farewell to arms, the King Arthur thing with all the different Weta crafts people, there was a point they gave us as our little home base that little conference room next to Richard's office in the main building, and that's sort of where we camped out. And then after we'd been filming for like four days, and there was just this afternoon in which Joey was off filming B-roll of something, and I didn't have anything to do, and so I lay down on the couch and I took a nap.
