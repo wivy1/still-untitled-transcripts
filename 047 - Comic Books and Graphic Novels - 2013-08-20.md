@@ -452,7 +452,7 @@ before that.
 Oh.
 
 [00:11:11] Adam:  
-He made a little movie about Colin Farrell being with a bunch of military recruits in the South. It's a very little movie, and it's a post-Batman film, and it is it's Schumacher saying, " I'm sorry, I, I kind of lost my mind there for a little bit."
+He made a little movie about Colin Farrell being with a bunch of military recruits in the South. It's a very little movie, and it's a post-Batman film, and it's Schumacher saying, " I'm sorry, I, I kind of lost my mind there for a little bit."
 
 [00:11:25] Will:  
 He should do some more penance.
