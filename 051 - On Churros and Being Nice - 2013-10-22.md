@@ -250,9 +250,6 @@ Oh, someone says first.
 [00:05:09] Will:  
 Yeah.
 
-[00:05:13] Unknown speaker:  
-I forgot about that.
-
 [00:05:13] Will:  
 That's been the first comment on the internet since Slashdot was invented. Like at the beginning, they had to build a whole new set of moderation rules to prevent people from saying first.
 
