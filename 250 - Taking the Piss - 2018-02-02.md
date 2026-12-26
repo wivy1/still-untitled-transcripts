@@ -113,7 +113,7 @@ It is so inspirational.
 So inspirational. Richard is it? Richard is a walking tower of Aphorisms, and they are all completely genuine from the bottom of his soul about how to foment great creativity among a large team of people that you have committed your life to.
 
 [00:02:12] Will:  
-Oh man, that that is so actionable and useful. That's so good.
+Oh man, that is so actionable and useful. That's so good.
 
 [00:02:18] Adam:  
 It really it was incredible to spend so much time. And again Richard gets more done. I feel lazy around Richard Taylor.

@@ -278,7 +278,7 @@ Which we haven't talked about.
 No.
 
 [00:06:48] Will:  
-But I was I watched it twice. Once on a plane and once on a laptop because you know that's my life now.
+But I watched it twice. Once on a plane and once on a laptop because you know that's my life now.
 
 [00:06:54] Adam:  
 Yeah.

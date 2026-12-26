@@ -149,7 +149,7 @@ So hot and cold running espressos for everybody now.
 Really, it's the ultimate in luxury.
 
 [00:02:10] Norm:  
-I it's really funny because you have I know you have one at home, and I actually
+I it's really funny because I know you have one at home, and I actually
 
 [00:02:14] Adam:  
 the one the espresso machine I have at home, by the way, and we've seen have we seen it on the pod? No, we haven't.
@@ -179,7 +179,7 @@ the market for espresso machines has changed a lot since then because back then 
 at the least, yeah,
 
 [00:02:48] Will:  
-and now you are in a much more reasonable price. Price frame for that,
+and now you are in a much more reasonable price frame for that,
 
 [00:02:58] Norm:  
 and we're not Nespresso people. We're not
@@ -191,7 +191,7 @@ no, we're not pod people.
 We're not pod people. No pods.
 
 [00:03:03] Adam:  
-So so we bought the house in 2010. It had this beautiful chrome Elektra machine plumbed into it. We stared at that machine for three months.
+So we bought the house in 2010. It had this beautiful chrome Elektra machine plumbed into it. We stared at that machine for three months.
 
 [00:03:13] Will:  
 That's a it's a hard machine. Just to be clear,

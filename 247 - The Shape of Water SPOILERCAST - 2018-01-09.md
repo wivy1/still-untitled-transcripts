@@ -695,7 +695,7 @@ Well, let's do a couple minutes of non-spoilery talk. It's been so the backgroun
 He said it to me. It was his version of. Creature from the Black Lagoon,
 
 [00:14:56] Norm:  
-right? And that that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's
+right? And that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's
 
 [00:15:04] Will:  
 Creature from the Black Lagoon, the thing that Alan Moore did the comic for in the '90s, early 2000s.

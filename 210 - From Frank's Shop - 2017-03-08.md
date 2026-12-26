@@ -566,7 +566,7 @@ and that means that it's harder to spot. That means that the public is not going
 Yeah, I remember watching. Remember that Tom Hanks movie Road to Perdition? Yeah. Halfway through the movie, I go, " Is he wearing a nose?" And sure as hell, Tom Hanks had a little prosthetic nose on the whole movie. Wow. Or if you think about, what was that movie? There was a hockey movie called The Miracle, where Kurt Russell had to be the hockey coach. He's got a nose, just a little nose prosthetic on the whole movie. You never see it. One of the most gorgeous, subtle little changes. And those things are more impressive to me than big, crazy monsters.
 
 [00:28:58] Norm:  
-Adam, it's why Frank has stickers for his Creature Geek podcast. What do they say? It's it says like
+Adam, it's why Frank has stickers for his Creature Geek podcast. What do they say? It says like
 
 [00:29:04] Frank Ippolito:  
 you can right there if you can grab it. Yeah, we made stickers.

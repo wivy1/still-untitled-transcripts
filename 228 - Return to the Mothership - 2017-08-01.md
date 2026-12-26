@@ -587,7 +587,7 @@ No, no, no time.
 No,
 
 [00:18:50] Norm:  
-my eyes were on focused on the task. Working. The only relaxing thing we did was on Sunday when Danica and I walked the floor, and because we're big fans of Wonder Woman, and Wonder Woman was a big thing at Comic Con this year.
+my eyes were focused on the task. Working. The only relaxing thing we did was on Sunday when Danica and I walked the floor, and because we're big fans of Wonder Woman, and Wonder Woman was a big thing at Comic Con this year.
 
 [00:19:01] Adam:  
 Wonder Woman was the costume at Comic Con. All versions of Wonder Woman.
