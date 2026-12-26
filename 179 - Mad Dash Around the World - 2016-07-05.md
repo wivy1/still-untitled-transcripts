@@ -400,10 +400,10 @@ No, no,
 [00:10:38] Will:  
 no. But because he has the camera on his shoulder and he's moving around to track stuff and all that, he's bumped into some stuff that's of really high value or. Maybe like a stop motion set before.
 
-[00:10:38] Adam:  
+[00:10:48] Adam:  
 Oh, whoops!
 
-[00:10:38] Will:  
+[00:10:49] Will:  
 Yeah, just that one time.
 
 [00:10:50] Adam:  

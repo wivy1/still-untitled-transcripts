@@ -733,7 +733,7 @@ Right. Right. That's so different than when you have one composer who is definit
 [00:28:42] Adam:  
 Right, exactly.
 
-[00:28:42] Norm:  
+[00:28:54] Norm:  
 because they're trusting him because he's a collaborator.
 
 [00:28:57] Adam:  

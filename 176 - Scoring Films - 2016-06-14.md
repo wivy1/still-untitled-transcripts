@@ -175,10 +175,10 @@ Yeah. So I got to go sit at Paramount and watch an orchestra. This isn't a spoil
 [00:05:06] Norm:  
 But this is the kind of experience that you usually get glimpses of in behind the scenes material for Blu-rays, and also there's a great Vimeo series, where the SoundWorks collection, I think it's called, where they interview the composers and the sound editors, and they go sometimes sit in these recordings. But you get mere glimpses.
 
-[00:05:06] Adam:  
+[00:05:27] Adam:  
 Yeah.
 
-[00:05:06] Norm:  
+[00:05:27] Norm:  
 What is that full day like?
 
 [00:05:29] Adam:  

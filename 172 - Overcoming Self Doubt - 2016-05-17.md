@@ -133,10 +133,10 @@ You've had a lot of time to meditate.
 [00:03:04] Will:  
 I've had a lot of time to think about it, and I've had a lot of exposure. But yeah, like I love movies. I love movies like that where you have this idea and you get to watch it propagate out through a network of fictional characters.
 
-[00:03:04] Adam:  
+[00:03:16] Adam:  
 Totally.
 
-[00:03:04] Will:  
+[00:03:17] Will:  
 And I hadn't thought about Pleasantville as one of those movies, but it totally is.
 
 [00:03:20] Adam:  

@@ -523,7 +523,7 @@ so the thing to me was maybe the Star Wars movies that I love were because of La
 [00:13:23] Adam:  
 Super.
 
-[00:13:23] Will:  
+[00:13:37] Will:  
 It was very fast in the way that Empire is.
 
 [00:13:40] Adam:  
@@ -559,10 +559,10 @@ They kind of are the Eagles of film.
 [00:15:27] Adam:  
 Because I see Temple of Doom, and all I see in the like the mining cart chase is an amusement park ride. I just feel like I'm seeing a direct here you go spoon feeding me.
 
-[00:15:27] Will:  
+[00:15:40] Will:  
 Well,
 
-[00:15:27] Adam:  
+[00:15:40] Adam:  
 and I didn't feel that in this, and the same thing with the pod races in Episode One.
 
 [00:15:45] Will:  
