@@ -977,7 +977,7 @@ Wow!
 That was call my dad at seven in the morning. Like as soon as I saw that email, I'm like, yeah, that was exciting.
 
 [00:39:52] Adam:  
-I can imagine. Is anything that you're now that you are conversing with the very engineers who you - you've been representing in the book? Do you have other ideas for another space-themed book?
+I can imagine. Is anything that you're now that you are conversing with the very engineers who you've been representing in the book? Do you have other ideas for another space-themed book?
 
 [00:40:06] Andy Weir:  
 I have. So I have. I have ideas for a for another hard science fiction book. But the problem is, I have a really good setting, but I don't have a really good story for it. And I pitched it. I had a story, and I pitched it, and the publishers like, " What else you got?" So it's not, which is good. It makes me feel good to know that they're not just going to rubber stamp it.
@@ -1223,7 +1223,7 @@ Apollo 13
 or well yeah until Apollo 13 yeah would have been closer yeah.
 
 [00:48:16] Adam:  
-Are you to learn that story? Is there an account? Are you reading the actual transcripts of the?
+Are you to learn that story? Is there an account, or are you reading the actual transcripts of the?
 
 [00:48:22] Andy Weir:  
 I saw that in a documentary.

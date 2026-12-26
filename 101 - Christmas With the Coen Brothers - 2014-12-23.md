@@ -911,7 +911,7 @@ Ah, that's a grandpa joke.
 Oh boy, that's great. Oh wow, that is totally a grandpa joke.
 
 [00:17:42] Norm:  
-In terms of experiences, I think a lot of people might they might want instead of objects, they want the thing that can get the story they can tell. They want a story, and the story I want, and it's also experiences. I want to wake up on Christmas morning and go out, and someone has put a big giant red bow on my car -
+In terms of experiences, I think a lot of people might want instead of objects, they want the thing that can get the story they can tell. They want a story, and the story I want, and it's also experiences. I want to wake up on Christmas morning and go out, and someone has put a big giant red bow on my car -
 
 [00:17:59] Will:  
 the one that you already own
