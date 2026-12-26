@@ -710,7 +710,7 @@ Oh, Kodak Theater. Okay,
 yeah. The Nokia is where we went to your show. You were you performed there.
 
 [00:18:52] Adam:  
-Yeah, but they blocked off a good portion of it, so we didn't have to fill 8,000 seats. That was very very nice of them. So we're at the Biltmore and we're hanging out, and the afternoon comes, and the finale doesn't air for two hours, so we're just walking downtown looking for shoes for thing one.
+Yeah, but they blocked off a good portion of it, so we didn't have to fill 8,000 seats. Thank you, that was very very nice of them. So we're at the Biltmore and we're hanging out, and the afternoon comes, and the finale doesn't air for two hours, so we're just walking downtown looking for shoes for thing one.
 
 [00:19:13] Norm:  
 It was live. It was live.
