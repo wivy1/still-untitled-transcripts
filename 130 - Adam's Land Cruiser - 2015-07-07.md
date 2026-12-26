@@ -611,7 +611,7 @@ Yeah, but you can hear it splashing around. Like you turn to the right, it's lik
 The little elves are working real hard up there.
 
 [00:14:46] Adam:  
-It's very splashy steering. You're poised really high up. I have a tasteful two-inch lift on the on the car, so it rides kind of bouncy. It's an off-road vehicle.
+It's very splashy steering. You're poised really high up. I have a tasteful two-inch lift on the car, so it rides kind of bouncy. It's an off-road vehicle.
 
 [00:14:57] Will:  
 It's good given our pothole situation in San Francisco.

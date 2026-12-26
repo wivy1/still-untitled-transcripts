@@ -971,7 +971,7 @@ Literally, the first thing everybody does. You're like, 'Hey, I see a bird over 
 Look at the tops of birds.
 
 [00:27:39] Will:  
-' That's our Joey." But anyway, you go into the space the space room, which is another almost as big hangar. The centerpiece there is the is the is the space shuttle Discovery. There's off on the side. There's like the Close Encounters of the Third Kind model, the shooting model of the spaceship. It's like five five feet around, six feet around. It's huge.
+' That's our Joey." But anyway, you go into the space room, which is another almost as big hangar. The centerpiece there is the space shuttle Discovery. There's off on the side. There's like the Close Encounters of the Third Kind model, the shooting model of the spaceship. It's like five five feet around, six feet around. It's huge.
 
 [00:28:10] Adam:  
 Okay, so that's right, right, right. There's there were two models made. One of them I worked on at ILM briefly. I think just wiring a light or two in it. That was this big, and so that was the really close shooting.

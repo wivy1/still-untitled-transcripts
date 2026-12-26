@@ -923,7 +923,7 @@ exactly
 [unclear: that. That is one./That, that, that’s one.]
 
 [00:29:04] Adam:  
-I agree that that is that is almost a film destroying.
+I agree that that is almost a film destroying.
 
 [00:29:07] Norm:  
 And that made it.

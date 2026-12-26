@@ -455,7 +455,7 @@ by after we recorded, and he's working on a new film. Oh, I
 need to hear about this.
 
 [00:09:24] Adam:  
-It's very cool. I can't tell you about it on the on the podcast, but I'll tell you afterwards. And it's Max is awesome.
+It's very cool. I can't tell you about it on the podcast, but I'll tell you afterwards. And it's Max is awesome.
 
 [00:09:30] Frank Ippolito:  
 He’s

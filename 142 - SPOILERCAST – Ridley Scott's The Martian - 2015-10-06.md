@@ -1271,7 +1271,7 @@ Oh, he's making a spacesuit. I bet.
 Yeah.
 
 [00:39:41] Will:  
-Right. You're gonna. Okay. Never mind. Yeah. Never mind. Sorry, guys. I thought. I thought you were done.
+Right. You're gonna. Okay. Never mind. Yeah. Never mind. Sorry, guys. I thought you were done.
 
 [00:39:41] Adam:  
 Nope.

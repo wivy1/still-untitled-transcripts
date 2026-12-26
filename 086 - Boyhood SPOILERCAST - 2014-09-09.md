@@ -1175,7 +1175,7 @@ right?
 Because the last shot is like him beginning of that and again a very optimistic film.
 
 [00:30:59] Adam:  
-I also thought the only performance that that didn't that didn't thrill me was his girlfriend.
+I also thought the only performance that didn't thrill me was his girlfriend.
 
 [00:31:04] Norm:  
 Yeah, she was
