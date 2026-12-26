@@ -584,7 +584,7 @@ The thing that I said to my wife when we walked out of the theater is there were
 And if I have one thing that I found really slightly lacking in Force Awakens was I didn't see enough of the ships that existed, and that really bugged me.
 
 [00:16:25] Norm:  
-Yeah, no, [unclear: I-wings / Y-wings] or B wings.
+Yeah, no, Y-wings or B wings.
 
 [00:16:26] Will:  
 I don't. I don't mean.

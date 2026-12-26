@@ -1100,7 +1100,7 @@ Oh, he's [unclear: in a work / an orc / going to work]. Kill [speaker unclear: A
 Oh.
 
 [00:30:03] Will:  
-Oh wait, it's not okay. I thought you're saying [unclear: Norm / normal]
+Oh wait, it's not okay. I thought you're saying Norm
 
 [00:30:06] Norm:  
 And I know that we need to talk about Star Trek, but the other movie I may still be in theaters, but. Please watch Kubo and the Two Strings.

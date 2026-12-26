@@ -415,9 +415,6 @@ right?
 [00:13:56] Dan:  
 All of the speakers. It's like being at summer camp.
 
-[00:13:56] Unknown speaker:  
-[unclear: It’s like being at summer camp].
-
 [00:13:57] Adam:  
 Yeah. Right, and all the speakers are just like,
 

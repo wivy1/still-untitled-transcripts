@@ -175,9 +175,6 @@ No one can.
 [00:10:24] Will:  
 I'm saying, as an amateur plumber
 
-[00:10:24] Unknown speaker:  
-[unclear: I’m a plumber].
-
 [00:10:24] Will:  
 myself, you know the joy of finally getting that, making that right turn, and getting it where you need it to be. It's amazing.
 

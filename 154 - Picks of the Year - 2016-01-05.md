@@ -191,7 +191,7 @@ hold on.
 Well, I had a really fun time over there. It’s really got a fun shop.
 
 [00:05:52] Will:  
-It's like a playground. [unclear: Is / isn’t] that the best shop you've ever seen? It
+It's like a playground. Isn't that the best shop you've ever seen? It
 
 [00:05:54] Adam:  
 is a great shop.

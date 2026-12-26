@@ -326,7 +326,7 @@ And so I went and bought the Blu-ray, and it's in my queue to rewatch.
 It's remarkable. It's remarkable how much that film holds up. The opening pre-credit salvo of the air traffic controllers talking about a UFO is still one of my favorite movie openings ever.
 
 [00:07:26] Will:  
-I'm excited to rewatch it. [unclear: So June is into / Gene is into it]
+I'm excited to rewatch it. Gene is in, too.
 
 [00:07:29] Norm:  
 the places you stopped at. How much preparation? And I assume was just you and the kids.
