@@ -607,7 +607,7 @@ That movie's very good.
 [00:22:20] Unknown speaker:  
 No,
 
-[00:22:20] Adam:  
+[00:22:22] Adam:  
 it turns out Chris McQuarrie he can make a movie. I watched my wife and I watched it twice, yeah, and that never happens.
 
 [00:22:28] Will:  

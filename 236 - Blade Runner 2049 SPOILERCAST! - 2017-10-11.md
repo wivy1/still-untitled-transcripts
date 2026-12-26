@@ -1714,7 +1714,7 @@ yeah
 [00:50:56] Will:  
 yeah
 
-[00:50:56] Adam:  
+[00:51:05] Adam:  
 and I started crying
 
 [00:51:06] Will:  
@@ -1732,10 +1732,10 @@ Ally Sheedy.
 [00:51:20] Will:  
 Ally Sheedy she looked like young Ally Sheedy which is I always get young Ally Sheedy and young Sean Young mixed up
 
-[00:51:20] Adam:  
+[00:51:26] Adam:  
 Interesting.
 
-[00:51:20] Will:  
+[00:51:26] Will:  
 I was like oh right okay
 
 [00:51:28] Norm:  

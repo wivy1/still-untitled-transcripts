@@ -1378,16 +1378,16 @@ I think we've got to do it again.
 [00:27:27] Will:  
 Yes, soon. We have a lot of options. We talked about doing Brazil.
 
-[00:27:27] Norm:  
+[00:27:32] Norm:  
 Brazil,
 
-[00:27:27] Will:  
+[00:27:32] Will:  
 Brazil.
 
-[00:27:27] Norm:  
+[00:27:33] Norm:  
 Have you seen the trailer for Zero Theorem?
 
-[00:27:27] Will:  
+[00:27:34] Will:  
 Oh my god, it looks so good.
 
 [00:27:36] Norm:  

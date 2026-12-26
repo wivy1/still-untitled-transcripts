@@ -631,10 +631,10 @@ You should test that.
 [00:17:27] Adam:  
 We should test that.
 
-[00:17:27] Eric Cheng:  
+[00:17:29] Eric Cheng:  
 Oh, that’s a good idea.
 
-[00:17:27] Adam:  
+[00:17:30] Adam:  
 Tom Sachs was telling me he knows some guys that did the lava game on a driving trip from New York to Key West and back.
 
 [00:17:37] Will:  

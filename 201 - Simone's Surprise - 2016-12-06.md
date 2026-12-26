@@ -49,13 +49,13 @@ How’d he do?
 [00:01:35] Adam:  
 He did okay.
 
-[00:01:35] Will:  
+[00:01:36] Will:  
 Okay.
 
-[00:01:35] Unknown speaker:  
+[00:01:39] Unknown speaker:  
 [unclear: 6.9, 6.7 / 6.0, 6.0]?
 
-[00:01:35] Adam:  
+[00:01:40] Adam:  
 I watched him look like a deer in the headlights for just a second, and then he was like, " Well, let's do this." Welcome to, and he did.
 
 [00:01:45] Will:  

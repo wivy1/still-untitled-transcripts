@@ -289,16 +289,16 @@ that was a really beautiful, beautiful trick,
 [00:07:58] Adam:  
 and as simple as it gets as far as the trick goes.
 
-[00:07:58] Will:  
+[00:08:01] Will:  
 Oh yeah,
 
-[00:07:58] Adam:  
+[00:08:02] Adam:  
 but again,
 
-[00:07:58] Will:  
+[00:08:03] Will:  
 but his timing was perfect.
 
-[00:07:58] Adam:  
+[00:08:04] Adam:  
 Timing was perfect.
 
 [00:08:06] Will:  
@@ -1114,13 +1114,13 @@ Think think of those hangovers this morning.
 [00:26:27] Adam:  
 Oh man, yeah, I was thinking about that. This yeah, so so much emotion that's got to go on throughout Los Angeles last night.
 
-[00:26:27] Will:  
+[00:26:35] Will:  
 Oh yeah,
 
-[00:26:27] Adam:  
+[00:26:35] Adam:  
 positive, negative, indifferent.
 
-[00:26:27] Will:  
+[00:26:37] Will:  
 Oh yeah, and the Kodak.
 
 [00:26:38] Adam:  

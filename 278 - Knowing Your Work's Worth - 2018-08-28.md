@@ -397,10 +397,10 @@ Wow.
 [00:10:03] Adam:  
 From here's my first costume to I am published author of multiple books on foam smithing.
 
-[00:10:03] Bill:  
+[00:10:09] Bill:  
 Mm-hmm.
 
-[00:10:03] Adam:  
+[00:10:09] Adam:  
 Bow before me.
 
 [00:10:11] Bill:  

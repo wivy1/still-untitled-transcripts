@@ -289,10 +289,10 @@ without
 [00:06:55] Adam:  
 no. No,
 
-[00:06:55] Will:  
+[00:06:56] Will:  
 Oh, man, that’s uncomfortable.
 
-[00:06:55] Adam:  
+[00:06:57] Adam:  
 I mean, I guess I could have overcome the tensile strength of the sintered nylon that made the helmet, but that would have been an ugly scene.
 
 [00:07:04] Will:  

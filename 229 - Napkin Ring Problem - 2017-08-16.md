@@ -652,10 +652,10 @@ really?
 [00:17:18] Adam:  
 Uh huh. 3D printed races with phenolic balls and a 3D printed bearing race that holds those balls in orientation, and it
 
-[00:17:18] Will:  
+[00:17:26] Will:  
 wow,
 
-[00:17:18] Adam:  
+[00:17:26] Adam:  
 it worked.
 
 [00:17:27] Norm:  

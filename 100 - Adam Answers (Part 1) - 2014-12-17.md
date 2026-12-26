@@ -691,10 +691,10 @@ make if
 [00:21:02] Adam:  
 you can build a 3D printer, you could build a motion control platform.
 
-[00:21:02] Will:  
+[00:21:05] Will:  
 Yeah.
 
-[00:21:02] Adam:  
+[00:21:05] Adam:  
 So. Nobody's doing that yet, that I know of. But somebody could do a Kickstarter project with laser cut,
 
 [00:21:11] Will:  

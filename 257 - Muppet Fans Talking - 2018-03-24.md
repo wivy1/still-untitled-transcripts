@@ -784,10 +784,10 @@ at some point
 [00:24:13] Adam:  
 do some building. I will probably end up featuring it as a paint job,
 
-[00:24:13] Norm:  
+[00:24:17] Norm:  
 yeah,
 
-[00:24:13] Adam:  
+[00:24:18] Adam:  
 because it's super involved. But the light, those lights have been completely critical for this work.
 
 [00:24:23] Will:  

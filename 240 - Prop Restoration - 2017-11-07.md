@@ -421,13 +421,13 @@ Yeah.
 [00:14:36] Adam:  
 I was. I loved it. Was Mike Elizalde who built the Demogorgon for the first one? Am I right?
 
-[00:14:36] Tom Spina:  
+[00:14:44] Tom Spina:  
 Yeah. Yeah. Yeah.
 
-[00:14:36] Adam:  
+[00:14:45] Adam:  
 Mike's a good friend, and that thing is magnificent.
 
-[00:14:36] Tom Spina:  
+[00:14:48] Tom Spina:  
 Yeah.
 
 [00:14:48] Norm:  

@@ -118,10 +118,10 @@ Have you?
 [00:02:01] Norm:  
 So you had Mercury. You can go through. You had Mercury. You had your first one that you built yourself. It's no longer in the corner anymore.
 
-[00:02:01] Adam:  
+[00:02:08] Adam:  
 No,
 
-[00:02:01] Norm:  
+[00:02:08] Norm:  
 was that a seven?
 
 [00:02:09] Adam:  

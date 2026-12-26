@@ -571,10 +571,10 @@ They have.
 [00:10:24] Adam:  
 Well, so that was a $15,000 unit. Now there is a $5,000 unit.
 
-[00:10:24] Norm:  
+[00:10:30] Norm:  
 Yep.
 
-[00:10:24] Adam:  
+[00:10:30] Adam:  
 And really, within a year, it's going to be $1,200.
 
 [00:10:33] Will:  

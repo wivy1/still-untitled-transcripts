@@ -346,13 +346,13 @@ of the soldiers
 [00:10:08] Adam:  
 inspections
 
-[00:10:08] Norm:  
+[00:10:09] Norm:  
 and what they were doing. Like it was. Documenting the faces of the people for their families.
 
-[00:10:08] Adam:  
+[00:10:14] Adam:  
 Yeah.
 
-[00:10:08] Norm:  
+[00:10:14] Norm:  
 Right. They would film them from the front lines before they would in their camps.
 
 [00:10:18] Adam:  

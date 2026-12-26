@@ -328,10 +328,10 @@ Okay.
 [00:12:09] Will:  
 First, Ted asks, " What do you think are some of the best college degrees for makers to pursue?"
 
-[00:12:09] Adam:  
+[00:12:15] Adam:  
 Wow.
 
-[00:12:09] Will:  
+[00:12:16] Will:  
 I'm curious to hear your responses, specifically to the fact that you're a makers maker who has taught college courses but never actually pursued or never completed a college.
 
 [00:12:23] Adam:  

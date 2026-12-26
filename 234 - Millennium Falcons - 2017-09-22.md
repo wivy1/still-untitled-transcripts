@@ -622,10 +622,10 @@ Okay.
 [00:27:22] Jeremy Williams:  
 But everything I've heard has been that it's fantastic. It's about like the one of the best soundtracks you've seen in a movie.
 
-[00:27:22] Adam:  
+[00:27:28] Adam:  
 Phenomenal.
 
-[00:27:22] Jeremy Williams:  
+[00:27:29] Jeremy Williams:  
 And I love music.
 
 [00:27:30] Adam:  

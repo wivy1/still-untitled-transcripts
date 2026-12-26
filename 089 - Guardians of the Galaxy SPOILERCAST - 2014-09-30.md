@@ -535,10 +535,10 @@ Yeah,
 [00:14:13] Norm:  
 a great thing in terms of the performances is everyone, in terms of the heroes, everyone is revelation because Chris Pratt, you never seen, had seen him at that point do this kind of leading star role.
 
-[00:14:13] Will:  
+[00:14:25] Will:  
 Right.
 
-[00:14:13] Norm:  
+[00:14:25] Norm:  
 we knew he’d do the comedy.
 
 [00:14:26] Adam:  

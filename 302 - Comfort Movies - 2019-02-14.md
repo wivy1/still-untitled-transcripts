@@ -1300,10 +1300,10 @@ Okay.
 [00:33:31] Norm:  
 But Danny Boyle, instead of making that film, has another film coming out, which a trailer dropped I think yesterday.
 
-[00:33:31] Will:  
+[00:33:37] Will:  
 Last night, late, yeah.
 
-[00:33:31] Norm:  
+[00:33:38] Norm:  
 Called Yesterday,
 
 [00:33:40] Adam:  

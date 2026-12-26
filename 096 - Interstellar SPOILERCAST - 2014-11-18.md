@@ -865,10 +865,10 @@ It’s unclear.
 [00:20:46] Adam:  
 It's okay. So it's unclear. It's not. It's not a naturally occurring phenomenon. Ergo, the only possible explanation is that somebody put it there.
 
-[00:20:46] Norm:  
+[00:20:54] Norm:  
 Well,
 
-[00:20:46] Adam:  
+[00:20:55] Adam:  
 It was one of the,
 
 [00:20:56] Will:  

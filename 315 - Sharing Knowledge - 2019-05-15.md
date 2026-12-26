@@ -373,13 +373,13 @@ report the failures.
 [00:14:11] Adam:  
 I like to say that what we make on Tested aren't how-to videos. We do make some how-to videos, but many of our videos are what happened videos.
 
-[00:14:11] Kevin:  
+[00:14:18] Kevin:  
 Yes,
 
-[00:14:11] Adam:  
+[00:14:18] Adam:  
 how did it go?
 
-[00:14:11] Kevin:  
+[00:14:19] Kevin:  
 Right,
 
 [00:14:20] Norm:  

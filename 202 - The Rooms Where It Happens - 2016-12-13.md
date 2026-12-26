@@ -667,10 +667,10 @@ yeah.
 [00:22:05] Adam:  
 I was lucky enough. Ken Plume arranged for me to have breakfast with Terry Gilliam the first time I went to Dragon Con.
 
-[00:22:05] Will:  
+[00:22:11] Will:  
 What?
 
-[00:22:05] Adam:  
+[00:22:12] Adam:  
 And we sat there and talked about Alien.
 
 [00:22:13] Will:  

@@ -85,13 +85,13 @@ And after the quickie, I'm talking to a writer who writes for Wired, and we're j
 [00:03:05] Norm:  
 Yeah. Oh.
 
-[00:03:05] Kevin:  
+[00:03:06] Kevin:  
 Yeah. Yeah. It was. I think you were very experienced being on television, but I don't think you'd given a lot of talks.
 
-[00:03:05] Adam:  
+[00:03:12] Adam:  
 No.
 
-[00:03:05] Kevin:  
+[00:03:13] Kevin:  
 Until that point.
 
 [00:03:14] Adam:  

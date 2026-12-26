@@ -607,13 +607,13 @@ We’ll be your eyes and ears.
 [00:15:30] Adam:  
 We are. We're not throwing a party this year.
 
-[00:15:30] Norm:  
+[00:15:32] Norm:  
 Nope.
 
-[00:15:30] Will:  
+[00:15:32] Will:  
 What?
 
-[00:15:30] Adam:  
+[00:15:32] Adam:  
 No. And this means that I think because I've noticed the split, Norm might actually get a photo essay in this year.
 
 [00:15:40] Norm:  

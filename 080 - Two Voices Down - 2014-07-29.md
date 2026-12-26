@@ -949,13 +949,13 @@ Yeah, it was bananas.
 [00:28:10] Adam:  
 That was surreal. All right.
 
-[00:28:10] Will:  
+[00:28:12] Will:  
 Okay. Well, we'll be back next week with another episode of Still Untitled. I think Frank's going to be back.
 
-[00:28:10] Adam:  
+[00:28:16] Adam:  
 Excellent. Yes.
 
-[00:28:10] Will:  
+[00:28:17] Will:  
 So we'll see you guys then. And thanks for watching.
 
 [00:28:20] Adam:  

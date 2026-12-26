@@ -229,10 +229,10 @@ Yeah,
 [00:07:36] Norm:  
 and the feedback loops that you get from the work, like from putting pictures online,
 
-[00:07:36] Melissa:  
+[00:07:40] Melissa:  
 yeah,
 
-[00:07:36] Norm:  
+[00:07:40] Norm:  
 and sharing that stuff, and being surrounded by like-minded people, like I'm sure that helps.
 
 [00:07:44] Melissa:  

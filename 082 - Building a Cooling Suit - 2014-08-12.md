@@ -826,13 +826,13 @@ And he had hair.
 [00:28:52] Adam:  
 The guy that makes it is a friend of Frank Ippolito.
 
-[00:28:52] Norm:  
+[00:28:54] Norm:  
 Oh, Immortal Mask made it.
 
-[00:28:52] Adam:  
+[00:28:55] Adam:  
 Like everybody. Is a friend of Frank Ippolito’s.
 
-[00:28:52] Will:  
+[00:28:57] Will:  
 yeah, of course. This is when you're walking around Comic Con with Frank, then it's just like yeah.
 
 [00:29:01] Adam:  

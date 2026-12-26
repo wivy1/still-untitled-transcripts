@@ -169,13 +169,13 @@ Okay. So a few years ago, actually, actually, what two years ago, I went down to
 [00:03:22] Will:  
 They have like the room and stuff like that there.
 
-[00:03:22] Adam:  
+[00:03:24] Adam:  
 Yeah. And it’s owned by Quentin Tarantino,
 
-[00:03:22] Will:  
+[00:03:27] Will:  
 of course.
 
-[00:03:22] Adam:  
+[00:03:27] Adam:  
 And they were almost going to close down, and Quentin bought it and said, " As long as I'm rich, the New Beverly will have double features for $5."
 
 [00:03:35] Will:  
@@ -469,13 +469,13 @@ like that. That as a whole, I love Pulp Fiction. I love Reservoir Dogs. I love J
 [00:11:02] Adam:  
 They're all so amazing. I. Jackie Brown might be the best to me, as the quiet. They all have so many different pieces of importance.
 
-[00:11:02] Will:  
+[00:11:11] Will:  
 Oh, of course, yeah.
 
-[00:11:02] Adam:  
+[00:11:12] Adam:  
 I can't quite say that.
 
-[00:11:02] Will:  
+[00:11:13] Will:  
 It’s like choosing children. Yeah, I mean, we all have a favorite child.
 
 [00:11:16] Adam:  

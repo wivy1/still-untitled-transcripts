@@ -1138,13 +1138,13 @@ Go ahead, Will.
 [00:27:13] Will:  
 But yeah, so so it opens the cold open is the X-15 flight, right?
 
-[00:27:13] Adam:  
+[00:27:18] Adam:  
 Yeah,
 
-[00:27:13] Norm:  
+[00:27:18] Norm:  
 it is.
 
-[00:27:13] Will:  
+[00:27:18] Will:  
 And like it's a terrifying moment, like the
 
 [00:27:22] Adam:  

@@ -118,13 +118,13 @@ It's not often I feel so much older.
 [00:02:17] Unknown speaker:  
 [unclear: So that’s happening / but today it’s happening].
 
-[00:02:17] Will:  
+[00:02:18] Will:  
 That was well. I mean the gap between us, you and I have, and Norm and I have the same gap.
 
-[00:02:17] Adam:  
+[00:02:23] Adam:  
 Right.
 
-[00:02:17] Will:  
+[00:02:23] Will:  
 So like, Norm is a double me away from you.
 
 [00:02:26] Norm:  

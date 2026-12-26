@@ -76,13 +76,13 @@ and I mean those. Yeah, the he's he. I've met him backstage at Thrilling Adventu
 [00:04:59] Janet Varney:  
 Oh, do you?
 
-[00:04:59] Adam:  
+[00:05:00] Adam:  
 I do. I totally do.
 
-[00:04:59] Janet Varney:  
+[00:05:01] Janet Varney:  
 It's definitely fun.
 
-[00:04:59] Adam:  
+[00:05:02] Adam:  
 I mean I know that being funny is everyone's living back there.
 
 [00:05:07] Janet Varney:  

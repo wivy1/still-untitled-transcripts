@@ -1168,10 +1168,10 @@ That's cool.
 [00:31:44] Will:  
 In the theater?
 
-[00:31:44] Unknown speaker (Norm or Will):  
+[00:31:45] Unknown speaker (Norm or Will):  
 yeah.
 
-[00:31:44] Will:  
+[00:31:45] Will:  
 And his director commentaries are usually very interesting and definitely worth listening to, so I’m excited.
 
 [00:31:53] Norm:  

@@ -886,16 +886,16 @@ Right. Right. Frankly Coppola. says he was just quoting early cinema when he mad
 [00:22:38] Will:  
 Yeah. Well, who says? And you know, who Adam Driver could be Han Solo's kid too.
 
-[00:22:38] Adam:  
+[00:22:44] Adam:  
 Could be.
 
-[00:22:38] Will:  
+[00:22:45] Will:  
 right.
 
-[00:22:38] Adam:  
+[00:22:45] Adam:  
 Could be.
 
-[00:22:38] Will:  
+[00:22:46] Will:  
 I mean, there’s no.
 
 [00:22:46] Adam:  

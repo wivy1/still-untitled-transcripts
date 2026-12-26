@@ -364,10 +364,10 @@ Yeah. Right.
 [00:10:54] Adam:  
 About like, oh, let's put something together. Right, and that is precisely like. This is a relationship that we have,
 
-[00:10:54] Ryan Kiser:  
+[00:11:00] Ryan Kiser:  
 absolutely,
 
-[00:10:54] Adam:  
+[00:11:01] Adam:  
 and it feels like we're guardians of something really special,
 
 [00:11:04] Ryan Kiser:  

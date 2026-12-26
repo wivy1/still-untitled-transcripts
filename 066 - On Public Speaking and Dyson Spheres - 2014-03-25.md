@@ -64,16 +64,16 @@ in a cycling transporter buffer.
 [00:00:43] Will:  
 That was also the Dyson Sphere episode, wasn't it?
 
-[00:00:43] Norm:  
+[00:00:45] Norm:  
 It Was the Dyson Sphere episode.
 
-[00:00:43] Will:  
+[00:00:46] Will:  
 Oh, Dyson Sphere is such a dumb idea.
 
-[00:00:43] Adam:  
+[00:00:47] Adam:  
 What is the Dyson Sphere? I can't remember. I remember the Scotty episode, but I don't remember this. So
 
-[00:00:43] Norm:  
+[00:00:51] Norm:  
 the episode called Relics.
 
 [00:00:52] Will:  
@@ -157,13 +157,13 @@ So is it beard? No beard.
 [00:02:39] Norm:  
 Now they're both bearded.
 
-[00:02:39] Adam:  
+[00:02:41] Adam:  
 I remember there's one one episode where I can't remember who it is that gets him hot and bothered. It must be Deanna Troi because I don't think it's Tasha Yar. But he never
 
-[00:02:39] Norm:  
+[00:02:51] Norm:  
 speaks her name
 
-[00:02:39] Will:  
+[00:02:52] Will:  
 again.
 
 [00:02:53] Norm:  

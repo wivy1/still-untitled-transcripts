@@ -667,7 +667,7 @@ Whoops.
 [00:25:50] Unknown speaker (Adam or Will):  
 All right.
 
-[00:25:50] Adam:  
+[00:25:53] Adam:  
 Sorry about that, everybody. What an idiot.
 
 [00:25:58] Will:  
