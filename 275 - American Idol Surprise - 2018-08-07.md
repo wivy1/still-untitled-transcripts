@@ -1414,7 +1414,7 @@ The line between TV and movies really disappeared with something like that.
 [00:32:44] Adam:  
 What? Yeah.
 
-[00:32:45] Will:  
+[00:32:44] Will:  
 That first season of True Detective was like it was all of the stuff that was interesting to me about Mad Men condensed into eight episodes instead of seven years.
 
 [00:32:54] Adam:  
