@@ -211,13 +211,13 @@ No.
 [00:05:25] Adam:  
 no, it was probably a $100 Walkman. Walkmans were having bought. I bought one for my wife as a 10 year anniversary present. I actually made a mixtape.
 
-[00:05:25] Norm:  
+[00:05:34] Norm:  
 Aww.
 
-[00:05:25] Adam:  
+[00:05:35] Adam:  
 And I burned it onto a cassette, and I bought a Walkman, and I gave it to her and Said, " This is a time machine.
 
-[00:05:25] Will:  
+[00:05:41] Will:  
 Recorded it on a cassette. That's really cool,
 
 [00:05:45] Adam:  
@@ -1000,16 +1000,16 @@ The train is just such a hard hit every single time.
 [00:24:42] Norm:  
 Well, they what they did was they did a good job keeping you confused as to what was ground and what was wall, and in the same way that he was confused, he's basically shrouded
 
-[00:24:42] Will:  
+[00:24:52] Will:  
 Yeah, you’re right.
 
-[00:24:42] Norm:  
+[00:24:53] Norm:  
 in illusion. And so for someone who doesn't have his Peter Tingle for most of the film can't navigate.
 
-[00:24:42] Will:  
+[00:24:59] Will:  
 Please don’t say that.
 
-[00:24:42] Norm:  
+[00:25:00] Norm:  
 through the world, right?
 
 [00:25:01] Adam:  

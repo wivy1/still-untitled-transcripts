@@ -445,10 +445,10 @@ yeah,
 [00:18:21] Norm:  
 which you know he is the analog to in Thor to Natalie Portman's character, and to Lois Lane, right? Like, if you compare those roles,
 
-[00:18:21] Adam:  
+[00:18:32] Adam:  
 indeed,
 
-[00:18:21] Norm:  
+[00:18:33] Norm:  
 like you talk that that shows you how little the Natalie Portman character, who is supposed to be the physicist or the astrophysicist, is given in Thor.
 
 [00:18:43] Adam:  

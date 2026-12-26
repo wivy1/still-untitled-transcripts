@@ -880,7 +880,7 @@ The if you're using the actual pencil, quote unquote, tool and you draw at a you
 [00:27:53] Unknown speaker:  
 yeah?
 
-[00:27:53] Norm:  
+[00:28:00] Norm:  
 Then you're actually shading. So actually, smart that way,
 
 [00:28:06] Adam:  

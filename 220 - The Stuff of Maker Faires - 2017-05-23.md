@@ -289,10 +289,10 @@ of course you have
 [00:09:13] Adam:  
 right
 
-[00:09:13] Will:  
+[00:09:14] Will:  
 yeah
 
-[00:09:13] Adam:  
+[00:09:14] Adam:  
 And my drawing is very similar to their construction I mean it's you know obviously there's like you're there's not a lot of ways to skin this cat but I showed Francois the guy one of the two guys who founded La Machine my sketch and he laughed because it’s like oh yeah no no this is exactly what we're doing all day long every day and it's like I can't wait to sink my teeth into more of their work
 
 [00:09:36] Will:  

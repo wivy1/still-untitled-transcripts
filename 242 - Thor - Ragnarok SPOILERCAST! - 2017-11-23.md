@@ -67,16 +67,16 @@ So my apologies to Canada. I didn't mean to scare you guys.
 [00:03:58] Norm:  
 I always imagine.
 
-[00:03:58] Adam:  
+[00:04:00] Adam:  
 Go ahead.
 
-[00:03:58] Norm:  
+[00:04:00] Norm:  
 I always imagine when I cross the border, because I wait in the line, like driving to Vancouver, and for some reason, whenever I do it, there's a lot of crows just walking along, but Between the cars,
 
-[00:03:58] Adam:  
+[00:04:11] Adam:  
 yeah,
 
-[00:03:58] Norm:  
+[00:04:11] Norm:  
 and it's like to me they're the Night's Watch from Game of Thrones.
 
 [00:04:15] Will:  

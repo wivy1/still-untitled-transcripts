@@ -103,10 +103,10 @@ fascinating.
 [00:03:01] Unknown speaker (Norm or Will):  
 Yeah,
 
-[00:03:01] Unknown speaker (Adam or Will):  
+[00:03:02] Unknown speaker (Adam or Will):  
 okay.
 
-[00:03:01] Will:  
+[00:03:02] Will:  
 I found it. It was. I'm often sensitive to movies that are hard to watch, in the same way that you are. I didn't. I had there are definitely characters in that film that I profoundly dislike. Maybe almost all of them, and I really I think it's a it made me feel a way that I movies generally don't make me feel
 
 [00:03:24] Adam:  

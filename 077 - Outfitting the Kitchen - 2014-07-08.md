@@ -1432,10 +1432,10 @@ It's pretty good.
 [00:38:05] Will:  
 The one I didn't feel so bad when I was watching America's Test Kitchen one day, and Christopher Kimball, who is The least, least impressed by gadgets person I think I've ever seen, busted out his apple peeling and coring mechanism, which is one of those old timey ones.
 
-[00:38:05] Adam:  
+[00:38:19] Adam:  
 Oh yeah,
 
-[00:38:05] Will:  
+[00:38:20] Will:  
 spike the apple on the thing, and you turn it, and the apple turns, and then it comes off with no. And I was like, if he's okay with that, that excuses a lot of the terrible things I've done.
 
 [00:38:28] Adam:  

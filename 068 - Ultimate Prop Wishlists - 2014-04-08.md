@@ -1429,16 +1429,16 @@ We gotta get you guys into one of those archives.
 [00:32:11] Will:  
 Yeah. We talked to when we were at Houston last year. We talked to one of the guys who run, who ran the equipment
 
-[00:32:11] Adam:  
+[00:32:17] Adam:  
 Yeah.
 
-[00:32:11] Will:  
+[00:32:17] Will:  
 pool for the pool
 
-[00:32:11] Adam:  
+[00:32:19] Adam:  
 Yeah.
 
-[00:32:11] Will:  
+[00:32:19] Will:  
 that they do all the training in. And he, one of the things we’ve talked to him about is like the archival stuff of the gloves and all that. Like a lot of that stuff just breaks down, and they just don’t know what to do with it.
 
 [00:32:29] Adam:  

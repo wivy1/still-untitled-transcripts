@@ -895,10 +895,10 @@ great casting.
 [00:27:06] Adam:  
 Yeah. And Paul Reiser, you know, my wife and I still, on a randomly daily basis, will go. It was look, it was a bad call, Ripley. We will say that Burke is so intrinsic to science fiction history, and then. There was the half decade or so of Mad About You.
 
-[00:27:06] Tom Spina:  
+[00:27:24] Tom Spina:  
 Oh yeah,
 
-[00:27:06] Adam:  
+[00:27:25] Adam:  
 terrific show, wonderful show. So I love Paul Reiser.
 
 [00:27:28] Norm:  

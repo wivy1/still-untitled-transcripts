@@ -259,13 +259,13 @@ I think that's a good. Good strategy overall.
 [00:06:06] Adam:  
 So, I am now the sixth episode of Westworld aired last night.
 
-[00:06:06] Will:  
+[00:06:11] Will:  
 Oh God, really?
 
-[00:06:06] Norm:  
+[00:06:11] Norm:  
 The adversary
 
-[00:06:06] Adam:  
+[00:06:12] Adam:  
 and Norm watched it. I have not, so I am up to episode five. You've watched episode one and two.
 
 [00:06:17] Will:  
@@ -1048,16 +1048,16 @@ oh Jeffrey Wright yeah
 [00:31:14] Will:  
 yeah is it Jeffrey Wright Bernard yeah yeah
 
-[00:31:14] Adam:  
+[00:31:15] Adam:  
 Bernard.
 
-[00:31:14] Will:  
+[00:31:16] Will:  
 She, he pulls her out and does the whole the debrief by himself
 
-[00:31:14] Unknown:  
+[00:31:21] Unknown:  
 Yep.
 
-[00:31:14] Will:  
+[00:31:21] Will:  
 she has her clothes on so you know something's weird
 
 [00:31:23] Norm:  

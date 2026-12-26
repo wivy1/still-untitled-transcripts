@@ -46,19 +46,19 @@ Honestly, never thought about this year specifically.
 [00:00:25] Will:  
 Okay, wait, wait, okay.
 
-[00:00:25] Adam:  
+[00:00:26] Adam:  
 until just a few years before 2000,
 
-[00:00:25] Will:  
+[00:00:30] Will:  
 Mm-hmm.
 
-[00:00:25] Adam:  
+[00:00:30] Adam:  
 all I thought about was how old I'd be in 2000.
 
-[00:00:25] Will:  
+[00:00:33] Will:  
 Yeah.
 
-[00:00:25] Adam:  
+[00:00:33] Adam:  
 Right. Like, so I was born in '67, so I knew I'd be 33.
 
 [00:00:38] Will:  

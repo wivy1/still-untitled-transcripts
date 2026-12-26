@@ -523,13 +523,13 @@ And they deploy a little bit. What's really cool is that a lot of the volume in 
 [00:12:41] Unknown speaker:  
 Oh, wow.
 
-[00:12:41] Norm:  
+[00:12:51] Norm:  
 in the movie, WALL-E flies around with the fire extinguisher.
 
-[00:12:41] Will:  
+[00:12:56] Will:  
 Yeah,
 
-[00:12:41] Norm:  
+[00:12:57] Norm:  
 these the MarCO will will do that as well.
 
 [00:13:00] Adam:  

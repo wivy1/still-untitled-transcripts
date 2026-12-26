@@ -1120,16 +1120,16 @@ Oh, happy birthday!
 [00:29:15] Adam:  
 Thank you. I'm turning a totally nondescript age,
 
-[00:29:15] Rebecca:  
+[00:29:19] Rebecca:  
 Mm-hmm.
 
-[00:29:15] Adam:  
+[00:29:20] Adam:  
 49. Yeah.
 
-[00:29:15] Rebecca:  
+[00:29:22] Rebecca:  
 Yeah.
 
-[00:29:15] Adam:  
+[00:29:22] Adam:  
 Nah, it's not much going on there.
 
 [00:29:23] Rebecca:  

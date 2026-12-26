@@ -211,16 +211,16 @@ No, I got to see it. I got to see it.
 [00:03:25] Will:  
 It is really, really incredible.
 
-[00:03:25] Adam:  
+[00:03:28] Adam:  
 Okay.
 
-[00:03:25] Will:  
+[00:03:29] Will:  
 Definitely worth watching. But I saw the Drafthouse.
 
-[00:03:25] Adam:  
+[00:03:32] Adam:  
 Yeah.
 
-[00:03:25] Will:  
+[00:03:32] Will:  
 Which was my first trip to the Drafthouse. Holy cow, that is an amazing way to see a film.
 
 [00:03:36] Adam:  
@@ -268,10 +268,10 @@ Hey, yeah, this is -
 [00:04:24] Will:  
 They say here are the things that are going to get you removed from the theater without getting your ticket refunded. Having your phone out.
 
-[00:04:24] Adam:  
+[00:04:33] Adam:  
 Right.
 
-[00:04:24] Will:  
+[00:04:33] Will:  
 Talking to people. That's pretty much it. It's those two things.
 
 [00:04:38] Norm:  
@@ -406,10 +406,10 @@ It's beautiful.
 [00:07:03] Will:  
 Yeah,
 
-[00:07:03] Adam:  
+[00:07:04] Adam:  
 and they love film.
 
-[00:07:03] Will:  
+[00:07:05] Will:  
 Yeah, well, and so they also do old shows too. So after we went there, we grabbed the calendar, and they have like a they do a Saturday morning show of Miyazaki films sometimes. So they're doing like Spirited Away and Totoro, and stuff like that that you can bring your kids to.
 
 [00:07:18] Norm:  
@@ -886,16 +886,16 @@ So the way the scene was blocked was there was originally supposed to be a pause
 [00:19:41] Norm:  
 What is going through her head as an actor, knowing that it's on camera?
 
-[00:19:41] Adam:  
+[00:19:46] Adam:  
 Right.
 
-[00:19:41] Norm:  
+[00:19:46] Norm:  
 She doesn't know his intent. Like if he's so method that he would break the priceless guitar.
 
-[00:19:41] Adam:  
+[00:19:51] Adam:  
 I don’t know.
 
-[00:19:41] Norm:  
+[00:19:52] Norm:  
 If she knows the cameras are rolling,
 
 [00:19:53] Adam:  

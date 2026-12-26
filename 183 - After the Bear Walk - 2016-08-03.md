@@ -925,10 +925,10 @@ Batman v Superman.
 [00:23:07] Will:  
 Yeah, and while it's like there's probably half a movie too much stuff in there.
 
-[00:23:07] Norm:  
+[00:23:12] Norm:  
 Yeah.
 
-[00:23:07] Will:  
+[00:23:12] Will:  
 Like, there’s a whole thing with Apocalypse. Is that no death? Death,
 
 [00:23:18] Norm:  
@@ -949,13 +949,13 @@ Oh, you mean Doomsday?
 [00:23:27] Unknown speaker:  
 You mean Doomsday, got it.
 
-[00:23:27] Unknown speaker:  
+[00:23:28] Unknown speaker:  
 Doomsday, yeah,
 
-[00:23:27] Unknown speaker:  
+[00:23:29] Unknown speaker:  
 Doomsday, yeah, yeah.
 
-[00:23:27] Will:  
+[00:23:30] Will:  
 It's like it's the set design and the art design and all that on that movie is unbelievable. Okay, the costumes are really good. Affleck does a shockingly good Batman. I thought he's like old Batman.
 
 [00:23:42] Adam:  

@@ -190,10 +190,10 @@ Totally.
 [00:06:38] Kevin:  
 For the accelerant that it's doing to culture and learning, I think maybe in 50 years from now, people look back and point to this time saying, " You guys had no idea the role that this YouTube verse is doing in terms of being able to accelerate learning and how things are learned, and not just you know a new welding techniques, but Science,
 
-[00:06:38] Adam:  
+[00:07:00] Adam:  
 absolutely
 
-[00:06:38] Kevin:  
+[00:07:01] Kevin:  
 technical stuff.
 
 [00:07:02] Adam:  
@@ -481,16 +481,16 @@ There's a little compact photo printer. Stuff like that.
 [00:20:54] Adam:  
 I remember you telling me once that you were making little magazines even as a kid.
 
-[00:20:54] Kevin:  
+[00:20:59] Kevin:  
 Yes.
 
-[00:20:54] Adam:  
+[00:20:59] Adam:  
 Even as a teenager,
 
-[00:20:54] Kevin:  
+[00:21:00] Kevin:  
 right?
 
-[00:20:54] Adam:  
+[00:21:00] Adam:  
 And I know you worked on. The Whole Earth Catalog, with Stewart and Wired. And I love the fact that these exercises of yours are always to me. They always sort of give me a wider picture of the world of the possible.
 
 [00:21:14] Kevin:  

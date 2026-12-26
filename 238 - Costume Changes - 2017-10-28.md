@@ -946,16 +946,16 @@ Yeah.
 [00:25:56] Adam:  
 Oh, American Humanist Magazine, American Humanist Society awarded me their Humanist of the Year award.
 
-[00:25:56] Norm:  
+[00:26:00] Norm:  
 Congratulations!
 
-[00:25:56] Adam:  
+[00:26:01] Adam:  
 The magazine just came out with, and it's with my speech and Q and A published in it, and I helped edit it for clarity. And I'm really proud of that speech.
 
-[00:25:56] Will:  
+[00:26:11] Will:  
 That's awesome!
 
-[00:25:56] Adam:  
+[00:26:11] Adam:  
 It was a really fun group to talk to.
 
 [00:26:14] Will:  

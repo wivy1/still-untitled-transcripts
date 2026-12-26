@@ -625,16 +625,16 @@ Yeah, tickets available now. They’re not really available. Sorry.
 [00:24:28] Adam:  
 What okay? What else happened this? Oh right! So then on Saturday night, I hosted the actual 50th anniversary celebration, coinciding with Neil Armstrong stepping onto the moon 50 years to the minute.
 
-[00:24:28] Norm:  
+[00:24:42] Norm:  
 Wow!
 
-[00:24:28] Adam:  
+[00:24:42] Adam:  
 And to be clear, we were 90 seconds behind.
 
-[00:24:28] Will:  
+[00:24:46] Will:  
 God.
 
-[00:24:28] Adam:  
+[00:24:46] Adam:  
 In our timing,
 
 [00:24:47] Will:  

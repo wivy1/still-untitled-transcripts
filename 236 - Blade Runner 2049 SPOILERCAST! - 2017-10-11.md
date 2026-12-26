@@ -1093,22 +1093,22 @@ But when she says to him, " You're special." Ah, born not made, wanted loved. Cl
 [00:33:18] Will:  
 or she's programmed to say that to everyone.
 
-[00:33:18] Adam:  
+[00:33:20] Adam:  
 I,
 
-[00:33:18] Will:  
+[00:33:21] Will:  
 because that's what we all want to hear, really, isn't it?
 
-[00:33:18] Adam:  
+[00:33:23] Adam:  
 Yeah,
 
-[00:33:18] Will:  
+[00:33:24] Will:  
 you are special, Adam.
 
-[00:33:18] Adam:  
+[00:33:25] Adam:  
 Yeah,
 
-[00:33:18] Will:  
+[00:33:25] Will:  
 You’re wanted and loved. They’re
 
 [00:33:26] Norm:  
@@ -1513,19 +1513,19 @@ Batty, Pris, all those, right?
 [00:42:50] Norm:  
 Yep. As far as we know, the only seven or sevens were Rachel and possibly Deckard.
 
-[00:42:50] Unknown speaker (Adam or Norm):  
+[00:42:58] Unknown speaker (Adam or Norm):  
 Right.
 
-[00:42:50] Norm:  
+[00:42:58] Norm:  
 Because Rachel, the serial number you see in her bones, is N7.
 
-[00:42:50] Will:  
+[00:43:01] Will:  
 Yeah.
 
-[00:42:50] Adam:  
+[00:43:02] Adam:  
 Ah.
 
-[00:42:50] Norm:  
+[00:43:02] Norm:  
 When they zoom into the bones, the
 
 [00:43:03] Will:  

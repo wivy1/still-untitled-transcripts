@@ -160,16 +160,16 @@ Actually, he was talking about that, and what he was saying was there are now tr
 [00:05:04] Norm:  
 one piece of it, totally. But you are also talking about like. Visual elements too. Like, what if I wanted to say I would love because video is it's a thousand words in every frame.
 
-[00:05:04] Adam:  
+[00:05:15] Adam:  
 Yeah.
 
-[00:05:04] Norm:  
+[00:05:15] Norm:  
 Right. Then I would love find me every time lapse we've ever done.
 
-[00:05:04] Adam:  
+[00:05:19] Adam:  
 Oh my goodness!
 
-[00:05:04] Norm:  
+[00:05:19] Norm:  
 Right. Find me every every medium shot, every shot. Like,
 
 [00:05:22] Will:  

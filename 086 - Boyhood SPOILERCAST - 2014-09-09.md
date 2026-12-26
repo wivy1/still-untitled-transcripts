@@ -820,7 +820,7 @@ And like it is a long movie, you internalize those characters by the end of that
 [00:20:27] Adam:  
 Yeah.
 
-[00:20:27] Will:  
+[00:20:36] Will:  
 You love them, you hate them, you want things to happen to them, and you. It's a complete. It is literally like it couldn't be more perfect a movie.
 
 [00:20:46] Adam:  
@@ -859,16 +859,16 @@ no, no, no, no, no. The movie isn't cynical. You're waiting.
 [00:21:57] Adam:  
 He's not cynical, and you love him even though he's totally flawed, right?
 
-[00:21:57] Will:  
+[00:22:00] Will:  
 Yeah,
 
-[00:21:57] Norm:  
+[00:22:00] Norm:  
 yeah. I mean, there's drama that happens in the movie as real as happens in real life.
 
-[00:21:57] Will:  
+[00:22:05] Will:  
 Yeah,
 
-[00:21:57] Norm:  
+[00:22:05] Norm:  
 but it's not a you know a sudden car crash, sudden someone dies kind of thing where you're kind of waiting for that. Like, oh, where's the where's going to be the intense conflict?
 
 [00:22:15] Will:  
@@ -1183,16 +1183,16 @@ Yeah, she was
 [00:31:04] Adam:  
 she was a little bit
 
-[00:31:04] Norm:  
+[00:31:06] Norm:  
 two dimensional.
 
-[00:31:04] Will:  
+[00:31:07] Will:  
 Just well, but think of how hard it is to come in,
 
-[00:31:04] Adam:  
+[00:31:10] Adam:  
 yeah, could you imagine?
 
-[00:31:04] Will:  
+[00:31:11] Will:  
 eight years into a 12 year thing, and be like, oh, you're fucking Oliver now, cousin of the Bradys.
 
 [00:31:17] Norm:  

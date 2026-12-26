@@ -466,16 +466,16 @@ That's the other part is that, and what to be clear, because you guys have been 
 [00:12:45] Norm:  
 the coolest thing we didn't mention last week is as his shop grows and as he gets new toys, the tools to work with,
 
-[00:12:45] Adam:  
+[00:12:51] Adam:  
 yeah,
 
-[00:12:45] Norm:  
+[00:12:51] Norm:  
 he thinks of in terms of what can I use this to do to add to the suit?
 
-[00:12:45] Adam:  
+[00:12:56] Adam:  
 Yeah,
 
-[00:12:45] Norm:  
+[00:12:57] Norm:  
 well, now I have a new supplier who can screen print this type of you know neoprene substitute. Well. That's going to be really cool for the Martian suit.
 
 [00:13:04] Adam:  

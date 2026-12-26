@@ -562,16 +562,16 @@ The entirety of it is that it's neat, and that stuff is incredible.
 [00:18:40] Adam:  
 I got inspired, and I realized also that we go into full production on Mythbusters Junior very soon.
 
-[00:18:40] Will:  
+[00:18:46] Will:  
 Yeah.
 
-[00:18:40] Adam:  
+[00:18:46] Adam:  
 And that I realized, oh, I've got to build my Comic Con costume now.
 
-[00:18:40] Will:  
+[00:18:51] Will:  
 Oh, right.
 
-[00:18:40] Adam:  
+[00:18:51] Adam:  
 Because I'm gonna time is gonna get short very quickly, so I made great strides on my Comic Con build yesterday.
 
 [00:18:58] Norm:  

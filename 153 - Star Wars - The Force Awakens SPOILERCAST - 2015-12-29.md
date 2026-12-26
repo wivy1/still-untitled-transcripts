@@ -1024,16 +1024,16 @@ Was really good, yeah.
 [00:28:14] Adam:  
 And I loved that Finn,
 
-[00:28:14] Norm:  
+[00:28:15] Norm:  
 yeah,
 
-[00:28:14] Adam:  
+[00:28:16] Adam:  
 that lightsaber belongs to me. Come and get it. Oh, that's great.
 
-[00:28:14] Will:  
+[00:28:19] Will:  
 Yeah.
 
-[00:28:14] Adam:  
+[00:28:20] Adam:  
 Also, by the way, full, full, full admission. I saw Han's death coming from away away
 
 [00:28:25] Will:  
@@ -1321,13 +1321,13 @@ Oh, his cameo, and I would call it a cameo,
 [00:34:33] Adam:  
 perfect, perfect length. But BB-8 as a as an update of R2, of a cute robotic character with a real personality,
 
-[00:34:33] Norm:  
+[00:34:42] Norm:  
 a puppy.
 
-[00:34:33] Adam:  
+[00:34:43] Adam:  
 Jesus Christ! At the point where Finn's like, " Come on, tell her where it is," and she tells him, and he gives him a thumbs up,
 
-[00:34:33] Norm:  
+[00:34:48] Norm:  
 Thumbs up.
 
 [00:34:49] Will:  
@@ -1573,10 +1573,10 @@ Oh yeah.
 [00:41:30] Norm:  
 When Han says, " Where did you get the lightsaber?" and Maz has a perfect response. That's a great question for another time.
 
-[00:41:30] Adam:  
+[00:41:38] Adam:  
 Right.
 
-[00:41:30] Norm:  
+[00:41:38] Norm:  
 That's a great way to say this is not the right time to explain that.
 
 [00:41:41] Adam:  

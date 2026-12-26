@@ -1312,16 +1312,16 @@ And so what I felt with Ghost in the Shell was I'm looking at cityscapes in whic
 [00:37:24] Will:  
 Well, at the end of when you watch the first five minutes of Blade Runner, it's really it was really clear to me that that was not a world that I wanted to inhabit.
 
-[00:37:24] Adam:  
+[00:37:30] Adam:  
 Right.
 
-[00:37:24] Will:  
+[00:37:30] Will:  
 Right.
 
-[00:37:24] Adam:  
+[00:37:31] Adam:  
 Yeah.
 
-[00:37:24] Will:  
+[00:37:31] Will:  
 No doubt, it seems neat. It seems like a neat place to go on vacation if you can time travel to the horrible future. Right. Do you get a sense of this is a place I'd want to be? This is a place I wouldn't want to be.
 
 [00:37:41] Adam:  

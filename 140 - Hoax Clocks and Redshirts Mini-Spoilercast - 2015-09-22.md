@@ -922,16 +922,16 @@ So that show is in one hour spurts, and occasionally for an hour at a time, the 
 [00:23:58] Norm:  
 Memories pop in. yeah, and the rules change. They don't know why they behave that way, and then everything goes back to normal,
 
-[00:24:00] Will:  
+[00:24:05] Will:  
 yeah,
 
-[00:24:00] Norm:  
+[00:24:06] Norm:  
 which is a great conceit because it's not always Star Trek,
 
-[00:24:00] Will:  
+[00:24:09] Will:  
 right?
 
-[00:24:00] Norm:  
+[00:24:10] Norm:  
 And the characters, the main characters, at least, don't realize that they're being. Influenced by some writer in the past writing their television show.
 
 [00:24:17] Will:  
@@ -1294,10 +1294,10 @@ Yeah,
 [00:32:02] Will:  
 like oh, yeah, or I mean, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
 
-[00:32:02] Adam:  
+[00:32:15] Adam:  
 Yeah,
 
-[00:32:02] Will:  
+[00:32:16] Will:  
 for normal people.
 
 [00:32:17] Adam:  

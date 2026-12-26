@@ -607,16 +607,16 @@ Did you buy anything?
 [00:19:16] Norm:  
 Yeah, I bought a like a. The biggest thing I bought was a Batwing from the Batman v Superman movie,
 
-[00:19:16] Adam:  
+[00:19:22] Adam:  
 Ooh.
 
-[00:19:16] Norm:  
+[00:19:22] Norm:  
 and. Not because the movie's great, but because the design of that airplane - it's almost like the alien character. Like it's in the film for very short period.
 
-[00:19:16] Adam:  
+[00:19:32] Adam:  
 Yeah.
 
-[00:19:16] Norm:  
+[00:19:33] Norm:  
 You ask them to draw.
 
 [00:19:34] Adam:  

@@ -43,16 +43,16 @@ that episode actually aired.
 [00:01:12] Will:  
 well, no, we recorded. We were actually we recorded a couple days before your wedding, didn't we?
 
-[00:01:12] Norm:  
+[00:01:16] Norm:  
 Yeah,
 
-[00:01:12] Will:  
+[00:01:17] Will:  
 the week of your wedding, like a month ago.
 
-[00:01:12] Adam:  
+[00:01:19] Adam:  
 Right.
 
-[00:01:12] Will:  
+[00:01:19] Will:  
 Wow, that was a month ago.
 
 [00:01:20] Adam:  
@@ -61,13 +61,13 @@ Yeah, that was a month ago because right after we recorded that, we I went down 
 [00:01:27] Norm:  
 Yep, that’s right.
 
-[00:01:27] Adam:  
+[00:01:28] Adam:  
 Right in the Central Valley.
 
-[00:01:27] Will:  
+[00:01:29] Will:  
 Okay.
 
-[00:01:27] Adam:  
+[00:01:29] Adam:  
 That will show up on tested later, and then I was back here for 16 hours for Norm's amazing, beautiful, lyrical, wonderful wedding.
 
 [00:01:38] Will:  

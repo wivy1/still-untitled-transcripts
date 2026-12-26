@@ -652,7 +652,7 @@ and we all love Westworld, the TV show,
 [00:18:49] Unknown speaker:  
 Mm-hmm.
 
-[00:18:49] Norm:  
+[00:18:59] Norm:  
 right? Did you see that at South by they set up a Westworld activation?
 
 [00:19:02] Will:  

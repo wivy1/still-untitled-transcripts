@@ -493,16 +493,16 @@ Yeah.
 [00:09:43] Norm:  
 I got to see the other guys because those movies just make me want to watch the other guys, which is Shane Black's movie,
 
-[00:09:43] Adam:  
+[00:09:48] Adam:  
 It’s great.
 
-[00:09:43] Norm:  
+[00:09:48] Norm:  
 He created those genres in the '80s.
 
-[00:09:43] Adam:  
+[00:09:51] Adam:  
 Yes,
 
-[00:09:43] Norm:  
+[00:09:51] Norm:  
 and he's come full circle. So,
 
 [00:09:52] Adam:  

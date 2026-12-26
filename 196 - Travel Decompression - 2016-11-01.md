@@ -514,10 +514,10 @@ That's really cool.
 [00:17:40] Norm:  
 We'll be down there. We'll have a little booth set up, and we're bringing Bill Doran. We're bringing Frank. [unclear: Sean / Shon]’s gonna be down there selling some of his stuff,
 
-[00:17:40] Adam:  
+[00:17:49] Adam:  
 Awesome.
 
-[00:17:40] Norm:  
+[00:17:50] Norm:  
 and we'll be chatting with people. Yeah.
 
 [00:17:51] Adam:  

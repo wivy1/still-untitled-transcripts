@@ -1066,19 +1066,19 @@ See, I knew that the Winter Soldier was Bucky Barnes, and I'm not, but I'm, and 
 [00:26:34] Adam:  
 I didn’t know.
 
-[00:26:34] Will:  
+[00:26:36] Will:  
 But I like I thought that the villain was the I thought he was the worst part of the movie. Like not not through any fault of his own.
 
-[00:26:34] Adam:  
+[00:26:42] Adam:  
 Yeah,
 
-[00:26:34] Will:  
+[00:26:42] Will:  
 he was just kind of a one note villain
 
-[00:26:34] Adam:  
+[00:26:45] Adam:  
 exactly
 
-[00:26:34] Will:  
+[00:26:45] Will:  
 without the Bucky Barnes connection.
 
 [00:26:47] Adam:  

@@ -1303,13 +1303,13 @@ a lot of early Michael Bay is. Absolutely wonderful,
 [00:40:17] Will:  
 Michael Bay's second or third best film, and a bunch of other stuff as well. See you guys next time. I guess that's it.
 
-[00:40:17] Adam:  
+[00:40:27] Adam:  
 Bye,
 
-[00:40:17] Norm:  
+[00:40:27] Norm:  
 bye, guys.
 
-[00:40:17] Will:  
+[00:40:28] Will:  
 Oh, hey, there's more stuff about Inside Out after this, so stay after the ad and you get some Inside Out business.
 
 [00:40:34] Adam:  

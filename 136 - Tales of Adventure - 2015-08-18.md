@@ -334,16 +334,16 @@ But both of those were zero humidity.
 [00:12:08] Will:  
 Stay in the shade. Drink a lot of water. You'll be fine.
 
-[00:12:08] Adam:  
+[00:12:10] Adam:  
 Yeah.
 
-[00:12:08] Will:  
+[00:12:10] Will:  
 That humidity stuff. I mean, I was in D.C. It was 95 and 90% humidity.
 
-[00:12:08] Adam:  
+[00:12:15] Adam:  
 Yeah.
 
-[00:12:08] Will:  
+[00:12:15] Will:  
 And you just kind of wanted to die the moment you walked outside.
 
 [00:12:18] Adam:  

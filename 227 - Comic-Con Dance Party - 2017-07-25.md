@@ -328,16 +328,16 @@ Oh yeah. Yeah. Five minutes. Five minutes.
 [00:08:42] Adam:  
 I got my dancing in. So Zach Levy, Zachary Levi. Sorry, I don't. Right.
 
-[00:08:42] Norm:  
+[00:08:49] Norm:  
 Yes.
 
-[00:08:42] Adam:  
+[00:08:49] Adam:  
 Pronounced that way?
 
-[00:08:42] Norm:  
+[00:08:49] Norm:  
 I think so.
 
-[00:08:42] Adam:  
+[00:08:51] Adam:  
 Zach always throws the dance party. That is going to be the dance party you want to be going to. It's really fun.
 
 [00:08:59] Danica:  
@@ -1084,10 +1084,10 @@ Yeah.
 [00:30:29] Adam:  
 Look, I feel like everything I've been seeing, everything that I know about the Blade Runner shoot and about the sets and the art direction and everything that that I've thus heard from inside, I'm really really excited.
 
-[00:30:29] Norm:  
+[00:30:46] Norm:  
 Yeah.
 
-[00:30:29] Adam:  
+[00:30:47] Adam:  
 Yeah. I know. I know. I know.
 
 [00:30:51] Norm:  

@@ -817,7 +817,7 @@ insanely. No, it's a sculpt, but it's a
 [00:28:37] Norm:  
 beautiful sculpt. A little bit larger than his head, but it was of Breaking Bad. Bryan Cranston.
 
-[00:28:37] Will:  
+[00:28:51] Will:  
 Okay.
 
 [00:28:51] Norm:  

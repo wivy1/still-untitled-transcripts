@@ -322,10 +322,10 @@ Um.
 [00:08:43] Adam:  
 So this
 
-[00:08:43] Will:  
+[00:08:44] Will:  
 Yeah.
 
-[00:08:43] Adam:  
+[00:08:44] Adam:  
 to me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would. Do for any one of these films,
 
 [00:08:56] Norm:  
@@ -499,13 +499,13 @@ Looking back at his whole oeuvre, and one movie they singled out was a movie act
 [00:15:26] Norm:  
 Never saw. it.
 
-[00:15:26] Adam:  
+[00:15:27] Adam:  
 With Jennifer Beals.
 
-[00:15:26] Will:  
+[00:15:28] Will:  
 Oh, okay.
 
-[00:15:26] Adam:  
+[00:15:28] Adam:  
 Now I've never seen this, but repeatedly in the article and then in the comments, people were talking with great affection for how wonderful this movie was, and I've been meaning to see it because I had no idea it was great.
 
 [00:15:41] Will:  

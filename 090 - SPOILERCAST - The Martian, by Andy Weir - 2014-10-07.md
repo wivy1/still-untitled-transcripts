@@ -841,16 +841,16 @@ inflatable.
 [00:21:54] Will:  
 Are inflatable. That's the thing that's been in works. Oh yeah. I mean, we've even demoed that space.
 
-[00:21:54] Adam:  
+[00:21:57] Adam:  
 Right.
 
-[00:21:54] Will:  
+[00:21:58] Will:  
 There are inflatable canvas resin enhanced fabs that were in orbit.
 
-[00:21:54] Adam:  
+[00:22:04] Adam:  
 Yeah.
 
-[00:21:54] Will:  
+[00:22:05] Will:  
 Like that stuff. I found that stuff very plausible. The solar cell stuff totally makes sense, especially if there's people there to sweep them off occasionally.
 
 [00:22:12] Adam:  

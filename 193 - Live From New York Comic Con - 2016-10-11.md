@@ -169,13 +169,13 @@ Right. Exactly.
 [00:04:21] Adam:  
 I may someday try and make him smile, but I don't. I want him just to. I want it to happen. I want the animatronic of this.
 
-[00:04:21] John Scalzi:  
+[00:04:30] John Scalzi:  
 Right.
 
-[00:04:21] Adam:  
+[00:04:30] Adam:  
 This smile.
 
-[00:04:21] Norm:  
+[00:04:31] Norm:  
 Around that fur.
 
 [00:04:32] John Scalzi:  
@@ -265,16 +265,16 @@ That was me.
 [00:06:58] Adam:  
 That was you.
 
-[00:06:58] John Scalzi:  
+[00:06:59] John Scalzi:  
 That was me.
 
-[00:06:58] Norm:  
+[00:07:01] Norm:  
 And now you know his internet handle.
 
-[00:06:58] John Scalzi:  
+[00:07:03] John Scalzi:  
 Bless his heart, yes.
 
-[00:06:58] Adam:  
+[00:07:04] Adam:  
 Bless his heart. which is How you say, go to hell in the South.
 
 [00:07:06] John Scalzi:  
@@ -457,13 +457,13 @@ Baymax.
 [00:13:04] Adam:  
 I want an inflatable Baymax costume. I bought one. It's kind of translucent. It doesn't quite work. It was going to be one of the things I wore, and they are giant.
 
-[00:13:04] John Scalzi:  
+[00:13:13] John Scalzi:  
 Right.
 
-[00:13:04] Adam:  
+[00:13:13] Adam:  
 But also, I know Scott Adsit, who did the voice of Baymax, who [unclear: would record / had recorded] some maybe custom things for me to say.
 
-[00:13:04] John Scalzi:  
+[00:13:19] John Scalzi:  
 Right. Right. Well, that would be the way you do it. And then I saw, as I was walking around, it's got a mecha of some sort or another.
 
 [00:13:20] Adam:  

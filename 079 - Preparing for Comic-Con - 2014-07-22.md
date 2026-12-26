@@ -1270,22 +1270,22 @@ Yeah, you - Should go as Danny’s date.
 [00:30:29] Frank:  
 Oh yeah, no, I don’t think Danny’s going this year.
 
-[00:30:29] Adam:  
+[00:30:32] Adam:  
 No.
 
-[00:30:29] Frank:  
+[00:30:33] Frank:  
 No, he didn’t go last year either.
 
-[00:30:29] Adam:  
+[00:30:34] Adam:  
 Shoot.
 
-[00:30:29] Frank:  
+[00:30:35] Frank:  
 Yeah.
 
-[00:30:29] Adam:  
+[00:30:35] Adam:  
 Totally.
 
-[00:30:29] Frank:  
+[00:30:36] Frank:  
 He used to have a booth. I used to -
 
 [00:30:37] Adam:  

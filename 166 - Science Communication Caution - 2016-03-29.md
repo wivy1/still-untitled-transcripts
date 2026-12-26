@@ -490,10 +490,10 @@ this is.
 [00:10:16] Adam:  
 It's now three and one against one of the world's top Go players.
 
-[00:10:16] Norm:  
+[00:10:20] Norm:  
 Go players,
 
-[00:10:16] Adam:  
+[00:10:21] Adam:  
 and Go is a game which is keeps being described in the articles, and I haven't looked into if this is actually true as exponentially more complex than chess.
 
 [00:10:29] Will:  
@@ -598,16 +598,16 @@ This is one of those
 [00:12:56] Norm:  
 powers of 10, though.
 
-[00:12:56] Adam:  
+[00:12:57] Adam:  
 Yeah,
 
-[00:12:56] Norm:  
+[00:12:57] Norm:  
 at 39,
 
-[00:12:56] Adam:  
+[00:12:58] Adam:  
 yeah,
 
-[00:12:56] Norm:  
+[00:12:59] Norm:  
 the 10, you know, that's yeah, that's a lot. I like that when you talk about how prime numbers tend to resist or prefer.
 
 [00:13:08] Adam:  
