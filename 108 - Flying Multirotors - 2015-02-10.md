@@ -407,7 +407,7 @@ The price, yeah, and the price of failure is high.
 You should have had Norm bring our Phantom to let them practice on.
 
 [00:11:39] Norm:  
-I did have enough batteries. And there's big differences between those quadcopters. And we'll talk more about it when we actually go in depth into the technology and in a separate tested video. But the DJI, just this one company with these two classes of quadcopters, the Phantom is something that is very maneuverable, not as maneuverable as you know your own 250 millimeter quad. But you can, you know, you can turn off the safety modes. You can do flips. You can race them.
+I did have enough batteries. And those are the big differences between those quadcopters. And we'll talk more about it when we actually go in depth into the technology and in a separate tested video. But the DJI, just this one company with these two classes of quadcopters, the Phantom is something that is very maneuverable, not as maneuverable as you know your own 250 millimeter quad. But you can, you know, you can turn off the safety modes. You can do flips. You can race them.
 
 [00:12:02] Will:  
 You can get kind of crazy.
