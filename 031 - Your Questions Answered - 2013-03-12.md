@@ -284,7 +284,7 @@ So, um, okay. I think we.
 So I'm agnostic. Let's. I'd say I'm agnostic about it. There are projects that I won't farm out, but they're few and far between. Like I've got a beautiful, beautiful, accurate kit of the one of the spinners from Blade Runner, and it's big. It's like it's got to be 18 inches long, with lights and everything. And if I dove into it would probably be about 40 or 50 hours of work for me. And I'm thinking about it, and I'm thinking how much I want to see it in here. And I'm thinking I'm just never going to get a. I'm not going to get around to that in the next five years.
 
 [00:09:20] Will:  
-Yeah, it's it's on the list of things to do. That if if you're like you're you're somewhat invalid, but not not so much that you can't work, but you, you're not you know.
+Yeah, it's it's on the list of things to do. That if you're like you're you're somewhat invalid, but not not so much that you can't work, but you, you're not you know.
 
 [00:09:27] Norm:  
 That's why you have kids.

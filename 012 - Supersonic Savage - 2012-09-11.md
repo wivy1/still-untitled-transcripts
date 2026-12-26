@@ -419,7 +419,7 @@ I had a little camera right on my face. When I'm pulling seven and a half Gs, I 
 Mm-hmm.
 
 [00:16:01] Adam:  
-So the the the the hornet takes off, and he goes, "You want to do a rapid ascent?" And I was like, "Sure." And he goes, "Ready? Hit it!" And when he says "hit it," it's not like you're like, "Okay, now something's going to happen." At the end of the T of "hit it," radical things happen, and in this case, the plane starts climbing at like 1,000 feet a second or something incredible,
+So the hornet takes off, and he goes, "You want to do a rapid ascent?" And I was like, "Sure." And he goes, "Ready? Hit it!" And when he says "hit it," it's not like you're like, "Okay, now something's going to happen." At the end of the T of "hit it," radical things happen, and in this case, the plane starts climbing at like 1,000 feet a second or something incredible,
 
 [00:16:22] Will:  
 Accelerating into the climb, right?

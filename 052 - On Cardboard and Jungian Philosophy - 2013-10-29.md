@@ -14,7 +14,7 @@ I'm Adam,
 and I'm Norm.
 
 [00:00:05] Will:  
-We are in an unusual. If if you don't watch other tested content, this is a shocking change of place for you.
+We are in an unusual. If you don't watch other tested content, this is a shocking change of place for you.
 
 [00:00:12] Adam:  
 I've done one podcast from here before.
