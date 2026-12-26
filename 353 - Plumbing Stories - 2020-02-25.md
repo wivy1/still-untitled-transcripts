@@ -146,7 +146,7 @@ If you can't show all the bad stuff happening, it could be like each scene begin
 Well, there's a there's the in Vegas. The how to go through security video is all of the Vegas acts as of like 1998 probably.
 
 [00:03:12] Norm:  
-Recently,
+Recently, they redid it.
 
 [00:03:13] Will:  
 Oh, they redid it?
