@@ -224,7 +224,7 @@ Oh wow, we hadn't even started.
 No,
 
 [00:10:32] Adam:  
-I thought we were in the middle of answering a question.
+I thought we were in the middle of answering a question from the audience.
 
 [00:10:36] Will:  
 This is a podcast. That was

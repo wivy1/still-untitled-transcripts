@@ -326,7 +326,7 @@ Yeah. So then the question came. What's the oldest recipe in history? And I said
 See, that's good. That's good. See how it works. Yeah, it works out. It all comes together.
 
 [00:05:17] Adam:  
-You got a good callback in there. Yeah. Yeah. Woohoo!
+You get a good callback in there. Yeah. Yeah. Woohoo!
 
 [00:05:26] Will:  
 Did you get a big cheer from that?
