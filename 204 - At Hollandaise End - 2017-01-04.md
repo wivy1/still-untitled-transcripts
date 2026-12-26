@@ -1355,7 +1355,7 @@ Which is a wonderful, wonderful film.
 That's the Helen Mirren one.
 
 [00:37:07] Norm:  
-Yes. So it's actually he actually wrote a bunch of movies. He did, The Queen is actually part of his Tony Blair trilogy. So he had
+Yes. So he actually wrote a bunch of movies. He did, The Queen is actually part of his Tony Blair trilogy. So he had
 
 [00:37:16] Adam:  
 that's

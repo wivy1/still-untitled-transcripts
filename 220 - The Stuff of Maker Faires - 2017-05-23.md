@@ -611,7 +611,7 @@ And the whole crew that puts on the Bay Area Maker Faire. I've known Sherry now 
 she's amazing
 
 [00:23:34] Adam:  
-blows my freaking mind and that whole team everyone from the people directing traffic to the people making sure the food's moving. And it's just it's the attitude is one of such sunniness and brightness and it's hot as balls.
+blows my freaking mind and that whole team everyone from the people directing traffic to the people making sure the food's moving. And the attitude is one of such sunniness and brightness and it's hot as balls.
 
 [00:23:49] Will:  
 Or raining,
