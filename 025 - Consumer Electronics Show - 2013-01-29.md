@@ -254,7 +254,7 @@ So I would assume that in this vast mix of all these products, there are, there'
 Yes.
 
 [00:04:42] Adam:  
-There's things that are surprises that show up that make a big splash that you want to see, and then there's stuff that other people end up being paying attention to, but that you come across and stumble across that are really awesome.
+There's things that are surprises that show up that make a big splash that you want to see, and then there's stuff that other people are not being paying attention to, but that you come across and stumble across that are really awesome.
 
 [00:04:52] Will:  
 That's the best stuff.
@@ -263,7 +263,7 @@ That's the best stuff.
 That's the best.
 
 [00:04:54] Adam:  
-And that's probably the least amount of it, right? Like it's hard to define that stuff.
+And that's probably the least amount of it, right? Like it's hard to find that stuff.
 
 [00:04:57] Will:  
 It's a lot of noise.
