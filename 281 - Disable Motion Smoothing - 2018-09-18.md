@@ -682,7 +682,7 @@ Whatever the so you know whatever whatever the filmmaker.
 [00:24:51] Norm:  
 When I watched the Dark Knight in IMAX scenes, I only see in 16:9, but in IMAX it was more four by three.
 
-[00:24:56] Unknown speaker:  
+[00:24:56] Will:  
 But you know that's a good example, though. Like that's a real problem.
 
 [00:25:00] Adam:  

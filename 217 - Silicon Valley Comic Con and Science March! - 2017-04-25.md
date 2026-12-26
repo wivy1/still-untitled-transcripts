@@ -567,6 +567,3 @@ Thank you, guys.
 
 [00:28:30] Norm:  
 Bye.
-
-[00:28:57] Unknown speaker:  
-Thanks again for listening to Still Untitled. If you have one extra minute, I'd love for you to help us. Do us a big favor and go to the website untitledsurvey.com to take a very short anonymous survey about today's episode. It would be a big help to keep this show running, and we'd all appreciate it. Again, that's untitledsurvey.com for a quick survey to help this show. We'll see you next week.

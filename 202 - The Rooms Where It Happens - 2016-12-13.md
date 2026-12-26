@@ -685,8 +685,8 @@ Yeah. Here is the thing about Ken Plume. Is when Ken says, " Oh, I'll introduce 
 [00:22:43] Will:  
 I. There are. I generally am pretty well behaved in situations with people that I admire or have great fame or impact on my life. I don't think I could have a conversation with Terry Gilliam. Like I don't think I'm capable of mustering thoughts and turning them into words.
 
-[00:23:00] Unknown speaker:  
-She said, thank, thank him. And that's it. Thank him. Appreciate the work. And yes.
+[00:23:00] Norm:  
+She said, thank him. And that's it. Thank him. Appreciate the work. And yes.
 
 [00:23:04] Adam:  
 Guillermo and I spent a lot of time talking about Brazil and time bandits.

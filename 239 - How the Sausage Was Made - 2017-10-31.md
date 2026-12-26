@@ -553,7 +553,7 @@ Yeah,
 [00:20:24] Kishore:  
 it was the best. I totally lost my voice doing it, but it was all I said afterwards was like that was worth it.
 
-[00:20:24] Unknown speaker:  
+[00:20:30] Kishore:  
 It was worth it just to see that happen.
 
 [00:20:33] Norm:  

@@ -1252,8 +1252,8 @@ That's. I mean, you could always just here's all. We don't need more origin stor
 [00:28:30] Will:  
 Yeah.
 
-[00:28:31] Unknown speaker:  
-I. I mean, I don't know. Why does what's Peter Parker's real motivation? I kind of. I don't. I don't understand.
+[00:28:31] Will:  
+I mean, I don't know. What's Peter Parker's real motivation? I kind of... I don't understand.
 
 [00:28:37] Norm:  
 You're talking about a comic book publishing technique that was like in the '90s and '80s,
