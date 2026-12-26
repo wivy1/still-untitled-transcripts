@@ -17,7 +17,7 @@ I'm Adam,
 and I'm Norm.
 
 [00:00:12] Adam:  
-Hey, good good morning.
+Hey, good morning.
 
 [00:00:13] Norm:  
 Good morning.
@@ -659,7 +659,7 @@ Not really a game, is it?
 No, it was some of them were by luck, but it was we. I love having this table back up again. I love watching my kids use genuine pool terminology, and I keep telling them, " You're going to go off out into the world, and you're going to call me and be like, 'Thanks for teaching me how to play pool.'
 
 [00:22:40] Will:  
-This is a skill that will pay pay back the time many fold over the years.
+This is a skill that will pay back the time many fold over the years.
 
 [00:22:44] Adam:  
 Totally, and it'll be really fun. It'll be really fun to play against other people in social situations.
@@ -695,7 +695,7 @@ Well, The Hustler, and The Color of Money, which are The Color of Money is a seq
 The Color of Money is Tom Cruise before he realized how famous he was going to be, and it is so good.
 
 [00:23:47] Adam:  
-And Paul Newman and Mary Elizabeth Mastrantonio. It's directed by Martin Scorsese. So Martin Scorsese. I Martin Scorsese did two, two movies back then, After Hours and The Color of Money, to prove to the studios that he could make a movie on budget and deliver it and make money with it. This was a sort of a focus thing to get, from what I understand, to gain back studio confidence, so he could make The Last Temptation of Christ, which still took several years after that. But After Hours with Griffin Dunne and Color of Money with Newman and Cruise are both terrific, just really, really solidly crafted, like pieces of carpentry, solidly crafted films. And The Color of Money is gorgeous.
+And Paul Newman and Mary Elizabeth Mastrantonio. It's directed by Martin Scorsese. So Martin Scorsese. I Martin Scorsese did two movies back then, After Hours and The Color of Money, to prove to the studios that he could make a movie on budget and deliver it and make money with it. This was a sort of a focus thing to get, from what I understand, to gain back studio confidence, so he could make The Last Temptation of Christ, which still took several years after that. But After Hours with Griffin Dunne and Color of Money with Newman and Cruise are both terrific, just really, really solidly crafted, like pieces of carpentry, solidly crafted films. And The Color of Money is gorgeous.
 
 [00:24:30] Will:  
 It's one of those things that it's from a period and it's a type of movie that you would think would be paced poorly. It wouldn't have aged well, and when you watch it again today, it is every bit as riveting as it was when I saw it in 1990 the first time.
@@ -713,7 +713,7 @@ Jack Klugman.
 Really?
 
 [00:24:49] Adam:  
-Yes. Oscar from The Odd Couple or Quincy from Quincy, MD. Jack Klugman was grew up as a pool hustler and actually beat Minnesota Fats in an exhibition game on television back in the early '60s. Yeah, he was the real thing. He was a genuine New York, terrifying pool pool player.
+Yes. Oscar from The Odd Couple or Quincy from Quincy, MD. Jack Klugman was grew up as a pool hustler and actually beat Minnesota Fats in an exhibition game on television back in the early '60s. Yeah, he was the real thing. He was a genuine New York, terrifying pool player.
 
 [00:25:07] Norm:  
 Do you find yourself watching pool?

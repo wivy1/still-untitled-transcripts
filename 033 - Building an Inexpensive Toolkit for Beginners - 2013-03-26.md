@@ -29,7 +29,7 @@ We have. Well, there's a lot of spacesuit action going on in my life right now.
 Oh, that's a perfectly normal thing for any human being to say.
 
 [00:00:19] Adam:  
-I, through through an Etsy maker, I have pulled the trigger on a commission for a Mercury-era spacesuit, which is actually I realized I love the AL7, your standard moon landing spacesuit. I worked on accuratizing one for years, and I've got a really nice one. But I've always loved the Mercury suit.
+I, through an Etsy maker, I have pulled the trigger on a commission for a Mercury-era spacesuit, which is actually I realized I love the AL7, your standard moon landing spacesuit. I worked on accuratizing one for years, and I've got a really nice one. But I've always loved the Mercury suit.
 
 [00:00:38] Will:  
 Well, because they didn't -
@@ -365,7 +365,7 @@ Right.
 But you want if you have good a good pair of snips that gives you good fine control, you don't need the stripper.
 
 [00:09:11] Adam:  
-Ah, this is true. This is true. You could go with a simple pair of dikes, which is what those wire wire snips are called.
+Ah, this is true. This is true. You could go with a simple pair of dikes, which is what those wire snips are called.
 
 [00:09:17] Will:  
 They have no super offensive names across the board.
@@ -434,7 +434,7 @@ Yeah.
 And they will cut everything. They have these drop-forged hardened jaws that I have never met a thing they can't make it through.
 
 [00:11:17] Will:  
-You can like cut cut through sheet steel and all sorts of stuff.
+You can like cut through sheet steel and all sorts of stuff.
 
 [00:11:21] Adam:  
 Yeah, but it's more for wire. Yeah, it's more for wire. Sorry, they're not like scissors. They're nippers, just like dikes. But they'll cut through plant wire and spring steel. They'll cut springs.
@@ -590,7 +590,7 @@ You can get a circular saw for like $20 now too, if you get the cheapo.
 Really, really, wow! I'll tell you, for those electrical tools, the Harbor Freight isn't often the way to go. Those tools, those can be so cheap, cheapy, cheapy that it's not even worth. That's where garage sales can be great.
 
 [00:16:45] Will:  
-So one of the things that I do when I'm working on a project is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like a like say a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my, in addition to building, building something cool, I also end up with a new tool at the end.
+So one of the things that I do when I'm working on a project is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like a like say a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my, in addition to building something cool, I also end up with a new tool at the end.
 
 [00:17:06] Adam:  
 Well, so when I was a beginning maker, one of the deals I came up with, and I'm not sure if we've talked about this here before.
@@ -866,7 +866,7 @@ Okay,
 so I put together a lovely toolkit for her. What's hilarious is it's become the most useful thing in our house because my tools don't stay in the house. I move them between the shop and work and all the stuff, and they're constantly in flux and motion. I have three or four sets of most things, but you know, when I need something in the house, this toolkit of my wife's, everything goes back in it when it's done, and it's always fully stocked. It has everything that we need.
 
 [00:26:20] Will:  
-Wrenches, stuff like that. Box box wrenches, maybe.
+Wrenches, stuff like that. Box wrenches, maybe.
 
 [00:26:23] Adam:  
 You know, a crescent wrench is going to be, again, for your starting out, your $200 budget. A crescent wrench is going to supply you with most of what you need. Investing in box-end wrenches later, that's an investment. You are going to want to, you know, even a small set of reasonable English and metric is going to run you $30 or $40. That's a real investment. But a two sizes of crescent wrench is going to supply you most of what you need. A small one like a little six inch and a large one like a nine inch.
@@ -1091,7 +1091,7 @@ Yeah,
 yeah.
 
 [00:32:26] Adam:  
-Continuity is the biggest one. Some cheap multimeters do not come with a continuity alarm, and continuity alarm means I want to make sure that this is connected all the way to that. So when I touch both ends, it goes beep and tells me I have continuity across the circuit. That is one of the single most useful parts of every multimeter. And if yours, if the one you're looking at doesn't have it, don't get it. Grip clips, those those, those spring clips that are just like you grab the bottom and they open up and they hold stuff. They've got a rubberized ends. Those are crazy useful. And like clamping is going to be a key thing that most people don't think about when they begin making.
+Continuity is the biggest one. Some cheap multimeters do not come with a continuity alarm, and continuity alarm means I want to make sure that this is connected all the way to that. So when I touch both ends, it goes beep and tells me I have continuity across the circuit. That is one of the single most useful parts of every multimeter. And if yours, if the one you're looking at doesn't have it, don't get it. Grip clips, those spring clips that are just like you grab the bottom and they open up and they hold stuff. They've got a rubberized ends. Those are crazy useful. And like clamping is going to be a key thing that most people don't think about when they begin making.
 
 [00:33:02] Will:  
 Yeah,

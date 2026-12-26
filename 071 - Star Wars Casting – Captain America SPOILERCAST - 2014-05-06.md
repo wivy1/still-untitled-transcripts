@@ -116,7 +116,7 @@ V was yeah. It
 just removed ambiguity from basic characters.
 
 [00:02:28] Adam:  
-Every Every letter was reduced to its critical line.
+Every letter was reduced to its critical line.
 
 [00:02:32] Will:  
 Yeah, and there was no uppercase lowercase distinction. You just swiped up beforehand to indicate that you wanted uppercase, and I mean it worked. It worked pretty good, reasonably well.
@@ -395,7 +395,7 @@ it's just easier for those communities to find each other.
 And now with the internet, it is that is exactly right. That that's what has happened is those marginalized communities are not so marginalized when you go to Pinterest and find 55 other pre 1920s Zippo collectors.
 
 [00:10:38] Will:  
-Right. Well, eBay started this. Right. Yeah. eBay started this in the late '90s, mid '90s, when all of a sudden you realize, wait, somebody else collects whatever whatever it is that is the weird thing that you like to collect.
+Right. Well, eBay started this. Right. Yeah. eBay started this in the late '90s, mid '90s, when all of a sudden you realize, wait, somebody else collects whatever it is that is the weird thing that you like to collect.
 
 [00:10:38] Adam:  
 Oh man,
@@ -419,7 +419,7 @@ I was actually the other night looking not only at Six Million Dollar Man to fin
 all gone. Yeah,
 
 [00:11:10] Adam:  
-but the one that I wanted was the Maskatron, which had Michael Ironside’s face, Oscar Madison’s, Oscar, Oscar Goldman.
+but the one that I wanted was the Maskatron, which had Michael Ironside’s face, Oscar Madison’s, Oscar Goldman.
 
 [00:11:19] Will:  
 Oscar Goldman. I know that because of the 40-year-old virgin.
@@ -470,7 +470,7 @@ I think, but I think so. The thing that happened in the '70s and '80s is that al
 Right.
 
 [00:12:14] Will:  
-People didn't realize it had any value, and they threw it all out. And then when the initial Star Wars stuff hit, and people people realized that that first collection of what like 12 action figures or whatever it was was insanely valuable to collectors, that ruined the whole thing. It's all done.
+People didn't realize it had any value, and they threw it all out. And then when the initial Star Wars stuff hit, and people realized that that first collection of what like 12 action figures or whatever it was was insanely valuable to collectors, that ruined the whole thing. It's all done.
 
 [00:12:38] Adam:  
 I think I'm still right about this. That Fon Davis actually owns a complete set of Star Wars figures.
@@ -833,7 +833,7 @@ and because you can have movies where two leads rarely encounter another, so the
 Right. Oh yeah,
 
 [00:19:52] Norm:  
-and just based on that assumption, then they propagate like how how you could have all the other relationships in the movie
+and just based on that assumption, then they propagate like how you could have all the other relationships in the movie
 
 [00:19:58] Will:  
 Daisy Ridley, I think, right?

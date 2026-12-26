@@ -500,7 +500,7 @@ There’s so many things that come into account when you are talking about a mak
 So, what are the things that the makeup department of the Academy voters? What do they look for? What do they vote on? How do you compare a movie like that?
 
 [00:24:41] Frank Ippolito:  
-Well, you have to remember that half of the voting body is also hairstylists, so hair plays a big role. I mean, yes, all all three of those nominees had excellent work, right? But I mean, there's a lot of characters in there. There's a lot of different scenarios. There's a lot of time jumping. I mean, there's there's a lot of stuff that goes on in Suicide Squad. I wouldn't have picked it, but I can't look at it and go. I don't even know why this thing's nominated. There's a lot of you know tricky work in there, and I mean, doing doing makeup on a large film like that, and especially with the tribulations that I've heard about that production, I couldn't fathom keeping continuity on that. That seems like insane. So right, right, right. That's a tough. That's a tough thing to do. So yeah,
+Well, you have to remember that half of the voting body is also hairstylists, so hair plays a big role. I mean, yes, all all three of those nominees had excellent work, right? But I mean, there's a lot of characters in there. There's a lot of different scenarios. There's a lot of time jumping. I mean, there's there's a lot of stuff that goes on in Suicide Squad. I wouldn't have picked it, but I can't look at it and go. I don't even know why this thing's nominated. There's a lot of you know tricky work in there, and I mean, doing makeup on a large film like that, and especially with the tribulations that I've heard about that production, I couldn't fathom keeping continuity on that. That seems like insane. So right, right, right. That's a tough. That's a tough thing to do. So yeah,
 
 [00:25:28] Adam:  
 and I think what you're pointing out is really valid, Frank. There are these are industry professionals who, like you, look at a film like that with a completely different eye towards what is executed, but also how it's executed, how the story gets told. There are subtleties to how those stories get told that a civilian would never spot or realize is ludicrously difficult.
@@ -551,7 +551,7 @@ Right, right, right, right, right. Okay, I'll buy that.
 Yeah, and it's also one of those categories. Like people say, how sci-fi films will never win Best Picture because that's not what people want to recognize. On makeup, it is. It feels like it's the opposite, where people like they want to see the flashy thing win, or they want to see the most the thing that the most transformative thing win.
 
 [00:27:41] Frank Ippolito:  
-Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive. To me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those those little subtle things.
+Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive. To me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those little subtle things.
 
 [00:28:14] Adam:  
 Well, and specifically, if the job is done right, you shouldn't notice it.
@@ -671,7 +671,7 @@ Yeah, it's really, really, really fun to do, and the crowd response is, Oh, I'm 
 Good.
 
 [00:33:20] Norm:  
-There are plenty of cities left. You go to BrainCandyLive.com. There will be details about this leg. Adam, you're planning a fall leg as well to visit all the cities that people who who aren't able to make it this leg, maybe more toward the west coast.
+There are plenty of cities left. You go to BrainCandyLive.com. There will be details about this leg. Adam, you're planning a fall leg as well to visit all the cities that people who aren't able to make it this leg, maybe more toward the west coast.
 
 [00:33:37] Adam:  
 Absolutely, yes, we will, and so those dates for the fall tour will be announced soon. We're still booking that tour, but as soon as we have those dates, you will have them, and if you're coming out to see us on the road here, get strap yourselves in because we're having a great time and it's a really fun show.

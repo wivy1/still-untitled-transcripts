@@ -425,7 +425,7 @@ She pooped in the house twice.
 Oh, really?
 
 [00:16:50] Norm:  
-Yeah, yeah. We left her with someone to take care of her while I was on vacation, and there's some training might have been undone. I've been going through a. So we have a couple of laser cutters in the office, and you know, a long time ago, Adam, we talked about recasting, right? The controversy with recasting, and that's the idea that people buy buy props or buy things and then make a mold of them themselves and then start selling them.
+Yeah, yeah. We left her with someone to take care of her while I was on vacation, and there's some training might have been undone. I've been going through a. So we have a couple of laser cutters in the office, and you know, a long time ago, Adam, we talked about recasting, right? The controversy with recasting, and that's the idea that people buy props or buy things and then make a mold of them themselves and then start selling them.
 
 [00:17:16] Adam:  
 Well, and to be specific, let's just be really clear here. Within the prop collecting community, if you own the original version of a prop and you throw it into rubber and make castings available, that's genuinely considered okay. Yeah. But if you are a prop, if you have made your own version of that prop, you've sculpted your own Sankara stones or your own Blade Runner gun, and somebody else takes pieces of that or takes that and sells it as theirs, that's recasting, and that's considered really shitty.
@@ -839,7 +839,7 @@ Have you seen my workshop?
 I have not.
 
 [00:30:37] Simone:  
-No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
+No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
 
 [00:30:57] Norm:  
 So [unclear: you got really excited about organization / you gotta really consider the organization and storage].

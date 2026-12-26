@@ -197,7 +197,7 @@ For - I mean, for us, we've had a TiVo since the dawn of time.
 Yeah.
 
 [00:03:37] Will:  
-It's since since TiVo was a thing, I, my wife was like, " Hey, you got to get one of those." It's the first time she ever said that about TV electronics. So I went straight down to Best Buy and dropped the dropped $300.
+It's since TiVo was a thing, I, my wife was like, " Hey, you got to get one of those." It's the first time she ever said that about TV electronics. So I went straight down to Best Buy and dropped the dropped $300.
 
 [00:03:37] Adam:  
 Right.
@@ -512,7 +512,7 @@ for a second.
 Why, why don't you just get a SIM card, an Australian SIM card, and jam it in?
 
 [00:11:14] Adam:  
-It now, I looked into this when we went to Scotland. I didn't look into it in Australia. It's complicated. It's complicated because of the different different cellular antennas within the phone.
+It now, I looked into this when we went to Scotland. I didn't look into it in Australia. It's complicated. It's complicated because of the different cellular antennas within the phone.
 
 [00:11:14] Will:  
 Yeah. You had 700 1900.
@@ -926,7 +926,7 @@ Right, you lighten your load as you go. Right, and that is a key part of backpac
 you just take a Kindle.
 
 [00:22:35] Adam:  
-That’s it. You bring a Paperwhite, and you have one way of one one weight that carries all the books you want.
+That’s it. You bring a Paperwhite, and you have one way of one weight that carries all the books you want.
 
 [00:22:41] Will:  
 Yeah, two weeks in it, or
@@ -959,7 +959,7 @@ She was, I guess, around 26. 27, and so it was the I think the mid, the middle l
 Is that something that anyone, either any of these people, any of you guys on this table, ever want to do? A long walk across country. It's a very cliche thing to do, but it's very like there's something very enamoring about. it.
 
 [00:23:11] Adam:  
-Well, so this is we've been talking about this person off off podcast, but my wife and I have been upgrading our camping gear with the plan to do some camping this fall and winter which is the optimal season for Cal- Northern California camping. Wonderful. And camping gathering camping gear satisfies all of my spielkas about organization and knolling and research and everything. But also, I wanted to make sure that my hiking boots weren't going to kill me, so I started hiking in them, and the hiking felt really good. And so now every day for the past couple months, minus Australia, I've been strapping on a 35 pound pack and walking a couple miles every day, and it feels really really good and I'm experiencing that that euphoria from the working out that I've always heard about for the first time in my life because I kind of like I need to have a purpose. I guess maybe I'm sort of a prepper now, right?
+Well, so this is we've been talking about this person off podcast, but my wife and I have been upgrading our camping gear with the plan to do some camping this fall and winter which is the optimal season for Cal- Northern California camping. Wonderful. And camping gathering camping gear satisfies all of my spielkas about organization and knolling and research and everything. But also, I wanted to make sure that my hiking boots weren't going to kill me, so I started hiking in them, and the hiking felt really good. And so now every day for the past couple months, minus Australia, I've been strapping on a 35 pound pack and walking a couple miles every day, and it feels really really good and I'm experiencing that that euphoria from the working out that I've always heard about for the first time in my life because I kind of like I need to have a purpose. I guess maybe I'm sort of a prepper now, right?
 
 [00:24:11] Will:  
 Hold on, but are you a robot apocalypse prepper or are you a super flu prepper?
@@ -1043,7 +1043,7 @@ I need more social interaction with human beings.
 Yeah. Did you run into anybody else?
 
 [00:26:05] Will:  
-Oh, I met, met tons of fascinating people. Like I met. So I walked from. I grew up about four miles from the trail from the AT, and I just started.
+Oh, I met tons of fascinating people. Like I met. So I walked from. I grew up about four miles from the trail from the AT, and I just started.
 
 [00:26:15] Adam:  
 Oh right, so I've heard the Appalachian Trail is really crowded.
@@ -1070,7 +1070,7 @@ Yeah.
 I think I'd like to do a month and then take some time off or you know rent an Airbnb someplace and then get back on the trail at the end of that two weeks or.
 
 [00:26:53] Adam:  
-But also maybe even do it with your family. I've been. I bought the boys packs because I figured, you know, this is a good age. 15, they get some camping and some hiking. And now and then when they leave home in a few years, which will be like that, they'll have a pack for life. They'll have the skills to do that. Every hike we did in Australia, New Zealand, Julia and I were thinking and talking about Wild because it's so powerful. The way she writes about how the isolation is both liberating and claustrophobic. How how her feelings about the trail and her isolation on it change over the course of 100 days. How she changes.
+But also maybe even do it with your family. I've been. I bought the boys packs because I figured, you know, this is a good age. 15, they get some camping and some hiking. And now and then when they leave home in a few years, which will be like that, they'll have a pack for life. They'll have the skills to do that. Every hike we did in Australia, New Zealand, Julia and I were thinking and talking about Wild because it's so powerful. The way she writes about how the isolation is both liberating and claustrophobic. How her feelings about the trail and her isolation on it change over the course of 100 days. How she changes.
 
 [00:27:38] Norm:  
 You change day to day.

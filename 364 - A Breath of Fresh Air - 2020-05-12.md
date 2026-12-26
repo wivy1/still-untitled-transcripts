@@ -329,13 +329,13 @@ Yeah. But what’s really interesting?
 I'll have to check that out.
 
 [00:19:58] Norm:  
-I mean, it's. It's 100%. It's a mark. It's a marketing tool, right? It's like, yeah. It's helping promote the show. It's for people who already bought in. It's for us who love the show and want a little bit more more of it. But it's also interesting because I can. There's like a. They never mention the new trilogy, right? There's this almost elephant in the room, and I'm watching this behind the scenes series, and the first one is about the director. So they have Bryce Dallas Howard. There's Taika Waititi, who's you know obviously in the Disney family with Thor Ragnarok Deborah Chow, and one other director who did the. And it's clear that they're trying to set up that this is like for the Mandalorian, the new like creative force, and it's diverse, and they're allowed to tell their own stories and bring their experiences as actors or action directors or comedy writers like Taika to Star Wars, and it's very much projecting this. Star Wars is safe. The future of Star Wars and the legacy that what we love from the original trilogy and even the prequel trilogy is now being shepherded into this new generation with this new creative team. And it's really like it's fun because they're all come from different, very different backgrounds, and it's all shepherded by Favreau and Dave Filoni. And have you ever met Dave Filoni?
+I mean, it's. It's 100%. It's a mark. It's a marketing tool, right? It's like, yeah. It's helping promote the show. It's for people who already bought in. It's for us who love the show and want a little bit more of it. But it's also interesting because I can. There's like a. They never mention the new trilogy, right? There's this almost elephant in the room, and I'm watching this behind the scenes series, and the first one is about the director. So they have Bryce Dallas Howard. There's Taika Waititi, who's you know obviously in the Disney family with Thor Ragnarok Deborah Chow, and one other director who did the. And it's clear that they're trying to set up that this is like for the Mandalorian, the new like creative force, and it's diverse, and they're allowed to tell their own stories and bring their experiences as actors or action directors or comedy writers like Taika to Star Wars, and it's very much projecting this. Star Wars is safe. The future of Star Wars and the legacy that what we love from the original trilogy and even the prequel trilogy is now being shepherded into this new generation with this new creative team. And it's really like it's fun because they're all come from different, very different backgrounds, and it's all shepherded by Favreau and Dave Filoni. And have you ever met Dave Filoni?
 
 [00:21:23] Adam:  
 I don't not. I have not.
 
 [00:21:25] Norm:  
-We know people who who know him, and we haven't met him. But the thing that gets across so well is that Dave Filoni is like he's a hardcore Star Wars fan. He is like he is the guy whose dream job. He knows more about Star Wars than he's like Star Wars fan first, then writer director.
+We know people who know him, and we haven't met him. But the thing that gets across so well is that Dave Filoni is like he's a hardcore Star Wars fan. He is like he is the guy whose dream job. He knows more about Star Wars than he's like Star Wars fan first, then writer director.
 
 [00:21:44] Adam:  
 That's great. That's great.
@@ -407,7 +407,7 @@ Yeah,
 yeah,
 
 [00:30:14] Will:  
-yeah. I mean, the thing about the MCU is that even even when like when they take a comic storyline, whether it's World Planet Hulk or the Warren Ellis's Extremis stuff, and they like take the bits and pieces, they cherry pick the little bits of that story out and put it into a movie. As a fan of like Warren Ellis's Extremis line, I was really stoked, even though it wasn't the story from the comic book. I was stoked to see that reference in Iron Man Three, or I was stoked to see the Planet Hulk stuff in like the tiny tiny tiny slice of that that came up in Ragnarok, and it was gratifying. Whereas and if you contrast that with the reaction that people had when Luke Skywalker was a used up shell of a man in Last Jedi. Like people were pissed about that, and like people feel very strongly about those characters in a way that I, as somebody who thought he felt very strongly about those characters, I was surprised by.
+yeah. I mean, the thing about the MCU is that even when like when they take a comic storyline, whether it's World Planet Hulk or the Warren Ellis's Extremis stuff, and they like take the bits and pieces, they cherry pick the little bits of that story out and put it into a movie. As a fan of like Warren Ellis's Extremis line, I was really stoked, even though it wasn't the story from the comic book. I was stoked to see that reference in Iron Man Three, or I was stoked to see the Planet Hulk stuff in like the tiny tiny tiny slice of that that came up in Ragnarok, and it was gratifying. Whereas and if you contrast that with the reaction that people had when Luke Skywalker was a used up shell of a man in Last Jedi. Like people were pissed about that, and like people feel very strongly about those characters in a way that I, as somebody who thought he felt very strongly about those characters, I was surprised by.
 
 [00:31:13] Adam:  
 I am going to go off on a tangent here and tell you. I forgot. I keep forgetting to let you guys know. I finished Westworld this week.
@@ -572,7 +572,7 @@ Cool.
 So we might have some work to do, but we're going to show her Captain Marvel tonight.
 
 [00:36:57] Will:  
-You should get her to rank them. Just to get - show her all all 25 movies and put them in order from best to worst.
+You should get her to rank them. Just to get - show her all 25 movies and put them in order from best to worst.
 
 [00:37:03] Adam:  
 That is a that's a tough thing to do to an 85 year old broad. Come on,
@@ -623,7 +623,7 @@ yeah. So I'm going to tease here. I spent a week on a large franchise production
 both in the moment and in the edit, and then also it requires trust. Honestly, right to be open with the collaborators because it's a very easy situation where everyone just says yes or defers to you, and people make the easy choice, and it's the hard choices that make great products.
 
 [00:40:33] Adam:  
-Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the videotape; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you watching watching multiple takes of the same scene.
+Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the videotape; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you watching multiple takes of the same scene.
 
 [00:41:02] Norm:  
 And that's I'll go back to that Disney behind the scenes to the Mandalorian. As the directors, as Taika Waititi and Bryce Dallas Howard talked about their approaches. One of the things that Bryce Dallas Howard said was, " She was a newbie in production. She did the episode that was, um, the one where the the alien planet get invaded by the ATAT, and they have to kind of
@@ -680,7 +680,7 @@ Wow!
 Right?
 
 [00:44:39] Will:  
-Does that happen after after after his sister leaves? It has to, right? It's when he's it's when it's Patrick Fugit, not Young William.
+Does that happen after his sister leaves? It has to, right? It's when he's it's when it's Patrick Fugit, not Young William.
 
 [00:44:50] Adam:  
 Yeah. Yes, that's correct.
@@ -722,7 +722,7 @@ The thing that his yeah his commentaries are very good. That's all I'll say. Any
 Yeah,
 
 [00:45:51] Will:  
-that's a good point. Norm Norm's giving me the stop talking will.
+that's a good point. Norm's giving me the stop talking will.
 
 [00:45:55] Norm:  
 We will issue our homework on social media after we've discussed it. But it's good to see you guys. Yeah. See what you're building, Adam. I hope everyone stays safe. Last shout out. Our friend Max at Lunar Replicas sent.

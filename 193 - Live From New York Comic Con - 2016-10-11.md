@@ -335,7 +335,7 @@ Yeah. She
 [unclear: is nice / from PS9].
 
 [00:09:02] John Scalzi:  
-Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that you have that thing where you know someone, someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
+Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that you have that thing where you know someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
 
 [00:09:02] Adam:  
 yeah,
@@ -680,7 +680,7 @@ You paint yourself into a corner, and then suddenly,
 that's great.
 
 [00:18:05] John Scalzi:  
-But that's the whole thing is and the fan appreciation of the guy running around with an ice cream maker maker is exactly that. The fact that Star Wars Rebels exists and has Wedge in it.
+But that's the whole thing is and the fan appreciation of the guy running around with an ice cream maker is exactly that. The fact that Star Wars Rebels exists and has Wedge in it.
 
 [00:18:05] Adam:  
 Right.
@@ -737,7 +737,7 @@ Right. Exactly. While you're off doing whatever it is you're doing, they are sta
 Well, and back to your original point we come here to Comic Con. All three of us come here for work. Right. We have lots to do while we're here, but that's by design. We like working hard. Yeah. We like coming and seeing our friends and coming to this, but also I think people might not realize how inspiring we find it to come here and see that kind of. That itch getting scratched in every possible way.
 
 [00:20:57] John Scalzi:  
-Sure. Well, I mean, it is. It is easy, especially if you do a lot of conventions, as I think we all do, to begin to feel a little bit blasé about it. Because it is. It's a. It's a another convention center, another floor, another set of people doing all this sort of stuff, and so you can get a little bit jaded about it. And so it is actually worth it to make the effort to realize that actually, Wil, Wil Wheaton said something very smart to me once at sort of the beginning of when I started doing that thing where I got lines. Right. Right. And he'd had lines for a long time, and he said to me, " You will see, 100, 200, 300 people, and you will not remember them all, but they are all coming to see you, and they will remember that moment. You owe them that moment. And every time that I feel myself becoming, oh God, I've got to be here, I remember what he said. It's like this is their moment. And you have to make sure that their moment with you, even if it is like waving at you in passing,
+Sure. Well, I mean, it is. It is easy, especially if you do a lot of conventions, as I think we all do, to begin to feel a little bit blasé about it. Because it is. It's a. It's a another convention center, another floor, another set of people doing all this sort of stuff, and so you can get a little bit jaded about it. And so it is actually worth it to make the effort to realize that actually, Wil Wheaton said something very smart to me once at sort of the beginning of when I started doing that thing where I got lines. Right. Right. And he'd had lines for a long time, and he said to me, " You will see, 100, 200, 300 people, and you will not remember them all, but they are all coming to see you, and they will remember that moment. You owe them that moment. And every time that I feel myself becoming, oh God, I've got to be here, I remember what he said. It's like this is their moment. And you have to make sure that their moment with you, even if it is like waving at you in passing,
 
 [00:20:57] Norm:  
 Yeah.

@@ -506,7 +506,7 @@ Look, I see a Totoro lamp with a light-up umbrella. I'm gonna have to get two of
 That is pretty good.
 
 [00:15:23] Norm:  
-Yeah. Yeah. What What are your some of your favorite gifts that you're planning on giving this this holiday?
+Yeah. Yeah. What are your some of your favorite gifts that you're planning on giving this this holiday?
 
 [00:15:27] Adam:  
 This sounds this year more than any other year. I'm a little bit disgusted with the idea of just buying some piece of shit that someone's going to put on their desk, like a chachki. So I feel much more inclined to give something that's meaningful. And in the meaningful department for me, it's that we make something. And by we, my wife and I are planning to come in here in the next week and a half and make a bunch of presents for people. That is a real thing. And then also books. I love thinking about what someone likes and buying them a beautiful book about that thing or something that I think they're going to love. I recently bought. It's actually right over here. Hold on. Where is it? Wait a second. Oh, we're doing this in real time.
@@ -722,7 +722,7 @@ It's exactly what you think it is. It's the same people who run like the Ren Fai
 wasn't there used to be one in Marin?
 
 [00:21:25] Norm:  
-Well, in San Francisco proper, right in the city, because it's it. We don't have any farmland, and like we don't have a state state fair.
+Well, in San Francisco proper, right in the city, because it's it. We don't have any farmland, and like we don't have a state fair.
 
 [00:21:32] Will:  
 They're not gonna do it.
@@ -1388,7 +1388,7 @@ After
 the wind rises.
 
 [00:35:18] Adam:  
-After after our conversation about our frustration with Apple, I got several tweets from people going, " I work for Apple. There's no way to solve your problem." Yeah.
+After our conversation about our frustration with Apple, I got several tweets from people going, " I work for Apple. There's no way to solve your problem." Yeah.
 
 [00:35:30] Will:  
 I. I. My favorite stealth Christmas movie, by the way, Batman Returns.
@@ -1961,13 +1961,13 @@ It's been hard. Did you see the tweet thread that Kumail Nanjiani posted this mo
 No.
 
 [00:48:22] Will:  
-Oh my god, it's the it is the best thing. Basically, the upshot is that Kumail took a job interviewing people on the red carpet at Comic Con in like 10 years ago, before before Silicon Valley, before all of his other stuff. And he interview he was introduced to Rian Johnson. He interviewed Rian Johnson on the Looper slash Total Recall remake thing. He recognized him. He knew he was, and he said, " Oh, I'm so excited to see how Total Recall turned out." Introduced him like he started an interview him as the director of Total Recall, the Total Recall remake. And Rian Johnson was cool about it and laughed and was like, " Oh no, that that would be awesome, but that's not me. I made Looper." Blah blah blah blah blah. And they laughed about it. And he you know Kumail had had a whole day of people being shitty to him on the red carpet, and he remembered Rian Johnson being kind despite of. Pretty big faux pas,
+Oh my god, it's the it is the best thing. Basically, the upshot is that Kumail took a job interviewing people on the red carpet at Comic Con in like 10 years ago, before Silicon Valley, before all of his other stuff. And he interview he was introduced to Rian Johnson. He interviewed Rian Johnson on the Looper slash Total Recall remake thing. He recognized him. He knew he was, and he said, " Oh, I'm so excited to see how Total Recall turned out." Introduced him like he started an interview him as the director of Total Recall, the Total Recall remake. And Rian Johnson was cool about it and laughed and was like, " Oh no, that that would be awesome, but that's not me. I made Looper." Blah blah blah blah blah. And they laughed about it. And he you know Kumail had had a whole day of people being shitty to him on the red carpet, and he remembered Rian Johnson being kind despite of. Pretty big faux pas,
 
 [00:48:22] Adam:  
 yeah, yeah, yeah.
 
 [00:48:22] Will:  
-And then they like they laughed about it 10 years later after after Silicon Valley or something like that. It's a great thread. I'll send you the links we can post.
+And then they like they laughed about it 10 years later after Silicon Valley or something like that. It's a great thread. I'll send you the links we can post.
 
 [00:49:27] Adam:  
 I got to know Rian Johnson recently, and he's absolutely the humblest, most delightful, sweet-natured man I've met in a long time.

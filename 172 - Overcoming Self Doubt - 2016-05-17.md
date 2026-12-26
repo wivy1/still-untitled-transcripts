@@ -110,7 +110,7 @@ So, have we talked about my WALL-E theory? Speaking of
 No.
 
 [00:02:36] Will:  
-viral, viral knowledge through through a movie.
+viral, viral knowledge through a movie.
 
 [00:02:36] Adam:  
 Go for it.
@@ -245,7 +245,7 @@ And you are in a kind of unique situation for that because like if you for a lot
 Yeah,
 
 [00:05:06] Will:  
-right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you. Than than say the material the raw material cost of something that goes kind of sideways
+right, and that doesn't necessarily apply to you, but in a lot of ways, your time that you are spending in that shop is is much more valuable to you. Than say the material the raw material cost of something that goes kind of sideways
 
 [00:05:17] Adam:  
 yeah and I've said this before when you're first starting out it's materials that are expensive and your time that's cheap and later it's materials that get cheap and your time that gets expensive and you have to find that balance
@@ -422,7 +422,7 @@ Yeah.
 At the end of the week of pitching, I was like, Ah, wow, it's done, and I felt a little sad about it. It's look, any kind of significant creative push involves, on the other side, a little bit of sadness that it's over.
 
 [00:16:21] Will:  
-One one of our former editors, Norm, told me when I was new that everything you write should be the best thing you've ever written. Right. You should literally, and this was it was a little bit ludicrous because I was writing 18 pages of magazine a month, so you know it's a high bar, but you should try to make everything that you do the best thing that you've ever done, and if you can do that, then you're always going to be improving, and it and it's you're always pushing yourself a little bit harder.
+One of our former editors, Norm, told me when I was new that everything you write should be the best thing you've ever written. Right. You should literally, and this was it was a little bit ludicrous because I was writing 18 pages of magazine a month, so you know it's a high bar, but you should try to make everything that you do the best thing that you've ever done, and if you can do that, then you're always going to be improving, and it and it's you're always pushing yourself a little bit harder.
 
 [00:16:49] Adam:  
 Yeah, yeah.

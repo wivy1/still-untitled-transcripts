@@ -653,7 +653,7 @@ while it grows back than it is to try to cover what you have right now and make 
 Joey. What have you been cooking lately?
 
 [00:24:58] Joey:  
-Cooking. Oh man, just before I came, right? I got back from New York. I did a whole bunch of a seafood pasta. I've been been implementing stuff into my pasta doughs. So I got a bunch of squid ink and cuttlefish ink from Amazon. So I've been rolling that out.
+Cooking. Oh man, just before I came, right? I got back from New York. I did a whole bunch of a seafood pasta. I've been implementing stuff into my pasta doughs. So I got a bunch of squid ink and cuttlefish ink from Amazon. So I've been rolling that out.
 
 [00:24:58] Unknown speaker:  
 Wow.

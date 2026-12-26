@@ -185,7 +185,7 @@ Or maybe I mean, you could argue that like the first half of Sunshine or somethi
 Yeah,
 
 [00:03:17] Will:  
-kind of sets the same kind of hits, but it is a an absolute ride. It starts with this incredibly long, super tense. Like the shot was so long that I mean, I knew it was coming, so I had read the whatever the Entertainment Weekly preview, whatever. But you're not used to a shot that long. It's like the scene at the end of what was the movie about with Nicole Kidman where she plays the homicidal weather weather girl?
+kind of sets the same kind of hits, but it is a an absolute ride. It starts with this incredibly long, super tense. Like the shot was so long that I mean, I knew it was coming, so I had read the whatever the Entertainment Weekly preview, whatever. But you're not used to a shot that long. It's like the scene at the end of what was the movie about with Nicole Kidman where she plays the homicidal weather girl?
 
 [00:03:45] Adam:  
 Oh,

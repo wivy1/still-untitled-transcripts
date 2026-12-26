@@ -23,7 +23,7 @@ We're back again.
 Special guest Rebecca Watson again on the podcast.
 
 [00:00:37] Norm:  
-No, still didn't get the memo about the dressing, dressing up.
+No, still didn't get the memo about the dressing up.
 
 [00:00:40] Rebecca:  
 No

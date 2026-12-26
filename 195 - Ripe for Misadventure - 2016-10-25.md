@@ -329,7 +329,7 @@ Yeah.
 to me, I managed to find on eBay a piece of ephemera that really probably doesn't exist anymore, and shows also the depth of research that Kubrick would. Do for any one of these films,
 
 [00:08:56] Norm:  
-and also the versatility of finding one one one prop can work six places.
+and also the versatility of finding one prop can work six places.
 
 [00:08:56] Adam:  
 Right
@@ -353,7 +353,7 @@ Well, but I mean, who puts a pamphlet like this? Is the kind of pamphlet you get
 Sure.
 
 [00:09:20] Will:  
-Why why would somebody put that on eBay?
+Why would somebody put that on eBay?
 
 [00:09:43] Adam:  
 Oh, actually, sorry. Midwest Vacation Land ephemera is all over eBay.
@@ -1139,7 +1139,7 @@ And like, so it's about turning-
 yeah,
 
 [00:27:53] Norm:  
-yeah, yeah, and turning all these old buildings into Into like these amusements.
+yeah, yeah, and turning all these old buildings into like these amusements.
 
 [00:28:01] Adam:  
 Now there used to be a famous one in New Jersey when I was growing up. That I can't even remember what it was called or where it was. I'm sure someone will remember. But when I worked at one of my first adult jobs in was in New York. I worked at the Eighth Street Playhouse, where the Rocky Horror Picture Show fad and the Midnight Movie fad both began in downtown New York.
@@ -1160,7 +1160,7 @@ No, that would make me feel better.
 I know. Yeah, could you imagine? Like, that sounds like a lot of trouble.
 
 [00:29:11] Will:  
-I any mistakes mistakes would be made,
+I any mistakes would be made,
 
 [00:29:16] Adam:  
 and you wouldn't know they were mistakes, right? Talk about losing the plot.

@@ -749,7 +749,7 @@ Oh, the Cosmonaut. Yes. Yeah, that one’s.
 And there's a whole series of that. Yeah, there's like three new ones of smaller scale. But the whole idea behind this company is that they find artists, concept artists, 3D artists, and pair them with modelers who can design and turn their concept art into something that's a garage kit, and then they sell limited quantities.
 
 [00:19:59] Adam:  
-And we covered this when we did the build, but it's really important to call out that Industria Mechanika's. Not only is there are their castings beautiful, like there's no bubbles, no cleanup required. Their castings are great. The level of detail in those castings is astonishing and gorgeous. And the engineering of the kit is also top notch. When you finish the pieces, they slot slot together perfectly.
+And we covered this when we did the build, but it's really important to call out that Industria Mechanika's. Not only is there are their castings beautiful, like there's no bubbles, no cleanup required. Their castings are great. The level of detail in those castings is astonishing and gorgeous. And the engineering of the kit is also top notch. When you finish the pieces, they slot together perfectly.
 
 [00:20:24] Norm:  
 All the keying is right. The where the seams are placed, it's and it's so much detail.

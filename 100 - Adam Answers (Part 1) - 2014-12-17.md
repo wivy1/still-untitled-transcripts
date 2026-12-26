@@ -614,7 +614,7 @@ really, really, really great decisions. Abrams' decision to go to more practical
 and not as a token gesture.
 
 [00:17:42] Adam:  
-No, not as a token gesture. He, there are big directors who love using practical effects: Guillermo del Toro, Peter Jackson, Jon Favreau. Unfortunately, the biggest problem is is that model work is expensive, and frankly, it's a lot more expensive than CG. And there are a lot of reasons for that, but primarily, it's the fact that to have 10 people in a model shop requires at least. If you have a model shop with 10 people. You need at least like 4,000 or 5,000 square feet to accommodate them. You need 400 or 500 square feet to accommodate five CG artists. Right. It's those economies of scale are diabolical, and they existed at ILM. They exist for anybody. But as long as big JJ may may actually bring in a movement of doing practical models. Look, we're at a stage where there are camera stabilization platforms that I think are going to usurp the Steadicam within the next three years.
+No, not as a token gesture. He, there are big directors who love using practical effects: Guillermo del Toro, Peter Jackson, Jon Favreau. Unfortunately, the biggest problem is is that model work is expensive, and frankly, it's a lot more expensive than CG. And there are a lot of reasons for that, but primarily, it's the fact that to have 10 people in a model shop requires at least. If you have a model shop with 10 people. You need at least like 4,000 or 5,000 square feet to accommodate them. You need 400 or 500 square feet to accommodate five CG artists. Right. It's those economies of scale are diabolical, and they existed at ILM. They exist for anybody. But as long as big JJ may actually bring in a movement of doing practical models. Look, we're at a stage where there are camera stabilization platforms that I think are going to usurp the Steadicam within the next three years.
 
 [00:18:49] Will:  
 Gimbal's based stuff, yeah, things like that.
@@ -626,7 +626,7 @@ Yeah, a Steadicam. Steadicam, for if you don't know, is a camera stabilization p
 It's the shot of him following the little boy on the big wheel. Yeah, is the one that I always think of as the first. Like that's the first one I think of as this is the Steadicam
 
 [00:19:22] Adam:  
-following following the boy in the big wheel in the Shining. Yeah, and the fact is is that was that shot was done before the Steadicam was a product. Garrett Brown was using his first prototype to shoot that.
+following the boy in the big wheel in the Shining. Yeah, and the fact is is that was that shot was done before the Steadicam was a product. Garrett Brown was using his first prototype to shoot that.
 
 [00:19:32] Will:  
 He shot that.
@@ -854,7 +854,7 @@ You want to give them freedom.
 I want to give them freedom, and I want to see what their response is. I'm not going to take too much care of them because that's not how the world works. Your boss isn't going to hold your hand through the whole thing. I'm going to want someone to ask questions. I'm going to want someone who's curious and interested in how things work, but I'm also going to want someone who can absolutely take a ball and run with it, and who understands the answer to their question, or if they don't feel like it's fully answered, asks again. You know. So, what do you think? I mean, you've probably actually supervised more interns than I have.
 
 [00:30:43] Will:  
-I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like these, these are you're required to do these as part of the job,
+I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like these are you're required to do these as part of the job,
 
 [00:30:43] Adam:  
 right?

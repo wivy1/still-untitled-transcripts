@@ -1304,7 +1304,7 @@ Did you get my Christmas present there this weekend?
 Oh, I. I'm not saying. Maybe. I got it four months ago, Adam. Don't worry about it. But even if you can't go to a convention, what I would do is go to the website and find the vendor list. And more often than not, these days, a lot of these vendors, even though they're small independent makers, will have Instagram feeds. I go to their Instagram, and after conventions, they'll always have extra kits, limited run things of wares, and Buy from them,
 
 [00:26:08] Will:  
-like stuff, stuff like Renegade Craft Fair, and you were at DesignerCon this weekend, but Ape is that other one,
+like stuff like Renegade Craft Fair, and you were at DesignerCon this weekend, but Ape is that other one,
 
 [00:26:15] Norm:  
 the Alternative Press Expo.

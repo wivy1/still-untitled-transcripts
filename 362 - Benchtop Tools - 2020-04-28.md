@@ -257,10 +257,10 @@ And yeah, and I came across this on Clickspring because Chris the clockmaker use
 Okay.
 
 [00:10:25] Adam:  
-And when you do that, what he does is he gets within probably 50 thou using a scroll saw, and then the die filer is how he brings it into that final profile. And if you the die filer is a perfectly vertical file, and you actually has replaceable files, so you can put a round one, a square one, a triangular one in there, and it gives you this tremendous amount of control over over that last filing operation, and you don't have to worry that you're like you know adding curves by using your hands
+And when you do that, what he does is he gets within probably 50 thou using a scroll saw, and then the die filer is how he brings it into that final profile. And if you the die filer is a perfectly vertical file, and you actually has replaceable files, so you can put a round one, a square one, a triangular one in there, and it gives you this tremendous amount of control over that last filing operation, and you don't have to worry that you're like you know adding curves by using your hands
 
 [00:10:56] Norm:  
-because it's perpendicular. But is it also analog, where like a sewing machine, you can Or is it a fixed fixed rate?
+because it's perpendicular. But is it also analog, where like a sewing machine, you can Or is it a fixed rate?
 
 [00:11:04] Adam:  
 yeah, no, and so I have a variable speed. I bought a little Sherline lathe motor speed control for like $100. Put a belt, made a little gear pulley for that, and it runs beautifully. And I mean, I this project idled for like 18 months, maybe even longer in the shop. Metal Lathe Accessories is the shop that sells this kit. They sell you a bunch of raw cast iron castings, and then you cut your reference surfaces, and then you slowly make this whole machine. And it's a beautiful design because it's very forgiving. It gives there's a lot of latitude to kind of screw up and still make it work, which is good for me because this is let machining big bores at like one thousandth precision is not my specialty, and it's been a real learning curve. Yeah. But in the last couple of days, I've made I made this little vise. And I'm like so in love, Norm. You'll be happy. I've been shooting everything, lots of like close-up machine porn of this thing. And the thing is, I was thinking, oh, I got to get some chunks of machinable cast iron. And I came across this video of a guy who made a lathe indexer using an old cast iron barbell. And I was like, oh, you could use cast iron you have around. So I have this whole bin full of old machine tool parts. And I grabbed this. It's a keeper for the bottom of a steady rest that I no longer have. And the keeper was, you know, about probably 600 thousandths thick. And I was able to machine like a solid billet, and out of that billet, I made this little tracking vise, which will be part of a one day build of another tool mod that I'm currently working on.
@@ -338,10 +338,10 @@ And that one also took a lot of work to get it up to snuff, to get it to be real
 I feel like when we first started coming into your shop, there were a lot of machine tools that you didn't use that much because you -
 
 [00:17:17] Adam:  
-oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more more machine than I needed or wanted to deal with.
+oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more machine than I needed or wanted to deal with.
 
 [00:17:30] Will:  
-Yeah. Well, thank thank you so much. That's really helpful.
+Yeah. Well, thank you so much. That's really helpful.
 
 [00:17:33] Adam:  
 Oh yeah, and so and the Enco, Emco Compact Five. That's my recommendation. I in fact every now and then I go on eBay and look at them because. I keep thinking it would be nice to have one of those back again to do like that little work sometimes.
@@ -452,7 +452,7 @@ We will want. We will get to it maybe next week.
 I will watch it. I will watch it. I promise. I promise. I promise.
 
 [00:21:48] Norm:  
-But you guys have been watching other things. We've all been watching other things. So let's talk about it. It sounds like we're all on the Westworld train in one degree or another. Westworld appropriate. It's we're on different different parts of the timeline.
+But you guys have been watching other things. We've all been watching other things. So let's talk about it. It sounds like we're all on the Westworld train in one degree or another. Westworld appropriate. It's we're on different parts of the timeline.
 
 [00:22:01] Will:  
 Yeah, yeah, yeah. Shh,
@@ -488,7 +488,7 @@ They do change somewhat. I think there's some. Shots that carry over, but there'
 Oh, interesting. I assume there's perspective characters on each episode, and then you get different perspectives. I assume on the season as we as because it seems like something big is about to happen. I don't know. End of the season, whatever. Who knows?
 
 [00:24:06] Adam:  
-Well, so I'm almost done with season two in prep for season three, and I'm having I'm actually having a lot of fun with the season two. I've heard from a lot of people that they felt it was uneven. I am not finding that. I'm finding season two to be really kind of exciting, and each episode, I'm super psyched to find out what happens next. I have no spoilers here because there's some easy things I could say that would be very spoilery. Suffice to say, Evan Rachel Wood is. A bloody national treasure. Been a fan of hers since, since Once and Again, and the amazing movie Thirteen, which if you haven't seen is an one of the more brutal coming of age stories I can think of. I just love that film. She's always been amazing. She's just phenomenal in this movie. But so is James Marsden.
+Well, so I'm almost done with season two in prep for season three, and I'm having I'm actually having a lot of fun with the season two. I've heard from a lot of people that they felt it was uneven. I am not finding that. I'm finding season two to be really kind of exciting, and each episode, I'm super psyched to find out what happens next. I have no spoilers here because there's some easy things I could say that would be very spoilery. Suffice to say, Evan Rachel Wood is. A bloody national treasure. Been a fan of hers since Once and Again, and the amazing movie Thirteen, which if you haven't seen is an one of the more brutal coming of age stories I can think of. I just love that film. She's always been amazing. She's just phenomenal in this movie. But so is James Marsden.
 
 [00:24:57] Will:  
 Thandie Newton is unbelievable.
@@ -572,13 +572,13 @@ There's a moment in the first season when Anthony Hopkins is. I don't want to do
 yeah,
 
 [00:28:57] Will:  
-and with him, you realize, you know, it again it plays with that idea of free will versus versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
+and with him, you realize, you know, it again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
 
 [00:29:27] Adam:  
 It's wonderful. It's really great television. I'm really liking the second season way better than the first. And by the way, all the money is on the screen.
 
 [00:29:36] Will:  
-Yeah. Oh. Like. I mean. It's the thing Norman and I said after we saw the Game of Thrones exhibition years and years ago, when when like you see these those the costumes that they were making and the attention that they put into those costumes.
+Yeah. Oh. Like. I mean. It's the thing Norman and I said after we saw the Game of Thrones exhibition years and years ago, when like you see these those the costumes that they were making and the attention that they put into those costumes.
 
 [00:29:50] Unknown speaker (Adam or Will):  
 Yeah.
@@ -638,7 +638,7 @@ At all. I have no reason to believe me. I'll just call you in the next couple of
 Look, let's shoot for Knives Out.
 
 [00:31:12] Norm:  
-No, no, no. Let Let's do Mikey and Nicky. I will send text reminders throughout the week if that's if it's not too offensive.
+No, no, no. Let's do Mikey and Nicky. I will send text reminders throughout the week if that's if it's not too offensive.
 
 [00:31:21] Will:  
 I'm gonna rewatch on Sunday, I think. So I'm fresh because it's been a little bit.

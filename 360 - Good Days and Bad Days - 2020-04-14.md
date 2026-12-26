@@ -455,10 +455,10 @@ Ah, you know that's fine.
 are you guys only watching old stuff? Is that why? Where you find the most comfort?
 
 [00:21:56] Adam:  
-Ah, no, actually, we saw that. Let's see what went up last night. Insecure. New new new season of Insecure premiered last night, and so did a new season of Killing Eve, and also Run, which is Phoebe Waller-Bridge's new project, also had its first episode premiere. HBO released all the things last night.
+Ah, no, actually, we saw that. Let's see what went up last night. Insecure. New season of Insecure premiered last night, and so did a new season of Killing Eve, and also Run, which is Phoebe Waller-Bridge's new project, also had its first episode premiere. HBO released all the things last night.
 
 [00:22:18] Will:  
-Apple Apple TV opened up Apple TV Plus to everyone last week, and if you haven't had a chance, for all mankind is on there, and it's not perfect, but it's really neat, and the costumes and props are really well done. It's absolutely lovely work.
+Apple TV opened up Apple TV Plus to everyone last week, and if you haven't had a chance, for all mankind is on there, and it's not perfect, but it's really neat, and the costumes and props are really well done. It's absolutely lovely work.
 
 [00:22:33] Adam:  
 I gotta get on that.
@@ -671,10 +671,10 @@ Wow! So we've been we went we did Lego this weekend too. We went through the pil
 Oh, that's awesome!
 
 [00:31:00] Will:  
-Yeah, it was a fun one. I think we're going to do Apu's shop next, but it like just as a thing when somebody needs a moment, we have the bags there. You grab a set of bags out, you build for an hour, and every, it helps helps you know. Idle hands, or the devil's plaything, or something - I can't remember what the saying is.
+Yeah, it was a fun one. I think we're going to do Apu's shop next, but it like just as a thing when somebody needs a moment, we have the bags there. You grab a set of bags out, you build for an hour, and every, it helps you know. Idle hands, or the devil's plaything, or something - I can't remember what the saying is.
 
 [00:31:17] Norm:  
-We should do a spoiler cast next week. We should find a movie that we can all watch between now and next next week. Uh, maybe one we'll revisit, or a new one. But we can come up with one that you've been itching to talk about, or itching to watch.
+We should do a spoiler cast next week. We should find a movie that we can all watch between now and next week. Uh, maybe one we'll revisit, or a new one. But we can come up with one that you've been itching to talk about, or itching to watch.
 
 [00:31:32] Will:  
 Trolls World Tour is just really, really just - you are gonna Trolls World Tour is gonna change your life, guys.
@@ -740,7 +740,7 @@ No, I was gonna say if there is a movie you want us to watch and talk about, and
 Excellent.
 
 [00:32:47] Will:  
-On the Tech Pod this week at techpod.content.town, we had a friend of tested Mike Mika on and talked about how old video games worked. So we talked about like how electronics wizards turned dumb circuits into games like Pong, all the way through how you own and maintain arcade machines, and like the we talked about the end of CRTs and. All the way through to like FPGA-based emulators that can basically reprogram these FPGA emulators are amazing because you can buy a thing for $150 that basically replicates the actual circuitry in an old console or arcade arcade machine.
+On the Tech Pod this week at techpod.content.town, we had a friend of tested Mike Mika on and talked about how old video games worked. So we talked about like how electronics wizards turned dumb circuits into games like Pong, all the way through how you own and maintain arcade machines, and like the we talked about the end of CRTs and. All the way through to like FPGA-based emulators that can basically reprogram these FPGA emulators are amazing because you can buy a thing for $150 that basically replicates the actual circuitry in an old console or arcade machine.
 
 [00:33:30] Adam:  
 Oh my god! Wow.
@@ -767,7 +767,7 @@ I am. I am.
 With your phone. So people can look forward to a lot of your quarantine builds rolling out starting this week.
 
 [00:34:16] Adam:  
-I'm hoping to churn churn out a few more this week.
+I'm hoping to churn out a few more this week.
 
 [00:34:19] Norm:  
 All righty,

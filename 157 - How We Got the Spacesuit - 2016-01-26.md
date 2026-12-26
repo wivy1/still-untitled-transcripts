@@ -116,7 +116,7 @@ Wow.
 Now they ran this restaurant, and Russ would come up to me and he'd go, " Hey, get up on a chair and pretend to adjust the air conditioning." And I'd be like, " Why?" And he'd be like, " Ah, some some dumbass is complaining that it's too cold and too hot. Something. They won't, it won't change the temperature in here before they leave, so just pretend to change it."
 
 [00:03:04] Will:  
-We always had that we always had the mostly old ladies who were secretaries at the hospital would come in for lunch and they were always good for at least a nickel tip but they would ask for fresh coffee as every time they came in so it got to the point that I saw them coming put a fresh pot, pot of coffee on you'd bring it over and they say this coffee tastes old will you make a fresh pot for us And I'd say yes I'd go take their coffee dump it out pour the other coffee the same coffee right back in take it back over to them and yeah anyway
+We always had that we always had the mostly old ladies who were secretaries at the hospital would come in for lunch and they were always good for at least a nickel tip but they would ask for fresh coffee as every time they came in so it got to the point that I saw them coming put a fresh pot of coffee on you'd bring it over and they say this coffee tastes old will you make a fresh pot for us And I'd say yes I'd go take their coffee dump it out pour the other coffee the same coffee right back in take it back over to them and yeah anyway
 
 [00:03:34] Adam:  
 Jezebel's cooking or restaurant site kitchenette seems to have shut down which makes me kind of sad
@@ -278,7 +278,7 @@ listen. There is nothing better than building a relationship with the. There's n
 that's called a community.
 
 [00:09:17] Will:  
-So it is. So I was with the food thing. Like people people people who don't work in food service don't understand this. When you're working at a restaurant, the waiter is at the tip of a fairly large. Even at a small restaurant, like a Fridays or a chain thing or something like that, the waiter is at the tip of a very large pyramid. Right. It's usually three layers deep. Sometimes even a little bit longer. And if the that person is the one that gets boned because they're the one who is getting less than minimum wage typically.
+So it is. So I was with the food thing. Like people who don't work in food service don't understand this. When you're working at a restaurant, the waiter is at the tip of a fairly large. Even at a small restaurant, like a Fridays or a chain thing or something like that, the waiter is at the tip of a very large pyramid. Right. It's usually three layers deep. Sometimes even a little bit longer. And if the that person is the one that gets boned because they're the one who is getting less than minimum wage typically.
 
 [00:09:17] Adam:  
 Yeah.
@@ -377,7 +377,7 @@ Okay.
 Do you find that art galleries are intimidating?
 
 [00:14:27] Norm:  
-Some some of them, yeah.
+Some of them, yeah.
 
 [00:14:29] Will:  
 Really?
@@ -704,7 +704,7 @@ right?
 Which is what traditionally people. I mean, all the processes. I mean, you've been removed from working day to day in special effects for a decade now, but some of the things you’re like, oh, we did that back then, and they still do it now. But then, through your special effects friends they're always introducing new techniques.
 
 [00:26:39] Adam:  
-Absolutely, yeah. There's a really cool paint chip technique that we used at ILM, which I loved. Which is, if you want to make the paint look like it's chipped, you need it. You always want more than one color, and I've talked about this in weathering. Extra colors lend this layering. But like, let's say you've got a corner of something, and you want it to look like the paint's chipped off that corner. So then the question is, what's under the paint? So you figure, okay, the base is metal. So then you Don't just paint metal where the chip was. You actually paint gray where the chip was, and then you paint metal inside the gray, leaving a small edge of the gray. And then what you see is metal primer paint. Even though those two colors, the gray and the silver, are painted on top of the paint job, as soon as you see it, your eye makes makes the leap, and it looks three dimensional in the other way. And it's really, really cool. And you can get fantastic techniques if you ever see the Magic of Myth exhibit, which is in LA right now.
+Absolutely, yeah. There's a really cool paint chip technique that we used at ILM, which I loved. Which is, if you want to make the paint look like it's chipped, you need it. You always want more than one color, and I've talked about this in weathering. Extra colors lend this layering. But like, let's say you've got a corner of something, and you want it to look like the paint's chipped off that corner. So then the question is, what's under the paint? So you figure, okay, the base is metal. So then you Don't just paint metal where the chip was. You actually paint gray where the chip was, and then you paint metal inside the gray, leaving a small edge of the gray. And then what you see is metal primer paint. Even though those two colors, the gray and the silver, are painted on top of the paint job, as soon as you see it, your eye makes the leap, and it looks three dimensional in the other way. And it's really, really cool. And you can get fantastic techniques if you ever see the Magic of Myth exhibit, which is in LA right now.
 
 [00:27:40] Norm:  
 I'm not sure.
@@ -764,7 +764,7 @@ Yep.
 So you got to look forward to that.
 
 [00:28:59] Will:  
-Maybe maybe you'll secretly be at cons that people won't know you're at, and then show up.
+Maybe you'll secretly be at cons that people won't know you're at, and then show up.
 
 [00:29:04] Adam:  
 Oh, it's true. Right. Oh my gosh. Right. Yeah. That that could also happen.

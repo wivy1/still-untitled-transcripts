@@ -227,7 +227,7 @@ Will's ranting is clipping in my headphones.
 I apologize. Sometimes I
 
 [00:05:39] Norm:  
-take take a step back.
+take a step back.
 
 [00:05:41] Will:  
 Look, sir. No, I mean, look,
@@ -842,7 +842,7 @@ Yeah,
 I really I took it out religiously, and I still couldn’t quite get it.
 
 [00:23:56] Norm:  
-I will say, the new ones, the new Sony's, the A seven three series, and Gunther has one, so maybe we'll bring one over one time and have you take a look at it. Are more akin to the canons, kind of like old file structures, like a list of options. But it really is, I think, goes down to whether you need optical viewfinder or do you like looking at the LCD or OLED when you take a picture, or do you put your eye up to through through an optical viewfinder.
+I will say, the new ones, the new Sony's, the A seven three series, and Gunther has one, so maybe we'll bring one over one time and have you take a look at it. Are more akin to the canons, kind of like old file structures, like a list of options. But it really is, I think, goes down to whether you need optical viewfinder or do you like looking at the LCD or OLED when you take a picture, or do you put your eye up to through an optical viewfinder.
 
 [00:24:22] Adam:  
 I've done. I do both. I do both. It's mostly that I really feel like I know how to utilize the Canon menu structure and camera to an effect. Like I've gotten, I have enough experience with the Canon line that I can take a picture and then when I look at it, I'm close to where I thought I was. And sometimes with the Sony, it's like, oh my god, I'm miles from where I think I am.

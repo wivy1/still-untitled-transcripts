@@ -551,7 +551,7 @@ other places in the culture. So the nerd thing would be you need it would be lik
 Mm-hmm.
 
 [00:12:42] Will:  
-Well, but each each subreddit filters up to one filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
+Well, but each subreddit filters up to one filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
 
 [00:12:42] Adam:  
 right?

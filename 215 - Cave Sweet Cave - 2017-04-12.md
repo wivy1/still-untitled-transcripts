@@ -74,7 +74,7 @@ Is that what they say at Disney World?
 That's a Disney concept: is to take something that's really good and make it just one notch better. It's called plussing.
 
 [00:02:32] Will:  
-So I had a boss who who told me when I wrote something that everything I wrote should be the best thing I've ever written, which I said was like that's a horrible, monstrous thing to say to somebody. But like you should always be getting better. Yeah, if you're on a daily deadline, it's maybe a little harder. But if you're doing monthly, you should be able to make everything better than the one that came before.
+So I had a boss who told me when I wrote something that everything I wrote should be the best thing I've ever written, which I said was like that's a horrible, monstrous thing to say to somebody. But like you should always be getting better. Yeah, if you're on a daily deadline, it's maybe a little harder. But if you're doing monthly, you should be able to make everything better than the one that came before.
 
 [00:02:47] Norm:  
 Or it is never finished. Just on deadlines. What was the first thing you did when you got back to San Francisco?
@@ -200,7 +200,7 @@ Why you need those green green sheets?
 Right,
 
 [00:06:19] Norm:  
-green sheets. Yes, key key that dog out.
+green sheets. Yes, key that dog out.
 
 [00:06:24] Will:  
 This is the dog equivalent of like the sleeping baby costumes that you like. You assemble the flats behind the baby while they're unconscious, and you have these whole vignettes.
@@ -455,7 +455,7 @@ So with the Museum of Tolerance, you have to drive by the Museum of Tolerance si
 Yeah, the freeway, the it's like the oldest freeway in LA, the one between LA and Pasadena, and I love it.
 
 [00:13:17] Will:  
-I, but every every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
+I, but every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
 
 [00:13:32] Adam:  
 But so so
@@ -614,7 +614,7 @@ And frankly, painting stuff is super thrilling.
 Yeah, it's really,
 
 [00:16:58] Adam:  
-really, really fun. Even if you don't, if you're not good at sculpting, it's worth trying painting. I, when I painted my King Kong and my Fay Wray, that's where I learned that figure painting is done in the same way that we put on clothes, which means you like you paint the naked body first, and then you paint the clothes on top, and you each successive article of clothing is the lay like the outermost layer is the last thing you paint. And it was like I went with some YouTube tub torial tub tutorials tutorials in order to understand that, and then again, just as I've said many many times, the weathering and the final tying in of stuff is some of the most fun to do.
+really, really fun. Even if you don't, if you're not good at sculpting, it's worth trying painting. I, when I painted my King Kong and my Fay Wray, that's where I learned that figure painting is done in the same way that we put on clothes, which means you like you paint the naked body first, and then you paint the clothes on top, and you each successive article of clothing is the lay like the outermost layer is the last thing you paint. And it was like I went with some YouTube tub torial tub tutorials in order to understand that, and then again, just as I've said many many times, the weathering and the final tying in of stuff is some of the most fun to do.
 
 [00:17:39] Will:  
 Well, when Frank came up and did we did a week of build with the sculpt. I think you bought those at Monsterpalooza too.

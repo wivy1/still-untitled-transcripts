@@ -200,7 +200,7 @@ Wow. We would. My father owned his own business, so we were able to kind of make
 That's really cool.
 
 [00:03:41] Will:  
-And those like those those experiences, I'm as a new father, I'm thinking about how that stuff translates to now, and how. So let's talk about best vacations, both as a kid and as a parent.
+And those like those experiences, I'm as a new father, I'm thinking about how that stuff translates to now, and how. So let's talk about best vacations, both as a kid and as a parent.
 
 [00:03:52] Adam:  
 So I, I had we were quite lucky in that my great. Grandmother purchased a peninsula of land in Cape Cod round about the turn of the last century, so the 1900s.
@@ -278,7 +278,7 @@ The Wright-Patterson Air Force Base Museum, which is one of the great museums of
 I didn't know that
 
 [00:07:42] Will:  
-people would die and stuff would get donated to this to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially initially settled. There's train locomotives.
+people would die and stuff would get donated to this to the city or the town or the county or whatever, and it seemed like it was more in the Southwest and the West. But like in Bishop, there's this county museum for whatever county Bishop, California is in, and this is in the Eastern Sierras, kind of between the Nevada border and the mountains. And it's just crazy stuff. So there's like old dentist tools from the turn of the century in the late 1800s from when they initially settled. There's train locomotives.
 
 [00:08:07] Unknown speaker:  
 Yeah, yeah.
@@ -374,7 +374,7 @@ It was look that that is a fine way to go to an amusement park.
 Did Jamie wear a beret with the ears?
 
 [00:10:50] Adam:  
-I'm not even going to grace grace that with an answer. We did a road trip a couple of years ago, I guess. Yeah, a couple of years ago, with my boys, actually, we did a drive up the west coast from San Francisco all the way to Whistler, BC, and back again.
+I'm not even going to grace that with an answer. We did a road trip a couple of years ago, I guess. Yeah, a couple of years ago, with my boys, actually, we did a drive up the west coast from San Francisco all the way to Whistler, BC, and back again.
 
 [00:11:06] Norm:  
 Oh, wow! Now, did you take the scenic route or did you take the fast route?

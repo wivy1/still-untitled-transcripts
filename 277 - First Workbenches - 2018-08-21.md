@@ -644,7 +644,7 @@ Now that would be harder because I don't know where you go to get slides develop
 [unclear: right / Right, right].
 
 [00:28:50] Adam:  
-But back then, it was that was a fairly quick process. It was like a one one or two day turnaround.
+But back then, it was that was a fairly quick process. It was like a one or two day turnaround.
 
 [00:28:54] Kayte Sabicer:  
 Right. That's very clever.
@@ -725,7 +725,7 @@ John, go ahead.
 Oh, I was going to ask: Is this limited still to just the labyrinth game, or can it be
 
 [00:31:21] Norm:  
-I think it's fantasy, fantasy theme? Like he had littered with like you know small figures from all all manner of tabletop.
+I think it's fantasy, fantasy theme? Like he had littered with like you know small figures from all manner of tabletop.
 
 [00:31:27] Kayte Sabicer:  
 That's great. So it's super versatile. So even if you play a different kind of game, this is still something that you can get into.

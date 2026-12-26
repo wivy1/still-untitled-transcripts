@@ -1538,7 +1538,7 @@ It's a real real use of wasting time.
 Yeah, yeah, I'll go into OmniFocus and be like, oh, and I'll be like, have a crushing deadline that's about to destroy my life, and I'll be like, I should really redo my tag infrastructure. Like, I can barely find anything in here.
 
 [00:49:11] Adam:  
-So this is my one of the things that I was playing with was some some short fiction filmmaking that I was thinking about doing, and I was shocked to find out that nobody makes a really good storyboard app for the iPad. There are a lot of storyboard apps for the iPad, but there's as far as I can tell, there's none that fit my needs, which is. I don't need it to be an AD’s soup to nuts all in one thing. I want something where I can make drawings and assign them numbers so that I can look at them in order to make storyboards. I want to be able to choose my frame aspect ratio and make drawings for those storyboards. And I actually ended up I reached out to a friend of mine from Apple who connected me with some designers at Adobe. And I spent a few months going back and forth with Adobe about them just making something like this. And it hasn't happened yet. But for me, my productivity apps that I would want would be exceedingly simple. Like Bridge is a ludicrously simple app to me.
+So this is my one of the things that I was playing with was some short fiction filmmaking that I was thinking about doing, and I was shocked to find out that nobody makes a really good storyboard app for the iPad. There are a lot of storyboard apps for the iPad, but there's as far as I can tell, there's none that fit my needs, which is. I don't need it to be an AD’s soup to nuts all in one thing. I want something where I can make drawings and assign them numbers so that I can look at them in order to make storyboards. I want to be able to choose my frame aspect ratio and make drawings for those storyboards. And I actually ended up I reached out to a friend of mine from Apple who connected me with some designers at Adobe. And I spent a few months going back and forth with Adobe about them just making something like this. And it hasn't happened yet. But for me, my productivity apps that I would want would be exceedingly simple. Like Bridge is a ludicrously simple app to me.
 
 [00:50:09] Max:  
 Yeah.
@@ -1562,7 +1562,7 @@ whole new
 direction.
 
 [00:50:28] Will:  
-It's on their fantastic shirts. It looks like you just drew that on there with a white white marker.
+It's on their fantastic shirts. It looks like you just drew that on there with a white marker.
 
 [00:50:31] Adam:  
 I did. I drew this with a whiteout marker.

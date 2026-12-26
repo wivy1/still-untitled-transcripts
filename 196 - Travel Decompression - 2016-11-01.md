@@ -368,7 +368,7 @@ I'm still feeling it. It's two days.
 Yeah, I was pretty beat yesterday.
 
 [00:13:46] Norm:  
-Because both you, both Adam and Joey, got back literally the day and for Joey, the day of our live show that we've been amping up, and that was a huge success. Thank you to everyone who who actually came.
+Because both you, both Adam and Joey, got back literally the day and for Joey, the day of our live show that we've been amping up, and that was a huge success. Thank you to everyone who actually came.
 
 [00:13:57] Adam:  
 And we're going to be putting videos of the live
@@ -542,7 +542,7 @@ So, usually when we're out eating at restaurants or just grabbing a quick bite o
 Do you have the hand crank?
 
 [00:18:37] Joey Fameli:  
-Yeah, we do. Yeah, I do a like a mixer for the dough itself, and then I usually prepare like one one traditional dough, one squid ink pasta dough, and then you know take a shower about a half hour later, everything's ready, and just start sit there for a couple hours with Andrea. Usually, she has like a little seat. My my wife will sit next to me and just kind of chat, and I'll just sit there with semolina flour everywhere, just rolling out pasta.
+Yeah, we do. Yeah, I do a like a mixer for the dough itself, and then I usually prepare like one traditional dough, one squid ink pasta dough, and then you know take a shower about a half hour later, everything's ready, and just start sit there for a couple hours with Andrea. Usually, she has like a little seat. My my wife will sit next to me and just kind of chat, and I'll just sit there with semolina flour everywhere, just rolling out pasta.
 
 [00:18:58] Adam:  
 It's the best.
@@ -590,7 +590,7 @@ I would love to try your pasta. I homemade pasta is like unless you've actually 
 and I won't order pasta out unless it's made in house. Yeah, I won't do the box pasta eating out because I can do that at home.
 
 [00:19:57] Adam:  
-So and the one that I'm obsessed with lately is the cacio e pepe, the simple butter and salt pasta spaghetti at Locanda here in the Mission District. Oh, it's I mean, it's comfort food times 90. It's just so so delicious. I also cooked yesterday. Julia was got some some chicken that she'd cooked up with some spices and thought, oh, we could have chicken sandwiches for dinner. And then she didn't make the chicken sandwiches, but I had bought one of those grills for like serious grilled cheese making, like a big 16 by 20 inch. No, like a it's a big restaurant griddle.
+So and the one that I'm obsessed with lately is the cacio e pepe, the simple butter and salt pasta spaghetti at Locanda here in the Mission District. Oh, it's I mean, it's comfort food times 90. It's just so so delicious. I also cooked yesterday. Julia was got some chicken that she'd cooked up with some spices and thought, oh, we could have chicken sandwiches for dinner. And then she didn't make the chicken sandwiches, but I had bought one of those grills for like serious grilled cheese making, like a big 16 by 20 inch. No, like a it's a big restaurant griddle.
 
 [00:20:38] Joey Fameli:  
 Oh yeah, okay,
@@ -608,7 +608,7 @@ No, no, no, no. It's a separate electric device that sits in our pantry.
 Oh.
 
 [00:20:44] Adam:  
-So I made a couple of pressed panini chicken sandwiches with mayo, some some red onions, and some some cheese.
+So I made a couple of pressed panini chicken sandwiches with mayo, some red onions, and some cheese.
 
 [00:20:58] Joey Fameli:  
 That's exactly what we had for lunch yesterday.

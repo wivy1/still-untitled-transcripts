@@ -110,7 +110,7 @@ Yes.
 And Baker was thrilled with this project and did a whole bunch of actually apparently $700,000 worth of Maquettes and animatronics for these completely radical and awesome aliens.
 
 [00:02:16] Norm:  
-We're talking about late '70s, before before ET.
+We're talking about late '70s, before ET.
 
 [00:02:19] Adam:  
 This is before ET, and it's pretty clear the design of one of his final cute aliens. If you just chop off the head a little, chop off a little part of the head, it's like almost exactly ET,
@@ -131,7 +131,7 @@ I am retweeting him all the time.
 Yeah, I haven't. I missed that.
 
 [00:02:38] Norm:  
-Both him and Phil Tippett are just. They have boxes of photos. They're on. They might be in the studio archives, like for Lucasfilm. That stuff gets doled out occasionally when they sell sell a new book. But Tippett doesn't care.
+Both him and Phil Tippett are just. They have boxes of photos. They're on. They might be in the studio archives, like for Lucasfilm. That stuff gets doled out occasionally when they sell a new book. But Tippett doesn't care.
 
 [00:02:38] Adam:  
 No,
@@ -191,7 +191,7 @@ he's amazing in Maya. Apparently,
 really,
 
 [00:04:29] Norm:  
-and has computer models and is now experimenting with printing out those those 3D models and then painting them.
+and has computer models and is now experimenting with printing out those 3D models and then painting them.
 
 [00:04:41] Adam:  
 Baker is he's a kindred soul to he and I are kindred souls building lots and lots of stuff just in every spare moment that we have.

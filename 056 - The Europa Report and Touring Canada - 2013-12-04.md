@@ -635,7 +635,7 @@ He's directed by his brother.
 He has been. He has been directed by his brother.
 
 [00:23:33] Norm:  
-Gone, Gone Baby Gone.
+Gone Baby Gone.
 
 [00:23:33] Will:  
 No, he directed I'm Still Here.

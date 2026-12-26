@@ -128,7 +128,7 @@ Irene Adler.
 Yeah.
 
 [00:02:22] Norm:  
-First episode, second second season.
+First episode, second season.
 
 [00:02:22] Frank:  
 Yeah. First two episodes.
@@ -629,7 +629,7 @@ They judge people with beards.
 But you got in last year.
 
 [00:16:40] Frank:  
-But last year I snuck in with somebody, somebody else.
+But last year I snuck in with somebody else.
 
 [00:16:43] Norm:  
 Can you like cut in line like a hey I know that guy?

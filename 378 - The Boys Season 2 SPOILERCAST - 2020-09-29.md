@@ -23,7 +23,7 @@ hello,
 Joey. How is the weather down south in Southern California, sir?
 
 [00:00:13] Joey:  
-It's very warm where I'm at. I'm kind of deep in the valley, where it's just it's 90s. Kind of the last I don't remember the last time it's been like real like nice like 70. It's strange. Like this area is like pretty. It's the weather's great for like eight eight months out of the year, and then those three to four months are just like you don't remember what good weather feels like. Just hot and hellscape, and especially now with like fires and smoke, it just feels it feels wicked down here. Yeah, yeah, but other than that, it's okay.
+It's very warm where I'm at. I'm kind of deep in the valley, where it's just it's 90s. Kind of the last I don't remember the last time it's been like real like nice like 70. It's strange. Like this area is like pretty. It's the weather's great for like eight months out of the year, and then those three to four months are just like you don't remember what good weather feels like. Just hot and hellscape, and especially now with like fires and smoke, it just feels it feels wicked down here. Yeah, yeah, but other than that, it's okay.
 
 [00:00:43] Adam:  
 We had some fires kick up here too. I smelled them late last last night. I know I've become really sort of I don't know about you, but like I sit on the deck and I look at the moon, and I'm always noticing Jupiter and Saturn sitting up there together, and it's really specific when there's just even like a AQI of like 60 or more. I stop being able to see even the brightest stars.
@@ -71,7 +71,7 @@ So.
 You want to give the recap for season one, Norm?
 
 [00:02:08] Norm:  
-Yeah, yeah. So this show, if you haven't watched it, it is based on a comic book written by Garth Ennis. It's really this kind of over-the-top gritty take on what it would be like if a Justice League equivalent were all filled with immoral superheroes, right? This is these these supes, as they call them, kind of are public-facing in their goody-two-shoes, but in their private lives, they're kind of all assholes. And
+Yeah, yeah. So this show, if you haven't watched it, it is based on a comic book written by Garth Ennis. It's really this kind of over-the-top gritty take on what it would be like if a Justice League equivalent were all filled with immoral superheroes, right? This is these supes, as they call them, kind of are public-facing in their goody-two-shoes, but in their private lives, they're kind of all assholes. And
 
 [00:02:38] Adam:  
 one of the things I love about this construction is that, of course, every superhero movie is a - finishes on the idea that the superpower isn't what makes a superhero special; it's the true, pure morality of their heart and their love for their fellow humans and their families, right? And this just is like the other side of that coin. Yeah, if that is what makes you super, what the hell is it like if you're not? If you're not morally straight and true, and you don't have empathy, and the results are some of the most frightening villains I've ever considered seriously in like narratives.
@@ -158,7 +158,7 @@ And so that's a hell of a cliffhanger. And going into the second season, you won
 I want to talk a little bit here, as you said, bring it back to a reset. The difficult one of the crazy difficulties of television writing is building a format that. Both feels safe and yet not like you're just spinning your wheels in the same location in the same kind of setup every single time. And The Boys rides that line really, really well. They're able to raise the stakes, change the game, and then it's not un- it doesn't feel unreasonable when they bring it back to something familiar.
 
 [00:08:13] Norm:  
-And I feel like on edge the whole time because the power dynamics of these characters are such that it's completely uneven, right? If one one misstep and if the story went one way, there could be no story, right? And so it's this balance of how do you show that they are - it's a cat and mouse game - and that they can get the better of each other and be subversive and infiltrate them without feeling like you know the homelander character can just kill everyone,
+And I feel like on edge the whole time because the power dynamics of these characters are such that it's completely uneven, right? If one misstep and if the story went one way, there could be no story, right? And so it's this balance of how do you show that they are - it's a cat and mouse game - and that they can get the better of each other and be subversive and infiltrate them without feeling like you know the homelander character can just kill everyone,
 
 [00:08:42] Joey:  
 right? Oh yeah, I was thinking about that a bit last night too. The fighting - I mean, as much of a stylized show it is, I mean, it does very much look and kind of feel like a Zack Snyder. Yeah. Watchmen or Justice League, but the fighting you never see superheroes kind of fighting each other. It's always like very quick explosion of violence, and you do realize that power dynamic is like so intense. Like there is no punching back and forth. I mean, except for like one scene you see in season two, which we get into later. But it really is like there is this menacing, like terrifying feeling of like being like every human that stands in front of a super and where things start to like tension starts to escalate. Yeah I get like chills, like just like oh god, how would I handle this? Like I cannot one wrong thing, one wrong word, and you're dead.
@@ -332,7 +332,7 @@ Yeah, well, that's what I was going to say. That the revealing of everything, I 
 she has a plan.
 
 [00:22:11] Joey:  
-She's yeah, I was kind of spelling it out a little bit too much for me. I was I thought it'd be interesting to have her really kind of make her way in through through the traditional ways of becoming a good team player and then start to break down from inside. But yeah, once you like episode five, yeah, it kind of ramps up with her, which is great.
+She's yeah, I was kind of spelling it out a little bit too much for me. I was I thought it'd be interesting to have her really kind of make her way in through the traditional ways of becoming a good team player and then start to break down from inside. But yeah, once you like episode five, yeah, it kind of ramps up with her, which is great.
 
 [00:22:29] Adam:  
 It's pretty clear that they're harking towards a fight between her and Homelander.

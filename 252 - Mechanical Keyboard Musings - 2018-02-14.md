@@ -536,7 +536,7 @@ oh wow anyway everything I know is wrong
 I have a friend who collects typewriters I'm gonna ask them
 
 [00:11:56] Will:  
-he I mean I'm sure that everybody has a different Different feeling.
+he I mean I'm sure that everybody has a different feeling.
 
 [00:12:00] Adam:  
 Actually, no two people collect. Typewriters.
@@ -764,7 +764,7 @@ right?
 That builds interest and builds hype for it.
 
 [00:17:32] Will:  
-It's much like I'm going to go ahead and tell you, like the only problem complaint I have is that they really, really stack a ton of ads in front of each individual thing. So if you're like bouncing from thing to thing, then you watch way more ads than you would if you were probably watching just the live feed. But it's a much more humane viewing experience instead of spending 16 hours watching watching 35 minutes of stuff that I want to see. We watched we watched biathlon, which I always find fascinating. Like it's
+It's much like I'm going to go ahead and tell you, like the only problem complaint I have is that they really, really stack a ton of ads in front of each individual thing. So if you're like bouncing from thing to thing, then you watch way more ads than you would if you were probably watching just the live feed. But it's a much more humane viewing experience instead of spending 16 hours watching 35 minutes of stuff that I want to see. We watched we watched biathlon, which I always find fascinating. Like it's
 
 [00:17:59] Adam:  
 skiing and shooting, man.
@@ -857,7 +857,7 @@ That's a pretty good name too.
 Well, Slamhound is a William Gibson term, and it's the opening of either a short story or one of the books. God, I can't even remember which, but. It might be a short story. The opening line is: " They set a slamhound on him in New Delhi." And basically, it's a dog filled with plastic explosives. But slamhound, man, that is a great term.
 
 [00:21:23] Norm:  
-Yeah, and even Even that episode of Black Mirror, Metalhead, could not imagine what we have now, which are these robotic dogs that can open doors.
+Yeah, and even that episode of Black Mirror, Metalhead, could not imagine what we have now, which are these robotic dogs that can open doors.
 
 [00:21:31] Will:  
 Yeah, It's from Count Zero, which is, I think, my favorite of those early William Gibson books.
@@ -866,7 +866,7 @@ Yeah, It's from Count Zero, which is, I think, my favorite of those early Willia
 Is that the opening line of Count Zero?
 
 [00:21:36] Will:  
-Opening, opening paragraph. It's not as good as the sky was tuned. The sky was gray, tuned to the color of a TV between stations or whatever.
+Opening paragraph. It's not as good as the sky was tuned. The sky was gray, tuned to the color of a TV between stations or whatever.
 
 [00:21:44] Adam:  
 Which is that Neuromancer?
@@ -1121,13 +1121,13 @@ How much are these things?
 $2,500, and it will fly and follow you or be in front of you and avoid trees and branches. And we could not get crash. Like playing hide and seek with the drone.
 
 [00:27:01] Will:  
-They were running like the demo videos. Like one of the demo videos that I saw, my friend Kyle posted him. Starting at the new stadium site down in the Mission Bay, and running up to the Giant Stadium, and it's like going like it just tracks him, and it avoids light poles, it avoids, like power lines, the whole thing, all the way up there on a bicycle, bicycle speed.
+They were running like the demo videos. Like one of the demo videos that I saw, my friend Kyle posted him. Starting at the new stadium site down in the Mission Bay, and running up to the Giant Stadium, and it's like going like it just tracks him, and it avoids light poles, it avoids, like power lines, the whole thing, all the way up there on a bicycle speed.
 
 [00:27:22] Norm:  
 Wow,
 
 [00:27:23] Will:  
-Norm, you were running through some some
+Norm, you were running through some
 
 [00:27:25] Norm:  
 pretty dense
@@ -1430,7 +1430,7 @@ Okay,
 it is really surprising. like I started watching the second season, and every single episode, I'm like, I don't know where they can go from here, and every time they took someplace different and weird and awesome.
 
 [00:34:33] Will:  
-After After listening to you talk to Vince Gilligan about their writing process for Breaking Bad and like the way that they would intentionally dig themselves into holes and then have to figure their way out of it based on like keeping the rules of the world, it's made the way I watched it's completely changed the way I watch TV in a really positive way, and it makes me very excited to go back and watch this now.
+After listening to you talk to Vince Gilligan about their writing process for Breaking Bad and like the way that they would intentionally dig themselves into holes and then have to figure their way out of it based on like keeping the rules of the world, it's made the way I watched it's completely changed the way I watch TV in a really positive way, and it makes me very excited to go back and watch this now.
 
 [00:34:51] Norm:  
 The show sneaks up on you and is much deeper philosophically than you know you would think a mainstream audience would want.

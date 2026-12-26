@@ -647,7 +647,7 @@ Yeah. Totoro got hugs.
 Totoro got lots of hugs.
 
 [00:15:04] Will:  
-My wife, finally was like, " Hey, can I take a picture with Totoro? Is that weird?" I was like, " I don't think anybody's going to mind here. I think you're okay." And then that started a chain of post midnight people, people taking Totoro pictures.
+My wife, finally was like, " Hey, can I take a picture with Totoro? Is that weird?" I was like, " I don't think anybody's going to mind here. I think you're okay." And then that started a chain of post midnight people taking Totoro pictures.
 
 [00:15:13] Adam:  
 Oh, good. Yeah. Oh, good, good, good. That was awesome. I, there’s a couple of pieces of media I wanted to talk about.
@@ -698,7 +698,7 @@ I haven't watched it yet.
 One of the
 
 [00:15:32] Norm:  
-so we talked about in our last podcast, but the, our last one of the year, our favorite piece of the media, and Adam said in two two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
+so we talked about in our last podcast, but the, our last one of the year, our favorite piece of the media, and Adam said in two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
 
 [00:15:46] Adam:  
 Yep.
@@ -1160,7 +1160,7 @@ like you can't make that movie. Like it's one of those things you think you can'
 Well, and they did it pretty cheaply, if I remember correctly.
 
 [00:30:46] Will:  
-thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty thirty million
+thirty mil, right? Which I mean, look, it's yeah, like yeah, yeah. I was so interested in that I walked out of the theater and was like, how much did that movie cost to make? It was it's like a $5 million thing that they used their own money and didn't do anything else for. And it was a yeah thirty million
 
 [00:31:02] Adam:  
 thirty million is almost for free in Hollywood. Well, it’s not quite, but it's really really inexpensive for a movie starring Ryan Gosling and Emma Stone.
@@ -1277,7 +1277,7 @@ Yeah, and it's
 it's really really lovely, and more than that, in an age where everything is a franchise, is a remake, is a reboot, this is an original idea, an original movie that's a that that we need more of. The world would be better if more movies were trying to cast their net as wide as La La Land does.
 
 [00:35:50] Will:  
-I said last week that I it looked like the kind of thing that Neil Patrick Harris should have been in, which was completely wrong. Couldn't have been more, I think, like my thought was oh it's an Anna Kendrick Neil Patrick Harris movie that other people, people are in. I was wrong. I apologize.
+I said last week that I it looked like the kind of thing that Neil Patrick Harris should have been in, which was completely wrong. Couldn't have been more, I think, like my thought was oh it's an Anna Kendrick Neil Patrick Harris movie that other people are in. I was wrong. I apologize.
 
 [00:36:02] Norm:  
 The other thing I want to give recommendation too I watched all of The Crown.
@@ -1295,7 +1295,7 @@ Yeah. Really? Okay. Corgies?
 Uh, no, no. This is set in the '40s, '50s. This is post-war. This is as Queen Elizabeth is ascending. Yeah.
 
 [00:36:18] Will:  
-And who who plays Queen Elizabeth?
+And who plays Queen Elizabeth?
 
 [00:36:20] Norm:  
 Claire Foy, I want to say.

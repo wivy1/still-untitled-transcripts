@@ -575,7 +575,7 @@ The humor doesn't transfer.
 It does, but it does, but I mean, the American Office ended up working because it found its own voice.
 
 [00:20:10] Norm:  
-Right, the Jim Halpert, right, the character. I think you know the guy was hired because he look he could do the expressions that Martin Freeman could do looking at the camera. They did his hair exactly the same, but then it really became John Krasinski came came into his own, right? And that's why Americans love the American version.
+Right, the Jim Halpert, right, the character. I think you know the guy was hired because he look he could do the expressions that Martin Freeman could do looking at the camera. They did his hair exactly the same, but then it really became John Krasinski came into his own, right? And that's why Americans love the American version.
 
 [00:20:10] Adam:  
 Yeah,
@@ -599,7 +599,7 @@ And because they make all their own fabric,
 What?
 
 [00:20:40] Norm:  
-they dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color color match when they need to revive something or repair something, you know, a decade later. And so they have
+they dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color match when they need to revive something or repair something, you know, a decade later. And so they have
 
 [00:21:30] Adam:  
 that is a lot of foresight.
@@ -611,7 +611,7 @@ Samples and reference. So when they're designing new show, oh, what show we had 
 [unclear: decades / Let’s bring in the sprinkled costumes from the fairy sequence]
 
 [00:21:38] Norm:  
-ago! Had exactly had the feathers or these these sparkly bits, and they can open up a binder and pull out from a drawer the sample fabric, and that would be quite a place to visit.
+ago! Had exactly had the feathers or these sparkly bits, and they can open up a binder and pull out from a drawer the sample fabric, and that would be quite a place to visit.
 
 [00:21:48] Adam:  
 Amazing!
@@ -1076,7 +1076,7 @@ So those would be good pairing.
 Yeah. Totally wonderful pairing.
 
 [00:34:41] Jen:  
-You guys have lots of movie movie nights lined up.
+You guys have lots of movie nights lined up.
 
 [00:34:41] Unknown speaker (Adam or Jen):  
 Yeah.

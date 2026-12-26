@@ -707,7 +707,7 @@ Yeah.
 Anyway, back to Guardians.
 
 [00:17:57] Will:  
-So, the A movie was much funnier than I expected. Like it was a It was less of a superhero movie and more. It's kind of what I would want a Han Solo movie to be, right? Like less kind of cynical and gritty than than you'd expect a you know pre-episode four Han Solo movie to be.
+So, the A movie was much funnier than I expected. Like it was a It was less of a superhero movie and more. It's kind of what I would want a Han Solo movie to be, right? Like less kind of cynical and gritty than you'd expect a you know pre-episode four Han Solo movie to be.
 
 [00:18:17] Adam:  
 But it wasn't. But it was also clear, like when you had comic relief, like Michael Rooker's character.
@@ -794,7 +794,7 @@ out of that universe, so that all builds up to their every once every four years
 So I obviously the thing I'm always most interested in talking about on the talking room is how do you run a giant creative endeavor with integrity?
 
 [00:19:54] Norm:  
-So that's Kevin Feige who does who who I mean when you look about you talk about superhero movies and Marvel before Marvel Studios existed the first big superhero movie that brought in the early thousands Spider-Man
+So that's Kevin Feige who does who I mean when you look about you talk about superhero movies and Marvel before Marvel Studios existed the first big superhero movie that brought in the early thousands Spider-Man
 
 [00:19:54] Will:  
 Right.
@@ -1118,7 +1118,7 @@ that's Josh Brolin because he's playing the villain in Avengers three. And
 I thought that was Ultron.
 
 [00:27:23] Norm:  
-In Avengers two, it's Ultron. James Spader. Avengers three, it will be Josh Brolin laying laying the seeds.
+In Avengers two, it's Ultron. James Spader. Avengers three, it will be Josh Brolin laying the seeds.
 
 [00:27:28] Adam:  
 Wow, again. I am so glad we have you here.
@@ -1190,7 +1190,7 @@ This is a
 beautifully done.
 
 [00:29:00] Will:  
-Yeah, and there's multiple things going on at the same time. You're cutting back and forth between two or three different different activities at the same time. You feel like all of the throwaway characters are actually real characters. You know, the ones that are exploding constantly. And the big net thing is the dumbest thing I've ever seen,
+Yeah, and there's multiple things going on at the same time. You're cutting back and forth between two or three different activities at the same time. You feel like all of the throwaway characters are actually real characters. You know, the ones that are exploding constantly. And the big net thing is the dumbest thing I've ever seen,
 
 [00:29:00] Adam:  
 But it was really pretty. The big which,

@@ -404,7 +404,7 @@ yeah. And it becomes like it becomes real for them in a really short order. And 
 Right?
 
 [00:09:03] Will:  
-We talked about the little jokes that they put on copy that they expect no one to ever see. Like there's dozens of books in the game. And they all they wrote like. Back, back blurbs for all of them.
+We talked about the little jokes that they put on copy that they expect no one to ever see. Like there's dozens of books in the game. And they all they wrote like. Back blurbs for all of them.
 
 [00:09:13] Adam:  
 Yeah.
@@ -515,7 +515,7 @@ a long time. So I was in San Antonio for a corporate appearance that went really
 What were some of the things at the show? That caught your eye.
 
 [00:12:37] Adam:  
-So the big thing at the show was tea ceremony. It's something Tom's been working on for a while, which is his take on the Japanese tea ceremony. And given that Tom's work is really deeply about the sense of transcendence within the repetition and ritual of a shop, tea ceremony, the Japanese tea ceremony. Absolutely exemplifies exemplifies that, and he has taken that deeply to heart and really run with it in a way I find. I mean, I'm completely biased here, invigorating and amazing. And this show is beautiful. From my understanding, the Noguchi Museum, which is devoted to Isamu Noguchi's work, has never had a show of an outside artist before.
+So the big thing at the show was tea ceremony. It's something Tom's been working on for a while, which is his take on the Japanese tea ceremony. And given that Tom's work is really deeply about the sense of transcendence within the repetition and ritual of a shop, tea ceremony, the Japanese tea ceremony. Absolutely exemplifies that, and he has taken that deeply to heart and really run with it in a way I find. I mean, I'm completely biased here, invigorating and amazing. And this show is beautiful. From my understanding, the Noguchi Museum, which is devoted to Isamu Noguchi's work, has never had a show of an outside artist before.
 
 [00:13:26] Unknown speaker:  
 Wow!

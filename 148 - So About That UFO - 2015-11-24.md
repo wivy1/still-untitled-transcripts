@@ -782,7 +782,7 @@ Like you do as a teenager
 until the American flag flies.
 
 [00:17:31] Adam:  
-And back then, late at night, you could watch Evening at the Improv. So I remember seeing a 19-year-old Jim Carrey in his early, early, early stand-up and stuff like that. But I remember one comedian, comedian, had a joke. Where she asked a kid, " She oh, you're a kid in the audience. Hey, how old are you? 14. 14, huh? Wow, that means by the time you're 16, you'll be dead." And the point of her joke, I feel like I've said this on the podcast.
+And back then, late at night, you could watch Evening at the Improv. So I remember seeing a 19-year-old Jim Carrey in his early, early, early stand-up and stuff like that. But I remember one comedian, had a joke. Where she asked a kid, " She oh, you're a kid in the audience. Hey, how old are you? 14. 14, huh? Wow, that means by the time you're 16, you'll be dead." And the point of her joke, I feel like I've said this on the podcast.
 
 [00:18:00] Will:  
 We haven't talked about this.

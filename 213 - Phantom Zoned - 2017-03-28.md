@@ -68,7 +68,7 @@ Okay. What are you doing in Florida? Everything I know about Florida, I learned 
 What are you doing in Florida?
 
 [00:01:13] Norm:  
-Danica is a maid of honor in a wedding, so I flew out here for the weekend to support her and be part of that. And we have a very very nice Airbnb. There's so much land here. Driving through these these suburbs, it reminds me. Do you remember the Big Short?
+Danica is a maid of honor in a wedding, so I flew out here for the weekend to support her and be part of that. And we have a very very nice Airbnb. There's so much land here. Driving through these suburbs, it reminds me. Do you remember the Big Short?
 
 [00:01:32] Will:  
 Yes.
@@ -233,7 +233,7 @@ Actually, last night in Austin. Oh my gosh! I'll have to. My sister My assistant
 Oh man!
 
 [00:10:15] Adam:  
-Picture five of us on the bus. We are on this bus: five men and one one woman. And Chelsea, the my assistant on the tour, female, was off in the theater taking care of some stuff. So it was five of us guys. The brisket arrived, and we stood around the table with forks and just ate meat almost without talking for about 25 minutes. It was pretty frigging bestial.
+Picture five of us on the bus. We are on this bus: five men and one woman. And Chelsea, the my assistant on the tour, female, was off in the theater taking care of some stuff. So it was five of us guys. The brisket arrived, and we stood around the table with forks and just ate meat almost without talking for about 25 minutes. It was pretty frigging bestial.
 
 [00:10:45] Will:  
 Was it Salt Lick or something like that? Do you know? We'll have to find out and put in the notes.
@@ -278,7 +278,7 @@ If you think about the mission of Tested as showing people who make cool things,
 Totally.
 
 [00:14:05] Norm:  
-especially the traveling ones because they have to fit everything in those boxes and those those the semis and moving place to place.
+especially the traveling ones because they have to fit everything in those boxes and those the semis and moving place to place.
 
 [00:14:15] Adam:  
 And they are expensive, so you want to make the show compact, and yet it's got to fill an auditorium. Yeah, look, I'm theater is where I got my start, and I'm a I still advocate that it is the single art form that will. It is the first art form that will survive an apocalypse completely intact.
@@ -374,7 +374,7 @@ Plus, I think that their depiction of her as a scientist is one of the most. It 
 Yeah, and that the there are a couple stories out there, Will, about the visual design of that language, but definitely probably not going to be a conlang that you can pick up yourself.
 
 [00:21:32] Will:  
-I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how how they depicted that whole like sequence of events with the language, and then like it had a twist that I didn't see coming. Like, I thought it was a really well put together film.
+I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how they depicted that whole like sequence of events with the language, and then like it had a twist that I didn't see coming. Like, I thought it was a really well put together film.
 
 [00:21:32] Adam:  
 Yeah,

@@ -422,7 +422,7 @@ Yeah.
 You got. We got to talk about it because. Otherwise, we end up with people denying that things like mansplaining exists, and then you're just like, " What? There's no. How can you even start a discussion? "
 
 [00:14:20] Will:  
-Well, I mean, so there's a conference, there's a festival in Portland every every once in a while called XOXO. I think Norm, Norm, we've all been.
+Well, I mean, so there's a conference, there's a festival in Portland every once in a while called XOXO. I think Norm, Norm, we've all been.
 
 [00:14:20] Adam:  
 Yeah,
@@ -953,7 +953,7 @@ yeah, Run Silent, Run Deep. A little more tense, a little bit less. Let's send t
 Wow,
 
 [00:33:53] Will:  
-it's it and gets kind of intense, and then deals with some some philosophical stuff that isn't entirely vapid.
+it's it and gets kind of intense, and then deals with some philosophical stuff that isn't entirely vapid.
 
 [00:34:09] Adam:  
 Speaking of submarine movies, the star of one of the great ones, Crimson Tide.

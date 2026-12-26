@@ -281,7 +281,7 @@ No,
 to the very end.
 
 [00:06:53] Adam:  
-At the very end, and I think that was after we tweeted the word roar, and literally, I was. Three feet from the doors to exit the hall, when a girl came up and said, " Are you Adam Savage?" and she figured it out, which was great. But it was the longest we've ever gone - 30 minutes before before that happened.
+At the very end, and I think that was after we tweeted the word roar, and literally, I was. Three feet from the doors to exit the hall, when a girl came up and said, " Are you Adam Savage?" and she figured it out, which was great. But it was the longest we've ever gone - 30 minutes before that happened.
 
 [00:07:12] Will:  
 Well, so the bear it's been in the shop for five months while you're working on it, and it's amazing production value. Like when you see how it's made, but it's kind of a visual pun costume. Like you haven't a little bit of a joke.
@@ -776,7 +776,7 @@ The characters don't kind of meet up every each other until the end of the fourt
 There's a lot of work to do, but they the cast loves each other, and that was something that came out in the panel and hanging out with them backstage. Is like they all actually go out; they are friends, and it comes across on screen, and it really comes across in person how much fun they're having.
 
 [00:18:36] Will:  
-Well, so I've read I think all of those books except for maybe the one that came out this summer. The books are great. I mean, the books are each each one each kind of arc is a little capsule. And James S A Corey, which I think is two writers, actually. They do a thing that that oh god, Richard Morgan, who wrote Altered Carbon and the Takeshi Kovacs books. You would love the first one. It's called Altered Carbon. You should totally read it. We should do a book club about it because it's one of my favorite books of the 2000s.
+Well, so I've read I think all of those books except for maybe the one that came out this summer. The books are great. I mean, the books are each one each kind of arc is a little capsule. And James S A Corey, which I think is two writers, actually. They do a thing that that oh god, Richard Morgan, who wrote Altered Carbon and the Takeshi Kovacs books. You would love the first one. It's called Altered Carbon. You should totally read it. We should do a book club about it because it's one of my favorite books of the 2000s.
 
 [00:19:05] Adam:  
 Oh please, yeah, let's write it down
@@ -1088,7 +1088,7 @@ I have to say, so I spent some time with Michael and Giacchino and Justin Lin at
 Fantasy Camp.
 
 [00:26:11] Adam:  
-A Fantasy Camp, totally insane. Justin. Is such a like a lovely fanboy geek, right? He's the real deal. He was asking me about MythBuster stuff we had done based on Fast and the Furious, and I told him look, a lot of the stuff you guys did was so unrealistic we couldn't get near it, but we did have a whole Fast and Furious episode planned for a couple of years that we never got to. He it was lovely, you know. That's another one where it's clear the cast loves each other, like yeah, meeting those guys backstage, Zachary, Chris, and Karl, they're all friends, and again that comes across on screen how how cohesive that unit of JJ Justin and the whole cast is,
+A Fantasy Camp, totally insane. Justin. Is such a like a lovely fanboy geek, right? He's the real deal. He was asking me about MythBuster stuff we had done based on Fast and the Furious, and I told him look, a lot of the stuff you guys did was so unrealistic we couldn't get near it, but we did have a whole Fast and Furious episode planned for a couple of years that we never got to. He it was lovely, you know. That's another one where it's clear the cast loves each other, like yeah, meeting those guys backstage, Zachary, Chris, and Karl, they're all friends, and again that comes across on screen how cohesive that unit of JJ Justin and the whole cast is,
 
 [00:26:54] Norm:  
 and just like watching that movie, you have to appreciate like the amount of skill a director has. He's a very subdued person. I very briefly met him at the fan event we went to, but like there's so much going on in his head to be able to orchestrate like storytelling and action. And just manage and be a leader in that role.
@@ -1322,7 +1322,7 @@ It's amazing.
 Yeah, it's incredible.
 
 [00:32:54] Norm:  
-We'll tease it more a little next next week.
+We'll tease it more a little next week.
 
 [00:32:56] Adam:  
 And I have to look up who the Duffer Brothers are and what they've done.

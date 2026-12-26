@@ -635,7 +635,7 @@ Today, yeah. Oh
 Wow. Okay.
 
 [00:18:10] Norm:  
-So this week, if you're in San Francisco, Adam's going to be assembling and building his his own. What are you calling it?
+So this week, if you're in San Francisco, Adam's going to be assembling and building his own. What are you calling it?
 
 [00:18:17] Adam:  
 Strandbeest.
@@ -800,7 +800,7 @@ Because if I need an extra 20 and I don't have them, that could really bone me i
 Yeah.
 
 [00:24:20] Adam:  
-Wow. All of these things have to be worked out before before I'm on site because I still have to build this thing once I'm on.
+Wow. All of these things have to be worked out before I'm on site because I still have to build this thing once I'm on.
 
 [00:24:41] Will:  
 And are you assembling the entire thing? Are you going to have like the bike linkage and all that stuff set up? Ready to go beforehand? Do you think

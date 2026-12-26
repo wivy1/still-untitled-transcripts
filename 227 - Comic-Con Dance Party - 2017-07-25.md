@@ -479,7 +479,7 @@ from a file cabinet.
 Brilliant.
 
 [00:14:19] Adam:  
-I had to run down and go touch it because he had cut up with a. He must have been a metal metal bladed jigsaw. He cut up the side panels of a file cabinet and hand hammered these Mandalorian panels.
+I had to run down and go touch it because he had cut up with a. He must have been a metal bladed jigsaw. He cut up the side panels of a file cabinet and hand hammered these Mandalorian panels.
 
 [00:14:34] Norm:  
 Yeah.
@@ -584,7 +584,7 @@ Why would they both have bandoliers? I guess that's just the garb they wear. Yea
 Someone was like there's not two Wookiees, and then no one seemed to care.
 
 [00:19:02] Norm:  
-Yeah, I know exactly. It's more more like the people. It meant that they could take photos between you two.
+Yeah, I know exactly. It's more like the people. It meant that they could take photos between you two.
 
 [00:19:07] Adam:  
 Yes.
@@ -857,7 +857,7 @@ Beautiful.
 Yeah. Yeah. The cosplay and the people, everyone walking around as superheroes and being kind of like drinking cokes and like complaining and moving straps and stuff. It's always the best.
 
 [00:25:23] Norm:  
-Mm-hmm. Yeah, I have definitely some some my eyes on some of the toys, on the floor that I want to pick up. Oh yeah. Got to see the 1:72 scale Millennium Falcon that Bandai is is releasing.
+Mm-hmm. Yeah, I have definitely some my eyes on some of the toys, on the floor that I want to pick up. Oh yeah. Got to see the 1:72 scale Millennium Falcon that Bandai is is releasing.
 
 [00:25:23] Adam:  
 Yes.
@@ -1214,7 +1214,7 @@ and then allowed the animators to use them honestly. Yeah, yeah, they tweak it, 
 I have heard that Steve Zahn said it was one of the most physically taxing roles he's ever played.
 
 [00:35:19] Norm:  
-The physique of an ape. They built these these crutch systems so you can extend your arms and walk on the ground because they're doing all the motions.
+The physique of an ape. They built these crutch systems so you can extend your arms and walk on the ground because they're doing all the motions.
 
 [00:35:28] Adam:  
 Oh my goodness! But before I even went to see it, Danica, you had told me you were like you got to see this, and it was largely also because of the score.
@@ -1289,7 +1289,7 @@ Oh my god.
 Yeah.
 
 [00:37:48] Adam:  
-Wow. It's an amazing film. It blew me away. Even though I'll admit I thought some some of the plot points were a bit clunky.
+Wow. It's an amazing film. It blew me away. Even though I'll admit I thought some of the plot points were a bit clunky.
 
 [00:37:58] Norm:  
 Mm-hmm.

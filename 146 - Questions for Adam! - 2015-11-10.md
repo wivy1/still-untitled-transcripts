@@ -650,7 +650,7 @@ What I like is that it's a form of working the problem, yeah working the story p
 exactly. And so there'll be we'll have vigorous discussions where you know. We’ll say too much in a piece to camera, and Steve's sitting there listening, and he's going, " There's, there's like three facts too many. We let's bring those in later. Let's do those after you've been working for a while. And now the audience. So it's like, you know, I'm building something, and sometimes Steve will say, " Well, can you talk about what you're building?" And I'll say, " Actually, it won't be apparent to the audience if I describe this as a castle, but it's just a piece of wood right now. It won't make sense. So wait till it looks half like a castle, and then I'll talk about it.
 
 [00:23:03] Will:  
-Do you and Jamie often do those those PMTs? Do you both record them so that then editors can kind of choose what they're doing, or do you do do a couple of takes and then let the editors cut back and forth as they need to or whatever?
+Do you and Jamie often do those PMTs? Do you both record them so that then editors can kind of choose what they're doing, or do you do do a couple of takes and then let the editors cut back and forth as they need to or whatever?
 
 [00:23:14] Adam:  
 We actually it's the latter. We try not to overlap the stuff we do. We'll both do predictions. We'll both do you know, here's what this might mean to the story because we might have different takes on that, and that's interesting.
@@ -689,7 +689,7 @@ It was, you know, it was one of these things where it was like, how are we going
 Yeah.
 
 [00:24:41] Adam:  
-be in that swing swing back to Jamie.
+be in that swing back to Jamie.
 
 [00:24:42] Will:  
 or zoom in and zoom out and
@@ -734,7 +734,7 @@ So the cameramen are logging each SD card and each disc as they're shooting it. 
 Logging is so important. Yeah, everything. Whether you're shooting photos, video, that's why I love on some of those DSLRs where you can record an audio clip to attach to each photo. Yeah. And it's when people professional photographers, will take photos at events and then record names and context. Yeah.
 
 [00:27:24] Adam:  
-So the other thing that's happening is obviously we have lunch, so they'll take a lunch order. We'll order out most most of the time. And then
+So the other thing that's happening is obviously we have lunch, so they'll take a lunch order. We'll order out most of the time. And then
 
 [00:27:32] Will:  
 you mean Jamie's not in the back making ham sandwiches during breaks?

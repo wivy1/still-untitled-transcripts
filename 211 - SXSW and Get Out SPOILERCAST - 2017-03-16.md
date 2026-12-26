@@ -113,7 +113,7 @@ That's so that's probably a little old. My daughter's just four, so probably a c
 Wow, I think it's you're pretty close because it's super cartoony, and yeah, I it's been a long time because my boys are now adults, but yeah. So South by was super fun. I did not get enough sleep. I was out with good friends every night, and so it was exactly as that sort of thing should be memorable, sleep deprived, and crazy fun.
 
 [00:07:57] Will:  
-Well, so since since we last spoke, I've seen. A bunch of I went to GDC. I've seen a bunch of movies. I finally saw John Wick two, which I think you guys talked about last week. Which I, so I won't get into it too much. Although I will say that I think that they kind of they did the thing I was worried about, and they overexplained. Right? They there was too much. I wanted less of the world and more of John Wick just being a badass.
+Well, so since we last spoke, I've seen. A bunch of I went to GDC. I've seen a bunch of movies. I finally saw John Wick two, which I think you guys talked about last week. Which I, so I won't get into it too much. Although I will say that I think that they kind of they did the thing I was worried about, and they overexplained. Right? They there was too much. I wanted less of the world and more of John Wick just being a badass.
 
 [00:08:19] Adam:  
 That's the thing is that he spent the whole he spent almost the entire film behind the eight ball instead of in any measure of control.
@@ -473,7 +473,7 @@ Yeah.
 And then there is at the edge of the highway, like a verge, and he is stepping through it. So total foreshadowing. Like he is when on this drive, he is stepping into the unknown. He is walking into a deep forest. Right. He is the person who thinks civilization is one way, and he's about to find out that it's another. All of that's happening, and I I could see that was happening, and that's when I personally felt like, oh my god, this isn't like The Descent, which is one of my favorite horror movies. This is like Hitchcock. He's like he's building the entire sense of dread with every last bit of film language in this. It's really sophisticated, I think.
 
 [00:26:19] Will:  
-And the score, the way the scenes shot. There's a bit in that same moment where Allison Williams, who plays the girlfriend, and Daniel Kaluuya, I think, plays plays the boyfriend.
+And the score, the way the scenes shot. There's a bit in that same moment where Allison Williams, who plays the girlfriend, and Daniel Kaluuya, I think, plays the boyfriend.
 
 [00:26:32] Adam:  
 And hats off to him for a really amazing performance.

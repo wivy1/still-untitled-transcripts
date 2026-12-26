@@ -353,7 +353,7 @@ Yeah, yeah.
 It's there's that going on.
 
 [00:06:58] Norm:  
-So what started this? Why why did you just have this theme movie night?
+So what started this? Why did you just have this theme movie night?
 
 [00:07:01] Adam:  
 I keep an Evernote list of movies the boys haven't seen as part of their film education, and I this had been a category I had known was going to hit pay dirt, right? Like First Blood was just on this list for a long time, and I decided to crack the seal. We watched it on Friday night, and then Saturday I was like, let's stay in this genre, let's stay in this zone of
@@ -1001,7 +1001,7 @@ Outdoor workshop area. And I am going to set up a little shop, and I have a desi
 We will be filming this as well.
 
 [00:19:06] Will:  
-I assume it's one of those things that you build one, one, one set of legs, and then you just replicate that seven or eight times.
+I assume it's one of those things that you build one set of legs, and then you just replicate that seven or eight times.
 
 [00:19:13] Adam:  
 Right, a lot of repetition. There are some critical mechanical things going on that. Oh, so the second part is is that Theo came here for lunch a couple of days later. We spent a couple of hours here talking story and talking about stuff, and I showed him my design. I showed him my drawings. I showed him what I am building it out of, and. He gave me a couple of really critical pieces of information about how the feet work that is really cool.
@@ -1046,7 +1046,7 @@ That's it. That's it. I mean, I'm just I'm interested. It's neat to me because h
 yes,
 
 [00:20:51] Will:  
-like footing than than when they're walking on asphalt or any of the other places that he's run them now. So
+like footing than when they're walking on asphalt or any of the other places that he's run them now. So
 
 [00:21:04] Norm:  
 all of their design is informed by the environments. So he sees them as migration animals that were conceived as to defend the beaches of his homeland from the rising tides.

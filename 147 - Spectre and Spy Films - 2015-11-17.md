@@ -1073,7 +1073,7 @@ Norm's moment. It was a
 little moment with Norm.
 
 [00:26:34] Will:  
-Written by. Oh, that was me. Steve Kloves directed, directed, and written by Steve Kloves.
+Written by. Oh, that was me. Steve Kloves directed, and written by Steve Kloves.
 
 [00:26:41] Adam:  
 Steve Kloves. What else did Steve Kloves do?

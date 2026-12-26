@@ -71,7 +71,7 @@ Cool. I will. I'll have to write these names down and add that to my research. T
 Okay, so when you were doing your research and you found all the pieces, there was a certain point in which you decided, oh, I'm going to do this. So you decided upon the size.
 
 [00:04:55] Jen:  
-Yeah, I did, and this is covered in the video, but I did a huge cardboard prototype first. So I made I plastic wrapped my whole head to make the pattern. And taped it, and made made the cap, and then I took actually I have them right here. I made all these paper I attached paper and cardboard. I made a cardboard fin structure, and then put the paper pieces on it to figure all of this out before I started cutting it in foam. Right. And then use I used all these to make the patterns for the foam pieces.
+Yeah, I did, and this is covered in the video, but I did a huge cardboard prototype first. So I made I plastic wrapped my whole head to make the pattern. And taped it, and made the cap, and then I took actually I have them right here. I made all these paper I attached paper and cardboard. I made a cardboard fin structure, and then put the paper pieces on it to figure all of this out before I started cutting it in foam. Right. And then use I used all these to make the patterns for the foam pieces.
 
 [00:05:28] Adam:  
 Ah, was there a point in which you decided on the size where you were like, I'm not sure I'm right about this. This might be too big.
@@ -101,7 +101,7 @@ Ah, several, several points.
 I'd love to hear about one of those. I mean, to me, that's always it's always about the three quarter mark for me in a build is the point at which I'm like making progress, but it's not fast enough, and I'm pretty sure it's not going to be what I want, and I think this is a total disaster. Every single build. So where did that occur for you?
 
 [00:07:56] Jen:  
-Ah, the two, the one, the main one that sticks out is there was a point when I had to start gluing. So I had all these pieces cut, and I was pinning it all. I was pinning it into the foam into into the head. And I, it just wasn't. It didn't read to me, and it - I think it's because the layering and the seams were not. They weren't reading as a total thing. It just looked like a bunch of mishmash. But I was like, I have to start gluing it. It has to be attached somehow. So that point where I was like, I don't trust that this is going to look like what I'm imagining in the end. And then I struggled with the paint. Like I used Plasti Dip on this for the first time, and that's totally different than any other spray paint I've used. It's - it goes on. You have to put on really thick, and it was bubbling. Like it was getting all these little air bubbles from the foam pores. Yeah, there was a point at like 9 or 10 o'clock at night one time. I was painting in my alleyway, and it was bubbling up. And I'm painting practically in the dark. And I brought it inside, and I was like, Oh, I've ruined it. I've totally ruined this. I actually messaged Bill. I was like, How do I get myself out of this? I painted this whole thing. The paint looks like crap. I can't sand. I mean, I - it's hair. I can't sand it off. He was like, Just add more. Add more layers, heat heat gun. So, a lot of doctoring up, a lot of detail fudged stuff that you can't see on camera where you are. But yeah, there was a lot of like, oh, what have I done?
+Ah, the two, the one, the main one that sticks out is there was a point when I had to start gluing. So I had all these pieces cut, and I was pinning it all. I was pinning it into the foam into the head. And I, it just wasn't. It didn't read to me, and it - I think it's because the layering and the seams were not. They weren't reading as a total thing. It just looked like a bunch of mishmash. But I was like, I have to start gluing it. It has to be attached somehow. So that point where I was like, I don't trust that this is going to look like what I'm imagining in the end. And then I struggled with the paint. Like I used Plasti Dip on this for the first time, and that's totally different than any other spray paint I've used. It's - it goes on. You have to put on really thick, and it was bubbling. Like it was getting all these little air bubbles from the foam pores. Yeah, there was a point at like 9 or 10 o'clock at night one time. I was painting in my alleyway, and it was bubbling up. And I'm painting practically in the dark. And I brought it inside, and I was like, Oh, I've ruined it. I've totally ruined this. I actually messaged Bill. I was like, How do I get myself out of this? I painted this whole thing. The paint looks like crap. I can't sand. I mean, I - it's hair. I can't sand it off. He was like, Just add more. Add more layers, heat heat gun. So, a lot of doctoring up, a lot of detail fudged stuff that you can't see on camera where you are. But yeah, there was a lot of like, oh, what have I done?
 
 [00:09:16] Adam:  
 When I'm working with a new material, there's frequently like when I start to when I take a look at that first aesthetic assembly, that's when it is so far from what I was intending that I'm like I don't even know where to begin with how crappy I've made this thing. Is that sort of like what you're describing, pulling it in from there?
@@ -131,10 +131,10 @@ Well, there's this aspect of what you're talking about the gestures, which is th
 Yeah.
 
 [00:11:24] Adam:  
-Right. It's like you're figuring out out a way to communicate to your own eye the story of what the wig is telling, right?
+Right. It's like you're figuring out a way to communicate to your own eye the story of what the wig is telling, right?
 
 [00:11:32] Jen:  
-Yeah, 100%. And it's funny how much that translates across so many different design processes. It's like it applies for a sculpture. It applies for a logo. Anything you're making, like it's like when you design something in black and white before you do it in color because you want to see that the form reads as what it's supposed to read as. Yeah, I learned a ton, and also, I mean, I'm sure you can both relate to this, but like learning a new process and a new material on camera while while trying to tell a cohesive story was like ah.
+Yeah, 100%. And it's funny how much that translates across so many different design processes. It's like it applies for a sculpture. It applies for a logo. Anything you're making, like it's like when you design something in black and white before you do it in color because you want to see that the form reads as what it's supposed to read as. Yeah, I learned a ton, and also, I mean, I'm sure you can both relate to this, but like learning a new process and a new material on camera while trying to tell a cohesive story was like ah.
 
 [00:12:04] Norm:  
 I was gonna say yeah, as someone who's gone through footage of. Both of you who filmed yourselves
@@ -149,7 +149,7 @@ on variety of builds, it's funny that you can I can see the waves of like of ene
 And also like I have expectations about. I want the audience to get something out of this. I'm hoping there'll be a big reveal at the end. I did a build yesterday in which I had to call the end of the build even though it wasn't perfectly satisfying to me. And I think people are gonna. I think people are gonna be a little pissed off about it. But I was really honest about why I'm letting this one go and why I'm stopping where I'm stopping. And it's. I always go home at the end of those days, and I second guess a bit. I end up second guessing. Did am I revealing too much, or do I seem like I'm too pissed off, or what's going on? And then, frankly, every time the more I'm questioning those videos when they go up, the more rewarding the response is, because that kind of truth really resonates with people. Watching that vulnerability happen.
 
 [00:13:47] Norm:  
-Yeah, it's an honesty that you naturally are resistive against, especially when the camera is on, because the history of how you interact with camera and how, how producing works, right?
+Yeah, it's an honesty that you naturally are resistive against, especially when the camera is on, because the history of how you interact with camera and how producing works, right?
 
 [00:13:58] Adam:  
 Yeah. So, Jen, what is the have you built a costume, a dress for the wig?
@@ -191,7 +191,7 @@ Uh, Yeah, I found some stuff.
 Why am I storing it?
 
 [00:15:27] Jen:  
-Yeah, I feel like the vibe is just over over layered decadent. I mean, that's what she was. She's like the villain of, oh, what do you call it? She's just I don't know. She's just overdone with everything. She was like the perfect example of consumerism and decadence and everything that the monarchy represented to the revolutionaries, right? Like she's the villain of that.
+Yeah, I feel like the vibe is just over layered decadent. I mean, that's what she was. She's like the villain of, oh, what do you call it? She's just I don't know. She's just overdone with everything. She was like the perfect example of consumerism and decadence and everything that the monarchy represented to the revolutionaries, right? Like she's the villain of that.
 
 [00:15:50] Adam:  
 Well, I feel like you should walk the street with tons of tiny little pieces of cake, giving them out to people.
@@ -212,7 +212,7 @@ amazing.
 Was there a part of working with EVA foam end to end, from you know making the cap to the painting, that you found that you liked? That's the part of the working with foam you liked the most?
 
 [00:16:21] Jen:  
-I think it reminds me a little bit of working with clay because it's so it's additive and it's subtractive. Like there, I felt like there wasn't any point that I did something that I couldn't undo because it's you can keep layering or you can carve away from it. Like it's so malleable and soft. So I real, I mean, I haven't worked with other other types of EVA foam. Like this particular brand was, it's smooth, it sands really nicely. So I felt like it was very forgiving to try as a new medium and to manipulate in all the ways. And a lot of it was like, I'd I'm working with a two millimeter sheet good and trying to make it have life and movement in a way that looks like hair. So I was almost I was trying to let the material dictate, so I would carve these lines in, and then I'd heat it and start to bend it, and then as you know, like as a crease wanted to form, I was like, oh, okay, good, it wants to do that, and then keep pushing it in that direction. So, as almost like as a sculptor, that was really fun quality of the material to work with.
+I think it reminds me a little bit of working with clay because it's so it's additive and it's subtractive. Like there, I felt like there wasn't any point that I did something that I couldn't undo because it's you can keep layering or you can carve away from it. Like it's so malleable and soft. So I real, I mean, I haven't worked with other types of EVA foam. Like this particular brand was, it's smooth, it sands really nicely. So I felt like it was very forgiving to try as a new medium and to manipulate in all the ways. And a lot of it was like, I'd I'm working with a two millimeter sheet good and trying to make it have life and movement in a way that looks like hair. So I was almost I was trying to let the material dictate, so I would carve these lines in, and then I'd heat it and start to bend it, and then as you know, like as a crease wanted to form, I was like, oh, okay, good, it wants to do that, and then keep pushing it in that direction. So, as almost like as a sculptor, that was really fun quality of the material to work with.
 
 [00:17:24] Adam:  
 And because you're letting the material dictate the visual movement, you're getting what feels like much more natural visual movement. It's not like you sculpted a monolithic wig that was just perfect and then cast it.
@@ -224,7 +224,7 @@ Yeah, I couldn't recreate this exactly, even if I have the pattern, I can't make
 I'm curious. So, what is inside the two millimeter foam?
 
 [00:17:51] Jen:  
-It's a fin structure. So I made like a slot slot construction. So the bottom of it is all curved and it glues onto the head, and then I basically just wrapped a skin. So each of these are it's maybe Five, five or six inches wide piece of foam, and I just wrapped those and skinned around the skeleton, basically.
+It's a fin structure. So I made like a slot construction. So the bottom of it is all curved and it glues onto the head, and then I basically just wrapped a skin. So each of these are it's maybe Five, five or six inches wide piece of foam, and I just wrapped those and skinned around the skeleton, basically.
 
 [00:18:14] Adam:  
 Amazing! It looks stunning. I can't wait to watch this video.

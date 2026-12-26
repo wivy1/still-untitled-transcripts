@@ -32,7 +32,7 @@ Yeah, you can't say no to this. Yeah, just he needs a webcam.
 Yeah, so I'm trying to allocate at least a couple days a week that I don't schedule any meetings so that I can get some unbroken periods of time to build, and that's working well for me.
 
 [00:01:10] Will:  
-I've noticed the same thing, and you my normal day job is quiet to dead right now, so I've been doing other stuff instead, just because I like I need to feel like I'm doing something. So like we I help help with school in the morning, and then you know do maintenance on day job stuff, and then I fire up a stream or go build something or work on some project that's been sitting ignored at the house for the last you know two to five years. And I've gotten a lot of I've changed a lot of light switches. It's been very exciting, really really thrilling stuff.
+I've noticed the same thing, and you my normal day job is quiet to dead right now, so I've been doing other stuff instead, just because I like I need to feel like I'm doing something. So like we I help with school in the morning, and then you know do maintenance on day job stuff, and then I fire up a stream or go build something or work on some project that's been sitting ignored at the house for the last you know two to five years. And I've gotten a lot of I've changed a lot of light switches. It's been very exciting, really really thrilling stuff.
 
 [00:01:41] Norm:  
 No, but it's really
@@ -83,7 +83,7 @@ It reminds me, someone did a video years ago. We've talked about it on the podca
 Yeah. Exactly. Well, you also know, it gets funny because we don't really think about it. Because I think I'm sure we all pay for pretty good internet, but like a lot of people don't, and it's it is like the amount of video conferencing and just like all that stuff people working from home and all that is stressing your average Comcast line at an incredibly high level right now.
 
 [00:06:18] Adam:  
-It's funny because the more I'm thinking about the idea of Zoom as a social network and other other ways in which we're engaging with each other virtually, the more I'm realizing that the features matter, but right now they matter less than the reliability because unreliable connections are so destabilizing. We're like these Zoom calls I'm having with are with friends who I don't I'm not seeing are so important. They're so emotionally important. I really like. Norm, I say every time we have our tested get-togethers twice a week, how great is it to see everyone's faces because it really is. It's just something so magical about being able to do that.
+It's funny because the more I'm thinking about the idea of Zoom as a social network and other ways in which we're engaging with each other virtually, the more I'm realizing that the features matter, but right now they matter less than the reliability because unreliable connections are so destabilizing. We're like these Zoom calls I'm having with are with friends who I don't I'm not seeing are so important. They're so emotionally important. I really like. Norm, I say every time we have our tested get-togethers twice a week, how great is it to see everyone's faces because it really is. It's just something so magical about being able to do that.
 
 [00:07:07] Will:  
 Yeah. Well, it's important talking to your family members, talking to your friends, and the take a moment and call your friends whose spouses work in healthcare and you check it. Just just give them a [unclear: tall/talk] call where you can talk about normal stuff. It really helps them a lot. It seems so.
@@ -263,7 +263,7 @@ Thank you. Thank you. Or actually, can you run a sharpen filter on Norm's backgr
 Yeah, or Norm, if you can send me an image without you sitting there of your background, that would be great, and I'll I'll we'll just all do that next week.
 
 [00:16:38] Norm:  
-Hey, last week we talked about the possibility of doing a spoiler cast, and I know we're not going to do it obviously this week. We won't. We want to be able to announce the movie ahead of time, but I want to discuss the type of movies that you guys are watching these and what do you think would work work well for discussion?
+Hey, last week we talked about the possibility of doing a spoiler cast, and I know we're not going to do it obviously this week. We won't. We want to be able to announce the movie ahead of time, but I want to discuss the type of movies that you guys are watching these and what do you think would work well for discussion?
 
 [00:16:59] Adam:  
 Well, we were bouncing some back and forth this weekend, and one came up which I really I have never seen, but I'm a big fan of the work. It's called Mikey and Nicky with Peter Falk and John Cassavetes.
@@ -275,7 +275,7 @@ Yeah.
 Yes.
 
 [00:17:12] Will:  
-Somebody somebody had recommended it to me as because it's on Criterion right now, and I saw some friends of mine discussing it in a Discord or someplace, and was like, " Oh, this sounds like something we should watch on For Still Untitled." And then we started talking about a spoiler cast. I brought it up, and I thought it'd be fun.
+Somebody had recommended it to me as because it's on Criterion right now, and I saw some friends of mine discussing it in a Discord or someplace, and was like, " Oh, this sounds like something we should watch on For Still Untitled." And then we started talking about a spoiler cast. I brought it up, and I thought it'd be fun.
 
 [00:17:26] Adam:  
 Yeah,
@@ -437,7 +437,7 @@ I think some of it's done through projection, but a lot of it is actually practi
 like B units of cars driving around and stuff like that.
 
 [00:25:09] Norm:  
-Because those those plates when they would do the old films, and it's something they did in The Matrix too, right? When Neo goes back. Into the Matrix. Do you remember when he on the mission, right? And he sees the world. He goes, " I used to, you know, get Chinese food there." Holy shit! Right. That whole scene was filmed with a projection, a plate, so he would be distanced from the world that he knew. Right.
+Because those plates when they would do the old films, and it's something they did in The Matrix too, right? When Neo goes back. Into the Matrix. Do you remember when he on the mission, right? And he sees the world. He goes, " I used to, you know, get Chinese food there." Holy shit! Right. That whole scene was filmed with a projection, a plate, so he would be distanced from the world that he knew. Right.
 
 [00:25:33] Will:  
 Well, they shot one at different frame. They shot the exterior at different frame rates or something than the interiors of the car too. There was a weird, or maybe it was just different exposure. I can't remember.
@@ -536,7 +536,7 @@ Yeah. No, that's another reason to love film, and yeah, there are so many now th
 Bullitt is the classic one.
 
 [00:30:02] Adam:  
-Yeah, Bullitt's the classic one, and I tell you, we almost did the chase scene from Bullitt on MythBusters using all the original locations, but never got a never never got the permitting across the line.
+Yeah, Bullitt's the classic one, and I tell you, we almost did the chase scene from Bullitt on MythBusters using all the original locations, but never got a never got the permitting across the line.
 
 [00:30:12] Will:  
 The actual route for the car chase is all over the place, right?
@@ -746,7 +746,7 @@ I'll try to set up a bookcase behind me.
 Just a big picture of bookcase will suffice.
 
 [00:36:56] Will:  
-Yeah, I need a picture of a bookcase from somebody, please. Just send send me all your best bookcase pictures at Will Smith on Twitter.
+Yeah, I need a picture of a bookcase from somebody, please. Just send me all your best bookcase pictures at Will Smith on Twitter.
 
 [00:37:02] Norm:  
 Bookcase credibility. I want to make it that Twitter. All right.

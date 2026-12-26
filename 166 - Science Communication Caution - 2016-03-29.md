@@ -476,7 +476,7 @@ Norm has kicked what?
 Well, the Netflix algorithm is in one way an AI.
 
 [00:10:02] Will:  
-Yeah, it's a it's. We'll look at back back at this as the beginning of. The AI era, right now,
+Yeah, it's a it's. We'll look at back at this as the beginning of. The AI era, right now,
 
 [00:10:07] Norm:  
 right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now. At least when we're recording this, is Google's DeepMind.
@@ -617,7 +617,7 @@ This is what I found so intoxicating about reading the article. It was out of of
 and those that verbiage. Gives them because our association, maybe they're mathematical technical terms, but the association that we have with those terms is that is very human.
 
 [00:13:25] Adam:  
-Well, and the thing is, is that the thing that's apparently astonishing, and again, I haven't read deeply into this story, but it's very recently discovered, and it's not clear why. It's kind of amazing that something so basic wasn't discovered before, and all these mathematicians are were hearing about it and be like, that can't be right, and they'd run a program and build build a thing and test it on their computer. Sure enough, no, wow, there does really say what does this mean, and it could mean potentially all these things that we like. Again, the distribution of prime numbers is not necessary; it's not random, but it's not predictable. So this may illuminate for mathematicians some of the underlying structure built within mathematics that helps us understand why prime numbers are distributed the way they are.
+Well, and the thing is, is that the thing that's apparently astonishing, and again, I haven't read deeply into this story, but it's very recently discovered, and it's not clear why. It's kind of amazing that something so basic wasn't discovered before, and all these mathematicians are were hearing about it and be like, that can't be right, and they'd run a program and build a thing and test it on their computer. Sure enough, no, wow, there does really say what does this mean, and it could mean potentially all these things that we like. Again, the distribution of prime numbers is not necessary; it's not random, but it's not predictable. So this may illuminate for mathematicians some of the underlying structure built within mathematics that helps us understand why prime numbers are distributed the way they are.
 
 [00:14:12] Norm:  
 And by imbuing them with using those that verbiage, imbuing them with more than just characteristics,
@@ -866,7 +866,7 @@ I remember that. We talked. Yeah, we did a whole podcast about that.
 Yeah, and that was really unpleasant. I don't like having people yell at me, even if I disagree with them and feel strongly that they're wrong.
 
 [00:23:14] Norm:  
-I think every every tweet because and this is a constraint and you know one of the strengths of the medium is how brief they are you know that word count that every tweet it should be understood it's I think
+I think every tweet because and this is a constraint and you know one of the strengths of the medium is how brief they are you know that word count that every tweet it should be understood it's I think
 
 [00:23:14] Adam:  
 yeah
@@ -968,7 +968,7 @@ I mean, I think it's also probably he's also being held to a higher standard bec
 I think that's a secondary adjunct because I don't.
 
 [00:27:25] Will:  
-I think he has to be better than everyone else. If he's the face and voice of this for a lot of people, then he can't. You know, if you give reason to people to doubt on something like that, then you also give them reason to doubt him when he talks about climate change or when he talks about any any of the other things.
+I think he has to be better than everyone else. If he's the face and voice of this for a lot of people, then he can't. You know, if you give reason to people to doubt on something like that, then you also give them reason to doubt him when he talks about climate change or when he talks about any of the other things.
 
 [00:27:44] Norm:  
 Which is a symptom. That's just depressed. That's a sorry. That's just a symptom of how debates are made. Oh, and right, that's

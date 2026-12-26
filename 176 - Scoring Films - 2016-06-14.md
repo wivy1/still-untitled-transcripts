@@ -290,7 +290,7 @@ So many.
 90 tracks. It's it is incredible how much is actually going on and how calm everybody is while they're doing it. It literally, it was so inspiring to watch. But even more, like they're just spooling it up. All right, we're gonna go to scene 42B times one-seven. Great, everyone ready? Yeah. And we're talking. All of a sudden, they're just playing like and recording, and they're like, " Oh, we like that one. Let's do it again."
 
 [00:10:44] Norm:  
-I keep thinking about that scene in " Forgetting Sarah Marshall," where his his character does the score for a CSI type show.
+I keep thinking about that scene in " Forgetting Sarah Marshall," where his character does the score for a CSI type show.
 
 [00:10:44] Adam:  
 Right.
@@ -308,7 +308,7 @@ Well, it's like in the end of
 everyone in the building, even the whole orchestra was like, we can't believe we're playing this.
 
 [00:11:15] Will:  
-How how long? Like how this is a multi-day process. I assume?
+How long? Like how this is a multi-day process. I assume?
 
 [00:11:19] Adam:  
 yeah, multi-day. I have no idea how long, but I mean, I was asking. I was like, on Lost, and he was like, yeah, we had to do this every week
@@ -341,7 +341,7 @@ talking about
 yes, seven years.
 
 [00:11:33] Will:  
-Yeah, yeah, yeah. It's only an hour though, so I mean, it's half half the work.
+Yeah, yeah, yeah. It's only an hour though, so I mean, it's half the work.
 
 [00:11:36] Norm:  
 Plus, no, there are themes. Plus like

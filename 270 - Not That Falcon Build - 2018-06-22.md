@@ -290,7 +290,7 @@ Some
 one day.
 
 [00:05:58] Norm:  
-One day. Yeah. One day these these won't be fake.
+One day. Yeah. One day these won't be fake.
 
 [00:05:58] Will:  
 Yeah,
@@ -905,7 +905,7 @@ You're going to camp.
 Yeah, I'm going to camp. I'm going to art camp, man.
 
 [00:25:48] Will:  
-How how long do you think it's gonna take?
+How long do you think it's gonna take?
 
 [00:25:50] Adam:  
 I have no idea.
@@ -980,7 +980,7 @@ What was it? We saw it was the Left for Dead costume. The giant monster was the 
 Yeah, you had the puppet.
 
 [00:27:04] Will:  
-It was exceptional. It was really, really well. Like those those costumes when they're done well are so cool.
+It was exceptional. It was really, really well. Like those costumes when they're done well are so cool.
 
 [00:28:21] Adam:  
 And speaking totally about something completely tangential, last year at San Diego Comic Con, we covered Richard Browning and his incredible rocket suit with the rockets on his arms. You see the video that went around this week of him doing a test run over a lake.

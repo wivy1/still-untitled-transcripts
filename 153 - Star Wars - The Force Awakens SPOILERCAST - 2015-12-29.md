@@ -119,7 +119,7 @@ Yeah. Yeah, I saw a 2D screening, and I was. It was wonderful.
 Can we talk spoilers?
 
 [00:02:36] Adam:  
-Just as a side note, if you live in San Francisco, and more specifically, if you're anywhere near the Mission District, your life has just totally changed because the Alamo Drafthouse opened up in the new Mission Theater on Mission Street between 21st and 22nd, and I'm just going to be there every every other day.
+Just as a side note, if you live in San Francisco, and more specifically, if you're anywhere near the Mission District, your life has just totally changed because the Alamo Drafthouse opened up in the new Mission Theater on Mission Street between 21st and 22nd, and I'm just going to be there every other day.
 
 [00:02:53] Will:  
 Some hyper local Star Wars.
@@ -461,7 +461,7 @@ Super
 Eight is to me, you know, it is. He's bottle fed on Spielberg, and he takes that, and I felt like he was giving me back my childhood, what I wanted from Episode One.
 
 [00:10:15] Will:  
-Well, that had the twist. That had enough. That had more of a twist on the ET formula than than this does on the Star Wars formula. And I think part of the problem with taking the theme and the structure of Star Wars and updating it is that it's the core theme that shaped cinema, this type of cinema for the last 30 40 years, which is you know it's a it's the hero's journey, right? It's the unknown comes up, goes blah blah blah all the way through, saves the universe.
+Well, that had the twist. That had enough. That had more of a twist on the ET formula than this does on the Star Wars formula. And I think part of the problem with taking the theme and the structure of Star Wars and updating it is that it's the core theme that shaped cinema, this type of cinema for the last 30 40 years, which is you know it's a it's the hero's journey, right? It's the unknown comes up, goes blah blah blah all the way through, saves the universe.
 
 [00:10:43] Norm:  
 You talk about the two most successful per movie franchises in cinema history. It's Star Wars and Harry Potter, and both of those. Are the same story,
@@ -548,7 +548,7 @@ on the on Princess Leia's spaceship. Basically, he sets up the entire world. You
 than the Tantive IV, but I think it was. I mean, it echoed the Tantive IV, introducing the force, introducing a powerful villain. I think Adam's mention of Indiana Jones is extremely apt. The Star Wars here succeeds in the way the fourth Indiana Jones movie, which doesn't exist, didn't. In that that was a sequel, but didn't do anything to itself. It didn't. It was pure fan service and did it poorly. Here, its fan service served the fans of the original as a sequel, but then it holds in itself. The fact that you like the new characters so much and you're happy to watch their journey. I think speaks to its success.
 
 [00:14:51] Will:  
-Well, but the conceit of the fourth Indiana Jones movie should have is the thing that we're asking for here. So maybe, maybe Adams is right. Maybe asking for this is right wrong. They took the pulpy adventure serials that that were the inspiration for the original Indiana Jones, moved it forward 20 years, and it was a world of science fiction and Russians, and it completely fucked up the whole thing.
+Well, but the conceit of the fourth Indiana Jones movie should have is the thing that we're asking for here. So maybe Adams is right. Maybe asking for this is right wrong. They took the pulpy adventure serials that that were the inspiration for the original Indiana Jones, moved it forward 20 years, and it was a world of science fiction and Russians, and it completely fucked up the whole thing.
 
 [00:15:10] Adam:  
 Right. Plus, I think that Spielberg and Lucas changed our whole world, and in many ways, in great ways, and in some, in many ways, in some really not terrible ways, but ways that didn't necessarily make for great films.
@@ -644,7 +644,7 @@ I was like, this is so good. I can tell what's going on. I like this. Everything
 Yes, I got weepy when Han and Leia. Got together and talked. I thought that that all of that was pitch perfect.
 
 [00:17:53] Norm:  
-The amount of introduction. So in terms of it being a sequel for the old characters, it was mainly a Harrison Ford, using him as opposed to Leia and Luke, very smartly done. And what the writers said, Michael Michael Arndt, who actually is credited, he did the original screenplay, which then was scrapped. Parts of it were adapted. He said he tried to integrate Luke into the story in one of his first drafts, and you can't. They made Luke a MacGuffin in this movie. The whole point of the movie is finding Luke. The first line of the scroll is Luke Skywalker has vanished,
+The amount of introduction. So in terms of it being a sequel for the old characters, it was mainly a Harrison Ford, using him as opposed to Leia and Luke, very smartly done. And what the writers said, Michael Arndt, who actually is credited, he did the original screenplay, which then was scrapped. Parts of it were adapted. He said he tried to integrate Luke into the story in one of his first drafts, and you can't. They made Luke a MacGuffin in this movie. The whole point of the movie is finding Luke. The first line of the scroll is Luke Skywalker has vanished,
 
 [00:17:53] Unknown speaker:  
 Yes.
@@ -800,7 +800,7 @@ But I love that interrogation scene.
 I thought that was the pivot for the movie, right?
 
 [00:22:44] Adam:  
-Totally. Yeah, totally. And it's where you know - I've read all of the complaints about how the plot is goofy, and I submit to you any any one of your childhood action adventure films also has a plot similarly as goofy, but.
+Totally. Yeah, totally. And it's where you know - I've read all of the complaints about how the plot is goofy, and I submit to you any one of your childhood action adventure films also has a plot similarly as goofy, but.
 
 [00:22:58] Will:  
 I loved the arc that Rey had.
@@ -1049,7 +1049,7 @@ Oh, everybody in the theater knew that it was going to go to Rey.
 All of those beats, all those beats were clearly. I think sometimes we get like people see movies like that. I've been reading some comments, and people think, " Well, that's bad screenwriting." If I saw it coming, and I understand sometimes surprises are good, but all you've got to do is watch strictly ballroom, which is to me this one of the great examples of a film in which every story beat is telegraphed about half an hour beforehand, and it does not matter. It is totally enjoyable all the way through because story has to do with a contract between the storyteller and the listener, and that contract includes beats that you know. That sometimes you know are totally going to happen, and yet that all they need to do is happen satisfyingly.
 
 [00:29:17] Will:  
-It's really easy to do some gotchas and pull the pull you know say oh no you know make make make miracles happen from nothing.
+It's really easy to do some gotchas and pull the pull you know say oh no you know make miracles happen from nothing.
 
 [00:29:17] Adam:  
 Right.
@@ -1139,7 +1139,7 @@ They performance capped her.
 Her version of Linda Hunt was wonderful.
 
 [00:31:00] Norm:  
-Her her first line: " Where's my boyfriend?"
+Her first line: " Where's my boyfriend?"
 
 [00:31:00] Adam:  
 Yeah,
@@ -1493,7 +1493,7 @@ It was a planet-sized Death Star instead of a moon-sized Death Star.
 And wasn't Star Killer one of Luke's early names?
 
 [00:39:40] Norm:  
-Star Star Killer was one of Luke's early names.
+Star Killer was one of Luke's early names.
 
 [00:39:42] Adam:  
 So look, I'm going to watch this film again. I have to tell you that for me, the emotional impact of the film turned off most of my critical faculties.

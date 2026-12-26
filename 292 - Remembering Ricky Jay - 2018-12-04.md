@@ -269,7 +269,7 @@ Probably trade-offs too, right? Like if you know, because of the type of batteri
 Mm-hmm. Yeah.
 
 [00:07:43] Norm:  
-Did either either of you see a Quiet Place?
+Did either of you see a Quiet Place?
 
 [00:07:43] Adam:  
 I have not yet.

@@ -908,7 +908,7 @@ So so when they went to the bathroom, they were like, " Oh my God, you never get
 Yeah, the challenge coin collection. We haven't even gone through that.
 
 [00:28:58] Will:  
-No, the challenge coin collection. Yeah. I didn't know about challenge coins until until well there was a 99pi episode but yeah yeah your challenge coin collection is impressive and exhaustive
+No, the challenge coin collection. Yeah. I didn't know about challenge coins until well there was a 99pi episode but yeah yeah your challenge coin collection is impressive and exhaustive
 
 [00:29:09] Adam:  
 yeah it's the yeah it's pretty cool we got to get Roman on this podcast
@@ -932,7 +932,7 @@ well we'll make it yeah we could make that happen
 yeah cool so we'll be back next week with another episode of Still in
 
 [00:29:29] Adam:  
-I'm still on tour go to MythBustersTour dot com if you want to see where I'm coming see if I'm coming to your part of the country it's a great show and it's Jamie's last tour so this is the last chance to see us together we finish here in San Francisco on December 19 and there are still some tickets available so please get out and come come see us
+I'm still on tour go to MythBustersTour dot com if you want to see where I'm coming see if I'm coming to your part of the country it's a great show and it's Jamie's last tour so this is the last chance to see us together we finish here in San Francisco on December 19 and there are still some tickets available so please get out and come see us
 
 [00:29:49] Norm:  
 awesome

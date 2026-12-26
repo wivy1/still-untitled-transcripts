@@ -77,7 +77,7 @@ So it's like, ah, want to use ion engines?
 Exactly.
 
 [00:03:09] Norm:  
-Amazing. Wow. So you mentioned roadmaps. When we love The Martian, and we've talked about extensively on our podcast, and one of the things we looked about because it's talking about somewhere maybe 30 years, 40 years into the future, and that's what you're thinking about those technologies, all all the things that can get us to Mars and beyond.
+Amazing. Wow. So you mentioned roadmaps. When we love The Martian, and we've talked about extensively on our podcast, and one of the things we looked about because it's talking about somewhere maybe 30 years, 40 years into the future, and that's what you're thinking about those technologies, all the things that can get us to Mars and beyond.
 
 [00:03:31] Dave Miller:  
 That's right. So right now we're building the world's biggest rocket. It's called the Space Launch System for or SLS. It's going to be bigger than the Saturn V. But once we have that in place and the Orion capsule that goes on top, we have to start building all the tools that are going to help us get out to Mars and work productively and get back home. So we're working on a round trip in the 2030s.
@@ -92,7 +92,7 @@ Absolutely. Space exploration is really an international endeavor. If you look a
 You seem like a calm person, but this sounds like the most stressful and all encompassing job I could imagine. I mean, it's overwhelming. How many how the facility the facilities all over the world, the technologies it's got to be incredible an incredible amount to just put into your head.
 
 [00:04:36] Dave Miller:  
-Well, the trick is, and I realize realize this early on, you don't have to know it all. You just have to know who knows it.
+Well, the trick is, and I realize this early on, you don't have to know it all. You just have to know who knows it.
 
 [00:04:42] Adam:  
 Ah, yes.
@@ -161,7 +161,7 @@ Yeah, the little satellite that could, the little telescope that could, Kepler. 
 which means not too hot and not too cold.
 
 [00:09:40] Dave Miller:  
-Yeah, not too hot to boil off the water, and it's not too cold to freeze it. It's just right, liquid water on the surface, and so when you take that 1% and you see how many we found, and you extrapolate that around the sky, we estimate there's 11 billion Earth-like planets in the habitable zones in our galaxy alone. So anyone know the Frank Drake equation? So you know it's when I first learned about it, it's the product of a bunch of numbers that leads you down to how many intelligent Civilizations could communicate with us, and it seemed like, well, who knows any of these parameters? It's an interesting equation. But we've been marching along and starting to answer that. And one of the key ones that we're answering now is how many Earth-like planets - not only planets around other stars, which we think is on average is at least one - but how many Earth-like planets in a habitable zone are around each each Sun-like star. And so we're really starting to knock that down. And the news is good. We're still in the billions of possibilities to look for intelligence.
+Yeah, not too hot to boil off the water, and it's not too cold to freeze it. It's just right, liquid water on the surface, and so when you take that 1% and you see how many we found, and you extrapolate that around the sky, we estimate there's 11 billion Earth-like planets in the habitable zones in our galaxy alone. So anyone know the Frank Drake equation? So you know it's when I first learned about it, it's the product of a bunch of numbers that leads you down to how many intelligent Civilizations could communicate with us, and it seemed like, well, who knows any of these parameters? It's an interesting equation. But we've been marching along and starting to answer that. And one of the key ones that we're answering now is how many Earth-like planets - not only planets around other stars, which we think is on average is at least one - but how many Earth-like planets in a habitable zone are around each Sun-like star. And so we're really starting to knock that down. And the news is good. We're still in the billions of possibilities to look for intelligence.
 
 [00:10:42] Will:  
 And the amazing thing about the way Kepler works is unlike the earlier methods, we found the first exoplanets with like gravitational wobble by seeing Jupiter-sized masses moving around.
@@ -293,7 +293,7 @@ a little pamphlet we got.
 Yeah, about the technologies that trickle.
 
 [00:13:58] Dave Miller:  
-Every year that comes out talks about probably 1,000 or so spinoff technologies into non aerospace sectors that that NASA makes every every year, and we publish these. You can download them from our website, NASA Spinoffs. The there's a lot of examples of things that we've spun off.
+Every year that comes out talks about probably 1,000 or so spinoff technologies into non aerospace sectors that that NASA makes every year, and we publish these. You can download them from our website, NASA Spinoffs. The there's a lot of examples of things that we've spun off.
 
 [00:14:16] Will:  
 Stuff like Velcro and Tang.

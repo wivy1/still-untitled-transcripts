@@ -89,7 +89,7 @@ Yeah, right. I myself have been taking pictures. I've been i've built every day 
 fourth day,
 
 [00:02:13] Adam:  
-fourth day. I've I want to build something every every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
+fourth day. I've I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
 
 [00:02:27] Norm:  
 There's a psychology to the streak. of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
@@ -623,7 +623,7 @@ He’s Simon Pegg's awesome.
 Like he delivers in this film in a way that you just don't expect if you've only seen him do Scotty and Hot Fuzz and the Edgar Wright films.
 
 [00:17:28] Will:  
-Hot Hot Fuzz is one of the best films of the last.
+Hot Fuzz is one of the best films of the last.
 
 [00:17:30] Adam:  
 I totally agree.
@@ -713,7 +713,7 @@ it's brilliant. It takes you out of the film, gives you a little bit of knowledg
 Christian Bale,
 
 [00:20:11] Adam:  
-Christian Bale, Steve Steve Carell. Thank you. The cast is amazing and really, really fun, funny, disturbing, incredible.
+Christian Bale, Steve Carell. Thank you. The cast is amazing and really, really fun, funny, disturbing, incredible.
 
 [00:20:24] Will:  
 It's called The Big Short.
@@ -824,7 +824,7 @@ It's good. It's contractual. Sorry, but I didn't. I watched it when it came out 
 Django's intense upon a second viewing. Although I have watched Inglourious Basterds many, many times.
 
 [00:23:19] Will:  
-I watched it. Like I watched it. Like I said, each one is a little bit less movie. Is this gonna continue that trend, or I gotta watch, watch this three or four times?
+I watched it. Like I watched it. Like I said, each one is a little bit less movie. Is this gonna continue that trend, or I gotta watch this three or four times?
 
 [00:23:26] Adam:  
 You might not be able to take its gore on repeated viewing. I
@@ -875,7 +875,7 @@ But it's a Hong Kong.
 Hong Kong.
 
 [00:24:51] Adam:  
-Hong Kong. It's a great film. To it's a great adaptation. I know because. Only the plot structure is similar. All the individual motivations have changed in many significant ways, and so unlike something like, there are plenty of adaptations where it's just like they grab the whole thing wholesale, like let let the right one in, let me in. This one is a subtle reimagining of a great plot for a totally different culture and a beautiful way of doing it.
+Hong Kong. It's a great film. To it's a great adaptation. I know because. Only the plot structure is similar. All the individual motivations have changed in many significant ways, and so unlike something like, there are plenty of adaptations where it's just like they grab the whole thing wholesale, like let the right one in, let me in. This one is a subtle reimagining of a great plot for a totally different culture and a beautiful way of doing it.
 
 [00:25:22] Norm:  
 The cloth with which Scorsese cuts the film out of is made of America and Boston. Right,
@@ -893,7 +893,7 @@ yeah.
 Well, that makes a lot of sense. [unclear: That movie would have worked / I mean, that movie wouldn’t have worked if it’s great]
 
 [00:25:38] Adam:  
-if I remember correctly. That's his editor going. Here's what we should do. Everything of this that you shot is prologue, and then we cut to that the Irish band screaming while while he's doing exercises in prison, and it's just so great.
+if I remember correctly. That's his editor going. Here's what we should do. Everything of this that you shot is prologue, and then we cut to that the Irish band screaming while he's doing exercises in prison, and it's just so great.
 
 [00:25:53] Will:  
 It builds an incredible amount of tension early in the film that you don't even realize is there until the credits pop.

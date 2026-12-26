@@ -815,7 +815,7 @@ Wow.
 Genuinely incredible. Where else? No, Whistlers was Friday night. Saturday night was a sit down dinner, and we ate breakfast at the hotel again. Our breakfast at the hotel was a pork. Slices of pork sandwich that was stunning.
 
 [00:23:55] Will:  
-Sounds sounds good. Whistler's was the name of the fancy place.
+Sounds good. Whistler's was the name of the fancy place.
 
 [00:23:58] Adam:  
 Whistler's, yes, I know about Whistler’s.

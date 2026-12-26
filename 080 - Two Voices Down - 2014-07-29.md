@@ -185,7 +185,7 @@ Yeah, so it was -
 a little inside baseball and like the party planning, right? We work with you to pick out what costumes you want to bring. You want to bring the stuff that you'd worn at Comic Con, stuff that we'd shown on Tested, some of the projects, and it really was the whole pantheon of your history of costume making.
 
 [00:05:21] Adam:  
-And actually, I didn't quite realize how how much of a pantheon it was until I saw my original Apollo AL7 suit there, looking so shitty.
+And actually, I didn't quite realize how much of a pantheon it was until I saw my original Apollo AL7 suit there, looking so shitty.
 
 [00:05:29] Norm:  
 Right, it was there next to your most recently completed suit,
@@ -803,7 +803,7 @@ communal,
 yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's motivation to share and share alike.
 
 [00:24:06] Adam:  
-Well, and here's another that I'm going to say because surprisingly they are not horn tooters, but the 501st, right? The group of guys that dress up as stormtroopers and Darth Vader, and then their sister sister the Rebel Legion, which dresses up as the good guys from Star Wars. Those are all they do all that stuff for charity. None of them get paid. If you bring them to your event, and we've had them come to our events, they refuse payment. They do not want it. They go to hospitals. They go to birthday parties. They help out kids in cancer wards, and they go to fundraisers. I mean, that is absolutely again like the R2 group, the early adopters of the recognition that that kind of passion can be used for a certain awesome kind of activism.
+Well, and here's another that I'm going to say because surprisingly they are not horn tooters, but the 501st, right? The group of guys that dress up as stormtroopers and Darth Vader, and then their sister the Rebel Legion, which dresses up as the good guys from Star Wars. Those are all they do all that stuff for charity. None of them get paid. If you bring them to your event, and we've had them come to our events, they refuse payment. They do not want it. They go to hospitals. They go to birthday parties. They help out kids in cancer wards, and they go to fundraisers. I mean, that is absolutely again like the R2 group, the early adopters of the recognition that that kind of passion can be used for a certain awesome kind of activism.
 
 [00:24:48] Will:  
 Well, and they also are sharing information about how to make armor and where to get it. Do they do parts runs and the whole thing?
@@ -914,7 +914,7 @@ We’ll see you guys -
 The gallery will be up. Just so much good stuff, and so much of it like deep within the tested maker Comic Con community.
 
 [00:27:14] Will:  
-I mean, Norm and I have been doing this for a little bit longer with Tested than you have. But the one thing that I will say about the Tested community is that I am always, always blown away by them. You know, the internet. There's a reputation of the internet that it is a horrible place, full full of angry and sad people who want to destroy all that is good in the world. And every time we're exposed to the tested audience, I'm I am. It warms my heart. From comments on every story on the site, not necessarily on YouTube, yeah. To meeting meeting in person in small groups. Or last night was amazing. You know, it was wonderful. And I we were just super stoked to have the party. I'm glad you guys had fun.
+I mean, Norm and I have been doing this for a little bit longer with Tested than you have. But the one thing that I will say about the Tested community is that I am always, always blown away by them. You know, the internet. There's a reputation of the internet that it is a horrible place, full full of angry and sad people who want to destroy all that is good in the world. And every time we're exposed to the tested audience, I'm I am. It warms my heart. From comments on every story on the site, not necessarily on YouTube, yeah. To meeting in person in small groups. Or last night was amazing. You know, it was wonderful. And I we were just super stoked to have the party. I'm glad you guys had fun.
 
 [00:27:14] Norm:  
 We had napkins.

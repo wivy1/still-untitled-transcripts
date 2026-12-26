@@ -515,7 +515,7 @@ Pretty much every part of his face is covered.
 Dick Smith made little eyelids that were like kind of folding in on themselves, so that when he would blink, they would fold back under.
 
 [00:13:46] Adam:  
-Do you know there's actually I don't know who who did it, but there's some amazing old old age makeup done for a marginally okay film that I worked on, Bicentennial Man.
+Do you know there's actually I don't know who did it, but there's some amazing old age makeup done for a marginally okay film that I worked on, Bicentennial Man.
 
 [00:13:57] Frank:  
 Oh, that was Greg Cannom. Greg Cannom did those.

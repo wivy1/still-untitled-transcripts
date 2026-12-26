@@ -182,7 +182,7 @@ See, I am. We're pumpkin and apple. I don't know. Yeah. I only make pecan if we 
 Kenji's Kenji López-Alt is going off on it on Twitter.
 
 [00:05:25] Will:  
-Well, so he said he's doing a pulled turkey recipe that I haven't looked at the recipe yet yet. But it seems it seemed interesting. It's like a slow cooked, and you end up with like essentially a pulled turkey, which I am fascinated by.
+Well, so he said he's doing a pulled turkey recipe that I haven't looked at the recipe yet. But it seems it seemed interesting. It's like a slow cooked, and you end up with like essentially a pulled turkey, which I am fascinated by.
 
 [00:05:25] Adam:  
 Wow.

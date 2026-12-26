@@ -263,7 +263,7 @@ You are. It's a performance more than it is. There's a performative aspect to Ha
 people don't really dare to like go full force into character, and
 
 [00:10:45] Adam:  
-but when you and I had to learn this, I first came in Hellboy, and I wasn't thinking about posing as Hellboy, but when you work towards building a costume, and then once you have the costume, you work on putting the character into it. It's this whole other other layer.
+but when you and I had to learn this, I first came in Hellboy, and I wasn't thinking about posing as Hellboy, but when you work towards building a costume, and then once you have the costume, you work on putting the character into it. It's this whole other layer.
 
 [00:11:00] Norm:  
 It's like Batman, Bruce Wayne is the mask. Batman is the true character.  It’s the true persona.
@@ -275,7 +275,7 @@ Yes, yes, right. The Kill Bill monologue.
 Yes,
 
 [00:11:09] Simone:  
-but it is - it's interesting how how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
+but it is - it's interesting how clothes and costumes and things like that affect you. I mean, I just feel I just have something like I can't work if I don't put on pants. Like if I'm in my pajamas all day, I'm not going to get any work done. Like I have to actually put a bra and a pant or pair of pants on, and then it's like, okay, now I'm like work, Simone. Yeah,
 
 [00:11:28] Adam:  
 yeah, absolutely.
@@ -728,13 +728,13 @@ Yeah, it's crazy. I didn't anticipate that the people. I mean, they wait for lik
 Well, and the waiting is actually it's hard to for civilians maybe to understand, but the waiting is a key part of the culture here at Comic Con. The sitting in line and the community that's built with the people that are on either side of you in line is actually something that is intrinsic to the Comic Con experience, and it's not something you could remove if you stripped it out immediately and like did Disney World like no lines. You'd actually harm something important about it
 
 [00:28:40] Simone:  
-because, as I mean, as a person who who hasn't been to Comic Con before, I'm like, there must be more effective ways to do this. Couldn't you like go online and sign up for a list,
+because, as I mean, as a person who hasn't been to Comic Con before, I'm like, there must be more effective ways to do this. Couldn't you like go online and sign up for a list,
 
 [00:28:49] Adam:  
 Oh, they tried.
 
 [00:28:49] Simone:  
-and then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you how how you prove how how much you want this. But maybe that is a part. I mean, maybe it's the part of the experience.
+and then have a lottery and stuff like that? I mean, it just people pay with their time, or that's like how you how you prove how much you want this. But maybe that is a part. I mean, maybe it's the part of the experience.
 
 [00:29:01] Adam:  
 It is, and it's the earning of the thing. It's the you know

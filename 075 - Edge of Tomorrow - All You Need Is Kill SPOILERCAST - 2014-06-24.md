@@ -62,7 +62,7 @@ No she runs; she's part of the organization called I B Me Inward Bound, that is 
 Well, it's about. It's an excuse to not make the time for the things that are actually really important, instead of the garbage that we fill our life with every day.
 
 [00:02:01] Adam:  
-Yeah, and so my method for dealing with the amount of stuff that I have is that I've actually started making the time at home really sacrosanct. Like, I don't pull out the computer to do any work after after six, unless it's an absolute emergency, and that hasn't happened in weeks. I've been reading more novels. I've been taking more time, taking more baths, taking more quiet time, drive without the radio. It really is just like in every way trying to. We've talked about this.
+Yeah, and so my method for dealing with the amount of stuff that I have is that I've actually started making the time at home really sacrosanct. Like, I don't pull out the computer to do any work after six, unless it's an absolute emergency, and that hasn't happened in weeks. I've been reading more novels. I've been taking more time, taking more baths, taking more quiet time, drive without the radio. It really is just like in every way trying to. We've talked about this.
 
 [00:02:32] Will:  
 Yeah, no, but it's like that part of the problem with the smartphone connected world.
@@ -347,7 +347,7 @@ Here he plays the sergeant.
 Right.
 
 [00:07:06] Norm:  
-Who who yells at everyone else?
+Who yells at everyone else?
 
 [00:07:06] Adam:  
 Yes.

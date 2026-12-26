@@ -425,7 +425,7 @@ Yeah. So this happened in late January, and their arguments range from oh only N
 How come I can see this city that's thirty-three, you know, 35 miles away, but it's not interrupted by the curvature of the Earth?
 
 [00:09:24] Will:  
-How how come, Adam?
+How come, Adam?
 
 [00:09:24] Adam:  
 this just he B.O.B. sent repeated tweets to Neil deGrasse Tyson with his supposed boom, like I'm busting your reality wide open, and it's frankly it's it made me sad.
@@ -587,7 +587,7 @@ I agree.
 It's.
 
 [00:14:31] Norm:  
-But going back to why people believe these things, and it's their need to believe in the conspiracy theory and need to believe in only the things they see, is because you can't comprehend the bigger world and the bigger context is kind of scary. All all these things that you can't see, right? And so, there was a phone, um, you have a poster I think in the cave about. I think it's about argumentation.
+But going back to why people believe these things, and it's their need to believe in the conspiracy theory and need to believe in only the things they see, is because you can't comprehend the bigger world and the bigger context is kind of scary. All these things that you can't see, right? And so, there was a phone, um, you have a poster I think in the cave about. I think it's about argumentation.
 
 [00:14:57] Adam:  
 I have all the cognitive biases,
@@ -686,7 +686,7 @@ It was interesting because that initial assumption set put me in a position wher
 Yeah. Yeah.
 
 [00:18:11] Will:  
-Because it. Yeah. Either they're playing well or they're playing badly, and either one, I'm going to keep keep thinking that my initial aha was correct.
+Because it. Yeah. Either they're playing well or they're playing badly, and either one, I'm going to keep thinking that my initial aha was correct.
 
 [00:18:19] Norm:  
 I mean, this is the kind of critical thinking that you hope you get taught in school - the cognitive biases - but it really isn't part of curriculum.

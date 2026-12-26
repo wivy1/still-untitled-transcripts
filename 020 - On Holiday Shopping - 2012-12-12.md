@@ -752,7 +752,7 @@ Well, and if you think about it, those digital calculators. I mean, I remember w
 Yeah.
 
 [00:16:18] Will:  
-That was the foldable. It had the little little folding thing, and you could do. I think it had eight eight decimal places you could go, and that was magic.
+That was the foldable. It had the little little folding thing, and you could do. I think it had eight decimal places you could go, and that was magic.
 
 [00:16:26] Adam:  
 No, I know. I mean -
@@ -911,7 +911,7 @@ So they don't tangle up. I can't, I wish I could remember what the model numbers
 Oh God. Boing Boing had a pro tip. You want the inserts, the foam.
 
 [00:20:00] Will:  
-Inserts. Yeah, the foam foam inserts for them. The memory foam inserts.
+Inserts. Yeah, the foam inserts for them. The memory foam inserts.
 
 [00:20:02] Adam:  
 Oh, really?
@@ -953,7 +953,7 @@ Oh, I -
 Although someone's already done it, I'm sure.
 
 [00:20:41] Will:  
-I would be really sad if - it's almost sad to take one apart, but we should do an anachronistic anachronistic instruments.
+I would be really sad if - it's almost sad to take one apart, but we should do an anachronistic instruments.
 
 [00:20:47] Adam:  
 I totally agree.

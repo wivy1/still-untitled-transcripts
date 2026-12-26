@@ -476,7 +476,7 @@ Have a wonderful experience." Yeah.
 So yeah, avoid talking about work, and then when they do get there, that's this is great advice. Not at all the answer, but we I think we got an answer in there somewhere.
 
 [00:17:04] Adam:  
-Somewhere, somewhere in there is an answer. You can take home.
+Somewhere in there is an answer. You can take home.
 
 [00:17:05] Will:  
 work it out. Andrew Murphy. Or stoppable Murph. Stop. That's a pretty good Twitter handle too.
@@ -530,7 +530,7 @@ What I mean is, we Rothfuss is a friend of w00tstock, and he was at Comic Con th
 Kind of a deep, rumbly.
 
 [00:18:02] Adam:  
-Very yeah, it's very it's a movie voice, a movie movie announcer voice,
+Very yeah, it's very it's a movie voice, a movie announcer voice,
 
 [00:18:06] Will:  
 kind of yeah. That's kind of underselling it, though.
@@ -1052,7 +1052,7 @@ It's on YouTube. It's so terrible, and I've said this before. My wife couldn't m
 We just fast forwarded. Yeah, we're watching it in the office.
 
 [00:30:41] Adam:  
-So I happen to know some people who work on Billy Joel's touring crew, and we got tickets, and then we got backstage, and we just had we had a Billy Joel fantasy camp night on Saturday night. So we met up with my new friend Drew, who's a good friend of one of my road crew, and Drew took took us backstage, gave us just the really e-ticket tour. We got to meet Billy. I said, " You know, your music video was my was my first acting job, so you kind of started this." And he's like, " I've been watching your show." and I'm like, " Oh, cool!" He's like, " That's some fun shit you do." And he says, " Is it true you were in one of my videos?" I was like, " Yeah, I was in You're Only Human." And he goes, " Ah, wait, were you the kid on the bridge?" And I'm like, " No, I'm the kid who drowns." And he goes, " Ah, yeah, it's terrible video." And I said, " Yes, it was." He goes, " I hated making those things." And I said, " I said, well, you were very nice. I drowned out there at Far Rockaway, and it was like November, and I got hypothermia. And you let me warm up in your trailer, and you gave me a cigarette. And he was like, 'Ah, corrupting youth.' We took a picture. I took a picture with him and the boys. They were beside themselves. Oh man! And then we got to watch the opening act turned out to be another musician I'm a huge fan of, Gavin DeGraw.
+So I happen to know some people who work on Billy Joel's touring crew, and we got tickets, and then we got backstage, and we just had we had a Billy Joel fantasy camp night on Saturday night. So we met up with my new friend Drew, who's a good friend of one of my road crew, and Drew took us backstage, gave us just the really e-ticket tour. We got to meet Billy. I said, " You know, your music video was my was my first acting job, so you kind of started this." And he's like, " I've been watching your show." and I'm like, " Oh, cool!" He's like, " That's some fun shit you do." And he says, " Is it true you were in one of my videos?" I was like, " Yeah, I was in You're Only Human." And he goes, " Ah, wait, were you the kid on the bridge?" And I'm like, " No, I'm the kid who drowns." And he goes, " Ah, yeah, it's terrible video." And I said, " Yes, it was." He goes, " I hated making those things." And I said, " I said, well, you were very nice. I drowned out there at Far Rockaway, and it was like November, and I got hypothermia. And you let me warm up in your trailer, and you gave me a cigarette. And he was like, 'Ah, corrupting youth.' We took a picture. I took a picture with him and the boys. They were beside themselves. Oh man! And then we got to watch the opening act turned out to be another musician I'm a huge fan of, Gavin DeGraw.
 
 [00:32:03] Will:  
 Oh, really?

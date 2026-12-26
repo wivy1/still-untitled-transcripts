@@ -200,7 +200,7 @@ The hard work is good.
 It's funny because I saw these two UPS drivers the other day, where one was clearly an old timer and the other was new, and the old timer was being just the worst kind of jerk to the new guy in a way that wasn't just like " come on, come on, come on." It was like he was loading the new guy's hand truck. He's loading his hand truck really high with packages, and he was like, " You should ask for more." It was like, " This is you want more." That's how this relationship works.
 
 [00:04:43] Will:  
-You know, those guys get get paid based on the route that they bid and all that.
+You know, those guys get paid based on the route that they bid and all that.
 
 [00:04:43] Adam:  
 Oh, really?
@@ -500,7 +500,7 @@ And I mean, when you are 19 years old, or at least when I was 19 years old. I di
 No,
 
 [00:14:58] Will:  
-I didn't realize both how much more complex I thought everything everything was than I actually than than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
+I didn't realize both how much more complex I thought everything was than I actually than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
 
 [00:14:58] Adam:  
 Yeah,
@@ -581,7 +581,7 @@ This is pre MythBusters.
 Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in commercial special effects, and he had just been hearing about me and said, " Hey, I heard about you. Can you come in?" And I actually was working for Berkeley Repertory Theater for Woman Warrior. Maxine Hong Kingston
 
 [00:18:32] Will:  
-doing stage stage design.
+doing stage design.
 
 [00:18:34] Adam:  
 I was well in Woman Warrior. There are these all these ghost ghosts appear all over the place, and they appear and manifest by things moving. So I made like a laundry pressing machine that was sentient, and I made a lazy boy chair and an ottoman that could drive themselves around the stage.
@@ -779,7 +779,7 @@ Oh Jesus!
 You got to tell the you
 
 [00:25:27] Norm:  
-you. No, I don't know. I work for myself a lot. I started started little things with friends in school, in college, and I sold t-shirts in college
+you. No, I don't know. I work for myself a lot. I started little things with friends in school, in college, and I sold t-shirts in college
 
 [00:25:39] Adam:  
 that you designed.
@@ -983,7 +983,7 @@ It's absolutely true.
 We're flying blind here.
 
 [00:31:07] Adam:  
-But I, one of the particular things I like is crazy bosses who who you realize later were awesome.
+But I, one of the particular things I like is crazy bosses who you realize later were awesome.
 
 [00:31:15] Will:  
 Oh, that's all. That's a good. That's a. It sounds like a TV cliche, but it's actually a good thing.

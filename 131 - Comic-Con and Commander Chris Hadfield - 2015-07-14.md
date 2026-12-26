@@ -641,7 +641,7 @@ And because the last time we saw you, Adam taunted you with a pickle when you we
 the beauty of being back on Earth.
 
 [00:24:01] Will:  
-There you go. So that'll do it for us this week. Thank you guys for watching. Thank thank you for coming by, Commander Hadfield.
+There you go. So that'll do it for us this week. Thank you guys for watching. Thank you for coming by, Commander Hadfield.
 
 [00:24:06] Chris Hadfield:  
 My pleasure, sir. Thank you.

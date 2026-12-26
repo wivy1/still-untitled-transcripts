@@ -698,7 +698,7 @@ as much as they could in order,
 Yeah.
 
 [00:15:27] Norm:  
-So that they would they the take they chose from end of the shooting day is what they led with to roll into the next next take for next scene.
+So that they would they the take they chose from end of the shooting day is what they led with to roll into the next take for next scene.
 
 [00:15:35] Unknown speaker:  
 That's bananas.
@@ -770,7 +770,7 @@ We had Matt Parker from Numberphile here.
 Oh, delightful.
 
 [00:17:03] Norm:  
-And the video is out. Where you can watch it right now on the channel, but tell tell me about interacting with Matt.
+And the video is out. Where you can watch it right now on the channel, but tell me about interacting with Matt.
 
 [00:17:10] Adam:  
 Well so Matt Parker of Numberphile fame and also Stand Up Maths fame is a mathematician enthusiast who's written a wonderful book that's been out in the UK for a while called Humble Pi, P-I. And it's just been released in the US. It's the first book of my book club. And it's a terrific book. It's basically how maths can go wrong in the real world. So it starts with those like the decimal point that screwed a NASA mission.
@@ -812,7 +812,7 @@ The ways in which those radii intersect with the parallel lines describes a sine
 I still think it's the simulation. You can tell me this all you want, but you know.
 
 [00:19:32] Adam:  
-so it was delightful. Matt Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands? That you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has. Been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
+so it was delightful. Matt has become a pal, and we had Brady Haran on the podcast just a few weeks ago, and I love. Look, I'm a serial enthusiast, so I love when someone is able to show me the depth of why something's even more interesting than I thought it was. Right when we find out something like, " Oh, did you know the drive shaft of ships is a really weird science that no one understands? That you know is way deeper than you thought? Like, take me there." And Numberphile and mathematics has. Been that for the last couple of years, and like I've said on this one on the podcast before, but my wife has actually leaned over to me while we're surfing, co-surfing, and watching stuff in bed together. She's watching something, I'm watching something. She'll turn around to me and go, " Are you actually getting choked up about what looks like a geometry video?" And I'm like, " Yes, geometry is really beautiful."
 
 [00:20:26] Norm:  
 And that wasn't the last thing that you guys did together, so there will be more to come.

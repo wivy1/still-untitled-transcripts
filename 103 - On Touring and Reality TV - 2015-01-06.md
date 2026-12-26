@@ -1055,7 +1055,7 @@ They’re horrible.
 Right, and they can be really exhausting. I know Traci Des Jardins talked about being on different versions of them, and they're rough on the contestants. But I like the ones that show craft. Face Off is one that that that it puts craft center
 
 [00:26:53] Frank Ippolito:  
-It does. But watching watching the Master Chef Junior, I was just like, oh my god, those kids - they're just ruined for the rest of their life.
+It does. But watching the Master Chef Junior, I was just like, oh my god, those kids - they're just ruined for the rest of their life.
 
 [00:26:58] Adam:  
 Well, but here's the thing: is
@@ -1070,7 +1070,7 @@ It’s a completely different atmosphere.
 It's not even about lighter touch.
 
 [00:27:04] Adam:  
-They foment a real camaraderie among all of the kids, and Gordon and the other guy and Joe are all part of that, and you get to watch them be really, really sweet. And there's this big article that came out recently that talked about the fact that. When the cameras aren't rolling, Gordon will step in and help somebody whip something or show them a better way to chop it. These these kids aren't just preternatural geniuses; they are getting some training in cooking while they're working on the show.
+They foment a real camaraderie among all of the kids, and Gordon and the other guy and Joe are all part of that, and you get to watch them be really, really sweet. And there's this big article that came out recently that talked about the fact that. When the cameras aren't rolling, Gordon will step in and help somebody whip something or show them a better way to chop it. These kids aren't just preternatural geniuses; they are getting some training in cooking while they're working on the show.
 
 [00:27:27] Will:  
 But then they murder one every week on camera.

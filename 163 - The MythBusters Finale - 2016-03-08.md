@@ -509,7 +509,7 @@ and then
 you've really bulked up since you.
 
 [00:16:46] Adam:  
-I will tell you that I missed this great opportunity. So you know that I love punning on MythBusters, and I'll tell you easily half of my puns, and most most of the good ones came from my sound man Matt Jepson. Matt, Matty's been with the show for forever. And Maddie's just got the worst punning brain ever, and by worst I mean best.
+I will tell you that I missed this great opportunity. So you know that I love punning on MythBusters, and I'll tell you easily half of my puns, and most of the good ones came from my sound man Matt Jepson. Matt, Matty's been with the show for forever. And Maddie's just got the worst punning brain ever, and by worst I mean best.
 
 [00:16:46] Will:  
 Bad people.

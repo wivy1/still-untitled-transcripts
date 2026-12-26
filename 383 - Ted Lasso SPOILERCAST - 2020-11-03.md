@@ -17,7 +17,7 @@ and I'm Joey.
 Joey, welcome back for a second week in a row.
 
 [00:00:09] Norm:  
-Oh, we had to do this. This was - it was one of those things where, yes, last last week we, I think we attempted to do a spoiler cast.
+Oh, we had to do this. This was - it was one of those things where, yes, last week we, I think we attempted to do a spoiler cast.
 
 [00:00:18] Adam:  
 I know, it didn't quite work.
@@ -53,7 +53,7 @@ right?
 Kind of, if I may, like Sports Night. There is and specifically, it's mix of moving drama with hilarious comedy. Also, feels like a very spiritual successor to Sports Night.
 
 [00:02:38] Norm:  
-Yeah, I don't think the show does itself any favors with the advertising because the conceit of it, which it's all out there, is that an American football coach, college football coach, played by Jason Sudeikis. Is imported over goes the UK and then coaches a Premier League football football team a club football club. I'm getting all the terminology wrong because I think that's one of the hard sells of the show because we don't in the states we don't follow soccer we don't follow football
+Yeah, I don't think the show does itself any favors with the advertising because the conceit of it, which it's all out there, is that an American football coach, college football coach, played by Jason Sudeikis. Is imported over goes the UK and then coaches a Premier League football team a club football club. I'm getting all the terminology wrong because I think that's one of the hard sells of the show because we don't in the states we don't follow soccer we don't follow football
 
 [00:03:11] Adam:  
 we don't.
@@ -335,7 +335,7 @@ And they're doing in a way where you, as the viewer, you subconsciously empathiz
 yeah. And by that episode, like you, you're, you know them. You know their life, and you know what's shaped them, and it's, yeah, it is satisfying to watch them kind of figure that out with the
 
 [00:24:55] Adam:  
-and in that one of the most immediate transformations is of Nate, who is effectively like the water boy, the kit kit boy, and they ask his name when they first arrive in episode one, and he says, " Why do you want to know my name? No one ever asks my name." And then he pauses, and Ted's like, " Well, I'm ready whenever you want to tell me." And then there's this great scene in which they're trying to work out some plays, new plays for the team, and Nate clears his throat, and Ted Lasso says, " You got an idea?" And Nate says, " No, no, I don't. I might, I might have an idea, but I don't. It's a terrible idea." And Ted goes, " I'm sorry, I'm very hard of hearing when people don't believe in themselves." Says, " Do you think that this idea will work?" And Nate says. Yes, I do. And at that moment, Ted and Beard blow back, and they're like, " Whoa, why are you yelling?" And you can see that it's a performance that they know to do at that moment. That Ted is the guy who pushes on people until they reveal what they're confident about, and then he grows and adds water and sunlight to that confidence.
+and in that one of the most immediate transformations is of Nate, who is effectively like the water boy, the kit boy, and they ask his name when they first arrive in episode one, and he says, " Why do you want to know my name? No one ever asks my name." And then he pauses, and Ted's like, " Well, I'm ready whenever you want to tell me." And then there's this great scene in which they're trying to work out some plays, new plays for the team, and Nate clears his throat, and Ted Lasso says, " You got an idea?" And Nate says, " No, no, I don't. I might, I might have an idea, but I don't. It's a terrible idea." And Ted goes, " I'm sorry, I'm very hard of hearing when people don't believe in themselves." Says, " Do you think that this idea will work?" And Nate says. Yes, I do. And at that moment, Ted and Beard blow back, and they're like, " Whoa, why are you yelling?" And you can see that it's a performance that they know to do at that moment. That Ted is the guy who pushes on people until they reveal what they're confident about, and then he grows and adds water and sunlight to that confidence.
 
 [00:26:01] Joey:  
 Yeah,
@@ -344,7 +344,7 @@ Yeah,
 it's the formula to their success.
 
 [00:26:03] Joey:  
-Right, right. Why why they were probably successful in their fictional history of being football coaches in America?
+Right, right. Why they were probably successful in their fictional history of being football coaches in America?
 
 [00:26:09] Adam:  
 Exactly. And this is one of the things I found most amazing about the writing is that's a huge amount of exposition with a single action that Beard and Lasso would both have the same over theatrical reaction, which means they've done this before and this is territory they know. That's a huge amount of writing into a past without saying, " Well, do you remember Cincinnati?" and all that kind of dumb exposition that a lot of lesser writers would have done.

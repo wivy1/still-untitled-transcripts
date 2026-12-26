@@ -500,7 +500,7 @@ which was the flagship standout car in the Coast Starlight.
 Viewing observation deck or anything? like that?
 
 [00:10:21] Norm:  
-I'll show you some photos. I'll actually post some. It has the it is like the equivalent of the viewing deck on most of these cars. Most most trains have a car where it's like the Mule car
+I'll show you some photos. I'll actually post some. It has the it is like the equivalent of the viewing deck on most of these cars. Most trains have a car where it's like the Mule car
 
 [00:10:31] Adam:  
 Yeah.
@@ -1070,7 +1070,7 @@ Absolutely, yeah, right. Yeah, like the starter projects are the interesting is 
 It's yeah, and it's like I just find something I'm obsessed with and start to try and use this new process to implement it.
 
 [00:25:20] Will:  
-I would love to see you spend like 45 minutes a day with Medium, the Oculus, the kind of Z Z JV ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four four pane CAD interface, which to me makes it much more accessible.
+I would love to see you spend like 45 minutes a day with Medium, the Oculus, the kind of Z Z JV ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four pane CAD interface, which to me makes it much more accessible.
 
 [00:25:37] Adam:  
 That sounds really cool.

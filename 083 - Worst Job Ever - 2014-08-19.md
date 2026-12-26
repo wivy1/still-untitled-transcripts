@@ -683,7 +683,7 @@ I was a little skinnier and 22 years old then.
 That was clear by the name of the store.
 
 [00:16:13] Will:  
-Yeah, so. I went in there. I did the application. They hired me for part time. I went went in for maybe 45 minutes, an hour.
+Yeah, so. I went in there. I did the application. They hired me for part time. I went in for maybe 45 minutes, an hour.
 
 [00:16:13] Adam:  
 Oh.
@@ -809,7 +809,7 @@ And it was it was I had a lot of time to myself. I had lots of books, and I was 
 Trying to keep -
 
 [00:20:13] Will:  
-And then trying to get stay stay in school was really hard on me over the period of time.
+And then trying to get stay in school was really hard on me over the period of time.
 
 [00:20:46] Adam:  
 When I was a junior and a senior in high school, I worked as a page at the local library, Warner Library in Tarrytown.

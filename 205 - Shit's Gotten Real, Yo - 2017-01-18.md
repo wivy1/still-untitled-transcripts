@@ -140,7 +140,7 @@ And that actually, that's one of the things I love about Sketch Fest. Right, it'
 Yeah, you have tons of friends at Sketch Fest.
 
 [00:08:43] Adam:  
-It's one of the reasons this place is kind of such a mess because I had a few people over on Saturday night after after all the shows I did, and it's you know that that festival thing of the place you get to see that group of people each year.
+It's one of the reasons this place is kind of such a mess because I had a few people over on Saturday night after all the shows I did, and it's you know that that festival thing of the place you get to see that group of people each year.
 
 [00:08:43] Janet Varney:  
 Yeah,

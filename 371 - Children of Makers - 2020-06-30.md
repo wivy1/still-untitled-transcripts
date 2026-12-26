@@ -125,7 +125,7 @@ Yeah, and I mean it. Like for all the talk of how wonderfully Christian Slater d
 He, I mean, definitely, we, obviously, gone too soon. But what a so many iconic roles that were so different. Like when you think of what is a what is the iconic Bill Paxton role, you think of Aliens. He did Big Love and complete polar opposites and Twister. Right. If you talk about those stages of his career, I mean, it's very few actors have that range. That then, when you think of them, it's so hard. Like Jeff Jeff Daniels is another actor I think in category where you can do Dumb and Dumber to Newsroom.
 
 [00:04:47] Adam:  
-Right. Newsroom or the Hours. There's a so I was lucky enough to spend about an hour and a half chatting, chatting with Bill Paxton at Comic Con a few years ago. We talked about it after he passed. And he was delightful, really, really funny and sweet. And I wish I could remember what movie he was making at the time. Because I said, " What are you working on?" He goes, " Well, I just worked on this movie, and I can't even remember who else was in it." And he goes, " But you know what?" He said, " They gave me the best role. They didn't realize it, but they gave me the best part in the movie." And there was a delight in the way he said it that you could tell he was like, " There's a journeyman aspect to it, right?" I show up, and if it's great. If it's not. It's all fine. But wow, they actually gave me the most fun thing to do in this film, and I'm going to have a great time with it.
+Right. Newsroom or the Hours. There's a so I was lucky enough to spend about an hour and a half chatting with Bill Paxton at Comic Con a few years ago. We talked about it after he passed. And he was delightful, really, really funny and sweet. And I wish I could remember what movie he was making at the time. Because I said, " What are you working on?" He goes, " Well, I just worked on this movie, and I can't even remember who else was in it." And he goes, " But you know what?" He said, " They gave me the best role. They didn't realize it, but they gave me the best part in the movie." And there was a delight in the way he said it that you could tell he was like, " There's a journeyman aspect to it, right?" I show up, and if it's great. If it's not. It's all fine. But wow, they actually gave me the most fun thing to do in this film, and I'm going to have a great time with it.
 
 [00:05:38] Will:  
 That's awesome.
@@ -164,7 +164,7 @@ And same with the vendors, right? It's not just the money that they get, and you
 I mean, that that that it's impossible to overestimate how important that artist interaction is, both for the fans and for the artists. Like there were people that when I was going to Comic Con every year, I would see once or twice a year at cons, and I would stop by and say hi, and we would have extended conversations. Whether it was, you know, a portrait artist or t-shirt artist or whatever, like those folks are feeling the pain a lot more than ever. So if you have a famous a favorite artist or a favorite favorite shirt designer, go out and support them right now if you can, if you're able to, and buy a shirt, buy a print.
 
 [00:08:44] Norm:  
-Engage with them. I think there's, I think when we shop for a lot of things online, like you know, whether it's on eBay or even even an Etsy store, right? If you go to someone's online store, an artist store, and you buy something from them, if it's transactional, yes, but I think we feel inhibited to. Engage with the artists on a personal level the way we would be naturally willing to do that in person at a convention the welcoming table and that's completely artificial there's no reason why the artist wouldn't love a nice Twitter message or an email
+Engage with them. I think there's, I think when we shop for a lot of things online, like you know, whether it's on eBay or even an Etsy store, right? If you go to someone's online store, an artist store, and you buy something from them, if it's transactional, yes, but I think we feel inhibited to. Engage with the artists on a personal level the way we would be naturally willing to do that in person at a convention the welcoming table and that's completely artificial there's no reason why the artist wouldn't love a nice Twitter message or an email
 
 [00:09:18] Adam:  
 oh no it's totally true but also it's very platform specific so you know most of everyone buys stuff through eBay and as I've said many times eBay doesn't want you the seller and the buyers to communicate they want to make that as high friction as possible whereas Etsy and I said this a couple of weeks ago during a piece to camera and Etsy actually wrote to us and said yeah you got the core of what we're about because I said Etsy is really they engender that conversation they want the makers and the purchasers to have that conversation. They have a relationship and that relationship is so so wonderful I mean so it's it is very platform specific and when you engender that that that That notch past transactional, you get some really exciting things.
@@ -215,7 +215,7 @@ Oh, okay. Yeah.
 Well, that's a good segue. We'll just wait another five years, Norm. Yeah.
 
 [00:12:13] Norm:  
-We got asked a question about how now that we're all all three of us are fathers, and you guys have been fathers for much longer than I have. How do you engender the maker spirit into your kids in a way that doesn't feel like you're pushing them into doing something that they're not interested in?
+We got asked a question about how now that we're all three of us are fathers, and you guys have been fathers for much longer than I have. How do you engender the maker spirit into your kids in a way that doesn't feel like you're pushing them into doing something that they're not interested in?
 
 [00:12:33] Adam:  
 And. Right.
@@ -440,7 +440,7 @@ Wow!
 And it's the first time we've lived together since my early 20s.
 
 [00:27:11] Will:  
-How how is that going, Adam?
+How is that going, Adam?
 
 [00:27:12] Adam:  
 It's going great.

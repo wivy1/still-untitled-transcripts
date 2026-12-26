@@ -416,7 +416,7 @@ Did you see? Did you see the thing? This is a complete tangent, but did you see 
 Oh, right, you were telling me.
 
 [00:08:24] Will:  
-I told I think I told you about it off off when we were just talking
+I told I think I told you about it off when we were just talking
 
 [00:08:24] Norm:  
 in real life.
@@ -701,7 +701,7 @@ Mm-hmm.
 And then he turned down a lot of money to keep playing superhero Batman and made movies that were really like introspective, quiet movies like My Life with Nicole Kidman and Clean and Sober, both terrific movies.
 
 [00:17:22] Will:  
-Didn't he also make after after Batman? Wasn't the Pacific Pacific Heights? Wasn't that after Batman? Was that before?
+Didn't he also make after Batman? Wasn't the Pacific Heights? Wasn't that after Batman? Was that before?
 
 [00:17:27] Adam:  
 As a villain,
@@ -887,7 +887,7 @@ well. I mean, and I, I, I'm, I blather on about this all the time, and I've prob
 Yeah.
 
 [00:24:18] Adam:  
-Now, Michael, Michael, Michael Bay was not one of those.
+Now, Michael Bay was not one of those.
 
 [00:24:22] Will:  
 No. No.

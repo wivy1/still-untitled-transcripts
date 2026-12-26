@@ -500,7 +500,7 @@ mentioning that movie because that, that was the last Planet of the Apes movie w
 To Andy Serkis, but in real life,
 
 [00:10:12] Norm:  
-and this movie and the Rise of Planet Apes, the Franco one, was all CG apes, combinations of CG and some some practical stuff.
+and this movie and the Rise of Planet Apes, the Franco one, was all CG apes, combinations of CG and some practical stuff.
 
 [00:10:18] Adam:  
 But they hired. Excuse me.
@@ -794,7 +794,7 @@ this is a world premiere.
 This is the first time you've been to a world premiere.
 
 [00:18:27] Norm:  
-First time, and I got through just like not the way you got through? You got through through contact a friend, and I was there with the press people. It was in San Francisco. The movie is set in San Francisco, just like the Rise of the Planet of the Apes, the James Franco one,
+First time, and I got through just like not the way you got through? You got through contact a friend, and I was there with the press people. It was in San Francisco. The movie is set in San Francisco, just like the Rise of the Planet of the Apes, the James Franco one,
 
 [00:18:40] Adam:  
 and they shot some of it here and
@@ -812,7 +812,7 @@ There - Godzilla was also here.
 The Rock.
 
 [00:18:49] Adam:  
-You mean the wedding singer or the wedding wedding planner?
+You mean the wedding singer or the wedding planner?
 
 [00:18:51] Will:  
 wedding planner? The J Lo movie.
@@ -1166,7 +1166,7 @@ Rene Russo is great.
 She's fabulous. Anyway, Keri Russell is lovely.
 
 [00:26:10] Norm:  
-Yes, and then a bunch, and then all the actors who are there, who who played the -
+Yes, and then a bunch, and then all the actors who are there, who played the -
 
 [00:26:15] Adam:  
 Who played apes.

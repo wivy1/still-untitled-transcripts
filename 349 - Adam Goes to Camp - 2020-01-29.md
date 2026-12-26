@@ -845,7 +845,7 @@ That's my clue. That's all I can say. I can give one concept.
 Yeah, only one.
 
 [00:25:10] Adam:  
-Pretty squarely between between the two.
+Pretty squarely between the two.
 
 [00:25:12] Will:  
 That's an easy one. It's right in the middle, right?

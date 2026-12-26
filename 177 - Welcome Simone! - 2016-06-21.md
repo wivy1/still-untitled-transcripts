@@ -290,7 +290,7 @@ Well, like I think that everybody is because you can't be surgical about how you
 Yeah, and I kind of live by the philosophy of like if I find something interesting, there are probably other people who find it interesting too, and I don't really tax myself with having to have a goal or a purpose with what I do.
 
 [00:07:55] Adam:  
-Well, so I said to you when we were first talking on the phone, I love how subversive your jokes are, your shitty machines, and what I mean is, there's a there's an aspect to them where You both love the technology, and you're showing its limits and how how your ambivalence towards the technology at the same time.
+Well, so I said to you when we were first talking on the phone, I love how subversive your jokes are, your shitty machines, and what I mean is, there's a there's an aspect to them where You both love the technology, and you're showing its limits and how your ambivalence towards the technology at the same time.
 
 [00:08:14] Simone:  
 Yeah, it's both the possibilities and the limits. I mean, I had a lot of people comment, and they're like, " All of your machines are just like different versions of the same like rotary motion." And I think it's, I mean, that's in some way, I'm like, " Whoa, that's great!" Because just showing like with a tiny thing, you can do all these different things.
@@ -725,7 +725,7 @@ Well, and I found it the first time I did David Letterman. I it felt in the end 
 But is it slowing down for you now? Like when you're on stage,
 
 [00:21:40] Adam:  
-it does. It is slow. It does, and yet yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
+it does. It is slow. It does, and yet there are still times when I lose my train of thought. That happens in the middle of a question. I tend to I can tend to ramble, and if I'm rambling and I start to get self conscious about it, I'll just go. I may be rambling, and that's like one of the mechanisms in which I you know transparency is my.
 
 [00:22:00] Norm:  
 Your brain is very malleable, and I think it trains itself over time. I don't know if I've mentioned this, but when chatting with people on camera, I found that I have no track of time. You know how long things have gone, but at around exactly the six minute. Mark, the person's name comes back to me, and I know that's the six-minute mark. And I know I have two more questions, and that's it to get to around eight minutes.
@@ -1001,7 +1001,7 @@ Mary Roach, Kenji Alt Lopez. It's going to be a great event, and you're doing a 
 I think it's Sold out though.
 
 [00:31:40] Norm:  
-Wow. Maybe maybe we'll film it or something.
+Wow. Maybe we'll film it or something.
 
 [00:31:43] Simone:  
 Yeah, it'll be fun. I really look forward to it.

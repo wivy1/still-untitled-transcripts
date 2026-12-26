@@ -1160,7 +1160,7 @@ challenging name. [unclear: I may be pronouncing it / I should be pronouncing it
 I want him to do a movie with Hannibal Buress.
 
 [00:27:30] Will:  
-Yeah, I watched it. Yeah, and Burgess Meredith if he was undead. How how are the Bosch books?
+Yeah, I watched it. Yeah, and Burgess Meredith if he was undead. How are the Bosch books?
 
 [00:27:36] Adam:  
 They're very enjoyable. It's an LA police homicide detective. Lots of procedural stuff. Well written, clearly. Look, he's totally inspired by Chandler. He mentions him in all three books I've read thus far, and I'm getting the reference. Like it's not just referencing Chandler, but also referencing specific books and specific frameworks.
@@ -1427,7 +1427,7 @@ I've got that wrong. It's not Anne Archer.
 No. Presumed Innocent.
 
 [00:33:08] Norm:  
-the Scott Turow novel. We need to be the podcast equivalent of the Wikipedia slash IMDb. Click a link. Click a link. Click a link. That's what we did, guys. We started with started started with Ocean's Eleven.
+the Scott Turow novel. We need to be the podcast equivalent of the Wikipedia slash IMDb. Click a link. Click a link. Click a link. That's what we did, guys. We started with Ocean's Eleven.
 
 [00:33:20] Adam:  
 So so then
@@ -1586,7 +1586,7 @@ So Mary, I met Mary at Ord Camp earlier this year, and she's like in the Pat Rot
 Yeah.
 
 [00:37:18] Will:  
-authors circle. And at the risk of being doing the reductive, awful thing, " The Fated Skies" and " Calculating Stars" start start with " Calculating Stars." It's kind of post apocalyptic historical fiction. So imagine imagine Seveneves and Hidden Figures, and like '50s Earth, something goes really bad, and people realize that hey, we've got to really accelerate the space program.
+authors circle. And at the risk of being doing the reductive, awful thing, " The Fated Skies" and " Calculating Stars" start with " Calculating Stars." It's kind of post apocalyptic historical fiction. So imagine imagine Seveneves and Hidden Figures, and like '50s Earth, something goes really bad, and people realize that hey, we've got to really accelerate the space program.
 
 [00:37:18] Adam:  
 Oh, okay.

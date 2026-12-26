@@ -731,7 +731,7 @@ This is my mom says she speaks fluent French after two glasses of wine.
 Mm-hmm.
 
 [00:18:26] Adam:  
-Same same kind of same type of skill curve.
+Same kind of same type of skill curve.
 
 [00:18:33] Rebecca:  
 Yeah,
@@ -788,7 +788,7 @@ I would totally imagine.
 So it might be difficult to find somebody willing.
 
 [00:20:50] Adam:  
-But there's a way we can mend these these these gulfs.
+But there's a way we can mend these gulfs.
 
 [00:20:53] Rebecca:  
 That's true. I don't really. I'm fine with the gulf. Actually, it's fine. You guys go on. I don't need to be negged at the bar. It's fine.
@@ -992,7 +992,7 @@ Yeah. Okay. And the guy who built that one, building it for 20 years, Sean Bisho
 No. Jesus, '90s was 20 years ago.
 
 [00:26:22] Rebecca:  
-Yeah. Yeah. Mid mid to late '90s were 20 years ago. You guys.
+Yeah. Yeah. Mid to late '90s were 20 years ago. You guys.
 
 [00:26:27] Norm:  
 The Rock. The Rock was 20 years ago.
@@ -1253,7 +1253,7 @@ Well, I did wake up at like 7 a.m. for this, so thanks, thanks, really helping o
 Nine is actually late.
 
 [00:31:40] Rebecca:  
-One one p.m. or something when a normal person wakes up.
+One p.m. or something when a normal person wakes up.
 
 [00:31:44] Adam:  
 What are you, a teenager?

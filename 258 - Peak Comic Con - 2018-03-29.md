@@ -125,7 +125,7 @@ So my Alexa, my Echo has started going haywire lately.
 Really?
 
 [00:02:20] Will:  
-Yeah. Like there was a couple of days, maybe two weeks ago, where we just started having alarms that we didn't set off going off at two two o'clock in the morning, 2:20 in the morning, 2:45 in the morning. Then I unplugged it, so I don't know how much longer it would have gone. And then last night I was laying in bed getting ready to go to sleep, and it was just like the time is 12:22. I was like, " Well, I didn't ask you what the time was. Why are you talking to me?" So I'm I went from I've done the other I yeah I rebooted it. It seems to help temporarily. I don't know what's going on with it. It's weird.
+Yeah. Like there was a couple of days, maybe two weeks ago, where we just started having alarms that we didn't set off going off at two o'clock in the morning, 2:20 in the morning, 2:45 in the morning. Then I unplugged it, so I don't know how much longer it would have gone. And then last night I was laying in bed getting ready to go to sleep, and it was just like the time is 12:22. I was like, " Well, I didn't ask you what the time was. Why are you talking to me?" So I'm I went from I've done the other I yeah I rebooted it. It seems to help temporarily. I don't know what's going on with it. It's weird.
 
 [00:02:48] Adam:  
 Here's the thing: I had a lovely dinner with the CTO of a large Fortune 500 company, and he has like five of these in his house. And it's controlling over 100 smart devices in his life, and as far as he was concerned, like it was all a net awesome. Oh, right. Like, and I so that made me like, yeah, okay, let's give this a shot.
@@ -293,7 +293,7 @@ Everyone, keep going.
 This is what the legal teams of Kellogg's and Disney Pixar were able to agree upon. I so so look. Here's the secret.
 
 [00:07:19] Norm:  
-I'm going to shift shift the topic.
+I'm going to shift the topic.
 
 [00:07:21] Will:  
 Well, no, no. Look, you let him play sound. You let him play soundtracks.
@@ -335,7 +335,7 @@ So, all right. I'm sitting here.
 We have a limited time.
 
 [00:07:59] Norm:  
-I'm looking across the cave, and I see these these signs.
+I'm looking across the cave, and I see these signs.
 
 [00:08:03] Adam:  
 Oh, yes,
@@ -458,7 +458,7 @@ Yeah, I was down in L.A. for a WonderCon.
 Ah, right, right, right.
 
 [00:09:40] Norm:  
-Yeah, so we got. To see some some friends there.
+Yeah, so we got. To see some friends there.
 
 [00:09:43] Adam:  
 How was WonderCon?
@@ -473,7 +473,7 @@ Your kickoff of con season,
 and I love conventions less so for the show floor these days and what's on the floor, and more for just seeing people and seeing
 
 [00:10:08] Adam:  
-people people that you like, people that you admire
+people that you like, people that you admire
 
 [00:10:10] Norm:  
 exactly. And whether they're droid builders or cosplayers or just people who I've met at conventions, that ends up being most of what I do at these conventions because the floor, honestly, it's a lot of the same stuff, and I'm really interested to see as people are organizing conventions how they're going to shift from you know just a lot of the Funko toys or these mystery loot boxes that people are selling and. And what? When do we hit peak convention? I don't know what that what it is. Yeah,
@@ -509,7 +509,7 @@ I think so. Yeah, and everyone it was like a set from Star Trek, and everyone's 
 you're like nerds. These are my people. Yeah,
 
 [00:12:33] Adam:  
-And it was the first time I was able to purchase one of the. What are these? The badges that did that that was next generation those those first electronic badges that came out, but you couldn't get them at the toy store. You could get them at the con.
+And it was the first time I was able to purchase one of the. What are these? The badges that did that that was next generation those first electronic badges that came out, but you couldn't get them at the toy store. You could get them at the con.
 
 [00:12:45] Norm:  
 Well, one
@@ -872,7 +872,7 @@ you'll be riding a Chewie. That'd be cool.
 Norm's Chewie, you're a C3PO, it's perfect,
 
 [00:20:45] Norm:  
-back back breaking for everyone.
+back breaking for everyone.
 
 [00:20:47] Will:  
 Oh man. Oh, I just had an idea. Okay, never mind.

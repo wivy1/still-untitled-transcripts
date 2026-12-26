@@ -275,7 +275,7 @@ But how would you find out about? I mean, it's, I don't know what you'd look for
 Yeah.
 
 [00:07:13] Will:  
-But call like the high school art teacher and see see if they have recommendations maybe?
+But call like the high school art teacher and see if they have recommendations maybe?
 
 [00:07:16] Adam:  
 Absolutely could be that that's exactly where you'd look.
@@ -305,7 +305,7 @@ Yeah.
 It's scrap wood and scrap plastic and scrap metal and all sorts of stuff. I mean, do you keep that stuff?
 
 [00:08:01] Adam:  
-And I keep it. I sort it as long as it's usable. I'll often cut cut pieces square so that they're more useful.
+And I keep it. I sort it as long as it's usable. I'll often cut pieces square so that they're more useful.
 
 [00:08:09] Will:  
 Okay.
@@ -386,7 +386,7 @@ All that kind of stuff.
 Um, yeah, pick, pull,
 
 [00:09:55] Will:  
-Take, take your own wrenches.
+Take your own wrenches.
 
 [00:09:57] Adam:  
 are fantastic. Yeah, take your own wrenches. You will lose one there one day, but you'll also find others that people other people have lost. You'll find a never-ending source of sticky change.
@@ -470,7 +470,7 @@ Yeah, actually, specifically the swing arm on that goes back and forth to read t
 always. I mean, it's just that's, I have hundreds of those.
 
 [00:12:37] Will:  
-Yeah, they're great. And also, if you're worried about data data privacy, then it's a good way to destroy the data on the hard drive before you put it in the landfill. So.
+Yeah, they're great. And also, if you're worried about data privacy, then it's a good way to destroy the data on the hard drive before you put it in the landfill. So.
 
 [00:12:43] Adam:  
 Using hard drives, yeah.
@@ -557,7 +557,7 @@ That becomes casting and mold making materials become really difficult. So when 
 Stuff that's hard to dispose of.
 
 [00:16:20] Adam:  
-Stuff that's hard to dispose of. There's there's, there are so many grades of paint out there, acrylic paint and oil paint, and none of it's that expensive. That's pretty reasonable. Those those perishable materials, though.
+Stuff that's hard to dispose of. There's there's, there are so many grades of paint out there, acrylic paint and oil paint, and none of it's that expensive. That's pretty reasonable. Those perishable materials, though.
 
 [00:16:33] Will:  
 Consumables.
@@ -641,7 +641,7 @@ So build a kit, sell the kit to friends, whatever.
 Make a kit, yeah.
 
 [00:18:36] Will:  
-Yeah. Make make it, design a kit.
+Yeah. Make it, design a kit.
 
 [00:18:37] Norm:  
 Buy parts from China in the thousands.
@@ -773,7 +773,7 @@ It's an editorial product. It's a good catalog.
 And so they worked really hard to make that interface as good as it can be, but it still doesn't match just sitting there and honestly just browsing through the, "Oh, I didn't know you could get one of those."
 
 [00:22:55] Will:  
-There's a reason that stuff is on the back of the toilet in every machine shop and car car repair place in the country.
+There's a reason that stuff is on the back of the toilet in every machine shop and car repair place in the country.
 
 [00:23:01] Adam:  
 So I visited the studio of this wonderful artist in New York, and he, Tom Sachs, and he has this, he has a bronze casting of the McMaster-Carr catalog, and I'm so in love with this thing because it's exactly that important. It's "ha, ha, ha" on a pedestal. I'm like, "Oh, I want one of these."

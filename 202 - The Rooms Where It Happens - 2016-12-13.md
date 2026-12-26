@@ -230,7 +230,7 @@ Yeah, it's a place of work, and. It's tiny, and the Eisenhower Office Building n
 It's very like it's. So I went the last time I was there was 20 years ago. It's been a little while, but but the Eisenhower especially feels like almost like a university, like an administrative building in a university because there's just all these endless linoleum or not linoleum but tile yeah floors.
 
 [00:07:36] Adam:  
-In fact, those tiles are New York granite and basalt or something marble marble and granite, and they're gorgeous. There are fossils in them. You can look around and find like cut up shells from the masonry of. It's beautiful, but
+In fact, those tiles are New York granite and basalt or something marble and granite, and they're gorgeous. There are fossils in them. You can look around and find like cut up shells from the masonry of. It's beautiful, but
 
 [00:07:52] Will:  
 even then, 20 years ago, it was jam packed. Yeah, everywhere was full.
@@ -593,7 +593,7 @@ Fandor.
 Fandor. F A N D O R, and they do a lot of independent films and film festival films that never get distribution.
 
 [00:18:51] Adam:  
-Belle et la Bête, Beauty and the Beast, the Cocteau version. Just so I hadn't seen it, I had no idea how beautiful the Beast is in that film. How how much of a character, how much personality.
+Belle et la Bête, Beauty and the Beast, the Cocteau version. Just so I hadn't seen it, I had no idea how beautiful the Beast is in that film. How much of a character, how much personality.
 
 [00:19:04] Will:  
 When was that made? Do you know?
@@ -878,7 +878,7 @@ I'm not going to.
 Even better.
 
 [00:28:07] Adam:  
-Well, cool. What else has been going on? How how are you guys traveling for the holidays? I'm.
+Well, cool. What else has been going on? How are you guys traveling for the holidays? I'm.
 
 [00:28:11] Will:  
 I'm never going to travel for the holidays again if I can avoid it. I am literally going to stay at my house and eat, drink eggnog and have a tree there and not ever get on an airplane between Thanksgiving and Christmas.

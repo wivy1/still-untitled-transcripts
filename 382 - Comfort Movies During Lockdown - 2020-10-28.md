@@ -131,7 +131,7 @@ Yeah, it was great.
 There's just there. There's a yeah. It feels like a weirdly safe space because the action is so weirdly clear, given what a giant mess of a scene it can it could easily be.
 
 [00:05:12] Joey:  
-I mean that that whole thing, that whole Marvel franchise, how easily it could have just gone to hell. Like just to wrap your, to, as filmmakers to wrap your mind around that many moving elements and moving parts and moving actors, like A-list actors, and make it all work the way they did. I mean, whether whether you like those movies or not, like the fact that they were able to do what they did is just mind blowing.
+I mean that that whole thing, that whole Marvel franchise, how easily it could have just gone to hell. Like just to wrap your, to, as filmmakers to wrap your mind around that many moving elements and moving parts and moving actors, like A-list actors, and make it all work the way they did. I mean, whether you like those movies or not, like the fact that they were able to do what they did is just mind blowing.
 
 [00:05:33] Norm:  
 Can you yeah? Can you unsee the gaffe though in the effects the one thing that continuity error that bugs me every time? Okay, I'm gonna unleash it for you and for those listening,
@@ -347,7 +347,7 @@ Yeah, no,
 that's about how you'd say it. Norm, do you have a repeated refrain? You know,
 
 [00:24:40] Norm:  
-sometimes we play the game of turning on the TV and guessing which fast film is on. It's like how how quickly can you? Can you identify which fast film this is, and then and you know watching the rest of it, and so there's a lot of hours in that. But yeah, when those come on,
+sometimes we play the game of turning on the TV and guessing which fast film is on. It's like how quickly can you? Can you identify which fast film this is, and then and you know watching the rest of it, and so there's a lot of hours in that. But yeah, when those come on,
 
 [00:25:02] Adam:  
 The Fast film is one of your like once you get to it, you got to finish it.
@@ -500,7 +500,7 @@ speaking of stage,
 the comfort food of the idea that someone in charge actually gives a shit.
 
 [00:33:25] Norm:  
-And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting. Causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
+And it ties everything we're talking about together in terms of it being Sorkin written for the stage. It is a modern production. They showed in the special the precautions they took. But to lay it out for people who don't know we're obviously big fans of West Wing. We talk a lot endlessly when Will was on specifically, and it's been off the air for so long. And the cast of they've come together a few times for small little things supporting. Causes here and there, but this is a full-blown HBO Max produced re. They call it a reading, but basically a performance of one of the famous episodes, Hartsfield's Landing.
 
 [00:34:06] Adam:  
 It's a really impressive interpretation because it's more than a reading; it's less than a filmed episode, but it's pieces of both used really artistically in a way that Joey. I'm really curious what you'd think about it because the way they block it, it's like
@@ -554,7 +554,7 @@ Sterling K. Brown? Yes,
 Sterling Brown. It's sorry.
 
 [00:35:39] Norm:  
-Yes, three three names. Yes, Sterling K. Brown to come in and perform that role.
+Yes, three names. Yes, Sterling K. Brown to come in and perform that role.
 
 [00:35:44] Adam:  
 It is. Yeah. You imagine what it would be like as an actor to step into such an important role in such an important narrative, and man, he and he does something totally different with the role.
@@ -566,7 +566,7 @@ Yes, it's not an impression. There are moments where the character comes out, an
 and also there's like my wife and I were chatting about this because there's a way in which John Spencer always had a kind of I've got the power and I know how to utilize it right. Like he's like the keeper of the keys. And there's a way in which Sterling Brown was like a little more open than Spencer was, but he made that work as that character. It was a fundamentally different approach to that kind of power.
 
 [00:36:35] Norm:  
-Yeah, yeah, yeah. The presence absolutely was there, and the cast he blended in with the cast perfectly well. Even though this is all again chicken soup because it is a series and actors and characters that we've seen for so long. But yeah. It's all done. I mean, it's not one take, right? So even though it's on the stage, they're filming these these scenes.
+Yeah, yeah, yeah. The presence absolutely was there, and the cast he blended in with the cast perfectly well. Even though this is all again chicken soup because it is a series and actors and characters that we've seen for so long. But yeah. It's all done. I mean, it's not one take, right? So even though it's on the stage, they're filming these scenes.
 
 [00:36:59] Adam:  
 Oh, they're doing elaborate camera work. They use that that boom camera we saw on Afterlife, where they were getting so much mileage out of this one dolly with like a 40 foot.

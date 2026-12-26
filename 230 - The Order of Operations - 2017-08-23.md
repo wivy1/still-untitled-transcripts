@@ -347,7 +347,7 @@ These are two solid pieces. Here you go.
 So you find more satisfaction in the problem-solving process to figure out that order of operations, or would you, if you were able to cam that up and then have that cam the CAD that up and have the CAD CAM pipeline automate that for machine, would that be your path of least resistance? Or
 
 [00:10:35] Adam:  
-look, I certainly have enough people with CNC machines where it would not be very difficult for me to take a detailed drawing and have this done. That is totally something I can do, but I'm not that interested in doing it. I do find the process of machining machining. I made six of these. It was exhausting. It was about 15 hours of work. It's super tedious, super precise work where every step of the way you have to double check all your shit, and it's tiring. It's literally like a workout. And when I'm done and I look at them, I'm like, " Damn, that was cool." The but being in the middle of it, it's not fun. It's just deeply satisfying. There's a way in which the lack of fun
+look, I certainly have enough people with CNC machines where it would not be very difficult for me to take a detailed drawing and have this done. That is totally something I can do, but I'm not that interested in doing it. I do find the process of machining. I made six of these. It was exhausting. It was about 15 hours of work. It's super tedious, super precise work where every step of the way you have to double check all your shit, and it's tiring. It's literally like a workout. And when I'm done and I look at them, I'm like, " Damn, that was cool." The but being in the middle of it, it's not fun. It's just deeply satisfying. There's a way in which the lack of fun
 
 [00:11:21] Jeremy Williams:  
 like any workout,
@@ -383,7 +383,7 @@ No,
 it went straight to the metal.
 
 [00:13:32] Adam:  
-Well, I went straight to the metal, but you can see in the tweet. I tweeted this one photo. I'm not actually sure if I included you, but I actually wrote out the whole order of operations. Okay, the first thing I do is turn this. Then I bevel it. Then I'm going to chuck it back in the other way. Then I need to make a tool holder for it. Then I need to put it into the indexing head. Then I need to make sure the indexing. I actually where I screwed up is I had my indexing head set up to do these these these circular cuts, and once I had those at the correct degrees, then it was time to put these slots in. And on the first set of slots, my indexing head was perfectly aligned upright. But when I brought it to 90 degrees, it was off. By about three quarters of an inch, and I can see it in the slots, and I have to repair that on all six of these.
+Well, I went straight to the metal, but you can see in the tweet. I tweeted this one photo. I'm not actually sure if I included you, but I actually wrote out the whole order of operations. Okay, the first thing I do is turn this. Then I bevel it. Then I'm going to chuck it back in the other way. Then I need to make a tool holder for it. Then I need to put it into the indexing head. Then I need to make sure the indexing. I actually where I screwed up is I had my indexing head set up to do these circular cuts, and once I had those at the correct degrees, then it was time to put these slots in. And on the first set of slots, my indexing head was perfectly aligned upright. But when I brought it to 90 degrees, it was off. By about three quarters of an inch, and I can see it in the slots, and I have to repair that on all six of these.
 
 [00:14:18] Norm:  
 Well, because you batch made them too.
@@ -512,7 +512,7 @@ I am not. These are the people who sell the gold-plated $50 audio home AV cables
 That’s our word.
 
 [00:17:35] Adam:  
-Yeah. So and they sell vaporware, and they sell like, oh, it's gold whatever, plated stereo cables, and all that bullshit. And yet, if you read the story about how Beats got taken to school by Iovine, you are like, Iovine’s negotiating tactics makes Beats the underdog. Sorry, makes makes Monster Cable the underdog in the story. You feel sorry for them.
+Yeah. So and they sell vaporware, and they sell like, oh, it's gold whatever, plated stereo cables, and all that bullshit. And yet, if you read the story about how Beats got taken to school by Iovine, you are like, Iovine’s negotiating tactics makes Beats the underdog. Sorry, makes Monster Cable the underdog in the story. You feel sorry for them.
 
 [00:17:35] Norm:  
 Yeah, Having gone to CES

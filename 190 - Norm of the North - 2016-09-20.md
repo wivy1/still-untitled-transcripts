@@ -587,7 +587,7 @@ I have to imagine, like I've been to Alaska before, but the more settled, like A
 Yeah.
 
 [00:14:54] Will:  
-Even even there, even on the drive from Alaska from Anchorage to Seward, which is one of the more trafficked roads in Alaska, it felt. You felt alone in a way that you never that I've never felt, even in like the most desolate parts of the continental U.S.
+Even there, even on the drive from Alaska from Anchorage to Seward, which is one of the more trafficked roads in Alaska, it felt. You felt alone in a way that you never that I've never felt, even in like the most desolate parts of the continental U.S.
 
 [00:15:12] Adam:  
 Well one of the things they figured out when they first mapped the U.S. with GPS and the full mapping was that there's no spot in the contiguous United States, not not including Alaska, where you are more than 25 miles from a road.
@@ -851,7 +851,7 @@ Try my pastries.
 So, do you have did you have a like shower and toilet inside your cabin, or do you have to go out?
 
 [00:19:04] Norm:  
-No, no, we had shower, shower and bathroom. It.
+No, no, we had shower and bathroom. It.
 
 [00:19:06] Adam:  
 Was Joey sponge bathing?
@@ -869,7 +869,7 @@ But the best part
 spooning to stay warm.
 
 [00:19:12] Norm:  
-So, people usually go on these these trips are you know rich people, old people,
+So, people usually go on these trips are you know rich people, old people,
 
 [00:19:18] Adam:  
 Yeah, yeah.
@@ -974,7 +974,7 @@ Chris always the tough hiking.
 Of course, he was up every morning, super early, the tough hiking group, and like everyone wanted. And then at some point let's just go on the tough hiking group with him. And
 
 [00:21:41] Will:  
-how how was it?
+how was it?
 
 [00:21:41] Norm:  
 It was nice to walk up, hike in the snow, and literally walk in the footsteps of an astronaut.
@@ -1184,7 +1184,7 @@ Yeah, oh, definitely. It was also really humbling to be with a really Amazing gr
 Mm-hmm.
 
 [00:25:03] Norm:  
-so musicians and amazing photographers and videographers, some some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
+so musicians and amazing photographers and videographers, some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
 
 [00:25:36] Adam:  
 I love the dedicated musician Chris really is. That's awesome,
@@ -1241,7 +1241,7 @@ I stopped in a gas station in Endurance, California, I think, just north of Weed
 Yeah.
 
 [00:26:45] Will:  
-Somebody somebody there was like, " Hey, are you are you from Tested? I met I met oh god, I can't remember his name. I met a guy at the 12th and Hawthorne Cart Pods in Portland who came out from behind the kitchen and in one of the cart pods and was like, " Hey, I I absolutely love what you guys do. Please tell Adam Norm that you guys are awesome.
+Somebody there was like, " Hey, are you are you from Tested? I met I met oh god, I can't remember his name. I met a guy at the 12th and Hawthorne Cart Pods in Portland who came out from behind the kitchen and in one of the cart pods and was like, " Hey, I I absolutely love what you guys do. Please tell Adam Norm that you guys are awesome.
 
 [00:27:06] Unknown speaker:  
 Oh, that's awesome.

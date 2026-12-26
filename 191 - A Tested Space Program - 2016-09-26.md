@@ -299,7 +299,7 @@ That’s awesome. Now in the lead up to this mission, you also visited Tom in hi
 Yes, yeah.
 
 [00:11:36] Norm:  
-about the building and planning about his work. How how much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
+about the building and planning about his work. How much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
 
 [00:11:57] Adam:  
 He has slept in here. He has lived himself in here for you know here and there. This lem is again giant. It's over 25 feet tall. It is. Unique, except for the original lems, in that it is actually supported by its four landing pads. It has no cheater post in the middle, like most display lems around the world.
@@ -371,7 +371,7 @@ Here you have many layers of interaction. Where looking at it, you see the detai
 Everything here is functional. There's nothing that's a fake. Part of something. It may be part of a play system. For instance, there's a you know there's an Al Green tape cassette that will play Al Green, and that's one of the system checks. Check the Al Green cassette. Al Green is go. Check Al Green.
 
 [00:14:27] Will:  
-Well, and like the power like so. His power buses are power strips that have a toggle for each each power port on the power strip.
+Well, and like the power like so. His power buses are power strips that have a toggle for each power port on the power strip.
 
 [00:14:27] Adam:  
 So they can troubleshoot very efficiently.
@@ -425,7 +425,7 @@ At the same time, it makes interactive art.
 It does, and as someone who's had shops for 25 years, I can tell you that there's that that aspect of too valuable to throw away, not worth sorting. There's a lovely zen in coming into your shop in the morning and just you know you do it with your cables and with other stuff.
 
 [00:16:28] Will:  
-I have a six gallon tub of cables. I'm going to bring down here, put in Logjam Cafe, and let let let the people, yeah, let the art decide.
+I have a six gallon tub of cables. I'm going to bring down here, put in Logjam Cafe, and let the people, yeah, let the art decide.
 
 [00:16:38] Norm:  
 So you've said that this is not the first mission space program comes down. What happens to this? Does it all become part of like a museum, just like NASA puts their LEM and replicas in museums? What happens to this playset?
@@ -692,7 +692,7 @@ Yes, what a way to bookend that day. Yeah,
 yeah, yeah. He has a real connection to the show that I don't think we're supposed to talk about, but I don't remember.
 
 [00:27:48] Adam:  
-No, no, no. Lloyd Lloyd was on a retreat with executives at ABC when he conceived of the idea of Lost. Hired Damon Lindelof and hired J. J. Abrams and Damon to come up with a treatment and ended up shooting the most expensive pilot in television history at that point, I think over $10 million.
+No, no, no. Lloyd was on a retreat with executives at ABC when he conceived of the idea of Lost. Hired Damon Lindelof and hired J. J. Abrams and Damon to come up with a treatment and ended up shooting the most expensive pilot in television history at that point, I think over $10 million.
 
 [00:27:48] Will:  
 Yeah.
@@ -722,7 +722,7 @@ Wonderful.
 I saw that at XO.
 
 [00:28:27] Norm:  
-And it's specifically about Marvel movies, but about the effect that temp music has on storytelling and directors, how how they edit around that type of temporary music and how that affects the final music.
+And it's specifically about Marvel movies, but about the effect that temp music has on storytelling and directors, how they edit around that type of temporary music and how that affects the final music.
 
 [00:28:41] Adam:  
 Right.
@@ -737,7 +737,7 @@ Right, exactly.
 because they're trusting him because he's a collaborator.
 
 [00:28:57] Adam:  
-And that's the thing that really comes out when you start to hear the producers and writers of Lost talk about it. It sounds like the hardest thing that any of them ever did. It was an unwieldy, grueling slog for years, where you know Damon talks about the tyranny of you finish a script, you deliver it, bang! Right now, you got to turn another one around in six days, and yet everyone taking part, taking taking responsibility for their piece of it. Michael in L.A. and the crew in Hawaii and the actors finding their you know sometimes, many times, the scripts didn't exist until the moment they're shooting them. They're looking at their sides, brand new, right there, and having to pick up and run with it. And what a result! I'm a I'm personally, just so you, if in case you wanted to know, I'm a huge fan of the end of Lost. I think the ending is exactly the emotional moment that I felt like I wanted. I understand everybody's objections about whether it was a science fiction show or a soap opera. I get it. I see it. I love that show. I've watched the whole thing twice.
+And that's the thing that really comes out when you start to hear the producers and writers of Lost talk about it. It sounds like the hardest thing that any of them ever did. It was an unwieldy, grueling slog for years, where you know Damon talks about the tyranny of you finish a script, you deliver it, bang! Right now, you got to turn another one around in six days, and yet everyone taking part, taking responsibility for their piece of it. Michael in L.A. and the crew in Hawaii and the actors finding their you know sometimes, many times, the scripts didn't exist until the moment they're shooting them. They're looking at their sides, brand new, right there, and having to pick up and run with it. And what a result! I'm a I'm personally, just so you, if in case you wanted to know, I'm a huge fan of the end of Lost. I think the ending is exactly the emotional moment that I felt like I wanted. I understand everybody's objections about whether it was a science fiction show or a soap opera. I get it. I see it. I love that show. I've watched the whole thing twice.
 
 [00:30:01] Will:  
 There you go. I think that's

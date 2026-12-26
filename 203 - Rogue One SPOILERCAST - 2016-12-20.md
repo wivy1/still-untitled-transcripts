@@ -221,7 +221,7 @@ And even some cool surprises that will be revealed later in the second season of
 Can't say anything more than that.
 
 [00:05:23] Will:  
-How how are they just hewing to the books? Because that's a pretty deep series of books at this point. Or do you know
+How are they just hewing to the books? Because that's a pretty deep series of books at this point. Or do you know
 
 [00:05:28] Adam:  
 it is? Yeah, they're moving around some of the dramatic elements for television. So some characters are showing up earlier than you'd expect, etc. But for the most part, their goal is to maintain rigidly with real science and holding to the books. And I was there with my you know with the production team, and their goal is to satisfy you as the reader and the watcher.
@@ -356,7 +356,7 @@ it could have been the theater I was in.
 And the rule for musicals when they were brought to screen is usually it's all ADR after the fact. I think Les Mis is one of those very few,
 
 [00:09:12] Adam:  
-right? Unlike unlike Les Mis, which they did all live on camera, this was absolutely post produced, and some of the lip syncing was not so perfect. Right, but honestly, the emotion.
+right? Unlike Les Mis, which they did all live on camera, this was absolutely post produced, and some of the lip syncing was not so perfect. Right, but honestly, the emotion.
 
 [00:09:24] Norm:  
 But you're talking about the directorial decision of whether the you're breaking the song out of the reality of where the characters exist.

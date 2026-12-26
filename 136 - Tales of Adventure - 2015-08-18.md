@@ -851,7 +851,7 @@ All amazing space museums, airplane museums. This they had the biggest hangar I'
 Right, right, right.
 
 [00:23:57] Will:  
-So it's like they have you know the moon rocks and the Apollo 11 capsule and Gus Grissom's and. And John Glenn's caps, Mercury capsules, and all all that kind of stuff is all down there. The original Wright brothers' plane, the Spirit of St. Louis, the Bell X-1,
+So it's like they have you know the moon rocks and the Apollo 11 capsule and Gus Grissom's and. And John Glenn's caps, Mercury capsules, and all that kind of stuff is all down there. The original Wright brothers' plane, the Spirit of St. Louis, the Bell X-1,
 
 [00:23:57] Adam:  
 amazing.

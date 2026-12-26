@@ -110,7 +110,7 @@ Yeah, and there's this beautiful rhythm that Soderbergh achieves with the sort o
 Wow.
 
 [00:02:45] Adam:  
-playing playing around with time, playing around with memory. As a and the, I think the ultimate point of the film is that it's an elegy. I won't say about what, but it stars Terence Stamp as a just got out of prison aging bank robber who's heading to L.A. to right a wrong. And the best part is, is they have he has flashbacks of being a young man, and they actually got permission to use footage from a film from the '60s starring Terence Stamp as a kind of a thief shitbird. Oh, I love that! It's insane. It's so cool. These cuts when you realize Julia's like the casting's amazing, and I'm like it's actually Terence Stamp from like 1968.
+playing around with time, playing around with memory. As a and the, I think the ultimate point of the film is that it's an elegy. I won't say about what, but it stars Terence Stamp as a just got out of prison aging bank robber who's heading to L.A. to right a wrong. And the best part is, is they have he has flashbacks of being a young man, and they actually got permission to use footage from a film from the '60s starring Terence Stamp as a kind of a thief shitbird. Oh, I love that! It's insane. It's so cool. These cuts when you realize Julia's like the casting's amazing, and I'm like it's actually Terence Stamp from like 1968.
 
 [00:03:50] Will:  
 This is a bad, I should know the answer to this, but Terence Stamp played Zod in the first Superman, Richard Donner Superman. Okay,
@@ -899,7 +899,7 @@ Yeah.
 Yeah.
 
 [00:28:23] Norm:  
-Yeah. I mean, I don't want to cut. It's so much of a hassle to try to cut something thicker on a laser, at least a home home size.
+Yeah. I mean, I don't want to cut. It's so much of a hassle to try to cut something thicker on a laser, at least a home size.
 
 [00:28:31] Will:  
 It takes forever.

@@ -101,7 +101,7 @@ So that like
 Bugs Bunny cartoon.
 
 [00:04:28] Will:  
-Norm, you and I worked together almost almost as long as Jamie and Adam did. I guess we started working together what like 2005 or 2006.
+Norm, you and I worked together almost as long as Jamie and Adam did. I guess we started working together what like 2005 or 2006.
 
 [00:04:36] Norm:  
 I think so. Yeah, if we were had to set up an event and were put in a room and had to dance, perform, I think we could fall into rhythm. Just
@@ -275,7 +275,7 @@ Wow.
 Go ahead.
 
 [00:14:57] Norm:  
-No, while while you are out there in the world, do you have a bucket list for this or this tour? These 48 cities of things have you ever had? Have you had chance to think about it?
+No, while you are out there in the world, do you have a bucket list for this or this tour? These 48 cities of things have you ever had? Have you had chance to think about it?
 
 [00:15:08] Adam:  
 Oh yeah, absolutely, absolutely. So I don't want to give away too much because I am going to cover each of these on social and with some photo essays and stuff. But there are some aircraft boneyards that are in some of the cities that I will be touring through, and I plan to make it to a couple of those. There are a couple of so I always also check Atlas Obscura, the website Atlas Obscura, for cool things to do in various cities. And I've been making a list. I've been keeping an ongoing list. I also I've got some stuff. We're going to do some tested coverage while I'm out on the road. I'll be at South by Southwest. I'm going to do some storytelling for getting kids interested in making. We're going to visit some cities to see what they're doing in that regard. So it's I've actually got a very full dance card on this tour. Some tours don't do a lot. Other tours, it's just thrift shopping. This one is a mix of everything.
@@ -314,7 +314,7 @@ No, but because we were going to be building so much once I arrived, the tour to
 How about the Audience reaction. It's a different crowd. I imagine. I mean, a lot of the same types of fans, but because they're coming to see you and also Michael Stevens.
 
 [00:20:12] Adam:  
-Well, so so Fayetteville has Fort Bragg. We had a lot of military families in the audience last night. It was a great crowd. It was a pretty much a full house, fantastic crowd. Fascinatingly, when I looked out into the audience on tours with Jamie and I, I saw a lot of kids and I saw a lot of families and older folks, like older folks, people my age. I believe this is not a rigorous study by any means, but I saw a lot more 20s and 30s aged people in the audience. Really, 20s. I think Mr. Stevens is bringing the millennials out out to us on the road, so it's a different demographic. The crowd was good and geeky. They were right with us as we were talking about like complex and fun stuff that we were thrilled by, and the crowd was too. And it was you know there's it's like you can only block so much when you have a lot of audience participation. Everything's going to change when you bring someone up on the stage, and that was really fun to have workshopped the audience participation bits without audience members enough to know the beats, but bring someone up and watch how they change and watch how they expand and elongate.
+Well, so so Fayetteville has Fort Bragg. We had a lot of military families in the audience last night. It was a great crowd. It was a pretty much a full house, fantastic crowd. Fascinatingly, when I looked out into the audience on tours with Jamie and I, I saw a lot of kids and I saw a lot of families and older folks, like older folks, people my age. I believe this is not a rigorous study by any means, but I saw a lot more 20s and 30s aged people in the audience. Really, 20s. I think Mr. Stevens is bringing the millennials out to us on the road, so it's a different demographic. The crowd was good and geeky. They were right with us as we were talking about like complex and fun stuff that we were thrilled by, and the crowd was too. And it was you know there's it's like you can only block so much when you have a lot of audience participation. Everything's going to change when you bring someone up on the stage, and that was really fun to have workshopped the audience participation bits without audience members enough to know the beats, but bring someone up and watch how they change and watch how they expand and elongate.
 
 [00:21:39] Norm:  
 Hey, don't give yourself too little credit here. That's also the Tested audience too. We got cool kids watching the show,
@@ -503,7 +503,7 @@ And obviously, you can't tell much from just a cast photo, but I think they got 
 Donald Glover, yeah, yeah, and Donald Glover now is in everything. He's going to do Simba in the live action Jon Favreau remake of Lion King.
 
 [00:29:00] Will:  
-Can we talk about those those live action Disney remakes for a minute?
+Can we talk about those live action Disney remakes for a minute?
 
 [00:29:03] Adam:  
 Yeah, for sure.
@@ -671,7 +671,7 @@ And it was about why Hong Kong action movies, why Jackie Chan's Hong Kong action
 And yeah, go ahead. Sorry.
 
 [00:36:14] Will:  
-Like no no, I was just I was going to give a shout out to it here because I had tweeted about it and I had forgotten. Like I watched that probably two two years ago now and had completely forgotten about it. But it is full of a lot of cinematic truths about things like American action cutting right before the hit so that you don't see it and Hong Kong action showing the hit from multiple multiple shots and
+Like no no, I was just I was going to give a shout out to it here because I had tweeted about it and I had forgotten. Like I watched that probably two years ago now and had completely forgotten about it. But it is full of a lot of cinematic truths about things like American action cutting right before the hit so that you don't see it and Hong Kong action showing the hit from multiple multiple shots and
 
 [00:36:36] Adam:  
 yeah,
@@ -731,7 +731,7 @@ yeah. Like again, I wanted to say I'm sorry we don't have video this week. We're
 This is this whole like just walk to my living room to my office and sit in front of the microphone. Pretty good setup for podcasting, I got to say. There's something to be said about this. I have heat here and everything. It's very
 
 [00:39:16] Adam:  
-well next. Sorry, next next week you're going to have to comb your hair, Will, because I want some video. Okay.
+well next. Sorry, next week you're going to have to comb your hair, Will, because I want some video. Okay.
 
 [00:39:20] Will:  
 Okay. Well, I'll see what I can do.

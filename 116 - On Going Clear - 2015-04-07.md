@@ -1067,7 +1067,7 @@ I learned how to steer into the skid.
 Yeah, and that that has served me well many many times over the last 30 years, 20 years.
 
 [00:27:29] Adam:  
-It's so funny on this on on tested what what resonates deeply. Like you just never, I never have, I've never right about my expectations, and I'm always surprised, and it's awesome.
+It's so funny on this on tested what resonates deeply. Like you just never, I never have, I've never right about my expectations, and I'm always surprised, and it's awesome.
 
 [00:27:39] Will:  
 Yeah, it's all it's we love seeing that kind of feedback.

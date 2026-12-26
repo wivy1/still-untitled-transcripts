@@ -257,7 +257,7 @@ And that stays in the movie.
 Yeah, that stays in the movie, and Tarantino's brilliance is understanding that's all that all he needed to communicate all the rest of that conversation.
 
 [00:08:39] Will:  
-Yeah, it's like a compressed version of that 10 minute conversation. the thing about movies to me is that a movie like Pulp Fiction, especially, I come back to at different times in my life, and I take take away completely different things.
+Yeah, it's like a compressed version of that 10 minute conversation. the thing about movies to me is that a movie like Pulp Fiction, especially, I come back to at different times in my life, and I take away completely different things.
 
 [00:08:56] Adam:  
 Yep.
@@ -554,7 +554,7 @@ Where
 they try and create a whole world and they just don't quite and it doesn't feel quite big enough.
 
 [00:17:23] Will:  
-If that movie had had, if that movie had come out five years later when it wasn't when Arnold wasn't making those kinds of movies, when somebody who who wasn't a gigantic muscle guy was making those movies, not that I don't love Arnold, but it was there was a for me there's a weird schism between Arnold Schwarzenegger and a kind of medium smart science fiction movie.
+If that movie had had, if that movie had come out five years later when it wasn't when Arnold wasn't making those kinds of movies, when somebody who wasn't a gigantic muscle guy was making those movies, not that I don't love Arnold, but it was there was a for me there's a weird schism between Arnold Schwarzenegger and a kind of medium smart science fiction movie.
 
 [00:17:43] Norm:  
 It's the when you watch the movie, it's the context of when you watch.

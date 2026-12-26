@@ -491,7 +491,7 @@ Wow.
 Yeah, I know. And it's like, oh man, you were so not helping the situation.
 
 [00:18:34] Will:  
-Yeah, it's. I mean, one of the things. So my wife used to do events for a long time, and one of the things that they were always aware of is that just the incidents of violent crime against women at big gatherings, whether it's Comic Con cons, pharmaceutical trade shows, any place where a bunch of people come to get get together and like the societal norms shift even the slightest bit. You know, if it's yeah, I'm at the sales meeting and everybody goes out and gets loaded as soon as the thing closes, like that. That is a real thing that happens in almost universally, and it's something that that has to be addressed.
+Yeah, it's. I mean, one of the things. So my wife used to do events for a long time, and one of the things that they were always aware of is that just the incidents of violent crime against women at big gatherings, whether it's Comic Con cons, pharmaceutical trade shows, any place where a bunch of people come to get together and like the societal norms shift even the slightest bit. You know, if it's yeah, I'm at the sales meeting and everybody goes out and gets loaded as soon as the thing closes, like that. That is a real thing that happens in almost universally, and it's something that that has to be addressed.
 
 [00:18:34] Adam:  
 Yeah.

@@ -254,7 +254,7 @@ It's great. So we're in pre-production right now. We're going to start shooting 
 Yeah.
 
 [00:08:58] Adam:  
-And Tested. We'll go and visit the set and give you some insider insider dirt on how that's going and how we're doing it.
+And Tested. We'll go and visit the set and give you some insider dirt on how that's going and how we're doing it.
 
 [00:09:07] Norm:  
 Very cool.
@@ -449,7 +449,7 @@ It was forged by a giant.
 Ooh.
 
 [00:13:50] Adam:  
-Anyway, yeah. So Kishore was delightful. Also, he's laughing at every single inside inside baseball Easter egg there is.
+Anyway, yeah. So Kishore was delightful. Also, he's laughing at every single inside baseball Easter egg there is.
 
 [00:14:00] Norm:  
 Okay.
@@ -1043,7 +1043,7 @@ Yeah, they had a Loki problem.
 Yeah, and this is the first time not only that they have one good villain, they had five really strong villains here.
 
 [00:29:22] Adam:  
-Five good villains and five great non non human facial structures. I mean, just
+Five good villains and five great non human facial structures. I mean, just
 
 [00:29:28] Norm:  
 Ebony Maw with his like his preaching.
@@ -1418,7 +1418,7 @@ It was.
 I was
 
 [00:40:00] Will:  
-like these these guys have the same origin, right? They're exactly the same character. They're you know ego maniac, super capable assholes who are cut down to size.
+like these guys have the same origin, right? They're exactly the same character. They're you know ego maniac, super capable assholes who are cut down to size.
 
 [00:40:09] Norm:  
 They didn't mention their facial hair, thankfully. That would have been too easy.
@@ -1541,7 +1541,7 @@ Well, but they escalate well. I mean, the only problem was
 Captain America, who's arguably one of the most human. I love watching him with his new shields from new vibranium shields.
 
 [00:43:22] Will:  
-But they don't. They did a good job escalating. Like if they had started that fight with Hulk and Thor there, it would have been a really tedious action sequence akin to any of the ones, any of the bad ones in Ultron, right? But without Without those two characters, you have essentially humans facing this supernatural threat, and then it escalates, and all of a sudden Thor warps in from the Bifrost or whatever, and
+But they don't. They did a good job escalating. Like if they had started that fight with Hulk and Thor there, it would have been a really tedious action sequence akin to any of the ones, any of the bad ones in Ultron, right? But without those two characters, you have essentially humans facing this supernatural threat, and then it escalates, and all of a sudden Thor warps in from the Bifrost or whatever, and
 
 [00:43:45] Adam:  
 actually also I loved Thanos hurling around Hulk, that was intense, and like what can not I know Hulk can't be killed, but wow you can knock him out it turns out, and I was reading that oral history of Avengers and Whedon was talking about how I think if I remember correctly he was talking it was tough to sell the studio, on the ragdoll Loki

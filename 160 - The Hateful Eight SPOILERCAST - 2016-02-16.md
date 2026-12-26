@@ -143,7 +143,7 @@ Flickery.
 I was thinking about doing long exposures because it's so pretty, especially by with changing color.
 
 [00:02:43] Norm:  
-All you need is like a one one fifteenth of a second, and then you can get some real nice...
+All you need is like a one fifteenth of a second, and then you can get some real nice...
 
 [00:02:48] Adam:  
 I was thinking do like a minute and a half and run through a park swinging it, changing.
@@ -167,7 +167,7 @@ Really enjoying this retirement.
 But then you've seen everything.
 
 [00:02:58] Will:  
-Letting letting everything hang loose.
+Letting everything hang loose.
 
 [00:03:00] Adam:  
 Unemployment 2016.
@@ -824,7 +824,7 @@ but the rest of it, reading later, almost all of the other characters that had t
 right, right, right.
 
 [00:17:39] Will:  
-And it was there. I, it's. To be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first first viewing is for plot, the second one is for the individual performances.
+And it was there. I, it's. To be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first viewing is for plot, the second one is for the individual performances.
 
 [00:17:53] Norm:  
 Maybe it's a Rorschach test.
@@ -1019,7 +1019,7 @@ I just I thought this was like I love westerns. I didn’t realize I love wester
 I've never seen it.
 
 [00:24:35] Will:  
-Oh, Stagecoach! So, Stagecoach is a relatively, I guess it was probably John Wayne's first big film. And it is, I want to say it's a John Ford. I can't remember, but it's a it is the movie that sets a lot of the tone that carries forward into the John Ford era of westerns until you get up to the spaghetti westerns of the '60s and '70s. Yeah. And like this is very much in that you know John Ford, Man Who Shot Liberty Valance, Red River. It's very much a homage to those in the same way that you know Jackie Brown is to everything Elmore Leonard ever wrote, and like it is lovely to look at in that sense because those those openings with the snow are something you never see in those movies because they didn't have the technology. They weren't able to shoot in those places, for the most part, or they faked it on a soundstage.
+Oh, Stagecoach! So, Stagecoach is a relatively, I guess it was probably John Wayne's first big film. And it is, I want to say it's a John Ford. I can't remember, but it's a it is the movie that sets a lot of the tone that carries forward into the John Ford era of westerns until you get up to the spaghetti westerns of the '60s and '70s. Yeah. And like this is very much in that you know John Ford, Man Who Shot Liberty Valance, Red River. It's very much a homage to those in the same way that you know Jackie Brown is to everything Elmore Leonard ever wrote, and like it is lovely to look at in that sense because those openings with the snow are something you never see in those movies because they didn't have the technology. They weren't able to shoot in those places, for the most part, or they faked it on a soundstage.
 
 [00:25:31] Adam:  
 Yeah,

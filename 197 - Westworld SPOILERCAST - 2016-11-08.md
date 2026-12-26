@@ -47,7 +47,7 @@ Yeah.
 Just one way though.
 
 [00:01:33] Adam:  
-Yeah, it's that that's how I that's the rough estimation. There still might be another another couple of trips before the year is out.
+Yeah, it's that that's how I that's the rough estimation. There still might be another couple of trips before the year is out.
 
 [00:01:41] Norm:  
 But we promise today is not about travel.
@@ -167,7 +167,7 @@ We played Sushi Go last night.
 What is Sushi Go?
 
 [00:04:09] Will:  
-Sushi Go is a board game. So it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're playing a sushi sushi chef
+Sushi Go is a board game. So it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're playing a sushi chef
 
 [00:04:19] Adam:  
 sushi chef
@@ -479,7 +479,7 @@ Before we dive too down this rabbit hole, I want to say from the front top line 
 Oh,
 
 [00:12:29] Adam:  
-Ed Harris as right now seems the villain is amazing. Anthony Hopkins giving master classes in acting just constantly. Evan Rachel Wood, who I've been a fan of since since the amazing series with Sela Ward and Billy Campbell once and again, where she plays a young girl and you see her going up through middle school into early high school. Phenomenal actress. Back then, in fact, one of the showrunners of that show was asked what his one of his favorite takeaways of making Once and Again was, and he said, " I'll get to say later on that I worked early on with Evan Rachel Wood. She went on to star in the movie Thirteen, which is another masterpiece. She's an incredible actress, and even by episode two, you you haven’t seen there’s, there’s so much range she brings to this role. She's an incredible performer, and she's described this in interviews as acting Olympics.
+Ed Harris as right now seems the villain is amazing. Anthony Hopkins giving master classes in acting just constantly. Evan Rachel Wood, who I've been a fan of since the amazing series with Sela Ward and Billy Campbell once and again, where she plays a young girl and you see her going up through middle school into early high school. Phenomenal actress. Back then, in fact, one of the showrunners of that show was asked what his one of his favorite takeaways of making Once and Again was, and he said, " I'll get to say later on that I worked early on with Evan Rachel Wood. She went on to star in the movie Thirteen, which is another masterpiece. She's an incredible actress, and even by episode two, you you haven’t seen there’s, there’s so much range she brings to this role. She's an incredible performer, and she's described this in interviews as acting Olympics.
 
 [00:13:33] Will:  
 I was going to say, like just watching the first episode, which features a couple of so the park goes through loops. The third set of characters are the hosts, the robots
@@ -809,7 +809,7 @@ It's dense. It is a dense show, not just in the dialogue and the scenes. Every p
 the piano playing robot, the player piano that plays without a program. I mean, all these all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
 
 [00:24:55] Will:  
-That's the incredible acting [unclear: chat]. Like, how do you how how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
+That's the incredible acting [unclear: chat]. Like, how do you how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
 
 [00:25:02] Adam:  
 oh, so let me actually. I'll give you one that's going to be a little bit of a spoiler for you, but with Thandie Newton, there's a sequence later on. I think it's episode three or
@@ -1007,7 +1007,7 @@ I wrote a thing about not binging because I think binging. I think binging it.
 Like I wish I had Will's self-control.
 
 [00:30:06] Will:  
-I took. I took. So I watched the first two episodes, one one after the other. I just I haven't had time to watch TV in the last couple weeks because we had other stuff going. But I am gonna. I am. I am in a position now where I can go back and watch, and I'd like to have a day or two.
+I took. I took. So I watched the first two episodes, one after the other. I just I haven't had time to watch TV in the last couple weeks because we had other stuff going. But I am gonna. I am. I am in a position now where I can go back and watch, and I'd like to have a day or two.
 
 [00:30:19] Norm:  
 To digest,
@@ -1376,7 +1376,7 @@ Yes.
 Yeah. Bernard. Okay.
 
 [00:37:03] Adam:  
-And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
+And nerd writer did a wonderful, wonderful video on YouTube, which I've watched twice now, of a detailed breakdown of the scene from episode four of Hopkins' acting. And they really take you through how a great actor layers in narrative to lines, and they show how Hopkins, with these incredibly long pauses, runs through multiple emotional arcs, multiple decision trees in his head to add a level of narrative complexity and malevolence and fascinating storyline to the to what is still a wonderfully written scene. But Hopkins deepens it times five. Yeah,
 
 [00:37:51] Norm:  
 absolutely.

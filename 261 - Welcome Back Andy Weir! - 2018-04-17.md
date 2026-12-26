@@ -227,7 +227,7 @@ Yes, both of his incarnations. Yes, they're like avatars of James S. A. Corey.
 Right, right, right,
 
 [00:07:14] Andy:  
-yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
+yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
 
 [00:07:14] Unknown speaker (Adam or Andy):  
 Are you talking about
@@ -308,7 +308,7 @@ I don't even like going on the normal planes.
 Normal planes. So,
 
 [00:09:41] Andy:  
-but in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes? And I want to run because there's some action elements in the story. How do I run? Would I just like Fred Flintstone? My not not able to get traction.
+but in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes? And I want to run because there's some action elements in the story. How do I run? Would I just like Fred Flintstone? My not not able to get traction.
 
 [00:10:19] Adam:  
 You get bigger strides.
@@ -539,7 +539,7 @@ Yes. No. Exactly.
 Are you thinking of stories to maybe be adapted for that longer form storytelling for TV?
 
 [00:16:57] Andy:  
-Absolutely. Yeah. Over the since since the last time I was talking to you guys, I. We made and pitched a TV show. It was going to be. It was called Mission Control, and actually CBS picked it up for a pilot, and we shot the pilot. But then they didn't pick it up for a series, so it got that far.
+Absolutely. Yeah. Over the since the last time I was talking to you guys, I. We made and pitched a TV show. It was going to be. It was called Mission Control, and actually CBS picked it up for a pilot, and we shot the pilot. But then they didn't pick it up for a series, so it got that far.
 
 [00:17:15] Adam:  
 That's a lot farther than most things.
@@ -668,7 +668,7 @@ the world that they're in? So it's like I can't think of examples off the top of
 How does that work as an economy?
 
 [00:21:33] Andy:  
-As an economy, yeah, it's like wait a minute, you're mining helium three from the moon and you have like a whole bunch of people doing it. That why why don't you have robots doing it? Right. Like why you know why or the reasons for colonizing? It's like oh we colonized because Earth was overpopulated. I'm like really did you try colonizing the ocean or Antarctica or anywhere else? It's any literally any location on Earth is easier to get to than any location on the moon, right?
+As an economy, yeah, it's like wait a minute, you're mining helium three from the moon and you have like a whole bunch of people doing it. That why don't you have robots doing it? Right. Like why you know why or the reasons for colonizing? It's like oh we colonized because Earth was overpopulated. I'm like really did you try colonizing the ocean or Antarctica or anywhere else? It's any literally any location on Earth is easier to get to than any location on the moon, right?
 
 [00:21:58] Adam:  
 Right.

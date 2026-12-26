@@ -521,7 +521,7 @@ You take off your gear.
 Did you? Did you know the procedure for this?
 
 [00:12:08] Norm:  
-No, we talked talked it through.
+No, we talked it through.
 
 [00:12:10] Will:  
 How did you? How did you convince a man?
@@ -704,7 +704,7 @@ That's like the Tyler Durden Hindu cow smile. Like,
 oh yeah, everything's cool. Okay, so
 
 [00:14:24] Adam:  
-so we did all of those national parks, and I said this on Twitter, and I really want to say it was not pandering at all to our national park system. I have never met a group of people more enthused about their jobs than the employees of the national parks. Every gatekeeper, every every ranger, every person I talked to was so awesome, so informational, so helpful, and Mount Rushmore is an architectural masterpiece - not just the carved faces, but also the mid-century modern archway you walk through with all the flags of the world and the cafeteria. It's gorgeous, just totally.
+so we did all of those national parks, and I said this on Twitter, and I really want to say it was not pandering at all to our national park system. I have never met a group of people more enthused about their jobs than the employees of the national parks. Every gatekeeper, every ranger, every person I talked to was so awesome, so informational, so helpful, and Mount Rushmore is an architectural masterpiece - not just the carved faces, but also the mid-century modern archway you walk through with all the flags of the world and the cafeteria. It's gorgeous, just totally.
 
 [00:15:01] Will:  
 I've never so I've only been on the South Road. I've only gone across 40 because I'm usually coming or going to Tennessee.
@@ -860,7 +860,7 @@ that was 10 days, which I just described.
 Question: How did you guys document it?
 
 [00:18:42] Adam:  
-We took tons and tons of photos, which I tweeted and Instagram the whole way. Yeah. I was very good about sending sending back bunches of pictures for tweeting out as I was going. We didn't want to tell people exactly where I was going or where, so we did it about a day delayed.
+We took tons and tons of photos, which I tweeted and Instagram the whole way. Yeah. I was very good about sending back bunches of pictures for tweeting out as I was going. We didn't want to tell people exactly where I was going or where, so we did it about a day delayed.
 
 [00:19:00] Will:  
 Um.
@@ -878,7 +878,7 @@ Yeah, absolutely. Yeah, it's really cool.
 Dude, that's the whole analog feel. Like the road trip is a it feels like it's a dying art, and I don't know how many people do it. It used to be this the rite of passage. Cross the country, get a car, drive across the country, and now I think Rick Rick Prelinger actually has a film about this. Where his thesis is, it's the drive cross-country across America is now more of a drive into America, even if you're actually crossing it.
 
 [00:19:35] Adam:  
-It really is because you. It's hard to overestimate how how beautiful this country is. Any look, any place where you're really driving long enough to feel differences in the undulations of the terrain, coming out of the Rockies, going through the river valleys, going into Big Sky Country, going into sedimentary rock formations, and
+It really is because you. It's hard to overestimate how beautiful this country is. Any look, any place where you're really driving long enough to feel differences in the undulations of the terrain, coming out of the Rockies, going through the river valleys, going into Big Sky Country, going into sedimentary rock formations, and
 
 [00:19:58] Will:  
 driving through Kansas and seeing the Rockies grow up in front of you,

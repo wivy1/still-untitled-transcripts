@@ -65,7 +65,7 @@ And they give you nothing but fodder for conversation.
 What's your favorite? Yeah, it's like the ultimate cocktail party podcast.
 
 [00:01:33] Adam:  
-In the last couple of weeks, he did a deep dive into the origins of the song " Who Let the Dogs Out," Right. Which turns out you think this is pretty simple. It gets you go so far down the rabbit hole, you lose track of where the rabbit hole is. Like this song goes back four four plus decades, and they have recordings.
+In the last couple of weeks, he did a deep dive into the origins of the song " Who Let the Dogs Out," Right. Which turns out you think this is pretty simple. It gets you go so far down the rabbit hole, you lose track of where the rabbit hole is. Like this song goes back four plus decades, and they have recordings.
 
 [00:01:57] Will:  
 Really? The Baha Boys? who let the dogs out from 1998
@@ -101,7 +101,7 @@ Also, the class implications of what neighborhoods have tree lined streets and w
 Okay.
 
 [00:02:46] Adam:  
-And other places, neighborhoods in L. A. That are really specifically like sun bleached, and you have bodegas hanging illegal tarpaulins out so that people have something to wait under while they're waiting, waiting for the bus.
+And other places, neighborhoods in L. A. That are really specifically like sun bleached, and you have bodegas hanging illegal tarpaulins out so that people have something to wait under while they're waiting for the bus.
 
 [00:02:59] Will:  
 Wow.
@@ -419,7 +419,7 @@ fans have been doing that, but this was like
 This is now it's canon, and that's so good.
 
 [00:12:50] Adam:  
-So there was a few really great home built, home home designed Mandalorian costumes.
+So there was a few really great home built, home designed Mandalorian costumes.
 
 [00:12:56] Will:  
 [This is a way. Awesome. / That's awesome.]
@@ -1148,7 +1148,7 @@ It's a bit of a mess, but it's largely script based.
 Logan's great.
 
 [00:28:46] Norm:  
-Logan, Logan's fantastic. Right.
+Logan's fantastic. Right.
 
 [00:28:48] Adam:  
 100%.
