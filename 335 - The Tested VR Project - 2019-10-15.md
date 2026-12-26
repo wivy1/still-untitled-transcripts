@@ -80,7 +80,7 @@ Yes, this was I think the Lenovo had a small like their Daydream you know 3D 180
 right? And you can't tell until you shoot it and look at it. There's like really no way to kind of even think through it because it's so different in terms of how you interface and your mental emotional interface with the material that you've shot.
 
 [00:05:11] Norm:  
-And so I went to the cave, and you were working on a project, and I brought the camera over. I said, " Okay, this is kind of cool. I want to see if I can just run it while you were futzing with something." And we put on a tripod and ran it, and put the headset on and watched it. And it was really compelling.
+And so I went to the cave, and you were working on a project, and I brought the camera over. I said, " Okay, this is kind of cool. I want to see if I can just run it while you were futzing with something." And we put on a tripod and ran it, and put the headset on and watched it. And it was -
 
 [00:05:26] Adam:  
 both of us were like, " Holy shit! Holy cow! This it just there's an intimacy to it." And all of us have watched tons of videos of craftspeople in our fields doing things that we want to do. And 90% of those videos are terribly edited with bad sound, and still we're like obsessed with watching other people do this stuff. And there was a way in which that stereo VR made it sing. That felt so intimate, and then I guess like a couple of days later, you were like Eric Cheng’s already made a video on this, and you had shot that wonderful crafts person up in Portland.

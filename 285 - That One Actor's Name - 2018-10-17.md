@@ -1168,6 +1168,9 @@ absolutely? Look, everyone knows how the story turns out.
 [00:27:34] Unknown speaker (Will or Norm):  
 They make it.
 
+[00:27:35] Will:  
+They make it.
+
 [00:27:35] Adam:  
 Yeah, they succeed.
 
