@@ -362,7 +362,7 @@ Cool.
 Is - I love - the reason it's all in display cases is because I want to share it. I don't want to be the only one who enjoys these. So when people walk in here and they're like, “Oh my God, it's - oh hey, it's - oh wow, it's -” I get so excited for them, and like by extension, I get this empathic awesome from that from that experience.
 
 [00:13:44] Will:  
-Well, and two different things can have two completely different senses of feeling for different people. I mean, if, if I pick them over and pick up one of the ILM models that you worked on when you were working at ILM -
+Well, and two different things can have two completely different senses of feeling for different people. I mean, if I pick them over and pick up one of the ILM models that you worked on when you were working at ILM -
 
 [00:13:54] Adam:  
 Yes.

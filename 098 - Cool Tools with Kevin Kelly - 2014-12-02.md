@@ -770,13 +770,13 @@ So you have the calipers for small measurements less than a foot, and the tape m
 Another one is screwdrivers. If you are gonna have a screwdriver, have a ratcheting screwdriver. It's like you know.
 
 [00:29:00] Will:  
-Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big big Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. it goes back in.
+Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. it goes back in.
 
 [00:29:16] Adam:  
 When you pull the bits out, it's perfect for hose clamps.
 
 [00:29:18] Will:  
-Yeah, exactly. So and yeah, it's a, it's like a driver. Yeah, yeah, like that is the only times I go for other screwdrivers, or when I need to get something that's that that barrel is too fat to get down into, or like I don't find that I end up having to screw that that much.
+Yeah, exactly. So and yeah, it's like a driver. Yeah, yeah, like that is the only times I go for other screwdrivers, or when I need to get something that's that that barrel is too fat to get down into, or like I don't find that I end up having to screw that that much.
 
 [00:29:35] Kevin:  
 Right, and that's because you probably have a cordless drill.

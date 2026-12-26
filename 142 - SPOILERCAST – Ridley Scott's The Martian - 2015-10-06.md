@@ -59,7 +59,7 @@ Holy cow!
 Our long national nightmare is over.
 
 [00:02:26] Adam:  
-We got to see. We got to see a preview screening here in San Francisco of the 20th Century Fox film.
+We got to see a preview screening here in San Francisco of the 20th Century Fox film.
 
 [00:02:26] Will:  
 Yes,
@@ -443,7 +443,7 @@ Mars is the villain Mars is the antagonist
 and yet I don't think of it as totally antagonistic it's unfriendly but it doesn't mean ill
 
 [00:13:47] Norm:  
-and he and he finds a bond with it
+and he finds a bond with it
 
 [00:13:49] Adam:  
 and I think it might be one of the most fully realized planets done in a science fiction film you really get to see lots of Mars in this movie and you really start to feel like you're part of the landscape

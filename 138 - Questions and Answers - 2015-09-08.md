@@ -632,7 +632,7 @@ Yeah, I've used enamel medical trays, which you can find at flea markets and stu
 I wouldn't encourage you to do this, but the kind of tray that they have at McDonald's, like the kind that they hand your food out when you eat in the restaurant, that those are great. You can find those at flea markets all the time because people must steal them or something.
 
 [00:22:11] Adam:  
-I guess. I guess they might. So yeah, those. That's that's a that's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
+I guess they might. So yeah, those. That's that's a that's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
 
 [00:22:45] Will:  
 Wow!

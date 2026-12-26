@@ -107,7 +107,7 @@ I'm so sorry.
 But we didn't even expect that that would actually be a shot. We were just putting that camera there for sound, and the shot that it got was insane.
 
 [00:04:09] Will:  
-So, so you guys have done 13 or 14 years.
+So you guys have done 13 or 14 years.
 
 [00:04:12] Adam:  
 14 years. 14. 2002 is when we started filming

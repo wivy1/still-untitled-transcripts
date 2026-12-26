@@ -20,7 +20,7 @@ Adam, Will, Norm.
 Me, me, me, me.
 
 [00:00:11] Will:  
-We're, we're someplace unusual. We're at yet another new location today.
+We're someplace unusual. We're at yet another new location today.
 
 [00:00:15] Adam:  
 We are. We're in the Tested offices today.
