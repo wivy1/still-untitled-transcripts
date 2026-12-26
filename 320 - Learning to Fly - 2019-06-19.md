@@ -922,7 +922,7 @@ Okay,
 [00:25:14] Norm:  
 I think the world they've built, they love it.
 
-[00:25:18] Will:  
+[00:25:19] Adam:  
 You're saying this with a little bit of disdain in your voice, so I'm trying to figure out the point.
 
 [00:25:22] Norm:  
