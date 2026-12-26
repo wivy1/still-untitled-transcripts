@@ -175,7 +175,7 @@ They binge on it
 [00:03:33] Adam:  
 Do they
 
-[00:03:31] Norm:  
+[00:03:34] Norm:  
 really, and that's terrifying.
 
 [00:03:35] Adam:  

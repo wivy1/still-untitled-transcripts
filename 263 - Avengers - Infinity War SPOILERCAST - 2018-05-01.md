@@ -1408,10 +1408,10 @@ That was intense, and Benedict Wong is gone somewhere so he could help out.
 [00:39:46] Will:  
 He's the new Supreme Sorcerer Supreme for the next movie, probably right. I, the meet the. I'm gonna call it a meet cute because that's kind of what it was when Tony Stark and Doctor Strange meet.
 
-[00:40:01] Adam:  
+[00:39:58] Adam:  
 That was the best.
 
-[00:40:02] Will:  
+[00:39:59] Will:  
 It was.
 
 [00:39:59] Norm:  

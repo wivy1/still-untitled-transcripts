@@ -1351,7 +1351,7 @@ Yeah, Dunkirk, and we definitely need to see it in theater.
 [00:39:28] Norm:  
 Yeah.
 
-[00:39:26] Danica:  
+[00:39:29] Danica:  
 yes. I want the big IMAX.
 
 [00:39:30] Adam:  

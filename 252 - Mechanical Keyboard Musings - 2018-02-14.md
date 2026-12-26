@@ -1450,7 +1450,7 @@ It's a show that you know cites Kant all the time, and you know paradoxes,
 [00:35:12] Adam:  
 all the moral philosophers.
 
-[00:35:07] Norm:  
+[00:35:13] Norm:  
 Yeah, yeah.
 
 [00:35:15] Will:  

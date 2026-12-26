@@ -406,10 +406,10 @@ right
 [00:11:45] Will:  
 get a group of people together,
 
-[00:11:36] Adam:  
+[00:11:47] Adam:  
 right?
 
-[00:11:36] Will:  
+[00:11:47] Will:  
 Um,
 
 [00:11:48] Adam:  

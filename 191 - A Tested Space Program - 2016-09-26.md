@@ -130,7 +130,7 @@ And I know many people. Some people are just listening to this podcast.
 [00:03:24] Adam:  
 Right.
 
-[00:03:21] Norm:  
+[00:03:24] Norm:  
 I hope you're watching the video. But even if you're watching the video, you're only getting a small section of the detail that is put into this replica.
 
 [00:03:32] Adam:  
