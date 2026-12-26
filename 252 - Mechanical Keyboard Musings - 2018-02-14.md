@@ -73,7 +73,7 @@ Yeah. One Virgin America's frequent flyer program is no more,
 [00:01:40] Adam:  
 yeah,
 
-[00:01:29] Will:  
+[00:01:40] Will:  
 and because of some confusion with me when they did the automatic transfer, it didn't work, and I had to call Alaska and get them to like reinstate my status and all that stuff. And like, I haven't talked to people. I haven't had to talk to customer service on the phone lately because I usually do the chat if that's an option. And I had a lovely conversation with the person who was on the other end of the line. Mm-hmm. Like I didn't have to. She didn't treat me like I was a two year old, which is the thing that makes me crazy when I deal with customer service because their scripts are bad.
 
 [00:02:08] Adam:  
@@ -229,7 +229,7 @@ I did. I'm looking for a mechanical. I have the newest, the new MacBook Pro, and
 [00:06:55] Will:  
 Except for those keyboards. Yeah, it’s terrible.
 
-[00:06:46] Adam:  
+[00:06:56] Adam:  
 It's better than the last one, but that's not saying much.
 
 [00:06:58] Will:  
@@ -376,7 +376,7 @@ and it's 3D printed, and now he's upgrading it with laser cut parts, so the pane
 [00:09:25] Adam:  
 yeah,
 
-[00:09:17] Norm:  
+[00:09:26] Norm:  
 one other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
 
 [00:09:31] Adam:  
@@ -550,7 +550,7 @@ No, no, no. It’s it’s actually somebody I grew up with in my neighborhood. B
 [00:12:09] Norm:  
 Oh, Wow.
 
-[00:12:03] Adam:  
+[00:12:10] Adam:  
 His specific collection thing is non-standard layout key typewriters from like the late...
 
 [00:12:16] Will:  
@@ -679,7 +679,7 @@ So this is the first one I've. I think last time the Olympics were on, we were t
 [00:15:29] Adam:  
 Yeah.
 
-[00:15:19] Will:  
+[00:15:29] Will:  
 and just watch the thing that you want to watch without any of the other business.
 
 [00:15:33] Adam:  
@@ -790,7 +790,7 @@ And it really resonated with me because, of course, as a Person who gets intervi
 [00:19:14] Will:  
 Yeah,
 
-[00:19:02] Adam:  
+[00:19:14] Adam:  
 okay, I have some, but I am inclined to answer those questions. And hearing him say that, I was like, you know what? He's totally right. And I love the honest approach to that, which is I can speak to the thing that I have devoted my life to extemporaneously for hours. But if you're going to ask me about something else, I'm going to let you know my level of ignorance, and that is a lovely, graceful thing to give to the audience.
 
 [00:19:37] Norm:  
@@ -1132,7 +1132,7 @@ Norm, you were running through some some
 [00:27:25] Norm:  
 pretty dense
 
-[00:27:01] Will:  
+[00:27:26] Will:  
 pines,
 
 [00:27:27] Norm:  
@@ -1210,7 +1210,7 @@ And they play a brief clip of what happens to the people who aren't in the good 
 [00:29:31] Adam:  
 Yeah,
 
-[00:29:24] Will:  
+[00:29:32] Will:  
 and so she's pretty committed to not getting kicked out of this place in the beginning. And it became it's really clear that there’s going to be a brinksmanship thing that goes on as the show. I watched two. Episodes.
 
 [00:29:43] Norm:  
@@ -1360,7 +1360,7 @@ And the best thing we can say about the show is that they do so many unexpected 
 [00:32:43] Adam:  
 Oh my god!
 
-[00:32:32] Norm:  
+[00:32:43] Norm:  
 And they find ways to.
 
 [00:32:44] Adam:  
@@ -1543,7 +1543,7 @@ Count zero. Count zero is the one where the robot is making Joseph Joseph is mak
 [00:37:12] Will:  
 Yeah, yeah.
 
-[00:37:04] Adam:  
+[00:37:14] Adam:  
 That
 
 [00:37:15] Will:  

@@ -877,10 +877,10 @@ Keyless chucking.
 [00:32:00] Will:  
 variable speed, keyless chuck, yeah, variable speed and variable torque. Probably the three things you want to look for,
 
-[00:31:53] Kevin:  
+[00:32:07] Kevin:  
 Right?
 
-[00:31:53] Will:  
+[00:32:07] Will:  
 And
 
 [00:32:08] Adam:  

@@ -652,7 +652,7 @@ So a few weeks ago, not to transition over to Donnie Yen, but I was watching, an
 [00:35:58] Adam:  
 Oh.
 
-[00:35:45] Will:  
+[00:35:59] Will:  
 It was. It was actually wasn't that. It was the. It was the. The oh god, I'm completely
 
 [00:36:05] Adam:  

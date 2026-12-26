@@ -677,7 +677,7 @@ Believe me. No you don't.
 I have been offered these games hundreds of times. Don't ever accept them. The money game things will get very cold very quickly.
 
 [00:23:23] Norm:  
-What's What's the best pool movie?
+What's the best pool movie?
 
 [00:23:25] Will:  
 Oh, Color of Money, man.

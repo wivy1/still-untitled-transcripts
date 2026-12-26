@@ -422,7 +422,7 @@ It's apparently JJ Abrams. Has like a movie worth a movie's full worth of story 
 That's you know that's why I love the storytellers, man. Yeah. Imbuing everything with a history.
 
 [00:16:40] Norm:  
-And then the prop makers have to actually add that story because there's there's no film for any of that beforehand. So in their making of the prop, they actually they hear the story from the creative, and even though it'll never be explained. they actually have to put it in the prop.
+And then the prop makers have to actually add that story because there's no film for any of that beforehand. So in their making of the prop, they actually they hear the story from the creative, and even though it'll never be explained. they actually have to put it in the prop.
 
 [00:16:54] Adam:  
 Now we should also talk because some folks who are listening to the podcast have not been following our social feeds and tested. We started out Comic Con Wednesday night. I went to the world premiere of Star Trek Beyond, a incredible world premiere because it's the first time there's ever been an outdoor IMAX performance with a full Philharmonic for world premiere of a film. It was incredible. Michael Giacchino's incredible score was played by the San Diego Philharmonic outdoors here on San Diego Harbor.
@@ -479,7 +479,7 @@ it was. Yeah, we got to go to the screening in San Francisco.
 Yeah, was it better? The second time, or
 
 [00:18:59] Adam:  
-no, it's about the same. I I, I'm not a. I don't usually watch movies more than once.
+no, it's about the same. I'm not a. I don't usually watch movies more than once.
 
 [00:19:05] Simone:  
 And especially not within, yeah, like two days.

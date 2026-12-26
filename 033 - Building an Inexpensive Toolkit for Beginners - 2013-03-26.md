@@ -155,7 +155,7 @@ Yeah,
 yeah, exactly. I mean, I have a model of one upstairs that I've been meaning to put together.
 
 [00:03:31] Will:  
-But it was like they they eventually over a period of time shrunk that down, and they changed the way the suits fit, and they worked to design the the one-size-fits-all suit that's on the shuttle now. But then over, you're right, over the period of time, there were people that wanted to build like deep sea diving suits, like the hard body
+But it was like they eventually over a period of time shrunk that down, and they changed the way the suits fit, and they worked to design the one-size-fits-all suit that's on the shuttle now. But then over, you're right, over the period of time, there were people that wanted to build like deep sea diving suits, like the hard body
 
 [00:03:45] Adam:  
 hard pressure suits, and those pressure.
@@ -176,7 +176,7 @@ It's a David Clark company.
 Not by hand,
 
 [00:04:18] Adam:  
-but they're the direct descendant of the best seamstresses at Playtex, which was the division that made the original AL7 spacesuits, because Playtex was the company that had the knowledge of how to fit hard things to soft body parts in ways that weren't chafing and difficult. I'd love that. It's one of my favorite. There's a great book on the spacesuit, which is written in a nonchronological fashion because they break down the suit in terms of the components and the design problems. It's a beautiful book, and I I just read it. It's it's lovely for any spacesuit aficionados out there.
+but they're the direct descendant of the best seamstresses at Playtex, which was the division that made the original AL7 spacesuits, because Playtex was the company that had the knowledge of how to fit hard things to soft body parts in ways that weren't chafing and difficult. I'd love that. It's one of my favorite. There's a great book on the spacesuit, which is written in a nonchronological fashion because they break down the suit in terms of the components and the design problems. It's a beautiful book, and I just read it. It's lovely for any spacesuit aficionados out there.
 
 [00:04:51] Will:  
 Do you remember what it's called?
@@ -209,7 +209,7 @@ Speaking of tools.
 I love tools.
 
 [00:05:10] Will:  
-Another perfect segue. One of the questions we got a few weeks ago, and I wish I I didn't save it here where I could pull it up, but somebody asked about a starter toolkit.
+Another perfect segue. One of the questions we got a few weeks ago, and I wish I didn't save it here where I could pull it up, but somebody asked about a starter toolkit.
 
 [00:05:19] Adam:  
 Yes.
@@ -275,7 +275,7 @@ So that's always a problem.
 Yeah.
 
 [00:06:54] Will:  
-So I I have one really long Phillips and one really long straight that just hang on the shelf and they're there.
+So I have one really long Phillips and one really long straight that just hang on the shelf and they're there.
 
 [00:07:00] Adam:  
 Yeah.
@@ -329,7 +329,7 @@ But that's, I mean, you're probably looking at, if you're at a garage sale, you'
 And that's how I built up a lot of my early tools.
 
 [00:08:00] Will:  
-Yeah, it's it's a good way to to kind of kickstart the collection.
+Yeah, it's a good way to kind of kickstart the collection.
 
 [00:08:03] Adam:  
 The other thing is is that with things like screwdrivers you can buy cheap versions of some of these things. Screwdrivers is, well, you know, a mallet and a hammer. Go ahead and buy the cheapest one you can get to start out because. That's going to serve you just fine when you're starting out.
@@ -344,7 +344,7 @@ I have no preference in that regard.
 Interesting.
 
 [00:08:25] Adam:  
-I really don't. I'm agnostic when it comes to hammer design. A claw hammer is really good because prying is a really important part of making. Prying things apart is is totally vital
+I really don't. I'm agnostic when it comes to hammer design. A claw hammer is really good because prying is a really important part of making. Prying things apart is totally vital
 
 [00:08:36] Will:  
 and fixes mistakes.
@@ -395,7 +395,7 @@ Yeah, which is
 the awesome part about the whole thing.
 
 [00:10:21] Adam:  
-But again, that's not the $200 starter kit. That's that's something to move up to. Now you're also going to need, in addition to the pair of dikes, those won't cut really hard things.
+But again, that's not the $200 starter kit. That's something to move up to. Now you're also going to need, in addition to the pair of dikes, those won't cut really hard things.
 
 [00:10:31] Will:  
 Yeah, you should only use those for copper wire, maybe maybe aluminum,
@@ -452,7 +452,7 @@ That's awesome.
 Um.
 
 [00:11:39] Will:  
-So I mean, a lot of this depends on what you want to do. So if you want to do electronic stuff, obviously investing in a good soldering iron is is is important.
+So I mean, a lot of this depends on what you want to do. So if you want to do electronic stuff, obviously investing in a good soldering iron is important.
 
 [00:11:46] Adam:  
 Absolutely. Weller.
@@ -590,7 +590,7 @@ You can get a circular saw for like $20 now too, if you get the cheapo.
 Really, really, wow! I'll tell you, for those electrical tools, the Harbor Freight isn't often the way to go. Those tools, those can be so cheap, cheapy, cheapy that it's not even worth. That's where garage sales can be great.
 
 [00:16:45] Will:  
-So so one of the things that I do when I'm working on a project is is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like a like say a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my, in addition to building, building something cool, I also end up with a new tool at the end.
+So one of the things that I do when I'm working on a project is if I need something that I don't have, I'll either look at renting it, maybe if it's something high dollar like a like say a miter saw or something like that, or if it's something that's a hand tool or something relatively expensive, I would kind of build that into the cost of the project and then add something to my, in addition to building, building something cool, I also end up with a new tool at the end.
 
 [00:17:06] Adam:  
 Well, so when I was a beginning maker, one of the deals I came up with, and I'm not sure if we've talked about this here before.
@@ -671,7 +671,7 @@ I know that there's a ton of stuff in here that you probably went out and bought
 yeah.
 
 [00:19:17] Will:  
-And it's it's just sitting here, but when you have when you when you start using stuff, you find out, oh, okay, this is something that I'm going to use a ton. I use my table saw 10 times a day. I'm really glad that I spent a lot of money on this
+And it's just sitting here, but when you have when you when you start using stuff, you find out, oh, okay, this is something that I'm going to use a ton. I use my table saw 10 times a day. I'm really glad that I spent a lot of money on this
 
 [00:19:29] Adam:  
 Right.
@@ -767,7 +767,7 @@ No, no, no, no. A single-edge razor blade is a razor with a back on it, so that 
 so you can hold on to it.
 
 [00:23:13] Adam:  
-Yeah. So so you can hold on to it.
+Yeah. So you can hold on to it.
 
 [00:23:14] Will:  
 Used to put into a an old old safety razor.
@@ -1118,7 +1118,7 @@ Yeah. Yeah. Well, and the thing about clamps is you can always use more clamps. 
 always use you never have too many clamps.
 
 [00:33:37] Will:  
-Yeah, the cheap clamps, even if you get better clamps that are easier, faster, whatever down the line, the cheap ones we'll still end up using, and sometimes the cheap ones are actually better. And the the quick ones are are not as secure as the C ones. I think
+Yeah, the cheap clamps, even if you get better clamps that are easier, faster, whatever down the line, the cheap ones we'll still end up using, and sometimes the cheap ones are actually better. And the quick ones are not as secure as the C ones. I think
 
 [00:33:48] Adam:  
 it's true. No, they're totally not as secure. But I do know that Harbor Freight has tons of little where you pull the trigger and it slowly clamps. Those are like a couple bucks a piece at Harbor Freight, and those are just fine for model making.
@@ -1184,7 +1184,7 @@ Well, if you don't need to stick both sides together, if you just need to fill s
 Oh, okay.
 
 [00:35:09] Will:  
-Which is good. Yeah, I I use that a lot. What about electrical tape?
+Which is good. Yeah, I use that a lot. What about electrical tape?
 
 [00:35:14] Adam:  
 Electric, yes. Sorry, electrical tape, absolutely key. That should be part of everybody's.
@@ -1379,7 +1379,7 @@ Yeah, we'll we'll revisit at some point.
 Absolutely. And we have to turn this into like a written story so people can.
 
 [00:39:52] Will:  
-Yeah, I'll do. We'll I'll go through and pull out all the links as we go. So so there'll be a thing on Tested, which is the site that's attached to the podcast. If you're just watching us on YouTube or iTunes,
+Yeah, I'll do. We'll I'll go through and pull out all the links as we go. So there'll be a thing on Tested, which is the site that's attached to the podcast. If you're just watching us on YouTube or iTunes,
 
 [00:40:01] Adam:  
 right?

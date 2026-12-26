@@ -167,7 +167,7 @@ That's really interesting. I'm I'm like so for a while I carried that Nex R thre
 I've actually. I've just done the opposite switch, where for the past couple years I've only wanted to carry a DSLR, and recently with the new iPhone X and being able to shoot raw photos on that with a third party app, it's been completely satisfactory, and I've been 100%. I don't feel like I'm missing out on the quality of images.
 
 [00:11:57] Will:  
-Speak-Speaking of of iPhone X, Norm, did you did you were you the one that told me about the depth camera app? The one that lets you see the depth.
+Speaking of iPhone X, Norm, did you did you were you the one that told me about the depth camera app? The one that lets you see the depth.
 
 [00:12:04] Norm:  
 Yeah, Focos.
@@ -179,7 +179,7 @@ Focos, F O C O S. That thing is incredible. So you can take the depth pictures f
 And eight plus. Yep.
 
 [00:12:17] Will:  
-And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it's it is fascinating. Like I I have it. Focos, F O C O S.
+And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it's it is fascinating. Like I have it. Focos, F O C O S.
 
 [00:12:34] Norm:  
 Focos.

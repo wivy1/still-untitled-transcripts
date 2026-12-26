@@ -83,7 +83,7 @@ And you mentioned writers' room. That's very different from the way this show is
 And I, I'll also wager, if I had to hazard a guess there are directors that want a lot of feedback and directors that don't. I, from what I understand from the set, Favreau is a collaborative creator, as is Filoni. So I would assume that George also has a hand in this mix. They both have the deepest respect for him and actually talk a lot in interviews about how much perspective George is able to give them on the universe itself and in characters specifically.
 
 [00:03:37] Norm:  
-And Dave Filoni channels that; he really is like the conduit for which that original trilogy, all the themes that were brought up in the prequel trilogy as well, kind of get. Then channeled into this new era of Star Wars post Return of the Jedi. Chapter nine is called the Marshal, and the titular character is a not a bounty hunter, not a Mandalorian, but it's Timothy Olyphant wearing familiar armor. What did you guys think when when that was revealed to be the the twist?
+And Dave Filoni channels that; he really is like the conduit for which that original trilogy, all the themes that were brought up in the prequel trilogy as well, kind of get. Then channeled into this new era of Star Wars post Return of the Jedi. Chapter nine is called the Marshal, and the titular character is a not a bounty hunter, not a Mandalorian, but it's Timothy Olyphant wearing familiar armor. What did you guys think when when that was revealed to be the twist?
 
 [00:04:09] Adam:  
 I want to hear your thoughts, Joey. I just want to say right off the bat, I watched this alone, but one of the contests my wife and I have is of spotting actors from other shows that we're currently watching. So the moment the weird son from Fleabag showed up in the Crown, I just said, " Where's Claire? Where's Claire?" Right? And in this, the moment Timothy Olyphant said his first words, I turned to no one in the room and went, " That's Tim Olyphant."
@@ -212,7 +212,7 @@ that create the shortcuts.
 And not knowing how to bound the problem because it's a brand new technology, and you just have to try everything and then kind of rein it in. And I think that's what's happening right now, as I talked earlier on in this podcast about how sophisticated and beautiful the shots are. I think that's also part of the sophistication and how to integrate effect shots with narratives, right?
 
 [00:13:42] Norm:  
-Well, it's a reverse in the Mandalorian because what I was talking about was how Favreau. Wanted the look of the show to intentionally harken back to original trilogy, and so it's that they're doing an extra level of finessing and restraining themselves for what they could do with CG and what they could do with the camera shots. Even though they've now taken a step back because you know there are some shots in the first season like overlooking a sandcrawler or those you know when he has climbed on the side, like they could never have done that in '77, and and so they they want to allow the directors some freedom, but you can still tell that it's more grounded.
+Well, it's a reverse in the Mandalorian because what I was talking about was how Favreau. Wanted the look of the show to intentionally harken back to original trilogy, and so it's that they're doing an extra level of finessing and restraining themselves for what they could do with CG and what they could do with the camera shots. Even though they've now taken a step back because you know there are some shots in the first season like overlooking a sandcrawler or those you know when he has climbed on the side, like they could never have done that in '77, and so they want to allow the directors some freedom, but you can still tell that it's more grounded.
 
 [00:14:20] Adam:  
 Well, I think at the very end of an episode, either the most recent or the second to last or the third to last most recent episode, there is a opening New Hope shot of a of an Imperial cruiser heading over the camera, and I haven't confirmed this yet, but I am sure that that is a model, and I'm positive my friend John Goodson built it. There's just there's something about the model shot I can tell.
@@ -251,7 +251,7 @@ Well, yeah. Well, I mean,
 I think they went down one path.
 
 [00:16:08] Joey:  
-yeah, yeah. But then it just started. It started making me think of of the things that I really. I'm gonna like. I'm gonna give my give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus the uh, uh, the last movie was the last
+yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give my give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus the uh, uh, the last movie was the last
 
 [00:16:27] Norm:  
 Rise of Skywalker.
@@ -269,7 +269,7 @@ I totally appreciate what you're saying. I would tell you actually that as that 
 My, my wife was like, " I, I was like just oh." She's like, " I thought you liked him." I'm like, " I do like, but it's complicated. I don't want to get into it."
 
 [00:17:40] Adam:  
-Here's the thing: I I love what Favreau and Filoni have been doing with marginalized character groups from the original movies and from the. I mean, the idea of making an Ugnaught one of the most spiritually advanced creatures we've yet met. Met or the IG-88.
+Here's the thing: I love what Favreau and Filoni have been doing with marginalized character groups from the original movies and from the. I mean, the idea of making an Ugnaught one of the most spiritually advanced creatures we've yet met. Met or the IG-88.
 
 [00:17:59] Norm:  
 Yeah.
@@ -809,7 +809,7 @@ IG-11,
 IG-11 takes off Mando's helmet and you see Pedro Pascal. I was shocked at how moving that moment was to me, and I suspect they're leading us towards some moment of catharsis like that again of some type. Then I'm nervous about it.
 
 [00:49:45] Norm:  
-The the myth, the evolving myth of the Mandalorians that we're being privy to with Bo-Katan, I think, gives them permission to to do that and have the helmet be more optional.
+The myth, the evolving myth of the Mandalorians that we're being privy to with Bo-Katan, I think, gives them permission to do that and have the helmet be more optional.
 
 [00:49:58] Adam:  
 Yeah, and that's going to be. I mean, maybe that's one of those things of like Pascal was like, really, and they're like, trust us. Three seasons in, you'll be taking it off for cocktail parties.

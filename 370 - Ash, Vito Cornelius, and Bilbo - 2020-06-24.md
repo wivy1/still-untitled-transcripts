@@ -197,7 +197,7 @@ The score is by what's his name,
 Sir - Ennio Morricone.
 
 [00:05:36] Norm:  
-Morricone, yeah, exactly. And it's timed with the the close up on the eyes. So he goes increasingly these these shootouts, and you have like three way you know shootouts, and it's all about the tension and anticipation. And they zoom in. He's Leone zooms in on like the the hands and gets closer from these wide shots, closer, tighter, tighter, tighter. To so it's all about their eyes, and I believe I want to say I'm correcting this in that. It was scored before they filmed, and so the music was playing on set when they filmed.
+Morricone, yeah, exactly. And it's timed with the close up on the eyes. So he goes increasingly these these shootouts, and you have like three way you know shootouts, and it's all about the tension and anticipation. And they zoom in. He's Leone zooms in on like the hands and gets closer from these wide shots, closer, tighter, tighter, tighter. To so it's all about their eyes, and I believe I want to say I'm correcting this in that. It was scored before they filmed, and so the music was playing on set when they filmed.
 
 [00:06:10] Will:  
 Oh wow!
@@ -395,7 +395,7 @@ Yeah,
 it's Ian Holm was one of those actors that he's been everything. He's like you can't pinpoint one iconic role, and maybe it's. For it's a cross generational.
 
 [00:11:58] Will:  
-Yep. I look for for me the first time I realized who Ian Holm was probably was watching the the Lord of the Rings, right?
+Yep. I look for me the first time I realized who Ian Holm was probably was watching the the Lord of the Rings, right?
 
 [00:12:07] Adam:  
 Oh wow.
@@ -479,7 +479,7 @@ right, right.
 And I I like if I ever get whacked on the head hard enough to not remember anything, please take me to see Alien. That's my request. It's just don't tell me anything. Let me know who the famous people are, and then you know just watch what happens. I would love to go into that movie cold.
 
 [00:15:11] Adam:  
-Yeah, I. What's funny is my mom was like, " Oh, I'd really like to watch that," and I I have literally watched it as recently as two and a half months ago, and every time I see it, I feel like I'm seeing a new movie. I'm noticing things I never noticed before. I'm catching bits and pieces that are just really incredible.
+Yeah, I. What's funny is my mom was like, " Oh, I'd really like to watch that," and I have literally watched it as recently as two and a half months ago, and every time I see it, I feel like I'm seeing a new movie. I'm noticing things I never noticed before. I'm catching bits and pieces that are just really incredible.
 
 [00:15:31] Will:  
 We watched Lebowski while we were playing board games.
@@ -575,7 +575,7 @@ Yeah,
 the whole thing.
 
 [00:18:20] Adam:  
-Oops, hold on, I lost my headphones. Anyway, he said he lost his mind, and that totally happened. And I I appreciated him for being super honest about that. I've always loved that he like was humorously honest about that.
+Oops, hold on, I lost my headphones. Anyway, he said he lost his mind, and that totally happened. And I appreciated him for being super honest about that. I've always loved that he like was humorously honest about that.
 
 [00:18:33] Norm:  
 And he reset his career right after that because he was put in Hollywood jail and the Tigerland. And I think of Colin Farrell going like that was the massive ascent of Colin Farrell because he did that and then like Minority Report right after and then everywhere
@@ -644,7 +644,7 @@ Yeah,
 Judy. Yeah,
 
 [00:20:21] Will:  
-he Schumacher also did a couple of John Grisham adaptations that were like the Client. I don't know. I never saw that, but Time to Kill is is right up there with like the great Southern lawyer movies.
+he Schumacher also did a couple of John Grisham adaptations that were like the Client. I don't know. I never saw that, but Time to Kill is right up there with like the great Southern lawyer movies.
 
 [00:20:32] Adam:  
 The Client's wonderful. That's Susan Sarandon and the kid, right?
@@ -764,7 +764,7 @@ Set in the early '30s, right? I think 31 to 32, and really funny. If you're like
 he's always great.
 
 [00:23:52] Norm:  
-Shea Whigham, who's a who played Eli, the brother in Boardwalk Empire, and he's another one of those characters that I I love. Yeah,
+Shea Whigham, who's a who played Eli, the brother in Boardwalk Empire, and he's another one of those characters that I love. Yeah,
 
 [00:24:00] Will:  
 yeah, cool.
@@ -788,7 +788,7 @@ Oh, congratulations!
 What projects you've been working on, Adam? Anything you can talk about? Any any.
 
 [00:24:18] Adam:  
-I well, as I've been wearing an apron more and more, I'm still. I I have formed several significant points of view on aprons, and I'm about to execute some of those point of views.
+I well, as I've been wearing an apron more and more, I'm still. I have formed several significant points of view on aprons, and I'm about to execute some of those point of views.
 
 [00:24:31] Will:  
 Ooh,

@@ -38,7 +38,7 @@ Wow. Wow.
 Who is it? I think somebody last night tweeted something hilarious, mixing and mashing the two, and they were like, " Don't at me. I am really good at Star Trek."
 
 [00:00:31] Will:  
-Those are my favorite kind of harmless baiting of Twitter trolls. But I I did actually go back and watch the first couple of episodes of Voyager the other night because I realized I was talking to a friend about Star Trek and we talked about DS9, which I never watched. I think I'm going to embark on a full rewatch of that because people seem to love it. And they were like, " Look, Voyager is way better than it got credit for at the time," and. The first episode is a kind of a banger. The first couple episodes, but it is, it like it is showing its age in a way a lot of '90s TV is. In that it's really low resolution. It's really really grainy and kind of crappy. The transfer that they use on, I guess Netflix or Hulu or wherever I was watching it was is awful. Hmm. But yeah, I mean, it seemed and the effects are like early CG bad.
+Those are my favorite kind of harmless baiting of Twitter trolls. But I did actually go back and watch the first couple of episodes of Voyager the other night because I realized I was talking to a friend about Star Trek and we talked about DS9, which I never watched. I think I'm going to embark on a full rewatch of that because people seem to love it. And they were like, " Look, Voyager is way better than it got credit for at the time," and. The first episode is a kind of a banger. The first couple episodes, but it is, it like it is showing its age in a way a lot of '90s TV is. In that it's really low resolution. It's really really grainy and kind of crappy. The transfer that they use on, I guess Netflix or Hulu or wherever I was watching it was is awful. Hmm. But yeah, I mean, it seemed and the effects are like early CG bad.
 
 [00:01:26] Norm:  
 The '90s are going to be a really interesting place. 50 Years down from now, when we look back at the history of television and film, because up from film to the late '80s, everything was shot on film. TV, right? TV Star Trek Next Generation was maybe edited on video, but shot on film.
@@ -251,7 +251,7 @@ Right?
 It's - it's a hard - it's a - it's a very precise, narrow sanding, but hard bit.
 
 [00:10:02] Adam:  
-And yeah, and I I came across this on Clickspring because Chris the clockmaker uses it for. It's like after he's worked out all the mechanics of the clock, they do it. There's something it's called cutting out, crossing out. I can't remember how it's what it's called, but it's when you cut all the negative space out of a gear so it's as light as possible, right?
+And yeah, and I came across this on Clickspring because Chris the clockmaker uses it for. It's like after he's worked out all the mechanics of the clock, they do it. There's something it's called cutting out, crossing out. I can't remember how it's what it's called, but it's when you cut all the negative space out of a gear so it's as light as possible, right?
 
 [00:10:25] Norm:  
 Okay.
@@ -326,7 +326,7 @@ But it's a that's a whole like category of tools, right? Where it's like a small
 Yeah.
 
 [00:16:22] Adam:  
-Well, but so the Emco is strictly a machine tool company, from what I understand. And I I had the system way back in the day, and like I said, it was super precise right out of the gate. I loved that thing. It was terrific. I had an Enco bench top, which is more so Enco E N C O is another company, and they make a kind of a 500 pound. Like four foot tall mill. That was my first mill that I had in this space. Well, the very first tiny mill.
+Well, but so the Emco is strictly a machine tool company, from what I understand. And I had the system way back in the day, and like I said, it was super precise right out of the gate. I loved that thing. It was terrific. I had an Enco bench top, which is more so Enco E N C O is another company, and they make a kind of a 500 pound. Like four foot tall mill. That was my first mill that I had in this space. Well, the very first tiny mill.
 
 [00:16:59] Will:  
 Yeah, that the yeah, I remember that one.
@@ -338,7 +338,7 @@ And that one also took a lot of work to get it up to snuff, to get it to be real
 I I feel like when when we first started coming into your shop, there were a lot of machine tools that you didn't use that much because you -
 
 [00:17:17] Adam:  
-oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I I ended up giving it back. I didn't. That was more more machine than I needed or wanted to deal with.
+oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more more machine than I needed or wanted to deal with.
 
 [00:17:30] Will:  
 Yeah. Well, thank thank you so much. That's really helpful.
@@ -467,7 +467,7 @@ Where are you, Norm?
 I'm all caught up. I'm there's only one episode left in the third season, which is next Sunday, and that's I'm I'm all caught up. So let's go in reverse. Let's go. Will you're just into it, right?
 
 [00:22:16] Will:  
-Yeah, yeah. So I'm on like I'm. I probably have one episode left in the maybe two episodes left in the first season. Some the man and things have come to light with Man in Black this is the first time I've watched this because I I made it. I got honestly I got to the Maeve - the first Maeve episode the first watch through and it was so horrifically violent over and over and over again. I just I tapped out. And I'm glad I pushed through this time because it's there's a. There's a lot to think about. I'm kind of bummed that I didn't that I wasn't paying attention when it first came out when people were talking about it because I think it would have been fun to be part of that zeitgeist. But it's just it's funny. The thing that I realize as I get further into the first season, you guys are going to laugh because you know what happens. But it seems like the opening credits tell the whole story, right? Like the with the player piano and the whole thing.
+Yeah, yeah. So I'm on like I'm. I probably have one episode left in the maybe two episodes left in the first season. Some the man and things have come to light with Man in Black this is the first time I've watched this because I made it. I got honestly I got to the Maeve - the first Maeve episode the first watch through and it was so horrifically violent over and over and over again. I just I tapped out. And I'm glad I pushed through this time because it's there's a. There's a lot to think about. I'm kind of bummed that I didn't that I wasn't paying attention when it first came out when people were talking about it because I think it would have been fun to be part of that zeitgeist. But it's just it's funny. The thing that I realize as I get further into the first season, you guys are going to laugh because you know what happens. But it seems like the opening credits tell the whole story, right? Like the with the player piano and the whole thing.
 
 [00:23:06] Adam:  
 This is and the symbology of what the player piano is representing changes because the opening. I was thinking of this just last night. I was I'm on like episode seven or eight of season two, and I was watching three episodes late last night. I was thinking the same thing. The opening credits kind of beat you through the whole story.

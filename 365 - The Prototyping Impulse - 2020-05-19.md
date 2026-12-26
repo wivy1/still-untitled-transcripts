@@ -143,7 +143,7 @@ We so we were talking about food, and like Gina was like, " Hey, what do you wan
 dude.
 
 [00:05:01] Will:  
-" And she said, " I can do that. We can do that." And I said, " Okay." And she said, " What do you think about French fries?" And I said, " You know, this is the longest in my adult life I've ever gone without having a fried potato." And she said, " Well, let's make some French fries." We made, we we took Kenji's French fry recipe from Serious Eats, and we made those and did the full like two day prep. Cut them the day before, put them in the freezer, fried them, put them in the freezer, the whole thing. And holy hell, man, they were the best potatoes I think I've ever had in my life. So,
+" And she said, " I can do that. We can do that." And I said, " Okay." And she said, " What do you think about French fries?" And I said, " You know, this is the longest in my adult life I've ever gone without having a fried potato." And she said, " Well, let's make some French fries." We made, we took Kenji's French fry recipe from Serious Eats, and we made those and did the full like two day prep. Cut them the day before, put them in the freezer, fried them, put them in the freezer, the whole thing. And holy hell, man, they were the best potatoes I think I've ever had in my life. So,
 
 [00:05:33] Adam:  
 I A/B tested a number of solutions for sweet potato fries.
@@ -158,7 +158,7 @@ I figured it out.
 Okay.
 
 [00:05:42] Adam:  
-Yeah, you you cut them into fries. You soak them in water for for a couple of hours to destarch them. Then you dry them off. You coat them in cornstarch. Put them in the freezer.
+Yeah, you cut them into fries. You soak them in water for a couple of hours to destarch them. Then you dry them off. You coat them in cornstarch. Put them in the freezer.
 
 [00:05:55] Will:  
 Yeah.
@@ -167,7 +167,7 @@ Yeah.
 And then you bring your oil to fairly hot, like 400, I think. And if I remember correctly, it's like five minutes exactly in 400 degree oil makes the most perfect, soft inside, crispy outside sweet potato fries.
 
 [00:06:11] Will:  
-So let's see. These you parboiled just to cook the potato, right? Get them a little fluffy. Then you you wanted to make sure you didn't do that so fast so far that they broke down. We got a little bit far on that because it's it's a little tricky.
+So let's see. These you parboiled just to cook the potato, right? Get them a little fluffy. Then you wanted to make sure you didn't do that so fast so far that they broke down. We got a little bit far on that because it's it's a little tricky.
 
 [00:06:22] Adam:  
 Yeah.
@@ -275,7 +275,7 @@ Oh yeah, the Mandalorian.
 Yeah,
 
 [00:11:19] Adam:  
-dude, what a freaking delight! Like the thing is, is that I I have met a few of those folks and. I know them to be exactly as they are represented, and so it just - I mean, in every way, it sounds like Mandalorian is just such a delightful ragtag group of wonderful artisans telling great stories without, in the way that they want to tell them, and that's really, really lovely and very loving in a way.
+dude, what a freaking delight! Like the thing is, is that I have met a few of those folks and. I know them to be exactly as they are represented, and so it just - I mean, in every way, it sounds like Mandalorian is just such a delightful ragtag group of wonderful artisans telling great stories without, in the way that they want to tell them, and that's really, really lovely and very loving in a way.
 
 [00:11:55] Norm:  
 And you can tell the subtext, like I said last week, is that they're building this confidence in the audience of the creative teams behind this very successful show, and they can afford to do that because it's been very well reviewed and been very successful. But they're very proud of that, of course, and then so they're projecting, " This is our vision for Star Wars, this corner of Star Wars."
@@ -326,7 +326,7 @@ yeah
 makes the whole thing feel
 
 [00:16:16] Adam:  
-the the shot from the behind the scenes stuff that blew my mind is the um the Michelle Yeoh episode. Ah, no,
+the shot from the behind the scenes stuff that blew my mind is the um the Michelle Yeoh episode. Ah, no,
 
 [00:16:25] Norm:  
 Ming-Na,
@@ -500,7 +500,7 @@ Uh, yeah, I am. I'm working on a robot, and it's requiring a level of precision 
 Yeah, me too.
 
 [00:26:07] Will:  
-I mean, and then I take when the thing looks right there, then I take it out and I scale it in the Glowforge app to get it to be the right size that I want the thing to end up, and then I usually do a little bit of sanding. And it's not an ideal workflow. It won't work for this because I need like I'm I'm putting servos and motors and stuff on that I precise mounting holes. And I I'm trying what I'm doing. I'll show you. I have the piece right here. So I'm building a robot to play this board game that we played at ORD Camp called Wave-Wavelength. And the robot needs to spin this wheel, and it needs to actuate that, and it needs to turn this dial, and like I have the design on paper. I have that. I have well, now I messed up focus. But I have the design on paper. But getting to the point that my that I'm confident enough to do the cuts on the amount of materials that I have here isn't very much right now. is is I'm not feeling great about it. So I'm gonna redo redo the design tomorrow. I think, and I'm gonna try either Inkscape or maybe like I I did some stuff in SketchUp, and I feel like SketchUp is not maybe used to be for that, but now it's for like 3D modeling for 3D printing stuff.
+I mean, and then I take when the thing looks right there, then I take it out and I scale it in the Glowforge app to get it to be the right size that I want the thing to end up, and then I usually do a little bit of sanding. And it's not an ideal workflow. It won't work for this because I need like I'm I'm putting servos and motors and stuff on that I precise mounting holes. And I I'm trying what I'm doing. I'll show you. I have the piece right here. So I'm building a robot to play this board game that we played at ORD Camp called Wave-Wavelength. And the robot needs to spin this wheel, and it needs to actuate that, and it needs to turn this dial, and like I have the design on paper. I have that. I have well, now I messed up focus. But I have the design on paper. But getting to the point that my that I'm confident enough to do the cuts on the amount of materials that I have here isn't very much right now. is is I'm not feeling great about it. So I'm gonna redo redo the design tomorrow. I think, and I'm gonna try either Inkscape or maybe like I did some stuff in SketchUp, and I feel like SketchUp is not maybe used to be for that, but now it's for like 3D modeling for 3D printing stuff.
 
 [00:27:12] Adam:  
 So in 2D, even in 2D, SketchUp allows you to move your to draw your line to a precise number, and you could enter it in, and it makes me endlessly crazy that Illustrator doesn't do that, and it's one of the reasons I can't ever use Illustrator because I wanted I just I want to use numbers to do that stuff.
@@ -575,7 +575,7 @@ All right.
 And I think I'm going to put a little bit of a spring, put a little bit of a bounce on the wheel that turns the big the big dial, and that's that's the mission critical part. I think.
 
 [00:30:22] Adam:  
-Hey, before we wrap this up, I want to tell you I tried watching What's Up, Doc, which I saw like 30 years ago, and it turns out new me 30 years after I first watched it and loved it. Can't I can't take that kind of broad comedy? I don't find it funny. I find it mostly stressful. It's all very mannerist. It's like a Bugs Bunny cartoon. I couldn't bear it, and I I lasted about 10 minutes, and I had to turn it off.
+Hey, before we wrap this up, I want to tell you I tried watching What's Up, Doc, which I saw like 30 years ago, and it turns out new me 30 years after I first watched it and loved it. Can't I can't take that kind of broad comedy? I don't find it funny. I find it mostly stressful. It's all very mannerist. It's like a Bugs Bunny cartoon. I couldn't bear it, and I lasted about 10 minutes, and I had to turn it off.
 
 [00:30:50] Will:  
 Was that on our homework for this week?

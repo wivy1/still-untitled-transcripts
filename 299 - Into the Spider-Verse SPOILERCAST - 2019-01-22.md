@@ -1910,7 +1910,7 @@ Mm-hmm.
 but not a great marriage.
 
 [00:43:45] Adam:  
-It's it's a really amazing meditation on relationships. It's it's fantastic.
+It's a really amazing meditation on relationships. It's fantastic.
 
 [00:43:45] Ben:  
 Oh, wow.

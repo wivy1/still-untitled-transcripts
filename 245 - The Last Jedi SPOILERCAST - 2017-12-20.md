@@ -188,7 +188,7 @@ including mine,
 for what a Star Wars movie could be. And so it has to live with that as well. So I think it's time for opinions.
 
 [00:06:31] Will:  
-Well, I I just wanted I wanted to say like watching this movie
+Well, I just wanted I wanted to say like watching this movie
 
 [00:06:35] Norm:  
 in a minute,
@@ -302,7 +302,7 @@ and they did that gesturally with the very first moment of the film.
 Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and and I think it's discomfiting to people.
 
 [00:13:13] Norm:  
-So so without going into spoilers, we can acknowledge that there is that this movie is divisive. Right, I mean, people out there.
+So without going into spoilers, we can acknowledge that there is that this movie is divisive. Right, I mean, people out there.
 
 [00:13:19] Adam:  
 I haven't been paying any attention to the divisiveness. So should we get to spoilers to talk about that divisiveness?
@@ -440,7 +440,7 @@ The way John Williams used a lot of new music, which is exciting,
 Yep.
 
 [00:18:26] Will:  
-but also Pulls in some real key bits, which we won't talk about right now, but we're going to talk about in a minute. Is astounding and lovely and incredibly well done, and and heart wrenching and and awesome.
+but also Pulls in some real key bits, which we won't talk about right now, but we're going to talk about in a minute. Is astounding and lovely and incredibly well done, and heart wrenching and awesome.
 
 [00:18:38] Norm:  
 It feels like a John Williams score.
@@ -728,7 +728,7 @@ No. No other paper in the entire.
 Cloth. Maybe it's cloth.
 
 [00:25:40] Will:  
-Can can we talk about? Well, okay,
+Can we talk about? Well, okay,
 
 [00:25:42] Adam:  
 okay. let’s say it’s linen

@@ -479,7 +479,7 @@ and like names of your dogs up on the bulletin board.
 And when you take Chloe, when we took Chloe out, then they're like, oh, if you know if you guys want to go do something, we'd be happy to watch her. I was like, you have no idea what a little monster you're inviting into your front desk area.
 
 [00:13:47] Adam:  
-Then they they put treats and a dog bowl and a dog bed in the room. It's so that was a fantastic trip. We wanted to get in a good road trip. I guess we did this last summer. No.
+Then they put treats and a dog bowl and a dog bed in the room. It's so that was a fantastic trip. We wanted to get in a good road trip. I guess we did this last summer. No.
 
 [00:13:59] Will:  
 I think it was summer. It was a summer before last.
@@ -527,7 +527,7 @@ Do you find that the concierge at the hotels you stay at are helpful? Because th
 Really,
 
 [00:15:19] Will:  
-you have to. So at the Monaco, especially when we were there, I I talked to the guys who parked the cars.
+you have to. So at the Monaco, especially when we were there, I talked to the guys who parked the cars.
 
 [00:15:25] Adam:  
 That is a great. That's I totally agree with that, and that's those were our dudes when we rented bikes and we figured out where to go. They directed us all the way to Olympic Provisions.
@@ -539,7 +539,7 @@ Yeah.
 We rode bikes all across Portland to Olympic Provisions, had a fantastic lunch, and came back.
 
 [00:15:37] Will:  
-Well, so so yeah, you have to, but you have to speak the language enough to let them know that you don't want like
+Well, so yeah, you have to, but you have to speak the language enough to let them know that you don't want like
 
 [00:15:42] Norm:  
 touristy
@@ -554,7 +554,7 @@ Right.
 Where should I go to get? I really like Kova. Where's a good place that's analogous to that here? And they're like, oh, well, the place around the corner, or don't go to Voodoo Donuts; it's for tourists, even though it's kind of awesome. There's another place that does the same kind of thing, but it's better.
 
 [00:16:01] Adam:  
-Exactly, exactly. I have found concierges to be also hit or miss. Obviously I I stay in some nice hotels these days, and in those places, it still can be hit or miss. It is you're totally right to ask the off the beaten track guys, like the valets,
+Exactly, exactly. I have found concierges to be also hit or miss. Obviously I stay in some nice hotels these days, and in those places, it still can be hit or miss. It is you're totally right to ask the off the beaten track guys, like the valets,
 
 [00:16:19] Will:  
 yeah, the valets and the bellman. The concierges have to play it safe, is the thing I think, because the concierge, if you recommend something bad in your concierge, you're going to be in trouble. If you maybe recommend something challenging, you might be in trouble. But the valets don't give a shit because you know they're like, hey, what's up?
@@ -632,7 +632,7 @@ No, nothing wrong with that at all.
 Any place you've ever, uh, not, you've not been that you wanted to go? I'm sure there's a big list.
 
 [00:18:46] Adam:  
-So many. I'll tell you my exposure to international places is is still somewhat limited. I've been to a lot of, London and Paris a bunch of times each. I've been to the Netherlands a couple of times. I got to go to South Africa for MythBusters. I spent a couple of weeks in Tokyo a million years ago.
+So many. I'll tell you my exposure to international places is still somewhat limited. I've been to a lot of, London and Paris a bunch of times each. I've been to the Netherlands a couple of times. I got to go to South Africa for MythBusters. I spent a couple of weeks in Tokyo a million years ago.
 
 [00:19:03] Will:  
 I'd love to go to Tokyo.

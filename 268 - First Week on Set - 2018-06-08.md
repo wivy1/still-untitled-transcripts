@@ -800,7 +800,7 @@ Could be.
 That's curious
 
 [00:22:26] Will:  
-because there's there's one of the things that always struck me because I saw that in theaters before they released Last Crusade. They ran both the old movies in my theater when I was a kid, and I remember thinking, " Oh man, the lightning looks really good here," like the because it's like matte painting lightning. It's yeah, it's just hand animated, and then you go back and watch on the DVD and Blu-ray releases, and it looks bad. And I think some of that stuff is it's the thing we talked about with Pacific Rim. Like that movie does not look as good. It has a completely different impact at home than it does when you watch it on like a giant IMAX screen or something.
+because there's one of the things that always struck me because I saw that in theaters before they released Last Crusade. They ran both the old movies in my theater when I was a kid, and I remember thinking, " Oh man, the lightning looks really good here," like the because it's like matte painting lightning. It's yeah, it's just hand animated, and then you go back and watch on the DVD and Blu-ray releases, and it looks bad. And I think some of that stuff is it's the thing we talked about with Pacific Rim. Like that movie does not look as good. It has a completely different impact at home than it does when you watch it on like a giant IMAX screen or something.
 
 [00:22:58] Adam:  
 Also, I never can't see. It's only in one shot. The snake stuff is so well done. The mix between real and rubber, the different ways they shoot in forced perspective and stuff like that. And the glasswork, because in a lot of the scenes where Cobra is like looking at Indy, there's a big pane of glass between him and the Cobra.
@@ -830,7 +830,7 @@ Thanks for ruining that for me.
 Oh, really? Have you never? had that?
 
 [00:23:42] Will:  
-No, I've never. I have literally. I've I've always been the person who's like, no, I can't see the rainbow at all. So now that I know the trick.
+No, I've never. I have literally. I've always been the person who's like, no, I can't see the rainbow at all. So now that I know the trick.
 
 [00:23:49] Adam:  
 Oh God, sorry about that.
@@ -968,7 +968,7 @@ it's it is it's the same kind of far future. Like, what happens if these dials t
 Yeah. And now that we're reaching the end of this podcast, I'm a little. I feel a little nervous that we brought Kayte on and we've basically talked the whole time. We haven't spoken very much, and I feel I I feel a little self conscious about that.
 
 [00:30:19] Kayte:  
-Oh no, it's okay. I'm I'm catching up with you guys.
+Oh no, it's okay. I'm catching up with you guys.
 
 [00:30:22] Will:  
 We we'll give you 15 minutes. The floor is yours, Kayte. Just fill the air. We're here. It's all good.

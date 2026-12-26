@@ -1105,7 +1105,7 @@ Which is close enough for camera, super lovely, high detailed with a gorgeous pa
 [00:24:22] Unknown speaker:  
 Yeah.
 
-[00:24:15] Adam:  
+[00:24:23] Adam:  
 ready to shoot tomorrow. But it's not going to match in every single detail, every bit of gear from the you know Tamiya Flakvierling, blah blah blah.
 
 [00:24:31] Norm:  
@@ -1459,19 +1459,19 @@ and all this early NASA hardware is all natural materials that all just rots and
 [00:32:42] Unknown speaker:  
 Yeah.
 
-[00:32:29] Adam:  
+[00:32:43] Adam:  
 And I find myself wondering if we couldn’t somehow work out. A thing with NASA where we crowdsourced some solutions. Like, you guys take a glove that’s particularly egregious that will never be rescued.
 
-[00:32:29] Will:  
+[00:32:57] Will:  
 Right.
 
-[00:32:29] Adam:  
+[00:32:58] Adam:  
 Send us four or five swatches and let us find some people who want to try and resuscitate the materials or laser scan them in order to, you know,
 
-[00:32:29] Will:  
+[00:33:07] Will:  
 preserve them.
 
-[00:32:29] Adam:  
+[00:33:07] Adam:  
 archive what these original constructions were like.
 
 [00:33:10] Will:  

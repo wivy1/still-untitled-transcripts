@@ -353,7 +353,7 @@ It ends in a great great note. Ends in a really
 amazing.
 
 [00:07:49] Norm:  
-They've called it like. A great pilot for a potential television show because it has an idea that that you haven't really seen.
+They've called it like. A great pilot for a potential television show because it has an idea that you haven't really seen.
 
 [00:07:59] Adam:  
 Oh my god, you are right! It is.
@@ -965,7 +965,7 @@ And it's the subtle understanding of like human anatomy and and how you combine 
 You can see it's not shrouded.
 
 [00:22:51] Norm:  
-No, no, no. It is it is there in in the movie, and it's a foam latex bodysuit that he's performing in
+No, no, no. It is it is there in the movie, and it's a foam latex bodysuit that he's performing in
 
 [00:22:51] Will:  
 In the water?
@@ -1127,7 +1127,7 @@ I don't know exactly.
 I'm you know what I was reading this long thing on [unclear: Michael Delee / Michael Deely] last night, so my cinematographer brain is totally.
 
 [00:27:28] Norm:  
-But yeah, the look of the film is is textured for sure. It's 1960s, early 1960s,
+But yeah, the look of the film is textured for sure. It's 1960s, early 1960s,
 
 [00:27:28] Adam:  
 '62.

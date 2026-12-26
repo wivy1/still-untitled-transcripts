@@ -26,7 +26,7 @@ Welcome, Max Temkin, to the show.
 Max, I'm astonished that we haven't met before because
 
 [00:00:52] Max:  
-we've we've met in we've we've done some like flyby nights before. We've never really hung out.
+we've met in we've done some like flyby nights before. We've never really hung out.
 
 [00:00:57] Adam:  
 That's it.

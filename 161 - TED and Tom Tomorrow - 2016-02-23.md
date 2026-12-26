@@ -320,7 +320,7 @@ I'm glad to have been first. Yeah, no, I'm glad to have been first on this front
 but you were happy with it.
 
 [00:11:20] Adam:  
-I, I'm really happy with it. I'm very happy. I've seen the rough video of the talk. I'm, I, I'm very happy.
+I'm really happy with it. I'm very happy. I've seen the rough video of the talk. I'm very happy.
 
 [00:11:27] Will:  
 And they do some amazing. My, so I've watched the live feed out of the conference before, and they do some amazing edits. Like they don't change the message at all, but they emphasize and they do a like their production team does a really nice job.

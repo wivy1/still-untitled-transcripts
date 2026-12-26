@@ -212,7 +212,7 @@ Yeah, like it for a while, probably prior to like 2003 or 2004, it was possible 
 Amazing.
 
 [00:07:05] Norm:  
-I mean, it's Schrodinger's though. The moment you type it in and you find it. You've you've limited the possibilities.
+I mean, it's Schrodinger's though. The moment you type it in and you find it. You've limited the possibilities.
 
 [00:07:10] Will:  
 You took the algorithm
@@ -482,7 +482,7 @@ It opens an episode. It's a montage. Oh, no, I’m not saying that.
 no. I got to the weird sex with the guy who liked to beat Keri Russell. That was super intense.
 
 [00:13:24] Will:  
-There's a lot of there's there's a discomfort uncomfortable off camera noises.
+There's a lot of there's a discomfort uncomfortable off camera noises.
 
 [00:13:29] Norm:  
 It turns out being a spy not so glamorous.
@@ -1292,7 +1292,7 @@ So I think you'd probably be removing those. Yeah.
 Yeah. I think Civil War has too much going on, so it's easy to like. It's just a it's.
 
 [00:31:15] Adam:  
-I love Civil War, but it's not. It's it's my third favorite Cap film, second favorite Cap film. I think Winter Soldier is the best.
+I love Civil War, but it's not. It's my third favorite Cap film, second favorite Cap film. I think Winter Soldier is the best.
 
 [00:31:22] Will:  
 Winter Soldier is incredible.

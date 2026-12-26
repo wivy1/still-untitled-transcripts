@@ -512,7 +512,7 @@ Yes, they did. They did. They are the two leads of the show, and they, with thei
 Yeah,
 
 [00:21:52] Norm:  
-yeah, and like there's a second episode about tacos, and the the thing that I love the show so much. I've binged it all, and it's one of those shows that after you watch it, I wish I could buy like the the Criterion Edition box set of the show
+yeah, and like there's a second episode about tacos, and the thing that I love the show so much. I've binged it all, and it's one of those shows that after you watch it, I wish I could buy like the Criterion Edition box set of the show
 
 [00:22:30] Will:  
 with all the supplemental materials.

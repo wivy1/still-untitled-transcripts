@@ -23,7 +23,7 @@ So he's eating great Thai food and getting pizza every night and running around 
 I hear there's a flu decimating the ranks at CES.
 
 [00:00:17] Will:  
-It's it's a bad time. It's a bad time of year to go someplace where there's stomach flu concentrations. That I mean, people are going to go through the whole cycle the time they're there. I I want nothing to do with it.
+It's a bad time. It's a bad time of year to go someplace where there's stomach flu concentrations. That I mean, people are going to go through the whole cycle the time they're there. I want nothing to do with it.
 
 [00:00:26] Adam:  
 I want nothing to do with it.
@@ -92,16 +92,16 @@ Right.
 And I wanted I was just curious about you know what your - like if you have a usual approach or if it kind of changes on a product on a project-by-project basis.
 
 [00:01:50] Adam:  
-Well, of course there are particulars that change on a project-by-project basis, but the way you phrase that there is is kind of telling. I think from a cultural standpoint. Because you listed out the things that anybody would, anybody reasonable would put on a list of ways to learn something. You read, you ask people, you ask for advice, you seek out videos, et cetera. And then at the end, you said, "And I made some mistakes, and I learned something." But the the that last part that makes some mistakes that's that's that's 90% of it. I mean, that's so. To me, I can't learn. I can learn about things in the abstract, but to learn things themselves, I need a project and I need to apply myself to getting something done that I want in order to learn that thing.
+Well, of course there are particulars that change on a project-by-project basis, but the way you phrase that there is kind of telling. I think from a cultural standpoint. Because you listed out the things that anybody would, anybody reasonable would put on a list of ways to learn something. You read, you ask people, you ask for advice, you seek out videos, et cetera. And then at the end, you said, "And I made some mistakes, and I learned something." But the that last part that makes some mistakes that's 90% of it. I mean, that's so. To me, I can't learn. I can learn about things in the abstract, but to learn things themselves, I need a project and I need to apply myself to getting something done that I want in order to learn that thing.
 
 [00:02:39] Will:  
-And this for me, I reached a point where I had read because I was looking at buying a fair amount of materials and kind of spending kind of a lot of money on this, and I reached a point where I just I I had to start doing something.
+And this for me, I reached a point where I had read because I was looking at buying a fair amount of materials and kind of spending kind of a lot of money on this, and I reached a point where I just I had to start doing something.
 
 [00:02:51] Adam:  
 Yeah. Yeah.
 
 [00:02:52] Will:  
-Because I I was full. And I needed to get the like. I needed to make room for new information and figure out what was going to work and what wasn't and what I was doing.
+Because I was full. And I needed to get the like. I needed to make room for new information and figure out what was going to work and what wasn't and what I was doing.
 
 [00:03:00] Adam:  
 Well, your brain also needs to understand what it can prioritize from the information. I mean, a real craftsman is going to start to tell you all the stuff that you don't need to know because you'll never be concerned with that level of precision. Just because the older you get, the more you try something, the more you do a craft that is yours, the more you know beautiful and wonderfully intricate minutia about it.
@@ -230,7 +230,7 @@ And I've even I've spoken in front of I spoke for 250,000 people on the Mall in 
 Yeah.
 
 [00:07:50] Adam:  
-But writing a joke and telling it in front of people is is a very very impressive talent, and I wanted to learn more about it because I noticed that most of my favorite actors had at least some experience with stand-up comedy. And I think that there is a way in which you must confront a portion of yourself in order to have a level of confidence in front of an audience. In order to, with the aim of making them laugh, that gives you an incredible jump on introspection.
+But writing a joke and telling it in front of people is a very very impressive talent, and I wanted to learn more about it because I noticed that most of my favorite actors had at least some experience with stand-up comedy. And I think that there is a way in which you must confront a portion of yourself in order to have a level of confidence in front of an audience. In order to, with the aim of making them laugh, that gives you an incredible jump on introspection.
 
 [00:08:30] Unknown speaker:  
 Mm-hmm.
@@ -272,7 +272,7 @@ No, you're not faking it.
 But you learn the bits that are important to you.
 
 [00:10:25] Adam:  
-You are learning the bits that are important to you, and where you know where it comes to like a guild-level crafts person, that's not what your aim is there. Your aim is the completion of the project, not the craft. And so the trick is to learn what you can along the way, and that's what I'm an expert at. I'm I'm I - as I've often said, I'm not an expert in any of the skills I have, but each of them becomes like an arrow in my quiver that I can apply.
+You are learning the bits that are important to you, and where you know where it comes to like a guild-level crafts person, that's not what your aim is there. Your aim is the completion of the project, not the craft. And so the trick is to learn what you can along the way, and that's what I'm an expert at. I'm I - as I've often said, I'm not an expert in any of the skills I have, but each of them becomes like an arrow in my quiver that I can apply.
 
 [00:10:50] Will:  
 A skilled generalist.
@@ -290,7 +290,7 @@ So to me, the most key aspect is the project.
 Okay.
 
 [00:11:00] Adam:  
-Is is the - oh Huxley, you're not gonna - okay. All right, come on up. Is that you're not going to learn anything unless you have - you're not going to complete something unless you've given yourself something to be invested in. And for me, it's the end product. I want a thing, and now I'm invested in the thing. It's not like it's interesting. The video we did about dovetailing was a little bit misrepresentative of the way I learned because it's rare that I'll take a skill and just try it a bunch of times until I get it right. I'll usually all just jump right into a project, but dovetailing is difficult enough and finicky enough, and to be honest, hard enough to picture in your head.
+Is the - oh Huxley, you're not gonna - okay. All right, come on up. Is that you're not going to learn anything unless you have - you're not going to complete something unless you've given yourself something to be invested in. And for me, it's the end product. I want a thing, and now I'm invested in the thing. It's not like it's interesting. The video we did about dovetailing was a little bit misrepresentative of the way I learned because it's rare that I'll take a skill and just try it a bunch of times until I get it right. I'll usually all just jump right into a project, but dovetailing is difficult enough and finicky enough, and to be honest, hard enough to picture in your head.
 
 [00:11:43] Will:  
 Yeah, it's spatially. It doesn't make sense spatially.
@@ -458,7 +458,7 @@ I about once a year I head over to a beauty supply store and buy like 60 finger 
 Fantastic. Anything else we should talk about? On I think we've covered high points pretty well here.
 
 [00:20:39] Adam:  
-I think the DIY world is is replete with lots and lots of instruction. The main thing is that lots of people want to learn something, and lots of people have in their mind. Everyone has in their mind something they want to learn. The real trick is you've got to learn from a project. My kids are both at 13, quite accomplished musicians, and it's all from School of Rock.
+I think the DIY world is replete with lots and lots of instruction. The main thing is that lots of people want to learn something, and lots of people have in their mind. Everyone has in their mind something they want to learn. The real trick is you've got to learn from a project. My kids are both at 13, quite accomplished musicians, and it's all from School of Rock.
 
 [00:21:09] Unknown speaker:  
 Mm-hmm.
@@ -503,7 +503,7 @@ Yeah.
 You know.
 
 [00:22:42] Will:  
-Well, and and the process, just the mere process of figuring stuff out and putting it together and doing that makes you. It's it's like explaining something to a to a four-year-old. When a four-year-old says, "Hey, why is this? Why is this? Why is this?" and you get like seven layers down the why train. All of a sudden, that's what my father used to call it. The why train.
+Well, and the process, just the mere process of figuring stuff out and putting it together and doing that makes you. It's like explaining something to a four-year-old. When a four-year-old says, "Hey, why is this? Why is this? Why is this?" and you get like seven layers down the why train. All of a sudden, that's what my father used to call it. The why train.
 
 [00:22:59] Adam:  
 The why train. That's great.

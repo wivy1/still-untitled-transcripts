@@ -536,7 +536,7 @@ Craig Bierko, unbelievable film. It still holds up. So all three of those movies
 So what's next on that list for you?
 
 [00:10:17] Adam:  
-That's a good question. I, I’m not sure.
+That's a good question. I’m not sure.
 
 [00:10:20] Norm:  
 Do you remember?
@@ -1136,7 +1136,7 @@ Yeah.
 He said that when he gets back, he gets to, he's, he'll spend two and a half months just alone on the beach working.
 
 [00:23:01] Will:  
-He he's kind of having a moment as as artist. I mean, it seems like I it's one of those things like there’s some things over the years that you’ve introduced us to, or that we've introduced you to on occasion, but more often the other way that then starts to pop up and and I've I've been seeing more friends that aren't associated with us.
+He's kind of having a moment as as artist. I mean, it seems like I it's one of those things like there’s some things over the years that you’ve introduced us to, or that we've introduced you to on occasion, but more often the other way that then starts to pop up and and I've I've been seeing more friends that aren't associated with us.
 
 [00:23:01] Adam:  
 Yeah.

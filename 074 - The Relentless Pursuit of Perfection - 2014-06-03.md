@@ -169,7 +169,7 @@ Right. Well, I mean, I think of course. I mean, any good designer is going to do
 [00:04:14] Unknown speaker:  
 Mm-hmm.
 
-[00:04:00] Adam:  
+[00:04:16] Adam:  
 It's actually a thing that allows him to do it. It allows him to push that to its absolute limit because he knows one, the mechanics like nobody else does, and two, he's a better sculptor than anybody else. And I don't know if you've ever seen his paintings, but he's an unbelievable painter as well.
 
 [00:04:29] Norm:  
@@ -502,7 +502,7 @@ You sprayed it, and the room is still dusty, and now the dust is in your spray c
 [00:15:52] Unknown speaker:  
 Yeah.
 
-[00:15:46] Adam:  
+[00:15:53] Adam:  
 And it's like I. It's funny because as we're talking about it,
 
 [00:15:57] Will:  
@@ -532,7 +532,7 @@ That's all styrene. And You can buy it in sheets, and it's what you use for vacu
 [00:16:42] Unknown speaker:  
 Mm-hmm.
 
-[00:16:24] Adam:  
+[00:16:44] Adam:  
 Acrylic, harder, more difficult to use. It cracks. It shatters. It doesn't glue very fast. So you end up choosing materials that allow you to do that kind of thing. As far as the hiding of the specific hidings, as far as hiding the specific crimes in each of those materials, it really is like thinking through that build. It's like so much of my building process is now mental.
 
 [00:17:07] Will:  
@@ -562,13 +562,13 @@ yeah, sort of like that, but even more complicated given the art director's draw
 [00:19:09] Unknown speaker:  
 Mm-hmm.
 
-[00:18:37] Adam:  
+[00:19:09] Adam:  
 and I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,
 
 [00:19:39] Unknown speaker:  
 Mm-hmm.
 
-[00:18:37] Adam:  
+[00:19:39] Adam:  
 which is
 
 [00:19:40] Unknown speaker:  
@@ -580,7 +580,7 @@ it wouldn't exist without model making.
 [00:19:42] Unknown speaker:  
 Right.
 
-[00:18:37] Adam:  
+[00:19:43] Adam:  
 Lorne Peterson, if you've ever seen a shot of a guy sanding the teeth of the puppet that try of the worm that tries to grab
 
 [00:19:51] Unknown speaker:  

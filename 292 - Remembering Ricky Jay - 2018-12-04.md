@@ -119,13 +119,13 @@ We all know it's true.
 She can’t know that.
 
 [00:02:19] Adam:  
-This is when I was at Industrial Light and Magic. A whole bunch of us, Dave Fogler Aaron Haye, Fon Davis. We all had kids at about the same time, and so we'd be in the computer room because it was a bunch of the Laser Boys. That's that's what we they kind of called me. And you know we would commiserate and talk about raising kids because again, just like six, seven people all with infants at home. And at one point, there's like a lunch, and I pick up the phone. Yeah, yeah, yeah, and I hang up the phone, and I went, man, that was a tough call. And my John Duncan turns to me and he goes, " Is that one of the I've locked myself in the bathroom to keep from killing your children?" Call. And I said, " Yeah, that was the call."
+This is when I was at Industrial Light and Magic. A whole bunch of us, Dave Fogler Aaron Haye, Fon Davis. We all had kids at about the same time, and so we'd be in the computer room because it was a bunch of the Laser Boys. That's what we they kind of called me. And you know we would commiserate and talk about raising kids because again, just like six, seven people all with infants at home. And at one point, there's like a lunch, and I pick up the phone. Yeah, yeah, yeah, and I hang up the phone, and I went, man, that was a tough call. And my John Duncan turns to me and he goes, " Is that one of the I've locked myself in the bathroom to keep from killing your children?" Call. And I said, " Yeah, that was the call."
 
 [00:03:03] Norm:  
 And today, with text messaging and FaceTime, you can't. You can't not pick up those and.
 
 [00:03:09] Adam:  
-oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was that was my gig and again the boys were pretty easy sleepers pretty early on they slept like in five or six hour spurts
+oh well yeah I mean of course not of course it's a partnership you know I back when my boys were really young I would I was working at ILM full time commuting from here in the Mission and when I got home at 6 p.m. I took over the boys until 5 a.m. the next morning I did all the feedings and all the changings for that that was my gig and again the boys were pretty easy sleepers pretty early on they slept like in five or six hour spurts
 
 [00:03:35] Unknown, possibly Norm or Jeremy:  
 Wow.
@@ -236,7 +236,7 @@ Right.
 Right. For people who drop their glasses, they just hold their phone up because it's right there.
 
 [00:06:28] Adam:  
-So I'm really excited. My wife is really excited. My hearing is actually I just had another hearing test recently, and my hearing has actually gotten a little better over the last couple of years. But these hearing aids are at their end of their lifespan, and their sound I think has kind of flattened out. So I'm I'm really excited.
+So I'm really excited. My wife is really excited. My hearing is actually I just had another hearing test recently, and my hearing has actually gotten a little better over the last couple of years. But these hearing aids are at their end of their lifespan, and their sound I think has kind of flattened out. So I'm really excited.
 
 [00:06:44] Jeremy:  
 How long do the batteries last?
@@ -278,7 +278,7 @@ I have not yet.
 Oh, hearing aids play a big part of that movie. That’s the John Krasinski horror movie he directed and wrote.
 
 [00:07:52] Adam:  
-Yeah. No, I’m I’m dying to see it.
+Yeah. No, I’m dying to see it.
 
 [00:07:55] Jeremy:  
 Yeah, wouldn't I would have a hard time watching that movie not seeing Jim Halpert the whole time.

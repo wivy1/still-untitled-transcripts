@@ -371,7 +371,7 @@ It's like a casino. You never, you don't need to know what time. Just be in the 
 Yep.
 
 [00:15:06] Norm:  
-And no one's just lingering for 45 minutes. It's it's all good.
+And no one's just lingering for 45 minutes. It's all good.
 
 [00:15:09] Adam:  
 And and when you watch him on stage, it's really clear. He's he prizes that connection with the audience as a performer and storyteller. He he wants to be with them and he wants to close that gap.
@@ -716,7 +716,7 @@ Yeah. And castles and villages and some of the engineering he did that because i
 Right. Right.
 
 [00:31:03] Norm:  
-You gotta rebuild your village every time you do it. You could they're they're all stackable. You. If you want it to be a tower, you put four pieces together and looks like a tower. If you take the top of that and put it on the ground, it's a it's a hut.
+You gotta rebuild your village every time you do it. You could they're all stackable. You. If you want it to be a tower, you put four pieces together and looks like a tower. If you take the top of that and put it on the ground, it's a it's a hut.
 
 [00:31:16] Adam:  
 John, go ahead.

@@ -29,7 +29,7 @@ Mister Spacesuit AL Seven, a Savage Apollo suit built by Mister Nagata,
 Ryan
 
 [00:01:02] Adam:  
-Nagata. I am so into this suit. I'm I'm going to be come January. I'm going to work on some boots for it. Some of the exterior... from the exterior blue silicone boots. I want to make them from scratch.
+Nagata. I am so into this suit. I'm going to be come January. I'm going to work on some boots for it. Some of the exterior... from the exterior blue silicone boots. I want to make them from scratch.
 
 [00:01:14] Will:  
 I took a bunch of pictures when I was at the Air and Space Museum, so I'll send them over to you.
@@ -596,7 +596,7 @@ Ooh the Arthur Clarke book?
 Yeah.
 
 [00:12:38] Will:  
-Fantastic! That's that's not the Arthur Clarke book I would have chosen, but I can see why it would. It'll make a good TV show.
+Fantastic! That's not the Arthur Clarke book I would have chosen, but I can see why it would. It'll make a good TV show.
 
 [00:12:43] Adam:  
 Yeah, I totally agree. It could make a good TV show. I totally agree, and we should.

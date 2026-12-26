@@ -98,7 +98,7 @@ Diners, Drive-Ins and Dives. Yeah.
 Basically, it's like five different genres of television in one category. Okay, because while reality is half of television, it is literally like three categories of the Emmys.
 
 [00:02:06] Sam Farrell:  
-Well, there's also informational. So there's there's reality competition. There's structured reality,
+Well, there's also informational. So there's reality competition. There's structured reality,
 
 [00:02:12] Adam:  
 right?
@@ -155,7 +155,7 @@ Bourdain,
 Anthony Bourdain.
 
 [00:03:01] Adam:  
-Yeah, very, very. It's it's very strange, and the Academy's way behind in sort of embracing reality television. There are there are literally more categories for camerawork than there are for reality type shows.
+Yeah, very, very. It's very strange, and the Academy's way behind in sort of embracing reality television. There are literally more categories for camerawork than there are for reality type shows.
 
 [00:03:14] Sam Farrell:  
 And more categories of reality than there is.
@@ -236,7 +236,7 @@ well, we like to spread ourselves across the country as much as possible, and so
 So I know that you must field all sorts of superlative questions, like what's the weirdest thing. But what I'm curious about is: are there objects or categories of objects that are weirdly regional?
 
 [00:06:22] Sam Farrell:  
-Well, actually, the I hate to be contrary, and my son is listening to us do this, and he's the king of contrary, and he always says, " Well, guess where I learned that from, Dad." Objects, as we like to say, have legs. So we were in Hawaii and found a fabulous piece of Boston furniture. We were in Boston and found a beautiful Koa Hawaiian bowl. Stuff is everywhere, and in the most surprising places, you find the most wonderful things. The thing that you'll love, and this is not a scoop or anything, but we haven't broadcast yet. The thing that you'll love is a guy came in who used to work with. I think it was with Doug Trumbull, but he had was it George Lucas? Anyway, you'll you'll be able to tell me this. I'm having
+Well, actually, the I hate to be contrary, and my son is listening to us do this, and he's the king of contrary, and he always says, " Well, guess where I learned that from, Dad." Objects, as we like to say, have legs. So we were in Hawaii and found a fabulous piece of Boston furniture. We were in Boston and found a beautiful Koa Hawaiian bowl. Stuff is everywhere, and in the most surprising places, you find the most wonderful things. The thing that you'll love, and this is not a scoop or anything, but we haven't broadcast yet. The thing that you'll love is a guy came in who used to work with. I think it was with Doug Trumbull, but he had was it George Lucas? Anyway, you'll be able to tell me this. I'm having
 
 [00:07:12] Adam:  
 East Coast. It was probably Trumbull.

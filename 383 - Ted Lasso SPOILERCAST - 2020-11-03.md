@@ -23,7 +23,7 @@ Oh, we had to do this. This was - it was one of those things where, yes, last la
 I know, it didn't quite work.
 
 [00:00:20] Norm:  
-And and the good intention because we wanted to dissect that scene in Alien and it ended up being a wide-ranging discussion about the the movies that we find comforting, the shows we find comforting. But I don't think any of us at that point, the three of us, did not realize that independently we had all been watching the TV show Ted Lasso on Apple TV.
+And the good intention because we wanted to dissect that scene in Alien and it ended up being a wide-ranging discussion about the movies that we find comforting, the shows we find comforting. But I don't think any of us at that point, the three of us, did not realize that independently we had all been watching the TV show Ted Lasso on Apple TV.
 
 [00:00:41] Adam:  
 And this is a show that's been sort of pecking at my consciousness for a couple months. While I was on the road trip, Kristen texted me and said, " Dude, Ted Lasso, it will make you feel better about the world." And then our friend Dr. Wave. We were chatting last week, and he was like, " Hey, by the way, Apple TV has this amazing show. You should watch it. It'll make you feel better about life." He literally said the same sentence: " It'll make you feel better about life." And my wife and I turned it on last week on Friday. Yeah, on Friday night at like seven p.m., and we watched all 10 episodes that evening in a row.
@@ -41,7 +41,7 @@ So I think it's the same thing, where it's a slow creep. Where I saw the word " 
 Still under, still on probation. Apple TV.
 
 [00:01:55] Norm:  
-Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
+Exactly, exactly. It's still proving itself, and. And you know it's a comedy, so like, okay, I can binge at any time. Jason Sudeikis is in it, and we're we're going to talk about the spoiler free to start. But it really is that first leap where you once you get through the first episode, you're like, this feels it's not your Parks and Rec, your Office style, the style of half hour comedy that we've seen. It felt a little bit more like a like an HBO show. To be honest,
 
 [00:02:22] Joey:  
 it was a hybrid between like a sitcom and a one camera drama. HBO,
@@ -101,7 +101,7 @@ It was right before our Nashville trip. I think I was. Talking to Norm a little 
 I totally agree.
 
 [00:05:07] Joey:  
-I could see something here, and I was trying to like direct my mind around like what it was about it that that we really kind of latched onto. But then when we got back, we just we went through. I think it just like two nights. We just did two big chunks and got through it all. And then there was that little bit of sadness at the end of like oh now what? Because I think there is a lot of there's a lot of great television on, but like the thing I'm always struggling for is I'm always looking for that half hour light hearted thing to watch that comedy. Like I just I get really burnt out on hour long dramas and everything on television is hour long. It's heavy, and I I always look for something that just kind of makes me feel a little good, like half hour get through it.
+I could see something here, and I was trying to like direct my mind around like what it was about it that that we really kind of latched onto. But then when we got back, we just we went through. I think it just like two nights. We just did two big chunks and got through it all. And then there was that little bit of sadness at the end of like oh now what? Because I think there is a lot of there's a lot of great television on, but like the thing I'm always struggling for is I'm always looking for that half hour light hearted thing to watch that comedy. Like I just I get really burnt out on hour long dramas and everything on television is hour long. It's heavy, and I always look for something that just kind of makes me feel a little good, like half hour get through it.
 
 [00:05:46] Adam:  
 Well, and more than that, like the hour long shows, I find a lot of I find there's been a lot of shows which are just fine to watch and just great narratively, except that. Like maybe 20% of the season feels like a bunch of bottle episodes that I don't need for the plot, and I'm I get exhausted at the grind of like and I look it's great that directors are getting money and time to like hey let's drag this scene out for 10 minutes that's got to be amazing for a director but like for us sometimes it can be tiring and so you kind of want something that kind of moves along at a little bit more of a clip
@@ -188,7 +188,7 @@ Yeah,
 grew as a person.
 
 [00:13:51] Adam:  
-And there's an there's also a psycho-educated aspect to the show, in which characters talk openly, in a psychologically sophisticated way that I think is is pretty remarkable.
+And there's an there's also a psycho-educated aspect to the show, in which characters talk openly, in a psychologically sophisticated way that I think is pretty remarkable.
 
 [00:14:04] Norm:  
 Yeah.
@@ -317,7 +317,7 @@ Yes, yes, Jimmy James from NewsRadio. Milton from Office Space combined with Ste
 Nice,
 
 [00:22:48] Norm:  
-but he's yeah, I I love him because he starts off as a character and he has like these wildly just like offbeat comedic moments. You know when Rebecca sees him, goes to his house at the end and he grows his like his bass playing beard or whatever it is. The trump- he plays the instrument, but yeah. But when they form that, the
+but he's yeah, I love him because he starts off as a character and he has like these wildly just like offbeat comedic moments. You know when Rebecca sees him, goes to his house at the end and he grows his like his bass playing beard or whatever it is. The trump- he plays the instrument, but yeah. But when they form that, the
 
 [00:23:10] Adam:  
 the diamond dogs,
@@ -455,7 +455,7 @@ like a web series, right? I think the character was created as I read an article
 Okay,
 
 [00:36:07] Norm:  
-because they had the rights to to broadcast Premier League in in the states.
+because they had the rights to broadcast Premier League in the states.
 
 [00:36:13] Adam:  
 I see. Okay.
@@ -482,7 +482,7 @@ Do they? Oh, I'm so glad to hear that.
 because it's putting their sport, which normally doesn't get a lot of American attention, screen attention, into and giving, and they even dissect it. Like the AFC Richmond team is not a real team, but like they are like graphics that are flash where they can analyze. Oh, which team to actually take the place of in the real Premier League? And yeah, you know, it did its job in terms of making me more curious about the structure of that sport and how different it is from how you know football is done here.
 
 [00:37:44] Adam:  
-Absolutely. Yeah, I. It's hard to overestimate how good it feels to watch a show that's just about watching good people get better. At this moment in time, it feels like exactly the right succor. And yeah, my my wife and I finished about 1 a.m. on that on Friday. Five hours of binging, and we started right up again on on Sunday.
+Absolutely. Yeah, I. It's hard to overestimate how good it feels to watch a show that's just about watching good people get better. At this moment in time, it feels like exactly the right succor. And yeah, my my wife and I finished about 1 a.m. on that on Friday. Five hours of binging, and we started right up again on Sunday.
 
 [00:38:10] Norm:  
 If you find yourself tonight listening to this podcast, feeling anxious. And maybe not wanting to turn on the news, you can go and you have an Apple TV Plus subscription. Go binge Ted Lasso.
@@ -500,7 +500,7 @@ And then
 after you participate in the civic process,
 
 [00:38:28] Adam:  
-and then reach out to us to thank us because we'll say you're welcome. You're absolutely welcome. Jason Sudeikis is is making the world a little bit of a better place, and I'm so glad for it.
+and then reach out to us to thank us because we'll say you're welcome. You're absolutely welcome. Jason Sudeikis is making the world a little bit of a better place, and I'm so glad for it.
 
 [00:38:36] Norm:  
 Oh, I think that's a great place to end. We're wearing stickers.

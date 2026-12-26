@@ -368,7 +368,7 @@ Yeah,
 yeah.
 
 [00:14:17] Adam:  
-It's I've I've played that and Tonandi both for hours and hours. I love to try that. I find it endlessly interesting and thrilling.
+It's I've played that and Tonandi both for hours and hours. I love to try that. I find it endlessly interesting and thrilling.
 
 [00:14:24] Will:  
 The way the Tonandi thing evolves over time, I haven't played enough to know if it's different every time, but it seems
@@ -377,7 +377,7 @@ The way the Tonandi thing evolves over time, I haven't played enough to know if 
 I've done it three times and every time it's been radically different.
 
 [00:14:33] Will:  
-That's that's really cool. It's it's it was neat because she's done enough VR stuff that she's familiar now with VR and like it's not it's still she still loves it. It's novel and it's exciting. But this, she would have stayed in. Like, she stayed in until the battery ran out.
+That's really cool. It's it was neat because she's done enough VR stuff that she's familiar now with VR and like it's not it's still she still loves it. It's novel and it's exciting. But this, she would have stayed in. Like, she stayed in until the battery ran out.
 
 [00:14:33] Greg:  
 Yeah, cool. That's awesome to hear.

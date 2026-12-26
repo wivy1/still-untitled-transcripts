@@ -169,7 +169,7 @@ The whole pace changes. Yeah, and I I really appreciate that. I imagine, I mean,
 [00:06:30] Norm:  
 Yeah,
 
-[00:06:14] Adam:  
+[00:06:30] Adam:  
 changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what that what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
 
 [00:06:49] Joey:  
@@ -587,7 +587,7 @@ Yes, we got to see him make something and perform.
 Oh, nice, nice, nice!
 
 [00:23:31] Norm:  
-Yeah, so that's that's puppetry work, of course. Rick Lyon, Rick being the the guy who designed and fabricated all the puppets for Avenue Q.
+Yeah, so that's puppetry work, of course. Rick Lyon, Rick being the the guy who designed and fabricated all the puppets for Avenue Q.
 
 [00:23:39] Adam:  
 Yeah, a wonderful man, a wonderful performer.
@@ -646,7 +646,7 @@ right? Right. It's more interesting for you to have that to cover up for the you
 [00:24:45] Adam:  
 Yeah.
 
-[00:24:39] Norm:  
+[00:24:45] Norm:  
 while it grows back than it is to try to cover what you have right now and make it look like. I think you should do it,
 
 [00:24:52] Adam:  

@@ -674,7 +674,7 @@ What are the stunts? What other stunts? Right. The joke online is it’ll go to 
 I think Jason already went to space.
 
 [00:24:03] Norm:  
-Yes, Jason X. Yes, but I'm I'm very excited because he's a very competent writer director, and I mean, clearly he and Tom Cruise have a great working relationship. I love Fallout.
+Yes, Jason X. Yes, but I'm very excited because he's a very competent writer director, and I mean, clearly he and Tom Cruise have a great working relationship. I love Fallout.
 
 [00:24:15] Adam:  
 Fallout is phenomenal. I want to watch it again. So what else did we say we were going to talk about? Or have we covered almost everything?
@@ -878,7 +878,7 @@ Awesome!
 Yeah, lots lots going on.
 
 [00:30:16] Norm:  
-Lots going on. Will, I hope you listen to this podcast and regret not being here. But we'll we'll do
+Lots going on. Will, I hope you listen to this podcast and regret not being here. But we'll do
 
 [00:30:21] Adam:  
 we'll do a spoiler cast with you, Will, and I will watch Spider Verse again before then.

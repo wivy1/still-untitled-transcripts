@@ -773,7 +773,7 @@ yes,
 and it made him menacing. And so when he took the helmet, that's when he's interrogating Rey.
 
 [00:21:46] Adam:  
-And the interrogation of Rey, I submit, might be my favorite scene in any Star Wars movie. I thought that the shift in power that occurs during that scene, where she finds the force, and you watch her fear turn to confidence, and his confidence turn to fear - two actors really, really selling that moment so subtly and lovely - I, I'm going to see the movie again this week. By the way, I'm taking my mom. I'm probably going to see it a fourth time. I'm just - I'm enjoying the spit out of sitting through it.
+And the interrogation of Rey, I submit, might be my favorite scene in any Star Wars movie. I thought that the shift in power that occurs during that scene, where she finds the force, and you watch her fear turn to confidence, and his confidence turn to fear - two actors really, really selling that moment so subtly and lovely - I'm going to see the movie again this week. By the way, I'm taking my mom. I'm probably going to see it a fourth time. I'm just - I'm enjoying the spit out of sitting through it.
 
 [00:22:19] Will:  
 And it's never - just to be clear, I don't think this is going to show well at home.

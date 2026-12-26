@@ -578,7 +578,7 @@ yeah Justice League
 Justice League
 
 [00:15:09] Norm:  
-and and the creativity because you know design constraint isn't it's it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
+and and the creativity because you know design constraint isn't it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
 
 [00:15:28] Will:  
 Did you actually go underwater
@@ -854,7 +854,7 @@ It'll end up being sort of like the Shining Maze build,
 Yep, yep, yep.
 
 [00:23:49] Adam:  
-where a lot of it's going to be recorded by me on my phone as I go, and then we'll we'll do a final reveal.
+where a lot of it's going to be recorded by me on my phone as I go, and then we'll do a final reveal.
 
 [00:24:35] Unknown speaker (Will or Norm):  
 Cool. I'm so excited.
@@ -1565,7 +1565,7 @@ people should go see Incredibles Two.
 I'm dying to see Ocean's Eight. My friend Sasha just saw it and told me it was amazing. I can't wait to see it. I reminded of the Onion headline for Ocean's Eight, which is " Man Watching Trailer for Ocean's Eight, Still Wondering Who the Protagonist Is." Oh, Onion! Every now and then you can get in a headline that doesn't happen for real.
 
 [00:38:47] Will:  
-I feel like the Onion writers, like they've they've gone from being writers to editors in the last two years.
+I feel like the Onion writers, like they've gone from being writers to editors in the last two years.
 
 [00:38:51] Adam:  
 I'm wondering when they're gonna sue the Trump administration. Just get in line.

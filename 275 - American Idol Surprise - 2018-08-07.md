@@ -619,13 +619,13 @@ Well, of course. The thing about American Idol, it's like it's 15 years old. Let
 [00:16:57] Adam:  
 Right.
 
-[00:16:42] Will:  
+[00:16:57] Will:  
 and everybody watched American. It's music that none of them would have admitted to listening to, but the drama of watching those people judge those kids and the kids come out and belt it out, sometimes fall on their faces, was such that people couldn't look away.
 
 [00:17:12] Adam:  
 Yeah,
 
-[00:16:42] Will:  
+[00:17:13] Will:  
 and we, I mean, we don't have that anymore because there's what TCA's this year probably had 120 shows,
 
 [00:17:19] Adam:  
@@ -1252,7 +1252,7 @@ He goes. You have to remember these two careful words when the IRS says where yo
 [00:29:37] Norm:  
 Oh my gosh.
 
-[00:29:26] Adam:  
+[00:29:37] Adam:  
 and literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings. What do
 
 [00:29:42] Will:  
@@ -1384,10 +1384,10 @@ It's the one where they go into the into like the projects,
 [00:32:10] Adam:  
 Ah, okay.
 
-[00:32:05] Norm:  
+[00:32:11] Norm:  
 and they do the long shot as they're running away from the house, and they like do the and I think the Steadicam onto the lift over the fence and the whole thing. It's one. It's astounding.
 
-[00:32:05] Will:  
+[00:32:19] Will:  
 Right, right. This is divisive. Like number four, best episode of television, fourth best episode of television of all time
 
 [00:32:20] Adam:  
@@ -1831,7 +1831,7 @@ The thing is, is that as you solidified the list, the audience would get more an
 [00:40:55] Norm:  
 Yeah.
 
-[00:40:47] Adam:  
+[00:40:55] Adam:  
 and that would be part of the cool thing is both listening to them and shutting them out because you've got to. Anyone who's
 
 [00:41:03] Norm:  
@@ -1967,7 +1967,7 @@ Mulholland Drive, no, not Mulholland Drive,
 Lost Highway. Lost Highway, yeah.
 
 [00:43:49] Adam:  
-There's there's a whole bunch when you start. Wow.
+There's a whole bunch when you start. Wow.
 
 [00:43:53] Norm:  
 And Independence Day two.

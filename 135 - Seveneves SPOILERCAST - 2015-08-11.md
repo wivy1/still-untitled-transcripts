@@ -1211,7 +1211,7 @@ Super wonderful.
 Yeah, this is far and away my favorite book that he's written.
 
 [00:35:19] Adam:  
-Oh, that's a good question. I haven't even thought on that scale. But we we're going to have to get Neal onto the talk.
+Oh, that's a good question. I haven't even thought on that scale. But we're going to have to get Neal onto the talk.
 
 [00:35:24] Will:  
 I would. We've

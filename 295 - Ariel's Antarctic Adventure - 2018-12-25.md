@@ -50,7 +50,7 @@ Our friend, a friend of the site, Phil Broughton, who is runs the blog Funranium
 that's pretty awesome.
 
 [00:01:13] Will:  
-He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm I'm I'm really curious. Like first off, like how did you how how does one get to go to Antarctica?
+He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm really curious. Like first off, like how did you how how does one get to go to Antarctica?
 
 [00:01:29] Ariel:  
 I mean, for me, it was certainly difficult. I spent five years trying to get a grant, and this grant was the NSF Antarctic Artists and Writers Grant, which is amazing because it's a grant that you know they send artists and writers down to Antarctica and they get to explore and do a bunch of awesome stuff. And so I figured, well, this might be you know my really good shot because I went to art school, and even though I do all the sciencey stuff now I I still do artsy stuff as well. So I applied for this for five years, and I finally finally got it. So so my path was was a little bit strenuous. But
@@ -413,7 +413,7 @@ Can you go get that cert and start reapplying.
 And divers are on the other side, like there.
 
 [00:31:49] Ariel:  
-Yeah, so so yeah, you so if you go at the same time as divers are going down, and and I did one time, like they'll take a selfie with you and they're underwater and they're just swimming up to you. And what's also really cool about is not only so you get to see the underside of all the sea ice, you get to see all the fish swimming around, you get to see the sea floor, but also there's seals. There's Weddell seals, and they make sounds that sound like Doctor Who sound effects. I kid you not, and you get to hear them with such clarity in that little ob tube. It You're just it's it's really magical.
+Yeah, so so yeah, you so if you go at the same time as divers are going down, and and I did one time, like they'll take a selfie with you and they're underwater and they're just swimming up to you. And what's also really cool about is not only so you get to see the underside of all the sea ice, you get to see all the fish swimming around, you get to see the sea floor, but also there's seals. There's Weddell seals, and they make sounds that sound like Doctor Who sound effects. I kid you not, and you get to hear them with such clarity in that little ob tube. It You're just it's really magical.
 
 [00:32:24] Will:  
 How far? Wait, questions. How thick is the ice at McMurdo?
@@ -458,7 +458,7 @@ Okay.
 For audio listeners, Ariel's putting her hands at her side, waving back and forth.
 
 [00:33:51] Ariel:  
-Yeah, I'm doing an awkward flapping. Crinoids are really cool, but no, there's starfish, there's there's sea spiders, there's there's crabs in some areas. There's actually that's why I found it so fascinating. There's a ton of life underneath the sea ice, a ton, and then on the microbial side, there's tons of just beautiful diatoms, which are single-celled algae that have glass shells, and they come in shapes of triangles and squares and circles, and they're beautiful. Most of the sea life that I had to filter through, which wasn't fun, from the seafloor is. A lot of worms. So it's like I'm getting like these little samples from the divers, and they're filled with mud. And I'm trying to get all this microbial stuff, the stuff you can't see, out of it. And I'm like sort of poking it with like a spoon or a knife or something, trying to get some of the mud out. And one time I was poking like this little sample of mud, and just I like activated the worms, and all these like little worms started like rearing their heads. Oh god, it was so creepy.
+Yeah, I'm doing an awkward flapping. Crinoids are really cool, but no, there's starfish, there's sea spiders, there's crabs in some areas. There's actually that's why I found it so fascinating. There's a ton of life underneath the sea ice, a ton, and then on the microbial side, there's tons of just beautiful diatoms, which are single-celled algae that have glass shells, and they come in shapes of triangles and squares and circles, and they're beautiful. Most of the sea life that I had to filter through, which wasn't fun, from the seafloor is. A lot of worms. So it's like I'm getting like these little samples from the divers, and they're filled with mud. And I'm trying to get all this microbial stuff, the stuff you can't see, out of it. And I'm like sort of poking it with like a spoon or a knife or something, trying to get some of the mud out. And one time I was poking like this little sample of mud, and just I like activated the worms, and all these like little worms started like rearing their heads. Oh god, it was so creepy.
 
 [00:34:53] Norm:  
 That's awesome. That part sounds like it feels like science fiction on another planet.

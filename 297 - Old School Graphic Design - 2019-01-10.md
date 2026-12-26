@@ -110,7 +110,7 @@ He's playing
 the vicious circle Peter Benchley, not the Jaws author.
 
 [00:02:46] Will:  
-Fair. I just yeah, he's perfect for that. He's he's the man. He's the man for that.
+Fair. I just yeah, he's perfect for that. He's the man. He's the man for that.
 
 [00:02:52] Adam:  
 That's John is totally awesome for that.
@@ -173,7 +173,7 @@ Yeah, I started. Oh God, I started magazines in 2000, and it was right as we wer
 Photos of pages.
 
 [00:04:30] Will:  
-So we would we would, you know, at first they would do things like like tape cut and tape the columns with scotch tape and glue them on a pasteboard and then put them up in front of the camera and shoot that and send the film via FedEx
+So we would, you know, at first they would do things like like tape cut and tape the columns with scotch tape and glue them on a pasteboard and then put them up in front of the camera and shoot that and send the film via FedEx
 
 [00:04:30] Adam:  
 Yeah.
@@ -409,7 +409,7 @@ Yeah. So I, I I got a friend who is very good at Illustrator and lasering stuff 
 [00:12:36] Adam:  
 Yeah.
 
-[00:12:11] Will:  
+[00:12:37] Will:  
 That is much more helpful to me, even though it's pretty selfish to take somebody's 30 minutes, whatever than trying to blow through the other way.
 
 [00:12:47] Norm:  
@@ -1052,7 +1052,7 @@ Like if you've never seen The Apostle, The Apostle's a masterpiece. Another Walt
 I never saw that.
 
 [00:32:31] Adam:  
-Oh, it's a beautiful, beautiful early Duvall film with Tess Harper. I believe his daughter is played by a super young Ellen Barkin, who's like 18 at the time the movie came out, and he plays a drunken singer who kind of hits bottom and wakes up in a motel in Texas run by Tess Harper and stays, and that's about it. That's that's about the plot of the movie, but it's Really beautiful, really important. As my as my dad said, it reminded him of what growing up in Texas was like - miles and miles of nothing but miles and miles.
+Oh, it's a beautiful, beautiful early Duvall film with Tess Harper. I believe his daughter is played by a super young Ellen Barkin, who's like 18 at the time the movie came out, and he plays a drunken singer who kind of hits bottom and wakes up in a motel in Texas run by Tess Harper and stays, and that's about it. That's about the plot of the movie, but it's Really beautiful, really important. As my as my dad said, it reminded him of what growing up in Texas was like - miles and miles of nothing but miles and miles.
 
 [00:33:07] Norm:  
 Any other recommendations? I think

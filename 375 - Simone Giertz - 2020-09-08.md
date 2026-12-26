@@ -89,7 +89,7 @@ build like silly things, and now I actually want to make things that look nice a
 And those are fundamentally different problems to solve. I mean, are you finding the extended time in the shop changes? Not, I mean, obviously problems can be easier to solve when you have more time to do it. But has there been any aspects of it other than time that have also changed your problem solving? Like, what things you're going to tackle?
 
 [00:04:33] Simone:  
-Yeah, I mean, definitely just wanting to put more time into things or really put more effort. But I don't know. I I feel like you're the master of this, of like building things on a schedule or having really stressful deadlines and even building for TV but still being able to put time into it and do it really well. And to me, that's like either I do it on a schedule and I do it really fast, or I do it well because also I'm like not a super fast builder. But I feel like you're just the like impossible Venn diagram.
+Yeah, I mean, definitely just wanting to put more time into things or really put more effort. But I don't know. I feel like you're the master of this, of like building things on a schedule or having really stressful deadlines and even building for TV but still being able to put time into it and do it really well. And to me, that's like either I do it on a schedule and I do it really fast, or I do it well because also I'm like not a super fast builder. But I feel like you're just the like impossible Venn diagram.
 
 [00:05:05] Adam:  
 It's simply institutional knowledge of the shortcuts I know that are available to me, given the amount of time that I have.
@@ -107,7 +107,7 @@ yeah,
 wrap it up all together.
 
 [00:05:25] Norm:  
-And I also feel like part of the lockdown was it was almost like a reset for everyone. I don't know if it was like a permission for people to because people were more lax in terms of at least initially deadlines and being patient about you know where everyone was, in which we all are. But I I enjoyed that aspect of it for sure. That it felt like okay, if everyone's at home, everyone's working in there. There's no travel for sure. It was freeing in some way.
+And I also feel like part of the lockdown was it was almost like a reset for everyone. I don't know if it was like a permission for people to because people were more lax in terms of at least initially deadlines and being patient about you know where everyone was, in which we all are. But I enjoyed that aspect of it for sure. That it felt like okay, if everyone's at home, everyone's working in there. There's no travel for sure. It was freeing in some way.
 
 [00:05:53] Simone:  
 No, I mean, yeah, because it was freeing. I know that we talked about this, Adam or like feeling guilty for spending time on things you care about.
@@ -155,7 +155,7 @@ I mean, I know you've had so many hills and valleys with the process of getting 
 It's like an anxiety pit, like an endless anxiety pit that people pay you money because they trust you to pull something off, and you're like, yeah, sure, I can pull this off, but then it just takes longer, and you're like, I mean, I'm just terrified. Like, what if something goes wrong? And in a year, all calendars break down, which is like we have no indication that that's going to happen, but like. You can only be 99.9% sure, and that 0.1% has a very good way at making itself look bigger. So yeah, a lot of it has just been like being online. I'm like, oh, I hope there is not somebody who's upset about their calendar. Not that like even the people who had problems. I mean, we had somebody like lose one in the mail. Have been so sweet about it, but that's like I'm just terrified that I'm like the shit is about to hit the fan, and it's going to be in my Twitter feed. That's where it's going to happen. But so far so good, and people have been super super sweet.
 
 [00:10:41] Adam:  
-In putting together a product, okay, first of all, I just want to say a little comment, which is, I love the deep permission slip that your first big splash of making shitty robots gave to people. Of you don't know that that perfect is the enemy of the done, and that freedom to explore. But making a really high quality product is is so close to almost the polar opposite of that that I. I love that you encompass both, and I know that you want to make more. I know that you want to make more things for people. Do you feel, I mean, and I imagine you've just gotten the most incredible crash course in making a product. If you could go back and tell yourself something two years ago, what advice would you give yourself that would make this process a little bit easier?
+In putting together a product, okay, first of all, I just want to say a little comment, which is, I love the deep permission slip that your first big splash of making shitty robots gave to people. Of you don't know that that perfect is the enemy of the done, and that freedom to explore. But making a really high quality product is so close to almost the polar opposite of that that I. I love that you encompass both, and I know that you want to make more. I know that you want to make more things for people. Do you feel, I mean, and I imagine you've just gotten the most incredible crash course in making a product. If you could go back and tell yourself something two years ago, what advice would you give yourself that would make this process a little bit easier?
 
 [00:11:33] Simone:  
 Give yourself more time. Like I thought, I padded the schedule so much, and yeah, I mean, it's the Kickstarter cliche of people like it always being late. I think that is is one of the thing. I wish. I mean, there's a part of me that's like, oh, I don't want to do products again because it is like really painful, and it's especially it's like, I think if I would have created a separate brand that wasn't attached to me and my face, maybe it would have been a little bit easier. But it's like I very much like it was such a personal project, and very much was the Face of it, and you're like, if this is gonna go down, like if this goes down, if this goes poorly, like I'm going down with it. Like it's not like I can just like throw this brand in the sink because I'm not Nicolas Cage and I can't just like switch out my face.
@@ -374,7 +374,7 @@ Yeah, she's definitely. I mean, they just go through so much development from. B
 Are you, um, are you thinking about covering the move as as a video piece potentially?
 
 [00:29:04] Simone:  
-Ideally, I would have, but there's just it's just there's just too many things going on, and I I haven't filmed any of the packing up, um, right now. I'm hoping to film as I set up the workshop. Yeah,
+Ideally, I would have, but there's just it's just there's just too many things going on, and I haven't filmed any of the packing up, um, right now. I'm hoping to film as I set up the workshop. Yeah,
 
 [00:29:20] Adam:  
 I you said that the video you're about to release is a musical instrument. Is there a point at which we're going to see different compositions from this musical instrument?
@@ -392,7 +392,7 @@ It's it's weird. It might be. I mean, this is it's it's a long list of things, b
 I'm super glad for that.
 
 [00:30:05] Simone:  
-Yeah, no, it was a really fun build, actually. I'm enjoying building things more than I I think I ever have. Yeah,
+Yeah, no, it was a really fun build, actually. I'm enjoying building things more than I think I ever have. Yeah,
 
 [00:30:14] Adam:  
 that's really awesome to hear. I'm really I'm so glad to hear that.
@@ -440,7 +440,7 @@ Yeah, but -
 oh, I want to be Jesse Jesse Pinkman from the end of Breaking Bad. In his head, he's just always doing in that perfect box. Yeah
 
 [00:32:17] Adam:  
-do Do you have in your head some inkling of an idea about the next product you want to make? Is
+Do you have in your head some inkling of an idea about the next product you want to make? Is
 
 [00:32:24] Simone:  
 I have two things in the pipeline that I'm working on, and I've kind of I just had tunnel vision with the Every Day Calendar and getting it out to our Kickstarter backers. So I hadn't I haven't really let myself in like indulge in other ideas because I know also if I fall in love with something else, I'll just go in that direction. But there's two projects that I have in the pipeline and that I'm really excited about. One of them is a maker kit, but that actually ends up being something really pretty, which I'm excited about because I feel like maker kits are usually like look really hacky or are for kids, and I feel like there's this. Category of like craft where people actually buy kits and make things that are really beautiful end products, but it's never it never has like electronic components. Really, it's more like carve a spoon or do like paint by numbers or something like that. So yeah, I'm, I'm excited to lure people in with a really finished or pretty finished product, but then they had I trick them. They need to build things.

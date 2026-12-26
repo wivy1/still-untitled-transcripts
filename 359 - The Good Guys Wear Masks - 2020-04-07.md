@@ -245,10 +245,10 @@ It's funny because my wife asked me this morning to bring Lego home from the cav
 Can roll out the entire floor of a house.
 
 [00:15:08] Adam:  
-I was fascinated. I was I I was watching. It would actually take more than my house to roll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a bat, massive batch of Lego, and they I I forgot that Lego builders sort by color.
+I was fascinated. I was watching. It would actually take more than my house to roll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a bat, massive batch of Lego, and they I forgot that Lego builders sort by color.
 
 [00:15:28] Will:  
-Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in in bins. We we've talked to a couple people about this. It's a it's a personal preference.
+Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in bins. We we've talked to a couple people about this. It's a it's a personal preference.
 
 [00:15:37] Adam:  
 Norm. When society comes back again, we got to bring Angus MacLane back to finish that to finish the build that we'd started with him.
@@ -311,7 +311,7 @@ You say we're working from home, but we're not all working from home. We're all 
 Yeah, and it colors this, it colors everything in a way that it's really impossible to sort of parse from inside of it at this early stage. But there's definitely a feeling of like, if I was alone, I would easily stay in bed until noon and go bed at like go to bed at like four a.m. and eat nothing but Oreos. Like there's There's part that could just completely retreat.
 
 [00:18:44] Will:  
-Well, I mean, it's funny because I have some friends who are single people who live alone in L.A. and I was talking to one of them last night. He's like, " Yeah, today I sang the Goldfinger theme to my ham sandwich before I ate it," and I was like, " Damn, Casey, um, you know, maybe get on some. Let's get some voice conferences going. Let's get you on the Zoom and and hang out some. Like, but at the same time, at 11 o'clock on Saturday morning, when my when the house was full chaos, I was just like, Oh man, I'm very jealous. Like, we have we have these two completely different experiences that the that the country's having, and it's the people who live alone and the people who are living houses filled filled with family, and it's like it's like the family reunion you can't escape from, which is fine, but also it would be nice to have like 20 minutes of quiet in the house at some point during the daytime.
+Well, I mean, it's funny because I have some friends who are single people who live alone in L.A. and I was talking to one of them last night. He's like, " Yeah, today I sang the Goldfinger theme to my ham sandwich before I ate it," and I was like, " Damn, Casey, um, you know, maybe get on some. Let's get some voice conferences going. Let's get you on the Zoom and hang out some. Like, but at the same time, at 11 o'clock on Saturday morning, when my when the house was full chaos, I was just like, Oh man, I'm very jealous. Like, we have we have these two completely different experiences that the that the country's having, and it's the people who live alone and the people who are living houses filled filled with family, and it's like it's like the family reunion you can't escape from, which is fine, but also it would be nice to have like 20 minutes of quiet in the house at some point during the daytime.
 
 [00:19:33] Norm:  
 And that's the thing. It's it's not what the circumstance is. It's the duration of that circumstance, and that you can't get a break from any of what would be the thing you're doing normally.
@@ -464,7 +464,7 @@ Yeah.
 Yeah, it's been. It's. I mean, just to say, I was about to go. Yeah, it's really strange, which is the literally the dumbest possible thing you could say about this moment. But it is so strange.
 
 [00:30:06] Will:  
-Well, but you know what? The thing I I it's funny. I was I I was doing a pitch this morning for a thing, and as I was talking, I realized that this is the first time in 30 years that the entirety of American experience is the same. Right. I mean,
+Well, but you know what? The thing I I it's funny. I was doing a pitch this morning for a thing, and as I was talking, I realized that this is the first time in 30 years that the entirety of American experience is the same. Right. I mean,
 
 [00:30:20] Adam:  
 the world experience.
@@ -515,7 +515,7 @@ John Krasinski of The Office has started an amazing YouTube channel called Some 
 And they're doing a show on Friday, right?
 
 [00:32:06] Norm:  
-I don't know about that, but they they all got together to do a video conference sing along of the first song for a fan, and it's 100% worth watching. It's you're crying throughout. There's an amazing Miyazaki four part documentary that NHK over in Japan has now made. Public, and I'll put the link in the show notes. It was available earlier, but now across the world, they've brought it back. It's also subtitled in a bunch of different languages. If English isn't your first language, and so that's really great to watch. A lot of people are doing fundraisers and doing money for charity. Lady Gaga is doing a a concert thing on Friday, but also Phoebe Waller-Bridge is bringing the Fleabag stage show that she did in London as a streamable. And in the US, I believe it's in Amazon. You're able to donate money and watch that.
+I don't know about that, but they all got together to do a video conference sing along of the first song for a fan, and it's 100% worth watching. It's you're crying throughout. There's an amazing Miyazaki four part documentary that NHK over in Japan has now made. Public, and I'll put the link in the show notes. It was available earlier, but now across the world, they've brought it back. It's also subtitled in a bunch of different languages. If English isn't your first language, and so that's really great to watch. A lot of people are doing fundraisers and doing money for charity. Lady Gaga is doing a a concert thing on Friday, but also Phoebe Waller-Bridge is bringing the Fleabag stage show that she did in London as a streamable. And in the US, I believe it's in Amazon. You're able to donate money and watch that.
 
 [00:32:59] Adam:  
 Oh, I am so on that.

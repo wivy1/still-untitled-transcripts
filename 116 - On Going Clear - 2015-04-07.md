@@ -202,7 +202,7 @@ so the documentary has a it's a two-hour documentary, and it's the format is tha
 [00:03:37] Adam:  
 Yeah.
 
-[00:03:26] Norm:  
+[00:03:37] Norm:  
 Of lieutenants who worked under the current chairman
 
 [00:03:39] Adam:  

@@ -85,7 +85,7 @@ they actually have a limited amount of time to run the credits at ILM when they 
 [00:01:34] Will:  
 Wow.
 
-[00:01:25] Adam:  
+[00:01:35] Adam:  
 and you couldn't get a credit on it unless you'd worked on it for a certain number of weeks. And they kept on increasing the number of weeks you had to have worked on it to get a credit because there was just too many people for the length of the crawl.
 
 [00:01:47] Will:  
@@ -748,7 +748,7 @@ So the amazing thing to me about that movie, though, it's an effects movie, but 
 [00:18:58] Adam:  
 That would be amazing.
 
-[00:18:46] Will:  
+[00:18:59] Will:  
 like there's no the
 
 [00:19:01] Adam:  
@@ -880,7 +880,7 @@ I appreciate that but I really look she's an older woman she's in her late 40s a
 [00:25:09] Unknown speaker:  
 Oh, no, no.
 
-[00:25:00] Adam:  
+[00:25:09] Adam:  
 the type you normally see in movies
 
 [00:25:11] Will:  

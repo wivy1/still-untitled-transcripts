@@ -29,7 +29,7 @@ Ah, shoot! It's my Tuesday T-shirt. Routines are important. Routines are really 
 I appreciate that,
 
 [00:00:21] Norm:  
-and it's not even like it's it's allocated as that day. I think it's just my brain is. That's what goes through the the wash and dry cycle, and
+and it's not even like it's it's allocated as that day. I think it's just my brain is. That's what goes through the wash and dry cycle, and
 
 [00:00:30] Will:  
 yeah,
@@ -275,7 +275,7 @@ Well, the end result may be better, but the process is completely different. Is 
 This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I'm in the process of re I've I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.
 
 [00:13:45] Will:  
-It looks really good when you're wearing it. Like it it looks like a spacesuit.
+It looks really good when you're wearing it. Like it looks like a spacesuit.
 
 [00:13:51] Adam:  
 And it's the orange safety vest of the space program, right? I mean, it is the workhorse, the basic. It's the it is the most ubiquitous of all of the spacesuits.
@@ -284,7 +284,7 @@ And it's the orange safety vest of the space program, right? I mean, it is the w
 Probably more hours spent in those than any other spacesuit in in except for maybe the the Soviet stuff.
 
 [00:14:06] Adam:  
-And I was on the RPF, and somebody was working on making themselves a helmet, and I posted the draw. I made a drawing of all the parts in the ear of the ACES helmet, and there's like 28 parts in the ear, and I had to figure out every single one by staring at those drawings for hours and weeks. And I I made a drawing of it, and I posted it, and the guy was like, " Holy cow! I am sure this is the only source of this information on the internet." And I realized, no, he's totally right. No, it's nobody else's except the makers of the helmet at David Clark Company understand this structure, and I don't even understand it engineer-wise. I just understand it visually.
+And I was on the RPF, and somebody was working on making themselves a helmet, and I posted the draw. I made a drawing of all the parts in the ear of the ACES helmet, and there's like 28 parts in the ear, and I had to figure out every single one by staring at those drawings for hours and weeks. And I made a drawing of it, and I posted it, and the guy was like, " Holy cow! I am sure this is the only source of this information on the internet." And I realized, no, he's totally right. No, it's nobody else's except the makers of the helmet at David Clark Company understand this structure, and I don't even understand it engineer-wise. I just understand it visually.
 
 [00:14:48] Will:  
 Yeah.
@@ -392,7 +392,7 @@ I mean, and maybe that's the thing is that like when you have a really confident
 Yeah, yeah. We're going to make half Gladiator, half Tommy Boy.
 
 [00:20:14] Norm:  
-I think it's why people are so resistant to remakes because so often in a remake, a director wants to try to recreate the feelings that they had when they saw the original, and through their lens. But the characters are are so versatile. I mean, think about superheroes, right? Captain America. Also, between one and two, he went from war movie, adventure film, Joe Johnston to to Russo brothers spy movie.
+I think it's why people are so resistant to remakes because so often in a remake, a director wants to try to recreate the feelings that they had when they saw the original, and through their lens. But the characters are are so versatile. I mean, think about superheroes, right? Captain America. Also, between one and two, he went from war movie, adventure film, Joe Johnston to Russo brothers spy movie.
 
 [00:20:40] Adam:  
 Well, I mean, and it's why I am always a supporter of why remake great movies. Don't remake great movies. Don't remake Point Break. Don't waste our time. Remake bad movies.
@@ -563,7 +563,7 @@ Heavy breathing, right? It's so good.
 And talk about a relevant film today.
 
 [00:29:45] Adam:  
-Yeah. Yeah. Yeah. And yeah. And and Ebert really walks you through. I mean, as he's such a lover of film, he's such a. There's no there's no pretense about how much he loves it, and that just makes it really enjoyable to listen to his commentary about almost anything.
+Yeah. Yeah. Yeah. And yeah. And Ebert really walks you through. I mean, as he's such a lover of film, he's such a. There's no there's no pretense about how much he loves it, and that just makes it really enjoyable to listen to his commentary about almost anything.
 
 [00:30:04] Norm:  
 Citizen Kane is the other one where he did an amazing, amazing commentary. It's so good.
@@ -626,7 +626,7 @@ I hate it when they're not watching at the same time. When they're just like dro
 It's not you don't want pop up videos. You want to feel what the Russo brothers feel when they're like, oh, this shot. We had to do it seven times. And they're mad about it.
 
 [00:33:08] Will:  
-I mean, I wish that some of those Marvel movies actually. It's one of the things that they don't do on the Marvel movies very much is commentary tracks, and I I I feel like they've kind of faded off as we move towards streaming.
+I mean, I wish that some of those Marvel movies actually. It's one of the things that they don't do on the Marvel movies very much is commentary tracks, and I feel like they've kind of faded off as we move towards streaming.
 
 [00:33:18] Adam:  
 And I miss that. I really really miss it. And it was occurring to me that we should do another unauthorized commentary simply because I want to put more commentaries out into the world.
@@ -644,7 +644,7 @@ So there there's. Prime and Plex also.
 There, there's a there's an ILM a group of ILMers that's been getting together and having Zoom parties, and I joined in one weekend a couple of weeks ago. And I was thinking, you know, this would be fun maybe to bring in an, a, an effects guy, one of my old colleagues, as part of one of these unauthorized commentaries, to add some real perspective. Because it was like, I was in the model shop, and we didn't talk a lot about the shows that we worked on. But when you hang out with the effects directors and art directors of those movies, that's all you end up talking about. There's all this really awesome, extra stuff around who first drew that piece and when the director came up with this and how this bit got added in. It's like there's really cool history.
 
 [00:34:25] Will:  
-Well, and it's stuff like I can't remember where I learned it, but it might have been on it might have been on Blank Check the podcast when they did the Phantom Menace episodes. But I I didn't appreciate how much of that like all those ships are practical, and I had I, I assume when you see the shiny metal ones that they're all CG and like.
+Well, and it's stuff like I can't remember where I learned it, but it might have been on it might have been on Blank Check the podcast when they did the Phantom Menace episodes. But I didn't appreciate how much of that like all those ships are practical, and I had I, I assume when you see the shiny metal ones that they're all CG and like.
 
 [00:34:47] Adam:  
 I spend a whole. I spend I spent hours and hours one weekend with heat guns and John Goodson and John Duncan and I think Brian Gernand using heat guns and silver Mylar to do all the covering on the queen ship and attempting to make it each panel being perfectly covered and each one took three or four tries.

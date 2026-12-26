@@ -293,7 +293,7 @@ Wow!
 It had so that weighed like 18 or 20 pounds, and so that's it's a nice small base that will hold this thing really rigidly. But then as we were looking at it on that base, we realized you want to look at both sides of it. So this past Saturday, I came in and I. I hacked apart a vacuum cleaner's retractable plug, and used the brass slip rings. And I machined them into a poplar, a set of poplar boards that I machined into round that perfectly match the circumference of the steel plate. So that basically, it's a long way of saying now you plug it in with a single plug, and you can spin it 360 all you want. It stays powered.
 
 [00:15:25] Kayte:  
-And that's that's what's great too is because there are so many angles to it. Is it would it would be a shame if it was you know positioned in one place and you couldn't see the backside or you couldn't see here or there. So it's nice to be able to get a full view.
+And that's what's great too is because there are so many angles to it. Is it would be a shame if it was you know positioned in one place and you couldn't see the backside or you couldn't see here or there. So it's nice to be able to get a full view.
 
 [00:15:38] Norm:  
 That's where you find a high voltage slip ring.

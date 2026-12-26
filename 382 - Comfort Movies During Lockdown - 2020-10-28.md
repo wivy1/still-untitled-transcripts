@@ -263,7 +263,7 @@ Yes, yes. I was thinking of Charlie's Angels, and he was also - so, in the Alice
 Is that one of the ones you watch every day?
 
 [00:18:14] Norm:  
-It is is in the list of the ones we watch every day. Sound of Music, I guess, is is one recently, and the kid loves that, and that one is I grew up with that, and it's also
+It is in the list of the ones we watch every day. Sound of Music, I guess, is one recently, and the kid loves that, and that one is I grew up with that, and it's also
 
 [00:18:24] Joey:  
 Which one? Sound of Music?
@@ -482,7 +482,7 @@ I didn't even watch that last trailer because I don't - [but you / I (unclear)] 
 Have we talked about the West Wing special on HBO?
 
 [00:33:11] Norm:  
-I wanted. I I would love to talk about that. I don't know, Joe, if you if you saw this.
+I wanted. I would love to talk about that. I don't know, Joe, if you if you saw this.
 
 [00:33:15] Joey:  
 I've never seen West Wing.

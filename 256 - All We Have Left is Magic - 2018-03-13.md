@@ -260,7 +260,7 @@ I mean, the thing that I was amazed by when we first started talking about stop 
 Right, right.
 
 [00:05:46] Will:  
-and and so on and so like it's it's incredible. It's an incredible, incredible thing. This and the canes like this Cain. I mean, it'll look cool in the video, but it looks even better up close. So I hope.
+and so on and so like it's incredible. It's an incredible, incredible thing. This and the canes like this Cain. I mean, it'll look cool in the video, but it looks even better up close. So I hope.
 
 [00:06:10] Adam:  
 I remember being when the movie came out, like doing searches to find out the toys from this. And Hot Toys was supposed to do a version of this. A figure came out a couple years ago, which I have in my collection, and it's lovely. But this is really this is one of the best pieces in my whole collection, and you know I love Phil. I owe him a deep life debt. Someday he will call upon me, Adam.
@@ -731,7 +731,7 @@ you don't know. You don't know
 that. It creeps me the hell out.
 
 [00:20:29] Will:  
-Yeah, I I I stopped watching the show. I didn't get to the end of the show.
+Yeah, I stopped watching the show. I didn't get to the end of the show.
 
 [00:20:33] Adam:  
 Oh, really?
@@ -740,7 +740,7 @@ Oh, really?
 Yeah.
 
 [00:20:33] Adam:  
-Oh, so look, I love the show. I love the show. I watched it. I watched it all the way through, and there is some. There's some. There's some chaff in that wheat. Like I I felt like at the end of the second season, I felt like there was
+Oh, so look, I love the show. I love the show. I watched it. I watched it all the way through, and there is some. There's some. There's some chaff in that wheat. Like I felt like at the end of the second season, I felt like there was
 
 [00:20:50] Norm:  
 yeah, and then a first season.
@@ -968,7 +968,7 @@ So is there is the first episode doesn't have the other Takeshi Kovacs right?
 I don't think so.
 
 [00:26:24] Will:  
-You're Kovatch. So, the other guy who plays. So the setup of the show is that you can be your consciousness is is fungible. You can be beamed from body to body,
+You're Kovatch. So, the other guy who plays. So the setup of the show is that you can be your consciousness is fungible. You can be beamed from body to body,
 
 [00:26:35] Adam:  
 uploadable to new body,

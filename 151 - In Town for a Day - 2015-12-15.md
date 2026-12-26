@@ -169,7 +169,7 @@ Oh, yeah.
 [00:05:24] Will:  
 We’ve been there.
 
-[00:05:08] Adam:  
+[00:05:25] Adam:  
 So hilariously, I had this whole cognitive disconnect. I didn't realize I, I didn't quite fully realize I was heading over to the Balboa, where I know this place. So I walked in. I just walked into the lobby, and started walked down into the auditorium, and someone was like, " Hey, Adam," and I was like, " Hi," and then I realized they were talking in a level of familiarity that wasn't just a fan. And then I looked around, and I was like, " Oh, wait a minute! I know this house. I've just never been in the lobby."
 
 [00:05:49] Norm:  
@@ -242,7 +242,7 @@ Wow.
 Seriously, everything is normalized in this, and none of it's ever commented on, and it's so, goddamn refreshing.
 
 [00:08:02] Will:  
-Who's, who's, who's this production team? I mean, I know obviously it's a Marvel, Marvel.
+Who's this production team? I mean, I know obviously it's a Marvel, Marvel.
 
 [00:08:05] Adam:  
 it's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.

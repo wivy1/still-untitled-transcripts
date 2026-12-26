@@ -185,7 +185,7 @@ But yeah,
 hope springs eternal. And yes, I may move to other pressure suits. I mean, to me, it is the it's a yeah, you are carrying around your own little atmosphere.
 
 [00:05:22] Will:  
-Well, you have had like since we started working with you in 2012 like you you've made you did you've done four or five spacesuits pretend movie spacesuits,
+Well, you have had like since we started working with you in 2012 like you've made you did you've done four or five spacesuits pretend movie spacesuits,
 
 [00:05:32] Adam:  
 and by oh yeah
@@ -923,7 +923,7 @@ Yeah, like that. It's like if they just were dumb about it, I'd be fine. But yea
 which is brilliant casting.
 
 [00:22:20] Will:  
-Yeah, like I I my general rules: I'll watch anything with Parker Posey. So here we are.
+Yeah, like I my general rules: I'll watch anything with Parker Posey. So here we are.
 
 [00:22:24] Adam:  
 No, she's amazing. From Party Girl on down, she's a genius.

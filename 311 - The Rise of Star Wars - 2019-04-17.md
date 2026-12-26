@@ -1073,7 +1073,7 @@ And then
 that's the best part. That's the best moment for me. That brings a smile every time I watch that teaser.
 
 [00:20:33] Norm:  
-Well, he's he's smiling. He's he's laughing.
+Well, he's smiling. He's laughing.
 
 [00:20:35] Will:  
 Yeah, he's really happy.

@@ -167,7 +167,7 @@ Yeah. Like you can see them hanging. You just walk in and it's right there.
 And in addition, there's an X15, and there's, I mean, there's the propeller from the NASA wind tunnel from Ames.
 
 [00:03:56] Will:  
-There's there's the right the Wright Flyer.
+There's the right the Wright Flyer.
 
 [00:03:57] Adam:  
 The Wright Flyer is has its own room, which is actually. The Wright Flyer moved me way more than I thought it would or could, and at the end of one of the days, one of the employees said, " Come on upstairs, I got to show you this. They have the Wright brothers' original workbench.
@@ -440,7 +440,7 @@ It was fascinating. Like I was sitting and watching.
 Oh, good, good, good. You watched it live.
 
 [00:17:34] Will:  
-Watching the first like couple hours in a Discord with some other people who were tested fans, and we were just talking about it, and it was so fun to watch the live problem solving. It's it's a thing I've seen a million times doing one day builds here, right, in the shop, but they often don't come through on the video.
+Watching the first like couple hours in a Discord with some other people who were tested fans, and we were just talking about it, and it was so fun to watch the live problem solving. It's a thing I've seen a million times doing one day builds here, right, in the shop, but they often don't come through on the video.
 
 [00:17:53] Norm:  
 Well, hats off to the Smithsonian's team because the place they put you in was a stage where people can basically stand all around you, yeah, and they were filming it because they were projecting, they were broadcasting locally.
@@ -449,7 +449,7 @@ Well, hats off to the Smithsonian's team because the place they put you in was a
 So it's the Beyond Earth Gallery, and they have like. They have half a dozen remote cameras in there that they can change the angles and move them around. So, actually, at the end, here's here's what it was like working with the Smithsonian. At the end of it, we go to them and we're like, " So you guys got recorded a bunch of footage of there?" And they said, " Yeah." And they said, " Could we get maybe could we use that?" And he's like, " Have you got a hard drive?" And we hand him a hard drive, and 10 minutes later, he hands us all the cameras' coverage of the footage.
 
 [00:18:29] Will:  
-I mean, whoever was doing the production on that did a really good job of keeping, like it's it's hard to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.
+I mean, whoever was doing the production on that did a really good job of keeping, like it's hard to keep the thing that's interesting happening at any given moment in there, and they did a lovely job with it.
 
 [00:18:39] Adam:  
 Here's the other thing about that construction, and I had some experience doing that with Jen for Rosie the Riveter, and also a couple of years ago at the Exploratorium, the three days I spent building the Strandbeest. There is an aspect to building live in front of people that is a completely different sort of performance theater than any other media I can imagine, because I'm able to sort of shut out that the crowd is there and just concentrate on the thing that's in front of me. And they're able to actually watch my process and our process happen for real, and the stakes are real. I was the only one who was confident that we were going to get done by the end of the day. Everyone else was kind of pooping bricks about it.
@@ -590,7 +590,7 @@ Gorgeous parts. That is not on the top of my head.
 I'm sorry.
 
 [00:23:58] Adam:  
-No, I'm I'm terribly sorry. I can't remember all the makers off the top of my head. We'll put it in the
+No, I'm terribly sorry. I can't remember all the makers off the top of my head. We'll put it in the
 
 [00:24:04] Will:  
 45 people out of my 10. [unclear: So / I’m so] disappointed in you.

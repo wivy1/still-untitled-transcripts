@@ -488,7 +488,7 @@ Yeah, that's right.
 And so I mentioned that to Karl and Karl was like ah mate those wings they were glued right to my skin. He's like I had wing acne on my back from five days of the makeup.
 
 [00:14:40] Will:  
-Oh, I I forgot he was Cupid.
+Oh, I forgot he was Cupid.
 
 [00:14:42] Adam:  
 He played like five four or five different roles over the course of Xena.

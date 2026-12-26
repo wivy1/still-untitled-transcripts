@@ -158,7 +158,7 @@ Wow, that's a hellacious trio. Did you do them in that order?
 Exactly in that order, and it's a fascinating order because you remember when Get Shorty came out, it just like maybe you don't, but when Get Shorty came out, it was a big deal. Like everyone was like, " Holy cow, this amazing movie!" John Travolta was.
 
 [00:12:32] Will:  
-It's funny. I I don't think I've seen it since it came out. I saw it in theaters, and I don't think I've been back to it since then. I've watched Out of Sight and and Jackie Brown dozens of times each.
+It's funny. I don't think I've seen it since it came out. I saw it in theaters, and I don't think I've been back to it since then. I've watched Out of Sight and Jackie Brown dozens of times each.
 
 [00:12:41] Adam:  
 Yeah,
@@ -242,7 +242,7 @@ It's a hell of a run.
 Yeah,
 
 [00:15:19] Will:  
-On that that thread. Are you talking about? Did Did Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
+On that that thread. Are you talking about? Did Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
 
 [00:15:27] Adam:  
 By the way, Men in Black is maybe the only franchise in which I think the third movie is better than the other two.
@@ -335,7 +335,7 @@ yeah
 she's been amazing since Once and Again. Yeah, she's been amazing since she was 12.
 
 [00:18:45] Norm:  
-I I don't want to spoil this the because you know both those seasons and now in the third season it builds up to the last two episodes having a lot of things coming together and and reveals that make you reevaluate the what you've seen so far. But performance in the second season, I'm really curious. When you get to the end, are you like close to the end?
+I don't want to spoil this the because you know both those seasons and now in the third season it builds up to the last two episodes having a lot of things coming together and reveals that make you reevaluate the what you've seen so far. But performance in the second season, I'm really curious. When you get to the end, are you like close to the end?
 
 [00:19:05] Adam:  
 I'm exactly halfway through.

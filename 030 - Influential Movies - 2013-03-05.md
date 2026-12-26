@@ -524,7 +524,7 @@ I love the first Batman movie.
 See, I didn't because and Anton Furst got a lot of attention for that, and he's a wonderful production designer. But I felt that the execution of Batman paled in comparison to the execution of Brazil. I thought that the shots of Gotham, which were all composite shots, didn't make me feel like I was in there. Whereas in Brazil, I felt I was in that space in that city.
 
 [00:16:34] Will:  
-So for me, the composite shots made me made it feel more like a real place to me than than which I know is is kind of counterintuitive. But I looked at, I was like, oh, this is the most amazing. This is the gothic gothiciest gothic place I've ever seen.
+So for me, the composite shots made me made it feel more like a real place to me than than which I know is kind of counterintuitive. But I looked at, I was like, oh, this is the most amazing. This is the gothic gothiciest gothic place I've ever seen.
 
 [00:16:48] Adam:  
 Quality to it,
@@ -617,7 +617,7 @@ The
 I felt like I should get my money back.
 
 [00:19:08] Will:  
-I I we we had the seats with free, so it worked out.
+I we had the seats with free, so it worked out.
 
 [00:19:11] Adam:  
 No, I

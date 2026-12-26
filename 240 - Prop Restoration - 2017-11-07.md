@@ -368,7 +368,7 @@ So on the
 this is what I wanted to talk about
 
 [00:13:57] Tom Spina:  
-on the plane here today. I was actually watching this. I got through episode. I I'm up to episode six, so I saw all the way through episode five.
+on the plane here today. I was actually watching this. I got through episode. I'm up to episode six, so I saw all the way through episode five.
 
 [00:14:07] Adam:  
 So you're halfway done.
@@ -1256,7 +1256,7 @@ Brain Candy Live starts a week from Wednesday in Rhode Island and then we do 24 
 When you'll be very tired.
 
 [00:33:12] Adam:  
-It is a it's a lovely lifestyle living on the back of a bus. It's very. It's I I cannot wait to hit the road with Michael Stevens. I will see you guys out on the road if. You are tested member. Shout out! Give a holler from the audience. I can't wait to start taking the show out again.
+It is a it's a lovely lifestyle living on the back of a bus. It's very. It's I cannot wait to hit the road with Michael Stevens. I will see you guys out on the road if. You are tested member. Shout out! Give a holler from the audience. I can't wait to start taking the show out again.
 
 [00:33:28] Norm:  
 And Tom, thank you so much.

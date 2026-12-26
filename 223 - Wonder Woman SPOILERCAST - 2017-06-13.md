@@ -700,25 +700,25 @@ all of that stuff is so graceful.
 [00:26:54] Danica:  
 Mm-hmm.
 
-[00:26:41] Norm:  
+[00:26:54] Norm:  
 It's just like it's beautiful, it's elegant to watch, but also it's believable. And they hired like you know MMA fighters and athletes
 
-[00:26:41] Adam:  
+[00:27:04] Adam:  
 Oh, really?
 
-[00:26:41] Norm:  
+[00:27:04] Norm:  
 to be the Amazon.
 
-[00:26:41] Adam:  
+[00:27:05] Adam:  
 Oh, cool!
 
-[00:26:41] Norm:  
+[00:27:06] Norm:  
 So yeah, and there are stories you read about them walking on set, putting on armor, and feeling like you know putting on armor makes you feel different.
 
-[00:26:41] Adam:  
+[00:27:14] Adam:  
 Yeah.
 
-[00:26:41] Norm:  
+[00:27:14] Norm:  
 And even for an athlete, someone who's trained their whole life, putting on Amazonian armor can can totally make you feel different.
 
 [00:27:22] Danica:  

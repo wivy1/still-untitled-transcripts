@@ -178,7 +178,7 @@ A bunch of the old ILM guys including your friend Fon Davis -
 [00:02:54] Adam:  
 Oh, yeah.
 
-[00:02:46] Norm:  
+[00:02:54] Norm:  
 And Lorne Peterson - And they did a talk about miniature making.
 
 [00:02:57] Adam:  
@@ -208,7 +208,7 @@ Ah, so the, the fun story he told was that when they were building that stadium,
 [00:03:32] Adam:  
 Yeah.
 
-[00:03:26] Norm:  
+[00:03:32] Norm:  
 Where pod racing happens.
 
 [00:03:33] Will:  
@@ -232,7 +232,7 @@ So it wasn't all CG because they made a miniature of the stadium, and for the cr
 [00:03:45] Adam:  
 Yep.
 
-[00:03:37] Norm:  
+[00:03:45] Norm:  
 And they painted different colors on the Q-tips.
 
 [00:03:47] Adam:  
@@ -241,7 +241,7 @@ They painted every Q-tip handle black. And they painted the Q-tips. They dipped 
 [00:03:56] Norm:  
 Yes.
 
-[00:03:47] Adam:  
+[00:03:56] Adam:  
 In order to get a kind of a broad, you know, a crowd as a sort of -
 
 [00:03:58] Will:  

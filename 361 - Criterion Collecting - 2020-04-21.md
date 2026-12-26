@@ -188,7 +188,7 @@ Hmm. We had actually just done. Julia and I had just done a book purge. We had g
 Wow.
 
 [00:13:06] Adam:  
-And we moved. This sounds so bourgeois to say. We moved the fiction section from downstairs to upstairs, but the fact was was we rejiggered a couple of the rooms in our house, and we ended up moving a bookshelf which housed all of Julia's therapy and mindfulness books. And then we realized it would be better to have our fiction section up there, just make a better room. And so we just went through that a few months ago of like all the books down and a Delicious Library of everything, and sort of trying to track where everything is. I have comic books is the one that I have the hardest part with because I've got three different sections: one at the house, one in the basement, and one here of different graphic novels and comic books.
+And we moved. This sounds so bourgeois to say. We moved the fiction section from downstairs to upstairs, but the fact was we rejiggered a couple of the rooms in our house, and we ended up moving a bookshelf which housed all of Julia's therapy and mindfulness books. And then we realized it would be better to have our fiction section up there, just make a better room. And so we just went through that a few months ago of like all the books down and a Delicious Library of everything, and sort of trying to track where everything is. I have comic books is the one that I have the hardest part with because I've got three different sections: one at the house, one in the basement, and one here of different graphic novels and comic books.
 
 [00:13:53] Norm:  
 You mean hardest part was sorting?
@@ -455,7 +455,7 @@ That's bonkers.
 Yeah,
 
 [00:26:54] Will:  
-I I really love the depiction of San Francisco. The first movie that was shot in San Francisco, there was a San Francisco movie after we moved here in 2000 that I saw was the Wedding Planner, which is not a great film. It's it's good J Lo and bad everyone else.
+I really love the depiction of San Francisco. The first movie that was shot in San Francisco, there was a San Francisco movie after we moved here in 2000 that I saw was the Wedding Planner, which is not a great film. It's it's good J Lo and bad everyone else.
 
 [00:27:08] Adam:  
 You guys love J-Lo.

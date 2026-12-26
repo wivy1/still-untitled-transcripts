@@ -886,7 +886,7 @@ So, it's tough to say because I watched the second time in 2D, so I knew what to
 [00:21:31] Unknown speaker:  
 Right.
 
-[00:21:23] Norm:  
+[00:21:31] Norm:  
 Like, yeah, there's uncanny valley whenever he turns. The animations were great, but we're talking about a film that needs to look in your head, like how the old films were shot, which were on film, and they shot this one digitally, so they had to. Work with the CG with how the film was shot, so you combine all these elements. I still think it's effective as a character.
 
 [00:21:49] Adam:  

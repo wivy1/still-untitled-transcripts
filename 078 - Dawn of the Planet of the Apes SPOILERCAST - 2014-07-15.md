@@ -1174,16 +1174,16 @@ Who played apes.
 [00:26:16] Norm:  
 Ape parts.
 
-[00:26:10] Adam:  
+[00:26:16] Adam:  
 Yeah,
 
-[00:26:10] Norm:  
+[00:26:17] Norm:  
 right.  So to tie it back to when we talked about Tim Burton movie, those were actors in costumes and Rick Baker makeup. Here it's all motion capture.
 
-[00:26:10] Adam:  
+[00:26:24] Adam:  
 Yeah,
 
-[00:26:10] Norm:  
+[00:26:24] Norm:  
 and you, I think I don't know if it's with you. I spent the first 20% of the movie because apes are on screen a lot. It's all but mostly about the apes.
 
 [00:26:33] Adam:  

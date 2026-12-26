@@ -131,7 +131,7 @@ Yeah.
 Right.
 
 [00:05:43] Jen Schachter:  
-So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
+So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
 
 [00:06:30] Adam:  
 the cat! You specifically called that picture out to me a few weeks ago, and I I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.
@@ -215,10 +215,10 @@ It’s big and small.
 Yeah.
 
 [00:10:44] Adam:  
-I'm already dreaming about putting together one for myself someday. Someday. By the way, we'll we'll link to the actual downloadable files here below the podcast. You can. They are publicly available. They are open source. We've released them to the NASA, Smithsonian have released them to the public. And there's already people who've made their own half scale doors, and some people are working on full scale ones too.
+I'm already dreaming about putting together one for myself someday. Someday. By the way, we'll link to the actual downloadable files here below the podcast. You can. They are publicly available. They are open source. We've released them to the NASA, Smithsonian have released them to the public. And there's already people who've made their own half scale doors, and some people are working on full scale ones too.
 
 [00:11:06] Jen Schachter:  
-Yeah, there's two. I think at least two that I've seen fully full scale 3D printed versions of this using the files that Andrew created. So they're they're out there, and you can you can access them online and make your own at home.
+Yeah, there's two. I think at least two that I've seen fully full scale 3D printed versions of this using the files that Andrew created. So they're out there, and you can access them online and make your own at home.
 
 [00:11:18] Adam:  
 And also, all of these wonderful collaborators are we've given them lots of latitude to film, photograph, and cover in every medium that they choose the build. And I've been following it on my Twitter feed, and it's just been so delightful. The enthusiasm of people like Jimmy DiResta and all these other folks, like showing their work and really getting excited about it.

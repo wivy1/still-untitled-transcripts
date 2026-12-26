@@ -860,7 +860,7 @@ yeah,
 you're like you're solid 80% of the way there, guys.
 
 [00:21:57] Adam:  
-They, I, I there's also the fact that all the beautiful flat screen computer screens in 2001 also have these big push buttons next to them.
+They, I there's also the fact that all the beautiful flat screen computer screens in 2001 also have these big push buttons next to them.
 
 [00:21:57] Norm:  
 Yeah,
@@ -1154,7 +1154,7 @@ have either of you listened to it yet?
 No,
 
 [00:31:06] Will:  
-I'm I'm gonna go. I I want to go listen to that because I'm his. He does. I don't know if you know, but like when he, I can’t remember if it was Brick or Looper, but when it was in theaters, he actually released a director's commentary as like an MP three podcast you could download
+I'm gonna go. I want to go listen to that because I'm his. He does. I don't know if you know, but like when he, I can’t remember if it was Brick or Looper, but when it was in theaters, he actually released a director's commentary as like an MP three podcast you could download
 
 [00:31:40] Norm:  
 That you would put on your.

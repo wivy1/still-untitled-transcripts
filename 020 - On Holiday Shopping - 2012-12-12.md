@@ -353,7 +353,7 @@ I - Moonfire, which is the Norman Norman Mailer -
 Yes.
 
 [00:06:37] Will:  
-Book. It's it's a huge format coffee table book.
+Book. It's a huge format coffee table book.
 
 [00:06:39] Adam:  
 Yeah.
@@ -428,7 +428,7 @@ Very soon, yes.
 And they have a great texture to them. They, yeah, they have a dimensional texture.
 
 [00:08:06] Will:  
-They feel they they feel like a cloth almost.
+They feel like a cloth almost.
 
 [00:08:08] Adam:  
 They do, and it feels handmade. And on Etsy are tons of little boutique presses that make Christmas cards, birthday cards, anniversary cards, all of these things, and you can buy them very cheap. In fact, my wife and I just -
@@ -635,7 +635,7 @@ And this one's called. This one's actually so they brand everything. This is Bes
 Okay.
 
 [00:13:17] Adam:  
-And I will tell you the box that they ship stuff in in and of itself - the box itself is a work of art. Each object comes wrapped in paper with a stamp that says Best Made. The paper itself, the the paper packages itself, are surrounded by like wood shavings. I'm not kidding. It came with wood shavings and like hemp spun.
+And I will tell you the box that they ship stuff in in and of itself - the box itself is a work of art. Each object comes wrapped in paper with a stamp that says Best Made. The paper itself, the paper packages itself, are surrounded by like wood shavings. I'm not kidding. It came with wood shavings and like hemp spun.
 
 [00:13:38] Will:  
 Now this sounds a little precious, Adam. Let's let's see the compass. Come on.
@@ -686,7 +686,7 @@ Excellent.
 Um.
 
 [00:14:32] Will:  
-I mean, it's interesting because stuff like that. Like that, I I always like the kind of anachronistic instruments, the slide rules -
+I mean, it's interesting because stuff like that. Like that, I always like the kind of anachronistic instruments, the slide rules -
 
 [00:14:38] Unknown speaker:  
 Yes.
@@ -770,7 +770,7 @@ One of the very first obsessive lists I ever made was I bought one of those earl
 Ooh.
 
 [00:16:43] Adam:  
-With the red LED numbers, and I I made a list of every word that you could spell by turning the calculator upside down to things like boobies and Shell Oil and oh hell.
+With the red LED numbers, and I made a list of every word that you could spell by turning the calculator upside down to things like boobies and Shell Oil and oh hell.
 
 [00:16:56] Will:  
 Yeah. Yeah.
@@ -812,7 +812,7 @@ What do they really want?
 Well, that's the hard thing.
 
 [00:17:31] Adam:  
-Well, there's there's several ways of gift giving, right? Like there's the I really appreciate you gift, which you know I definitely I I will give my producers gifts this year. I have some custom gifts for the MythBusters crew. I do those, um, not every Christmas necessarily, but at least once a year, I do do a custom run of something for the MythBusters crew. And then there's the gifts for your loved ones, where you really want to get them something that they wouldn't consider or they didn't know existed. And that's those can be the hardest ones to find.
+Well, there's there's several ways of gift giving, right? Like there's the I really appreciate you gift, which you know I definitely I will give my producers gifts this year. I have some custom gifts for the MythBusters crew. I do those, um, not every Christmas necessarily, but at least once a year, I do do a custom run of something for the MythBusters crew. And then there's the gifts for your loved ones, where you really want to get them something that they wouldn't consider or they didn't know existed. And that's those can be the hardest ones to find.
 
 [00:18:04] Will:  
 Well, sometimes sometimes something something sometimes you find something that's kind of life changing that's really easy. Like a few years ago, a friend of ours introduced us to this. It's a thermos, and it's just a thermos, but it's an amazing thermos.
@@ -839,7 +839,7 @@ Oh, that's criminal.
 It's been a long time.
 
 [00:18:37] Will:  
-They, they're riding the coattails of our popularity. It was yeah. So so that's like sometimes you get an easy thing.
+They, they're riding the coattails of our popularity. It was yeah. So that's like sometimes you get an easy thing.
 
 [00:18:44] Adam:  
 Yeah.
@@ -908,7 +908,7 @@ Yep.
 So they don't tangle up. I can't, I wish I could remember what the model numbers, they're -
 
 [00:19:56] Norm:  
-Oh God. Boing Boing had a pro tip. You want the the inserts, the the foam.
+Oh God. Boing Boing had a pro tip. You want the inserts, the foam.
 
 [00:20:00] Will:  
 Inserts. Yeah, the foam foam inserts for them. The memory foam inserts.
@@ -935,7 +935,7 @@ Yeah.
 And one got a bass and one got a really nice guitar.
 
 [00:20:17] Will:  
-So I I mean, with kids, it's funny because sometimes kids ask for really unusual things. Like I, I remember when my kid sister was six years old, all she wanted in the world was an electric typewriter. Like she thought an electric typewriter was the coolest thing ever.
+So I mean, with kids, it's funny because sometimes kids ask for really unusual things. Like I, I remember when my kid sister was six years old, all she wanted in the world was an electric typewriter. Like she thought an electric typewriter was the coolest thing ever.
 
 [00:20:31] Adam:  
 I still think that the IBM Selectric.
@@ -1010,7 +1010,7 @@ Yeah.
 Yeah. A friend of mine's daughter only wants some little stuffed dog that actually poops.
 
 [00:21:41] Will:  
-Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the the. I just wanted the racket because I didn't really work out the whole mechanism. I, I just assumed that once you had your own racket, badminton would find you wherever you went.
+Well, well, one year I wanted a bad dog - badminton racket. I didn't even want the net or the. I just wanted the racket because I didn't really work out the whole mechanism. I, I just assumed that once you had your own racket, badminton would find you wherever you went.
 
 [00:21:53] Norm:  
 I think don't get people don't get kids what they want. Get them things that they don't know they want.

@@ -1031,7 +1031,7 @@ I think he’s. I mean, he’s one of my heroes.
 I don't think Thor one sucks.
 
 [00:29:51] Will:  
-Thor, yeah, Thor one. Thor has an arc. He's he's disgraced.
+Thor, yeah, Thor one. Thor has an arc. He's disgraced.
 
 [00:29:51] Adam:  
 It's totally true.
@@ -1535,7 +1535,7 @@ Yeah.
 Oh, I had no idea.
 
 [00:39:36] Adam:  
-Oh no, that's when you watch him actually talk. It's it's full mind blown.
+Oh no, that's when you watch him actually talk. It's full mind blown.
 
 [00:39:36] Will:  
 Wow.

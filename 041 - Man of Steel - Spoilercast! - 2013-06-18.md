@@ -769,7 +769,7 @@ A lot of human characters and in terms of jumping between scenes, you know, a lo
 [00:15:53] Will:  
 Right?
 
-[00:15:42] Norm:  
+[00:15:53] Norm:  
 And then you have something like the Matrix Revolutions, the final fight, and they had no consequence because that, that was the closest you got to a Superman fight in movies.
 
 [00:16:03] Will:  

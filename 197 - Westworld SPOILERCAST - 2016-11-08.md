@@ -167,7 +167,7 @@ We played Sushi Go last night.
 What is Sushi Go?
 
 [00:04:09] Will:  
-Sushi Go is a board game. So it's a it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're you're playing a sushi sushi chef
+Sushi Go is a board game. So it's a card game actually. It's but it's a German style card game where you basically you're you serve as I think you're playing a sushi sushi chef
 
 [00:04:19] Adam:  
 sushi chef
@@ -545,7 +545,7 @@ and The behavior that say Ed Harris exhibits in the first episode of the show, a
 We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.
 
 [00:15:45] Will:  
-To be clear, when you're when you're playing a game like Grand Theft Auto,
+To be clear, when you're playing a game like Grand Theft Auto,
 
 [00:15:45] Adam:  
 right?

@@ -38,7 +38,7 @@ Right.
 Like, what, they're in the middle of the conversation already.
 
 [00:00:23] Will:  
-Well, so so now
+Well, so now
 
 [00:00:24] Norm:  
 Oh, rewind on YouTube, press the rewind button,
@@ -107,7 +107,7 @@ Well, because they just put the trash out on the side of the street in bags, and
 And not only that, but they like, if somebody moves into a building that was occupied by somebody else, and they just throw everything out. I've found televisions, VCRs, CD collections, all in the street in New York.
 
 [00:02:01] Will:  
-This is dangerously close to an episode of Always Sunny in Philadelphia, but but yeah, when like the week after Christmas, you when I was a kid, we we would go around and just look at see what kind of cool stuff was in the trash.
+This is dangerously close to an episode of Always Sunny in Philadelphia, but yeah, when like the week after Christmas, you when I was a kid, we would go around and just look at see what kind of cool stuff was in the trash.
 
 [00:02:13] Adam:  
 Absolutely.
@@ -302,7 +302,7 @@ So this is what, like when you have scraps left over at the end of a project, I 
 Yeah.
 
 [00:07:56] Will:  
-It's scrap wood and scrap plastic and scrap metal and all sorts of stuff. I mean, do you you do you keep that stuff?
+It's scrap wood and scrap plastic and scrap metal and all sorts of stuff. I mean, do you keep that stuff?
 
 [00:08:01] Adam:  
 And I keep it. I sort it as long as it's usable. I'll often cut cut pieces square so that they're more useful.
@@ -323,7 +323,7 @@ Here, let's talk about moving materials because if what you want is wiring relay
 Oh, like a like go to the junkyard.
 
 [00:08:31] Adam:  
-Yeah. You so so I, again, I'm not sure how many there are in other cities, but in San Francisco there's a couple in San Francisco. There's a couple out in the East Bay out on Hegenberger Road. And when I had my Volvo, that's where I was buying new window motors and stuff. But when you're making robots, R2-D2 here is pow- was powered at one point by a couple of window motors in his feet.
+Yeah. You so I, again, I'm not sure how many there are in other cities, but in San Francisco there's a couple in San Francisco. There's a couple out in the East Bay out on Hegenberger Road. And when I had my Volvo, that's where I was buying new window motors and stuff. But when you're making robots, R2-D2 here is pow- was powered at one point by a couple of window motors in his feet.
 
 [00:08:45] Unknown speaker:  
 Yeah.
@@ -500,7 +500,7 @@ Yeah.
 But if you have some reasonable interpersonal skills and you talk to them, they might go, "Oh yeah, go to that bin over there by Bob and take what you want."
 
 [00:14:09] Will:  
-Yeah, I mean, the worst thing they're going to do is tell you to buzz off. They're not going to shoot you unless you're wearing the ski mask. And then if you want to actually buy stuff, though, then then you can ask those same people where where to get supplies.
+Yeah, I mean, the worst thing they're going to do is tell you to buzz off. They're not going to shoot you unless you're wearing the ski mask. And then if you want to actually buy stuff, though, then you can ask those same people where to get supplies.
 
 [00:14:20] Adam:  
 Exactly.
@@ -512,7 +512,7 @@ Because like I found, well, I mean, I ask you a lot of times, which I know proba
 no, no, no, I love. I love dispensing information. It's one of my favorite things.
 
 [00:14:28] Will:  
-Well, so so, but you can also go into like a carpentry shop, and a lot of times a cabinet maker will say, "Oh yeah, there's three good wood shops here. Here's where you need to go."
+Well, so, but you can also go into like a carpentry shop, and a lot of times a cabinet maker will say, "Oh yeah, there's three good wood shops here. Here's where you need to go."
 
 [00:14:37] Adam:  
 Yes.
@@ -746,7 +746,7 @@ And let's talk about catalogs too, because I'm still a big believer in catalogs 
 Yeah, the internet hasn't figured out browsing. I mean, Amazon kind of does, but you still have to know what you're looking for when you go in there.
 
 [00:21:45] Adam:  
-So so we could give the we could talk about the high end of getting every last thing you need are catalogs like Small Parts catalog.
+So we could give the we could talk about the high end of getting every last thing you need are catalogs like Small Parts catalog.
 
 [00:21:54] Will:  
 Mm-hmm.
@@ -764,7 +764,7 @@ J. C. Whitney, yeah, but McMaster-Carr has this kind of impossible scope of thin
 You had to be this good a customer to enter.
 
 [00:22:30] Adam:  
-But the thing about the catalog, and McMaster-Carr was an early adopter of the web, and they worked really hard to put their catalogs up on the web as a kind of a page by page, so you can search both by by page.
+But the thing about the catalog, and McMaster-Carr was an early adopter of the web, and they worked really hard to put their catalogs up on the web as a kind of a page by page, so you can search both by page.
 
 [00:22:42] Will:  
 It's an editorial product. It's a good catalog.
@@ -776,7 +776,7 @@ And so they worked really hard to make that interface as good as it can be, but 
 There's a reason that stuff is on the back of the toilet in every machine shop and car car repair place in the country.
 
 [00:23:01] Adam:  
-So I I I visited the studio of this wonderful artist in New York, and he, Tom Sachs, and he has this, he has a bronze casting of the McMaster-Carr catalog, and I'm so in love with this thing because it's exactly that important. It's "ha, ha, ha" on a pedestal. I'm like, "Oh, I want one of these."
+So I visited the studio of this wonderful artist in New York, and he, Tom Sachs, and he has this, he has a bronze casting of the McMaster-Carr catalog, and I'm so in love with this thing because it's exactly that important. It's "ha, ha, ha" on a pedestal. I'm like, "Oh, I want one of these."
 
 [00:23:23] Norm:  
 It's great.

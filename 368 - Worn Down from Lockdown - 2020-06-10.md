@@ -167,7 +167,7 @@ And I I thought this was I thought these were stories. The point is I thought th
 You thought they were stories of privation and what they are is stories of banding together
 
 [00:12:25] Will:  
-And and they're stories, they're wonderful stories about humanity finding ways to make the best of an awful situation. So yeah, like Gina and my daughter decorated the hallway in our house. They do this thing at school every week, every year called Ocean's Week, where they study a different part of the ocean, and they usually decorate the entire school. And and they were like, let's just decorate the hallway. So I'll post some pictures on Twitter later, but they made jellyfish out of like paper lanterns and papered the whole wall. And there's coral reefs and there's tide pools and the whole thing. And it's like every time I walk down the hallway, it makes me smile. So, so do something ridiculous in your house is what I'm saying.
+And they're stories, they're wonderful stories about humanity finding ways to make the best of an awful situation. So yeah, like Gina and my daughter decorated the hallway in our house. They do this thing at school every week, every year called Ocean's Week, where they study a different part of the ocean, and they usually decorate the entire school. And they were like, let's just decorate the hallway. So I'll post some pictures on Twitter later, but they made jellyfish out of like paper lanterns and papered the whole wall. And there's coral reefs and there's tide pools and the whole thing. And it's like every time I walk down the hallway, it makes me smile. So, so do something ridiculous in your house is what I'm saying.
 
 [00:13:01] Adam:  
 On that front, we hung a bunch of pictures in our basement, in our garage recently because we freed up a wall. And one of the things that we did not move from that is the seal that my son Thing One painted and stapled together as a kind of paper pillow for exactly that project at Miraloma at this point, like 12 years ago.
@@ -221,7 +221,7 @@ Well, we what's they what's the selecta size? No, you got those selecta size one
 Yeah, exactly. Exactly.
 
 [00:17:14] Norm:  
-Rag life. That's good. A good rag is is a precious thing.
+Rag life. That's good. A good rag is a precious thing.
 
 [00:17:21] Adam:  
 I mean, it's like I feel in a weird mood, right? Because last week we were addressing the very intense stuff that was going on, and this week
@@ -296,7 +296,7 @@ I've never seen. I mean, I've never seen daytime, a rocket launch. I think the o
 even like the little ones that I've seen from far away. Because you know, when you're in Florida and at Disney, and they launch something from Canaveral, you can see it a minute after launch or whatever. Like you still see them, and it was a tiny, tiny point of dark and a lot of light. Is what I remember.
 
 [00:21:19] Adam:  
-Yeah, and it was inspiring as a lesson in what human beings can do when they work collaboratively. I really I I believe in that message. I believe in exploration, and I believe in that mission. And it was really exciting to see it work. It's just super gratifying.
+Yeah, and it was inspiring as a lesson in what human beings can do when they work collaboratively. I really I believe in that message. I believe in exploration, and I believe in that mission. And it was really exciting to see it work. It's just super gratifying.
 
 [00:21:41] Norm:  
 Yeah, you guys watching anything? So anytime,
@@ -434,7 +434,7 @@ Yes, this one's called Making Waves. It is super high quality. It's directed by 
 How exciting. How awesome.
 
 [00:27:51] Norm:  
-Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and and then. Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for for Pixar because Ben Burtt wasn't available.
+Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and and then. Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for Pixar because Ben Burtt wasn't available.
 
 [00:28:13] Adam:  
 Wow!

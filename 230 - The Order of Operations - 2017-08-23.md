@@ -271,10 +271,10 @@ Wow.
 [00:08:13] Norm:  
 so that everyone on the flight could see totality.
 
-[00:07:47] Adam:  
+[00:08:16] Adam:  
 That's genius.
 
-[00:07:47] Norm:  
+[00:08:17] Norm:  
 YouTube video that Alaska Airlines.
 
 [00:08:18] Adam:  

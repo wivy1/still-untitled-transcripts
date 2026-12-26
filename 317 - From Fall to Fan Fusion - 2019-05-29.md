@@ -95,7 +95,7 @@ Was it packed? Still,
 yeah, both times. In fact, yeah, we had to. We saw it at the Alamo Drafthouse the second time, and yeah, we were off to the side.
 
 [00:01:45] Norm:  
-Wow, I'm I'm glad to hear that. People who are watching the box office are nervous now because the drop off. It's closed its run in some places overseas. I think it's wrapped up its run in China, and so it might not beat Avatar. As the highest-grossing film ever, even though everyone thought it was a foregone conclusion,
+Wow, I'm glad to hear that. People who are watching the box office are nervous now because the drop off. It's closed its run in some places overseas. I think it's wrapped up its run in China, and so it might not beat Avatar. As the highest-grossing film ever, even though everyone thought it was a foregone conclusion,
 
 [00:01:45] Will:  
 wow!
@@ -908,7 +908,7 @@ Middle aged Cap, Norm.
 No, I'm happy to be old Cap. So I'm walking. I'm coming down the escalator into the main vendor floor, and I'm one third of the way down the escalator when the guy behind me goes, " Hey, Adam." I got this. I got found about half a dozen more times.
 
 [00:25:40] Will:  
-You need to build some bad costumes. That's that's the only way out of this problem.
+You need to build some bad costumes. That's the only way out of this problem.
 
 [00:25:44] Adam:  
 I think you're plausibly right. It was a fun costume to wear. It's a very easy costume to wear. It's super comfortable. It feels really good. I have a pair of big foam boobs inside to actually fill it out, and I'm going to have to add biceps. I noticed in the mirror, I look a little.

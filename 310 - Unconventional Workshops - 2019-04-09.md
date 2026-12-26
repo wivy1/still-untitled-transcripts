@@ -50,7 +50,7 @@ Okay. Okay, I think it might be time to start on Cain
 Yay!
 
 [00:00:55] Adam:  
-because I broke him out the other day. He still needs some machine parts, so maybe. Well, let's just do some business on the while people listen. We'll We'll get Brett Foxwell in while you're working on it to machine some parts and get it standing better.
+because I broke him out the other day. He still needs some machine parts, so maybe. Well, let's just do some business on the while people listen. We'll get Brett Foxwell in while you're working on it to machine some parts and get it standing better.
 
 [00:01:11] Kayte:  
 That would be fantastic. I love working with Brett.
@@ -152,7 +152,7 @@ Yeah, thank you. I mean, it's interesting just because like some people won't us
 Yeah,
 
 [00:03:28] Melissa:  
-and if you want to see later, you'll you'll see the difference.
+and if you want to see later, you'll see the difference.
 
 [00:03:31] Adam:  
 Oh, totally.
@@ -161,7 +161,7 @@ Oh, totally.
 They definitely serve their purpose.
 
 [00:03:35] Adam:  
-So we recently sent a crew to your space to do some filming, which will be revealed later. But I'm I'm curious. You work out of a non-standard space.
+So we recently sent a crew to your space to do some filming, which will be revealed later. But I'm curious. You work out of a non-standard space.
 
 [00:03:45] Melissa:  
 Yeah,

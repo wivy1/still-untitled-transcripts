@@ -797,7 +797,7 @@ Tom Holland is amazing.
 He's really good.
 
 [00:16:24] Adam:  
-He's he's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I I loved the Sam Raimi one and two Spider-Man
+He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I I loved the Sam Raimi one and two Spider-Man
 
 [00:16:24] Will:  
 Yep.
@@ -1205,7 +1205,7 @@ That's the thing. I think you had an incredible creative team of Phil Lord, Chri
 However, the contrast between the Andrew Garfield Spider Man movies and the Tom Holland is is really significant. I mean, I love Andrew Garfield as an actor, but I Tom Holland just blows him out of the water.
 
 [00:30:54] Will:  
-There's there's a thing that Tom Holland does, but
+There's a thing that Tom Holland does, but
 
 [00:30:55] Norm:  
 he's still doing it. I mean, he's going to be Spider Man. He's come out and said it may be different in terms of how it's connected, but they're making more Spider Man films. The people in front of camera are presumably the same people. I mean, as long as The creative team, I think, is there. Well, I'm excited for it.

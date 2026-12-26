@@ -1037,7 +1037,7 @@ I want more of that third world. I want the third world, the third part of the b
 5,000 years.
 
 [00:30:20] Adam:  
-I want sequels. And I love the idea that it could potentially become a television series. I would take. I like this universe so much. I would take spinoff books and spinoff games. I mean, I I'm kind of really fascinated by it. Yeah.
+I want sequels. And I love the idea that it could potentially become a television series. I would take. I like this universe so much. I would take spinoff books and spinoff games. I mean, I'm kind of really fascinated by it. Yeah.
 
 [00:30:36] Norm:  
 Oh yes. I love the very X Men style of the third part of the book, but the doc Doc Hu in his wheelchair, and you have the beast like. Bards,
@@ -1153,14 +1153,14 @@ So, so the one thing that I thought was interesting that he didn't get into at a
 [00:33:22] Norm:  
 Right.
 
-[00:33:09] Will:  
+[00:33:22] Will:  
 Of people who are presumably going to live in really un
 
-[00:33:09] Norm:  
+[00:33:26] Norm:  
 really difficult circumstances.
 
-[00:33:09] Will:  
-Difficult circumstances. No hope of ever ending those circumstances, and they're literally working for something that's that's going to take generations and generations and generations down the road.
+[00:33:27] Will:  
+Difficult circumstances. No hope of ever ending those circumstances, and they're literally working for something that's going to take generations and generations and generations down the road.
 
 [00:33:39] Norm:  
 Right. He labels them as phases,
@@ -1364,7 +1364,7 @@ I wasn't saying that, but you did.
 Yeah, Ta-Nehisi Coates, absolutely incredible. Really, really important.
 
 [00:37:54] Will:  
-It's it's a heavy book. It's not it's not it is not speculative science fiction.
+It's a heavy book. It's not it's not it is not speculative science fiction.
 
 [00:37:54] Adam:  
 No.
@@ -1373,7 +1373,7 @@ No.
 The other book I read while I was on vacation is Aurora by Kim Stanley Robinson. It is about life on a generation ship traveling between stars at a fraction of the speed of light, and what it is like to live in the middle of a multi generational project. Oh, and it's an interesting take.
 
 [00:38:17] Adam:  
-I want to talk about this next week. I read, I I I'm I'm new to John Scalzi.
+I want to talk about this next week. I read, I'm new to John Scalzi.
 
 [00:38:25] Will:  
 Oh, you have a lot of good stuff to read.

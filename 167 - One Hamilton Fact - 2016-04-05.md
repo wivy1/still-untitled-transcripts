@@ -449,7 +449,7 @@ So foo is what programmers write.
 Still Untitled was already taken.
 
 [00:10:07] Will:  
-Yeah. Exactly. Still Untitled was already taken, so we we're gonna have a lot, both more episodes of the Foo Show, and then later this year we're gonna roll out a bunch of new, different kinds of shows. Because I think that part of my, basically, I think it's gonna be VR presents a lot of really interesting opportunities to break the fourth wall and make interesting kinds of like lightly interactive linear content.
+Yeah. Exactly. Still Untitled was already taken, so we're gonna have a lot, both more episodes of the Foo Show, and then later this year we're gonna roll out a bunch of new, different kinds of shows. Because I think that part of my, basically, I think it's gonna be VR presents a lot of really interesting opportunities to break the fourth wall and make interesting kinds of like lightly interactive linear content.
 
 [00:10:35] Adam:  
 That's the thing about the interactive part that I think is very interesting.

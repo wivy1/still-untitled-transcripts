@@ -248,7 +248,7 @@ Yes,
 and very difficult to be democratized.
 
 [00:09:10] Adam:  
-But it's also like if you want someone to explain. I mean, I've read a lot of scientific papers, and I mean, I've I've been mystified by a lot of scientific papers. Having someone having the luxury of someone who can explain it to you,
+But it's also like if you want someone to explain. I mean, I've read a lot of scientific papers, and I mean, I've been mystified by a lot of scientific papers. Having someone having the luxury of someone who can explain it to you,
 
 [00:09:21] Kevin:  
 [unclear: right? / ∅] And who some and here's the peer because they they're not the expert. They've just walked through the difficulty of step by step, and now they're going to tell you and take you through it.
@@ -623,7 +623,7 @@ The last mile. Yeah.
 Yes, they have a great parking system for bikes there, and I highly recommend people do that.
 
 [00:26:45] Adam:  
-I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
+I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
 
 [00:26:45] Unknown speaker (Kevin or unidentified speaker then Adam):  
 Oh my God.
@@ -728,7 +728,7 @@ And and something something always there delights me. So there's like a [unclear
 I like to go into the craft where the sewing.
 
 [00:31:53] Norm:  
-Yeah, there's there's one corner there.
+Yeah, there's one corner there.
 
 [00:31:53] Kevin:  
 Yeah, yeah, Soft goods are -

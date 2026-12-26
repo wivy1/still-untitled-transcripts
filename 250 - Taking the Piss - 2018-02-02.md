@@ -167,7 +167,7 @@ I did the extended. I did the extended for Fellowship. And by the way, Fellowshi
 So the problem with fellow, the reason people didn't like Fellowship is. It's all scene it's all setting it's all scene setting right.
 
 [00:04:13] Adam:  
-But holy cow, I I couldn't believe that by the time they entered Moria, I was still just past the halfway mark in the movie. Well, I thought that that was like close to the end.
+But holy cow, I couldn't believe that by the time they entered Moria, I was still just past the halfway mark in the movie. Well, I thought that that was like close to the end.
 
 [00:04:23] Will:  
 Well, in the theatrical release, I think it was. It was definitely the back two thirds.

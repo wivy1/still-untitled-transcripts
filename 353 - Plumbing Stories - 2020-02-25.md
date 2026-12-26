@@ -1268,7 +1268,7 @@ I think that's the big story here. Is not just that you're putting your name on 
 You're programming,
 
 [00:30:11] Adam:  
-yes, and that's it's really exciting because we have have point of view and we we I feel we feel really simpatico with the entire team of SiliCon. We have the same aims. It's that's just feels like we're firing on all cylinders. So I'm really excited what this year portends for that.
+yes, and that's it's really exciting because we have point of view and we we I feel we feel really simpatico with the entire team of SiliCon. We have the same aims. It's that's just feels like we're firing on all cylinders. So I'm really excited what this year portends for that.
 
 [00:30:30] Will:  
 That's so awesome!

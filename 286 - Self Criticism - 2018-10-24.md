@@ -74,7 +74,7 @@ love Scott.
 They are the most importantly dangerous kind of cameraman, camera people, because they're editors and producers as well as being camera people. And unfortunately, reality television is rife with a lot of camera people who are excellent at their jobs, but their jobs are usually to button on at the beginning of the day and button off at the end and cover everything that happens in the middle. And the kind of storytelling that we like to do, it benefits so much from a Joey or a Scott who thinks like an editor and cuts. So that every shot has something moving in it as a rhythm that can be used for cutting,
 
 [00:03:04] Will:  
-purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's that's super rare.
+purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.
 
 [00:03:21] Adam:  
 And then once you have that thing, you have to make sure that you've covered around it so that when you put that episode into your video, it is surrounded by narrative that helps it make sense. Like that that's non trivial.
@@ -188,7 +188,7 @@ frustrating.
 Yeah, it was frustrating. I didn't want this not to work. but
 
 [00:07:48] Norm:  
-Guess what, Adam? That makes good video. It's all right because it's gonna you saw we can talk about it now because you came to the realization. Yeah. And even though cross our fingers, we haven't you know it'll it'll actually finish when we shoot it a couple days from now and wrap it up. You've already come on over the hump.
+Guess what, Adam? That makes good video. It's all right because it's gonna you saw we can talk about it now because you came to the realization. Yeah. And even though cross our fingers, we haven't you know it'll actually finish when we shoot it a couple days from now and wrap it up. You've already come on over the hump.
 
 [00:08:05] Will:  
 I mean, the thing is, like, I think Norm and I at this point have both seen you pretty frustrated in the shop over different things, and it's never like a grabbing the rubber mallet and smashing stuff in the shop. I mean, we've never seen that. I don't think. I haven't. Norm may have.
@@ -230,7 +230,7 @@ Yeah,
 helps.
 
 [00:10:22] Norm:  
-Well, also it's it's changing the scope of what your world is because in the moment if you're spending x number of hours on a thing that is your world. That's the sphere of your world is very small. You take a step back and you go for a walk and you take your dog out. The world becomes the size it is, and you realize it's it's kind of okay.
+Well, also it's changing the scope of what your world is because in the moment if you're spending x number of hours on a thing that is your world. That's the sphere of your world is very small. You take a step back and you go for a walk and you take your dog out. The world becomes the size it is, and you realize it's kind of okay.
 
 [00:10:39] Will:  
 This is why getting bogged down in the news feels so bad.
@@ -1054,10 +1054,10 @@ Ah.
 [00:37:10] Norm:  
 He's going to walk through the modeling process of a helmet, which is super cool. It's it's not a how to, but it's a like if you want to see the intricacies of 3D modeling for 3D printing purposes, it's worth watching. And the new parts of our arcade cabinet build that Jeremy and Sean did are rolling out every Monday. So the first two episodes are out. Totally worth watching, and you have a couple interviews, final interviews that you did at New York Comic Con are also rolling out.
 
-[00:36:59] Adam:  
+[00:37:35] Adam:  
 Excellent.
 
-[00:36:59] Norm:  
+[00:37:36] Norm:  
 With Melissa Ng and also Ruby Taki who did a Metal Gear Online helmet.
 
 [00:37:42] Adam:  

@@ -103,7 +103,7 @@ It's worse. It was good.
 [00:02:02] Norm:  
 On hydration.
 
-[00:01:16] Adam:  
+[00:02:04] Adam:  
 On hydration.
 
 [00:02:05] Will:  
@@ -424,10 +424,10 @@ Yeah,
 [00:12:09] Will:  
 if you manage the people that you bring, well,
 
-[00:11:49] Adam:  
+[00:12:12] Adam:  
 very cool.
 
-[00:11:49] Will:  
+[00:12:13] Will:  
 So, yeah, it's highly recommended.
 
 [00:12:14] Norm:  

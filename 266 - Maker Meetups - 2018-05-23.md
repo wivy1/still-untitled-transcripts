@@ -887,7 +887,7 @@ I'll come for that one. That sounds pretty good.
 It was really fun. And Raiders still a perfect movie.
 
 [00:26:54] Will:  
-Oh, I mean, it's yeah, it's it's just it's just brilliant.
+Oh, I mean, it's yeah, it's just it's just brilliant.
 
 [00:26:59] Adam:  
 Yeah, totally amazing.
@@ -1037,7 +1037,7 @@ The, actually the IC chip. It was just a port. It was just a port. I'm like, we'
 [unclear: There’s a socket. I’m like, let’s just solder it on / You have to solder it on / There’s a socket. Oh my God. There’s a socket. You have to solder it on]?
 
 [00:29:52] Norm:  
-It's it's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, " Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it it wasn't. It was like two years ago or whatever.
+It's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, " Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it it wasn't. It was like two years ago or whatever.
 
 [00:29:52] Adam:  
 Yeah.

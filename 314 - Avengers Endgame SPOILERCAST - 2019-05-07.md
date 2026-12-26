@@ -71,7 +71,7 @@ Why?
 We show the work on Tested.
 
 [00:00:30] Will:  
-Okay. Okay. We make we all make mistakes. That's that's the moral of the story
+Okay. Okay. We make we all make mistakes. That's the moral of the story
 
 [00:00:33] Adam:  
 Tested's not a how to channel. It's a what the hell just happened channel.
@@ -383,7 +383,7 @@ to hold a character and hold their emotion, the emotional journey.
 That's really good direction,
 
 [00:09:26] Norm:  
-right? That's that's impressive in acting and directing. But for someone like Brie Larson to come into an Infinity War where she's acting in the same room with other cast members who have embodied a character and have developed character for a decade, that's daunting, and to hold her own in that and to have it be fluid.
+right? That's impressive in acting and directing. But for someone like Brie Larson to come into an Infinity War where she's acting in the same room with other cast members who have embodied a character and have developed character for a decade, that's daunting, and to hold her own in that and to have it be fluid.
 
 [00:09:46] Adam:  
 But did you also hear that she was getting? She was not able to see her script on Infinity on Endgame.
@@ -2027,7 +2027,7 @@ Cap. Yes, and then you hear the static. You hear Sam.
 I'm getting. I'm getting choked up.
 
 [00:46:23] Norm:  
-Sam Wilson say, " Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's It's not like a hero's out. No, it's a slow walk. It's almost angelic,
+Sam Wilson say, " Cap, Steve, can you hear me?" And then he calls back to the beginning of Winter Soldier, where Cap runs around the in Washington D.C. He goes, " On your left, on your left," and Sam goes, " On your left," and then the circle opens, and I'm getting choked up. It's silhouettes, and it's not a strut. It's not like a hero's out. No, it's a slow walk. It's almost angelic,
 
 [00:46:47] Will:  
 and it's Cap when he walks up to the fight.

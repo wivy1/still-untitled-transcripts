@@ -385,7 +385,7 @@ Yeah.
 [00:09:22] Adam:  
 nobody's life is linear. It looks linear when you write it out as a story, like oh, all these choices that Adam made led inexorably to having all the skills for a TV show. Man, I was not. I my goals changed all the time, and they weren't linear goals. And it seems much more. Even Chris Hart Hadfield, who knew he wanted to be an astronaut at the age of nine, says every time he gets in front of an audience, my life is not nearly as linear as it looks. And I think that's a really important thing, but more universal to get to the point of nerds is that we talked about the fact that really when you are talking about nerds or what you'd think of as a marginalized community. The trick is to remember that you might think that you're lonely and life is hard, but for other people it's easy. And the thing to that we're here to tell you as adults is everyone's life sucks.
 
-[00:08:55] Will:  
+[00:10:15] Will:  
 Yeah, well, the first noble truth of the Buddha holds true: is everyone suffers, and no one's having an easier time of it, even if it appears to you from the outside. And
 
 [00:10:22] Norm:  

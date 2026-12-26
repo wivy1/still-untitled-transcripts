@@ -365,7 +365,7 @@ But that smelled great. Ugh. Um. Okay, so it wouldn't be an episode of Still Unt
 Mm-hmm.
 
 [00:13:49] Will:  
-What's What's your favorite Alcatraz movie?
+What's your favorite Alcatraz movie?
 
 [00:13:58] Adam:  
 Oh, The Rock. The Rock is Michael Bay at his best.

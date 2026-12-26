@@ -632,7 +632,7 @@ That's awesome. That's that that is exactly the kind of thing that we need to be
 And this is this case has been winding through the courts for years. The Obama administration fought it. For a long time, but clearly the Trump administration has been fighting it. But in January, they were found by the Ninth Circuit to officially have standing, which was the big hurdle, and they didn't know how that was going to go. And so the actual trial begins on October 29 this year.
 
 [00:18:21] Will:  
-Well, I mean, it's it's one of those things that I mean, we should have been thinking about for a long time, but having a kid brings it into sharp relief that we every generation has left the world a little worse than the one that came before, in some ways, and in some ways better,
+Well, I mean, it's one of those things that I mean, we should have been thinking about for a long time, but having a kid brings it into sharp relief that we every generation has left the world a little worse than the one that came before, in some ways, and in some ways better,
 
 [00:18:35] Adam:  
 exactly, exactly.
@@ -1223,7 +1223,7 @@ very quick watch.
 We're still crawling our way through the Americans.
 
 [00:33:03] Will:  
-You'll you'll look when you need a breather from the Americans when it gets too intense,
+You'll look when you need a breather from the Americans when it gets too intense,
 
 [00:33:07] Adam:  
 which is every single day.

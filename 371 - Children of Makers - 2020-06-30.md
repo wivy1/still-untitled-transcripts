@@ -125,7 +125,7 @@ Yeah, and I mean it. Like for all the talk of how wonderfully Christian Slater d
 He, I mean, definitely, we, obviously, gone too soon. But what a so many iconic roles that were so different. Like when you think of what is a what is the iconic Bill Paxton role, you think of Aliens. He did Big Love and complete polar opposites and Twister. Right. If you talk about those stages of his career, I mean, it's very few actors have that range. That then, when you think of them, it's so hard. Like Jeff Jeff Daniels is another actor I think in category where you can do Dumb and Dumber to Newsroom.
 
 [00:04:47] Adam:  
-Right. Newsroom or the Hours. There's a so I I was lucky enough to spend about an hour and a half chatting, chatting with Bill Paxton at Comic Con a few years ago. We talked about it after he passed. And he was delightful, really, really funny and sweet. And I wish I could remember what movie he was making at the time. Because I said, " What are you working on?" He goes, " Well, I just worked on this movie, and I can't even remember who else was in it." And he goes, " But you know what?" He said, " They gave me the best role. They didn't realize it, but they gave me the best part in the movie." And there was a delight in the way he said it that you could tell he was like, " There's a journeyman aspect to it, right?" I show up, and if it's great. If it's not. It's all fine. But wow, they actually gave me the most fun thing to do in this film, and I'm going to have a great time with it.
+Right. Newsroom or the Hours. There's a so I was lucky enough to spend about an hour and a half chatting, chatting with Bill Paxton at Comic Con a few years ago. We talked about it after he passed. And he was delightful, really, really funny and sweet. And I wish I could remember what movie he was making at the time. Because I said, " What are you working on?" He goes, " Well, I just worked on this movie, and I can't even remember who else was in it." And he goes, " But you know what?" He said, " They gave me the best role. They didn't realize it, but they gave me the best part in the movie." And there was a delight in the way he said it that you could tell he was like, " There's a journeyman aspect to it, right?" I show up, and if it's great. If it's not. It's all fine. But wow, they actually gave me the most fun thing to do in this film, and I'm going to have a great time with it.
 
 [00:05:38] Will:  
 That's awesome.
@@ -140,10 +140,10 @@ Yeah. Oh, I mean, it's Comic-Con. I mean, as we're approaching July now, Comic C
 Yeah.
 
 [00:06:12] Norm:  
-But this is the big one, right? Like this is the one where you know 100,000 people, which, who would normally be you know in San Diego at the end of July, will will be watching from home.
+But this is the big one, right? Like this is the one where you know 100,000 people, which, who would normally be you know in San Diego at the end of July, will be watching from home.
 
 [00:06:27] Adam:  
-Well, and everybody's trying to figure this out. We're trying to figure it out with SiliCon as well, and the number of questions is is is jaw dropping, right? Because it's not just like how do you create unique experiences for the fans, but how do you create experiences that feel unique and collective, and also, you know, these cons are served by the commerce that they represent, right?
+Well, and everybody's trying to figure this out. We're trying to figure it out with SiliCon as well, and the number of questions is jaw dropping, right? Because it's not just like how do you create unique experiences for the fans, but how do you create experiences that feel unique and collective, and also, you know, these cons are served by the commerce that they represent, right?
 
 [00:06:51] Unknown speaker:  
 Mm-hmm.

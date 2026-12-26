@@ -760,7 +760,7 @@ It's a remarkable piece of choreography on its whole, and also when you get into
 [00:17:31] Will:  
 I love it.
 
-[00:17:21] Adam:  
+[00:17:32] Adam:  
 all, all three times he sings, it's effectively the same. It's
 
 [00:17:35] Will:  

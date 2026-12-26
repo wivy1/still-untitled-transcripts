@@ -97,7 +97,7 @@ Pittsburgh, and did two days of videos there about makerspaces and Pittsburgh ma
 [00:03:13] Will:  
 Wow.
 
-[00:02:50] Adam:  
+[00:03:13] Adam:  
 looking at colleges with my son and having some meetings.
 
 [00:03:16] Will:  

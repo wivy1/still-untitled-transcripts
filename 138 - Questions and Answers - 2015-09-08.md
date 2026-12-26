@@ -263,7 +263,7 @@ Yeah,
 because if I had this one done that way, I would just be sealing in the dirt and the dents. This one's about two years old.
 
 [00:09:14] Will:  
-Yeah, so you're due next time they refresh. You'll you'll you know you'll make it happen. I have questions per our earlier statement. If you have questions for Still Untitled, you can send them to podcast@tested.com with the subject line questions for Adam.
+Yeah, so you're due next time they refresh. You'll you know you'll make it happen. I have questions per our earlier statement. If you have questions for Still Untitled, you can send them to podcast@tested.com with the subject line questions for Adam.
 
 [00:09:28] Adam:  
 Yes.
@@ -794,7 +794,7 @@ I can't remember how it works.
 And then they get up and leave, and the I think I remember the camera leaving too. I am not even sure, but so there’s every frame of picture will not only talk about the symbolism or the execution of the film language within a specific film, but they'll also talk about it within relation to the history of film.
 
 [00:27:55] Will:  
-There, there’s a language of film. This is the thing I was going to say is that there’s a language of film. Part of it is just you watch a ton of movies, but part of it is once you understand that a Dutch angle means that there should be some tension in the scene,
+There’s a language of film. This is the thing I was going to say is that there’s a language of film. Part of it is just you watch a ton of movies, but part of it is once you understand that a Dutch angle means that there should be some tension in the scene,
 
 [00:28:07] Adam:  
 right? Yeah, that was a recent one.

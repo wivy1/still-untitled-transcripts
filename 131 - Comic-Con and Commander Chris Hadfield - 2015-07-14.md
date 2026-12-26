@@ -139,7 +139,7 @@ Well, and three years ago, I can't. If I can, I try and come on Wednesday nights
 [00:03:22] Will:  
 Yeah.
 
-[00:02:56] Adam:  
+[00:03:22] Adam:  
 in conjunction with Aisha Tyler. And I had to miss that this year because I couldn't come down till Thursday.
 
 [00:03:27] Will:  
@@ -382,7 +382,7 @@ Jonathan Haber. He comes up and he's patiently waits for about half an hour. I'm
 [00:11:52] Unknown speaker:  
 Yeah.
 
-[00:11:23] Adam:  
+[00:11:52] Adam:  
 and I part it and I see a little bit of steel, and I say, " He's like, I'm interested to see how fast you can get. " And I say, " It's a Rocketeer buckle. " And here's the thing: in the Rocketeer central chest buckle for his harness for his jetpack is an unfindable prop. Like there were a few for the production, and as far as I can tell, no one's ever been able to find the original manufacturer. It is the rarest bloody buckle in the world.
 
 [00:12:23] Will:  
@@ -577,7 +577,7 @@ When you come out of the pool training for a spacewalk. It's weird. You're worki
 [00:20:36] Adam:  
 Right.
 
-[00:20:21] Chris Hadfield:  
+[00:20:36] Chris Hadfield:  
 And so for the last 10 minutes, right against your whole skin, you have ice cold water flowing for a while. So after a while, you learn that that it's a really effective way to chill your body down, especially you know on the exposed vessels by the skin.
 
 [00:20:49] Adam:  

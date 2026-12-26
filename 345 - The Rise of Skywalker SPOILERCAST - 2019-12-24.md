@@ -316,7 +316,7 @@ bum bum bum, but like when she's like you know exploring, bum bum bum bum, and I
 [00:06:26] Adam:  
 It's the coda, yeah.
 
-[00:05:58] Norm:  
+[00:06:27] Norm:  
 it's the reveals, and because the last film, Last Jedi, did not satisfy for some people in terms of the revelations. Going into this, I think there was an expectation that J.J. Abrams coming in and doing the writing with Chris Terrio would address some of that, and so I couldn't enjoy the film. I feel like in the first viewing as much as I would have wanted to because I was also just waiting for shoes to drop,
 
 [00:06:52] Adam:  
@@ -418,7 +418,7 @@ No, I. So look, did it's we talked about sticking the landing last week with Wat
 [00:09:16] Adam:  
 Mm-hmm.
 
-[00:09:09] Will:  
+[00:09:16] Will:  
 and I I didn't want I I wasn't expecting a landing to be stuck. It's too much to ask for Watchmen and Endgame and 15 other things that came out this year to stick the landing. What I was hoping for was a resolution that felt just and right. And I don't think I can talk about why I'm disappointed in that without getting into spoilers.
 
 [00:09:35] Adam:  
@@ -775,7 +775,7 @@ The I mean the big look if we want to get to the thing that is the unearned thin
 [00:17:57] Unknown speaker:  
 Force juice.
 
-[00:17:39] Will:  
+[00:18:00] Will:  
 and Kylo Ren comes up, and it's like, oh yeah, he's going to give his life back to bring her back to life. This is going to be amazing.
 
 [00:18:05] Norm:  
@@ -1291,7 +1291,7 @@ But Endgame ended amazingly, and then had its extended epilogue that lay the see
 [00:29:21] Adam:  
 Yep, yep.
 
-[00:29:01] Norm:  
+[00:29:21] Norm:  
 right? All these like things, and and I felt like we know Star Wars isn't going to end. Like the Star Wars saga, I am okay with Rey Skywalker going off into the world and doing her own thing. I don't need to revisit these characters, but like lay some seeds in the universe. Right? What does it mean now that the Emperor and the the Final Order are gone? Right? It was a great place.
 
 [00:29:39] Will:  

@@ -560,7 +560,7 @@ It was so. It was. It's a beautiful piece of work. We covered this on the video.
 And A lot of people.
 
 [00:20:10] Will:  
-that's unusual. Sorry, Norm. That that's unusual. The closer you get, the better it looks with film props.
+that's unusual. Sorry, Norm. That's unusual. The closer you get, the better it looks with film props.
 
 [00:20:14] Adam:  
 It is. It is. But very specifically, I think Ridley Scott is very demanding and wants to be able to put his camera wherever he wants. And they totally rose to the occasion. I mean, when you look really close, even the little tiny stickers have like data on them that's not just bullshit data. There's actually stuff there.

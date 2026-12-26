@@ -404,7 +404,7 @@ yeah,
 their sibling.
 
 [00:14:21] Rebecca:  
-It's it's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
+It's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
 
 [00:14:40] [unclear: Norm / Adam]:  
 [unclear: She / You] could just punch him,
@@ -533,7 +533,7 @@ Yeah.
 And one of the things he says is the character has a range of awareness that startles you, but it belongs to them by right because it belongs to the world they live in. And this is a really interesting thing. Her, her. I'm not. I've heard friends of mine say she's never asking for help. Now there's a bit of that that's like Miller's Crossing, where the main character doesn't let anyone pay his debts. That's a very Chandler Marlowe kind of thing, and Jessica Jones falls right in line with that in this terrific way. Especially the wonderful relationship she has with Luke Cage. I think that that's a very sad and intense relationship, and I look forward to seeing how it develops next year. But this is just like I can't gush enough about all of the aspects of this show. And I look, I agree with the people who complain that there's not enough plot. It is a very slow moving show, and I think that they were addressing a sort of a deep foundation here, and I can't wait to see what they do for another season.
 
 [00:23:42] Rebecca:  
-Yeah, I don't, I don't care about the plot thing. Like the character development is just so satisfying to me. And when you talk about the noir tropes that it pays homage to, what Spins it all on its head is that Jessica's a woman, and in in noir films, she would be the one in the slinky dress, but she's not; she's the man. And it throughout Jessica Jones. One thing I didn't really notice until I was most of the way through the series is that she never once uses her sexuality to get her anywhere. Never once.
+Yeah, I don't care about the plot thing. Like the character development is just so satisfying to me. And when you talk about the noir tropes that it pays homage to, what Spins it all on its head is that Jessica's a woman, and in in noir films, she would be the one in the slinky dress, but she's not; she's the man. And it throughout Jessica Jones. One thing I didn't really notice until I was most of the way through the series is that she never once uses her sexuality to get her anywhere. Never once.
 
 [00:23:42] Adam:  
 Yeah.

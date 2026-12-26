@@ -41,7 +41,7 @@ I drove the car this morning for the first time since March 6. I think.
 Did you feel guilty about it, or did you like? How did you feel?
 
 [00:00:34] Will:  
-Well, first I had to top off the battery because I I forgot to start one of them for a you know let's say a month and it didn't it cranked a little slower than I liked so I just put the charger on it yeah. But then after it was going, I was like, well, let's go for a drive and see what it's like out in the world. And my daughter and I piled in the car and we drove around town for a little bit and checked out familiar places. She's like, Dad, it feels like we're going really fast. It was like we're going 22 miles an hour, sweetheart. This is fine.
+Well, first I had to top off the battery because I forgot to start one of them for a you know let's say a month and it didn't it cranked a little slower than I liked so I just put the charger on it yeah. But then after it was going, I was like, well, let's go for a drive and see what it's like out in the world. And my daughter and I piled in the car and we drove around town for a little bit and checked out familiar places. She's like, Dad, it feels like we're going really fast. It was like we're going 22 miles an hour, sweetheart. This is fine.
 
 [00:01:03] Adam:  
 Yeah, we hit a little bit of actual traffic, which felt like, to be honest, San Francisco. This last, we've been doing a lot of driving around town, right? We've been getting some stuff from Jane the Bakery over on Geary Street, and we take the dog over to a couple of the meadows at Golden Gate Park, and you know the whole city's felt like the weekend that Burning Man happens,
@@ -65,7 +65,7 @@ I mean, that's I feel like a perfect trip to do, right? Is the if you want to ge
 Seeing something different.
 
 [00:02:17] Adam:  
-Yeah, and to be honest, we took a different route than we normally do to Napa. We went East Bay, Bay Bridge, Carquinez Bridge, 37 to 29 and up, and then we took the the Silverado Trail back south through Napa. Again, neither of these were routes we had taken, and so there's a way in which a new route sort of occupies a new part of your brain and feels like something novel is happening. It's really quite it's quite lovely. We we all felt very refreshed. And did you check out that incredible shot Julia took of me and Maggie?
+Yeah, and to be honest, we took a different route than we normally do to Napa. We went East Bay, Bay Bridge, Carquinez Bridge, 37 to 29 and up, and then we took the Silverado Trail back south through Napa. Again, neither of these were routes we had taken, and so there's a way in which a new route sort of occupies a new part of your brain and feels like something novel is happening. It's really quite it's quite lovely. We all felt very refreshed. And did you check out that incredible shot Julia took of me and Maggie?
 
 [00:02:51] Will:  
 It was really good.
@@ -374,7 +374,7 @@ He was not not a creator, but an animator on the show.
 Yeah. Okay, so when we were down in New Zealand, Richard Taylor and a bunch of the Weta folks, Johnny Fraser Allen, sung the praises of that show, and I watched. I think I'm midway through season three now. It’s terrific. It's really really fun, and it's a beautiful show.
 
 [00:23:52] Norm:  
-And I I think there are a lot of probably similarities in that these they're fantasy stories. Where we think of Star Wars, not necessarily science fiction, but a fantasy. But both Avatar and Star Wars have these kind of universal truths. and tell a hero, a traditional hero’s journey. That’s very resonant, and it made me think about obviously under Disney, you have the MCU and you have Star Wars, and they're both $1 billion franchise machines, and they have a you know a shared audience, at least in the United States. But why is it that fans? What is it that separates like the expectations between an MCU movie, like an Avengers movie, and a next Star Wars movie, and why are they maybe held to different standards, or why, and as fans, why do you why do we weigh them different? I have I'll
+And I think there are a lot of probably similarities in that these they're fantasy stories. Where we think of Star Wars, not necessarily science fiction, but a fantasy. But both Avatar and Star Wars have these kind of universal truths. and tell a hero, a traditional hero’s journey. That’s very resonant, and it made me think about obviously under Disney, you have the MCU and you have Star Wars, and they're both $1 billion franchise machines, and they have a you know a shared audience, at least in the United States. But why is it that fans? What is it that separates like the expectations between an MCU movie, like an Avengers movie, and a next Star Wars movie, and why are they maybe held to different standards, or why, and as fans, why do you why do we weigh them different? I have I'll
 
 [00:24:38] Adam:  
 yeah, but I mean I think there's there's so much more to it than just the fan response. There's also the institutional inertia of the decision-making process because I think it's pretty cool. I mean, of course, Kathleen Kennedy and her team, John Knoll and all those wonderful people at Lucasfilm have a procedure that they've been doing and working with each other and to great success for decades, and the same thing is true with Kevin Feige and his whole team. But they're they're not the same at all, right? Like all of the ways in which they - it’s just hard to imagine a Star Wars universe that would let a movie like Ragnarok happen. And yet, I am really hopeful now that they're all under the Disney banner that that might occur. And what you say about the about the behind the scenes stuff is really exciting to me.
@@ -446,7 +446,7 @@ Hmm.
 I really liked how far it wandered, but I loved Evan Rachel Wood and the whole kind of epic forces aligning that season three represents. I really, I think they did it. Was all their exterior shooting in Singapore?
 
 [00:32:45] Norm:  
-Most of it, yeah. I think Berlin or Germany or maybe it was. It was definitely they had you know false LA and false San Francisco and using the architecture of Singapore and was was part of it.
+Most of it, yeah. I think Berlin or Germany or maybe it was. It was definitely they had you know false LA and false San Francisco and using the architecture of Singapore and was part of it.
 
 [00:32:58] Adam:  
 Their vision of the future, which was undefined, how far into the future you were looking, but my guess is somewhere around 50 to 80 years. Was fascinating and really lovely. I really enjoyed that. I found it meaty and delicious all the way through.
@@ -530,7 +530,7 @@ Oh boy.
 Also, can who's what is the name of the actor that plays Serac?
 
 [00:35:40] Norm:  
-Oh, he's the the guy in Ocean's Twelve, right? The the.
+Oh, he's the guy in Ocean's Twelve, right? The the.
 
 [00:35:45] Adam:  
 Isn't he also? Isn't he also the choreographer from Black Swan?
@@ -545,7 +545,7 @@ So
 always,
 
 [00:35:53] Adam:  
-But I have to say, there have been movies in which I think he might have been poorly directed because I I didn't think. I didn't think a lot of the performance he gave in Black Swan. I just didn't feel a lot of character in that role, but he's terrific in Westworld. He's really wonderful,
+But I have to say, there have been movies in which I think he might have been poorly directed because I didn't think. I didn't think a lot of the performance he gave in Black Swan. I just didn't feel a lot of character in that role, but he's terrific in Westworld. He's really wonderful,
 
 [00:36:13] Norm:  
 Vincent Cassel, and I think he brings the acting gravitas that kind of replaces Hopkins for season three. The monologue
@@ -623,7 +623,7 @@ yeah. So I'm going to tease here. I spent a week on a large franchise production
 both in the moment and in the edit, and then also it requires trust. Honestly, right to be open with the collaborators because it's a very easy situation where everyone just says yes or defers to you, and people make the easy choice, and it's the hard choices that make great products.
 
 [00:40:33] Adam:  
-Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the videotape; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I I really get that, right? You really see something like that when you watching watching multiple takes of the same scene.
+Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the videotape; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you watching watching multiple takes of the same scene.
 
 [00:41:02] Norm:  
 And that's I'll go back to that Disney behind the scenes to the Mandalorian. As the directors, as Taika Waititi and Bryce Dallas Howard talked about their approaches. One of the things that Bryce Dallas Howard said was, " She was a newbie in production. She did the episode that was, um, the one where the the alien planet get invaded by the ATAT, and they have to kind of
@@ -638,7 +638,7 @@ right
 Seven Samurai
 
 [00:41:24] Norm:  
-seven exactly. And she her approach as a new director was to to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and and then you cut from there, then you're going to get something great.
+seven exactly. And she her approach as a new director was to watch the takes and to make sure every scene like a play could stand on its own, regardless of where you cut. And if the whole scene, if the whole four minute conversation worked and worked great, and then you cut from there, then you're going to get something great.
 
 [00:41:45] Adam:  
 It's a great. It's lovely. You're reminding me that one of the things Sigourney Weaver said she got out of making Alien which was her first film, was you can't. She said, " I realized I can't worry about the full arc of the film's narrative. I have to play each scene." In and of itself, for the scene, I the director's job is to make it all work together. My job is to make each scene work, and again, that's like that that level of consciousness about how each of these pieces fits together is really amazing to watch happen. I love that we live in an age where we get so much granularity from the creatives in this process about how it works for them.

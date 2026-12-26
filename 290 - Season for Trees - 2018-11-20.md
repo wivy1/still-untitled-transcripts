@@ -497,7 +497,7 @@ MythBusters Seniors. 25 old people.
 Look, it's I I won't lie. It's definitely got some some some of that DNA in it because it's me. But literally just this week we've started official pre production on it, and MythBusters Junior is going to air starting January 2. 10 Episodes. I couldn't be prouder of them. I cannot wait to see the world receive these six new MythBusters and embrace them into their hearts. They
 
 [00:14:55] Kayte:  
-are a delight. I've I've met them a few times, and I've you know been chatting, and we keep up on social media with a few of the kids, and I just love them. And what's funny is that I feel bad referring to them as the kids too, because for so much of it, like I have so much to learn from them. Like they are all so capable.
+are a delight. I've met them a few times, and I've you know been chatting, and we keep up on social media with a few of the kids, and I just love them. And what's funny is that I feel bad referring to them as the kids too, because for so much of it, like I have so much to learn from them. Like they are all so capable.
 
 [00:15:12] Adam:  
 I worked really hard on set to not say kids as much as possible, just to say MythBusters colleagues, friends, these fellow scientists.

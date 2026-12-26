@@ -575,7 +575,7 @@ Oh, absolutely. One thing that also happened since we recorded last episode was 
 Yes.
 
 [00:16:59] Norm:  
-Now I saw you. You you posted on Twitter that the the folks involved in it, Frank Oz who directed it, and they did some sort of a red carpet online.
+Now I saw you. You posted on Twitter that the folks involved in it, Frank Oz who directed it, and they did some sort of a red carpet online.
 
 [00:17:21] Adam:  
 They did a they did their own premiere because they released the film at MuppetGuysTalking dot com, which is where you can go get it right now,

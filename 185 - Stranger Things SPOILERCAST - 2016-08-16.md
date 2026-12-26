@@ -1324,7 +1324,7 @@ She has. I can imagine, as showrunners, you sit down with a show like this, you 
 [00:34:37] Norm:  
 Yeah.
 
-[00:34:18] Adam:  
+[00:34:38] Adam:  
 and she. Kills it.
 
 [00:34:40] Rebecca:  

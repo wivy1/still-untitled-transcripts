@@ -50,7 +50,7 @@ with Mando and Fennec on there, and they go and capture the Doctor.
 Wait did we miss did we have episode chapter 15 on our last?
 
 [00:01:54] Norm:  
-We didn't talk about it ourselves. I think we haven't talked about it now. Was was the one before that
+We didn't talk about it ourselves. I think we haven't talked about it now. Was the one before that
 
 [00:02:00] Joey:  
 the Robert Rodriguez directed
@@ -62,7 +62,7 @@ Yes.
 episode was the one we last landed on? Okay.
 
 [00:02:03] Norm:  
-Yes. Yeah. Yeah, where Boba Fett was was brought into into the fore
+Yes. Yeah. Yeah, where Boba Fett was brought into the fore
 
 [00:02:08] Adam:  
 Who?
@@ -104,7 +104,7 @@ Yeah, yeah. Bill Burr's like. I mean, we saw Bill Burr earlier in what last seas
 Yeah, last season.
 
 [00:02:59] Joey:  
-Right, we kind of get a sense of who he is a little bit, and he just kind of. We're not pretty quick, but this one we get like three, almost like three main turns with him, right? He kind of trolls Mando a bit about his helmet, like just really like gets on him, kind of makes fun of him, and then in the inside the truck as they're driving, you kind of get that that that moral conversation that he has with him regarding like what is what you know we're all the same. What does it mean have your helmet on or helmet off? And then we kind of and this is sort of a filmmaking technique that I I I think I've I'd like whether it's good or not, but it's understanding a character's past by bringing in another character to kind of explain what they've done, right? And they're inside the cafeteria and he's dealing with that general. But yeah, the Bill Burr stuff was all fantastic. This episode was was great. The camera work was awesome.
+Right, we kind of get a sense of who he is a little bit, and he just kind of. We're not pretty quick, but this one we get like three, almost like three main turns with him, right? He kind of trolls Mando a bit about his helmet, like just really like gets on him, kind of makes fun of him, and then in the inside the truck as they're driving, you kind of get that that that moral conversation that he has with him regarding like what is what you know we're all the same. What does it mean have your helmet on or helmet off? And then we kind of and this is sort of a filmmaking technique that I I I think I've I'd like whether it's good or not, but it's understanding a character's past by bringing in another character to kind of explain what they've done, right? And they're inside the cafeteria and he's dealing with that general. But yeah, the Bill Burr stuff was all fantastic. This episode was great. The camera work was awesome.
 
 [00:03:49] Norm:  
 The chase scene, the action, chase scene, where the pirates coming in after them, the Mando fighting them off, the pirates that was intense. I didn't know you could tell when they're in the vehicle. That's very easy for them to do in the volume because they can move that the image in the background. But all the stuff on him on top even with the camera moves around that, it was really like it didn't look like it looked big.
@@ -158,7 +158,7 @@ Yes.
 practical models by Tippett Studio, and that that that looked amazing. Yeah,
 
 [00:07:33] Adam:  
-totally looked amazing. Again, the scale of just that set was was awesome.
+totally looked amazing. Again, the scale of just that set was awesome.
 
 [00:07:40] Joey:  
 And not only we were mentioning last time we'd spoken about the camera movements and about how impossible camera moves are kind of off putting. And what I noticed with this chase scene, like aside from like the masters and the scale or everything, everything that happened on the road and like from the battle on top of the roof into the cockpit and to chasing the pirates, everything was kind of Grounded in a realistic way, you would film that stuff. There was a lot of like crash cam, like or camera cars, almost following the pirates. Yeah, even with the little bumps in the camera, they like really focused on that stuff. And then even just the like blocking everything. You're in the volume, and there probably is a little bit of restriction in how much you can move the camera. But they're able to come start on Burr outside of the windshield, then kind of slide the camera up around the car as you would have as a grip would normally rig that stuff to see. Mando fighting, then back down around again to see the pirates. And there's a lot of really cool imagery like that.
@@ -623,7 +623,7 @@ No, I knew it was too early for that because yeah, Ben Solo is would only be fiv
 Yeah. So what they could have done, what they could have done was instead of R2 show up behind Mark Hamill, Mark behind Luke, you have four-year-old. Ben walk out and go, " Come with me, Grogu. I'll I'll look after you until the end, and then just and then just do a thriller freeze frame eyes.
 
 [00:29:21] Adam:  
-Joey, I I won't consider my life complete until you direct a horror feature. I'm just I'm laying that out there.
+Joey, I won't consider my life complete until you direct a horror feature. I'm just I'm laying that out there.
 
 [00:29:29] Norm:  
 But of course the reaction from the fans have been just one of immense satisfaction, because this is a fulfillment of on live action at least. And I think you know it bears mentioning that you know Luke Skywalker has been portrayed in novelizations, in comic form, in video games, in animation. But there is something about live action that people hold especially precious. As even though everything else may or may not be canon, to see it on screen, to see the choreography, that that checked a box for a lot of people.
@@ -731,7 +731,7 @@ And then that wasn't even all of them.
 One more thing, and that's why even at the end of the episode, there were six minutes left. And you just watch the trail or watch the credits, and then you had a post-credit stinger announcing the book of Boba Fett.
 
 [00:34:40] Adam:  
-The thing is, is that the way I watch, my wife hasn't been watching Mandalorian with me. She will eventually because she can see how much fun I'm having watching it. But in general, what's happened is is that it's usually like I'm finishing an episode, she comes down just as the credits are rolling, and she's like, " Oh my god, these drawings and paintings are so beautiful." And I'm like, " Yeah, totally." And then the season finale happens, and it's all black, and I'm like, " Well, I guess there's nothing." And I turned it off. I didn't notice how much time there was left.
+The thing is, is that the way I watch, my wife hasn't been watching Mandalorian with me. She will eventually because she can see how much fun I'm having watching it. But in general, what's happened is that it's usually like I'm finishing an episode, she comes down just as the credits are rolling, and she's like, " Oh my god, these drawings and paintings are so beautiful." And I'm like, " Yeah, totally." And then the season finale happens, and it's all black, and I'm like, " Well, I guess there's nothing." And I turned it off. I didn't notice how much time there was left.
 
 [00:35:11] Norm:  
 The post-credit stinger. I mean, it's fan service because you know you go back to Jabba's palace. You have what's his name, Jabba's
@@ -794,10 +794,10 @@ Yeah.
 You have these episodes that have these characters. I mean, even Boba Fett. I'm glad he wasn't a main character. He was kind of a supporting character. That makes sense. They want to save a lot of his personality development for this next show, including Ahsoka and the rest. But I think that was a that was an odd thing at the time that I felt that I'm now understanding. Like, right, they're getting ready for a ton of shows.
 
 [00:38:30] Norm:  
-With these, a question though: Do you think because of the success of Mandalorian, I I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando. That's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like
+With these, a question though: Do you think because of the success of Mandalorian, I think just from a from an acknowledgement of the fans part of it, like Grogu's got to come back at some point, right? I don't think Grogu and Mando. That's the heart of the show. I think they're going to find a way somehow to reunite them. Maybe it's a time jump. Who knows, right? But is a Mandalorian the show their flagship show? Is that going to be the anchor for which all these shows kind of revolve around? And maybe that's a creative thing. Maybe like
 
 [00:39:05] Adam:  
-so is is Mando the Tony Stark of the Star Wars Extended Universe?
+so is Mando the Tony Stark of the Star Wars Extended Universe?
 
 [00:39:09] Norm:  
 Yeah, and is Filoni and Favreau is that the one they're most passionate about, perhaps? Because the one they grew from the ground up. Yeah, they have confirmed it's going to be a season three with Pedro Pascal. No other details there, but if they make that the show where they explore the history of Mandalore and Bo-Katan and the Dark Saber, right? I don't think it has to be a little more than that. I think they got to bring the Grogu of it back into it.

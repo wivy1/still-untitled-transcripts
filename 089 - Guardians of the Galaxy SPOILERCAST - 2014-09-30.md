@@ -871,10 +871,10 @@ Funny enough.
 [00:21:42] Norm:  
 And it made ninety ninety two millions opening weekend,
 
-[00:21:18] Will:  
+[00:21:44] Will:  
 Yeah.
 
-[00:21:18] Norm:  
+[00:21:45] Norm:  
 and then
 
 [00:21:46] Adam:  

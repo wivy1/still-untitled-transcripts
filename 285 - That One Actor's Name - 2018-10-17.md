@@ -1202,7 +1202,7 @@ So it starts with the X-15 flight. So it's kind of structured. It reminded me a 
 Yes.
 
 [00:28:01] Will:  
-In that. There's there's these kind of three key moments in Neil Armstrong's life that are focused on. Then they slot in the Apollo 1 fire because it's also an important moment because of the death of Ed White and the impact on the program. But it starts with the X-15 flight, the death of his child when he was a test pilot in Northern California. It goes. The next one is the Gemini Eight mission, which is the first docking mission, and there's a failure on the capsule.
+In that. There's these kind of three key moments in Neil Armstrong's life that are focused on. Then they slot in the Apollo 1 fire because it's also an important moment because of the death of Ed White and the impact on the program. But it starts with the X-15 flight, the death of his child when he was a test pilot in Northern California. It goes. The next one is the Gemini Eight mission, which is the first docking mission, and there's a failure on the capsule.
 
 [00:28:25] Adam:  
 Totally intense. Yeah. Super. I like that was a sequence I found physically exhausting.
@@ -1370,7 +1370,7 @@ I but I'm not so sure. I find myself very curious about the next about the rest 
 well, there's a thread. There's one thread thematically from Whiplash to La La Land to First Man, and it's that these professions and these accomplishments that are glamorized in public. He pulls the curtain back. A little bit on that, whether it's from musicians to acting Hollywood to the heroes in our space history, he does he definitely pulls that curtain a little back.
 
 [00:36:06] Will:  
-I mean, it's definitely not like the thing. The thing Gina said after we saw this was that it seemed like the kind of movie that couldn't be made until now, right? It's a more honest, raw look at this time in history. It was now 40, 50 years ago than we maybe were capable of it when we were kids. And I'm I'm I I kind of feel like Chazelle's taking a like the Danny Boyle path, right? Like instead of getting bogged down in one genre and becoming a genre director, he seems to be kind of like spreading his wings and trying a little bit of everything, which I I really appreciate.
+I mean, it's definitely not like the thing. The thing Gina said after we saw this was that it seemed like the kind of movie that couldn't be made until now, right? It's a more honest, raw look at this time in history. It was now 40, 50 years ago than we maybe were capable of it when we were kids. And I'm I kind of feel like Chazelle's taking a like the Danny Boyle path, right? Like instead of getting bogged down in one genre and becoming a genre director, he seems to be kind of like spreading his wings and trying a little bit of everything, which I I really appreciate.
 
 [00:36:43] Adam:  
 I do too. I do too. I so I as a space nut, I really enjoyed this film. As a film nut, I thought it was really lovely, and I thought I was surprised as a person with kids how sensitively it really showed the toll on a family of that kind of endeavor.

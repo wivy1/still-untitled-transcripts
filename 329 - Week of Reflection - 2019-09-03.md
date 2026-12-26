@@ -539,7 +539,7 @@ I think that's a really neat little
 subconsciously
 
 [00:14:29] Adam:  
-going on because they'll basically you'll you'll always get to it the 20% mark. You'll always get to this crap that's too hard, and then it slows down and it kind of shows you how to do the crap that's too hard, so that when the crap comes up again, now you're ready with the ba ba ba ba ba ba ba.
+going on because they'll basically you'll always get to it the 20% mark. You'll always get to this crap that's too hard, and then it slows down and it kind of shows you how to do the crap that's too hard, so that when the crap comes up again, now you're ready with the ba ba ba ba ba ba ba.
 
 [00:14:45] Will:  
 And that's the thing that it does too, as it progresses through the tracks on one difficulty level, especially with the first soundtrack.
@@ -809,7 +809,7 @@ All I've ever wanted is Aughra's orrery.
 Hmm. So that is CG. The orrery in the new show is CG.
 
 [00:24:29] Adam:  
-I never could imagine how they could afford to have built that thing on the movie. Yeah. There's there's an orrery in the first movie that will blow your freaking mind.
+I never could imagine how they could afford to have built that thing on the movie. Yeah. There's an orrery in the first movie that will blow your freaking mind.
 
 [00:24:37] Will:  
 It was the

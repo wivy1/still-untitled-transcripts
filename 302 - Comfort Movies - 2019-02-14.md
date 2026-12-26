@@ -71,7 +71,7 @@ It is, and one of the things that's beautiful about watching Peter go is he make
 In that way, it's not mass produced. Every pommel and hilt are made for each other.
 
 [00:01:34] Adam:  
-That's what I think. That's that's what I have feel like I've learned watching him go.
+That's what I think. That's what I have feel like I've learned watching him go.
 
 [00:01:38] Will:  
 I um,

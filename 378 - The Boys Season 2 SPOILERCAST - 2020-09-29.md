@@ -35,7 +35,7 @@ Hmm. So it's visibility. It's not.
 Yeah.
 
 [00:01:09] Norm:  
-Well, It's it's the tinting of the the sky, even the subtlest tinting.
+Well, It's it's the tinting of the sky, even the subtlest tinting.
 
 [00:01:14] Adam:  
 Yeah.
@@ -164,7 +164,7 @@ And I feel like on edge the whole time because the power dynamics of these chara
 right? Oh yeah, I was thinking about that a bit last night too. The fighting - I mean, as much of a stylized show it is, I mean, it does very much look and kind of feel like a Zack Snyder. Yeah. Watchmen or Justice League, but the fighting you never see superheroes kind of fighting each other. It's always like very quick explosion of violence, and you do realize that power dynamic is like so intense. Like there is no punching back and forth. I mean, except for like one scene you see in season two, which we get into later. But it really is like there is this menacing, like terrifying feeling of like being like every human that stands in front of a super and where things start to like tension starts to escalate. Yeah I get like chills, like just like oh god, how would I handle this? Like I cannot one wrong thing, one wrong word, and you're dead.
 
 [00:09:27] Adam:  
-You're reminding me, Joey, that the second season does that a lot. They let you watch the penny drop in somebody else's face as they're standing opposite Homelander and realizing the malevolent threat that they are directly in front of. And I like you, yeah, I always find it super chilling, and the actor that plays Homelander is is is exceptional.
+You're reminding me, Joey, that the second season does that a lot. They let you watch the penny drop in somebody else's face as they're standing opposite Homelander and realizing the malevolent threat that they are directly in front of. And I like you, yeah, I always find it super chilling, and the actor that plays Homelander is exceptional.
 
 [00:09:54] Norm:  
 Yeah, Antony Starr with yeah he has a grimace in him that like the shit-eating grin.
@@ -452,7 +452,7 @@ In real world rules.
 Yeah, and you're right, Joey. They don't waste a lot of time with fights where you're like, hmm, who's going to win this fight? They're all almost like one strike, and the loser is dead.
 
 [00:29:33] Joey:  
-Yeah, it's very effective for what they're trying to convey. The information they're trying to convey about who these people are and and their their temperament and like their attitude and like.
+Yeah, it's very effective for what they're trying to convey. The information they're trying to convey about who these people are and their temperament and like their attitude and like.
 
 [00:29:41] Adam:  
 There also is this other thing I just realized is in the first season, Vought and the Seven, the management of the Seven is under the Iron Fist of Elisabeth Shue's character. And she's terrific. It's great to see Elisabeth Shue again, and she's wonderful in that whole first season. But the second season also deals with the fact that there's a power vacuum. She's she was the one with the vision. She was holding it all together, literally holding Homelander's psyche together by letting her drink her, letting him drink her breast milk. I can't even believe I just said that sentence.

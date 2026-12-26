@@ -1151,7 +1151,7 @@ Yeah, I went back and like I I bought it in the bargain bin on Blu-ray at some p
 I remember thinking this will be tolerable and being and finishing it, going that was excellent.
 
 [00:30:52] Will:  
-Yeah, I I would watch, mean yeah I'll watch his movies anytime.
+Yeah, I would watch, mean yeah I'll watch his movies anytime.
 
 [00:30:56] Adam:  
 Banks,
@@ -1346,7 +1346,7 @@ No, it is.
 That is so many ginger beers.
 
 [00:35:22] Adam:  
-I know you should put that at the tail of the podcast. And Asahi Zero, man, if you know where I can get it in San Francisco, please let me know because I I have one of my people looking for it and we're not having any luck.
+I know you should put that at the tail of the podcast. And Asahi Zero, man, if you know where I can get it in San Francisco, please let me know because I have one of my people looking for it and we're not having any luck.
 
 [00:35:34] Will:  
 One of the things I realized is that you people don't sell birch beer on the West Coast.

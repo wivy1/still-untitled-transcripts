@@ -371,7 +371,7 @@ right.
 I'm going to try that next time.
 
 [00:11:19] Norm:  
-I guess it's like it's it's a it's a little bit of that character development. It just flushes out this is a ritual that she does.
+I guess it's like it's a little bit of that character development. It just flushes out this is a ritual that she does.
 
 [00:11:26] Adam:  
 Fascinating.
@@ -395,7 +395,7 @@ Drives me crazy because I had one and it didn’t. Yeah.
 So you go to New York soon?
 
 [00:11:37] Norm:  
-Yeah. Yeah. We've always talked. We've We've been New York together a bunch of times for New York Comic Con, and we've gone to like New York Maker Faire, and we've gone typically in the fall. Your favorite time in New York?
+Yeah. Yeah. We've always talked. We've been New York together a bunch of times for New York Comic Con, and we've gone to like New York Maker Faire, and we've gone typically in the fall. Your favorite time in New York?
 
 [00:11:53] Adam:  
 April or October.
@@ -479,7 +479,7 @@ No, I have not been in the model because that's where Maker Faire New York is ou
 The model is. Is shocking.
 
 [00:13:42] Norm:  
-It's it's the one where they in at the World's Fair. It was called, I think it was it was called the Futurama. It's and it's an animated miniature, and
+It's the one where they in at the World's Fair. It was called, I think it was called the Futurama. It's and it's an animated miniature, and
 
 [00:13:49] Adam:  
 it's effectively a scale miniature. I can't remember what scale,

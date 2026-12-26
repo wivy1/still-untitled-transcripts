@@ -263,10 +263,10 @@ I mean,
 this is a category I I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
 
 [00:07:57] Will:  
-It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is is because like it's it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But but when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
+It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is because like it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But but when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
 
 [00:08:19] Adam:  
-Yeah. No, it's it's so one of the weirdest days I ever spent as a as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
+Yeah. No, it's so one of the weirdest days I ever spent as a as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
 
 [00:08:41] Unknown speaker:  
 I remember this.

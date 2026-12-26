@@ -461,7 +461,7 @@ well, that's just open sky above us, isn't it?
 Yeah, yeah. There we go. Are you gonna try to watch any movies while you're here?
 
 [00:18:34] Adam:  
-Yeah, I gotta work my I gotta work up the energy to keep watching Black Mirror. Each episode is so dark and sad that I I need time for that. What are you thinking?
+Yeah, I gotta work my I gotta work up the energy to keep watching Black Mirror. Each episode is so dark and sad that I need time for that. What are you thinking?
 
 [00:18:46] Norm:  
 Well, it's it's funny we we did a spoiler cast last week of Shape of Water, and I got a few tweets saying, " Oh, you shouldn't do a spoiler cast when it's not out around the world yet." And being here, I went to a movie theater. You realize that the release schedules are completely they're different than in the U.S.
@@ -554,7 +554,7 @@ Yeah,
 that's something we usually find funny.
 
 [00:21:08] Norm:  
-Yeah, yeah. Maybe maybe it's the Flight of the Conchords humor. Like we're already kind of accustomed to that that humor. Yeah. But the film industry here has its own personality,
+Yeah, yeah. Maybe maybe it's the Flight of the Conchords humor. Like we're already kind of accustomed to that humor. Yeah. But the film industry here has its own personality,
 
 [00:21:21] Adam:  
 Yeah.
@@ -563,7 +563,7 @@ Yeah.
 and is we're getting we're knee deep in it right now.
 
 [00:21:25] Adam:  
-And it's great that I I love how well received Thor Ragnarok is because we need more weird tangents to our movie industry. We you know better and newer stranger voices always make the debate more interesting. That's just it's just a net good for everybody.
+And it's great that I love how well received Thor Ragnarok is because we need more weird tangents to our movie industry. We you know better and newer stranger voices always make the debate more interesting. That's just it's just a net good for everybody.
 
 [00:21:41] Norm:  
 Joe, are you going to do anything in the week while we're here? Any anything?

@@ -410,7 +410,7 @@ I'm thinking about like the one or two trucks that we have to pack up at the end
 Right, right,
 
 [00:12:26] Adam:  
-and that's I'm I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
+and that's I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
 
 [00:12:35] Norm:  
 And all the trucks become the walls of the city.
@@ -653,7 +653,7 @@ El Farolito,
 El Farolito, the burritos and the green salsa, the tomatillo salsa verde at El Farolito is my is just the best.
 
 [00:23:56] Jen:  
-I'll I'll check that out. I did get dim sum last weekend off of. I'm trying to think. It's like 24th Street, and I've wandered around Valencia a little bit. There, yeah, there's So much good food here.
+I'll check that out. I did get dim sum last weekend off of. I'm trying to think. It's like 24th Street, and I've wandered around Valencia a little bit. There, yeah, there's So much good food here.
 
 [00:24:08] Adam:  
 Ooh, ooh, Shizen vegan sushi on 14th and Valencia. S H I Z E N.

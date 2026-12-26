@@ -938,7 +938,7 @@ Oh yeah,
 and the level of complexity going on in what you see in his face and his in the interactions he's having is really compelling. It feels really
 
 [00:25:21] Will:  
-well. It's it's not the stereotype that you expect from that from that.  show.
+well. It's not the stereotype that you expect from that from that.  show.
 
 [00:25:25] Adam:  
 [speaker unclear: Will / Adam] There’s no there's no like all expectations are off. It feels like watching Louie for the first time, right? Like [speaker unclear: Will / Adam] remember how so Louie to me the first season didn't hit its stride. It's still freaking amazing, but the episode in the first season that made me catch my breath was the bully, the first season of Louie.

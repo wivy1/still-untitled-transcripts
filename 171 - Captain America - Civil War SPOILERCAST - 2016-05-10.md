@@ -176,7 +176,7 @@ Yes.
 Which is remains one of the most beautiful, slow-burning shows ever made.
 
 [00:03:53] Will:  
-Like on your list of follow-on shows, like shows that followed another successful show. It's it's top of the pile, you think, or is it like Laverne and Shirley?
+Like on your list of follow-on shows, like shows that followed another successful show. It's top of the pile, you think, or is it like Laverne and Shirley?
 
 [00:04:01] Adam:  
 No, no, no, no, no. It's not even remotely close to Laverne and Shirley. It's absolutely top of the pile.
@@ -659,7 +659,7 @@ Years ago at the what do you call it? The Young Scientists Challenge, which is a
 It sounds like that should be like an evil contest, right?
 
 [00:15:07] Adam:  
-Well, so at the one of the early ones, Jamie and I were judges. This is like 2004 or something like that, and Walter Isaacson gave the keynote speech on the final night of the Young Scientists Challenge. And he he's a wonderful writer, very important historian, but boy, did that guy not read a room.
+Well, so at the one of the early ones, Jamie and I were judges. This is like 2004 or something like that, and Walter Isaacson gave the keynote speech on the final night of the Young Scientists Challenge. And he's a wonderful writer, very important historian, but boy, did that guy not read a room.
 
 [00:15:27] Will:  
 Oh yeah!
@@ -779,7 +779,7 @@ Okay, so
 you like the guy with the shield, or you like the guy with the repulsor guns?
 
 [00:17:46] Will:  
-That's that's where I ended up. Like I walked out of that movie, was like, and Gina asked me when I got home, did you did you like this movie? Was it good? And I was like, it was really, it was good.
+That's where I ended up. Like I walked out of that movie, was like, and Gina asked me when I got home, did you did you like this movie? Was it good? And I was like, it was really, it was good.
 
 [00:17:55] Adam:  
 Let me actually. So let me just say, I thought it was fantastically made. All the action sequences were terrific. The grabbing of the motorcycle, spinning it.

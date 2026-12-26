@@ -578,7 +578,7 @@ Cameron Beyl,
 what's that?
 
 [00:13:24] Will:  
-I think is the director. Is is the filmmaker who does the essays?
+I think is the director. Is the filmmaker who does the essays?
 
 [00:13:24] Norm:  
 Okay,
@@ -590,7 +590,7 @@ B Y L. [unclear: I’m not even pronouncing / I’m pronouncing] it wrong.
 Really, really, really enjoyable. And if you like, if there's like, there's a bunch of filmmakers in his series that he's made series about, and if you're like a Fincher addict like me, it's just a, just like like eating candy. It’s delicious.
 
 [00:13:45] Will:  
-I had no idea that was Fincher. I'm I'm really, but infinitely more because like like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than than we all saw in theaters.
+I had no idea that was Fincher. I'm really, but infinitely more because like like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than than we all saw in theaters.
 
 [00:13:58] Adam:  
 We all remember, yeah,

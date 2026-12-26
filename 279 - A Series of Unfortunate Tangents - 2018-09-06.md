@@ -683,7 +683,7 @@ Yes,
 it's the eighth movie in the Ocean's franchise.
 
 [00:15:25] Adam:  
-There's there's a bunch of gaps.
+There's a bunch of gaps.
 
 [00:15:26] Will:  
 Yeah, turns out they're working. They're working. There's gonna be some prequels,
@@ -1124,7 +1124,7 @@ That is, I'm, I'm really impressed.
 this is why I go on the wikis after watching everything.
 
 [00:27:07] Will:  
-Hold on, I thought you're you're not talking about the guy who played the the alien host in the first one.
+Hold on, I thought you're not talking about the guy who played the the alien host in the first one.
 
 [00:27:14] Adam:  
 In the first
@@ -1469,7 +1469,7 @@ For example, in literature, there's a list of books, and then there's a list of 
 So this is a list of lists.
 
 [00:34:30] Will:  
-It's a list of lists of lists. So it's it's all of the lists of lists listed on Wikipedia.
+It's a list of lists of lists. So it's all of the lists of lists listed on Wikipedia.
 
 [00:34:37] Adam:  
 Oh, okay. So it's just tertiary.
@@ -1544,7 +1544,7 @@ So I read John Scalzi's book, The Collapsing Empire, which came out last year.
 Yeah, how is it?
 
 [00:36:11] Will:  
-It's fabulous. It is a parable for it's it's in in the same way that Seveneves and Aurora, the Kim Stanley Robinson book. I think we talked about both of those a couple years ago.
+It's fabulous. It is a parable for it's in the same way that Seveneves and Aurora, the Kim Stanley Robinson book. I think we talked about both of those a couple years ago.
 
 [00:36:20] Adam:  
 I've never, I haven't read Aurora.

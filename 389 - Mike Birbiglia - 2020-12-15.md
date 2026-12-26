@@ -116,7 +116,7 @@ So I can see 40 people right here.
 Wow.
 
 [00:08:01] Mike Birbiglia:  
-And if I'm monologuing to two, I can see 40 people right here and 40 different people right there. So when I go back to to three, it's like it it actually is the effect of It's a type of being in the same room. It's not being in the same room, but it's a type of it.
+And if I'm monologuing to two, I can see 40 people right here and 40 different people right there. So when I go back to to three, it's like it actually is the effect of It's a type of being in the same room. It's not being in the same room, but it's a type of it.
 
 [00:08:23] Norm:  
 Well, it also looks like even.
@@ -173,7 +173,7 @@ And the thing I love about it is, it's. Oh, I think I've surmised that the whole
 Agreed.
 
 [00:11:46] Adam:  
-And and it's clear that you are a student that you like love the challenge of both the the complication of jokes and finding new ways to tell them and finding new avenues to figure them out. So this is just another avenue, isn't it?
+And it's clear that you are a student that you like love the challenge of both the complication of jokes and finding new ways to tell them and finding new avenues to figure them out. So this is just another avenue, isn't it?
 
 [00:12:01] Mike Birbiglia:  
 Not only that, it's actually forced me to write more.
@@ -260,7 +260,7 @@ even you could you you could even you can edit it in here if people want to just
 We will totally do that. I saw a picture of you on stage, filled with toys, and then I started watching the special, and it was a blank stage, and I started thinking, how are the toys going to get out there? I know they're coming out. How are they getting out? And when they came out, I was like, " Yes!" I was so happy.
 
 [00:22:02] Mike Birbiglia:  
-You know what's so funny about that is - is it? So, so how it happened was I was on tour with the material for a couple years, and what I found was the when I would get to the part of the show, and I would say, and my and the next morning, my daughter was born, and you could feel in the room that they thought the show was over, and this is - you could just feel it. You thought that there was going to be a lights cue, like you could just feel in the room. They might as well have just been like, just like literally walking out of the theater when I say our daughter is born, and I'm like, oh no, there's 25 minutes left in the show. There's a lot of journey. That is crucial. That needs to be done. And so I actually I called my director Seth and my producer Ira Glass. And I was like, well, what are we gonna do? Like, we gotta do something to indicate that there's a lot more show. And I said to and Ira Glass said to me on the he goes, you can just do. And I said I I suggested my first suggestion was, what if we do some kind of radical light cue or radical set change, just just something big? Like, I don't know what it is. And Ira goes, well, it's theater. You can do anything. Like, you can literally just be toys and kids' shit everywhere? And I go, that's it. That's it. That's it. You know? Like immediately on the phone, I was like, that's it. And then and I. I had just seen this play in New York called Yerma, which is a British play, very differently themed. I mean, very different tone, very serious play. But it was one of those things where you would have loved it because it was lights down, lights up, different set. You know, it was one of those ones where you just go, " How on earth are they doing this?" And
+You know what's so funny about that is - is it? So, so how it happened was I was on tour with the material for a couple years, and what I found was the when I would get to the part of the show, and I would say, and my and the next morning, my daughter was born, and you could feel in the room that they thought the show was over, and this is - you could just feel it. You thought that there was going to be a lights cue, like you could just feel in the room. They might as well have just been like, just like literally walking out of the theater when I say our daughter is born, and I'm like, oh no, there's 25 minutes left in the show. There's a lot of journey. That is crucial. That needs to be done. And so I actually I called my director Seth and my producer Ira Glass. And I was like, well, what are we gonna do? Like, we gotta do something to indicate that there's a lot more show. And I said to and Ira Glass said to me on the he goes, you can just do. And I said I suggested my first suggestion was, what if we do some kind of radical light cue or radical set change, just just something big? Like, I don't know what it is. And Ira goes, well, it's theater. You can do anything. Like, you can literally just be toys and kids' shit everywhere? And I go, that's it. That's it. That's it. You know? Like immediately on the phone, I was like, that's it. And then and I. I had just seen this play in New York called Yerma, which is a British play, very differently themed. I mean, very different tone, very serious play. But it was one of those things where you would have loved it because it was lights down, lights up, different set. You know, it was one of those ones where you just go, " How on earth are they doing this?" And
 
 [00:24:22] Adam:  
 Theater, it's so immediate. It's almost shocking, right? Like because you're in the room with it, it's way more affecting than any other medium.
@@ -350,7 +350,7 @@ Yeah. I don't know how they unpacked a better show in the film, but he, Derek an
 Yeah. It's uncanny. I mean, if people are watching this and they're looking for something that makes you laugh and think and feel emotions, In and of Itself, I think is on Hulu or it's going to be on Hulu any day now. It like put it on your queue, whatever it is. Like, holy cow! Like, I honestly I get choked up thinking about it now.
 
 [00:30:03] Adam:  
-Oh no! 100%. I. Also, actually, I think it intersects. The three of us have public personas, and and a public person. I think the show speaks deeply to the side that we decide to show people and the side that we don't. And when you're in the business of being front public facing, all the psychological machinations that happen in there are are I think augmented in some ways. And he speaks deeply to that.
+Oh no! 100%. I. Also, actually, I think it intersects. The three of us have public personas, and a public person. I think the show speaks deeply to the side that we decide to show people and the side that we don't. And when you're in the business of being front public facing, all the psychological machinations that happen in there are are I think augmented in some ways. And he speaks deeply to that.
 
 [00:30:33] Mike Birbiglia:  
 Yeah, yeah, because when you walk into the show and you see in the film that when people walk into the show, they choose, you know, a card that that describes who they are. It's like an optimist, you know, a magician, a like a rainmaker, you know, a provider, a father, a son whatever the thing is. And I think that mine, and then I don't want to give away what happens, but like I think mine was optimist when I went. I went twice, but I think that was what it was.
@@ -371,7 +371,7 @@ it's very intense.
 Well, I guess the final magic trick in the show is a transformation that I don't think a magician has ever tried before - a kind of transformation - and the film perfectly illustrates that transformation.
 
 [00:31:55] Mike Birbiglia:  
-It really does, and like I think I said this to Derek, and I said it to Frank also, but I I said that there are things that they're doing on film that they're capturing that we as filmmakers. Of narrative film, and of course Frank is a narrative filmmaker also. But we're always trying to capture with performance, always.
+It really does, and like I think I said this to Derek, and I said it to Frank also, but I said that there are things that they're doing on film that they're capturing that we as filmmakers. Of narrative film, and of course Frank is a narrative filmmaker also. But we're always trying to capture with performance, always.
 
 [00:32:20] Adam:  
 Yeah.
@@ -419,7 +419,7 @@ Green Room, yeah,
 yeah, yeah. That has that vibe,
 
 [00:36:37] Adam:  
-and I I I found it really yeah. I the creative process, listening to it happening, listening to you bounce these ideas off other comedians is thrilling. Because also, you guys don't tend to laugh at each other either. You don't,
+and I found it really yeah. I the creative process, listening to it happening, listening to you bounce these ideas off other comedians is thrilling. Because also, you guys don't tend to laugh at each other either. You don't,
 
 [00:36:51] Norm:  
 yeah, yeah,
@@ -437,7 +437,7 @@ Yeah,
 yeah. I've heard that that's the same in The Simpsons writing room. There's not a lot of actual laughing in a comedy writer.
 
 [00:37:04] Mike Birbiglia:  
-Oh, interesting. Yeah. Now that makes a ton of sense. I mean, I. I think that that's the mark of like when you can really get something going that you can tell is gonna go the distance is when it's a group of comedians laughing. You go like, oh, I think we might be onto something here. Like I I literally remember there's a story in My Girlfriend's Boyfriend where I talk about being in seventh grade on the Scrambler ride, and it's like it's a circle inside of a circle. It was originally designed by doctors. It was called the Shitzer Panzerator, and it was and it was it's just this really silly bit about essentially me having a crush on this girl, going on a ride, and then throwing up on the ride. And I remember in my living room in you know 10 15 years ago pitching that idea to my director Seth and my brother Joe just from memory. You know I hadn't written it, and them just laughing so hard, and like we all knew at that moment like that's in the show.
+Oh, interesting. Yeah. Now that makes a ton of sense. I mean, I. I think that that's the mark of like when you can really get something going that you can tell is gonna go the distance is when it's a group of comedians laughing. You go like, oh, I think we might be onto something here. Like I literally remember there's a story in My Girlfriend's Boyfriend where I talk about being in seventh grade on the Scrambler ride, and it's like it's a circle inside of a circle. It was originally designed by doctors. It was called the Shitzer Panzerator, and it was and it was it's just this really silly bit about essentially me having a crush on this girl, going on a ride, and then throwing up on the ride. And I remember in my living room in you know 10 15 years ago pitching that idea to my director Seth and my brother Joe just from memory. You know I hadn't written it, and them just laughing so hard, and like we all knew at that moment like that's in the show.
 
 [00:38:12] Adam:  
 Okay. So I'm chal I'm challenging you now because you like to talk about your body being a lemon. I want to tell you having seen that.
@@ -479,7 +479,7 @@ Yeah, and was good and uh not that I'm any Chris Farley, who is, but I think lik
 Yes. No, I get that. I just was you tend to talk about it being uncoordinated, and I'm just going to say that those are two of my favorite bits of physical comedy ever.
 
 [00:39:58] Mike Birbiglia:  
-That make that means the world to me. It's that interesting thing about that. Both of those bits, and this is sort of an interesting. If people are writers or performers, this is sort of an artist journey tidbit, which is those are both bits that I had thought of doing on stage. 10 years earlier, when I was maybe 20 to 23 years old, but early on in my career, I was just doing like one-liners, and I I didn't move on stage. I just had microphone stand, and I would say my one-liners, and I couldn't conceive of the idea that this Mike Birbiglia persona on stage could ever act out what it looked like to be a roller suitcase.
+That make that means the world to me. It's that interesting thing about that. Both of those bits, and this is sort of an interesting. If people are writers or performers, this is sort of an artist journey tidbit, which is those are both bits that I had thought of doing on stage. 10 years earlier, when I was maybe 20 to 23 years old, but early on in my career, I was just doing like one-liners, and I didn't move on stage. I just had microphone stand, and I would say my one-liners, and I couldn't conceive of the idea that this Mike Birbiglia persona on stage could ever act out what it looked like to be a roller suitcase.
 
 [00:40:45] Adam:  
 Right.
@@ -512,7 +512,7 @@ Right.
 Right. Because because he was like I can't wait to get back and I'm like I can't wait to get back and then some people are like oh this is nice how I don't have to go out on the road.
 
 [00:42:41] Adam:  
-I feel the same way. I I've done a lot of touring over the years and I I can't wait to get to tell stories on stage again because it's just a different way to tell stories.
+I feel the same way. I I've done a lot of touring over the years and I can't wait to get to tell stories on stage again because it's just a different way to tell stories.
 
 [00:42:50] Mike Birbiglia:  
 Here's what I tell me what you're the reason why you crave it so much. I love knowing in person. I love sharing a story and finding out like is that something you've experienced basically because that's what the laughter and applause or awes or oohs and all that kind of stuff is where you go oh. That's not just something that I experience.
@@ -557,7 +557,7 @@ There's a you know there's a I couldn't recommend more a theater in Minneapolis 
 oh I don't know.
 
 [00:44:13] Mike Birbiglia:  
-They have a thrust stage. It's in a theater complex that has, I think, the three different theaters. But for what for whatever reason, I think it's like no one. It's like 1,000 seats, and it's like no one is more than I I would say like 50 feet from the stage. Like it's so intimate, you just can't even believe it. But it's also very hard to book. It's like everyone wants to get in there. Like it's a real marvel of our architecture.
+They have a thrust stage. It's in a theater complex that has, I think, the three different theaters. But for what for whatever reason, I think it's like no one. It's like 1,000 seats, and it's like no one is more than I would say like 50 feet from the stage. Like it's so intimate, you just can't even believe it. But it's also very hard to book. It's like everyone wants to get in there. Like it's a real marvel of our architecture.
 
 [00:44:41] Adam:  
 Oh wow!

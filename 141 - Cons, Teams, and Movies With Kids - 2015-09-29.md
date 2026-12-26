@@ -527,7 +527,7 @@ Well, and it was an interesting paean to like the power of nostalgia. The whole 
 Okay.
 
 [00:16:03] Will:  
-Because we haven't it's not something we've really talked about a bunch. And there's there's a massive swing. On kids' movies, from
+Because we haven't it's not something we've really talked about a bunch. And there's a massive swing. On kids' movies, from
 
 [00:16:11] Adam:  
 from like absolutely mundane and unwatchable.

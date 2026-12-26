@@ -365,7 +365,7 @@ Oh, they go actor's choice.
 I don't know. I have no idea.
 
 [00:08:41] Norm:  
-Yeah, it's all interesting behind the scenes on the production of this you know four hour broadcast that that makes it fascinating.
+Yeah, it's all interesting behind the scenes on the production of this you know four hour broadcast that makes it fascinating.
 
 [00:08:48] Will:  
 This is the first year in a long time that I'd seen the majority of the Best Picture nominees.
@@ -422,7 +422,7 @@ Best song too. Yeah. I mean, Coco in this year's Best Animated Field was like if
 You saw Boss Baby.
 
 [00:10:50] Will:  
-I saw. Oh, believe me, let me tell you, I've seen some Boss Baby. It's it's Alex Baldwin's finest role. So that's not true. Yeah. No, it's like Coco. We watched Coco again this weekend, and it it is an astounding film.
+I saw. Oh, believe me, let me tell you, I've seen some Boss Baby. It's Alex Baldwin's finest role. So that's not true. Yeah. No, it's like Coco. We watched Coco again this weekend, and it it is an astounding film.
 
 [00:11:03] Adam:  
 It's so good.
@@ -797,7 +797,7 @@ that's great.
 That's really good.
 
 [00:22:45] Adam:  
-Also, Going back to the Academy Awards, I I want to now see a movie with Gal Gadot and Armie Hammer in it, simply because those two are so pretty.
+Also, Going back to the Academy Awards, I want to now see a movie with Gal Gadot and Armie Hammer in it, simply because those two are so pretty.
 
 [00:22:54] Will:  
 Yeah,
@@ -836,7 +836,7 @@ Yeah, right, right, right,
 yeah, this year.
 
 [00:23:26] Will:  
-Yeah, so, so I, I, you know, this is completely off topic. I want to shout out. I finally watched Justice League, which is not a good movie in a lot of really important ways, but it was fun.
+Yeah, so I, you know, this is completely off topic. I want to shout out. I finally watched Justice League, which is not a good movie in a lot of really important ways, but it was fun.
 
 [00:23:35] Adam:  
 Okay,

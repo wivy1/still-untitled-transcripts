@@ -29,7 +29,7 @@ dabbler of everything,
 member of the Tested family, Beverly. It's good to see you.
 
 [00:00:23] Beverly:  
-Ah, it's good to be here. Yeah, it's so nice to to talk to you and Norm today. It's been it's been a while. It's been almost a year since New York City Comic Con,
+Ah, it's good to be here. Yeah, it's so nice to talk to you and Norm today. It's been it's been a while. It's been almost a year since New York City Comic Con,
 
 [00:00:34] Adam:  
 Yeah.
@@ -59,7 +59,7 @@ Yeah, exactly. And without those deadlines what is motivating you? Where's the f
 Even if you're organized, you're still freaking out. But the idea that you end up going to the con after all of that labor, and the labor gets hyper and more intense, and then you show up, and everybody else has been going through the same thing, so you get that communal experience of the suffering and the joy that you've all experienced.
 
 [00:03:38] Beverly:  
-Exactly, and then you get to you know interact with everyone and say, " Oh, I've been watching you build this for the whole time you've been making it, and I just really want to tell me about this process that you used, and I can I touch your your your costume, please," and you know all of that, all of those experiences we can't have right now, and I'm just I'm just dying to go to another convention to to experience that again.
+Exactly, and then you get to you know interact with everyone and say, " Oh, I've been watching you build this for the whole time you've been making it, and I just really want to tell me about this process that you used, and I can I touch your your your costume, please," and you know all of that, all of those experiences we can't have right now, and I'm just I'm just dying to go to another convention to experience that again.
 
 [00:04:01] Adam:  
 Yeah,
@@ -86,13 +86,13 @@ Yeah. Well i think that with this new tech, well, what, the technology that is v
 Yeah.
 
 [00:05:51] Beverly:  
-Because you don't have to. Because like for me, being in a costume and missing all of the panels maybe I want to hang out at at at my hotel room in between costumes and attend a panel in between. I don't know what's that going to look like. It's kind of exciting to think about.
+Because you don't have to. Because like for me, being in a costume and missing all of the panels maybe I want to hang out at my hotel room in between costumes and attend a panel in between. I don't know what's that going to look like. It's kind of exciting to think about.
 
 [00:06:06] Norm:  
 Yeah. Have you participated in the cosplay tracks of virtual cons, the masquerades, or any of those panels?
 
 [00:06:17] Beverly:  
-Kind of indirectly, and indirectly meaning, I I I have a group called SheProp, which is a group that is for cosplayers and makers that identify as female, non-binary, or trans artists of special effects makeup artists of all kinds. Started as a Facebook group and has since gotten a little bit of a boost because I've had time to do things like panels and more podcast interviews. I have a little podcast that I do with them as well, so that I can have some one-on-one time with these people that I've been wanting to talk to, which started before the pandemic. But the panel Track has been interesting because it started as, " Hey, let's do a SheProp panel at WonderCon online." And so a group of the members did that, and then that kept happening. I was like, " Well, I think I'm going to get a Zoom account, and I think I'm going to open this up to whoever in the group wants to get together and and and talk about whatever they want to talk about." And so I have one one of my admins of the group Abby AbbyCat Cosplay. She's phenomenal. She is so great at panels. She was like, " I'm going to do this," and she's done like seven of them so far, which is great. But it also means that I have to edit all of these things. So that is that's another another layer of things that I I didn't expect I was going to have to be doing so much of in 2020. But yeah, so indirectly participating in the panel track both at virtual cons and also kind of on our own because. We realize we don't really need to have a convention to have that platform available to people.
+Kind of indirectly, and indirectly meaning, I have a group called SheProp, which is a group that is for cosplayers and makers that identify as female, non-binary, or trans artists of special effects makeup artists of all kinds. Started as a Facebook group and has since gotten a little bit of a boost because I've had time to do things like panels and more podcast interviews. I have a little podcast that I do with them as well, so that I can have some one-on-one time with these people that I've been wanting to talk to, which started before the pandemic. But the panel Track has been interesting because it started as, " Hey, let's do a SheProp panel at WonderCon online." And so a group of the members did that, and then that kept happening. I was like, " Well, I think I'm going to get a Zoom account, and I think I'm going to open this up to whoever in the group wants to get together and talk about whatever they want to talk about." And so I have one one of my admins of the group Abby AbbyCat Cosplay. She's phenomenal. She is so great at panels. She was like, " I'm going to do this," and she's done like seven of them so far, which is great. But it also means that I have to edit all of these things. So that is that's another another layer of things that I didn't expect I was going to have to be doing so much of in 2020. But yeah, so indirectly participating in the panel track both at virtual cons and also kind of on our own because. We realize we don't really need to have a convention to have that platform available to people.
 
 [00:08:07] Adam:  
 I have been surprised the more I do Zoom meetings with friends, and again, it's been - I've been my inertia has been strong, but each time I do it, especially with professional friends, I finish feeling very much like I've just had a good dinner party.
@@ -104,7 +104,7 @@ Totally, yeah, that's like the perfect way to put that too. Absolutely.
 There's every now and then the group shares a laugh, and I forget that we're not in the same room because we're all giggling about the same stupid thing, and somehow that feels super. That feels like the hug that I miss so much.
 
 [00:08:42] Beverly:  
-exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
+exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
 
 [00:09:30] Adam:  
 I totally agree. The A/B testing that 2020 is requiring is extensive.
@@ -164,7 +164,7 @@ I try. I try to at least do as many photos as I can, unless I'm really tired or 
 Every single, every time.
 
 [00:15:42] Beverly:  
-Yeah. And and so I did do a better job this time with documenting my at least the the helmet build, which I didn't really document the first time around because I was in a time crunch and it takes a long time to set up a camera and like move it around. And
+Yeah. And so I did do a better job this time with documenting my at least the helmet build, which I didn't really document the first time around because I was in a time crunch and it takes a long time to set up a camera and like move it around. And
 
 [00:15:56] Norm:  
 it's stressful too.
@@ -200,7 +200,7 @@ Well, they should love it. I mean, it's Billie Eilish.
 I hope they do.
 
 [00:17:15] Norm:  
-I think the the camera system Adam developed was um was one of the last videos that we filmed like a little bit of show and tell right before we went into lockdown because you were already experimenting with the a monopod and that kind of clamp. It's iterated since then, but yeah, we definitely should revisit it. And
+I think the camera system Adam developed was um was one of the last videos that we filmed like a little bit of show and tell right before we went into lockdown because you were already experimenting with the a monopod and that kind of clamp. It's iterated since then, but yeah, we definitely should revisit it. And
 
 [00:17:31] Adam:  
 I added some sections to it to make it more versatile, and now I can. Now I'm actually realizing, oh, I need to actually cut areas of every single workbench so I can clamp the camera in the corner.
@@ -251,7 +251,7 @@ Yeah.
 So.
 
 [00:21:33] Adam:  
-And I I often need a lot of guidance. Norm is a fabulous photographer for me because he understands precisely the superhero pose I want, even if it feels weird. And he'll say,
+And I often need a lot of guidance. Norm is a fabulous photographer for me because he understands precisely the superhero pose I want, even if it feels weird. And he'll say,
 
 [00:21:43] Unknown speaker (Adam or Beverly):  
 Right.
@@ -269,7 +269,7 @@ Oh, we had this whole thing with my Captain America. With Captain America, it tu
 But Beverly, when you talk about that vulnerability, right? Like, it's it works. It's both ways, and I'm sure your husband feels it too. Where there's that sense of responsibility on both sides, where you as the cosplayer want to make sure you know you're going to be a good model for the camera, but then as the photographer, right? Like, we want to make sure you fulfill what the cosplayer has built and designed, and helping them achieve that character too.
 
 [00:22:52] Beverly:  
-Oh yeah, absolutely, and we talk about that actually a lot. He says he that I always make him nervous when it's me as has his photography subject. Like, what are you talking about? I'm just standing there, like an awkward potato, in front of you, waiting for you to give me like the posing direction that I need. And I always think that's really interesting because I have so much faith in what he is doing because I he is he's one of the when I watch him work with other cosplayers and other subjects, he does he's he interacts the same way. So I feel very very much like well cared for in his hands, and I know that whatever it is that's happening on the camera that he is seeing, that is going to be amazing, and I'm going to be blown away. And yeah, so I I I think it's interesting. We are very very lucky that we have the space in our house for him to have a photo studio that is set up all the time, and we can have friends like pop in there. I mean, not too many friends these days because no one can come over, but yeah, it's really great to have this space to have. To be able to play and disconnect from our house as our living space during this lockdown, it's a big deal.
+Oh yeah, absolutely, and we talk about that actually a lot. He says he that I always make him nervous when it's me as has his photography subject. Like, what are you talking about? I'm just standing there, like an awkward potato, in front of you, waiting for you to give me like the posing direction that I need. And I always think that's really interesting because I have so much faith in what he is doing because I he is he's one of the when I watch him work with other cosplayers and other subjects, he does he's he interacts the same way. So I feel very very much like well cared for in his hands, and I know that whatever it is that's happening on the camera that he is seeing, that is going to be amazing, and I'm going to be blown away. And yeah, so I think it's interesting. We are very very lucky that we have the space in our house for him to have a photo studio that is set up all the time, and we can have friends like pop in there. I mean, not too many friends these days because no one can come over, but yeah, it's really great to have this space to have. To be able to play and disconnect from our house as our living space during this lockdown, it's a big deal.
 
 [00:24:09] Adam:  
 I'm curious do you ever have a second dresser with you to help you get the costume up and running and to keep eyes on some of the important parts?
@@ -338,13 +338,13 @@ Right, yeah.
 I've certainly on Halloween here in San Francisco, I tend to put on a costume. But last Halloween, I put on Captain America, and I rode my Onewheel across San Francisco as Captain America therapy because I thought my therapist should see me in my natural state.
 
 [00:29:33] Beverly:  
-That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. the other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. There’s a, I I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
+That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. the other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. There’s a, I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
 
 [00:30:21] Adam:  
 That's really exciting.
 
 [00:30:22] Beverly:  
-Yeah, it's very exciting. And I think that I've always wanted the cosplay community to be more of a place of like sharing and collaborating, and I I think that this is one one thing that is a positive that is coming out of this pandemic, on top of other things.
+Yeah, it's very exciting. And I think that I've always wanted the cosplay community to be more of a place of like sharing and collaborating, and I think that this is one thing that is a positive that is coming out of this pandemic, on top of other things.
 
 [00:30:37] Adam:  
 Yeah,
@@ -359,7 +359,7 @@ I that is really exciting to hear about that because you know that's one of my f
 Yeah, I think it speaks to people's confidence in themselves as well because when you put your things, your work out online and say, " Hey, I know how to do this, and here's how to do it," that making that leap is like a big. It's putting yourself out there. It's making yourself vulnerable to a lot, and I haven't talked to anyone specifically about this, but I can from my own experience, I I know how scary it can be sometimes when you haven't done a lot of that and you're trying it out for the first time, and so I see some some risk taking as well, which is great. And it might also speak to the fact that people just want to have that interaction with people.
 
 [00:31:48] Adam:  
-Well, and I think the confidence that you're talking about is is a confidence that their experience will be useful.
+Well, and I think the confidence that you're talking about is a confidence that their experience will be useful.
 
 [00:31:55] Beverly:  
 Right. Yeah.

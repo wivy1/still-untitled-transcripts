@@ -155,7 +155,7 @@ It all works out. Yeah.
 And So I go to Thing One and Thing Two after I heard that, and I go to Thing One. I say, were there boobies on the street? He goes, no, not that I, no, I really genuinely tells me no. I go to Thing Two and I'm like, were there boobies on the street? He goes, oh yeah.
 
 [00:03:19] Will:  
-I moved into a loft on in South of Market at at 11th and Folsom the week before Folsom Street Fair. It was a completely different kind of experience. Yeah, don't don't if you're a kid, don't Google that. Just just move on. But
+I moved into a loft on in South of Market at 11th and Folsom the week before Folsom Street Fair. It was a completely different kind of experience. Yeah, don't don't if you're a kid, don't Google that. Just just move on. But
 
 [00:03:33] Adam:  
 No, yeah.
@@ -299,7 +299,7 @@ Well, you groom them
 In the deep end.
 
 [00:09:33] Adam:  
-I believe I might I might commission one of my old colleagues from ILM to to put it together.
+I believe I might I might commission one of my old colleagues from ILM to put it together.
 
 [00:09:38] Norm:  
 Oh, professionals,
@@ -401,7 +401,7 @@ I like to think that I do the same thing. I think about things for a while and t
 Well, figuring out what your career is.
 
 [00:12:42] Adam:  
-Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those. Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on.
+Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those. Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on.
 
 [00:13:11] Will:  
 Can I do this better, faster?
@@ -428,7 +428,7 @@ Totally.
 If you're mowing you try to figure out what how you get your fastest lap.
 
 [00:13:44] Norm:  
-I I think if you you can work hard without working smart, but if you work hard long enough, the smarts come.
+I think if you can work hard without working smart, but if you work hard long enough, the smarts come.
 
 [00:13:49] Adam:  
 They come, but you do need to ask yourself, " What am I doing? " it's like the you do need to run a subroutine that says, " Am I doing this right? Am I doing it fast enough? Could I be doing it more efficiently? " Because I see. I had to tell our shop guys at MythBusters, unless I say that the measurements matter, don't measure.
@@ -473,7 +473,7 @@ The smell of European polymer chains being slowly destroyed by the sun.
 This is a cologne you need to get.
 
 [00:15:36] Adam:  
-And I I learned to work on cars on that car. That that was the car that taught me. That was what the Wired article was about. I have a car which has has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
+And I learned to work on cars on that car. That that was the car that taught me. That was what the Wired article was about. I have a car which has has been fully restored. It's a 1982 BJ42 short wheelbase Land Cruiser.
 
 [00:15:52] Will:  
 Oh, cool!
@@ -671,7 +671,7 @@ film stuff.
 Is that work that you could do and learn? Would that give you the skill to do something that's more in demand?
 
 [00:22:07] Adam:  
-Well, the it's. I'm not even sure. The the play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight it's going to be it's it's not going to be constant but you're going to get more work if you turn out to also be a great designer
+Well, the it's. I'm not even sure. The play the place in which you would get into that you know you'd almost be doing it from an art direction standpoint like there is making props which when you say oh I'd like to make props for a living there's making props in which if you want to do that you can do it for theater all day long theater always needs props and you know you're going to get $10 and three days to make something really complex but it's a great training ground if you want to make props for movies, um, well you could try and get hired by a prop shop but again work is going to be tight it's going to be it's not going to be constant but you're going to get more work if you turn out to also be a great designer
 
 [00:22:52] Will:  
 okay
@@ -770,7 +770,7 @@ Pass not pass for the breadth classes.
 Wow!
 
 [00:25:14] Adam:  
-And here is, and here this is, and once again, the caveat is is that I'm giving advice about going to college, and I never went there myself.
+And here is, and here this is, and once again, the caveat is that I'm giving advice about going to college, and I never went there myself.
 
 [00:25:20] Norm:  
 Well, it's the thing you go to college, and you always want to go. You wish you could have gone later in life.
@@ -785,7 +785,7 @@ Well, we didn't know you back then.
 Oh, you're really glad you didn't know me back then.
 
 [00:25:38] Will:  
-Oh, you wouldn't have tolerated our BS back then. The other thing I was going to say is, if you want to do, find a way to do stuff and have have other people help fund your habit. So on the RPF, a lot of times, and in other places, like our friend Harrison Krix's Volpin Props has built a business of making props basically by by having people commission stuff, and he's learned a lot of stuff along the way.
+Oh, you wouldn't have tolerated our BS back then. The other thing I was going to say is, if you want to do, find a way to do stuff and have have other people help fund your habit. So on the RPF, a lot of times, and in other places, like our friend Harrison Krix's Volpin Props has built a business of making props basically by having people commission stuff, and he's learned a lot of stuff along the way.
 
 [00:25:57] Adam:  
 Absolutely.

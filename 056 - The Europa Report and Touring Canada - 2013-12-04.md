@@ -214,7 +214,7 @@ Yeah, why not? Why not? I'm I I just watched a very cool movie last night called
 [00:10:44] Will:  
 It's found footage.
 
-[00:10:31] Adam:  
+[00:10:45] Adam:  
 the documentary. Yeah, it's a found footage film. And it's good. It it's low budget is clearly visible in a bunch of ways.
 
 [00:10:56] Will:  

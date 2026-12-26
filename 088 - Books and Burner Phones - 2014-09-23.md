@@ -541,10 +541,10 @@ Right.
 [00:11:53] Will:  
 The six has 37 different antennas or something ridiculous.
 
-[00:11:47] Adam:  
+[00:11:56] Adam:  
 Right.
 
-[00:11:47] Will:  
+[00:11:56] Will:  
 Next time you travel abroad, you can get. But so okay. So you got a burner.
 
 [00:11:59] Adam:  

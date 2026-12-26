@@ -179,7 +179,7 @@ Okay, who? Okay, that's good. That's  good.
 No.
 
 [00:07:46] Norm:  
-So you you were traveling, Adam. This you started tour a couple days ago. We're later in the week now, but this past weekend we hung a little bit. We went down to to Prop Store.
+So you were traveling, Adam. This you started tour a couple days ago. We're later in the week now, but this past weekend we hung a little bit. We went down to Prop Store.
 
 [00:07:59] Adam:  
 Yes. Ooh. That was really really fun. I have never been. I know Brandon and Stephen Lane from Prop Store very well, but I have never been to one of their warehouses, and that was absolutely thrilling.
@@ -200,7 +200,7 @@ It's a little bit of both. Everything's labeled. There's a ton of you know they 
 And the people who work there are kind of like archaeologists because they have to dig through... They have to dig through the histories that no one has recorded. Because they often just get things literally in crates from studios with not a lot of information.
 
 [00:09:36] Adam:  
-Yeah, absolutely. They have to figure out where that piece was used. A lot of this information gets lost in the translation from production, from the the mayhem of production to the afterworld of of what this piece was and where it got used and who was wearing it.
+Yeah, absolutely. They have to figure out where that piece was used. A lot of this information gets lost in the translation from production, from the mayhem of production to the afterworld of what this piece was and where it got used and who was wearing it.
 
 [00:09:51] Will:  
 So they really just get a giant box full of stuff from the studio at the end of the production. Like they don't. They don't. Do they buy that stuff in lots? I guess.
@@ -326,7 +326,7 @@ It's amazing. Yeah,
 everything uploads really fast. Downloads really fast.
 
 [00:18:15] Norm:  
-I know we'll talk about the Hulk next week, but, I mean, not the Hulk, the Thor Ragnarok next week. But another movie that is coming out next week that I did get this chance to see, and you saw this already, Adam, is is Coco. I saw Coco this past weekend.
+I know we'll talk about the Hulk next week, but, I mean, not the Hulk, the Thor Ragnarok next week. But another movie that is coming out next week that I did get this chance to see, and you saw this already, Adam, is Coco. I saw Coco this past weekend.
 
 [00:18:29] Adam:  
 Oh, awesome! Is it? Tell me what you thought.
@@ -428,7 +428,7 @@ I also saw before we before I know we have to go momentarily, but I saw that you
 Yeah.
 
 [00:22:32] Will:  
-And we talked about a little bit a few weeks ago. I just wanted to plug that again because I I haven't watched the video yet, but I everybody that I know that's been there has said it's incredible, and I wondered if you had any more thoughts about it.
+And we talked about a little bit a few weeks ago. I just wanted to plug that again because I haven't watched the video yet, but I everybody that I know that's been there has said it's incredible, and I wondered if you had any more thoughts about it.
 
 [00:22:43] Adam:  
 It's well, it's a permanent. So people should know it's a permanent exhibition, and it is an intimate one. It is in a. It's in a. I don't like to say it's in a small space because it doesn't feel like it's in a small space. Architecturally, it's put in just a few rooms, but narratively, it really moves you through Henson's incredible creativity and deep history. In a way that I found super moving. There's a point at which you turn around and see a classic Muppet, and I caught my breath at seeing Rowlf. I realized he's one of my all-time favorite Muppets, and maybe the only Muppet without any kind of neuroses.

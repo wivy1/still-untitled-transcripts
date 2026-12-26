@@ -653,7 +653,7 @@ Think about that.
 I hadn't real. I hadn’t.
 
 [00:15:59] Will:  
-It's in the where's where's the poker game? Isn't he in Miami or something? No, it's for the poker game.
+It's in the where's the poker game? Isn't he in Miami or something? No, it's for the poker game.
 
 [00:16:03] Norm:  
 The Monte Carlo, yeah.
