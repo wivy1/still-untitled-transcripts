@@ -164,7 +164,7 @@ Absolutely. So I want to give a shout out to our director. So the show is promot
 Yeah, because you don't know if it's scripted or not,
 
 [00:09:55] Adam:  
-and it's. I mean, I think you don't know if it's scripted, but you can tell something really fun is going on. So it's like you sort of don't know it's scripted, but whether it's scripted, but you really you start to suspect that it can't be because this is too cool. This is too fun.
+and it's. I mean, I think you don't know if it's scripted, but you can tell something really fun is going on. So it's like you sort of don't know it's scripted, but whether it's scripted, but you really start to suspect that it can't be because this is too cool. This is too fun.
 
 [00:10:11] Norm:  
 Now, in terms of things that are scripted, it's a little bit of acting on stage,
@@ -173,7 +173,7 @@ Now, in terms of things that are scripted, it's a little bit of acting on stage,
 absolutely.
 
 [00:10:15] Norm:  
-But you also improv do improv. Some of your lines, or you workshop it.
+But you also do improv. Some of your lines, or you workshop it.
 
 [00:10:21] Adam:  
 So it's um yeah I do a lot I do much of the talking in the show as you'd expect

@@ -491,7 +491,7 @@ Yeah, with distribution and who produce that DVD for that market? I mean, they d
 I'll tell you. I'll tell you another DVD extra materials weirdness, and this one's directed right at my employer, Discovery. Discovery, so MythBusters has shot - we shoot and edit a 48-minute cut for international television, but in the US it's 42.5 minutes.
 
 [00:10:57] Will:  
-So hold on, we're getting screwed out of six minutes of Mythb-MythBusters every week?
+So hold on, we're getting screwed out of six minutes of MythBusters every week?
 
 [00:11:00] Norm:  
 Hey, it can be done online.

@@ -1094,7 +1094,7 @@ yeah this old Mitchell 35 millimeter camera that specifically had the type of ga
 So the gate acts like a shutter in a camera.
 
 [00:26:54] Adam:  
-Yeah, and the lens actually. Had the camera had to be rebuilt to accommodate the lens, and Kubrick had one crazy machinist who could do it and did it, and built this camera that no one had ever built before that could
+Yeah, and the lens actually. The camera had to be rebuilt to accommodate the lens, and Kubrick had one crazy machinist who could do it and did it, and built this camera that no one had ever built before that could
 
 [00:27:07] Will:  
 what did NASA use the lens for? Sorry,

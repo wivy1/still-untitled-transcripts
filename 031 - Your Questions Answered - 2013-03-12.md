@@ -329,7 +329,7 @@ The ineffable. It's the how do you?
 No, you can't quantify it. Yeah.
 
 [00:10:46] Adam:  
-It's the other. I refer to it in my head as the other, and it's a lovely thing because the pieces that I've I have pieces in this shop that I made 25 years ago, and they're still teaching me about the way I think about making things because they have so much of that in it.
+It's the other. I refer to it in my head as the other, and it's a lovely thing because I have pieces in this shop that I made 25 years ago, and they're still teaching me about the way I think about making things because they have so much of that in it.
 
 [00:11:00] Will:  
 Well, and then the other, the third category is the stuff that the equipment to do would be prohibitively expensive or unattainable. So, like painting or vacuum metallization or stuff like that, you don't necessarily do because yeah,

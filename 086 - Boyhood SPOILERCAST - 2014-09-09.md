@@ -164,7 +164,7 @@ Excellent.
 We'll talk about this postcast.
 
 [00:03:07] Adam:  
-Okay. So a few years ago, actually, actually, what two years ago, I went down to L.A. because in L.A. there's a theater called the New Beverly Theater, which shows great midnight movie type movies, schlock, shock.
+Okay. So a few years ago, actually, what two years ago, I went down to L.A. because in L.A. there's a theater called the New Beverly Theater, which shows great midnight movie type movies, schlock, shock.
 
 [00:03:22] Will:  
 They have like the room and stuff like that there.

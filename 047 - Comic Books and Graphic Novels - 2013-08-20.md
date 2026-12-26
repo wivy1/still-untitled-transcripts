@@ -1211,16 +1211,16 @@ Drawing and writing and talking to them and. Spending time, validating, and conv
 Well, and just to be clear, Neil is one of those people that when you go to a signing, he'll be there until two o'clock in the morning if that's how long it takes to get the last person signed.
 
 [00:29:43] Adam:  
-When I saw him at Comic Con, we were eating and talking about what he's been doing, and he had he said, " I've just signed 40,000 books."
+When I saw him at Comic Con, we were eating and talking about what he's been doing, and he said, " I've just signed 40,000 books."
 
 [00:29:49] Will:  
 Yeah, yeah. I mean, he is, and
 
 [00:29:53] Adam:  
-and he's that was over a one month book tour.
+and that was over a one month book tour.
 
 [00:29:56] Will:  
-Novels, novels, comics, his the biography that he did as a 19 year old about Douglas Adams. Everything he's ever done is worth reading.
+Novels, novels, comics, the biography that he did as a 19 year old about Douglas Adams. Everything he's ever done is worth reading.
 
 [00:30:06] Adam:  
 Yeah, And he's annoyingly prolific and

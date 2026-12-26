@@ -848,7 +848,7 @@ and her creative director,
 right?
 
 [00:20:31] Norm:  
-Who I think is more interesting character,
+Who I think is the more interesting character,
 
 [00:20:34] Will:  
 definitely more interesting.

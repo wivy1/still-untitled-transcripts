@@ -1103,7 +1103,7 @@ They would have to get rid of the dude who doesn't get laid. Bit at the end,
 funniest bit. That's hilarious. Scott is a perfect choice for this. He really understands the drama of space and has worked with it a bunch. I know that Prometheus has mixed reviews, but Ridley Scott really is an amazing, amazing director. And I found myself listening to it the second time, knowing that it's being developed, thinking about you have to cut a whole bunch. You have to chop a whole bunch of action out of this film,
 
 [00:29:03] Will:  
-but so much of it happens in his head. I think you just you remove the number of disasters on Mars, cut those down, and
+but so much of it happens in his head. I think you just remove the number of disasters on Mars, cut those down, and
 
 [00:29:11] Norm:  
 less exposition and more showing.

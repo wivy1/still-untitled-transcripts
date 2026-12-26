@@ -188,7 +188,7 @@ Um, well, I'll describe one or two scenes. There's one scene in the first episod
 The pictures I saw of the set reminded me of the cigarette smoking guy from the Mass Effect games.
 
 [00:03:24] Norm:  
-So in terms when you talk about a set, they travel across. They're literally traveling across the universe on a spaceship.
+So in terms when you talk about a set, they're literally traveling across the universe on a spaceship.
 
 [00:03:31] Will:  
 A mind spaceship.
