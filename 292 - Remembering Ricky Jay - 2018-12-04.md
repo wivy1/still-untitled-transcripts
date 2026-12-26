@@ -571,7 +571,7 @@ Yeah, hope you're wearing your safety goggles.
 [00:19:07] Adam:  
 Yeah, I was. We were both wearing safety  goggles.
 
-[00:19:09] Unknown speaker (Norm or Jeremy):  
+[00:19:10] Norm:  
 Threw the card right in your belly button.
 
 [00:19:12] Adam:  
