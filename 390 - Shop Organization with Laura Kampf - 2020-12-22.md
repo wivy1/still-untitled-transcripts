@@ -380,10 +380,10 @@ I'm totally there with you. I, people keep sending me beautiful mechanical penci
 No, I want them. Yeah, it's interesting.
 
 [00:25:47] Adam:  
-Again, that point of view, though I keep going back to this idea that when you have a point of view, something really important is happening. When you make a call of like this is easier than this is this gets more out of me than this, and being willing to constantly change it up, like someone gave me some Blackwing pencils, the famous pencil nerd pencil, and I love these. It's funny. I was in a friend's studio in Chicago a few years ago, and he had one of these sticking out of a just a bottle full of pens. And I looked over and I said, " Is that a Blackwing?" And he literally rang a bell and went, " Pencil nerd." But like, I'll try it. I tried it. I don't love it.
+Again, that point of view, though I keep going back to this idea that when you have a point of view, something really important is happening. When you make a call of like this is easier than this, this gets more out of me than this, and being willing to constantly change it up, like someone gave me some Blackwing pencils, the famous pencil nerd pencil, and I love these. It's funny. I was in a friend's studio in Chicago a few years ago, and he had one of these sticking out of just a bottle full of pens. And I looked over and I said, " Is that a Blackwing?" And he literally rang a bell and went, " Pencil nerd." But like, I'll try it. I tried it. I don't love it.
 
 [00:26:36] Laura:  
-No, me too. I still I have three of them. I bought them in San Francisco. One of them I tried to use. I never like I put the other two in the thing, and I like to see them. It's a good object. It gives me you know joy to look at it. I just don't want to use it.
+No, me too. I still have three of them. I bought them in San Francisco. One of them I tried to use. I never like I put the other two in the thing, and I like to see them. It's a good object. It gives me you know joy to look at it. I just don't want to use it.
 
 [00:26:51] Adam:  
 No.

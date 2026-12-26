@@ -557,7 +557,7 @@ right? As opposed to that, just doesn't feel right.
 Exactly.
 
 [00:17:31] Mark Rober:  
-Yeah, I already prepared them for this. I was like, " Look, I'm not going to be. I'm I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And Jimmy's like, " Do not apologize. Don't ever apologize for that. You need to feel proud of this.
+Yeah, I already prepared them for this. I was like, " Look, I'm not going to be. I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And Jimmy's like, " Do not apologize. Don't ever apologize for that. You need to feel proud of this.
 
 [00:17:46] Adam:  
 Totally.
@@ -572,7 +572,7 @@ I mean, honestly, editing is the most fun part of the whole process.
 Oh, really? So you would spend time in edit bay sometimes?
 
 [00:17:53] Adam:  
-No, I don't. But I love. I just I find the watching it come together.
+No, I don't. But I love. I just find the watching it come together.
 
 [00:18:00] Mark Rober:  
 Sure, sure.

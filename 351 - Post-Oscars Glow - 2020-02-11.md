@@ -278,7 +278,7 @@ right?
 Like where they were like.
 
 [00:05:24] Adam:  
-Sorry, that that was Will Ferrell and Kristen. It wasn't Kristen Wiig.
+Sorry, that was Will Ferrell and Kristen. It wasn't Kristen Wiig.
 
 [00:05:30] Will:  
 No, I don't.
