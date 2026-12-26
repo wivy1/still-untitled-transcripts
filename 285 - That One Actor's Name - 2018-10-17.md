@@ -869,7 +869,7 @@ but another movie came out this last week.
 Yeah,
 
 [00:20:27] Norm:  
-yeah, Damien Chazelle's third film. How is it? He's only made three films,
+yeah, Damien Chazelle's third film. How is it that he's only made three films,
 
 [00:20:33] Adam:  
 and he's like in his 30s.

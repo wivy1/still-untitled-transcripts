@@ -1139,7 +1139,7 @@ Yeah,
 yeah,
 
 [00:21:22] Norm:  
-I think works for him. Yeah, you have Kylo Ren. Now he's in this forest planet or forest area, running with some stormtroopers behind him, and he straight up uses his big like three pointed lightsaber and just shoves a guy to the ground.
+I think it works for him. Yeah, you have Kylo Ren. Now he's in this forest planet or forest area, running with some stormtroopers behind him, and he straight up uses his big like three pointed lightsaber and just shoves a guy to the ground.
 
 [00:21:22] Will:  
 Yeah.
@@ -1151,7 +1151,7 @@ Now freeze framing that.
 Yeah.
 
 [00:21:41] Norm:  
-The guy he puts down the ground has fuzzy hands.
+The guy he puts down on the ground has fuzzy hands.
 
 [00:21:44] Jeremy:  
 That's interesting because
