@@ -997,8 +997,11 @@ I don't care enough to think really deeply about it.
 [00:32:08] Norm:  
 I guess so. You're right.
 
-[00:32:09] Unknown speaker (Will or Adam):  
-Maybe Spidey sense makes Luke a Jedi. Hold on, I get to this some unbelievable stuff and oh yeah,
+[00:32:09] Will:  
+Maybe Spidey sense makes Luke a Jedi.
+
+[00:32:12] Unknown speaker (Will or Adam):  
+Hold on, I get to this some unbelievable stuff and oh yeah,
 
 [00:32:17] Will:  
 you just opened a random page and then went oh
