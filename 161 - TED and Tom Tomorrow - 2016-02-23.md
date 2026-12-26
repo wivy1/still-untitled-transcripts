@@ -224,7 +224,7 @@ Yeah. And this is fine because I already knew the main body of my talk. I knew t
 on the stage
 
 [00:06:53] Adam:  
-on the stage, and it was a shit show. Like I finished, and there was sort of a look of naked panic on Chris's face. One was, " This isn't the talk that you were going to arrive with, and it's not finished. Are we going to be cool? I don't mean to make him sound that panicked because he was very, very cool with me. He's like, " You're a wonderful storyteller. You just need to find that thing that helps open it and helps close it. What is the idea worth spreading? It's not a bad, yeah, not a bad [unclear: question / impression / It’s good]
+on the stage, and it was a shit show. Like I finished, and there was sort of a look of naked panic on Chris's face. One was, " This isn't the talk that you were going to arrive with, and it's not finished. Are we going to be cool? I don't mean to make him sound that panicked because he was very, very cool with me. He's like, " You're a wonderful storyteller. You just need to find that thing that helps open it and helps close it. What is the idea worth spreading? It's not a bad - it's good.
 
 [00:07:21] Norm:  
 It's a good tag,

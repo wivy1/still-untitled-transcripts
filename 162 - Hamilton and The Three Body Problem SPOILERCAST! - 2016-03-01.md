@@ -173,7 +173,7 @@ Yeah.
 So yeah, you turned me on to Three Body Problem, Will, and on a recent trip, I picked it up out of the airport and blasted through it.
 
 [00:07:25] Will:  
-Well, so when we, when occasionally we put out calls for books, and this is one of the ones that's been popping up when people recommend them for a while, and then it won the Hugo or the Nebula last year, and I was like, I probably should read this one. I sat down and I read it in I think three sittings, and it's not an insubstantial book. It's not. It's not [unclear: seventy / seventies].
+Well, so when we, when occasionally we put out calls for books, and this is one of the ones that's been popping up when people recommend them for a while, and then it won the Hugo or the Nebula last year, and I was like, I probably should read this one. I sat down and I read it in I think three sittings, and it's not an insubstantial book. It's not Seveneves.
 
 [00:07:42] Adam:  
 And it's pretty dense,

@@ -512,7 +512,7 @@ I think they have a turkey dinner most of the time. [unclear: They probably do.]
 and people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary, O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall. Yeah, cash only, open till two a.m. and it's a bar. Yeah, and seating in the back.
 
 [00:10:48] Adam:  
-Service is spotty sometimes, but they're really, really awesome in there. Like the guy, the people behind the counter are awesome. Sometimes I've had trouble getting a glass of water, but the food is great. [unclear: The food.] Ambience is amazing, and like I said, it's been there for it, and it feels like it. It feels like a set from a David Fincher film.
+Service is spotty sometimes, but they're really, really awesome in there. Like the guy, the people behind the counter are awesome. Sometimes I've had trouble getting a glass of water, but the food is great. Ambience is amazing, and like I said, it's been there for it, and it feels like it. It feels like a set from a David Fincher film.
 
 [00:11:06] Will:  
 Yeah, it feels like a
@@ -644,7 +644,7 @@ Like. But they warmed to her, and they wanted to show her their Christian ways, 
 Always is, [unclear: isn’t it?].
 
 [00:14:25] Adam:  
-They're like candle salad. Oh wow, you are going to have the candle salad. Awesome! It's like it becomes this touchstone, and they keep repeatingly talking about it to the point where at dinner it's like once turkey has been cleared, they're like, " Oh, candle salad's about to happen." [unclear: Candle salad comes to the table.] Candle salad comes out. Ellen DeGeneres did a whole bit on this.
+They're like candle salad. Oh wow, you are going to have the candle salad. Awesome! It's like it becomes this touchstone, and they keep repeatingly talking about it to the point where at dinner it's like once turkey has been cleared, they're like, " Oh, candle salad's about to happen." Candle salad comes out. Ellen DeGeneres did a whole bit on this.
 
 [00:14:49] Will:  
 Well, I must have missed that.
