@@ -116,7 +116,7 @@ There was like a Wired or a Business Insider article about the process. It was l
 Listen, I wrote to because the Lord of the Rings people did what do you call it?
 
 [00:02:17] Will:  
-The New Zealand
+The New Zealand Air Safety
 
 [00:02:18] Adam:  
 New Zealand Air Safety video. I have written to the New Zealand Air people and told them it's my lifelong dream to be in or to produce a safety video for them or anyone else who's listening.
