@@ -1469,7 +1469,7 @@ He might have hadn't seen Terminator Salvation. Yeah, one of those. I haven't se
 It was something around that time.
 
 [00:39:50] Adam:  
-I didn't want to see it.
+I want to see it.
 
 [00:39:51] Will:  
 anyway.
