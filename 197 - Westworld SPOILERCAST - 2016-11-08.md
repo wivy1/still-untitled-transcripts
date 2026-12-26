@@ -497,7 +497,7 @@ Literally, they literally are not able to hurt other guests.
 Right. It’s physically incapable.
 
 [00:13:55] Norm:  
-The hosts [unclear: are / aren’t] physically programmed
+The hosts aren’t physically programmed
 
 [00:13:56] Unknown speaker:  
 right. Yeah,

@@ -674,7 +674,7 @@ Okay, no, we don't know.
 No, it's not Adam Rogers. And yeah, basically, they went all in on the turn. Turned over their cards, and we realized there was one card in the deck with which Adam could be beaten. And
 
 [00:14:30] Will:  
-[unclear: that's the card that came up / it's like 2%, is a 2%]. That's amazing,
+It's like 2%.. That's amazing,
 
 [00:14:32] Adam:  
 and that's the card that came up. I bought him dinner. I bought him a bad beat dinner.

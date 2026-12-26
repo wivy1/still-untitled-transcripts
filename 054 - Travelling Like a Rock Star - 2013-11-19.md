@@ -767,7 +767,7 @@ We painted the Mona Lisa in seventy milliseconds.
 Yeah, I remember it was cool because weeks before that, I was on some tour, a special effects up north. Now I remember seeing that machine being made in the shop.
 
 [00:20:03] Adam:  
-Oh, you were at ILM, at [unclear: Kerner Works?], yeah, yes,
+Oh, you were at ILM, at Kernerworks, yeah, yes,
 
 [00:20:05] Norm:  
 and I. Didn't know what it was that for, and then when I saw the bit, I'm like, ah, that's where that was built.
