@@ -551,7 +551,7 @@ Oh yeah,
 yes.
 
 [00:10:57] Adam:  
-But the whole movie is, if effectively, in a single shot.
+But the whole movie is effectively in a single shot.
 
 [00:11:00] Norm:  
 But just like where Boyhood, the you know the novelty of the movie and is not what makes the movie good. That's not what makes Birdman good either.

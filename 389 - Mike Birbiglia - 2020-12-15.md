@@ -575,7 +575,7 @@ Same.
 They'll take a hockey arena, and I I my wife will be in the audience telling me, " Oh, they loved it," and I'm like, " I couldn't hear a thing. It sounded like I was playing to silence."
 
 [00:44:58] Mike Birbiglia:  
-That that's like what it's sometimes. I'll go on to a town that doesn't have a theater, and so they'll put me in like a civic center that's cut in half, and it's like I just it's hard to connect. It's hard to truly connect.
+That's like what it's sometimes. I'll go on to a town that doesn't have a theater, and so they'll put me in like a civic center that's cut in half, and it's like it's hard to connect. It's hard to truly connect.
 
 [00:45:11] Adam:  
 Oh, actually, I did play one really weird hall that was amazing, which was before MythBusters. I used to go out and do public speaking for Industrial Light and Magic on the subject of special effects, and they sent me to I know they sent me to the Telluride Film Festival, where I gave a talk on special effects at the police station.

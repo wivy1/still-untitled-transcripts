@@ -686,7 +686,7 @@ what is the?
 They weren't even written by Alan Dean Foster.
 
 [00:21:33] Norm:  
-What is the literary the book that was turned to the movie that was the worst?
+What is the book that was turned into the movie that was the worst?
 
 [00:21:40] Adam:  
 Oh,

@@ -647,7 +647,7 @@ We're doing I think six day weeks. So we do like six shows in a row, and then we
 do you do matinees or anything anywhere?
 
 [00:14:52] Adam:  
-It depends. It depends on ticket sales go. If matinees, if the ticket sales are fantastic, we will add a matinee if it's a weekend show or if the market looks good.
+It depends. It depends on ticket sales go. If the ticket sales are fantastic, we will add a matinee if it's a weekend show or if the market looks good.
 
 [00:14:59] Will:  
 Okay.

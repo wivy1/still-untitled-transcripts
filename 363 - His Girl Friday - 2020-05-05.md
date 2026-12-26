@@ -650,7 +650,7 @@ You can't root against Cary Grant.
 That that fiance was so milquetoasted awful, and the mother was just dreadful. Oh my god.
 
 [00:27:05] Norm:  
-The mother, I absolutely get was was putting. I kind of I wanted her to get away. Like it felt. I think the film did a really good job of Rosalind Russell to be able to feel like she could no get get away from Cary Grant, get away from that life.
+The mother, I absolutely get was putting. I wanted her to get away. Like it felt. I think the film did a really good job of Rosalind Russell to be able to feel like she could no get get away from Cary Grant, get away from that life.
 
 [00:27:23] Karen (Adam's mother):  
 Oh, you wanted. You did. I was the opposite. I thought that's where she belonged. Clearly.
