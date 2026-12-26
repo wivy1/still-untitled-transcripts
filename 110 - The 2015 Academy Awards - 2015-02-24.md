@@ -470,7 +470,7 @@ But the people who get invited are everyone who's who wins an Oscar is automatic
 You don't get automatically invited for being nominated
 
 [00:11:24] Norm:  
-for nominated. Most likely, you'll get invited, but they it's their prerogative. For example, if you're a short film
+for nominated. Most likely, you'll get invited, but it's their prerogative. For example, if you're a short film
 
 [00:11:30] Unknown speaker:  
 Right.
