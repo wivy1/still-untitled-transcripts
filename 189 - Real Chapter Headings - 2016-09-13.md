@@ -1175,7 +1175,7 @@ top of the world.
 Did you get to the North Pole?
 
 [00:30:31] Norm:  
-Did not get to the North Pole. This wasn't the specific trip there. But at one point, the last thing I'll say is, at one point, we sat down and thought about it, and basically, I guess there are fewer than 100 people north of us in the world, out of 7 billion. So
+Did not get to the North Pole. This wasn't the specific trip there. But at one point, the last tease I'll say is, at one point, we sat down and thought about it, and basically, I guess there are fewer than 100 people north of us in the world, out of 7 billion. So
 
 [00:30:44] Adam:  
 that's significant because on the South Pole there's like 10,000 people. Yeah, right on the South Pole.
