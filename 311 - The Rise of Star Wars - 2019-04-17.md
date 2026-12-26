@@ -1601,7 +1601,7 @@ It is a lot of pressure.
 He’s just a kid.
 
 [00:31:07] Jeremy:  
-but that he's Luke Skywalker, and like his father, Anakin, is long gone. What? How is the rise of Skywalker? I don't know what that means. I don't know what that.
+but that he's Luke Skywalker, and like his father, Anakin, is long gone. What? How is this a rise of Skywalker? I don't know what that means. I don't know what that.
 
 [00:31:19] Will:  
 Well, did you know what she did when she jumped over that Tie fighter?
