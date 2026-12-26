@@ -437,7 +437,7 @@ your local office,
 your local office. Those those interns have to deal with you, and they're great people.
 
 [00:13:30] Will:  
-You were one of those. I was one of those. I was in the DC office, but yeah, I I answered a lot of phone calls from people who were pissed off about NAFTA. I guess in summer '93 or four.
+You were one of those. I was one of those. I was in the DC office, but yeah, I answered a lot of phone calls from people who were pissed off about NAFTA. I guess in summer '93 or four.
 
 [00:13:39] Adam:  
 Yeah, I remember protesting NAFTA.
@@ -554,7 +554,7 @@ spoilers.
 Who could I give it to? That's listening to this. Now, well,
 
 [00:17:36] Will:  
-there was a there was an excerpt posted someplace, and I I was like, oh, I read this and because I took ancient Greek in college because I was that kind of nerd and it was you know you translate bits and pieces and I flipped it open and I read it and I was like, oh, wow, this is a really completely different. And I got to the end, I was like, oh, the Emily Wilson blah blah blah translated this and this is it's like I don't I think that I think I and I could be wrong. I think this is one of the first major published translations of the Odyssey that was done by an actual woman.
+there was a there was an excerpt posted someplace, and I was like, oh, I read this and because I took ancient Greek in college because I was that kind of nerd and it was you know you translate bits and pieces and I flipped it open and I read it and I was like, oh, wow, this is a really completely different. And I got to the end, I was like, oh, the Emily Wilson blah blah blah translated this and this is it's like I don't I think that I think I and I could be wrong. I think this is one of the first major published translations of the Odyssey that was done by an actual woman.
 
 [00:18:03] Adam:  
 Absolutely yes,
@@ -1865,7 +1865,7 @@ I saw Danny Kaye on stage when I was a kid.
 Really?
 
 [00:46:16] Adam:  
-Yep. My sixth grade. Class got to go to the Metropolitan Museum of Art with a couple thousand, several thousand kids from all over the New York tri-state area to go to the Metropolitan and participate in a matinee. Participate, watch a matinee performance called Danny Kaye's Look In, where they did the first act of Hansel and Gretel, and then left the curtain open while they changed the set and the scenery moving infrastructure of the Met is so legendary and so astounding. It's a city block deep the stage, and literally the gingerbread house disappears into the stage. And Danny Kaye hosted the entire thing, and I'm I'm proud to say the kids in New York were so loud they stopped the performance until we shut up.
+Yep. My sixth grade. Class got to go to the Metropolitan Museum of Art with a couple thousand, several thousand kids from all over the New York tri-state area to go to the Metropolitan and participate in a matinee. Participate, watch a matinee performance called Danny Kaye's Look In, where they did the first act of Hansel and Gretel, and then left the curtain open while they changed the set and the scenery moving infrastructure of the Met is so legendary and so astounding. It's a city block deep the stage, and literally the gingerbread house disappears into the stage. And Danny Kaye hosted the entire thing, and I'm proud to say the kids in New York were so loud they stopped the performance until we shut up.
 
 [00:46:16] Will:  
 Wow,

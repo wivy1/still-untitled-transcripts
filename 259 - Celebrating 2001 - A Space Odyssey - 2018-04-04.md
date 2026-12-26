@@ -632,7 +632,7 @@ Joey and Gunther, yeah.
 like having some sort of wheeled transport, whether it's a bicycle or a scooter or an electric thing or whatever, has to be incredibly useful when you're like out in the salt flats doing, yeah,
 
 [00:15:40] Adam:  
-and it's also look being out doing production is both exciting and boring, right? There's a lot of downtime while you're waiting on cameras to be set up or cars to cool down and things like that, and having something like that to kind of move around. I got I I gave myself some new skills of turning in very very tight radii, like less than a few inches.
+and it's also look being out doing production is both exciting and boring, right? There's a lot of downtime while you're waiting on cameras to be set up or cars to cool down and things like that, and having something like that to kind of move around. I got I gave myself some new skills of turning in very very tight radii, like less than a few inches.
 
 [00:16:02] Will:  
 Did you get your guest on the Onewheel?

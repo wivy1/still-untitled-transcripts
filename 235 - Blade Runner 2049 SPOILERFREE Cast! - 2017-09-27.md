@@ -32,7 +32,7 @@ Yes, yes, longtime friend.
 That's true.
 
 [00:00:23] Norm:  
-Of the site, I think we we first met like the very first time I went. Maybe one of the first times I visited Tippett because you did a lot with the the Cain maquette project.
+Of the site, I think we first met like the very first time I went. Maybe one of the first times I visited Tippett because you did a lot with the the Cain maquette project.
 
 [00:00:34] Mark:  
 Oh, that is true. Yeah, for Chronicle Collectibles.
@@ -503,7 +503,7 @@ It's great. No, I'm here to say it's. I don't want to oversell it. I'm nervous a
 Yeah.
 
 [00:24:35] Adam:  
-The fact is, is that everybody else is also that great. Even the small players are deeply, deeply in this world. You basically you start watching this movie, and you are in that world, and it is a great world. And it might be one of my favorite reboots I have ever seen. I'm getting a little choked up here because it's like I I haven't. This is the first moment at which I've been able and allowed by the embargo to publicly talk about my feelings about this film. I my recommendation to go see it is to not let anyone give you any spoilers or anything. Just don't know anything. Go. You don't even need to see Blade Runner to see this movie. Just go in cold because it is a magnificent journey that Villeneuve and Deakins and Harrison Ford and Gosling have built. And like my hat is off to Alcon for I'm not going to say they stayed out of Villeneuve's way because I don't know how they work together. But Villeneuve says. This is my director's cut. I got to spend some time with him after the screening, and he said in contrast to his other films where he really books them out himself, he spent weeks in a room with Deakins in Montreal working out the entire layout of this film visually, and he's never brought a DP into that process so deeply before. And he says it's as much Deakins' film as it is his, and that that collaboration was incredibly fruitful for them.
+The fact is, is that everybody else is also that great. Even the small players are deeply, deeply in this world. You basically you start watching this movie, and you are in that world, and it is a great world. And it might be one of my favorite reboots I have ever seen. I'm getting a little choked up here because it's like I haven't. This is the first moment at which I've been able and allowed by the embargo to publicly talk about my feelings about this film. I my recommendation to go see it is to not let anyone give you any spoilers or anything. Just don't know anything. Go. You don't even need to see Blade Runner to see this movie. Just go in cold because it is a magnificent journey that Villeneuve and Deakins and Harrison Ford and Gosling have built. And like my hat is off to Alcon for I'm not going to say they stayed out of Villeneuve's way because I don't know how they work together. But Villeneuve says. This is my director's cut. I got to spend some time with him after the screening, and he said in contrast to his other films where he really books them out himself, he spent weeks in a room with Deakins in Montreal working out the entire layout of this film visually, and he's never brought a DP into that process so deeply before. And he says it's as much Deakins' film as it is his, and that that collaboration was incredibly fruitful for them.
 
 [00:26:47] Mark:  
 Oh, that's great. I mean, that's great to hear. I mean, like everybody going into this, more so than a lot of other films, but like the term cautiously optimistic was bandied about a lot.
@@ -623,7 +623,7 @@ they. I really don't know
 because you know when they announced that they were going to do it in Budapest, which I think like actually happened. They had planned to do it somewhere else, and then they switched gears or whatever it was. A lot of people thought it would had to do with the fact that you have all these like you know old parts of town that have these old buildings that have a lot of weathering and whatnot to them, and it would might make it easier for them to make a lived in look.
 
 [00:31:42] Adam:  
-It could be, but I I really don't know. Budapest, by the way, absolutely beautiful city. One of the loveliest cities I have ever been to.
+It could be, but I really don't know. Budapest, by the way, absolutely beautiful city. One of the loveliest cities I have ever been to.
 
 [00:31:50] Norm:  
 Really, like art directors and CG supervisors' relationship with the technologies now, both in sounds like in this film and also you know most recently films like Rogue One have now found this really happy balance of recreating how you remember and how you what you the things you loved about a film made 20 30 years ago, but using technologies today. Yes, a lot of it's tangible, a lot of it's physical, but sounds like even You know the cityscape shots, right? The stuff that were miniatures in the original film, the actual miniatures themselves. You know, it doesn't stand out as that's an effect. That's a CG effect,
@@ -653,7 +653,7 @@ I'm sitting here thinking. All I have to do is shut the fuck up. I'm like not te
 But how do you process your relationship with the film now? Post film, are you going through all the interviews now? Going through all the trailers?
 
 [00:33:56] Adam:  
-I have been. I have been. I’ve watched. I've actually been watching the trailers every night to like enjoy that to enjoy the little piece of that experience that I can. I can't wait to see it again and really start to unpack some of the some of the metaphorical, allegorical imagery and plot stuff. That that goes on in the film because it's it's this it's quite sophisticated and I really I'm I'm excited about about what they've left there because it also feels like I don't know I have no idea what their plans are but it feels like we could continue in this world.
+I have been. I have been. I’ve watched. I've actually been watching the trailers every night to like enjoy that to enjoy the little piece of that experience that I can. I can't wait to see it again and really start to unpack some of the some of the metaphorical, allegorical imagery and plot stuff. That that goes on in the film because it's this it's quite sophisticated and I really I'm excited about about what they've left there because it also feels like I don't know I have no idea what their plans are but it feels like we could continue in this world.
 
 [00:34:30] Mark:  
 Well, it's been like 40 years too. I mean, it's just it's kind of overwhelming a little bit to to see like when like that first teaser trailer that came out where he's walking along in the snow and slush, and those of us who have paid attention knew that they originally wanted to do snow and slush, and they couldn't do it with the big the big street cleaners. It's like you, I don't know what it just felt like everything was like kind of coming rushing back.

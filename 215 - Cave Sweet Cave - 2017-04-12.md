@@ -1094,7 +1094,7 @@ And that's a perfectly that's a rational like plot hole,
 right?
 
 [00:31:10] Norm:  
-But that's thematically that's not even the biggest problem. The biggest problem is, and I I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the character be Japanese and then put in this this body that's not hers.
+But that's thematically that's not even the biggest problem. The biggest problem is, and I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the character be Japanese and then put in this this body that's not hers.
 
 [00:31:28] Adam:  
 Right.
@@ -1448,7 +1448,7 @@ Yeah.
 Like you don't need to spend. I bet they developed those cityscapes. Programmatically,
 
 [00:40:01] Adam:  
-it certainly could be. It certainly could be. It's just look. Here's the thing. I look at stuff like that, and I think I I choose my words carefully, and I do this because I've actually gotten contacted by effects directors whose movies I've said, " Oh, this was not great," and they've actually said, " Look, I'm a fan of your work, but if you did if you had a problem with my work, I'd love to talk about it specifically." And I was like, " Holy crap!" Right? I I take responsibility because I you know I recognize that hundreds and hundreds of people worked really hard to make these things look great, and I totally respect that work. I'm just talking about the question at the top of the pyramid: How does this move our characters through this plot in a way that the audience will emotionally connect with? So yeah,
+it certainly could be. It certainly could be. It's just look. Here's the thing. I look at stuff like that, and I think I choose my words carefully, and I do this because I've actually gotten contacted by effects directors whose movies I've said, " Oh, this was not great," and they've actually said, " Look, I'm a fan of your work, but if you did if you had a problem with my work, I'd love to talk about it specifically." And I was like, " Holy crap!" Right? I take responsibility because I you know I recognize that hundreds and hundreds of people worked really hard to make these things look great, and I totally respect that work. I'm just talking about the question at the top of the pyramid: How does this move our characters through this plot in a way that the audience will emotionally connect with? So yeah,
 
 [00:40:44] Will:  
 well, and it's I mean nobody's setting out to make a bad racist movie when they start making this film.

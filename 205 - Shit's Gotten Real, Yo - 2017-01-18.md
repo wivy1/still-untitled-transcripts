@@ -650,7 +650,7 @@ In one of those hotels, I checked in, and you've had this, I'm sure. I checked i
 I feel 35% of the time.
 
 [00:29:37] Adam:  
-Yeah, and I'm just like, so I I go through some magical thinking. And I just keep on putting the card in. Oh yeah. I'm going to do this 30 times before I give up.
+Yeah, and I'm just like, so I go through some magical thinking. And I just keep on putting the card in. Oh yeah. I'm going to do this 30 times before I give up.
 
 [00:29:44] Janet Varney:  
 At least as long as it would take me to go back downstairs and come back up.

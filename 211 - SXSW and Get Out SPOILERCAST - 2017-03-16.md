@@ -44,7 +44,7 @@ No, no. We used we brought out Burke and Tyson from Whalerock. There's
 gotcha
 
 [00:02:46] Adam:  
-two camera people that I've worked with before on this on this project, and it's just it's it's never not thrilling to watch kids and how they're changed by being exposed to making and problem-solving based learning. It's really exciting.
+two camera people that I've worked with before on this on this project, and it's just it's never not thrilling to watch kids and how they're changed by being exposed to making and problem-solving based learning. It's really exciting.
 
 [00:03:12] Will:  
 It's one of those things you kind of get little glimpses of it when you watch like a kid play a video game not not not like a clicky just a you know a skinner box type game but something that has real problem solving or playing a board game even where they have to kind of put pieces together and you see how they learn and it's absolutely fascinating I think
@@ -515,7 +515,7 @@ Well, but but also at this point, I am thinking, oh right, this guy's gonna end 
 Oh, but let's also point out that the dad is played by Bradley Whitford and the mom by Catherine Keener. I mean, two of my all time favorite actors.
 
 [00:28:46] Will:  
-So, so Bradley Whitford, I've I've come to expect when I see him cast in a horror movie that some real fucked up shit is gonna happen. But Catherine Keener was terrifying in this movie.
+So, so Bradley Whitford, I've come to expect when I see him cast in a horror movie that some real fucked up shit is gonna happen. But Catherine Keener was terrifying in this movie.
 
 [00:28:58] Adam:  
 Well, so this is the thing: is in the middle of the night. He gets up to the boyfriend gets up to have a cigarette, and this is a kind of a this seems like a minor theme in the films that he's trying to quit smoking, and his girlfriend doesn't like that he smokes, and he sort of sneaks downstairs, but not quite, and he's standing outside when the black gardener or groundskeeper, like he looks up, and the black groundskeeper is running at full bore towards him across the darkened yard,
@@ -524,7 +524,7 @@ Well, so this is the thing: is in the middle of the night. He gets up to the boy
 like a sprinter, yes,
 
 [00:29:30] Adam:  
-like a sprinter, and they've they've previously had a little bit of an interaction that was just weird. But does the party happen before that?
+like a sprinter, and they've previously had a little bit of an interaction that was just weird. But does the party happen before that?
 
 [00:29:38] Will:  
 Party happens after that. So
@@ -545,7 +545,7 @@ Yeah, so the car pulls up behind him. He's like, " Shit, this isn't happening to
 ah, right, right,
 
 [00:30:21] Will:  
-scary monster murder guy serial killer type type slasher movie, I guess is what I'm looking for. So like my expectation of what I was seeing was constantly being mucked with the entire time we watched this, which I I wasn't kind of expecting.
+scary monster murder guy serial killer type type slasher movie, I guess is what I'm looking for. So like my expectation of what I was seeing was constantly being mucked with the entire time we watched this, which I wasn't kind of expecting.
 
 [00:30:21] Adam:  
 Yeah.
