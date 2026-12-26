@@ -566,7 +566,7 @@ and like I recognize some that I've used, but like, what are some of your experi
 But Joey, do you want to show the camera that was used to shoot Tested VR?
 
 [00:39:01] Joey Fameli:  
-Yes, this is the ZCam K1 Pro. This is what we used, and this is we have rigged up here. I have a video on that should be up now on Tested where I talk a little bit about it, and then there's also a video where we rigged it up. I mean, but this is essentially just the production camera,
+Yes, this is the ZCam K1 Pro. This is what we used, and this is what we have rigged up here. I have a video on that should be up now on Tested where I talk a little bit about it, and then there's also a video where we rigged it up. I mean, but this is essentially just the production camera,
 
 [00:39:17] Norm:  
 Micro Four Thirds sensor,

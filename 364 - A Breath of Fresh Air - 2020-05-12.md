@@ -623,7 +623,7 @@ yeah. So I'm going to tease here. I spent a week on a large franchise production
 both in the moment and in the edit, and then also it requires trust. Honestly, right to be open with the collaborators because it's a very easy situation where everyone just says yes or defers to you, and people make the easy choice, and it's the hard choices that make great products.
 
 [00:40:33] Adam:  
-Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the videotape; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you watching multiple takes of the same scene.
+Well, and then you watch the actors also trying slightly different things each time, and that there really is a magic. Sidney Lumet used to famously not watch the video tap; he would just listen because, in his opinion, he could tell if a scene was working by the rhythm of the actors talking to each other. And I really get that, right? You really see something like that when you're watching multiple takes of the same scene.
 
 [00:41:02] Norm:  
 And that's I'll go back to that Disney behind the scenes to the Mandalorian. As the directors, as Taika Waititi and Bryce Dallas Howard talked about their approaches. One of the things that Bryce Dallas Howard said was, " She was a newbie in production. She did the episode that was, um, the one where the the alien planet get invaded by the ATAT, and they have to kind of
