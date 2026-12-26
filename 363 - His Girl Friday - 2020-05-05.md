@@ -629,7 +629,7 @@ When you see them all, like you were saying, Norman, when you see them all jump 
 Well, but there's also these wonderful moments where they're all rattling off the stories as fast as they can, and one of them hears out of the corner of his ear one of the other guys drop a line. He's like, " Oh, I got to put that one in," and he drops it in the end of his line. It's mercenary in a way that's really really charming. So,
 
 [00:26:41] Norm:  
-I asked you guys did you want did you were you rooting for them were you rooting for Cary Grant's character to succeed in wooing her back, [no / and], convincing her?
+I asked you guys did you want did you were you rooting for them were you rooting for Cary Grant's character to succeed in wooing her back and convincing her?
 
 [00:26:50] Adam:  
 Hold on, you answer this. I'm going to answer my front door.

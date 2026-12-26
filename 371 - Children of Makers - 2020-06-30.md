@@ -20,7 +20,7 @@ Hello, gentlemen.
 Good morning, gentlemen.
 
 [00:00:08] Norm:  
-As you're listening to this, it's probably June 30th for you, but it's a holiday week for us, so we're actually recording a few days earlier. And I was looking at June 30th, and like I was wondering should we talk about movies? And I [realized / didn't realize] June 30th is the 25th anniversary of the release of Apollo 13.
+As you're listening to this, it's probably June 30th for you, but it's a holiday week for us, so we're actually recording a few days earlier. And I was looking at June 30th, and like I was wondering should we talk about movies? And I realized June 30th is the 25th anniversary of the release of Apollo 13.
 
 [00:00:28] Unknown speaker (Will, Norm or Adam):  
 Wow!
