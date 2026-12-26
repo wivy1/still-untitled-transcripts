@@ -683,7 +683,7 @@ I saw the movie. Yeah, I saw the movie before I read the book.
 I hope you enjoyed both.
 
 [00:21:54] Simone:  
-I really did. I think it was the book was. I mean, I think just the story behind the book of it just being a guy writing it as a hobby who's not a professional writer, and he just really got into all the different problems that staying and surviving on Mars would pose.
+I really did. I think it was the book was. I mean, I think just the story behind the book of it just being a guy writing it as a hobby. He was not a professional writer, and he just really got into all the different problems that staying and surviving on Mars would pose.
 
 [00:22:07] Adam:  
 Yeah,

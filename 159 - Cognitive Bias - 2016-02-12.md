@@ -110,7 +110,7 @@ What if Avogadro's constant Avogadro's number was off by one? And you get to lik
 Right.
 
 [00:02:04] Will:  
-Like our universe exists as it is because the the Planck constant is the Planck constant,
+Like our universe exists as it is because the Planck constant is the Planck constant,
 
 [00:02:07] Adam:  
 right?
@@ -131,7 +131,7 @@ I don't want to dive into this just yet. This is a bookmark for a later podcast 
 Oh, we should make this an ultimatum and a book.
 
 [00:02:23] Will:  
-We should give people people. Oh, yeah.
+We should give people. Oh, yeah.
 
 [00:02:23] Adam:  
 Let's do it.
@@ -146,7 +146,7 @@ The three-body problem. You mentioned it last week on the podcast. I went and bo
 I couldn’t. It's what I wanted. Ready Player One to be.
 
 [00:02:40] Adam:  
-This is a deep science fiction. It's Chinese. It's translated. There is a lot of there is a lot to get to know about Chinese culture that is footnoted in the book.
+This is a deep science fiction. It's Chinese. It's translated. There is a lot to get to know about Chinese culture that is footnoted in the book.
 
 [00:02:50] Will:  
 Like you, if you don't, I didn't understand what the implications of the Cultural Revolution were, and this gave me enough to start to know that I should go like first dig into Wikipedia, and now I am probably going to go read some more books. Actually, as a result,

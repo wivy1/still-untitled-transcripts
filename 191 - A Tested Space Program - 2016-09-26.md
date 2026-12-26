@@ -80,7 +80,7 @@ Yeah, that's well, and Norm said what Norm said is right. When you hit the door 
 It's shockingly large
 
 [00:02:26] Will:  
-because it's a the room is a really good size for it because it makes it feel I think probably a little bit bigger even than it is.
+because the room is a really good size for it because it makes it feel I think probably a little bit bigger even than it is.
 
 [00:02:33] Adam:  
 Yeah.
@@ -98,7 +98,7 @@ It's in a huge 150 foot high gallery, or something.
 so it looks small. Yeah.
 
 [00:02:40] Will:  
-Feels tiny.
+It feels tiny.
 
 [00:02:40] Adam:  
 And we've all built models of LEMs and lunar models, and you always build the little one that goes on top of your Saturn V rocket, but it's not until you stand in front of this that you realize, holy crap, the Saturn V rocket is one of the largest things ever.
@@ -107,7 +107,7 @@ And we've all built models of LEMs and lunar models, and you always build the li
 And we saw that.
 
 [00:02:57] Will:  
-Yeah. So Norm and I, I mean, in Houston, we were at Johnson Space Center.
+Yeah. And so Norm and I, I mean, in Houston, we were at Johnson Space Center.
 
 [00:03:00] Adam:  
 Right, right.

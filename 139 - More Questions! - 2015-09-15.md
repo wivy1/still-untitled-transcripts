@@ -575,7 +575,7 @@ I think Seveneves
 maybe. And then I jumped into Scalzi with both feet because Redshirts just looked too exciting. And as soon as I read that, I was like, " Gotta read more of this."
 
 [00:18:50] Will:  
-Did you? Is is Android's Dream the one that starts with the description of the extreme improbability of complete solar eclipses?
+Did you? Is Android's Dream the one that starts with the description of the extreme improbability of complete solar eclipses?
 
 [00:18:58] Adam:  
 No,
@@ -593,7 +593,7 @@ to slowly seed humanity to make them ready for first encounter through pop cultu
 Oh, nice!
 
 [00:19:20] Will:  
-And it leads with solar eclipses are a tourist stop for aliens in the world because the configuration of the right size moon, the right size planet, to the right distance from the sun, the right size sun to get a full solar eclipse from a moon, pretty pretty improbable.
+And it leads with solar eclipses are a tourist stop for aliens in the world because the configuration of the right size moon to the right size planet, to the right distance from the sun, the right size sun to get a full solar eclipse from a moon, pretty pretty improbable.
 
 [00:19:36] Adam:  
 Ah,

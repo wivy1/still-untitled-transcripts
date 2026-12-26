@@ -932,7 +932,7 @@ in that sense, it feels more like small theater than big theater.
 And it reminded me of the opening monologue from Henry the Fifth, which is one of the great opening monologues about a play. It's worth reading just because, and it begins with the famous lines, " O for a muse of fire." And the narrator of Henry the Fifth comes out and says, " We're about to create a really big play with wars and kings and stuff, and it's going to be on this little tiny stage. So you're going to have to do a lot of the work in your head. And when we say about when we talk about horses, you're going to have to picture them printing their proud hoofs in the earth and uh uh. It's I can't quote any of it from memory,
 
 [00:29:05] Will:  
-but the gist is this is a bigger story than the stage will hold.
+but the gist is this is a bigger story than this stage will hold.
 
 [00:29:09] Adam:  
 Oh, we're all going to go on an adventure. So come along, and Hamilton embodies that to the nth degree.

@@ -596,7 +596,7 @@ And actually, not a lot of people are back there. But the two ends, like there a
 Yeah,
 
 [00:22:40] Norm:  
-and the Bayfront, and then the Marriott Marquis.
+and the Hilton Bayfront, and then the Marriott Marquis.
 
 [00:22:43] Adam:  
 Yeah.

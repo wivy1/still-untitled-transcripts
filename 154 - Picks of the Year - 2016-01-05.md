@@ -1040,7 +1040,7 @@ You got to be careful with that. You got to be careful with Chrome extensions. T
 Oh, nifty!
 
 [00:28:37] Will:  
-And if you want to get started on that and want to learn about making good Mario Maker levels, there's a book that a guy named Raph Koster wrote years and years ago. He's one of the early MMO architects. He made Star Wars Galaxies and other stuff at Sony years ago. But it's called A Theory of Fun, and it's about the difference in games and play and theory of gameplay and stuff like that. Super interesting, and it'll if you read that, it's like it's a picture book. It'll take you like a half hour. You'll your Mario levels will be better. Oh.
+And if you want to get started on that and want to learn about making good Mario Maker levels, there's a book that a guy named Raph Koster wrote years and years ago. He's one of the early MMO architects. He made Star Wars Galaxies and other stuff at Sony years ago. But it's called A Theory of Fun, and it's about the difference between games and play and theory of gameplay and stuff like that. It's super interesting, and it'll if you read that, it's like it's a picture book. It'll take you like a half hour. You'll your Mario levels will be better. Oh.
 
 [00:29:04] Adam:  
 Everybody knows I don't play games very much. Thing two, and I also did buy the Star Wars game,
