@@ -857,10 +857,10 @@ Where were you, Northern Scotland?
 So we were in. Oh my God, my head is blanking. It was like an hour outside of Edinburgh.
 
 [00:26:41] Adam:  
-[unclear: Okay, but / Okay, north]
+Okay, but
 
 [00:26:42] Simone:  
-[unclear: yeah. Yeah, um, in / side. Yeah, in Queen,]  Queen Elizabeth National Park, is that something? A big national park.
+Yeah. Yeah, um, in Queen Elizabeth National Park, is that something? A big national park.
 
 [00:26:49] Adam:  
 Scotland’s tiny, by the way. Yeah, you can drive the length of the country in a couple of days.

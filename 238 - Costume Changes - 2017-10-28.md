@@ -899,7 +899,7 @@ Yeah, yeah.
 It's kind of like live. You don't know Jack. Do you play with 10,000 or 20,000 other people simultaneously at the same time?
 
 [00:25:14] Adam:  
-So [unclear: you’re always getting the answer second / are you always getting the answer second?]
+So are you always getting the answer second?
 
 [00:25:15] Will:  
 You have five seconds to answer the question, so it's very quick. You can't Google, and basically, like it works like Who Wants to Be a Millionaire. So every time,

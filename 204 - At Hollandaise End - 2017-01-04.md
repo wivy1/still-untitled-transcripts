@@ -755,7 +755,7 @@ Oh no!
 No wonder, and then we watched it.
 
 [00:16:52] Will:  
-[unclear: You know what happened? / But you know what happens? / You don't know what happened].
+But you don’t know what happened.
 
 [00:16:53] Adam:  
 Actually, no. The thing was, was it turned out to be an amazing way to watch it? Because we got to see some of the cultural fallout, and then we watched the origin story, and we actually watched. So we watched the last three hours, or like two. We watched. How do you say this? We watched everything but the final hour.
