@@ -392,7 +392,7 @@ That's right. Exactly.
 I remember a former movie critic telling me that he realized he had to stop writing movie reviews because he got off on actually like dissing terrible movies. And he's like, I saw this part of my personality, and it was so clear. It was just awful. I didn't want to. I didn't want to exercise that bone.
 
 [00:26:27] Mary Roach:  
-No, I don't. I talked to a there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I was assigned a book review and for the New York Times, and they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
+No, I don't. I talked to her there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I was assigned a book review and for the New York Times, and they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
 
 [00:26:54] Adam:  
 Yeah.

@@ -428,7 +428,7 @@ Yes, with a mouth open, I believe. Kishore was there.
 Kishore was there.
 
 [00:13:04] Norm:  
-[unclear: Sorry / A couple panels].
+A couple panels. Sorry.
 
 [00:13:05] Unknown:  
 Mayor McCheese.
