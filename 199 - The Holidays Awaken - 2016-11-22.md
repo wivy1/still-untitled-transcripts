@@ -973,10 +973,10 @@ The Friday after Thanksgiving is
 [00:19:18] Adam:  
 we bought one of those big fake ones with the lights built in. Boy, we it's just really nice for the last three years.
 
-[00:19:18] Will:  
+[00:19:24] Will:  
 Wow. Don't you feel a little sad though?
 
-[00:19:25] Adam:  
+[00:19:26] Adam:  
 Totally.
 
 [00:19:26] Will:  

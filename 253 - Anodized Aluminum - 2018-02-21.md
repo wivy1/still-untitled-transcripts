@@ -1267,7 +1267,7 @@ That's an incredibly large norm in a very small boat.
 [00:32:28] Norm:  
 Smiles. So many smiles everywhere, and we have our last few videos from Aardman Animation.
 
-[00:32:28] Adam:  
+[00:32:35] Adam:  
 Yay! So much fun to go there.
 
 [00:32:38] Norm:  
