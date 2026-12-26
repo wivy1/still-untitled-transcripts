@@ -368,13 +368,13 @@ They do some recolor. Sometimes,
 yeah
 
 [00:09:40] Adam:  
-or they'll yeah they'll recolor timing because like the color timing the coloring is amazing.
+or they'll yeah they'll recolor time it because like the color timing the coloring is amazing.
 
 [00:09:46] Will:  
 As we've established yeah
 
 [00:09:47] Norm:  
-so the funny thing is we've talked about movies a lot on this podcast and we're all big movie buffs but there's huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
+so the funny thing is we've talked about movies a lot on this podcast and we're all big movie buffs but there's a huge parallel in the way you ingest movies and comics and also the way those industries have like tier you know different genres and highbrow lowbrow
 
 [00:10:04] Adam:  
 and these are genres that get translated between each other a lot and between, and we're all readers as well between books and they're all incredibly different mediums I know that's like Tautologically, almost stupid to say, but like there are things that you could tolerate from a comic book, from the layout of a comic book, ridiculous bits of dialogue that don't that you couldn't hear anyone say.

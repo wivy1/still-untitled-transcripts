@@ -482,7 +482,7 @@ Yeah, there you go.
 Well, no, I did when I was six years old. It was a cardboard box spray painted silver and that my mom made for me. We walked around on the last day of October and gathered candy with my very first spacesuit. That's I don't know what it was modeled after. One of the Earliest science fiction shows, I think.
 
 [00:15:15] Adam:  
-Did you ever have a? Did you have Baskin Robbins up in Canada?
+Did you have Baskin Robbins up in Canada?
 
 [00:15:18] Chris Hadfield:  
 We do now, but we didn't then.
