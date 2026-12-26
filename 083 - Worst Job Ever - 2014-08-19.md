@@ -299,7 +299,7 @@ Yeah.
 I want one. I just full stop. I want one. Those guys are developing the best technology. They're really they're shaking up the whole car industry in a way that the free marketeers. Who are trying to keep them out of their states actually pretend to like, which is they're building a better technology and they're shaking up an entire industry.
 
 [00:06:14] Norm:  
-And what they want to do is really build infrastructure. So by by 2016, I mean the battery problem. It's not just the technology is limited by capacity and how heavy these, but also the rare earth minerals that they're mining to make these batteries. That's not sustainable.
+And what they want to do is really build infrastructure. So by 2016, I mean the battery problem. It's not just the technology is limited by capacity and how heavy these, but also the rare earth minerals that they're mining to make these batteries. That's not sustainable.
 
 [00:06:29] Will:  
 Well, they're not that rare. They're just dirty and difficult.

@@ -1256,7 +1256,7 @@ You just listed some things, some topics that we are well very interested in.
 Exactly.
 
 [00:29:41] Norm:  
-Science and making [unclear: Norm to your newsletter],
+So let's subscribe to your newsletter.
 
 [00:29:44] Adam:  
 and so just suffice to say, I'm very excited about putting together some really specific panels on pop culture, on science, on making, on technology in order to really widen and deepen the con experience with all the stuff that we love about it.

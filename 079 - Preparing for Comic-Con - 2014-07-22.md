@@ -1133,7 +1133,7 @@ w00tstock is Thursday night. There are tickets for that available now.
 For that available.
 
 [00:28:40] Will:  
-Well, maybe they might be sold out by by now. It's Tuesday before Comic Con, but
+Well, maybe they might be sold out by now. It's Tuesday before Comic Con, but
 
 [00:28:44] Adam:  
 plausibly sold out.
@@ -1193,7 +1193,7 @@ No, the other dude, the Australian,
 Amazing. Who -
 
 [00:29:20] Norm:  
-play? Who who's a villain? Who plays? Also puts on the Tom Cruise mask. Double mask.
+play? Who's a villain? Who plays? Also puts on the Tom Cruise mask. Double mask.
 
 [00:29:24] Will:  
 Double mask.
