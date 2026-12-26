@@ -134,7 +134,7 @@ Yeah, I don't remember that one.
 This is a guy.
 
 [00:03:32] Norm:  
-He's neutral. He's still neutral. [Possible echo, speaker uncertain: "He's still neutral."]
+He's neutral. He's still neutral.
 
 [00:03:34] Adam:  
 This is a guy who was he had a meridian in front of his house, and people just dumped trash there because it was like blocked off. It basically was like a perfect trash dump, and he wanted to stop people from doing it, so he bought a Buddha.

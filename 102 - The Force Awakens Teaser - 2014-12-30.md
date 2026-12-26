@@ -362,7 +362,7 @@ Yeah, it's very very close.
 Right up on their face.
 
 [00:05:24] Adam:  
-So they must have ADR’d all their dialogue because they had to have had lots of fans in those helmets. But the spacers, I thought they looked darn good. I felt exactly right.
+So they must have ADR’d all their dialogue because they had to have had lots of fans in those helmets. But the spacesuits, I thought they looked darn good. They felt exactly right.
 
 [00:05:35] Frank:  
 Yeah.
