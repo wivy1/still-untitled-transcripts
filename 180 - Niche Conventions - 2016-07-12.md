@@ -1036,16 +1036,16 @@ It does. It's like ATM.
 [00:27:07] Rebecca:  
 Okay, I love the RPF. I learned about it two years ago when, for Dragon Con, I wanted to go as Star Lord, and I wanted to make a helmet. Yeah. So I googled around and I found RPF and learned all about Pepakura.
 
-[00:27:07] Norm:  
+[00:27:21] Norm:  
 Yep.
 
-[00:27:07] Rebecca:  
+[00:27:22] Rebecca:  
 And so I made it out of foam.
 
-[00:27:07] Adam:  
+[00:27:24] Adam:  
 Oh, nice.
 
-[00:27:07] Rebecca:  
+[00:27:24] Rebecca:  
 Yeah, and like the thread was amazing because they had photos from every angle screenshots, and like the movie had just come out.
 
 [00:27:32] Adam:  

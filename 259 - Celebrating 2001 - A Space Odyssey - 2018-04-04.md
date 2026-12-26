@@ -1054,10 +1054,10 @@ Thank you.
 [00:28:50] Adam:  
 In the paperback book, there is a letter reproduced of a young college student who went and saw the film and sent a letter to Kubrick saying, " I don't know what you meant to say by this film, but looking at its larger themes, here is my breakdown of what I believe you were trying to say," and Kubrick. Apparently responded to that letter saying, " Of all of the critical theory and assumptions about what 2001 is about, this young woman has written a more cogent and thoughtful analysis than anybody else."
 
-[00:28:50] Norm:  
+[00:29:27] Norm:  
 Wow!
 
-[00:28:50] Adam:  
+[00:29:27] Adam:  
 And I was just looking for it online when I when we started this, and I couldn't find it. I'm going to cough it up at home and see if we can't find a version online.
 
 [00:29:35] Will:  

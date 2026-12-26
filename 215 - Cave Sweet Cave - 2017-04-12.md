@@ -511,13 +511,13 @@ Oh, nice. Oh, that's awesome.
 [00:14:37] Norm:  
 But he brought to this show a Robert Shaw Quint from Jaws that he'd been working on, and it is a incredible showpiece. It's him lounging in his chair with the fishing rod, crushing the beer can, one hand in pocket with a bucket of chum,
 
-[00:14:37] Adam:  
+[00:14:54] Adam:  
 oh man,
 
-[00:14:37] Norm:  
+[00:14:55] Norm:  
 and piece of orca, and in talking them, yeah, like you can be a fantastic sculptor, like Mike Hill, fantastic sculptor, but you. Dressing up your portraits, your characters, and that's tough. And there's research, just as much obsession and research as you are a prop maker going into making a hand prop as there is in making a portrait
 
-[00:14:37] Adam:  
+[00:15:16] Adam:  
 Right. to make sure the cloth is right and it sits right.
 
 [00:15:18] Will:  

@@ -1087,16 +1087,16 @@ I probably could have been useful at that point.
 [00:26:23] Eric Cheng:  
 Yeah, actually, that would have been great. I was just taking pictures, to be honest. Like I was shooting video of the guys fixing it because I thought it was funny. And then when we got back, we had to look at the footage. So we were still really amped up because the footage we couldn't look at it, you know. It was we had a long drive back and
 
-[00:26:23] Adam:  
+[00:26:41] Adam:  
 Right, right, right.
 
-[00:26:23] Eric Cheng:  
+[00:26:42] Eric Cheng:  
 And so if you look at the video, the behind the scenes, I looked terrible. Like I just looked so tired because that was excuse me, that was like the next morning.
 
-[00:26:23] Adam:  
+[00:26:50] Adam:  
 Yeah.
 
-[00:26:23] Eric Cheng:  
+[00:26:51] Eric Cheng:  
 After you know two hours of sleep, and I knew we had to then drive back to Reykjavik to fly out.
 
 [00:26:55] Adam:  

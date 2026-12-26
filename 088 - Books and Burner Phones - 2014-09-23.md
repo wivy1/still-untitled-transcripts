@@ -367,16 +367,16 @@ twelve thousand
 [00:08:10] Adam:  
 dollars. She's like, we can reduce it to $2,500, and I was like, you know what? I know somewhere at some point I clicked a box at the end of a EULA that said yes to this, but I am not going to pay a penny of this. This is you. This is literally
 
-[00:08:10] Will:  
+[00:08:26] Will:  
 It’s extortion.
 
-[00:08:10] Adam:  
+[00:08:26] Adam:  
 Highway robbery.
 
-[00:08:10] Will:  
+[00:08:27] Will:  
 Yeah.
 
-[00:08:10] Adam:  
+[00:08:27] Adam:  
 you are waiting at an intersection between two countries and exploiting the fact that you know that people are going to forget to turn off their phones and screw them. So, I am not going to pay a penny of this. And so we hung up.
 
 [00:08:40] Will:  
@@ -682,16 +682,16 @@ Oh, I've something about.
 [00:14:55] Will:  
 Oh, it's the best dumb idea ever. It's why I like a smart is because you can have smart. It's 951 beats right now. They just divide the day into 1,000 equal slices, and it starts at four p.m. on the West Coast. I don't know.
 
-[00:14:55] Adam:  
+[00:15:09] Adam:  
 This is terrible.
 
-[00:14:55] Will:  
+[00:15:10] Will:  
 It's you could buy watches that did this, like I've always loved the 25 hour and change watches that the JPL guys who are running the Martian rover missions use.
 
-[00:14:55] Adam:  
+[00:15:21] Adam:  
 Oh, right.
 
-[00:14:55] Will:  
+[00:15:22] Will:  
 Like I think that those are amazing artifacts, and they're yeah, just they have to be unbelievably useless and anyone else in the world.
 
 [00:15:29] Adam:  

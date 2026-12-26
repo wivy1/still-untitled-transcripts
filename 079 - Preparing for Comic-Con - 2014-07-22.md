@@ -1612,25 +1612,25 @@ always prepared. I'm also going to have a casual walk around costume so that I d
 [00:36:05] Will:  
 Yes. I know what that is. We will be back next week with another with a post Comic Con -
 
-[00:36:13] Adam:  
+[00:36:19] Adam:  
 Post Comic Con, yes.
 
-[00:36:13] Will:  
+[00:36:21] Will:  
 Still Untitled. Until then, if you like us or don’t like us, leave comments, feedback, reviews on iTunes are always welcome. Comments on the site, comments on YouTube, it’s all good. We appreciate it and we read it all.
 
-[00:36:13] Adam:  
+[00:36:32] Adam:  
 We do.
 
-[00:36:13] Will:  
+[00:36:33] Will:  
 Thank you guys so much. Thanks for coming by, Frank.
 
-[00:36:13] Frank:  
+[00:36:34] Frank:  
 Thanks for having me. This is fun.
 
-[00:36:13] Will:  
+[00:36:36] Will:  
 Yeah, we’ll see you guys next week.
 
-[00:36:13] Frank:  
+[00:36:37] Frank:  
 All right, bye.
 
 [00:36:38] Norm:  

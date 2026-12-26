@@ -1042,16 +1042,16 @@ Well, and I think there's there are many, there are out, there are wonderful out
 [00:35:57] Will:  
 It's there was a really great article I think in the Chronicle maybe four or five years ago about like a day in the life at the French Laundry, right? And what their whole and I love learning about people's process.
 
-[00:35:57] Adam:  
+[00:36:07] Adam:  
 Yeah,
 
-[00:35:57] Will:  
+[00:36:07] Will:  
 and they went through the whole thing, and you know they talk about prep, which is kind of to be expected, is more or less the same as everywhere except for it's at the French Laundry. And then the interesting thing to me was at the end of every service, they sit down. And everybody eats everything, and they make they try some new dishes and stuff like that. And everybody has family meal, and then they literally break down everything that went right and wrong with that service every single day.
 
-[00:35:57] Adam:  
+[00:36:29] Adam:  
 Wow,
 
-[00:35:57] Will:  
+[00:36:29] Will:  
 which is astounding.
 
 [00:36:31] Adam:  

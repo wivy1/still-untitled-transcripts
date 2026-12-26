@@ -1882,16 +1882,16 @@ Yeah.
 [00:43:03] Ben:  
 I love when there's like a clean, sublime. Oh, of course, that's a thing. The shield was sold to me. It's the villain thinks he's the hero.
 
-[00:43:03] Norm:  
+[00:43:15] Norm:  
 Right.
 
-[00:43:03] Ben:  
+[00:43:15] Ben:  
 Like just like
 
-[00:43:03] Norm:  
+[00:43:16] Norm:  
 yeah.
 
-[00:43:03] Ben:  
+[00:43:17] Ben:  
 Of course. How is that not like the last season of the O. C. ? It was one. The back half of it was the best sitcom of all time because it was here's two couples that love each other. Each of the members of the couple love each other, but they don't like each other. Like, how is not every show this thing where the comedy comes from such a character place where it's like I can't live without you, but I can't live with you.
 
 [00:43:39] Norm:  

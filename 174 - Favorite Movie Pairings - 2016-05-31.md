@@ -565,16 +565,16 @@ Oh yeah.
 [00:10:38] Adam:  
 I like I've I have watched so much Archer at this point. That I can't tell if Cobra is good,
 
-[00:10:38] Will:  
+[00:10:46] Will:  
 right?
 
-[00:10:38] Adam:  
+[00:10:46] Adam:  
 I can't remember.
 
-[00:10:38] Will:  
+[00:10:47] Will:  
 I don't think it's.
 
-[00:10:38] Adam:  
+[00:10:48] Adam:  
 I don't think it's good, but he has a really huge like Clint Eastwood. You can watch Dirty Harry. Do you want to know what peak Stallone is? This has to be over the top.
 
 [00:10:56] Will:  
@@ -598,19 +598,19 @@ Right, right, right. Yeah,
 [00:11:05] Will:  
 Here’s how we open.
 
-[00:11:05] Adam:  
+[00:11:06] Adam:  
 and his name is Rock Star because he's a rock climber. But over the top is Sylvester Stallone's Rocky type of movie, except the sport that they're battling in is arm wrestling.
 
-[00:11:05] Will:  
+[00:11:19] Will:  
 Oh, right, I’ve seen this.
 
-[00:11:05] Adam:  
+[00:11:20] Adam:  
 They're 18-wheeler drivers.
 
-[00:11:05] Will:  
+[00:11:22] Will:  
 I've seen this.
 
-[00:11:05] Adam:  
+[00:11:23] Adam:  
 Oh yeah, and you know that he's about to get in the zone, quote unquote, when he turns his baseball cap backwards,
 
 [00:11:29] Will:  

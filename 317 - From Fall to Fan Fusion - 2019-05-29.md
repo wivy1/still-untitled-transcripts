@@ -226,7 +226,7 @@ in that they said one of the difficulties is that Snyder sets up these surpassin
 [00:06:30] Unknown speaker:  
 Yeah.
 
-[00:06:30] Adam:  
+[00:06:55] Adam:  
 So it's Superman standing there getting healed by the sun, but you haven't been drawn in, so it's not affecting you the same way. Whereas Ragnarok, when Thor is following the bolt of lightning into the all the enemies with
 
 [00:07:11] Will:  

@@ -589,16 +589,16 @@ And he's as he's driving, he starts naming stuff that for himself. He's like, " 
 [00:15:45] Will:  
 There's a couple of moments where he's like, " Well, I guess this is the first time anybody's done this," and they just keep piling up, right? The idea, like the bit about him growing crops. So he realizes early on that he only has enough food to get through a couple hundred days, and he needs enough food to get almost 1,000 days. And because it's a long-term mission to see how things grow and explore soil science and stuff like that, they actually have packets of earth soil complete with all the flora and fauna.
 
-[00:15:45] Adam:  
+[00:16:14] Adam:  
 Yeah, yeah.
 
-[00:15:45] Will:  
+[00:16:15] Will:  
 and then also stuff to plant. Like they, it was happening over Thanksgiving, so they happened to
 
-[00:15:45] Adam:  
+[00:16:20] Adam:  
 Yeah.
 
-[00:15:45] Will:  
+[00:16:20] Will:  
 ship some potatoes out. He's like, " Well,
 
 [00:16:21] Adam:  
@@ -1183,22 +1183,22 @@ I've watched a lot of movies. That makes me an expert in watching them. Thus, I 
 [00:31:57] Norm:  
 Yes. Yeah. Montages of watching the TV shows. There's a great the stuff that's easy to translate is when he's like tending to his potatoes.
 
-[00:31:57] Adam:  
+[00:32:05] Adam:  
 Yeah.
 
-[00:31:57] Norm:  
+[00:32:05] Norm:  
 Like when he finds it gets that routine of survival.
 
-[00:31:57] Adam:  
+[00:32:09] Adam:  
 Yeah.
 
-[00:31:57] Norm:  
+[00:32:10] Norm:  
 And then you have natural cadences of like problem solving, living, and then hurdles,
 
-[00:31:57] Adam:  
+[00:32:17] Adam:  
 Yeah.
 
-[00:31:57] Norm:  
+[00:32:17] Norm:  
 and then problem solving.
 
 [00:32:18] Adam:  
@@ -1429,7 +1429,7 @@ so you get a false gravity.
 [00:38:15] Adam:  
 Yeah.
 
-[00:38:15] Will:  
+[00:38:33] Will:  
 but it's not just for exercise. You have to do that so they can cook too. Uh huh.
 
 [00:38:38] Adam:  

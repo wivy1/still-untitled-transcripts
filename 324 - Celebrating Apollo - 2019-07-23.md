@@ -364,16 +364,16 @@ I mean, so like I'm watching it and I look over just as it finishes and it's bub
 [00:13:40] Will:  
 When last night I've been following this Apollo 50th account, which on Twitter, which has been brilliant,
 
-[00:13:40] Adam:  
+[00:13:45] Adam:  
 hasn't it?
 
-[00:13:40] Will:  
+[00:13:46] Will:  
 Like they've - they so basically what they've been doing is is posting mostly just transcripts of the communication back and forth between Capcom and the command module and the LM, yeah, and and over the entire run of like in the weeks leading up, it was about training. Once the launch happened, it started being transcripts. And last night they they got to the point where they you know shot theLEM back into the moon,
 
-[00:13:40] Adam:  
+[00:14:08] Adam:  
 Right.
 
-[00:13:40] Will:  
+[00:14:09] Will:  
 and Neil Armstrong said that that was a good one, huh? And I was just like, oh shit, I'm going to cry.
 
 [00:14:15] Adam:  
@@ -763,7 +763,7 @@ From different departments. And so Luke, who was the builder and the actor insid
 [00:29:36] Unknown speaker:  
 Yeah, cool.
 
-[00:29:36] Norm:  
+[00:30:02] Norm:  
 They had some stuff from you know anniversary planet. It was the 50th anniversary of Comic Con. Did you realize that?
 
 [00:30:07] Adam:  

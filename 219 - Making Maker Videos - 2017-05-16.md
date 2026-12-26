@@ -700,10 +700,10 @@ Oh.
 [00:34:47] Laura Kampf:  
 And we're going to see the Shaper Place and Rockler and Lincoln, two of my sponsors, are having events. So yeah, that's that's perfect. I'm I'm pretty busy actually.
 
-[00:34:47] Adam:  
+[00:35:14] Adam:  
 Yeah.
 
-[00:34:47] Laura Kampf:  
+[00:35:14] Laura Kampf:  
 Which is perfect because usually on vacations I always get bored so quick, and now that I have this YouTube thing that keeps me busy 24 seven.
 
 [00:35:23] Adam:  

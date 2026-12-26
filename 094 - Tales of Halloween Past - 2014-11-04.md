@@ -952,13 +952,13 @@ Life was really dark back then.
 [00:22:03] Will:  
 Oh my god!
 
-[00:22:03] Adam:  
+[00:22:08] Adam:  
 So I remember seeing the Jaws costume at Tundi's record shop over on Beekman Avenue, and saying to my mom, " I wanted such." And lo, like the day before Halloween, my mom was like, " Come here." Open. I was like, " Ah, the Jaws!" And I was like, super happy.
 
-[00:22:03] Will:  
+[00:22:23] Will:  
 Of course,
 
-[00:22:03] Adam:  
+[00:22:24] Adam:  
 it didn't take much. So my kids these days with their dads making. Full foam stormtrooper costumes - they're spoiled.
 
 [00:22:31] Norm:  

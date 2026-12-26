@@ -781,19 +781,19 @@ It passes the Bechdel test.
 [00:34:17] Rebecca:  
 It does,
 
-[00:34:17] Norm:  
+[00:34:18] Norm:  
 which also, and not only does it pass, it also puts it also makes you realize that that's the test itself. It passes it so immediately that it becomes not important,
 
-[00:34:17] Adam:  
+[00:34:28] Adam:  
 right?
 
-[00:34:17] Norm:  
+[00:34:29] Norm:  
 That it's just about how strongly these characters are written and whether their motivations. Like there are scenes in the show where the test is passed, but the scene may not be so great. And there are some scenes are they're super fantastic.
 
-[00:34:17] Rebecca:  
+[00:34:38] Rebecca:  
 Yeah,
 
-[00:34:17] Norm:  
+[00:34:39] Norm:  
 I want to see more Carrie-Anne Moss.
 
 [00:34:40] Adam:  

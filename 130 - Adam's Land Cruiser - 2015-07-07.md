@@ -400,16 +400,16 @@ So I -
 [00:08:06] Norm:  
 From my perspective, it felt like that the Wachowskis were the studio because the last movie they made, Cloud Atlas, independent film, very expensive, not a commercial success. This one maybe they got the funding because they sold it as like a YA. Here's your a Hunger Games style girl's gonna save the world, at least the universe. Yeah, this one's a galaxy
 
-[00:08:06] Adam:  
+[00:08:25] Adam:  
 space opera.
 
-[00:08:06] Norm:  
+[00:08:26] Norm:  
 Space opera,
 
-[00:08:06] Adam:  
+[00:08:27] Adam:  
 yeah.
 
-[00:08:06] Norm:  
+[00:08:28] Norm:  
 With the love story, and that felt that was the stuff that felt unnecessary.
 
 [00:08:33] Adam:  
@@ -670,13 +670,13 @@ Yes,
 [00:16:42] Will:  
 yeah.
 
-[00:16:42] Adam:  
+[00:16:44] Adam:  
 And we took some fairly hairy fire roads to get to the campsite, only to fall asleep that night and wake up in the rain to discover we had to leave.
 
-[00:16:42] Will:  
+[00:16:54] Will:  
 Uh oh!
 
-[00:16:42] Adam:  
+[00:16:55] Adam:  
 On these roads now muddy, so I put it in the lowest gear for the whole drive out and took some air out of the tires to get more traction. And there was no problem at all. I really. There was one point at which I was looking at this steep incline with water running down it, and this car just right up it.
 
 [00:17:16] Norm:  

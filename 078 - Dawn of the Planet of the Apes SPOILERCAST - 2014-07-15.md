@@ -676,22 +676,22 @@ Charlton Heston goes forward in time to a world that shouldn't exist because it 
 [00:14:10] Norm:  
 Yes, that's exactly what happens.
 
-[00:14:10] Adam:  
+[00:14:11] Adam:  
 Right,
 
-[00:14:10] Norm:  
+[00:14:12] Norm:  
 Like, first movie, Charlton Heston. You find out it's the future. Second movie, he dies and whatever. And the apes at the end of that, the apes go back in the past. Have the baby because they're already intelligent, which is Caesar.
 
-[00:14:10] Adam:  
+[00:14:21] Adam:  
 Right.
 
-[00:14:10] Norm:  
+[00:14:22] Norm:  
 And then there's battle for Planet of the Apes, and then he brings about the revolution.
 
-[00:14:10] Adam:  
+[00:14:25] Adam:  
 Right.
 
-[00:14:10] Norm:  
+[00:14:26] Norm:  
 They condense that in this reboot, this 20th Century Fox reboot into two movies, basically. The Rise, which is Caesar's origins, which I think,
 
 [00:14:34] Will:  
@@ -931,22 +931,22 @@ and the home of the old Exploratorium.
 [00:20:12] Norm:  
 Yes, exactly. A lovely theater done in 3D. And when I got there first of all, I decided what to wear to a premiere because I got to come. It's a world premiere. I got to wear a suit.
 
-[00:20:12] Adam:  
+[00:20:22] Adam:  
 Yeah.
 
-[00:20:12] Norm:  
+[00:20:22] Norm:  
 Put on the suit and got there, and there was a whole red carpet.
 
-[00:20:12] Adam:  
+[00:20:25] Adam:  
 Yes,
 
-[00:20:12] Norm:  
+[00:20:26] Norm:  
 Just, they all don't let the normal people go through, and it's all set up. So, all the cameras.
 
-[00:20:12] Adam:  
+[00:20:29] Adam:  
 They call them normals.
 
-[00:20:12] Norm:  
+[00:20:30] Norm:  
 The normals, I call them the chuds. I'm a chud. I was a chud at this movie.
 
 [00:20:33] Will:  

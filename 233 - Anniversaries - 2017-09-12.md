@@ -178,22 +178,22 @@ No, I haven't. But like, those are genuine storylines that they considered canon
 [00:05:53] Will:  
 They're all streaming on, I think, Netflix or Hulu or something like now. And I sat down when I went through and rewatched the whole TOS a few years ago.
 
-[00:05:53] Adam:  
+[00:06:01] Adam:  
 Yeah,
 
-[00:05:53] Will:  
+[00:06:01] Will:  
 was like super interesting to go back and see that through the lens of 50 years in the past.
 
-[00:05:53] Unknown speaker:  
+[00:06:06] Unknown speaker:  
 Yeah.
 
-[00:05:53] Will:  
+[00:06:06] Will:  
 and then the animated series literally picks up like it's the five year mission. It's the holes filled in the five year mission.
 
-[00:05:53] Adam:  
+[00:06:11] Adam:  
 Right, right,
 
-[00:05:53] Will:  
+[00:06:12] Will:  
 and it's really well done. Like it's really well done. Animation's a little janky by modern standards, but
 
 [00:06:17] Adam:  

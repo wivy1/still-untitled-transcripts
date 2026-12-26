@@ -109,13 +109,13 @@ right, right. And I feel like I've got to be true to my understanding of the cha
 [00:10:39] Norm:  
 I mean, we hear that from like Star Wars writers when they jump in, and of course, there's like a keeper of the lore of the canon. Is that also the case for comics, or someone at Marvel's like?
 
-[00:10:39] Evan:  
+[00:10:46] Evan:  
 You know, I asked.
 
-[00:10:39] Norm:  
+[00:10:47] Norm:  
 [unclear: Work and? / any of your work?]
 
-[00:10:39] Evan:  
+[00:10:48] Evan:  
 It's, I, I, I. You guys will appreciate this with tested and the science stuff. No, and yes. On one hand, before I started doing any writing, I read as much Black Panther as I could. On the other hand I did have I availed myself of research. At Marvel, at one point, because one of my main questions was vibranium in the comics absorbs energy and vibration, right? So how do they mine it?
 
 [00:11:27] Adam:  

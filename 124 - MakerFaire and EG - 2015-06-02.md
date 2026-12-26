@@ -685,28 +685,28 @@ I got to think about it for a minute. Norm,
 [00:20:29] Norm:  
 the R2 guys.
 
-[00:20:29] Adam:  
+[00:20:30] Adam:  
 Yeah.
 
-[00:20:29] Norm:  
+[00:20:30] Norm:  
 Seeing that remote control system. I mean, the way they're piling it. You're you're when you're walk when you see an R2, I instinctively look for the driver.
 
-[00:20:29] Adam:  
+[00:20:37] Adam:  
 Yeah.
 
-[00:20:29] Norm:  
+[00:20:37] Norm:  
 And they're able to puppet it in a way in public
 
-[00:20:29] Adam:  
+[00:20:41] Adam:  
 Yeah.
 
-[00:20:29] Norm:  
+[00:20:41] Norm:  
 where you can't pick them out
 
-[00:20:29] Adam:  
+[00:20:43] Adam:  
 That's.
 
-[00:20:29] Norm:  
+[00:20:43] Norm:  
 because their hands are in their pockets because it's just out of the corner of my eye.
 
 [00:20:45] Adam:  

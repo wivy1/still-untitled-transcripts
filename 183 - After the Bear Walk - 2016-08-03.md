@@ -100,19 +100,19 @@ And did you follow it at all?
 [00:02:39] Will:  
 So the last three weeks, I was on an East Coast trip. I had to go for business.
 
-[00:02:39] Norm:  
+[00:02:44] Norm:  
 Three weeks.
 
-[00:02:39] Will:  
+[00:02:45] Will:  
 Three weeks.
 
-[00:02:39] Norm:  
+[00:02:45] Norm:  
 That's a long time.
 
-[00:02:39] Will:  
+[00:02:46] Will:  
 With a two and, with a three and a half year old. And also it was the hottest it's been in 500 years or something. Most of the places we were going, so you couldn't really go outside. We watched a lot of movies. We went to a lot of indoor playgrounds.
 
-[00:02:39] Norm:  
+[00:02:57] Norm:  
 Nice.
 
 [00:02:58] Adam:  

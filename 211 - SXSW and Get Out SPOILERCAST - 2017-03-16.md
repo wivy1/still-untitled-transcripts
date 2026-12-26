@@ -325,16 +325,16 @@ Right.
 [00:18:01] Will:  
 And the worst one I think so far is the goat's head. They're these little things that grow on the ground, and they're sharp and sturdy enough that they can poke through a relatively sturdy sturdy shoe sole. Shoe sole. That's hard to say.
 
-[00:18:01] Adam:  
+[00:18:16] Adam:  
 Really.
 
-[00:18:01] Will:  
+[00:18:17] Will:  
 And they're just kind of all they're like gum gum like you know those little balls that fall off of gum trees in the summertime in the fall.
 
-[00:18:01] Adam:  
+[00:18:26] Adam:  
 Yeah. Yeah.
 
-[00:18:01] Will:  
+[00:18:27] Will:  
 But will have spines and barbs and are relatively horrible. So. Ugh. You don't go up barefoot in New Mexico, apparently. Anyway, speaking of New Mexico,
 
 [00:18:36] Adam:  

@@ -55,13 +55,13 @@ I'm wearing the T-shirt, dude.
 [00:01:00] Adam:  
 It's a fucking great T-shirt.
 
-[00:01:00] Will:  
+[00:01:03] Will:  
 It turned out so Steve Kim, who did the Pixel guys for our for the initial relaunch of Tested, did. I said, hey, because when he did those, he pitched, hey, we should do Adam in costume too, and I said, oh, that's a great idea, and then he did like 15 of them because he's the man.
 
-[00:01:00] Norm:  
+[00:01:18] Norm:  
 We had stickers.
 
-[00:01:00] Will:  
+[00:01:19] Will:  
 And we never used them because we were like, ah, it's a little infringey. But then we were like, it's a Comic Con party. We're never going to sell the shirts. Sorry, guys. So we uh yeah, we made the we made a T-shirt.
 
 [00:01:33] Adam:  
@@ -280,16 +280,16 @@ I love having fans share the stories of stuff that they're making, stuff that th
 [00:09:23] Norm:  
 And so many people that we've interviewed, they were all in the same place.
 
-[00:09:23] Adam:  
+[00:09:26] Adam:  
 Oh my god!
 
-[00:09:23] Norm:  
+[00:09:27] Norm:  
 To meet each other. I mean, Mike McMaster, who built the giant WALL-E robot, was there. Yeah. Chris Reiff and Chris Trevas, the two Star Wars dudes who know all the parts, they do all the books were there. And Fon Davis, John Eblan from ILM Miniature Shop, all all the people from
 
-[00:09:23] Adam:  
+[00:09:43] Adam:  
 Matt Winston and a bunch of folks from Legacy were there.
 
-[00:09:23] Norm:  
+[00:09:46] Norm:  
 Yeah, so it's all these people that. Individually, we had met separately and had seen their projects. They were interacting with each other and just hanging out.
 
 [00:09:54] Will:  
@@ -298,25 +298,25 @@ And one,
 [00:09:54] Adam:  
 there's a guy we got to put up on the site. Brian Mix, did you get to?
 
-[00:09:54] Norm:  
+[00:09:58] Norm:  
 No,
 
-[00:09:54] Adam:  
+[00:09:58] Adam:  
 he was wearing the Forbidden Planet.
 
-[00:09:54] Will:  
+[00:10:00] Will:  
 Oh, that was so good.
 
-[00:09:54] Adam:  
+[00:10:01] Adam:  
 Okay, so -
 
-[00:09:54] Will:  
+[00:10:02] Will:  
 sorry.
 
-[00:09:54] Adam:  
+[00:10:02] Adam:  
 He’s just so amazing.
 
-[00:09:54] Will:  
+[00:10:04] Will:  
 Oh, and it was his wife and the
 
 [00:10:06] Adam:  

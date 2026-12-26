@@ -106,16 +106,16 @@ Have -
 [00:02:36] Will:  
 So, have we talked about my WALL-E theory? Speaking of
 
-[00:02:36] Adam:  
+[00:02:39] Adam:  
 No.
 
-[00:02:36] Will:  
+[00:02:39] Will:  
 viral, viral knowledge through a movie.
 
-[00:02:36] Adam:  
+[00:02:42] Adam:  
 Go for it.
 
-[00:02:36] Will:  
+[00:02:43] Will:  
 I think WALL-E's about the singularity. So I think WALL-E contains the spark of self awareness, and when he becomes when he when he sent - touches Eva and that spark goes across, Yeah. he's communicating that to Eva and then all the rest of the robots on the ship.
 
 [00:02:58] Adam:  

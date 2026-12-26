@@ -196,16 +196,16 @@ Oh, it'll probably be fine.
 [00:05:14] Adam:  
 What could possibly go wrong?
 
-[00:05:14] Will:  
+[00:05:16] Will:  
 Could possibly go wrong. We had a question from a reader, which unfortunately I don't have in front of me because, well, anyway, listener, I guess, not even a reader.
 
-[00:05:14] Adam:  
+[00:05:23] Adam:  
 Because internet.
 
-[00:05:14] Will:  
+[00:05:24] Will:  
 Yeah, internet. Because it got lost in the thousands of emails. But the question was a good one. We have talked a lot of times about tools that you should buy when you are starting out and your approach to buying tools. Which just to sum up, in case you don't want to go back and listen to the episode, which you should, what seemed to be get the tools for the stuff you are working on right now. Don't spend a lot of money on stuff that you are not going to use frequently. If it's something you are going to keep forever, then get something good.
 
-[00:05:14] Norm:  
+[00:05:48] Norm:  
 Yeah, the good one.
 
 [00:05:49] Adam:  
@@ -253,16 +253,16 @@ That is a good question.
 [00:06:51] Norm:  
 in terms of you know when you're starting out, get the cheap one that you can learn with.
 
-[00:06:51] Adam:  
+[00:06:55] Adam:  
 Well, I'd say that the gamut of Quality is a narrower bandwidth than kitchen tools. I mean, you've got some; you can get some really cheapy stuff on some fronts, but like a flour sifter is a flour sifter,
 
-[00:06:51] Will:  
+[00:07:05] Will:  
 right?
 
-[00:06:51] Adam:  
+[00:07:06] Adam:  
 A colander is a colander. They're all going to work pretty much the same.
 
-[00:06:51] Will:  
+[00:07:10] Will:  
 Well, and a lot of times on the kitchen stuff, you'll see. Like, I know, for example, America's Test Kitchen, who does great kitchen product reviews. People they have a wonderful testing lab. Highly recommend. Like, if you need a resource beyond this podcast, which you do if you want to learn how to cook,
 
 [00:07:25] Adam:  
@@ -1060,25 +1060,25 @@ Not just good, but the taste come the taste juxtapositions are like a restaurant
 [00:29:39] Will:  
 salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are starting out. I think everybody's parents gave them the Better Homes and Gardens, the Red Checkerboard.
 
-[00:29:39] Adam:  
+[00:29:51] Adam:  
 Yeah, yeah,
 
-[00:29:39] Will:  
+[00:29:52] Will:  
 and don’t get that now; it hasn’t aged well.
 
-[00:29:39] Adam:  
+[00:29:55] Adam:  
 No,
 
-[00:29:39] Will:  
+[00:29:56] Will:  
 but the America’s Test Kitchen -
 
-[00:29:39] Adam:  
+[00:29:57] Adam:  
 America’s Test Kitchen.
 
-[00:29:39] Will:  
+[00:29:58] Will:  
 new best recipe -
 
-[00:29:39] Adam:  
+[00:29:58] Adam:  
 You can't go wrong with America's Test Kitchen back issues of Cook's Illustrated. And I sorry, or
 
 [00:30:03] Will:  
@@ -1120,25 +1120,25 @@ toasters.
 [00:31:28] Will:  
 I am beginning to see the merits of the toaster oven now that we have three people in the house.
 
-[00:31:28] Adam:  
+[00:31:32] Adam:  
 That’s the thing. It's like when you want to cook like 8 or 10 pieces. I have also started broiling.
 
-[00:31:28] Will:  
+[00:31:37] Will:  
 Yeah.
 
-[00:31:28] Adam:  
+[00:31:38] Adam:  
 Like pre buttering.
 
-[00:31:28] Will:  
+[00:31:39] Will:  
 Yeah.
 
-[00:31:28] Adam:  
+[00:31:39] Adam:  
 And broiling,
 
-[00:31:28] Will:  
+[00:31:40] Will:  
 making Texas toast, I think is the technical term.
 
-[00:31:28] Adam:  
+[00:31:42] Adam:  
 Well, so it's like because I love cooking breakfast. We've talked about this endlessly, and I love it specifically when I have like five or six people in the house and I got to get six omelets out simultaneously. Yeah.
 
 [00:31:52] Will:  
@@ -1147,19 +1147,19 @@ Do you have a griddle?
 [00:31:53] Adam:  
 I do have a no. I have a grill.
 
-[00:31:53] Will:  
+[00:31:55] Will:  
 Okay.
 
-[00:31:53] Adam:  
+[00:31:56] Adam:  
 On the wolf range, it doesn't have a griddle. Oh, I wish it did.
 
-[00:31:53] Will:  
+[00:32:00] Will:  
 You know the pizza stone, the pizza steel. People have released a version of the steel that you flip over and has a grease tray on it.
 
-[00:31:53] Adam:  
+[00:32:07] Adam:  
 Oh, really?
 
-[00:31:53] Will:  
+[00:32:08] Will:  
 And it's like smooth, polished finish. So yeah, of course we could just go get some inch, quarter-inch thick pizza sheets of steel. Yeah. Bring them in here, slap them on the mill, and finish it ourselves. I’ll see you in about 12 hours.
 
 [00:32:21] Adam:  

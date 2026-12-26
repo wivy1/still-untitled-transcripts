@@ -187,16 +187,16 @@ Weight doesn't matter; it's just easier for me to put it up if it doesn't weigh 
 [00:05:02] Will:  
 I am so the tent I've been most interested in for the last, let's say year and a half, two years since I knew it existed are the tree hammock tents.
 
-[00:05:02] Adam:  
+[00:05:10] Adam:  
 Oh yeah,
 
-[00:05:02] Will:  
+[00:05:11] Will:  
 the ones you put between three trees, and then you basically have come alongs on all the ends. You cinch it up really tight, and then it's like a trampoline in there.
 
-[00:05:02] Adam:  
+[00:05:18] Adam:  
 Yeah,
 
-[00:05:02] Will:  
+[00:05:18] Will:  
 I really really really want to try one of those, and they sell them at REI, but they're like $1,000 maybe $700. They're really expensive.
 
 [00:05:26] Adam:  
@@ -886,16 +886,16 @@ the Sam Rockwell,
 [00:22:51] Will:  
 and it's like oh yeah, and then this guy's over here,
 
-[00:22:51] Adam:  
+[00:22:53] Adam:  
 yeah,
 
-[00:22:51] Will:  
+[00:22:53] Will:  
 and like the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
 
-[00:22:51] Adam:  
+[00:23:04] Adam:  
 Right.
 
-[00:22:51] Will:  
+[00:23:05] Will:  
 It's all the whole story is told, and you see you can see it coming from a mile away. But the first time you read it, you have no idea what to expect, and it is absolutely a delightful experience.
 
 [00:23:15] Adam:  
@@ -916,10 +916,10 @@ and the logic and the weird logic of television fiction, which they're able to a
 [00:23:32] Unknown speaker:  
 Mm-hmm. Mm-hmm.
 
-[00:23:32] Adam:  
+[00:23:47] Adam:  
 So that show is in one hour spurts, and occasionally for an hour at a time, the universe of Star Trek gets affected, and everyone says things they don't believe, and things happen that are totally crazy
 
-[00:23:32] Norm:  
+[00:23:58] Norm:  
 Memories pop in. yeah, and the rules change. They don't know why they behave that way, and then everything goes back to normal,
 
 [00:24:00] Will:  

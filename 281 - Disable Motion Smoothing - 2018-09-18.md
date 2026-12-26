@@ -352,22 +352,22 @@ Exactly. I had the hot fried chicken from Westbury yesterday for lunch,
 [00:10:33] Will:  
 and I had a sandwich at the Presidio picnic on Sunday.
 
-[00:10:33] Adam:  
+[00:10:36] Adam:  
 Yeah.
 
-[00:10:33] Will:  
+[00:10:37] Will:  
 From Hot Bird in Oakland,
 
-[00:10:33] Adam:  
+[00:10:38] Adam:  
 yeah,
 
-[00:10:33] Will:  
+[00:10:39] Will:  
 that was just ah, it was like a sweet bun with some slaw and some pickles, and then this fried chicken breast that had, ah, like the breading almost crumbled. It was unlike anything I'd ever had.
 
-[00:10:33] Adam:  
+[00:10:52] Adam:  
 Wow.
 
-[00:10:33] Will:  
+[00:10:53] Will:  
 Soft, but really crunchy, and they dipped it in hot sauce, and it was amazing.
 
 [00:10:58] Adam:  

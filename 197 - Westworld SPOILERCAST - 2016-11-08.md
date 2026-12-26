@@ -547,19 +547,19 @@ We're moving into spoiler territory as we talk about that character, but you're 
 [00:15:45] Will:  
 To be clear, when you're playing a game like Grand Theft Auto,
 
-[00:15:45] Adam:  
+[00:15:49] Adam:  
 right?
 
-[00:15:45] Will:  
+[00:15:49] Will:  
 You walk around. It's probably a bad example because I don't think they actually do this in GTA, but in a lot of open world games, the non-player characters will have loops that they run through.
 
-[00:15:45] Adam:  
+[00:15:57] Adam:  
 Right.
 
-[00:15:45] Will:  
+[00:15:58] Will:  
 So they have a series of activities that they do every day. They have dialogue interactions with other non-player characters.
 
-[00:15:45] Adam:  
+[00:16:03] Adam:  
 Right. They and you can interrupt these loops and join in, and
 
 [00:16:07] Will:  
@@ -1150,16 +1150,16 @@ Yeah, I don't want that to be true. I don't like that story. I don't.
 [00:32:42] Norm:  
 And here's the evidence. Here's the evidence. The most prevailing evidence is the logos. If you look at the Westworld logo, where Williams being goes through orientation,
 
-[00:32:42] Will:  
+[00:32:52] Will:  
 Yeah.
 
-[00:32:42] Norm:  
+[00:32:52] Norm:  
 it's a distinctly different logo than the show logo, the modern day logo, which you see with Anthony Hopkins and Bernard. And in reshoots, the most compelling evidence is that HBO actually went back and. Redid those scenes to change the logo.
 
-[00:32:42] Will:  
+[00:33:06] Will:  
 Whoa!
 
-[00:32:42] Norm:  
+[00:33:07] Norm:  
 And to establish that maybe one logo is of a different time. It’s not just a continuity error.
 
 [00:33:10] Will:  

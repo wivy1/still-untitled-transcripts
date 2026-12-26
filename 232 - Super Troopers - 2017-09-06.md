@@ -514,16 +514,16 @@ yes
 [00:15:32] Adam:  
 who dressed up as a camo army man and had pictures of himself taken that went super viral in the camo, and he got a cease and desist order from the designer of the fucking carpet.
 
-[00:15:32] Norm:  
+[00:15:44] Norm:  
 Yes,
 
-[00:15:32] Adam:  
+[00:15:45] Adam:  
 I don't often curse in this podcast, but that is if you are part of that carpet company, that is the stupidest C and D I have ever heard of.
 
-[00:15:32] Norm:  
+[00:15:52] Norm:  
 Seriously,
 
-[00:15:32] Adam:  
+[00:15:53] Adam:  
 really seriously, you are wasting everybody's time, stealing oxygen with that dumb idea.
 
 [00:15:59] Ryan Kiser:  
@@ -607,22 +607,22 @@ and doing so maybe. Nitpicking in the most un maybe not the most kind ways,
 [00:18:56] Adam:  
 and I mean like you know again shocker shocker the internet can be unkind
 
-[00:18:56] Norm:  
+[00:19:00] Norm:  
 right
 
-[00:18:56] Adam:  
+[00:19:00] Adam:  
 but this is not to say that Jordan Vogt Roberts cannot brook any criticism
 
-[00:18:56] Norm:  
+[00:19:05] Norm:  
 right
 
-[00:18:56] Adam:  
+[00:19:05] Adam:  
 he is a friend acquaintance of mine I know him and I know I'm close with a couple of people who are close with him and he's a delightful person who's like deeply introspective and is totally happy to make fun of himself
 
-[00:18:56] Norm:  
+[00:19:19] Norm:  
 Mm-hmm.
 
-[00:18:56] Adam:  
+[00:19:19] Adam:  
 but go ahead and tell the story
 
 [00:19:20] Norm:  

@@ -91,7 +91,7 @@ my crew. I will tell you, this was the gold standard crew I have ever toured wit
 [00:02:14] Unknown speaker:  
 Wow.
 
-[00:02:14] Adam:  
+[00:02:37] Adam:  
 So we know each other very well, and it was a delight. I had unbelievable ribs in Kansas City.
 
 [00:02:46] Norm:  

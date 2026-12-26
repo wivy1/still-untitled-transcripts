@@ -379,10 +379,10 @@ Yes.
 [00:12:59] Will:  
 Well, so the other thing that they do, and this is another part of being inclusive that isn't necessarily related to gender or ethnicity or religion or whatever, but I think Fitz calls this one the Pac Man rule. So if you're sitting in a cluster of people and you're having a chat outside in a conference hall or whatever. Look to your right and look to your left. If there's a gap, if there's not a gap in that circle of people that you're talking to, make enough room that somebody can just kind of sidle up and join the conversation if they want.
 
-[00:12:59] Adam:  
+[00:13:25] Adam:  
 Nice.
 
-[00:12:59] Will:  
+[00:13:26] Will:  
 And that that's something like that. That is a it's good for listening exercises because I think at least Adam, you and I probably have problems listening sometimes.  Norm’s a much better listener than either of us..
 
 [00:13:38] Adam:  

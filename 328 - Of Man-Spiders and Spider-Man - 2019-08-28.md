@@ -1246,16 +1246,16 @@ But maybe I don't know if Tobey Maguire is the man to. Anyway, I'm just I am I d
 [00:31:57] Adam:  
 This is so. This is one where having working in the entertainment industry, where I get to hear sometimes the inside baseball of deals that fall through or got made, I've heard I I know enough of these things to know. That the story is rarely what you think the story is.
 
-[00:31:57] Will:  
+[00:32:18] Will:  
 Oh yeah,
 
-[00:31:57] Adam:  
+[00:32:18] Adam:  
 and this one makes me sad that I don't know the actual story. I would love Marvel and Sony to solve their differences and for their collaboration to be as fruitful in the future as it has been in the past.
 
-[00:31:57] Will:  
+[00:32:32] Will:  
 I mean, they made I don't know $1 billion.
 
-[00:31:57] Adam:  
+[00:32:35] Adam:  
 I know there's plenty of money to go around. I don't know what the deal is, but I.
 
 [00:32:39] Norm:  

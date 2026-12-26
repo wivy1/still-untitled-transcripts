@@ -346,10 +346,10 @@ I see.
 [00:08:53] Will:  
 Gotcha. And you tell your story, but you can't slow down or speed up. You have it's always five minutes.
 
-[00:08:53] Adam:  
+[00:09:03] Adam:  
 Right. Right. Right.
 
-[00:08:53] Will:  
+[00:09:04] Will:  
 And they did. 12 of those, I guess, and they were 12. Like it, widely ranged from really personal stuff and and stuff about health and and you know social social reform and stuff like that to you know a funny story that the guy who made exploding kittens told about the card game. Yeah, about
 
 [00:09:22] Adam:  

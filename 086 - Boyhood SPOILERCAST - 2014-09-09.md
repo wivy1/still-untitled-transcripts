@@ -253,16 +253,16 @@ puts Sophie in the trunk of her car.
 [00:05:16] Will:  
 It's such a good it's such a good cliffhanger ending. But it rolls so well into the first, the start of the next movie because the first, the next movie opens with the flashback, right?
 
-[00:05:16] Adam:  
+[00:05:25] Adam:  
 Right. Oh, that's the thing that doesn't exist. Bill is not on the phone saying, " Does she know that the baby is still alive?" That is not.
 
-[00:05:16] Will:  
+[00:05:35] Will:  
 You don’t need it in a one movie.
 
-[00:05:16] Norm:  
+[00:05:36] Norm:  
 That’s such a great. No finishing line.
 
-[00:05:16] Adam:  
+[00:05:39] Adam:  
 It makes base even though you've seen the movie, it makes the reveal of the daughter at the end shocking because you don't know that she's still chasing the daughter. It's actually so much better.
 
 [00:05:51] Norm:  
@@ -367,13 +367,13 @@ when they're illuminated, when you put them on the bus stops, it needs to be dou
 [00:07:45] Will:  
 Right. I mean, wash them out, but they're absolutely gorgeous in person a lot of times.
 
-[00:07:45] Adam:  
+[00:07:49] Adam:  
 Oh yeah, so I bought Julia. I bought Julia a first. So in movie posters, you can pay $5 for a movie poster, or you can buy one from the year the film came out in the country that it was first released and made in, and that's going to be the most. Expensive one. That's always going to,
 
-[00:07:45] Norm:  
+[00:08:05] Norm:  
 and that's the bigger than when people buy posters. When you go to the local college art store, it's 24 by 36 is the reprint, but movie posters are bigger. They're 47. tall.
 
-[00:07:45] Adam:  
+[00:08:14] Adam:  
 often, yeah. And if you buy the originals, sometimes they come that they've never been really unfolded. So it is comes in a thing like this.
 
 [00:08:22] Will:  
@@ -520,16 +520,16 @@ like films of note, basically
 [00:11:59] Norm:  
 films of note of cultural significance to preserve a national film archive.
 
-[00:11:59] Will:  
+[00:12:03] Will:  
 Yeah, yeah.
 
-[00:11:59] Norm:  
+[00:12:03] Norm:  
 But the committee, the makeup of the committee is always very interesting because they're Academics, there are people representatives from every aspect. Everyone who might be invested in film, working filmmakers,
 
-[00:11:59] Will:  
+[00:12:15] Will:  
 right?
 
-[00:11:59] Norm:  
+[00:12:16] Norm:  
 And I think that there should be nerd committee, like the national. There should be a subset of the counterparts of that committee for the National Film Archives. We're having the very same discussion that they're having,
 
 [00:12:29] Adam:  
@@ -904,16 +904,16 @@ Oh, so sometimes it's summertime. Is it sometimes fall? sometimes it’s spring,
 [00:22:45] Adam:  
 It's not even It’s Austin, it’s Texas. Yeah. The seasons are
 
-[00:22:45] Will:  
+[00:22:53] Will:  
 okay.
 
-[00:22:45] Adam:  
+[00:22:54] Adam:  
 Relatively uniform and things. Yeah. So there. I mean, granted, the shift between like 12 and 13 is giant.
 
-[00:22:45] Will:  
+[00:23:01] Will:  
 Oh yeah.
 
-[00:22:45] Adam:  
+[00:23:01] Adam:  
 It's totally like wow. Like boy,
 
 [00:23:04] Norm:  
@@ -940,16 +940,16 @@ And
 [00:23:14] Adam:  
 and you see him. You see him settle into this this really lovely adult, this this graceful person whose family is informed by mostly by loving each other, and you know that
 
-[00:23:14] Norm:  
+[00:23:25] Norm:  
 Oh, my God.
 
-[00:23:14] Adam:  
+[00:23:26] Adam:  
 Patricia Arquette is such an undersung actress. I actually. I don't believe in psychic phenomenon at all. That's not a secret. I am a skeptic. 
 
-[00:23:14] Will:  
+[00:23:37] Will:  
 No,
 
-[00:23:14] Adam:  
+[00:23:38] Adam:  
 but Medium was a phenomenal show, specifically because of the acting of her and her husband and their family. That was an amazing show. Patricia Arquette is incredible.
 
 [00:23:50] Will:  
@@ -1141,19 +1141,19 @@ It is. It is. I mean, the first breakup. It is. His dialogue becomes very like 1
 [00:29:51] Will:  
 Was the boy involved with writing stuff too, or was
 
-[00:29:51] Norm:  
+[00:29:53] Norm:  
 I think they were all contributed.
 
-[00:29:51] Adam:  
+[00:29:55] Adam:  
 well? He would ask him about stuff that he was going through, also, and we've built that stuff in so that the kid had some real markers to work from.
 
-[00:29:51] Will:  
+[00:30:03] Will:  
 Because I was going to say it's hard. When I was in my mid 20s, I could look back and remember what it was like to be 17 years old through the lens of 10 years of time.
 
-[00:29:51] Adam:  
+[00:30:11] Adam:  
 Yeah.
 
-[00:29:51] Will:  
+[00:30:12] Will:  
 When I wouldn't now, I don't think I could do that. I don't think I could write a 17-year-old that that is that reads true to 17-year-olds.
 
 [00:30:20] Adam:  

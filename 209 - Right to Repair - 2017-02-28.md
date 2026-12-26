@@ -484,10 +484,10 @@ Cool.
 [00:28:49] Adam:  
 We also do you know, we do a meet and greet every night after the show, and it used to be for 50 people, but now it's 100 people for every show.
 
-[00:28:49] Will:  
+[00:28:59] Will:  
 Oh, wow.
 
-[00:28:49] Adam:  
+[00:29:00] Adam:  
 And far from being intense or tiring, I find it super, super invigorating. I just love, I love that interaction after the show. For some reason, I mean, I people are so enthusiastic, and there's also now this really awesome mix of people who grew up on Vsauce and people who grew up on MythBusters, and some of them are the same, and some of them are totally different. So it's lovely seeing the different responses we're getting. Lots of parents [unclear: and kids]
 
 [00:29:31] Norm:  

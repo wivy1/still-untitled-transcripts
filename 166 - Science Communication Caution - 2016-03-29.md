@@ -532,10 +532,10 @@ They have to be odd,
 [00:11:08] Adam:  
 right? And not five,
 
-[00:11:08] Will:  
+[00:11:11] Will:  
 never five,
 
-[00:11:08] Adam:  
+[00:11:11] Adam:  
 right? So when you are studying prime numbers, it you would imagine that as you look at these long strings that are that is a prime number, that the ending number would be random. But that's not the case. It actually turns out that prime numbers resist. It would. This is how the mathematicians are describing it. They seem to resist being next to other prime numbers that have the same numbers at the finish.
 
 [00:11:40] Will:  
@@ -868,16 +868,16 @@ Yeah, and that was really unpleasant. I don't like having people yell at me, eve
 [00:23:14] Norm:  
 I think every tweet because and this is a constraint and you know one of the strengths of the medium is how brief they are you know that word count that every tweet it should be understood it's I think
 
-[00:23:14] Adam:  
+[00:23:27] Adam:  
 yeah
 
-[00:23:14] Norm:  
+[00:23:27] Norm:  
 I it is my belief that and then your tweet but people don't read it as that they read it as I declare that
 
-[00:23:14] Adam:  
+[00:23:35] Adam:  
 right
 
-[00:23:14] Norm:  
+[00:23:35] Norm:  
 and I I it must be that
 
 [00:23:38] Will:  

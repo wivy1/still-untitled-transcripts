@@ -880,7 +880,7 @@ Right. And I've been worried, even since like the second Captain America movie, 
 [00:23:37] Adam:  
 Yeah, totally. Sure.
 
-[00:23:37] Will:  
+[00:24:07] Will:  
 This still follows the formula. Mostly,
 
 [00:24:12] Adam:  

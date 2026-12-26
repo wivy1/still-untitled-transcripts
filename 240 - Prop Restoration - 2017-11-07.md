@@ -100,16 +100,16 @@ It's one-time use. Sometimes it needs to last for 50 years.
 [00:04:02] Tom Spina:  
 exactly. Yeah. So, Tom Spina Designs is the Swiss Army Knife shop.
 
-[00:04:02] Adam:  
+[00:04:07] Adam:  
 Yeah.
 
-[00:04:02] Tom Spina:  
+[00:04:07] Tom Spina:  
 Regal Robot is really focused, and that grew out of we made the Han Solo in Carbonite desk about 10 years ago that went crazy viral, and kind of told us like, hey, maybe you're on to something.
 
-[00:04:02] Adam:  
+[00:04:21] Adam:  
 There's a market.
 
-[00:04:02] Tom Spina:  
+[00:04:22] Tom Spina:  
 Yeah, and it was just we had always thought there was more that could be done with themed furniture and bringing a bit of that like I'm sure you guys are big Disney park fans and stuff like that and theme park fans. We just I personally I love immersing myself in that stuff and soaking up details and I feel like people like having stuff like that in their homes.
 
 [00:04:45] Adam:  
@@ -469,22 +469,22 @@ Strengthen those pearls.
 [00:15:35] Adam:  
 He has a deeply
 
-[00:15:35] Norm:  
+[00:15:36] Norm:  
 Straight cold.
 
-[00:15:35] Adam:  
+[00:15:37] Adam:  
 deeply straightforward ego. Is amazing. I found something interesting. You know as I do that like sometimes you'll watch the early VHS copies of Star Wars.
 
-[00:15:35] Tom Spina:  
+[00:15:48] Tom Spina:  
 Oh yeah,
 
-[00:15:35] Adam:  
+[00:15:48] Adam:  
 you can see the matte lines because the color and the balancing was done for film, not for video.
 
-[00:15:35] Tom Spina:  
+[00:15:55] Tom Spina:  
 right.
 
-[00:15:35] Adam:  
+[00:15:56] Adam:  
 Right. So oftentimes some of those witness marks for early films transferred to digital or to video, that stuff shows up. And so I rarely judge a movie on how it looks on a television or computer screen.
 
 [00:16:08] Tom Spina:  

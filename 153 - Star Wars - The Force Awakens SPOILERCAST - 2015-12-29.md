@@ -1744,16 +1744,16 @@ That's bullshit. None of that.
 [00:45:22] Norm:  
 I think it would be too obvious if it was.
 
-[00:45:22] Adam:  
+[00:45:23] Adam:  
 None of that. Don't even go there.
 
-[00:45:22] Norm:  
+[00:45:24] Norm:  
 I think you're right, Adam. I think they want to make you think that is, but Maz says these people left you behind are not going to come back for you. Look to your future, not your past, and your future is a new family. Luke being a new family, which strongly indicates it's not. And I don't want it to be like Luke also a deadbeat dad leaving a kid on a planet.
 
-[00:45:22] Adam:  
+[00:45:42] Adam:  
 Yeah,
 
-[00:45:22] Norm:  
+[00:45:42] Norm:  
 like dad grew up on a desert planet. You have to too. I don't think that's going to be.
 
 [00:45:45] Adam:  

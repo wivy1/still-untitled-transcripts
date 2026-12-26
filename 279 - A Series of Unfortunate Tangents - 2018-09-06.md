@@ -94,16 +94,16 @@ Oh damn!
 [00:01:23] Norm:  
 Back to back is really interesting because the watching you in the past three months when we when we podcast when you pop in to the cave and we see you like your creative energies were in mode right. You're getting into a groove of producing a TV show and working with other collaborators
 
-[00:01:23] Adam:  
+[00:01:43] Adam:  
 Yeah.
 
-[00:01:23] Norm:  
+[00:01:44] Norm:  
 and you know TV show showrunners and you were invigorated.
 
-[00:01:23] Adam:  
+[00:01:48] Adam:  
 Yeah,
 
-[00:01:23] Norm:  
+[00:01:49] Norm:  
 it feels like this is the perfect time to not let that energy wane to roll into. Another production.
 
 [00:01:55] Adam:  
@@ -127,22 +127,22 @@ I assume that now that the kids are property of Discovery Channel, they'll pop b
 [00:02:52] Adam:  
 That's above my pay grade.
 
-[00:02:52] Will:  
+[00:02:53] Will:  
 Okay. Okay.
 
-[00:02:52] Adam:  
+[00:02:54] Adam:  
 There are already a couple of times this year that I will see the kids, the other MythBusters, and then this new show will be probably a month or two, at least you know, a couple months of pre-production, and then that one will be full-time filming five days a week. That'll be back to a MythBusters type schedule.
 
-[00:02:52] Will:  
+[00:03:13] Will:  
 It's a real job.
 
-[00:02:52] Adam:  
+[00:03:13] Adam:  
 Yeah, yeah, yeah. It's all me. It's all building.
 
-[00:02:52] Will:  
+[00:03:16] Will:  
 Okay,
 
-[00:02:52] Adam:  
+[00:03:16] Adam:  
 it's a lot of construction.
 
 [00:03:17] Will:  

@@ -259,13 +259,13 @@ gorgeous inside.
 [00:09:34] Adam:  
 I want to say for tested listeners for Still Untitled listeners if you're wondering eagerly what we were doing in Budapest, unfortunately, we're here to tell you that we're not going to tell you. You're not going to learn about it during this podcast.
 
-[00:09:34] Joey Fameli:  
+[00:09:47] Joey Fameli:  
 Sorry.
 
-[00:09:34] Adam:  
+[00:09:47] Adam:  
 A lot of the travel that we've been doing to Australia, New Zealand, and Budapest and other parts of the world have been towards projects that will start coming out on Tested, and the reason that we had to maintain some secrecy will be obvious. As is the reason that there was a long tail from filming to release. And by the way, it's freaking cool.
 
-[00:09:34] Joey Fameli:  
+[00:10:09] Joey Fameli:  
 Yeah,
 
 [00:10:09] Adam:  
@@ -313,16 +313,16 @@ And I found the people very. I found the. I mean, not to say that this is surpri
 [00:12:35] Joey Fameli:  
 I was in the farmers market, and they have over on one side they have like a big display of the wine regions, and but they also have a it's like a model of the landscapes of Budapest.
 
-[00:12:35] Adam:  
+[00:12:46] Adam:  
 Oh, cool!
 
-[00:12:35] Joey Fameli:  
+[00:12:46] Joey Fameli:  
 It's all built with like the hills, the mountains. You can see it goes flat, flat, flat, and then right when you cross the river, just boom, and just
 
-[00:12:35] Adam:  
+[00:12:52] Adam:  
 Wow.
 
-[00:12:35] Joey Fameli:  
+[00:12:53] Joey Fameli:  
 where you can kind of see the entire like landscape and the geography of everything. It was really cool.
 
 [00:12:57] Adam:  

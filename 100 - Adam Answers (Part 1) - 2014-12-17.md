@@ -517,22 +517,22 @@ the little chaser in it, and your ghost trap looks totally like it's factory mad
 [00:15:32] Norm:  
 We did a video with Frank Frank Ippolito, and for the people want to get into effects and want to learn materials, because that's something that Frank talks about all the time.
 
-[00:15:32] Adam:  
+[00:15:39] Adam:  
 Yes,
 
-[00:15:32] Norm:  
+[00:15:40] Norm:  
 learning so many different types of rubbers, silicones casting materials, molding materials, a simple mold of your hand, alginate mold of your hand, not expensive at all.
 
-[00:15:32] Adam:  
+[00:15:50] Adam:  
 No,
 
-[00:15:32] Norm:  
+[00:15:51] Norm:  
 get something immediate.
 
-[00:15:32] Adam:  
+[00:15:52] Adam:  
 Yeah,
 
-[00:15:32] Norm:  
+[00:15:52] Norm:  
 alginate. You get to work with silicone,
 
 [00:15:54] Will:  

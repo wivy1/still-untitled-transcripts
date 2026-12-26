@@ -268,7 +268,7 @@ Politics and -
 [00:05:35] Adam:  
 Politics and -
 
-[00:05:35] Norm:  
+[00:06:07] Norm:  
 It’s like the Commonwealth Club.
 
 [00:06:08] Adam:  
@@ -331,13 +331,13 @@ And the apartment is packed. I'm not kidding with models.
 [00:07:48] Norm:  
 Okay.
 
-[00:07:48] Adam:  
+[00:07:49] Adam:  
 They're all like six and a half feet tall. They're there, and you know their eye line is a plane. Yeah. And I am not in that plane, either physically, mentally, or in any other fact.
 
-[00:07:48] Will:  
+[00:08:02] Will:  
 The wrong decade for platform shoes.
 
-[00:07:48] Adam:  
+[00:08:03] Adam:  
 Yes, exactly. And while we're there, we are like hanging out, and we're like trying to fit in, and we totally don't fit in. The three of us. It is a John Hughes movie to film us against the background of this party. And a dude walks up to us and says, " Are you guys nerds?" And I was like, " Yeah, it's time for me to go.”
 
 [00:08:28] Will:  
@@ -448,16 +448,16 @@ Yeah, with the pop-out chips.
 [00:11:34] Will:  
 See, I know of I know all of my Six Million Dollar Man knowledge, much like my Buck Rogers knowledge, is from watching the going to visit my grandparents in DC as a kid in the summer, and they had instead of just the normal three channels, they had some other channels that just bought like pre-TBS kind of rerun channels, so they would buy old shows.
 
-[00:11:34] Adam:  
+[00:11:54] Adam:  
 Wow.
 
-[00:11:34] Will:  
+[00:11:54] Will:  
 And on that on weekday afternoons, instead of showing cartoons or whatever they used to show then. They would put on Six Million Dollar Man and Buck Rogers and
 
-[00:11:34] Adam:  
+[00:12:02] Adam:  
 Far out. I didn’t realize that.
 
-[00:11:34] Will:  
+[00:12:04] Will:  
 Flash Gordon and stuff like that, like old serials and.
 
 [00:12:07] Norm:  
@@ -823,10 +823,10 @@ Okay. When J. J. Abrams is looking at the way they're arrayed, he has to be thin
 [00:19:10] Norm:  
 io9 I think had this story, and it's true in past when you do these first reads, like script reads, you kind of pair the people who are going to be in conversation with one another close to each other,
 
-[00:19:10] Adam:  
+[00:19:35] Adam:  
 yeah,
 
-[00:19:10] Norm:  
+[00:19:37] Norm:  
 and because you can have movies where two leads rarely encounter another, so there is an actress sitting between Harrison Ford and Carrie Fisher, and so the speculation is: is this young actress going to play their daughter?
 
 [00:19:49] Adam:  

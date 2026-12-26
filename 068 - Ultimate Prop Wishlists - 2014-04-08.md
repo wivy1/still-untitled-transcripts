@@ -298,16 +298,16 @@ is to go watch Cosmos.
 [00:06:57] Adam:  
 I. What did we do? We haven't watched any television lately. We haven't watched any. I've been doing a lot of writing because We have a bunch of stuff to work on and we've been meaning to get to True Detectives, but we haven't.
 
-[00:06:57] Will:  
+[00:07:09] Will:  
 You haven't watched it yet.
 
-[00:06:57] Adam:  
+[00:07:10] Adam:  
 No,
 
-[00:06:57] Norm:  
+[00:07:10] Norm:  
 we can't talk about it.
 
-[00:06:57] Adam:  
+[00:07:11] Adam:  
 I'll tell you what happened. Is my son Thing One decided to get into Lost, and the last two months he's watched the entire series of Lost, and we sat down and watched the finale. We he said, " Will you watch an episode with me?" And I said, " Where are you?" He said, " I'm in the middle of season two." And I said, " I will watch the season three opener with you, because that is awesome."
 
 [00:07:32] Will:  
@@ -889,22 +889,22 @@ Is this the stuff that this is originally started? This was in this tour origina
 [00:18:27] Adam:  
 I remember seeing the first version of this at Yerba Buena in like 1994?
 
-[00:18:27] Will:  
+[00:18:37] Will:  
 Yeah. So I saw it at their first museum in probably 96 or 97. So
 
-[00:18:27] Norm:  
+[00:18:40] Norm:  
 they kind of repackaged the traveling props.
 
-[00:18:27] Adam:  
+[00:18:42] Adam:  
 Yeah.
 
-[00:18:27] Norm:  
+[00:18:42] Norm:  
 And the theme for this exhibit was like, where does real science factor in,
 
-[00:18:27] Adam:  
+[00:18:47] Adam:  
 Right, right, right.
 
-[00:18:27] Norm:  
+[00:18:47] Norm:  
 or how is science taking inspiration from Star Wars? And this one was done in 2006, and it's been traveling for. Almost eight years now,
 
 [00:18:54] Adam:  
@@ -1141,22 +1141,22 @@ We did the IBM tubes. We should definitely do the Curta.
 [00:25:10] Adam:  
 It’s an amazing little machine. An Enigma, cryptography machine, German Enigma.
 
-[00:25:10] Will:  
+[00:25:15] Will:  
 Did you know about the Enigma emulator on Kickstarter right now?
 
-[00:25:10] Adam:  
+[00:25:20] Adam:  
 Not only did I know about it, I immediately put in my. I want to be one of the highest level funders. I want the complete finished box.
 
-[00:25:10] Will:  
+[00:25:28] Will:  
 You’re ready to go.
 
-[00:25:10] Adam:  
+[00:25:29] Adam:  
 With the, in fact, at the highest level, you actually get the punch board with the jumper leads in the front.
 
-[00:25:10] Will:  
+[00:25:34] Will:  
 Really?
 
-[00:25:10] Adam:  
+[00:25:35] Adam:  
 Yeah, yeah, yeah. For yeah, it’s absolutely. I’m very excited about that. I also have the electronic kit that Bletchley Park put out. So I, Enigma machines. I always want one. I don’t think I’m ever going to own one because they’re crazy expensive,
 
 [00:25:46] Will:  
@@ -1483,19 +1483,19 @@ Exactly. Exactly.
 [00:33:24] Will:  
 The I have to assume that that preservation goes the same way.
 
-[00:33:24] Adam:  
+[00:33:29] Adam:  
 Yeah.
 
-[00:33:24] Will:  
+[00:33:29] Will:  
 And I got I bet a lot of the replica the people who build replicas of props have the kind of obsessive attention to detail
 
-[00:33:24] Adam:  
+[00:33:36] Adam:  
 Oh, yeah, yeah, yeah.
 
-[00:33:24] Will:  
+[00:33:36] Will:  
 that you need to go through and recreate this stuff.
 
-[00:33:24] Adam:  
+[00:33:37] Adam:  
 But There’s a wonderful guy named Tom Spina who has done incredible restorations of some of the original American Werewolf in London props for Bob Burns. And yeah, there’s wonderful restoration projects that happen on the RPF all the time, and that’s exactly the kind of ethos that I’d love to tap into for NASA.
 
 [00:33:54] Will:  

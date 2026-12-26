@@ -721,22 +721,22 @@ The mahjong scene is fantastic.
 [00:24:31] Will:  
 Yeah, there was a really good article that I read last week about the prop design, like the prop master and how they actually managed to do the props for that movie. Because
 
-[00:24:31] Adam:  
+[00:24:40] Adam:  
 what do you mean?
 
-[00:24:31] Will:  
+[00:24:40] Will:  
 Well, so they didn't have the budget to actually buy and rent the jewelry and cars and furs and all the things that they did.
 
-[00:24:31] Adam:  
+[00:24:46] Adam:  
 Right.
 
-[00:24:31] Will:  
+[00:24:47] Will:  
 So a lot of the shooting was unbelievably constrained by time. So they have like a set of earrings for four hours one day,
 
-[00:24:31] Adam:  
+[00:24:52] Adam:  
 Oh, wow.
 
-[00:24:31] Will:  
+[00:24:53] Will:  
 and when the money for the security guy for that set of $500,000 earrings ran out, that shoot was over, and they had to do the rest of that.
 
 [00:25:00] Adam:  

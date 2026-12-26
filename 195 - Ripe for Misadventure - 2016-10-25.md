@@ -307,13 +307,13 @@ right?
 [00:08:22] Will:  
 I've had that map before.
 
-[00:08:22] Adam:  
+[00:08:24] Adam:  
 Really?
 
-[00:08:22] Will:  
+[00:08:25] Will:  
 Yeah. This I went there when I was 10 years old in 1985 with my father, and we went on a trip to Colorado. We flew to Denver, and then we drove up to Estes Park and all through Colorado. And we went to Central City. It was the first place we stopped after we got off the plane. And it was if it wasn't that exact map, it was the 10 years newer version of that.
 
-[00:08:22] Adam:  
+[00:08:42] Adam:  
 Right.
 
 [00:08:43] Will:  

@@ -916,7 +916,7 @@ Yeah. So and you have to memorize them all. It takes three months to train for t
 [00:28:31] Will:  
 Ooh,
 
-[00:28:31] Adam:  
+[00:29:10] Adam:  
 yeah.
 
 [00:29:10] Will:  

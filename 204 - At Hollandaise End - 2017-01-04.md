@@ -934,16 +934,16 @@ it's archival footage. It's interview footage with the with many of the major pl
 [00:23:38] Norm:  
 Yeah, and when you think of documentary and how a lot of documentaries are done they interview their pool of people and they go for hours, and you have everyone they interview typically in documentary tell the same like ask them the same questions,
 
-[00:23:38] Adam:  
+[00:23:50] Adam:  
 Right.
 
-[00:23:38] Norm:  
+[00:23:50] Norm:  
 so they can pick pieces apart to tell the story. Here. It wasn’t that because everyone told their point, but you had like even you had Mark Fuhrman before he talked about his involvement. You had him talking about the police,
 
-[00:23:38] Adam:  
+[00:24:02] Adam:  
 right?
 
-[00:23:38] Norm:  
+[00:24:02] Norm:  
 And so they had input into the earlier parts of the story that were valuable, that then led to their involvement and gave you all the context you needed. And the story was completely without narration, a full story.
 
 [00:24:16] Adam:  
@@ -1111,16 +1111,16 @@ Interesting.
 [00:29:25] Norm:  
 And I, I didn’t think it hit all its notes. I mean, musically, I did. I thought it did. I think there's a scene where they take the time to put on the shoes and then have their first dance at Griffith Park. And I think that's a little too drawn out. Hmm, but there’s some like when she does the audition song, incredible.
 
-[00:29:25] Adam:  
+[00:29:43] Adam:  
 Yeah.
 
-[00:29:25] Norm:  
+[00:29:44] Norm:  
 The finale piece, I mean, incredible.
 
-[00:29:25] Adam:  
+[00:29:46] Adam:  
 Yeah.
 
-[00:29:25] Norm:  
+[00:29:48] Norm:  
 It's your heart's right there, and it pulls all those strings. And as a love letter to a type of cinema. I still think the artist does it better.
 
 [00:29:58] Adam:  
@@ -1399,28 +1399,28 @@ Well, but he's got the right head shape, but he just needs more jowls.
 [00:37:39] Norm:  
 It’s rea-, it’s very jowly.
 
-[00:37:39] Will:  
+[00:37:40] Will:  
 Okay,
 
-[00:37:39] Norm:  
+[00:37:41] Norm:  
 And you got to watch the I'd say watch the Queen again.
 
-[00:37:39] Will:  
+[00:37:45] Will:  
 Okay,
 
-[00:37:39] Norm:  
+[00:37:45] Norm:  
 and then watch the Crown. There's also if you have HBO there's the special relationship, which is Tony Blair and President Clinton.
 
-[00:37:39] Will:  
+[00:37:51] Will:  
 Right.
 
-[00:37:39] Norm:  
+[00:37:52] Norm:  
 and that was it's part of that Tony Blair trilogy. It's like this Peter Morgan cinematic universe,
 
-[00:37:39] Will:  
+[00:37:56] Will:  
 Oh, fascinating.
 
-[00:37:39] Norm:  
+[00:37:57] Norm:  
 A.K.A. History.
 
 [00:37:57] Will:  

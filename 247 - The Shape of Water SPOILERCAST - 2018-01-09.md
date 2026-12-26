@@ -652,10 +652,10 @@ Wow!
 [00:13:39] Adam:  
 Every reason they have, every reason to be terrified of Frances McDormand. Dormand, she's a goddess. I love her so much. Watching her stand up there is the kind of like, just she's such a badass.
 
-[00:13:39] Will:  
+[00:14:03] Will:  
 Yeah,
 
-[00:13:39] Adam:  
+[00:14:04] Adam:  
 I love her
 
 [00:14:04] Will:  

@@ -67,16 +67,16 @@ I did. It was a kit run on the RPF. It's a sculpted by a member, so this is not 
 [00:01:10] Norm:  
 Yeah, I think this looks like it's something that someone watched the trailers and then sculpted and wanted to get it ahead of time before, as we talked about in previous podcasts, Star Wars Celebration. 
 
-[00:01:10] Adam:  
+[00:01:20] Adam:  
 Yeah.
 
-[00:01:10] Norm:  
+[00:01:20] Norm:  
 When the official license replicas came out, and it's great to get tangible in person. What's cool is at Celebration we talked about Anovos releasing their official or announcing their officially licensed Stormtrooper armor. They are also doing a helmet run for the original trilogy helmets, $100.
 
-[00:01:10] Adam:  
+[00:01:40] Adam:  
 Really.
 
-[00:01:10] Norm:  
+[00:01:40] Norm:  
  For a kit.
 
 [00:01:41] Adam:  

@@ -772,16 +772,16 @@ they're little nuggets. Yeah, they are 20, like
 [00:21:44] Will:  
 23 minutes. Yeah, that knowing the big spoiler, we're not going to spoil it again. But if you didn't listen to the back half of last week because you didn't want to spoil the show, you're probably okay. Like I can safely say, I think that I'm really enjoying watching this show, knowing what's coming.
 
-[00:21:44] Adam and Will:  
+[00:22:01] Adam and Will:  
 [Adam] It’s a spoiler. [Will] Because they did a. [Adam] Spoiler proof.
 
-[00:21:44] Will:  
+[00:22:02] Will:  
 They did a phenomenal job with foreshadowing,
 
-[00:21:44] Adam:  
+[00:22:05] Adam:  
 right?
 
-[00:21:44] Will:  
+[00:22:06] Will:  
 Like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I took the wrong, the wrong fork in the path, and it's very good.
 
 [00:22:18] Adam:  

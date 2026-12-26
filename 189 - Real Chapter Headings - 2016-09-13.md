@@ -373,16 +373,16 @@ It is astounding. Like everywhere you go, you are in a valley, you are in a rive
 [00:09:04] Will:  
 I did. I just got back from Portland and did the drive up five.
 
-[00:09:04] Adam:  
+[00:09:07] Adam:  
 Yeah.
 
-[00:09:04] Will:  
+[00:09:08] Will:  
 And it's a big drive. It's like nine and a half hours, but five. Once you got past Sacramento and until you got to like Eugene, probably in Oregon, five was the best. It's the best drive.
 
-[00:09:04] Adam:  
+[00:09:20] Adam:  
 Yeah,
 
-[00:09:04] Will:  
+[00:09:20] Will:  
 it's gorgeous. Driving through Shasta is unbelievable, and even you know even with the lakes down, there's still snow on the mountain, and you get to
 
 [00:09:27] Adam:  
@@ -883,16 +883,16 @@ It really is because you. It's hard to overestimate how beautiful this country i
 [00:19:58] Will:  
 driving through Kansas and seeing the Rockies grow up in front of you,
 
-[00:19:58] Adam:  
+[00:20:01] Adam:  
 Right.
 
-[00:19:58] Will:  
+[00:20:02] Will:  
 As like there's no feeling quite like coming through Kansas and being like, oh, there's a hill. That's unusual,
 
-[00:19:58] Adam:  
+[00:20:10] Adam:  
 Right.
 
-[00:19:58] Will:  
+[00:20:10] Will:  
 And then you realize, no, that's not a hill. That's the top of a 5,000 foot mountain peak that is literally represents the divide between. Water flowing east and water flowing west from that point.
 
 [00:20:20] Adam:  

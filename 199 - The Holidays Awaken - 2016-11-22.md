@@ -1423,22 +1423,22 @@ yeah
 [00:28:35] Will:  
 the two things we always talk about Etsy Etsy's great
 
-[00:28:35] Adam:  
+[00:28:38] Adam:  
 Etsy's amazing
 
-[00:28:35] Will:  
+[00:28:39] Will:  
 it's early enough now that you can still get Etsy stuff shipped in time for Christmas if you start looking now the other thing I like is going to rummage shops and looking for things that like you can turn into lamps and table you know
 
-[00:28:35] Adam:  
+[00:28:50] Adam:  
 sure
 
-[00:28:35] Will:  
+[00:28:50] Will:  
 like that stuff is really easy to do it's easy to buy a lamp kit drill a hole if you can run a cord down through it and then put the end on
 
-[00:28:35] Adam:  
+[00:28:57] Adam:  
 yeah
 
-[00:28:35] Will:  
+[00:28:57] Will:  
 like it's a super easy thing to do it doesn't cost a ton of money and it's like something you make for somebody which is nice.
 
 [00:29:02] Adam:  

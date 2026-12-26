@@ -898,13 +898,13 @@ I would expect that a movie like that, probably done on a stricter budget, who k
 [00:28:43] Norm:  
 there's and there's a famous scene in the trailer for the new one where you can tell it's almost it's not great computer animation.
 
-[00:28:43] Jeremy:  
+[00:28:51] Jeremy:  
 Okay,
 
-[00:28:43] Norm:  
+[00:28:52] Norm:  
 it just loses the gracefulness.
 
-[00:28:43] Adam:  
+[00:28:53] Adam:  
 Yeah, there's also look culturally there's In both films, the Great Wall and Sword of Destiny, there are aspects of the fight scenes that I find mystifying. That I don't think it's because that was poorly done. I think culturally, there's a visual language to fight scenes that Chinese audiences expect and have grown up with, and thus are conversant with. That make no sense to a Western audience, and vice versa.
 
 [00:29:21] Jeremy:  

@@ -277,7 +277,7 @@ La Jetée. Oh, sorry. Is it the pause tangent right here? 12 Monkeys is based on
 [00:05:52] Unknown speaker:  
 Ooh!
 
-[00:05:52] Adam:  
+[00:06:04] Adam:  
 It's told almost no, told entirely through voiceover and stills, and is I will stand by one of the 30 greatest science fiction movies ever made. And it's, I mean, really, and there is no plot, no props more complicated than like a paper bag with some wires. And yet, La Jetée is completely compelling. Go watch it, like now. It’s Terrific,
 
 [00:06:31] Norm:  
@@ -943,22 +943,22 @@ I've never seen Hugo.
 [00:25:31] Will:  
 You know the premise though, right?
 
-[00:25:31] Adam:  
+[00:25:33] Adam:  
 Yeah.
 
-[00:25:31] Will:  
+[00:25:33] Will:  
 So he moves through the entire history of film,
 
-[00:25:31] Adam:  
+[00:25:36] Adam:  
 right,
 
-[00:25:31] Will:  
+[00:25:37] Will:  
 and shows each new technique, both the creation of it in the filmmaking in the inside the story, but then also starts using it,
 
-[00:25:31] Adam:  
+[00:25:43] Adam:  
 right, right.
 
-[00:25:31] Will:  
+[00:25:44] Will:  
 Like we people have been trying to add, for example, 3D to film for the last 8 or 10 years at this point.
 
 [00:25:53] Adam:  
@@ -1048,25 +1048,25 @@ the choreographed moment
 [00:27:28] Adam:  
 when I saw that happening and I realized we're having a vampire film moment in which you couldn't see the camera in the mirror.
 
-[00:27:28] Will:  
+[00:27:33] Will:  
 Right, right.
 
-[00:27:28] Adam:  
+[00:27:34] Adam:  
 My, I immediately start looking for the artifacts of the sloppy mattes
 
-[00:27:28] Will:  
+[00:27:39] Will:  
 Right.
 
-[00:27:28] Adam:  
+[00:27:39] Adam:  
 or any kind of composites that's going on, and I didn't spot a single one. It was airtight.
 
-[00:27:28] Norm:  
+[00:27:44] Norm:  
 Wow.
 
-[00:27:28] Adam:  
+[00:27:45] Adam:  
 Yeah.
 
-[00:27:28] Will:  
+[00:27:45] Will:  
 Huh.
 
 [00:27:46] Unknown speaker:  

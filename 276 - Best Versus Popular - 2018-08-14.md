@@ -700,16 +700,16 @@ comedy or musical. Yeah, get it right.
 [00:19:18] Norm:  
 Why they feel like they need to do this? Because they currently they have one top film, and the public holds this institution in such high regard, and the ranking, right? The fact that first it was what five films that got nominated, now 10 films, and of that one singular film. Now we all know here every top film list is made of five films and 10 films, or every top 10 list is made of 50 films.
 
-[00:19:18] Adam:  
+[00:19:42] Adam:  
 Oh yeah.
 
-[00:19:18] Norm:  
+[00:19:42] Norm:  
 So to have a singular, it's the one. It's a problem with the fact that you only have one winner, and then second, what does best film mean? And if you look at the Oscar, the best picture is you know outstanding achievement in film.
 
-[00:19:18] Adam:  
+[00:19:56] Adam:  
 Right, right, right.
 
-[00:19:18] Norm:  
+[00:19:57] Norm:  
 And what does that? That means so many things to so many different people.
 
 [00:19:59] Will:  
@@ -1120,22 +1120,22 @@ you have seen Coco. You've both seen Coco. Yeah, yeah. It's astounding. If you h
 [00:28:19] Will:  
 Coco, man, I might actually Coco. If you look at the film, it's going to stand the test of time. Like a lot of what, a lot of why Thor Ragnarok is good is because a most of us had never seen a Taika Waititi movie at that point.
 
-[00:28:19] Adam:  
+[00:28:30] Adam:  
 Yeah.
 
-[00:28:19] Will:  
+[00:28:31] Will:  
 And B, it takes a character that had been overly serious and makes him a comic foil, and then makes him a tragic hero, all in one like 90 minute roller coaster.
 
-[00:28:19] Adam:  
+[00:28:41] Adam:  
 Yeah.
 
-[00:28:19] Will:  
+[00:28:42] Will:  
 And like Coco is a pretty near a perfect film.
 
-[00:28:19] Adam:  
+[00:28:47] Adam:  
 Yeah.
 
-[00:28:19] Will:  
+[00:28:48] Will:  
 Like it's a it's an astounding piece
 
 [00:28:50] Adam:  

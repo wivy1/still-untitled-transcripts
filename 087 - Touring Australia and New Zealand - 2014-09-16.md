@@ -1075,16 +1075,16 @@ It's like going to Vegas here,
 [00:33:35] Adam:  
 right? It is
 
-[00:33:35] Will:  
+[00:33:36] Will:  
 Or Hawaii, I guess.
 
-[00:33:35] Adam:  
+[00:33:37] Adam:  
 everyone goes all the time, and the food, the Asian food, is just of an order we just don't get here. Things were just unique and different. We discovered this. We discovered we had this dish we hadn't had before. It's Vietnamese called banh xeo, which is like a it's like a pancake, a battered pancake with pork and shrimp and cabbage, and fantastic, really, really delicious. We came home. We made it.
 
-[00:33:35] Will:  
+[00:34:10] Will:  
 Oh, really?
 
-[00:33:35] Adam:  
+[00:34:11] Adam:  
 Yeah, yeah,
 
 [00:34:11] Will:  

@@ -76,25 +76,25 @@ Demetrio is
 [00:00:39] Adam:  
 ludicrously affable. I had breakfast with him in Cleveland. Yeah.
 
-[00:00:39] Will:  
+[00:00:44] Will:  
 Woo!
 
-[00:00:39] Adam:  
+[00:00:45] Adam:  
 Yeah. Cleveland is a beautiful little city.
 
-[00:00:39] Frank:  
+[00:00:48] Frank:  
 Yeah.
 
-[00:00:39] Adam:  
+[00:00:49] Adam:  
 I have lots of love for Cleveland.
 
-[00:00:39] Frank:  
+[00:00:51] Frank:  
 It’s - I grew up in Cleveland.
 
-[00:00:39] Adam:  
+[00:00:52] Adam:  
 It's a real city.
 
-[00:00:39] Frank:  
+[00:00:53] Frank:  
 I love it a little bit. Yeah.
 
 [00:00:54] Adam:  

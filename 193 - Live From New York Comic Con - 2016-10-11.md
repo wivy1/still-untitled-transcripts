@@ -49,19 +49,19 @@ You would not. You would not been able to move.
 [00:02:08] Adam:  
 And I couldn't see except from a camera hidden under my leaf hat that I had a monitor inside. And I had so actually when I asked you to stand in front of me upstairs,
 
-[00:02:08] John Scalzi:  
+[00:02:18] John Scalzi:  
 yeah,
 
-[00:02:08] Adam:  
+[00:02:19] Adam:  
 what I was doing was I was using a sharpie because I had both my hands free inside the costume.
 
-[00:02:08] John Scalzi:  
+[00:02:23] John Scalzi:  
 Sure.
 
-[00:02:08] Adam:  
+[00:02:23] Adam:  
 I was using a sharpie to mark the center line of the camera's vision so that when I looked at you, my eyes were positioned to look at you.
 
-[00:02:08] John Scalzi:  
+[00:02:29] John Scalzi:  
 Right.
 
 [00:02:30] Norm:  
@@ -184,19 +184,19 @@ That would be a whole new head.
 [00:04:33] Adam:  
 It might be. Well, he's the thing is, I built him like a Chinese lantern.
 
-[00:04:33] John Scalzi:  
+[00:04:37] John Scalzi:  
 Right.
 
-[00:04:33] Adam:  
+[00:04:37] Adam:  
 Right. So the concentric circles of wood, literally wood, taped together and then covered in fur.
 
-[00:04:33] John Scalzi:  
+[00:04:42] John Scalzi:  
 Right.
 
-[00:04:33] Adam:  
+[00:04:42] Adam:  
 So he actually shipped in a television box.
 
-[00:04:33] John Scalzi:  
+[00:04:45] John Scalzi:  
 Wow. I did have somebody ask me if you were going to cosplay as me on the floor, and I was like, No, I don't think that one's going to work very well. You'd have to shave a tonsure up here for one thing.
 
 [00:04:59] Adam:  
@@ -283,13 +283,13 @@ Right. Right. Exactly. That's it's it's the most Polite way to say " screw you" 
 [00:07:14] Adam:  
 Well, the other thing that happens at these cons, I'm sure this happens for you too, is like it's this one place you get to see a lot of friends of yours.
 
-[00:07:14] John Scalzi:  
+[00:07:20] John Scalzi:  
 Yes,
 
-[00:07:14] Adam:  
+[00:07:21] Adam:  
 but for a really concentrated amount of time. Like it's not just like we're in, we're out a Vegas thing. It's literally like three days. Everyone's hanging out, and there's lots of dinners. There's lots of
 
-[00:07:14] John Scalzi:  
+[00:07:31] John Scalzi:  
 right. Well, and that's the funny thing is, is that I tell people where I live because I live in rural Ohio in a town that has one hundredth of the population of the a number of people who are going to be here this weekend. Right. Right. I mean, it's literally, you know, a traffic jam is three cars behind an Amish buggy sort of town. [unclear reply: Yeah / Right] And people are like, " Don't you ever feel isolated?" Or and I'm like, " No, I go to conventions, and I will see I will see Wil Wheaton more often than I will see my literal next door neighbor."
 
 [00:08:02] Adam:  
@@ -337,13 +337,13 @@ Yeah. She
 [00:09:02] John Scalzi:  
 Yes, and. And we met, and it was just so great to meet her, and she knew my stuff, and I knew her stuff, and we're like, okay, for the first 20 minutes, wee at each other, and then we could like calm down and be like normal human beings. But you do, you have that you have that thing where you know someone you admire, like I had someone who was on Serenity come up and ask me to sign my book for them, and I was just like, oh, okay,
 
-[00:09:02] Adam:  
+[00:09:29] Adam:  
 yeah,
 
-[00:09:02] John Scalzi:  
+[00:09:30] John Scalzi:  
 that's fabulous,
 
-[00:09:02] Adam:  
+[00:09:31] Adam:  
 yeah. So it's always cool when that happens.
 
 [00:09:32] Norm:  
@@ -517,22 +517,22 @@ And that's and that's one of the really cool things is that. Just the fact that 
 [00:14:19] Adam:  
 But look, even look over here,
 
-[00:14:19] John Scalzi:  
+[00:14:21] John Scalzi:  
 right.
 
-[00:14:19] Adam:  
+[00:14:21] Adam:  
 We don't have footage of it, but this couple - they just grabbed some paper,
 
-[00:14:19] John Scalzi:  
+[00:14:25] John Scalzi:  
 right.
 
-[00:14:19] Adam:  
+[00:14:26] Adam:  
 They needed to do something,
 
-[00:14:19] John Scalzi:  
+[00:14:28] John Scalzi:  
 right.
 
-[00:14:19] Adam:  
+[00:14:28] Adam:  
 And that need, when it's even when it's just crayons and construction paper, even especially when it's crayons and construction paper, inspires me when I see people doing it.
 
 [00:14:38] John Scalzi:  

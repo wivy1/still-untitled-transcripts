@@ -199,16 +199,16 @@ That's the kind of thing that makes you a little crazy beforehand.
 [00:02:57] Adam:  
 Yes, so this year we did it at the school.
 
-[00:02:57] Will:  
+[00:02:59] Will:  
 Okay,
 
-[00:02:57] Adam:  
+[00:02:59] Adam:  
 and I was not one of the chefs this year. I was one of the sous chefs, and it was really so much fun. The chefs are all teachers at the school. The sous chefs positions were auctioned off, and then taster positions were auctioned off, so people could sit there and score the meals. And at the end of four different rounds, the scores were in the eight hundreds, and the difference between the four teams was only like 1 or 2%.
 
-[00:02:57] Will:  
+[00:03:25] Will:  
 Wow,
 
-[00:02:57] Adam:  
+[00:03:26] Adam:  
 it was very close. The food quality was incredibly high, and it's just I was we were cooking from like three p.m. until 10:30 p.m.
 
 [00:03:33] Will:  

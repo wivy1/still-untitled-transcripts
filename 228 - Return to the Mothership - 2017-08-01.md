@@ -436,13 +436,13 @@ I mean, just like put a glass of water in there. I still won't drink it. I don't
 [00:12:33] Adam:  
 There used to be this great commercial, and I can't remember. I can't even remember what it was advertising, but it showed some guy in the tiny airplane bathroom, and he goes to hit the thing, and the water shoots past his hands onto his crotch. And at that minute, minute that you hear boom, and this thing says, "Return to your seat".
 
-[00:12:33] Simone:  
+[00:12:54] Simone:  
 Yeah, that's rough.
 
-[00:12:33] Adam:  
+[00:12:56] Adam:  
 Perfect timing.
 
-[00:12:33] Simone:  
+[00:12:57] Simone:  
 But I was actually thinking that was one of the ideas that we have for the Swedish TV show. My co-host Nisse and I about you know like those automatic sensor water taps. You, They have like a motion or distance sensor, and you put your hands on it. They're terrible, but I would want to do one that's reverse. So when you remove your hands, it starts. Yeah, it comes on, and when you put your hands in there, it comes off.
 
 [00:13:18] Adam:  

@@ -388,16 +388,16 @@ Video game rolling death trap thing?
 [00:14:28] Adam:  
 Exactly.
 
-[00:14:28] Will:  
+[00:14:29] Will:  
 Yeah.
 
-[00:14:28] Adam:  
+[00:14:29] Adam:  
 With the yeah. My favorite line from The Rock.
 
-[00:14:28] Will:  
+[00:14:32] Will:  
 Okay.
 
-[00:14:28] Adam:  
+[00:14:33] Adam:  
 Is somewhere about halfway through the movie they cut back to the original tour group that's still locked in the cells and you've totally forgotten about them as the audience and one of the guys goes, " What kind of fucked up tour is this? " I say that every now and then.
 
 [00:14:53] Will:  

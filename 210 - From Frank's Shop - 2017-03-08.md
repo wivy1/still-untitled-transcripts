@@ -592,13 +592,13 @@ So speaking of movies, I watched another one this week on the recommendation of 
 [00:30:25] Frank Ippolito:  
 I forget which one is Thing One - the taller one or the shorter one?
 
-[00:30:25] Adam:  
+[00:30:27] Adam:  
 The shorter one.
 
-[00:30:25] Frank Ippolito:  
+[00:30:28] Frank Ippolito:  
 Okay. I don't remember which one's one and two.
 
-[00:30:25] Adam:  
+[00:30:31] Adam:  
 Yeah. We I saw Mike Birbiglia's stand-up special on Netflix called " Thank God for Jokes." And if you don't know Mike Birbiglia's comedy, " My Girlfriend's Boyfriend," " Sleepwalk with Me," and other films and comedy specials, he's amazing, wonderful comedian. He's been a friend of mine for years. Thank God for Jokes is a master class in jokes, in stand-up comedy, and in what he loves about jokes, and it's really, really good. I cannot recommend it highly enough. A very sweet. Loving love letter to comedy and why it's so important.
 
 [00:31:09] Norm:  

@@ -508,16 +508,16 @@ But wait, wait, wait. Where is that going? Oh, Marlowe. Yeah. So Marlowe, Chandl
 [00:16:47] Will:  
 Sin City is a is the character he plays in Sin City is Marlowe, right? Maybe a little more violent and a little less thinky, but
 
-[00:16:47] Adam:  
+[00:16:54] Adam:  
 yeah, yeah, yeah, indeed,
 
-[00:16:47] Will:  
+[00:16:55] Will:  
 very Marlowe esque. One of the things like. I people I think a lot of times people get upset about adaptations because they don't they change plot points or they change the small details without like I think the mark of a really great adaptation is something that captures the essence of what makes the original source material great not necessarily that at the end the this guy ends up with this girl and the bad guy dies by falling off of the edge of a cliff
 
-[00:16:47] Adam:  
+[00:17:21] Adam:  
 right
 
-[00:16:47] Will:  
+[00:17:21] Will:  
 and I'm of course blanking on any kind of example of something like this.
 
 [00:17:23] Adam:  
@@ -943,16 +943,16 @@ even thought of her. It is so good.
 [00:28:34] Adam:  
 Out of Sight is amazing.
 
-[00:28:34] Will:  
+[00:28:35] Will:  
 Yeah,
 
-[00:28:34] Adam:  
+[00:28:35] Adam:  
 Out of Sight is one of my favorite movies.
 
-[00:28:34] Will:  
+[00:28:37] Will:  
 Yeah, it's really good.
 
-[00:28:34] Adam:  
+[00:28:38] Adam:  
 And all of these movies adapted from Elmore Leonard novels. So his great thing as a writer is character and dialogue. And I don't even remember almost any of his plots, but I remember his characters. And actually, one of his one of my favorite characters of his, Raylan Givens, is the main character of Justified, the TV show based on Elmore Leonard's novels. Starring Raylan Givens, I think he wrote three novels with Raylan.
 
 [00:29:04] Will:  
@@ -985,16 +985,16 @@ We will.
 [00:30:22] Will:  
 Thank you guys for watching. And as always, if you have feedback, YouTube, iTunes,
 
-[00:30:22] Adam:  
+[00:30:38] Adam:  
 We love your feedback.
 
-[00:30:22] Will:  
+[00:30:39] Will:  
 comments, reviews, likes, all that stuff. We're down with it. So
 
-[00:30:22] Adam:  
+[00:30:42] Adam:  
 we are.
 
-[00:30:22] Will:  
+[00:30:43] Will:  
 Thank you all for watching, and see you next week.
 
 [00:30:45] Norm:  

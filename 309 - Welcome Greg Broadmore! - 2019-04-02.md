@@ -85,16 +85,16 @@ Maybe you should introduce yourself to the audience with a little bit of your CV
 [00:01:54] Greg:  
 Yeah. Yeah. So. So I've been at Weta Workshop for about 17 years or something like that, and I started as a concept designer. Although the first day I got there, Richard took me down to the beach. I didn't know why I was going down to the beach. This place called Red Rocks in Wellington,
 
-[00:01:54] Adam:  
+[00:02:08] Adam:  
 Mm-hmm.
 
-[00:01:54] Greg:  
+[00:02:09] Greg:  
 just beautiful, rugged bit of coast. And he took me out and he stuck me in front of a boat, this miniature boat, and I was on one side holding a massive piece of metal, and on the other side was this other girl, and we were puppeteering the master and commander boat. And that was my first day.
 
-[00:01:54] Adam:  
+[00:02:22] Adam:  
 The surprise.
 
-[00:01:54] Greg:  
+[00:02:23] Greg:  
 Yeah. While someone sprayed it with a hose, we're like, " Is that realistic? Does that look like we're on the water?" I don't know what the fuck I'm doing. That's just like making this boat move up and down.
 
 [00:02:33] Adam:  
@@ -163,10 +163,10 @@ Yeah.
 [00:07:07] Will:  
 I mean, the idea that we always talk about when talking about VR stuff is that VR with hands, especially, is exciting because you go from having the verbs that you can map to a gamepad to triggers and sticks and buttons like shooting and jumping and running to things like picking up and grabbing and throwing and swiping and like the difference between swinging a sword in a controller video game is pulling a trigger,
 
-[00:07:07] Greg:  
+[00:07:28] Greg:  
 Yeah.
 
-[00:07:07] Will:  
+[00:07:29] Will:  
 and it always goes in the same path or goes into pre-programmed set of paths. When you swing a sword or shoot a gun, even in VR, you can you control everything about it. You can do trick shots where you stick your head up from under cover and all sorts of things that are impossible or had to be pre-programmed in traditional video games.
 
 [00:07:44] Greg:  
@@ -583,16 +583,16 @@ Now we’re gonna call them the concierge people again.
 [00:24:44] Adam:  
 In which of the Doctor Grordbort works from? So I've been to your studio a bunch of times now. The Magic Leap studio.
 
-[00:24:44] Unknown (Greg or Will):  
+[00:24:51] Unknown (Greg or Will):  
 Yeah.
 
-[00:24:44] Adam:  
+[00:24:52] Adam:  
 I love your team. It's always really fun to go there and see what toys you guys are playing with, and I have all sorts of ideas and things I want to. Like, I'm so excited about the technology.
 
-[00:24:44] Unknown (Greg or Will):  
+[00:25:02] Unknown (Greg or Will):  
 Yeah.
 
-[00:24:44] Adam:  
+[00:25:02] Adam:  
 Feels to me, it feels to me to have much more legs than even VR to me in terms of the way that I like to take in imagery and to be transformed and transported. But you have a lot of pieces from the Doctor Grordbort’s exhibit, and
 
 [00:25:19] Greg:  

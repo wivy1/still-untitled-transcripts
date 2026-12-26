@@ -721,16 +721,16 @@ Yeah.
 [00:18:27] Norm:  
 I think I'm not sure if it's their EMU, but the one they near the end of the movie. Yeah. And there are so many lights and displays, like actual displays on the gloves,
 
-[00:18:27] Adam:  
+[00:18:42] Adam:  
 Yeah.
 
-[00:18:27] Norm:  
+[00:18:43] Norm:  
 displays in the backpacks, and being able to go inside, we could see the source of those displays. Some of them are like their iPod Nanos, 
 
-[00:18:27] Adam:  
+[00:18:49] Adam:  
 right?
 
-[00:18:27] Norm:  
+[00:18:50] Norm:  
 iPod Nanos,
 
 [00:18:50] Adam:  

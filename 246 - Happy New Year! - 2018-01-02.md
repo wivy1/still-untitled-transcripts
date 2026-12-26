@@ -1138,22 +1138,22 @@ Yeah,
 [00:29:22] Will:  
 so you know they get paid for testing time and writing time. Traditionally, writers get paid by the word.
 
-[00:29:22] Adam:  
+[00:29:28] Adam:  
 Right.
 
-[00:29:22] Will:  
+[00:29:28] Will:  
 When at this point, it's like anywhere from $0.05 to maybe $1 if you're writing for Condé or something.
 
-[00:29:22] Adam:  
+[00:29:32] Adam:  
 Yeah,
 
-[00:29:22] Will:  
+[00:29:33] Will:  
 and like you can't do 40 hours of testing on a set of products.
 
-[00:29:22] Adam:  
+[00:29:38] Adam:  
 No,
 
-[00:29:22] Will:  
+[00:29:39] Will:  
 for a 500 500 word review that you're going to get paid $30 for.
 
 [00:29:43] Adam:  

@@ -523,10 +523,10 @@ soon to be
 [00:13:55] Adam:  
 my favorite. And the thing about it turns out about superhero movies is one of the large costs that production must bear is getting its actors. Out of their costume so they can eat lunch, and back in their costume so that they can keep shooting. This can take up hours per day. But to get in the costume in the morning, get out of it for lunch because it's uncomfortable. No one wants to wear Iron Man suit all day. I mean, except cosplayers,
 
-[00:13:55] Norm:  
+[00:14:22] Norm:  
 yeah, yeah.
 
-[00:13:55] Adam:  
+[00:14:24] Adam:  
 And so, what they did, what the costume designer did, and I believe Winter Soldier was the first one, was screen printed four way stretch dance fabric with a screen printed texture that was dimensional and made it look like Cordura.
 
 [00:14:41] Norm:  
@@ -553,16 +553,16 @@ It's really hard to make suits that can move with the actors, especially when th
 [00:15:45] Norm:  
 I also notice like two classes of two different types of approaches designing superhero suits. There's like the Superman, Spider Man, and maybe even Batman's, where it looks like one consistent type of fabric. Yeah, there's like going to be seamlines and patterning, but there's screen printing of like this is the pattern.
 
-[00:15:45] Adam:  
+[00:16:01] Adam:  
 Right.
 
-[00:15:45] Norm:  
+[00:16:02] Norm:  
 Right. And then I think on the Marvel side, you saw this in the Captain Marvel trailer. You saw this in Ant Man the Wasp. A lot of that stuff looks very more a lot of piping,
 
-[00:15:45] Adam:  
+[00:16:10] Adam:  
 Right.
 
-[00:15:45] Norm:  
+[00:16:11] Norm:  
 and it's like almost four or five different textures on a suit to make it look a little more armored.
 
 [00:16:18] Adam:  

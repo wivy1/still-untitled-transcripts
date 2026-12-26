@@ -742,16 +742,16 @@ Do you have a hierarchy? Sorry,
 [00:22:49] Will:  
 no. I was just saying that, and there's a difference between building in your shop where you know all of the things that are available to you, both tools and materials. If you need to make a game day changeup, and being someplace where you're not familiar with the shop, you're not familiar with the materials on hand, even though it's an incredibly well-equipped shop,
 
-[00:22:49] Adam:  
+[00:23:06] Adam:  
 yes,
 
-[00:22:49] Will:  
+[00:23:06] Will:  
 filled with super smart people who can help you. There's a big difference between being in your shop here, being the Mythbuster shop at M5,
 
-[00:22:49] Adam:  
+[00:23:13] Adam:  
 yes,
 
-[00:22:49] Will:  
+[00:23:14] Will:  
 and someplace that's you know a pilgrim and a stranger in an unholy land,
 
 [00:23:19] Adam:  

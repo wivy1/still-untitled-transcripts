@@ -811,10 +811,10 @@ it was like, look, Jason Bourne had a nightmare and he was in India, and then he
 [00:20:03] Unknown speaker:  
 Wow,
 
-[00:20:03] Will:  
+[00:20:33] Will:  
 and I am just like, yeah, that's the internet. Thanks, guys.
 
-[00:20:03] Adam:  
+[00:20:37] Adam:  
 Done.
 
 [00:20:39] Norm:  

@@ -493,16 +493,16 @@ such a great, such a not just a great mind in the field of astrophysics and his 
 [00:14:57] Will:  
 There were two books that I read when I was in middle school that made a massive impact and shaped the person I became. One of them was Hitchhiker's Guide to the Galaxy, which we've talked about here in the past. The other was A Brief History of Time, and the fact that Stephen Hawking, who was the great mind of our time. Took time to write a book for normals to understand to explain the basics of his work,
 
-[00:14:57] Adam:  
+[00:15:18] Adam:  
 yeah.
 
-[00:14:57] Will:  
+[00:15:18] Will:  
 So that like, I had a better understanding of the universe because I took the time to read that book,
 
-[00:14:57] Adam:  
+[00:15:25] Adam:  
 yeah.
 
-[00:14:57] Will:  
+[00:15:25] Will:  
 And I mean, yeah, we've we've lost one of the great ones.
 
 [00:15:29] Adam:  

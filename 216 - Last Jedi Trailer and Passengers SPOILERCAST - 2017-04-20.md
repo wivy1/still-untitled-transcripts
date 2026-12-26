@@ -1264,16 +1264,16 @@ Are you enjoying it?
 [00:30:59] Will:  
 That game is unbelievable.
 
-[00:30:59] Adam:  
+[00:31:00] Adam:  
 Really,
 
-[00:30:59] Will:  
+[00:31:01] Will:  
 it is. Norm, you've played it's they built a world. They did the thing. Open world games have been around for a really long time. They those games work by taking like different competing systems and kind of making them interact, making the player make them interact in interesting ways. And the thing that Nintendo did is brought that and added a level of polish to it that I've never seen before. Instead of gating your progression with a series of invisible walls and the kind of normal video game bullshit, they just give you a stamina meter and let you climb whatever you want. If you figure out a way around that, you can go to places you're not supposed to go.
 
-[00:30:59] Adam:  
+[00:31:33] Adam:  
 Wow,
 
-[00:30:59] Will:  
+[00:31:34] Will:  
 it's it is a mass. It is one of the most incredible video games I've ever played.
 
 [00:31:39] Adam:  
