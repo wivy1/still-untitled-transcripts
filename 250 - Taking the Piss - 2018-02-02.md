@@ -739,10 +739,10 @@ that's in the Anthony Bourdain documentary, The Rotten. It's the first episode. 
 [00:22:42] Will:  
 Oh well, so the person who Janet Kinsman, who I think does Doodle Booth too, and has been at PAX and stuff like that, but she is a beekeeper. She does Bike a Bee in Chicago, and like they are the people you call in Chicago if you would like if you have bees where you don't want bees, yeah, and they will come take the bees away and put them in a home where they can produce honey. And she does hyper local honey. So normally you get honey and you kind of blend it with all the places, but Chicago, each of the neighborhoods has unique foliage. So some of the honeys from like one neighborhood are more astringent because they have a lot of like lingonberries and stuff like that. That may not be right, but they have the flowers that the bees eat there give the Really, really, super distinct flavor. It's really neat. I learned how to puppet.
 
-[00:22:42] Adam:  
+[00:23:32] Adam:  
 What?
 
-[00:22:42] Will:  
+[00:23:32] Will:  
 So they God I can't remember Liz's last name. A writer from Sesame Street was there, and she and Mary Robinette Kowal or Kowal Robinette brought their puppets. Mary was on Busy Town, yeah, and they taught us how to do TV puppetry. So they had TV monitors set up, and they brought the puppets, and we made peepers. They had peepers there that are just basically ping pong balls with dots stuck on them and a piece of elastic that goes around your finger. And they taught us how to hand puppet with just the hands, and we got to use the real puppets for a little bit, which was really cool. And the TV and use the TV monitor at all, which is the part that like I'd never done before, and it's amazing. It is shocking how hard it is to keep your hand vertical when it's up like this.
 
 [00:24:15] Adam:  

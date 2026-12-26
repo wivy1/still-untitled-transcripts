@@ -235,10 +235,10 @@ That's some people. People have that, and I know they make some silicone oversho
 [00:14:06] Will:  
 I saw somebody posted a picture this morning from the East Coast blizzard, which is when we're recording this, and it's like I dropped my AirPod, and it was just a picture of all white. Can you guys see anything? It's not, it's gone, lost in the snow. I'll find it when the rain stops. Oh, oh, yeah, yeah. So let's see. Before we talk about the other thing, we're going to talk about that everybody else already knows because it's probably going to be in the title. If I had to guess, yeah. I watched a fascinating documentary called Ants on a Shrimp, or Ants Ants on the Shrimp. Maybe it's yeah about a restaurant called Noma in Copenhagen, and it's on I think HBO or Hulu. I'm not sure which one, and it's totally worth watching. I'm not going to say anything else. It's fascinating. It's a fascinating look into some of the people who are the best in the world at the thing that they do. So
 
-[00:14:06] Adam:  
+[00:14:59] Adam:  
 really,
 
-[00:14:06] Will:  
+[00:14:59] Will:  
 yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. They the it's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
 
 [00:15:27] Adam:  

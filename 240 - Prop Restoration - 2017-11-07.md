@@ -346,7 +346,7 @@ I have done it. I've actually done that on purpose. I've painted my whole body i
 [00:13:33] Tom Spina:  
 Oh no,
 
-[00:13:33] Adam:  
+[00:13:39] Adam:  
 on purpose for Mythbusters. And let me tell you, pulling it off is a lot.
 
 [00:13:44] Tom Spina:  

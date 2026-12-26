@@ -364,10 +364,10 @@ Some of these costumes I saw were clever.
 [00:08:38] Adam:  
 I had a dresser. I had a dresser back there. Young Max, son of one of the attendees, and it was so. My job was just to keep things moving and be kind of absurd about it. And that was Michael's. Michael's. Michael's request was: Look, this is crazy. That this is a birthday party. Who does this?
 
-[00:08:38] Norm:  
+[00:08:55] Norm:  
 Right.
 
-[00:08:38] Adam:  
+[00:08:55] Adam:  
 So let's just make it fully absurd. Go out in a costume, and I'm not there to take up any time, just to move things along and kind of
 
 [00:09:02] Will:  

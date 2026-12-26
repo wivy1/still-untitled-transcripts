@@ -631,10 +631,10 @@ I so I got to go there when I was in college, I guess, and when I when the Guy, 
 [00:26:11] Adam:  
 Well, and so they when they first built the building, it had a concrete ceiling, and they had some difficulties with the expansion and contraction of the steel reinforcement caused some pieces to start to fall. So then they built a secondary ceiling to capture that stuff and to repair the roof, and they did. But up in there, because they built that second ceiling, it means you can actually go up in between the roof and you can see the final beam that was laid to build the VAB and all the signatures of the people who have worked at NASA over the years.
 
-[00:26:11] Will:  
+[00:26:46] Will:  
 Oh, that's so cool!
 
-[00:26:11] Adam:  
+[00:26:47] Adam:  
 I have photos of all of this. Norm, I'm going to send you this so we can post it up on Tested. It's it was a like the scale the sheer scale of not only the building but then when you stand on the building and we stood on scaffolding on top of the building and look at where the mercury and where the Apollo where the astronauts there was a launch that night that we unfortunately it was what was it
 
 [00:27:14] Will:  

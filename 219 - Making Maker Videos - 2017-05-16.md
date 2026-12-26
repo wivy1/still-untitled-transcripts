@@ -298,7 +298,7 @@ There's the freedom is a is an interesting and tricky word to use because all. I
 [00:14:15] Norm:  
 Yep,
 
-[00:14:15] Adam:  
+[00:15:04] Adam:  
 but that can go longer and that can go shorter. Do you find, Laura, that there's a specific amount of time that you try and hit, or is it different every time?
 
 [00:15:12] Laura Kampf:  

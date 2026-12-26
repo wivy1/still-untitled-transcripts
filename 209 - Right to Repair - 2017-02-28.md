@@ -454,10 +454,10 @@ Adam, have you had an off day yet? Have you had a day off from the tour to do an
 [00:25:45] Adam:  
 Um. No, I have. I've gotten out in each city on the Onewheel and rode around a little bit. Today is my sixth day. So it's the end of my first week. So tomorrow is a day off. I've got a bunch of meetings, like you do,
 
-[00:25:45] Will:  
+[00:26:07] Will:  
 Keeping busy.
 
-[00:25:45] Adam:  
+[00:26:08] Adam:  
 Yeah, and we've also been really heavily mod, not heavily modifying the show, but going over significant notes every day. Our director Michael Weber is still with us for this first week. Michael watches the show every night, and we go over it every day. And I mean, like last night, we rewrote one of the whole routines and changed it up, and it was great. It was much better the way we rewrote it, and that's what makes this really fun. I mean, at one point during the new rewrite last night, I thought that we were done with this piece, but Michael Stevens clearly almost immediately was like, " Well, so we'll demonstrate this one more time for the audience." He didn't say that like that, but he moved. To do that, and I understood that's what he was doing, and we just went into it. If you were watching it would have looked like a written bit, but it hinged on our ability to watch each other and sort of move with the flow. And that's really - it's such a pleasure working with him on that regard. It's been very, very fun.
 
 [00:27:13] Will:  

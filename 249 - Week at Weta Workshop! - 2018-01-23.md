@@ -58,10 +58,10 @@ Oh, and I must say I'm always gobsmacked by when we're hanging out and having a 
 [00:02:15] Richard:  
 Yeah, I can't comment on what happens to it in anywhere else because I'm not got experience of that. But here we cover 11 different departments. That that is born out of necessity to stay in business by diversification. But it's also born out of a love of mine to just give everything a go, and a love of our team to feel a sense of responsibility for lots of different creative areas and exploration into those creative areas. So that means it's a prerequisite that you can't come armed with an ego. We want people to be egotistical. People use the word ego as if it's a bad thing. You actually want people to take a sense of pride in what they do. And that's driven by an ego and what you do, but it can't be to the point that you're exclusive, allowing others to do it with you. And collaboration just the fact we call ourselves Weta as opposed to the name of the owners of the company or something like that, is so that everyone feels like they're working underneath a banner that is almost a collective and singular banner that's almost faceless as well. That it's a co-op of people working together. And the fact that we've got people with the longevity of service here, as you were mentioning, I guess speaks to the fact that people enjoy that. They enjoy not specialising. They enjoy being entirely collaborative, even to the point that a sculpture. I don't know if this is necessarily the one that we did it with, but we will have sculptures that we will hand from artist to artist. Someone will work on it for three weeks, and then it will be passed on to another sculptor who may work on it. For a bit of time and so on, so that the collective is adding something richer to it than just a single individual.
 
-[00:02:15] Adam:  
+[00:04:14] Adam:  
 Wow!
 
-[00:02:15] Richard:  
+[00:04:14] Richard:  
 And I imagine that's a fairly unusual thing in the world.
 
 [00:04:17] Adam:  
@@ -97,7 +97,7 @@ Well, that that comes down to you. You know the answer to that because you live 
 [00:10:48] Norm:  
 Yeah.
 
-[00:10:48] Richard:  
+[00:11:39] Richard:  
 It may be expensive, or but often the cost can't be met by going and buying it pre-packaged. So we build it. The great fortune of our company is that we have incredibly innovative people, and you see this every day that you walk around here. And should we need a specific piece of equipment and we can't buy it, we'll build it, because in the building of it, we enable new technology in the workshop and we advance ourselves that little bit more.
 
 [00:12:11] Adam:  
@@ -169,7 +169,7 @@ Well, it's accurate to the hair follicles on the fly's legs. That's the depth of
 [00:17:19] Adam:  
 Right.
 
-[00:17:19] Richard:  
+[00:18:45] Richard:  
 although we had a client in Te Papa, they allowed us to be our own clients and conceive of an idea, work with them, work with Ben Barraud, the designer at Te Papa, and make the exhibition as we saw fit. And that was a very gracious client to allow you to do that.
 
 [00:19:03] Adam:  

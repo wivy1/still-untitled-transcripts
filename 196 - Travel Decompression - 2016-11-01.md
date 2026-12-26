@@ -445,19 +445,19 @@ I am. I'm leaving tomorrow for another five days for three different projects. Y
 [00:15:35] Norm:  
 Oh.
 
-[00:15:35] Adam:  
+[00:15:44] Adam:  
 And I am doing a corporate appearance with Mr. [unclear: Hu / …] Not a corporate, a college appearance.
 
-[00:15:35] Norm:  
+[00:15:50] Norm:  
 Ah.
 
-[00:15:35] Adam:  
+[00:15:50] Adam:  
 So yeah in a post TV show landscape, often people will hire you to come and give talks at colleges or for corporate clients. Those are those. There's a nice source of income for a little while. Ah, so Jamie and I are speaking at University of Connecticut.
 
-[00:15:35] Norm:  
+[00:16:07] Norm:  
 Oh, great!
 
-[00:15:35] Adam:  
+[00:16:07] Adam:  
 And this will be the first time I've seen Jamie in about six months.
 
 [00:16:09] Norm:  

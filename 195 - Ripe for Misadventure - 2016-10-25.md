@@ -361,10 +361,10 @@ Oh, actually, sorry. Midwest Vacation Land ephemera is all over eBay.
 [00:09:43] Norm:  
 was it...
 
-[00:09:43] Will:  
+[00:09:50] Will:  
 Really?
 
-[00:09:43] Adam:  
+[00:09:50] Adam:  
 postcards from if you name a famous lodge, let's say that's built during the robber baron age, during the railroad age. Even if it's no longer there, postcards of it, maps of it, lighters, coasters, everything is all available on eBay. People are constantly trading in this stuff.
 
 [00:10:08] Will:  
