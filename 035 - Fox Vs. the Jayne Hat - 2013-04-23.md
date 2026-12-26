@@ -128,7 +128,7 @@ Because it was like, it was just two thirds of the sky, basically.
 Yeah. Yeah.
 
 [00:02:53] Will:  
-And so I did that, and I investigated some tools, and this PanoEdit thing turns out to be pretty. I think there's a post about it on the site from ages ago. But you fed a whole bunch of pictures, and you kind of laid them out in the right places, and then it just made everything match up, which was really cool, I thought, even though some of them were taken from slightly different perspectives.
+And so I investigated some tools, and this PanoEdit thing turns out to be pretty. I think there's a post about it on the site from ages ago. But you fed a whole bunch of pictures, and you kind of laid them out in the right places, and then it just made everything match up, which was really cool, I thought, even though some of them were taken from slightly different perspectives.
 
 [00:03:09] Norm:  
 When you talk about stitching, there's actually a really cool process that people use to take small sensor cameras, and if you take like 30 photos, you can actually make it look like a large format photograph.

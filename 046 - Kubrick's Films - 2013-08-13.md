@@ -1466,7 +1466,7 @@ He did street photography.
 And his photography, if you go look at his photography. He was amazing.
 
 [00:37:04] Norm:  
-Yes, and it's one of the things that you can really appreciate. So there's a French photographer he really admired, Cartier-Bresson or something.
+Yes, and it's one of the things that you can really appreciate. So there's a French photographer he really admired, I forget, Godard Brunson or something.
 
 [00:37:11] Adam:  
 Cartier-Bresson.
