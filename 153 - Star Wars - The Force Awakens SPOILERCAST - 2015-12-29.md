@@ -338,16 +338,16 @@ and funny and great and
 even Adam Driver.
 
 [00:06:54] Adam:  
-I thought Adam Driver was phenomenal. I thought
+I thought Adam Driver was phenomenal. I thought that
 
 [00:06:54] Norm:  
 amazing hair
 
 [00:06:54] Adam:  
-that that that Kylo Ren was a good, scary villain who still managed, from a costume standpoint, to feel like a mini Darth Vader. Like his helmet is slightly diminutive, although reminiscent.
+that Kylo Ren was a good, scary villain who still managed, from a costume standpoint, to feel like a mini Darth Vader. Like his helmet is slightly diminutive, although reminiscent.
 
 [00:07:10] Will:  
-Well, it has the Asian inspiration that that you know.
+Well, it has the Asian inspiration that you know.
 
 [00:07:10] Norm:  
 Samurai.

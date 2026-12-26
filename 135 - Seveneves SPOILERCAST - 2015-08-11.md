@@ -1100,7 +1100,7 @@ Okay,
 let's do that. Because Norm, it's time for finishing. It's time for finishing Seveneves.
 
 [00:32:04] Will:  
-Screaming at their radios right now. I the thing I will say about the book in general is that he left a lot of, not exactly loose ends, but kind of hanging ends that are
+Screaming at their radios right now. The thing I will say about the book in general is that he left a lot of, not exactly loose ends, but kind of hanging ends that are
 
 [00:32:15] Adam:  
 plenty of hanging. And he wanted to. I mean, yeah, and

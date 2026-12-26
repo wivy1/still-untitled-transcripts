@@ -68,7 +68,7 @@ Oh my god,
 that's
 
 [00:03:25] Will:  
-terrible! Awesome. That show, it's funny that the I started I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
+terrible! Awesome. That show, it's funny that I started, I watched some of those episodes because Kumail from Silicon Valley does an X Files rewatch podcast. It's great, highly recommended. He only I think they're only watching good episodes.
 
 [00:03:39] Adam:  
 Okay.

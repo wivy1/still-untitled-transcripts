@@ -116,7 +116,7 @@ EG and also our live show.
 Yeah.
 
 [00:02:51] Adam:  
-Yeah. So, I mean, that was awesome. I just loved her work.
+Yeah. And so, I mean, that was awesome. I just loved her work.
 
 [00:02:55] Norm:  
 You were right. The best part is the arranging of the tables.
