@@ -617,7 +617,7 @@ and that's not to say you need to obsess over and memorize it. Just even like on
 I agree.
 
 [00:30:47] Norm:  
-Oh, it has always been better every time, even in memory. And then two, watch it early, right? It is two hours. Think of it as going to theater. Go start it. I think eight p.m. is like the latest you probably want to start it eight 8:30 because it go it's a long time. Pee beforehand.
+Oh, it has always been better every time, even in memory. And then two, watch it early, right? It is two hours. Think of it as going to theater. Go start it. I think eight p.m. is like the latest you probably want to start it eight 8:30 because it's a long time. Pee beforehand.
 
 [00:31:05] Adam:  
 You guys are so rigorous. No pee breaks. That's I'm really impressed. That's incredible. I appreciate your dedication.

@@ -869,7 +869,7 @@ yeah, yeah, that's interesting. You'd almost want to do it. Like, is it cheating
 That's not at all. But that's a great idea.
 
 [00:27:02] Mark Rober:  
-Yeah, because then because otherwise it's harder to read the difference.
+Yeah, because otherwise it's harder to read the difference.
 
 [00:27:05] Adam:  
 But then where do you go get it? And how do you right? Like every second you lose in the flip is like another week it'll take to do 100,000 flips.

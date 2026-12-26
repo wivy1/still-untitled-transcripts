@@ -605,7 +605,7 @@ Oh yeah,
 we like somebody would blow through it all, and you wouldn't be able to look at Twitter until you watched all those episodes.
 
 [00:13:25] Adam:  
-So I am I'm really enjoying this moment in time. I just got this new television. We did a breakdown, and we've talked about it. I've been watching a ton more television, a ton more movies. I watched half of Once Upon a Time in the West last night. It's a fantastic film, unbelievably great.
+So I'm really enjoying this moment in time. I just got this new television. We did a breakdown, and we've talked about it. I've been watching a ton more television, a ton more movies. I watched half of Once Upon a Time in the West last night. It's a fantastic film, unbelievably great.
 
 [00:13:39] Will:  
 The first half or the back half.

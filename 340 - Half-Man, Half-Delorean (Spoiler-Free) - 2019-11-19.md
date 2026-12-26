@@ -959,7 +959,7 @@ That sounds great.
 I can't wait.
 
 [00:27:40] Norm:  
-Imagineers about how Lincoln would spaz out. Lightning storms would cause all the circuits to break before they debuted at the World's Fair. I was like, I was crying at the end of it. It's, it's so good.
+Imagineers about how Lincoln would spaz out. Lightning storms would cause all the circuits to break before they debuted at the World's Fair. I was like, I was crying at the end of it. It's so good.
 
 [00:27:50] Adam:  
 Wow, amazing. I also want to give a shout out to His Dark Materials, oh, which is on -

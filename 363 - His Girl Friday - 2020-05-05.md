@@ -323,7 +323,7 @@ Yeah.
 It's like that level of speed of action.
 
 [00:12:13] Norm:  
-And that's what it originally was. So it was a stage play, and then this was a turned to a film called The Front Page in 1931, and then His Girl Friday is actually a remake of that movie. But in The Front Page, it was two male coworkers, and what Howard Hawks brought in was turning one of the characters into a woman and giving them the existing marriage.
+And that's what it originally was. So it was a stage play, and then this was turned to a film called The Front Page in 1931, and then His Girl Friday is actually a remake of that movie. But in The Front Page, it was two male coworkers, and what Howard Hawks brought in was turning one of the characters into a woman and giving them the existing marriage.
 
 [00:12:35] Adam:  
 The other thing that I found amazing about it is that the script requires that both of these characters, who do repeatedly super reprehensible things in the movie, have enough charisma that you constantly forgive them, and they really, really do have like Rosalind Russell's charisma. I mean, Cary Grant's charisma is famous. Rosalind Russell's charisma is shocking and amazing.
