@@ -379,10 +379,7 @@ Really,
 [00:12:15] Adam:  
 they really do.
 
-[00:12:15] Norm:  
-Dark Comic Con.
-
-[00:12:15] Will:  
+[00:12:22] Norm:  
 Dark Comic Con.
 
 [00:12:23] Adam:  

@@ -152,7 +152,7 @@ yeah yeah they're pushing us forward more so than a lot of people
 so every time I get like a text or email from Cady I see a picture of her on the ISS with her hair all does that picture of her in zero G with her hair all out playing the flute ah and Chris Hadfield has obviously did that amazing a Bowie cover from the ISS and he's a huge proponent and encourages all of his fellow astronauts to get together and play music as often as possible
 
 [00:03:44] Norm:  
-not on the ISS but [unclear: but just / on Earth],
+not on the ISS but like just,
 
 [00:03:44] Simone:  
 On Earth?

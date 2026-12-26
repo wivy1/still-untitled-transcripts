@@ -1243,14 +1243,17 @@ I've also been doing a lot of work this week on Savage merchandising the EDC bag
 [00:32:17] Norm:  
 Cool.
 
-[00:32:17] Adam:  
+[00:32:18] Adam:  
 Yeah.
 
-[00:32:17] Norm:  
+[00:32:18] Norm:  
 Awesome. Great stuff. You as usual on the site. The boat video, mini boat video.
 
-[00:32:17] Adam and Will:  
-[Adam] I can’t wait. [Will] This week.
+[00:32:23] Adam:  
+I can’t wait.
+
+[00:32:24] Will:  
+This week.
 
 [00:32:25] Will:  
 That's an incredibly large norm in a very small boat.

@@ -116,7 +116,7 @@ Yeah, I know.
 It's not often I feel so much older.
 
 [00:02:17] Unknown speaker:  
-[unclear: So that’s happening / but today it’s happening].
+but today it’s happening.
 
 [00:02:18] Will:  
 That was well. I mean the gap between us, you and I have, and Norm and I have the same gap.
