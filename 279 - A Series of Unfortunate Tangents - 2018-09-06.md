@@ -1646,7 +1646,7 @@ He's missing daughter, so he's looking for his daughter, and it's emotional. You
 Yeah.
 
 [00:39:13] Norm:  
-is is really well done.
+is really well done.
 
 [00:39:34] Will:  
 Did he direct it, or

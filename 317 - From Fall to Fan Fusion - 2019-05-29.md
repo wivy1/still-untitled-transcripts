@@ -1136,7 +1136,7 @@ You don't need to. But the thing I should. I'll give some new links to. Is after
 Yeah.
 
 [00:30:30] Norm:  
-each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a a
+each episode, and they do a behind the scenes piece. They had a team on set to film like the making of, and the best stuff is always with the prop makers and the set designers, and they talk about very openly about the kind of problem solving, the unique problem solving that they do for these giant battle scenes. For example, how do you get giant Stacks of zombie carcasses to lay around a castle. Do you have the prop team make 1,000 bodies? No, that's super expensive, super heavy. And they came up with a way to basically vacuum form, basically make a
 
 [00:31:17] Will:  
 a vacuum form corpse mound,
