@@ -890,7 +890,7 @@ yeah. I go. Wow. It just - it was really right. There was something about the pi
 You only have so many nooks for them to sneeze squeeze into.
 
 [00:29:18] Adam:  
-I'll. They can have all of them. They have all of the nooks.
+I'll. They can have all of them. They can have all of the nooks.
 
 [00:29:20] Jen Schachter:  
 All of the nooks. All of them.

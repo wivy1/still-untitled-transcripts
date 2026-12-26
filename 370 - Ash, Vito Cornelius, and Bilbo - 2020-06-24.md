@@ -785,7 +785,7 @@ look at this. My phone now says potential spam.
 Oh, congratulations!
 
 [00:24:14] Norm:  
-What projects you've been working on, Adam? Anything you can talk about? Any any.
+What projects have you been working on, Adam? Anything you can talk about? Any any.
 
 [00:24:18] Adam:  
 I well, as I've been wearing an apron more and more, I'm still. I have formed several significant points of view on aprons, and I'm about to execute some of those point of views.
