@@ -1067,7 +1067,7 @@ We were doing a slow mo shot of him smacking me in the face.
 That's amazing.
 
 [00:32:55] Adam:  
-So there's this very funny bit where we're getting ready to go in the rehearsal and we're chatting about the White House press conference dinner because the year he hosted it was the year I got to actually go.
+So there's this very funny bit where we're getting ready to go in the rehearsal and we're chatting about the White House press correspondents' dinner because the year he hosted it was the year I got to actually go.
 
 [00:33:07] Mark Rober:  
 Oh.

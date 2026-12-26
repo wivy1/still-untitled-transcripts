@@ -50,7 +50,7 @@ I'm using real lenses.
 Oh man,
 
 [00:00:41] Norm:  
-yeah, yeah. Anyone can do it. It's not not that difficult. I mean, we're if we're going to be doing this a long time, might as well set up the gear to do it and look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
+yeah, yeah. Anyone can do it. It's not that difficult. I mean, if we're going to be doing this a long time, might as well set up the gear to do it and look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
 
 [00:01:03] Adam:  
 I am. I started wearing it last week, and it's changed my life. I have like three aprons hanging behind the door in the bathroom, and I have never - Come on. All right. Maggie came by to say hi, and I've never been an apron wearer in a shop. I was back in ILM days. I had a Ben Davis that went down to the knee, you know, that buckled behind your legs, and I really liked that one. But for the most part, I haven't worn an apron forever. And then last week, I was noticing I was doing all this specific machining. I've been losing my calipers and losing my pen and my sharpie and stuff, and I pulled this one off, and I'm just loving wearing the apron, and I'm just wearing it all day long now. It feels great, and I take it off, and my pants aren't covered with dust, my pockets aren't filled with sawdust. It's delightful.
