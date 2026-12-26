@@ -749,7 +749,7 @@ We go for both. We love both.
 This is very clearly a lived-in home.
 
 [00:20:48] Adam:  
-Yeah, and I mean this couch was made by an American company named Vioski down in Los Angeles. This is the Chicago. We bought it from my friend Deanna at Inside Modern here in the city. We have a teddy bear chair, you know, the classic teddy bear chair, which is one of the most comfortable chairs ever in the world to sit on. We love that design aesthetic.
+Yeah, and I mean this couch is made by an American company named Vioski down in Los Angeles. This is the Chicago. We bought it from my friend Deanna at Inside Modern here in the city. We have a teddy bear chair, you know, the classic teddy bear chair, which is one of the most comfortable chairs ever in the world to sit on. We love that design aesthetic.
 
 [00:21:07] Will:  
 All the Eames -
@@ -764,7 +764,7 @@ Bent curved wood and all that.
 Yeah.
 
 [00:21:11] Adam:  
-Absolutely. And you know, the other thing is I love local design, right? I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, we do a video about the shelves here I'll tell you the designer.
+Absolutely. And you know, the other thing is I love local design, right? I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, when we do a video about the shelves here I'll tell you the designer.
 
 [00:21:29] Will:  
 The shelves in back I think are my favorite thing in this room, and that's really saying something.

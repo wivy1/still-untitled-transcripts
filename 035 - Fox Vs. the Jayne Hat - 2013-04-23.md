@@ -443,7 +443,7 @@ Well, and they include them in official events, too. Like the 501st is charity s
 In fact, yeah, so. They, and I do believe I don't have any confirmation on this, but I do believe, just knowing who gets nasty grams and who doesn't from Lucasfilm, that they totally keep an eye on who's making stuff out there, and they know what the market will bear, and they know when people are starting to make a profit, and that's the one thing they want to shut down. Fans making stormtrooper armor and selling it to each other for a few hundred dollars, no one's going to get rich doing that, and they don't really. That's to them, that's all just good for them.
 
 [00:13:26] Will:  
-It's all about scale, right? In the eyes of in Lucas's, and Lucas has been doing. I mean, in fairness, they've had a lot of experience with this. They had they dealt with this problem way before anybody else because they were building stormtrooper armor and R2-D2s 20 years ago.
+It's all about scale, right? In the eyes of in Lucas's, and Lucas has been doing. I mean, in fairness, they've had a lot of experience with this. They dealt with this problem way before anybody else because they were building stormtrooper armor and R2-D2s 20 years ago.
 
 [00:13:38] Adam:  
 Yes.
@@ -455,7 +455,7 @@ masters of licensing.
 Yeah,
 
 [00:13:40] Adam:  
-and I think that their approach is very good. They have a there are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
+and I think that their approach is very good. There are people on the replica prop forum and other forums that I frequent who've gotten nasty grams from Lucasfilm Limited. But for the most part, they're well regarded by the fans because of this very open attitude towards the fact that understanding that the fans are actually generating more goodwill for the product than they could control if they attempted to shut everybody down.
 
 [00:14:09] Will:  
 Well, so the internet rumor mill is that there's one of two potential reasons that Fox could be doing this. One is that they want to control they want Google results for Jayne Hat because they're going to start selling Jayne hats because they look at it as a merchandising opportunity

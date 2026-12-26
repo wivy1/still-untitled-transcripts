@@ -356,10 +356,10 @@ And he writes verbal Tourette's tics into the narrative like they happen. You ar
 Sometimes that happens.
 
 [00:12:37] Adam:  
-Sometimes it totally happens because there's a moment in the Heartbreaking Work where he's playing frisbee with his little brother in Golden Gate Park on one of those summer days when you've just moved here, and it's, and he writes he completes the description with the paragraph: Have you fucking been to California? And I remember reading that and being like, "Oh, I love that!" It's just like that made me fall in love with that book.
+Sometimes it totally happens because there's a moment in the Heartbreaking Work where he's playing frisbee with his little brother in Golden Gate Park on one of those summer days when you've just moved here, and he writes he completes the description with the paragraph: Have you fucking been to California? And I remember reading that and being like, "Oh, I love that!" It's just like that made me fall in love with that book.
 
 [00:12:59] Will:  
-See, I didn't get that far, so that made - that was it.
+See, I didn't get that far, so that was it.
 
 [00:13:01] Adam:  
 All right.

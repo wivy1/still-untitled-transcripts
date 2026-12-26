@@ -1187,7 +1187,7 @@ she was a little bit
 two dimensional.
 
 [00:31:07] Will:  
-Just well, but think of how hard it is to come in,
+Well, but think of how hard it is to come in,
 
 [00:31:10] Adam:  
 yeah, could you imagine?
