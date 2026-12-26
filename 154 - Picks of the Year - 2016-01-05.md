@@ -944,7 +944,7 @@ You, I'm, I'm what else have we got?
 Video games.
 
 [00:26:33] Adam:  
-Video games. I'm still playing. Millipede just had it fixed.
+Video games. I'm still playing Millipede. I just had it fixed.
 
 [00:26:36] Will:  
 Okay, that's pretty good. I played a game while you were on the phone.
