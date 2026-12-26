@@ -461,7 +461,7 @@ And you actually started practicing shots, not just hitting the balls around.
 I started running through practice drills, and in fact, until I so I then played. I think I was 17 when that happened, so that would have been 1984. I played. I started playing and then played probably between one and two hours a day through 1990 when I moved out here to San Francisco. And by the by, the end, I was a I was in really, really good shape. I was going, I was going to New York. I was living in New York, so I was going between Society Billiards and Chelsea Billiards every single day. I had friends at both. I would sit and hang out with the hustlers and watch them play one pocket and one arm pool and crazy nine ball variants
 
 [00:13:16] Unknown speaker:  
-and [unclear: fifteen ball / trick shots],
+and trick shots,
 
 [00:13:18] Will:  
 yeah, 15 ball,

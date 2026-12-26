@@ -1124,7 +1124,7 @@ Who shot this? Who is the DP?
 I don't know exactly.
 
 [00:27:22] Adam:  
-I'm you know what I was reading this long thing on [unclear: Michael Delee / Michael Deely] last night, so my cinematographer brain is totally.
+I'm you know what I was reading this long thing on Michael Deeley last night, so my cinematographer brain is totally.
 
 [00:27:28] Norm:  
 But yeah, the look of the film is textured for sure. It's 1960s, early 1960s,

@@ -431,7 +431,7 @@ So I just finished production on Savage Builds, this new show I'm doing for Scie
 Mummy Returns, Brendan Fraser 
 
 [00:19:06] Unknown speaker (Norm then Kevin or Norm):  
-[unclear: running and falling / running in the shit / running in the shed].
+running in the shit.
 
 [00:19:08] Kevin:  
 It's a miracle.

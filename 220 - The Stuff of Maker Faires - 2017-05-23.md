@@ -806,7 +806,7 @@ That's pretty good. Yeah, that's a good.
 Always be making.
 
 [00:32:06] Will:  
-Yeah, always be making. That's [unclear: exhausting / a good one].
+Yeah, always be making. That's a good one.
 
 [00:32:07] Ian:  
 Make stuff.

@@ -1268,7 +1268,7 @@ Based on a,
 he is the reverse engineer. His job is to buy consumer electronics devices, figure out how they work by taking them apart in a hotel room for an indeterminate period of time, and then people try to kill him. And John Woo directed it during his American period after Mission Impossible Two, right?
 
 [00:30:34] Norm:  
-And it's based on a short story or a book by [unclear: the runner / Big Runner] and
+And it's based on a short story or a book by the runner and
 
 [00:30:39] Will:  
 yeah, Philip K. Dick.

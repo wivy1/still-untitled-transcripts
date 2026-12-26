@@ -977,7 +977,7 @@ Is Vincent D'Onofrio the first one? Right,
 Vincent D'Onofrio.
 
 [00:28:28] Unknown speaker (Adam or Will):  
-[unclear: The first one is Earl the / The first one is the one I like / The first one is the first one].
+The first one is the first one.
 
 [00:28:29] Will:  
 Bugger. Never mind,

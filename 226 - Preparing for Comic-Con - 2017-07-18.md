@@ -863,7 +863,7 @@ Right, and then maybe it's a like a sister company or brother company of the mai
 Yeah,
 
 [00:22:02] Norm:  
-and not to, I mean, not to say that their videos are bad, right? [unclear: And any of their work / To denigrate any of their work] because it's not easy to try to catch these moments of creativity and spontaneity and not get in the way of the filmmaking process.
+and not to, I mean, not to say that their videos are bad, right? any of their work because it's not easy to try to catch these moments of creativity and spontaneity and not get in the way of the filmmaking process.
 
 [00:22:14] Adam:  
 Oh, I mean, let's talk about you know a film like Kubo is probably happening on 20 to 40 stages. Yeah, that means 20 to 40 separate animators animating on specific sets, animating single shots that maybe two or three seconds, and it's taking them weeks sometimes to achieve these shots.

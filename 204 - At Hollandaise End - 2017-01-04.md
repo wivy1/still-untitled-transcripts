@@ -305,7 +305,7 @@ You know, if you set that up with a tank, you can make it portable and take it t
 No, that's what I am going to do. It's going to be completely all you got to do is plug it in. You are going to have pressurized water and ready to go coffee.
 
 [00:06:29] Unknown speaker:  
-[unclear: Which fridge in the bottom / With a filter in the bottom].
+With the fridge in the bottom.
 
 [00:06:30] Adam:  
 My only problem is, is that the.

@@ -323,7 +323,7 @@ Which meant I had tremendous amount of momentum, and when we did it, we did two 
 Yeah, we get to do so. We did yeah two moon, one Mars. Mars gravity,
 
 [00:16:07] Adam:  
-[unclear: is that correct / yeah, one third].
+Yeah, one third.
 
 [00:16:08] Simone:  
 Yeah, and then to the were for the moon, where you're like doing push-ups, and you're like, I'm invincible.

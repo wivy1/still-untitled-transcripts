@@ -224,7 +224,7 @@ Is he?
 He plays the jerk best friend banker. Oh, wait.
 
 [00:04:00] Unknown speaker:  
-[unclear: Maybe I’m not / The Son of a Banker].
+Maybe I’m not.
 
 [00:04:01] Will:  
 Wait, Maybe it's not Judge Reinhold. Maybe it's Judd, Judd
