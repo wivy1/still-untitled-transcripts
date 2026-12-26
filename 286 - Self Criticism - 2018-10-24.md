@@ -1064,10 +1064,10 @@ With Melissa Ng and also Ruby Taki who did a Metal Gear Online helmet.
 Amazing.
 
 [00:37:42] Norm:  
-Yeah, a lot of cool stuff.
+Yeah, a lot of cool stuff on the side.
 
 [00:37:42] Will:  
-Is that arcade cabinet here? Is it over it? Mike Mike’s shop?
+Is that arcade cabinet here or is it over at Mike’s shop?
 
 [00:37:46] Norm:  
 It’s at Other Ocean.

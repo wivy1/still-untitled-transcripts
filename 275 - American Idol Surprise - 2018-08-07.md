@@ -923,7 +923,7 @@ Yeah, Patton Oswalt I think would fit in there.
 Oh yeah, yeah, yeah. Oh my gosh! This is a nifty idea. I want to pitch this
 
 [00:23:33] Will:  
-patent pending. Do something. Nobody else can steal this idea.
+patent pending. Do something. Nobody else can. Don't steal this idea.
 
 [00:23:37] Adam:  
 Okay, so okay, what's the list?
