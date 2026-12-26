@@ -116,7 +116,7 @@ fit the vibe of the show.
 Totally.
 
 [00:03:18] Kishore:  
-What do you think, Adam? Coming in, like this show is a little bit different than what you're used to touring with Brain Candy and some of the other shows because it's really a variety show.
+What'd you think, Adam, coming in? Like this show is a little bit different than what you're used to touring with Brain Candy and some of the other shows because it's really a variety show.
 
 [00:03:27] Adam:  
 Absolutely, and actually, there are ways in which that's very similar to Brain Candy, and it's like small vignettes that end with a bang or a whisper or a funny, a little bit of understanding. We had some. I mean.

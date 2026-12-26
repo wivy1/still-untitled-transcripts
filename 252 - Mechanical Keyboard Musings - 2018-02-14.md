@@ -335,7 +335,7 @@ yeah, absolutely.
 You could set it up and etch on there.
 
 [00:08:32] Will:  
-I the idea of like a completely like a Tom Sachs you know box or
+I like the idea of like a completely like a Tom Sachs you know box or
 
 [00:08:32] Unknown speaker:  
 yeah,
