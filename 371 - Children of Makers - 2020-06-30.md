@@ -251,7 +251,7 @@ Of course.
 movies or video games or music or you know books, whatever it is, hobbies. And the like, the, there's no life hack to making that happen. The way you make it happen is when they ask you questions about things, you take the time and sit down and spend that time and answer the questions, and you help them through the thing. And when they have more questions, you answer more. And when they don't, then you don't push them.
 
 [00:14:20] Norm:  
-You mean you can't passively get them to like it by you know by by just doing those things, and they watch you and they see you role model, and then
+You mean you can't passively get them to like it by you know by just doing those things, and they watch you and they see you role model, and then
 
 [00:14:29] Will:  
 dude, you totally can. I mean, there's a eight year period it seems like where monkey see monkey do, and like when my daughter sees me soldering, she's like, hey, how, what is that? What are you doing? Can I do that? And I'm like, yeah, let me get the lead free solder out and or make sure the solder I have is lead free, which is and then get into it. But you can't force them.
@@ -389,7 +389,7 @@ Look, I I think that the ultimately the decisions that you're making are such th
 Yeah,
 
 [00:23:34] Adam:  
-and you earn that by by listening to the subtler clues, but taking into account their experience. I am a total believer in saying, Ah, you committed to doing it for six weeks. We're going to finish out this six weeks. I think those are great. Things to do at the same time grind. I don't believe in. I, obviously, you guys don't either. Is grinding them into the commitment until it loses anything, but it just becomes this like a policy.
+and you earn that by listening to the subtler clues, but taking into account their experience. I am a total believer in saying, Ah, you committed to doing it for six weeks. We're going to finish out this six weeks. I think those are great. Things to do at the same time grind. I don't believe in. I, obviously, you guys don't either. Is grinding them into the commitment until it loses anything, but it just becomes this like a policy.
 
 [00:24:04] Will:  
 Yeah. When she signed up for a sports team, we made her go to all the practices and go to all the games, even though she wasn't enjoying it. But like I'm not going to make her do it again if she doesn't want to sign back up again. Obviously.

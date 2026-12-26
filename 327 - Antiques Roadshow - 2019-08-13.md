@@ -398,7 +398,7 @@ So this goes back to the idea of reality now, and I wouldn't want to say anythin
 Wonderful. That's so good.
 
 [00:15:50] Sam Farrell:  
-And so we never do a retake on a reaction. We might do retakes and pickups and all the rest of it, just as any television show does. But the reaction is what you see, and we have to edit it down for time. But this is authentic. And so when a person comes into the show and they have, I don't know, we always say a vase or a sword or whatever it is, they they come in and they they go to this front desk, which we call triage. Which I always thought was
+And so we never do a retake on a reaction. We might do retakes and pickups and all the rest of it, just as any television show does. But the reaction is what you see, and we have to edit it down for time. But this is authentic. And so when a person comes into the show and they have, I don't know, we always say a vase or a sword or whatever it is, they come in and they go to this front desk, which we call triage. Which I always thought was
 
 [00:16:16] Will:  
 That sounds perfect.
@@ -527,7 +527,7 @@ funny. But we occasionally get people. We have a fabulous security guy, Sean, wh
 Oh, there you go.
 
 [00:25:48] Sam Farrell:  
-Okay. And Sean takes care of us, and he likes to think it's his show. We let him think that. But he keeps us safe, and and if there are really crazy people, and we've had one or two people who've had to be escorted out.
+Okay. And Sean takes care of us, and he likes to think it's his show. We let him think that. But he keeps us safe, and if there are really crazy people, and we've had one or two people who've had to be escorted out.
 
 [00:26:02] Will:  
 Yeah, I have to imagine the Antiques Roadshow audience is less likely to require bouncing than you know your whatever more you know less PBS reality shows are. Maybe.

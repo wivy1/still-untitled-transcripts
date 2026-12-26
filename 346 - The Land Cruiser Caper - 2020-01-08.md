@@ -1181,7 +1181,7 @@ Yes.
 So
 
 [00:26:14] Adam:  
-and Timothée Chalamet, this this decade's it boy. I mean, come on, really? I mean, he's definitely
+and Timothée Chalamet, this decade's it boy. I mean, come on, really? I mean, he's definitely
 
 [00:26:21] Norm:  
 well. They were
