@@ -1274,7 +1274,7 @@ Hold on, were you in a Billy Joel video?
 I was in a Billy Joel video. You can go look it up right now. It's called " You're Only Human." I'm the nerd who drowns. We should link to it.
 
 [00:25:36] Will:  
-We will definitely. It's on YouTube, I'm sure.
+We will. It's definitely on YouTube, I'm sure.
 
 [00:25:38] Adam:  
 I've said this before, but and I love Billy Joel. I grew up with Billy Joel. Getting to spend three days with him on a set in New York City was absolutely dreamy. He couldn't have been a nicer gentleman. Oh. His video, his videography is spotty.
