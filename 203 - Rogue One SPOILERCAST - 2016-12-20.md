@@ -86,7 +86,7 @@ phenomenal.
 This isn’t People versus OJ Simpson.
 
 [00:02:05] Adam:  
-No, this isn't the Ryan…. This isn't that one. This is a documentary on OJ that's hours long. I, it’s jaw-droppingly fascinating. Really, really amazing. You get to your. I'm only halfway through the first couple of hours. It seems to be like I I come to this podcast woefully unprepared for knowing how long it is, how many episodes, etc. I'm about an hour and a half into it and I am riveted. It's talking about OJ, talking about his personality, his relationships, his friends, but also his place within the culture, his place representing African American and white culture and where they meet, how he posited and positioned that, and how people around him thought about it. It's riveting.
+No, this isn't the Ryan…. This isn't that one. This is a documentary on OJ that's hours long. I, it’s jaw-droppingly fascinating. Really, really amazing. You get to your. I'm only halfway through the first couple of hours. It seems to be like I come to this podcast woefully unprepared for knowing how long it is, how many episodes, etc. I'm about an hour and a half into it and I am riveted. It's talking about OJ, talking about his personality, his relationships, his friends, but also his place within the culture, his place representing African American and white culture and where they meet, how he posited and positioned that, and how people around him thought about it. It's riveting.
 
 [00:02:51] Will:  
 I will check it. Where are you watching it? What's it on? Do you know?
@@ -227,7 +227,7 @@ How how are they just hewing to the books? Because that's a pretty deep series o
 it is? Yeah, they're moving around some of the dramatic elements for television. So some characters are showing up earlier than you'd expect, etc. But for the most part, their goal is to maintain rigidly with real science and holding to the books. And I was there with my you know with the production team, and their goal is to satisfy you as the reader and the watcher.
 
 [00:05:55] Will:  
-So, so, speaking of real science in outer space,
+So, speaking of real science in outer space,
 
 [00:05:57] Norm:  
 oh god, there’s more before we get to the segue. [unclear: Uh, there’s / …].
@@ -362,7 +362,7 @@ right? Unlike unlike Les Mis, which they did all live on camera, this was absolu
 But you're talking about the directorial decision of whether the you're breaking the song out of the reality of where the characters exist.
 
 [00:09:33] Adam:  
-So they do both in this film, and but basically the choices that they made sometimes took me out of the drama here and there. That being said, really, like I I I want to like write. I want to choreograph a. A soft shoe routine that my wife and I can do when we're especially excited, and just like dance with each other on the road. Mandy Moore did the choreography, by the way.
+So they do both in this film, and but basically the choices that they made sometimes took me out of the drama here and there. That being said, really, like I want to like write. I want to choreograph a. A soft shoe routine that my wife and I can do when we're especially excited, and just like dance with each other on the road. Mandy Moore did the choreography, by the way.
 
 [00:09:55] Will:  
 Really? So, so, so some, but some of the songs are diegetic, right? They're happening in the world, and they're just picking up. Yeah, okay.
@@ -671,7 +671,7 @@ One or two characters, no crawl.
 That's right. It's a Star Wars story and it's set in that universe, but it is not a episode one, two, three, four, five, six, seven.
 
 [00:16:09] Adam:  
-Well, so I'm going to make an admission here, and even though I said I I try not to watch the trailers, and I didn't watch any Rogue One trailers for the last eight month and a half, I did give in, and I on Wednesday it said, " What are the reviewers saying about Rogue One?" And I just wanted to see those one paragraph encapsulations,
+Well, so I'm going to make an admission here, and even though I said I try not to watch the trailers, and I didn't watch any Rogue One trailers for the last eight month and a half, I did give in, and I on Wednesday it said, " What are the reviewers saying about Rogue One?" And I just wanted to see those one paragraph encapsulations,
 
 [00:16:27] Norm:  
 yeah, like the Rotten Tomatoes,
@@ -716,7 +716,7 @@ yes Michael Giacchino
 oh my god it's so good
 
 [00:18:24] Adam:  
-Michael Giacchino so I I will admit to you that Michael Michael revealed to me a couple of movements before the film came out and the score is beautiful and has all these wonderful little tips of the hat to Williams scores
+Michael Giacchino so I will admit to you that Michael Michael revealed to me a couple of movements before the film came out and the score is beautiful and has all these wonderful little tips of the hat to Williams scores
 
 [00:18:40] Will:  
 yeah well and like they drop he and he manages to use the Williams references without feeling like he's hitting a soundboard he's like okay Darth Vader's on screen play the Imperial March He does it once.
@@ -1043,7 +1043,7 @@ and here is the thing that I really enjoyed getting to the end of the movie and 
 But No one expected that.
 
 [00:25:10] Will:  
-Yeah, it was like that. So, so the thing that I was gonna say about Tarkin and Leia is they stood out because the blend between practical and digital effects was so good in the rest of the film. Yeah, that it was like you couldn't tell where the real world stopped and the digital effects ended. So when you saw those faces, it just leapt out of the screen at me. Anyway,
+Yeah, it was like that. So the thing that I was gonna say about Tarkin and Leia is they stood out because the blend between practical and digital effects was so good in the rest of the film. Yeah, that it was like you couldn't tell where the real world stopped and the digital effects ended. So when you saw those faces, it just leapt out of the screen at me. Anyway,
 
 [00:25:30] Norm:  
 and even to the Star Destroyers, we're talking about they use the effects to how you remember it. The way they designed the AT-AT walkers. If you compare a screenshot of the AT-ATs in Empire and the AT-ATs they have in this movie, which are Little different because they’re cargo ATs.
@@ -1238,10 +1238,10 @@ they don't have to make sequels.
 they kill everybody off.
 
 [00:29:16] Will:  
-They don't have to make a sequel for this because it's already you know it's already done. They're gonna re-release the original trilogy as they were originally intended to be seen and like like it was it was it's amazing to watch a $100 million-plus movie, $150 million movie, whatever it is that there's no cliffhanger that there's no to be continued.
+They don't have to make a sequel for this because it's already you know it's already done. They're gonna re-release the original trilogy as they were originally intended to be seen and like it was it was it's amazing to watch a $100 million-plus movie, $150 million movie, whatever it is that there's no cliffhanger that there's no to be continued.
 
 [00:29:34] Adam:  
-And and I found that really really lovely. I found that fantastic. The sacrifice for a greater good. The the
+And I found that really really lovely. I found that fantastic. The sacrifice for a greater good. The the
 
 [00:29:43] Norm:  
 the. Thank goodness that Kyber crystal wasn't just a. Was a red herring and not a lampshade element.
@@ -1259,7 +1259,7 @@ Like she has it. her father… Her mother gives it to her in the beginning, and 
 This is the way I'll defeat the Skeksis.
 
 [00:29:59] Will:  
-I’m Sure, there was a version of the script that had that. So, so the thing that amazed me is that you go through this whole movie, and the whole first half of the movie is: is there a real super weapon? Is this like people don't believe it's real?
+I’m Sure, there was a version of the script that had that. So the thing that amazed me is that you go through this whole movie, and the whole first half of the movie is: is there a real super weapon? Is this like people don't believe it's real?
 
 [00:30:12] Norm:  
 Right.
@@ -1562,7 +1562,7 @@ Is is is the Force still a real thing, or is it just some religion that people f
 Yeah, yeah.
 
 [00:36:42] Will:  
-So so like you see as the audience, you see him go from is he a crazy guy. To, oh right! Clearly, he has the force.
+So like you see as the audience, you see him go from is he a crazy guy. To, oh right! Clearly, he has the force.
 
 [00:36:51] Norm:  
 What did you guys think about the environments of the film?
@@ -1571,7 +1571,7 @@ What did you guys think about the environments of the film?
 They were. It was everything was amazing
 
 [00:36:55] Norm:  
-because there were four major environments. You had the the home planet with the the farming, the moisture farming,
+because there were four major environments. You had the home planet with the farming, the moisture farming,
 
 [00:37:01] Will:  
 Iceland,
@@ -1688,7 +1688,7 @@ Well, and so they did. The screenwriters and Gareth Brown did the thing where th
 Right.
 
 [00:39:49] Will:  
-Right. Like, like it wasn't. Yeah. It was just it was it was very it was a deft touch to everything.
+Right. Like it wasn't. Yeah. It was just it was it was very it was a deft touch to everything.
 
 [00:39:55] Norm:  
 I and you had the kind of the core elements of a Star Wars film. You had the kind of confused hero's journey through a marketplace, right?
@@ -1724,7 +1724,7 @@ Oh my God.
 really really amazing.
 
 [00:40:49] Will:  
-Well, and somehow. So so that was the place that that I became to love the pilot, the you know the guy who gets the brain slug tentacle monster treatment,
+Well, and somehow. So that was the place that that I became to love the pilot, the you know the guy who gets the brain slug tentacle monster treatment,
 
 [00:40:49] Unknown speaker:  
 Oh, yeah.
@@ -1901,7 +1901,7 @@ just really just a really really lovely good good solid movie
 and you saw what the money is on the screen right yeah they spent a ton of money on it and it looks like it so yeah
 
 [00:45:07] Adam:  
-I I love this new Star Wars universe and I don't just mean the standalone films but I also mean the creative collaborations the looking for plots and worlds to build outside the main arc of Star Wars it is it it a harbinger of excellent things to come
+I love this new Star Wars universe and I don't just mean the standalone films but I also mean the creative collaborations the looking for plots and worlds to build outside the main arc of Star Wars it is it it a harbinger of excellent things to come
 
 [00:45:26] Norm:  
 and it doesn't feel gratuitous

@@ -506,7 +506,7 @@ Okay,
 And it was a great drive. So we had a what was the purpose of my story? Oh, about being older and the kids. Yeah, no, I have adult children, man, and they're like, okay, we'll see you old people later, and they would just. Take off and go do stuff.
 
 [00:10:49] Will:  
-I mean, we're reaching the point now where my daughter's four and a half, and her friends are going to a lot of her friends are going to kindergarten. She was born in January, so she has another year with us, basically. And I, I'm seeing the end of like the little like the talking to stuffed animals and the little girl and little boy fa- stuff. And I'm like, oh man, I'm gonna be so sad when this goes. And she's like, Dad, no, I don't have imaginary friends anymore. So yeah, are your kids coming to Comic Con? I guess.
+I mean, we're reaching the point now where my daughter's four and a half, and her friends are going to a lot of her friends are going to kindergarten. She was born in January, so she has another year with us, basically. And I'm seeing the end of like the little like the talking to stuffed animals and the little girl and little boy fa- stuff. And I'm like, oh man, I'm gonna be so sad when this goes. And she's like, Dad, no, I don't have imaginary friends anymore. So yeah, are your kids coming to Comic Con? I guess.
 
 [00:10:49] Adam:  
 Look at that segue. That was nice.
@@ -527,7 +527,7 @@ as serious as any one of us.
 You’re serious home chefs.
 
 [00:11:42] Adam:  
-Yeah. No, no. Thing, thing one is I I I have high hopes for this job. I think this is a really important kind of step.
+Yeah. No, no. Thing, thing one is I have high hopes for this job. I think this is a really important kind of step.
 
 [00:11:42] Will:  
 That's awesome!
@@ -548,13 +548,13 @@ It's ritualistic,
 yeah. And those those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding your you know your cosplayers of your of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
 
 [00:13:44] Will:  
-Well, and that, as somebody who's gone to a lot, I, I've been to like 10 Comic Cons, and then stopped when I stopped working here full time.
+Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons, and then stopped when I stopped working here full time.
 
 [00:13:44] Adam:  
 Yeah,
 
 [00:13:44] Will:  
-and like I miss seeing my friends. I miss there’s a group of people that I see only at cons, right? Yeah, yeah. And those are that's the thing that I'm that's literally like I see much more of the news that comes out. I see much more of the trailers and stuff than I ever would have because I I wasn't a Hall H guy for the most part.
+and like I miss seeing my friends. I miss there’s a group of people that I see only at cons, right? Yeah, yeah. And those are that's the thing that I'm that's literally like I see much more of the news that comes out. I see much more of the trailers and stuff than I ever would have because I wasn't a Hall H guy for the most part.
 
 [00:13:44] Adam:  
 Yeah,
@@ -563,7 +563,7 @@ Yeah,
 and if you miss on the merch, most of that goes online anyway.
 
 [00:14:11] Will:  
-I I mean, I am yeah, I am not, I. My house is full. I don't need any more stuff. But but missing the seeing the friends that I see at cons is the big thing that I miss about going to cons,
+I mean, I am yeah, I am not, I. My house is full. I don't need any more stuff. But missing the seeing the friends that I see at cons is the big thing that I miss about going to cons,
 
 [00:14:20] Adam:  
 and that's significant. Yeah, for me too. There is a the backstage at w00tstock on the Thursday of Comic Con is one of the key social events of my year.
@@ -650,7 +650,7 @@ Back in the day, when we first started doing that, which it's been almost - 10, 
 This will be my 12th year at Comic Con.
 
 [00:16:00] Will:  
-Yeah. Wow. The the norm would go out every year, and he'd be like, " I'm going to get 800 photos." We're like, " Did you have to take? You have to take 60 photos a day if you're going to get 800 photos.
+Yeah. Wow. The norm would go out every year, and he'd be like, " I'm going to get 800 photos." We're like, " Did you have to take? You have to take 60 photos a day if you're going to get 800 photos.
 
 [00:16:09] Norm:  
 200, four days.
@@ -818,7 +818,7 @@ Are you going to go to that?
 Oh yes.
 
 [00:20:47] Will:  
-Okay, I I can't wait to see that.
+Okay, I can't wait to see that.
 
 [00:20:49] Adam:  
 Oh my gosh!
@@ -971,7 +971,7 @@ Yeah.
 And they're you know they're gargantuan, and most people have never seen a drill bit that big. And every now and then, when I show someone that, they go, " What is that used for?" And I go. Drilling big holes. Next stupid question.
 
 [00:25:01] Will:  
-No such thing as stupid question, Adam. Wow, I I I have completely lost the thread of what we were talking about at this point.
+No such thing as stupid question, Adam. Wow, I have completely lost the thread of what we were talking about at this point.
 
 [00:25:09] Adam:  
 We were talking about Comic Con. We're talking about Kubo. We're talking about puppets.

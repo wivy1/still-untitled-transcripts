@@ -125,7 +125,7 @@ is done.
 And if you don’t see it today, check tomorrow.
 
 [00:04:54] Will:  
-Yeah, and you can always follow me on Twitter, and and we'll have lots of stuff about the Kickstarter there, including like videos. We have, it. We've announced one episode, which is the the Brendon Brendon Chung Quadrilateral Cowboy episode.
+Yeah, and you can always follow me on Twitter, and and we'll have lots of stuff about the Kickstarter there, including like videos. We have, it. We've announced one episode, which is the Brendon Chung Quadrilateral Cowboy episode.
 
 [00:05:06] Norm:  
 Yep.
@@ -251,13 +251,13 @@ So I told my daughter. My daughter was like, " Hey, are you going to dress up fo
 Whoa!
 
 [00:07:10] Will:  
-Wait, what? Come on. That is a big. You're three. You got to build up to that over a few. So okay. So I, I came in here. I mentioned it casually, and you laughed, and we're like, " Hey, I have a Baymax costume. You can totally use it." I think it happened on the podcast.
+Wait, what? Come on. That is a big. You're three. You got to build up to that over a few. So okay. So I came in here. I mentioned it casually, and you laughed, and we're like, " Hey, I have a Baymax costume. You can totally use it." I think it happened on the podcast.
 
 [00:07:21] Norm:  
 Yeah.
 
 [00:07:21] Will:  
-So I I borrowed that from you, and I tried it on at home just to see what the wear was like. Yeah. And I had the same situation. I'm standing in the middle of my living room in my underwear inside the Baymax costume.
+So I borrowed that from you, and I tried it on at home just to see what the wear was like. Yeah. And I had the same situation. I'm standing in the middle of my living room in my underwear inside the Baymax costume.
 
 [00:07:34] Norm:  
 Wow. And okay, so it's I've seen photos of the Baymax costume. It's not completely transparent. So at what distance do you start to realize there is a person inside this, possibly wearing not many clothes?
@@ -326,7 +326,7 @@ But so there's natural cooling built in. It was inflatable.
 Oh, it's very comfortable.
 
 [00:09:13] Will:  
-It, it got a little bit warm, but nothing. Nothing like like I was red and sweaty at the end. I'll I'll give you pictures.
+It got a little bit warm, but nothing. Nothing like I was red and sweaty at the end. I'll I'll give you pictures.
 
 [00:09:18] Norm:  
 The air is, it’s circulating nonstop, though.
@@ -410,7 +410,7 @@ I will totally do that.
 People would lose their minds. Yeah.
 
 [00:10:59] Will:  
-The world's tallest. So so a couple of things I learned is that like getting the fit of the costumes hard. The straps inside that hold it on, but they're too short for me.
+The world's tallest. So a couple of things I learned is that like getting the fit of the costumes hard. The straps inside that hold it on, but they're too short for me.
 
 [00:11:08] Adam:  
 Yeah. Okay.
@@ -449,7 +449,7 @@ How do scar children for life
 or make viral internet videos?
 
 [00:11:42] Will:  
-Oh my god, that's terrible. So so yeah, like I had a fanny pack inside with the unitard, and you couldn't see through the mask of the unitard at all, and then see through the window. So anytime I had to move, I had to pull the mask off.
+Oh my god, that's terrible. So yeah, like I had a fanny pack inside with the unitard, and you couldn't see through the mask of the unitard at all, and then see through the window. So anytime I had to move, I had to pull the mask off.
 
 [00:11:55] Norm:  
 Oh wait! Oh wow! Why did you have to wear a mask inside?
@@ -566,7 +566,7 @@ yeah.
 It's your traveling. I'm a traveling salesman. What do you sell? Oh RoboCop.
 
 [00:14:40] Norm:  
-Adam, you've heard of Joey's story of his his costuming days when he was younger, his Power Ranger story.
+Adam, you've heard of Joey's story of his costuming days when he was younger, his Power Ranger story.
 
 [00:14:45] Adam:  
 No,
@@ -851,7 +851,7 @@ He was wondering about
 A materials champion.
 
 [00:26:17] Adam:  
-But and and so they didn't know that. They had the same problem with foam core and hot glue that a lot of people do, which is if you use a hot hot glue gun and you try and edge glue foam core, the the glue is so hot it boils and bubbles out of the edge of the foam core. But if you use a lower temperature hot glue gun, either that orange three M one that Frank Frank Ippolito is a big fan of, or there is some dual temperature or adjustable temperature ones if you are willing to spend like $50 or $60 or more, then you can lower the temperature and hot glue and foam core were a match made in heaven. I love those things and
+But and so they didn't know that. They had the same problem with foam core and hot glue that a lot of people do, which is if you use a hot hot glue gun and you try and edge glue foam core, the the glue is so hot it boils and bubbles out of the edge of the foam core. But if you use a lower temperature hot glue gun, either that orange three M one that Frank Frank Ippolito is a big fan of, or there is some dual temperature or adjustable temperature ones if you are willing to spend like $50 or $60 or more, then you can lower the temperature and hot glue and foam core were a match made in heaven. I love those things and
 
 [00:26:53] Norm:  
 welding for foam core
@@ -1220,7 +1220,7 @@ Stop it! Stop it right now! [speaker unclear: Will / Adam] Stop it! They they're
 it's not when you're horseback riding. It's what gives you the pop up of your legs, your pants.
 
 [00:34:40] Adam:  
-So so so Norm will take some pictures. We'll also put up a little post about these and find out what they are.
+So Norm will take some pictures. We'll also put up a little post about these and find out what they are.
 
 [00:34:44] Will:  
 Like the just so everybody knows the leather. If you ride horses, feel like the knee roll leather on a on like an English saddle,
@@ -1229,7 +1229,7 @@ Like the just so everybody knows the leather. If you ride horses, feel like the 
 maybe.
 
 [00:34:50] Will:  
-But I I don't know.
+But I don't know.
 
 [00:34:52] Norm:  
 It's not what [unclear: helps poops off / help poops up / helps poops up] the side of your pants.
@@ -1241,7 +1241,7 @@ It's not what [unclear: helps poops off / help poops up / helps poops up] the si
 I. You gotta get a pair of high boots and tuck them in real good.
 
 [00:34:59] Adam:  
-So so I let me just say that when people guess what these are, please, none of the jokes.
+So I let me just say that when people guess what these are, please, none of the jokes.
 
 [00:35:06] Will:  
 I've already made all of them.

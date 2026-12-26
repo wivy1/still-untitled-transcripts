@@ -119,7 +119,7 @@ We bought two cases of these from Kevin last year and gave them away to everyone
 Oh, that's awesome!
 
 [00:03:50] Kevin:  
-Yeah. That so so one of the things I I did and talked about at XO XO was this self published entity. It was a physical book. It weighs five pounds. It has a lot of atoms in it. It's very big and oversized. It's a book that lists the coolest recommendable tools that that I and the readers of the website for the past 12 years know about, and the experience of self-publishing it is a pretty cool thing because I was just two people, and I made a book that was very similar to something that was made a long time ago called the Whole Earth Catalog, which I did work on eventually and publish, which is a same thing. It's kind of like an encyclopedia of user recommended cool stuff, and it was made with the state of the art technology at that time, which is newsprint, really cheap, Polaroids, IBM Selectric, typewriting for the text, but it took 30 people a year to make one of them, and I and my assistant basically made the same book in color. With two people, that is the power of technology. That's what is now possible. That's what all the stuff that we're excited by is allowing individuals to accomplish a lot more with fewer barriers.
+Yeah. That so one of the things I did and talked about at XO XO was this self published entity. It was a physical book. It weighs five pounds. It has a lot of atoms in it. It's very big and oversized. It's a book that lists the coolest recommendable tools that that I and the readers of the website for the past 12 years know about, and the experience of self-publishing it is a pretty cool thing because I was just two people, and I made a book that was very similar to something that was made a long time ago called the Whole Earth Catalog, which I did work on eventually and publish, which is a same thing. It's kind of like an encyclopedia of user recommended cool stuff, and it was made with the state of the art technology at that time, which is newsprint, really cheap, Polaroids, IBM Selectric, typewriting for the text, but it took 30 people a year to make one of them, and I and my assistant basically made the same book in color. With two people, that is the power of technology. That's what is now possible. That's what all the stuff that we're excited by is allowing individuals to accomplish a lot more with fewer barriers.
 
 [00:05:17] Will:  
 We do that right here, right? If you look at this, 20 years ago, this would have been a room in a special building, a special room in a special building with at least one and probably two people on the other side. More if we were actually doing real video, right? And yeah, everything. And this is a thousand, maybe $1,200 worth of gear. Exactly, and it's a little bit overkill for what we do.
@@ -185,13 +185,13 @@ A shelter.
 Agreed.
 
 [00:08:32] Kevin:  
-It's it's like it's liberating because you realize that you can make an alternative to having a big house and a mortgage if if you needed to, and that that kind of confidence allows you to do all kinds of things that you would never attempt before.
+It's it's like it's liberating because you realize that you can make an alternative to having a big house and a mortgage if you needed to, and that that kind of confidence allows you to do all kinds of things that you would never attempt before.
 
 [00:09:03] Will:  
 Well, and so, like the whole Earth Catalog was a fixture at one of my grandmother's houses. It was there with Campmor and Foxfire books and all that stuff. She was kind of a you know a 50 year old hippie in the late '60s, and she like it was one of the books on the back of the toilet in the downstairs bathroom, and you would just take it out and kind of flip through, and you'd learn about all sorts of novel things that you probably didn't know existed. I think that's what I think you captured that really well with this. It reminds me a lot of that.
 
 [00:09:33] Kevin:  
-So, for my own history, when I was in high school and graduating from high school, I discovered the Whole Earth Catalog for the first time. That was when it was coming out in '68, '69, 1968, 1969, and I got the message from the Whole Earth Catalog that I I didn't need to go to college and I could invent my own life.
+So, for my own history, when I was in high school and graduating from high school, I discovered the Whole Earth Catalog for the first time. That was when it was coming out in '68, '69, 1968, 1969, and I got the message from the Whole Earth Catalog that I didn't need to go to college and I could invent my own life.
 
 [00:09:33] Will:  
 Wow.
@@ -221,7 +221,7 @@ You said at XO, and I think that you copy edited the whole book in like three th
 What?
 
 [00:10:38] Kevin:  
-This whole this is like I don't know 500,000 words or something or more. We copied it in 48 hours because we we you know we distributed it to a number of different freelancers who around the world working you know different time zones, and they they copied the entire book in 48 hours two two cycles.
+This whole this is like I don't know 500,000 words or something or more. We copied it in 48 hours because we you know we distributed it to a number of different freelancers who around the world working you know different time zones, and they copied the entire book in 48 hours two two cycles.
 
 [00:10:38] Will:  
 Wow.
@@ -407,16 +407,16 @@ month.
 month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not. They're not. Moving that fast, or other kind of gear that you might recommend. So yeah.
 
 [00:17:05] Will:  
-So so do you want to you prepared a list, I think?
+So do you want to you prepared a list, I think?
 
 [00:17:08] Kevin:  
-I have a list of things that I I was imagining putting into the crate, and I started to put the tools in physically to put the tools in the crate, and I found out that oh my gosh, I filled it up so fast.
+I have a list of things that I was imagining putting into the crate, and I started to put the tools in physically to put the tools in the crate, and I found out that oh my gosh, I filled it up so fast.
 
 [00:17:20] Adam:  
 It gets heavy very quickly.
 
 [00:17:21] Kevin:  
-It gets very heavy, and so I decided the the book came about. It's like okay, I'm going to put in just a few of the tools, and then I put the book in, and the book will point to all the rest. So so so this this set may not is not going to fit into a crate, but this is a list of the kinds of things that again are maybe not as obvious as you know a hammer. Like another one is digital calipers.
+It gets very heavy, and so I decided the book came about. It's like okay, I'm going to put in just a few of the tools, and then I put the book in, and the book will point to all the rest. So this set may not is not going to fit into a crate, but this is a list of the kinds of things that again are maybe not as obvious as you know a hammer. Like another one is digital calipers.
 
 [00:17:49] Will:  
 Yep. Digital calipers when buying a pair of $25 digital calipers are a life changing purchase.
@@ -449,7 +449,7 @@ and so this is like if you're building anything that's small and you want to mea
 Or even if you want to know if you want to know how thick a picture frame is going to be off the wall or something like that, it's they're great for that.
 
 [00:19:03] Kevin:  
-Right. So so there's there's tons and tons of uses for it. So imagine it's kind of like a another smaller version of a tape measure, but you're measuring small things. So that's something that would add to this box. Another one would be, I have, I don't even know how to say this because I only ever read it, but the Knipex
+Right. So there's tons and tons of uses for it. So imagine it's kind of like a another smaller version of a tape measure, but you're measuring small things. So that's something that would add to this box. Another one would be, I have, I don't even know how to say this because I only ever read it, but the Knipex
 
 [00:19:24] Adam:  
 Knipex
@@ -494,7 +494,7 @@ Well, and and in a pinch, you can use them in place of a pair of pliers, or or e
 I think I have about 15 different Knipex tools in my collection, and they're just prized. And again, their Knipex has been they've been getting cheaper.
 
 [00:20:42] Kevin:  
-Yeah, and so so the difference in price is not that that much, and that's a case where it's actually worth paying for a better. I'm actually I have a kind of a shopping philosophy of kind of highest common denominator. So so kind of like the level of Costco for a lot of stuff, I think is really Perfectly good enough for most people.
+Yeah, and so the difference in price is not that that much, and that's a case where it's actually worth paying for a better. I'm actually I have a kind of a shopping philosophy of kind of highest common denominator. So kind of like the level of Costco for a lot of stuff, I think is really Perfectly good enough for most people.
 
 [00:21:03] Will:  
 Like for a socket set or something like that.
@@ -671,7 +671,7 @@ You have to use it. Yeah, yeah.
 So another one I would add to this box are ball end hex wrenches. So hex wrenches or Allen wrenches, we sometimes call them. They're you know they're six sided wrenches that are used for assembling IKEA furniture or adjusting parts on your bicycle. But there is a version that's called a ball end that has a little ball on the end of it, the end that you sit in, and the reason why that's good is it allows you to come in at a slight angle.
 
 [00:26:28] Will:  
-The first time we encountered these was when we built the first MakerBot. They shipped one of those for the M three bolts that they had, and it was a life changing experience for me because I I'd never encountered that before, and I was like, this is suddenly an infinitely more useful tool. Look, I can do it from an angle,
+The first time we encountered these was when we built the first MakerBot. They shipped one of those for the M three bolts that they had, and it was a life changing experience for me because I'd never encountered that before, and I was like, this is suddenly an infinitely more useful tool. Look, I can do it from an angle,
 
 [00:26:45] Norm:  
 right? Ergonomics,
@@ -701,7 +701,7 @@ Mm-hmm.
 You buy cheapy, cheapy Allen wrenches, and the small ones, at least, will start to soften around their corners. And there's nothing worse than stripping out your Allen wrench when you're trying to undo a little tiny screw.
 
 [00:27:20] Kevin:  
-So, so the brand that you like is called what?
+So, the brand that you like is called what?
 
 [00:27:23] Adam:  
 Bondhus.
@@ -785,7 +785,7 @@ Right, and that's because you probably have a cordless drill.
 I do have a cordless driver, yeah.
 
 [00:29:38] Kevin:  
-And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you you probably want to make some research about. Which brand you are going to commit to because everything else is going cordless. You're, you're,
+And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you probably want to make some research about. Which brand you are going to commit to because everything else is going cordless. You're, you're,
 
 [00:30:05] Adam:  
 oh yeah,
@@ -824,7 +824,7 @@ Yeah.
 Oh, that's exciting.
 
 [00:30:57] Kevin:  
-I'm I'm with DeWalt too for that same reason, and. And and it's hard to kind of make a that's one place where things are changing so fast. It's kind of hard to make a recommendation. Is it 18 volts, is it 24? Because they're improving it daily.
+I'm I'm with DeWalt too for that same reason, and. And it's hard to kind of make a that's one place where things are changing so fast. It's kind of hard to make a recommendation. Is it 18 volts, is it 24? Because they're improving it daily.
 
 [00:31:09] Adam:  
 My shop assistants were like, " Oh, we got this new system that's even much better." It's like, " Well, I'm committed right now."
@@ -1037,7 +1037,7 @@ Right?
 And just whenever you think about it, just dump, switch them over,
 
 [00:34:22] Kevin:  
-right, right, right. Yeah. So, so another another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the sorto the Sortimo
+right, right, right. Yeah. So another one I would put into this box is a Stanley organizer tray. This is the cheap, the affordable version of the sorto the Sortimo
 
 [00:34:22] Norm:  
 Sortimo.
@@ -1052,7 +1052,7 @@ Yeah, well, and when you search for sortimo on Amazon, that's what comes up. The
 And then if you have a lot of stuff, you can make you can stack these trays. You can they have handles. You can kind of and they won't if you overturn them and it's closed, nothing shifts around and they're just indispensable for organizing small parts and small stuff.
 
 [00:35:44] Will:  
-One of the things my mom gave me when I bought a house was, I mean, she basically went out and bought a box that was similar to that. It's not the same thing, but it's a vertical box with a bunch of trays. It's not the box isn't great. The thing that's in it is awesome. She went to the hardware store and went and got a bunch of sheetrock nails, sheetrock screws different size nails, and just assorted fastening hardware for everything from like hanging pictures to bolting things to other things, and even some great big lag bolts to hang stuff in the garage. And put it all in a box and said, " Look, this is this this isn't all going to be perfect for when you're going to need stuff, but but this is the stuff that we use the most at home and have for the last 20 years, and it was it is proven to be incredibly useful.
+One of the things my mom gave me when I bought a house was, I mean, she basically went out and bought a box that was similar to that. It's not the same thing, but it's a vertical box with a bunch of trays. It's not the box isn't great. The thing that's in it is awesome. She went to the hardware store and went and got a bunch of sheetrock nails, sheetrock screws different size nails, and just assorted fastening hardware for everything from like hanging pictures to bolting things to other things, and even some great big lag bolts to hang stuff in the garage. And put it all in a box and said, " Look, this is this this isn't all going to be perfect for when you're going to need stuff, but this is the stuff that we use the most at home and have for the last 20 years, and it was it is proven to be incredibly useful.
 
 [00:36:25] Kevin:  
 Now that's a whole different challenge, which would be really cool. If you're going to give a 12 year old a box, what would you put in the sorting box?
@@ -1577,7 +1577,7 @@ You don't need to have one this small. I like the ones that use one, one double 
 Yeah, that's my favorite size.
 
 [00:50:49] Kevin:  
-That that that because batteries are easy to find and you can have multiple ones of them, but LED technology keeps changing and improving really, really fast, and they're so handy. I mean, I I have them everywhere.
+That that that because batteries are easy to find and you can have multiple ones of them, but LED technology keeps changing and improving really, really fast, and they're so handy. I mean, I have them everywhere.
 
 [00:51:02] Will:  
 I have to say I love a good headlamp. Like a headlamp is a.
@@ -1901,7 +1901,7 @@ Nothing is worse for fabric scissors than cutting paper.
 I love a good pair of kitchen shears, but that's a completely different conversation.
 
 [00:59:16] Kevin:  
-Exactly. So, so, so there, there are other things we can add to this. But I would love actually to hear other people's versions of of what this essential cool tool kit would look like.
+Exactly. So there are other things we can add to this. But I would love actually to hear other people's versions of what this essential cool tool kit would look like.
 
 [00:59:27] Adam:  
 And this is still available, right?
@@ -1916,7 +1916,7 @@ is a literally dozens of hours of oogling and drooling and making plans to purch
 It is.
 
 [00:59:41] Will:  
-When we talked to you, when we talked the other day about you coming on, Kevin, I I walked over to the shelf, grabbed my copy, and I sat down, and then I looked up and was like, " Wow, that was an hour."
+When we talked to you, when we talked the other day about you coming on, Kevin, I walked over to the shelf, grabbed my copy, and I sat down, and then I looked up and was like, " Wow, that was an hour."
 
 [00:59:50] Adam:  
 Yeah. So
@@ -1934,7 +1934,7 @@ that this is the actual size, that this is the right voltage or whatever it is. 
 They have to. They have to list it,
 
 [01:00:32] Kevin:  
-and then you're not surprised. And so, so it's always I'll look at whatever I'm going to buy a camera, stereo, whatever. I'm going to get the manual first. Look at the manual first to double check to make sure that this is what I want.
+and then you're not surprised. And so it's always I'll look at whatever I'm going to buy a camera, stereo, whatever. I'm going to get the manual first. Look at the manual first to double check to make sure that this is what I want.
 
 [01:00:45] Norm:  
 God, AV equipment. It's essential.
@@ -1952,7 +1952,7 @@ Oh, that's great.
 It's where specs are enough.
 
 [01:00:57] Kevin:  
-Yeah, exactly. So, so those those are the kinds of things I cover in Cool Tools, the book. I have a little bit more of kind of buying strategy, how you deal with warranties, is are extended warranties. Of any use? No, they're worthless except for refrigerators and
+Yeah, exactly. So those are the kinds of things I cover in Cool Tools, the book. I have a little bit more of kind of buying strategy, how you deal with warranties, is are extended warranties. Of any use? No, they're worthless except for refrigerators and
 
 [01:01:11] Will:  
 stuff you don't want to have to move.

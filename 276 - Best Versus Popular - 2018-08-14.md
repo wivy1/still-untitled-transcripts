@@ -317,7 +317,7 @@ Oh, who texted you, Kishore?
 No, Gary.
 
 [00:08:46] Will:  
-Oh, Gary. Okay. Yeah, I, I, I was very excited. I'm, I. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an inner light kind of Patrick Stewart. It could be. I don't know.
+Oh, Gary. Okay. Yeah, I was very excited. I'm, I. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an inner light kind of Patrick Stewart. It could be. I don't know.
 
 [00:09:02] Norm:  
 I don't think. I mean, and certainly many people listening to this podcast are of our generation who maybe watched Next Generation or Star Trek back in the early '90s. But a lot of millennials or younger folk don't realize how how big of a cultural phenomenon just watched Star Trek was.
@@ -374,7 +374,7 @@ you couldn't do that.
 Like they would run like 10 episodes of the season, and then the new season would start. It was a dark time for TV watching.
 
 [00:10:45] Adam:  
-I've been going back and watching something which I I had watched part of the pilot and didn't think much of it, and then at a friend's vigorous recommendation, my wife and I have started watching The Americans.
+I've been going back and watching something which I had watched part of the pilot and didn't think much of it, and then at a friend's vigorous recommendation, my wife and I have started watching The Americans.
 
 [00:10:56] Will:  
 Oh, that
@@ -1097,7 +1097,7 @@ Yeah.
 After that, that's the thing when she crosses no man's land. I'm like, this is the greatest film I've ever seen, and then it doesn't stick the landing.
 
 [00:27:42] Adam:  
-It doesn't stick the landing. It's not terrible. It just doesn't stick the landing. So, so that's why I think Ragnarok, which is amazing.
+It doesn't stick the landing. It's not terrible. It just doesn't stick the landing. So, that's why I think Ragnarok, which is amazing.
 
 [00:27:48] Will:  
 Ragnarok is perfect all the way through. I've watched Ragnarok probably 10 times now. Like Netflix has become the Thor Ragnarok channel in my house, and is it is
@@ -1277,7 +1277,7 @@ Gary's a friend.
 This is like what would you say was the best " quote unquote" popular film of that
 
 [00:31:00] Adam:  
-year? So I, I, I tend to. I am in my own head eliminating the animated features because they get their own category.
+year? So I tend to. I am in my own head eliminating the animated features because they get their own category.
 
 [00:31:05] Norm:  
 Okay, all right.
@@ -1325,7 +1325,7 @@ I'm a cranky old man when I watch Deadpool. I don't get this humor. These kids.
 So maybe this is the Star Wars movie year. All right.
 
 [00:31:40] Will:  
-I real I I still I really think Zootopia is the best film that Disney Disney Animation Studios put out.
+I real I still I really think Zootopia is the best film that Disney Disney Animation Studios put out.
 
 [00:31:46] Adam:  
 I met the directors of that film at one of Giacchino's recording sessions.
@@ -1478,7 +1478,7 @@ This is the fundamental problem with the Academy's categorize the Academy's new 
 Mm-hmm.
 
 [00:33:40] Norm:  
-Right? Is that if they're gonna pick if the if if the category is for popular film, then they have to pick the one within that criteria
+Right? Is that if they're gonna pick if the category is for popular film, then they have to pick the one within that criteria
 
 [00:33:55] Adam:  
 that it was selected. Which is the rating system that takes takes the fan ratings?
@@ -1508,7 +1508,7 @@ Yeah, ask the world con people how well it works for them. [unclear: Ask who / T
 God, yeah,
 
 [00:34:23] Will:  
-no, I know it's a mess. So look, in I'm just going to say, in Furious Seven, there's a moment where the Rock is sitting in the hospital room with a busted arm after he's been shot a few times with his daughter. He hears that his friends, his his family is in trouble, and he says, " Baby, daddy's got to go to work," and flexes a cast off of his arm, and then he goes and beats some people to death. That may or may not be your jam, but that is a fine ass popular film.
+no, I know it's a mess. So look, in I'm just going to say, in Furious Seven, there's a moment where the Rock is sitting in the hospital room with a busted arm after he's been shot a few times with his daughter. He hears that his friends, his family is in trouble, and he says, " Baby, daddy's got to go to work," and flexes a cast off of his arm, and then he goes and beats some people to death. That may or may not be your jam, but that is a fine ass popular film.
 
 [00:34:51] Adam:  
 I have not seen it.
@@ -1841,7 +1841,7 @@ Yeah, exactly.
 Yes, Mouse.
 
 [00:40:16] Will:  
-The thing I will say is that I I don't know what the Academy ballots look like, but I I I vote on several game award things, and the balloting for that stuff like is so incredibly specific about the constraints of the categories, and like depending on especially on the more on the technical stuff, but even on the broad stuff like best best VR game or whatever, you have such specific criteria that they're going to know whether the like what what's the judge of popular. Here's the list of movies that can be considered popular for this year, and it's not going to be. I don't think it will be a hey you know I people really love The Rock versus Chris Pratt was super funny in that dance scene at the beginning of Guardians of the Galaxy.
+The thing I will say is that I don't know what the Academy ballots look like, but I vote on several game award things, and the balloting for that stuff like is so incredibly specific about the constraints of the categories, and like depending on especially on the more on the technical stuff, but even on the broad stuff like best best VR game or whatever, you have such specific criteria that they're going to know whether the like what what's the judge of popular. Here's the list of movies that can be considered popular for this year, and it's not going to be. I don't think it will be a hey you know I people really love The Rock versus Chris Pratt was super funny in that dance scene at the beginning of Guardians of the Galaxy.
 
 [00:40:59] Norm:  
 And fundamentally, I think the awards in general are too focused on the people who watch awards and care about awards are too focused on crowning a winner than celebrating the field. And I know the Oscars wants to celebrate the field. I think as people who enjoy movies enjoy, like thinking about movies and watching movies, we want to celebrate achievements in filmmaking, not necessarily crown a winner.

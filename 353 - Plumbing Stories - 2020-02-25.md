@@ -410,7 +410,7 @@ and great cosplay too in the bloody wedding dress with the bandolier
 with the bandolier and the big elephant killing shotgun. Yes the movie has the movie is entertaining. It overstays many scenes. Overstay their welcome. I felt it.
 
 [00:10:01] Will:  
-So, so when I saw the trailer for this, I assumed it was going to be kind of your Saw, Hostel torture [unclear: or anything].
+So when I saw the trailer for this, I assumed it was going to be kind of your Saw, Hostel torture [unclear: or anything].
 
 [00:10:06] Adam:  
 Oh yeah,

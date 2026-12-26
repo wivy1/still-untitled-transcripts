@@ -227,7 +227,7 @@ Right. It's always the future.
 Yeah, 17 hours in the future.
 
 [00:03:34] Will:  
-So, so we’re going. We’re at Comic Con.
+So we’re going. We’re at Comic Con.
 
 [00:03:34] Adam:  
 Yes.
@@ -566,7 +566,7 @@ Great segue.
 Wow, that was amazing.
 
 [00:12:56] Adam:  
-But so we are throwing a big Comic Con party this year in San Diego in the Gaslight District. But to go back to my story, we'll get to that in a second. To go back. I thought, okay, I'm gonna throw my own party, so I did for a couple years in a row, three years in a row, and then I decide. I thought, I, I bet now I've been to Comic Con enough. I sort of understand the scene. I bet I could crash the EW party, and so I thought, how should I crash the EW party? I'm gonna have to socially engineer the people at the door, and how do I want to do that? I don't want to do that in the middle of a crush of famous people, because they don't want to be dealing with me when Bill Paxton's behind me, right? They just want they want to send me away or send me through, and I'd already seen, yeah, I've seen lots of people turned away at the door. So I thought, okay, the door is open from nine to eleven, right? That's when the red carpet is, but pretty much by 10:45, no one's on that carpet. It's just crickets. So that's when I'm gonna go. I'm gonna get a car from the hotel, right? One of the courtesy vans.
+But so we are throwing a big Comic Con party this year in San Diego in the Gaslight District. But to go back to my story, we'll get to that in a second. To go back. I thought, okay, I'm gonna throw my own party, so I did for a couple years in a row, three years in a row, and then I decide. I thought, I bet now I've been to Comic Con enough. I sort of understand the scene. I bet I could crash the EW party, and so I thought, how should I crash the EW party? I'm gonna have to socially engineer the people at the door, and how do I want to do that? I don't want to do that in the middle of a crush of famous people, because they don't want to be dealing with me when Bill Paxton's behind me, right? They just want they want to send me away or send me through, and I'd already seen, yeah, I've seen lots of people turned away at the door. So I thought, okay, the door is open from nine to eleven, right? That's when the red carpet is, but pretty much by 10:45, no one's on that carpet. It's just crickets. So that's when I'm gonna go. I'm gonna get a car from the hotel, right? One of the courtesy vans.
 
 [00:12:56] Will:  
 Yeah.
@@ -725,7 +725,7 @@ Yeah.
 Like yeah.
 
 [00:20:09] Adam:  
-So, so I work really hard to get seven or eight hours a night. There are times, however, when I know that tomorrow's thing I've got to do is so much fricking fun that I could go on two hours of sleep and won't make any difference. And Comic Con is kind of like that. Like every day is so packed and so awesome that I generally get only four hours a night. But the only way that works is by not drinking.
+So I work really hard to get seven or eight hours a night. There are times, however, when I know that tomorrow's thing I've got to do is so much fricking fun that I could go on two hours of sleep and won't make any difference. And Comic Con is kind of like that. Like every day is so packed and so awesome that I generally get only four hours a night. But the only way that works is by not drinking.
 
 [00:20:31] Will:  
 Well, and you take
@@ -1112,10 +1112,10 @@ yeah. So what you should know is that whenever I build something obsessively, wh
 It’s emptying the memory palace.
 
 [00:28:07] Adam:  
-I guess so. I I'm still trying to figure out how it all works, but I'm just going with it. So yeah, we're taking some of that ancillary material and we're making it available.
+I guess so. I'm still trying to figure out how it all works, but I'm just going with it. So yeah, we're taking some of that ancillary material and we're making it available.
 
 [00:28:18] Will:  
-And it it's it's something you showed us after you took a plane ride, and you were like, hey, look what I put together on the plane. And and Norm and I both kind of hit the floor, and we're like, that's that that people would like that. That is a thing that we think people would like. So we're going to see.
+And it's something you showed us after you took a plane ride, and you were like, hey, look what I put together on the plane. And Norm and I both kind of hit the floor, and we're like, that's that that people would like that. That is a thing that we think people would like. So we're going to see.
 
 [00:28:18] Adam:  
 Awesome.

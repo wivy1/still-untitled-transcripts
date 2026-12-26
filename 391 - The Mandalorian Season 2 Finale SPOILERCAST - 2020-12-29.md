@@ -104,7 +104,7 @@ Yeah, yeah. Bill Burr's like. I mean, we saw Bill Burr earlier in what last seas
 Yeah, last season.
 
 [00:02:59] Joey:  
-Right, we kind of get a sense of who he is a little bit, and he just kind of. We're not pretty quick, but this one we get like three, almost like three main turns with him, right? He kind of trolls Mando a bit about his helmet, like just really like gets on him, kind of makes fun of him, and then in the inside the truck as they're driving, you kind of get that that that moral conversation that he has with him regarding like what is what you know we're all the same. What does it mean have your helmet on or helmet off? And then we kind of and this is sort of a filmmaking technique that I I I think I've I'd like whether it's good or not, but it's understanding a character's past by bringing in another character to kind of explain what they've done, right? And they're inside the cafeteria and he's dealing with that general. But yeah, the Bill Burr stuff was all fantastic. This episode was great. The camera work was awesome.
+Right, we kind of get a sense of who he is a little bit, and he just kind of. We're not pretty quick, but this one we get like three, almost like three main turns with him, right? He kind of trolls Mando a bit about his helmet, like just really like gets on him, kind of makes fun of him, and then in the inside the truck as they're driving, you kind of get that that that moral conversation that he has with him regarding like what is what you know we're all the same. What does it mean have your helmet on or helmet off? And then we kind of and this is sort of a filmmaking technique that I think I've I'd like whether it's good or not, but it's understanding a character's past by bringing in another character to kind of explain what they've done, right? And they're inside the cafeteria and he's dealing with that general. But yeah, the Bill Burr stuff was all fantastic. This episode was great. The camera work was awesome.
 
 [00:03:49] Norm:  
 The chase scene, the action, chase scene, where the pirates coming in after them, the Mando fighting them off, the pirates that was intense. I didn't know you could tell when they're in the vehicle. That's very easy for them to do in the volume because they can move that the image in the background. But all the stuff on him on top even with the camera moves around that, it was really like it didn't look like it looked big.
@@ -203,7 +203,7 @@ I felt like the Imperial bastard in the Believer episode was modeling his perfor
 Yeah. Yeah.
 
 [00:09:47] Adam:  
-Yeah. He has this thing that some Aussies do is that his his basic American accent almost feels Southern. It feels, or in some of his delivery, there's a drawl,
+Yeah. He has this thing that some Aussies do is that his basic American accent almost feels Southern. It feels, or in some of his delivery, there's a drawl,
 
 [00:09:58] Joey:  
 a little bit of drawl, yeah.
@@ -581,7 +581,7 @@ So let me just say we're getting into the biggest spoiler of the season finale.
 So this from here on out,
 
 [00:26:15] Adam:  
-if you haven't watched, I'm about to tell you that I had the ending screwed for me. I am really good at not looking at spoilers. I am, I have been really good at not looking at spoilers, but last Tuesday or something, somebody had an article on one of the sites that said, " Now that Grogu is safe with Luke, what happens next?" And I'm a little pissed about that. I I'm not spoiler precious. I take my lumps, but that one, I'm like, I couldn't even un you know. I was like, now I can't unsee it. So I was just waiting. As soon as I saw them loaded up in the hallway and the X-wing comes in, I knew it was.
+if you haven't watched, I'm about to tell you that I had the ending screwed for me. I am really good at not looking at spoilers. I am, I have been really good at not looking at spoilers, but last Tuesday or something, somebody had an article on one of the sites that said, " Now that Grogu is safe with Luke, what happens next?" And I'm a little pissed about that. I'm not spoiler precious. I take my lumps, but that one, I'm like, I couldn't even un you know. I was like, now I can't unsee it. So I was just waiting. As soon as I saw them loaded up in the hallway and the X-wing comes in, I knew it was.
 
 [00:26:59] Norm:  
 What you are being deprived of is the emotional, the thought process, right?
@@ -635,7 +635,7 @@ And Actually, in some of the cursory research I did, apparently within the novel
 In the new, yes, the new.
 
 [00:30:22] Adam:  
-So there's a lot of room for them to move around in there, and I really appreciate that. His his youngified face is in some ways amazing, and in many ways, it is every bit Leia's face,
+So there's a lot of room for them to move around in there, and I really appreciate that. His youngified face is in some ways amazing, and in many ways, it is every bit Leia's face,
 
 [00:30:38] Norm:  
 Burn it with fire. I mean, they specifically didn't have him emote too much.

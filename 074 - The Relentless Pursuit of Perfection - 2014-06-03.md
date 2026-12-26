@@ -263,7 +263,7 @@ Right, and so you know, this came up because I was talking to you about how to c
 Yes, you said how do I cut? I'm just no good with the bandsaw. You said, and I said nobody's good with the bandsaw. I cut outside my pencil line, and I use this sander to dial it right in. And I introduce you to the wonder of the 16 inch, 220 volt disc sander.
 
 [00:07:32] Will:  
-Oh my gentle Jesus. Um, Okay, so when you introduced this to me, you said you know you could feed a two by four into this, and I thought, oh yeah, sure. This is like the time they said you could cut a two by four in half with this Leatherman, and then did it in 21 seconds. And I I mean, you could easily you could just make you make wood into dust with that thing.
+Oh my gentle Jesus. Um, Okay, so when you introduced this to me, you said you know you could feed a two by four into this, and I thought, oh yeah, sure. This is like the time they said you could cut a two by four in half with this Leatherman, and then did it in 21 seconds. And I mean, you could easily you could just make you make wood into dust with that thing.
 
 [00:07:32] Adam:  
 Yeah,
@@ -683,7 +683,7 @@ But you've built it three times to get to one finished build.
 Yes.
 
 [00:24:09] Norm:  
-Because you say you said earlier you don't like rebuilding things. I hate and I I feel like a lot of people when they start on a project or just learning they don't want to build the thing they want because they feel like they have the most energy and the most willpower to get to that. But once they get to that, it's not going to be as good as if they had you know five years more experience later and went back to it.
+Because you say you said earlier you don't like rebuilding things. I hate and I feel like a lot of people when they start on a project or just learning they don't want to build the thing they want because they feel like they have the most energy and the most willpower to get to that. But once they get to that, it's not going to be as good as if they had you know five years more experience later and went back to it.
 
 [00:24:09] Adam:  
 Yeah.

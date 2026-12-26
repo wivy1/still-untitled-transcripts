@@ -884,7 +884,7 @@ I do do that now.
 Yeah.
 
 [00:18:55] Adam:  
-Now that I'm old, or I at at 11:30, I'll turn to the assembled and be like, I gotta go to bed.
+Now that I'm old, or I at 11:30, I'll turn to the assembled and be like, I gotta go to bed.
 
 [00:19:02] Will:  
 Well, my mom always said,
@@ -947,7 +947,7 @@ full stop. And we have some wonderful crowds, but Montreal pushed it over the ed
 Wow.
 
 [00:20:21] Adam:  
-Yeah, I I it was going on so long, I was like, looking, I'm like, we gotta. I think we have to go back out.
+Yeah, I it was going on so long, I was like, looking, I'm like, we gotta. I think we have to go back out.
 
 [00:20:28] Will:  
 You have any more?
@@ -974,7 +974,7 @@ Yes, I love Canada. I'm a fan.
 So that's I. I like the Thanksgiving week tradition that we have now going to Canada. Last year we had a Thanksgiving dinner with our crew in Canada.
 
 [00:21:12] Will:  
-That's that that kind of road crew thing seemed when we when we stopped in for a day last year, it seemed like like this weird road family, right?
+That's that that kind of road crew thing seemed when we when we stopped in for a day last year, it seemed like this weird road family, right?
 
 [00:21:20] Adam:  
 It is a weird road family, and it's really it's a lovely group of people, and you know they're all seasoned professionals. Who I mean, I some of my crew see their apartment like three times a year.

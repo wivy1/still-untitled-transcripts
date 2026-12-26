@@ -41,7 +41,7 @@ Yes.
 I woke up with my voice trashed. Look, our city, San Francisco, at this moment in time, is a dystopian hellscape, and I'm not just talking politically.
 
 [00:01:10] Will:  
-Well, okay, so we we have it's it's not great here. We have it much better than the places that are actually on fire.
+Well, okay, so we have it's not great here. We have it much better than the places that are actually on fire.
 
 [00:01:17] Adam:  
 This is totally true.
@@ -149,7 +149,7 @@ right?
 It's not like the pilgrim day,
 
 [00:04:32] Adam:  
-and I, I love Thanksgiving cuisine. I'm, I'm like a big fan of the whole of the whole menu.
+and I love Thanksgiving cuisine. I'm like a big fan of the whole of the whole menu.
 
 [00:04:37] Will:  
 It's, I
@@ -194,7 +194,7 @@ But the spatchcocking, if you haven't done it, America's Test Kitchen redid Juli
 Wow.
 
 [00:05:25] Will:  
-A few years ago, and that kind of opened me up to spatchcocking, and it it is the thing that's neat about that is you actually debone the thighs and then you you put some sage and salt and pepper in there and kind of tie it up like a roulade.
+A few years ago, and that kind of opened me up to spatchcocking, and it is the thing that's neat about that is you actually debone the thighs and then you put some sage and salt and pepper in there and kind of tie it up like a roulade.
 
 [00:05:25] Kayte:  
 Wow.
@@ -356,7 +356,7 @@ Genuine tree work. Watching it being done by professionals is an unalloyed pleas
 it's like a ballet.
 
 [00:09:32] Will:  
-Yeah. If if I didn't feel like a jerk, I would have put a lawn chair out in the backyard, just propped up, so I could watch them the whole time.
+Yeah. If I didn't feel like a jerk, I would have put a lawn chair out in the backyard, just propped up, so I could watch them the whole time.
 
 [00:09:32] Unknown speaker (Will or Adam):  
 Yeah.
@@ -389,7 +389,7 @@ yeah
 yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
 
 [00:11:57] Adam:  
-Yeah, I I love watching specialized crafts people like that
+Yeah, I love watching specialized crafts people like that
 
 [00:11:57] Kayte:  
 Oh, definitely.
@@ -401,7 +401,7 @@ apply their trade. Right, what was that?
 Nothing. Don't worry about it. It's probably fine. I
 
 [00:12:08] Kayte:  
-had I recently had a few trees cut down that are actually quite large, and I asked the tree service to leave the logs. Because I desperately want to make things out of them and have it be part of my house or furniture or outside, something like that. And now I've been falling into these YouTube holes of like, okay, what if I try to somewhat mill it to start with? Because I am having a hard time actually finding mills that will come get it, transport it, work with it. And I, I do find that I am just mesmerized. Like it's the you know crappiest quality videos and like cheesy music on top of it because it's just some guy who did it and his wife like uploaded it.
+had I recently had a few trees cut down that are actually quite large, and I asked the tree service to leave the logs. Because I desperately want to make things out of them and have it be part of my house or furniture or outside, something like that. And now I've been falling into these YouTube holes of like, okay, what if I try to somewhat mill it to start with? Because I am having a hard time actually finding mills that will come get it, transport it, work with it. And I do find that I am just mesmerized. Like it's the you know crappiest quality videos and like cheesy music on top of it because it's just some guy who did it and his wife like uploaded it.
 
 [00:12:46] Adam:  
 Oh yeah, people with their like they've bolted a chainsaw onto some arrangement of old farm equipment they had and they're like pulling logs through it. Yep. Speaking of which I really could use a like 18-inch diameter, three-foot-high stump in the shop.
@@ -494,7 +494,7 @@ I am starting on the next show I'm working on for the Science Channel,
 MythBusters Seniors. 25 old people.
 
 [00:14:32] Adam:  
-Look, it's I I won't lie. It's definitely got some some some of that DNA in it because it's me. But literally just this week we've started official pre production on it, and MythBusters Junior is going to air starting January 2. 10 Episodes. I couldn't be prouder of them. I cannot wait to see the world receive these six new MythBusters and embrace them into their hearts. They
+Look, it's I won't lie. It's definitely got some some some of that DNA in it because it's me. But literally just this week we've started official pre production on it, and MythBusters Junior is going to air starting January 2. 10 Episodes. I couldn't be prouder of them. I cannot wait to see the world receive these six new MythBusters and embrace them into their hearts. They
 
 [00:14:55] Kayte:  
 are a delight. I've met them a few times, and I've you know been chatting, and we keep up on social media with a few of the kids, and I just love them. And what's funny is that I feel bad referring to them as the kids too, because for so much of it, like I have so much to learn from them. Like they are all so capable.
@@ -857,7 +857,7 @@ That's incredible.
 and it's really good.
 
 [00:28:48] Adam:  
-You should hear Traci Des Jardins has has extolled many. Sorry, has told us many stories of being on Master Chef,
+You should hear Traci Des Jardins has extolled many. Sorry, has told us many stories of being on Master Chef,
 
 [00:28:48] Will:  
 Top Chef,
@@ -941,7 +941,7 @@ Oh, I know.
 " And you're just like, " Oh, humanity!"
 
 [00:31:42] Adam:  
-No, I so I I said this back when I first saw. I watched the whole season a couple years ago, a whole season on a flight back from England, and somewhere around the third episode, I burst into tears, and it really was because I was confronted with what I was the most loving television I had ever watched.
+No, I so I said this back when I first saw. I watched the whole season a couple years ago, a whole season on a flight back from England, and somewhere around the third episode, I burst into tears, and it really was because I was confronted with what I was the most loving television I had ever watched.
 
 [00:32:00] Will:  
 I mean, that's it. [unclear: Yeah / Yeah, yeah],

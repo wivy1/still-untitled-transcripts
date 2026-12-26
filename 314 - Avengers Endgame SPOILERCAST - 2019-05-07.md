@@ -110,7 +110,7 @@ So a little bit of housekeeping. As we're recording this, Endgame, Avengers Endg
 Yeah, so maybe like five minutes of that, and then we're jumping right into. it.
 
 [00:01:22] Will:  
-I mean, I I think it's safe to assume that everybody saw this already, given the box office numbers.
+I mean, I think it's safe to assume that everybody saw this already, given the box office numbers.
 
 [00:01:27] Adam:  
 Uh huh.
@@ -164,7 +164,7 @@ Your wife and my wife very similar because that is exactly Gina's like. The firs
 Infinity War,
 
 [00:02:51] Will:  
-and that was those were the three. After I I went through and watched a bunch more because I'm a huge nerd,
+and that was those were the three. After I went through and watched a bunch more because I'm a huge nerd,
 
 [00:02:57] Norm:  
 right?
@@ -236,7 +236,7 @@ Yeah, it's so so. The thing about this film is. Like they said, they were going 
 and they really did.
 
 [00:05:05] Will:  
-And and it it felt like both a celebration of this thing that's been going on for 10 or 11 years
+And it felt like both a celebration of this thing that's been going on for 10 or 11 years
 
 [00:05:11] Norm:  
 Mm hmm.
@@ -278,7 +278,7 @@ Okay.
 But and then Kishore also came out with me, and he wore his Infinity War Captain America suit.
 
 [00:06:30] Will:  
-So, so somebody asked me on Twitter if they needed to see Captain Marvel before they see End Game. I think the it doesn't hurt like the
+So, somebody asked me on Twitter if they needed to see Captain Marvel before they see End Game. I think the it doesn't hurt like the
 
 [00:06:40] Adam:  
 it certainly doesn't hurt.
@@ -317,7 +317,7 @@ Tom Holland. They cast Black Panther before Ryan Coogler was brought in, before 
 Fascinating.
 
 [00:07:37] Norm:  
-So Brie Larson filmed her scenes in Endgame without the experience of having filmed Captain Marvel, and so so she
+So Brie Larson filmed her scenes in Endgame without the experience of having filmed Captain Marvel, and so she
 
 [00:07:45] Will:  
 knew what I just said. She knew she’s an ultimate badass.
@@ -437,7 +437,7 @@ At least it felt like it had a plan. Yeah,
 22 films. I think I did the math last night. Something like $4.5 billion worth of film making.
 
 [00:11:48] Will:  
-Yeah. So, so the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, " Hey, don't talk about the film until you're out of the lobby."
+Yeah. So, the theater that I went to see this in Japan Town because that's where I could get tickets on Friday afternoon after it opened. They had a sign on the door as you walked out that said, " Hey, don't talk about the film until you're out of the lobby."
 
 [00:11:59] Adam:  
 Nice,
@@ -593,7 +593,7 @@ I mean,
 so choked up.
 
 [00:14:55] Will:  
-So, so that at that moment, I was like, oh, right. The people who got snapped are the lucky ones here, because like the mental anguish on you as a normal human. Assuming you're not a superhero.
+So, that at that moment, I was like, oh, right. The people who got snapped are the lucky ones here, because like the mental anguish on you as a normal human. Assuming you're not a superhero.
 
 [00:15:02] Adam:  
 Yeah.
@@ -632,7 +632,7 @@ Family, yeah,
 that's right.
 
 [00:16:02] Adam:  
-I I also realized I. I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like that is a it's a hard thing to do. You're often you're picking up where someone else left off,
+I also realized I. I always appreciate in sequels where the filmmakers take care to reset your expectations at the beginning of the film, right? Like that is a it's a hard thing to do. You're often you're picking up where someone else left off,
 
 [00:16:20] Will:  
 especially when it picks up five. You know the moment of the end of the climax of the last.
@@ -683,7 +683,7 @@ Karen Gillan.
 Karen Gillan. Her performance of Nebula is fantastic, and in both of the films with Nebula and Gamora, their arc is really moving.
 
 [00:17:43] Will:  
-I mean, yeah, they go from a complete, yes, and and this this film actually highlights the arc that they have
+I mean, yeah, they go from a complete, yes, and and this film actually highlights the arc that they have
 
 [00:17:50] Adam:  
 Mm hmm.
@@ -1070,7 +1070,7 @@ And he, like. This is a movie full of really incredible performances in an incre
 Yeah,
 
 [00:24:58] Will:  
-and and yeah, like he came in late to the MCU too, and and he's got he owns this character. This character has. There's no other person who could be this character.
+and yeah, like he came in late to the MCU too, and he's got he owns this character. This character has. There's no other person who could be this character.
 
 [00:25:07] Adam:  
 It's totally true. And yeah,
@@ -1097,7 +1097,7 @@ Who would have thought that Tony's the one that can move on, right? Of all of th
 Yeah,
 
 [00:25:48] Will:  
-like he he puts that aside after they lose and goes and and starts a. Human life.
+like he puts that aside after they lose and goes and starts a. Human life.
 
 [00:25:55] Adam:  
 Ooh, ooh! Before the time skip, I really, really, really dug the sultry stare down between Thor and Captain Marvel. I thought that there was some delightful sexual tension there between those two. Both of them being gods made me very excited for a potential future.
@@ -1124,7 +1124,7 @@ Tony denies. Yeah,
 save what they've lost and give up what he's gotten.
 
 [00:26:31] Will:  
-So, so there's two things that happen with this. He, yeah, he's not willing to go back in time and change time. It’s before they established the time travel rules, which I think was my favorite, like non huge scene in the movie,
+So, there's two things that happen with this. He, yeah, he's not willing to go back in time and change time. It’s before they established the time travel rules, which I think was my favorite, like non huge scene in the movie,
 
 [00:26:44] Adam:  
 was really good.
@@ -1166,7 +1166,7 @@ Someone we've all talked about the time machine scenario. Like, when would you t
 Also, by the way, I just want to state like, Gwyneth Paltrow is doing terrible things for the world with Goop and the snake oil that she sells. But I love Pepper Potts.
 
 [00:27:40] Will:  
-Well, she she's the original Marvel girlfriend, and she's the most Marvel girl. Like, I understand why Natalie Portman doesn't come back and be Thor's girlfriend anymore. I understand why. What's her name? Liz. Who was who's Bruce Banner? Who played Bruce Banner's girlfriend in the first Hulk? Liv Tyler.
+Well, she's the original Marvel girlfriend, and she's the most Marvel girl. Like, I understand why Natalie Portman doesn't come back and be Thor's girlfriend anymore. I understand why. What's her name? Liz. Who was who's Bruce Banner? Who played Bruce Banner's girlfriend in the first Hulk? Liv Tyler.
 
 [00:27:57] Adam:  
 Liv Tyler,
@@ -1319,7 +1319,7 @@ they need a team. You got a team figured out, right? You get a great comedy mome
 You also get this line. Wait a minute. So you are telling me Back to Future? Back to the Future was just bullshit.
 
 [00:31:29] Will:  
-so, so the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
+so, the dial that that is right up there with like the hammer in Ultron, the hammer scene in Ultron, where they're all trying to lift the hammer.
 
 [00:31:40] Adam:  
 Okay, so yeah, go ahead.
@@ -1445,7 +1445,7 @@ No, and she rides a Pegasus.
 Yeah, she has a Pegasus.
 
 [00:35:10] Norm:  
-So, so Thor, Thor, Meek, and Korg.
+So, Thor, Thor, Meek, and Korg.
 
 [00:35:12] Will:  
 So, okay, Fat Thor. I think Fat Thor is cheap. Like just generally, like I, it's a good laugh. I laughed in the theater, but I think, hey, guy fucked up saving the universe and is broken and is drinking himself to death in the same way that Valkyrie was doing it in Ragnarok. Make him fat. Kind of a cheap shot.
@@ -1541,7 +1541,7 @@ not at all. I mean, it's very on the nose. They don't say his name, and it's ano
 No,
 
 [00:37:03] Norm:  
-they they have heart to heart moment,
+they have heart to heart moment,
 
 [00:37:08] Adam:  
 and so explain to me, I somehow something I missed about that scene. I might have been looking away or something, but so Banner says, " Take your hand off me," right?
@@ -1619,7 +1619,7 @@ The pairing, it's very good. Pair the right people together.
 Yeah. Tilda Swinton. I mean, just being where he's like, " No, I'm going to take it." She's all like, " Let me explain what power looks like."
 
 [00:38:23] Norm:  
-Push you to the astral plane, and and then she does the Doc Brown chalkboard explanation of the timeline.
+Push you to the astral plane, and then she does the Doc Brown chalkboard explanation of the timeline.
 
 [00:38:26] Adam:  
 Yes.

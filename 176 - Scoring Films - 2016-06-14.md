@@ -170,7 +170,7 @@ You keep talking.
 The mind of JJ Abrams.
 
 [00:04:55] Adam:  
-Yeah. So, so I got to go sit at Paramount and watch an orchestra. This isn't a spoiler alert. There's. I'm not going to say anything about the what I saw, the film, or anything like that.
+Yeah. So I got to go sit at Paramount and watch an orchestra. This isn't a spoiler alert. There's. I'm not going to say anything about the what I saw, the film, or anything like that.
 
 [00:05:06] Norm:  
 But this is the kind of experience that you usually get glimpses of in behind the scenes material for Blu-rays, and also there's a great Vimeo series, where the SoundWorks collection, I think it's called, where they interview the composers and the sound editors, and they go sometimes sit in these recordings. But you get mere glimpses.
@@ -224,13 +224,13 @@ no. There is a composer. There is a conductor conducting the orchestra.
 Okay.
 
 [00:07:32] Adam:  
-So so, Justin and Michael are in the booth looking out the window. So that's where I started. I walked in and watched them doing that, and then Michael was like, " You should go stand in the room." So I got to stand in the room while they're playing, and then yeah.
+So, Justin and Michael are in the booth looking out the window. So that's where I started. I walked in and watched them doing that, and then Michael was like, " You should go stand in the room." So I got to stand in the room while they're playing, and then yeah.
 
 [00:07:54] Norm:  
-So give me the the layout here because they're composed. They're they're performing a score that's supposed to be in sync with scenes in the movie,
+So give me the layout here because they're composed. They're they're performing a score that's supposed to be in sync with scenes in the movie,
 
 [00:08:02] Adam:  
-right? So so they have the movie playing. And it's playing on a big screen, and it's also playing on a screen at the composer's desk. And I'm not exactly positive how all this works beforehand. I was asking a lot of questions, but it's still an incredibly complicated process. But there are very specific moments in the film where the music has to hit
+right? So they have the movie playing. And it's playing on a big screen, and it's also playing on a screen at the composer's desk. And I'm not exactly positive how all this works beforehand. I was asking a lot of questions, but it's still an incredibly complicated process. But there are very specific moments in the film where the music has to hit
 
 [00:08:25] Norm:  
 a downbeat
@@ -413,7 +413,7 @@ And this is an orchestra that normally plays. It's the LA Symphonic or normal. T
 No, this is a group that play together a lot.
 
 [00:13:25] Will:  
-So, so that's also part of the reason they can just walk in, pick up the music, and everybody starts playing.
+So that's also part of the reason they can just walk in, pick up the music, and everybody starts playing.
 
 [00:13:29] Adam:  
 Indeed,
@@ -776,7 +776,7 @@ I believe he had Maskatron.
 We talked about Maskatron.
 
 [00:19:42] Will:  
-we have talked about this, but yeah, I remember you could take the you could take like the the covering off the arms and stuff and see the the circuits inside the Six Million Dollar Man. Yeah, really cool.
+we have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
 
 [00:19:50] Adam:  
 This is it's it's the tested comments where I realized I was I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon?

@@ -764,7 +764,7 @@ I don't know.
 I felt like Sally Kellerman, but I don't think it was.
 
 [00:20:12] Norm:  
-But her and she does a speech, also a monologue about her her perception of this production of and of him that I think is incredible, and then their blow up at that moment is is the big climax, and everything after that that which is the leap I am talking about is character leap is the thing I am on.
+But her and she does a speech, also a monologue about her perception of this production of and of him that I think is incredible, and then their blow up at that moment is is the big climax, and everything after that that which is the leap I am talking about is character leap is the thing I am on.
 
 [00:20:31] Adam:  
 Yeah, and look, there is some amazing stuff. His scenes flying through New York are beautiful and really intense. The shots of New York.
@@ -788,7 +788,7 @@ I am yes. I am like Vanilla Sky, dreamlike.
 Um. Yeah, not quite. Not not very far off of that. Where like the standard rules don't apply, and he's so good with the technical aspect that you totally go along for it.
 
 [00:21:10] Will:  
-So so. I'm interested for people out there who watched the movie. How many of them got this, and and if they got it during the film, they didn't know going in. Oh, like what, what, where that where it became obvious?
+So. I'm interested for people out there who watched the movie. How many of them got this, and if they got it during the film, they didn't know going in. Oh, like what, what, where that where it became obvious?
 
 [00:21:23] Adam:  
 I'd be interested if anyone didn't know before and then went in and found that because I knew about it a long time ago, and then once I knew about it was happening all over the place.

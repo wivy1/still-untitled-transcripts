@@ -110,7 +110,7 @@ What if Avogadro's constant Avogadro's number was off by one? And you get to lik
 Right.
 
 [00:01:55] Will:  
-Like, like our universe exists as it is because the the Planck constant is the Planck constant,
+Like our universe exists as it is because the the Planck constant is the Planck constant,
 
 [00:01:55] Adam:  
 right?
@@ -644,7 +644,7 @@ and I completely fucked up the entire game for everybody playing in the most spe
 Oh wow!
 
 [00:16:43] Will:  
-Because I, I, I had made this one early assumption in the first like two or three minutes of an hour long game, and it's still fun as a result of like that's the way the game works, right?
+Because I had made this one early assumption in the first like two or three minutes of an hour long game, and it's still fun as a result of like that's the way the game works, right?
 
 [00:17:26] Adam:  
 Yeah, yeah, yeah.

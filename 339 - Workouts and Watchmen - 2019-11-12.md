@@ -185,7 +185,7 @@ It is leg day. And Beat Saber is arm day.
 Yes.
 
 [00:02:39] Will:  
-So so this was made by Cloudhead Games. They've made a ton of stuff. They made the Portal, the Aperture Science Hand Lab. They made the Gallery games.
+So this was made by Cloudhead Games. They've made a ton of stuff. They made the Portal, the Aperture Science Hand Lab. They made the Gallery games.
 
 [00:02:49] Norm:  
 So they're early VR developers who've been working for about six years in VR, and their first. VR games were Myst. Basically, VR Myst games.
@@ -269,7 +269,7 @@ And they did it in a really interesting way, which is they gave you points for a
 Correct. Yeah.
 
 [00:05:43] Adam:  
-Like you get the bricks, you can make it through all the the whole level of Beat Saber, and it might not be pretty, but it'll be done. And the opening.
+Like you get the bricks, you can make it through all the whole level of Beat Saber, and it might not be pretty, but it'll be done. And the opening.
 
 [00:05:50] Norm:  
 Awesome,
@@ -455,7 +455,7 @@ it's really difficult and if I remember correctly and forgive me medical medical
 Prepare to scream at your radio
 
 [00:10:09] Adam:  
-They what they had him do was go into a squat where he's, the knee is holding the tension but he's not doing repetition he's just holding it there until he can't and he collapses into a mat that's below him and then take a little breather and do it again and you you're basically it's this very low impact strength training and he was blown away by how quickly so the reason I'm mentioning Jamie being surprised by someone teaching him a new thing is he's always researching efficiency in ways to work out all the muscles he really like he wants to keep his body running for as long as possible which is hilarious because when he gets sick he gets really pissed.
+They what they had him do was go into a squat where he's, the knee is holding the tension but he's not doing repetition he's just holding it there until he can't and he collapses into a mat that's below him and then take a little breather and do it again and you're basically it's this very low impact strength training and he was blown away by how quickly so the reason I'm mentioning Jamie being surprised by someone teaching him a new thing is he's always researching efficiency in ways to work out all the muscles he really like he wants to keep his body running for as long as possible which is hilarious because when he gets sick he gets really pissed.
 
 [00:10:50] Will:  
 Oh yeah, the weakness of the he can't handle the weakness of the flesh.
@@ -557,7 +557,7 @@ I will watch that tonight.
 We could have told them it aired tomorrow, and they would have never known.
 
 [00:12:20] Adam:  
-Which is fine. But I I'm so excited. The episode three.
+Which is fine. But I'm so excited. The episode three.
 
 [00:12:27] Norm:  
 So let's set this up. We talked about it a little bit before. Regina King, of course, is the main star. It is a sequel to the book Watchmen by Alan Moore and Dave Gibbons, not necessarily the movie, although there are visual references to the Zack Snyder movie.
@@ -623,7 +623,7 @@ Peteypedia,
 and also the podcast that Damon Lindelof is doing.
 
 [00:15:26] Adam:  
-I I've got to listen to that. I have to say, this is so. There's been four episodes. The fourth is just recently aired. I've seen the first three. The third episode. The first two are great. I enjoyed them immensely. I burned through them. The third one is amazing, and it's amazing. So it walks through one of the original Watchmen.
+I've got to listen to that. I have to say, this is so. There's been four episodes. The fourth is just recently aired. I've seen the first three. The third episode. The first two are great. I enjoyed them immensely. I burned through them. The third one is amazing, and it's amazing. So it walks through one of the original Watchmen.
 
 [00:15:50] Norm:  
 It's the first episode in the season where Angela Abar, Regina King's character, is. You're not seeing the world through her eyes. It brings in a new character to the show, which ends up being revealed to be one of the original Watchmen. It's a
@@ -1100,7 +1100,7 @@ It has, yeah, and they're like
 that was released at the Castro in '93. Yeah, I saw it in the theater.
 
 [00:30:39] Will:  
-So so it's like this, like the notes are this is this narration is terrible. The you know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll I'll I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
+So it's like this, like the notes are this is this narration is terrible. The you know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll I'll I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
 
 [00:30:59] Adam:  
 I'm super psyched for the fourth episode of Watchmen. Like I said, I'm going to watch it in just a couple of hours when I get home.

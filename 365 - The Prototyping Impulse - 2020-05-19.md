@@ -311,7 +311,7 @@ Wow!
 On really specific items, the burning church, all these digital doubles, both 2D and 3D for transition shots, where it turns out on the second day the camera was in the wrong position, and they somehow still managed to figure it out. It's remarkable. I know you're. I don't think either of you has a subscription to Cinefex, but it's worth. Yeah. It's worth downloading and reading the article.
 
 [00:15:41] Will:  
-Yeah. So, so back to the Mandalorian. One of the things that struck me, and we talked about this before, I think, but when you look at those cockpit shots, I like, I knew that they did the external shots on this in front of the volume, but I didn't realize that they did, yeah, the cockpit shots and stuff like that. And it makes it makes those scenes feel a lot more real because you get the reflections from the screen onto like the bubble canopy
+Yeah. So back to the Mandalorian. One of the things that struck me, and we talked about this before, I think, but when you look at those cockpit shots, I like, I knew that they did the external shots on this in front of the volume, but I didn't realize that they did, yeah, the cockpit shots and stuff like that. And it makes it makes those scenes feel a lot more real because you get the reflections from the screen onto like the bubble canopy
 
 [00:16:04] Adam:  
 Oh, yeah.
@@ -422,7 +422,7 @@ Hey I was able to stop into the cave over the weekend. I guess when you weren't 
 Are you noticing a slight difference in my output?
 
 [00:19:51] Norm:  
-Oh my! I mean, if we we notice it through the Dropbox that you populate on such a regular basis now, but it's so cool to see all these things in person. You know the the die filer, the well, I don't want to give away because some of these we haven't published yet. But one of the things that really struck me were the stands that you put them on.
+Oh my! I mean, if we notice it through the Dropbox that you populate on such a regular basis now, but it's so cool to see all these things in person. You know the die filer, the well, I don't want to give away because some of these we haven't published yet. But one of the things that really struck me were the stands that you put them on.
 
 [00:20:11] Adam:  
 Yeah,

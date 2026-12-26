@@ -32,13 +32,13 @@ yeah, it's pretty busy.
 And I know it's usually ludicrous, but right now it's even more than normal.
 
 [00:01:04] Will:  
-We said this a long time ago, and people who came to the podcast late have never heard it. When Norm and I started working on Tested with you guys in 2012, we thought we were pretty busy up until that point, and then we got a good grasp of what your schedule is like on an annual basis. And I, I don't, I honestly like now I understand why people have to have people that help them know where to be.
+We said this a long time ago, and people who came to the podcast late have never heard it. When Norm and I started working on Tested with you guys in 2012, we thought we were pretty busy up until that point, and then we got a good grasp of what your schedule is like on an annual basis. And I don't, I honestly like now I understand why people have to have people that help them know where to be.
 
 [00:01:26] Adam:  
 Why you need a team? Yeah.
 
 [00:01:27] Will:  
-Yeah. Why you need a team of people? Because because you guys are you you your time is booked on weekdays. Anytime you're outside of your house, basically.
+Yeah. Why you need a team of people? Because you guys are you you your time is booked on weekdays. Anytime you're outside of your house, basically.
 
 [00:01:35] Adam:  
 Yeah, yeah, it's true. I mean, and to put in some perspective, I don't think that I fly a lot, but I'm wrong. I have my kids. I split custody with my kids with their mom week week right, and I genuinely managed to not have to travel. On the weeks that I have the boys, so over those 25 weeks a year that I don't have the boys, I still fly about 100,000 miles a year.
@@ -80,7 +80,7 @@ we'll get to that.
 The number one thing people have been asking.
 
 [00:02:29] Adam:  
-We will get to that, but yes, Thursday was announced. Wednesday was announced on Entertainment Weekly's website, and Thursday in the magazine that MythBusters is completing its run on the Discovery Channel. This is an this is bittersweet. It is also awesome in this regard. Most shows on cable just stop. Their ratings start to dive, and the network decides not to renew them. And in this case, Discovery, in partnership with us, has agreed to send off MythBusters and put it to bed properly. So we have have been since January. I'm sorry, but I couldn't tell anyone, filming the final season of MythBusters, which will air early 2016. It is a countdown of goodbye. It is we've chosen a whole bunch of iconic categories to shoot episodes within that hark back to the history of MythBusters, and we have just Thursday completed perhaps one of the most insane stunts I have ever participated in participated in in my entire life.
+We will get to that, but yes, Thursday was announced. Wednesday was announced on Entertainment Weekly's website, and Thursday in the magazine that MythBusters is completing its run on the Discovery Channel. This is an this is bittersweet. It is also awesome in this regard. Most shows on cable just stop. Their ratings start to dive, and the network decides not to renew them. And in this case, Discovery, in partnership with us, has agreed to send off MythBusters and put it to bed properly. So we have been since January. I'm sorry, but I couldn't tell anyone, filming the final season of MythBusters, which will air early 2016. It is a countdown of goodbye. It is we've chosen a whole bunch of iconic categories to shoot episodes within that hark back to the history of MythBusters, and we have just Thursday completed perhaps one of the most insane stunts I have ever participated in participated in in my entire life.
 
 [00:03:40] Norm:  
 Something to say.
@@ -119,7 +119,7 @@ of MythBusters. What, I mean, at this point you have a team that you've worked w
 Some of them have been with us as long as 12 years, and I think you know the shortest timer is like seven years. Oh. So this is a family. It is a family, and it is an incredible, incredible crew. And I might have said this before, but it's also a small crew. We're only about 19, 20 people in San Francisco, and if you walk on the set of most television shows, it's like 70 or 80 people on that set. So we really like it intimate and Quiet and, like I said, it's family in every sense of the word. We've all seen each other at our best. Yeah. And we have all seen each other at our worst.
 
 [00:04:58] Will:  
-Well, and and I mean, I have to imagine that that has to be. I mean, it's emotional anytime you you wrap something up after a long period of time.
+Well, and I mean, I have to imagine that that has to be. I mean, it's emotional anytime you wrap something up after a long period of time.
 
 [00:05:08] Adam:  
 Yes,
@@ -128,7 +128,7 @@ Yes,
 but the like just just the people is the thing that that that I got I get upset about.
 
 [00:05:15] Adam:  
-Yeah, well one thing is Jamie and I do extracurricular stuff. We've done some stuff for corporations. The fact is, is whenever we do we try and hire our people to do it, and most of the time we're successful. And I, I truly hope to keep as many of these folks busy in the next year as I can because I work incredibly well with this group. And one of the things we say to clients is, if you'd like this video to be done in the time frame that we want to do it in, because it's very tight you got to hire our crew because our crew knows exactly how to work with us.
+Yeah, well one thing is Jamie and I do extracurricular stuff. We've done some stuff for corporations. The fact is, is whenever we do we try and hire our people to do it, and most of the time we're successful. And I truly hope to keep as many of these folks busy in the next year as I can because I work incredibly well with this group. And one of the things we say to clients is, if you'd like this video to be done in the time frame that we want to do it in, because it's very tight you got to hire our crew because our crew knows exactly how to work with us.
 
 [00:05:51] Norm:  
 So how do you feel though? I mean, how do you feel looking back? You've had a few weeks to digest. and go through the interviews.
@@ -884,7 +884,7 @@ Well, it could be the inside of that crash Star Destroyer that we see on whateve
 That's
 
 [00:28:40] Adam:  
-why I think it's absolutely. And I, I somehow, I suspect that's on the planet Arrakis or something like that.
+why I think it's absolutely. And I somehow, I suspect that's on the planet Arrakis or something like that.
 
 [00:28:45] Will:  
 Yeah, yeah. You got to get. You can't. You got to walk off step or else it’s [unclear: spice / antlers come]. [unclear: It’s the]
@@ -1052,7 +1052,7 @@ well? I mean, with Into Darkness, he said spoilers for Into Darkness. He said, "
 Oh yeah, yeah, yeah.
 
 [00:32:14] Will:  
-The Cumberbatch one clearly was Khan, and then he flipped the the ending of Search for of of Wrath of Khan.
+The Cumberbatch one clearly was Khan, and then he flipped the ending of Search for of Wrath of Khan.
 
 [00:32:21] Adam:  
 Right. No, I you know I feel like I look. I have no idea. Obviously, I think it's hilarious to speculate from a trailer on the plot of a movie that isn't hasn't come out yet. And I'm I've I'm only doing it on this one because I'm so freaking excited that it's coming out. JJ is brilliant. Larry Kasdan is one of my favorite screenwriters. Silverado, woo.

@@ -242,7 +242,7 @@ Yeah, I am hitting 80 pretty consistently.
 Yeah, I think it's it gives me an unrealistic expectation if I ever do paintball of how accurate I can be. Although the leg work will prep you because a lot of paintball is crouching.
 
 [00:05:23] Will:  
-This is just straight lunges for me. I am like I I assume the like the three point stance position with two feet ready to go down on the third if I need to.
+This is just straight lunges for me. I am like I assume the like the three point stance position with two feet ready to go down on the third if I need to.
 
 [00:05:31] Norm:  
 There's a lot of butt out.
@@ -263,7 +263,7 @@ straight neo business.
 I'm, I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
 
 [00:05:52] Will:  
-I'm I, I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm I'm just like it's just muscle memory where the bullets go now.
+I'm I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm I'm just like it's just muscle memory where the bullets go now.
 
 [00:06:07] Adam:  
 I'm particularly fond of the ones where dudes show up in multiples way far away and you can you know.
@@ -299,7 +299,7 @@ Wonderful. All three of those actresses bringing so much wonderful meat to the s
 Yeah, I would say that I haven't seen episode five yet, but episode three and four are like two of the best episodes. Most, maybe not best, but most dense, richest episodes of TV I think I've ever seen.
 
 [00:07:12] Adam:  
-Three, three. It felt like. Well, we talked about this last week. Three feels like old Alan Moore writing. It feels like like the real thing.
+Three, three. It felt like. Well, we talked about this last week. Three feels like old Alan Moore writing. It feels like the real thing.
 
 [00:07:20] Norm:  
 And I think it feels very much like a Damon Lindelof show. Not like, and I know a lot of people love her. It's a love-hate relationship with Damon's work, but Lost and Leftovers are all about people who are dealing with trauma and the support groups they find and the ways they deal with it in the aftermath of some big incident. This show is 100% that. Yeah, it's a no-brainer. Like it makes so much sense why he was tapped to write this because I see echoes of the leftovers. Everywhere,
@@ -551,7 +551,7 @@ right. And it is about a samurai traveling with a baby, and it's half of it is p
 Oh wow!
 
 [00:16:13] Adam:  
-And it's still a grand plan. I have a whole folder of the reference images. It's something I, I'm considering. Okay, I was doing a thing for Criterion where I was interviewing G and the Peter Becker and G were talking. Yeah, they were agreeing that if there was a Criterion movie, I should replicate a prop from. It was Lone Wolf and Cub.
+And it's still a grand plan. I have a whole folder of the reference images. It's something I'm considering. Okay, I was doing a thing for Criterion where I was interviewing G and the Peter Becker and G were talking. Yeah, they were agreeing that if there was a Criterion movie, I should replicate a prop from. It was Lone Wolf and Cub.
 
 [00:16:33] Will:  
 I've got to go find these. I've never seen these before.
@@ -995,7 +995,7 @@ I hate the binge.
 He lets it gestate and watches an episode and thinks about it for a few days, just like you do.
 
 [00:29:22] Will:  
-I mean, think. Well, we're both old, but but think about like I think about the like I'm I'm you mentioned Wil Wheaton, so I'm going to bring up TNG. But like think I think about that wait between Best of Both Worlds Part One and Best of Both Worlds Part Two, which was like May to August, maybe. But I spent that whole summer thinking, wondering what what the hell they how are they how is Picard going to get out of this? How are they going to get Picard out of the.
+I mean, think. Well, we're both old, but think about like I think about the like I'm I'm you mentioned Wil Wheaton, so I'm going to bring up TNG. But like think I think about that wait between Best of Both Worlds Part One and Best of Both Worlds Part Two, which was like May to August, maybe. But I spent that whole summer thinking, wondering what what the hell they how are they how is Picard going to get out of this? How are they going to get Picard out of the.
 
 [00:29:45] Norm:  
 Who shot Mister Burns?

@@ -698,7 +698,7 @@ reach out.
 Reach out. You know someone who knows how to get a hold of us.
 
 [00:16:09] Will:  
-So so I was going to say the Chewie moments were the ones that got me for the had real I was profoundly upset for when you feel like Chewie dies in that little red herring, that sleight of
+So I was going to say the Chewie moments were the ones that got me for the had real I was profoundly upset for when you feel like Chewie dies in that little red herring, that sleight of
 
 [00:16:23] Adam:  
 yeah,
@@ -926,7 +926,7 @@ or that they would turn into a video game,
 right?
 
 [00:23:12] Will:  
-Right. Like, like if you look at the prequels, where you had the sequence, the platforming sequence where R2-D2 flies through the droid factory and has to rescue.
+Right. Like if you look at the prequels, where you had the sequence, the platforming sequence where R2-D2 flies through the droid factory and has to rescue.
 
 [00:23:20] Adam:  
 Yep. Yep.

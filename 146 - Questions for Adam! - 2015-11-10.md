@@ -131,7 +131,7 @@ No.
 Is it about Sultan class?
 
 [00:04:18] Norm:  
-No, well, it's not about Sultan class. And you you've flown.
+No, well, it's not about Sultan class. And you've flown.
 
 [00:04:21] Adam:  
 I flew Emirates to Abu Dhabi this summer and back, and it was amazing.
@@ -758,7 +758,7 @@ And that also changes depending on the result we got. We might
 because you don't know what's going to happen. Most, I mean, you have a good idea. probably.
 
 [00:27:49] Adam:  
-so so you know sometimes there'll be a question as to well what happens if everything works beautifully?
+so you know sometimes there'll be a question as to well what happens if everything works beautifully?
 
 [00:27:56] Norm:  
 Yeah.
@@ -848,7 +848,7 @@ It’s okay.
 That was a big question.
 
 [00:32:08] Adam:  
-It was a big question. The typical MythBusters day is a great. It's a great question because I I will say this. A good friend of mine's worked in television for well over two decades and says there is no other show he's ever been on the set of that works like we do. That we're a tiny crew, relatively not much more than 8 to 12 people on a busy day. And we really show up with such a loose plan and make it so up as we go that it that's why the show feels like it does. That's why it feels genuine. And I I I love that process so much. It is going to be a process that I am going to try and impose on every other show I work on because I think it works.
+It was a big question. The typical MythBusters day is a great. It's a great question because I will say this. A good friend of mine's worked in television for well over two decades and says there is no other show he's ever been on the set of that works like we do. That we're a tiny crew, relatively not much more than 8 to 12 people on a busy day. And we really show up with such a loose plan and make it so up as we go that it that's why the show feels like it does. That's why it feels genuine. And I love that process so much. It is going to be a process that I am going to try and impose on every other show I work on because I think it works.
 
 [00:32:50] Will:  
 This the there is so I we Norm and I both started out on magazines, working on small niche publications with very small teams by magazine standards. We'd have five people that produced 50 pages of magazine a month,
@@ -866,7 +866,7 @@ Yeah.
 And. Would be impossible with a it doesn't scale is the only bad news
 
 [00:33:30] Adam:  
-and that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew which we've this crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I I really hope I can keep this crew busy that's my goal
+and that yeah it's difficult to scale and that's the thing that is one of the things I'm going to miss the most is this crew which we've this crew we have is so tight and so amazing and so dedicated they are all thrilled by every aspect of the process as much as I am and I know I've said it before but you know I really hope I can keep this crew busy that's my goal
 
 [00:33:54] Norm:  
 hey we'll have a lot more projects next year

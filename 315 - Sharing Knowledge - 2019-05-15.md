@@ -89,7 +89,7 @@ Right, it was actually very complicated.
 But as I was researching, as I was writing the story in, I thought, you know what? I should know [unclear: who he was having dinner with / who he was. who he was having dinner with]. Oh, okay. So let me look at Wikipedia. Oh, he was having dinner with Daniel Danny Hillis. Meanwhile, Danny's son was working for me in the shop that day. I was like, Asa, I didn't realize this is. Let's get your dad on the phone. I want to ask him about this.
 
 [00:03:38] Norm:  
-Small world. I think it's a problem that Google and search in general doesn't do well because they they your results are so much you know just feedback based on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
+Small world. I think it's a problem that Google and search in general doesn't do well because they your results are so much you know just feedback based on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
 
 [00:03:59] Adam:  
 Well, I think that each of us has also. I mean, I've definitely developed interesting techniques for filtering the information that I look at. For instance, if I want to understand, if I if there's a new object in the world and I'm thinking about obtaining it, I'll often go to eBay and search from the highest price, because that will help me understand the scope of the landscape of this object that I'm dealing with. What people consider it's worth. What are the various versions of it that exist? I have found sometimes by using Google with in incognito mode.
@@ -251,7 +251,7 @@ and very difficult to be democratized.
 But it's also like if you want someone to explain. I mean, I've read a lot of scientific papers, and I mean, I've been mystified by a lot of scientific papers. Having someone having the luxury of someone who can explain it to you,
 
 [00:09:21] Kevin:  
-[unclear: right? / ∅] And who some and here's the peer because they they're not the expert. They've just walked through the difficulty of step by step, and now they're going to tell you and take you through it.
+[unclear: right? / ∅] And who some and here's the peer because they're not the expert. They've just walked through the difficulty of step by step, and now they're going to tell you and take you through it.
 
 [00:09:30] Norm:  
 It fills that hole between the abstract and the paper.
@@ -413,7 +413,7 @@ Yeah, it's much more instructive talking about the things that don't work. Oh,
 and I could go for more because you get those double page spreads with like here are eight versions of the character design. I want a full essay about each one and why they didn't go for that one.
 
 [00:15:36] Adam:  
-So speaking of that, I I I watched. I said to Kevin earlier that I watched Aliens the other night. I was so wired from my talk in Cleveland, I went back to my hotel room and I didn't sleep for another four hours. So I was like, I better watch Aliens, and I loved it. And then I was like, I want to watch a making of Aliens. So I found this video from 2004, the making of Aliens, and it's funny that now you go on the you. Take a video tour of the set of the Marvel Universe, and it's all rosy, and everyone's like, " This is great." But 2004, they were removed enough from the production of Aliens that everyone was really talking openly about what a shitty production it was for so many of the people on it. And it was sort of really refreshing to hear these people complain and say, " Oh yeah, no, I did the best work of my career." [unclear: ∅ / and] Man, what a nightmare! And they, every single one of them appreciates the final product and under like, this is a thing, and it's a real abiding thing. But holy hell, it was hard to get there. It's like reading the early issues of Cinefex when people were like, " Well, the art director didn't really know what he wanted, so he figured it out." They won't say that now, but back then you now you have to kind of read between the lines.
+So speaking of that, I watched. I said to Kevin earlier that I watched Aliens the other night. I was so wired from my talk in Cleveland, I went back to my hotel room and I didn't sleep for another four hours. So I was like, I better watch Aliens, and I loved it. And then I was like, I want to watch a making of Aliens. So I found this video from 2004, the making of Aliens, and it's funny that now you go on the you. Take a video tour of the set of the Marvel Universe, and it's all rosy, and everyone's like, " This is great." But 2004, they were removed enough from the production of Aliens that everyone was really talking openly about what a shitty production it was for so many of the people on it. And it was sort of really refreshing to hear these people complain and say, " Oh yeah, no, I did the best work of my career." [unclear: ∅ / and] Man, what a nightmare! And they, every single one of them appreciates the final product and under like, this is a thing, and it's a real abiding thing. But holy hell, it was hard to get there. It's like reading the early issues of Cinefex when people were like, " Well, the art director didn't really know what he wanted, so he figured it out." They won't say that now, but back then you now you have to kind of read between the lines.
 
 [00:17:53] Kevin:  
 My experience in working on very complicated projects is that even on a regular basis, like a monthly issue of Wired, each issue. Was a miracle that it actually existed on deadline. I mean, every time you think after years and years of doing on a regular basis that it would get easier, it doesn't. All that happens is that you move up the threshold of what you accept, and so each one is has a near death experience before the end. And you're like, it's a miracle that it came out this month.
@@ -656,7 +656,7 @@ The first and last chapter were both the last thing that I wrote.
 Yeah.
 
 [00:27:58] Adam:  
-And the very first time I I read the last chapter out loud to my wife, I got really choked up. I had written these words, I had labored over them, but hearing them extant. And in fact, I will tell you that as I read the last chapter, I'm constantly editing. I'm constantly changing word order and sentence structure, and I'm actually making notes for the next edition as I feel like I like certain flourishes because there's things that work better when you say them out loud than when you read them.
+And the very first time I read the last chapter out loud to my wife, I got really choked up. I had written these words, I had labored over them, but hearing them extant. And in fact, I will tell you that as I read the last chapter, I'm constantly editing. I'm constantly changing word order and sentence structure, and I'm actually making notes for the next edition as I feel like I like certain flourishes because there's things that work better when you say them out loud than when you read them.
 
 [00:28:28] Kevin:  
 Yeah, a lot of authors like to read their work out loud before they finally submit it.
@@ -668,7 +668,7 @@ Well, so someone asked Jeff Tweedy about his wonderful new autobiography. Why do
 Yeah, that’s really good. So, will you be talking? You know what you're going to talk about? at Maker Faire.
 
 [00:28:50] Adam:  
-I I don't. And this is - I've given lots of different talks, and actually, I don't know if I've credited you with this on this podcast, but you are my gateway drug to giving talks, Kevin. For the longest time, I would do public speaking. I did it for ILM, and then I was doing it for MythBusters. But it was mostly as a - you know - oh, here we go. This is a gig. I'll do this kind of talk. [unclear: And then / Yeah. Yeah. Yeah] we were at an IDEO quickie where people give quick eight-minute presentations, and I gave one [unclear: in / of] the Maltese Falcon. And I came down, and you said that was great. You should workshop that.
+I don't. And this is - I've given lots of different talks, and actually, I don't know if I've credited you with this on this podcast, but you are my gateway drug to giving talks, Kevin. For the longest time, I would do public speaking. I did it for ILM, and then I was doing it for MythBusters. But it was mostly as a - you know - oh, here we go. This is a gig. I'll do this kind of talk. [unclear: And then / Yeah. Yeah. Yeah] we were at an IDEO quickie where people give quick eight-minute presentations, and I gave one [unclear: in / of] the Maltese Falcon. And I came down, and you said that was great. You should workshop that.
 
 [00:29:23] Kevin:  
 Right.
@@ -722,7 +722,7 @@ Oh yeah, I love that model trains. Seven and a half inch scale or HO or small
 It's HO. HO, yeah. Yeah.
 
 [00:31:38] Norm:  
-And and something something always there delights me. So there's like a [unclear: Primber track / primer truck] I do, you know, with like Shawn Thorsson and his cosplay, his costumes. There's a lot of like the the new CNC stuff and the new 3D printers. Always checking that out, but that expo hall is always my favorite.
+And something always there delights me. So there's like a [unclear: Primber track / primer truck] I do, you know, with like Shawn Thorsson and his cosplay, his costumes. There's a lot of like the new CNC stuff and the new 3D printers. Always checking that out, but that expo hall is always my favorite.
 
 [00:31:53] Kevin:  
 I like to go into the craft where the sewing.
@@ -764,7 +764,7 @@ Making of a short film. Yeah,
 excellent.
 
 [00:32:39] Kevin:  
-So, so it's a film based on your time at Weta.
+So, it's a film based on your time at Weta.
 
 [00:32:42] Norm:  
 Kind of. Yes. I guess we should probably explain it. Yeah, we spent a week there with the idea of making a short film that Adam conceived of

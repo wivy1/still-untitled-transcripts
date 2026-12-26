@@ -431,7 +431,7 @@ io9, right?
 Which is you may not like this movie, but you should support it because it's not a franchise, it's not based on existing material, it's not a remake, and we need to support people as wonderful and brilliant as the Wachowskis doing original material like this because some of it's going to be terrible, some of it's going to be okay, and some of it's going to blow your freaking mind.
 
 [00:09:02] Will:  
-That's kind of where I end up with the Wachowskis, just in general. Like I, I own, I go see a lot of their movies in theaters, and I probably own the entire run on Blu-ray.
+That's kind of where I end up with the Wachowskis, just in general. Like I own, I go see a lot of their movies in theaters, and I probably own the entire run on Blu-ray.
 
 [00:09:02] Adam:  
 Yeah,
@@ -479,7 +479,7 @@ It's you know it's combination of green screen, but the real like instead of rea
 right? Uh-huh.
 
 [00:09:46] Norm:  
-And three, that spaceship that they had at the kind of like it's the B characters, but it's like their Star Trek. Where it had the the female captain. And the the Ganesh like the crew members
+And three, that spaceship that they had at the kind of like it's the B characters, but it's like their Star Trek. Where it had the female captain. And the Ganesh like the crew members
 
 [00:09:46] Adam:  
 right, right.
@@ -641,7 +641,7 @@ I have a jerry can on the back. I have a beautiful powder coated rack on the top
 Okay,
 
 [00:15:32] Adam:  
-and it's just I, I, I drove this car up to Gold Country for a MythBusters shoot last week, and we're out where you know really you could use off road if you need it. And this it's it feels like your home when you're driving a car like this. The BJ42 diesel 3B engine is absolutely legendary engine for when you tuck it into four wheel drive in the low gear. This thing will climb a nearly vertical wall in the mud.
+and it's just I drove this car up to Gold Country for a MythBusters shoot last week, and we're out where you know really you could use off road if you need it. And this it's it feels like your home when you're driving a car like this. The BJ42 diesel 3B engine is absolutely legendary engine for when you tuck it into four wheel drive in the low gear. This thing will climb a nearly vertical wall in the mud.
 
 [00:15:32] Unknown speaker:  
 Wow.
@@ -650,7 +650,7 @@ Wow.
 It is an amazing, amazing engine.
 
 [00:16:02] Will:  
-So I I learned to drive on I guess an older version of that car that my aunt who was a nature cinematographer had. I learned to drive manual transmission on that.
+So I learned to drive on I guess an older version of that car that my aunt who was a nature cinematographer had. I learned to drive manual transmission on that.
 
 [00:16:02] Adam:  
 Oh wow!

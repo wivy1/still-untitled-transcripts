@@ -296,7 +296,7 @@ So you have to reproduce that, or somehow?
 No, so I mean, what we're doing is we're using archival materials to fill in the gaps that are missing or to cauterize those wounds and to try and you know build up those those spaces that have gone away.
 
 [00:10:09] Adam:  
-So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like have Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
+So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
 
 [00:10:45] Tom Spina:  
 That's an interesting question. I'm sure that I have. I'd be hard pressed to think of a, of an example.
@@ -311,7 +311,7 @@ Oh yeah, no,
 [unclear: so a lot / So it's like witness marks].
 
 [00:11:02] Tom Spina:  
-of times, yeah, no, there there are a lot of times where we're that able to take it take advantage or whatever, capitalize on the knowing these people, where you can say like. Oh, you know what? Jon Berg worked on that, or oh, Rick Baker made this. Like, I'll call Rick up. So, this is not necessarily relating to the restoration, but when we restored Muftak, which is the big furry, four-eyed, as Rick called him, spider guy from Star Wars, with the little sausage snout, so we did that for Bob and Kathy. One of my favorite things I've ever worked on, obviously. I'm a little bit of a cantina nut, if people don't already know this, but I look at the cost the the costume, and it's that was in really rough shape. It was like on the verge of if we didn't do this when we did it, he could have just sort of crumbled apart because the foam inside of him it was just a poly foam, but it started to crumble, and the seams on the costume were starting to crumble because he was sort of being supported by the head weight, so the whole weight of the costume was on the neck, and yada yada yada Ah. But so we get the thing, and I look inside, and there's a shirt built into the costume as part of it.
+of times, yeah, no, there there are a lot of times where we're that able to take it take advantage or whatever, capitalize on the knowing these people, where you can say like. Oh, you know what? Jon Berg worked on that, or oh, Rick Baker made this. Like, I'll call Rick up. So, this is not necessarily relating to the restoration, but when we restored Muftak, which is the big furry, four-eyed, as Rick called him, spider guy from Star Wars, with the little sausage snout, so we did that for Bob and Kathy. One of my favorite things I've ever worked on, obviously. I'm a little bit of a cantina nut, if people don't already know this, but I look at the cost the costume, and it's that was in really rough shape. It was like on the verge of if we didn't do this when we did it, he could have just sort of crumbled apart because the foam inside of him it was just a poly foam, but it started to crumble, and the seams on the costume were starting to crumble because he was sort of being supported by the head weight, so the whole weight of the costume was on the neck, and yada yada yada Ah. But so we get the thing, and I look inside, and there's a shirt built into the costume as part of it.
 
 [00:12:08] Adam:  
 Yeah.
@@ -443,7 +443,7 @@ And. Okay, so of what I've seen.
 I knew you would have an opinion about this.
 
 [00:15:01] Tom Spina:  
-Yeah. Of what I've seen, I I don't feel like I've seen a practical creature effect so far. You know, whether it's Dart when he's little or Dart when he's bigger, and maybe the dead cat body. Did they have to kill the cat?
+Yeah. Of what I've seen, I don't feel like I've seen a practical creature effect so far. You know, whether it's Dart when he's little or Dart when he's bigger, and maybe the dead cat body. Did they have to kill the cat?
 
 [00:15:13] Norm:  
 You know, that was disturbing.
@@ -527,7 +527,7 @@ And the polywog crawling around on his hand, like there were I didn't see any tr
 Yeah, absolutely. Like every aspect of the technical stuff was dead on the money. The animation was great.
 
 [00:17:21] Tom Spina:  
-And I'm I'm keep hitting my phone because I I jotted things down because I was like oh, nice. But. Did you catch when the dart escapes the AV room?
+And I'm I'm keep hitting my phone because I jotted things down because I was like oh, nice. But. Did you catch when the dart escapes the AV room?
 
 [00:17:26] Norm:  
 Yes.
@@ -683,7 +683,7 @@ Plus, the way Mad Max enters their consciousness is exactly the kind of like, wh
 And it's not. They didn't just plug her into the group. There's friction. There's there's actually some some there's something interesting happening there. The brother, I'm having a hard time with the. I assume it's a wig. It feels wiggish.
 
 [00:21:54] Adam:  
-Oh, his his hairband, his white snake hairband. Yeah, yeah,
+Oh, his hairband, his white snake hairband. Yeah, yeah,
 
 [00:21:58] Tom Spina:  
 yeah. I mean, we all had it back then, but I'm just it's.

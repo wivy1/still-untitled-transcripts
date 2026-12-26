@@ -38,7 +38,7 @@ yeah, exactly.
 Thanks for having me.
 
 [00:01:47] Norm:  
-People who may not know, or people actually, if you watch Tested for a long time, you've seen Eric because Eric, you you're the guy that like introduced us to. A lot of cool tech.
+People who may not know, or people actually, if you watch Tested for a long time, you've seen Eric because Eric, you're the guy that like introduced us to. A lot of cool tech.
 
 [00:01:59] Adam:  
 That's been our friendship since since its inception. Eric brought a Lytro camera over to the MythBusters set. But at this point, like 10 years ago or more,
@@ -131,7 +131,7 @@ Well, at the same time, I also think like one of the things I love about your ed
 and letting like sound, ambient sound, kind of create the mood and the piece itself.
 
 [00:09:25] Adam:  
-Exactly. So to get to just to go back to where the story was, after we cut our little thing and started talking to you, we all shot that first video in this in the Oculus series here in the cave as a kind of a test, just to like let's try this all out. And you guys were placing camera. I mean, there was the main camera, the main like stereo camera, like that one there. That was We knew that was going to be the middle of the whole thing, but then you you had all these other shots, and there's this way of like, I hope this will work later. I hope this is useful to me at some point in the future. And you place cameras all over the place. So let let's talk about that process of choosing where to put those cameras before you'd even built an editing pipeline.
+Exactly. So to get to just to go back to where the story was, after we cut our little thing and started talking to you, we all shot that first video in this in the Oculus series here in the cave as a kind of a test, just to like let's try this all out. And you guys were placing camera. I mean, there was the main camera, the main like stereo camera, like that one there. That was We knew that was going to be the middle of the whole thing, but then you had all these other shots, and there's this way of like, I hope this will work later. I hope this is useful to me at some point in the future. And you place cameras all over the place. So let let's talk about that process of choosing where to put those cameras before you'd even built an editing pipeline.
 
 [00:10:09] Joey Fameli:  
 Right. So I mean, well, just to put this in context, if you haven't seen, we did an eight part series, featuring eight different makers, where we um, yeah just traveled around and went into their workshops and had them build stuff. And Norman and I -
@@ -167,7 +167,7 @@ I agree. It totally does. The resolution of the current Iteration of VR does not
 Yeah, we did. You have it on the Bob Kramer video at all? So I think
 
 [00:12:39] Eric Cheng:  
-no, no. I mean, I had done a bunch of experiments, precisely to address the problem that Adam talked about, which is I mean, it's both about overall resolution, which we can talk about later, because a lot went into making. You know the current iteration of how to playback video, such high high resolution, high quality. But it's also that the cameras can only be so close. I keep pointing here because there is actually a camera right there shooting in 180. But they can only be so close due to things like you know. You talk about this a lot in projections, but convergence like convergence accommodation conflict, things like that. And so there are still some technical pieces that the whole industry is is interested in solving, and we're seeing little pieces of that develop. But the storytelling techniques that are used in cinematography, which are you know that you have a director with a goal of telling a story, and they have to do this elaborate. I mean, I heard I I think the normal the average cut in a feature length movie is is only a few seconds these days, something like that.
+no, no. I mean, I had done a bunch of experiments, precisely to address the problem that Adam talked about, which is I mean, it's both about overall resolution, which we can talk about later, because a lot went into making. You know the current iteration of how to playback video, such high high resolution, high quality. But it's also that the cameras can only be so close. I keep pointing here because there is actually a camera right there shooting in 180. But they can only be so close due to things like you know. You talk about this a lot in projections, but convergence like convergence accommodation conflict, things like that. And so there are still some technical pieces that the whole industry is is interested in solving, and we're seeing little pieces of that develop. But the storytelling techniques that are used in cinematography, which are you know that you have a director with a goal of telling a story, and they have to do this elaborate. I mean, I heard I think the normal the average cut in a feature length movie is is only a few seconds these days, something like that.
 
 [00:13:36] Joey Fameli:  
 Yeah, yeah.

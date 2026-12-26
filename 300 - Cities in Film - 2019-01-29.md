@@ -134,7 +134,7 @@ Yep.
 The first place I stayed in San Francisco for my brother's wedding in '88, and I remember thinking, this is the most beautiful city in the world. And like Gough and Lombard is a Shitty, terrible corner. I mean, that's okay. It's not a terrible corner, but it's not a great corner. It's not like anybody's taking pictures there and going, " This is classic San Francisco." But it wasn't until I moved here that I really started to understand how beautiful the city is in so many layers.
 
 [00:04:22] Jen:  
-Yeah, I've had. There's a place that my uncle took us to years ago, City Lights Bookstore, which I love. And in the basement of that bookstore, there's a door in between shelves, so it's just bookshelves right up to the edge of this door, and the door is painted, and it says, " I am the door," and I I loved that, and I went back home when I was probably like 16 or 17, and I painted it on my bedroom door. So my bedroom door back home where I grew up has this.
+Yeah, I've had. There's a place that my uncle took us to years ago, City Lights Bookstore, which I love. And in the basement of that bookstore, there's a door in between shelves, so it's just bookshelves right up to the edge of this door, and the door is painted, and it says, " I am the door," and I loved that, and I went back home when I was probably like 16 or 17, and I painted it on my bedroom door. So my bedroom door back home where I grew up has this.
 
 [00:04:47] Adam:  
 It's a prop replica.
@@ -461,7 +461,7 @@ Well, that's I think that's the thing that surprised me the most because I reall
 yeah,
 
 [00:15:04] Norm:  
-right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and and yeah, it is that. But it's also like the biggest production company in the world.
+right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and yeah, it is that. But it's also like the biggest production company in the world.
 
 [00:15:26] Adam:  
 I saw back in the '90s, my then wife and I went and saw them fairly frequently. I think we saw them four or five times at that same location down by the old ball, down by the new ballpark. And I always found the shows transformative. I mean, I was always in tears by the end of the first act. For some reason, I think I always thought the first acts were more moving than the second acts. Maybe it's just because the visual spectacle was so surprising. So many things you don't expect to like. How is that possible?
@@ -488,7 +488,7 @@ So, speaking of this, I would like to. So, Jen is working on this new production
 Oh really? I didn't know that about him.
 
 [00:17:10] Adam:  
-And I, I, I want to bring him on the podcast because he was telling me some amazing stories about how those sets are constructed, about how that's built, how they're tested, how they're executed, how they're filmed. It's a really, really fascinating world to look into because, again, American Ninja Warrior is very franchised, and they can build that thing in many different places, and it has all these there's all these different configurations they can achieve. Totally fascinating. Again, the logistics of that scale of construction and execution and performance just it blows my mind. I'm really thrilled by it.
+And I want to bring him on the podcast because he was telling me some amazing stories about how those sets are constructed, about how that's built, how they're tested, how they're executed, how they're filmed. It's a really, really fascinating world to look into because, again, American Ninja Warrior is very franchised, and they can build that thing in many different places, and it has all these there's all these different configurations they can achieve. Totally fascinating. Again, the logistics of that scale of construction and execution and performance just it blows my mind. I'm really thrilled by it.
 
 [00:17:47] Norm:  
 I never thought of that way, but it is like a touring show almost, yeah, because they have to move from city to city, and it is the same kind of layout, and they have it in these kind of parking lots with a an audience.
@@ -572,7 +572,7 @@ what's that?
 The humor doesn't transfer.
 
 [00:20:04] Adam:  
-It does, but it it does, but I mean, the American Office ended up working because it found its own voice.
+It does, but it does, but I mean, the American Office ended up working because it found its own voice.
 
 [00:20:10] Norm:  
 Right, the Jim Halpert, right, the character. I think you know the guy was hired because he look he could do the expressions that Martin Freeman could do looking at the camera. They did his hair exactly the same, but then it really became John Krasinski came came into his own, right? And that's why Americans love the American version.
@@ -644,7 +644,7 @@ time is very limited, so I get what's convenient. But uh, yeah, I mean, I'm open
 We will give you recommendations.
 
 [00:23:36] Adam:  
-Yeah, I I love the salsa at Papalote on 24th and Valencia, and their grilled quesadilla is a phenomenal meal.
+Yeah, I love the salsa at Papalote on 24th and Valencia, and their grilled quesadilla is a phenomenal meal.
 
 [00:23:47] Norm:  
 El Farolito,
@@ -689,7 +689,7 @@ Yeah,
 there's a way about eating vegetarian food that you can stuff yourself till I can't eat anymore, and you don't hate yourself,
 
 [00:25:09] Norm:  
-and you know you've had your greens and your fiber for the day, so you'll be happy eight hours later. I can't, I I cannot abide.
+and you know you've had your greens and your fiber for the day, so you'll be happy eight hours later. I can't, I cannot abide.
 
 [00:25:19] Adam:  
 You got to try.
@@ -857,7 +857,7 @@ yes,
 yeah.
 
 [00:29:31] Adam:  
-But I, I speaking back to the space program, I, I agree that it's sad that First Man didn't get any Oscar love. It's I don't know if you saw it.
+But I, I speaking back to the space program, I agree that it's sad that First Man didn't get any Oscar love. It's I don't know if you saw it.
 
 [00:29:41] Jen:  
 I haven't seen it yet.
@@ -884,7 +884,7 @@ I'm glad there's the costuming getting some recognition, at least, even though n
 yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
 
 [00:30:38] Adam:  
-Yeah, I agree. I it's actually I I have huge issues with Interstellar.
+Yeah, I agree. I it's actually I have huge issues with Interstellar.
 
 [00:30:43] Jen:  
 Oh, really?
@@ -911,7 +911,7 @@ Yeah, I've.
 I didn't know about.
 
 [00:31:26] Norm:  
-I think I've seen like from like the trailers of like like kind of teaser trailers of that.
+I think I've seen like from like the trailers of like kind of teaser trailers of that.
 
 [00:31:26] Adam:  
 Yeah.

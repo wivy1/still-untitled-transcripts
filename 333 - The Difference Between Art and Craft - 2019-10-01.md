@@ -341,7 +341,7 @@ And then because they love sharing the assets, they put turnarounds all the grap
 many of these finalists had plenty of deals and commissions from video game companies, so it's this wonderful self perpetuating.
 
 [00:14:10] Will:  
-Well, and when you see a situation with a game like Overwatch, when they release a new character or or respawn, when they release a new character for Apex Legends, they show enough of those characters before they're even released in the game that people can start working on costumes and have reference. And some of them even release like like models and the whole thing, so they can take it apart and digitally and like have assets.
+Well, and when you see a situation with a game like Overwatch, when they release a new character or or respawn, when they release a new character for Apex Legends, they show enough of those characters before they're even released in the game that people can start working on costumes and have reference. And some of them even release like models and the whole thing, so they can take it apart and digitally and like have assets.
 
 [00:14:32] Adam:  
 There was a mind blowing like eight and a half foot tall Nuka-Cola costume on stilts, and the entire thing was 3D printed. Apparently, the guy had four 3D printers running simultaneously for weeks.
@@ -383,7 +383,7 @@ It's funny because it's it started to go the other way now too. Like when you go
 Yeah.
 
 [00:16:53] Will:  
-is off the charts, like unbelievable, and and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
+is off the charts, like unbelievable, and I don't think I think if that show had come out 20 years before, you wouldn't have seen that because they would have just banged out a dress, painted on the markings, and been like, " This has only been in the shop for two seconds from 20 feet away."
 
 [00:17:06] Adam:  
 There is some old Matthew Broderick film. I can't remember which one it is, but it's really bad. Godzilla, in which the sword, it’s not even one of them.
@@ -509,7 +509,7 @@ It's the thing that amazes me about that about Twitch in general is how and I've
 Right.
 
 [00:19:55] Will:  
-But there's millions and millions and millions of channels that anywhere from like 5 to 500 or 1,000 people watch, and the communities that form around those channels are are unlike anything I've seen on the internet on the modern internet.
+But there's millions and millions and millions of channels that anywhere from like 5 to 500 or 1,000 people watch, and the communities that form around those channels are unlike anything I've seen on the internet on the modern internet.
 
 [00:20:08] Adam:  
 That's really cool, and I'm really interested. So this is a call for some information from this cast. I'm curious about maker channels on Twitch. I'm curious about people's favorite maker streams. I'd like to take a look at these.
@@ -554,7 +554,7 @@ Cool.
 Yeah. So, do you guys do collaboration?
 
 [00:21:48] Adam:  
-We did a collaboration on a one-day build, and it was really cool. I, I'll show it to you after the cast. Well, everyone else is just going to have to wait.
+We did a collaboration on a one-day build, and it was really cool. I'll show it to you after the cast. Well, everyone else is just going to have to wait.
 
 [00:21:55] Norm:  
 I know there's so much stuff we cannot show. That's so good. Oh you said you were hanging out with your mom this weekend. It made me think. I watched the movie The Farewell this weekend.
@@ -845,7 +845,7 @@ underground railroad that's secret and has been built by slaves to get each othe
 This is historical fiction set during the late [unclear: 19th / 18th] century,
 
 [00:28:27] Adam:  
-during the slavery. Yeah, and it's horrifying. It's difficult to read and so beautiful and really, really moving. I I was on my I was finishing on an airplane and was like trying not to openly weep.
+during the slavery. Yeah, and it's horrifying. It's difficult to read and so beautiful and really, really moving. I was on my I was finishing on an airplane and was like trying not to openly weep.
 
 [00:28:43] Will:  
 Wow.

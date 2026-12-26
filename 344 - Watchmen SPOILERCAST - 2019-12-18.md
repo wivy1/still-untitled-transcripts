@@ -377,7 +377,7 @@ Christmas. It's a Christmas miracle.
 All right.
 
 [00:07:29] Will:  
-I'm. I I'm curious to see if they're going to try to tie it into the new series of movies because it takes place between the old one, the original trilogy, and the current trilogy. And that's why they're pushing stuff.
+I'm. I'm curious to see if they're going to try to tie it into the new series of movies because it takes place between the old one, the original trilogy, and the current trilogy. And that's why they're pushing stuff.
 
 [00:07:41] Norm:  
 A very mastermindy thing for them to do.
@@ -398,7 +398,7 @@ And I, I'm, while some of the episodes captured me more than others, I still kee
 I mean,
 
 [00:08:22] Adam:  
-all of a piece because I I'm really enjoying the spit out of the series. I'm finding it a great world to visit.
+all of a piece because I'm really enjoying the spit out of the series. I'm finding it a great world to visit.
 
 [00:08:29] Will:  
 My enjoyment is living and dying based on whether I enjoy the characters that are the other people in the episodes, and some of them I like. The Gina Carano episode was fantastic with the seven tenths.
@@ -584,7 +584,7 @@ Yeah.
 So less I had suffered the illusion that Alan Moore was simply cantankerous, but the fact is, is no, no, no, with his fans and those things, he is a picture of grace and loveliness, and it's important to recognize that there are all these facets.
 
 [00:14:51] Will:  
-But my my understanding is that his his he's so connected to the work that when he feels like the other stuff doesn't. Other people that are working on it don't live up to it. He he just can't mentally handle.
+But my understanding is that his his he's so connected to the work that when he feels like the other stuff doesn't. Other people that are working on it don't live up to it. He he just can't mentally handle.
 
 [00:15:01] Norm:  
 Well, there's no point because he wrote what he wrote was for that medium, for that era, and it stands on his own. And I think Damon Lindelof has acknowledged that that while he is writing he wrote the show and agreed to do the show purely as a fan. Yeah. And his big takeaway is if people watch the show, arms folded, and like in you know when the show aired when premiered and you know not trusting Damon Lindelof, Lindelof's ability to wrap up a series and write a satisfying show, if they still didn't feel like it hit the mark, but felt like okay, I understand that Damon Lindelof loves Watchmen, then that's all he really wanted to get out of this. He
@@ -818,7 +818,7 @@ yeah
 Regina King's character.
 
 [00:22:06] Adam:  
-No, like I said, I I'm agnostic on that front. But if Damon and the whole team and Regina King wanted to make another series, holy hell, I would want them to make that series. And I think people should. Pull up trucks full of money and let them do what they want to do.
+No, like I said, I'm agnostic on that front. But if Damon and the whole team and Regina King wanted to make another series, holy hell, I would want them to make that series. And I think people should. Pull up trucks full of money and let them do what they want to do.
 
 [00:22:20] Will:  
 I think that's the right answer, probably. Okay, spoiler time. I'm not going to no more false starts.
@@ -1484,7 +1484,7 @@ Oh, Norm Norm said that Norm did. I think that the line that she gets when the s
 Sting's underwear from.
 
 [00:44:16] Will:  
-It's kind of yeah. She's like those panties. You look really stupid in those panties. And it's just such a delightful burn on on this this shittiest character in the whole thing. I mean,
+It's kind of yeah. She's like those panties. You look really stupid in those panties. And it's just such a delightful burn on this shittiest character in the whole thing. I mean,
 
 [00:44:25] Adam:  
 and it's also he's wearing Doctor Manhattan's original shorts.

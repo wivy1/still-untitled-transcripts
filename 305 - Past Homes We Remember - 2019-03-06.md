@@ -68,7 +68,7 @@ No, it’s from the end of the
 It’s the song. It’s the song by you know some. Call me a space cowboy. Some call me the gangster of love.
 
 [00:01:39] Will:  
-but it's also from the end of of Cowboy Bebop. Every episode closes with " See a space cowboy."
+but it's also from the end of Cowboy Bebop. Every episode closes with " See a space cowboy."
 
 [00:01:44] Adam:  
 Well, there you go. See,
@@ -185,7 +185,7 @@ oh man,
 It's been spun as a story about him trying to outs Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
 
 [00:03:30] Adam:  
-It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That that's the linchpin that starts the ball rolling. Against Netflix, I I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
+It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That that's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
 
 [00:04:16] Norm:  
 right? Like that Spielberg, whatever the end goal is, or whatever whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because
@@ -248,7 +248,7 @@ so I don't think that that's the crux of the argument. I mean,
 but that is the more interesting argument to have.
 
 [00:06:11] Adam:  
-Well, actually, I I think it goes one step even further. How do we take in our media? I mean, look, I'm confronting this right now. I'm making a television show after two and a half years of making content in here, and what I've come to understand by listening to the people that watch me on television, watch our stuff on Tested here, is those two use cases are completely different. I mean, they're radically different consciousnesses about taking in media. When people watch YouTube videos, they often put our stuff up at the end of their workbench or craft table or apartment while they're doing something else, and we spend time together. It's a very congenial. There's something totally much more personal about that than sitting down. And watching a movie. That being said, I've been watching a lot more movies lately because my attention span is diminished to the size of a matchstick. Because I watch short things all day long, and I've
+Well, actually, I think it goes one step even further. How do we take in our media? I mean, look, I'm confronting this right now. I'm making a television show after two and a half years of making content in here, and what I've come to understand by listening to the people that watch me on television, watch our stuff on Tested here, is those two use cases are completely different. I mean, they're radically different consciousnesses about taking in media. When people watch YouTube videos, they often put our stuff up at the end of their workbench or craft table or apartment while they're doing something else, and we spend time together. It's a very congenial. There's something totally much more personal about that than sitting down. And watching a movie. That being said, I've been watching a lot more movies lately because my attention span is diminished to the size of a matchstick. Because I watch short things all day long, and I've
 
 [00:07:02] Norm:  
 That’s why we have the webbies
@@ -482,7 +482,7 @@ and I think that's only good. I think that's only good when the distribution can
 Well, that's why it feels gross when Spielberg complains about Roma being in the Academy Awards because it feels like he's trying to pull up the ladder after him when he's one of those people that directly benefited from the people that that that broke the studio system in the '60s.
 
 [00:14:11] Adam:  
-Interesting, I'm because I I think of Spielberg as a solidly. You're right. His career comes about at this perfect.
+Interesting, I'm because I think of Spielberg as a solidly. You're right. His career comes about at this perfect.
 
 [00:14:20] Will:  
 His career comes up.
@@ -653,13 +653,13 @@ I feel like the whole last season could have been the payoff.
 It could, yeah.
 
 [00:17:50] Norm:  
-Yeah. And I would have been probably more satisfied that way. So in that, I was unsatisfied. I felt like I I wanted more. Yeah. And maybe that's what they wanted. They left things hanging on purpose.
+Yeah. And I would have been probably more satisfied that way. So in that, I was unsatisfied. I felt like I wanted more. Yeah. And maybe that's what they wanted. They left things hanging on purpose.
 
 [00:18:01] Will:  
 I mean, sometimes real life isn't satisfying. Doesn't conclude in the.
 
 [00:18:04] Norm:  
-But it was honest. The characters were honest to themselves, and the portrayals were were amazing. It was you know,
+But it was honest. The characters were honest to themselves, and the portrayals were amazing. It was you know,
 
 [00:18:12] Adam:  
 the what I kind of thought that they could have. Yeah, I thought they left money on the table. Obviously, I thought at the very end, I thought they left some money on the table.
@@ -668,7 +668,7 @@ the what I kind of thought that they could have. Yeah, I thought they left money
 And we're not in that position. Like the writers and the directors, the showrunners have the fortunate position of they got to explore every single possibility with their rewrites with the story. We didn't get that satisfaction.
 
 [00:18:29] Adam:  
-Well, and it's so easy. Look, Ben Acker, the other week, writer Ben Acker was here on the podcast, and I love Ben, and I I love how. Ben is very opinionated. He has really specific ideas about character and plot and how they should work, and he also has such a deep compassion for creators. And we were about to talk about something, and he was like, " It's so hard to make something," and he's totally right. So I always want to couch these opinion fests in the with the caveat that like all of these people busted their ass for the better part of a decade to make this great show,
+Well, and it's so easy. Look, Ben Acker, the other week, writer Ben Acker was here on the podcast, and I love Ben, and I love how. Ben is very opinionated. He has really specific ideas about character and plot and how they should work, and he also has such a deep compassion for creators. And we were about to talk about something, and he was like, " It's so hard to make something," and he's totally right. So I always want to couch these opinion fests in the with the caveat that like all of these people busted their ass for the better part of a decade to make this great show,
 
 [00:19:07] Norm:  
 and I'm I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left [unclear: ∅ / us]
@@ -677,7 +677,7 @@ and I'm I'm not saying it wasn't a good ending. I'm just saying that the feeling
 I think you’re probably right.
 
 [00:19:07] Norm:  
-me feeling unfulfilled in certain ways. I think that was 100% their intention. It's just that I I would have wanted more, and that's you know being a fan of the show. I think I I can say I want more.
+me feeling unfulfilled in certain ways. I think that was 100% their intention. It's just that I would have wanted more, and that's you know being a fan of the show. I think I can say I want more.
 
 [00:19:34] Will:  
 It's one of those situations where I would give a lot of money to have like recordings of the writers' room. For honestly, the entire run of Breaking Bad, I know that putting recording devices in the writers' room is probably going to mess up the writers' room.
@@ -776,7 +776,7 @@ short hair. Very handsome, incredibly handsome. He's got a painting in the attic
 Chiseled, chiseled, Grecian features.
 
 [00:22:20] Adam:  
-Oh, yeah. I mean, absolutely gorgeous. Yeah. He's married to Lisa Rinna. I met him at the Emmys one year, right after losing at the Emmys. I saw him and Lisa Rinna ahead of me, and I I called to them, and they were insanely polite and sweet, and made me feel so much better immediately. Not with any commiseration, just by being lovely  humans,
+Oh, yeah. I mean, absolutely gorgeous. Yeah. He's married to Lisa Rinna. I met him at the Emmys one year, right after losing at the Emmys. I saw him and Lisa Rinna ahead of me, and I called to them, and they were insanely polite and sweet, and made me feel so much better immediately. Not with any commiseration, just by being lovely  humans,
 
 [00:22:37] Will:  
 being delightful human beings.
@@ -1022,7 +1022,7 @@ F yeah, yeah, yeah, yeah,
 Yeah, we'll put lights all around it.
 
 [00:30:22] Will:  
-So the girder had a little bit of a a little bit of a flange just at the bottom that was almost exactly pinky toe width.
+So the girder had a little bit of a flange just at the bottom that was almost exactly pinky toe width.
 
 [00:30:22] Adam:  
 Oh, no.
@@ -1034,7 +1034,7 @@ So when you would get up in the middle of the night, go downstairs with the ligh
 You see, you get - it hurts so bad. You can start to experiment with how well you can manage pain.
 
 [00:30:49] Will:  
-Yeah, like it - it was - it was one of those ones. Like, like eventually, I would get to the point that I wouldn't even scream loud enough to wake Gina up.
+Yeah, like it - it was - it was one of those ones. Like, eventually, I would get to the point that I wouldn't even scream loud enough to wake Gina up.
 
 [00:30:55] Adam then Will:  
 Yeah, you just really nice.
@@ -1157,7 +1157,7 @@ There are many, and these are folks who spent upwards of like $10 million on, an
 I know,
 
 [00:32:58] Norm:  
-they they've already chosen the one,
+they've already chosen the one,
 
 [00:32:58] Will:  
 They chose.
@@ -1241,7 +1241,7 @@ And it was I had my diva loft for about two years. It was delightful.
 Wow.
 
 [00:34:44] Adam:  
-Yeah. I'll I'll I think I I might still have some pictures of that.
+Yeah. I'll I'll I think I might still have some pictures of that.
 
 [00:34:48] Will:  
 I don't miss that bar. I'll tell you.

@@ -233,7 +233,7 @@ They asked at the right time. Yeah. That's the big takeaway.
 Well, I mean, the amazing thing about writing this book probably is that now you're going to get to hear people reflect your story back to you through their own eyes, which is probably really powerful and different than any of the other mediums that you choose to use, right?
 
 [00:04:26] Adam:  
-And there are pieces of this book that I have dived into in various places in my talks at Maker Faire, in the art, in I spent a year writing a regular column for Wired magazine, and there's a lot of bits and pieces that I have delved into, but never at the depth that this book is. So I'm really curious to hear exactly the feedback of what resonates with people. That only helps me be a better storyteller. Later, because I, I mean, one of the key things this book is about is the ways in which I found my freak flag and learned how to fly it unabashedly, and how much I learned how to enjoy that and to share that with others. And in the introduction, I say this book is a permission slip. I think of myself as a human permission slip, and this book is my calling card. And it's to go find that thing that you can't stop thinking about and delve into it because even though it's weird, and my hobbies are all weird it's going to teach you about yourself.
+And there are pieces of this book that I have dived into in various places in my talks at Maker Faire, in the art, in I spent a year writing a regular column for Wired magazine, and there's a lot of bits and pieces that I have delved into, but never at the depth that this book is. So I'm really curious to hear exactly the feedback of what resonates with people. That only helps me be a better storyteller. Later, because I mean, one of the key things this book is about is the ways in which I found my freak flag and learned how to fly it unabashedly, and how much I learned how to enjoy that and to share that with others. And in the introduction, I say this book is a permission slip. I think of myself as a human permission slip, and this book is my calling card. And it's to go find that thing that you can't stop thinking about and delve into it because even though it's weird, and my hobbies are all weird it's going to teach you about yourself.
 
 [00:05:30] Will:  
 There's a line from that the trailer for Rocketman, the Elton John biop biopic. Is that what we say here? Yeah. Yeah.
@@ -296,7 +296,7 @@ No, it wasn't too bad. Your voice just starts to become unusable after six hours
 Oh wow!
 
 [00:06:34] Adam:  
-Obviously, he's a singer. He's wonderful with his voice. It’s - You feel like you're just having a conversation with Jeff. And the other one is Elizabeth Gilbert's book, Big Magic. Elizabeth Gilbert famously wrote Eat, Pray, Love, but she also wrote one of my favorite books of the last five years, which is called a piece of fiction called The Signature of All Things, which is a jaw-droppingly beautiful book. And in Big Magic, she reads, and in a very Her audio book and Jeff's are almost an ASMR type. Like I'm really close to the mic. It's not like this blank sound space. It's more personal. And I, I, I went for that as a. I wanted it to feel more like we were in the room together rather than you're just listening to me pontificate on my history.
+Obviously, he's a singer. He's wonderful with his voice. It’s - You feel like you're just having a conversation with Jeff. And the other one is Elizabeth Gilbert's book, Big Magic. Elizabeth Gilbert famously wrote Eat, Pray, Love, but she also wrote one of my favorite books of the last five years, which is called a piece of fiction called The Signature of All Things, which is a jaw-droppingly beautiful book. And in Big Magic, she reads, and in a very Her audio book and Jeff's are almost an ASMR type. Like I'm really close to the mic. It's not like this blank sound space. It's more personal. And I went for that as a. I wanted it to feel more like we were in the room together rather than you're just listening to me pontificate on my history.
 
 [00:08:07] Norm:  
 Do they have you read it in order, chapter order? Okay, so it's not like different order. So you have a different amount of energy.
@@ -437,7 +437,7 @@ Well, look, if Being Savage gets picked up for a second season, we will adjust. 
 Keeping the fans happy.
 
 [00:13:02] Adam:  
-Yeah, and it also keeps me happy. I I need to come to my. This is one of my self soothing locations. But Stephanie, I wanted to talk to you because you you and I were supposed to have lunch today, and then I I I press ganged you into being on the podcast.
+Yeah, and it also keeps me happy. I I need to come to my. This is one of my self soothing locations. But Stephanie, I wanted to talk to you because you and I were supposed to have lunch today, and then I press ganged you into being on the podcast.
 
 [00:13:17] Steph:  
 doing doing a podcast is just as good as lunch. We're just catching up with a bigger audience.
@@ -560,7 +560,7 @@ exciting
 there's a lot of like big technical universities in that area too that kind of feed into like Georgia Tech and Emory and all the kind of I mean, those are both Atlanta schools, but anyway,
 
 [00:16:49] Adam:  
-in another in another confluence of NOMCon, all of my it feels like all of my spheres are are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
+in another in another confluence of NOMCon, all of my it feels like all of my spheres are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
 
 [00:17:14] Norm:  
 Oh, yeah, she's cool.
@@ -635,7 +635,7 @@ I mean, it was certainly that way for me.
 Mhm.
 
 [00:19:44] Steph:  
-My gateway was sewing. As a kid growing up, and then I realized, oh, e-textiles are really cool. I know the sewing part. I know very little about the programming part and the electronics part, But why don't I give it a try? I know part of it, but not all of it. Okay. And then that led me to doing stuff with 3D printing. So I mean, it's I think it it's also about sort of just taking the risk and to your point
+My gateway was sewing. As a kid growing up, and then I realized, oh, e-textiles are really cool. I know the sewing part. I know very little about the programming part and the electronics part, But why don't I give it a try? I know part of it, but not all of it. Okay. And then that led me to doing stuff with 3D printing. So I mean, it's I think it's also about sort of just taking the risk and to your point
 
 [00:20:10] Adam:  
 encouraging people to take that risk to take that leap.
@@ -659,7 +659,7 @@ Yeah, that's great.
 How how do you feel? Like, I mean, one of the criticisms of the maker movement early on was that it was the you know the craftspeople, the holders of the woodworking, and this was the, it seems, I don't mean to pick on the woodworkers, but it seems like the woodworkers that complained to the folks at Make Magazine and other places early on was that you know makers are kind of come in and learn just as much as they need to do the project that they need, and then move on rather than taking 10,000 hours and delving down and learning all the mastery of you know Japanese joinery or whatever, whatever esoteric knowledge you were looking for. I mean, do you feel like that's still a thing, or? you think that we’ve moved past that now?
 
 [00:22:49] Adam:  
-I, look, I, there is always going to be people who jealously protect their fiefdom. Actually, I, I interview Nick Offerman in this book, and he talks about being a theater carpenter in Chicago, where for years and years he didn't have a woodworking bench because he considered that a little too frou frou for someone who's making theater flats. And it wasn't until later, and he and I were commiserating because both of us came late to fine woodworking. I only in the past year and a half have I started to really make all of my joints super solid and took the extra time to dowel and rabbet and join and glue and make things really refined. Because well, now I am starting to see some of the things I built early on fall apart. Yeah. And I start to there is an elegance to that deep dive, but I am also a huge fan of the learning just enough to get this project done and moving on. I am a serial skill collector, and I am mediocre at almost everything I do. So, I don't agree with craftspeople who are like you shouldn't build a mandolin until you've trained for. Like, go buy a mandolin kit. I one of my I I remember meeting a musician who liked the man loved the mandolin so much he bought a kit and then ended up making four or five mandolins over a period of years. And the satisfaction he got out of that, I I wouldn't want to take one iota of that satisfaction away from him because he was you know supposedly not doing it in the crafts person way.
+I, look, I, there is always going to be people who jealously protect their fiefdom. Actually, I interview Nick Offerman in this book, and he talks about being a theater carpenter in Chicago, where for years and years he didn't have a woodworking bench because he considered that a little too frou frou for someone who's making theater flats. And it wasn't until later, and he and I were commiserating because both of us came late to fine woodworking. I only in the past year and a half have I started to really make all of my joints super solid and took the extra time to dowel and rabbet and join and glue and make things really refined. Because well, now I am starting to see some of the things I built early on fall apart. Yeah. And I start to there is an elegance to that deep dive, but I am also a huge fan of the learning just enough to get this project done and moving on. I am a serial skill collector, and I am mediocre at almost everything I do. So, I don't agree with craftspeople who are like you shouldn't build a mandolin until you've trained for. Like, go buy a mandolin kit. I one of my I I remember meeting a musician who liked the man loved the mandolin so much he bought a kit and then ended up making four or five mandolins over a period of years. And the satisfaction he got out of that, I wouldn't want to take one iota of that satisfaction away from him because he was you know supposedly not doing it in the crafts person way.
 
 [00:24:13] Steph:  
 It's interesting you say that because like I also think that realistically, right? If you know there are journeymen and you know master craftsmen who who have the ability to spend X number of hours invested in taking the courses and things like that. And I just think that that the vast majority of people may not have those opportunities, but why penalize them for it? And so, what's great about The maker community, the way it is now, and the maker movement, the way that is now, is that, sure, you may learn a little bit about a particular thing through a project, but over time you may attain a mastery of it. It's just it looks differently. The process through which you go through looks differently because maybe you're developing that mastery over course of a series of projects, right? Versus just delving into one. The
@@ -683,7 +683,7 @@ yeah
 route, right?
 
 [00:25:17] Adam:  
-And I I really appreciate that. Nick had another way when we started our interview. We were just shooting the breeze and kind of warming up, and he said, " What have you made lately?" And I said, " Oh, actually, this last weekend, I..." Came into my shop. There's this big under the sink cabinet in the island in my kitchen, and it was with these terrible sort of container store upright metal racks.
+And I really appreciate that. Nick had another way when we started our interview. We were just shooting the breeze and kind of warming up, and he said, " What have you made lately?" And I said, " Oh, actually, this last weekend, I..." Came into my shop. There's this big under the sink cabinet in the island in my kitchen, and it was with these terrible sort of container store upright metal racks.
 
 [00:26:49] Will:  
 Oh, the wobbly ones.

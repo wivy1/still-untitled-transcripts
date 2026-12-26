@@ -110,7 +110,7 @@ In a single shot, it's not a single shot, but there are some extremely
 long sequences.
 
 [00:02:17] Will:  
-I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I, I got sometimes I just feel like I have everything I need out of that first viewing.
+I don't know if I would watch that again. Like, I love the movie the first time; it was amazing. But I feel like I got sometimes I just feel like I have everything I need out of that first viewing.
 
 [00:02:26] Adam:  
 I know that you. I also kind of felt like that.
@@ -314,7 +314,7 @@ It's a big giant book.
 Yeah, yeah, yeah. No, that's I. I'm still a hard copy guy. I love reading. I've tried to read. I listen to audiobooks. Especially since I've got a bunch of commuting this week for MythBusters, I have a book that I'm reading. I'm reading the new book by the guy who wrote Clockers, and his name is escaping me, but it's called Samaritan, The Samaritan, and it's really, really wonderful and intense, and I'm enjoying it. But with Neal's book, it's awesome. It's all about having it in the hand.
 
 [00:10:29] Will:  
-This is, I mean, I I'm a little bit more than halfway through. It is right up there with Snow Crash and Victorian Age and Cryptonomicon and Anathem
+This is, I mean, I'm a little bit more than halfway through. It is right up there with Snow Crash and Victorian Age and Cryptonomicon and Anathem
 
 [00:10:39] Adam:  
 Diamond Age
@@ -503,7 +503,7 @@ and it's still really difficult. So, I mean, I would have thought that some sort
 tractor track base with arms. And NASA JPL did experiment with a track base with two arms and a really robust like center core system. A lot of people when they watch, like they hear about the Robotic Challenge, watch the videos. They think, oh, this must be a hardware problem. It's you know we haven't figured out the perfect design for robots, and that's some of it, but it's mostly in the software.
 
 [00:16:52] Adam:  
-So did did did you watch a lot of robots fall over?
+So did you watch a lot of robots fall over?
 
 [00:16:54] Will:  
 So the other, I was going to say, the other important thing about this is these aren't autonomous robots. They're not fully autonomous. Right, right, right. They're kind of most of them. It seemed like are remote controlled with limited autonomy. So instead of saying you know go to this door and open it, you say, okay, here's the handle. Here's here's where the door is. The door. Opens inward to the right. Right. The handles at three feet above. You paint the handle with a mouse. Right. You reach out, grab it. You turn it down 90 degrees, rotate it down through 90 degrees, and then push. Right. And that opens the door. so so they're kind of remote controlled, but kind of not. Like the driver would maybe say, okay, here's where you should put your feet within within these constraints. Right. Does that look good to the software? And then the software would model it out and be like, I think we can do that. They'd say go, and then it would execute that series of actions. Right. Kind of like the way Curiosity and like the Mars rovers work without the time lag of sending light to Mars.

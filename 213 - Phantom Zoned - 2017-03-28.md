@@ -80,7 +80,7 @@ When Steve Carell they drive down to the housing and people are just like buying
 I think you just don't have Middle America reference outside of film.
 
 [00:01:47] Norm:  
-This is this is exactly what why I'm out here to to go around. And then I met a fan at a yeah
+This is this is exactly what why I'm out here to go around. And then I met a fan at a yeah
 
 [00:01:47] Adam:  
 to soak it in
@@ -158,7 +158,7 @@ I said, " Isn't it awesome, Norm?"
 Oh yes, yeah, yeah. The movie is unbelievable.
 
 [00:04:48] Adam:  
-so I I saw Chappelle perform at the Punchline in San Francisco years ago, and at some point the. He asked the audience what they wanted to talk about, and they said, " Hey, MythBusters." And he said, " I don't know what MythBusters is," and they all pointed at me, and he and I had a little interaction where he asked me what the show was about, and I said what it was, and he said, " What are you guys testing lately?" And I said, " This is years ago, so the Dick Cheney had just shot that guy in the face," and I said, " Well, we wanted to do the Dick Cheney shooting, but Discovery wouldn't let us," and then Chappelle did like 25 minutes of brilliant material on Dick Cheney, and it was it was totally mind blowing. So I asked, I was talking to Chris Hardwick about it later, and Chris has actually toured with with Dave, and I said, " Did he just come up with that material off the top of his head, or did he have it somewhere sitting in his pocket?" And Chris said, " I have no idea." He said, " I toured with him, and I barely heard the same jokes twice." He said, " I I think it might be that he has a larger roster of material than anyone could possibly imagine, and he can spontaneously cough up 20 minutes of high quality material on anything you want to talk about at any time."
+so I saw Chappelle perform at the Punchline in San Francisco years ago, and at some point the. He asked the audience what they wanted to talk about, and they said, " Hey, MythBusters." And he said, " I don't know what MythBusters is," and they all pointed at me, and he and I had a little interaction where he asked me what the show was about, and I said what it was, and he said, " What are you guys testing lately?" And I said, " This is years ago, so the Dick Cheney had just shot that guy in the face," and I said, " Well, we wanted to do the Dick Cheney shooting, but Discovery wouldn't let us," and then Chappelle did like 25 minutes of brilliant material on Dick Cheney, and it was it was totally mind blowing. So I asked, I was talking to Chris Hardwick about it later, and Chris has actually toured with Dave, and I said, " Did he just come up with that material off the top of his head, or did he have it somewhere sitting in his pocket?" And Chris said, " I have no idea." He said, " I toured with him, and I barely heard the same jokes twice." He said, " I I think it might be that he has a larger roster of material than anyone could possibly imagine, and he can spontaneously cough up 20 minutes of high quality material on anything you want to talk about at any time."
 
 [00:06:04] Will:  
 Wow, that's amazing.
@@ -239,7 +239,7 @@ Picture five of us on the bus. We are on this bus: five men and one one woman. A
 Was it Salt Lick or something like that? Do you know? We'll have to find out and put in the notes.
 
 [00:10:51] Adam:  
-Yeah, I will. I will. I will find out. the The ribs had like a. Almost a peppercorn crust that was crispy and smoky, and the the barbecue sauce wasn't too sweet. It had a bite to it. The pickles were amazing. It was really, it was stunning. All of us were barely talking while enjoying the spoils. So that's usually where the best meal of the day comes from. Is we have catering in the theaters, and the catering on our tour is darn fantastic. But the end of the day, after loadout, once the crew has put the show back on the trucks, that's when we get something from a local eatery, and that's often where the it's really just it's stunning.
+Yeah, I will. I will. I will find out. The ribs had like a. Almost a peppercorn crust that was crispy and smoky, and the barbecue sauce wasn't too sweet. It had a bite to it. The pickles were amazing. It was really, it was stunning. All of us were barely talking while enjoying the spoils. So that's usually where the best meal of the day comes from. Is we have catering in the theaters, and the catering on our tour is darn fantastic. But the end of the day, after loadout, once the crew has put the show back on the trucks, that's when we get something from a local eatery, and that's often where the it's really just it's stunning.
 
 [00:11:37] Will:  
 Is that do you guys when you do that meal? Do you kind of break down how the show went that night sometimes, or is it like family meal at a restaurant, or is it
@@ -281,7 +281,7 @@ Totally.
 especially the traveling ones because they have to fit everything in those boxes and those those the semis and moving place to place.
 
 [00:14:15] Adam:  
-And they are expensive, so you want to make the show compact, and yet it's got to fill an auditorium. Yeah, look, I I'm I'm theater is where I got my start, and I'm a I still advocate that it is the single art form that will. It is the first art form that will survive an apocalypse completely intact.
+And they are expensive, so you want to make the show compact, and yet it's got to fill an auditorium. Yeah, look, I'm theater is where I got my start, and I'm a I still advocate that it is the single art form that will. It is the first art form that will survive an apocalypse completely intact.
 
 [00:14:35] Will:  
 Did you ever read Station Eight? Have we talked about this on the podcast?
@@ -320,7 +320,7 @@ And it's it is so so so different. It's um yeah, it's completely different, and 
 Oh wow.
 
 [00:17:38] Adam:  
-Yeah. And that's great. It's like totally amazing. We had a girl last night come and say she burst into tears when she said she got into she is literally about to get her degree in engineering because of MythBusters, and she couldn't believe that she was meeting us in person. And I mean, it was super sweet, and that happens. So much families coming with their kids. I met a little girl named Raz the other night, who is totally going to be a MythBuster when she grows up. I just, I, her, her dedication and her fortitude and that fact was amazing.
+Yeah. And that's great. It's like totally amazing. We had a girl last night come and say she burst into tears when she said she got into she is literally about to get her degree in engineering because of MythBusters, and she couldn't believe that she was meeting us in person. And I mean, it was super sweet, and that happens. So much families coming with their kids. I met a little girl named Raz the other night, who is totally going to be a MythBuster when she grows up. I just, I, her dedication and her fortitude and that fact was amazing.
 
 [00:18:14] Will:  
 Oh, that's awesome.
@@ -353,10 +353,10 @@ If anything, I thought that several people in my party thought that that they di
 It really was. They montage that, and then it went to exposition and telling you a lot of what you were supposed to understand about that language. But it's difficult. I don't know how they would have written that in that the revelation of understanding that language.
 
 [00:19:43] Will:  
-Well, I mean, I I took that to mean that there wasn't supposed to be that there was no revelatory moment. It was just a lot of hard work over a long period of time.
+Well, I mean, I took that to mean that there wasn't supposed to be that there was no revelatory moment. It was just a lot of hard work over a long period of time.
 
 [00:19:51] Adam:  
-That I I did too. That struck me as totally reasonable way to depict what was going on.
+That I did too. That struck me as totally reasonable way to depict what was going on.
 
 [00:19:58] Will:  
 Like the cliche would have been that she woke up one morning and had a dream and was like, " Oh, I totally understand it now," and right?
@@ -374,7 +374,7 @@ Plus, I think that their depiction of her as a scientist is one of the most. It 
 Yeah, and that the there are a couple stories out there, Will, about the visual design of that language, but definitely probably not going to be a conlang that you can pick up yourself.
 
 [00:21:32] Will:  
-I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how how they depicted that whole like sequence of events with the language, and then like it it had a twist that I didn't see coming. Like, I thought it was a really well put together film.
+I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how how they depicted that whole like sequence of events with the language, and then like it had a twist that I didn't see coming. Like, I thought it was a really well put together film.
 
 [00:21:32] Adam:  
 Yeah,
@@ -383,7 +383,7 @@ Yeah,
 and I love the analogy they had in the film where they realize. That the Chinese were using Mahjong as their analog to understand the language,
 
 [00:22:03] Will:  
-just like in the current geopolitical scene, like that that the way that story was framed as there is what 12 of these all around the world, and different people are approaching them in different ways was was really like it had a different impact on me now than it would have when it came out last year if I'd seen it then. I think
+just like in the current geopolitical scene, like that that the way that story was framed as there is what 12 of these all around the world, and different people are approaching them in different ways was really like it had a different impact on me now than it would have when it came out last year if I'd seen it then. I think
 
 [00:22:21] Adam:  
 indeed, I totally see that. The one problem that another couple of people in the group I saw it with had was how quickly. So here, spoiler alert: I am going to spoil something in here. Was when the bad guys from the military detonate the bomb inside the ship, and then, like two scenes later, they're like, " Yeah, that happens. Crazy people get into shit." So sorry. And then they moved on from it,
@@ -407,7 +407,7 @@ Yeah,
 and then when they had the disaster scene in Contact, that would that halted their entire venture.
 
 [00:23:14] Will:  
-I assumed, I I kind of assumed with the foreshadowing with the we're spoiler territory, right?
+I assumed, I kind of assumed with the foreshadowing with the we're spoiler territory, right?
 
 [00:23:14] Adam:  
 Yep.
@@ -425,7 +425,7 @@ I was going to ask whether
 holy hell, Adam.
 
 [00:23:59] Norm:  
-That's two now. You you were at Kennedy, and and then you're also JSC.
+That's two now. You were at Kennedy, and then you're also JSC.
 
 [00:24:02] Will:  
 Three.
@@ -518,16 +518,16 @@ I when Norm and I were sitting up in the. Oh, go ahead. Sorry.
 No, I was just going to say I sat in the toilet and couldn't believe that just a little curtain separates you. I mean, it's. Kjell said you get very intimate with everybody.
 
 [00:28:55] Will:  
-Well, I I couldn't believe like when we were sitting up in the cockpit. So Norman and I climbed up into the commander and the pilot seat, and I was just like, first off, I was blown away that I was sitting in the actual trainer where they did this, and this was after they had decommissioned the shuttle already, so like it wasn't in active use anymore. But the just the climb down, like I couldn't imagine how you would make that climb up into those cockpit seats when that when the shuttle was vertical, like it just it seemed like you'd have to do some real gymnastics to get up there. So, and then when they launched, they had five extra seats, like mounted to the floor someplace. The whole thing is bananas. It's tiny.
+Well, I couldn't believe like when we were sitting up in the cockpit. So Norman and I climbed up into the commander and the pilot seat, and I was just like, first off, I was blown away that I was sitting in the actual trainer where they did this, and this was after they had decommissioned the shuttle already, so like it wasn't in active use anymore. But the just the climb down, like I couldn't imagine how you would make that climb up into those cockpit seats when that when the shuttle was vertical, like it just it seemed like you'd have to do some real gymnastics to get up there. So, and then when they launched, they had five extra seats, like mounted to the floor someplace. The whole thing is bananas. It's tiny.
 
 [00:29:38] Adam:  
-It it's incredible. It's incredible what they have to work with, and also again, and as you guys experienced, every human who's working at NASA is having a great time. They're proud of their work. They're excited with the people that they're working with. I mean, it's just it's an incredible place. It's very inspiring to be there. To be in such a place where the unified whole is composed of just all of these parts that are so dedicated.
+It's incredible. It's incredible what they have to work with, and also again, and as you guys experienced, every human who's working at NASA is having a great time. They're proud of their work. They're excited with the people that they're working with. I mean, it's just it's an incredible place. It's very inspiring to be there. To be in such a place where the unified whole is composed of just all of these parts that are so dedicated.
 
 [00:30:11] Norm:  
 Did you get to go to the gift shop and buy a bunch of patches?
 
 [00:30:15] Adam:  
-I did all my patch buying at at Kennedy.
+I did all my patch buying at Kennedy.
 
 [00:30:15] Unknown speaker:  
 Okay.
@@ -563,7 +563,7 @@ I agree.
 Making your voice heard in civil civil ways is is having real impact. So,
 
 [00:31:40] Adam:  
-absolutely, absolutely. So yeah, that's I'm I'm very excited about that. It's only wow, it's like 12 days after I get back from the tour. It no rest for the weary. It is the events of April are starting to pile on. I'm going to be at the TED conference later on in April. So, I I'm really glad I'm going home tomorrow for 24 hours. I can't wait.
+absolutely, absolutely. So yeah, that's I'm I'm very excited about that. It's only wow, it's like 12 days after I get back from the tour. It no rest for the weary. It is the events of April are starting to pile on. I'm going to be at the TED conference later on in April. So, I'm really glad I'm going home tomorrow for 24 hours. I can't wait.
 
 [00:32:09] Will:  
 Cool. Well, that's as good a place as any to wrap it up. I think.

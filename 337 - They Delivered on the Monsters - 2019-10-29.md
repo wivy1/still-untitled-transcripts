@@ -287,7 +287,7 @@ Yeah, it's a really nice change.
 Thanks, technology.
 
 [00:11:15] Adam:  
-The I I can't gush enough. I had never been to Spain. I can't gush enough about how much I loved Spain and the people of Spain. I just I want to go back. We're already talking about going back next year. We just had the loveliest time, and the food in Barcelona specifically was fantastic. I mean, in all over Barcelona, when you go into various places, whether they sell pastries or groceries, they're constantly selling these little bullet sandwiches with the copa and the other kinds of like the sliced meat, and they're like $1.50 for one of these sandwiches. We just made sure we had a fresh one every night because when jet lag woke us up at two in the morning, we wanted to chew on something.
+The I can't gush enough. I had never been to Spain. I can't gush enough about how much I loved Spain and the people of Spain. I just I want to go back. We're already talking about going back next year. We just had the loveliest time, and the food in Barcelona specifically was fantastic. I mean, in all over Barcelona, when you go into various places, whether they sell pastries or groceries, they're constantly selling these little bullet sandwiches with the copa and the other kinds of like the sliced meat, and they're like $1.50 for one of these sandwiches. We just made sure we had a fresh one every night because when jet lag woke us up at two in the morning, we wanted to chew on something.
 
 [00:12:03] Will:  
 Yeah.
@@ -698,7 +698,7 @@ I don't. I didn't think we needed that.
 Yeah, right. And then after watching the first episode, I feel like we do need it.
 
 [00:23:07] Adam:  
-So, so the thing that's and Damon Lindelof is executive producer.
+So the thing that's and Damon Lindelof is executive producer.
 
 [00:23:09] Norm:  
 He's a showrunner. Regina King, who was also in the leftovers, and Damon Lindelof loved working with her so much. On the leftovers, he I think has like a personal rule not to work with the same actors again between projects when he can because he's in, he's a showrunner now but he chose to work with her specifically on this.
@@ -1013,7 +1013,7 @@ there's a point at which, and this is not a spoiler for the book, even though it
 Murakami books feel like they were written by by someone who you described the platonic ideal of a book to? Of a story, and then they were just like, " Okay, I got this without ever having actually heard another story."
 
 [00:33:07] Adam:  
-It's they all feel as unique as that. So as I I've read Killing Commendatore now one and a half times, we ended up shipping it back because we shipped a bunch of clothes back halfway through, so we didn't have to traipse around with stuff. And then I came home and picked up Wild Sheep Chase, which was my first Murakami book. I think it was his first big hit, and it's very much a Chandler book through and through. It's like he's deeply channeling Raymond Chandler and Marlowe, and so I'm I'm right in the middle of my Haruki Murakami love affair again.
+It's they all feel as unique as that. So as I've read Killing Commendatore now one and a half times, we ended up shipping it back because we shipped a bunch of clothes back halfway through, so we didn't have to traipse around with stuff. And then I came home and picked up Wild Sheep Chase, which was my first Murakami book. I think it was his first big hit, and it's very much a Chandler book through and through. It's like he's deeply channeling Raymond Chandler and Marlowe, and so I'm I'm right in the middle of my Haruki Murakami love affair again.
 
 [00:33:41] Will:  
 It's funny because it's funny watching the evolution of a of an author and seeing which way they choose to go. Because like Michael Chabon started out writing books that he clearly loved about topics that he clearly loved, and then just went further and further into things like things that he loved, mashing them together in interesting, fun ways.

@@ -125,7 +125,7 @@ Sorry, guys.
 and we'll have photos and video and stuff of the event. So let's describe the event. What was it?
 
 [00:02:54] Will:  
-So well, the thing we started out when we wanted to have a comic con party is like Norm and I have a long history of not getting into comic con parties. That changed when we met you to a certain small extent, but still. So we wanted to have a something for people that that are have supported tested. We had people there. Always be clothing on the forum was there. It's the first time I think I met him in person, but he was probably the first guy on the forums whose username I recognized because he was when we launched tested in 2010. He was all in immediately. It was like this is awesome. I love what you guys are doing. We're in. So it was wonderful to get to meet some of those guys. Sorry, Norm, but we wanted to have a party that everybody could come to, and we wanted to showcase like what you've done at at Comic Con, Dragon Con, other places you've done cosplay.
+So well, the thing we started out when we wanted to have a comic con party is like Norm and I have a long history of not getting into comic con parties. That changed when we met you to a certain small extent, but still. So we wanted to have a something for people that that are have supported tested. We had people there. Always be clothing on the forum was there. It's the first time I think I met him in person, but he was probably the first guy on the forums whose username I recognized because he was when we launched tested in 2010. He was all in immediately. It was like this is awesome. I love what you guys are doing. We're in. So it was wonderful to get to meet some of those guys. Sorry, Norm, but we wanted to have a party that everybody could come to, and we wanted to showcase like what you've done at Comic Con, Dragon Con, other places you've done cosplay.
 
 [00:03:41] Adam:  
 Well, also I will point out that the first time I came to Comic Con, I got turned away from the big Saturday night party.
@@ -266,7 +266,7 @@ Norm and I wrapped up at four, and I feel better than I have any Monday morning 
 so I kept on. There is a VIP area where I bring my friends, and you know that we I get to spend some time with them. But there is the general area, and I spent probably well over an hour over like five or six times out there taking pictures and talking to attendees, and every conversation followed. I can't say every conversation was similar because they weren't, but they all had this. They were all conversations about making and about passions for costumes and cosplay.
 
 [00:07:55] Will:  
-Well, the thing I realized early on is that because I was talking to people, I was doing the same thing. We were walking around talking to people. We let tested members in, premium members in an hour before the party opened, so they could get a good shot at pictures and see the costumes and you know talk to us and take pictures and all that stuff before it got like a mob scene in there. And I realized really early on that those that everybody there had at least one axis of interest in common, right? So it's either people who are into cosplay or costumes or making stuff, or at the very least, they were into tested at least for the first like five hours of the party. And it was really neat because we were I like I was like I'm the guy at the party who sits in the corner and is like quietly talking to people he knows because I I'm I'm you know I don't like introducing myself it's terrible so you know it was great to see people who were sitting in the corner. Go out and introduce themselves to other people and be like, " Hey, what are you into?" And then they're, " Oh, we have massive shared interest." And
+Well, the thing I realized early on is that because I was talking to people, I was doing the same thing. We were walking around talking to people. We let tested members in, premium members in an hour before the party opened, so they could get a good shot at pictures and see the costumes and you know talk to us and take pictures and all that stuff before it got like a mob scene in there. And I realized really early on that those that everybody there had at least one axis of interest in common, right? So it's either people who are into cosplay or costumes or making stuff, or at the very least, they were into tested at least for the first like five hours of the party. And it was really neat because we were I like I was like I'm the guy at the party who sits in the corner and is like quietly talking to people he knows because I'm you know I don't like introducing myself it's terrible so you know it was great to see people who were sitting in the corner. Go out and introduce themselves to other people and be like, " Hey, what are you into?" And then they're, " Oh, we have massive shared interest." And
 
 [00:07:55] Adam:  
 Totally,
@@ -593,7 +593,7 @@ Yeah,
 you're doing it for the right reasons. So there, I know there are stars who are really, really big and they come in to do their thing and pump their thing and get the hella back out again, and that's fine, right? That's there's there's a whole engine here that's about that.
 
 [00:17:55] Will:  
-Well, and And I mean, if you're Brad and Angelina, you you can't like you get in the normal elevator, you're gonna get killed. So,
+Well, and I mean, if you're Brad and Angelina, you can't like you get in the normal elevator, you're gonna get killed. So,
 
 [00:17:55] Adam:  
 but I Jamie and I did Jamie and I was were surprise guests on Zach Levi's Nerd HQ mystery panel yesterday, along with some amazing people like Breckin Meyer and Colin Ferguson and Nathan Fillion, and we had so much fun. It was just like a solid hour of just laughing hysterically. And these guys are all guys that love the con, that love the community.
@@ -653,7 +653,7 @@ They had suits. They had a full suit, and they had two suits that were going on 
 Yes.
 
 [00:19:50] Norm:  
-And and it’s it’s such a great effect.
+And it’s such a great effect.
 
 [00:19:50] Adam:  
 Yeah. And it's beautiful, and it's just a double layer.
@@ -800,7 +800,7 @@ Well, I was gonna say, I mean,
 communal,
 
 [00:23:42] Will:  
-yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and and at At the most selfish level, like that's that's motivation to to share and share alike.
+yeah, it's a perfect overlap. I talked to Mike McMasters about this last night, and he was like, " Look, the R2 guys have been on this early because we realize that if one guy learns something about building an R2 and we share it with everyone else, then the 14,000 people that are in the R2 Builders Club get stronger as a whole, and at the most selfish level, like that's that's motivation to share and share alike.
 
 [00:24:06] Adam:  
 Well, and here's here's another that I'm going to say because surprisingly they are not horn tooters, but the 501st, right? The group of guys that dress up as stormtroopers and Darth Vader, and then their sister sister the Rebel Legion, which dresses up as the good guys from Star Wars. Those are all they do all that stuff for charity. None of them get paid. If you bring them to your event, and we've had them come to our events, they refuse payment. They do not want it. They go to hospitals. They go to birthday parties. They help out kids in cancer wards, and they go to fundraisers. I mean, that is absolutely again like the R2 group, the early adopters of the recognition that that kind of passion can be used for a certain awesome kind of activism.

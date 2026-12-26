@@ -62,7 +62,7 @@ Maybe we shouldn't say that. Yeah,
 I'm gonna. There'll be parts of this episode I'm going to bleep out. Names, locations,
 
 [00:01:05] Mark Rober:  
-which, which by the way, this can I take a timeout to say? If if I do say something and it's like I want to rephrase it, I can go back. and edit it.
+which, which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back. and edit it.
 
 [00:01:11] Norm:  
 100%.
@@ -254,7 +254,7 @@ Thank you.
 It is we'll have to talk.
 
 [00:07:12] Mark Rober:  
-Yes, yes. So, so, so the thing is, is like someone doesn't pick up their dog's poop. We'll build a catapult. We'll launch the poop back at their house. This is people who are violating social norms.
+Yes, yes. So the thing is, is like someone doesn't pick up their dog's poop. We'll build a catapult. We'll launch the poop back at their house. This is people who are violating social norms.
 
 [00:07:23] Norm:  
 Start the Larry David style like things that annoy you,
@@ -425,7 +425,7 @@ I mean, that's a little. I'm going to JPL, so NASA, because they're the Curiosit
 Your first first love.
 
 [00:13:31] Mark Rober:  
-That's right, my first first love at NASA. so so yeah, we'll film that. But yeah, I have all my videos planned out, and so they're in different stages, which is why I'm able hopefully to do some bigger stuff. Is you know, it just takes a long time for some of these builds, and
+That's right, my first first love at NASA. so yeah, we'll film that. But yeah, I have all my videos planned out, and so they're in different stages, which is why I'm able hopefully to do some bigger stuff. Is you know, it just takes a long time for some of these builds, and
 
 [00:13:44] Adam:  
 yeah,
@@ -533,7 +533,7 @@ Like
 that's what the editors are trained for. It's with the audience, right? Yeah.
 
 [00:16:31] Mark Rober:  
-They suspenseful. They build up suspense at a moment that wasn't suspenseful, and it felt artificial to me. And I'm just like, I'm terrified. And I I brought this up. Like, I need to have real control over the edit because I think that's part of the special sauce of like what I do with the channel. Like, I want to be part of that, and I'm terrified it's going to come across as like not my brand and feel like typical TV.
+They suspenseful. They build up suspense at a moment that wasn't suspenseful, and it felt artificial to me. And I'm just like, I'm terrified. And I brought this up. Like, I need to have real control over the edit because I think that's part of the special sauce of like what I do with the channel. Like, I want to be part of that, and I'm terrified it's going to come across as like not my brand and feel like typical TV.
 
 [00:16:55] Adam:  
 So the biggest advantage you have is that you've self produced all your stuff, right? So that you understand your pace, the character that you are. A lot of people showing up for their first television show have none of that groundwork, and what that all means is when you have a problem with the edit, you're not just saying this is wrong. You're going to be coming and going. Here's how we fix this.
@@ -557,7 +557,7 @@ right? As opposed to that, just doesn't feel right.
 Exactly.
 
 [00:17:31] Mark Rober:  
-Yeah, I already prepared them for this. I was like, " Look, I'm not going to be. I'm I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And and Jimmy's like, " Do not apologize. Don't ever apologize for that. You need to feel proud of this.
+Yeah, I already prepared them for this. I was like, " Look, I'm not going to be. I'm I'm really good at working with people. Uh, I'm not going to be a micromanager, but I'm probably going to spend a lot of time in the edit bay on the first one. And Jimmy's like, " Do not apologize. Don't ever apologize for that. You need to feel proud of this.
 
 [00:17:46] Adam:  
 Totally.
@@ -1169,7 +1169,7 @@ And that's kind of like I that that's I wouldn't get to do that. It's almost lik
 dude. That's fabulous. I mean, the thing is, is that's an extension of what you do anyway. Like, I wouldn't this be cool if
 
 [00:36:21] Mark Rober:  
-that? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I I tend to not like think so big. So this will just be a fun experience for me to like see what it's like. When you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
+that? Yeah, totally. And on my YouTube channel, I probably wouldn't like go to that extreme, or I tend to not like think so big. So this will just be a fun experience for me to like see what it's like. When you have a team at your disposal and really, really good creative people to like help you and collaborate with, like that's the part I'm pretty excited about.
 
 [00:36:40] Adam:  
 I'll bet.
@@ -1340,7 +1340,7 @@ Can we workshop it real quick?
 Yeah.
 
 [00:41:14] Mark Rober:  
-So what do you think? So, so people who are talking, is this like on a subway? Is this walking on the street?
+So what do you think? So people who are talking, is this like on a subway? Is this walking on the street?
 
 [00:41:19] Adam:  
 The a few weeks ago at my local coffee shop Ritual, there's a guy literally. You know how you're on the phone, you're on your headphones, you're walking around your apartment.

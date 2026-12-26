@@ -293,7 +293,7 @@ I did meet a cosplay Jamie twice.
 Twice.
 
 [00:11:39] Adam:  
-Twice. First, I ran into him over at the beginning of the hall. As so, I I took one of my Kylo helmets and I just put it on to walk around the convention on Thursday.
+Twice. First, I ran into him over at the beginning of the hall. As so, I took one of my Kylo helmets and I just put it on to walk around the convention on Thursday.
 
 [00:11:49] Norm:  
 A legitimate incognito.
@@ -344,7 +344,7 @@ you're just as much Captain America as someone who bought the $800 replica.
 I had an experience yesterday as Kylo, where I'm walking through and I'm kind of giving my all, and this little boy walks up and he's like Kylo, and I'm like I give him a little high five, he gives me a high five, and his dad's like, you want to take a picture? And kid's like, yeah, and I get down on the kid's level, and as I get down, the kid looks more and more horrified and runs away screaming. It was a little too much Kylo, too close.
 
 [00:13:54] Norm:  
-No. I love going through and seeing the the high end collectible, the model miniatures at booths like EFX and and Quantum Mechanix.
+No. I love going through and seeing the high end collectible, the model miniatures at booths like EFX and Quantum Mechanix.
 
 [00:14:04] Adam:  
 The Quantum Mechanix cutaway Millennium Falcon is a masterpiece. John Eblan's an old friend of mine.
@@ -719,7 +719,7 @@ to buy something,
 Oh my gosh, yeah.
 
 [00:27:44] Adam:  
-and so Friday morning is frankly a litany of disappointment for a large portion of attendees. I I ran into like. As I'm signing autographs, I say, " How's your con going?" Easily 20% of people are going not so great up until now, but this is better. And it's always the same story. We waited for hours this morning, and it didn't come to fruition.
+and so Friday morning is frankly a litany of disappointment for a large portion of attendees. I ran into like. As I'm signing autographs, I say, " How's your con going?" Easily 20% of people are going not so great up until now, but this is better. And it's always the same story. We waited for hours this morning, and it didn't come to fruition.
 
 [00:28:07] Simone:  
 Yeah, it's crazy. I didn't anticipate that the people. I mean, they wait for like full days.
@@ -746,7 +746,7 @@ right. You earn it by waiting, yeah.
 And as big as Comic Con is, everyone's Comic Con is different. You have your Comic Con, your path through it.
 
 [00:29:12] Adam:  
-Well, and I mean, yeah, because it's a facet. It's it's millions of facets to it. There's the the booths, the over a hundred and some thousand attendees. There's no way in which any one person is going to be able to get or experience Comic Con.
+Well, and I mean, yeah, because it's a facet. It's it's millions of facets to it. There's the booths, the over a hundred and some thousand attendees. There's no way in which any one person is going to be able to get or experience Comic Con.
 
 [00:29:26] Norm:  
 Yeah, choose your own con. I gotta give a shout out to Conan O'Brien.
@@ -854,7 +854,7 @@ I would love next year or Comic Con New York. I would love to have a full-on ast
 Oh, yeah, we could totally help you with that.
 
 [00:33:18] Simone:  
-Yeah, I, I'm a sucker for astronauts. I would, yeah, I, I would feel like a million bucks in it. I think
+Yeah, I'm a sucker for astronauts. I would, yeah, I would feel like a million bucks in it. I think
 
 [00:33:23] Adam:  
 excellent.

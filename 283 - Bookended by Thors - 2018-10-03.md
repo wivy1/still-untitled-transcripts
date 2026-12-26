@@ -170,7 +170,7 @@ total cost for ownership is complicated on simple stuff. So,
 so what you're sorry to interrupt, but you're reminding me years ago, Spy Magazine, one of the great satirical monthlies ever produced. Spy Magazine did a long article on how many lives you're taking just by moving through your day, and it'd be like I wake up and I go into the bathroom. The ceramics industry that provided the tile for my bathroom, on average, about you know 28 people a year die mining these chemicals. And at the end, he figured out at the end of his day that he was. Personally responsible every single day for something like 0.00018 deaths.
 
 [00:04:08] Will:  
-So, so you guys have a special special version of this as well. I think Hank Green maybe at XOXO a few years ago did a talk. Oh yes, I
+So, you guys have a special special version of this as well. I think Hank Green maybe at XOXO a few years ago did a talk. Oh yes, I
 
 [00:04:17] Adam:  
 remember this.
@@ -509,7 +509,7 @@ Absolutely. And then you dimensional screen printing is one of the big things th
 What is dimensional screen printing?
 
 [00:13:39] Adam:  
-So, a few years ago, I I'm sorry that I cannot remember her name, but Deborah Nadoolman Landis was explicating the genius of the Marvel costume designer for the Captain America suit for Winter Soldier,
+So, a few years ago, I'm sorry that I cannot remember her name, but Deborah Nadoolman Landis was explicating the genius of the Marvel costume designer for the Captain America suit for Winter Soldier,
 
 [00:13:53] Will:  
 the best Captain America movie.
@@ -755,7 +755,7 @@ And we covered this when we did the build, but it's really important to call out
 All the keying is right. The where the seams are placed, it's and it's so much detail.
 
 [00:20:29] Adam:  
-If you build a lot of garage kits, there's a wide variance of quality in what people turn out, and some of it is just because some people have slightly lower shop standards than others, and that's fine. Garage doing garage kits means you're doing a lot of cleanup. But when you come across a company like these guys that do such great work, the thing is, is that I bought this new kit, and it came with a note in it, and the note was from the owner of the company, and he said, " I'm so glad you bought another one of our kits. When you did the build on tested of the one three years ago, it It kind of saved our company
+If you build a lot of garage kits, there's a wide variance of quality in what people turn out, and some of it is just because some people have slightly lower shop standards than others, and that's fine. Garage doing garage kits means you're doing a lot of cleanup. But when you come across a company like these guys that do such great work, the thing is, is that I bought this new kit, and it came with a note in it, and the note was from the owner of the company, and he said, " I'm so glad you bought another one of our kits. When you did the build on tested of the one three years ago, It kind of saved our company
 
 [00:20:29] Norm:  
 Oh, wow.
@@ -836,13 +836,13 @@ were shady practice. Oh,
 nice.
 
 [00:25:11] Will:  
-Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are are very much like they're eight years behind.
+Yeah, I mean, like it's a fine line between hey, your work inspired me. You know, if you if you look at the people that followed, say Olly Moss, right? Olly started releasing movie posters, but about 10 years ago now, almost, and he informed an entire generation of designers with this kind of minimalist, hidden silhouette stuff that that he started out doing. But if you look at what Olly's doing now versus what he was doing eight years ago, he's continued to evolve and continue to grow. So the people who are knocking off the posters that are on Norm's living room wall are very much like they're eight years behind.
 
 [00:25:45] Adam:  
 Yeah,
 
 [00:25:45] Will:  
-yeah. So so you have to keep keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
+yeah. So you have to keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
 
 [00:25:56] Adam:  
 and there's
@@ -851,7 +851,7 @@ and there's
 no there's no hard lines. I
 
 [00:25:58] Adam:  
-also fully recognize that you know we are in this wonderful position where oftentimes small sellers will send us their kits to build, and I really appreciate that. We also abs but sorry, and I fully recognize that the difference between $100 and $160 is a real difference. Like that, I get that. I exhort you to think of it not as I'm losing another $60 as as much as I am supporting an independent artist executing their work at the level that they see fit. That's what that's what you should be thinking about it as.
+also fully recognize that you know we are in this wonderful position where oftentimes small sellers will send us their kits to build, and I really appreciate that. We also abs but sorry, and I fully recognize that the difference between $100 and $160 is a real difference. Like that, I get that. I exhort you to think of it not as I'm losing another $60 as much as I am supporting an independent artist executing their work at the level that they see fit. That's what that's what you should be thinking about it as.
 
 [00:26:35] Norm:  
 It matters just as much to the person making it in their garage.
@@ -1052,7 +1052,7 @@ I agree. Does he wear baseball cap to hide himself?
 I just didn't care about anybody. I just didn't care about him.
 
 [00:30:06] Will:  
-Doesn't he wear jorts or like cargo pants? As like his his human disguise?
+Doesn't he wear jorts or like cargo pants? As like his human disguise?
 
 [00:30:11] Adam:  
 Okay, wait. Can we move on from Thor?
@@ -1505,7 +1505,7 @@ It's really terrific.
 I thought Spider-Man was good. Like, it's what I wanted out of Spider-Man. I want a friendly. It's nice to have a MCU movie where it's like neighborhood stakes, not the world’s gonna end.
 
 [00:39:25] Adam:  
-Tom Holland gets huge props from Erik Singer for his his accent.
+Tom Holland gets huge props from Erik Singer for his accent.
 
 [00:39:30] Norm:  
 Queens

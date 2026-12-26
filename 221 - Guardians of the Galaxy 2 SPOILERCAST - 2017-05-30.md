@@ -44,7 +44,7 @@ The hand coming up, hold my hand, please, Dad. Is one of the best. We so we were
 Yeah.
 
 [00:00:54] Will:  
-because we're into that time of year for for us. And I I haven't talked about the podcast, but I know that this is a thing that's happening kind of around the country now, and it's especially good for kids in the city. But her preschool, we send her to a thing called Forest School in San Francisco, which is a a preschool where we basically drop her off at Golden Gate Park in the morning, and then they spend four or five hours tromping around and like when it's raining, rain or shine. If there's like.
+because we're into that time of year for us. And I haven't talked about the podcast, but I know that this is a thing that's happening kind of around the country now, and it's especially good for kids in the city. But her preschool, we send her to a thing called Forest School in San Francisco, which is a a preschool where we basically drop her off at Golden Gate Park in the morning, and then they spend four or five hours tromping around and like when it's raining, rain or shine. If there's like.
 
 [00:01:26] Adam:  
 So they're like camping and busking and
@@ -206,10 +206,10 @@ No, I'm dying to see it again. I think I'm going to take Mrs. Don't try this to 
 Ooh.
 
 [00:03:18] Adam:  
-Um. Yeah, I am. Couldn't be more psyched, and I I enjoyed the spit out of it.
+Um. Yeah, I am. Couldn't be more psyched, and I enjoyed the spit out of it.
 
 [00:03:31] Will:  
-Well, so so there's a thing with sequels. A lot of times, especially on new franchises, where like if you come into that movie and you make this happened with Star Trek, actually, Into Darkness. Like, I think that the people who made the first movie thought that the thing that people reacted to positively in the first movie was not the thing that they were actually reacting to positively.
+Well, so there's a thing with sequels. A lot of times, especially on new franchises, where like if you come into that movie and you make this happened with Star Trek, actually, Into Darkness. Like, I think that the people who made the first movie thought that the thing that people reacted to positively in the first movie was not the thing that they were actually reacting to positively.
 
 [00:03:31] Adam:  
 Yes.
@@ -269,7 +269,7 @@ well, right? And yeah,
 it's such a peaceful, lovely respite, and that's a repeated refrain within the film. This kind of silent part.
 
 [00:06:15] Will:  
-I think of that as the, and I I say this without malice. I think of it as the Simpsonization of of media, right? Like if you think about before Simpsons, comedies, sitcoms had laugh tracks, and there was always a joke, beat, audience laughs, home audience laughs, and you move on. Then the Simpsons just came on and packed three times as many jokes into 23 minutes as anybody had ever done before. And the temptation to do that with this movie had to be there, and the restraint that they showed in in giving the characters kind of room to breathe
+I think of that as the, and I say this without malice. I think of it as the Simpsonization of media, right? Like if you think about before Simpsons, comedies, sitcoms had laugh tracks, and there was always a joke, beat, audience laughs, home audience laughs, and you move on. Then the Simpsons just came on and packed three times as many jokes into 23 minutes as anybody had ever done before. And the temptation to do that with this movie had to be there, and the restraint that they showed in giving the characters kind of room to breathe
 
 [00:06:15] Adam:  
 Yeah.
@@ -308,7 +308,7 @@ I mean, were the things that you guys did not like about it
 that Transformers trailer before the movie was really garbage.
 
 [00:07:48] Adam:  
-I actually, I, I am going to say here that I loved Transformers trailers. I find the Transformers trailer to be far more interesting and more watchable than the movies themselves.
+I actually, I am going to say here that I loved Transformers trailers. I find the Transformers trailer to be far more interesting and more watchable than the movies themselves.
 
 [00:08:04] Norm:  
 Do you wonder if like the editors of the trailers know that they have? Well, they have the peas of people who want to want see Transformers film, but they it's like a personal challenge to turn it into something that has some coherence.
@@ -407,7 +407,7 @@ I love it when movies give you that kind of turn of like, " Oh, I'm seeing this 
 There's no way you could have related to that at all, Adam."
 
 [00:11:48] Will:  
-Well, but like it was one of those things in the trailer. I saw. Okay, they have Yondu is going to be part of the. They're bringing everybody from the first movie into the team. I was like, oh, this isn't. This is I I I don't want the bad guys to be the good guys now that's a bad trope and then they totally earned it like that that whole I had the same reaction I saw that I was like oh this was a fucked up childhood for both of them in a really specific like relatable way
+Well, but like it was one of those things in the trailer. I saw. Okay, they have Yondu is going to be part of the. They're bringing everybody from the first movie into the team. I was like, oh, this isn't. This is I don't want the bad guys to be the good guys now that's a bad trope and then they totally earned it like that that whole I had the same reaction I saw that I was like oh this was a fucked up childhood for both of them in a really specific like relatable way
 
 [00:11:48] Adam:  
 right
@@ -635,10 +635,10 @@ But the sun coming across his face, bringing out details that made I think that 
 I assume it was makeup, like I that's that was my take when I saw it.
 
 [00:16:54] Adam:  
-So so, bookmark Brandy. I'm working at Industrial Light and Magic. It's 2002, probably 2001. And this new model maker we've hired, who's kind of a weird guy, he comes up to me randomly in the middle of a day, and he goes, " Adam, do you know the song 'Brandy'?" And I went, " The song 'Brandy,' you're a fine girl. What a good wife you'd be. That one from the '70s." I was like, " Yeah." Do you know what it's about? And I was like, " I think it's about a sailor who likes this girl in the seaside town, but he can't be with her because the sea is his lady." And he goes, " Yeah, I just never listened to it before." Maybe one of the most random conversations I have ever had. I was expecting a like, " Oh, you're so vain. It's about Mick Jagger. No, it's about Warren Beatty. No, no, no. He was just literally listening to the lyrics for the first time.
+So, bookmark Brandy. I'm working at Industrial Light and Magic. It's 2002, probably 2001. And this new model maker we've hired, who's kind of a weird guy, he comes up to me randomly in the middle of a day, and he goes, " Adam, do you know the song 'Brandy'?" And I went, " The song 'Brandy,' you're a fine girl. What a good wife you'd be. That one from the '70s." I was like, " Yeah." Do you know what it's about? And I was like, " I think it's about a sailor who likes this girl in the seaside town, but he can't be with her because the sea is his lady." And he goes, " Yeah, I just never listened to it before." Maybe one of the most random conversations I have ever had. I was expecting a like, " Oh, you're so vain. It's about Mick Jagger. No, it's about Warren Beatty. No, no, no. He was just literally listening to the lyrics for the first time.
 
 [00:17:54] Will:  
-Look, I, I am the guy who never listen. I like I know all the words to the song, never pay any attention to the lyrics.
+Look, I am the guy who never listen. I like I know all the words to the song, never pay any attention to the lyrics.
 
 [00:17:54] Adam:  
 Yeah.
@@ -689,13 +689,13 @@ So I was hoping that other characters or new characters would have to fill those
 Yeah,
 
 [00:19:08] Will:  
-I felt like. Like part of what his role in the first movie was was to be our kind of our person in that world, right? I'm not sure.
+I felt like. Like part of what his role in the first movie was to be our kind of our person in that world, right? I'm not sure.
 
 [00:19:16] Norm:  
 I mean, I thought it was Peter Quill.
 
 [00:19:18] Will:  
-I don't think so. I feel like Drax was the one that was his his role as the person who takes everything literally was to explain things that people in that world would understand that we would not because we do not live in that world.
+I don't think so. I feel like Drax was the one that was his role as the person who takes everything literally was to explain things that people in that world would understand that we would not because we do not live in that world.
 
 [00:19:28] Adam:  
 Also, Peter suffers from a lot of self delusion, which is what makes his character interesting, and Drax does not.
@@ -890,7 +890,7 @@ but character is much more front and center.
 That's it, and because I care so much about those characters, like they made it's shocking to me that they made the movie with the talking raccoon and the tree that only says " I am Groot," and that's the franchise that I think I care more about than anything else in Marvel right now. Although that Thor trailer looked pretty good,
 
 [00:24:28] Adam:  
-the Thor trailer looked great. I loved after the first Guardians movie was such a success. Joss Whedon's quote that, " Well, now that now that Hollywood's realized an animated raccoon can anchor a movie, maybe they'll let a woman do it." And and by the way, I am really excited that the advance word on Wonder Woman is that it's fantastic.
+the Thor trailer looked great. I loved after the first Guardians movie was such a success. Joss Whedon's quote that, " Well, now that now that Hollywood's realized an animated raccoon can anchor a movie, maybe they'll let a woman do it." And by the way, I am really excited that the advance word on Wonder Woman is that it's fantastic.
 
 [00:24:47] Unknown speaker:  
 Yeah,

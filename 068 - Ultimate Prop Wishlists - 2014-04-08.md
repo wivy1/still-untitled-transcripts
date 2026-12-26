@@ -152,7 +152,7 @@ Controversial, regardless.
 Is is so they get Neil deGrasse Tyson because everybody loves him. To kind of counteract the Seth MacFarlane and Brent Ruggles,
 
 [00:01:59] Norm:  
-no, he's a recognizable face in in science and astrophysics. And and did you read the story?
+no, he's a recognizable face in science and astrophysics. And did you read the story?
 
 [00:01:59] Adam:  
 But also science communication. Neil deGrasse Tyson is. We have a plethora of great science communicators right now, but he is absolutely at the pinnacle.
@@ -185,7 +185,7 @@ Oh really?
 Um, well, I'll describe one one or two scenes. There's one scene in the first episode where he stands in front of the Big Bang. Neil deGrasse Tyson puts on sunglasses and watches the Big Bang happen in front of him.
 
 [00:03:17] Will:  
-The the pictures I saw of the set reminded me of the the cigarette smoking guy from the Mass Effect games.
+The pictures I saw of the set reminded me of the cigarette smoking guy from the Mass Effect games.
 
 [00:03:24] Norm:  
 So in terms when you talk about a set, they travel across. They're literally traveling across the universe on a spaceship.
@@ -227,7 +227,7 @@ Here's here is a layman's intro to the universe in which we live,
 and very much as a layman's intro.
 
 [00:04:47] Adam:  
-And I, I, I know my right. That's fascinating. I, do you feel like it's also? I'll, I have to watch it so that the next time we do this podcast, I I can talk about it. But do you feel like the tarting up of it makes it feel like? Science isn't interesting enough in and of itself, and therefore we're trying to make it more exciting.
+And I, I, I know my right. That's fascinating. I, do you feel like it's also? I'll, I have to watch it so that the next time we do this podcast, I can talk about it. But do you feel like the tarting up of it makes it feel like? Science isn't interesting enough in and of itself, and therefore we're trying to make it more exciting.
 
 [00:05:10] Norm:  
 And therefore you have to put the dramatic music in, all the special effects in.
@@ -275,7 +275,7 @@ writer. He's not a writer. One of the original writers of the original Cosmos. S
 but I'm just wondering how much he participated creatively in it because creatively he's an incredible mind,
 
 [00:06:23] Will:  
-and I mean he is, especially like his his ability to distill super complex, scary astrophysics and like real confusing, complex, ambiguous stuff,
+and I mean he is, especially like his ability to distill super complex, scary astrophysics and like real confusing, complex, ambiguous stuff,
 
 [00:06:23] Adam:  
 yeah,
@@ -365,7 +365,7 @@ Oh, really?
 And the polar bears and all that stuff.
 
 [00:09:17] Adam:  
-And the the one thing I've been meaning to do is my my cameraman Saza told me that there's some video online of Hurley and Ben running the island.
+And the one thing I've been meaning to do is my cameraman Saza told me that there's some video online of Hurley and Ben running the island.
 
 [00:09:17] Norm:  
 Well, that's the bonus,
@@ -566,7 +566,7 @@ Mm-hmm.
 All cool.
 
 [00:12:41] Will:  
-It's this is - And the leather straps and the the mount for it and all that. It's it's what spun aluminum.
+It's this is - And the leather straps and the mount for it and all that. It's it's what spun aluminum.
 
 [00:12:47] Adam:  
 Yeah, spun aluminum. It's heavy. It's got real leather in the back. It's just a great piece.
@@ -659,7 +659,7 @@ and you're right because those are three very good categories.
 So I have my things on the list.
 
 [00:14:01] Will:  
-Well, it's good that somebody's prepared. I don't. I so I have unsuccessfully tried to become a minimalist over the last few years. So I I have been actively trying to not acquire new things.
+Well, it's good that somebody's prepared. I don't. I so I have unsuccessfully tried to become a minimalist over the last few years. So I have been actively trying to not acquire new things.
 
 [00:14:23] Adam:  
 Fascinating.
@@ -923,7 +923,7 @@ and this past weekend was the final weekend of the final stop.
 Oh, thanks for telling us, Norm.
 
 [00:19:09] Norm:  
-Well, they're going to go. It's going to go around again. But the exhibit was fantastic. I got to see the inside of Vader's helmet, which yeah was was amazing.
+Well, they're going to go. It's going to go around again. But the exhibit was fantastic. I got to see the inside of Vader's helmet, which yeah was amazing.
 
 [00:19:21] Adam:  
 The episode three Vader's helmet.
@@ -1025,7 +1025,7 @@ You can buy a three-foot Millennium Falcon. Master replicas made one, and they'r
 Oh, that had to be 50 or 60 pounds.
 
 [00:21:01] Adam:  
-Oh, that made me so mad when I got it, and it’s the painting job was was genuinely terrible.
+Oh, that made me so mad when I got it, and it’s the painting job was genuinely terrible.
 
 [00:21:01] Norm:  
 so you couldn’t pick it up and go. Rrrrr.
@@ -1052,7 +1052,7 @@ And They'll sell what 5,000 of them at most.
 Right.
 
 [00:22:05] Adam:  
-It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
+It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
 
 [00:22:05] Norm:  
 how are you painting it?
@@ -1247,10 +1247,10 @@ perfect. So I shouldn’t have said that.
 But I saw technically they’re completely accurate.
 
 [00:28:00] Will:  
-But yeah, like I I feel like the stuff that you like I look at the Indiana Jones. I'm I've been looking at the Indiana Jones shelf the entire time we've been talking about this.
+But yeah, like I feel like the stuff that you like I look at the Indiana Jones. I'm I've been looking at the Indiana Jones shelf the entire time we've been talking about this.
 
 [00:28:00] Adam:  
-Now it's bigger than a hand prop, but I have always wanted a complete Ark of the Covenant. Always and actually, so what I've got up there are the cherubs, and I have beautiful sculptures of the bas reliefs that were on the three sides, the the front and two sides of the Ark of the Covenant. And I have been talking to a guy who's doing some castings about getting the the lip molding. But where the hell would you put it? It's giant.
+Now it's bigger than a hand prop, but I have always wanted a complete Ark of the Covenant. Always and actually, so what I've got up there are the cherubs, and I have beautiful sculptures of the bas reliefs that were on the three sides, the front and two sides of the Ark of the Covenant. And I have been talking to a guy who's doing some castings about getting the lip molding. But where the hell would you put it? It's giant.
 
 [00:28:00] Will:  
 I mean, you just have to hang a do not open sign on it, right?
@@ -1382,7 +1382,7 @@ or Mercury gloves for that matter.
 Right, Mercury era or even more modern. You know, the fiberglass shell, the stuff that the shuttle, the EMUs, the shuttle astronauts wear.
 
 [00:31:26] Will:  
-Right I, I love those orange, the orange jumpsuit, the pressure suits that they use during launch and take and landing.
+Right I love those orange, the orange jumpsuit, the pressure suits that they use during launch and take and landing.
 
 [00:31:30] Unknown speaker:  
 The emergency pressure suits for, yeah.
@@ -1400,7 +1400,7 @@ Yeah, I got to imagine there are a lot of those that they made. Lots of those ov
 Well, I don't think I’m going to buy one.
 
 [00:31:36] Will:  
-No, no, no. I mean. But yeah, I, I, I would assume that there is a lot of unflown leftovers that will be,
+No, no, no. I mean. But yeah, I would assume that there is a lot of unflown leftovers that will be,
 
 [00:31:36] Adam:  
 yeah, you are probably,
@@ -1487,7 +1487,7 @@ The I have to assume that that preservation goes the same way.
 Yeah.
 
 [00:33:24] Will:  
-And I got I I bet a lot of the replica the people who build replicas of props have the kind of obsessive attention to detail
+And I got I bet a lot of the replica the people who build replicas of props have the kind of obsessive attention to detail
 
 [00:33:24] Adam:  
 Oh, yeah, yeah, yeah.

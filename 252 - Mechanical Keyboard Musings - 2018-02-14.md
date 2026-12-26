@@ -350,7 +350,7 @@ When Lego first came out with the space Legos, and you could buy that little sla
 Oh yeah, yeah, computer console.
 
 [00:08:47] Adam:  
-I had I never had enough of those for the secret. Control rooms that I was building in all of my playsets, and so I I still have in my Legos too that I hand drew onto like a white Lego.
+I had I never had enough of those for the secret. Control rooms that I was building in all of my playsets, and so I still have in my Legos too that I hand drew onto like a white Lego.
 
 [00:09:01] Will:  
 If you with the right pressure, you could have been an evil mad scientist with the with a secret underground lair, couldn't you?
@@ -431,7 +431,7 @@ and your number, numerical,
 yeah, numerical, yeah.
 
 [00:10:03] Will:  
-I I'll have to look. I I'm on a couple. I'm on some mechanical keyboard forums.
+I'll have to look. I'm on a couple. I'm on some mechanical keyboard forums.
 
 [00:10:03] Adam:  
 It's a deep dive.
@@ -1067,7 +1067,7 @@ Drone swarm was that pre-recorded or live?
 I believe it was live. It's hard to tell on TV.
 
 [00:25:19] Adam:  
-Was Was Damian Kulash riding one?
+Was Damian Kulash riding one?
 
 [00:25:21] Will:  
 Oh, Damian Kulash.
@@ -1412,7 +1412,7 @@ Yes,
 she can't be an awful person.
 
 [00:34:02] Adam:  
-Yeah, it it's a beautiful wrinkle, and Danson Danson makes the Danson does the turn. Yeah, I mean, there's a reason that he's like one of the greatest TV actors ever.
+Yeah, it's a beautiful wrinkle, and Danson Danson makes the Danson does the turn. Yeah, I mean, there's a reason that he's like one of the greatest TV actors ever.
 
 [00:34:16] Will:  
 So, is this a redemptive arc? Is this, are we going to see the redemption of you?
@@ -1520,7 +1520,7 @@ Fantastic show.
 Really,
 
 [00:36:21] Adam:  
-really, really great. The the guy who created the show again, his name escapes me. Jonathan. God, he's a genius storyteller. I participated in a storytelling night in which he was the closer, and I will aspire the rest of my life to tell a story as funny and engaging as what he held the audience captivated with. And then a year later, he came out with Bored to Death, and Bored to Death is endlessly hilarious,
+really, really great. The guy who created the show again, his name escapes me. Jonathan. God, he's a genius storyteller. I participated in a storytelling night in which he was the closer, and I will aspire the rest of my life to tell a story as funny and engaging as what he held the audience captivated with. And then a year later, he came out with Bored to Death, and Bored to Death is endlessly hilarious,
 
 [00:36:21] Unknown speaker:  
 fascinating.
@@ -1586,7 +1586,7 @@ laptops.
 Yeah. Okay.
 
 [00:37:48] Adam:  
-Right. So this is these are laptops that they're using, and this one has like silver inlaid with turquoise and and semi precious stones, and it turns out to come from this American Native American. Compound in the Southwest called the Sandbenders that hand cast computer bodies for for putting in your components. And yes, I would love to make a sandbender computer body.
+Right. So this is these are laptops that they're using, and this one has like silver inlaid with turquoise and semi precious stones, and it turns out to come from this American Native American. Compound in the Southwest called the Sandbenders that hand cast computer bodies for putting in your components. And yes, I would love to make a sandbender computer body.
 
 [00:38:11] Will:  
 So I've been thinking about how to cool, like a the ASICs now are small enough that you can put them into a thing that doesn't have any airflow or has minimal airflow, and it would be pretty easy to do that with like a Raspberry Pi or something like that these days. But like the depiction of the footage, right? The found footage in pattern recognition, I think the Cayce Pollard one is is fascinating. Like there's just these little clumps of footage, and people are trying to figure out what they mean. And there, it turns out there's just a neurodiverse person in Moscow. Oh, sorry, massive spoilers. Anyway, just read the book. It's really good pattern recognition. All of them are good. He has a new book coming out this fall. I got a note.

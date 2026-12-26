@@ -59,7 +59,7 @@ Reed Pop is the organizer, and front of house, back of house. It's a different f
 doesn't engulf the city because New York is much bigger, and so if we're on the way on the west side, there's nothing over there.
 
 [00:01:09] Norm:  
-It's subwayable. People travel from all over the five boroughs and pop out, and then at night they they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
+It's subwayable. People travel from all over the five boroughs and pop out, and then at night they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
 
 [00:01:19] Adam:  
 The diversity of the New York City Comic Con blows everything I've I've attended away. I mean,
@@ -230,7 +230,7 @@ June. Yeah, so it was right, right time for that to like peak.
 Yeah.
 
 [00:05:21] Will:  
-So so like New York Comic Con has always been really interesting to me because I assume it's like when we go to Maker Faire here and when we went to Maker Faire in New York, they kind of have it's like going to Canada, right? Everybody speaks the same language, everything's the same. It's the same event. It's
+So like New York Comic Con has always been really interesting to me because I assume it's like when we go to Maker Faire here and when we went to Maker Faire in New York, they kind of have it's like going to Canada, right? Everybody speaks the same language, everything's the same. It's the same event. It's
 
 [00:05:34] Adam:  
 a little twisted, right? Yes, exactly right.
@@ -428,7 +428,7 @@ you like velcro the pads on,
 and everything is velcro and buttons and snaps. Yeah,
 
 [00:09:10] Adam:  
-I would like to. I, I've been thinking about how to approach this since the con, but I'd like to talk to the folks out there who attend cons and love to take pictures of people in costume. And I have a couple of pet peeves that I encountered out on the floor. If you see someone in a big covered costume, like a Chewbacca or a Stormtrooper, and you want to take their picture, if you just poke them in the back and hope that they'll turn around, after a very short time, it feels just like you are being seriously violated. Like it's hard to move around in a costume where your whole face is covered because you usually have limited sight, you have limited ability to turn on a dime. You are in a very crowded space, and so simply poking. Me is maybe one of the worst ways to try and get a photo, and also calling out Chewie, Chewie, Chewie, Chewie, when there's a whole crowd of people all yelling Chewie. Also, look, I recognize that it's a crowded space, and you see this costume, and you want a picture of it. But please, put yourself in the mind, is my request of the person who's wearing that costume. Stand in front of them and go, " Hey, can I take a picture?" And they will always say yes. It's why we cosplay; we want to take those pictures. But boy, is it hard when people are poking. I've had people poke me while I'm taking pictures with children and families and stuff, and it's like, dude, can you not see what's happening here?
+I would like to. I've been thinking about how to approach this since the con, but I'd like to talk to the folks out there who attend cons and love to take pictures of people in costume. And I have a couple of pet peeves that I encountered out on the floor. If you see someone in a big covered costume, like a Chewbacca or a Stormtrooper, and you want to take their picture, if you just poke them in the back and hope that they'll turn around, after a very short time, it feels just like you are being seriously violated. Like it's hard to move around in a costume where your whole face is covered because you usually have limited sight, you have limited ability to turn on a dime. You are in a very crowded space, and so simply poking. Me is maybe one of the worst ways to try and get a photo, and also calling out Chewie, Chewie, Chewie, Chewie, when there's a whole crowd of people all yelling Chewie. Also, look, I recognize that it's a crowded space, and you see this costume, and you want a picture of it. But please, put yourself in the mind, is my request of the person who's wearing that costume. Stand in front of them and go, " Hey, can I take a picture?" And they will always say yes. It's why we cosplay; we want to take those pictures. But boy, is it hard when people are poking. I've had people poke me while I'm taking pictures with children and families and stuff, and it's like, dude, can you not see what's happening here?
 
 [00:10:40] Will:  
 You've got to wear the Baymax costume sometime, Adam.
@@ -485,7 +485,7 @@ it's scary in a big crowd, like even without the suit on. And the thing that I t
 Yeah.
 
 [00:13:13] Will:  
-At at minimum, and often it's really uncomfortable to walk around in that stuff. So you have to be respectful of people's time.
+At minimum, and often it's really uncomfortable to walk around in that stuff. So you have to be respectful of people's time.
 
 [00:13:34] Adam:  
 It's totally true. And again, the answer is always going to be yes when you ask questions about the costume; they're going to love to talk about it because they worked hard on it. When I was going around in the ape mask and taking pictures of people, I got some great stories from folks about the build of their costumes, and that's. Totally delightful.
@@ -671,7 +671,7 @@ that could have to do with this, like the individual screen, the projection, lik
 No, but Dolby Vision is the screen technology.
 
 [00:19:43] Will:  
-No, no, I, I, I know. I am just saying, like that's the kind of thing that the theater by theater could be different.
+No, no, I know. I am just saying, like that's the kind of thing that the theater by theater could be different.
 
 [00:19:48] Norm:  
 If you are watching in New York and you are going to AMC 25. Dolby Vision, 100%, and the audio.
@@ -980,7 +980,7 @@ But I was going to say the whole infantilizing an oppressed minority is a we hav
 I wasn't saying that.
 
 [00:29:56] Will:  
-No, no, no, no. I know, but I'm just saying like that. I think that that is a deliberate choice by the film. Probably this one, maybe not so much on. Blade Runner originally to to highlight that the replicants are a created slave race to drive. I mean, that's the that that's the that's the non superficial theme of the film. And
+No, no, no, no. I know, but I'm just saying like that. I think that that is a deliberate choice by the film. Probably this one, maybe not so much on. Blade Runner originally to highlight that the replicants are a created slave race to drive. I mean, that's the that that's the that's the non superficial theme of the film. And
 
 [00:30:15] Norm:  
 I mean, and from a macro level, that's what makes this so awesome: is that it's Roy Batty's story, it's not Deckard's story. And then, I mean, he dies at the end, and it is Roy Batty's theme.
@@ -1004,13 +1004,13 @@ They play time to die.
 And they play Time to Die. The theme comes out. It's snowflakes as opposed to rain.
 
 [00:30:35] Adam:  
-And so he has, I I believe, learned what it means to love because he has learned to sacrifice himself for another. And
+And so he has, I believe, learned what it means to love because he has learned to sacrifice himself for another. And
 
 [00:30:41] Norm:  
 and he's told to have a purpose is to be the closest they can be to human.
 
 [00:30:41] Adam:  
-Exactly. But so so I can I I think that the idea to me isn't to be human; it's another evolution of sentience. That's to me. There is a difference, and look, the end of the movie has Deckard and K, and again, Deckard's replicant. Deckard's a replicant.
+Exactly. But so I can I think that the idea to me isn't to be human; it's another evolution of sentience. That's to me. There is a difference, and look, the end of the movie has Deckard and K, and again, Deckard's replicant. Deckard's a replicant.
 
 [00:31:07] Norm:  
 I think Deckard’s
@@ -1022,7 +1022,7 @@ totally a replicant, and we can talk about this in a minute.
 We will.
 
 [00:31:08] Adam:  
-Deckard and K, both replicants, climb out of the water at the end of the movie. Where does life begin? It begins in the oceans, and it crawls up on the shore. They like they're they're not beating us over the head with it because it took me a time to think about it and really be like, oh yeah, that's a lovely kind of visual metaphor. Anyway, those were the those the the end of crawling out of the ocean and the Joi arc were the two things I've been spending a lot of time thinking about.
+Deckard and K, both replicants, climb out of the water at the end of the movie. Where does life begin? It begins in the oceans, and it crawls up on the shore. They like they're they're not beating us over the head with it because it took me a time to think about it and really be like, oh yeah, that's a lovely kind of visual metaphor. Anyway, those were the those the end of crawling out of the ocean and the Joi arc were the two things I've been spending a lot of time thinking about.
 
 [00:31:35] Norm:  
 And I think intentionally, the Joi arc is something that they want people. I mean, it carries the plot through because his decision at the end, once he has his false savior narrative come to a close, and which is the gut punch in the film. All of Denny’s films have a big gut punch. Big gut punch for him, and they do a great job of being one step ahead of you. They start off with he's a replicant. No no question about it. Let's not have that be the thing of the movie.
@@ -1055,7 +1055,7 @@ And then they use Joi to reinforce that because she fuels it. She convinces you 
 That that is what annoyed me because that felt to me like they were oh hey in case people didn't pick up the subtle cues that were liberal, liberally sprinkled throughout the first third of the movie. Hey, we gotta really say you're the special.
 
 [00:32:38] Norm:  
-Well, but that's also defines her her character. Is that she says what you want to hear?
+Well, but that's also defines her character. Is that she says what you want to hear?
 
 [00:32:44] Will:  
 Well, that's true.
@@ -1127,7 +1127,7 @@ I think I, I think absolutely.
 I think so. I think yeah, I think. I mean, the billboard's so big. The fact that he spends his money on it to play house, like he so desperately wants to,
 
 [00:33:52] Will:  
-and like it was a precious thing, like that that pocket projector thing was was a
+and like it was a precious thing, like that that pocket projector thing was a
 
 [00:33:52] Adam:  
 the emanator,
@@ -1328,7 +1328,7 @@ Right. That is the power dynamic of a slave owner relationship.
 Yeah. Robin Wright invests that part with so much awesome. She does all these secondary pauses of like, mm, mm, yeah, okay, now I understand this for what this is. All right, moving on.
 
 [00:37:42] Will:  
-Well, and the beats that give you a moment to process what you just got is the thing that that like that that that I I just can't imagine having the presence of mind while you're in a scene to come in and say, look, we need to give the audience a moment. Like I know what my reaction to this would be.
+Well, and the beats that give you a moment to process what you just got is the thing that that like that that that I just can't imagine having the presence of mind while you're in a scene to come in and say, look, we need to give the audience a moment. Like I know what my reaction to this would be.
 
 [00:37:58] Adam:  
 Well, and when you're talking about that, yeah, that's where Harrison Ford's performance.
@@ -1598,7 +1598,7 @@ Hail Caesar,
 Hail Caesar, yeah.
 
 [00:46:16] Adam:  
-He is he, and he famously does not have have other people do his second unit. He is in charge of the camera for everything that they're shooting. It is an incredibly deliberate film, and Denis said.
+He is he, and he famously does not have other people do his second unit. He is in charge of the camera for everything that they're shooting. It is an incredibly deliberate film, and Denis said.
 
 [00:46:16] Unknown speaker:  
 Oh, my God.
@@ -1625,7 +1625,7 @@ Yeah, and Deakins has no single look because it's masterful in service of a dire
 as well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, and deteriorated,
 
 [00:47:54] Adam:  
-right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
+right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
 
 [00:48:31] Will:  
 Well, so I saw a screening that Jared Leto was interviewed after, and he said that a shocking amount of the stuff that they worked on was actual practical sets. So I, I nobody asked him, I didn't get to talk to him afterwards, but I think he meant since he was mostly in that office set. Yeah,
@@ -1964,7 +1964,7 @@ Right. So if having babies is more means of production, then it's not really abo
 Yeah.
 
 [00:56:56] Norm:  
-And that, I think that you can make the argument that the film would be more meaningful if the replicants realize that they they're just as equal all along. It's not some mechanical thing that separates them.
+And that, I think that you can make the argument that the film would be more meaningful if the replicants realize that they're just as equal all along. It's not some mechanical thing that separates them.
 
 [00:57:15] Unknown speaker (Norm or Adam):  
 Did you get?
@@ -2015,7 +2015,7 @@ Yeah,
 Jared chose a very man, Jared Leto. Amazing actor chose a very mannerist approach to Wallace's performance. I felt like and he spends a lot of the time in the film explaining why he's the bad guy. I'm not saying that as a negative, but he kind of like, you know, the killing of the replicant model that he's reviewing because he's angry that they found a child, but he still hasn't been able to figure out. It's like it's woken up this old wound in him that he can't make these fast enough. He wants domination. He's in the empire business. But in the first this, it's a lot to go over. There's a lot of exposition in Niander Wallace's character's role.
 
 [00:59:31] Will:  
-So so I the screen I saw he was interviewed afterwards, and there were two things. One is that that I don't think they hit this in the movie very hard, but there's a moment in the beginning where he said where literally it becomes clear that Wallace. Saved the humanity from the blackout. He he's responsible for food
+So I the screen I saw he was interviewed afterwards, and there were two things. One is that that I don't think they hit this in the movie very hard, but there's a moment in the beginning where he said where literally it becomes clear that Wallace. Saved the humanity from the blackout. He's responsible for food
 
 [00:59:47] Unknown speaker (Norm or Will):  
 production post
@@ -2045,7 +2045,7 @@ Well, his motivation is pure, but his execution is undeniably evil.
 Again, he's given so much expositional dialogue to cover that yeah, it's a lot of heavy lifting to do.
 
 [01:01:45] Will:  
-Yeah, he explains most of the stuff that's I think in the anime. In in that first kind of monologue.
+Yeah, he explains most of the stuff that's I think in the anime. In that first kind of monologue.
 
 [01:01:45] Unknown speaker (Norm or Will):  
 Right, right, yeah.
@@ -2204,7 +2204,7 @@ Yeah. God, I'm trying to think of what else.
 I completely forgot about that.
 
 [01:05:17] Adam:  
-I love, so, I I asked Denis. I said, " When you started making this, did you just make a list of all the ways you you you could fuck it up so that you didn't? Because among the one of the things, the questions I had was, what's the opening shot going to be? Is it going to be the Hades landscape? Is it going to be a version of the Hades landscape? A lot of filmmakers would have made that choice. Oh, let me upgrade, update the Hades landscape. Denis, not even close. In fact, the the cityscapes. It was when I saw Sicario that I thought, oh, his cityscapes and Blade Runner are going to be amazing.
+I love, so, I asked Denis. I said, " When you started making this, did you just make a list of all the ways you you you could fuck it up so that you didn't? Because among the one of the things, the questions I had was, what's the opening shot going to be? Is it going to be the Hades landscape? Is it going to be a version of the Hades landscape? A lot of filmmakers would have made that choice. Oh, let me upgrade, update the Hades landscape. Denis, not even close. In fact, the the cityscapes. It was when I saw Sicario that I thought, oh, his cityscapes and Blade Runner are going to be amazing.
 
 [01:05:17] Unknown speaker (Adam or Norm):  
 And it paid off.
@@ -2231,7 +2231,7 @@ USSR, like brutalist architecture, which is totally makes sense because 30 years
 Well, I just want to, as a slight aside, I've seen questions about this. On the comments on tested for regular listeners of the podcast, that's my compressor kicking in and refilling with air. Sorry about that.
 
 [01:06:57] Will:  
-so, so one of the things that's interesting - it's a world without wood, right? When the, when without
+so one of the things that's interesting - it's a world without wood, right? When the, when without
 
 [01:07:02] Adam:  
 organic material,

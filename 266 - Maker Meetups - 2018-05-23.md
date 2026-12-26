@@ -356,19 +356,19 @@ brother,
 preach to me.
 
 [00:08:28] Adam:  
-I will tell you that I only found out. I've said this last year. I only found out that it was called the Sunday sermon a couple years ago. That it had been informally called that long before I knew that that was what it was being referred to, and now last year I kind of I I pushed towards that. This year, I also pushed towards that, but not. It wasn't like I was. Oh no, that's not me. That's Norm.
+I will tell you that I only found out. I've said this last year. I only found out that it was called the Sunday sermon a couple years ago. That it had been informally called that long before I knew that that was what it was being referred to, and now last year I kind of I pushed towards that. This year, I also pushed towards that, but not. It wasn't like I was. Oh no, that's not me. That's Norm.
 
 [00:08:55] Will:  
 Norm did it. That Norm right there.
 
 [00:08:56] Adam:  
-This year, I I knew that I wanted to talk about sharing ideas and things and materials and processes. I knew I wanted to talk about sharing your toys, and that's the only thing I held in my brain. So this is sometimes how I do this. I just held that thought in my brain. And Sunday morning, I got up at seven a.m. and in 90 minutes, I wrote that 14-minute piece that I spoke, and I was really surprised where it went. I said that on stage, I was I didn't realize it was going to go this philosophical, as it were. But I was really pleased with how it came out, and the response has been incredibly lovely.
+This year, I knew that I wanted to talk about sharing ideas and things and materials and processes. I knew I wanted to talk about sharing your toys, and that's the only thing I held in my brain. So this is sometimes how I do this. I just held that thought in my brain. And Sunday morning, I got up at seven a.m. and in 90 minutes, I wrote that 14-minute piece that I spoke, and I was really surprised where it went. I said that on stage, I was I didn't realize it was going to go this philosophical, as it were. But I was really pleased with how it came out, and the response has been incredibly lovely.
 
 [00:09:34] Norm:  
 Yeah, we're gonna put the full audio of that after this podcast. But you said it didn't it went somewhere you didn't expect. Is in form like in structure or just in theme? Like what was it before it ended up being? What it ended up being?
 
 [00:09:48] Adam:  
-Um, well, so I just started by talking about the different ways in which people haven't shared with me in the past, and how I found that, and the ways in which I find sharing again, my stuff, my processes, my knowledge, my things how I find that to be invigorating and self-perpetuating in terms of the energy it takes to make stuff and to be part of a community. But the probably the last couple of minutes, I I just went straight towards the raw philosophy of why that's so important to me and why so it's so important right now. And then I talked about being able to listen to other people's stories. I've talked a lot about telling our stories, and frankly, lately I've been confronting the fact that there are many situations in which I don't listen enough. This has been something. This has been something that I've known about and been dealing with my whole life. But I decided to talk about that on stage and not from a vantage point of I know this, so you should follow this. It's that we really need to listen to the stories of the people whose experience is radically different than ours. And I I it I was surprised when I wrote it how true this was. But I said shutting out the voices of others has never been a path to greatness. This is like. That is one of the most unassailable things I have ever written down. Of like, yep, nope, that checks out. I am never, I can defend that with my life.
+Um, well, so I just started by talking about the different ways in which people haven't shared with me in the past, and how I found that, and the ways in which I find sharing again, my stuff, my processes, my knowledge, my things how I find that to be invigorating and self-perpetuating in terms of the energy it takes to make stuff and to be part of a community. But the probably the last couple of minutes, I just went straight towards the raw philosophy of why that's so important to me and why so it's so important right now. And then I talked about being able to listen to other people's stories. I've talked a lot about telling our stories, and frankly, lately I've been confronting the fact that there are many situations in which I don't listen enough. This has been something. This has been something that I've known about and been dealing with my whole life. But I decided to talk about that on stage and not from a vantage point of I know this, so you should follow this. It's that we really need to listen to the stories of the people whose experience is radically different than ours. And I I it I was surprised when I wrote it how true this was. But I said shutting out the voices of others has never been a path to greatness. This is like. That is one of the most unassailable things I have ever written down. Of like, yep, nope, that checks out. I am never, I can defend that with my life.
 
 [00:11:22] Norm:  
 And I love that sharing defies the laws of physics.
@@ -383,7 +383,7 @@ Yeah. Fight entropy, man.
 Yeah. But also like sharing and listening are the acts, but generosity, which is what you started with, is the motivation.
 
 [00:11:37] Adam:  
-Well, and it's this, and it's the side product. I mean, sitting there and listening to someone else's experience and watching and really engaging. Look, I I recently a few weeks ago I was at dinner with someone who was being a little bit of a blowhard, and I was watching them talk to me, and I was thinking, Wow, this is a little boring. But then I was thinking, how many people have I buttonholed from the other side of this exact equation? How many? Oh my God, so many! I am going to sit here and listen to this guy, and I'm going to ask him more questions about the things he's talking about, and I watched. Him just light up, and I was like, " Right, we all want to be seen and heard, and it's it's a it's a great practice to listen. And I I I am not as good at it as I wish I was, and I seek to be better.
+Well, and it's this, and it's the side product. I mean, sitting there and listening to someone else's experience and watching and really engaging. Look, I I recently a few weeks ago I was at dinner with someone who was being a little bit of a blowhard, and I was watching them talk to me, and I was thinking, Wow, this is a little boring. But then I was thinking, how many people have I buttonholed from the other side of this exact equation? How many? Oh my God, so many! I am going to sit here and listen to this guy, and I'm going to ask him more questions about the things he's talking about, and I watched. Him just light up, and I was like, " Right, we all want to be seen and heard, and it's it's a it's a great practice to listen. And I am not as good at it as I wish I was, and I seek to be better.
 
 [00:12:32] Norm:  
 Yeah, I think that's all there to say about it. It's worth totally listening to the videos on the site. But again, if you're listening to the podcast, [unclear: we’re going to / I’m going to / I want to] put that at the end of the podcast.
@@ -449,7 +449,7 @@ It's, it's. I mean, they call it the world's greatest show and tell, but I think
 [unclear: Share in person / To share and tell / It’s a shame],
 
 [00:15:53] Will:  
-yeah. Well, and and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
+yeah. Well, and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
 
 [00:16:01] Norm:  
 prosthesis.
@@ -1037,7 +1037,7 @@ The, actually the IC chip. It was just a port. It was just a port. I'm like, we'
 [unclear: There’s a socket. I’m like, let’s just solder it on / You have to solder it on / There’s a socket. Oh my God. There’s a socket. You have to solder it on]?
 
 [00:29:52] Norm:  
-It's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, " Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it it wasn't. It was like two years ago or whatever.
+It's not in the bag, or it was in the mag. So I'm like, what do we do? Oh, this this shoot is a bust. So we look at the instructions, and the person who made the kit has his contact phone number on there, an email, and says, " Call me if you run into problems." I'm like, no way. Like, first of all, is this a kit that was made like 10 years ago? No way, right? Like, it wasn't. It was like two years ago or whatever.
 
 [00:29:52] Adam:  
 Yeah.
@@ -1067,7 +1067,7 @@ I described my problem. They knew exactly the kit I was talking about. That pers
 Amazing.
 
 [00:30:41] Norm:  
-And that he and he tested. We tested there. And then I hung out for like half an hour in his garage, looking at his his scratch builds, his model kits, and learned that there's a model kit club that's like half a mile from my house in San Francisco that meets every month.
+And that he and he tested. We tested there. And then I hung out for like half an hour in his garage, looking at his scratch builds, his model kits, and learned that there's a model kit club that's like half a mile from my house in San Francisco that meets every month.
 
 [00:30:56] Adam:  
 Oh wow! There you go. So I know what you're doing next month.
@@ -1151,7 +1151,7 @@ Hello. All right. I can't shake hands with everyone yet. Hello, hello, Maker Fai
 Ah,
 
 [00:33:35] Adam:  
-here's another year. I I've been thinking about what I was going to say this morning for weeks. I wrote it down this morning, and I didn't expect it to go where it went. But here we go.
+here's another year. I've been thinking about what I was going to say this morning for weeks. I wrote it down this morning, and I didn't expect it to go where it went. But here we go.
 
 My life is centered around the stories that we tell each other. It is centered around the products of our making, and the stories that those objects bring with them, as well as the stories they tell. But I have ignored, sometimes, a key aspect of what happens when we make, and that aspect is generosity. Our making, in and of itself, is a radical and deeply generous human act. When we construct, code, sew, or bake something new into existence, we are no longer passive observers or simple receivers of the realities around us. We declare ourselves participants. We are installing light on a path that others may choose to follow. Whenever we put something into the world that didn't exist, we're trying to solve a problem that we see. It might simply be. How to paint a portrait of a person in front of us, or it might be how to elicit a specific emotion with sound. It might be how to safely pull a shark from the water for tagging with $20 worth of local hardware. It might be how to turn oneself into an approximation of a favorite superhero, or how to bypass a local crumbling infrastructure to ensure the safe distribution of medicine to far-flung and hard-to-serve communities.
 

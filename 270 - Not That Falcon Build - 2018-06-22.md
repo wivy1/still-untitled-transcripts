@@ -431,7 +431,7 @@ and deeply satisfying to figure, shunk shunk shunk, and figure it out, and then 
 Mm-hmm.
 
 [00:10:15] Adam:  
-and glue and and you know the the structural aspect involved. We were like lifting whole layers that were falling apart as we're moving them into place.
+and glue and you know the structural aspect involved. We were like lifting whole layers that were falling apart as we're moving them into place.
 
 [00:10:15] Unknown speaker:  
 Oh my God.
@@ -458,7 +458,7 @@ I didn't. I didn't cop to that. So when I showed up and I was like, Jen, Jen, wh
 Oh, that’s awesome.
 
 [00:10:48] Adam:  
-They they basically, Jen also looked at this. Spectrum online did a bunch of color spectrum research and gave people, I think, a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
+They basically, Jen also looked at this. Spectrum online did a bunch of color spectrum research and gave people, I think, a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
 
 [00:11:13] Will:  
 Stuff you can, okay,
@@ -524,7 +524,7 @@ it would be a little loud.
 It would be a little loud, but the real trick would be get enough people where you can get your own car, right? And you can attach it to the train, or you just take over the whole thing, and it's all just you and your folks. That would be amazing.
 
 [00:12:27] Will:  
-Well, so so my friend was saying that like they you guys set up the meals, you asked the conductor to set up the meals so that all of your group would kind of be seated in the same sitting, and you'd be able to like mix and mingle and meet new people every time. And she said it was amazing.
+Well, so my friend was saying that like they you guys set up the meals, you asked the conductor to set up the meals so that all of your group would kind of be seated in the same sitting, and you'd be able to like mix and mingle and meet new people every time. And she said it was amazing.
 
 [00:12:42] Adam:  
 It's exactly how it went. It was really lovely, and the observation car too. We would like get up really early and look at, and so you leave Los Angeles at like six p.m. You have dinner, you see the view of you know the various Los Angeles train stations on your way out west, east, sorry, and then you wake up and you're in the desert and The view out the window feels like it could be Wild Wild West. You know, it is. It's just it hasn't changed in 150 years since
@@ -578,7 +578,7 @@ yeah Justice League
 Justice League
 
 [00:15:09] Norm:  
-and and the creativity because you know design constraint isn't it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
+and the creativity because you know design constraint isn't it's cosplay right you have to think of it as not just building a vehicle you're building something for a kid to be able to play in so there's a lot of interactivity and a lot of creativity it goes like the Aquaman one in the Justice League lineup was probably the most so cool little seahorses
 
 [00:15:28] Will:  
 Did you actually go underwater
@@ -689,7 +689,7 @@ Yeah, so we're coming up on 16, 14, 15 years next year. I guess
 it's the thing that I kept saying is that it was felt so lucky that MythBusters came of age of alongside the whole maker movement and got to like hand in hand to a certain extent to be part of that. It felt like the most ideal time for that.
 
 [00:17:57] Will:  
-I mean, there there was a reason it resonated so well. Yeah, at that moment, right? And and that I think that had a lot to do with it.
+I mean, there there was a reason it resonated so well. Yeah, at that moment, right? And that I think that had a lot to do with it.
 
 [00:18:04] Norm:  
 That’s so bizarre in my mind. Like growing up with that, like I grew up with that, and there are now kids who grew up. And like kids who had first robotics and don't know a world without
@@ -761,7 +761,7 @@ If you if you're familiar with my TED talk about the Maltese Falcon, it's my pro
 You got to spend some time with a.
 
 [00:20:48] Adam:  
-And so I I took a ton of photos and sent them to a friend at Autodesk, and we'll cover all this on tested. And they did some photogrammetry extrapolation from my pictures, but my pictures were not taken by someone who knew how to do it for photogrammetry. So there's a lot of detail that they missed, but the overall shape is dead on the money. So they printed me out a rough shape. And now I printed it in microcrystalline wax, jeweler's wax, and I am slowly adding all the details,
+And so I took a ton of photos and sent them to a friend at Autodesk, and we'll cover all this on tested. And they did some photogrammetry extrapolation from my pictures, but my pictures were not taken by someone who knew how to do it for photogrammetry. So there's a lot of detail that they missed, but the overall shape is dead on the money. So they printed me out a rough shape. And now I printed it in microcrystalline wax, jeweler's wax, and I am slowly adding all the details,
 
 [00:21:18] Will:  
 Sculptural detail.
@@ -776,7 +776,7 @@ The you sculpting equivalent of writing 1,000 words a day or whatever.
 I'm trying. I'm trying, Ringo.
 
 [00:21:33] Norm:  
-It's so funny because when you say, " Oh, you you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's they that's press a prompt and type a number, and and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and and collected, like these are all physically sculpted.
+It's so funny because when you say, " Oh, you you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's they that's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
 
 [00:21:33] Adam:  
 Yeah,
@@ -842,7 +842,7 @@ Okay.
 Cool.
 
 [00:23:49] Adam:  
-So yeah, I I should be. We will cover this on tested.
+So yeah, I should be. We will cover this on tested.
 
 [00:23:49] Will:  
 Yeah.
@@ -872,7 +872,7 @@ Yeah. Yeah.
 A lovely kind of like. Yeah.
 
 [00:24:56] Adam:  
-Well, so so I have two Maltese Falcon shelves that are off in the corner there, and one is all. Everyone else's Maltese Falcon. I buy one of everybody.
+Well, so I have two Maltese Falcon shelves that are off in the corner there, and one is all. Everyone else's Maltese Falcon. I buy one of everybody.
 
 [00:25:05] Will:  
 Yeah, I got one of those and scanned it and put it in the Adam episode.
@@ -1193,7 +1193,7 @@ Somebody who I didn't know. Yeah. It's and the kid from that '70s show is in it.
 right? You know the Predator franchise has my favorite tagline of any movie ever, which is Predator Two, where Predator visits New York City, and the tagline is, " He's in town with a few days to kill."
 
 [00:30:57] Will:  
-Oh, that's so good. So, so yeah, like
+Oh, that's so good. So, yeah, like
 
 [00:31:00] Adam:  
 that's the Danny Glover Predator movie.
@@ -1613,7 +1613,7 @@ Yes, it is.
 Yeah, yeah. That's his cameo in that one.
 
 [00:39:29] Adam:  
-John Ratzenberger used to host a Travel Channel show, I think called Made in America. If I remember correctly, he visited factories around the country. And when I was an early Discovery talent, and as I said last week on the podcast Anthony Bourdain was my smoking buddy off in the corner of Discovery events. Ratzenberger also was was somebody that I ran into a bunch at these different things, and he was a real sweetie pie.
+John Ratzenberger used to host a Travel Channel show, I think called Made in America. If I remember correctly, he visited factories around the country. And when I was an early Discovery talent, and as I said last week on the podcast Anthony Bourdain was my smoking buddy off in the corner of Discovery events. Ratzenberger also was somebody that I ran into a bunch at these different things, and he was a real sweetie pie.
 
 [00:39:55] Will:  
 Please tell me he just told you extensively, lots and lots of trivia about things you didn't care about.
@@ -1655,7 +1655,7 @@ The dinosaur shooting the dinosaurs at the end of the Nerf video was Norm's idea
 I I'm a big fan of shooting Norm with things. I think that yeah, the more things you can shoot Norm with, the better off we all are.
 
 [00:40:51] Adam:  
-Julia was. I showed her the finale this morning, and she was wondering which one of the dinosaurs was Was the one going like this? Was that Ryan?
+Julia was. I showed her the finale this morning, and she was wondering which one of the dinosaurs was the one going like this? Was that Ryan?
 
 [00:40:59] Norm:  
 That that might have been Teague.
@@ -1745,7 +1745,7 @@ or 12,
 you still have control. You are still it is you have there's skill involved in riding it, and that's why you're using your muscles.
 
 [00:43:07] Adam:  
-Yeah, I I really really enjoy it. I like it much better than having a controller in my hand. I like that direct one to one control that can’t be -
+Yeah, I really really enjoy it. I like it much better than having a controller in my hand. I like that direct one to one control that can’t be -
 
 [00:43:15] Will:  
 You can use your phone now while you're riding, right?

@@ -317,7 +317,7 @@ Buying something on your phone, you just don't remember.
 It doesn't happen. Doesn't count. Yeah.
 
 [00:05:00] Norm:  
-And then uh and and then lots of toys just pre-order. Lots of pre-order stuff that's not going to.
+And then uh and then lots of toys just pre-order. Lots of pre-order stuff that's not going to.
 
 [00:05:06] Adam:  
 Oh yeah, and then it doesn't come out for like a year and a half.
@@ -827,7 +827,7 @@ It's like four years worth, right?
 Yeah, four seasons worth of episodes. Five maybe. Finally released. They figured out all the contract stuff.
 
 [00:15:21] Will:  
-And they did a film restoration, right? So, so it's actually super high resolution. Looks amazing.
+And they did a film restoration, right? So it's actually super high resolution. Looks amazing.
 
 [00:15:25] Adam:  
 Oh wow!
@@ -1004,7 +1004,7 @@ worked out for you.
 Oh, totally, totally. So I'm very glad I was able to keep my cool because that is this kind of thing that can unhinge you as a dad,
 
 [00:20:31] Will:  
-right? The the things that should be working that are not working is the thing that is the, the - I don't go unhinged very often, but that will do it almost every time. Like Gina, Gina will come into the office. She'll hear me banging around on something. She's like, " Something broken?" I'll be like, " Yeah, just leave me alone." And she just, " I'll see you in a few hours."
+right? The things that should be working that are not working is the thing that is the, the - I don't go unhinged very often, but that will do it almost every time. Like Gina, Gina will come into the office. She'll hear me banging around on something. She's like, " Something broken?" I'll be like, " Yeah, just leave me alone." And she just, " I'll see you in a few hours."
 
 [00:20:31] Adam:  
 Yeah,
@@ -1466,7 +1466,7 @@ Not when I'm there because that's weird. But
 what are you doing, Mom? I'm just watching MythBusters, Mom.
 
 [00:30:19] Adam:  
-But when I met, I, I, I have met more than a few people who told me that it's a Christmas tradition to have MythBusters in the background through the entire Christmas day.
+But when I met, I have met more than a few people who told me that it's a Christmas tradition to have MythBusters in the background through the entire Christmas day.
 
 [00:30:28] Will:  
 The holidays, just in general, are a good time for binge watching of TV. Yeah, it's

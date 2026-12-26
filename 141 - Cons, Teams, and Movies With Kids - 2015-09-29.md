@@ -143,7 +143,7 @@ one how weird it was I stayed one extra day like it goes went till Labor Day Dra
 yeah
 
 [00:02:57] Norm:  
-densely packed all until four a.m. in the morning crazy and and you just affiliate those Spaces with the the atmosphere,
+densely packed all until four a.m. in the morning crazy and you just affiliate those Spaces with the atmosphere,
 
 [00:03:07] Adam:  
 yeah.
@@ -473,7 +473,7 @@ Hmm.
 But yeah, like the things that she reacted to, and the things that the other kids in the audience reacted to, and the things that the adults reacted to, completely different. And it makes it made me really appreciate. How masterfully Pixar is manipulating, simultaneously manipulating the emotions of adults and children in very, very different ways.
 
 [00:14:22] Adam:  
-Do you have a specific example that I mean? I just i I loved Inside Out. I I found it incredibly moving.
+Do you have a specific example that I mean? I just loved Inside Out. I found it incredibly moving.
 
 [00:14:28] Norm:  
 There is just in the writing, a little in jokes. There’s a scene. I mean, there’s this is not spoiler at all because this movie's been out for a long time. A scene where they're running down. There’s a big chase scene, and they go through like the French fry area. She does a pole vault with a joy. Does a pole vault with a French fry. Does a barrel roll afterward, and then licks her hands. And like you don't expect kids to get that, but that's like a little thing that you know when you touch a French fry, you lick your hands after you want to get the salt.
@@ -548,7 +548,7 @@ And there were many movies like that.
 [unclear: stop eating / Eating] those Quaker Oats afterward. Sponsored by
 
 [00:16:49] Will:  
-well, so so we started with stuff like Totoro. You would mention Ghibli films and Totoro, Kiki's Delivery Service, the kind of more, more
+well, so we started with stuff like Totoro. You would mention Ghibli films and Totoro, Kiki's Delivery Service, the kind of more, more
 
 [00:17:00] Adam:  
 there are in the Miyazaki of there are some really sweet ones that don't get at all scary,
@@ -572,7 +572,7 @@ Oh, really? Yeah, I'll loan you the Blu-ray.
 At that age, are the kids getting plot, or is it more just empathy and like mimicking the characters on screen and feeling what the characters are supposed to feel?
 
 [00:17:24] Will:  
-So, so Totoro was the first thing we let her watch, and she watched Totoro a lot. She
+So Totoro was the first thing we let her watch, and she watched Totoro a lot. She
 
 [00:17:31] Adam:  
 is so beautiful.
@@ -662,7 +662,7 @@ She was. She was actually like, no, sharks aren't scary, Dad. They're just fish.
 Yeah, it can happen. You know, the Max Landis has a very funny story. John Landis' son about obviously Max grew up inculcated with movies because there are few people in the world that that know the history of movies better than John. And Max tells a story about having a birthday party. I can't even remember what age it was, like 11 or something like that, and deciding to watch some impossibly scary movie that left every other attendee of the sleepover completely petrified. And Max was like, " What's wrong with everybody?
 
 [00:22:05] Will:  
-It's just a movie. It's not real." I. I I I grew up watching tons of Disney movies. Like that was that was our you know I think Fox and the Hound in the theater and and from that point on
+It's just a movie. It's not real." I. I I I grew up watching tons of Disney movies. Like that was that was our you know I think Fox and the Hound in the theater and from that point on
 
 [00:22:20] Adam:  
 the Rescuers the Borrowers

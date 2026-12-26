@@ -314,7 +314,7 @@ Yeah,
 this thing’s happened.
 
 [00:09:11] Will:  
-And once for example, their high roast bird turkey technique is a wonderful way to cook a turkey. You start at a really high temperature, and then once you get the outside to the kind of look that you want, you turn the oven way down and just let it go until it reaches the internal temperature you want. So that is a technique that once you learn that, for one thing, you can apply it to beef and to pork and to anything else you want to cook. So, so that's the benefit of reading those other that that that the left page is what
+And once for example, their high roast bird turkey technique is a wonderful way to cook a turkey. You start at a really high temperature, and then once you get the outside to the kind of look that you want, you turn the oven way down and just let it go until it reaches the internal temperature you want. So that is a technique that once you learn that, for one thing, you can apply it to beef and to pork and to anything else you want to cook. So that's the benefit of reading those other that that that the left page is what
 
 [00:09:35] Adam:  
 exactly yes the
@@ -347,10 +347,10 @@ like and like a skillet and a frying pan. and a pot. Yeah, you can do
 You have a well equipped kitchen.
 
 [00:10:22] Adam:  
-We do, but we we've also retired and given away a lot of those gadgets. As it turns out, we didn't really need that.
+We do, but we've also retired and given away a lot of those gadgets. As it turns out, we didn't really need that.
 
 [00:10:22] Will:  
-Like Alton's theory, Alton Brown's theory on this is pretty good. His his thing has always been that you don't buy gadgets that only do one thing. It has to be a multitasker, no unitaskers. Well, which is a good approach up to a point.
+Like Alton's theory, Alton Brown's theory on this is pretty good. His thing has always been that you don't buy gadgets that only do one thing. It has to be a multitasker, no unitaskers. Well, which is a good approach up to a point.
 
 [00:10:53] Adam:  
 I find among the things that I can't ever have too many of is you can't have too many baking sheets of different sizes
@@ -404,7 +404,7 @@ The only thing you get by spending more money is a handle that you can put in th
 Well, yes, and you can get. Honestly, when you start to move up in frying pans, a really good seasoned cast iron pan allows you to do to get some much crispier corn breads, and cooking. Thomas Keller has a chicken recipe, or you cook it in the frying pan in the oven, and it's fantastic. And you get a result with that thicker frying pan that you just can't get with.
 
 [00:13:03] Norm:  
-Buy that used, and buy that at at a swapper,
+Buy that used, and buy that at a swapper,
 
 [00:13:03] Will:  
 Yeah, antique store, something like that.
@@ -689,7 +689,7 @@ Not the Hamilton Beach, but the mixer.
 Yeah,
 
 [00:20:08] Adam:  
-yeah. And it it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
+yeah. And it stopped working. Like it worked sometimes, and it didn't work other times. We have it in the freezer. I don't know. Maybe our freezer. It's a long story. At any rate, our toaster crapped out. So we bought a little convection oven, which is actually a magnificent little device and a really nice adjunct.
 
 [00:20:27] Norm:  
 We've had this.
@@ -875,7 +875,7 @@ It's that you have to have the thing, and then you also have to have your phone 
 Oh, wait, I gotta check.
 
 [00:23:45] Will:  
-And I am always short a hand anyway. Yeah, so I I stay away from the iPhone connected stuff.
+And I am always short a hand anyway. Yeah, so I stay away from the iPhone connected stuff.
 
 [00:23:45] Adam:  
 That’s - that is a very reasonable plan.
@@ -905,7 +905,7 @@ The only thing that annoys me about that is that they use it on all the cooking 
 Yes.
 
 [00:24:58] Will:  
-When you see one that's actually been used, oh, it's it's all brown and yeah, but but that's okay.
+When you see one that's actually been used, oh, it's it's all brown and yeah, but that's okay.
 
 [00:25:10] Adam:  
 Absolutely. Yeah. Ours are beat to hell.
@@ -1013,7 +1013,7 @@ One of the when is this airing? When are we gonna
 next week? Probably
 
 [00:27:34] Adam:  
-next week. Pretty close. I I've invested recently in some screens, some sieves,
+next week. Pretty close. I've invested recently in some screens, some sieves,
 
 [00:27:44] Will:  
 like panning for gold.

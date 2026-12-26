@@ -44,7 +44,7 @@ They need the reach. They need the length.
 Yeah, yeah.
 
 [00:01:33] Mary Roach:  
-So, so this is a spatula for the toilet.
+So this is a spatula for the toilet.
 
 [00:01:37] Adam:  
 I yeah, I believe this is a spatula for the toilet.
@@ -56,7 +56,7 @@ For the shuttle toilet.
 Uh huh.
 
 [00:01:41] Mary Roach:  
-Ah, wow. Because the shuttle toilet. No, I don't mean to. See, here I go again. We could now proceed on a solid half hour of the shuttle space toilet. Anyway, yeah, the spat the spatula because there was always there was I thought you were talking about the the spat sat which was a spatula that one of the astronauts was on an EVA outside the shuttle and he dropped the spatula which I think he was like like bondoing some hole in the side and he dropped it and so it you know it's now or well it's probably not orbiting anymore but it was for a while a spat sat a spatula satellite
+Ah, wow. Because the shuttle toilet. No, I don't mean to. See, here I go again. We could now proceed on a solid half hour of the shuttle space toilet. Anyway, yeah, the spat the spatula because there was always there was I thought you were talking about the spat sat which was a spatula that one of the astronauts was on an EVA outside the shuttle and he dropped the spatula which I think he was like bondoing some hole in the side and he dropped it and so it you know it's now or well it's probably not orbiting anymore but it was for a while a spat sat a spatula satellite
 
 [00:02:26] Adam:  
 I was so I was just reading yesterday about the probable condition of Elon Musk's Tesla as it approaches Mars right now and that solar radiation has rendered probably all the paints gone and the leather work is rotting because the radiation is breaking all the carbon chains of everything natural
@@ -122,7 +122,7 @@ We I asked my publicist. She's like, please, please hold off till February.
 Okay,
 
 [00:05:58] Mary Roach:  
-she doesn't want me to to, and this kills me because Adam, there is a footnote. It is the longest footnote. It is three quarters of a page. It's well beyond the allowable boundaries of a footnote. It is sort of a whole chapter unto itself, and it is for you, inspired by you, and entirely addressed to you. You can guess what it's about, but anyway,
+she doesn't want me to, and this kills me because Adam, there is a footnote. It is the longest footnote. It is three quarters of a page. It's well beyond the allowable boundaries of a footnote. It is sort of a whole chapter unto itself, and it is for you, inspired by you, and entirely addressed to you. You can guess what it's about, but anyway,
 
 [00:06:24] Adam:  
 oh my god, I can't wait!
@@ -224,7 +224,7 @@ Oh, okay, right. The liquid path and the face smush. I overlooked both. The Home
 Have there been any movies or television that has that's helped get you through?
 
 [00:14:33] Mary Roach:  
-Yeah. Yeah. Yeah. Yeah. Yeah. For okay, this one I I keep mentioning it to people and everybody's like what? So you're going to be like what? But okay, it's called " Beforeigners."
+Yeah. Yeah. Yeah. Yeah. Yeah. For okay, this one I keep mentioning it to people and everybody's like what? So you're going to be like what? But okay, it's called " Beforeigners."
 
 [00:14:46] Adam:  
 No.
@@ -392,7 +392,7 @@ That's right. Exactly.
 I remember a former movie critic telling me that he realized he had to stop writing movie reviews because he got off on actually like dissing terrible movies. And he's like, I saw this part of my personality, and it was so clear. It was just awful. I didn't want to. I didn't want to exercise that bone.
 
 [00:26:27] Mary Roach:  
-No, I don't. I talked to a there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I was assigned a book review and for the New York Times, and they they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
+No, I don't. I talked to a there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I was assigned a book review and for the New York Times, and they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
 
 [00:26:54] Adam:  
 Yeah.
@@ -518,7 +518,7 @@ It was a house ad for their other book they were publishing.
 I love the idea of someone who specializes in reading indices.
 
 [00:34:40] Mary Roach:  
-Ah, yeah, I, I, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's a something a research type of project, I don't. Even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
+Ah, yeah, I love. I, I'm a. I go straight for the index. I mean, it's you know, if it's a something a research type of project, I don't. Even think about reading the whole book, just straight to the index, and there, and also people who do indexes. What are they? Have index indexers? I guess they're called indexers. Yeah, that's a.
 
 [00:35:04] Adam:  
 I and I found myself wondering because they did one for my book, and I didn't even ask them. Did you? Do you guys just run a computer program for common words, and then you
@@ -584,7 +584,7 @@ Totally, yeah, because you can't really tell the massage parlors and restaurants
 Is there something that you are super craving to go back to once we are potentially somewhat back to normal?
 
 [00:37:29] Mary Roach:  
-Yeah, I want, well, first I need another book idea, but once I have one, just going out there into the world, into other people's worlds - the thing that I do and I love to do. You know, I was just looking for. I have to do a. Podcast has to do with Gulp later. Somebody else's podcast, and I was reading. I was reading the chapter in the Netherlands at Food Valley, the Oral Processing Lab, and I was like, God, I miss being in a lab where people study chewing using comfort putty that this like looks like a silicone, looks like a pencil eraser, and you chew it. And I was like, these these little universes that I I get to visit. I haven't been there in a year, and I'm like a I'm kind of a hollowed out husk of myself now. I'm like, I miss that. When will that come back?
+Yeah, I want, well, first I need another book idea, but once I have one, just going out there into the world, into other people's worlds - the thing that I do and I love to do. You know, I was just looking for. I have to do a. Podcast has to do with Gulp later. Somebody else's podcast, and I was reading. I was reading the chapter in the Netherlands at Food Valley, the Oral Processing Lab, and I was like, God, I miss being in a lab where people study chewing using comfort putty that this like looks like a silicone, looks like a pencil eraser, and you chew it. And I was like, these these little universes that I get to visit. I haven't been there in a year, and I'm like a I'm kind of a hollowed out husk of myself now. I'm like, I miss that. When will that come back?
 
 [00:38:21] Adam:  
 Yeah, me too. We drove across country, my wife and I in late September, early October, for about two and a half weeks, and that was that sustained us for a couple of months. It was really really nice to have such a break in the routine.

@@ -245,7 +245,7 @@ Not so much.
 As soon as one chunk hits another and breaks it into two, then that's going to keep on happening, and because you get a doubling every time you crack something into two, it's an exponential reaction.
 
 [00:08:36] Will:  
-And I, I haven't actually checked to make sure that the science is good on this, but I trust Neal to be at least close enough to you know. And
+And I haven't actually checked to make sure that the science is good on this, but I trust Neal to be at least close enough to you know. And
 
 [00:08:42] Adam:  
 he got this idea working, working for Bezos Space Company, tracking orbital debris
@@ -254,7 +254,7 @@ he got this idea working, working for Bezos Space Company, tracking orbital debr
 near Earth. Yeah,
 
 [00:08:50] Adam:  
-yeah, and this this idea came to him back then, and like like we said, he he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
+yeah, and this this idea came to him back then, and like we said, he's worked on this world extensively. In all these different media, before sitting down and writing the book, he said, " When he finally wrote the book, it was one of the faster books he'd written. It was like a year from start to finish.
 
 [00:09:04] Will:  
 That's amazing because it's like a 900 page book or something.
@@ -404,7 +404,7 @@ And there's lots.
 We've got a. And he says we've got to have a ton of water,
 
 [00:13:27] Adam:  
-right? So so what he does, what the Elon Musk character does, is he goes up to Izzy, and because he has his own space company, he's able to do it without anybody's permission.
+right? So what he does, what the Elon Musk character does, is he goes up to Izzy, and because he has his own space company, he's able to do it without anybody's permission.
 
 [00:13:37] Will:  
 He just comes and knocks on the door.
@@ -839,7 +839,7 @@ Yeah,
 like yeah.
 
 [00:25:21] Adam:  
-Again, as a commentary, I I I appreciate like I said, I know Neal; he's a friend of mine, and I think we have very similar politics. And he was making a real he was making a point, and it's a really good and important point.
+Again, as a commentary, I appreciate like I said, I know Neal; he's a friend of mine, and I think we have very similar politics. And he was making a real he was making a point, and it's a really good and important point.
 
 [00:25:34] Will:  
 Yeah,
@@ -1013,7 +1013,7 @@ Seven women of childbearing age, and they - that's what seven eves is.
 So literally, I just got chills.
 
 [00:29:51] Adam:  
-I know I'm getting a little choked up. So I I. I came to this part of the book. It was about 2:30 in the morning of the weekend. I was polishing it off, and I just - I literally dropped the book and openly wept. I just - I couldn't believe how lovely that that that construction was. Of course.
+I know I'm getting a little choked up. So I came to this part of the book. It was about 2:30 in the morning of the weekend. I was polishing it off, and I just - I literally dropped the book and openly wept. I just - I couldn't believe how lovely that that that construction was. Of course.
 
 [00:30:09] Will:  
 But I mean, it's it highlights the fragility of our existence as a whole.
@@ -1064,7 +1064,7 @@ Every every every amount of DNA we have left,
 good or ill, we need every bit of DNA diversity that we can get out of.
 
 [00:30:56] Will:  
-So they start and they they basically come to this agreement. They they literally have a conversation that could have ended with " fuck it, we're shutting the whole thing down. This is the end of the human race. We had a good run, but you guys, I can't. I'm going to blow this place up because I can't take you people anymore.
+So they start and they basically come to this agreement. They literally have a conversation that could have ended with " fuck it, we're shutting the whole thing down. This is the end of the human race. We had a good run, but you guys, I can't. I'm going to blow this place up because I can't take you people anymore.
 
 [00:31:10] Adam:  
 Exactly. They make them come to a. They make they come to a decision, and that decision almost immediately you jump 5,000 years into the future.
@@ -1085,7 +1085,7 @@ right?
 But if you want people to be smarter, if you want them to be more compassionate, if you want them to be whatever, we have this is this is a huge leap, obviously, but yeah, yeah. The upshot is it's it's an amazing setup for part three.
 
 [00:31:46] Adam:  
-So riveting, and then part three. I I'm not sure we have time here. I mean, I don't want to cover too much of part three here, but it like.
+So riveting, and then part three. I'm not sure we have time here. I mean, I don't want to cover too much of part three here, but it like.
 
 [00:31:55] Will:  
 We could save part three for Norm too.
@@ -1220,7 +1220,7 @@ I would. We've
 talked about
 
 [00:35:26] Will:  
-it. We we've gotten halfway there, and then yeah, yeah.
+it. We've gotten halfway there, and then yeah, yeah.
 
 [00:35:27] Adam:  
 We're going to get Neal onto the talking room because he's a friend of tested friend of mine, and he's wonderful.

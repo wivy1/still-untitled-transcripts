@@ -284,7 +284,7 @@ Is this original series or next gen?
 Next gen, and then you finally get to season five, and they start to have real displays, and I'm like, " Ooh, like that's a real CRT display that they put back there." Right, it's just neat to see like what you're saying. Now you could do anything you want.
 
 [00:07:01] Adam:  
-I will tell you that on the set of the Expanse. In the spaceship, I was in in the season finale because we haven't really talked about this on the podcast. I was in the season finale. I played a technician who dies who dies in the vacuum of space, and the set was the spaceship set. We had all these monitors, and every single one had buttons that you could push that did stuff.
+I will tell you that on the set of the Expanse. In the spaceship, I was in the season finale because we haven't really talked about this on the podcast. I was in the season finale. I played a technician who dies who dies in the vacuum of space, and the set was the spaceship set. We had all these monitors, and every single one had buttons that you could push that did stuff.
 
 [00:07:01] Norm:  
 They did.
@@ -368,7 +368,7 @@ or sorry, Jeff Daniels.
 I was going to say Jeff Bridges is not in the Martian.
 
 [00:09:46] Norm:  
-Jeff Daniels, yes, he's in the Martian. Jeremy, the reason, or I'm not sure why the reason I I've in my memory
+Jeff Daniels, yes, he's in the Martian. Jeremy, the reason, or I'm not sure why the reason I've in my memory
 
 [00:09:46] Jeremy:  
 Yeah.
@@ -455,7 +455,7 @@ And you can Google all of these, like this list of things. Most famously, recent
 But they're mistaking that for the Shaq movie. where Shaq played a genie called
 
 [00:11:49] Norm:  
-Shazam. That's right. And they found the source of this this collective memory, which was that Sinbad at one point hosted a TV marathon of movies, and he was dressed like Like a genie.
+Shazam. That's right. And they found the source of this this collective memory, which was that Sinbad at one point hosted a TV marathon of movies, and he was dressed like a genie.
 
 [00:12:01] Jeremy:  
 Oh wow! Okay.
@@ -494,7 +494,7 @@ Well, so we first tried this wrench that I thought was meant for removing filter
 Yes, the Canon 5D.
 
 [00:13:32] Adam:  
-You got the 5D Mark IV. The first day you had it, there was a little slip, and you dropped it and shattered the filter. You couldn't get the filter off an expensive lens, and I I took it by myself. I didn't want to film this because I didn't want the pressure, but I took it by myself and on the bandsaw.
+You got the 5D Mark IV. The first day you had it, there was a little slip, and you dropped it and shattered the filter. You couldn't get the filter off an expensive lens, and I took it by myself. I didn't want to film this because I didn't want the pressure, but I took it by myself and on the bandsaw.
 
 [00:13:50] Norm:  
 We tried. I think we tried. We talked about this in a previous podcast where we tried unscrewing it. You tried all these ways. I
@@ -605,7 +605,7 @@ I got it
 right, and so then I know that aluminum is strong enough to use as a wrench, and I needed a material on either side of the fully hardened alloy. What do you call it? Ring of the filter that is also anodized, so it's very rigid. And if I'm 180 degrees offset, I'm balancing the load. So then it's just a matter of holding on to the lens carefully, which is better with hands than any vise. So yeah, I if you saw, I didn't come. There wasn't zero margin of error. There literally was like the thickness of a paper match, which from a machining standpoint is like scads. And I I [unclear: couldn’t / can] go very.
 
 [00:17:54] Jeremy:  
-I'd forgotten. So I, I was imagining you were actually cutting it off.
+I'd forgotten. So I was imagining you were actually cutting it off.
 
 [00:17:54] Adam:  
 Oh no no no no no no!
@@ -746,7 +746,7 @@ Also, look, I wanted to. There's been a there has been a lot of important debate
 which is not an American film.
 
 [00:21:53] Adam:  
-It's not an American film. It's a Chinese film with American. So what what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
+It's not an American film. It's a Chinese film with American. So what what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
 
 [00:22:34] Norm:  
 It's an interesting take on that exchange, that cultural exchange, because the way we typically think of it is that there's an American film made in the Hollywood studio system that maybe has some foreign investment, and for that movie to be successful overseas, then they put in a token character, and that's it happens so often. Token casting.
@@ -968,7 +968,7 @@ I'm digging it up right now.
 Big American release was Norm.
 
 [00:30:38] Norm:  
-Oh my god. Nope, I I got nothing. Oh no! What? Okay. The reason I bring it up, the director of Hero, Zhang Yimou.
+Oh my god. Nope, I got nothing. Oh no! What? Okay. The reason I bring it up, the director of Hero, Zhang Yimou.
 
 [00:30:48] Adam:  
 Yes.
@@ -1340,7 +1340,7 @@ yeah. No, it really is. It really is. Where did we have one other topic we wante
 I don't know. We've we've covered.
 
 [00:40:14] Adam:  
-We've covered a fair swath. The Great Wall. Yeah. No, I I think. So I I also messed up a couple times. I showed my kids American Werewolf when I thought they could take it, and they couldn't.
+We've covered a fair swath. The Great Wall. Yeah. No, I think. So I also messed up a couple times. I showed my kids American Werewolf when I thought they could take it, and they couldn't.
 
 [00:40:30] Jeremy:  
 How young?

@@ -548,13 +548,13 @@ Yeah.
 and you learn the mixing, you learn pouring, you learn waiting for time, and you get something really cool.
 
 [00:16:01] Adam:  
-Absolutely, I I did a project. I actually wrote this up in Wired for their Geek Dad issue. A project where my sons and I we took Supersculpey, and we made negative molds that we poured plaster into.
+Absolutely, I did a project. I actually wrote this up in Wired for their Geek Dad issue. A project where my sons and I we took Supersculpey, and we made negative molds that we poured plaster into.
 
 [00:16:14] Norm:  
 Oh, cool!
 
 [00:16:15] Adam:  
-So they got to experience thinking backwards, which is really cool from a mental standpoint. And I actually made something which I still have in my office at home, which is I made a dodo fossil. So I I sort of sculpted a skeletal, flattened fossil of a dodo, and because I'd sculpted it into the Supersculpey, when I poured plaster on top of the Supersculpey, I ended up with a relief of a dodo skeleton. It looks awesome.
+So they got to experience thinking backwards, which is really cool from a mental standpoint. And I actually made something which I still have in my office at home, which is I made a dodo fossil. So I sort of sculpted a skeletal, flattened fossil of a dodo, and because I'd sculpted it into the Supersculpey, when I poured plaster on top of the Supersculpey, I ended up with a relief of a dodo skeleton. It looks awesome.
 
 [00:16:43] Will:  
 That's super cool.
@@ -893,7 +893,7 @@ That's great.
 I think giving them and then the thing that happened was the people that had initiative kind of rose to the top, and the people that didn't, we just didn't renew.
 
 [00:32:12] Adam:  
-And that's where I I think it's arguable whether or not we have an actual meritocracy in this country, but that is functionally based on the idea of a real meritocracy. You want to see the people who are hungry and who have a taste for the business that they're interning in and have a fire to move forward in it. And frankly, those folks don't require a lot of handholding.
+And that's where I think it's arguable whether or not we have an actual meritocracy in this country, but that is functionally based on the idea of a real meritocracy. You want to see the people who are hungry and who have a taste for the business that they're interning in and have a fire to move forward in it. And frankly, those folks don't require a lot of handholding.
 
 [00:32:12] Will:  
 They shouldn't.

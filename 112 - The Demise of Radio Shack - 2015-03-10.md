@@ -92,7 +92,7 @@ Like I learned how to build PCs in those places and then I found Boot Magazine, 
 That's so fun.
 
 [00:04:28] Will:  
-So like I I am sad that Radio Shack is gone, but Radio Shack of the last decade and a half has not has been a
+So like I am sad that Radio Shack is gone, but Radio Shack of the last decade and a half has not has been a
 
 [00:04:36] Adam:  
 so much longer than that.
@@ -101,7 +101,7 @@ so much longer than that.
 Yep.
 
 [00:04:37] Adam:  
-Okay. So I've been, I, I've been regularly going to Radio Shack for 30 some odd years. There wasn't a Radio Shack in my hometown of Tarrytown, New York, so I didn't really go to one in high school. Occasionally I would go to the one at the mall at the Galleria. It was much more after I got to San Francisco in 1990 that I began to frequent Radio Shacks, because there used to be a couple of other electronics stores in San Francisco, and they both promptly disappeared in the early '90s. Radio Shack was it. There is All Electronics in Berkeley, and there is another wonderful electronics place up in Marin and San Rafael, and then there is Fry's Electronics down in Sunnyvale, but in Palo Alto.
+Okay. So I've been, I've been regularly going to Radio Shack for 30 some odd years. There wasn't a Radio Shack in my hometown of Tarrytown, New York, so I didn't really go to one in high school. Occasionally I would go to the one at the mall at the Galleria. It was much more after I got to San Francisco in 1990 that I began to frequent Radio Shacks, because there used to be a couple of other electronics stores in San Francisco, and they both promptly disappeared in the early '90s. Radio Shack was it. There is All Electronics in Berkeley, and there is another wonderful electronics place up in Marin and San Rafael, and then there is Fry's Electronics down in Sunnyvale, but in Palo Alto.
 
 [00:05:18] Will:  
 But Fry's isn't exactly the same.
@@ -143,7 +143,7 @@ Right.
 I would give them grief about it, and then I talked to one of the guys who's like, " Look, they make us ask for the batteries. This is this is this was the moment that I realized the bad retail experience isn't usually because of the person working retail. Sometimes it is, but a lot of times it's institutional." And asking for your phone number when you buy batteries is a perfect example of that.
 
 [00:07:02] Adam:  
-Nobody needs your phone number. They're just gonna build their mailing list. No, of course not. And I always, I've been saying, actually, my dad said that I was 15 and I was buying something with him, and I said, " And what's your address?" And my dad said, " You don't need that." And they were like, " Okay." And they, I mean, it's it's not their fight; they're not going to die on that hill. So I've been saying that ever since. The thing about the the the institutionalization is that it's just it makes me so mad. Was it Circuit City that fired all their older salesmen?
+Nobody needs your phone number. They're just gonna build their mailing list. No, of course not. And I always, I've been saying, actually, my dad said that I was 15 and I was buying something with him, and I said, " And what's your address?" And my dad said, " You don't need that." And they were like, " Okay." And they, I mean, it's it's not their fight; they're not going to die on that hill. So I've been saying that ever since. The thing about the institutionalization is that it's just it makes me so mad. Was it Circuit City that fired all their older salesmen?
 
 [00:07:30] Will:  
 Yes.
@@ -173,7 +173,7 @@ By the way, I also don't place that blame on the employee. Like,
 no, no. I mean, when you go to the Apple Store, the Apple employees know what they're talking about, or they can point you to someone who does. The problem with Radio Shack has always been that they don't. They never had the stuff that you need. If you just needed something, it was always way more expensive than you could get it literally anywhere else that sold that thing. And if you needed something in a hurry and you're willing to pay that premium, then they didn't have enough of it, or they didn't have the right thing, or they had something that was like one axis off or whatever. And I mean, like they couldn't. People always say, " Hey, people who make stuff should be supporting Radio Shack." But if you're making stuff and you're on any kind of budget, Radio Shack is not a good place to buy any of the stuff that they sell for makers, Arduinos, and components, whatever.
 
 [00:09:18] Adam:  
-And they did make the attempt to pivot towards makers. They brought in Arduino. They repackaged and rebranded all of their electronics drawers to be much easier to sift to navigate through. I found I I took note of that. I still noted that they were grossly under understocked. That it really felt like a token kind of thing. Like, right? I know there's an LED in this drawer, but it's not the one that I need, and it's not a one that's useful.
+And they did make the attempt to pivot towards makers. They brought in Arduino. They repackaged and rebranded all of their electronics drawers to be much easier to sift to navigate through. I found I took note of that. I still noted that they were grossly under understocked. That it really felt like a token kind of thing. Like, right? I know there's an LED in this drawer, but it's not the one that I need, and it's not a one that's useful.
 
 [00:09:43] Will:  
 Well, and the stores were hot and cold based on location. I think based on the who the independent operator was, or whether who they were owned by. For example, there's a store. There's a Radio Shack in Sebastopol near Old Maker. Make Make magazines headquarters in Sebastopol. That is one of the best electronic shops I've ever been.
@@ -236,7 +236,7 @@ which is ironic because they killed the actual showroom model of electronics, wh
 Circuit City, yeah.
 
 [00:11:59] Adam:  
-And frankly, I will tell you, I I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, they're they're the for the most part, I think they're they're knowledgeable and all and sweet.
+And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, they're they're the for the most part, I think they're they're knowledgeable and all and sweet.
 
 [00:12:15] Will:  
 When I was in Chicago a few weeks ago, I needed to get a DVI to HDMI adapter, and the people at Best Buy not only knew exactly where it was, they were happy to direct me to it. It was only $30. I'm serious. It was a $29.97 thing that usually comes with your video card for free,
@@ -329,7 +329,7 @@ Well, because when you look at a search results page, you only see the 10 things
 And there's a, it's the accidental occurrence that a store environment or catalog gives you that I would love to see. Well, I mean, I'd love to see McMaster try it on their catalog. Like, flip, flip, flip, stop. What is that? I mean, you know that those accidents have yielded so many really interesting solutions for me in the making of things.
 
 [00:16:30] Will:  
-The the fundamental problem with online purchasing versus catalogs or retail, and and it's funny I hadn't thought about catalogs. I always thought about catalogs as being closer to online. But I think you're probably right because you jam at least in like a McMaster-Carr situation, you're jamming so many things. Or Campmor, you're jamming so many things on one page because every inch of space is valuable.
+The fundamental problem with online purchasing versus catalogs or retail, and it's funny I hadn't thought about catalogs. I always thought about catalogs as being closer to online. But I think you're probably right because you jam at least in like a McMaster-Carr situation, you're jamming so many things. Or Campmor, you're jamming so many things on one page because every inch of space is valuable.
 
 [00:16:49] Adam:  
 Yeah. Let me make it. There's a wonderful model makers catalog called Micro-Mark. There's another one called the Small Parts Catalog. Both of them, I recommend you go to their websites and order a catalog from each. They're delicious catalogs. Sit there; they're both probably about 50, 60 pages, and you can sit there and browse through every kind of tool and knife and little ball bearing and rods and you know rod ends and electronics and just fantastic, fantastic catalogs for learning about new ways that are being developed to make things in ways that the website's not necessarily going to lead you to, because websites are all what do you need to find here? It is
@@ -338,7 +338,7 @@ Yeah. Let me make it. There's a wonderful model makers catalog called Micro-Mark
 well. I mean, they're very transactional. Like it's intentionally that way because they want you to find something, and their goal is to get you to click buy on something in as few clicks as possible and as less time because the more you click buy, the more money they make.
 
 [00:17:45] Adam:  
-Exactly. And I get that. And it's just I, I, I don't mean to say. I'm not lamenting the good old days.
+Exactly. And I get that. And it's just I don't mean to say. I'm not lamenting the good old days.
 
 [00:17:54] Will:  
 Well, you kind of are.
@@ -392,7 +392,7 @@ Well, and when you look at the threat, I mean, because at this point, Amazon is 
 right?
 
 [00:19:32] Will:  
-In in a lot of ways, right? I mean, it's it's a massive massive place. You can buy everything. They cut undercut everyone else.
+In a lot of ways, right? I mean, it's it's a massive massive place. You can buy everything. They cut undercut everyone else.
 
 [00:19:39] Adam:  
 Yeah,

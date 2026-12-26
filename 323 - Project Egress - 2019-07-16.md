@@ -134,7 +134,7 @@ Right.
 So in my research, I found all this really amazing stuff. But one of my favorite pictures that I came across is a sort of a wide shot of the manufacturing facility. I think it's - I believe it was North American Rockwell. I think at the time was the name of the company, which has since been acquired and acquired by Boeing. But their facility was in Downey, California, and it's a wide shot of the whole the floor. And there are these conical wooden structures made out of plywood that look like cabinets. And it's prototypes of the command module, but they're in like the most basic everyday materials. And for me, as someone who's not an engineer, that was like it just made it more accessible and tangible to be like these people weren't wizards; they were real people that had to solve and figure out all the shapes, and that was really cool. Oh,
 
 [00:06:30] Adam:  
-the cat! You specifically called that picture out to me a few weeks ago, and I I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.
+the cat! You specifically called that picture out to me a few weeks ago, and I agree with you. It's remarkable, especially because it does make the whole process more accessible. In film, we would before we build anything, whether it's a prop or a set, we build a foam core or cardboard mock-up of it in order to get to know it. And again, yeah, you tend to think in the abstract, like oh, all those brilliant men and women that got us to the moon. And it's like no, they were just building a whole bunch of command modules and seeing which ones were the easiest to fit inside. And that's the only way you can actually do it is to make it and climb in it.
 
 [00:07:02] Jen Schachter:  
 Yeah, yeah. And we, I worked on a cardboard prototype of just the hatch and the stand here a couple of days ago, and I was marveling at how tiny it is. Like I actually finally built it to scale and stood next to it, and I was like, this is really small. Yeah. The window is like it's like a little porthole. It's tiny.
@@ -224,7 +224,7 @@ Yeah, there's two. I think at least two that I've seen fully full scale 3D print
 And also, all of these wonderful collaborators are we've given them lots of latitude to film, photograph, and cover in every medium that they choose the build. And I've been following it on my Twitter feed, and it's just been so delightful. The enthusiasm of people like Jimmy DiResta and all these other folks, like showing their work and really getting excited about it.
 
 [00:11:40] Jen Schachter:  
-Yeah, yeah, and seeing how different people approach it. I know, like for Jimmy's. Pieces. He 3D printed all of the parts so that he could print them. He could understand them mechanically, and then manufactured them in in brass and some like exotic hardwood. And it's absolutely beautiful. But I heard him talking about it on his podcast, and he was saying, " I was terrified when I saw the drawings because it's that mechanically intimidating." And so he he did the three dimensional print first, and then manufactured it.
+Yeah, yeah, and seeing how different people approach it. I know, like for Jimmy's. Pieces. He 3D printed all of the parts so that he could print them. He could understand them mechanically, and then manufactured them in brass and some like exotic hardwood. And it's absolutely beautiful. But I heard him talking about it on his podcast, and he was saying, " I was terrified when I saw the drawings because it's that mechanically intimidating." And so he did the three dimensional print first, and then manufactured it.
 
 [00:12:08] Adam:  
 And I just want to do a shout out, Jen. This has been your baby now for the better part of a year.
@@ -242,7 +242,7 @@ Yeah, yeah, and we ran into that with Rosie too. I mean, we're like sawing off e
 What type of hardware are you guys? Is it going to be nuts and bolts and screwed together?
 
 [00:13:10] Adam:  
-Yeah, yeah. We're. Okay. So Microsoft the Microsoft Product Design Group, new friends of mine, have generously contributed a whole bunch. They contributed the base and the raw frame of the door that we will be bolting to, and they put brass inserts in all the holes on that door frame. And that’s not to say that everyone's hole patterns are going to perfectly match that. We're going to bring lots of drills. We got hot glue. We got crazy glue. We're ready for anything on this. Oh, and we haven't put any restrictions on anybody for the color or paint scheme. This isn't meant to look exactly like the door, and it's not going to function. You're not going to be able to operate the gearbox, but it will. Each each space that's contributed has has chosen their own finish.
+Yeah, yeah. We're. Okay. So Microsoft the Microsoft Product Design Group, new friends of mine, have generously contributed a whole bunch. They contributed the base and the raw frame of the door that we will be bolting to, and they put brass inserts in all the holes on that door frame. And that’s not to say that everyone's hole patterns are going to perfectly match that. We're going to bring lots of drills. We got hot glue. We got crazy glue. We're ready for anything on this. Oh, and we haven't put any restrictions on anybody for the color or paint scheme. This isn't meant to look exactly like the door, and it's not going to function. You're not going to be able to operate the gearbox, but it will. Each each space that's contributed has chosen their own finish.
 
 [00:13:54] Jen Schachter:  
 Yeah, everyone will have a different interpretation, and some of them will be wacky. You know,
@@ -257,10 +257,10 @@ what was that great description someone used that it's like a calico exquisite c
 Yeah, like exquisite corpse. You know those things where you fold the paper and draw, and, uh, yeah, it'll be very much like that. We have no idea because we haven't. I've seen individual parts, but we haven't seen them all laid out next to each other. So
 
 [00:14:18] Adam:  
-You and I have a funny history building these things together because we end up in a groove. We end up in a groove where we barely speak, but our brains are running on super parallel tracks. And I I I find that groove. I have found that groove with certain people over the years. Jamie Hyneman is certainly one of them. It is a very pleasurable flow state, isn't it?
+You and I have a funny history building these things together because we end up in a groove. We end up in a groove where we barely speak, but our brains are running on super parallel tracks. And I find that groove. I have found that groove with certain people over the years. Jamie Hyneman is certainly one of them. It is a very pleasurable flow state, isn't it?
 
 [00:14:41] Jen Schachter:  
-Yeah, yeah, and I'm excited to to bring Andrew into that because he he has all of this in his head and he knows more than anyone how all the pieces fit together. So I I'm curious to see how that all fits together with the three of us working and we'll be building it live in front of a live audience at the Air and Space Museum.
+Yeah, yeah, and I'm excited to bring Andrew into that because he has all of this in his head and he knows more than anyone how all the pieces fit together. So I'm curious to see how that all fits together with the three of us working and we'll be building it live in front of a live audience at the Air and Space Museum.
 
 [00:14:56] Adam:  
 And we'll be live streaming that build.
@@ -278,7 +278,7 @@ That's crazy.
 Given how much like Tested has talked about the space program and how much we celebrate it here for the ingenuity, it's delightful to get to participate on the ground level with all those folks in D.C.
 
 [00:15:26] Jen Schachter:  
-Yeah, it's. I mean, the the community builds that we've done in the past have kind of been that you sort of wrap your arms around an entire group of makers and like build something together, and that's that's the part that I just I'm like buzzing right now. I'm so excited.
+Yeah, it's. I mean, the community builds that we've done in the past have kind of been that you sort of wrap your arms around an entire group of makers and like build something together, and that's that's the part that I just I'm like buzzing right now. I'm so excited.
 
 [00:15:37] Adam:  
 Well, and that everyone gets to see it and go. I contributed to that.
@@ -311,7 +311,7 @@ Oh wow!
 Yeah. So you can actually see how it could compare to objects in your room to get a sense of that size.
 
 [00:16:54] Jen Schachter:  
-Hmm. Yeah, you can stand next to it in in AR in your in your phone.
+Hmm. Yeah, you can stand next to it in AR in your phone.
 
 [00:16:57] Adam:  
 I did not realize that.
@@ -464,7 +464,7 @@ Yeah, yeah. But it was a blast. So this is kind of always what I've. Wanted to d
 I mean, it looked like so much different types of problem solving, but also different every week. Like you go from putting the arc reactor light in Iron Man and lights behind the panels of of that right there, right to pieces on the the Mad Max inspired cars, right, the targets and stuff like that. It's just the gamut of things to fabricate.
 
 [00:24:00] Jen Schachter:  
-Yeah, yeah, it definitely was was an interesting challenge, and the weather really, really screwed us.
+Yeah, yeah, it definitely was an interesting challenge, and the weather really, really screwed us.
 
 [00:24:05] Adam:  
 The weather was such a nightmare.
@@ -482,7 +482,7 @@ Yes, yeah.
 So things didn't go bad.
 
 [00:24:37] Jen Schachter:  
-Yeah, the the first like three days we were on set, I didn't bring a a real winter coat because I didn't. I used to the East Coast, I didn't think I needed it. I was like, it doesn't get that cold here. And the first three days, I like borrowed a coat from my roommate and then went over to Community Thrift and found like a really nice down jacket that I wore every single day on set because yeah, it was a it was an icebox in there.
+Yeah, the first like three days we were on set, I didn't bring a real winter coat because I didn't. I used to the East Coast, I didn't think I needed it. I was like, it doesn't get that cold here. And the first three days, I like borrowed a coat from my roommate and then went over to Community Thrift and found like a really nice down jacket that I wore every single day on set because yeah, it was a it was an icebox in there.
 
 [00:24:55] Norm:  
 God, it’s nonstop, and I remind myself because this episode is airing the week after we record this. The episode of Savage Builds coming out this week
@@ -521,7 +521,7 @@ I'm really excited to see the episode.
 This was one where we did a whole day of beauty shots of just showing it off in that beautiful warehouse space down on Gerald was great.
 
 [00:26:05] Jen Schachter:  
-Yes, it's interesting to watch the episodes a few months later because it's a totally different perspective and all you know the magic of editing and all this stuff and we never get to really see it from from that that side of the camera. You just kind of deliver the baby and watch it grow up. And now now we're getting to see it. It's it's really awesome to come back around.
+Yes, it's interesting to watch the episodes a few months later because it's a totally different perspective and all you know the magic of editing and all this stuff and we never get to really see it from that side of the camera. You just kind of deliver the baby and watch it grow up. And now now we're getting to see it. It's it's really awesome to come back around.
 
 [00:26:25] Adam:  
 We also have a celebrity guest star on the ZF1 episode, Gary Oldman, who famously played Zorg in the Fifth Element. He couldn't come to set, so we engineered a Skype. Call, and he was generous enough to share how he invented the voice of Zorg, in conjunction with Luc Besson. Oh yeah, and he talked about what it was like to fire the flamethrower and fire the various things on set, and the ways. I mean, he had phenomenal stories. My whole crew, we shot our piece here in San Francisco, and then my son thing two went down to Gary's house and filmed with him there. And my crew, everyone had hearts coming out of their eyes by the end. Gary was so generous and so sweet. He and I have known each other for years because he's a maker. He's a maker and he builds things and paints things and he's always getting his hands dirty. He's an avid photographer. He's got a lot of wonderful hobbies and we do have an extended plan to build something together one day. We just have not gotten around to it. I love the secret makers that I have met over the years. Like, yeah, it's awesome.

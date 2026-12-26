@@ -371,7 +371,7 @@ No, so Jack Reacher is like six foot six, six foot seven, something like that. H
 That's like a basketball player.
 
 [00:09:52] Adam:  
-He’s but he’s like 250, so he’s a lanky, muscular. Version of that. He's not necessarily traditionally handsome, but rugged and good-looking in a way that the ladies in the books clearly like. His his romances in the books are for the largest part age-appropriate and usually [unclear: it’s very quite quite pure. Like he he / it’s very quite quite like. He he] hooks up with people who you like as characters. They're never just stand-ins or some sort of reward for getting the bad guy. I appreciate the romantic entanglements of Jack Reacher. There's a couple of novels where he sleeps with the girls way too young and they're creepy. But besides that,
+He’s but he’s like 250, so he’s a lanky, muscular. Version of that. He's not necessarily traditionally handsome, but rugged and good-looking in a way that the ladies in the books clearly like. His romances in the books are for the largest part age-appropriate and usually [unclear: it’s very quite quite pure. Like he he / it’s very quite quite like. He he] hooks up with people who you like as characters. They're never just stand-ins or some sort of reward for getting the bad guy. I appreciate the romantic entanglements of Jack Reacher. There's a couple of novels where he sleeps with the girls way too young and they're creepy. But besides that,
 
 [00:10:31] Norm:  
 but isn't one of the appeals of the book is the way the he problem solves and how every action is dissected?
@@ -524,7 +524,7 @@ Yeah, I think so.
 And Your whole arm has this sling out.
 
 [00:16:14] Adam:  
-And I have cut pieces of fruit. I have sliced cigarettes in half. I am much less accurate than a genuine pro like Ricky Jay was, but I can I I can peek above the clouds a little bit.
+And I have cut pieces of fruit. I have sliced cigarettes in half. I am much less accurate than a genuine pro like Ricky Jay was, but I can peek above the clouds a little bit.
 
 [00:16:29] Jeremy:  
 Right, that's very cool.
@@ -563,7 +563,7 @@ Yeah. Well, right right after the announcement that Ricky Jay died, he tweeted, 
 Let’s do it."
 
 [00:18:39] Adam:  
-And I I'm not an actor, but I stand in front of Ricky Jay, who really is an actor. And he is ready to do the showdown and goes into that dead face cowboy showdown look, and it was terrifying to be in the beams of his incredible eyes for that shot. It was like, whoa! That was like, I feel really lucky that I got to experience that.
+And I'm not an actor, but I stand in front of Ricky Jay, who really is an actor. And he is ready to do the showdown and goes into that dead face cowboy showdown look, and it was terrifying to be in the beams of his incredible eyes for that shot. It was like, whoa! That was like, I feel really lucky that I got to experience that.
 
 [00:19:06] Jeremy:  
 Yeah, hope you're wearing your safety goggles.
@@ -644,7 +644,7 @@ Super. I mean, it's super cool, and all these things People have been messing ar
 like you do,
 
 [00:21:55] Jeremy:  
-like one does, and you drive the tank over a pad, and you want it to respond to that, maybe it gets a charge or a weapon or power up. So that's what we're using NFC for. But super cool, and it reminded me, Adam, of the Star Trek chair and the cards that you insert into the side. You you had this beautiful analog solution to that, where you had three
+like one does, and you drive the tank over a pad, and you want it to respond to that, maybe it gets a charge or a weapon or power up. So that's what we're using NFC for. But super cool, and it reminded me, Adam, of the Star Trek chair and the cards that you insert into the side. You had this beautiful analog solution to that, where you had three
 
 [00:22:16] Adam:  
 reed switches

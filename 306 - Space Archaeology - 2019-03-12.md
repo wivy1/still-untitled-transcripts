@@ -137,7 +137,7 @@ right?
 And that [unclear: indicates / ∅] okay, that's fascinating.
 
 [00:09:23] Adam:  
-So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, " Would you like to come upstairs and see a real Egyptologist's library?" And it it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
+So one of the things I love about you, Sarah, is that you are such an unabashed nerd for this stuff. Like when we get together and we start talking about it, your eyes light up. And when I visited your house, I loved it. You said we're like in your living room, and your son's running around, and you said, " Would you like to come upstairs and see a real Egyptologist's library?" And it literally matched my mental image of what it should look like, right? Like books everywhere, scrolls sticking out of these shelves,
 
 [00:09:53] Will:  
 the Venetian library from the third Indiana Jones movie, you know, where X never marks the spot, but oh, maybe it does this time
@@ -449,7 +449,7 @@ Right and so so using Egypt as an example, aside from things like the you know t
 You also ended your talk, TED Talk, about this kind of urgency that a lot of these sites are being pillaged and destroyed. And so, two years later, what is the status of that?
 
 [00:28:28] Sarah:  
-So yeah, so I mean, looting looting hasn't stopped anywhere. Even with the recent government shutdown in the U.S., there were posts within 36, 48 hours of on online platforms by anonymous individuals, but basically people calling for civil war battlefields to be looted because they weren't being guarded anymore. So like, oftentimes we're trash, and you know what can we do in these cases? It's not just a problem in Egypt or Peru, or it's everywhere. So I I think what I'm hoping to do with GlobalXplorer and with my organization is just raise awareness and teach people you know that they can. It's better to own a piece of the story than to own an object. And this isn't a problem that's going to go away in a week or a month. Did you know? Did you know that King Tut's tomb Was actually looted.
+So yeah, so I mean, looting looting hasn't stopped anywhere. Even with the recent government shutdown in the U.S., there were posts within 36, 48 hours of on online platforms by anonymous individuals, but basically people calling for civil war battlefields to be looted because they weren't being guarded anymore. So like, oftentimes we're trash, and you know what can we do in these cases? It's not just a problem in Egypt or Peru, or it's everywhere. So I think what I'm hoping to do with GlobalXplorer and with my organization is just raise awareness and teach people you know that they can. It's better to own a piece of the story than to own an object. And this isn't a problem that's going to go away in a week or a month. Did you know? Did you know that King Tut's tomb Was actually looted.
 
 [00:29:19] Will:  
 Yes.
@@ -539,7 +539,7 @@ yes.
 Before we go talk about Captain Marvel, in case sometimes people bail out when we start talking about movies they haven't seen yet. So, where can people find out more about you and Open Explorer, Sarah?
 
 [00:32:37] Sarah:  
-So, so if they go to globalxplorer dot org, so that's global and then X as an X marks the spot. Explorer dot org. I also have a book coming out this summer, Shameless Self Promotion. Archaeology from Space: How the Future Shapes Our Past. So it's the story of space archaeology and my grand vision for how the past should help help us think about our future existence on this rock.
+So, if they go to globalxplorer dot org, so that's global and then X as an X marks the spot. Explorer dot org. I also have a book coming out this summer, Shameless Self Promotion. Archaeology from Space: How the Future Shapes Our Past. So it's the story of space archaeology and my grand vision for how the past should help help us think about our future existence on this rock.
 
 [00:33:01] Adam:  
 She sent me a advance reader copy. I've just cracked it a couple days ago, and it's delightful. It's just like it's just reading it is very similar to hanging out with you. It's just as infectious and thrilling and fun.
@@ -611,7 +611,7 @@ Yes,
 from Guardians. I didn't realize I was bracketing Ronan in the MCU by watching Guardians last night.
 
 [00:34:53] Will:  
-Well, we started the movie, and I was like, because it starts with " Hey, Kree homeworld," yada yada. I was like, hold on, wait a second. These are the bad people from Fantastic Four. I know Kree, and and then it becomes clear as the movie progresses. But but yeah,
+Well, we started the movie, and I was like, because it starts with " Hey, Kree homeworld," yada yada. I was like, hold on, wait a second. These are the bad people from Fantastic Four. I know Kree, and then it becomes clear as the movie progresses. But yeah,
 
 [00:35:08] Norm:  
 I don't want to say anything more.
@@ -731,7 +731,7 @@ Yeah, like all of their thumbnail images and stuff are
 are that guy
 
 [00:38:02] Will:  
-that guy in the spacesuit, and it's just it like it's a really it's like I I thought I was blown away by it. I thought it was really lovely.
+that guy in the spacesuit, and it's just it like it's a really it's like I thought I was blown away by it. I thought it was really lovely.
 
 [00:38:09] Adam:  
 I thought that Ellen Page was amazing, and I thought the guy that played the drug addicted son

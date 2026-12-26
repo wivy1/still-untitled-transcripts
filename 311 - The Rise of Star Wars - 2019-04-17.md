@@ -431,7 +431,7 @@ We’ll have a dad segment.
 Yeah, that's good content, right there.
 
 [00:09:06] Norm:  
-Yeah. So, so this is a this is actually a two parter episode because Adam's out this week
+Yeah. So, this is actually a two parter episode because Adam's out this week
 
 [00:09:12] Will:  
 and Will's in. Yeah.
@@ -728,7 +728,7 @@ Just to be clear,
 You liked it.
 
 [00:14:05] Norm:  
-Yeah, I really liked it. I think there's parts that I, I don't like, like the Canto Bight. I think could have been better.
+Yeah, I really liked it. I think there's parts that I don't like, like the Canto Bight. I think could have been better.
 
 [00:14:05] Jeremy:  
 Okay,
@@ -791,7 +791,7 @@ so on to the new stuff
 yeah
 
 [00:14:47] Jeremy:  
-the new trailer the new teaser I I went into it a little bit you know I guess optimistic because I I. Star Wars is a part of my childhood, and I'll always have that. And I want it to be good, but it didn't hit me like the first scene didn't grab me, whereas it did seem to grab everybody else. That scene in the desert.
+the new trailer the new teaser I went into it a little bit you know I guess optimistic because I I. Star Wars is a part of my childhood, and I'll always have that. And I want it to be good, but it didn't hit me like the first scene didn't grab me, whereas it did seem to grab everybody else. That scene in the desert.
 
 [00:15:09] Will:  
 first scene with her holding the lightsaber and standing facing down the TIE interceptor.
@@ -803,7 +803,7 @@ That whole thing it didn't ring. It didn't work for me.
 God, that seems like something ripped straight from the Clone Wars series to me.
 
 [00:15:19] Jeremy:  
-And I, I have not watched that.
+And I have not watched that.
 
 [00:15:19] Will:  
 Jedi against a fighter.
@@ -1274,7 +1274,7 @@ story.
 Sometimes the enemy of my enemy is the enemy.
 
 [00:23:18] Norm:  
-So I I think that in terms of the arc of Kylo Ren do we want to see him redeemed at all? Do you think they will we will see a redemption
+So I think that in terms of the arc of Kylo Ren do we want to see him redeemed at all? Do you think they will we will see a redemption
 
 [00:23:31] Jeremy:  
 I defer to the expert.
@@ -1319,7 +1319,7 @@ Yeah, yeah,
 and for that effect, whatever they did to, it looks like they took unused footage and they put on a new environment background and they added you know a different ring or something like some and then and they probably for the reverse shot shot that new for Rey hugging her, but it looks good from what we saw. Yeah, and very emotional part of the trailer.
 
 [00:24:17] Will:  
-I I just I don't I feel like, I mean knowing what we know after Attack of the Clones or or after Revenge of the Sith about Anakin and Vader, I that made me think that the redemption at the end of Return of the Jedi was bogus, right? Because after after Anakin goes in and kills a bunch of kid Jedi's, it's pretty hard to have a redemptive arc for him at that point,
+I just I don't I feel like, I mean knowing what we know after Attack of the Clones or or after Revenge of the Sith about Anakin and Vader, I that made me think that the redemption at the end of Return of the Jedi was bogus, right? Because after after Anakin goes in and kills a bunch of kid Jedi's, it's pretty hard to have a redemptive arc for him at that point,
 
 [00:24:44] Norm:  
 right? And Vader's redemption is only in is very narrowly focused. He is redeemed only in that he saves his son.
@@ -1382,7 +1382,7 @@ He was on stage at Celebration. We don't know if he is Palpatine in a corporeal 
 Did you guys play Battlefront 2?
 
 [00:25:56] Norm:  
-or is he a sentinel robot with a hologram head? But I I don't know how canonical that is.
+or is he a sentinel robot with a hologram head? But I don't know how canonical that is.
 
 [00:26:03] Jeremy:  
 It's interesting that they visit. I feel
@@ -1541,7 +1541,7 @@ That's true.
 They inherited that from Lucas,
 
 [00:30:04] Norm:  
-and I, I think that's it works for this franchise.
+and I think that's it works for this franchise.
 
 [00:30:04] Jeremy:  
 Yes,
@@ -2105,7 +2105,7 @@ That's one of the great things about Star Wars. You have these cast of character
 10 frames.
 
 [00:39:49] Norm:  
-Yeah, right. And and you can write so much lore because it sparks the imagination. And so hopefully this will do the same and and build on that as opposed to just calling back
+Yeah, right. And you can write so much lore because it sparks the imagination. And so hopefully this will do the same and build on that as opposed to just calling back
 
 [00:39:58] Will:  
 so so
@@ -2267,7 +2267,7 @@ Yeah, that was really cool. And then they made him a Jedi and messed up the whol
 Yeah.
 
 [00:44:45] Will:  
-So so I I hope I I mean from a business side I'm sure that they're sitting back and saying okay what's our 10 what's our five year what's our 10 year what's our 20 year plan for this and you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, " Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
+So I hope I mean from a business side I'm sure that they're sitting back and saying okay what's our 10 what's our five year what's our 10 year what's our 20 year plan for this and you know if you look at what they did with MCU. MCU started with Iron Man, and then they were like, " Okay, well, let's let's let's make this about the Avengers." And they figured out we need three movies to do that.
 
 [00:44:45] Jeremy:  
 Yeah,

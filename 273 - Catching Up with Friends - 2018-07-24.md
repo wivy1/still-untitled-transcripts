@@ -167,7 +167,7 @@ Yeah.
 not just at conventions hang out it's like a fraternity
 
 [00:03:52] Adam:  
-I think that that's exactly what it is I think that I I don't think that Chris is interested in becoming the greatest guitarist in the world I think he's really interested in the personal exploration and the social aspect of music I mean actually haven't spoken to him about it so I'm speaking for him without Without knowing his stance on it, but given how much I know he values community and working with the people around him, it strikes me that he exhibits that value with the desire to play music with his friends.
+I think that that's exactly what it is I think that I don't think that Chris is interested in becoming the greatest guitarist in the world I think he's really interested in the personal exploration and the social aspect of music I mean actually haven't spoken to him about it so I'm speaking for him without Without knowing his stance on it, but given how much I know he values community and working with the people around him, it strikes me that he exhibits that value with the desire to play music with his friends.
 
 [00:04:18] Simone:  
 But I feel like they're also - they must have. That was one of the things we talked to Cady about. Just because they must share so many random issues, and like meeting as an astronaut, meeting other astronauts must be like, oh my god, this thing that happened to me. Yeah.
@@ -662,7 +662,7 @@ Well, so Weta coined the term bigature.
 Bigature
 
 [00:19:04] Adam:  
-for for the like the the sets they built for Lord of the Rings was like it's a miniature city, but it's 20 feet tall.
+for the like the sets they built for Lord of the Rings was like it's a miniature city, but it's 20 feet tall.
 
 [00:19:10] Simone:  
 Yeah.

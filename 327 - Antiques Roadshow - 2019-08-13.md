@@ -302,7 +302,7 @@ And this is not even something that appeared on camera.
 Yeah, no, that doesn't sound unreasonable. Given props from Raiders, command a really high price on the prop market, and something like that, if it had a unbroken provenance, then absolutely, it would be a amazing piece to have collected.
 
 [00:09:34] Will:  
-How? What? I mean, one of the things always amazes me about about Roadshow is that you all always have like the breadth of knowledge of the experts that you have evaluating pieces is just astounding. Like like, do you bring different? I mean, since you can get anything anywhere, I guess you have to bring just a general group group of folks everywhere you go, right?
+How? What? I mean, one of the things always amazes me about about Roadshow is that you all always have like the breadth of knowledge of the experts that you have evaluating pieces is just astounding. Like, do you bring different? I mean, since you can get anything anywhere, I guess you have to bring just a general group group of folks everywhere you go, right?
 
 [00:09:54] Sam Farrell:  
 Right. Murderers' row. That's a brilliant expression. We should keep that. We have a pool of about 150 current appraisers, and I won't say they're the only experts in the country. There are certainly other people, and they have to be involved in the market because we're Talking about price, so they aren't museum experts. They aren't academics, most of them. Although a lot of them are academically trained, the one thing that they seem to have in common a lot is that they're steeped in this what they deal with in their families. It just comes down generation to generation. Half the time, these are people with you know grandparents who are in the business and so on and so forth. But it's one of the most enjoyable parts of my job is when we sit down at the beginning of the year trying to you know we've asked everybody when can they come and we sit down at the beginning of the year and we have to figure out how do we get 70 appraisers in each location and cover
@@ -389,7 +389,7 @@ When you do a different one, it's all different every year now. Then too.
 Each seat. So we went to five cities this year, and each Each location was very, very different.
 
 [00:15:17] Will:  
-What's the? I mean, so if if I bring my thing to the show, what's the process? Do you do you have producers and kind of aiming people toward the appraisers that are going to be the right thing to the things they bring in?
+What's the? I mean, so if I bring my thing to the show, what's the process? Do you do you have producers and kind of aiming people toward the appraisers that are going to be the right thing to the things they bring in?
 
 [00:15:28] Sam Farrell:  
 So this goes back to the idea of reality now, and I wouldn't want to say anything bad about any other reality show, but we're the best. One of the things we proud proud ourselves, pride ourselves on is that what you see on camera is the first time reaction, the first time that guest ever hears that information.

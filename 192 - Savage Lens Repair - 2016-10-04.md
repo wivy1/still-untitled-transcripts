@@ -74,7 +74,7 @@ And I said, " I made the same thing. I had to look it up because I didn't get th
 as you were saying it, did you?
 
 [00:02:30] Adam:  
-No, I got it right, but they didn't take it well. This is a kind of person who doesn't like being corrected, and that is always really difficult. So, so both a corrector and correctee be, but just be gentle about it. You shouldn't. Why make fun of people for?
+No, I got it right, but they didn't take it well. This is a kind of person who doesn't like being corrected, and that is always really difficult. So both a corrector and correctee be, but just be gentle about it. You shouldn't. Why make fun of people for?
 
 [00:02:46] Will:  
 Hey man.
@@ -149,7 +149,7 @@ actually, in the last tour, did I tell you? Did I talk about this on the last to
 You mean actually? I think it's pronounced Nawlins.
 
 [00:04:54] Adam:  
-Nawlins, New Orleans, and I got to the end of the show, and I have Jamie and I have a closing monologue, and it was I I know the show really well because I wrote it, so I know it, and I got to the ending monologue, and I looked at Jamie, and I realized I don't have this in my head.
+Nawlins, New Orleans, and I got to the end of the show, and I have Jamie and I have a closing monologue, and it was I know the show really well because I wrote it, so I know it, and I got to the ending monologue, and I looked at Jamie, and I realized I don't have this in my head.
 
 [00:05:11] Norm:  
 Oh no!
@@ -503,7 +503,7 @@ Do we want to explain the solution? Yeah, let's.
 We should. Yeah.
 
 [00:13:50] Adam:  
-So so what I did was I grabbed you know the filter only gives you about half a centimeter of grip.
+So what I did was I grabbed you know the filter only gives you about half a centimeter of grip.
 
 [00:13:56] Unknown:  
 [speaker unclear: Will / Norm] Yeah,
@@ -659,7 +659,7 @@ Oh,
 you just wanted to feel alive.
 
 [00:17:16] Will:  
-So, so I, I, those moments when you have the thing that is precious to someone. We were at a meeting one time, and Margie poured water in her laptop.
+So I, those moments when you have the thing that is precious to someone. We were at a meeting one time, and Margie poured water in her laptop.
 
 [00:17:27] Norm:  
 Yeah,
@@ -830,7 +830,7 @@ the that the it's the Leading up to the, it's when they murdered. It's when they
 Mostly, it's true.
 
 [00:21:18] Will:  
-Walk with me, but yeah. So, so yeah. When they cut from the shot of Lily Tomlin and then you see Toby and CJ walking down the hall, you are like, oh, okay, this is a pretty amazing show. But I watched Atlanta, which is Donald Glover's, I guess, newish thing on FX. I don't know how new it is.
+Walk with me, but yeah. So yeah. When they cut from the shot of Lily Tomlin and then you see Toby and CJ walking down the hall, you are like, oh, okay, this is a pretty amazing show. But I watched Atlanta, which is Donald Glover's, I guess, newish thing on FX. I don't know how new it is.
 
 [00:21:35] Adam:  
 Very new. Okay, it's only like a month old. [unclear: The / They, the] episodes are still airing every week.
@@ -902,7 +902,7 @@ And he's unbelievable in this show. I've been hiding my hyperbole because this s
 and to a point where you don't want to give any of the plot away because it's something to be watched and enjoyed.
 
 [00:23:05] Will:  
-It it's like the thing about it isn't plot though. It's not a plot. I mean, the plot is. I'm sure the plot's going to be great over time. The thing that I love about is the character interactions. There's this moment in the second episode where one of the main characters. There's actually two kind of they're kind of mirror images of the same moment. One is when he meets the rapper that the show is about, ostensibly not Donald Glover, meets a kid, a couple kids who are playing and emulating him, and he walks up to the mom as she's admonishing them for playing with guns, and says, " Hey, I'm sorry. This is kind of my fault." And she's like, " Who the hell are you?" And then they get into it, and you watch that that that interaction flip as she realizes that he's the guy she was listening to in the radio on the way over there, and that there's there's this place where like a it's a place where radio is still radio plays still really important in a way that like we you and I probably don't think of music as being about the radio anymore. And then the other side of that interaction. Is when he's interacting with an older man at a restaurant, who is just like saying, " Look, you're you're the thing. Our hopes are on you, right? Like, and it's it's you're seeing like the amount of pressure on this guy who's literally it's the second day his song's been played on the radio. [unclear: Right / acknowledgment absent in Q/M]
+It's like the thing about it isn't plot though. It's not a plot. I mean, the plot is. I'm sure the plot's going to be great over time. The thing that I love about is the character interactions. There's this moment in the second episode where one of the main characters. There's actually two kind of they're kind of mirror images of the same moment. One is when he meets the rapper that the show is about, ostensibly not Donald Glover, meets a kid, a couple kids who are playing and emulating him, and he walks up to the mom as she's admonishing them for playing with guns, and says, " Hey, I'm sorry. This is kind of my fault." And she's like, " Who the hell are you?" And then they get into it, and you watch that that that interaction flip as she realizes that he's the guy she was listening to in the radio on the way over there, and that there's there's this place where like a it's a place where radio is still radio plays still really important in a way that like we you and I probably don't think of music as being about the radio anymore. And then the other side of that interaction. Is when he's interacting with an older man at a restaurant, who is just like saying, " Look, you're you're the thing. Our hopes are on you, right? Like, and it's it's you're seeing like the amount of pressure on this guy who's literally it's the second day his song's been played on the radio. [unclear: Right / acknowledgment absent in Q/M]
 
 [00:24:17] Norm:  
 So it's a version of himself he's playing.
@@ -992,7 +992,7 @@ just being present.
 [unclear: Yeah / reply absent in Q/M].
 
 [00:27:20] Will:  
-It's, we're not being afraid of being honest. Like, like the the fear of honesty is the thing that I think a lot of people have a problem with.
+It's, we're not being afraid of being honest. Like the fear of honesty is the thing that I think a lot of people have a problem with.
 
 [00:27:26] Adam:  
 Well, and you're for the most part success is going to come if you're honest about who you are.

@@ -608,7 +608,7 @@ I see.
 in seven episodes.
 
 [00:14:15] Will:  
-I assume it starts with the with the early days of of
+I assume it starts with the with the early days of
 
 [00:14:19] Norm:  
 of revolution.
@@ -1256,7 +1256,7 @@ It was very Oldboy.
 I didn’t see it coming.
 
 [00:30:03] Norm:  
-It was very like that made it actually have have impact and meaning because that's all of Tony Stark's character through the six movies he's been in his immaturity everything. It's all angst.
+It was very like that made it actually have impact and meaning because that's all of Tony Stark's character through the six movies he's been in his immaturity everything. It's all angst.
 
 [00:30:17] Adam:  
 How about the 17-year-old Robert Downey Jr. The digitally, and he's like, " Shit, I feel like I'm looking at a John Hughes movie 25, 30 years ago."
@@ -1289,7 +1289,7 @@ They so
 yeah, the Benjamin Button’s treatment.
 
 [00:31:01] Will:  
-So so that that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
+So that that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
 
 [00:31:12] Norm:  
 Ultron

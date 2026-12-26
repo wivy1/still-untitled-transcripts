@@ -743,7 +743,7 @@ Not a lot of kids there. Although something happened, which really only happens 
 I we had the same thing.
 
 [00:13:25] Adam:  
-I I'm always really refreshed when a movie audience is like that was so great. I'm going to clap even though no one's here to hear it.
+I'm always really refreshed when a movie audience is like that was so great. I'm going to clap even though no one's here to hear it.
 
 [00:13:32] Norm:  
 Well, but the point is that it was sold as a animated films for better or worse are presented as kids movies in the marketing.
@@ -890,7 +890,7 @@ Is Venom good? I haven't seen Venom.
 Venom.
 
 [00:19:22] Norm:  
-Sorry, so I I did not like it.
+Sorry, so I did not like it.
 
 [00:19:25] Will:  
 Venom could have been an amazing one-act play with Tom Hardy playing Tom Hardy and Venom just standing on a stage talking to himself and been done.
@@ -923,7 +923,7 @@ Venom's motivation on screen. Oh, there is a moment. I am going to go Spider Ver
 And then Venom plays, and then the credits roll. Yeah.
 
 [00:20:33] Will:  
-So, so Spider Verse, like the thing that blew me away about Spider Verse was how dense it is, how dense the animation.
+So, Spider Verse, like the thing that blew me away about Spider Verse was how dense it is, how dense the animation.
 
 [00:20:40] Ben:  
 Yeah, let's talk good about it before. Like, let's do all the good talk and then edit in my criticism.
@@ -995,7 +995,7 @@ So Tony Stark says in Homecoming, " If you need the suit, then
 right, and that's not just anyone." Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.
 
 [00:22:55] Adam:  
-So so maybe there's a. Like Paris Hilton has Spider-Man.
+So maybe there's a. Like Paris Hilton has Spider-Man.
 
 [00:23:00] Will:  
 Well, so but here's the like our universe. We don't have a Spider-Man, right? Right. So is the one where Peter Parker got killed at the beginning of this one? Our Spider like you know there's there's universe there's metaverse. Where does this fit in? Is this an MCU movie?
@@ -1004,7 +1004,7 @@ Well, so but here's the like our universe. We don't have a Spider-Man, right? Ri
 Oh, sorry, Ben.
 
 [00:23:15] Ben:  
-It’s all right. Well, I think it it covers all. Like I think that the Peter B. Parker, the the
+It’s all right. Well, I think it covers all. Like I think that the Peter B. Parker, the the
 
 [00:23:21] Will:  
 overweight,
@@ -1028,7 +1028,7 @@ Oh, okay. I didn't know.
 Briefly mentioned.
 
 [00:23:33] Will:  
-Okay, I missed that one. So I I was
+Okay, I missed that one. So I was
 
 [00:23:36] Ben:  
 there was one one in their flashback was the Tobey Maguire.
@@ -1391,7 +1391,7 @@ Glad you got that out of your system. Now
 it's a kids' movie. Oh, so you're not going to use any of that.
 
 [00:32:26] Norm:  
-I think the same with Nick Cage. They they let a lot of the actors improv a bit, and then for him, he did some bits, and because he was doing like '20s talk, they didn't know if some of the slang was real slang or not. And one of the bits wasn't real slang; it was just like a sex act. But no, it didn't make it in the film. They they caught it, but like in reviewing the daily,
+I think the same with Nick Cage. They let a lot of the actors improv a bit, and then for him, he did some bits, and because he was doing like '20s talk, they didn't know if some of the slang was real slang or not. And one of the bits wasn't real slang; it was just like a sex act. But no, it didn't make it in the film. They caught it, but like in reviewing the daily,
 
 [00:32:49] Ben:  
 not to plug my business, but I wrote it. Deadpool Annual once, where Deadpool was giving Luke Cage crap about how many superhero names sounded like sex acts.
@@ -1415,7 +1415,7 @@ Juggernaut.
 Try and think of any guy. Yeah, Green Goblin, Sub Goblin.
 
 [00:33:19] Will:  
-So there were two things that kind of surprised me. One is that they managed to make go the whole movie without doing a JJ, sorry, a Joss Whedon style like clever, just just superheroes sitting around being clever at each other, which was kind of pleasant. Like I I like those most of the time, but usually they don't. It didn't seem like it would be right for that movie.
+So there were two things that kind of surprised me. One is that they managed to make go the whole movie without doing a JJ, sorry, a Joss Whedon style like clever, just just superheroes sitting around being clever at each other, which was kind of pleasant. Like I like those most of the time, but usually they don't. It didn't seem like it would be right for that movie.
 
 [00:33:38] Adam:  
 Uh, well, there was a little. Can he say that legally? I mean, there was some breaking of the fourth wall on that front. Well, which I enjoy.
@@ -1487,7 +1487,7 @@ yeah, I couldn’t remember.
 I think
 
 [00:35:12] Will:  
-the movement the thing that this got is how fast and nimble and kind of puny Spider like Spider Man always gets up. We know that, but he he's fragile in a way that you don't appreciate in most of the Spider Man movies and the other things. Like you feel bad when Spider Man gets punched in this movie.
+the movement the thing that this got is how fast and nimble and kind of puny Spider like Spider Man always gets up. We know that, but he's fragile in a way that you don't appreciate in most of the Spider Man movies and the other things. Like you feel bad when Spider Man gets punched in this movie.
 
 [00:35:32] Adam:  
 Yes,
@@ -1691,7 +1691,7 @@ Like it's universal. Like I went and looked at it, and it seems to be really hig
 I mean, that was intentional, though. That it's upsetting and creepy because
 
 [00:39:11] Adam:  
-yes, no, clearly, clearly, it's I, I don't know. I found it really problematic.
+yes, no, clearly, clearly, it's I don't know. I found it really problematic.
 
 [00:39:16] Will:  
 This is why I don't watch real crime, true crime stuff, Adam.
@@ -1973,7 +1973,7 @@ called Kid Midnight at kidmidnightcomic.com. And what it is, it's the autobiogra
 Okay.
 
 [00:45:32] Ben:  
-So it's a Batman and Robin story from Robin's point of view, and Robin's Kid Midnight is his name, and he sidekicks for the Raven, who says to crime never more. And his thing is, he started this web his his auto bio web comic because in a couple years he's going to have to decide whether to put on the mantle and fight crime or go to art school, and he's freaking out. And it started as that, like it started as a artist friend of mine, Natalie Nourigat, drew fan art of Robin, and it looked out of her autobiographical web comic comic from her time in college between Gears, and I was like, man, I would read the hell out of Robin's autobiocomic, and she said, me too. Too bad DC probably wouldn't go for it, and I was like, well, I have a sideways version of Robin. What do you think? And we started it there, and then another friend of mine, who's coincidentally named Robin, was tweeting about adoptee representation in the world, and it occurred to me that I hadn't given it due consideration, and I asked Robin, do do you do you mind if I talk to you about this? Because I don't want to do this poorly, and it informed everything, and now it's it's about so much more than I set out to do, and I feel like it's because of that, because of this. It's not one to one with me, but I know the stuff to be true. It's it's some of my most I feel like mature writing I've ever done. I'm excited by it constantly.
+So it's a Batman and Robin story from Robin's point of view, and Robin's Kid Midnight is his name, and he sidekicks for the Raven, who says to crime never more. And his thing is, he started this web his auto bio web comic because in a couple years he's going to have to decide whether to put on the mantle and fight crime or go to art school, and he's freaking out. And it started as that, like it started as a artist friend of mine, Natalie Nourigat, drew fan art of Robin, and it looked out of her autobiographical web comic comic from her time in college between Gears, and I was like, man, I would read the hell out of Robin's autobiocomic, and she said, me too. Too bad DC probably wouldn't go for it, and I was like, well, I have a sideways version of Robin. What do you think? And we started it there, and then another friend of mine, who's coincidentally named Robin, was tweeting about adoptee representation in the world, and it occurred to me that I hadn't given it due consideration, and I asked Robin, do do you do you mind if I talk to you about this? Because I don't want to do this poorly, and it informed everything, and now it's it's about so much more than I set out to do, and I feel like it's because of that, because of this. It's not one to one with me, but I know the stuff to be true. It's it's some of my most I feel like mature writing I've ever done. I'm excited by it constantly.
 
 [00:47:00] Will:  
 Where can people find it?
@@ -2036,7 +2036,7 @@ No, nobody. But if
 Superman don't smile, it ain't Superman.
 
 [00:49:43] Will:  
-But I mean, we we've said this a lot. Nobody like 400 people work on a film. Nobody sets out to make a bad film; it just happens.
+But I mean, we've said this a lot. Nobody like 400 people work on a film. Nobody sets out to make a bad film; it just happens.
 
 [00:49:50] Adam:  
 Wait, speaking of Superman never smiling, have you seen the trailer for James Gunn's new project?
