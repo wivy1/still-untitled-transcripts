@@ -943,9 +943,6 @@ Absolutely. Yeah. Yeah. We'll see you in the new year.
 [00:28:45] Will:  
 Okay. We'll see you guys next year. Have a good one.
 
-[00:28:45] Unknown speaker:  
-Have a good one, sir.
-
 [00:28:45] Will:  
 Bye.
 

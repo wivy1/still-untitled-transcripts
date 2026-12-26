@@ -52,9 +52,6 @@ I have a model kit for making a complete Dr. Theopolis upstairs.
 [00:00:36] Will:  
 You missed a window when your sons were younger to make them dress up as Tweety and Dr. Theopolis
 
-[00:00:36] Unknown speaker:  
-Tweety and Dr. Theopolis.
-
 [00:00:43] Adam:  
 and Doctor The- Well, so the one thing that I will say about your opening question is I didn't hear anything after the words Erin Gray.
 

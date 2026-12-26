@@ -169,9 +169,6 @@ I just love, because, like Adam's great realizations that hipsters are people.
 [00:03:41] Adam:  
 No, no, no, no. The realization isn't that hipsters are people. The realization that is that hipster isn't a thing. It's not a person. It's a construct in our head.
 
-[00:03:42] Unknown speaker:  
-It's a construct in our head.
-
 [00:03:50] Rebecca:  
 Yes.
 
