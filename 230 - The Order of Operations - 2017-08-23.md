@@ -700,8 +700,11 @@ I'm trying to think of films that do the other thing where they earn so much of 
 [00:22:49] Adam:  
 See, because there's another. I thought you were going to bring up that earn it and pay it off with very little fanfare, which is actually I think almost Mike Leigh's entire career. Mike Leigh, the filmmaker who did Topsy Turvy and Naked and Abigail's Wedding, Grown Ups. Oh, it's a working-class British filmmaker who specialized for the longest time in just like working-class Brits living their little lives, but every single one of these films is this tiny, amazing, polished gem of dramatic storytelling and a little bit of a triumph towards the end, where it's just like someone's like, " Oh, this is nice," and like that's the crescendo dramatically, and you're moved by it.
 
-[00:23:28] Norm:  
-That feels like Woody Allen to me, like the end of Manhattan or something. You know?
+[00:23:28] Jeremy Williams:  
+It feels like the Woody Allen to me, like the end of Manhattan or something.
+
+[00:23:33] Unknown speaker:  
+You know?
 
 [00:23:34] Adam:  
 Yeah, yeah. You're right. In those days, yeah, there was those like really beautiful, subtle payoffs, like the beautiful payoff of Woody Allen and Dianne Wiest being together at the end of Hannah and Her Sisters. You don't expect.
