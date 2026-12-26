@@ -470,7 +470,7 @@ Hopkins. Hopkins. Thank you. Ian Holm, man watching him in Alien again makes it 
 Yeah, it's his kind of passive aggressive, like good luck, but you're not going to survive after he's just a head on the table. Like your odds of survival, not good. Like that resignation, it's the definitive android role that performance that then you know that was adapted on in Prometheus and in all the Alien films forth.
 
 [00:14:36] Will:  
-The thing that is so hard, like the my so I saw Aliens first and then I saw Alien, so I knew like I didn't go into Alien knowing the twist, you know, the twist which is the woman that nobody had ever heard of before and it was her first film. Her first role is the is is survives the haunted house,
+The thing that is so hard, like the my so I saw Aliens first and then I saw Alien, so I knew like I didn't go into Alien knowing the twist, you know, the twist which is the woman that nobody had ever heard of before and it was her first role is the is is survives the haunted house,
 
 [00:14:54] Adam:  
 right, right.
