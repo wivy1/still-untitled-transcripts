@@ -287,7 +287,7 @@ to make you say it again.
 Yeah, and I think that I mean in like face-to-face interactions, but also like that's something I see a lot in my like in the comment sections on my YouTube channel or on my Facebook channel. Like, whenever somebody asks something, and they're like, " How did you wire this thing?" Then there's going to be a ton of people coming, like, " How can you not know? I was playing with this when I was seven years old. This is a disgrace to the education system." And I'm like, " That is not the way to go on about it." If people ask questions, and you think it's a stupid question, explain it to them, or like teach them how it's done, and don't mock them for not knowing.
 
 [00:08:58] Adam:  
-And all the smartest people that I've ever met, the most common phrase that comes out of their mouth is, " I don't know." Right oh, I've never heard of that guy you are mentioning. Tell me about him because I'd like to know. I mean, you know, that's like the MIT, the JPL scientists, the NASA scientists. [unclear: science is a method / Scienceism / the scientists] specifically within the scientific community. I don't know is one of the most important places to park your brain.
+And all the smartest people that I've ever met, the most common phrase that comes out of their mouth is, " I don't know." Right oh, I've never heard of that guy you are mentioning. Tell me about him because I'd like to know. I mean, you know, that's like the MIT, the JPL scientists, the NASA scientists. Science is a method specifically within the scientific community. I don't know is one of the most important places to park your brain.
 
 [00:09:24] Simone:  
 Yeah, yeah. So good philosophy here.
