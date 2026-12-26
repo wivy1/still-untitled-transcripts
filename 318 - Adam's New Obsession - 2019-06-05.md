@@ -1055,7 +1055,7 @@ It is so Neil.
 Do you know the story of how the book was made?
 
 [00:26:48] Adam:  
-I, they wrote it back and forth.
+They wrote it back and forth.
 
 [00:26:50] Will:  
 They sent a floppy disk back and forth.

@@ -566,7 +566,7 @@ It's hard to tell because it sort of blends from one into the other, right?
 Yeah.
 
 [00:28:16] Sam Farrell:  
-So so I are
+So I are
 
 [00:28:17] Adam:  
 well. How many episodes are in a season?

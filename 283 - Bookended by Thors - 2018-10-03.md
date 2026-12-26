@@ -1349,7 +1349,7 @@ Well, I've got a couple. I've got a bunch of flights. I've got a bunch of long, 
 And then, of course, Doctor Strange only has the one.
 
 [00:35:39] Will:  
-What are the? I mean, what are the standalones at this point? Doctor Strange, which
+I mean, what are the standalones at this point? Doctor Strange, which
 
 [00:35:42] Adam:  
 is which I really really enjoyed.

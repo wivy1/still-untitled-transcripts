@@ -848,10 +848,10 @@ I will say, the new ones, the new Sony's, the A seven three series, and Gunther 
 I've done. I do both. I do both. It's mostly that I really feel like I know how to utilize the Canon menu structure and camera to an effect. Like I've gotten, I have enough experience with the Canon line that I can take a picture and then when I look at it, I'm close to where I thought I was. And sometimes with the Sony, it's like, oh my god, I'm miles from where I think I am.
 
 [00:24:48] Will:  
-So the Canon has what, like two thumb, a thumb wheel, a finger wheel, and then the big wheel.
+So the Canon has what, like two thumb, a thumb wheel, a finger wheel, and then the big wheel on the back.
 
 [00:24:52] Norm:  
-Has a knob and a big wheel,
+Has a nub and a big wheel,
 
 [00:24:53] Adam:  
 and you can adjust the priority. I tend to choose the aperture and let the camera choose the speed.

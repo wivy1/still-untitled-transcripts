@@ -896,7 +896,7 @@ like, she's a remarkable thing. She's a remarkable thing. She's not a thing. She
 She's a person.
 
 [00:35:16] Adam:  
-She's a remarkable. She's a remarkable cultural event.
+She's a remarkable cultural event.
 
 [00:35:19] Will:  
 Talent.
