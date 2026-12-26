@@ -298,7 +298,7 @@ TV back then was a much lower production affair.
 [00:07:55] Adam:  
 Harry Shearer, in addition to doing dozens of voices on The Simpsons for the last 25 years, also hosts one of my favorite Sunday radio shows, Le Show, out of Los Angeles. Actually, now out of New Orleans, where he lives. I've been listening to that for over 20 years. So independently. All three of these guys have really infused me and my perception of our culture, my politics, my sense of humor, and I was not disappointed at all. They just dinner was lovely. The interview was lovely. It was very, very funny, and I actually got a laugh from Chris on stage.
 
-[00:07:55] Will:  
+[00:08:31] Will:  
 Ooh. So, what did everybody order? Do you remember?
 
 [00:08:37] Adam:  

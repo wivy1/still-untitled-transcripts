@@ -580,7 +580,7 @@ And then he wakes up in bed the next morning. Kind of in a cold sweat, looks aro
 [00:33:12] Adam:  
 Oh, but when she the hypnotism is really really fascinating. She talks about hypnotism not being like a coin at the you know pocket watch at the end of a chain, but more like any kind of anchor. And you immediately realize she's stirring her tea, and the sound of her teaspoon hitting the teacup is this eerie. I mean, it's very clear what they're doing, what she's doing to you, the audience. But then the way that they depict the hypnotism taking hold, he has paralysis, and she says to him a phrase that I now will always, forever find terrifying. Now you're in the sunken place.
 
-[00:33:12] Will:  
+[00:33:50] Will:  
 Yeah. Well, and so the depiction of that was really really neatly done. Like the yeah, you see from his perspective, the whole story is told from his perspective basically. But you see from his perspective, his viewpoint as a screen receding from his view, and then it cuts to the shot of him 20 feet below the screen, kind of floating in space.
 
 [00:34:09] Adam:  

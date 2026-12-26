@@ -376,7 +376,7 @@ Danica, yeah,
 [00:09:48] Adam:  
 and Danica dragged the Leo dummy all the way to the hall and tried to leave him there for me to grab, and security went bananas.
 
-[00:09:48] Will:  
+[00:09:56] Will:  
 Oh, I'm sure. Yeah.
 
 [00:09:56] Norm:  

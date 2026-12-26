@@ -805,7 +805,7 @@ Absolutely, and those films were written with Ethan Hawke and Julie Delpy. They 
 [00:20:19] Will:  
 That he's good at like he's good at that because like you look at Dazed and Confused, which is one of his early films, right?
 
-[00:20:19] Adam:  
+[00:20:26] Adam:  
 First film, if I’m not incorrect.
 
 [00:20:27] Will:  

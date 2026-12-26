@@ -934,7 +934,7 @@ Yeah, hers is done in three parts, so it's so beautifully articulated. It's such
 [00:34:34] Adam:  
 And she's a really complicated character. Like you find, you like her. Brill. You get that she's really brilliant. You understand that she is a woman alone in this man's world, and she's really messed up and evil and yet complex. And there's something about that damage that sets up something other than. She's scary. She's genuinely scary.
 
-[00:34:34] Danica:  
+[00:34:58] Danica:  
 Yeah. Because she enjoys.
 
 [00:34:59] Adam:  
