@@ -1019,7 +1019,7 @@ Every character has depth. This every superhero
 Yep.
 
 [00:29:50] Norm:  
-character that's portrayed in the show has layers of depth to be peeled back. All the team of the boys, new members that join them, have complexities in the relationships between each other, and also backstory that's revealed.
+character that's portrayed in the show has layers of depth to be peeled back. All of the team of the boys, new members that join them, have complexities in the relationships between each other, and also backstory that's revealed.
 
 [00:30:02] Adam:  
 And lots of really, I could imagine that it is a really fun show to be an actor in. The actors are given some really complex, messed up, intense, wonderful things to do. And among the actors are Dennis Quaid's son.
