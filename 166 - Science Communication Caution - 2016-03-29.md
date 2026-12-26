@@ -470,7 +470,7 @@ I am not meaning Will's wife is very old, by the way. I am just saying it's a ni
 Yes, I was going to go the other way and say that it's like the movie about the people that have relationships on the playground or whatever. Anyway what were we going to talk about, Adam?
 
 [00:09:57] Adam:  
-Norm has kicked what?
+Norm has a kick. What?
 
 [00:09:59] Norm:  
 Well, the Netflix algorithm is in one way an AI.
