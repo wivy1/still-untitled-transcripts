@@ -443,7 +443,7 @@ I know. I'm going through the. I go through the 12 stages real quickly. Yeah, I 
 I was thinking about this. We'll continue talking about this, but it is all on Joey's time lapse, and we should do a separate intro and then show the time lapse.
 
 [00:12:44] Norm:  
-Yeah. So, so this is.
+Yeah. So this is, we'll explain what happened.
 
 [00:12:46] Adam:  
 So describe the problem.

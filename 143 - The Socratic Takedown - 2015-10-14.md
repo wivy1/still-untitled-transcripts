@@ -737,7 +737,7 @@ Careful.
 Does the show ever end? Really?
 
 [00:17:22] Norm:  
-Well, the last shot is the same shot. The same shot.
+Well, the last shot is the same shot as the opening shot. The same shot.
 
 [00:17:24] Adam:  
 Exactly,

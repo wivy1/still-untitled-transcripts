@@ -749,7 +749,7 @@ I mean, when opportunity knocks, exactly literally, I guess, or when Julia knock
 I know, just to hear the voice,
 
 [00:31:53] Janet Varney:  
-pretty chill.
+He seems pretty chill, right?
 
 [00:31:53] Adam:  
 It's like it's such an iconic voice in my. It's like knowing Peter Sagal, right? When you make Peter Sagal laugh, you're like, " Oh my God, the sounds coming out of him!"

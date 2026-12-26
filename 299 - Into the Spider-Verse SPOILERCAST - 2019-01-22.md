@@ -275,7 +275,7 @@ So shall we?
 Yes, let's dive right into it.
 
 [00:04:57] Will:  
-Get right into it.
+You want to get right into it?
 
 [00:04:58] Adam:  
 I go before we get into it.
