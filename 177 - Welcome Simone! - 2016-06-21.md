@@ -641,7 +641,7 @@ Yes, well, absolutely, and we'll embed that as well. I realized because I was li
 Yes, I do remember this.
 
 [00:17:27] Norm:  
-And he inter he I had an interaction with him that was that that aired, where he came up to me and he asked me, like if I knew what character he was, and I was very confused. And it was and I took a picture of him. It was only after the fact that we pieced it together.
+And he inter he I had an interaction with him that aired, where he came up to me and he asked me, like if I knew what character he was, and I was very confused. And it was and I took a picture of him. It was only after the fact that we pieced it together.
 
 [00:17:43] Adam:  
 Amazing.

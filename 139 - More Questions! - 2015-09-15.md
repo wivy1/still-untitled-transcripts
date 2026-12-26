@@ -1001,7 +1001,7 @@ That's the right. That's a very Muppetty attitude.
 Yeah, I totally agree.
 
 [00:28:31] Will:  
-Let's see. We let's do one more.
+Let's see. Let's do one more.
 
 [00:28:34] Adam:  
 All right,
@@ -1010,7 +1010,7 @@ All right,
 Tom Clark. This is well. Maybe we'll do two more. But Tom Clark, Tom Tac 98 says, " Do you have any favorite stationery or notebooks for people returning to school?"
 
 [00:28:43] Adam:  
-People returning to school right now. I am addicted to field notes. I have like eight of them, and in fact, I mean, I have eight full field notes sitting by my bed, waiting for me to transcribe the important shit from them on like seven different subjects into my Evernote, so that I have access to it.
+For people returning to school, right now I am addicted to field notes. I have like eight of them, and in fact, I mean, I have eight full field notes sitting by my bed, waiting for me to transcribe the important shit from them on like seven different subjects into my Evernote, so that I have access to it.
 
 [00:29:01] Will:  
 Why don't you just take a picture, or you just want them searchable?

@@ -1115,7 +1115,7 @@ I paid $30 for a satellite webmail account where you'd get 200 k kilobytes.
 Wow.
 
 [00:23:55] Norm:  
-Allocated a day, so I would only use that in case of emergencies. I sent one, two daily emails back home, and at the end of the day, and I'd make explicit instructions. Do not reply to this email,
+Allocated a day, so I would only use that in case of emergencies. I sent one, two daily emails back home, and at the end of the day, and I had to make explicit instructions. Do not reply to this email,
 
 [00:24:07] Adam:  
 right?
@@ -1154,7 +1154,7 @@ Yeah. It took a time. It took a while.
 You were a little broken.
 
 [00:24:34] Norm:  
-Yeah. It was at some, but at some point, I think like 12 days in.
+Yeah. But at some point, I think like 12 days in.
 
 [00:24:37] Adam:  
 12 days.
