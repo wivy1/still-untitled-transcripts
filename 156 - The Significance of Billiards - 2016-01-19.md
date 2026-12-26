@@ -227,10 +227,10 @@ I'm not sure I could do that.
 I don’t. Jack Reacher does the same thing.
 
 [00:05:24] Unknown speaker:  
-[unclear: So does so does / Chuck Reacher is the. So does, so does, uh,]
+So does
 
 [00:05:25] Adam:  
-George Clooney and Up in the Air. Yeah.
+George Clooney in Up in the Air. Yeah.
 
 [00:05:27] Will:  
 Yeah,

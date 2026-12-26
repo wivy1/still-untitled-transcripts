@@ -794,7 +794,7 @@ Also, a fully charged battery will not bring your phone from 0 to 100. It'll bri
 So okay, here's my recommendation: is to go get one of those little like lipstick case size things that cost $13. Yeah,
 
 [00:25:53] Unknown speaker:  
-[unclear speaker sequence: Adam “that will”; Will “give you 50%”; Adam “battery” / Adam “And it’s basically a little lithium ion battery”].
+that will give you 50% battery.
 
 [00:25:55] Will:  
 Yeah, it plugs in with the USB and it charges, and just chuck that in your bag or in your jacket.

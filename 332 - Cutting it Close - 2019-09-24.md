@@ -728,7 +728,7 @@ for " to the stars," Adam. But that wasn't the best. Oh my god! Without, I mean,
 right?
 
 [00:20:56] Norm:  
-Brad Pitt in space. He's going to on to the edge of solar systems [unclear: 'to meet us'].
+Brad Pitt in space. He's going to the edge of the solar system to meet his...
 
 [00:21:00] Will:  
 Brad Pitt,

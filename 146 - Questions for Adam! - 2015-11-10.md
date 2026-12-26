@@ -305,7 +305,7 @@ What even? Wait, the actually the filming script.
 Yeah, the third act was darker than what we saw.
 
 [00:07:19] Norm:  
-Wow. Even so, here is my fundamental problem with that movie, and I am sorry we're not talking about Tomorrowland. It was a movie about the idea of optimism, which itself was not [unclear: up / optimism].
+Wow. Even so, here is my fundamental problem with that movie, and I am sorry we're not talking about Tomorrowland. It was a movie about the idea of optimism, which itself was not up.
 
 [00:07:29] Will:  
 That's that was my complaint. That was my complaint. Like, and it didn't show you. I wanted to see more of the optimistic future before we had the dark third act. I would have been okay with the dark third act if they gave us a promise.

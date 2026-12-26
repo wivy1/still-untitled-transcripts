@@ -1070,7 +1070,7 @@ right, and then they will then expend the energy to run away from the wave.
 So I found a couple of things really surprising. One is he uses a kind of PVC which is not readily available in the U.S. It's a narrower gauge and a narrower; it's much smaller.
 
 [00:21:44] Will:  
-It looks almost like bamboo, like like the kind of bamboo that they make [unclear: lattice / ladder / …]. It's the same size as that they they make scaffolding out of in the East.
+It looks almost like bamboo, like like the kind of bamboo that they make lattice. It's the same size as that they they make scaffolding out of in the East.
 
 [00:21:52] Norm:  
 Yeah, and it's infrastructure PVC because it's in his country. It's where they wrapped all the wires and all the houses. Oh, all internal wiring

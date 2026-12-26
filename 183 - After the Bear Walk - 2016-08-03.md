@@ -1217,7 +1217,7 @@ Since you're hearing her voice.
 Shadow said, 'Blah blah blah.'
 
 [00:31:29] Adam:  
-Exactly. [unclear: Redundancy / It’s not the redundancy / It’s not a redundant scene]. Oh, speaking of reading, okay. Now we're bouncing all over the place.
+Exactly. It's not a redundant scene. Oh, speaking of reading, okay. Now we're bouncing all over the place.
 
 [00:31:33] Will:  
 It's fine. It's been a while.

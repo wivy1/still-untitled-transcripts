@@ -1241,7 +1241,7 @@ He…
 I think he did.
 
 [00:32:19] Unknown speaker:  
-[unclear speaker/wording: “I’m not sure” / “Intentionally?”]
+I'm not sure
 
 [00:32:20] Adam:  
 he gave up eleven. I feel like he gave up eleven, but he made a deal with eleven that eleven is actually that eleven was aware of what was going to happen on some. I don't know.

@@ -572,7 +572,7 @@ Well, you popped, broke all the glass.
 I broke all the so I turned it upside down and with a tiny little hammer, I tapped until one piece of glass came out, and then I used
 
 [00:15:12] Unknown:  
-[unclear: Will: “some jeweler’s” - Adam: “pliers” / Will: “Pulled the rest of it out” - Adam: “Jeweler’s pliers”]
+some jeweler's pliers
 
 [00:15:13] Adam:  
 to pull all the rest of the glass out in order to be able to determine that Norm's the actual lens completely undamaged and perfect.
