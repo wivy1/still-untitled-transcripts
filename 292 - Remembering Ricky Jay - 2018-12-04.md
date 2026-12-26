@@ -776,7 +776,7 @@ so they all buy the same thing and put it on the same wall, because that's the w
 That is far out, and I have.
 
 [00:25:49] Norm:  
-The documentary is, it’s wonderful.
+The documentary is wonderful.
 
 [00:25:50] Norm:  
 It's really, really interesting to watch.
