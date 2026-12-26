@@ -223,11 +223,23 @@ I saw you had all those 3D printers down there, so now I guess I know why.
 [00:04:36] Adam:  
 And then when we wrapped, I had the choice to go with you, and I decided to go home. Sorry about that.
 
-[00:04:43] Norm and Adam:  
-[Norm] It's okay. I brought your parts. [Adam] This morning.
+[00:04:43] Norm:  
+It's okay. I brought your parts.
 
-[00:04:46] Norm, Will and Adam:  
-[Norm] Well. [Will] Norm's hard. [Adam] he's hardcore. [Will] Yeah.
+[00:04:45] Adam:  
+This morning.
+
+[00:04:46] Norm:  
+Well.
+
+[00:04:47] Will:  
+Norm's hard.
+
+[00:04:48] Adam:  
+he's hardcore.
+
+[00:04:49] Will:  
+Yeah.
 
 [00:04:50] Norm:  
 it's all in preparation for the baby.
@@ -277,8 +289,11 @@ You're going to be in New York twice in two weeks.
 [00:05:13] Adam:  
 I know. I know. I had a lovely. I had a lovely breakfast the other day with Mr. John Hodgman, one of my favorite humans on the planet. Dinner the night before with a bunch of my Nation of Makers board members, my friend Adam Foss, John Scalzi, Jen Schachter. It was awesome. Big meal. Yeah. So I was in and out. I mean, for New York Comic Con, I think I was in for a total of 16 hours.
 
-[00:05:38] Norm and Adam:  
-[Norm] Maker Faire, yeah. [Adam] Yeah, yeah.
+[00:05:38] Norm:  
+Maker Faire, yeah.
+
+[00:05:39] Adam:  
+Yeah, yeah.
 
 [00:05:39] Adam:  
 What did I say?
@@ -286,8 +301,14 @@ What did I say?
 [00:05:40] Norm:  
 Comic Con. You're there for Maker Maker Faire.
 
-[00:05:42] Adam and Norm:  
-[Adam] Maker Faire, yeah. [Norm] New York. [Adam] I was in and out in a total of about 16 hours, but it still was a fruitful visit.
+[00:05:42] Adam:  
+Maker Faire, yeah.
+
+[00:05:42] Norm:  
+New York.
+
+[00:05:43] Adam:  
+I was in and out in a total of about 16 hours, but it still was a fruitful visit.
 
 [00:05:47] Will:  
 Was this your first time to New York Maker Faire?

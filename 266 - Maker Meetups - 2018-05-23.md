@@ -1102,8 +1102,11 @@ yeah. Or Deadpool. I don't know. We'll choose our poison. Yeah, one of those. Th
 [00:31:49] Will:  
 Did you guys see that that on Reddit today? Fans of Donald Glover have taken over, not the bad the Donald, but the slightly less bad the Donald subreddit, and made that the subreddit for the one true Donald.
 
-[00:32:03] Adam / Will:  
-[Adam] The Donald Glover is the one true Donald. [Will] The Donald Glover is the one true Donald.
+[00:32:03] Adam:  
+The Donald Glover is the one true Donald.
+
+[00:32:04] Will:  
+The Donald Glover is the one true Donald.
 
 [00:32:06] Adam:  
 That makes me very happy.
