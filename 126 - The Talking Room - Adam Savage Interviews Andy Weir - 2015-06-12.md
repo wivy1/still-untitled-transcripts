@@ -287,7 +287,7 @@ one glove
 right up to here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
 
 [00:10:54] Andy Weir:  
-Right, and that I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're I mean they they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
+Right, and that I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
 
 [00:11:22] Adam:  
 Okay. Oh, so is that what you're thinking that this might be about 40 or 50 years in the future?
