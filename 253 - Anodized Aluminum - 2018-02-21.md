@@ -77,7 +77,7 @@ By the same token, when I was visiting, when we were down in New Zealand in Well
 Well, at any rate, it was like 80 degrees Fahrenheit, and everyone in Wellington was losing their minds, and they were like apologizing, " We're really sorry for this crazy, debilitating heat." And I'm like, " That is so cute that you guys think this is debilitating heat.
 
 [00:01:55] Will:  
-" There was a point last summer here one time when it was 111 degrees when I got in the car, and my my office was 96 degrees Fahrenheit inside with the fan blowing.
+" There was a point last summer here one time when it was 111 degrees when I got in the car, and my office was 96 degrees Fahrenheit inside with the fan blowing.
 
 [00:01:55] Adam:  
 Yes,
@@ -686,7 +686,7 @@ What's that?
 It's just Queer Eye because it can be for anyone.
 
 [00:17:57] Will:  
-Oh. is it still the same premise though? Like like people with good taste come in and and fashion you up.
+Oh. is it still the same premise though? Like people with good taste come in and fashion you up.
 
 [00:18:02] Adam:  
 It is yes, it is that and the Fab Five, as they call themselves, are an excellent new mix of a large swath of diverse talents and specialties and personalities, and they're great. I've watched episodes one, two, and three. Episode three involves a Trump voting cop.
@@ -782,7 +782,7 @@ They did a phenomenal job with foreshadowing,
 right?
 
 [00:21:44] Will:  
-Like, like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I, I took the wrong, the wrong fork in the path, and it's very good.
+Like the thing that I had picked up on last week, I was off by one, basically. Right? Like, I knew something was up, but I took the wrong, the wrong fork in the path, and it's very good.
 
 [00:22:18] Adam:  
 I'm so glad you're enjoying it. Season two gets very hairy and weird and wonderful.
@@ -1061,7 +1061,7 @@ every bit of it is yeah is there or five years from now.
 Amazing, yeah. I can't wait to jump in. I am still reading the Silk Roads, a new book about the history of the world through the Silk Roads, which is a completely riveting. I just finished Mary Beard's SPQR, kind of an overall history of Rome from about 600 BC to 200 AD.
 
 [00:28:20] Will:  
-Okay, so so like the time when the Roman Empire was the prime force in the world,
+Okay, so like the time when the Roman Empire was the prime force in the world,
 
 [00:28:38] Adam:  
 right?
@@ -1145,7 +1145,7 @@ It's very rewatchable.
 Is it?
 
 [00:30:40] Will:  
-Yeah, I went back and like I I bought it in the bargain bin on Blu-ray at some point and was like, I'm going to rewatch this. And I rewatched it. Terrific!
+Yeah, I went back and like I bought it in the bargain bin on Blu-ray at some point and was like, I'm going to rewatch this. And I rewatched it. Terrific!
 
 [00:30:48] Adam:  
 I remember thinking this will be tolerable and being and finishing it, going that was excellent.
@@ -1268,7 +1268,7 @@ Please check those out, and I guess that's it.
 Now we got to wait like three or so years before we go back to Aardman and see the same cool stuff for the next movie.
 
 [00:32:47] Will:  
-I, I. I just can't imagine working on anything over that kind of a timeline, like like spending three years. I mean, it's the same thing at all the stop motion houses. Like,
+I, I. I just can't imagine working on anything over that kind of a timeline, like spending three years. I mean, it's the same thing at all the stop motion houses. Like,
 
 [00:32:57] Adam:  
 I was asking Lee Unkrich after Coco what are you going to do next? And he's like, I have no idea.

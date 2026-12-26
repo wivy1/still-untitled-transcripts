@@ -665,7 +665,7 @@ I like see this is the stuff like the bicycle scene in both Muppet movie and the
 And that was a the repeated refrain of this film was what a magical. Human Henson was how well he engendered love, ingenuity, improvisation, and deep a deep commitment to great storytelling with his crew, and really let them build these characters and find them. I mean, everyone was clearly so, still so inspired by the collaboration with Henson.
 
 [00:21:28] Will:  
-And the other thing, like I, I really encourage everybody who thinks, oh, you need a lot of money to go do something or go build something, to watch that first season of the Muppet Show. You can get the DVD for like $7 on Amazon, and the production, like the show, is there, right? The show is as you remember it from your childhood, but the production value on that first season could have been done in most midwestern basements. With
+And the other thing, like I really encourage everybody who thinks, oh, you need a lot of money to go do something or go build something, to watch that first season of the Muppet Show. You can get the DVD for like $7 on Amazon, and the production, like the show, is there, right? The show is as you remember it from your childhood, but the production value on that first season could have been done in most midwestern basements. With
 
 [00:21:53] Adam:  
 except, I will tell you, it was still a super expensive show even in that first season.
@@ -842,7 +842,7 @@ a mic stand, yeah, and then put it on a ball head. And
 I guarantee you, in every dumpster full of stuff out of an apartment that you've ever driven past, there is one of these arms.
 
 [00:25:30] Will:  
-I mean, yeah, I was going to say you can get these lamps at at like before we bought the real ones for the we I had made one out of a lamp like a lamp head that I got at Target or someplace for like $15
+I mean, yeah, I was going to say you can get these lamps at like before we bought the real ones for the we I had made one out of a lamp like a lamp head that I got at Target or someplace for like $15
 
 [00:25:43] Adam:  
 exactly.
@@ -911,7 +911,7 @@ powers of ten.
 Bit much. Yeah. I mean, I did say powers of ten, which I guess brings it on. It's very good.
 
 [00:27:04] Adam:  
-I recently ran into someone who. Had never heard of this film, and I I realize a lot of people haven't. Norm is referring to Charles and Ray Eames' film made, I believe, in conjunction with IBM a long time ago. But that's not important. Charles and Ray Eames, two important mid-century designers, made this incredible film that zooms from the from an atom.
+I recently ran into someone who. Had never heard of this film, and I realize a lot of people haven't. Norm is referring to Charles and Ray Eames' film made, I believe, in conjunction with IBM a long time ago. But that's not important. Charles and Ray Eames, two important mid-century designers, made this incredible film that zooms from the from an atom.
 
 [00:27:28] Norm:  
 Well, it starts off with a picnic, I believe, in Chicago.
@@ -962,7 +962,7 @@ The Foo Show.
 Do you have a theme?
 
 [00:28:20] Will:  
-No, we we're not. Look, we've sold literally hundreds of copies of the Foo Show. We're not in getting theme music made.
+No, we're not. Look, we've sold literally hundreds of copies of the Foo Show. We're not in getting theme music made.
 
 [00:28:20] Adam:  
 No, no,

@@ -452,7 +452,7 @@ Because and it turns out that gets boring as hell after a while.
 Totally. Totally.
 
 [00:11:05] Adam:  
-Can I tell you, speaking of it getting exhausting after a while, I I love all the interviews that Daniel Craig's been doing. I mean, he totally gives no fucks right now, and I like one. He said, " You're going to do another Bond film," and he's got one more on his contract, apparently. I haven't read his contract, so I don't know. But and he's just like, " I want to do another Bond film." Like I'd like ground glass in my eyeballs, and he's totally unabashed about it. Then someone says, " Have you learned anything about the ladies from Mr. Bond?" And Craig goes, " You do realize James Bond's a misogynist, right?"
+Can I tell you, speaking of it getting exhausting after a while, I love all the interviews that Daniel Craig's been doing. I mean, he totally gives no fucks right now, and I like one. He said, " You're going to do another Bond film," and he's got one more on his contract, apparently. I haven't read his contract, so I don't know. But and he's just like, " I want to do another Bond film." Like I'd like ground glass in my eyeballs, and he's totally unabashed about it. Then someone says, " Have you learned anything about the ladies from Mr. Bond?" And Craig goes, " You do realize James Bond's a misogynist, right?"
 
 [00:11:38] Will:  
 Yeah,
@@ -566,7 +566,7 @@ It’s very very Redshirts.
 My plan is to have the screenwriters give everyone a slightly worse hand than me.
 
 [00:13:48] Will:  
-So so when I heard it was Spectre, I was hoping it was going to be. I was hoping Spectre would be a faceless, terrifying force of chaos, chaos like Moriarty, or you know. Rip it from the headlines and look at what's happening in you know like it needs to be something that's truly horrifying if you're going to invoke Spectre.
+So when I heard it was Spectre, I was hoping it was going to be. I was hoping Spectre would be a faceless, terrifying force of chaos, chaos like Moriarty, or you know. Rip it from the headlines and look at what's happening in you know like it needs to be something that's truly horrifying if you're going to invoke Spectre.
 
 [00:14:08] Norm:  
 Right.
@@ -701,7 +701,7 @@ Well, they don't, but American spies, British spies don't work on American soil.
 I'm so sad. It's disappointing. I'm going to see it because you and I have disagreed vigorously on many movies. So I'm hoping you're wrong.
 
 [00:16:47] Will:  
-Norm frequently has has bad opinions.
+Norm frequently has bad opinions.
 
 [00:16:48] Adam:  
 He does have bad.
@@ -818,7 +818,7 @@ But they're rebooting them so fast.
 Yeah, the blood wasn't even dry on Tobey Maguire before they brought out that Andrew kid.
 
 [00:19:47] Adam:  
-No, I know, and I I haven't watched any of those. I've heard they're terrible.
+No, I know, and I haven't watched any of those. I've heard they're terrible.
 
 [00:19:52] Will:  
 They were better than I was expecting, but it was that is not a. I'm not.

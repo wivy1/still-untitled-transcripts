@@ -29,7 +29,7 @@ He can't. He can't follow the contraction scheme.
 The that lovely. So I'm going to take the idea of the contraction and segue right away into the podcasts that I'm cheating on you guys with.
 
 [00:00:26] Will:  
-Yeah, I came in and was like, " Man, I've really been enjoying your your bullshit cheater podcast that you're podcasting with other people." But that's fine.
+Yeah, I came in and was like, " Man, I've really been enjoying your bullshit cheater podcast that you're podcasting with other people." But that's fine.
 
 [00:00:33] Norm:  
 It has a name.
@@ -59,7 +59,7 @@ Nnedi Okorafor, D.C. Fontana, Ron Moore
 DC Fontana.
 
 [00:00:52] Adam:  
-I mean, every every one of these interviews was so yeah, it was awesome. Like I, I don't want to gush too much. I did a lot of press about it. I'm really proud of how the interviews went. I would keep doing this show for a long time. Like if sci fi wants, hey sci fi, if you want to keep going, don't don't let's totally make that deal.
+I mean, every every one of these interviews was so yeah, it was awesome. Like I don't want to gush too much. I did a lot of press about it. I'm really proud of how the interviews went. I would keep doing this show for a long time. Like if sci fi wants, hey sci fi, if you want to keep going, don't don't let's totally make that deal.
 
 [00:01:09] Will:  
 Don't put all your cards out on the table. You gotta kind of side eye him a little bit, kind of just be like,
@@ -143,13 +143,13 @@ Completely, no, no, no. So, I said this in a lot of the press, but Syfy didn't S
 they want, I mean, I hope I would hope with your network of people they would come in and say, pick your 25 favorite science fiction people, right?
 
 [00:03:46] Adam:  
-It wasn't even like that. They were just like, we don't have, we don't want to impose any. Outside thing on this, we want to work it out with you, and so I I called up the people that I knew, people like Jonathan Frakes and Neil Gaiman, and you know the guys at ILM, Doug Chiang, John, John Knoll,
+It wasn't even like that. They were just like, we don't have, we don't want to impose any. Outside thing on this, we want to work it out with you, and so I called up the people that I knew, people like Jonathan Frakes and Neil Gaiman, and you know the guys at ILM, Doug Chiang, John, John Knoll,
 
 [00:04:04] Norm:  
 Rick Baker,
 
 [00:04:05] Adam:  
-and then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I I understand the territory. I know Doug, and
+and then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I understand the territory. I know Doug, and
 
 [00:04:05] Will:  
 we've a working relationship.
@@ -176,7 +176,7 @@ Did you watch those? Like those hold up really well.
 No, I haven't. But like, those are genuine storylines that they considered canon.
 
 [00:05:53] Will:  
-They're all streaming on, I think, Netflix or Hulu or something like now. And I sat down when I, I went through and rewatched the whole TOS a few years ago.
+They're all streaming on, I think, Netflix or Hulu or something like now. And I sat down when I went through and rewatched the whole TOS a few years ago.
 
 [00:05:53] Adam:  
 Yeah,
@@ -257,7 +257,7 @@ Which was really well, good,
 and it was a bunch of those. Yeah, there was a bunch of interviews we weren't able to.
 
 [00:07:50] Will:  
-So, so when I do when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to to Jason Reitman, then you know we talked we talked about all sorts of stuff that I'd never heard in an interview before,
+So when I do when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to Jason Reitman, then you know we talked we talked about all sorts of stuff that I'd never heard in an interview before,
 
 [00:07:50] Adam:  
 right?
@@ -266,7 +266,7 @@ right?
 What like what's your like I go through and listen to podcasts that they do with other people because it's always like if you do a 40 minute podcast with somebody, you're going to get past the first five minutes of interview questions. I'm kind of curious what your prep process is for a show like that.
 
 [00:08:28] Adam:  
-It's multifold. On one level, yes, I usually listen to like three mainstream interviews with that person to hear the five questions they always get, and those look. I want to service the fans, and I want to make sure we cover territory that's necessary in order to get to the deeper stuff. And if it's a question they constantly get, and they got a great story, I'll ask that question, or I'll ask it in a slightly different way to try and get a different answer. But I I don't mind getting the same question as a person being interviewed. So yeah, that's the beginning.
+It's multifold. On one level, yes, I usually listen to like three mainstream interviews with that person to hear the five questions they always get, and those look. I want to service the fans, and I want to make sure we cover territory that's necessary in order to get to the deeper stuff. And if it's a question they constantly get, and they got a great story, I'll ask that question, or I'll ask it in a slightly different way to try and get a different answer. But I don't mind getting the same question as a person being interviewed. So yeah, that's the beginning.
 
 [00:08:28] Will:  
 Okay.
@@ -311,7 +311,7 @@ But it doesn't. It doesn't happen.
 No, I know. But I never. Nonetheless, it is like it is my. I have a test that I don't. I'm not wearing pants. Moment.
 
 [00:10:20] Will:  
-Well, but and sometimes sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So so you you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
+Well, but and sometimes sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
 
 [00:10:38] Adam:  
 this is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's
@@ -479,7 +479,7 @@ So that’s it.
 Yeah.
 
 [00:14:38] Will:  
-So so this seconds thing though is one of my favorite science fiction tropes. Like when you think about an interstellar civilization, days are meaningless, right? Because days are based around the orbit of one particular the rotation one particular planet around one particular sun. So really. The way to think about days is in terms of kiloseconds, right? So if you look at like the Iain Banks culture novels, which are my all-time favorite science fiction novels, or I think this Charlie Stross post-singularity stuff does this too. It's all kiloseconds, which requires a
+So this seconds thing though is one of my favorite science fiction tropes. Like when you think about an interstellar civilization, days are meaningless, right? Because days are based around the orbit of one particular the rotation one particular planet around one particular sun. So really. The way to think about days is in terms of kiloseconds, right? So if you look at like the Iain Banks culture novels, which are my all-time favorite science fiction novels, or I think this Charlie Stross post-singularity stuff does this too. It's all kiloseconds, which requires a
 
 [00:15:08] Adam:  
 1,000 seconds per hour.
@@ -503,7 +503,7 @@ well, but I think that there's actually an SI measurement for a second that has 
 And it's similar enough to our second.
 
 [00:15:37] Will:  
-So yeah, it's it's an actual like it. They found the the they probably found the thing that vibrated the right speed to make it the second.
+So yeah, it's it's an actual like it. They found the they probably found the thing that vibrated the right speed to make it the second.
 
 [00:15:37] Unknown speaker:  
 Right?
@@ -593,7 +593,7 @@ Yeah, I’m sure we have. Anyway, this aluminum. Who makes this Mauser?
 It's an airsoft [unclear: prop / website]. I'm going to post it in the comments below.
 
 [00:17:15] Adam:  
-All right. The the broom handle itself, the the aluminum one you can order comes with a plastic handle, and it's not the classic tight. What do you call this? Not checkering, but the grip.
+All right. The broom handle itself, the aluminum one you can order comes with a plastic handle, and it's not the classic tight. What do you call this? Not checkering, but the grip.
 
 [00:17:28] Will:  
 It's like knurled. It's not knurled. Knurled is when it's the back and forth.
@@ -1019,7 +1019,7 @@ got
 fucking what.
 
 [00:26:14] Will:  
-Yeah, so so yeah, Atlanta was great. It was nice to go someplace where the weather's nice for a change.
+Yeah, so yeah, Atlanta was great. It was nice to go someplace where the weather's nice for a change.
 
 [00:26:19] Norm:  
 It is. Are you kidding?
@@ -1292,16 +1292,16 @@ Yeah,
 that is really cool.
 
 [00:31:58] Will:  
-Yeah. So, so he specifically that post. You should post that link in the show notes because it was a great post. He explained how he was there, I think, on Hurricane Hugo when he was a 13 year old, and like how the first few weeks are the most important, especially on those islands where there aren't like where it's difficult to get things, where there's no resources, where they expect power to be out for six months in some cases.
+Yeah. So he specifically that post. You should post that link in the show notes because it was a great post. He explained how he was there, I think, on Hurricane Hugo when he was a 13 year old, and like how the first few weeks are the most important, especially on those islands where there aren't like where it's difficult to get things, where there's no resources, where they expect power to be out for six months in some cases.
 
 [00:32:18] Adam:  
 And we're talking about places in which like 90% of the buildings on some of these islands have been decimated.
 
 [00:32:24] Will:  
-Yeah, yeah. So, so yeah, take a look and I mean, also this is a great time to look at your 72 hour kit and refill it and replace all the stuff that you have,
+Yeah, yeah. So yeah, take a look and I mean, also this is a great time to look at your 72 hour kit and refill it and replace all the stuff that you have,
 
 [00:32:34] Adam:  
-making sure I I actually just double checked all the water jugs I keep in the house.
+making sure I actually just double checked all the water jugs I keep in the house.
 
 [00:32:39] Will:  
 One of the things we added last year to ours is a water filtration kit because you can keep enough water, but if you can clean the water that you can collect or get from creeks or whatever, then that helps a ton.

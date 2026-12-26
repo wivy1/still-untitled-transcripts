@@ -581,7 +581,7 @@ Yeah, so they are all castings
 Or like they're like the cosmonaut that you guys built a few years ago?
 
 [00:16:13] Norm:  
-They're all similar, yeah. So there is some that they're digital companies. So you see a mix of companies, people who are hobbyists who make their garage kits. They they're going to make a dozen of them, and that's what they're going to sell. A little more expensive, but they're only going to be a dozen.
+They're all similar, yeah. So there is some that they're digital companies. So you see a mix of companies, people who are hobbyists who make their garage kits. They're going to make a dozen of them, and that's what they're going to sell. A little more expensive, but they're only going to be a dozen.
 
 [00:16:13] Adam:  
 Yeah,
@@ -605,7 +605,7 @@ So it's really a mix. It's hard. It's when you walk through. I think a lot of pe
 No,
 
 [00:16:13] Norm:  
-there is no scale in that, and two, you are paying for the the opportunity to contribute to this art and and.
+there is no scale in that, and two, you are paying for the opportunity to contribute to this art and and.
 
 [00:16:58] Adam:  
 And frankly, painting stuff is super thrilling.
@@ -770,7 +770,7 @@ it's very true. Yeah,
 yeah.
 
 [00:21:30] Will:  
-When I was in Chicago a few months ago, I saw a standup who did a really extended bit about kind of the soccer mom, the suddenly woke soccer soccer mom, that was just, it was just absolutely just devastating and brutal. It's like she's talking about me. I'm pretty sure she's talking about me. I'm not a soccer mom, but yeah, okay, and like. But all of that stuff helps because if you if it makes you understand when one of my friends says hey every time I pull get pulled over by a police officer I was thinking man how often do you get pulled I haven't been pulled over by a cop in 10 years 20 years and he's like every time I do that I take my wallet out and I put on the dashboard I put my hands out the window and I was like well that's fucking crazy why would you do that and then I realized that this is just I I learned about that I learned about things like the little green book there was a great episode of 99 pi about that and like all of these cultural institutions that have come up in minority and especially black communities to deal with institutional racism and yeah as survival mechanisms really
+When I was in Chicago a few months ago, I saw a standup who did a really extended bit about kind of the soccer mom, the suddenly woke soccer soccer mom, that was just, it was just absolutely just devastating and brutal. It's like she's talking about me. I'm pretty sure she's talking about me. I'm not a soccer mom, but yeah, okay, and like. But all of that stuff helps because if you if it makes you understand when one of my friends says hey every time I pull get pulled over by a police officer I was thinking man how often do you get pulled I haven't been pulled over by a cop in 10 years 20 years and he's like every time I do that I take my wallet out and I put on the dashboard I put my hands out the window and I was like well that's fucking crazy why would you do that and then I realized that this is just I learned about that I learned about things like the little green book there was a great episode of 99 pi about that and like all of these cultural institutions that have come up in minority and especially black communities to deal with institutional racism and yeah as survival mechanisms really
 
 [00:22:38] Adam:  
 right well you realize that the great migration from the south to Chicago and New York and other midwestern and northern cities in the earlier part of the century was also a dangerous journey to take because you might run out of gas because you couldn't find a gas station to fill up your car anyway. That's I. I didn't know there was an audio book of Coates reading it. I'm dying to listen to that now.
@@ -1004,7 +1004,7 @@ the way they wrote that movie
 and.
 
 [00:27:55] Adam:  
-Took away any look. Scarlett Johansson is different. She's not the one writing the movie, and I think she's a wonderful actress. And I, I, I think the world of her. So I'm, I'm not blaming her for taking this role. Like, how can you blame someone for taking $10 million and I'm not blaming - to go do something? That's, that's not the problem.
+Took away any look. Scarlett Johansson is different. She's not the one writing the movie, and I think she's a wonderful actress. And I think the world of her. So I'm, I'm not blaming her for taking this role. Like, how can you blame someone for taking $10 million and I'm not blaming - to go do something? That's, that's not the problem.
 
 [00:28:12] Will:  
 You're welcome to give me $10 million. You're welcome to blame me.
@@ -1013,7 +1013,7 @@ You're welcome to give me $10 million. You're welcome to blame me.
 You could put on the suit also.
 
 [00:28:17] Will:  
-I, I'll wear the suit.
+I'll wear the suit.
 
 [00:28:17] Adam:  
 Will is willing to whitewash any cultural heritage you've got for 10 million,
@@ -1271,7 +1271,7 @@ and they could have told about Like what it means and more about the what the an
 well, it should have been about what it means to be a robot, a human in a robot body, right?
 
 [00:35:02] Adam:  
-The other thing is, is that what they show of Japan is all like this is. It's basically what white people think Japan is like without having gone there, right? It's like it's like oh, it's the mysterious. Like, why not do it about Cleveland in in 2600
+The other thing is, is that what they show of Japan is all like this is. It's basically what white people think Japan is like without having gone there, right? It's like it's like oh, it's the mysterious. Like, why not do it about Cleveland in 2600
 
 [00:35:16] Will:  
 like Cyberpunk Cleveland,
@@ -1283,7 +1283,7 @@ right?
 Yeah.
 
 [00:35:17] Adam:  
-In addition to this, it's also a badly made movie. Oh. Like there are it made me very angry. And look, I thought about this because I know that a lot of people listen to our podcast, and if there are people who worked on the writing and production of this film I understand how much heart, sweat, and blood, sweat, and tears goes into something like this. And I don't mean to say that your efforts are bad because it is a beautiful movie in many ways. There's tons of stuff in it that's gorgeous, and not just the stuff that our friends at Weta made, etc. There's a lot to recommend the visual iconography of this film. However, I I feel like there's this Zack Snyderitis that is affecting filmmaking, and
+In addition to this, it's also a badly made movie. Oh. Like there are it made me very angry. And look, I thought about this because I know that a lot of people listen to our podcast, and if there are people who worked on the writing and production of this film I understand how much heart, sweat, and blood, sweat, and tears goes into something like this. And I don't mean to say that your efforts are bad because it is a beautiful movie in many ways. There's tons of stuff in it that's gorgeous, and not just the stuff that our friends at Weta made, etc. There's a lot to recommend the visual iconography of this film. However, I feel like there's this Zack Snyderitis that is affecting filmmaking, and
 
 [00:35:59] Will:  
 that's a sick burn.
@@ -1472,7 +1472,7 @@ oh, the machine.
 It's a high stress job.
 
 [00:41:12] Adam:  
-It is, and I I've said this before in the podcast. I really think that because special effects movies budgets are so heavily disproportionate to a standard film's budget, so much more goes into the visuals that I think a lot more people pay attention to the wrong parts of the film, and you end up with movies like the Total Recall reboot.
+It is, and I've said this before in the podcast. I really think that because special effects movies budgets are so heavily disproportionate to a standard film's budget, so much more goes into the visuals that I think a lot more people pay attention to the wrong parts of the film, and you end up with movies like the Total Recall reboot.
 
 [00:41:32] Norm:  
 Oh my God, I was just thinking about
@@ -1550,7 +1550,7 @@ Avengers two, excuse me.
 Yeah,
 
 [00:43:18] Adam:  
-movie is so much importantly better because of that. Because of that scene, and it's. I know he's talking about having to had to fight against the machine to get that in, but it's to Marvel's credit that he won, and it's to Whedon's credit, of course. But Marvel has has earned our trust for that.
+movie is so much importantly better because of that. Because of that scene, and it's. I know he's talking about having to had to fight against the machine to get that in, but it's to Marvel's credit that he won, and it's to Whedon's credit, of course. But Marvel has earned our trust for that.
 
 [00:43:39] Will:  
 They made like 20 movies, and of them, all of them are great, except for maybe three, and they're still okay.

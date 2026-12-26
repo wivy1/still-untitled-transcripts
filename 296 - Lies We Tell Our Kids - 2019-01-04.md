@@ -368,7 +368,7 @@ Fish butt cheeks.
 this is a great band.
 
 [00:10:28] Norm:  
-This is the the kids' version of the the fake calamari.
+This is the kids' version of the fake calamari.
 
 [00:10:32] Will:  
 Wait, what?
@@ -797,7 +797,7 @@ and we have a few pocketed, and I we may have to do a couple of weekend day buil
 Yeah, no problem.
 
 [00:26:21] Adam:  
-We have to shift our schedule just a little bit because I got a couple things I I gotta do.
+We have to shift our schedule just a little bit because I got a couple things I gotta do.
 
 [00:26:26] Will:  
 Yeah, well, you got to get ready for con season this summer. You'll be clear by then, right?
@@ -947,7 +947,7 @@ No, Albert Finney.
 Albert Finney. Oh my God.
 
 [00:29:11] Norm:  
-Yeah, and Albert and and Agatha Christie said the only criticism she had of that adaptation was that his mustache was not as glorious as she has imagined being the best mustache in Europe. But Kenneth Branagh compensated for that with the the most glorious mustache. I've seen on screen.
+Yeah, and Albert and Agatha Christie said the only criticism she had of that adaptation was that his mustache was not as glorious as she has imagined being the best mustache in Europe. But Kenneth Branagh compensated for that with the most glorious mustache. I've seen on screen.
 
 [00:29:28] Will:  
 Pretty amazing! It's an amazing mustache.
@@ -962,7 +962,7 @@ It was fun to see the adaptation, the remake tighten up things a lot and reconfi
 Just culturally, we like our films faster.
 
 [00:29:41] Norm:  
-Yeah, and and also the mystery and put things and and movies in '70s were long.
+Yeah, and also the mystery and put things and movies in '70s were long.
 
 [00:29:47] Adam:  
 Yeah, it took a lot of time.

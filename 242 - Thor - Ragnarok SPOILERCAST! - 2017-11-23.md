@@ -35,7 +35,7 @@ Oh, that’s great.
 Yeah.
 
 [00:01:27] Will:  
-So let's see. It's the day before Thanksgiving. Adam, I assume your your American Thanksgiving is taken care of because you guys usually do like a family meal on the road on on holidays and stuff like that, right?
+So let's see. It's the day before Thanksgiving. Adam, I assume your American Thanksgiving is taken care of because you guys usually do like a family meal on the road on holidays and stuff like that, right?
 
 [00:01:40] Adam:  
 We're going to do our family meal on our next day off with the crew tomorrow. I'll be in London, Ontario, and my mom is actually flying up there this afternoon so that she and I can, we can hang out tomorrow for Thanksgiving, and then she'll head back the next day. Meanwhile, my entire family in San Francisco is having their own Thanksgiving. The boys and Julia and everybody.
@@ -47,7 +47,7 @@ Of course, crossing that border on Thanksgiving Day - the busiest travel day of 
 We'll be crossing the border tonight at like 1 a.m. or something like that. So I don't suspect we're going to run into much trouble.
 
 [00:02:23] Will:  
-Do Do they wake you up? Like, what's border crossing like in a tour bus? Actually, I've
+Do they wake you up? Like, what's border crossing like in a tour bus? Actually, I've
 
 [00:02:28] Adam:  
 Yeah, yeah, it’s I've done it a bunch of times now. First of all, the Canadian border agents get full props from me for being really awesome and super professional. Like they're both scary and friendly at the same time. Like they're genuinely sweet, but you know they won't take any BS. Yeah, and so usually you're crossing sometime in the middle of the night on a tour bus. You everybody gets up, clears out. We get processed through with our passports, and then they come and they sweep the bus. They look at everything. They open. I don't know what they do on the bus because we're not on it when they look at it. A couple of years ago. I had bought a stuffed white goose, and I had it in the closet of my tour bus bedroom. And we were sitting there waiting, and the two border agents that were looking at the bus, the two Canadian border agents, one of them came out, and she was like a young female. I mean, she couldn’t have been older than like 24, in this big, you know, the military vest and all the gear that the border border agents wear. And she comes out, she looks at us very seriously, and she says, " Which one of you owns the goose?"
@@ -125,7 +125,7 @@ I actually.
 With the world being in peril, the same world being in peril.
 
 [00:08:05] Adam:  
-Yeah. Well, and I I realized after leaving Ragnarok that the plot is almost is is. Almost just icing on the cake, right? Like so many movies are like plot, plot, plot, plot, plot, and you didn't feel like you got any character. Ragnarok's almost. It’s almost the reverse; like it's all character-driven, and the plot just happens to be there, so you can watch the characters be great.
+Yeah. Well, and I realized after leaving Ragnarok that the plot is almost is is. Almost just icing on the cake, right? Like so many movies are like plot, plot, plot, plot, plot, and you didn't feel like you got any character. Ragnarok's almost. It’s almost the reverse; like it's all character-driven, and the plot just happens to be there, so you can watch the characters be great.
 
 [00:08:26] Norm:  
 If you look about what happens at the beginning of Ragnarok to what happens then, it is like a road trip. They're just one big detour.
@@ -197,7 +197,7 @@ Is that the Hemsworth from Westworld? Okay. Cool.
 Yes.
 
 [00:09:50] Will:  
-So so okay, like that opening sentence. So this is an important thing. They maintain the fiction of that world. They're telling the same story. If there's a straight through line from Thor one to Avengers to Thor two to Thor three, that that makes sense. It's over the top. It's the family drama you expect from a story about Asgardian gods, and like all each of those movies is distinct. It like it's an amazing. I think they had three different directors on them, right? Or was it were two No,
+So okay, like that opening sentence. So this is an important thing. They maintain the fiction of that world. They're telling the same story. If there's a straight through line from Thor one to Avengers to Thor two to Thor three, that that makes sense. It's over the top. It's the family drama you expect from a story about Asgardian gods, and like all each of those movies is distinct. It like it's an amazing. I think they had three different directors on them, right? Or was it were two No,
 
 [00:10:24] Norm:  
 yeah, three different directors. Yeah, no, Kenneth Branagh and one of the Game of Thrones directors.
@@ -218,7 +218,7 @@ Well, how great was also the Doctor Strange cameo? Like, I totally didn’t expe
 Well, and it makes total sense, right? Like Doctor Strange is in charge of protecting us from magic stuff. Guess what? Loki's magic stuff, and he's bad news. He's on the list. Of course, he's on the list.
 
 [00:11:33] Norm:  
-Well, his his line about well Thor's line about Earth has wizards now, right? It's the lexicon they share, the mystic and the magic and the high science of the Asgardians. It's all one thing.
+Well, his line about well Thor's line about Earth has wizards now, right? It's the lexicon they share, the mystic and the magic and the high science of the Asgardians. It's all one thing.
 
 [00:11:46] Adam:  
 Serious question: Now that Thor has cut his hair, is it time for Kyle Hill to cut his hair?
@@ -239,7 +239,7 @@ cutting. There is a time and place. For long hair on men, and it is not right no
 Did you see someone tweeted recently that the man bun is the mullet of today?
 
 [00:12:15] Will:  
-I walked out of the movie theater behind a guy with a man bun last night It was a man bun. It was - at midnight, and I was like, oh yeah, this is going to be a thing in a few years that we're going to make fun of. Okay, so back to Thor. We had some technical difficulties there. Look, the bit with Loki in the beginning replacing Odin. Like, I wondered how they were going to write themselves out of that hole. When I saw I rewatched Dark World the other day, which isn't a it's not definitely not my favorite Marvel movie, but it's entertaining enough, I guess. This takes the threads left by that and makes a thing of joy. The interactions between Thor and the Hulk and Thor and Banner are everything I wanted out of a Planet Hulk storyline, without any of the other bullshit that I didn't need, like Hulk getting married and all that stuff that would have messed up the relationships with the Black Widow and Tasha. Like it's fabulous. It explains where Banner's been during the events of Civil War and all those things. Like it I I don't know. And watching watching Thor just have a conversation, like playing both sides off of the middle with Banner and the Hulk, where he's like, " Look, I'm your friend, Hulk. You're the you're the strong one." they go through the whole thing, and then he does the exact same thing with Banner as the smart one in the Quinjet. It's fabulous. It's really good. So
+I walked out of the movie theater behind a guy with a man bun last night It was a man bun. It was - at midnight, and I was like, oh yeah, this is going to be a thing in a few years that we're going to make fun of. Okay, so back to Thor. We had some technical difficulties there. Look, the bit with Loki in the beginning replacing Odin. Like, I wondered how they were going to write themselves out of that hole. When I saw I rewatched Dark World the other day, which isn't a it's not definitely not my favorite Marvel movie, but it's entertaining enough, I guess. This takes the threads left by that and makes a thing of joy. The interactions between Thor and the Hulk and Thor and Banner are everything I wanted out of a Planet Hulk storyline, without any of the other bullshit that I didn't need, like Hulk getting married and all that stuff that would have messed up the relationships with the Black Widow and Tasha. Like it's fabulous. It explains where Banner's been during the events of Civil War and all those things. Like it I don't know. And watching watching Thor just have a conversation, like playing both sides off of the middle with Banner and the Hulk, where he's like, " Look, I'm your friend, Hulk. You're the you're the strong one." they go through the whole thing, and then he does the exact same thing with Banner as the smart one in the Quinjet. It's fabulous. It's really good. So
 
 [00:13:35] Adam:  
 good.
@@ -287,7 +287,7 @@ she's a Māori who is in Hunt for the Wilderpeople, and she's brilliant in both.
 She, it’s, it's almost the same character, the enforcer role, who takes her job too seriously and plays off Goldblum so well. And Goldblum can be Goldblum. He’s fine as Goldblum.
 
 [00:15:38] Will:  
-Goldblum is peak Goldblum in this movie. Like he's he is Jurassic Park awkward Goldblum in a delightful, wonderful way. The like what like the fact that he plays that character so self aware and he and is is aware of the fact that he's ridiculous. He knows he's ridiculous. Like just just the pauses. The one that hit me last night was when. When he says, " Look, I could have been. Time works weird here. I could have been here for millions of years. Uh, I, I, you know, anywhere else, I'd be millions of years old, but here I'm." And then just leaves it hanging, like leaves the how old is Jeff Goldblum in this role hanging? It's just such a dumb, like. I was the only person in the theater laughing. It was such a dumb Goldblum thing. Like I, I don't know. I love Jeff Goldblum, and he was fabulous in this movie.
+Goldblum is peak Goldblum in this movie. Like he's he is Jurassic Park awkward Goldblum in a delightful, wonderful way. The like what like the fact that he plays that character so self aware and he and is is aware of the fact that he's ridiculous. He knows he's ridiculous. Like just just the pauses. The one that hit me last night was when. When he says, " Look, I could have been. Time works weird here. I could have been here for millions of years. Uh, I, you know, anywhere else, I'd be millions of years old, but here I'm." And then just leaves it hanging, like leaves the how old is Jeff Goldblum in this role hanging? It's just such a dumb, like. I was the only person in the theater laughing. It was such a dumb Goldblum thing. Like I don't know. I love Jeff Goldblum, and he was fabulous in this movie.
 
 [00:16:31] Adam:  
 Me too,
@@ -296,10 +296,10 @@ Me too,
 Adam. What did you think about the costumes in this film? Like they changed up Thor, they changed up Loki, but they also had these really bright. They, I mean, a lot of the costumes you can tell in films are like foam, either foam fabricated or you know polyurea. They're not made of metal. Here, the costumes didn't assume to be looked of like they look like space material, like neon glow.
 
 [00:16:55] Adam:  
-Yeah, I look. I loved every bit of it. The weird world that they go to, where the gladiator fights happened. I. Yeah, I I thought the costumes were fabulous. I love Thor's new shorn look, the right hand pauldron on him. That was yeah, all of it fantastic.
+Yeah, I look. I loved every bit of it. The weird world that they go to, where the gladiator fights happened. I. Yeah, I thought the costumes were fabulous. I love Thor's new shorn look, the right hand pauldron on him. That was yeah, all of it fantastic.
 
 [00:17:16] Norm:  
-Weta released a video this week because they worked on the costumes for the film, and it shows a lot of them doing that fabrication, which looks very similar to a lot of the costume we've seen before when we visited their shop. But for Karl Urban, who's in the film, and how they layered his his armor, it's they're unafraid to put a bright light on it, which in many films because of the way costumes are made, they want to dramatically light it. And I don't think that's a deficiency of the director, because some people could say, oh, maybe they chose a cinematographer who just didn't know how to light dramatically. They also have the Valkyrie scenes that look like paintings,
+Weta released a video this week because they worked on the costumes for the film, and it shows a lot of them doing that fabrication, which looks very similar to a lot of the costume we've seen before when we visited their shop. But for Karl Urban, who's in the film, and how they layered his armor, it's they're unafraid to put a bright light on it, which in many films because of the way costumes are made, they want to dramatically light it. And I don't think that's a deficiency of the director, because some people could say, oh, maybe they chose a cinematographer who just didn't know how to light dramatically. They also have the Valkyrie scenes that look like paintings,
 
 [00:17:16] Adam:  
 yeah,
@@ -437,7 +437,7 @@ You calling Adam a one hit wonder?
 [unclear: No, he’s no neither / No, he’s a no-negotiator]. It's a it's really simple.
 
 [00:28:44] Adam:  
-I could be a one hit wonder. You never know. Listen, if this ends up being the only thing I ever like sell a reasonable number of, that's fine. This is this it's it's been a lovely journey and. The the going through all the interstices, even down to like making sure I've worked up a privacy policy that I want to adhere to. I get to now write those things like we're not going to use your email for anything other than emailing you about these, and if you unsubscribe, we will forget you in the best way, in the right way, in the way you've asked us to forget you.
+I could be a one hit wonder. You never know. Listen, if this ends up being the only thing I ever like sell a reasonable number of, that's fine. This is this it's it's been a lovely journey and. The going through all the interstices, even down to like making sure I've worked up a privacy policy that I want to adhere to. I get to now write those things like we're not going to use your email for anything other than emailing you about these, and if you unsubscribe, we will forget you in the best way, in the right way, in the way you've asked us to forget you.
 
 [00:28:44] Norm:  
 So, Adam, you're

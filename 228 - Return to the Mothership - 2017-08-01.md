@@ -32,7 +32,7 @@ Two months.
 Two months.
 
 [00:00:29] Simone:  
-I was gone for two and a half months. Yeah, I I think so. I'm trying to backtrack, but I don't think we've talked about that.
+I was gone for two and a half months. Yeah, I think so. I'm trying to backtrack, but I don't think we've talked about that.
 
 [00:00:34] Adam:  
 I don't think we have.
@@ -86,7 +86,7 @@ Oh yeah, you're totally missing all the things.
 It almost feels worse when you're there because you feel like it's right within your grasp, like this experience and that movie trailer and this freebie. But then you never can get any of it.
 
 [00:01:21] Adam:  
-I will tell you that I felt less FOMO at this year's Comic Con than I have ever before, and a lot of it is because when I first got there 10 years ago, it was a big mystery, and now it's like a lot of the stuff that's happening is stuff with my friends, and I I know what they're doing, and I you know people like Chris Hardwick and Felicia Day and Zachary Levi. You know those guys are awesome, and I love what they're doing, and I did stuff with all of them at the con. It was a really good con. It felt weirdly calmer than other Comic Cons, and we couldn't put our finger on why.
+I will tell you that I felt less FOMO at this year's Comic Con than I have ever before, and a lot of it is because when I first got there 10 years ago, it was a big mystery, and now it's like a lot of the stuff that's happening is stuff with my friends, and I know what they're doing, and I you know people like Chris Hardwick and Felicia Day and Zachary Levi. You know those guys are awesome, and I love what they're doing, and I did stuff with all of them at the con. It was a really good con. It felt weirdly calmer than other Comic Cons, and we couldn't put our finger on why.
 
 [00:01:56] Simone:  
 Maybe it's because you just turned 50, and you're now calmer and wiser.
@@ -248,7 +248,7 @@ Yeah, being a pretty girl.
 No, no, no. Having these awkward social interactions with people you admire.
 
 [00:07:30] Adam:  
-The Spasmatics that played at the the Nerd HQ Syfy Party were fantastic. That was a live band. They did some amazing songs, amazing covers, and some incredible mashups. There was lots of good dancing. I spent a lot of time with my friends on the cast and crew of The Expanse, along Daniel and Ty, the the writers, Naren Shankar, and many of the cast. Wes Chatham, who plays Amos, was on our panel. It was it's all on Tested.
+The Spasmatics that played at the Nerd HQ Syfy Party were fantastic. That was a live band. They did some amazing songs, amazing covers, and some incredible mashups. There was lots of good dancing. I spent a lot of time with my friends on the cast and crew of The Expanse, along Daniel and Ty, the writers, Naren Shankar, and many of the cast. Wes Chatham, who plays Amos, was on our panel. It was it's all on Tested.
 
 [00:07:30] Norm:  
 Yep, that was great. Okay,
@@ -272,7 +272,7 @@ Ah, okay. So I was in my homeland of Sweden to shoot a TV show.
 And in the summer, like the sun never sets there, right? Like it's light until like
 
 [00:08:15] Simone:  
-I mean, it sets, and so Stockholm is not in in the far north of Sweden. It never sets, and but in in Stockholm, it sets around like 11, 12 p.m.
+I mean, it sets, and so Stockholm is not in the far north of Sweden. It never sets, and but in Stockholm, it sets around like 11, 12 p.m.
 
 [00:08:25] Adam:  
 That's awesome.
@@ -290,7 +290,7 @@ So it was a lot of work, and it was a completely new series. And yeah we were ki
 Yeah, that ultimately you're excited about seeing how the show cuts together.
 
 [00:09:03] Simone:  
-Yeah, I I've seen some of the edits, and it's actually it's really fun. I'm building stuff with this comedian and just playing around and doing like different stupid activities. Like I don't know, seeing like what. For one episode, it was just all about toasted bread, and how can we make the ultimate toaster that like project or shoots toast into your mouth? Is there a way you can get accuracy? Like, how do you work around the aerodynamics of toasted bread? Terrible, can't recommend it. But we were just like dicking around with random shit. Is my subconscious tagline for the whole show?
+Yeah, I've seen some of the edits, and it's actually it's really fun. I'm building stuff with this comedian and just playing around and doing like different stupid activities. Like I don't know, seeing like what. For one episode, it was just all about toasted bread, and how can we make the ultimate toaster that like project or shoots toast into your mouth? Is there a way you can get accuracy? Like, how do you work around the aerodynamics of toasted bread? Terrible, can't recommend it. But we were just like dicking around with random shit. Is my subconscious tagline for the whole show?
 
 [00:09:37] Adam:  
 Is that maybe the title of your autobiography too?
@@ -443,7 +443,7 @@ Yeah, that's rough.
 Perfect timing.
 
 [00:12:33] Simone:  
-But I, I was actually thinking that was one of the ideas that we have for the Swedish TV show. My co-host Nisse and I about you know like those automatic sensor water taps. You, They have like a motion or distance sensor, and you put your hands on it. They're terrible, but I would want to do one that's reverse. So when you remove your hands, it starts. Yeah, it comes on, and when you put your hands in there, it comes off.
+But I was actually thinking that was one of the ideas that we have for the Swedish TV show. My co-host Nisse and I about you know like those automatic sensor water taps. You, They have like a motion or distance sensor, and you put your hands on it. They're terrible, but I would want to do one that's reverse. So when you remove your hands, it starts. Yeah, it comes on, and when you put your hands in there, it comes off.
 
 [00:13:18] Adam:  
 Yeah,
@@ -533,7 +533,7 @@ And then we yeah.
 I think it's hard. I'm so bad at taking time off because I was even just doing. I mean, I'm I'm starting to. I've been like dealing with some burnout symptoms, and I'm forcing myself to take proper weekends and like try and stay off the internet as much as possible. But it's like yesterday, I had a whole Sunday at my disposal, and I'm like, should I build something? And then I just started. I started going through my entire workshop and just throwing out stuff that I don't need and sorting through screws and stuff like that. I just like can't relax. Like relaxing is not relaxing for me.
 
 [00:16:11] Adam:  
-The same. No, I I'm addicted to getting stuff done, and getting stuff done is relaxing. So, last week on eBay, I managed to win an auction for a piece of Apollo hardware. You were there when I was bidding on. I won a checklist pocket worn on the I think the left or right leg of the A7L suits. My pocket was made in the Apollo 15 and later era. I picked it up for a reasonable sum of dough, but I got it last week, and so I spent Sunday doing a detailed drawing of all of its dimensions and measurements. And this is something that we'll release on Tested because I'd love to. I want to make these dimensions and the the layout of this bag public. So I just had fun. We had craft day. My wife was doing some collages at the dining room table, and I was doing drawing and drawing. Yeah, and we cooked last night. That was another thing we haven't done in a long time. Good job. We had our friends over who are vegetarians, so we did an entire entirely vegetarian meal. I made a soup. I made a a zucchini zucchini corn and. Onion soup with basil that was phenomenal, and then Julia made this incredible street corn, and my son thing one, and Julia did a kind of a caprese salad. It was a really yummy meal.
+The same. No, I'm addicted to getting stuff done, and getting stuff done is relaxing. So, last week on eBay, I managed to win an auction for a piece of Apollo hardware. You were there when I was bidding on. I won a checklist pocket worn on the I think the left or right leg of the A7L suits. My pocket was made in the Apollo 15 and later era. I picked it up for a reasonable sum of dough, but I got it last week, and so I spent Sunday doing a detailed drawing of all of its dimensions and measurements. And this is something that we'll release on Tested because I'd love to. I want to make these dimensions and the layout of this bag public. So I just had fun. We had craft day. My wife was doing some collages at the dining room table, and I was doing drawing and drawing. Yeah, and we cooked last night. That was another thing we haven't done in a long time. Good job. We had our friends over who are vegetarians, so we did an entire entirely vegetarian meal. I made a soup. I made a zucchini corn and. Onion soup with basil that was phenomenal, and then Julia made this incredible street corn, and my son thing one, and Julia did a kind of a caprese salad. It was a really yummy meal.
 
 [00:17:37] Norm:  
 Cooking,
@@ -653,7 +653,7 @@ The beard sticks out.
 Yeah. I was wearing a balaclava, and someone noticed that red hair was sticking out of the balaclava, and they were like Adam.
 
 [00:20:18] Simone:  
-But I I think you said last year that more people recognize you when you're incognito than if you're just wearing a cap and.
+But I think you said last year that more people recognize you when you're incognito than if you're just wearing a cap and.
 
 [00:20:25] Adam:  
 I think so.

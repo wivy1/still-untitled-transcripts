@@ -593,7 +593,7 @@ What is it on? Is it Netflix? I
 Amazon.
 
 [00:13:07] Adam:  
-Amazon. I bought it on Amazon. Oh, and there's, yeah, there's there's the the lead actress in this the the moll the girlfriend of the villain, the poor this poor actress is basically scantily clad in almost every scene. It’s basi- basically she’s the phys- her costumes are the physical equivalent of side boob for the entire series, and I just kept thinking she's got to be cold. Like,
+Amazon. I bought it on Amazon. Oh, and there's, yeah, there's there's the lead actress in this the moll the girlfriend of the villain, the poor this poor actress is basically scantily clad in almost every scene. It’s basi- basically she’s the phys- her costumes are the physical equivalent of side boob for the entire series, and I just kept thinking she's got to be cold. Like,
 
 [00:13:35] Will:  
 no, it's Cairo, man.
@@ -674,7 +674,7 @@ So.
 That's a brilliant convention.
 
 [00:15:31] Will:  
-It is. It is a spectacular exercise in deconstructing something that that most of us are intimately familiar with because you know I I don't I spent hundreds of hours playing Mario games you know through my entire life thousands at this point it's fascinating to get tools that let you build something that you're so familiar with and had very little conception of building 20 years ago 30 you know I I remember I used to draw Mario levels on graph paper when I was a kid.
+It is. It is a spectacular exercise in deconstructing something that that most of us are intimately familiar with because you know I I don't I spent hundreds of hours playing Mario games you know through my entire life thousands at this point it's fascinating to get tools that let you build something that you're so familiar with and had very little conception of building 20 years ago 30 you know I remember I used to draw Mario levels on graph paper when I was a kid.
 
 [00:15:56] Adam:  
 Wow, okay.
@@ -743,7 +743,7 @@ something about 100 years old,
 right?
 
 [00:18:06] Adam:  
-And I I actually got some tweets about the. Different versions of Morte d'Arthur and Excalibur is a very confusing subject, to be honest. There's Excalibur is the sword that the lady in the lake gives Arthur, but it's not clear whether it's the sword he's holding that whether Uther Pendragon, it’s not Uther. Yes, Uther Pendragon is carrying in the beginning of the legend, and some versions it is, and in some that it isn't.
+And I actually got some tweets about the. Different versions of Morte d'Arthur and Excalibur is a very confusing subject, to be honest. There's Excalibur is the sword that the lady in the lake gives Arthur, but it's not clear whether it's the sword he's holding that whether Uther Pendragon, it’s not Uther. Yes, Uther Pendragon is carrying in the beginning of the legend, and some versions it is, and in some that it isn't.
 
 [00:18:33] Will:  
 And it’s not the one from the stone at all, right?
@@ -938,7 +938,7 @@ Norm Norm does all the photography.
 Oh yeah.
 
 [00:23:27] Will:  
-Parachute orange. I feel like that was one of the things that I loved about about Tom Sachs's work is his his appreciation for that bright orange that the nuclear the warning orange and it's not in enough places like
+Parachute orange. I feel like that was one of the things that I loved about about Tom Sachs's work is his appreciation for that bright orange that the nuclear the warning orange and it's not in enough places like
 
 [00:23:39] Adam:  
 and Tom's orange is specifically I believe comes from two two places. One is off of New York Public Works Department barricades, which is this right? Yeah, 3M Scotchlite paint that they paint the orange parts with, and also Hermès boxes.
@@ -1019,7 +1019,7 @@ oh, it
 never would have gone together.
 
 [00:26:40] Adam:  
-And it's a great demonstration. You're right, and in that, you're right that it's a great demonstration of the state of the art of the number of different options and processes available to people. We also made it really clear that this is a super transparent build. So so many of the maker spaces have not just been putting their build process up on Instagram and on Twitter, but they're also making YouTube videos of the build process and sharing. Again, these files are open source. We can link to them below this on the Smithsonian's website. There's already apparently a couple of people who've already made their own full size hatches from our files or in progress. This is like my dream come true: is to have one of these in the cave.
+And it's a great demonstration. You're right, and in that, you're right that it's a great demonstration of the state of the art of the number of different options and processes available to people. We also made it really clear that this is a super transparent build. So many of the maker spaces have not just been putting their build process up on Instagram and on Twitter, but they're also making YouTube videos of the build process and sharing. Again, these files are open source. We can link to them below this on the Smithsonian's website. There's already apparently a couple of people who've already made their own full size hatches from our files or in progress. This is like my dream come true: is to have one of these in the cave.
 
 [00:27:21] Will:  
 Oh boy!
@@ -1220,7 +1220,7 @@ yeah there was a bunch of them before Kinkos ate them all
 yeah you could rent time on those computers and stuff like that and it seems like there should be I mean it's kind of what Tech Shop tried to be but it seems like there could be something like that for things like sewing machines like the tools that I need twice a year and don't want to have in my house right the other 363 days anyway
 
 [00:34:54] Adam:  
-so I'm very it's sad news to me that they're closing down in August I I I really hope they're able to find a space and open up again because they fill a small but really important need
+so I'm very it's sad news to me that they're closing down in August I really hope they're able to find a space and open up again because they fill a small but really important need
 
 [00:35:06] Norm:  
 God it was the only place you'd buy small to medium rattle cans

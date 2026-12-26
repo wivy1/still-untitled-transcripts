@@ -1238,13 +1238,13 @@ Roy Choi.
 Roy Choi,
 
 [00:31:07] Adam:  
-yeah, Roy Choi. So Roy Choi, there's at at the end of Chef, the movie, you get to see some behind the scenes footage of Roy Choi teaching Jon Favreau how to cook, and he's specifically teaching him for a sequence that's an amazing sequence where Favreau makes a grilled cheese sandwich for his son on an electric plancha.
+yeah, Roy Choi. So Roy Choi, there's at the end of Chef, the movie, you get to see some behind the scenes footage of Roy Choi teaching Jon Favreau how to cook, and he's specifically teaching him for a sequence that's an amazing sequence where Favreau makes a grilled cheese sandwich for his son on an electric plancha.
 
 [00:31:26] Norm:  
 I'm getting hungry just thinking about it.
 
 [00:31:27] Adam:  
-Now, I loved this sequence so much, I bought that electric plancha. It's like a $500 kitchen implement, but there is no. I'm getting chills. I described. There's no better way to make a grilled cheese sandwich. Really, you're welcome to come over any time, and we can make them together. But there's the sequence where Roy Choi is showing Favreau. He's like, okay, so you do this with the [unclear: bandages / potatoes / babies] you get this on, you get this, and then Roy lifts up the corner of a sandwich. I'm going to curse here, podcast listeners. I know it's a rarity, but it it's important in this. Roy Choi lifts up the corner of the sandwich and says to Favreau, " You see that color of brown? Your whole fucking life is in that color of brown, and it is. I I I once got to spend a week with cellist David Darling learning about how to play music from a philosophical rather than instrument perspective. I think that's the best way to describe what we went through. But at one point, David Darling said, " A musician plays a note with the quality of a human life. Like it has a beginning, a middle, and an end. It has a full living arc, and so does a song, and so does a symphony. And like, I feel like that's what Roy Choi was saying to Favreau about that. And I love I've always loved that movie and those behind the scenes specifically for that.
+Now, I loved this sequence so much, I bought that electric plancha. It's like a $500 kitchen implement, but there is no. I'm getting chills. I described. There's no better way to make a grilled cheese sandwich. Really, you're welcome to come over any time, and we can make them together. But there's the sequence where Roy Choi is showing Favreau. He's like, okay, so you do this with the [unclear: bandages / potatoes / babies] you get this on, you get this, and then Roy lifts up the corner of a sandwich. I'm going to curse here, podcast listeners. I know it's a rarity, but it's important in this. Roy Choi lifts up the corner of the sandwich and says to Favreau, " You see that color of brown? Your whole fucking life is in that color of brown, and it is. I once got to spend a week with cellist David Darling learning about how to play music from a philosophical rather than instrument perspective. I think that's the best way to describe what we went through. But at one point, David Darling said, " A musician plays a note with the quality of a human life. Like it has a beginning, a middle, and an end. It has a full living arc, and so does a song, and so does a symphony. And like, I feel like that's what Roy Choi was saying to Favreau about that. And I love I've always loved that movie and those behind the scenes specifically for that.
 
 [00:32:40] Norm:  
 And that behind the scenes is what this Netflix series it's is.
@@ -1748,7 +1748,7 @@ It's a good time for television and books.
 Enjoy your time off.
 
 [00:45:47] Adam:  
-Thank you. We will. It it's a long time coming. It's been a very very busy year. I just a last thing. I trammed my mill yesterday, which is something if you own a mill, you've got to tune it in.
+Thank you. We will. It's a long time coming. It's been a very very busy year. I just a last thing. I trammed my mill yesterday, which is something if you own a mill, you've got to tune it in.
 
 [00:45:47] Unknown (Will or Norm):  
 That sounds filthy.

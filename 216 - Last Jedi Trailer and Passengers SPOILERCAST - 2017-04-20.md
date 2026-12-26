@@ -305,7 +305,7 @@ the Last Jedi. There's
 a trailer. I didn't know that something happened.
 
 [00:06:11] Adam:  
-What? I it might I I will tell you, I enjoyed watching it, but the degree to which it teased and delivered nothing.
+What? I it might I will tell you, I enjoyed watching it, but the degree to which it teased and delivered nothing.
 
 [00:06:22] Will:  
 Yeah, that's what I wanted. a teaser though.
@@ -341,10 +341,10 @@ end. Whether he means that that means that they finally brought peace to the uni
 I think it's enough for there to be some fun speculation, and we are in the camp where we think the speculation of this kind is fun, but not so much that I don't think we can be spoiled. And you're right; I think it succeeds in getting us ready for the film without giving us too much.
 
 [00:07:43] Adam:  
-Totally. And I I stopped watching the Rogue One trailers after the second one.
+Totally. And I stopped watching the Rogue One trailers after the second one.
 
 [00:07:47] Will:  
-The one that showed the AT-ATs or the whatever the the transport AT-ATs are, I was like, okay, I I'm look in reality, this this movie does not need a trailer to convince me that I should go see it.
+The one that showed the AT-ATs or the whatever the transport AT-ATs are, I was like, okay, I'm look in reality, this this movie does not need a trailer to convince me that I should go see it.
 
 [00:07:59] Adam:  
 Right, you're not their target audience.
@@ -380,7 +380,7 @@ Oh no, no, no, no. This is Honest Trailers, so they're they say things like feat
 They do great voiceovers and oh,
 
 [00:08:49] Adam:  
-so good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why why things are so different have really told the story. And I I look forward to some extra material someday on some DVD that show us.
+so good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why why things are so different have really told the story. And I look forward to some extra material someday on some DVD that show us.
 
 [00:09:09] Will:  
 I hope that somebody will like release the deathbed. Here's the making of story, right? Like I just want to know
@@ -716,7 +716,7 @@ And then she comes out and saves him at the end because, like her, his choice wh
 yeah.
 
 [00:17:28] Will:  
-And her choice at the end is madness versus waking him up and right and you know and doing the whole thing again. So so like there's mirror image choices
+And her choice at the end is madness versus waking him up and right and you know and doing the whole thing again. So like there's mirror image choices
 
 [00:18:03] Adam:  
 that they'd potentially solved the problem in their script.
@@ -938,7 +938,7 @@ a year later,
 or does she have his baby?
 
 [00:24:37] Will:  
-Well, so so the other thing, the other big difference in the script is that the computer failures that doomed the ship that they eventually fixed also killed everyone in the pods.
+Well, so the other thing, the other big difference in the script is that the computer failures that doomed the ship that they eventually fixed also killed everyone in the pods.
 
 [00:24:48] Adam:  
 Oh,
@@ -965,7 +965,7 @@ doesn't redeem either. But
 again, it's the same problem that the film has. But Will’s.
 
 [00:24:59] Adam:  
-I'm really curious to. I I would love. I I have never met Keanu Reeves, and I know some people who know him, and apparently he's a delightful, wonderful person. And I would love to sit down and maybe he wouldn't want to do it publicly, but pick his brain about what he saw in the script and why he wanted to make it.
+I'm really curious to. I would love. I have never met Keanu Reeves, and I know some people who know him, and apparently he's a delightful, wonderful person. And I would love to sit down and maybe he wouldn't want to do it publicly, but pick his brain about what he saw in the script and why he wanted to make it.
 
 [00:25:16] Norm:  
 I think Keanu could do the Desperation much better.
@@ -1295,7 +1295,7 @@ Hi, mom. I she sometimes complains that the microphone hides my pretty face and 
 We've we've all seen enough of your pretty face. Let's be real.
 
 [00:32:07] Adam:  
-I'm just saying about my mom. She's my biggest fan. She's amazing. I'm going to see her in a few weeks. She's going to come out here to San Francisco. But I I know that she's listening, so I want to say, Mom, I love you.
+I'm just saying about my mom. She's my biggest fan. She's amazing. I'm going to see her in a few weeks. She's going to come out here to San Francisco. But I know that she's listening, so I want to say, Mom, I love you.
 
 [00:32:17] Will:  
 Hi, mom.

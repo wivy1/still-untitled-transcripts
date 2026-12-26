@@ -68,7 +68,7 @@ and then back to London,
 and then back to London. So it's a few days in each.
 
 [00:01:11] Norm:  
-Yeah, two few days in each, kind of like the the Whitman sampler. I think of traveling, and Danica's first time in in Europe,
+Yeah, two few days in each, kind of like the Whitman sampler. I think of traveling, and Danica's first time in Europe,
 
 [00:01:19] Danica:  
 which was amazing.
@@ -236,7 +236,7 @@ Yeah.
 But it definitely changes when you have a DSLR, and we're in exhibit. Like I'm spending three times as much time at each item object to photograph, then to absorb, and then to rephotograph, and then to move on.
 
 [00:09:44] Adam:  
-Do you think that there's a reticence to spend that amount of time with just an iPhone at the same place? Because I personally, I feel like if I'm on a random street, like I was in the place we are staying now, I was walking back from dinner last night, and I just taking pictures down each of the streets. But I also thought, I I would love to have my DSLR right now because I would spend more time really. Sculpting these shots, whereas with an iPhone, I feel like a little bit like an asshole.
+Do you think that there's a reticence to spend that amount of time with just an iPhone at the same place? Because I personally, I feel like if I'm on a random street, like I was in the place we are staying now, I was walking back from dinner last night, and I just taking pictures down each of the streets. But I also thought, I would love to have my DSLR right now because I would spend more time really. Sculpting these shots, whereas with an iPhone, I feel like a little bit like an asshole.
 
 [00:10:13] Danica:  
 You can't not look like an asshole.
@@ -332,7 +332,7 @@ Spoiler free first.
 Yeah.
 
 [00:12:53] Adam:  
-I loved the crap out of it. I and I, I loved its humor. I loved the I loved her performance. Gal Gadot's performance.
+I loved the crap out of it. I and I loved its humor. I loved the I loved her performance. Gal Gadot's performance.
 
 [00:13:05] Danica:  
 Uh, Gadot.
@@ -344,7 +344,7 @@ Is it Gadot? Gal Gadot.
 It's not going to catch on. The accuracy is not going to catch on but yes
 
 [00:13:13] Adam:  
-I loved Gal Gadot's performance. I thought it had this beautiful amount of humor, self-awareness, agency, innocence, and I put that list in in that order purposefully because she was not just a stranger in this strange land, and yet they did milk that for some good humor, and it was really exciting. I mean, it was all the things I want out of a movie. And I'll say, even though I think the criticisms about the final fight with the villain Ares, I agree with many of those criticisms. I didn't think it was a perfect final fight, and it was one of the weaker aspects of the movie. I didn't care. I loved all the characters. I I had fun all the way through, and I left. I you know sat there. I clap along with the audience. When does that happen?
+I loved Gal Gadot's performance. I thought it had this beautiful amount of humor, self-awareness, agency, innocence, and I put that list in that order purposefully because she was not just a stranger in this strange land, and yet they did milk that for some good humor, and it was really exciting. I mean, it was all the things I want out of a movie. And I'll say, even though I think the criticisms about the final fight with the villain Ares, I agree with many of those criticisms. I didn't think it was a perfect final fight, and it was one of the weaker aspects of the movie. I didn't care. I loved all the characters. I had fun all the way through, and I left. I you know sat there. I clap along with the audience. When does that happen?
 
 [00:13:13] Danica:  
 Yeah.
@@ -413,7 +413,7 @@ Well, we should preface by saying that we had this date, or on our first date, w
 Yeah.
 
 [00:16:08] Danica:  
-Especially with the way that the DC universe has been handled. Like I, I want her to have no part in it if they're going to give her this treatment. That's just gonna make me sad. So I had a lot of concern about it. And I had initially I did have concern about Gal Gadot's casting because casting a crazy, beautiful, super skinny model actress, yeah, to play Wonder Woman is kind of doesn't really fit what you think of her. She's supposed to be Amazonian. She's supposed to be big and muscular and powerful. And yeah, so I was a little skeptical. And I have to say I didn't get on board really with it until I saw the armor. And the armor is not even even now it's not perfect, but that armor is so beautiful. Yeah. And so interesting. And then to see her in it after she's beefed up a little bit. It just you just see it, and it's hers. And then to see what she actually does with it in film is just so satisfying. Yeah, she does have that range of being naive in some parts of things that she doesn't know about, but she's not a naive character.
+Especially with the way that the DC universe has been handled. Like I want her to have no part in it if they're going to give her this treatment. That's just gonna make me sad. So I had a lot of concern about it. And I had initially I did have concern about Gal Gadot's casting because casting a crazy, beautiful, super skinny model actress, yeah, to play Wonder Woman is kind of doesn't really fit what you think of her. She's supposed to be Amazonian. She's supposed to be big and muscular and powerful. And yeah, so I was a little skeptical. And I have to say I didn't get on board really with it until I saw the armor. And the armor is not even even now it's not perfect, but that armor is so beautiful. Yeah. And so interesting. And then to see her in it after she's beefed up a little bit. It just you just see it, and it's hers. And then to see what she actually does with it in film is just so satisfying. Yeah, she does have that range of being naive in some parts of things that she doesn't know about, but she's not a naive character.
 
 [00:17:09] Adam:  
 No.
@@ -506,7 +506,7 @@ It's, it has this luminosity to it. It feels like something otherworldly. It has
 Yeah.
 
 [00:21:30] Adam:  
-So it, it's a remarkable piece of engineering, and it was sculpted. The original for Batman v Superman was Ironhead Studios' construction.
+So it's a remarkable piece of engineering, and it was sculpted. The original for Batman v Superman was Ironhead Studios' construction.
 
 [00:21:30] Danica:  
 Yes, they made a version. Yeah.
@@ -932,7 +932,7 @@ But the prosthetics were literally like right out of Vanilla Sky. You would just
 Yeah, hers is done in three parts, so it's so beautifully articulated. It's such an interesting. I mean, it's amazing.
 
 [00:34:34] Adam:  
-And and she's a really complicated character. Like you find, you you like her. Brill. You get that she's really brilliant. You understand that she is a woman alone in this man's world, and she's really messed up and evil and yet complex. And there's something about that damage that sets up something other than. She's scary. She's genuinely scary.
+And she's a really complicated character. Like you find, you like her. Brill. You get that she's really brilliant. You understand that she is a woman alone in this man's world, and she's really messed up and evil and yet complex. And there's something about that damage that sets up something other than. She's scary. She's genuinely scary.
 
 [00:34:34] Danica:  
 Yeah. Because she enjoys.
@@ -995,7 +995,7 @@ mustache.
 Oh, I didn't even see I didn't notice that. Look, I mean, the problem was in that fight scene is I wasn't really scared of Ares. I sort of knew. I mean, I know woman. I'm not sure it's because I knew that Wonder Woman's going to survive because the movie begins in the present day in at the Louvre where apparently she works her whole important job on an Android tablet, but I wasn't scared of him. I wasn't frightened of him, and I was frightened of Danny Huston, and I was really frightened of Doctor Poison. So it seemed like I was moving down this ladder.
 
 [00:37:14] Norm:  
-Well, if the theme of the movie seems to be that, as a flashback, she at the end of this this flashback is disillusioned a little bit, right? Like she's less naive about the good the goodness in pure goodness in in man,
+Well, if the theme of the movie seems to be that, as a flashback, she at the end of this this flashback is disillusioned a little bit, right? Like she's less naive about the good the goodness in pure goodness in man,
 
 [00:37:28] Adam:  
 which is and the ambivalence about the goodness of man is a central theme in the DC universe films.
@@ -1181,7 +1181,7 @@ They pull off the Dwight Schutts skin, and it turns out to be
 not for a second. Even when he's like forming his armor and all that, you it just doesn't work.
 
 [00:40:48] Adam:  
-I since the very beginning of my love for action movies, which I I bring to the summer of I think 1979 when Raiders came out, and so did I think Moonraker and a million other incredible films. Um, not Moonraker at any rate. The thing is that I understood from like 17 on is that the villains have to scare you, and you they have to be scary in order for you to feel involvement. And Thoth Thoth the German from Raiders is a genuinely terrifying villain. Yes, Rodin, I know you.
+I since the very beginning of my love for action movies, which I bring to the summer of I think 1979 when Raiders came out, and so did I think Moonraker and a million other incredible films. Um, not Moonraker at any rate. The thing is that I understood from like 17 on is that the villains have to scare you, and you they have to be scary in order for you to feel involvement. And Thoth Thoth the German from Raiders is a genuinely terrifying villain. Yes, Rodin, I know you.
 
 [00:40:48] Danica:  
 Yes.
@@ -1196,7 +1196,7 @@ At all.
 So what would you want?
 
 [00:41:35] Adam:  
-So that, so that's that, like full, full reveal. Like I, I don't have a, I didn't have a problem with the fact that that didn't quite work. I still loved everything all the way through. I still.
+So that, so that's that, like full, full reveal. Like I don't have a, I didn't have a problem with the fact that that didn't quite work. I still loved everything all the way through. I still.
 
 [00:41:47] Danica:  
 I'm actually completely okay with muddling, or in this version, this cycle, changing Wonder Woman's origin story.
@@ -1244,7 +1244,7 @@ Yeah, except that bear with me. The Germans weren't monolithically evil as Nazis
 Yeah.
 
 [00:44:27] Adam:  
-Right. So I thought that as a level of complexity that I I was glad for.
+Right. So I thought that as a level of complexity that I was glad for.
 
 [00:44:32] Danica:  
 But if they did a World War II. And you still have the Germans as your main enemy, and it's just a retread over.

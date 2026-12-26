@@ -191,10 +191,10 @@ Oh man! Well, your first time. First times are all relative, aren't they?
 Totally true.
 
 [00:09:01] Norm:  
-So let's set this up. The the episode " Dogfight Derby" on Savage Builds, the seventh episode, which you can watch now on YouTube TV, Philo, Discovery Go. Set up. It's an idea that you had discussed with Peter Jackson last time you you were there.
+So let's set this up. The the episode " Dogfight Derby" on Savage Builds, the seventh episode, which you can watch now on YouTube TV, Philo, Discovery Go. Set up. It's an idea that you had discussed with Peter Jackson last time you were there.
 
 [00:09:17] Adam:  
-The last time I was down in New Zealand, Peter took me out to the Hood Aerodrome and let me fly in a couple of his planes. Took me up for flights. Gary and Bevin, his two lead pilots, were just lovely human beings. And I, I mean, it's intoxicatingly magical. You got to fly.
+The last time I was down in New Zealand, Peter took me out to the Hood Aerodrome and let me fly in a couple of his planes. Took me up for flights. Gary and Bevin, his two lead pilots, were just lovely human beings. And I mean, it's intoxicatingly magical. You got to fly.
 
 [00:09:33] Norm:  
 I got to go up, yeah, and especially the landscape, right
@@ -461,7 +461,7 @@ And it just was so beautiful. And and I'm just kind of waiting here with the cre
 Right.
 
 [00:19:39] Zach:  
-But you guys came back and just were laughing, and it was just such a like like a '80s movie moment where like everybody's like, " Yes, it works! Oh my gosh!
+But you guys came back and just were laughing, and it was just such a like a '80s movie moment where like everybody's like, " Yes, it works! Oh my gosh!
 
 [00:20:12] Adam:  
 It was. So exactly like that, and not only that. That, like you said, the golden hour was that like sunlight was dappling through the late afternoon clouds and creating this patchwork of sunlight on the landscape. And part of so part of my producer brain was going, " This is so beautiful." And the other part was going, " There's no way tomorrow's flights are going to match this. We won't be able to intercut." And amazingly, they did.
@@ -653,7 +653,7 @@ Exactly. That is so. This is my experience of New Zealand every time I go. That'
 I don't know if I want to go back because it's going to pale in comparison to that trip.
 
 [00:30:44] Adam:  
-Well, the next so the next thing that I want to do with you guys is low is more in the United States, and I I don't know if Savage Builds will be picked up for a second season. If it is, this is the first episode I'm pitching them because it's a it's basically it would be, and this is the only hint I'm giving. It would be replicating a machine that was built extensively in the '30s and the '40s. That is super unstable, and we'd be making a new version, a stable version of said machine.
+Well, the next so the next thing that I want to do with you guys is low is more in the United States, and I don't know if Savage Builds will be picked up for a second season. If it is, this is the first episode I'm pitching them because it's a it's basically it would be, and this is the only hint I'm giving. It would be replicating a machine that was built extensively in the '30s and the '40s. That is super unstable, and we'd be making a new version, a stable version of said machine.
 
 [00:31:13] Zach:  
 Hopefully stable
@@ -797,7 +797,7 @@ from your own gun, absolutely,
 totally. So again, it upped the realism. And I'm really, really pleased with the episode. Like it. It shows our experience. It’s the story is there.
 
 [00:36:10] Zach:  
-It doesn't show me just giddy in the corner laughing every time I'm seeing this, just going like, " This is the most amazing thing ever." But, but yes, absolutely.
+It doesn't show me just giddy in the corner laughing every time I'm seeing this, just going like, " This is the most amazing thing ever." But, yes, absolutely.
 
 [00:36:17] Adam:  
 One of my favorite things is the hero shot we shot of Peter with his cup of tea and his white shirt, and just like coming through the doors of the aerodrome. Again, there's a generosity to his spirit about sharing transformative experiences, both through his movies and through his friendship that that I find really inspiring.

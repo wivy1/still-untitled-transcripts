@@ -56,7 +56,7 @@ After what, like 14 seasons, 14.5 seasons.
 Well, I've been filming MythBusters since the summer of 2002, so for me, it's 14 years, and the last ever episode, the last ever new episode of MythBusters aired Saturday night
 
 [00:01:27] Will:  
-until Netflix comes in in like three years, puts the whole team together, and and you do another six episodes, and they release them all on a Sunday night.
+until Netflix comes in like three years, puts the whole team together, and you do another six episodes, and they release them all on a Sunday night.
 
 [00:01:32] Adam:  
 I guess Never say never, but that would strike me as unlikely.
@@ -200,7 +200,7 @@ yeah.
 You explained why use an RV, and kind of you're also demonstrating recording an explosion at 50,000 frames per second.
 
 [00:07:23] Adam:  
-Yeah. So the digital camera, high speed digital cameras have have come of age alongside of MythBusters and Phantom, the preeminent maker of them and supplier of MythBusters cameras, now has a camera that can do HD at 50,000 frames.
+Yeah. So the digital camera, high speed digital cameras have come of age alongside of MythBusters and Phantom, the preeminent maker of them and supplier of MythBusters cameras, now has a camera that can do HD at 50,000 frames.
 
 [00:07:39] Will:  
 That's like even three years ago, that would have been insane.
@@ -251,7 +251,7 @@ You can do that on your iPhone.
 An iPhone can do that absolutely, but explosions.
 
 [00:08:29] Adam:  
-You you absolutely and there's so we've filmed thousands of explosions. We've filmed hundreds thousands of them on the high speed camera, and mostly between 1,000 and about 6,000 frames per second. I think 5,500 is the max HD in sunlight that we can get out of our our the main Phantom we've been using the last few years. At 50,000 frames per second, there was a couple of things that were super notable. One was that you got to watch the. Impetus of the explosion for many frames. You got to watch the inside of this RV light up.
+You you absolutely and there's so we've filmed thousands of explosions. We've filmed hundreds thousands of them on the high speed camera, and mostly between 1,000 and about 6,000 frames per second. I think 5,500 is the max HD in sunlight that we can get out of our the main Phantom we've been using the last few years. At 50,000 frames per second, there was a couple of things that were super notable. One was that you got to watch the. Impetus of the explosion for many frames. You got to watch the inside of this RV light up.
 
 [00:08:29] Will:  
 Yeah.
@@ -860,7 +860,7 @@ and he had a three three axis gimbal on that, so he could control it and actuall
 I also just want to I want to point out that Saws did that all on his own time at the same time as he's filming MythBusters, like 60 hours a week. So he's in on weekends, welding and machining, and you know he worked with Bimba, donated a bunch of the technology and the design work for for that rig, and he's machining giant plates of aluminum and steel to to their specs. It was a lot of work, and it worked magnificently.
 
 [00:26:50] Will:  
-He he's been incredibly giving of his time over the years. When we wanted to find out about blowing stuff up with black powder, he said come into the shop one Saturday morning, and we came into the shop, and he sufficiently convinced us that we shouldn't dick around with black powder that we just were like, no, we'll we'll just do something safe, like explode an airbag.
+He's been incredibly giving of his time over the years. When we wanted to find out about blowing stuff up with black powder, he said come into the shop one Saturday morning, and we came into the shop, and he sufficiently convinced us that we shouldn't dick around with black powder that we just were like, no, we'll we'll just do something safe, like explode an airbag.
 
 [00:27:06] Adam:  
 Yes, ah, terrifying.
@@ -1019,7 +1019,7 @@ Oh no, no, no! They were phenomenal.
 Yeah, no, it was good.
 
 [00:30:38] Adam:  
-So I flew in on Sunday. I rehearsed over at at Sullivan Theater on Monday. They had a big day on Tuesday because their cold open was in conjunction with the Fiddler on the Roof cast. So Monday, I spent a couple of hours over there working with their people, nicest crew in the world, and I've some of them were some of them had been part of the crew when Jamie and I first flew balloons outside on 53rd Street for Letterman in 2004. Um. Yeah, it was amazing. And many of them were there when I did Letterman the last time. Many of them I knew from the Late Show. Many of the writers. So it was great to see everybody. And it is just, it's a really lovely set. Like everyone loves working there.
+So I flew in on Sunday. I rehearsed over at Sullivan Theater on Monday. They had a big day on Tuesday because their cold open was in conjunction with the Fiddler on the Roof cast. So Monday, I spent a couple of hours over there working with their people, nicest crew in the world, and I've some of them were some of them had been part of the crew when Jamie and I first flew balloons outside on 53rd Street for Letterman in 2004. Um. Yeah, it was amazing. And many of them were there when I did Letterman the last time. Many of them I knew from the Late Show. Many of the writers. So it was great to see everybody. And it is just, it's a really lovely set. Like everyone loves working there.
 
 [00:30:38] Unknown speaker:  
 Oh yeah,
@@ -1055,7 +1055,7 @@ Then I didn't rest. I spent like seven hours here making that gun, and then I I 
 an Avengers of
 
 [00:33:08] Adam:  
-yeah. We spent a few hours. Putting my gun together and then he shot me with it. He said, " Does it hurt?" And I said, " It just hurts enough to be funny, so we're good to go." And then I brought that over to to the late show. They shipped it back to me. I think it actually should be at my house now.
+yeah. We spent a few hours. Putting my gun together and then he shot me with it. He said, " Does it hurt?" And I said, " It just hurts enough to be funny, so we're good to go." And then I brought that over to the late show. They shipped it back to me. I think it actually should be at my house now.
 
 [00:33:25] Will:  
 Okay. Did Did anybody else want to get shot while you were there? Did the writers' room guys volunteer?

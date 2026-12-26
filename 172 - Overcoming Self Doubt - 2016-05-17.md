@@ -116,7 +116,7 @@ viral, viral knowledge through through a movie.
 Go for it.
 
 [00:02:36] Will:  
-I think WALL-E's about the singularity. So I think WALL-E contains the spark of self awareness, and when he becomes when he when he sent - touches Eva and that spark goes across, Yeah. he's communicating that to to Eva and then all the rest of the robots on the ship.
+I think WALL-E's about the singularity. So I think WALL-E contains the spark of self awareness, and when he becomes when he when he sent - touches Eva and that spark goes across, Yeah. he's communicating that to Eva and then all the rest of the robots on the ship.
 
 [00:02:58] Adam:  
 Oh, fascinating!
@@ -281,7 +281,7 @@ Everybody thinks that.
 Everybody feels that way. I mean, everybody has at some point some. Piece of an imposter complex going on, especially when you know I'm sitting here. you guys are covering this. We're supposed to be getting some great footage, and I just feel like I'm wasting my time continually boning things by going too fast, going too slow, not thinking enough about order of operations, whatever it is. But it was precision work that was it was you know doing machining. [unclear: Brian Agata says, you know, machining operations, order of operations is everything / Brian Nagata says, you know, machining operations, order of operations is everything / And I got this. Yeah. It says, you know, machining operations, it’s order of operations is everything] Yeah. And I wasn't thinking through all my order of operations as succinctly and clearly as I could have, and I was really suffering for it from a build quality standpoint and a personal standpoint. And so I just I really wanted to bring that up that like this like you said it happens to everybody.
 
 [00:08:05] Will:  
-I mean, even if you don't, even if you don't have those bad weeks. Like I was talking to somebody the other day who just did an amazing photography project. We were talking about having she just worked on this three month project that she was really excited about and was really received well and. Then she was done with it, and she was like, " Well, I'm never, yeah, am I ever gonna be able to do anything as good as that again?" And and I like the same thing happens to everybody. Like I I literally said, " Look, I just we're not even we're not even finished anything. We just released something, and and now it's kind of like, well, shit. What do we do next? People really like that. They're not. There's no way they're gonna like the next thing as much as that. Right, right, right. Why bother?"
+I mean, even if you don't, even if you don't have those bad weeks. Like I was talking to somebody the other day who just did an amazing photography project. We were talking about having she just worked on this three month project that she was really excited about and was really received well and. Then she was done with it, and she was like, " Well, I'm never, yeah, am I ever gonna be able to do anything as good as that again?" And and I like the same thing happens to everybody. Like I I literally said, " Look, I just we're not even we're not even finished anything. We just released something, and now it's kind of like, well, shit. What do we do next? People really like that. They're not. There's no way they're gonna like the next thing as much as that. Right, right, right. Why bother?"
 
 [00:08:44] Norm:  
 And then to tackle the next thing, and then feel like you did not succeed right in the middle of it. How did you get over it?
@@ -440,7 +440,7 @@ Yeah. Look, I -
 we're in a unique situation on that front.
 
 [00:17:01] Adam:  
-But I, I was just thinking about people who might come to this podcast this week, last week because of the AMA I did in R Makers, and I wanted to say, and I've said this on the podcast before, back when I was working at Industrial Light and Magic, and I got in at the end of the wire, at the end of an era, and got to work with many of my heroes in a place that I'd been dreaming about working since I was 11 years old. It was Valhalla, and there wasn't a single job that I worked on at ILM that didn't, at some point in it, include the feeling from me of like, wow, someone's going to come up behind me and tap me on the shoulder and tell me to go home because I don't know, clearly don't know what the hell that I'm doing.
+But I was just thinking about people who might come to this podcast this week, last week because of the AMA I did in R Makers, and I wanted to say, and I've said this on the podcast before, back when I was working at Industrial Light and Magic, and I got in at the end of the wire, at the end of an era, and got to work with many of my heroes in a place that I'd been dreaming about working since I was 11 years old. It was Valhalla, and there wasn't a single job that I worked on at ILM that didn't, at some point in it, include the feeling from me of like, wow, someone's going to come up behind me and tap me on the shoulder and tell me to go home because I don't know, clearly don't know what the hell that I'm doing.
 
 [00:17:01] Will:  
 Yeah.

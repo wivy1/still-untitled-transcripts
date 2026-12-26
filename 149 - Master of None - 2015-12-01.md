@@ -197,7 +197,7 @@ We're going to talk about the movie again, then we're going to answer like one q
 I like it.
 
 [00:05:32] Adam:  
-So so just to be clear, Norm hated Spectre. He was very very upset, and you're hating it made me think about the fact that often movies, the question isn't was that movie good. The question is how much did that movie meet or not meet your expectations?
+So just to be clear, Norm hated Spectre. He was very very upset, and you're hating it made me think about the fact that often movies, the question isn't was that movie good. The question is how much did that movie meet or not meet your expectations?
 
 [00:05:50] Norm:  
 Absolutely,
@@ -296,7 +296,7 @@ I saw all of that. I think that Spectre tries way too hard to tie all of the thi
 Shoehorned.
 
 [00:07:56] Adam:  
-and I can easily see. Actually, I could easily see how. We could be flies on the wall, and every meeting about this script looks like it's make. It looks like everyone is making very reasonable decisions. The script is absolutely; it's very solid. From a no, I I think from a pacing and motivation standpoint, it the things make sense. Listen, way more than Quantum of Solace.
+and I can easily see. Actually, I could easily see how. We could be flies on the wall, and every meeting about this script looks like it's make. It looks like everyone is making very reasonable decisions. The script is absolutely; it's very solid. From a no, I think from a pacing and motivation standpoint, it the things make sense. Listen, way more than Quantum of Solace.
 
 [00:08:24] Norm:  
 Well, Quantum of Solace is
@@ -305,7 +305,7 @@ Well, Quantum of Solace is
 that's a low bar, dude.
 
 [00:08:26] Adam:  
-No, I know it is, but I, I just the problem is is that none of the beats have real stakes, and they violated, as far as I'm concerned, the two primary rules of action movies. And I've stated these before: the villain has to be scary, not just in theory, but you've got to be scared when you're looking at him.
+No, I know it is, but I just the problem is is that none of the beats have real stakes, and they violated, as far as I'm concerned, the two primary rules of action movies. And I've stated these before: the villain has to be scary, not just in theory, but you've got to be scared when you're looking at him.
 
 [00:08:45] Norm:  
 Show motivation,
@@ -362,7 +362,7 @@ well. That's why you. That's why you pay for Sam Mendes, right? Is you get a bea
 I and you know that's the other thing. This is movie is lovely, but the problem is Sky Roger Deakins Skyfall is such a fucking masterpiece visually. It's maybe the most beautiful Bond film, even though I don't think it's the best.
 
 [00:11:41] Norm:  
-Let’s just talk about the the Manor fight scene when they lit up the entire the the Skyfall Manor at night with those all those lights. It is a movie with great moments. I think Spectre and a movie with a lot of terrible moments. The most boring, fast-paced car chase scene. I’ve seen
+Let’s just talk about the the Manor fight scene when they lit up the entire the Skyfall Manor at night with those all those lights. It is a movie with great moments. I think Spectre and a movie with a lot of terrible moments. The most boring, fast-paced car chase scene. I’ve seen
 
 [00:11:58] Adam:  
 but if anything, sorry. So just I will keep on saying this. I don't think the movie insults us. It may be boring and it may not be solid, but my problem with movies like Quantum of Solace is I'm insulted by the fact that you thought I would be willing to continue to the next part of the plot.
@@ -653,7 +653,7 @@ But I really like. I really dig that that second episode, which involves dinner 
 That was the one that was like, I'll watch the rest of this because
 
 [00:18:30] Adam:  
-I got to the end of the first episode. Like, I I actually Aziz's standup is better than this, but
+I got to the end of the first episode. Like, I actually Aziz's standup is better than this, but
 
 [00:18:36] Will:  
 I.
@@ -674,7 +674,7 @@ No. No. No. Louis Louis show is just another form of standup, but really even be
 Oh, I disagree with that assessment. But go ahead.
 
 [00:18:49] Norm:  
-Well, I I think Aziz.
+Well, I think Aziz.
 
 [00:18:51] Will:  
 This is the episode where Norm and Adam disagree constantly,
@@ -914,7 +914,7 @@ No, the challenge coin collection. Yeah. I didn't know about challenge coins unt
 yeah it's the yeah it's pretty cool we got to get Roman on this podcast
 
 [00:29:14] Will:  
-yeah I I mean we can probably make that happen
+yeah I mean we can probably make that happen
 
 [00:29:16] Adam:  
 I think we can.

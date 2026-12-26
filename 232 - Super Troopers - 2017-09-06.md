@@ -440,7 +440,7 @@ Mayor McCheese.
 Seen those pictures?
 
 [00:13:07] Norm:  
-Full on. I think I saw him online. He he got he ordered like cheeseburgers and handed them out late at night on on the cheeseburger platform.
+Full on. I think I saw him online. He got he ordered like cheeseburgers and handed them out late at night on the cheeseburger platform.
 
 [00:13:17] Adam:  
 That is like how to build your army. Honestly, that's DragonCon because those folks will follow you forever for that kind of gracious generosity.
@@ -500,7 +500,7 @@ By walkways, that was. You never have to leave outside. All AC because it's summ
 hot Atlanta
 
 [00:14:50] Norm:  
-Marriott is like the main hub. It's the center hotel, the biggest atrium, like like Luxor style, right? In terms of like you see the hotel rooms and you see a giant space. And the carpet of DragonCon, that Marriott hotel is so iconic to the people who've been going for years. This convention, that people have found the pattern from the or redesigned themselves and made costumes and decorated entire outfits, skinned tiny cars to that pattern and gone camouflage or just hung out.
+Marriott is like the main hub. It's the center hotel, the biggest atrium, like Luxor style, right? In terms of like you see the hotel rooms and you see a giant space. And the carpet of DragonCon, that Marriott hotel is so iconic to the people who've been going for years. This convention, that people have found the pattern from the or redesigned themselves and made costumes and decorated entire outfits, skinned tiny cars to that pattern and gone camouflage or just hung out.
 
 [00:15:24] Ryan Kiser:  
 Can I just say, like that's the thing about the cons that just like my heart just but. Fluttering right now.
@@ -566,7 +566,7 @@ Absolutely,
 the stuff you have to chase down and the people you've got to communicate and the things you have to arrange are radically different every single day.
 
 [00:17:12] Ryan Kiser:  
-Every single day. I mean just when he thinks people like, well, again, what's a day like for you? And I'm like, who knows? Who knows? I'm like, depends on if Adams in or not, because that's going to change. You don't know who's going to be able to walk in. You don't know what you're building. You know what I mean? Like, it's we have no clue what's going to happen. And you know, the way we work is we have most of everything we do is a front-attested. So a lot of things are like, hey, tomorrow, can we find out two hours? We kill two hours to go like do something, and we figure that out, and that it's really exciting. And but yes, people ask all the time. They're like like, what do you? I don't know. I don't know. Sometime in the morning we get there. Sometime in the afternoon there's a lot that happens. It's
+Every single day. I mean just when he thinks people like, well, again, what's a day like for you? And I'm like, who knows? Who knows? I'm like, depends on if Adams in or not, because that's going to change. You don't know who's going to be able to walk in. You don't know what you're building. You know what I mean? Like, it's we have no clue what's going to happen. And you know, the way we work is we have most of everything we do is a front-attested. So a lot of things are like, hey, tomorrow, can we find out two hours? We kill two hours to go like do something, and we figure that out, and that it's really exciting. And but yes, people ask all the time. They're like, what do you? I don't know. I don't know. Sometime in the morning we get there. Sometime in the afternoon there's a lot that happens. It's
 
 [00:17:12] Adam:  
 yeah quite interesting.
@@ -914,7 +914,7 @@ I have been. I have been working on. I'm just wondering where to begin with this
 Right.
 
 [00:29:23] Adam:  
-This and they, I found out in Ron Chernow's biography of Washington that the key was put in what was formerly a lantern housing, and. That lantern housing... So I bought a replica of the key, a cast iron replica of it, and it's not nearly accurate enough. So I spent a long time remachining it, burying it in my backyard. I'm not kidding, and like making it look exactly like the original. And this last weekend, I I finished up some work I started months ago, making the lantern housing for the key. And I may actually make a silicone mold of the lantern housing so I could make more than one.
+This and they, I found out in Ron Chernow's biography of Washington that the key was put in what was formerly a lantern housing, and. That lantern housing... So I bought a replica of the key, a cast iron replica of it, and it's not nearly accurate enough. So I spent a long time remachining it, burying it in my backyard. I'm not kidding, and like making it look exactly like the original. And this last weekend, I finished up some work I started months ago, making the lantern housing for the key. And I may actually make a silicone mold of the lantern housing so I could make more than one.
 
 [00:31:19] Norm:  
 Yeah.
@@ -938,7 +938,7 @@ Yeah, yeah.
 And this is a different type.
 
 [00:31:45] Adam:  
-It is, and I have a few pounds of Sculpey in the shop at all times, and I make sure it's like. You know, if you leave it around too long, it can get real crusty, and you have to throw it out. So I I make sure I've always got good Sculpey And I, I, this was a very successful endeavor of trying the sculpt. And before I do the final weathering, I think I'm going to throw this into some silicone.
+It is, and I have a few pounds of Sculpey in the shop at all times, and I make sure it's like. You know, if you leave it around too long, it can get real crusty, and you have to throw it out. So I make sure I've always got good Sculpey And I, I, this was a very successful endeavor of trying the sculpt. And before I do the final weathering, I think I'm going to throw this into some silicone.
 
 [00:32:07] Norm:  
 That's awesome.

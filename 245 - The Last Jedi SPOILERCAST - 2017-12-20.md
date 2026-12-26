@@ -41,7 +41,7 @@ Nice job, Norm.
 Thank you. Wonderful.
 
 [00:01:36] Will:  
-So, so as is our way.
+So as is our way.
 
 [00:01:38] Adam:  
 Yep.
@@ -155,7 +155,7 @@ a genuine cliffhanger.
 Mystery boxes within mystery boxes.
 
 [00:04:51] Will:  
-Yeah, so so like there's all the threads are dangling from the end of Force Awakens,
+Yeah, so like there's all the threads are dangling from the end of Force Awakens,
 
 [00:04:55] Adam:  
 and within the two years since Force Awakens, it's two years,
@@ -275,7 +275,7 @@ I 100% agree. I felt Mark Hamill’s.
 Carrie Fisher was astounding, as well.
 
 [00:11:13] Adam:  
-I and I will tell you, I've been reading some of the interviews with Rian Johnson about what it was like to work with Mark Hamill, and I I I hear between the lines. I'm sensing between the lines that Mark Hamill is a handful.
+I and I will tell you, I've been reading some of the interviews with Rian Johnson about what it was like to work with Mark Hamill, and I hear between the lines. I'm sensing between the lines that Mark Hamill is a handful.
 
 [00:11:26] Will:  
 Be careful; he's going to call you out on Twitter if you say anything bad.
@@ -293,13 +293,13 @@ Oh no, not again!
 But he clearly is invested in the role and into the making of this film, both in terms of the tongue-in-cheek aspects, the winks and nods, and the emotional impact. In a way that of the three main actors that came back Harrison Ford, Carrie Fisher, and Mark Hamill, I think he does the best.
 
 [00:12:16] Will:  
-Well, so so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? the thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
+Well, so. Like he knows why people love Luke, and he's been invested in owning Luke for a long time, right? the thing that struck me about this film more than anything, especially watching it a couple times, is that it usurps expectations, all of your expectations, no matter what your expectations were coming into this film, they were almost immediately thrown out. You should you realize immediately you have to throw them out the window,
 
 [00:12:40] Adam:  
 and they did that gesturally with the very first moment of the film.
 
 [00:12:44] Will:  
-Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and and I think it's discomfiting to people.
+Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomfiting to people.
 
 [00:13:13] Norm:  
 So without going into spoilers, we can acknowledge that there is that this movie is divisive. Right, I mean, people out there.
@@ -308,7 +308,7 @@ So without going into spoilers, we can acknowledge that there is that this movie
 I haven't been paying any attention to the divisiveness. So should we get to spoilers to talk about that divisiveness?
 
 [00:13:25] Norm:  
-I, I'd say because there are some people who may not have seen it yet. How do you? I would ask, how would we recommend people align their expectations so that, uh, maybe some of the divisiveness divisiveness comes from the fact that the movie wasn't what they expected? So, what can we say to say go in without any expectations?
+I'd say because there are some people who may not have seen it yet. How do you? I would ask, how would we recommend people align their expectations so that, uh, maybe some of the divisiveness divisiveness comes from the fact that the movie wasn't what they expected? So, what can we say to say go in without any expectations?
 
 [00:13:43] Will:  
 Just go in, expect to have fun,
@@ -320,7 +320,7 @@ have fun.
 Go, go and have fun. It's a fun movie.
 
 [00:13:47] Adam:  
-It is a really fun movie. The action sequences are incredibly well directed. You always know where you are in physical space. This is a thing I I found actually really surprising. Both Brick and Looper are really they're interesting movies. They have a surprising vantage point from which the director jumps off from. In Brick, it's you know teenagers talking like hardened Dashiell Hammett and Raymond Chandler characters. In Looper, he takes a movie star and makes them look not like themselves for the entire movie. And neither of those pre-sages. How shockingly! I don't, This sounds weird, and like I'm not a film director, so this is not my business. But looking at those two movies, I I I'm so impressed by how completely, perfectly Star Wars this movie is. How how like how it slots right into the canon. That performances are great, and again, those action sequences. You just you never are lost in terms of I don't know what's going on. There's too much. There's no Bayhem in this editing.
+It is a really fun movie. The action sequences are incredibly well directed. You always know where you are in physical space. This is a thing I found actually really surprising. Both Brick and Looper are really they're interesting movies. They have a surprising vantage point from which the director jumps off from. In Brick, it's you know teenagers talking like hardened Dashiell Hammett and Raymond Chandler characters. In Looper, he takes a movie star and makes them look not like themselves for the entire movie. And neither of those pre-sages. How shockingly! I don't, This sounds weird, and like I'm not a film director, so this is not my business. But looking at those two movies, I'm so impressed by how completely, perfectly Star Wars this movie is. How how like how it slots right into the canon. That performances are great, and again, those action sequences. You just you never are lost in terms of I don't know what's going on. There's too much. There's no Bayhem in this editing.
 
 [00:14:59] Norm:  
 Both space battle and on ship. Yeah, person versus person. combat.
@@ -335,7 +335,7 @@ Have both of you seen Brothers Bloom?
 No, I have not seen Brothers Bloom.
 
 [00:15:14] Norm:  
-So, so I will say you both are in for a treat.
+So I will say you both are in for a treat.
 
 [00:15:17] Adam:  
 Ooh!
@@ -539,7 +539,7 @@ They feel conflict about the central contract of the film. Conflict of the film 
 I want to let me explain to you something about it. The entire.
 
 [00:20:23] Norm:  
-So so hold on. I don't think there's one specific reason that people are disliking the film, and many people have different reasons, but they do kind of fall around that that their expectations. From the last film, wanting answers and having the expectations of one seeing Luke in a triumphant lightsaber battle,
+So hold on. I don't think there's one specific reason that people are disliking the film, and many people have different reasons, but they do kind of fall around that that their expectations. From the last film, wanting answers and having the expectations of one seeing Luke in a triumphant lightsaber battle,
 
 [00:20:41] Will:  
 Yeah.
@@ -602,7 +602,7 @@ Well, so, and the thing about Star Wars is the Imperials, Darth Vader is scary a
 Yeah,
 
 [00:22:57] Will:  
-they're they're not great. Yeah, I mean they they get lucky occasionally.
+they're they're not great. Yeah, I mean they get lucky occasionally.
 
 [00:23:01] Adam:  
 I still love that Reddit repost that makes it to the front page every few months of a bunch of stormtroopers standing there clean and says stormtroopers after paintball practice.
@@ -647,7 +647,7 @@ the way this, I so again, if you are listening to this and you haven't watched t
 Too late,
 
 [00:24:13] Adam:  
-but the that central thread of the conflict between of Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
+but the that central thread of the conflict between of Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
 
 [00:24:42] Will:  
 Ben says that in the first Obi Wan Kenobi says in the first movie it flows through all of us. It's between the rock and the stone, and Yoda says in the second movie. Like
@@ -830,13 +830,13 @@ Too stiff.
 Like Chewbacca, I'm. I hope. I hope that Chewbacca gets his due in the third movie.
 
 [00:28:41] Adam:  
-Listen, Peter, when he passed on the mantle of Chewie I I'm sure gave a tremendous amounts of advice because as George Lucas discovered when he tried to do reshoots without Peter Mayhew in the original trilogy what Peter Mayhew brought to that character is significant and amazing in terms of that body language. There's one animatronic in the whole costume, and it's just the upper lip.
+Listen, Peter, when he passed on the mantle of Chewie I'm sure gave a tremendous amounts of advice because as George Lucas discovered when he tried to do reshoots without Peter Mayhew in the original trilogy what Peter Mayhew brought to that character is significant and amazing in terms of that body language. There's one animatronic in the whole costume, and it's just the upper lip.
 
 [00:29:04] Will:  
 Yeah.
 
 [00:29:04] Adam:  
-And what Mayhew did was incredible. And yeah, I I hope we see more because I I felt like Chewbacca was a was I wanted more Chewbacca.
+And what Mayhew did was incredible. And yeah, I hope we see more because I felt like Chewbacca was a was I wanted more Chewbacca.
 
 [00:29:12] Norm:  
 New Baca will take time to get used to.
@@ -872,7 +872,7 @@ Yeah, Snoke, and you saw from Tarkin last year. The same kind of sheen. Andy Ser
 Andy Serkis, man, Andy, I love you.
 
 [00:29:44] Norm:  
-So, so the emperor obviously a callback to episode six and the emperor and Luke, right?
+So the emperor obviously a callback to episode six and the emperor and Luke, right?
 
 [00:29:50] Adam:  
 Right.
@@ -935,7 +935,7 @@ It's really beautiful. What a great little twist that we get to see that we get 
 And it's not a comp, it's not complex. It's it's more complex than just light or dark. It's not seduced. He is just a bad person.
 
 [00:31:35] Will:  
-Well, but interesting. More interesting than that is it solves what I think is the main problem with all the Star Warses except for the first Star Wars, which is that you know you open on the Tantive IV, you see Darth Vader for the first time. He is clearly just an evil motherfucker, right? Like he is the worst guy in the universe. And then they immediately in the next movie introduce a bigger bad who maybe isn't as big and as bad, but and scary. But he is with Kylo Ren. They they've written a character that is truly truly terrifying, really really scary. Like he's impulsive and he has a temper and he's destructive and he has no kind of filters and he's the actual first villain since Darth Vader that's good.
+Well, but interesting. More interesting than that is it solves what I think is the main problem with all the Star Warses except for the first Star Wars, which is that you know you open on the Tantive IV, you see Darth Vader for the first time. He is clearly just an evil motherfucker, right? Like he is the worst guy in the universe. And then they immediately in the next movie introduce a bigger bad who maybe isn't as big and as bad, but and scary. But he is with Kylo Ren. They've written a character that is truly truly terrifying, really really scary. Like he's impulsive and he has a temper and he's destructive and he has no kind of filters and he's the actual first villain since Darth Vader that's good.
 
 [00:32:15] Norm:  
 Yes, that's right.
@@ -986,7 +986,7 @@ That that lightsaber fight gets better every time.
 Ah.
 
 [00:32:47] Will:  
-Like I, I had to go out and take a call this morning right before, and I was like, I gotta get back in time for the lightsabers.
+Like I had to go out and take a call this morning right before, and I was like, I gotta get back in time for the lightsabers.
 
 [00:32:52] Adam:  
 Oh my god, the Snoke's Snoke's samurai red guard - Ah, that is a costume. That is an amazing costume. I can't wait to see a whole crap ton of those at Comic Con,
@@ -1097,7 +1097,7 @@ Oh yeah. I didn't get the dark side experience.
 Like you don't understand why she did that?
 
 [00:35:44] Will:  
-I no, I I understood why she did that because she had, the plot demanded it, but I don't understand what she got out of it.
+I no, I understood why she did that because she had, the plot demanded it, but I don't understand what she got out of it.
 
 [00:35:48] Norm:  
 It's not about so that what Luke says is you know what we've understood of the Force is that you're either light or you're dark and you're pulled by one or the other. And for her, it's not about I choose light. It's a spectrum, and she can jump in the dark willingly. She did because she wants the answers, but that doesn't make her bad. And she's still good.
@@ -1454,7 +1454,7 @@ Really, really, really deeply satisfying. I, I'm gonna go see it again. I'm gonn
 I think it's a denser movie than most people. who.
 
 [00:45:05] Will:  
-I mean, the only thing that kind of like I, I didn't, I thought that they did a really good job giving the three core or four core characters of the new franchise arcs, but the Finn and Rose arc through the casino. I guess it's important because you have to set the stage for the slave kids and all that stuff, but it that that one that was the part that felt like maybe
+I mean, the only thing that kind of like I didn't, I thought that they did a really good job giving the three core or four core characters of the new franchise arcs, but the Finn and Rose arc through the casino. I guess it's important because you have to set the stage for the slave kids and all that stuff, but it that that one that was the part that felt like maybe
 
 [00:45:27] Adam:  
 there's it's funny when she says I want to do something to this terrible beautiful place yeah right that I felt like again there's so much quoting of. Casablanca in those scenes. There's like there's easily half a dozen Casablanca references.

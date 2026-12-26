@@ -26,7 +26,7 @@ We're bringing you in. Yeah. And Adam are gonna be wearing the same clothes as l
 I'm wearing my coat because it's freezing cold in the cave right now.
 
 [00:00:21] Will:  
-That was really smart. I - mine's sitting right over there. I really wish I I'd gotten it before we started this because it's brisk. It's San Francisco cold, which is a whole different kind of cold.
+That was really smart. I - mine's sitting right over there. I really wish I'd gotten it before we started this because it's brisk. It's San Francisco cold, which is a whole different kind of cold.
 
 [00:00:29] Adam:  
 It is. It's a wussy cold according to the rest of the world, but in San Francisco we're very upset about these 40-degree days.
@@ -83,7 +83,7 @@ Twice.
 Norm went back for more.
 
 [00:01:32] Adam:  
-I even took my new Tarantino adepts, my 13-year-old twins, to see Django, which I recognize is a questionable decision, but I I will get to it later why I think it was a good one.
+I even took my new Tarantino adepts, my 13-year-old twins, to see Django, which I recognize is a questionable decision, but I will get to it later why I think it was a good one.
 
 [00:01:44] Norm:  
 I don't think it's questionable. It's intentional parenting choice.
@@ -158,7 +158,7 @@ But between. Ah yes.
 Yes. So I thought it was quite good. Yeah, thoroughly enjoyed.
 
 [00:02:43] Adam:  
-Now I'm a. When I'm a fan of somebody, I I'm a big fan, and Tarantino is my favorite living filmmaker right now.
+Now I'm a. When I'm a fan of somebody, I'm a big fan, and Tarantino is my favorite living filmmaker right now.
 
 [00:02:52] Will:  
 There's a shelf back there with, well, I mean, I I'm afraid to touch this cable because it's gonna make a bad noise.
@@ -290,7 +290,7 @@ Right.
 Yeah, well, Nash Bridges is some fine work. Don't, don't talk smack about Nash Bridges, Chan.
 
 [00:07:17] Adam:  
-So I, I have to say I'm, I'm, I'm fascinated by the film. I'm fascinated by the conversation it engenders internally among the view, in the viewer about race and America's history. I am wary of, I'm wary of talking about it from the position of a privileged white dude from freaking White Plains, New York. Not really. I'm from Tarrytown, but -
+So I have to say I'm, I'm, I'm fascinated by the film. I'm fascinated by the conversation it engenders internally among the view, in the viewer about race and America's history. I am wary of, I'm wary of talking about it from the position of a privileged white dude from freaking White Plains, New York. Not really. I'm from Tarrytown, but -
 
 [00:07:45] Will:  
 White Plains is much funnier in this context. Yeah.
@@ -353,7 +353,7 @@ Okay.
 But in it, at, the agents can move into lifetimes within the planets that they're monitoring, and one of the agents falls ill with the sickness of rhetoric. And in order to cure him, they send him to live a short, brutal life as a peasant during the French Revolution to teach him that rhetoric means nothing.
 
 [00:11:26] Will:  
-So, I, I don't know where to go from that. I got nothing.
+So, I don't know where to go from that. I got nothing.
 
 [00:11:31] Norm:  
 Let's go back to the characters because you talked about earlier.
@@ -425,7 +425,7 @@ Into Zed's basement, yeah.
 It's a real bad day.
 
 [00:13:41] Adam:  
-45 minutes or more than that of very little actual violence or action going on, but because of that opening sequence and the intensity of it, you are, you, you are still kind of on edge the whole time, and when that scene hits, it's almost like a relief, and it's the worst thing you could have. I remember thinking in the theater, "Is this going to be as bad as I think it's going to be? Oh my God, it's so much worse than I thought."
+45 minutes or more than that of very little actual violence or action going on, but because of that opening sequence and the intensity of it, you are, you are still kind of on edge the whole time, and when that scene hits, it's almost like a relief, and it's the worst thing you could have. I remember thinking in the theater, "Is this going to be as bad as I think it's going to be? Oh my God, it's so much worse than I thought."
 
 [00:14:03] Norm:  
 And then there is a great moment of catharsis with the sword.
@@ -653,7 +653,7 @@ And he's figuring it out. Yeah, it is. It is a awful, awful face.
 But then he also has one of the best comedic beats. When Candie dies, and he's the first one who screams no.
 
 [00:22:18] Will:  
-Well, I, I thought the funny, the funnier part of that scene was when he's kind of in the line of fire, but not exactly, and he just kind of real, like the scene's dead still. Everybody's super intense. All -
+Well, I thought the funny, the funnier part of that scene was when he's kind of in the line of fire, but not exactly, and he just kind of real, like the scene's dead still. Everybody's super intense. All -
 
 [00:22:28] Adam:  
 Right, and he back -
@@ -731,7 +731,7 @@ I'm a big fan of Jamie Foxx, and I have been for a long time. I and one of the t
 He wasn't exactly a nice man by all reports.
 
 [00:24:53] Adam:  
-But I really like Foxx's stand-up comedy, and knowing that he's a really proficient and excellent stand-up comic made me, made most of my favorite actors have, have some of that as a background. And Foxx, knowing that, knowing how to listen to an audience, knowing really the sound of his voice, now cutting aside his weird, non-finished sentences from the Golden Globes last night.
+But I really like Foxx's stand-up comedy, and knowing that he's a really proficient and excellent stand-up comic made me, made most of my favorite actors have some of that as a background. And Foxx, knowing that, knowing how to listen to an audience, knowing really the sound of his voice, now cutting aside his weird, non-finished sentences from the Golden Globes last night.
 
 [00:25:21] Norm:  
 Oh, I didn't see that.

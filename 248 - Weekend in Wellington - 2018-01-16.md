@@ -224,7 +224,7 @@ They're in pristine condition, even though they go up. Like they are well mainta
 [unclear: Every. Yeah / Every, uh, they, yeah, one / Every day] at least once a month, they take all the planes up because they need to fly them a lot. They need to certify the pilots a lot. Everything needs to keep in good working order. And Peter didn't even get up in the planes when we were there, but it was clearly such a delight for him just to share this with us and the other folks we were with.
 
 [00:08:35] Norm:  
-Anyone who's seen the King Kong movie he directed, he is one of the pilots. His cameo is that he's one of the pilots, or not the pilots. He's the gunner in one of the planes that shoots down King Kong at the Empire State Building at the end. That is his cameo in the film. So it's that's how he got his his hobby across. It was really funny because the airfield's mostly grass.
+Anyone who's seen the King Kong movie he directed, he is one of the pilots. His cameo is that he's one of the pilots, or not the pilots. He's the gunner in one of the planes that shoots down King Kong at the Empire State Building at the end. That is his cameo in the film. So it's that's how he got his hobby across. It was really funny because the airfield's mostly grass.
 
 [00:08:56] Adam:  
 Yeah,
@@ -449,7 +449,7 @@ and it's well, and that's what I mean. That's sort of the subject of what we're 
 Yeah. What else are you hoping to do in the next next while you're here in Australia?
 
 [00:17:42] Adam:  
-I have a, there's a few places that. There's a few people who I don't often get to see that I'm going to see when I'm in Australia. There's a few people who I follow on YouTube actually that I'm going to get to meet for the first time while I'm traveling through Australia, and I'm really looking forward to that. I'm not going to give anything away right now, but hopefully I'll post some pictures later. I'm super psyched. It it's great to come down to this part of the world. I love Australia and Australians and New Zealand and New Zealanders, and I still haven't even been to the South Island, which Given the way everyone says, “You’ve been to the South Island”it sounds like it's totally different.
+I have a, there's a few places that. There's a few people who I don't often get to see that I'm going to see when I'm in Australia. There's a few people who I follow on YouTube actually that I'm going to get to meet for the first time while I'm traveling through Australia, and I'm really looking forward to that. I'm not going to give anything away right now, but hopefully I'll post some pictures later. I'm super psyched. It's great to come down to this part of the world. I love Australia and Australians and New Zealand and New Zealanders, and I still haven't even been to the South Island, which Given the way everyone says, “You’ve been to the South Island”it sounds like it's totally different.
 
 [00:18:19] Norm:  
 Oh, wow! They open the ceiling. They're undergoing some little bit of construction here, so we're gonna have some skylights being lifted up. But yeah,
@@ -464,7 +464,7 @@ Yeah, yeah. There we go. Are you gonna try to watch any movies while you're here
 Yeah, I gotta work my I gotta work up the energy to keep watching Black Mirror. Each episode is so dark and sad that I need time for that. What are you thinking?
 
 [00:18:46] Norm:  
-Well, it's it's funny we we did a spoiler cast last week of Shape of Water, and I got a few tweets saying, " Oh, you shouldn't do a spoiler cast when it's not out around the world yet." And being here, I went to a movie theater. You realize that the release schedules are completely they're different than in the U.S.
+Well, it's funny we did a spoiler cast last week of Shape of Water, and I got a few tweets saying, " Oh, you shouldn't do a spoiler cast when it's not out around the world yet." And being here, I went to a movie theater. You realize that the release schedules are completely they're different than in the U.S.
 
 [00:19:04] Joey:  
 So, Shape of Water is not out international?
@@ -476,7 +476,7 @@ not out like yeah. And some movies are out earlier here than back in the states,
 Ridley Scott film with not Kevin Spacey in it?
 
 [00:19:21] Norm:  
-That's right. Christopher Plummer was amazing in it. I think he was nominated for a Golden Globe, totally deserving. Really interesting film in that knowing there were reshoots. Also, very, very being able to spot some of the ways. Like think about how challenging it was to get back on location to to do that. Yeah, that was super interesting. And then you said you you loved downsizing, right?
+That's right. Christopher Plummer was amazing in it. I think he was nominated for a Golden Globe, totally deserving. Really interesting film in that knowing there were reshoots. Also, very, very being able to spot some of the ways. Like think about how challenging it was to get back on location to do that. Yeah, that was super interesting. And then you said you loved downsizing, right?
 
 [00:19:43] Adam:  
 I loved downsizing. Yeah, it's a weird movie, and it's not the movie that they're advertising. Quite, it's stranger and cooler.
@@ -650,7 +650,7 @@ Yeah.
 They don't have any time for us to slow them down.
 
 [00:24:31] Norm:  
-Yeah, no, there definitely we see people rolling carts of things around, and and it's it's an organism.
+Yeah, no, there definitely we see people rolling carts of things around, and it's an organism.
 
 [00:24:37] Adam:  
 Oh, and people saw that I tweeted the other day that I got a helmet through security. I did bring the armor that I made with Terry English back in June of last year, in order to show it to Peter Jackson and to Richard Taylor, because the two of them, you know, that movie, the movie Excalibur, that that that Terry English made all the armor for, was a super important movie to both of them and for me. And they had to see it. They had to see it in person. I wanted them to lay their hands on it, and it was very fun. Like when I finally brought it up with Peter, I was like, " You want to see some armor?" And he was like, " Yes, please."

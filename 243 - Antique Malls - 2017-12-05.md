@@ -35,10 +35,10 @@ We can't figure out why Zencastr thinks that the terabyte of free space on my ha
 Yep, Norm's internet connection has been dropping up and down, so his audio's in and out, and his videos in and out, and that's not working great. It's,
 
 [00:02:13] Adam:  
-I mean, I feel like when I I was just complaining about how much I spent on my laptop, and then it's like the worst thing that ever happened to phone calls is this. I hate talking on the phone. Like none of this technology does what it was originally slated to do anymore.
+I mean, I feel like when I was just complaining about how much I spent on my laptop, and then it's like the worst thing that ever happened to phone calls is this. I hate talking on the phone. Like none of this technology does what it was originally slated to do anymore.
 
 [00:02:35] Will:  
-Well, so, so, oh, go ahead,
+Well, so, oh, go ahead,
 
 [00:02:37] Norm:  
 you don't hate the idea of talking on the phone, like
@@ -161,7 +161,7 @@ Huh.
 Huh. That's fascinating.
 
 [00:10:59] Will:  
-That's really interesting. I'm I'm like so for a while I carried that Nex R three. I can't remember what it is, but the R five. The we had the same mirrorless for a while. Norm had had one of them as well, and like I've carried that around off and on for five years now, and it's been a fabulous camera. But and I guess if I were coming to your show, that would like I bring it out for special occasions. So we went to Color Factory. I took the the good camera. We went to the Museum of Ice Cream. We went to the zoo for lights or Halloween or whatever. Took the good camera. Yeah, it's interesting. It's an interesting observation.
+That's really interesting. I'm I'm like so for a while I carried that Nex R three. I can't remember what it is, but the R five. The we had the same mirrorless for a while. Norm had had one of them as well, and like I've carried that around off and on for five years now, and it's been a fabulous camera. But and I guess if I were coming to your show, that would like I bring it out for special occasions. So we went to Color Factory. I took the good camera. We went to the Museum of Ice Cream. We went to the zoo for lights or Halloween or whatever. Took the good camera. Yeah, it's interesting. It's an interesting observation.
 
 [00:11:33] Norm:  
 I've actually. I've just done the opposite switch, where for the past couple years I've only wanted to carry a DSLR, and recently with the new iPhone X and being able to shoot raw photos on that with a third party app, it's been completely satisfactory, and I've been 100%. I don't feel like I'm missing out on the quality of images.
@@ -269,7 +269,7 @@ It's another meat. My dad we make a turkey, but my dad loves making prime rib, s
 Oh, that sounds really good.
 
 [00:16:47] Will:  
-For me, it's the pies. Like I love the pies. The pumpkin pie is the most Thanksgiving thing in the world, and I usually make two or three of them because like they go. Pumpkin pie moves on Thanksgiving, man. But yeah, that's another one for me. I for always always used to be the can recipe for me, and then maybe 10 or 12 years ago, I I started using the America's Test Kitchen one, which is a like it is an exceptional pie recipe, highly recommended. So
+For me, it's the pies. Like I love the pies. The pumpkin pie is the most Thanksgiving thing in the world, and I usually make two or three of them because like they go. Pumpkin pie moves on Thanksgiving, man. But yeah, that's another one for me. I for always always used to be the can recipe for me, and then maybe 10 or 12 years ago, I started using the America's Test Kitchen one, which is a like it is an exceptional pie recipe, highly recommended. So
 
 [00:17:18] Adam:  
 that's really cool.
@@ -299,7 +299,7 @@ What do we get? We look for paint by numbers, so we got a few of those, and got 
 Nice.
 
 [00:18:24] Will:  
-I when I first moved to San Francisco, that was one of the things. Like I went, I was like, hey, I need to get some furniture. Where's an antique store or you know junk junk shop? And somebody sent me someplace up in Pacific Heights, and I was like, oh, this isn't exactly what I was looking for. This is nice stuff. This isn't what I mean. Not that there isn't nice stuff in the antique mall usually, but like I, you need that mix. You like the San Francisco. If this is the range of antique shops, San Francisco antique shops start like right here and go all the way up to the top, and not exactly what you need for yeah. Yeah, I I I love going to like junk shops and antique stores, especially down in the south. You find such amazing stuff that people just thrown out and or you know want want rid of. It's really good. Very cool.
+I when I first moved to San Francisco, that was one of the things. Like I went, I was like, hey, I need to get some furniture. Where's an antique store or you know junk junk shop? And somebody sent me someplace up in Pacific Heights, and I was like, oh, this isn't exactly what I was looking for. This is nice stuff. This isn't what I mean. Not that there isn't nice stuff in the antique mall usually, but like I, you need that mix. You like the San Francisco. If this is the range of antique shops, San Francisco antique shops start like right here and go all the way up to the top, and not exactly what you need for yeah. Yeah, I love going to like junk shops and antique stores, especially down in the south. You find such amazing stuff that people just thrown out and or you know want want rid of. It's really good. Very cool.
 
 [00:19:18] Norm:  
 Well, have you been to a couple of those, Adam, on the road?

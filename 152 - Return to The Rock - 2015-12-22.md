@@ -86,7 +86,7 @@ That's right. So right now we're building the world's biggest rocket. It's calle
 And in addition to that, as a technologist, you're also interfacing these technologies with other space agencies around the world that we're cooperating with. You, I mean, every time you're developing something for the future. You're looping in other partners, right?
 
 [00:04:03] Dave Miller:  
-Absolutely. Space exploration is really an international endeavor. If you look at all our science missions, the rovers on Mars, or Cassini out at Saturn, or or Earth science, or our human exploration space station, it's all an international endeavor. So we have to we we coordinate with the international community every day.
+Absolutely. Space exploration is really an international endeavor. If you look at all our science missions, the rovers on Mars, or Cassini out at Saturn, or or Earth science, or our human exploration space station, it's all an international endeavor. So we have to we coordinate with the international community every day.
 
 [00:04:20] Adam:  
 You seem like a calm person, but this sounds like the most stressful and all encompassing job I could imagine. I mean, it's overwhelming. How many how the facility the facilities all over the world, the technologies it's got to be incredible an incredible amount to just put into your head.
@@ -125,7 +125,7 @@ Yes, terror. Seven minutes terror. So a thing to think about is that at the surf
 Okay. Thank you.
 
 [00:05:55] Will:  
-Wow. And what do you need? Do Do you know? I mean, I don't mean to put you on the spot, but what do you need to land softly? What like what kind of impact speed are we talking about? I know the Soyuz hits pretty hard compared to like our Apollo capsules and the shuttle and stuff like that.
+Wow. And what do you need? Do you know? I mean, I don't mean to put you on the spot, but what do you need to land softly? What like what kind of impact speed are we talking about? I know the Soyuz hits pretty hard compared to like our Apollo capsules and the shuttle and stuff like that.
 
 [00:06:07] Dave Miller:  
 Well, you want to get it under about five meters per second, and then let the shock absorbers sort of take the rest of it.
@@ -152,7 +152,7 @@ The first time you guys did that, I sat down with my kids. They were probably 10
 To borrow a phrase from sci-fi it's really full of stars.
 
 [00:08:41] Will:  
-I mean, so so Hubble is one of the great telescopes, right? There's a handful of others, and two of them, one of them has been in the news a lot lately for finding a bunch of exoplanets.
+I mean, so Hubble is one of the great telescopes, right? There's a handful of others, and two of them, one of them has been in the news a lot lately for finding a bunch of exoplanets.
 
 [00:08:52] Dave Miller:  
 Yeah, the little satellite that could, the little telescope that could, Kepler. So it's been looking at. Let's see. Let me a little history going all the way back to 1995. In 1995, we knew of nine planets, and then we demoted. Poor old Pluto, but that was in 2006. But now we know of over 2,000, and there's probably three more that are on the yet to be verified list. 3,000 more on the yet to be verified list, and Kepler was only looking at about 1% of the sky, and the so we can in that 1% we've also identified a handful, maybe 8 or 10 that are planets about our size in the what we call the well not the technical term the Goldilocks zone,
@@ -461,7 +461,7 @@ Segue.
 Segue. Super secret. I don't have a segue. Just tell me what the super secret thing is.
 
 [00:20:28] Dave Miller:  
-Okay, so tomorrow we we've been thinking explore. Sorry.
+Okay, so tomorrow we've been thinking explore. Sorry.
 
 [00:20:31] Will:  
 Oh no, it's tomorrow for you guys, but it'll be in the past for the people listening at home. So congratulations.
@@ -551,7 +551,7 @@ Is it just making sure it's qualified for like the fire safety and all that stuf
 Yeah, yeah. Most of it is the number one rule is don't hurt. Anything. Don't hurt the crew. Don't hurt the space station, and hopefully, don't hurt your own equipment.
 
 [00:26:58] Will:  
-But but like laptops and iPads and Android tablets and and the it's all just kind of up there, and people are using it now, right?
+But like laptops and iPads and Android tablets and the it's all just kind of up there, and people are using it now, right?
 
 [00:27:04] Dave Miller:  
 I'm not going to pick a particular vendor, but that's all right. Yes, yes, smartphones and tablets and laptops, and it's kind of like the shuttle where technology evolved, and some of the best computing was actually in the laptops versus what was actually in the shuttle main computers in terms of power computational power. But you have to be able to adapt that. So, yeah,

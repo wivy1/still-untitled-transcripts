@@ -53,7 +53,7 @@ speaking of. I'm time shifted.
 Yeah.
 
 [00:00:24] Adam:  
-I I'm still not quite back from the jet lag.
+I'm still not quite back from the jet lag.
 
 [00:00:30] Will:  
 Boy, are your arms tired?
@@ -554,7 +554,7 @@ I got to see the King Kong. They're doing stuff with muscles where they're able 
 props. Yeah,
 
 [00:16:10] Adam:  
-these are these are are theme park dinosaurs that have to be able to survive years of the most horrifying abuse from the sun and the rain and the people and yeah.
+these are these are theme park dinosaurs that have to be able to survive years of the most horrifying abuse from the sun and the rain and the people and yeah.
 
 [00:16:20] Norm:  
 And when we saw a little bit of that when we saw went behind the scenes for Lion King. And they take that show on the road, and just like this, they have to go on stage every night and perform.
@@ -695,7 +695,7 @@ Let's see. The flu has ravaged North America. It's go. It's still not too late t
 Oh.
 
 [00:20:55] Will:  
-And I called my GP and he was like, Oh yeah, that's a really good idea. You should do that. And I I had the I felt bad for like one day.
+And I called my GP and he was like, Oh yeah, that's a really good idea. You should do that. And I had the I felt bad for like one day.
 
 [00:20:55] Adam:  
 Wow, Not bad.
@@ -743,7 +743,7 @@ Oh well, so the person who Janet Kinsman, who I think does Doodle Booth too, and
 What?
 
 [00:22:42] Will:  
-So so they God I can't remember Liz's last name. A writer from Sesame Street was there, and she and Mary Robinette Kowal or Kowal Robinette brought their puppets. Mary was on Busy Town, yeah, and they taught us how to do TV puppetry. So they had TV monitors set up, and they brought the puppets, and we made peepers. They had peepers there that are just basically ping pong balls with dots stuck on them and a piece of elastic that goes around your finger. And they taught us how to hand puppet with just the hands, and we got to use the real puppets for a little bit, which was really cool. And the TV and use the TV monitor at all, which is the part that like I'd never done before, and it's amazing. It is shocking how hard it is to keep your hand vertical when it's up like this.
+So they God I can't remember Liz's last name. A writer from Sesame Street was there, and she and Mary Robinette Kowal or Kowal Robinette brought their puppets. Mary was on Busy Town, yeah, and they taught us how to do TV puppetry. So they had TV monitors set up, and they brought the puppets, and we made peepers. They had peepers there that are just basically ping pong balls with dots stuck on them and a piece of elastic that goes around your finger. And they taught us how to hand puppet with just the hands, and we got to use the real puppets for a little bit, which was really cool. And the TV and use the TV monitor at all, which is the part that like I'd never done before, and it's amazing. It is shocking how hard it is to keep your hand vertical when it's up like this.
 
 [00:24:15] Adam:  
 Don't even get me started. I watched Dave. I've watched Dave Goelz perform a couple times now. He's the Gonzo, and it's astounding to me what they do. I also I got to hang out with Dave and Frank Oz at last year South by where they unleashed Muppet Muppet.
@@ -761,7 +761,7 @@ Oh yeah,
 and they all know each other's style very uniquely. It's very interesting.
 
 [00:24:49] Will:  
-Well, one of the things so there was a Q and A along with the along with the session. Like like basically people are asking questions. We talk about like Caroll Spinney and how Caroll Spinney does Big Bird. Yeah. And what like that that he's still doing TV puppetry because he's looking at a monitor down on his chest, which is incredible.
+Well, one of the things so there was a Q and A along with the along with the session. Like basically people are asking questions. We talk about like Caroll Spinney and how Caroll Spinney does Big Bird. Yeah. And what like that that he's still doing TV puppetry because he's looking at a monitor down on his chest, which is incredible.
 
 [00:25:06] Adam:  
 Yeah.
@@ -773,7 +773,7 @@ And then we one of the most interesting questions we had out of that session bec
 Wow.
 
 [00:25:06] Will:  
-Usually and and you know the the answer was basically hey there's an understudy. And one person will go through and do the flip, and then they'll ADR the voice back in afterwards. Because it's not like you're flipping back and forth between the voices.
+Usually and you know the answer was basically hey there's an understudy. And one person will go through and do the flip, and then they'll ADR the voice back in afterwards. Because it's not like you're flipping back and forth between the voices.
 
 [00:25:33] Adam:  
 Fascinating.

@@ -146,7 +146,7 @@ Yeah, that would be bad. Whoops.
 The next question comes from Nelson. Oh wait Drobert. I'm not going to ask you about LARPing. Harry Shiwan wants to know, "When will we be seeing your R2-D2 on Tested?"
 
 [00:06:21] Adam:  
-Oh it's funny. I, I've been I've been neglecting to show him on Tested because he needs new motors in his feet, and I didn't want to show him off until he was ready to go. But, um, maybe I've got a little time this summer. I will spend some time getting R2-D2 back up and running and fully remote control, and then we can do a nice introduction because he deserves to be seen. He's beautiful.
+Oh it's funny. I've been I've been neglecting to show him on Tested because he needs new motors in his feet, and I didn't want to show him off until he was ready to go. But, um, maybe I've got a little time this summer. I will spend some time getting R2-D2 back up and running and fully remote control, and then we can do a nice introduction because he deserves to be seen. He's beautiful.
 
 [00:06:44] Will:  
 And, well, he - and he was one of your - he, you built him yourself, right? I mean, you, from scratch.

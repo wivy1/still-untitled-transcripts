@@ -905,7 +905,7 @@ But they need more than him not to get caught.
 They need to dispose of the body, and so they walk in the hotel room, they get him out of there, and then it's a montage which is well mostly by sound.
 
 [00:27:04] Adam:  
-Yeah. So so even further set the scene, the moment at which she reveals to him that she's working for someone else is just post coital, so they're both completely naked. And by the way, this show is a show in which you're going to see every human in the show's butt except for the children. Like everybody is. It's a.
+Yeah. So even further set the scene, the moment at which she reveals to him that she's working for someone else is just post coital, so they're both completely naked. And by the way, this show is a show in which you're going to see every human in the show's butt except for the children. Like everybody is. It's a.
 
 [00:27:21] Will:  
 It's on AMC. Is that right?
@@ -953,7 +953,7 @@ Oh my god!
 Because it's a little yeah.
 
 [00:28:07] Adam:  
-So the very first, I I have to say the sound design is perfect. They really nailed it because every if you've ever bent a turkey leg until it snaps, this is exactly what they were doing.
+So the very first, I have to say the sound design is perfect. They really nailed it because every if you've ever bent a turkey leg until it snaps, this is exactly what they were doing.
 
 [00:28:17] Will:  
 Tendon and ligament popping sounds,
@@ -1253,7 +1253,7 @@ Your kids were born right around the millennium, like '98,
 '99,
 
 [00:38:06] Will:  
-'99. Yeah, so so you would have had a TiVo or something and not watched ads, probably.
+'99. Yeah, so you would have had a TiVo or something and not watched ads, probably.
 
 [00:38:09] Adam:  
 Yeah, actually, they woke up and on the only time they really watched television was on the weekends. We would just watch the Teletubbies, or we'd watch Willy Wonka and the Chocolate Factory over and over again. Totoro. There was just an endless stream of things we watched repeatedly. And one morning, the DVD player broke. Oh, if I remember correctly, when I opened it up to figure out why it was broken, it was full of quarters and Cheerios.

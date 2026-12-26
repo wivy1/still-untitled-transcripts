@@ -476,7 +476,7 @@ That's pretty much it. Yeah. I thought, I. It was as Tarantino films have been r
 Oh, more compelling.
 
 [00:08:09] Will:  
-I absolutely. I walked out of the theater from seeing this and just wanted to talk to people about it. And I I was I would have turned around and gone back in and watched it again.
+I absolutely. I walked out of the theater from seeing this and just wanted to talk to people about it. And I was I would have turned around and gone back in and watched it again.
 
 [00:08:18] Adam:  
 What do you what did you what was your takeaway about what was so compelling?
@@ -824,13 +824,13 @@ but the rest of it, reading later, almost all of the other characters that had t
 right, right, right.
 
 [00:17:39] Will:  
-And it was there. I, it's. To be honest, it's the kind of movie that I, I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first first viewing is for plot, the second one is for the individual performances.
+And it was there. I, it's. To be honest, it's the kind of movie that I said I would have turned around and gone back and rewatched again just because I wanted to unpack the performances after having, you know, the first first viewing is for plot, the second one is for the individual performances.
 
 [00:17:53] Norm:  
 Maybe it's a Rorschach test.
 
 [00:17:56] Adam:  
-Well, I, I'd like to see it again too. I, I’m very much interested in seeing it again because in the end the film has a central thesis about racism and living as a black man in America. In fact, Sam Jackson says that in the
+Well, I'd like to see it again too. I, I’m very much interested in seeing it again because in the end the film has a central thesis about racism and living as a black man in America. In fact, Sam Jackson says that in the
 
 [00:18:11] Will:  
 or a woman or Hispanic, yeah, yeah,

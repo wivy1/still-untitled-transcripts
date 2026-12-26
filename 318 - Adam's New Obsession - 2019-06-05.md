@@ -236,7 +236,7 @@ I mean, that's it. Your mom is a wonderful conversationalist, Gina. Talked to he
 Yeah, I guess. So I've seen her do it to waitresses on their way past the table.
 
 [00:05:25] Will:  
-Yeah, so yeah, and Derek, I I don't know Derek at all, but I assume he's a similar kind of force.
+Yeah, so yeah, and Derek, I don't know Derek at all, but I assume he's a similar kind of force.
 
 [00:05:31] Adam:  
 Given Derek is in and of himself. Well, yeah, within within five minutes, she had him telling his childhood upbringing story, and that lasted about 45 minutes, and it's a riveting and amazing story.
@@ -761,7 +761,7 @@ Okay, yeah. So you can. So I have one of those behind my desk and a bunch of cab
 And you're choosing one that specifically puts out like two and a half to five amps on each one, or something like that.
 
 [00:18:52] Will:  
-If you buy the right one, I I have a lot of history with the Anker ones. I've had multiples. I have a travel one. I have a couple in the office.
+If you buy the right one, I have a lot of history with the Anker ones. I've had multiples. I have a travel one. I have a couple in the office.
 
 [00:18:58] Adam:  
 Yeah.
@@ -863,7 +863,7 @@ I will say that I'm about to get some PC equipment.
 Yeah,
 
 [00:20:46] Adam:  
-and I I may end up porting myself over. I don't know.
+and I may end up porting myself over. I don't know.
 
 [00:20:50] Will:  
 So I don't know the Apple stuff, the Apple software, like I like the music stuff, and the photos, and all the infrastructure for Apple as a primarily PC user. Now is so spectacularly. It's not even. It's not just. It's not bad. It's just untended. Like clearly, nobody gives a shit about it, and I mean, I'm sure somebody gives a shit about it. That's not fair. The people who work on it clearly care, but nobody's paying attention to it at a level that they can give them more resources or whatever. And it is. It's just. It's like it's disappointing. The thing that worries me is that if they're taking away iTunes, how do you back up the phone locally? Are you going to have to only back up to the cloud?

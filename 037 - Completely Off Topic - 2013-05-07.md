@@ -110,7 +110,7 @@ What's that?
 Who wouldn't want to be a golden god?
 
 [00:01:11] Will:  
-It's, it's a wonderful - if, if you have not watched it, and that's one of the few movies I've seen that the director's cut version, the super long, like everything, nothing was cut out. All the stuff that Cameron Crowe shot that he liked, it's all in there, and it's great.
+It's, it's a wonderful - if you have not watched it, and that's one of the few movies I've seen that the director's cut version, the super long, like everything, nothing was cut out. All the stuff that Cameron Crowe shot that he liked, it's all in there, and it's great.
 
 [00:01:21] Adam:  
 Well, we talked about this, right? Did we talk about the Stairway to Heaven scene?
@@ -383,7 +383,7 @@ And that's where the fun begins.
 Ooh.
 
 [00:07:50] Adam:  
-Because when you're listening to it I, I don't want to make anyone look bad here because it's just clear that they didn't really get along very well. Not Gaeta and Moss, but the editor and Gaeta, like. The editor was really - I think it was the editor. I don't want to say it was the editor. I can't remember the crew position, but the guy who was one of the key crew people - he was trying to move things forward. So at one point, there's a - when the shot when Neo takes the pill and you go into his mouth and everything, and the editor says to Gaeta, "John, I think you might want to talk about the visual style here that you guys chose to do this." And Gaeta literally goes, "What?" He literally - you hear him totally do that -
+Because when you're listening to it I don't want to make anyone look bad here because it's just clear that they didn't really get along very well. Not Gaeta and Moss, but the editor and Gaeta, like. The editor was really - I think it was the editor. I don't want to say it was the editor. I can't remember the crew position, but the guy who was one of the key crew people - he was trying to move things forward. So at one point, there's a - when the shot when Neo takes the pill and you go into his mouth and everything, and the editor says to Gaeta, "John, I think you might want to talk about the visual style here that you guys chose to do this." And Gaeta literally goes, "What?" He literally - you hear him totally do that -
 
 [00:08:39] Norm:  
 And that made the cut.
@@ -527,7 +527,7 @@ What's that?
 It's a simple decision.
 
 [00:11:24] Adam:  
-Yeah. I, I've mentioned it to them, and hopefully maybe this will galvanize them into action.
+Yeah. I've mentioned it to them, and hopefully maybe this will galvanize them into action.
 
 [00:11:29] Will:  
 The upswell of rage from the listeners of Still Untitled.
@@ -554,7 +554,7 @@ Arnold Schwarzenegger's commentary for -
 Oh, this one's good.
 
 [00:11:57] Adam:  
-Yeah. I, I've seen the supercut of it.
+Yeah. I've seen the supercut of it.
 
 [00:11:59] Norm:  
 Our friend made the supercut.
@@ -611,7 +611,7 @@ Make it into your daily use. Spartan's got a bunch of them. Spartan's got a whol
 He's just by him, by himself?
 
 [00:13:08] Adam:  
-Just Val by himself, and it's, it's kind of a surrealist masterpiece. At one point, he, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.
+Just Val by himself, and it's, it's kind of a surrealist masterpiece. At one point, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.
 
 [00:13:29] Will:  
 Oh my God! It's a look in his psyche at that point of his career.
@@ -623,7 +623,7 @@ And he's, and he calls him, he ribs Mamet endlessly. Calls him Mister Mamet and 
 Yeah.
 
 [00:13:42] Adam:  
-And also gives you some lovely insight into his character about how difficult certain things - about the moral journey of his character. And again, it's a terrific, it, it's a terrific enhancement on an already great movie. So much so that I've introduced two other people to the commentary by sitting down and watching it.
+And also gives you some lovely insight into his character about how difficult certain things - about the moral journey of his character. And again, it's a terrific, it's a terrific enhancement on an already great movie. So much so that I've introduced two other people to the commentary by sitting down and watching it.
 
 [00:14:02] Will:  
 I would, I'm gonna go load that up.
@@ -917,7 +917,7 @@ While Norm's looking that up, I got a shout out to the Simpsons commentaries.
 Oh, really?
 
 [00:19:54] Will:  
-When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But, but especially like season three when they hit the hard stride and like Conan was writing, writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
+When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But, but especially like season three when they hit the hard stride and like Conan was writing, writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
 
 [00:20:24] Adam:  
 So it's Ed Zwick.
@@ -1019,7 +1019,7 @@ Who's on the comment? Is it -
 I can't remember. There's so many.
 
 [00:23:42] Will:  
-Oh, really? The one I, I listened to, the one with I kind of can't even remember his name. Who, who directed Lord of the Rings?
+Oh, really? The one I listened to, the one with I kind of can't even remember his name. Who, who directed Lord of the Rings?
 
 [00:23:48] Norm:  
 Peter Jackson.

@@ -53,7 +53,7 @@ For their desk.
 The reason I don't like those chairs is I don't like armrests either. Oh. I like a stool because I can cross my legs. I can move around. Like the armrest, it gets in the way.
 
 [00:01:48] Will:  
-Yeah, I need the armrest. I got to have it. I I I've got a Steelcase Gesture, and I've got full arm articulation. They go up, they go down, they go in, they go out, they pivot. I can lean back. I can lean forward. It's it's all the look. It's a command station here.
+Yeah, I need the armrest. I got to have it. I've got a Steelcase Gesture, and I've got full arm articulation. They go up, they go down, they go in, they go out, they pivot. I can lean back. I can lean forward. It's it's all the look. It's a command station here.
 
 [00:02:04] Adam:  
 Too much range of motion. Too many. Too many notes.
@@ -137,7 +137,7 @@ I'll tell you, I've been surprised in my grooming habits during the sheltering i
 Oh, my dad stopped shaving for the first time in 30 years, and it's terrifying.
 
 [00:06:02] Adam:  
-Well, look, I mean, because I was on a TV show where I, I had a you know over Christmas I usually had three and a half weeks off. I would grow a break beard like like celebrities do when they have shows and they have to keep groomed, and I delighted in like, oh, it's my break beard, and now I'm like, I don't want to get into staying up till two in the morning, sleeping till noon kind of thing, and all this all this falling apart. So I've been really like assiduously waking up at nine every day and shaving every single day.
+Well, look, I mean, because I was on a TV show where I had a you know over Christmas I usually had three and a half weeks off. I would grow a break beard like celebrities do when they have shows and they have to keep groomed, and I delighted in like, oh, it's my break beard, and now I'm like, I don't want to get into staying up till two in the morning, sleeping till noon kind of thing, and all this all this falling apart. So I've been really like assiduously waking up at nine every day and shaving every single day.
 
 [00:06:34] Norm:  
 No, it's like putting on real pants. It's part of the routine, right?
@@ -146,7 +146,7 @@ No, it's like putting on real pants. It's part of the routine, right?
 Indeed.
 
 [00:06:38] Norm:  
-I I've decided you know sweats are great for. That's actually how I'm differentiating between the weekend and non-weekend sweats on weekend, real pants. Thanks, Will, for showing us.
+I've decided you know sweats are great for. That's actually how I'm differentiating between the weekend and non-weekend sweats on weekend, real pants. Thanks, Will, for showing us.
 
 [00:06:50] Will:  
 I'm wearing pants, guys. I'm wearing pants.
@@ -290,7 +290,7 @@ Yeah. Friday, I was not sure what to work on, and I remembered that my lathe has
 Is this like a transmission thing where it has like a transmission inside and the gears to the spindle? Okay.
 
 [00:11:51] Adam:  
-Exactly, and there's a you know yeah and it looks actually similar to a car transmission, albeit smaller, and I lost one of my gears. And so I thought, okay, you know what, Friday, I'm gonna take a chance and solve this problem, which involved like removing all the cabinetry from around the lathe, and then unpacking and popping off the top, which hadn't been popped off in 20 years because it had been restored. And so I'm like literally cracking through a layer of Bondo in order to get to it. And I open it up and I look down into this oil-filled gearbox, and I realize, oh, that is nothing but a meat grinder. And so I go over to the main breaker box of the cave and I turn off the breaker to the lathe so that I can put my hands inside of it and work inside. I spend about 90 minutes moving stuff back and forth, using a flashlight, taking measurements, trying to figure out why I've lost this gear. And then I, I see it.
+Exactly, and there's a you know yeah and it looks actually similar to a car transmission, albeit smaller, and I lost one of my gears. And so I thought, okay, you know what, Friday, I'm gonna take a chance and solve this problem, which involved like removing all the cabinetry from around the lathe, and then unpacking and popping off the top, which hadn't been popped off in 20 years because it had been restored. And so I'm like literally cracking through a layer of Bondo in order to get to it. And I open it up and I look down into this oil-filled gearbox, and I realize, oh, that is nothing but a meat grinder. And so I go over to the main breaker box of the cave and I turn off the breaker to the lathe so that I can put my hands inside of it and work inside. I spend about 90 minutes moving stuff back and forth, using a flashlight, taking measurements, trying to figure out why I've lost this gear. And then I see it.
 
 [00:12:50] Will:  
 I was gonna say, is this something that like you open this up and you look at it, you're like, okay, this is a trans. This is I know how this. I see how this works. Is this something where you're like changing dials on the front and looking to see what happens inside and like looking where things connect and figuring it out?
@@ -815,7 +815,7 @@ and these are solutions for ventilator parts, but also face shields and other pe
 and with that also a lot of risk because there's not a lot of validation happening because things are happening so quickly as to how safe things are to use. I want to point out MatterHackers. They're a retailer based in Southern California who sell 3D printer filament, and we're good friends with them. But they've put together a really good hub where people with 3D printers and whether they're printing in PLA or PETG can print PPE equipment. So face shields is the primary thing, and also they're connecting those people with the healthcare workers and facilities who may want those. If you just go to MatterHackers.com, the top link for COVID-19, that's right there. Prusa 3D, they're the maker of the 3D printer, very popular one, very good one. They have a great design for a face shield. It's a mount for a face shield. You have to pair it with a laser cut. Shield, but that's what that's linked as well. And then there's a website, getusppe.org. That's g-e-t-u-s-p-p-e.org, and that's also connecting people. These are great hubs as resources.
 
 [00:41:26] Will:  
-We we had Kishore on the TechPod this week to answer questions, people's questions about coronavirus, and we talked about everything from like how to maintain your home quarantine and how to like how to handle groceries and how to handle packages that come in to you know questions like how long do we think this is going to last and how long are we going to be maintaining like socially distancing versus sheltering in place. Yeah, and and we talked through all that at techpod.content.how.
+We had Kishore on the TechPod this week to answer questions, people's questions about coronavirus, and we talked about everything from like how to maintain your home quarantine and how to like how to handle groceries and how to handle packages that come in to you know questions like how long do we think this is going to last and how long are we going to be maintaining like socially distancing versus sheltering in place. Yeah, and we talked through all that at techpod.content.how.
 
 [00:41:54] Norm:  
 And even if you don't have access to equipment there are plenty of places you can donate directly to families in need. And so you can go to givedirectly.org. That's a great place where you can again just if you just want to use PayPal and donate, it's all very appreciated.

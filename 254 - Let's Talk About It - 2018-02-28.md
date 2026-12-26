@@ -107,7 +107,7 @@ Yeah,
 okay.
 
 [00:03:01] Will:  
-I found it. It was. I'm often sensitive to movies that are hard to watch, in the same way that you are. I didn't. I had there are definitely characters in that film that I profoundly dislike. Maybe almost all of them, and I I really I think it's a it made me feel a way that I movies generally don't make me feel
+I found it. It was. I'm often sensitive to movies that are hard to watch, in the same way that you are. I didn't. I had there are definitely characters in that film that I profoundly dislike. Maybe almost all of them, and I really I think it's a it made me feel a way that I movies generally don't make me feel
 
 [00:03:24] Adam:  
 okay.
@@ -140,7 +140,7 @@ Oh yeah, yeah. Okay. So people were like, " Aren't there enough guns in the worl
 Isn't this a bad time to?
 
 [00:04:03] Adam:  
-Isn’t this a bad time? And I don't disagree with that. There are times in my enthusiasm, I, I I'm barreling forward. Obviously, we're all fielding a lot of different signals. Am I too loud?
+Isn’t this a bad time? And I don't disagree with that. There are times in my enthusiasm, I'm barreling forward. Obviously, we're all fielding a lot of different signals. Am I too loud?
 
 [00:04:17] Will:  
 Was that me?
@@ -206,7 +206,7 @@ I agree.
 Yeah,
 
 [00:07:37] Adam:  
-I agree. So back to your original question, we have we unfortunately, I don't even like this is a giant and and important question to keep asking. I don't think that there is a definitive answer to it. We all have to come to our own conclusions about what's important to us, but again, as as a to me, it's about conversing with the.
+I agree. So back to your original question, we have we unfortunately, I don't even like this is a giant and important question to keep asking. I don't think that there is a definitive answer to it. We all have to come to our own conclusions about what's important to us, but again, as a to me, it's about conversing with the.
 
 [00:08:07] Norm:  
 Well, when I look internally, right, and like we love the Blade Runner blaster. I'm going to use that as an example.
@@ -524,7 +524,7 @@ This is an important show.
 Yeah, yeah, yeah. That you want all the parts and bits and bobs.
 
 [00:22:35] Norm:  
-and I want I I I could replay, watch again. And he talks about you read some of the interviews that Dave Chang talks about. He says that food is one of the last bastions of really passive racism. In how people think about food, I'll just talk about like Chinese food, for example. Like we have fancy. Yeah, in the high echelon of cooking, when you read a New Yorker review for restaurant, you're going to look at French restaurants and Italian restaurants, but you'll never see like a Chinese restaurant get more than two stars. And why is that?
+and I want I could replay, watch again. And he talks about you read some of the interviews that Dave Chang talks about. He says that food is one of the last bastions of really passive racism. In how people think about food, I'll just talk about like Chinese food, for example. Like we have fancy. Yeah, in the high echelon of cooking, when you read a New Yorker review for restaurant, you're going to look at French restaurants and Italian restaurants, but you'll never see like a Chinese restaurant get more than two stars. And why is that?
 
 [00:23:12] Will:  
 Well, except for Mission Chinese,
@@ -641,7 +641,7 @@ Ants on a Shrimp, the Noma documentary.
 Noma has featured prominently.
 
 [00:26:43] Will:  
-I was going to say because because like their experience in Japan leads me to believe that probably the most authentic of any kind of cuisine is probably being made in Japan right now by somebody who's gone just completely down the rabbit hole and and.
+I was going to say because like their experience in Japan leads me to believe that probably the most authentic of any kind of cuisine is probably being made in Japan right now by somebody who's gone just completely down the rabbit hole and and.
 
 [00:26:55] Adam:  
 Well, I mean, I remember in Momofuku Chang writes about being trained in soba noodles, and his teacher finally said after a couple of years. Now you either stop training with me, or you give over your whole life to this. You have to make a call. This is the fork in the road. Either you give your whole life to soba, or you can't stick around.
@@ -776,7 +776,7 @@ Not only that, we know because he said this is one of the worst meals I've ever 
 That's amazing. That's an incredible accomplishment.
 
 [00:29:33] Will:  
-And so, so I assume he'll remember that one.
+And so I assume he'll remember that one.
 
 [00:29:36] Adam:  
 He's an adventurous eater

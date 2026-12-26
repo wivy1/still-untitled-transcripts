@@ -224,7 +224,7 @@ Exactly.
 I've got a minute here. Let's. I got a shot.
 
 [00:06:08] Adam:  
-So, so Michael, I I'm not sure how old you are, but I suspect
+So, Michael, I'm not sure how old you are, but I suspect
 
 [00:06:11] Michael Green:  
 I am 46 years old.
@@ -260,7 +260,7 @@ It's fine. No, no, it's okay. There are certain places I go, and it's like we're
 right?
 
 [00:07:12] Michael Green:  
-And yeah, so I I couldn't say yes quickly enough and got to go and you know just have a discussion and. They'd been talking about an idea for a while with the original writer Hampton Fancher, who I only got to know much later in the process when the movie was done. Now we're now -
+And yeah, so I couldn't say yes quickly enough and got to go and you know just have a discussion and. They'd been talking about an idea for a while with the original writer Hampton Fancher, who I only got to know much later in the process when the movie was done. Now we're now -
 
 [00:07:30] Adam:  
 Oh, fascinating.
@@ -302,7 +302,7 @@ Illuminated ruined all those things. Well, one thing you get to ask a lot about 
 sure.
 
 [00:10:40] Michael Green:  
-So because I I'm one of the people in very strange position where I've heard the same story from Harrison Ford's perspective too, and they don't line up. But I it's just one of those truth is subjectivity. Like they're all true. Every every story is true from one angle or another. But yeah, what you realize, like you really start getting back to that sophomore seminar stuff about authorial intent and doesn't mean anything because there are things he Ridley believes about that movie to be true or not true that you cannot convince him otherwise, but you can't say for certain,
+So because I'm one of the people in very strange position where I've heard the same story from Harrison Ford's perspective too, and they don't line up. But I it's just one of those truth is subjectivity. Like they're all true. Every every story is true from one angle or another. But yeah, what you realize, like you really start getting back to that sophomore seminar stuff about authorial intent and doesn't mean anything because there are things he Ridley believes about that movie to be true or not true that you cannot convince him otherwise, but you can't say for certain,
 
 [00:11:13] Adam:  
 right?
@@ -317,7 +317,7 @@ So oh, you had to take them on. of course.
 I have to take those things on, and well. You know, my joke about Blade Runner is you know Rick Deckard he's Schrodinger's cop, like he has to be both replicant and human in every moment because you can't just it's not one shouldn't decide.
 
 [00:11:35] Adam:  
-Well, so this actually brings up an interesting point because I I remember the first time I saw 2049, I was lucky enough because I had visited the set that they I got to see it in a very small Dolby small theater down there in L A. And I remember thinking,
+Well, so this actually brings up an interesting point because I remember the first time I saw 2049, I was lucky enough because I had visited the set that they I got to see it in a very small Dolby small theater down there in L A. And I remember thinking,
 
 [00:11:52] Michael Green:  
 oh yeah, that's where I saw it for the first time all the way through too.
@@ -374,13 +374,13 @@ And I think we have a few of those that people can be wondering like, oh, was th
 Right.
 
 [00:13:09] Michael Green:  
-Because then I thought, okay, now we have a chance to take him on an arc. And it was something that was was a harder sell. I mean, when I came in and told the studio Alcon like it took and Ridley for a long time, it was just, can we tell the story you're interested in telling without doing that? So we have and a lot of very passionate discussion, but we did land on that. And I feel like it was an important thing to do because you know we were telling a different story. It was within the world of, but you don't want to just do karaoke of things you love.
+Because then I thought, okay, now we have a chance to take him on an arc. And it was something that was a harder sell. I mean, when I came in and told the studio Alcon like it took and Ridley for a long time, it was just, can we tell the story you're interested in telling without doing that? So we have and a lot of very passionate discussion, but we did land on that. And I feel like it was an important thing to do because you know we were telling a different story. It was within the world of, but you don't want to just do karaoke of things you love.
 
 [00:13:37] Adam:  
 No,
 
 [00:13:37] Michael Green:  
-that's what the shower is for. That's where we sing our songs. Yeah, so so we took that shot.
+that's what the shower is for. That's where we sing our songs. Yeah, so we took that shot.
 
 [00:13:45] Norm:  
 And the character of Joi, especially, we can talk about.
@@ -419,7 +419,7 @@ Yeah. The ori- the original nice Fight Club.
 Yeah, we're gonna do that.
 
 [00:14:27] Adam:  
-The the initial thing that. Convinced me in my personal head that Deckard was a replicant was the thought experiment of would Tyrell have built? Yes, he would. Tyrell would build a way to deal with his creations. He would make the most efficient robot to take care of them. Therefore, just from the fact, the idea of commerce, Deckard makes sense narratively, and so then I saw Joi and I just thought, oh, she's just a method of control from from
+The initial thing that. Convinced me in my personal head that Deckard was a replicant was the thought experiment of would Tyrell have built? Yes, he would. Tyrell would build a way to deal with his creations. He would make the most efficient robot to take care of them. Therefore, just from the fact, the idea of commerce, Deckard makes sense narratively, and so then I saw Joi and I just thought, oh, she's just a method of control from from
 
 [00:14:56] Michael Green:  
 may well be. As I say, all of these things have feature. Where do you land on that?
@@ -935,13 +935,13 @@ Yeah, if you could just boom, and it's gone. like that'd be great.
 Yes, just for the day. Watch a thing, enjoy it, and then like, oh, I enjoyed that.
 
 [00:36:54] Michael Green:  
-Yeah, I just couldn't. I mean, I I think I I turned on TV and like a Smallville episode I'd written was on, and it was a good 11 years later, and I'm watching it, and I see a scene, and I'm like, kind of trying to like just give myself like just sit here for three minutes, dream a little zen about it, and something just sounded wrong, and I had to open up my laptop, and I realized, oh right, there was an onset change on that line, and it was just like it, and like just don't do this. It's not good for you. It doesn't help. You're not in a better mood. Like my rule is generally when it comes to The intake and outtake, like of how I spend my time, and with art, is does it make you write more, faster, better? Like, just don't do things that so looking at old things doesn't make me feel better, write better. Like, I don't learn from.
+Yeah, I just couldn't. I mean, I think I turned on TV and like a Smallville episode I'd written was on, and it was a good 11 years later, and I'm watching it, and I see a scene, and I'm like, kind of trying to like just give myself like just sit here for three minutes, dream a little zen about it, and something just sounded wrong, and I had to open up my laptop, and I realized, oh right, there was an onset change on that line, and it was just like it, and like just don't do this. It's not good for you. It doesn't help. You're not in a better mood. Like my rule is generally when it comes to The intake and outtake, like of how I spend my time, and with art, is does it make you write more, faster, better? Like, just don't do things that so looking at old things doesn't make me feel better, write better. Like, I don't learn from.
 
 [00:37:37] Adam:  
 That's a really great axiom
 
 [00:37:38] Michael Green:  
-too. So like I I always chide my staff writers for if I see them on Twitter because I'm like, oh, you're on Twitter? Are you? Where's the scene I'm expecting? Or where's that book that you said you wanted to read, or the movie? You keep telling me you want to write a pilot. You could. It's a you know is but if you told me that being on Twitter, like okay, I for me, my excuse is, I get out my political anxiety, and it frees me for the rest of the day to not think about it.
+too. So like I always chide my staff writers for if I see them on Twitter because I'm like, oh, you're on Twitter? Are you? Where's the scene I'm expecting? Or where's that book that you said you wanted to read, or the movie? You keep telling me you want to write a pilot. You could. It's a you know is but if you told me that being on Twitter, like okay, I for me, my excuse is, I get out my political anxiety, and it frees me for the rest of the day to not think about it.
 
 [00:38:05] Adam:  
 Yeah,

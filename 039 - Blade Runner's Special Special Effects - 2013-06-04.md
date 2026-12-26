@@ -68,7 +68,7 @@ I have just been. We've been getting our photos and art in line here at the hous
 When you do the pictures of the big - the prints of the big pictures, do you print them yourself? Or do you send them out someplace?
 
 [00:00:55] Adam:  
-No, I, I print them myself. I have a Canon PIXMA 9000.
+No, I print them myself. I have a Canon PIXMA 9000.
 
 [00:00:58] Will:  
 Okay.
@@ -212,7 +212,7 @@ And it's really quite nice to find some -
 Yeah.
 
 [00:03:52] Adam:  
-Super downtime, and I, I'll take it and use it with great abandon.
+Super downtime, and I'll take it and use it with great abandon.
 
 [00:03:59] Will:  
 The quiet time to yourself is -
@@ -419,7 +419,7 @@ Oh, right.
 You can see that he's in front of a screen that they're projecting the thing on, and it doesn't quite match. His crispness doesn't match the projection.
 
 [00:12:23] Will:  
-Well, and, and the other thing that happens is you see slight changes in things like lighting and shadows that, that you don't maybe consciously notice, right, but your brain looks at that and says, "Oh, it's fake." It's the same way that in the old days, when, when they'd shoot a car driving scene, and instead of driving - taking a car out on the road, mounting a camera on the hood of the car and driving down the street, they'd just project the video or the film of a car.
+Well, and the other thing that happens is you see slight changes in things like lighting and shadows that, that you don't maybe consciously notice, right, but your brain looks at that and says, "Oh, it's fake." It's the same way that in the old days, when, when they'd shoot a car driving scene, and instead of driving - taking a car out on the road, mounting a camera on the hood of the car and driving down the street, they'd just project the video or the film of a car.
 
 [00:12:44] Adam:  
 Precisely. So you see all those people in the old movies driving in the projection behind them.
@@ -545,7 +545,7 @@ It's literally like, yeah, I mean it's the same thing. It's just -
 And I submit, if you look at - Cinefex did a contest, a questionnaire years ago, and I think that the shot of the police spinner turning clockwise as the camera is turning counterclockwise as the spinner is landing on the roof of the Los Angeles Police Department is considered one of the like two or three most beautiful effects sequences in all of film. I mean, it. And I totally agree.
 
 [00:17:45] Will:  
-It's so - I watched after, after we started working with you last year, and we started talking about Blade Runner again. I hadn't watched the movie since it probably came out on DVD 10 years ago, and I went back and I got the Blu-ray and I sat down and I, I guess I got the Blu-ray. Maybe I just watched the DVD. I get - it doesn't matter. The upshot is, I sat down and watched the movie again for the first time since, since I was probably 25 or 26, and the effects in that movie hold up in a level at which nothing other than maybe Aliens and Alien and Star Wars from that era -
+It's so - I watched after, after we started working with you last year, and we started talking about Blade Runner again. I hadn't watched the movie since it probably came out on DVD 10 years ago, and I went back and I got the Blu-ray and I sat down and I guess I got the Blu-ray. Maybe I just watched the DVD. I get - it doesn't matter. The upshot is, I sat down and watched the movie again for the first time since, since I was probably 25 or 26, and the effects in that movie hold up in a level at which nothing other than maybe Aliens and Alien and Star Wars from that era -
 
 [00:18:16] Adam:  
 Yeah.
@@ -605,7 +605,7 @@ Huh?
 And the difference between Brazil and Batman is really marked. I think that Brazil is an almost perfect movie. I think from an effects standpoint, it is a perfect movie.
 
 [00:20:04] Will:  
-Now I, I have deep love for Batman, and I know you don't.
+Now I have deep love for Batman, and I know you don't.
 
 [00:20:07] Adam:  
 I really don't.
@@ -719,7 +719,7 @@ Yeah, it's absolutely. I mean, it has too many people.
 Danny DeVito is one of the best Batman villains ever.
 
 [00:21:30] Will:  
-The flippers are really disturbing. Ugh. Still, the - well, and it has a little more like there's, there's a - anyway, loss and tragedy. And we, we're talking about Blade Runner.
+The flippers are really disturbing. Ugh. Still, the - well, and it has a little more like there's, there's a - anyway, loss and tragedy. And we're talking about Blade Runner.
 
 [00:21:40] Adam:  
 We should. So Blade Runner. So I exhort you out there -

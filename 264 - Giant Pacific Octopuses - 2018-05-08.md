@@ -137,7 +137,7 @@ I put it in a helmet up there on the set. I mean, we're not filming yet. We're i
 That's awesome. so those two suits and your interest in things like Gemini and even Shuttle not as much, but now.
 
 [00:02:30] Adam:  
-But now I'm like I said, I never know where the inspiration is going to come. But now that I've obtained Gemini suit there that's behind us, and I I bought that. It's probably off camera, but there's a NASA EMU over there that I've been working on. It actually came from NASA, not not a real suit, but it was built for NASA's education department back in the late '80s, from the best I can determine. And I've been accuratising it and altering it and having a lot of [unclear: fun]
+But now I'm like I said, I never know where the inspiration is going to come. But now that I've obtained Gemini suit there that's behind us, and I bought that. It's probably off camera, but there's a NASA EMU over there that I've been working on. It actually came from NASA, not not a real suit, but it was built for NASA's education department back in the late '80s, from the best I can determine. And I've been accuratising it and altering it and having a lot of [unclear: fun]
 
 [00:02:57] Will:  
 well. And it's interesting because the two that you didn't have the AL seven. I mean, the A seven and the Mercury suit. were fairly standard throughout the run of the program, but the Gemini suit evolved from the Mercury suit into what became the Apollo suit over the what five years the Gemini three three years the Gemini ran.
@@ -320,7 +320,7 @@ They're just scratching the surface.
 Yes.
 
 [00:08:16] Will:  
-So, so what you're saying is,
+So what you're saying is,
 
 [00:08:18] Adam:  
 the rock is going to star in the movie about this.
@@ -662,7 +662,7 @@ I was gonna say there was a really good article on. I think it was on Tested. It
 Yep, yep,
 
 [00:15:37] Will:  
-and it was absolutely fascinating. Which I I I should have looked up to see what his name was.
+and it was absolutely fascinating. Which I should have looked up to see what his name was.
 
 [00:15:40] Norm:  
 Oh, there's some people there who like it's a if you live in that area, whether it's Southern California or Central Coast, take advantage of it because NASA. If you can, if you work for your school newspaper or something, I met a 15 year old, and this was his like fifth rocket launch that he got to be a professional photographer.
@@ -815,7 +815,7 @@ She really she takes her job. So I consider her a serial killer in my head. The 
 Wow!
 
 [00:18:59] Adam:  
-And I I know that the king of all current media, Don Donald Glover, hosted and was the musical guest on SNL this weekend. I haven't yet watched.
+And I know that the king of all current media, Don Donald Glover, hosted and was the musical guest on SNL this weekend. I haven't yet watched.
 
 [00:19:17] Will:  
 I haven't watched. Gina watched it last night. She said it was very good.
@@ -830,7 +830,7 @@ Yeah.
 I mean, kind of jaw-dropping.
 
 [00:19:34] Will:  
-It's it's the kind of thing you watch and you turn around, you watch it again, and you turn around and watch it again. You're like, I think I I think I like I feel this makes me feel ways that I didn't didn't expect music videos to make me feel.
+It's it's the kind of thing you watch and you turn around, you watch it again, and you turn around and watch it again. You're like, I think I think I like I feel this makes me feel ways that I didn't didn't expect music videos to make me feel.
 
 [00:19:47] Adam:  
 He is, yeah. He's I mean, he's commenting into culture like a lightning bolt is what it felt like. And I'm watching him shirtless, playing with his charisma and his acting and his comedy and. All of these things coming out. I mean, look, it's we are ill-equipped to discuss this in this podcast right now. But I watched it twice in a row, and it blew my freaking mind.
@@ -890,7 +890,7 @@ It's. I don't want to. It's from the first episode. It's kind of not a spoiler, 
 Hillary swank,
 
 [00:20:48] Will:  
-Hillary swank, and um uh uh yeah, I mean I I like the just to be clear, I really like the core, maybe Crispin Glover,
+Hillary swank, and um uh uh yeah, I mean I like the just to be clear, I really like the core, maybe Crispin Glover,
 
 [00:20:48] Will / Norm:  
 [Will] It's, um. [Norm] no, no, no.
@@ -911,7 +911,7 @@ Look, the core is always right in the front of my head.
 Lost in Space, back in space.
 
 [00:21:39] Will:  
-it has unobtainium. So so the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took took care to learn about the super cooling of water, and then they just just missed it by that much, right?
+it has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took took care to learn about the super cooling of water, and then they just just missed it by that much, right?
 
 [00:22:04] Adam:  
 yeah, that'll get me.
@@ -1085,7 +1085,7 @@ What does meet an octo? How do you? How does one meet an octopus?
 You so when they have octopuses in captivity, there, Rich Ross, the head cephalopod expert at the Academy of Sciences, they work very hard to acclimatize them to people, so that the octopus lives a good life, but also the people that come to the aquarium can get to see it. So they work hard to let it be comfortable and let it be an extroverted cephalopod.
 
 [00:25:53] Will:  
-Because normally they they're like their life goal is to hide under a rock at the bottom of the ocean
+Because normally they're like their life goal is to hide under a rock at the bottom of the ocean
 
 [00:25:57] Adam:  
 until there's food.
@@ -1103,7 +1103,7 @@ Well, we set up for you. Like, we got to go behind the doors, right, of the acad
 It's like, what is this?
 
 [00:26:29] Will:  
-I, I'm. This is fascinating to me.
+I'm. This is fascinating to me.
 
 [00:26:32] Adam:  
 It's, it's mind blowing because there's a real intelligence there. It's looking at you. It's, it's literally doing this, like.
@@ -1124,7 +1124,7 @@ And so they're incredibly plastic, and I've now gotten to feed and enjoy the com
 No, that sounds dirty.
 
 [00:27:22] Adam:  
-Four or five giant Pacific octopuses at this point, and there, there, it's never not a remarkable experience. And I, I, I was reading this fascinating book as part of this called " Other Minds" about octopus cognition because, just as a point of example, if you take a a human and a bird, we have a common branch on the evolutionary tree. Well, our branch with the octopus is like another 150 million years or 200 million years earlier than ours with birds, but cognition rose separately through these two branches.
+Four or five giant Pacific octopuses at this point, and there, there, it's never not a remarkable experience. And I was reading this fascinating book as part of this called " Other Minds" about octopus cognition because, just as a point of example, if you take a human and a bird, we have a common branch on the evolutionary tree. Well, our branch with the octopus is like another 150 million years or 200 million years earlier than ours with birds, but cognition rose separately through these two branches.
 
 [00:27:55] Will:  
 Hmm.

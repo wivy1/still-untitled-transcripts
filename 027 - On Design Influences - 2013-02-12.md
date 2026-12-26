@@ -53,7 +53,7 @@ I'm doing pretty good. The holidays were incredibly nice and quiet for me.
 That's not usual for you because the last time you had a break from the show, you went on this whirlwind tour of North America, it seemed like.
 
 [00:00:48] Adam:  
-Yeah. And so this, this, the, the Christmas break was in the end three weeks of real quiet followed by two first weeks of January of real quiet, so it's been quite gentle. Sketchfest is here in the city right now.
+Yeah. And so this, this, the Christmas break was in the end three weeks of real quiet followed by two first weeks of January of real quiet, so it's been quite gentle. Sketchfest is here in the city right now.
 
 [00:01:01] Norm:  
 Wonderful, and you're kind of its honorary mascot.
@@ -77,7 +77,7 @@ Yeah.
 Do you come up with your own bits for that?
 
 [00:01:39] Adam:  
-You can, but they, they've already done all the really heavy lifting.
+You can, but they've already done all the really heavy lifting.
 
 [00:01:43] Unknown speaker:  
 Oh.
@@ -218,7 +218,7 @@ But we've had a lot of family in, so we've had a lot of quality family time and 
 Right.
 
 [00:05:42] Will:  
-But I, I mean, I have it kind of easy because Gina's breastfeeding the baby, so that means that like I just keep Gina alive and cha-change diapers.
+But I mean, I have it kind of easy because Gina's breastfeeding the baby, so that means that like I just keep Gina alive and cha-change diapers.
 
 [00:05:52] Adam:  
 Yeah, yeah.
@@ -260,7 +260,7 @@ So yeah, the diaper thing is, is I've made a lot of late-night trips to Target, 
 Oh my God.
 
 [00:06:44] Will:  
-I, I've been cooking a lot. I like the nice thing about this is I've had, I get to cook a lot more than I normally do.
+I've been cooking a lot. I like the nice thing about this is I've had, I get to cook a lot more than I normally do.
 
 [00:06:49] Adam:  
 That's awesome.
@@ -455,7 +455,7 @@ Yeah, and then the omelet. I've really, I've perfected the omelet over the last 
 What do you put inside? Yeah, what's your favorite omelet?
 
 [00:10:19] Adam:  
-My go-to omelet. We should do a thing where I, I cook. I should cook this on camera. But I'll tell you, it is. I do a two or maybe sometimes a three-egg omelet. I like a really light omelet. I don't like the big heavy folded pillow that they give you in a lot of places. So I do like a two or three-egg omelet. Onto that, I do some usually a jack cheese or sometimes a Havarti, something kind of like that.
+My go-to omelet. We should do a thing where I cook. I should cook this on camera. But I'll tell you, it is. I do a two or maybe sometimes a three-egg omelet. I like a really light omelet. I don't like the big heavy folded pillow that they give you in a lot of places. So I do like a two or three-egg omelet. Onto that, I do some usually a jack cheese or sometimes a Havarti, something kind of like that.
 
 [00:10:46] Will:  
 A little pungent.
@@ -707,7 +707,7 @@ Yeah.
 And if you look at some of the stuff from the late '50s, early '60s, I think a lot of those designs have aged much better than any of the stuff that came after and that replaced those designs.
 
 [00:19:34] Adam:  
-Well, and it's also because we we've spent the last 20 years. I mean, remember when desktop publishing first became really big, which is like -
+Well, and it's also because we've spent the last 20 years. I mean, remember when desktop publishing first became really big, which is like -
 
 [00:19:44] Will:  
 QuarkXPress.
@@ -764,7 +764,7 @@ Bent curved wood and all that.
 Yeah.
 
 [00:21:11] Adam:  
-Absolutely. And you know, the other thing is I love local design, right? I, I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, we do a video about the shelves here I'll, I'll tell you the designer.
+Absolutely. And you know, the other thing is I love local design, right? I'm a locavore as well. So the coffee table here is designed by a local designer whose name I really should have looked up before we did this podcast. And also, and yeah, we do a video about the shelves here I'll, I'll tell you the designer.
 
 [00:21:29] Will:  
 The shelves in back I think are my favorite thing in this room, and that's really saying something.
@@ -830,7 +830,7 @@ Yeah, absolutely, some of my art, the found stuff has a lot of Duchamp influence
 Yeah.
 
 [00:23:43] Adam:  
-But I love Duchamp because he was not only commenting on art, he was not only commenting on the form and the formality of art, he was commenting on art itself and the culture of art which he didn't necessarily always have a tremendous amount of respect for, and I, I think that's deserved. Um, not many people know, we know Cubism is something that Picasso and Braque sort of birthed in the, in early part of the century in Paris and yet not many people realize that the first splash that Cubism made in the United States is actually Duchamp's painting Nude Descending a Staircase, which, by calling it Nude Descending a Staircase, he's actually in a way thumbing his nose at the Cubists, giving it such a classic, classicist title was actually. So it arrived in New York at the Armory Show, the famous Armory Show, I think in 1914, if my memory is correct, and it made this terrible splash, and people were all up in arms about this new art form. It was terrible; everyone was very upset about it. But at the same time, the Cubists were also upset about Duchamp sort of calling it Nude Descending a Staircase. You know.
+But I love Duchamp because he was not only commenting on art, he was not only commenting on the form and the formality of art, he was commenting on art itself and the culture of art which he didn't necessarily always have a tremendous amount of respect for, and I think that's deserved. Um, not many people know, we know Cubism is something that Picasso and Braque sort of birthed in the, in early part of the century in Paris and yet not many people realize that the first splash that Cubism made in the United States is actually Duchamp's painting Nude Descending a Staircase, which, by calling it Nude Descending a Staircase, he's actually in a way thumbing his nose at the Cubists, giving it such a classic, classicist title was actually. So it arrived in New York at the Armory Show, the famous Armory Show, I think in 1914, if my memory is correct, and it made this terrible splash, and people were all up in arms about this new art form. It was terrible; everyone was very upset about it. But at the same time, the Cubists were also upset about Duchamp sort of calling it Nude Descending a Staircase. You know.
 
 [00:24:54] Will:  
 He was a troll.

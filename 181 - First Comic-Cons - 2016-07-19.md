@@ -317,7 +317,7 @@ yes,
 and he talks about the body, the black body. He talks about that control, that societal, that threat, and it's super intense to really internalize that, or to try internalize that and see what it's like from that point of view.
 
 [00:07:54] Rebecca:  
-Yeah, and and speaking of all of this, Melissa Melissa Melissa Harris Perry, is that right? Just wrote this amazing like suicide letter that she she didn't actually commit suicide before you worry, but she performed it on stage with Jamie Kilstein and the Agenda in New York, and then she posted it online, and it's so incredibly powerful. You should go read it.
+Yeah, and speaking of all of this, Melissa Melissa Melissa Harris Perry, is that right? Just wrote this amazing like suicide letter that she she didn't actually commit suicide before you worry, but she performed it on stage with Jamie Kilstein and the Agenda in New York, and then she posted it online, and it's so incredibly powerful. You should go read it.
 
 [00:08:22] Adam:  
 Oh my goodness! I don't know anything about this.
@@ -1022,7 +1022,7 @@ You could put a Gilliam-approved stamp on your website.
 Yeah, yeah. Hell on my forehead.
 
 [00:22:02] Adam:  
-Ken Plume did the same. He told me come to DragonCon the first time I went to DragonCon come to DragonCon I'll introduce you to Terry Gilliam and I was like all right we'll see how that goes I I've heard such things before and I arrived at DragonCon at 6 a.m. only to find that the Hilton had given away my hotel room that I had prepaid for
+Ken Plume did the same. He told me come to DragonCon the first time I went to DragonCon come to DragonCon I'll introduce you to Terry Gilliam and I was like all right we'll see how that goes I've heard such things before and I arrived at DragonCon at 6 a.m. only to find that the Hilton had given away my hotel room that I had prepaid for
 
 [00:22:21] Rebecca:  
 yeah

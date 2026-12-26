@@ -26,7 +26,7 @@ Oh wow!
 I just want to get out of the way up front.
 
 [00:00:39] Adam:  
-As hard as that is for me to like, I I fully get. I see the Rotten Tomatoes ratings of Paddington and Paddington Two like 100% or 98%. I know that it'll change my life. I just haven't gotten around to it yet.
+As hard as that is for me to like, I fully get. I see the Rotten Tomatoes ratings of Paddington and Paddington Two like 100% or 98%. I know that it'll change my life. I just haven't gotten around to it yet.
 
 [00:00:52] Will:  
 I didn't like Paddington One as much.
@@ -35,7 +35,7 @@ I didn't like Paddington One as much.
 Okay,
 
 [00:00:54] Will:  
-Paddington Two. Like I I can't believe I'm saying this. No,
+Paddington Two. Like I can't believe I'm saying this. No,
 
 [00:00:59] Adam:  
 No, I can't either.
@@ -200,7 +200,7 @@ Yeah.
 You should explain why Cain is important in the effects world.
 
 [00:03:39] Adam:  
-Well, so so when RoboCop two came out, Cain was without a doubt the most complex stop motion puppet ever built, with four arms and however many points of articulation, probably over 50. The goal when designing him, according to Phil, was to design a puppet that no one could replicate.
+Well, so when RoboCop two came out, Cain was without a doubt the most complex stop motion puppet ever built, with four arms and however many points of articulation, probably over 50. The goal when designing him, according to Phil, was to design a puppet that no one could replicate.
 
 [00:04:02] Will:  
 Like the toy manufacturer,
@@ -302,7 +302,7 @@ Well, and it you know Jamie and I used to talk about this in light of the kind o
 like scaffold rusted scaffoldings. And yeah,
 
 [00:08:32] Adam:  
-exactly. I finally, I, I because I, I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
+exactly. I finally, I because I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
 
 [00:08:32] Will:  
 oh,
@@ -368,7 +368,7 @@ Frank Oz, new to Twitter, is slaying at Twitter.
 I love like new celebs, like famous people new to Twitter is almost always entertaining or terrible, one or the other.
 
 [00:09:33] Norm:  
-What do you think? Do you think they find that they're surprising engagements, like that they don't they aren't as connected because a lot of times people like Frank Oz or even someone like Phil Tippett, they don't necessarily work. They they're in their studios or doing their work. They're in L. A. Or whatever. But when they go to a convention and get one one on one time with fans, you know it changes their perception of how their own work is perceived.
+What do you think? Do you think they find that they're surprising engagements, like that they don't they aren't as connected because a lot of times people like Frank Oz or even someone like Phil Tippett, they don't necessarily work. They're in their studios or doing their work. They're in L. A. Or whatever. But when they go to a convention and get one one on one time with fans, you know it changes their perception of how their own work is perceived.
 
 [00:09:55] Adam:  
 Sure, absolutely, and people like you know people like us who have been on Twitter for a long time, we play within the ethos of Twitter.
@@ -503,7 +503,7 @@ it's so much more.
 But in the essence, like it's reading someone's mind.
 
 [00:14:10] Adam:  
-And look, I I suspect that you know I could find out. There's a couple probably ask Derek. Can he tell me? But I don't want to ask him.
+And look, I suspect that you know I could find out. There's a couple probably ask Derek. Can he tell me? But I don't want to ask him.
 
 [00:14:10] Will:  
 No,
@@ -578,7 +578,7 @@ yeah. It's not. It's not. It isn't that much,
 but the story behind each trick, as they're executing as they're communicating with the audience, that's the fun part.
 
 [00:16:11] Adam:  
-This is one guy on a small stage telling some autobiographical stories within a framework that is like every good story a universal, a set of universal truths about what it is to be a person and to to realize who you are and and what you are.
+This is one guy on a small stage telling some autobiographical stories within a framework that is like every good story a universal, a set of universal truths about what it is to be a person and to realize who you are and what you are.
 
 [00:16:29] Will:  
 I'm very curious about this.
@@ -992,7 +992,7 @@ Yeah.
 One of the. Yeah. Japanese actors.
 
 [00:27:03] Will:  
-It's a like I I think not a knock against what what's his name? Sorry, Norm.
+It's a like I think not a knock against what what's his name? Sorry, Norm.
 
 [00:27:09] Norm:  
 Joel Kinnaman.

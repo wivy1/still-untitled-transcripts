@@ -113,7 +113,7 @@ Daniel Craig.
 Until Daniel Craig. Well, I think Daniel Craig is the best Bond there - that has been.
 
 [00:01:50] Norm:  
-Well, Connery, everything Connery did until he stopped doing Bond and then came back was, was better.
+Well, Connery, everything Connery did until he stopped doing Bond and then came back was better.
 
 [00:01:57] Adam:  
 I see, but that's also - I would, I - I love Never Say Never Again.
@@ -167,7 +167,7 @@ Thunderball. See, Thunderball is my favorite of the Connery movies. Maybe the on
 It is. It's so the '60s Playboy Bond, and it's the '60s Playboy Bond as like youthful, youthful boys in the '70s pictured the '60s Playboy. Well -
 
 [00:02:45] Will:  
-That's how I, I grew up, and I was like, "This is what the '60s is about." Those movies.
+That's how I grew up, and I was like, "This is what the '60s is about." Those movies.
 
 [00:02:48] Norm:  
 Yeah, man.
@@ -206,7 +206,7 @@ It's mostly just showing his character.
 Yeah.
 
 [00:03:24] Norm:  
-And then, then the, the real evil plot falls in.
+And then, then the real evil plot falls in.
 
 [00:03:27] Will:  
 Because the character of James Bond needs such, such a deep setup at this point.
@@ -269,7 +269,7 @@ Wildly different ethnicities.
 Yes.
 
 [00:04:38] Will:  
-And then at some point he gets just really old with Roger Moore. I mean, by the end of the Roger Moore days, James Bond was, was not, not a little old.
+And then at some point he gets just really old with Roger Moore. I mean, by the end of the Roger Moore days, James Bond was not, not a little old.
 
 [00:04:49] Adam:  
 No.
@@ -386,7 +386,7 @@ And it starts off - it's great because you don't never see the other Double Os, 
 It was a Cold War movie. I think that it took a while to figure out what Bond was going to be at the end of the Russians as a threat.
 
 [00:07:13] Adam:  
-Yeah. I just think I, I, I think Daniel Craig is so head and shoulders more. Oh yeah, because he's of his time, and I don't know what I'll think in 5 or 10 years.
+Yeah. I just think I think Daniel Craig is so head and shoulders more. Oh yeah, because he's of his time, and I don't know what I'll think in 5 or 10 years.
 
 [00:07:23] Will:  
 It's unnecessarily violent, and -
@@ -443,7 +443,7 @@ And she's kind of born to play a witch. She's got this wacky face, but she's so 
 A good stare.
 
 [00:08:12] Adam:  
-Yeah, and she's amazing foil for, for Daniel Craig, and it's much - the Daniel Craig movies are much less sexy. And I like that they're, they're much less of that - much less of the rapist in Bond these days. Yeah.
+Yeah, and she's amazing foil for Daniel Craig, and it's much - the Daniel Craig movies are much less sexy. And I like that they're, they're much less of that - much less of the rapist in Bond these days. Yeah.
 
 [00:08:25] Will:  
 The rapist.
@@ -659,7 +659,7 @@ Underwater Lotus. Who doesn't want an underwater Lotus?
 I would totally want. I love the underwater Lotus.
 
 [00:11:26] Norm:  
-But back then, in the '60s, they didn't have things like like underwater cameras. And in Thunderball, yeah, Q goes, "Here's a camera. They get pictures, you know, four pictures underwater." And I was, "Oh, that's brilliant!" I'd never had that before. Or, you know, a breathing apparatus, or a radioactive pill. Right, location tracking.
+But back then, in the '60s, they didn't have things like underwater cameras. And in Thunderball, yeah, Q goes, "Here's a camera. They get pictures, you know, four pictures underwater." And I was, "Oh, that's brilliant!" I'd never had that before. Or, you know, a breathing apparatus, or a radioactive pill. Right, location tracking.
 
 [00:11:40] Adam:  
 All of that stuff was like, yeah -
@@ -725,7 +725,7 @@ Yeah.
 Just as a way to help us steer cars. We were actually talking about it just this morning, and it's so difficult to transmit video over a radio signal over a smartphone, over a significant distance under any kind of duress, like an - with a car engine running nearby, and then to steer without being able to see what direction you're going in.
 
 [00:13:00] Will:  
-Well, and, and you're, you're used to having a 160-degree field of vision, and you're cut down to about 35 on a - even on a wide angle -
+Well, and you're, you're used to having a 160-degree field of vision, and you're cut down to about 35 on a - even on a wide angle -
 
 [00:13:06] Adam:  
 Yeah.

@@ -479,7 +479,7 @@ But they know that that's a thing that you do.
 They do. I've been very open and upfront with them about that.
 
 [00:10:59] Will:  
-I mean, my my wife and I turn that on for each other so that. Like it's just, yeah. Like that's a time saving thing too. It's it's hey, instead of me texting you and saying hey, are you blah blah blah.
+I mean, my wife and I turn that on for each other so that. Like it's just, yeah. Like that's a time saving thing too. It's it's hey, instead of me texting you and saying hey, are you blah blah blah.
 
 [00:11:09] Norm:  
 I tell you that is a bad thing for relationships.
@@ -695,7 +695,7 @@ Well, let's let's do a couple minutes of non-spoilery talk. It's been so the bac
 He said it to me. It was his version of. Creature from the Black Lagoon,
 
 [00:14:56] Norm:  
-right? And and that that movie and that creature is probably one of the most influential creatures for special effects artists and and horror directors. It's
+right? And that that movie and that creature is probably one of the most influential creatures for special effects artists and horror directors. It's
 
 [00:15:04] Will:  
 Creature from the Black Lagoon, the thing that Alan Moore did the comic for in the '90s, early 2000s.
@@ -839,7 +839,7 @@ There's actually a lot of that in his films. Like Hellboy is about Hellboy looki
 Totally, and he even said in the description of the little girl, it's like the little girl is walking. He says he described in an interview that she's walking with something that's obviously a metaphor for her heart.
 
 [00:19:23] Norm:  
-And his his stories are they're all myths. They're all like modern myths, like monster films, vampire films Blade Two, ghost stories.
+And his stories are they're all myths. They're all like modern myths, like monster films, vampire films Blade Two, ghost stories.
 
 [00:19:31] Will:  
 Giant
@@ -848,7 +848,7 @@ Giant
 Monster,
 
 [00:19:33] Will:  
-Monster versus Robots. Yeah, yeah, but also you're going to see something you've probably never seen before. Like when you go into Pan's Labyrinth, he took us into a world of I I like it's a world that I didn't know existed. It's a world I'd never even imagined existing,
+Monster versus Robots. Yeah, yeah, but also you're going to see something you've probably never seen before. Like when you go into Pan's Labyrinth, he took us into a world of I like it's a world that I didn't know existed. It's a world I'd never even imagined existing,
 
 [00:19:47] Adam:  
 like Spirited Away.
@@ -959,7 +959,7 @@ Yeah. Yes. Yeah. Yeah. And
 Yeah. Yeah. He did those full size figures of what do you call it? Edgar Allan Poe. That Guillermo has at Bleak House, and also of Lovecraft, H.P. Lovecraft.
 
 [00:22:31] Norm:  
-And it's the subtle understanding of like human anatomy and and how you combine that with creature anatomy to make this character. I would describe this creature as very princely in in the shape of water. There's a regalness to it. I mean, it is a creature, but like just the way the gills around the neck, you get full looks around the creature.
+And it's the subtle understanding of like human anatomy and how you combine that with creature anatomy to make this character. I would describe this creature as very princely in the shape of water. There's a regalness to it. I mean, it is a creature, but like just the way the gills around the neck, you get full looks around the creature.
 
 [00:22:50] Will:  
 You can see it's not shrouded.
@@ -1223,7 +1223,7 @@ Yes.
 Exactly.
 
 [00:30:31] Will:  
-Oh, that's funny. So so at the end of the movie, what is this about? Like, is this a love story? Is this a happy ending? Is this
+Oh, that's funny. So at the end of the movie, what is this about? Like, is this a love story? Is this a happy ending? Is this
 
 [00:30:40] Norm:  
 I think
@@ -1277,7 +1277,7 @@ Octavia Spencer is phenomenal in it. Her character is again, you may feel when y
 Okay.
 
 [00:32:19] Adam:  
-Every, if that's another thing that typifies Guillermo's movies is he loves all his characters, especially the villains. He loves he he loves them all. He gives them whole lives.
+Every, if that's another thing that typifies Guillermo's movies is he loves all his characters, especially the villains. He loves he loves them all. He gives them whole lives.
 
 [00:32:40] Norm:  
 Michael Shannon's home life. The little glimpse we get.
@@ -1346,7 +1346,7 @@ Yeah,
 that's a lovely elaboration.
 
 [00:34:03] Will:  
-I mean, I I'm excited to go see this in theater. Usually, his films are so big, and there's so much detail and texture in each shot that when you watch Pacific Rim, even on a 65 inch TV at home, it looks like a cartoon instead of like something that has real impact, and it's a different experience. So I'm going to go this week.
+I mean, I'm excited to go see this in theater. Usually, his films are so big, and there's so much detail and texture in each shot that when you watch Pacific Rim, even on a 65 inch TV at home, it looks like a cartoon instead of like something that has real impact, and it's a different experience. So I'm going to go this week.
 
 [00:34:21] Norm:  
 Hey, both Stranger Things and Shape of Water did bad things to cats this year.

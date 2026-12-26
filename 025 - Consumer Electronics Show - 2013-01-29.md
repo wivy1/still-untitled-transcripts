@@ -101,7 +101,7 @@ For journalists to report to the world, and there would be press conferences, an
 Bryant Gumbel would be there.
 
 [00:01:55] Adam:  
-So how many, how many products are, are premiered at CES, like this year? Is there a number? Does someone compile?
+So how many, how many products are premiered at CES, like this year? Is there a number? Does someone compile?
 
 [00:02:01] Norm:  
 I don't think there is a number. The number is, they only released, were there are 150,000 people there. At CES every day.
@@ -122,7 +122,7 @@ And the floor actually did not feel very crowded, so -
 Really?
 
 [00:02:14] Norm:  
-Yeah. Have, have you been to the Las Vegas Convention Center?
+Yeah. Have you been to the Las Vegas Convention Center?
 
 [00:02:16] Adam:  
 No, I have not.
@@ -248,7 +248,7 @@ Okay.
 Multi-story. Panasonic will have a wall of 200 TVs. It's, I mean, it makes no sense because nobody's going to put 200 TVs on their wall. It's crazy town.
 
 [00:04:31] Adam:  
-So I, I would assume that in this vast mix of all these products, there are, there's categories of, there's things you know are going to be there that you want to see.
+So I would assume that in this vast mix of all these products, there are, there's categories of, there's things you know are going to be there that you want to see.
 
 [00:04:41] Norm:  
 Yes.
@@ -791,7 +791,7 @@ Nice, nice, nice.
 I'll be here all week. Yeah.
 
 [00:15:00] Norm:  
-They, they have segregated it a little more now, and, and kept the CES off to the side.
+They have segregated it a little more now, and kept the CES off to the side.
 
 [00:15:07] Will:  
 So the AVN used to be for dudes who run rental stores, right? So they could go figure out which movies to buy for rental, for behind the beaded curtain.
@@ -1001,7 +1001,7 @@ Yeah.
 So you can turn your head.
 
 [00:19:39] Adam:  
-Yeah, yeah, yeah. No, we, we've been needing, we've been needing that for driving cars via a remote control forever on our show. It's, it's technology that we desperately -
+Yeah, yeah, yeah. No, we've been needing, we've been needing that for driving cars via a remote control forever on our show. It's, it's technology that we desperately -
 
 [00:19:46] Will:  
 We can make driving cars via remote control like a video game that's 3D and the whole nine yards.
