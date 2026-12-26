@@ -1235,13 +1235,13 @@ Both, but there's two versions of " Man on Wire," so you got to be careful. Ther
 Oh.
 
 [00:26:45] Will:  
-in a short. That is like a 14 minute animated short that was it was nominated or maybe won an Academy Award for short film a few years ago.
+in a short. That is like a 14 minute animated short. It was nominated for, or maybe won an Academy Award for short film a few years ago.
 
 [00:26:53] Adam:  
 Hmm.
 
 [00:26:53] Will:  
-But the full length story, it, just so Man on Wire is the story of
+But the full length story, just so you know, Man on Wire is the story of
 
 [00:26:59] Adam:  
 Philippe Petit.

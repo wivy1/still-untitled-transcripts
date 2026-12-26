@@ -302,7 +302,7 @@ which is
 which is wonderful.
 
 [00:06:40] Adam:  
-Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how much, how incredibly tense the film. was.
+Yeah, no, and it is. It is. I don't remember the 3D. That's the thing about it. I don't remember going, " Oh, that's really cool 3D." I just remember being completely exhausted by how incredibly tense the film. was.
 
 [00:06:54] Will:  
 It's a pretty subtle 3D. Like, there is not. I think there were a couple of times where something kind of flew out at you a little bit. Maybe an elbow came out of the screen a little bit.

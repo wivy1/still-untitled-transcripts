@@ -206,7 +206,7 @@ Oh, Click and Clack is great. Those guys are wonderful. And they're super smart.
 Oh yes, I agree.
 
 [00:04:46] Adam:  
-But so yeah, there's a figure of there's a name for this construction of a name that describes what you do, and I thought you know our executive in charge of legal wrangling would be loophole.
+But so yeah, there's a name for this construction of a name that describes what you do, and I thought you know our executive in charge of legal wrangling would be loophole.
 
 [00:04:59] Will:  
 It's perfect, yeah,
@@ -215,7 +215,7 @@ It's perfect, yeah,
 Esquire.
 
 [00:05:01] Will:  
-It's you should save these you know for your guest spot on Cartalk.
+You should save these you know for your guest spot on Cartalk.
 
 [00:05:05] Adam:  
 Why save? Why save such gold when I can spread it out to the world?

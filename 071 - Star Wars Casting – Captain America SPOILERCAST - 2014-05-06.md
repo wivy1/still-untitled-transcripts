@@ -752,7 +752,7 @@ David Bowie’s assistant, Tesla’s assistant. Huh. And so there’s been some 
 he's in Inkheart with Brendan Fraser as the villain, and he's terrific in that. It’s not that awesome a movie, but -
 
 [00:17:41] Norm:  
-But the performance. So these actors are there, and there was a bunch of a young, a new cast of young actors.
+But the performance. So these actors are all there, and there was a new cast of young actors.
 
 [00:17:47] Adam:  
 Yes,
