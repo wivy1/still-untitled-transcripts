@@ -1238,7 +1238,7 @@ Oh wow!
 So you could read entire scenes from The Shining, and he would like reword things and strikeouts.
 
 [00:30:58] Adam:  
-and you see his notes. I think Jack should be this here and. These were things that ended up in the movie, so you're looking at the moment of creation. Of he was rewriting all of his movies all the time on the fly.
+and you see his notes. I think Jack should be this here and. These were things that ended up in the movie, so you're looking at the moment of creation. He was rewriting all of his movies all the time on the fly.
 
 [00:31:10] Unknown speaker:  
 Wow!

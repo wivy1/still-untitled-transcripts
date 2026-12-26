@@ -176,7 +176,7 @@ Oh, which you've seen,
 which I've seen,
 
 [00:05:51] Adam:  
-which I have. Neither of us have seen,
+which I have, which neither of us have seen,
 
 [00:05:52] Norm:  
 neither of you guys, have seen. I'm going to try this, and I want to talk about spy movies in a broader sense because there have been a lot of spy movies this year. But can I talk about Spectre in a way to not talk about Spectre?
