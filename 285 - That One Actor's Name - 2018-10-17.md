@@ -1189,7 +1189,7 @@ Jason Clarke.
 [00:27:45] Will:  
 Yes.
 
-[00:27:45] Unknown speaker (Will or Norm):  
+[00:27:46] Will:  
 Good job, Norman.
 
 [00:27:47] Adam:  
