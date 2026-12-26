@@ -223,8 +223,8 @@ It's ever it's getting slighter and slighter.
 [00:05:33] Will:  
 It's better.
 
-[00:05:34] Unknown speaker (Norm or Will):  
-[unclear: They’re bolder / It’s a little bit better].
+[00:05:34] Norm:  
+They’re bolder.
 
 [00:05:34] Norm:  
 I mean, Disney. I don't know if they the first they didn't pioneer this, but one of the first notable uses of this was in Tron Legacy when they had Jeff Bridges.

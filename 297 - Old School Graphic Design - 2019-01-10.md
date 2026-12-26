@@ -869,10 +869,10 @@ Why not? Why not put the route in from the top down?
 Don't troll this.
 
 [00:27:56] Unknown speaker (Will or Adam):  
-I'm sorry. I'm sorry. I'm no IRL
+I'm sorry. I'm sorry.
 
 [00:27:58] Unknown speaker (Will or Adam):  
-[unclear: trolling you / I don’t mean to ruin this for you guys].
+I don’t mean to troll you.
 
 [00:27:58] Norm:  
 but it was just especially like that was the accomplishment back then.

@@ -497,7 +497,7 @@ All right, I will. Yeah, I'm looking forward to it.
 Made by a master.
 
 [00:13:51] Unknown speaker (Adam and Will boundary):  
-[unclear: [Adam] Yeah. [Will] Yeah / [Will] Yeah. Yeah].
+Yeah. Yeah.
 
 [00:13:51] Will:  
 Like I watched that, and I was like, okay, this is a movie that literally wouldn't have been able to be made if Spielberg hadn't been attached to it.

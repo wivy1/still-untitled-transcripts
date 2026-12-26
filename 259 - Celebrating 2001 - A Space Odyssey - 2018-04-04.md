@@ -680,7 +680,7 @@ What’s that?
 Cradle that star child.
 
 [00:17:17] Adam:  
-I'm cradling my star child. [unclear: Yeah, something’s wrong inside / Star Child]. Which is not a euphemism, weirdly. Let me see here.
+I'm cradling my star child, which is not a euphemism, weirdly. Let me see here.
 
 [00:17:22] Norm:  
 Yeah, I saw it first time in high school, and I think it was one of those films. It was probably the first film that I realized that you could watch a film not just for fun, but to think about it afterward.
