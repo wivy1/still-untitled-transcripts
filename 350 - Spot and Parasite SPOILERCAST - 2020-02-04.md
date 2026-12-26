@@ -977,7 +977,7 @@ Hmm. Curious. I got to think about that more, but there is a momentum in the fir
 It feels like
 
 [00:27:15] Norm:  
-revel in it,
+you revel in it,
 
 [00:27:16] Adam:  
 and in the same way that a heist film is super thrilling because you just are super excited to see what's right around the corner. This is more like a manners drama in which it has the same tension constantly,

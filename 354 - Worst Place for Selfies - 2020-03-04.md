@@ -392,7 +392,7 @@ it's a kinder, gentler place.
 So that was, and it's also. I'm doing a bunch more cons this year of this type, where I'm doing autograph lines and photo lines. So we signed autographs. We, maybe I mean I signed autographs and took pictures with over 700 fans this weekend.
 
 [00:12:10] Norm:  
-Wow! We saw some pictures you posted on Twitter, and the costumes look great. There are a lot of Mandalorian,
+Wow! I saw some pictures you posted on Twitter, and the costumes look great. There are a lot of Mandalorian,
 
 [00:12:15] Adam:  
 tons of Mandalorian, and also

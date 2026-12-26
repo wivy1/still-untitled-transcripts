@@ -683,7 +683,7 @@ I. You know what? I'll try and find it.
 Okay.
 
 [00:18:10] Adam:  
-Not sure. It was in Berkeley. I don't think it was recorded. Yeah but there are a lot of interviews he did publicly for this book, and it's wonderful. In fact, I'd say the deepest dive that I've yet heard is on, Ezra Klein's show,
+Not sure. I was in Berkeley. I don't think it was recorded. Yeah but there are a lot of interviews he did publicly for this book, and it's wonderful. In fact, I'd say the deepest dive that I've yet heard is on, Ezra Klein's show,
 
 [00:18:31] Will:  
 okay,
