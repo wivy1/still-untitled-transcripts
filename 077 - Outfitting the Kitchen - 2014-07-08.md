@@ -436,7 +436,7 @@ Really, like the
 [00:13:59] Adam:  
 one of those, yeah. And it's actually not a brilliant one. It wasn't that expensive. It was not a brilliant one. I actually want to buy a better one because. I did some. We had a top chef style competition fundraiser at our house last year for my kid's school, and I researched a bunch of different methods and tried five different ones to hone in an ideal recipe for sweet potato fries. And the fry cutter is absolutely critical for this
 
-[00:13:59] Will:  
+[00:14:31] Will:  
 because you have to have them the same size.
 
 [00:14:31] Adam:  

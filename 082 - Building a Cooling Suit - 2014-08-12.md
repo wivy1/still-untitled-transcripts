@@ -706,7 +706,7 @@ So, you should explain this
 [00:26:28] Adam:  
 after we did the podcast on Saturday. I went and spent about three hours out on the floor by myself. Actually, my kids came with me. Thing one and Thing two were working for us at this year's Comic Con. They were very helpful, but I wanted to really get the feel of the whole floor, so I spent about three hours on the floor.
 
-[00:26:28] Will:  
+[00:26:48] Will:  
 Which you do pretty much every year.
 
 [00:26:49] Adam:  
