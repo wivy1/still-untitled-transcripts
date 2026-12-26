@@ -307,7 +307,7 @@ I think Joel Schumacher just lost his mind a little bit,
 [00:10:08] Norm:  
 and Jose redeemed himself because he got to sculpt the Batman suit for the Zack Snyder Batman. So comes everything comes full circle.
 
-[00:10:16] Adam, possibly Norm:  
+[00:10:16] Norm:  
 That's very cool.
 
 [00:10:17] Adam:  
