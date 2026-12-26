@@ -478,7 +478,7 @@ If I was a working film director today, I would be looking for a weird, non-stan
 [00:23:37] Norm:  
 right? And Spectre he had the menacing presence, but maybe not the depth in the front role,
 
-[00:23:37] Adam:  
+[00:23:42] Adam:  
 Right. Right. I mean, so people keep casting him as the big heavy, yeah. And the fact is, I think he can do a lot more. And it was lovely to meet him and talk to him, and he's very familiar with San Francisco. We had lots to talk about.
 
 [00:23:56] Mark:  
@@ -544,7 +544,7 @@ Look, and if you think you should be suspicious of my review because of how much
 [00:28:10] Norm:  
 Another thing is that you don't. You said you don't need to see the original.
 
-[00:28:10] Adam:  
+[00:28:14] Adam:  
 You really don't. They really crafted it so that you don't. But if you know the film, if you know the original well. And the better that you know the original, the more small tips of the hat there are. I'm not even going to say they're Easter eggs because they're not nearly so obvious.
 
 [00:28:32] Norm:  

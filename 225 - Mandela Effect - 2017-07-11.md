@@ -529,7 +529,7 @@ because they would have seen a video, a photo of your cracked lens six months ag
 [00:15:15] Norm:  
 Yes, the photo absolutely. The only documentation happened with a photo of the cracked lens and of the storytelling that you did.
 
-[00:15:15] Adam:  
+[00:15:22] Adam:  
 And So vivid was my storytelling, so evocative,
 
 [00:15:26] Norm:  

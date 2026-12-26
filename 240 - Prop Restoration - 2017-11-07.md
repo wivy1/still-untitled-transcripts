@@ -811,7 +811,7 @@ Every single one was in common usage.
 [00:24:10] Norm:  
 That's tough to do because as a writer, I'm sure they're. It's not like they had a list of things they wanted to use,
 
-[00:24:10] Adam:  
+[00:24:16] Adam:  
 No, but you have to have someone in the room who goes, " Wait a minute, is that how that would have been said?"
 
 [00:24:20] Tom Spina:  

@@ -1990,7 +1990,7 @@ He's a delightful man.
 [00:49:55] Adam:  
 Oh, his girlfriend actually also hosts a wonderful podcast on film history called " You Must Remember This."
 
-[00:49:55] Will:  
+[00:50:00] Will:  
 Oh, that's wow! Yeah, I love that podcast.
 
 [00:50:02] Adam:  

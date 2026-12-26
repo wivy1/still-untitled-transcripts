@@ -1000,7 +1000,7 @@ So this is people. This is OJ Simpson made in America. Made in America versus OJ
 [00:27:23] Adam:  
 good, but which is Ryan Murphy's People Versus Those, is is is talking about melodrama. It's much more melodrama, but man, it's great.
 
-[00:27:23] Will:  
+[00:27:30] Will:  
 Cool. Can we talk about La La Land?
 
 [00:27:32] Adam:  
