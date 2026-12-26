@@ -410,7 +410,7 @@ It's like a category.
 Oh, okay.
 
 [00:09:46] Norm:  
-So 75% of keys.
+So it's 75% of keys.
 
 [00:09:48] Will:  
 If you if yeah if you go
