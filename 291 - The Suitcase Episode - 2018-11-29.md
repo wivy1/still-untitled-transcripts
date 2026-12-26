@@ -860,7 +860,7 @@ This is done now, right?
 Rhys has won an Emmy, and she has not. Oh, Keri Russell's not won an Emmy for this, as far as I know. So, so, and she really deserves it.
 
 [00:25:31] Will:  
-I haven't finished the whole thing. I got to where you are now, and was like, I've got to take a break for a while, and that was maybe six months or a year.
+I haven't finished the whole thing. I got to where you are now, and was like, I've got to take a break for a while, and that was maybe six months or a year ago.
 
 [00:25:39] Adam:  
 And frankly. Up till now, we've been in a now a full binge where we're watching two or three hours every night. But for the longest time, we could watch one episode every few days because we found them so stressful. We needed time to recover. It's

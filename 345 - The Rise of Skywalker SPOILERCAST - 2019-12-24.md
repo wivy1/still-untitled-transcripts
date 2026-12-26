@@ -272,7 +272,7 @@ And you know that's not what this movie is, which is fine. I'm not. I'm not like
 Wait, what are we doing right now?
 
 [00:04:46] Will:  
-To be, Okay, I'm gonna make one YouTube video. No look, it's a fine movie. It was. It was well constructed. It was plotted well. All that stuff works. The characters are great. The performances are amazing.
+To be, Okay, I'm gonna make one YouTube video. No look, it's a fine movie. It was well constructed. It was plotted well. All that stuff works. The characters are great. The performances are amazing.
 
 [00:04:56] Adam:  
 The performances are amazing across the board. Everybody in the cast does stellar, exciting, complicated, lovely work. And I'm kind of. I haven't read any of the. Literature about it.

@@ -332,10 +332,10 @@ It turns out.
 Yeah. So this is the part where we're going to talk about Watchmen, and that's specifically.
 
 [00:06:53] Adam:  
-So let's. Can we also talk about the? We can also talk a little bit about Mandalorian.
+We can also talk a little bit about Mandalorian, which...
 
 [00:06:59] Norm:  
-Which. Yes, I have not seen the last episode.
+Yes, I have not seen the last episode.
 
 [00:07:02] Adam:  
 Okay, no. So we should do a spoiler cast of Mandalorian once the series wraps.

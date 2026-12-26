@@ -1415,7 +1415,7 @@ yeah, and definitely a bad husband. Yeah,
 so one thing I am curious about, I want to get your thoughts on, and I want to spoil this part of the film, but there is something that happens on this that has historical, if it's true, would have historical significance, but at very best is apocryphal, but probably fiction.
 
 [00:38:00] Adam:  
-I had never heard of this.
+I had never heard of this before.
 
 [00:38:02] Will:  
 I went back and did some. Fairly extensive internet research. There was literally the only thing I was able to find were people who had seen the screener first showing,
