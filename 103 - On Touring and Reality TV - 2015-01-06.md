@@ -86,7 +86,7 @@ creepy. I was very gratified to see.
 You gotta turn this around.
 
 [00:03:02] Adam:  
-when I went to my high school reunion. That everyone that I had gone to high school with had grown into the most beautiful. Woman, I mean, my wife, my first wife, who came to that reunion with me, was like, " You serious about high school? All these these they're all gorgeous. They really like they had all blossomed into just beautiful women. It was very satisfying. I right, I mean,
+when I went to my high school reunion. That every woman that I had gone to high school with had grown into the most beautiful. Woman, I mean, my wife, my first wife, who came to that reunion with me, was like, " You serious about high school? All these these they're all gorgeous. They really like they had all blossomed into just beautiful women. It was very satisfying. I right, I mean,
 
 [00:03:22] Will:  
 it's a different future, right? If you decided to stay at home and open up a gas station, that's the one of the potential futures.

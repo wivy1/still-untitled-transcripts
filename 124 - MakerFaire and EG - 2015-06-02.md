@@ -599,7 +599,7 @@ it's amazing. It was pretty cool.
 How many people were there this year?
 
 [00:18:16] Will:  
-It's tough to say. We were there on Saturday, and it was cloudy. It was kind of crappy. Like it was great weather for us shooting because it means we didn't get super hot and sweaty, and but it wasn't a pretty day. And they had parking like they shut off, like they've closed all the parking lots to the public now. So in order to get there, you either take public transit, park in the mall, or take park in one of the shuttle lots. And they had shuttles that ran right very regularly,
+It's tough to say. We were there on Saturday, and it was cloudy. It was kind of crappy. Like it was great weather for us shooting because it means we didn't get super hot and sweaty, and but it wasn't a pretty day. And they had parking like they shut off, like they've closed all the parking lots to the public now. So in order to get there, you have to take public transit, park in the mall, or take park in one of the shuttle lots. And they had shuttles that ran right very regularly,
 
 [00:18:38] Adam:  
 but still, that's a fairly heavy. I mean it's a huge strain on San Mateo.
