@@ -911,7 +911,7 @@ Make sure I'm not missing anything and come back.
 Okay,
 
 [00:27:40] Adam:  
-and we're back. So we've taken a turn around the shop. We're gonna go down a list of some things that that again I think beginning makers who aren't sure what they want to. I'm thinking of someone who's not sure what they want to make or where they want to focus.
+and we're back. So we've taken a turn around the shop. We're gonna go down a list of some things that again I think beginning makers who aren't sure what they want to make. I'm thinking of someone who's not sure what they want to make or where they want to focus.
 
 [00:27:52] Will:  
 Just has ideas and energy.

@@ -101,7 +101,7 @@ That sounds like Steve Jobs.
 Yeah.
 
 [00:02:03] Adam:  
-So I was calling this a shop and then a couple years ago I met Guillermo del Toro at Comic-Con, and it turned out that we were big mutual fans of each other and we, as Guillermo said it so articulately, we started a grand conversation in the middle.
+So I was calling this a shop and then a couple of years ago I met Guillermo del Toro at Comic-Con, and it turned out that we were big mutual fans of each other and we, as Guillermo said it so articulately, we started a grand conversation in the middle.
 
 [00:02:21] Will:  
 Okay.
@@ -113,13 +113,13 @@ There are people in the world you don't so much meet as you recognize.
 Yeah.
 
 [00:02:25] Adam:  
-And he said, he calls his - he has this beautiful gothic mansion for all of his stuff and he calls it Bleak House. But he refers to it as his man cave, and when he said, “Come to my man cave,” I thought, “I should call this a man cave.” And it is a way, it's solidarity.
+And he said, he calls his - he has this beautiful gothic mansion for all of his stuff and he calls it Bleak House. But he refers to it as his man cave, and when he said, “Come to my man cave,” I thought, “I should call this a man cave.” And it is, in a way, it's solidarity.
 
 [00:02:43] Will:  
 Yeah, right.
 
 [00:02:44] Adam:  
-But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is, is not gender specific at all, and nor do I believe that it should be. So I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
+But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is not gender specific at all, and nor do I believe that it should be. So I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
 
 [00:03:15] Will:  
 Yeah, I think possibility engine is probably worse. Adam, I don't want to judge, but -

@@ -68,7 +68,7 @@ and I was like,
 Like a camera in a car.
 
 [00:00:58] Adam:  
-He was like, what? I can't. Why can't I take pictures of every building in New York and assemble it into a map where you can like location scout a city without going?
+He was like, what? I can't. Why can't I take pictures of every building in New York and assemble it into a map where you can like location scout a city without going there?
 
 [00:01:07] Will:  
 This was right after playing Quake,
