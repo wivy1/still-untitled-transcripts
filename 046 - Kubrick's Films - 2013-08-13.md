@@ -1028,7 +1028,7 @@ Worse as in as adaptations, they are not accurate. Or they're.
 You're right. They are not accurate adaptations. I submit they're both better than the book.
 
 [00:25:40] Will:  
-He said something in EW article about Under the Dome recently that that was very true, and that is, if you're pissed off about the TV show not being like the book, then the book's still on the shelf. It exists as it is and as it always has been.
+He said something in an EW article about Under the Dome recently that that was very true, and that is, if you're pissed off about the TV show not being like the book, then the book's still on the shelf. It exists as it is and as it always has been.
 
 [00:25:50] Adam:  
 This is true.
