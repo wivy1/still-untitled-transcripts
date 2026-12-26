@@ -73,8 +73,8 @@ No, no.
 [00:01:11] Adam:  
 Also, this morning was the first morning in two weeks I was able to ride over to Ritual Coffee, TM. I'm giving them a plug because I love them.
 
-[00:01:11] Will:  
-[unclear: They're good / They're good, they're the best].
+[00:01:22] Will:  
+They're good. They're the best.
 
 [00:01:23] Adam:  
 They have ruined me. I can't even drink Peet's anymore.
@@ -92,7 +92,7 @@ Starbucks is less bad but
 still bad.
 
 [00:01:31] Will:  
-Starbucks is bad.
+Starbucks is bad, too.
 
 [00:01:32] Adam:  
 It's still burnt.

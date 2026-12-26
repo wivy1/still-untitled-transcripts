@@ -90,14 +90,14 @@ What college did you go to?
 [00:13:14] Adam:  
 What college did I go to? I love this question. I got a high school diploma in 1985 from Sleepy Hollow High School, and then I spent six months pretending to go to New York University. It actually so it turns out I I was in commercials when I was a kid. I played. In a Charmin commercial when I was 15 years old, and I didn't know that that commercial ever aired anywhere. But about 10 years ago, someone told me, " No, no, no, I know that it aired because I saw it." So I figured if it aired, I must have gotten some money for it. But I don't remember getting paid. So I called up my mom and I said, " Did I ever get paid for that Charmin commercial?" She said, " Yeah, you made $ 15,000." And I was like, " Seriously, where's that money?" And she said, " You remember the year you spent pretending to go to NYU?" So I figured I felt I immediately was released of my guilt for having sponged rent off my parents for about five years because I think they made out on the deal. Okay, another question. Who? No, down front over here. Down front over here.
 
-[00:15:03] Unknown speaker:  
-Where did you get your new Christmas poster?
+[00:14:57] Unknown speaker:  
+Where did you get the idea for MythBusters?
 
-[00:15:04] Adam:  
+[00:15:00] Adam:  
 Where did I what?
 
-[00:15:04] Unknown speaker:  
-Where did you get your new Christmas poster?
+[00:15:02] Unknown speaker:  
+Where did you get the idea for MythBusters?
 
 [00:15:04] Adam:  
 Where did I get the idea for MythBusters? Amazingly, it wasn't my idea. It was the idea of this Australian producer, Jamie. And I were originally hired. Well, they had a slightly different concept for the show when they began. Jamie and I were hired to be on-screen talent, but they kind of built some of the structure of the show based off our demo reel that we sent them. Now, 12 freaking years ago, this young woman right here. Yes. Wait. What's the second part of your question? Oh, do I have any? Well, you know, what is my favorite myth? It's so hard. It's so hard. There are so many categories of amazing stuff that we have gotten to do over the years. We have gotten to. I've gotten to fly in the back of an F/A-18 Hornet and throw up seven times. And pass out twice. And frankly, that did not diminish how much fun I was having, even a little bit. I got to hand feed an octopus that fell in love with me, and left octopus hickies all the way up to my shoulder for 45 minutes. I got to slide on a 200-foot water slide and fly 70 feet through the air. I mean, the chronicle of weird crap that we've done over the years. I will say that we have actually been part of six or seven published papers where real scientists have actually used our show, collaborated with us. Drain disaster, bullets fired up. There are several different stories we've done in which we've actually done real science, and I'm very proud of that. But for me, one of my all-time favorite things we ever did was make a 14-foot diameter balloon out of 28 pounds of rolled lead. It is the most ridiculous and useless thing you could possibly do with lead. There's a reason they don't make balloons out of them. But the fact that we did it. It's getting really windy up here. The fact that we did it is so satisfying, and the mental process of doing it. You know, when we do, when we film something, the editors kind of have an expectation of what they're going to get, right? So they think, oh, it's an exciting story, like explosives. That's going to be a long story. It's a boring story about making a balloon out of lead. That's going to be a short story. And the lead balloon was one of the longest stories we ever cut. We showed them a new way how to do it. Where's that megaphone?

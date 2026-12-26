@@ -686,7 +686,7 @@ Yeah, and I mean, it just it. I remember some of the advances came that came out
 Well, so when they did the Spot demo, where they ran Spot up and down the apron in front of the track, they showed a bunch of different gaits that Spot can do, which is kind of what you're talking about. So Spot could do normal horse gaits, like walk, trot, canter, gallop. All that stuff, but then it also did some stuff that I don't think exists in nature. Like it would do a two right right legs, two left legs, two right legs, two left legs.
 
 [00:24:10] Norm:  
-It's abstracted biomeetrics. Like they start off with the influence of nature, whether it's you know the cheetah or the butterfly,
+It's abstracted biomedics. Like they start off with the influence of nature, whether it's you know the cheetah or the butterfly,
 
 [00:24:17] Will:  
 or diagonal pogo's or all sorts. Right, like it was.

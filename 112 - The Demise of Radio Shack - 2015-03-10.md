@@ -101,7 +101,7 @@ so much longer than that.
 Yep.
 
 [00:04:37] Adam:  
-Okay. So I've been, I, I've been regularly going to Radio Shack for 30 some odd years. There wasn't a Radio Shack in my hometown of Tarrytown, New York, so I didn't really go to one in high school. Occasionally I would go to the one at the mall at the Galleria. It was much more after I got to San Francisco in 1990 that I began to frequent Radio Shacks, because there used to be a couple of other electronics stores in San Francisco, and they both promptly disappeared in the early '90s. Radio Shack was it. There is all electronics in Berkeley, and there is another wonderful electronics place up in Marin and San Rafael, and then there is Fry's Electronics down in Sunnyvale, but in Palo Alto.
+Okay. So I've been, I, I've been regularly going to Radio Shack for 30 some odd years. There wasn't a Radio Shack in my hometown of Tarrytown, New York, so I didn't really go to one in high school. Occasionally I would go to the one at the mall at the Galleria. It was much more after I got to San Francisco in 1990 that I began to frequent Radio Shacks, because there used to be a couple of other electronics stores in San Francisco, and they both promptly disappeared in the early '90s. Radio Shack was it. There is All Electronics in Berkeley, and there is another wonderful electronics place up in Marin and San Rafael, and then there is Fry's Electronics down in Sunnyvale, but in Palo Alto.
 
 [00:05:18] Will:  
 But Fry's isn't exactly the same.
