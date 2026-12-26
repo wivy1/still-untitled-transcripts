@@ -515,10 +515,10 @@ No.
 Yeah,
 
 [00:12:17] Will:  
-we'll have that conversation later.
+we'll have that conversation later this year.
 
 [00:12:18] Adam:  
-This year, Adams, yeah, Adams is like a venal, totally angry, paranoid nut job. Is that how he comes across?
+Adams, yeah, Adams is like a venal, totally angry, paranoid nut job. Is that how he comes across?
 
 [00:12:25] Norm:  
 Um, not the paranoid nut job, but definitely, definitely a nut job.
@@ -1475,10 +1475,10 @@ Yes,
 like the way they shoot that stuff is. crazy.
 
 [00:35:20] Will:  
-She's just wearing normal street clothes too. That's so like this is the knock I have against the movie. It's the end of this movie. I walk through it normally. I guess partly because the previously we're used to the normal structure where you have like the fight that they win, the fight that they lose, the fight that has the ambiguous ending, and then the
+She's just wearing normal street clothes too. That's so like this is the knock I have against the movie. It's the end of this movie. I walk through it normally. I guess partly because the previously we're used to the normal structure where you have like the fight that they win, the fight that they lose, the fight that has the ambiguous ending, and then the big finish.
 
 [00:35:37] Adam:  
-big finish. Quiet bit at the end of Act Two before Act Three jumps in heavily.
+Quiet bit at the end of Act Two before Act Three jumps in heavily.
 
 [00:35:41] Will:  
 Yeah, right. I couldn't remember the flow of this movie after seeing it.

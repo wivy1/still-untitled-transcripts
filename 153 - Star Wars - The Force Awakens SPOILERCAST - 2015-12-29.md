@@ -188,13 +188,13 @@ I, so -
 Jedi is a good movie.
 
 [00:04:23] Norm:  
-Jedi is absolutely it's a good movie. I think you even
+Jedi is absolutely it's a good movie. I think you even including the Ewoks.
 
 [00:04:26] Adam:  
-including the Ewoks. It’s fine. It’s not good.
+It’s fine. It’s not good. It’s fine.
 
 [00:04:29] Norm:  
-It’s fine. Jedi has the best space battles out of any Star Wars movie. I would say almost including the Force Awakens because the Force Awakens actually does not have.
+Jedi has the best space battles out of any Star Wars movie. I would say almost including the Force Awakens because the Force Awakens actually does not have.
 
 [00:04:29] Adam:  
 Yeah.

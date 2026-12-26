@@ -899,10 +899,10 @@ Okay, go ahead.
 My grandfather was first generation Norwegian, and the Norwegians really hate the Swedes.
 
 [00:28:27] Simone:  
-Yeah, no, it's it's like a loving. It's almost like siblings. Like we hate each other, but we also love each other. Like whenever there's an international competition, we always vote for each other, and we're like, " Yeah, you're not that bad after all." But they're just a little bit too close for comfort, and a little bit too similar.
+Yeah, no, it's it's like a loving. It's almost like siblings. Like we hate each other, but we also love each other. Like whenever there's an international competition, we always vote for each other, and we're like, " Yeah, you're not that bad after all." But they're just a little bit too close for comfort, and a little bit too similar, I think.
 
 [00:28:40] Adam:  
-I think. Right. And so my grandfather, again, first generation, born in 1900,
+Right. And so my grandfather, again, first generation, born in 1900,
 
 [00:28:44] Simone:  
 Oh, wow.
@@ -986,10 +986,10 @@ That's a reasonable place to end.
 We're going to have you more on this podcast, less as a special guest, and more of a regular contributor.
 
 [00:31:16] Adam:  
-Because now you are a member of the Tested Cult and
+Because now you are a member of the Tested Cult and community.
 
 [00:31:18] Norm:  
-community. That's right. Also, for people who are in the Bay Area or maybe willing to travel, Simone, you're doing a talk with Nerd Nite East Bay on June 27th. We'll be there. Want to say hi? I know. I think you're going to be out.
+That's right. Also, for people who are in the Bay Area or maybe willing to travel, Simone, you're doing a talk with Nerd Nite East Bay on June 27th. We'll be there. Want to say hi? I know. I think you're going to be out.
 
 [00:31:33] Adam:  
 I'm going to be in New York,

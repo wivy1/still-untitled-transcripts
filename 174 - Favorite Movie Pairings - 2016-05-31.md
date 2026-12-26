@@ -812,10 +812,10 @@ the the thing that they did is they they may did it without making it karaoke. R
 He did it with. I feel like the two things he grabbed were the swagger and the bedroom eyes. Right there's a way and way.
 
 [00:14:59] Norm:  
-What's the smile? There's a smile.
+What's the smile? There's a smile. There's a.
 
 [00:15:01] Adam:  
-There's a. There's a little bit of a.
+There's a little bit of a.
 
 [00:15:03] Will:  
 Yeah, I know what's going to happen now. The turbo lift doors are going to close, and we're going to go downstairs.

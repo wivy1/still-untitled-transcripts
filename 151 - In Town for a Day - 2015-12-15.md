@@ -38,10 +38,10 @@ Okay.
 And the clever little guy was like, " I think we should take the scenic route." And he took me through the back roads of the Central Valley to get there. It only took like an extra 20 minutes, and it was gorgeous.
 
 [00:02:21] Will:  
-Where, Stockton's like middle central?
+Where, Stockton's like middle central? I don't.
 
 [00:02:24] Adam:  
-I don't geographically. I'm I I only know it as like way past the 5 interchange off of 580.
+Geographically. I'm I I only know it as like way past the 5 interchange off of 580.
 
 [00:02:30] Will:  
 But it's not as far as like Fresno or something.

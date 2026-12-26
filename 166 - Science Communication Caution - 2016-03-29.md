@@ -77,10 +77,10 @@ Yeah, what do you guys want?
 I want a panda.
 
 [00:01:35] Norm:  
-Tell me now. No, you can't have a panda.
+Tell me now. No, you can't have a panda, Will.
 
 [00:01:37] Will:  
-Will give me a panda, Norm.
+Give me a panda, Norm.
 
 [00:01:38] Norm:  
 Will I don't know if I'll really.
