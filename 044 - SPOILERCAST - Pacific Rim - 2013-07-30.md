@@ -386,7 +386,7 @@ Oh, right. Sorry. Is that unlike let's say a Michael Bay film? Guillermo doesn't
 I think The Rock is the perfect action. movie.
 
 [00:09:47] Adam:  
-It is totally perfect action movie. It's a wonderful movie.
+It is a totally perfect action movie. It's a wonderful movie.
 
 [00:09:50] Will:  
 It's a Ferrari. There's things blow up.
