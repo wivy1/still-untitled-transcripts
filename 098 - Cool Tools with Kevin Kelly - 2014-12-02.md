@@ -199,10 +199,10 @@ What?
 [00:10:38] Kevin:  
 This whole this is like I don't know 500,000 words or something or more. We copied it in 48 hours because we you know we distributed it to a number of different freelancers who around the world working you know different time zones, and they copied the entire book in 48 hours two cycles.
 
-[00:10:38] Will:  
+[00:10:58] Will:  
 Wow.
 
-[00:10:38] Kevin:  
+[00:10:58] Kevin:  
 And that's the power. It's not so much that it's cheaper because it is cheaper. But it's faster. It's speed that you often get by going out to these sites like Elance or Odesk,
 
 [00:11:09] Will:  
