@@ -233,7 +233,7 @@ Tony Scott absolutely and not like you know Terrence you know because every one 
 turning out something incredible.
 
 [00:15:09] Norm:  
-Yeah, and I think Barry Sonnenfeld is should be on that list. Oh from Addams Family to Get Shorty, The Men in Black.
+Yeah, and I think Barry Sonnenfeld should be on that list. Oh from Addams Family to Get Shorty, The Men in Black.
 
 [00:15:17] Will:  
 It's a hell of a run.
@@ -242,7 +242,7 @@ It's a hell of a run.
 Yeah,
 
 [00:15:19] Will:  
-On that that thread. Are you talking about? Did the Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
+On that thread. Are you talking about? Did the Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
 
 [00:15:27] Adam:  
 By the way, Men in Black is maybe the only franchise in which I think the third movie is better than the other two.

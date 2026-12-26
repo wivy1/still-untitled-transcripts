@@ -344,7 +344,7 @@ And apparently,
 this guy right here,
 
 [00:09:58] Norm:  
-like as. As Favreau says, they use every part of the buffalo in that production because it's TV budgets.
+like as Favreau says, they use every part of the buffalo in that production because it's TV budgets.
 
 [00:10:06] Unknown speaker (Adam or Will):  
 Right.

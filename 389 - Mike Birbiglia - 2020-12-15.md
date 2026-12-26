@@ -548,10 +548,10 @@ No, no, no. It's called Austin City Limits.
 Okay. Okay.
 
 [00:43:46] Adam:  
-And the no member of the audience is more than about 75 feet from the stage, because they're stacked, and I've never been in a room that felt as immediate. And it just at that point it feels almost like you're having a conversation with 1,000 people.
+And no member of the audience is more than about 75 feet from the stage, because they're stacked, and I've never been in a room that felt as immediate. And just at that point it feels almost like you're having a conversation with 1,000 people.
 
 [00:44:04] Mike Birbiglia:  
-There's a you know there's a I couldn't recommend more a theater in Minneapolis called the Guthrie. They have a
+You know, I couldn't recommend more a theater in Minneapolis called the Guthrie. They have a
 
 [00:44:12] Adam:  
 oh I don't know.

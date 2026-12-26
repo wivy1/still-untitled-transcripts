@@ -584,7 +584,7 @@ you are
 yeah behind you.
 
 [00:15:01] Adam:  
-The Alien spacesuit behind us is their beautiful handiwork. The students of North Bergen, under the tutelage and guidance of Steven Defendini, it's a it's amazing what they're doing. And they were all making Comic Con costumes when we were there.
+The Alien spacesuit behind us is their beautiful handiwork. The students of North Bergen, under the tutelage and guidance of Steven Defendini, it's amazing what they're doing. And they were all making Comic Con costumes when we were there.
 
 [00:15:17] Will:  
 Nice.

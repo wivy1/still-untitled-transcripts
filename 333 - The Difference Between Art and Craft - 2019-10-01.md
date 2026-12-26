@@ -776,7 +776,7 @@ Rather than doing the yeah, I was like you are such a thoughtful man. What a lov
 What else has gone on this week?
 
 [00:26:24] Norm:  
-Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's the New York. We're we're
+Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's the New York. We're
 
 [00:26:29] Adam:  
 yeah. It's all hands getting ready for New York.
