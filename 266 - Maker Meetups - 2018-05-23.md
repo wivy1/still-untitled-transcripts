@@ -977,10 +977,10 @@ Yeah.
 that's not getting its full due.
 
 [00:28:29] Will:  
-Well, you can't see their faces Adam,
+Well, you can't see their faces, Adam, so it's not real acting.
 
 [00:28:31] Norm:  
-so it's not real acting. I got two more things before we wrap up. One related to puppetry. There's a great video that's being shared around on Twitter last week. Of an outtake from a Jim Henson production. It's Frank Oz.
+I got two more things before we wrap up. One related to puppetry. There's a great video that's being shared around on Twitter last week. Of an outtake from a Jim Henson production. It's Frank Oz.
 
 [00:28:31] Unknown speaker (Adam or Norm):  
 Oh yeah,

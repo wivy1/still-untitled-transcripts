@@ -569,7 +569,7 @@ Mine did when I bought my TV years ago.
 Wow,
 
 [00:19:47] Will:  
-you so and that and right now that affects the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But but
+you so and that and right now that affects the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But
 
 [00:20:02] Adam:  
 we should be smarter about it. It makes movies look like crap.
