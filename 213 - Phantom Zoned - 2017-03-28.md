@@ -356,7 +356,7 @@ It really was. They montaged that, and then it went to exposition and telling yo
 Well, I mean, I took that to mean that there wasn't supposed to be that there was no revelatory moment. It was just a lot of hard work over a long period of time.
 
 [00:19:51] Adam:  
-That I did too. That struck me as totally reasonable way to depict what was going on.
+That I did too. That struck me as a totally reasonable way to depict what was going on.
 
 [00:19:58] Will:  
 Like the cliche would have been that she woke up one morning and had a dream and was like, " Oh, I totally understand it now," and right?

@@ -452,7 +452,7 @@ Yeah, if you're going to take a, if you're there and you want a photo, some I kn
 Because I totally understand that.
 
 [00:11:02] Norm:  
-Totally understand it. If it's big costume like Chewie or a big big foam costume, typically wait till they're going to be in a place like you said. These people are in costume because they want to have their photos taken, and they're smart enough to know that they're going to move into an open area, especially a place like New York Comic Con where there is a large lobby, well lit, that they're going to find their way there and situate themselves there. You will get your turn. Don't do it while you're in the aisle when they're trying to get to the photo place because it's going to be a worse photo and everyone’s going to be unhappy. That's one. Two, they have handlers. Ask the handler. Tap the shoulder of the handler and ask them.
+Totally understand it. If it's a big costume like Chewie or a big big foam costume, typically wait till they're going to be in a place like you said. These people are in costume because they want to have their photos taken, and they're smart enough to know that they're going to move into an open area, especially a place like New York Comic Con where there is a large lobby, well lit, that they're going to find their way there and situate themselves there. You will get your turn. Don't do it while you're in the aisle when they're trying to get to the photo place because it's going to be a worse photo and everyone’s going to be unhappy. That's one. Two, they have handlers. Ask the handler. Tap the shoulder of the handler and ask them.
 
 [00:11:02] Unknown speaker (Adam or Norm):  
 Right, that's true. Yeah,
