@@ -196,16 +196,16 @@ yeah, right. Somebody got one of them wet, and now. But between the first movie 
 [00:07:44] Adam:  
 You're building that institutional knowledge too of the color because these are parts that I'm blown away by what I watched your folks do because
 
-[00:07:44] Tom Spina:  
+[00:07:53] Tom Spina:  
 thank you.
 
-[00:07:44] Adam:  
+[00:07:54] Adam:  
 Like these are parts that really are rotting. It's like take a look at a peach in which there's this big bruise, and then imagine going in with paint and
 
-[00:07:44] Tom Spina:  
+[00:08:04] Tom Spina:  
 And cotton.
 
-[00:07:44] Adam:  
+[00:08:04] Adam:  
 some cotton and Pros-Aide and stuff, and slowly rebuilding that peach so you can't tell that it's there.
 
 [00:08:10] Norm:  

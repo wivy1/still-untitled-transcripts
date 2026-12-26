@@ -388,16 +388,16 @@ So this Volvo was a fabulous fuel injected five four speed with a fifth speed ov
 [00:08:28] Will:  
 Well, so my father and I went out and bought a CJ three, like the '50s era one from the Korean War.
 
-[00:08:28] Adam:  
+[00:08:35] Adam:  
 What’s a CJ?
 
-[00:08:28] Will:  
+[00:08:35] Will:  
 It’s a Jeep. Oh, right. A three speed, three speed two seat with a back Jeep, and we fixed it, and then we drove it once. He was like, “Well, you’re never going to drive this again.”
 
-[00:08:28] Adam:  
+[00:08:48] Adam:  
 Why?
 
-[00:08:28] Will:  
+[00:08:48] Will:  
 Because it was super tipsy and terrifying.
 
 [00:08:50] Adam:  

@@ -601,16 +601,16 @@ Now, do you feel like that was the point? Like they wanted to make a statement a
 [00:17:46] Adam:  
 Totally. And look, I when I grew up, there were phenomenal big budget movies that were hard R's, and that is an era that has passed. For the most part, there aren't a lot. There are some great gems. Dredd. I mean, there are some wonderful gems in the heart. What?
 
-[00:17:46] Will:  
+[00:18:02] Will:  
 The Matrix,
 
-[00:17:46] Adam:  
+[00:18:03] Adam:  
 the Matrix. How about that?
 
-[00:17:46] Will:  
+[00:18:04] Will:  
 Yeah,
 
-[00:17:46] Adam:  
+[00:18:04] Adam:  
 Matrix being an R. The Matrix would not be allowed to be an R these days.
 
 [00:18:08] Will:  
@@ -1348,16 +1348,16 @@ Gene Roddenberry came out with Star Trek, and it was a utopian vision of the bes
 [00:41:10] Adam:  
 the best we could do with technology, right?
 
-[00:41:10] Will:  
+[00:41:12] Will:  
 Right.
 
-[00:41:10] Adam:  
+[00:41:12] Adam:  
 Yes, and Star Wars, on the other hand, is cowboy movies.
 
-[00:41:10] Will:  
+[00:41:16] Will:  
 Yeah,
 
-[00:41:10] Adam:  
+[00:41:17] Adam:  
 I mean they are rip roaring Saturday morning serial adventure films, and that's what George grew up on, and what love, what he loved. And I think they're amazing at that. So for me, I think of Star Trek as the intellectual satisfaction, and Star Wars as the aesthetic satisfaction. I love the ships better in Star Wars,
 
 [00:41:37] Will:  

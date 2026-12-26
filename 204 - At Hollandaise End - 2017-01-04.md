@@ -547,7 +547,7 @@ But if you come to me halfway to a solution, the silence you'll hear from me wil
 [00:12:26] Unknown speaker:  
 Yeah.
 
-[00:12:26] Adam:  
+[00:12:44] Adam:  
 because you haven't actually stated it to me. It's a fascinating bit of unpacking.
 
 [00:12:48] Will:  
@@ -1426,13 +1426,13 @@ A.K.A. History.
 [00:37:57] Will:  
 Yeah. Oh, interesting.
 
-[00:37:57] Adam:  
+[00:38:00] Adam:  
 I also want to say a shout out. A lot of splash was made in the last couple of weeks by the new Blade Runner trailer. Which is really beautiful and really exciting.
 
-[00:37:57] Will:  
+[00:38:09] Will:  
 Yeah.
 
-[00:37:57] Adam:  
+[00:38:11] Adam:  
 And last night, in preparation for the you know Blade Runner coming up, my wife and I watched Sicario, which I have seen.
 
 [00:38:19] Will:  

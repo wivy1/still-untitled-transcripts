@@ -640,22 +640,22 @@ Wasn't it terrifying how much? Like you're like, okay, let's shoot it this way. 
 [00:16:44] Norm:  
 Exactly. Right.
 
-[00:16:44] Unknown speaker:  
+[00:16:45] Unknown speaker:  
 Yeah.
 
-[00:16:44] Norm:  
+[00:16:46] Norm:  
 And then and we still ran out of time.
 
-[00:16:44] Unknown speaker:  
+[00:16:48] Unknown speaker:  
 Yeah.
 
-[00:16:44] Norm:  
+[00:16:48] Norm:  
 At the end, like we need, we have five minutes left to get this shot before people need to go. He talks about in the podcast. They had 15 minutes to shoot certain scenes, and if it had gone one minute over, that's another $300,000.
 
-[00:16:44] Unknown speaker:  
+[00:16:59] Unknown speaker:  
 Yeah,
 
-[00:16:44] Norm:  
+[00:16:59] Norm:  
 that they didn't have.
 
 [00:17:00] Will:  

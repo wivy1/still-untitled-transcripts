@@ -646,7 +646,7 @@ and it's just I drove this car up to Gold Country for a MythBusters shoot last w
 [00:15:32] Unknown speaker:  
 Wow.
 
-[00:15:32] Adam:  
+[00:16:00] Adam:  
 It is an amazing, amazing engine.
 
 [00:16:02] Will:  

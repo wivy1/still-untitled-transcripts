@@ -1045,7 +1045,7 @@ of the aughts,
 [00:26:08] Unknown speaker:  
 '80s?
 
-[00:26:08] Adam:  
+[00:26:17] Adam:  
 God, don’t call it the noughties.
 
 [00:26:18] Norm:  
@@ -1237,19 +1237,19 @@ Yeah, it's genuine. There's some laughs that you don't expect, and some sad thin
 [00:33:02] Will:  
 Yeah, well, and if you build that relationship over that period of time, you get the family in jokes, right?
 
-[00:33:02] Adam:  
+[00:33:09] Adam:  
 Yeah, yeah, exactly.
 
-[00:33:02] Will:  
+[00:33:11] Will:  
 In a way that's not quite as easy to set up as as fake as well. Here's the setup for the joke in Act One, and here's the payoff for the joke at the end of Act Two.
 
-[00:33:02] Adam:  
+[00:33:20] Adam:  
 Exactly.
 
-[00:33:02] Will:  
+[00:33:21] Will:  
 So anyway, that'll do it for us this week. I think.
 
-[00:33:02] Adam:  
+[00:33:22] Adam:  
 There’s our spoiler cast about boyhood.
 
 [00:33:24] Will:  

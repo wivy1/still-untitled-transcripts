@@ -907,16 +907,16 @@ Falcon last year.
 [00:26:15] Norm:  
 Did you hear their sob story this year? The terrible thing that happened.
 
-[00:26:15] Danica:  
+[00:26:18] Danica:  
 No.
 
-[00:26:15] Norm:  
+[00:26:19] Norm:  
 So every year, Quantum Mechanix reveals a great miniature, right, from their effects shop.
 
-[00:26:15] Adam:  
+[00:26:25] Adam:  
 Yeah.
 
-[00:26:15] Norm:  
+[00:26:25] Norm:  
 They've done the cutaway Millennium Falcon. They've done massive, beautiful replicas of starships from the Star Trek movies that were never made as ships because they're all CG models.
 
 [00:26:36] Adam:  

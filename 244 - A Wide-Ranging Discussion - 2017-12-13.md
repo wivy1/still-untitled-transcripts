@@ -1042,16 +1042,16 @@ No, no, no, no.
 [00:28:43] Will:  
 Yeah, he plays Mr. Bean in the movie. He does this long drawn up bit when Alan Rickman is going to buy the necklace for his mistress,
 
-[00:28:43] Adam:  
+[00:28:48] Adam:  
 right?
 
-[00:28:43] Will:  
+[00:28:48] Will:  
 While his wife is in the department store with him.
 
-[00:28:43] Adam:  
+[00:28:50] Adam:  
 Yeah.
 
-[00:28:43] Will:  
+[00:28:51] Will:  
 And the bit basically said, " Look, Rowan Atkinson originally in the script was playing an angel, and he was trying to keep Alan Rickman from doing this bad thing that was going to result in him having an extramarital affair." And I was like, " Oh, that's that's context. It makes that scene that never made sense to me before make a ton of sense,
 
 [00:29:08] Adam:  

@@ -127,19 +127,19 @@ It’s like pager code for nerds,
 [00:02:42] Will:  
 kind of, yeah. But then you also, I also had a hardware keyboard, so when I needed to write a real email or something, I would just plug in the real keyboard and jam it out.
 
-[00:02:42] Adam:  
+[00:02:51] Adam:  
 Right, right,
 
-[00:02:42] Will:  
+[00:02:51] Will:  
 and then they went to you know keyboards. The whole thing went to hell.
 
-[00:02:42] Norm:  
+[00:02:55] Norm:  
 Right, and then you had the PDAs that could recognize cursive writing, and now no one can even write cursive writing.
 
-[00:02:42] Adam:  
+[00:03:01] Adam:  
 No, no one can.
 
-[00:02:42] Will:  
+[00:03:02] Will:  
 Do they teach that in school? Did your kids learn cursive?
 
 [00:03:04] Norm:  
@@ -574,22 +574,22 @@ I have spoken at every Maker Faire since I think the second one.
 [00:14:08] Will:  
 Well, every Bay Area Maker Faire.
 
-[00:14:08] Adam:  
+[00:14:09] Adam:  
 Every Bay Area.
 
-[00:14:08] Will:  
+[00:14:11] Will:  
 There's a bunch. Yeah, there are a ton of them now. There's like Kansas City and. But the
 
-[00:14:08] Adam:  
+[00:14:13] Adam:  
 Bay Area one is now like almost 200, 000 people.
 
-[00:14:08] Will:  
+[00:14:16] Will:  
 It’s huge.
 
-[00:14:08] Norm:  
+[00:14:16] Norm:  
 It’s massive.
 
-[00:14:08] Adam:  
+[00:14:18] Adam:  
 It’s it's it it's -
 
 [00:14:19] Will:  
@@ -742,10 +742,10 @@ of the Apes. Caesar in Planet of the Apes, both the previous one and the one tha
 [00:17:08] Norm:  
 in anything. Oh, on stage for sure. He was in the Prestige. He played -
 
-[00:17:08] Adam:  
+[00:17:28] Adam:  
 Really?
 
-[00:17:08] Norm:  
+[00:17:29] Norm:  
 David Bowie’s assistant, Tesla’s assistant. Huh. And so there’s been some analysis.
 
 [00:17:35] Adam:  
@@ -796,19 +796,19 @@ Frances Ha is Noah Baumbach’s new film with Greta Gerwig. They wrote it togeth
 [00:18:42] Norm:  
 Wonderful. I mean, there's the speculation now is exactly who these people may be playing,
 
-[00:18:42] Adam:  
+[00:18:47] Adam:  
 right?
 
-[00:18:42] Norm:  
+[00:18:48] Norm:  
 And there was some analysis and taking it. It's fun to ponder and. Analyze the one photo.
 
-[00:18:42] Adam:  
+[00:18:56] Adam:  
 Yes.
 
-[00:18:42] Norm:  
+[00:18:57] Norm:  
 You see, there was that story looking, like picking out the seating arrangements and
 
-[00:18:42] Adam:  
+[00:19:01] Adam:  
 right. Is there something to it? Are these the Sith,
 
 [00:19:04] Will:  
@@ -970,13 +970,13 @@ Let's do a spoiler cast from this point forward.
 [00:24:15] Will:  
 Oh my goodness. Okay. We’ll -
 
-[00:24:15] Adam:  
+[00:24:23] Adam:  
 talk about it for.
 
-[00:24:15] Will:  
+[00:24:24] Will:  
 Oh, I'm so excited! I -
 
-[00:24:15] Norm:  
+[00:24:26] Norm:  
 I saw it twice.
 
 [00:24:27] Adam:  

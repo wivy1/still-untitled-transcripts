@@ -910,10 +910,10 @@ right?
 [00:25:15] Will:  
 Every time you miss a question, you're out for that time. You get one shot,
 
-[00:25:15] Adam:  
+[00:25:28] Adam:  
 Right?
 
-[00:25:15] Will:  
+[00:25:29] Will:  
 And then if the person who answers the last, all the people who answer the last question get like a little bit of cash, but it's really more about this like shared social thing.
 
 [00:25:37] Norm:  

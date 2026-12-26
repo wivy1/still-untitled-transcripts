@@ -97,10 +97,10 @@ All right.
 [00:01:33] Adam:  
 It's on the left panel here.
 
-[00:01:33] Jeremy:  
+[00:01:41] Jeremy:  
 Yeah.
 
-[00:01:33] Adam:  
+[00:01:41] Adam:  
 The lead is just ever so slightly too short, and for some reason, it slowly works itself away. I might just have to zip tie it.
 
 [00:01:47] Jeremy:  

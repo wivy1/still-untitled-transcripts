@@ -721,22 +721,22 @@ yeah, but I mean, like the billboards and the yeah,
 [00:21:54] Adam:  
 the but a surprising amount of the cityscapes were built by Weta Workshop in actual miniatures.
 
-[00:21:54] Will:  
+[00:21:59] Will:  
 Really?
 
-[00:21:54] Adam:  
+[00:21:59] Adam:  
 Yeah, I'm not kidding. It's kind of shocking.
 
-[00:21:54] Will:  
+[00:22:02] Will:  
 Wow.
 
-[00:21:54] Adam:  
+[00:22:02] Adam:  
 And brilliant. Uh, okay.
 
-[00:21:54] Will:  
+[00:22:07] Will:  
 Okay.
 
-[00:21:54] Adam:  
+[00:22:07] Adam:  
 Let's go into some spoiler territory.
 
 [00:22:09] Norm:  
@@ -2425,16 +2425,16 @@ Okay, cool.
 [01:11:02] Unknown speaker (Norm, Will or Adam):  
 Oh my god, that is thrilling.
 
-[01:11:02] Unknown speaker (Will or Adam):  
+[01:11:08] Unknown speaker (Will or Adam):  
 Yes.
 
-[01:11:02] Norm:  
+[01:11:08] Norm:  
 and director of La La Land. I mean, La La Land wasn't his biggest opening. Yeah.
 
-[01:11:02] Adam:  
+[01:11:11] Adam:  
 Yeah.
 
-[01:11:02] Norm:  
+[01:11:11] Norm:  
 Yeah, the biggest movie.
 
 [01:11:12] Will:  

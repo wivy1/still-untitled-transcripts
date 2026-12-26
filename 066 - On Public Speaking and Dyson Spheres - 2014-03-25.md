@@ -133,16 +133,16 @@ is Unlikely.
 [00:02:11] Will:  
 No, it's an exponential process because you build the machines that build the first piece, and then those machines build the next pieces, and you build two machines. I don't know. It's a terrible idea.
 
-[00:02:11] Adam:  
+[00:02:19] Adam:  
 It's a good question.
 
-[00:02:11] Will:  
+[00:02:20] Will:  
 So anyway, Scotty was in the Dyson sphere.
 
-[00:02:11] Adam:  
+[00:02:21] Adam:  
 And they've got James Doohan, right? Yeah,
 
-[00:02:11] Norm:  
+[00:02:22] Norm:  
 they did before he passed. And the other major transporter episode was where Riker was involved in a transport accident, and he had split into two people.
 
 [00:02:31] Will:  
@@ -418,10 +418,10 @@ I am really glad that some of the stuff we covered on in that Q and A stuff we h
 [00:08:34] Norm:  
 Right, and I had a good sense of the stuff you had questions you'd answer before, but also trying to bring it to a new audience. But you are right. I after what felt like the longest time, I looked at the timer because there was a clock running down,
 
-[00:08:34] Adam:  
+[00:08:55] Adam:  
 and you still had like 10, 15 minutes left.
 
-[00:08:34] Norm:  
+[00:08:57] Norm:  
 30 minutes. You can. You five minutes had gone by.
 
 [00:09:01] Adam:  
@@ -436,19 +436,19 @@ several really self generated.
 [00:09:10] Norm:  
 Yeah, so I came to that. Okay, I’m going to ask like five questions that I’m curious about.
 
-[00:09:10] Will:  
+[00:09:13] Will:  
 Yeah,
 
-[00:09:10] Norm:  
+[00:09:14] Norm:  
 and then, but you're right when you're interviewing someone, your brain power is split.
 
-[00:09:10] Adam:  
+[00:09:18] Adam:  
 Like you're trying to listen, but you're trying to think of what the next question is, and then you're trying to segue. Oh, is this a segue to one of the questions I have prepared? And then half really so much brain power gets used up with this. Oh, that's a great comment. I can use that to segue the thing.
 
-[00:09:10] Norm:  
+[00:09:31] Norm:  
 Yes,
 
-[00:09:10] Adam:  
+[00:09:32] Adam:  
 I will remember that. I'll remember that. Wait, what did you just say? Oh my god, he's done. What did I want to say? I don't remember. Fuck.
 
 [00:09:37] Will:  
@@ -571,10 +571,10 @@ Yeah.
 [00:16:10] Adam:  
 That I particularly liked speaking for.
 
-[00:16:10] Will:  
+[00:16:12] Will:  
 Yeah.
 
-[00:16:10] Adam:  
+[00:16:14] Adam:  
 Science Teachers Association. Whenever we spoke in there California Science Fair gave the keynote there a couple of years in a row, and those the geek crowds are the people, right? But at the same time, you know the response that the responses that you get in different markets for different jokes during the Behind the Myths tour is totally a fascinating education in what people respond to.
 
 [00:16:39] Will:  
@@ -661,13 +661,13 @@ Yeah, and it's a really powerful thing, and it's neat to see it done when it get
 [00:19:22] Adam:  
 I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these pieces. And
 
-[00:19:22] Will:  
+[00:19:34] Will:  
 but it's also really personal because what it's you saying, hey, this is what's in my head when I'm saying this, as opposed to me filling in that that information with your words,
 
-[00:19:22] Adam:  
+[00:19:44] Adam:  
 right?
 
-[00:19:22] Will:  
+[00:19:44] Will:  
 So it gives us a glimpse into what you're thinking at that time.
 
 [00:19:47] Adam:  

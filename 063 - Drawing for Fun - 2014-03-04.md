@@ -76,19 +76,19 @@ I like Ellen.
 [00:00:57] Adam:  
 Ellen, No, I will say. Ellen hosted it seven years ago.
 
-[00:00:57] Will:  
+[00:01:00] Will:  
 Mm-hmm.
 
-[00:00:57] Norm:  
+[00:01:01] Norm:  
 Wow, that long ago!
 
-[00:00:57] Adam:  
+[00:01:02] Adam:  
 Yeah, I know.
 
-[00:00:57] Will:  
+[00:01:03] Will:  
 Seems like just five years ago.
 
-[00:00:57] Adam:  
+[00:01:04] Adam:  
 It was a very different pace than normal Oscars.
 
 [00:01:07] Will:  
@@ -262,16 +262,16 @@ and actually Jared Leto and Matthew McConaughey are both shockingly brilliant.
 [00:05:09] Norm:  
 So someone told you 10 years ago Matthew McConaughey was going to win an Oscar for acting.
 
-[00:05:09] Adam:  
+[00:05:14] Adam:  
 Hold on,
 
-[00:05:09] Norm:  
+[00:05:15] Norm:  
 before Leonardo DiCaprio,
 
-[00:05:09] Will:  
+[00:05:18] Will:  
 He had some real good early roles.
 
-[00:05:09] Norm:  
+[00:05:21] Norm:  
 I think Matthew McConaughey has been great since. McConaughey,
 
 [00:05:24] Adam:  

@@ -892,22 +892,22 @@ Oh, wow,
 [00:28:25] Norm:  
 that takes care of my traveling. I'm doing two LA trips this week.
 
-[00:28:25] Adam:  
+[00:28:28] Adam:  
 Whoa,
 
-[00:28:25] Norm:  
+[00:28:29] Norm:  
 I'm going to LA on Friday, flying back, and then driving back on Saturday.
 
-[00:28:25] Adam:  
+[00:28:32] Adam:  
 Why?
 
-[00:28:25] Norm:  
+[00:28:32] Norm:  
 A friend's wedding. I'm going to.
 
-[00:28:25] Adam:  
+[00:28:34] Adam:  
 Oh,
 
-[00:28:25] Norm:  
+[00:28:34] Norm:  
 I'm driving was better for the second. Yeah,
 
 [00:28:37] Adam:  

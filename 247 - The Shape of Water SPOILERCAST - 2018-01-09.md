@@ -370,16 +370,16 @@ Used to be you had to go to BBCA or something like that.
 [00:08:04] Norm:  
 Netflix is paying for them. So the reason I bring up that one episode about raising a child,
 
-[00:08:04] Adam:  
+[00:08:09] Adam:  
 oh yeah,
 
-[00:08:04] Will:  
+[00:08:09] Will:  
 yeah,
 
-[00:08:04] Adam:  
+[00:08:10] Adam:  
 I haven't seen that,
 
-[00:08:04] Norm:  
+[00:08:10] Norm:  
 and I can give you the premise. It's called Arkangel. Jodie Foster directed it. It's not a big twist, long episode. It's one of those watching the performances of how these the technology, but simple premise. If you have the ability to implant in your child, and I'll give this to both of you, and the implant lets you through some type of tablet device see anything they see.
 
 [00:08:29] Will:  

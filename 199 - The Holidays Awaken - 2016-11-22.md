@@ -100,13 +100,13 @@ No, I'm actually thinking about the fact that look the elephant in the room is t
 [00:02:51] Will:  
 I'll go ahead and say I have never been. I love my family dearly. They're in the East Coast. I grew up in the South. I have never been less more glad that I live 2,500 miles away. And for me, San Francisco Thanksgivings are always about friends, not family.
 
-[00:02:51] Norm:  
+[00:03:07] Norm:  
 Oh, yeah.
 
-[00:02:51] Will:  
+[00:03:08] Will:  
 Alright. So we have a couple of longtime friends coming over, some former co workers, some people bringing their parents.
 
-[00:02:51] Adam:  
+[00:03:15] Adam:  
 That's great. That’s great.
 
 [00:03:17] Norm:  

@@ -79,13 +79,13 @@ One of the things, one of the nice things about knowing Neil Gaiman, who's a goo
 [00:01:54] Will:  
 He wrote a biography of Adams that was the first thing I read by Neil Gaiman when I was probably 14. So that would have been in like 1988 or '89.
 
-[00:01:54] Adam:  
+[00:02:01] Adam:  
 Yeah,
 
-[00:01:54] Will:  
+[00:02:02] Will:  
 and. It's called " Don't Panic." It's the story of the BBC radio plays and the books that were written simultaneously, and how that whole thing's. It's a fantastic read. If you want to find out more about Hitchhiker's Guide, first go listen to the radio plays because they're wonderful. You can get them on Audible or Amazon.
 
-[00:01:54] Adam:  
+[00:02:20] Adam:  
 I have never listened to them. I've read all the books twice, but I've never listened to the radio plays.
 
 [00:02:23] Will:  
@@ -343,13 +343,13 @@ like and like a skillet and a frying pan. and a pot. Yeah, you can do
 [00:10:22] Adam:  
 95% of what you'd need to do with that. And to be clear and to be sure, as you'd expect, my wife and I have bought a lot of kitchen gadgets over the years.
 
-[00:10:22] Will:  
+[00:10:33] Will:  
 You have a well equipped kitchen.
 
-[00:10:22] Adam:  
+[00:10:34] Adam:  
 We do, but we've also retired and given away a lot of those gadgets. As it turns out, we didn't really need that.
 
-[00:10:22] Will:  
+[00:10:40] Will:  
 Like Alton's theory, Alton Brown's theory on this is pretty good. His thing has always been that you don't buy gadgets that only do one thing. It has to be a multitasker, no unitaskers. Well, which is a good approach up to a point.
 
 [00:10:53] Adam:  
@@ -1186,31 +1186,31 @@ Frying pans, bowls, trays. Uh, yeah, we can't stress the parchment enough.
 [00:32:45] Will:  
 I almost think the Dutch like if you're gonna if you're only gonna get one thing to cook in,
 
-[00:32:45] Adam:  
+[00:32:49] Adam:  
 that’s like a gadget.
 
-[00:32:45] Will:  
+[00:32:49] Will:  
 Dutch oven is a like you can use the Dutch oven instead of a frying pan instead of a saucepan.
 
-[00:32:45] Adam:  
+[00:32:55] Adam:  
 This is true.
 
-[00:32:45] Will:  
+[00:32:56] Will:  
 It’s big and heavy.
 
-[00:32:45] Adam:  
+[00:32:57] Adam:  
 If you're gonna do baking double boiler is pretty key.
 
 [00:33:01] Will:  
 Or you can just put a glass Pyrex bowl on top of the top of your saucepan. I actually I find that often works better, especially than cheap double boilers, because sometimes cheap double boiler. Has too much contact between the edges of the pan.
 
-[00:33:01] Adam:  
+[00:33:13] Adam:  
 Oh, and it gets too
 
-[00:33:01] Will:  
+[00:33:14] Will:  
 and it gets too hot on the sides.
 
-[00:33:01] Adam:  
+[00:33:16] Adam:  
 I will say that there's a gadget I had for a while, which was a deep fryer, which I loved until you use that just a little bit, and all of a sudden, every time you use it, your whole house smells like a deep fryer. So I've actually gone back to just using a frying pan, a deep frying pan.
 
 [00:33:32] Will:  
@@ -1423,7 +1423,7 @@ no,
 [00:37:53] Norm:  
 just just the cherry. Yeah,
 
-[00:37:53] Will:  
+[00:38:04] Will:  
 not if the cherries are ripe.
 
 [00:38:05] Adam:  
@@ -1564,22 +1564,22 @@ totally should try it.
 [00:40:10] Will:  
 I think on that note. I think on that note, we're going to.
 
-[00:40:10] Adam:  
+[00:40:13] Adam:  
 Toilet brush is the most and strangest of your kitchen implements, and yet
 
-[00:40:10] Will:  
+[00:40:18] Will:  
 twine,
 
-[00:40:10] Adam:  
+[00:40:19] Adam:  
 twine, uh huh.
 
-[00:40:10] Will:  
+[00:40:20] Will:  
 A little -
 
-[00:40:10] Adam:  
+[00:40:21] Adam:  
 twine is -
 
-[00:40:10] Will:  
+[00:40:21] Will:  
 $0.50 worth of twine.
 
 [00:40:22] Adam:  

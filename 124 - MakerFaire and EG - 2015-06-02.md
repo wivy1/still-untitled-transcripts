@@ -208,7 +208,7 @@ By the end of that trip,
 [00:07:48] Adam:  
 [unclear: you played/the harmonica?]
 
-[00:07:48] Will:  
+[00:08:04] Will:  
 I can play " Oh Susanna" like a champ.
 
 [00:08:05] Norm:  

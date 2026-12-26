@@ -424,16 +424,16 @@ Yeah.
 [00:12:39] Norm:  
 Yeah. Huge line is at the Pasadena Convention Center, and huge line around the block just to get in.
 
-[00:12:39] Adam:  
+[00:12:45] Adam:  
 Really?
 
-[00:12:39] Norm:  
+[00:12:46] Norm:  
 Oh yeah. Just and they filled the capacity, and I don't think
 
-[00:12:39] Adam:  
+[00:12:50] Adam:  
 Pasadena.
 
-[00:12:39] Norm:  
+[00:12:50] Norm:  
 Yeah, it's such a nice town. I mean, one of them like an oasis in L.A.
 
 [00:12:55] Adam:  
@@ -889,16 +889,16 @@ yeah. No, I'm really looking forward to it.
 [00:25:40] Will:  
 Before we talked about Arrival last time I was on a couple weeks ago,
 
-[00:25:40] Adam:  
+[00:25:43] Adam:  
 Yeah.
 
-[00:25:40] Will:  
+[00:25:44] Will:  
 I went and rewatched that after we talked about. Because I was like, I think I might have missed something here, and holy hell, I completely missed the entire point of the film.
 
-[00:25:40] Adam:  
+[00:25:52] Adam:  
 Oh wow!
 
-[00:25:40] Will:  
+[00:25:53] Will:  
 Like. Whoosh straight over the head. That hasn't happened to me in a really long time. It was really fun to go back and rewatch that movie, and I was like, " Wait!"
 
 [00:26:02] Norm:  

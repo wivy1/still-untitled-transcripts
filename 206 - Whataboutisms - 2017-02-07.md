@@ -190,16 +190,16 @@ Amazing, amazing. My, you know, my boys are so. While thing two was with me in G
 [00:05:26] Simone:  
 I saw Thing Two's a cappella show here in San Francisco.
 
-[00:05:26] Adam:  
+[00:05:29] Adam:  
 Yes.
 
-[00:05:26] Simone:  
+[00:05:29] Simone:  
 Yeah, I was mind blown. I kind of thought of it as like a okay, like let's go and support and kind of be like yay, but it was I was like at the front of the crowd. I was sitting and dancing in my chair, which nobody else was,
 
-[00:05:26] Adam:  
+[00:05:46] Adam:  
 Aren't those kids amazing?
 
-[00:05:26] Simone:  
+[00:05:47] Simone:  
 but they were amazing.
 
 [00:05:48] Adam:  

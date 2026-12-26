@@ -19,19 +19,19 @@ Happy New Year!
 [00:00:08] Adam:  
 Happy New Year.
 
-[00:00:08] Will:  
+[00:00:09] Will:  
 Happy New Year.
 
-[00:00:08] Norm:  
+[00:00:10] Norm:  
 Happy New Year.
 
-[00:00:08] Will:  
+[00:00:11] Will:  
 When you were a kid, way back in the last century,
 
-[00:00:08] Norm:  
+[00:00:16] Norm:  
 yeah,
 
-[00:00:08] Will:  
+[00:00:16] Will:  
 last millennia even, what did you think 2018 was going to be like?
 
 [00:00:20] Adam:  
@@ -1117,10 +1117,10 @@ It’s okay to get paid.
 [00:28:46] Adam:  
 [unclear: the Mule Design, Isaac / Isaac] is very fast, and as Mike points out, time and materials does nothing but. Screw the maker,
 
-[00:28:46] Will:  
+[00:28:54] Will:  
 yeah.
 
-[00:28:46] Adam:  
+[00:28:54] Adam:  
 Just charging for time and materials because it punishes you for being fast. You have to. There's an industry standard for what you pay for X with this amount of rights, and that's what that should encompass. And you know that it was delightful on both halves of the equation.
 
 [00:29:09] Will:  

@@ -106,16 +106,16 @@ that was a yeah
 [00:01:45] Adam:  
 right. The algorithm, whether the
 
-[00:01:45] Will:  
+[00:01:48] Will:  
 whether math
 
-[00:01:45] Adam:  
+[00:01:49] Adam:  
 Decision betrays a deep misunderstanding of what an algorithm is.
 
-[00:01:45] Will:  
+[00:01:53] Will:  
 Yeah.
 
-[00:01:45] Adam:  
+[00:01:54] Adam:  
 So it makes one very afraid for the future. When your courts don't have the technological savvy, or even seemingly often the desire to get the savvy, in order to make a proper legal judgment,
 
 [00:02:07] Will:  

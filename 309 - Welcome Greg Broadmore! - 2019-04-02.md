@@ -394,28 +394,28 @@ And I feel like the with painting stuff on the real world is a little bit less s
 [00:15:30] Greg:  
 Yeah, the yeah, I'd have to get we'd have to get technical and probably get in trouble.
 
-[00:15:30] Will:  
+[00:15:34] Will:  
 Okay.
 
-[00:15:30] Greg:  
+[00:15:34] Greg:  
 Because it probably should be a PR person off camera. That's something I should say. There are PR people back at GDC, and they don't know I'm here. They should probably be sitting off there, and they would rat me if I said anything naughty that I wasn't supposed to say. But yeah, like so. One of the things that Magic Leap is doing is obviously having the light field, which definitely helps to solve that problem. But I think there's still a ways to go.
 
-[00:15:30] Will:  
+[00:15:53] Will:  
 Yeah,
 
-[00:15:30] Greg:  
+[00:15:53] Greg:  
 you know, this technology is brand new. So yeah,
 
 [00:15:56] Adam:  
 I love playing Doctor Grordbort in Magic Leap. But I also I'm fascinated with how much legs Doctor Grordbort has. Not that I'm surprised, but you guys keep doing these. Richard Taylor spelled it out for me. He said it's a British colonialist parody. Yeah. and it turns out that the Chinese love parodies of British colonialism.
 
-[00:15:56] Unknown speaker (Adam, Will or Greg):  
+[00:16:20] Unknown speaker (Adam, Will or Greg):  
 Who knew?
 
-[00:15:56] Will:  
+[00:16:20] Will:  
 Can't imagine why. Yeah.
 
-[00:15:56] Adam:  
+[00:16:22] Adam:  
 And so you keep on going back to China to do these giant Doctor Grordbort exhibits.
 
 [00:16:26] Greg:  

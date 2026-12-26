@@ -229,16 +229,16 @@ I'm more distressed that I'm distressed.
 [00:07:35] Will:  
 I don’t. That’s what I’m saying. I don’t. I think. Like, look, you have over the last 10 years, you've taken a part of your brain, the part that remembered shit that you don't need to remember.
 
-[00:07:35] Adam:  
+[00:07:44] Adam:  
 Yeah, that's true.
 
-[00:07:35] Will:  
+[00:07:45] Will:  
 And you outsourced it to a device that you carry with you and you expect to have with you all the time.
 
-[00:07:35] Adam:  
+[00:07:50] Adam:  
 Yeah.
 
-[00:07:35] Will:  
+[00:07:50] Will:  
 And like, I probably know three phone numbers at this point. Like, I couldn't call Norm without my phone because I have no idea what his phone number is.
 
 [00:07:57] Adam:  
@@ -748,22 +748,22 @@ Yeah. So I saw it like my university did a Kubrick festival, so we like the film
 [00:19:13] Adam:  
 I saw VHS. I saw like formatted for television was the first time I saw it.
 
-[00:19:13] Will:  
+[00:19:16] Will:  
 Oh, crap.
 
-[00:19:13] Adam:  
+[00:19:17] Adam:  
 Oh, and it blew my mind.
 
-[00:19:13] Unknown speaker (Will or Adam):  
+[00:19:18] Unknown speaker (Will or Adam):  
 Oh yeah.
 
-[00:19:13] Adam:  
+[00:19:19] Adam:  
 I later went and saw it probably in '93 '94 at the Castro.
 
-[00:19:13] Will:  
+[00:19:23] Will:  
 Okay,
 
-[00:19:13] Adam:  
+[00:19:23] Adam:  
 and that was.
 
 [00:19:25] Will:  

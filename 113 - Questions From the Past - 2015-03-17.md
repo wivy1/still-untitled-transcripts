@@ -340,16 +340,16 @@ Well, I'm glad we've gotten all the way to that, so I don't have to go back over
 [00:12:26] Will:  
 So we don't have to go over that again.
 
-[00:12:26] Adam:  
+[00:12:27] Adam:  
 second question.
 
-[00:12:26] Will:  
+[00:12:27] Will:  
 The second question is: I'm a middle school technology teacher. I'm pushing my curriculum toward the maker idea, and I have some tuition reimbursement through my work, but I must take master's level courses in order to qualify for it. What areas would you recommend I look at to gain skills that will be useful in my classes? Should I do arts, design, computer science, all of the above, any of the above? Is there anything specific that you would look for that's available at a master's level institution?
 
-[00:12:26] Adam:  
+[00:12:50] Adam:  
 Fascinating.
 
-[00:12:26] Will:  
+[00:12:51] Will:  
 And that is from David Martin.
 
 [00:12:53] Adam:  

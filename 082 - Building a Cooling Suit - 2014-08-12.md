@@ -139,16 +139,16 @@ And Alfred - oh, he’s Alfred all along. Interesting. Just like Cesar Romero. O
 [00:03:15] Will:  
 Joker with the mustache works though. Okay, so we posted the video of you walking the floor at Comic Con.
 
-[00:03:15] Adam:  
+[00:03:21] Adam:  
 Yes.
 
-[00:03:15] Will:  
+[00:03:22] Will:  
 And we get a lot of feedback on videos, but usually it's all over the place. There's people that are angry with us for something. There's people that like it. On that alien, the alien suit cosplay walk, which was interesting, because the other walk you did, which will be up soon on the site,
 
-[00:03:15] Adam:  
+[00:03:36] Adam:  
 yes,
 
-[00:03:15] Will:  
+[00:03:36] Will:  
 was a, I think you said one of the more comfortable walks you've ever done.
 
 [00:03:39] Adam:  
@@ -184,10 +184,10 @@ It’s an ice pack.
 [00:04:38] Adam:  
 It’s like an ice pack, but a little bit more flexible. And I did not have a freezer. I had a fridge.
 
-[00:04:38] Will:  
+[00:04:47] Will:  
 Oh, and those fridges in those hotel rooms are like 40 degrees Fahrenheit.
 
-[00:04:38] Adam:  
+[00:04:50] Adam:  
 Our fridge was actually pretty cold. We were lucky in the suite; the fridge was pretty cold, but still. There are several reasons why it didn't work, and it's not the fact that they manufactured a substandard product. It was actually reasonable for the first few minutes. It's just, yeah, it was also very. Whenever I was stationary, things were much worse.
 
 [00:05:09] Will:  
@@ -895,19 +895,19 @@ what’s the Hobbit?
 [00:29:46] Will:  
 It's like that fourth Indiana Jones movie.
 
-[00:29:46] Adam:  
+[00:29:50] Adam:  
 I don’t know what you think about. What there's more than two Indian. There's more than one Indiana Jones film.
 
-[00:29:46] Will:  
+[00:29:54] Will:  
 Oh. Oh,
 
-[00:29:46] Adam:  
+[00:29:56] Adam:  
 Oh, yeah.
 
-[00:29:46] Will:  
+[00:29:56] Will:  
 poor short round. Yeah, it was a good show.
 
-[00:29:46] Adam:  
+[00:30:01] Adam:  
 On that note, yeah, Comic Con. What an extravaganza!
 
 [00:30:05] Will:  

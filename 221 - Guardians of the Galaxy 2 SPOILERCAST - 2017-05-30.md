@@ -1081,19 +1081,19 @@ really like. I love how much room they're giving writer, director, actors like A
 [00:27:37] Will:  
 I watched. Nobody needs me to tell you that Archer is good after they've done like seven seasons, but I finally picked up the last season.
 
-[00:27:37] Adam:  
+[00:27:44] Adam:  
 Yeah,
 
-[00:27:37] Will:  
+[00:27:44] Will:  
 and it's it is astounding.
 
-[00:27:37] Adam:  
+[00:27:47] Adam:  
 Oh, okay.
 
-[00:27:37] Will:  
+[00:27:47] Will:  
 it's another theme season. They go into a. They take the team and they go do something that's spy adjacent, and hijinks ensue. It's really good.
 
-[00:27:37] Adam:  
+[00:27:57] Adam:  
 Excellent.
 
 [00:27:58] Norm:  

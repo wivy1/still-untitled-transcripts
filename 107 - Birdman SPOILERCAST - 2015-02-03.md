@@ -412,16 +412,16 @@ Small Australian movie, three actors, time travel. It's heady. You have to like 
 [00:08:24] Will:  
 Did you see? Did you see the thing? This is a complete tangent, but did you see the thing? The picture of Jo Rowling's like her structure for I think it was the fourth Harry Potter book, but the way that she structured the plot so that there were no holes in where people were and what they were doing, like each each
 
-[00:08:24] Norm:  
+[00:08:42] Norm:  
 Oh, right, you were telling me.
 
-[00:08:24] Will:  
+[00:08:42] Will:  
 I told I think I told you about it off when we were just talking
 
-[00:08:24] Norm:  
+[00:08:46] Norm:  
 in real life.
 
-[00:08:24] Will:  
+[00:08:47] Will:  
 Yeah. Sorry guys, we do talk outside of the podcast.
 
 [00:08:51] Adam:  

@@ -364,16 +364,16 @@ Oh yeah, yeah. That's where they always play.
 [00:11:22] Norm:  
 Yes, so you know it's relatively large space, but typically when they travel around North America, it would be like San Mateo Fairgrounds or some like big open fairgrounds area. But there are no facilities. They bring their stage.
 
-[00:11:22] Adam:  
+[00:11:36] Adam:  
 Right.
 
-[00:11:22] Norm:  
+[00:11:36] Norm:  
 They bring all the seats. They bring you know their workshop.
 
-[00:11:22] Adam:  
+[00:11:40] Adam:  
 The tent.
 
-[00:11:22] Norm:  
+[00:11:41] Norm:  
 That that big tent is packed up in two trucks, two semi trucks. That giant tent with the four masts, and they would. I think they're
 
 [00:11:50] Adam:  

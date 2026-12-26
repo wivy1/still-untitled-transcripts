@@ -409,13 +409,13 @@ Did you do like a did you do a demo on stage with them?
 [00:09:40] Adam:  
 No, no, no, no, no. Okay. We just sat on stage, took some questions. We showed a trailer that Discovery cut for the show, just sort of like you know a commercial. And that was great because most of them hadn't seen any footage from the show, and some of it was like from like three days before.
 
-[00:09:40] Norm:  
+[00:09:56] Norm:  
 Oh wow!
 
-[00:09:40] Will:  
+[00:09:56] Will:  
 Oh wow!
 
-[00:09:40] Adam:  
+[00:09:57] Adam:  
 That's how up to the minute this was and. Several reporters asked questions of each kid. Like, okay, down the line, telling you this, and again, they were fantastic. They spoke in sound bites.
 
 [00:10:10] Unknown speaker (Will or Adam):  

@@ -1279,10 +1279,10 @@ high stakes.
 [00:34:03] Will:  
 Look, it's important. It makes the whole thing work.
 
-[00:34:03] Adam:  
+[00:34:05] Adam:  
 Yeah.
 
-[00:34:03] Will:  
+[00:34:06] Will:  
 But also, I think the arc of again, like these movies live and die by their characters, and the arc that Yondu gets in the second one is so good. Like you realize that these guys, these Ravagers, are the outcasts, and that Quill didn't just grow up with some guys who are you know galactic dicks, but the dicks of the galactic dicks, and like it sets up a whole world that you didn't know was there. But I like the second one a lot.
 
 [00:34:30] Adam:  

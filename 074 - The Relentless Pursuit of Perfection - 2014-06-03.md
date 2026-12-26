@@ -175,22 +175,22 @@ It's actually a thing that allows him to do it. It allows him to push that to it
 [00:04:29] Norm:  
 And he's still working today.
 
-[00:04:29] Adam:  
+[00:04:31] Adam:  
 Yes,
 
-[00:04:29] Norm:  
+[00:04:31] Norm:  
 doing work with 3D printing.
 
-[00:04:29] Adam:  
+[00:04:33] Adam:  
 Yeah,
 
-[00:04:29] Norm:  
+[00:04:33] Norm:  
 he's amazing in Maya. Apparently,
 
-[00:04:29] Adam:  
+[00:04:35] Adam:  
 really,
 
-[00:04:29] Norm:  
+[00:04:36] Norm:  
 and has computer models and is now experimenting with printing out those 3D models and then painting them.
 
 [00:04:41] Adam:  

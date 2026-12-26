@@ -454,16 +454,16 @@ If you can use cypress for bowls.
 [00:13:40] Adam:  
 The jet wood lathe that I have here, I should show it to you. We did a bowl turning episode on Tested, and I learned from this wonderful woman, and then I finished the bowl on my lathe. Totally sufficient for bowl turning. You should take a look.
 
-[00:13:40] Will:  
+[00:13:58] Will:  
 Oh, you're
 
-[00:13:40] Adam:  
+[00:13:58] Adam:  
 very reasonably priced wood lathe.
 
-[00:13:40] Will:  
+[00:14:01] Will:  
 Okay.
 
-[00:13:40] Adam:  
+[00:14:02] Adam:  
 With variable speed and super plenty powerful for exactly that kind of thing.
 
 [00:14:07] Kayte:  
@@ -910,16 +910,16 @@ Yeah, that’s got to. be really intense too.
 [00:30:44] Will:  
 But I think it's got to be super intense. Like, it's always fun. One of the things when we used to go to the coffee convention, the Specialty Coffee Convention of America, where you have like the world's best baristas making coffee, is the most interesting coffee I've ever had. Is when baristas are showing off for their peers, right?
 
-[00:30:44] Adam:  
+[00:31:01] Adam:  
 [unclear: Yeah, yeah / Yeah].
 
-[00:30:44] Will:  
+[00:31:02] Will:  
 And the same thing happens when you see chefs showing off for their peers or whatever.
 
-[00:30:44] Kayte:  
+[00:31:05] Kayte:  
 Right.
 
-[00:30:44] Will:  
+[00:31:05] Will:  
 And I have to imagine when you see people that are in like the heat of this competition, they're going to leave nothing on the table, and it's either going to be amazing or terrible,
 
 [00:31:12] Adam:  

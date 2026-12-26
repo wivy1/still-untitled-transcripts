@@ -625,16 +625,16 @@ People
 [00:16:30] Simone:  
 like I'm so baffled here in the States. I'd never written a check prior to moving to the States.
 
-[00:16:30] Adam:  
+[00:16:34] Adam:  
 Yeah.
 
-[00:16:30] Simone:  
+[00:16:35] Simone:  
 And it's still like when I was working in Sweden and I would freelance for some American magazines and they would send me a check and I'm like this is going to be just like $50 to my bank to process.
 
-[00:16:30] Adam:  
+[00:16:45] Adam:  
 Right.
 
-[00:16:30] Simone:  
+[00:16:45] Simone:  
 It’s just ridiculous.
 
 [00:16:46] Will:  

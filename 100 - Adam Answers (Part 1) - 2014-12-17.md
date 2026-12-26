@@ -826,16 +826,16 @@ Yeah. And that's a great way to actually. It's a great internship. Is a great wa
 [00:29:13] Will:  
 in some industries. Definitely, like if you're a programmer and your intern has programming skills and could actually be making real, should just be paid.
 
-[00:29:13] Adam:  
+[00:29:20] Adam:  
 Yeah.
 
-[00:29:13] Will:  
+[00:29:21] Will:  
 That's different than somebody who say is a fledgling has a fledgling career desire to be a journalist or to be in film production or something like that and needs to come in and kind of learn how to do stuff.
 
-[00:29:13] Adam:  
+[00:29:31] Adam:  
 Yeah.
 
-[00:29:13] Will:  
+[00:29:32] Will:  
 Because that's not stuff that you learn. You have to learn that on the job.
 
 [00:29:35] Adam:  

@@ -100,7 +100,7 @@ Oh yeah, professionals.
 [00:01:58] Adam:  
 Like I mean, I love those guys.
 
-[00:01:58] Norm:  
+[00:02:20] Norm:  
 If you don't know how to throw a party or host a party in San Diego, of all places, it's Miami is the only other place I would imagine where the people are more pro.
 
 [00:02:27] Adam:  

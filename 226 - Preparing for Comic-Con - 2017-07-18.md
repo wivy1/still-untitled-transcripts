@@ -769,7 +769,7 @@ Yeah I'm totally so. To me, it's just like I wake up. It's like 7:30 every morni
 [00:19:16] Unknown speaker:  
 Wow.
 
-[00:19:16] Adam:  
+[00:19:36] Adam:  
 good friend, and so he's coming to Comic Con. I think this is the first year that I've been to Comic Con with him.
 
 [00:19:42] Norm:  
@@ -838,16 +838,16 @@ And strangely, I felt like a lot of the extra material stuff I saw about Kubo wa
 [00:21:14] Will:  
 I like usually when I watch enough films, effects films at this point, and I know enough about how that stuff works,
 
-[00:21:14] Adam:  
+[00:21:20] Adam:  
 yeah,
 
-[00:21:14] Will:  
+[00:21:20] Will:  
 that I can look at a film and see where the traditional filmmaking, where the digital stuff, where the separation is,
 
-[00:21:14] Adam:  
+[00:21:26] Adam:  
 yeah.
 
-[00:21:14] Will:  
+[00:21:26] Will:  
 And in most of that film, I have, I like those. They are such wizards at stop motion. I have no idea where the digital starts and the traditional ends, and it's astounding.
 
 [00:21:36] Norm:  

@@ -223,13 +223,13 @@ awesome guys.
 [00:07:14] Andy:  
 Yes, both of his incarnations. Yes, they're like avatars of James S. A. Corey.
 
-[00:07:14] Unknown speaker (Adam or Andy):  
+[00:07:19] Unknown speaker (Adam or Andy):  
 Right, right, right,
 
-[00:07:14] Andy:  
+[00:07:21] Andy:  
 yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
 
-[00:07:14] Unknown speaker (Adam or Andy):  
+[00:07:44] Unknown speaker (Adam or Andy):  
 Are you talking about
 
 [00:07:45] Norm:  
@@ -460,16 +460,16 @@ Yeah, you don't have lava tubes, but yes, the moon does have skylights, as they 
 [00:14:59] Adam:  
 I want to tell you after having spent many dozens of hours in Andy's company that hanging out with him is precisely like this.
 
-[00:14:59] Andy:  
+[00:15:07] Andy:  
 Yes,
 
-[00:14:59] Adam:  
+[00:15:07] Adam:  
 you ask.
 
-[00:14:59] Andy:  
+[00:15:08] Andy:  
 It’s that boring.
 
-[00:14:59] Adam:  
+[00:15:08] Adam:  
 You get no. That was the most fun part is that we would get into these weeds, and the people we were working with would just like sit there and be like, " We just have to let him go. We just have to let him go." This,
 
 [00:15:20] Norm:  

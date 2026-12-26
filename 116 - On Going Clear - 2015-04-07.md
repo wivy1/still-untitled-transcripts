@@ -106,10 +106,10 @@ Yeah.
 [00:00:58] Will:  
 So now.
 
-[00:00:58] Adam:  
+[00:01:12] Adam:  
 Going Clear.
 
-[00:00:58] Will:  
+[00:01:13] Will:  
 Do you have a segue for this, Norm?
 
 [00:01:14] Norm:  

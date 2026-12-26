@@ -403,19 +403,19 @@ all the way through? I've seen many parts of them, but I haven't sat through a s
 [00:07:03] Norm:  
 What? Goldeneye is great,
 
-[00:07:03] Adam:  
+[00:07:04] Adam:  
 really.
 
-[00:07:03] Will:  
+[00:07:05] Will:  
 Goldeneye is amazing,
 
-[00:07:03] Norm:  
+[00:07:06] Norm:  
 and Goldeneye it's Martin Campbell, the director who also directed Casino Royale.
 
-[00:07:03] Adam:  
+[00:07:10] Adam:  
 Okay,
 
-[00:07:03] Norm:  
+[00:07:11] Norm:  
 so he directed two reboots of Bond movies.
 
 [00:07:14] Will:  
@@ -919,16 +919,16 @@ So it's your impression of Matt, Matt Damon. Okay.
 [00:15:42] Norm:  
 Plot aside, just the promise of Matthew McConaughey and Woody Harrelson, and a lot of the show is them in the cars,
 
-[00:15:42] Adam:  
+[00:15:49] Adam:  
 yeah,
 
-[00:15:42] Norm:  
+[00:15:49] Norm:  
 driving because it's Louisiana, it's the South. They have to drive everywhere. And just their dialogue in cars and having these massive presences
 
-[00:15:42] Adam:  
+[00:15:56] Adam:  
 Yeah.
 
-[00:15:42] Norm:  
+[00:15:56] Norm:  
 of them. They're both larger than life actors, but to go against each other and then be foils for each other, and for it to work, is what makes the show.
 
 [00:16:03] Adam:  
@@ -946,13 +946,13 @@ It's so good. He, I yeah. I don't want to spoil that, but
 [00:16:15] Norm:  
 well, we can spoil. Yeah, the premise. The premise, as we'll talk about, is Louisiana State Detectives, but the murder mystery that you were watching them solve for the main plot of the story is 1995.
 
-[00:16:15] Adam:  
+[00:16:25] Adam:  
 Right.
 
-[00:16:15] Norm:  
+[00:16:26] Norm:  
 And so that itself is world building. They're for callback 1995. There Clinton references.
 
-[00:16:15] Adam:  
+[00:16:32] Adam:  
 I mean, I will tell you, watching the third episode, I couldn't figure out because Louisiana is all like I was like, am I watching something from the '50s?
 
 [00:16:40] Will:  
@@ -1060,19 +1060,19 @@ I it felt like okay, so we're inculcating my boys with some really good old movi
 [00:19:18] Will:  
 yeah,
 
-[00:19:18] Norm:  
+[00:19:19] Norm:  
 Seven is pop Fincher thriller at his perfect moment. You have to introduce your kids to Seven before Zodiac. Cause Zodiac, you need to,
 
-[00:19:18] Adam:  
+[00:19:27] Adam:  
 oh yeah,
 
-[00:19:18] Norm:  
+[00:19:28] Norm:  
 have digested Fincher,
 
-[00:19:18] Adam:  
+[00:19:29] Adam:  
 yes,
 
-[00:19:18] Norm:  
+[00:19:29] Norm:  
 but Zodiac is the perfect the movie he wanted to make.
 
 [00:19:33] Adam:  

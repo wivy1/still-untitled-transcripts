@@ -58,13 +58,13 @@ And in adding to the lore, I love that you read an interview where you're talkin
 [00:01:48] Evan:  
 Yeah. Yeah.
 
-[00:01:48] Adam:  
+[00:01:57] Adam:  
 And you. It must be incredible. You're a fan of the franchise, but to go in and realize that you get to actually
 
-[00:01:48] Evan:  
+[00:02:04] Evan:  
 Yeah.
 
-[00:01:48] Adam:  
+[00:02:05] Adam:  
 come up with stuff deep in its history - that's that will grid onto what's already happened.
 
 [00:02:11] Evan:  

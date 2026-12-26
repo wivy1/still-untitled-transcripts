@@ -658,16 +658,16 @@ as an employer. Yeah, as an employer, when I have an employee who's interested, 
 [00:21:50] Will:  
 But the other benefit of talking about stuff with people, especially when you're in a great work environment,
 
-[00:21:50] Adam:  
+[00:21:55] Adam:  
 yeah,
 
-[00:21:50] Will:  
+[00:21:55] Will:  
 is that you level up. Like getting other people's feedback on the stuff that you're doing,
 
-[00:21:50] Adam:  
+[00:22:00] Adam:  
 yeah,
 
-[00:21:50] Will:  
+[00:22:01] Will:  
 almost always is a positive. Even if you'd end up not agreeing with them, it means you think about it more and think about it in a different way. So that communication is is at least for me. Unbelievably valuable.
 
 [00:22:12] Adam:  

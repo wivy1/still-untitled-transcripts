@@ -1240,16 +1240,16 @@ Is murdered. She doesn't die.
 [00:32:40] Norm:  
 They ski. There. So there's one more Daniel Craig Bond film coming out, and I think director is Cary Fukunaga, who did directed the whole first season of True Detective.
 
-[00:32:40] Adam:  
+[00:32:51] Adam:  
 Oh, okay.
 
-[00:32:40] Norm:  
+[00:32:51] Norm:  
 He was the one that was going to direct the It film. He did the soldier child soldiers movie for Netflix, a Beast of something nation. But my point is, who was going to direct the Bond film was Danny Boyle,
 
-[00:32:40] Adam:  
+[00:33:05] Adam:  
 right?
 
-[00:32:40] Norm:  
+[00:33:06] Norm:  
 Director of Slumdog Millionaire,
 
 [00:33:09] Adam:  
@@ -1375,16 +1375,16 @@ wow, that's so true,
 [00:35:53] Adam:  
 totally true. Speaking of music, a couple things happened. The Super Bowl happened since the last we talked to each other.
 
-[00:35:53] Will:  
+[00:36:00] Will:  
 Oh gosh, yeah,
 
-[00:35:53] Adam:  
+[00:36:01] Adam:  
 and not that that was significant to me because I didn't watch the game, but as part of all of the folderol about who was going to play the halftime show,
 
-[00:35:53] Will:  
+[00:36:13] Will:  
 Yeah.
 
-[00:35:53] Adam:  
+[00:36:13] Adam:  
 I went back and watched Prince's halftime show for the Super Bowl in I think '04.
 
 [00:36:17] Will:  
@@ -1504,16 +1504,16 @@ I didn't know that part, so I'm glad you. Glad you clarified it.
 [00:39:13] Adam:  
 Guillermo, I follow Guillermo del Toro on Twitter, and he was very vocal about saying these cinematography and editing are not ancillary to film. They are, he says, they are cinema itself.
 
-[00:39:13] Will:  
+[00:39:25] Will:  
 The core process.
 
-[00:39:13] Adam:  
+[00:39:26] Adam:  
 Things that don't exist in right. But then apparently there's some elaboration that they're going to cut those award receptions down and put them in the regular broadcast. They're just not going to air them live, so which is still problematic and bullshit.
 
-[00:39:13] Will:  
+[00:39:40] Will:  
 So look.
 
-[00:39:13] Adam:  
+[00:39:40] Adam:  
 I agree.
 
 [00:39:41] Will:  

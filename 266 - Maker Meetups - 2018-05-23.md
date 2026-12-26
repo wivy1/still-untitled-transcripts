@@ -328,16 +328,16 @@ they that has a rabid and dedicated fandom and ecosystem. Yeah,
 [00:07:52] Will:  
 well, and in a way that like video games are more egalitarian now than they have been since the '80s or '90s. But it's still you know depending on the type of game you want, it's a big investment to make a game. A board game is something that you can take dice and paper and cards,
 
-[00:07:52] Adam:  
+[00:08:09] Adam:  
 yeah,
 
-[00:07:52] Will:  
+[00:08:09] Will:  
 and you know do your basic design for practically nothing,
 
-[00:07:52] Adam:  
+[00:08:14] Adam:  
 totally,
 
-[00:07:52] Will:  
+[00:08:14] Will:  
 and just you know practice and figure out what your game is. So yeah, it's good stuff.
 
 [00:08:19] Norm:  
@@ -763,16 +763,16 @@ So inspiring.
 [00:24:22] Will:  
 Hey, shout out to the R2 and BB-8 builders clubs because they are always there in force.
 
-[00:24:22] Adam:  
+[00:24:27] Adam:  
 They are,
 
-[00:24:22] Will:  
+[00:24:27] Will:  
 and the thing that they do is magic. Like if you want to smile a lot, I have. This is the closest I've ever felt to being inside your Chewbacca costume. But if you walk around and follow some people driving R2's,
 
-[00:24:22] Adam:  
+[00:24:39] Adam:  
 yeah.
 
-[00:24:22] Will:  
+[00:24:40] Will:  
 And then, then like the the hit that they get from kids and adults too, but mostly kids.
 
 [00:24:46] Adam:  

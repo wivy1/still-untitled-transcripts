@@ -673,13 +673,13 @@ No, no, no, no. Like ESPN, the networks,
 [00:23:40] Unknown:  
 Oh, right, yeah.
 
-[00:23:40] Will:  
+[00:23:42] Will:  
 the networks have changed the way that they're doing like on sports stuff. They're now using the full width of the screen,
 
-[00:23:40] Adam:  
+[00:23:49] Adam:  
 right?
 
-[00:23:40] Will:  
+[00:23:49] Will:  
 Whereas for a long time on ESPN, if you watched a football game, the overlays would be four three, and then there'd just be some extra stuff, extra video on the side. Yeah. Have you guys changed how you're shooting the show to take advantage of HD? Did that happen a long time ago?
 
 [00:24:02] Adam:  

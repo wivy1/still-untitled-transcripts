@@ -1171,16 +1171,16 @@ Yes, especially that final fight.
 [00:26:41] Ben:  
 Yeah, I saw a guy get into it with the ticket taker after.
 
-[00:26:41] Adam:  
+[00:26:44] Adam:  
 Oh really?
 
-[00:26:41] Ben:  
+[00:26:45] Ben:  
 You sent me into a three. Oh, I'm sorry. We should have started with where I saw the movie. I saw it at the Grove theaters in Los Angeles with a grown up adult named Humphrey Ker.
 
-[00:26:41] Will:  
+[00:26:56] Will:  
 Okay.
 
-[00:26:41] Ben:  
+[00:26:57] Ben:  
 And so coming out of it, this guy was like, " You sent me into a 3D picture without the glasses." And and the ticket taker was just like, " Yeah, okay."
 
 [00:27:07] Norm:  

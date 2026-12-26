@@ -322,13 +322,13 @@ a lot of hours, years, yeah,
 [00:08:33] Adam:  
 a lot of years. So he's listening to make sure I'm hitting every word. There's a couple of times when I might not use a contraction that's written because the flow is better, but for the most part, it is word for word, and he's helping make sure of that. It's also I've noticed some things about the way I write. Boy, do I like clause-heavy sentences.
 
-[00:08:33] Will:  
+[00:08:52] Will:  
 Oh,
 
-[00:08:33] Unknown speaker:  
+[00:08:53] Unknown speaker:  
 You need to pause strategically when you’re reading.
 
-[00:08:33] Adam:  
+[00:08:56] Adam:  
 Like sometimes you have to like, oh, I can't start on this tone because I'm going to have to ride three tones up to get to the ending to make the flourish happen. There's a lot of negotiating you have to do with how you write versus how you speak.
 
 [00:09:07] Will:  
@@ -781,16 +781,16 @@ But it really did feel a bit like a dream that I had this opportunity to come an
 [00:30:04] Adam:  
 which was such. I mean, I spent a lot of time in that building in the Eisenhower Building.
 
-[00:30:04] Steph:  
+[00:30:08] Steph:  
 Yeah.
 
-[00:30:04] Adam:  
+[00:30:08] Adam:  
 Tom Tom Kalil. Yeah. Yeah. Yeah. Tom Kalil, who's
 
-[00:30:04] Steph:  
+[00:30:11] Steph:  
 my boss,
 
-[00:30:04] Adam:  
+[00:30:12] Adam:  
 whose pickup line is " Have you considered public service?" It's such an inspiring place to be. I was there at the end of 2016 as everyone was wrapping up, and no one was behaving like they were wrapping up. That is a was an incredibly dedicated team of individuals trying to in every way trying to make the world, world better.
 
 [00:30:32] Steph:  

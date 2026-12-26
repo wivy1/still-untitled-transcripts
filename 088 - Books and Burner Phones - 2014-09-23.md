@@ -193,16 +193,16 @@ And TV art stuff, but it's not like appointment every night. You don't. It's not
 [00:03:37] Will:  
 For - I mean, for us, we've had a TiVo since the dawn of time.
 
-[00:03:37] Adam:  
+[00:03:39] Adam:  
 Yeah.
 
-[00:03:37] Will:  
+[00:03:40] Will:  
 It's since TiVo was a thing, I, my wife was like, " Hey, you got to get one of those." It's the first time she ever said that about TV electronics. So I went straight down to Best Buy and dropped the dropped $300.
 
-[00:03:37] Adam:  
+[00:03:48] Adam:  
 Right.
 
-[00:03:37] Will:  
+[00:03:49] Will:  
 But like TV has become a thing that I do on a schedule. Right. But it's my schedule. Like I watch an hour of TV twice a week, and then that's it. No, it's not something I just have on.
 
 [00:03:59] Adam:  

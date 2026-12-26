@@ -250,10 +250,10 @@ But again, without watching it, I can't really comment on the process.
 [00:05:44] Norm:  
 Yeah, it really feels like they're afraid people are going to get bored and turn it off. It also feels like the type of thing that it's ripe for. Putting on DVD and putting in classrooms
 
-[00:05:44] Adam:  
+[00:06:03] Adam:  
 Right.
 
-[00:05:44] Norm:  
+[00:06:03] Norm:  
 for kids to watch
 
 [00:06:04] Will:  
@@ -649,16 +649,16 @@ yeah, yeah, or models.
 [00:14:01] Will:  
 We're surrounded by all of these things, right?
 
-[00:14:01] Norm:  
+[00:14:02] Norm:  
 Right, exactly. And you have many,
 
-[00:14:01] Adam:  
+[00:14:05] Adam:  
 and you're right because those are three very good categories.
 
-[00:14:01] Norm:  
+[00:14:08] Norm:  
 So I have my things on the list.
 
-[00:14:01] Will:  
+[00:14:13] Will:  
 Well, it's good that somebody's prepared. I don't. I so I have unsuccessfully tried to become a minimalist over the last few years. So I have been actively trying to not acquire new things.
 
 [00:14:23] Adam:  
@@ -1117,13 +1117,13 @@ yes,
 [00:24:38] Norm:  
 does your list change?
 
-[00:24:38] Adam:  
+[00:24:40] Adam:  
 Oh yeah, all the time.
 
-[00:24:38] Norm:  
+[00:24:41] Norm:  
 And are there things that you feel like you're going to replace because it's not good enough?
 
-[00:24:38] Adam:  
+[00:24:45] Adam:  
 Ah I have a really well. There's always stuff that I'm going to replace because it's not good enough, but it's that list gets smaller and smaller. I have a fourth category, which is things from the world that I've always wanted. Like last year, I picked up a Curta hand computer. Did we do a piece on the Curta computer?
 
 [00:25:04] Unknown speaker:  
