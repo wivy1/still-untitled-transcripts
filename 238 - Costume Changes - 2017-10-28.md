@@ -230,7 +230,7 @@ In terms of size,
 yeah, or size or stature.
 
 [00:05:03] Adam:  
-So it's. I think it seats about 4,000, but because of the way the structure of this performance they block off some sections that can't see properly. So I think we had 3,600 in the hall.
+So I think it seats about 4,000, but because of the way the structure of this performance they block off some sections that can't see properly. So I think we had 3,600 in the hall.
 
 [00:05:03] Norm:  
 All right.
@@ -242,7 +242,7 @@ It was a lively hall. You can really hear the audience from the stage. That is i
 And for your emceeing purposes, it was very interactive.
 
 [00:05:25] Adam:  
-It was, and I so right. I dressed up in costume because I have costumes from all of Michael's movies.
+It was, and so right. I dressed up in costume because I have costumes from all of Michael's movies.
 
 [00:05:25] Will:  
 Of course,

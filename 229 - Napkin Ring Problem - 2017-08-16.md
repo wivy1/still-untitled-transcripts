@@ -641,7 +641,7 @@ The thing I was going to point out was my favorite spacesuit in film, and I wore
 Really?
 
 [00:16:49] Adam:  
-and it is it's it is a full complete hard suit that you can put on like NASA's hard suit in that it's all ball bearing joints and all the ball bearing joints are 3D printed.
+and it is a full complete hard suit that you can put on like NASA's hard suit in that it's all ball bearing joints and all the ball bearing joints are 3D printed.
 
 [00:17:17] Norm:  
 Yep,

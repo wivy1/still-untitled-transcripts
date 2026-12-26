@@ -626,7 +626,7 @@ Okay, that's awesome.
 It delivers the promise of that scene.
 
 [00:16:47] Adam:  
-yeah, but what I wanted to point out was that I found a there was a story that that was making the rounds yesterday of Michael B. Jordan going to a sneaker shop in L. A. And going sneaker shopping as
+yeah, but what I wanted to point out was that I found a there was a story that was making the rounds yesterday of Michael B. Jordan going to a sneaker shop in L. A. And going sneaker shopping as
 
 [00:16:49] Norm:  
 In New York.

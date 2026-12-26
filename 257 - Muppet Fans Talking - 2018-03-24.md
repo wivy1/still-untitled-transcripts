@@ -611,7 +611,7 @@ The best thing that has come out of every learning I've had about the Muppets an
 well, they're constantly dicks to each other in this low but in a loving, sweet way.
 
 [00:18:25] Will:  
-Yeah, totally. Yeah, but I mean, it's like you tell you can tell like we've all worked in places where the environment's a little bit toxic and like people are kind of low key shitty to each other all the time, and this is the exact opposite of that.
+Yeah, totally. Yeah, but I mean, it's like you can tell like we've all worked in places where the environment's a little bit toxic and like people are kind of low key shitty to each other all the time, and this is the exact opposite of that.
 
 [00:18:38] Adam:  
 Completely true.

@@ -161,7 +161,7 @@ Really, I've not touched it. I don't dare to touch things here.
 You can touch it all.
 
 [00:03:29] Norm:  
-So that afternoon, there was the we went to a party.
+So that afternoon, we went to a party.
 
 [00:03:34] Adam:  
 Bill Prady’s party.
@@ -170,7 +170,7 @@ Bill Prady’s party.
 Bill Prady’s party, which is a really fun gathering of a lot of like the friends you mentioned.
 
 [00:03:39] Adam:  
-It's most of it's the place where yeah. Besides w00tstock, that's where I catch up with all my favorite people,
+It's the place where yeah. Besides w00tstock, that's where I catch up with all my favorite people,
 
 [00:03:45] Norm:  
 and it was really funny because you know you have a lot of people you gotta say hi to. The tested team, we kind of huddled together and ate our desserts
@@ -179,7 +179,7 @@ and it was really funny because you know you have a lot of people you gotta say 
 Yeah.
 
 [00:03:45] Norm:  
-and like oh look that's that that person what's that person's name again oh my god that's the actor from that one TV show and then this year it was really funny because Danica was there and she spent a good so we're all hanging out. And then some people walk into the party and leave the party throughout. Right, it's a three-hour event, right? And at one point, Nichelle Nichols walks in.
+and like oh look that's that person what's that person's name again oh my god that's the actor from that one TV show and then this year it was really funny because Danica was there and she spent a good so we're all hanging out. And then some people walk into the party and leave the party throughout. Right, it's a three-hour event, right? And at one point, Nichelle Nichols walks in.
 
 [00:04:13] Adam:  
 Lieutenant Uhura from the original Star Trek series.
