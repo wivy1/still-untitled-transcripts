@@ -352,11 +352,11 @@ So, speaking of process, how do those makers make these parts? Do they wait for 
 [00:15:09] Adam:  
 Sometimes they do, and sometimes they don't. Fascinatingly, there was a guy selling. What do you call the vents? There's six vents
 
-[00:15:18] Unknown speaker (Jeremy, Norm or Adam):  
-on the rear. On the rear of the Falcon
+[00:15:18] Jeremy Williams:  
+on the rear.
 
 [00:15:19] Norm:  
-exhaust.
+On the rear of the Falcon, exhaust.
 
 [00:15:20] Adam:  
 There was a guy selling aftermarket 3D printed and acid etched kits for those vents long before they showed up in the DeAgostini kits because they showed up in like issue 96 or something. So before anyone had seen them, there was a kit, and the kit is crisper and tighter and much more beautiful than what came with them.
