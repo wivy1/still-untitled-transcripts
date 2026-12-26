@@ -752,7 +752,7 @@ Chips. fush and chups,
 fush and chups, and we ended up. We drove the 45 minutes up to his farm and back on a random Thursday afternoon, and just had the loveliest conversation in the middle of the day, outside of rush hour. Just
 
 [00:34:14] Greg:  
-yeah, that's [unclear: Richard Wayne / Richard’s point].
+yeah, that's Richard’s point.
 
 [00:34:14] Adam:  
 Yeah,
