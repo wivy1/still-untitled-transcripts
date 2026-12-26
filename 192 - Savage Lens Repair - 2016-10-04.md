@@ -935,7 +935,7 @@ yeah, a burgeoning up and coming rapper, I guess is what you’d say
 yeah,
 
 [00:24:49] Adam:  
-because they're not drawing attention to themselves, just doing the scene. And Glover, in his own show, he's a very interesting, conflicted character. He's a ne’er-do-well. He's trying to do right by his baby mama and his kid and his friends and his relatives and [speaker unclear: Will / Adam] His parents, his relationship with his parents, totally fascinating.
+because they're not drawing attention to themselves, just doing the scene. And Glover, in his own show, he's a very interesting, conflicted character. He's a ne’er-do-well. He's trying to do right by his baby mama and his kid and his friends and his relatives and his parents, his relationship with his parents, totally fascinating.
 
 [00:25:09] Will:  
 Oh yeah,
@@ -1199,7 +1199,7 @@ We just completed my costume for New York Comic Con.
 You just completed your  [speaker unclear: Will / Norm] costume.
 
 [00:31:45] Will:  
-[speaker unclear: Norm / Will] It is so good.
+It is so good.
 
 [00:31:46] Adam:  
 Yeah, Will freaked out.
