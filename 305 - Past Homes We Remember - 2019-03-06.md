@@ -866,7 +866,10 @@ That gives me the most amount of control over depth of field.
 It's funny. I have a photo book that my aunt, who is a photographer, gave me in like 1984, probably. That's like the Kodak Guide to Amateur Photography. It has little pages on each thing, and the first thing it tells you is look: always set your shutter priority. You never. You want to avoid this depth of field business.
 
 [00:25:23] Adam then Will:  
-Oh yeah, yeah, yeah. Keep your entire shot in focus.
+Oh yeah, yeah, yeah.
+
+[00:25:23] Will:  
+Keep your entire shot in focus.
 
 [00:25:25] Norm:  
 Well, they weren't posting to Instagram, were they?
