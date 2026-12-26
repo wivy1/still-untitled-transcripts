@@ -170,7 +170,7 @@ Yeah, it's one of the duos.
 It was one of those like Deep Impact Armageddon style. But
 
 [00:03:39] Will:  
-[unclear: I still / Batman versus the Grand] Captain America Civil War.
+Batman versus Superman, Captain America: Civil War.
 
 [00:03:42] Norm:  
 I still think Pleasantville and Truman Show, as because Truman Show, even though it is about you know live streaming and broadcasting your life, it was about the picturesque you know mid century life.

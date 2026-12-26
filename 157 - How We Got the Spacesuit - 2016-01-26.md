@@ -188,7 +188,7 @@ Okay,
 the one off the 405, 10 miles before the Staples Center, that one was a Denny's. Holy shit, that one was so bad.
 
 [00:06:06] Will:  
-[unclear: Denny’s bathroom / Yeah, Denny’s bathrooms are good].
+Yeah, Denny’s bathroom’s not good.
 
 [00:06:08] Unknown speaker:  
 Oh man.
