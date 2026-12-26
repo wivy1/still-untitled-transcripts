@@ -875,7 +875,7 @@ Out the windows,
 Out the windows, the skylines when Dorothy opens and goes to Oz. The trees in the background. These are the backdrops, and there's a company in LA that bought hundreds of these from MGM from the studios to restore them. And there's a project to try to send them to universities and send them to museums for free, just for shipping, just to make sure that they're shared with you know production design classes,
 
 [00:40:12] Unknown speaker (Norm or Adam):  
-[art classes / Oh, that's amazing.]
+Oh, that's amazing.
 
 [00:40:12] Norm:  
 Include some links. Links below, but watching these old films makes me want to appreciate that these Hollywood backings.
