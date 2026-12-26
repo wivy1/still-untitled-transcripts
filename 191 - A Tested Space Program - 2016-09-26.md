@@ -298,7 +298,7 @@ That’s awesome. Now in the lead up to this mission, you also visited Tom in hi
 [00:11:36] Adam:  
 Yes, yeah.
 
-[00:11:36] Norm:  
+[00:11:43] Norm:  
 about the building and planning about his work. How much does he live in this environment? You know during construction, like you know if a kid builds a playhouse or a treehouse, it is someplace they sleep in and [unclear: cocot / culke / colcate] themselves in, and embed themselves in.
 
 [00:11:57] Adam:  

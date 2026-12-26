@@ -850,7 +850,7 @@ Yeah, well, when I was when I was going over this stuff, it was this weird, weir
 [00:31:25] Unknown speaker:  
 Of course.
 
-[00:31:25] Dan:  
+[00:31:36] Dan:  
 and that was interesting to me. Maybe not to anyone else, but I did annotate a lot of the cartoons in that also.
 
 [00:31:46] Will:  

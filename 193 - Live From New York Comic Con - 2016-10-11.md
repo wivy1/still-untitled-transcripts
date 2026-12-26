@@ -601,7 +601,7 @@ A computer core, and it turns out fans figured out that it was an ice cream make
 [00:15:52] John Scalzi:  
 Right, right.
 
-[00:15:52] Adam:  
+[00:16:11] Adam:  
 But they found a group of people, and they do it together.
 
 [00:16:13] John Scalzi:  

@@ -424,10 +424,10 @@ all the Fast and the Furious movies. Really,
 [00:08:53] Adam:  
 I don't know if people realize that Stallone wrote Rocky and invented that genre of triumph over adversity film. And to be clear, he wrote it and kept on peddling it around, knowing it would be his vehicle, and turned down $1 million to sell the script without him attached.
 
-[00:08:53] Will:  
+[00:09:11] Will:  
 Wow,
 
-[00:08:53] Adam:  
+[00:09:11] Adam:  
 because he knew it was his vehicle.
 
 [00:09:13] Will:  

@@ -130,7 +130,7 @@ Well, I guess I would say that you know I'm not a native to the digital world. T
 [00:08:26] Will:  
 Boondoggle.
 
-[00:08:26] Tom:  
+[00:08:51] Tom:  
 yeah a tautological cycle, right? It didn't really flying toilet.
 
 [00:08:58] Simone:  
