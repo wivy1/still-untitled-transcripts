@@ -119,7 +119,7 @@ When I lived in Tennessee in the sub in the deep suburbs in the real suburbs, no
 Nice,
 
 [00:02:43] Will:  
-like I was dragging. And this wasn't we fancy wheeled cans; it was like the metal banging cans.
+like I was dragging. And this wasn't fancy wheeled cans; it was like the metal banging cans.
 
 [00:03:02] Adam:  
 At that point, you're making his morning.

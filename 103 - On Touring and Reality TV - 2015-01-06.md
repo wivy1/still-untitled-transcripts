@@ -497,7 +497,7 @@ So you talk about maybe microphones.
 But I will say that it helps when you can hear. Yeah. So we've talked, and I talked to my sound guy about this. That the next time we play some stadiums, we'll probably play some contact mics out and feed them back through my monitors so I can actually get some crowd feedback.
 
 [00:11:26] Norm:  
-You don't hear all the farts.
+I don't hear all the farts.
 
 [00:11:28] Adam:  
 It really is true. It really is. Norm's referencing. We could make the whole audience make fart noises for a very specific.
