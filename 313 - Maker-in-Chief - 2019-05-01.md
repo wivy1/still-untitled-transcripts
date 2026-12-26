@@ -580,10 +580,10 @@ She moved out here, right?
 [00:17:17] Adam:  
 Well, she's moving out here very soon to work here.
 
-[00:17:17] Unknown speaker:  
+[00:17:21] Unknown speaker:  
 Oh, awesome!
 
-[00:17:17] Adam:  
+[00:17:22] Adam:  
 Yes, because it's time. We realized we're just going to spend a year working together
 
 [00:17:25] Steph:  

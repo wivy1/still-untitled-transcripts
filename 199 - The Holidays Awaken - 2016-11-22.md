@@ -865,10 +865,10 @@ okay.
 [00:17:11] Will:  
 I we're all the way through season five of West Wing now,
 
-[00:17:11] Unknown speaker:  
+[00:17:15] Unknown speaker:  
 um,
 
-[00:17:11] Will:  
+[00:17:15] Will:  
 and it's bad, but it's still better than almost anything else.
 
 [00:17:19] Adam:  
@@ -1342,13 +1342,13 @@ Sushi. Yeah, I think they've got those too.
 [00:26:41] Norm:  
 The best thing about those is you can't use them to window shop. You can't use them as showrooms.
 
-[00:26:41] Adam:  
+[00:26:47] Adam:  
 Right.
 
-[00:26:41] Norm:  
+[00:26:48] Norm:  
 You know how people complain, right? Like you go to a Best Buy, you go to a bookstore, and people just have their phones out and scan Amazon. You go to these stores. There are no websites.
 
-[00:26:41] Adam:  
+[00:26:56] Adam:  
 No,
 
 [00:26:56] Will:  
@@ -1360,10 +1360,10 @@ imported
 [00:26:57] Will:  
 at one of those Japanese stores one time that looked like it was like cel-shaded.
 
-[00:26:57] Adam:  
+[00:27:02] Adam:  
 Yeah,
 
-[00:26:57] Will:  
+[00:27:03] Will:  
 so it was like a messenger bag that was all yeah it was it's those are great
 
 [00:27:07] Adam:  

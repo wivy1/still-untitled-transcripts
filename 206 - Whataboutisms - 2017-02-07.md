@@ -52,16 +52,16 @@ No, no. We pretty much feel like you're in the family now. Yeah.
 [00:01:06] Norm:  
 So first of all, we apologize. We
 
-[00:01:06] Adam:  
+[00:01:09] Adam:  
 I'm sorry.
 
-[00:01:06] Norm:  
+[00:01:09] Norm:  
 haven't been recording for a couple
 
-[00:01:06] Adam:  
+[00:01:10] Adam:  
 I apologize.
 
-[00:01:06] Norm:  
+[00:01:11] Norm:  
 weeks because of travels, the holidays,
 
 [00:01:14] Adam:  
@@ -445,13 +445,13 @@ Like the article that I read about entrepreneurs who look for kickstarters that 
 [00:18:14] Norm:  
 yeah,
 
-[00:18:14] Adam:  
+[00:18:16] Adam:  
 jump in before. That's the worst. That makes me really angry.
 
-[00:18:14] Norm:  
+[00:18:20] Norm:  
 Yeah.
 
-[00:18:14] Adam:  
+[00:18:21] Adam:  
 But I, if it's for your personal use and you want to see something made in a different material, I think that's totally reasonable.
 
 [00:18:27] Simone:  

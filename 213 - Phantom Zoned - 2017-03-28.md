@@ -571,13 +571,13 @@ Cool. Well, that's as good a place as any to wrap it up. I think.
 [00:32:12] Adam:  
 I think so.
 
-[00:32:12] Norm:  
+[00:32:14] Norm:  
 Adam, we can't wait for you to come back.
 
-[00:32:12] Adam:  
+[00:32:17] Adam:  
 Me too.
 
-[00:32:12] Norm:  
+[00:32:19] Norm:  
 Yes. Don't try to open all your packages in your 24 hours.
 
 [00:32:24] Will:  

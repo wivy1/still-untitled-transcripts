@@ -424,16 +424,16 @@ and then you pointed, and I was like, " Do I have a lava tube on my shirt?
 [00:12:29] Andy:  
 Yes. So lava tubes. A lot of people talk about that. The idea of both Mars and the Moon have lava tubes, and the idea
 
-[00:12:29] Adam:  
+[00:12:36] Adam:  
 does the Moon? I didn't know.
 
-[00:12:29] Andy:  
+[00:12:37] Andy:  
 Yeah, oh, absolutely.
 
-[00:12:29] Adam:  
+[00:12:38] Adam:  
 Oh,
 
-[00:12:29] Andy:  
+[00:12:38] Andy:  
 yes.
 
 [00:12:39] Adam:  

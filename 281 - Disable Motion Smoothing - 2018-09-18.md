@@ -127,16 +127,16 @@ and it was super. The Corning was an amazing company to work for. They're an ama
 [00:05:06] Norm:  
 Because by virtue of you doing a commercial and working for someone in the first place as work for hire,
 
-[00:05:06] Adam:  
+[00:05:11] Adam:  
 right?
 
-[00:05:06] Norm:  
+[00:05:11] Norm:  
 There is already that power dynamic,
 
-[00:05:06] Adam:  
+[00:05:13] Adam:  
 right?
 
-[00:05:06] Norm:  
+[00:05:13] Norm:  
 The creative versus.
 
 [00:05:15] Adam:  
@@ -463,10 +463,10 @@ The David Lynch one.
 [00:16:29] Will:  
 Yeah. And I hadn't watched it. I hadn't watched it since HD was a thing.
 
-[00:16:29] Adam:  
+[00:16:33] Adam:  
 Yeah.
 
-[00:16:29] Will:  
+[00:16:33] Will:  
 Because the version I had was on DVD, so I'd gotten a Blu Ray and I sat put it in, watched it, and man, that that movie is a completely different to me now than it was the last time I watched it.
 
 [00:16:44] Adam:  
@@ -550,13 +550,13 @@ always
 [00:19:38] Adam:  
 yeah
 
-[00:19:38] Will:  
+[00:19:39] Will:  
 demo mode 100% of the time.
 
-[00:19:38] Adam:  
+[00:19:40] Adam:  
 Yeah,
 
-[00:19:38] Will:  
+[00:19:40] Will:  
 when you try to, in fact, actually most of the time when you buy a new TV and turn it on, now it says, " Hey, is this for the showroom or is this for your house?"
 
 [00:19:46] Adam:  

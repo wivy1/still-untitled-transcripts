@@ -442,10 +442,10 @@ Exactly.
 [00:11:43] Will:  
 The thing I would say is that that transition from 2D to 3D that that uncooked meatloaf asked about,
 
-[00:11:43] Adam:  
+[00:11:49] Adam:  
 yeah,
 
-[00:11:43] Will:  
+[00:11:49] Will:  
 is just something that comes with practice and doing it a lot. I think.
 
 [00:11:52] Adam:  

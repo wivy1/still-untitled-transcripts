@@ -775,13 +775,13 @@ What
 [00:13:54] Will:  
 you watched the second episode?
 
-[00:13:54] Norm:  
+[00:13:55] Norm:  
 You watched the third episode.
 
-[00:13:54] Adam:  
+[00:13:56] Adam:  
 I watched the third episode.
 
-[00:13:54] Norm:  
+[00:13:58] Norm:  
 You skipped way ahead because you watched the episode called "In the Locked Room."
 
 [00:14:02] Will:  

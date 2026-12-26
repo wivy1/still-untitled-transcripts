@@ -220,16 +220,16 @@ And Midge's apartment is in a. Fictitious building over in North Beach. There's 
 [00:08:13] Norm:  
 Okay,
 
-[00:08:13] Adam:  
+[00:08:14] Adam:  
 it's literally at the corner of Fort Mason on the water.
 
-[00:08:13] Norm:  
+[00:08:18] Norm:  
 Hmm.
 
-[00:08:13] Adam:  
+[00:08:19] Adam:  
 There's no housing.
 
-[00:08:13] Norm:  
+[00:08:20] Norm:  
 Yeah, yeah, right, right, right.
 
 [00:08:21] Adam:  

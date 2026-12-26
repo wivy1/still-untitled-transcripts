@@ -1114,16 +1114,16 @@ And it's not even that big. This is an Abarth. It's a tiny little car.
 [00:28:50] Adam:  
 Yeah, but it does have some power.
 
-[00:28:50] Will:  
+[00:28:52] Will:  
 Oh yeah.
 
-[00:28:50] Adam:  
+[00:28:52] Adam:  
 You - I think in modern cars you can no longer grind the gears. I think they're too smart for that. 
 
-[00:28:50] Will:  
+[00:28:57] Will:  
 Really.
 
-[00:28:50] Adam:  
+[00:28:57] Adam:  
 The moment you get into a wrong arrangement, the car just shuts down.
 
 [00:29:00] Will:  

@@ -169,13 +169,13 @@ Because they had built out a full promenade from Deep Space Nine. It was a bar. 
 [00:06:06] Ryan:  
 I have to admit, even though it's no secret, sci-fi is not my highest on my list.
 
-[00:06:06] Adam:  
+[00:06:09] Adam:  
 Not my jam,
 
-[00:06:06] Ryan:  
+[00:06:10] Ryan:  
 Not my jam. but I definitely actually I remember going to that a couple times actually because whenever people came in town,
 
-[00:06:06] Adam:  
+[00:06:17] Adam:  
 yeah, someone to take them to.
 
 [00:06:18] Ryan:  

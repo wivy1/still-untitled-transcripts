@@ -556,13 +556,13 @@ Moon also has some really lovely designs,
 [00:15:57] Norm:  
 and all of that is. Some of that's so impractical for the purposes of NASA,
 
-[00:15:57] Unknown speaker:  
+[00:16:02] Unknown speaker:  
 Yeah.
 
-[00:15:57] Norm:  
+[00:16:02] Norm:  
 mostly because there's no real need to have a spacesuit in the real world that a person gets them by themselves.
 
-[00:15:57] Unknown speaker:  
+[00:16:07] Unknown speaker:  
 Okay.
 
 [00:16:08] Adam:  
@@ -910,13 +910,13 @@ The diameter is bigger. The diameter is bigger, but the thickness is much less, 
 [00:21:59] Will:  
 Are you talking about the volume inside
 
-[00:21:59] Norm:  
+[00:22:01] Norm:  
 Not the mass, the volume.
 
-[00:21:59] Will:  
+[00:22:03] Will:  
 No, no, I mean the volume inside the circle or -
 
-[00:21:59] Norm:  
+[00:22:06] Norm:  
 the volume of the strip,
 
 [00:22:07] Adam:  
@@ -1090,13 +1090,13 @@ All the way through.
 [00:24:22] Will:  
 I get that part.
 
-[00:24:22] Norm:  
+[00:24:23] Norm:  
 Yeah.
 
-[00:24:22] Will:  
+[00:24:24] Will:  
 I. This is why it's a paradox. You absolutely flummoxed me today, sir. We're gonna go get the big drill out in a minute, and we're gonna get some tennis balls and beach balls. We’re drilling right through a ball.
 
-[00:24:22] Norm:  
+[00:24:33] Norm:  
 Yes.
 
 [00:24:34] Adam:  
@@ -1417,10 +1417,10 @@ Yeah,
 [00:30:14] Norm:  
 he opens with him going to a restaurant, being the writer of the restaurant where I had dinner with Kishore when we were in Paris. The same place. Oh. Random Alley restaurant, that was also a Bourdain recommendation.
 
-[00:30:14] Adam:  
+[00:30:25] Adam:  
 Wow. Well, there you go.
 
-[00:30:14] Norm:  
+[00:30:26] Norm:  
 Completely tied into -
 
 [00:30:27] Adam:  

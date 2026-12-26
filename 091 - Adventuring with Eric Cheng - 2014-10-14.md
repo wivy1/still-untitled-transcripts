@@ -280,13 +280,13 @@ Okay, so just from a practical level, pausing here, you've traveled for 12 hours
 [00:08:53] Eric Cheng:  
 Yeah, I, I they were all relatively well rested because they live there.
 
-[00:08:53] Adam:  
+[00:08:57] Adam:  
 Right.
 
-[00:08:53] Eric Cheng:  
+[00:08:57] Eric Cheng:  
 the guy who drove anyway, and so I slept for three hours on the way there, and the rest was really just adrenaline fueled
 
-[00:08:53] Adam:  
+[00:09:04] Adam:  
 Because it’s so crazy cool what you're getting to do.
 
 [00:09:06] Eric Cheng:  
@@ -1111,10 +1111,10 @@ Thank you.
 [00:27:00] Will:  
 thank you so much for stopping by, Eric.
 
-[00:27:00] Adam:  
+[00:27:01] Adam:  
 Yeah, I really appreciate it.
 
-[00:27:00] Will:  
+[00:27:02] Will:  
 This is absolutely a blast, and I mean, we keep posting what you are doing on Tested, and hopefully we'll see you again in the not too distant future.
 
 [00:27:10] Eric Cheng:  

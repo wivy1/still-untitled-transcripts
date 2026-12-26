@@ -187,10 +187,10 @@ I mean,
 [00:04:00] Norm:  
 there is a big difference between a laborious job and where the work is tough, and a job that sucks because of other circumstances,
 
-[00:04:00] Adam:  
+[00:04:08] Adam:  
 absolutely
 
-[00:04:00] Norm:  
+[00:04:08] Norm:  
 outside of the actual work.
 
 [00:04:10] Will:  

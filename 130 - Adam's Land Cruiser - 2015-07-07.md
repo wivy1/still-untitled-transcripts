@@ -601,10 +601,10 @@ The steering is -
 [00:14:31] Adam:  
 So the BJ42, the 82 version, was actually built with power steering.
 
-[00:14:31] Will:  
+[00:14:35] Will:  
 Wow.
 
-[00:14:31] Adam:  
+[00:14:35] Adam:  
 Yeah, but you can hear it splashing around. Like you turn to the right, it's like you can hear someone go. Move that.
 
 [00:14:43] Will:  
@@ -727,10 +727,10 @@ yeah.
 [00:18:52] Adam:  
 So I replaced that with Wirecutter's recommendation for the best Bluetooth head unit.
 
-[00:18:52] Will:  
+[00:18:57] Will:  
 Okay,
 
-[00:18:52] Adam:  
+[00:18:57] Adam:  
 and it works magnificently. It pairs with my phone as I get in and plays from the beginning, whatever the last song I was listening to.
 
 [00:19:03] Will:  

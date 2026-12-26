@@ -583,13 +583,13 @@ Well, Norm, I bought a NASA educational EMU suit, which should be not far from w
 [00:28:11] Simone:  
 Oh my god!
 
-[00:28:11] Adam:  
+[00:28:12] Adam:  
 In the shop, I know. I cannot wait to open it. I'm going to double check its tracking number today to see if it's arrived.
 
-[00:28:11] Simone:  
+[00:28:18] Simone:  
 Can we help out?
 
-[00:28:11] Adam:  
+[00:28:19] Adam:  
 That's something. What's that?
 
 [00:28:21] Simone:  
@@ -637,13 +637,13 @@ Yeah, there's a bunch of stuff I'm going to make more more spectacular and a cou
 [00:30:43] Norm:  
 Awesome. Well, we can't wait for you to get back, and I mean, you're we're all on the same coast now, so
 
-[00:30:43] Simone:  
+[00:30:49] Simone:  
 Yeah.
 
-[00:30:43] Adam:  
+[00:30:50] Adam:  
 yes,
 
-[00:30:43] Norm:  
+[00:30:50] Norm:  
 we feel your proximity
 
 [00:30:51] Simone:  

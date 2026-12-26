@@ -163,7 +163,7 @@ On the Earth.
 [00:03:44] Simone:  
 Yeah.
 
-[00:03:44] Norm:  
+[00:03:48] Norm:  
 not just at conventions hang out it's like a fraternity
 
 [00:03:52] Adam:  
@@ -214,10 +214,10 @@ No, I don't think you would take it.
 [00:05:59] Simone:  
 I take that back.
 
-[00:05:59] Unknown speaker:  
+[00:06:00] Unknown speaker:  
 I did.
 
-[00:05:59] Adam:  
+[00:06:01] Adam:  
 Let's. Let that exist in fan fiction all around the world. So, hey, speaking of fan fiction, what is this thing? Have you seen some stuff here at Comic Con that's blown your mind? How have the costumes and the people been?
 
 [00:06:15] Simone:  
@@ -739,13 +739,13 @@ Hanging out with your friends, yeah. So that's the main plan. I mean, I'm not. I
 [00:20:55] Adam:  
 Awesome,
 
-[00:20:55] Norm:  
+[00:20:56] Norm:  
 yeah, because we don't see you enough in San Francisco, so let's go travel to one of the craziest events in the world to hang out here
 
-[00:20:55] Adam:  
+[00:21:02] Adam:  
 to catch up.
 
-[00:20:55] Norm:  
+[00:21:03] Norm:  
 Yeah,
 
 [00:21:04] Adam:  

@@ -616,13 +616,13 @@ And absolutely, and by nature, the story they're telling is about tension not on
 [00:16:50] Adam:  
 I totally yeah.
 
-[00:16:50] Norm:  
+[00:16:51] Norm:  
 It is a 12-minute scene where you are literally watching six seasons of a show for this one scene
 
-[00:16:50] Unknown speaker (Norm or Will):  
+[00:16:56] Unknown speaker (Norm or Will):  
 come to a point,
 
-[00:16:50] Norm:  
+[00:16:57] Norm:  
 and it is and it's unexpected.
 
 [00:17:00] Adam:  

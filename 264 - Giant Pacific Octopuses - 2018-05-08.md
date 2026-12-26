@@ -244,13 +244,13 @@ witness.
 [00:06:35] Norm:  
 Well, we were present. Was present for
 
-[00:06:35] Adam:  
+[00:06:37] Adam:  
 present for.
 
-[00:06:35] Unknown speaker (Will or Norm):  
+[00:06:37] Unknown speaker (Will or Norm):  
 Oh, no.
 
-[00:06:35] Norm:  
+[00:06:38] Norm:  
 I was down in the central coast of California. Shout out to iFixit, who's in San Luis Obispo.
 
 [00:06:44] Will:  
@@ -478,10 +478,10 @@ It moves slow because it's a building.
 [00:10:59] Norm:  
 It's a building exactly. They're literally moving a building. The gantry's there with all the fuel and the wires, and then you can see them positioning the spotlights.
 
-[00:10:59] Will:  
+[00:11:06] Will:  
 Oh.
 
-[00:10:59] Norm:  
+[00:11:07] Norm:  
 So just like a movie, right? While there's like fog coming in, so it's very, very dramatic.
 
 [00:11:11] Adam:  
@@ -760,10 +760,10 @@ and as always, it is a it's a gamble.
 [00:17:53] Norm:  
 you are there to hopefully be on. To not have a scrub, not have any delays. People drove out, like when we were being driven bus to inside the base from the parking lot. There were lines of cars off the side of the freeway. People camping out.
 
-[00:17:53] Will:  
+[00:18:07] Will:  
 Yeah.
 
-[00:17:53] Norm:  
+[00:18:07] Norm:  
 And we all saw nothing.
 
 [00:18:09] Will:  

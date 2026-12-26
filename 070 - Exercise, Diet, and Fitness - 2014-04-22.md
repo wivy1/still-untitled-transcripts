@@ -64,13 +64,13 @@ So it was a formative show for you. It was
 [00:00:54] Adam:  
 Totally. Gil Gerard. And Erin Gray, I watched it. It was -
 
-[00:00:54] Will:  
+[00:00:58] Will:  
 Who the hell's Gil Gerard?
 
-[00:00:54] Adam:  
+[00:00:59] Adam:  
 I knew he was Buck Rogers.
 
-[00:00:54] Will:  
+[00:01:01] Will:  
 Oh,
 
 [00:01:02] Norm:  
@@ -334,13 +334,13 @@ No - that's that makes me very sad.
 [00:05:52] Norm:  
 It was - speaking of original television, though and you mentioned Lost, and when you talk to Damon Lindelof
 
-[00:05:52] Adam:  
+[00:05:57] Adam:  
 Yeah.
 
-[00:05:52] Norm:  
+[00:05:57] Norm:  
 For the Talking Room, he talked about he's working on the Leftovers. I saw the first trailer for The Leftovers on HBO yesterday.
 
-[00:05:52] Adam:  
+[00:06:03] Adam:  
 Yeah.
 
 [00:06:03] Will:  

@@ -487,13 +487,13 @@ Turn on my faucet. My faucet. Wash my faucet. Faucet
 [00:14:37] Norm:  
 playing my faucet.
 
-[00:14:37] Simone:  
+[00:14:38] Simone:  
 Yeah.
 
-[00:14:37] Adam:  
+[00:14:39] Adam:  
 Oh, it's terrible.
 
-[00:14:37] Norm:  
+[00:14:41] Norm:  
 Did you guys do anything to detox from your travels from your comic cons?
 
 [00:14:47] Adam:  

@@ -1162,16 +1162,16 @@ and he has an Emmy.
 [00:26:59] Adam:  
 hosted the Tonys.
 
-[00:26:59] Will:  
+[00:27:00] Will:  
 Yeah.
 
-[00:26:59] Adam:  
+[00:27:00] Adam:  
 Sorry, what I mean is, the EGOT is if you win a Tony, Grammy, Oscar, and Emmy.
 
-[00:26:59] Will:  
+[00:27:06] Will:  
 Yes.
 
-[00:26:59] Adam:  
+[00:27:06] Adam:  
 And a few people have done it: Rita Moreno,
 
 [00:27:09] Will:  

@@ -19,13 +19,13 @@ Wow,
 [00:00:43] Will:  
 it's pretty sweaty in there.
 
-[00:00:43] Norm:  
+[00:00:45] Norm:  
 If you're watching the video, actually, if you're just listening to the audio, you realize Adam is not here this week because he is not even in the state. I can say
 
-[00:00:43] Jeremy:  
+[00:00:55] Jeremy:  
 that's right.
 
-[00:00:43] Norm:  
+[00:00:56] Norm:  
 He’s not in the state.
 
 [00:00:57] Jeremy:  

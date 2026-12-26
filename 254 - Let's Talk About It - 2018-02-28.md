@@ -391,7 +391,7 @@ Exactly.
 [00:19:20] Will:  
 When you watch old like pre Sesame Street kids shows, there's there there's a guy sitting there. The host is sitting there smoking a cigarette sometimes on the Saturday morning '50s shows.
 
-[00:19:20] Adam and Will:  
+[00:19:34] Adam and Will:  
 Wow, really? Yeah. Yeah.
 
 [00:19:36] Will:  

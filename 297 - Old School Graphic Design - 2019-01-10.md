@@ -244,10 +244,10 @@ right? Or you just press down on the font size
 [00:07:20] Adam:  
 no no no! So I had to. So what you did was you counted up at least you counted up the specific number of characters and spaces.
 
-[00:07:20] Unknown speaker (Adam or Will):  
+[00:07:28] Unknown speaker (Adam or Will):  
 Right.
 
-[00:07:20] Adam:  
+[00:07:28] Adam:  
 In 10 lines, and then you extrapolated that out.
 
 [00:07:33] Will:  

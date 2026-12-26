@@ -244,16 +244,16 @@ Well, the machine you got for the shop. It's funny because I got the similar mac
 [00:04:49] Norm:  
 Yeah, Breville. Mine's called the Infuser, and yours the Barista Express.
 
-[00:04:49] Adam:  
+[00:04:53] Adam:  
 Okay,
 
-[00:04:49] Norm:  
+[00:04:53] Norm:  
 and the only difference I think is that yours is a grinder built in.
 
-[00:04:49] Adam:  
+[00:04:56] Adam:  
 It does,
 
-[00:04:49] Norm:  
+[00:04:58] Norm:  
 and it's super simple to use.
 
 [00:04:59] Will:  
@@ -319,16 +319,16 @@ No, San Francisco tap water is totally fine.
 [00:06:39] Will:  
 It's a little bit mineraly. You are going to have to descale that thing.
 
-[00:06:39] Adam:  
+[00:06:44] Adam:  
 New Year's,
 
-[00:06:39] Will:  
+[00:06:46] Will:  
 yeah, Happy New Year!
 
-[00:06:39] Adam:  
+[00:06:47] Adam:  
 Happy New Year!
 
-[00:06:39] Will:  
+[00:06:48] Will:  
 You had a fabulous party this year, I have to say.
 
 [00:06:49] Adam:  

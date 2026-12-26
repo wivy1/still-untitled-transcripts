@@ -814,10 +814,10 @@ Oh yeah. Yes.
 [00:23:50] Adam:  
 Yeah, you got to get to know the libretto beforehand.
 
-[00:23:50] Will:  
+[00:23:52] Will:  
 Yeah,
 
-[00:23:50] Adam:  
+[00:23:53] Adam:  
 and it's really so. Anyway, that's really exciting. I'm taking my wife and I are taking my niece.
 
 [00:23:59] Norm:  

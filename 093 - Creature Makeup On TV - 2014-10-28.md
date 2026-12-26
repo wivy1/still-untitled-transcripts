@@ -703,10 +703,10 @@ J. J. Abrams,
 [00:18:00] Adam:  
 J. J. Abrams, all directors who really understand the mix of those things and what they lend to the storytelling, to the actors, and to the audience's experience.
 
-[00:18:00] Will:  
+[00:18:09] Will:  
 Yeah.
 
-[00:18:00] Adam:  
+[00:18:09] Adam:  
 and I love that Abrams is saying that he's doing much more practical stuff out on Star Wars.
 
 [00:18:15] Will:  

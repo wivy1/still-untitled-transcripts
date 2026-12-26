@@ -550,13 +550,13 @@ I mean, the pilot really is technically, actually, it's the test episode. Someti
 [00:19:00] Adam:  
 So for a Netflix original series where they dump it all at once, there's not really a pilot. There is. They shoot them all at once.
 
-[00:19:00] Norm:  
+[00:19:05] Norm:  
 Hmm, yeah.
 
-[00:19:00] Adam:  
+[00:19:05] Adam:  
 I watched. Ozark, the first episode of Ozark.
 
-[00:19:00] Norm:  
+[00:19:08] Norm:  
 Ah, I've heard good things about this.
 
 [00:19:10] Adam:  

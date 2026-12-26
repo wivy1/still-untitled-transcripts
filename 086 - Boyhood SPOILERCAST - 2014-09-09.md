@@ -199,13 +199,13 @@ and but and some acts, some bits cut out from both movies, right?
 [00:04:09] Adam:  
 Yes, but mostly just a little bit of transition bits in the middle. For the most part, both movies are intact, and there's a couple of extra scenes.
 
-[00:04:09] Will:  
+[00:04:16] Will:  
 Oh, interesting.
 
-[00:04:09] Adam:  
+[00:04:17] Adam:  
 There's a couple of extra scenes, maybe, maybe not even one extra scene.
 
-[00:04:09] Will:  
+[00:04:21] Will:  
 Michael Jai White is in there, and yeah,
 
 [00:04:24] Adam:  
@@ -457,13 +457,13 @@ And then you can carry them to the framers, keep them, keep under your bed, but 
 [00:10:47] Adam:  
 Oh no! Oh shit!
 
-[00:10:47] Will:  
+[00:10:49] Will:  
 Oops! So all this was an elaborate way of saying that I need to rewatch Kill Bill, which I think is probably my favorite Tarantino film.
 
-[00:10:47] Adam:  
+[00:10:57] Adam:  
 Oh no.
 
-[00:10:47] Will:  
+[00:10:57] Will:  
 like that. That as a whole, I love Pulp Fiction. I love Reservoir Dogs. I love Jackie. I love them all.
 
 [00:11:02] Adam:  
@@ -496,13 +496,13 @@ Penn Jillette calls them one sock movies,
 [00:11:34] Unknown speaker:  
 huh?
 
-[00:11:34] Will:  
+[00:11:37] Will:  
 Why one?
 
-[00:11:34] Adam:  
+[00:11:38] Adam:  
 Because you pause to keep on watching, and you never finish taking off your other sock.
 
-[00:11:34] Will:  
+[00:11:43] Will:  
 Oh yeah, that's exactly right.
 
 [00:11:44] Norm:  
@@ -1114,13 +1114,13 @@ I'm pretty I'm not convinced that I think it's entirely possible he may come bac
 [00:29:12] Norm:  
 The one I will have. I we've been gushing about the movie. It's not without some faults. I think arms folded.
 
-[00:29:12] Adam:  
+[00:29:19] Adam:  
 What?
 
-[00:29:12] Will:  
+[00:29:21] Will:  
 Hard to spoil it.
 
-[00:29:12] Adam:  
+[00:29:22] Adam:  
 Fuck you, Norm.
 
 [00:29:23] Norm:  
@@ -1273,13 +1273,13 @@ What? I thought it was an international release.
 [00:33:54] Will:  
 I'm sure it's an international release.
 
-[00:33:54] Norm:  
+[00:33:55] Norm:  
 In some cases,
 
-[00:33:54] Will:  
+[00:33:56] Will:  
 the Australians always are the ones that complain.
 
-[00:33:54] Adam:  
+[00:33:57] Adam:  
 So the movie companies are just going to get to it because only only time piracy affects their bottom line is when they delay the release of a film in a region.
 
 [00:34:04] Will:  

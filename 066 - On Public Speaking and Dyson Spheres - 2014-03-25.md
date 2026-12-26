@@ -364,10 +364,10 @@ We've actually talked about that.
 [00:07:36] Adam:  
 Yeah. We have talked about that. But when it comes to public speaking, I try and make sure I have material I really am comfortable with.
 
-[00:07:36] Will:  
+[00:07:45] Will:  
 So those are two different things. The fear when you're interviewing someone is that you're not going to ask, like you.
 
-[00:07:36] Adam:  
+[00:07:50] Adam:  
 I'm just run out of questions.
 
 [00:07:51] Will:  
@@ -757,7 +757,7 @@ so you guys want to pack as much stuff in,
 [00:22:38] Adam:  
 yeah. Required by TV, yeah. Uh, yeah. And on stage, I've been watching tapes of myself on stage, and I realized you can slow down, you can chill out, you don't have to move around so much.
 
-[00:22:38] Will:  
+[00:22:50] Will:  
 But that might that that that might not be the Adam Savage that people have come to expect.
 
 [00:22:54] Adam:  

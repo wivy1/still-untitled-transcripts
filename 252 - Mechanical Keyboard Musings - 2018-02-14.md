@@ -94,10 +94,10 @@ I know what you mean.
 [00:02:32] Will:  
 But if it's like if it's genuine, if it's like, hey, is there anything else I can do to help you today? Before before you go, then like I'm all, That's great.
 
-[00:02:32] Adam:  
+[00:02:39] Adam:  
 Yeah.
 
-[00:02:32] Will:  
+[00:02:39] Will:  
 Thank you so much for like helping me with my problem.
 
 [00:02:42] Adam:  
@@ -265,16 +265,16 @@ your laptop,
 [00:07:31] Adam:  
 For my laptop,
 
-[00:07:31] Norm:  
+[00:07:32] Norm:  
 yeah,
 
-[00:07:31] Adam:  
+[00:07:32] Adam:  
 and I'm having trouble with signal to noise ratio online for what is going to be the thing that satisfies.
 
-[00:07:31] Norm:  
+[00:07:39] Norm:  
 Yep,
 
-[00:07:31] Adam:  
+[00:07:40] Adam:  
 and gives me what I need
 
 [00:07:40] Norm:  

@@ -697,10 +697,10 @@ He told his daughter he was going to come back.
 [00:17:05] Norm:  
 himself. Where I wish it was in his head, like he saves his daughter
 
-[00:17:05] Adam:  
+[00:17:09] Adam:  
 Right.
 
-[00:17:05] Norm:  
+[00:17:09] Norm:  
 by sending the information out, but maybe it's in his head that he's he believes that then he connects the dots
 
 [00:17:16] Will:  
@@ -1108,13 +1108,13 @@ Let's leave it there.
 [00:25:13] Will:  
 Norm has thoughts.
 
-[00:25:13] Norm:  
+[00:25:14] Norm:  
 There’s so, so much more to say. I feel like he could have won an Oscar this year. He gave it away.
 
-[00:25:13] Adam:  
+[00:25:19] Adam:  
 Oh.
 
-[00:25:13] Norm:  
+[00:25:19] Norm:  
 It was for him to lose. This movie doesn't even deserve to be nominated.
 
 [00:25:23] Adam:  

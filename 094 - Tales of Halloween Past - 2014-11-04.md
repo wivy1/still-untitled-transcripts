@@ -88,13 +88,13 @@ And also the joints and the way we put on clothes, like the flex needs to be in 
 [00:01:23] Will:  
 Yeah. When you guys were dressing Zoidberg on the stage, I think I looked over at one point and you had both arms off of the mannequin.
 
-[00:01:23] Norm:  
+[00:01:29] Norm:  
 Yeah.
 
-[00:01:23] Adam:  
+[00:01:29] Adam:  
 Yeah.
 
-[00:01:23] Will:  
+[00:01:29] Will:  
 So that you could get him in the appropriate level of arm waving.
 
 [00:01:32] Adam:  
@@ -835,16 +835,16 @@ No.
 [00:20:00] Will:  
 So Conan O'Brien said he was going to dress up as sexy Madeleine Albright on Twitter.
 
-[00:20:00] Adam:  
+[00:20:04] Adam:  
 Yeah.
 
-[00:20:00] Will:  
+[00:20:04] Will:  
 And then Madeleine Albright responded, " I was thinking about going as sexy Conan O'Brien, but it might have been too far a stretch."
 
-[00:20:00] Adam:  
+[00:20:09] Adam:  
 Nice.
 
-[00:20:00] Will:  
+[00:20:10] Will:  
 Yes.
 
 [00:20:10] Adam:  
@@ -1132,16 +1132,16 @@ At any rate,
 [00:26:41] Norm:  
 yeah. So I think I at least remember all the costumes had in elementary school because if you didn't have a costume, that's it.
 
-[00:26:41] Adam:  
+[00:26:49] Adam:  
 Oh, really?
 
-[00:26:41] Norm:  
+[00:26:50] Norm:  
 Ruined for life.
 
-[00:26:41] Adam:  
+[00:26:51] Adam:  
 Really?
 
-[00:26:41] Norm:  
+[00:26:51] Norm:  
 Yeah.
 
 [00:26:52] Will:  

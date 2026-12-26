@@ -52,13 +52,13 @@ Yes.
 [00:01:00] Danica:  
 We did.
 
-[00:01:00] Norm:  
+[00:01:02] Norm:  
 We went to London, Paris, Amsterdam,
 
-[00:01:00] Danica:  
+[00:01:07] Danica:  
 Prague,
 
-[00:01:00] Norm:  
+[00:01:08] Norm:  
 and Prague,
 
 [00:01:08] Danica:  
@@ -598,16 +598,16 @@ right?
 [00:24:42] Adam:  
 Right. She played Commodus's sister.
 
-[00:24:42] Norm:  
+[00:24:44] Norm:  
 That's right.
 
-[00:24:42] Adam:  
+[00:24:45] Adam:  
 Yes.
 
-[00:24:42] Norm:  
+[00:24:45] Norm:  
 Yes.
 
-[00:24:42] Adam:  
+[00:24:46] Adam:  
 And Robin Wright plays the general.
 
 [00:24:50] Danica:  
@@ -874,13 +874,13 @@ Yeah, yeah.
 [00:32:29] Danica:  
 Ooh.
 
-[00:32:29] Adam:  
+[00:32:30] Adam:  
 It's great, and plus, it's pacing. It's like at the halfway point in the film.
 
-[00:32:29] Norm:  
+[00:32:34] Norm:  
 Yeah.
 
-[00:32:29] Adam:  
+[00:32:35] Adam:  
 Not the turn to Act Three, or it's literally. It's like she's Patty Jenkins is like, I'm going to give you some amazing action, really, really upfront before all this other crap goes down.
 
 [00:32:45] Norm:  

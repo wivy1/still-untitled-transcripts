@@ -739,13 +739,13 @@ Related to that, I have two recommendations for things for people to watch. The 
 [00:24:38] Jeremy, possibly Norm:  
 Right.
 
-[00:24:38] Norm:  
+[00:24:39] Norm:  
 So people like Jeff Koons and Banksy and the auction houses that deal in that art and what it really means to price something
 
-[00:24:38] Unknown speaker (Norm or Jeremy):  
+[00:24:46] Unknown speaker (Norm or Jeremy):  
 right
 
-[00:24:38] Norm:  
+[00:24:46] Norm:  
 at you know $5 million.
 
 [00:24:48] Unknown speaker:  

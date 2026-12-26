@@ -700,13 +700,13 @@ You're reminding me of an old Doonesbury joke. Tonight, the role of Jesus will b
 [00:21:02] Norm:  
 This past weekend. To get into the spirit, we went to, and I want to give a recommendation to the Dickens Fair.
 
-[00:21:02] Adam:  
+[00:21:07] Adam:  
 Yeah,
 
-[00:21:02] Norm:  
+[00:21:08] Norm:  
 I don't know if either of you have been to.
 
-[00:21:02] Adam:  
+[00:21:09] Adam:  
 No, I have never been, but Thing Thing Two performed at the Dickens Fair many years ago.
 
 [00:21:13] Norm:  
@@ -1495,16 +1495,16 @@ I don't think I haven't still haven't seen it yet. No, there were a couple of sh
 [00:38:21] Will:  
 I we so we started watching The Americans finally,
 
-[00:38:21] Adam:  
+[00:38:23] Adam:  
 yeah,
 
-[00:38:21] Will:  
+[00:38:23] Will:  
 which I had not seen before,
 
-[00:38:21] Adam:  
+[00:38:25] Adam:  
 yeah.
 
-[00:38:21] Will:  
+[00:38:25] Will:  
 And the first like three episodes of that are unbelievable.
 
 [00:38:29] Adam:  
@@ -2008,16 +2008,16 @@ depends on the type of podcast.
 [00:50:21] Adam:  
 Yeah.
 
-[00:50:21] Will:  
+[00:50:22] Will:  
 And hey our friend Tony Zhang who made
 
-[00:50:21] Adam:  
+[00:50:26] Adam:  
 Tony Zhu
 
-[00:50:21] Will:  
+[00:50:26] Will:  
 Zhu sorry who made
 
-[00:50:21] Norm:  
+[00:50:28] Norm:  
 every frame of painting
 
 [00:50:29] Adam:  

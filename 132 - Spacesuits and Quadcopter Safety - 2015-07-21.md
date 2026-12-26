@@ -1144,13 +1144,13 @@ do you think?
 [00:34:48] Adam:  
 The shuttle,
 
-[00:34:48] Will:  
+[00:34:49] Will:  
 the of all the great losses from Arthur Clarke's vision of the 21st century.
 
-[00:34:48] Adam:  
+[00:34:54] Adam:  
 Yeah,
 
-[00:34:48] Will:  
+[00:34:54] Will:  
 the no space tourism is the only one I'm really disappointed because we have all the rest of it.
 
 [00:34:59] Adam:  

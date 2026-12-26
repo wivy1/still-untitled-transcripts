@@ -298,16 +298,16 @@ having it arrived. So what have you bought that way, Norm?
 [00:04:46] Norm:  
 What a lot of books.
 
-[00:04:46] Adam:  
+[00:04:47] Adam:  
 Yeah.
 
-[00:04:46] Norm:  
+[00:04:47] Norm:  
 Lots of books, and I do the books thing where I just buy them on my phone when I'm at somewhere.
 
-[00:04:46] Adam:  
+[00:04:51] Adam:  
 Yeah.
 
-[00:04:46] Norm:  
+[00:04:52] Norm:  
 And then I'd never that. That's like instantly goes away.
 
 [00:04:56] Adam:  
@@ -517,16 +517,16 @@ well done. That might be the best segue ever.
 [00:09:59] Will:  
 Most inappropriate for sure. So it's the week before Christmas.
 
-[00:09:59] Adam:  
+[00:10:04] Adam:  
 It is.
 
-[00:09:59] Will:  
+[00:10:05] Will:  
 And for us, it's the week before Thanksgiving. Still,
 
-[00:09:59] Adam:  
+[00:10:07] Adam:  
 it is.
 
-[00:09:59] Will:  
+[00:10:07] Will:  
 So we're recording this in the past.
 
 [00:10:08] Adam:  

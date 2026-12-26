@@ -151,7 +151,7 @@ Yeah. No, that's Duct Tape Island was the first.
 [00:03:23] Will:  
 Okay.
 
-[00:03:23] Adam:  
+[00:03:26] Adam:  
 Duct Tape Canyon was we shot in Utah. Okay. And he was flying it down a river, and then he wasn't.
 
 [00:03:35] Norm:  

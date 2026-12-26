@@ -316,13 +316,13 @@ Rogers Wireless at that point was charging something like $0.10 a kilobyte.
 [00:06:23] Will:  
 Holy God!
 
-[00:06:23] Adam:  
+[00:06:24] Adam:  
 Yeah.
 
-[00:06:23] Will:  
+[00:06:25] Will:  
 that's insane. You could do telegrams in 1910 for less than that.
 
-[00:06:23] Adam:  
+[00:06:29] Adam:  
 Yep. Yeah, I am not kidding about the $0.10 a kilobyte. That's that's like that's a real
 
 [00:06:34] Will:  

@@ -190,13 +190,13 @@ You and me both.
 [00:04:59] Will:  
 As if it was like, well, what does it Stephen King says? We picture ourselves in our heads forever as we were when we were 19 years old.
 
-[00:04:59] Adam:  
+[00:05:05] Adam:  
 Yes, yeah, yeah.
 
-[00:04:59] Will:  
+[00:05:06] Will:  
 and yeah, I remember getting in the car. And did you drive him down, or did he drive himself?
 
-[00:04:59] Adam:  
+[00:05:11] Adam:  
 No, he drove himself.
 
 [00:05:11] Norm:  

@@ -106,13 +106,13 @@ Oh my god!
 [00:02:24] Adam:  
 25 years ago.
 
-[00:02:24] Norm:  
+[00:02:25] Norm:  
 Unrecognizable. Completely unrecognizable. Things you guys can't see behind the camera. We're recording a little later this week. Apologies for that, but a bunch of stuff.
 
-[00:02:24] Adam:  
+[00:02:33] Adam:  
 It's all Norm's fault.
 
-[00:02:24] Norm:  
+[00:02:34] Norm:  
 Has happened totally since last week. Last week you got to chat with J. J. Abrams.
 
 [00:02:40] Adam:  

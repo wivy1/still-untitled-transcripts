@@ -364,22 +364,22 @@ did you dress up? It
 [00:08:18] Norm:  
 was a first order stormtrooper.
 
-[00:08:18] Will:  
+[00:08:20] Will:  
 Okay.
 
-[00:08:18] Norm:  
+[00:08:20] Norm:  
 I was just using a ANOVOS helmet and a costume that we had from some friends. It you know gaskets and all the armor pieces. No, no, no, no.
 
 [00:08:28] Will:  
 Okay.
 
-[00:08:28] Norm:  
+[00:08:29] Norm:  
 No time for that. And it was the thing that I didn’t get to say on camera is the whole time smiling, but you forget you’re smiling, like for photos.
 
-[00:08:28] Adam:  
+[00:08:39] Adam:  
 Yes, yes.
 
-[00:08:28] Norm:  
+[00:08:40] Norm:  
 But you’re still smiling.
 
 [00:08:40] Adam:  

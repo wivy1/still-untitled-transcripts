@@ -745,13 +745,13 @@ I don't want to know about swinger
 [00:27:30] Will:  
 What is it? Boba Fett and Darth Vader. We saw this year. That's always I always see them. They're always walking around.
 
-[00:27:30] Adam:  
+[00:27:37] Adam:  
 Oh yes, I took pictures of those guys. Those guys were hilarious.
 
-[00:27:30] Norm:  
+[00:27:41] Norm:  
 It’s a slope -
 
-[00:27:30] Adam:  
+[00:27:41] Adam:  
 when they took the helmets off and they had the.
 
 [00:27:44] Will:  
@@ -937,7 +937,7 @@ Or maybe not. Maybe maybe maybe it'll be the week after.
 [00:30:20] Unknown speaker:  
 Oh my gosh!
 
-[00:30:20] Adam:  
+[00:30:27] Adam:  
 Will, why do you tease us?
 
 [00:30:29] Will:  

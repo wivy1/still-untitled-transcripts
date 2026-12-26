@@ -121,13 +121,13 @@ and every science communicator I know, present company included, loves their job
 [00:10:43] Adam:  
 Yes,
 
-[00:10:43] Kishore:  
+[00:10:44] Kishore:  
 absolutely. I do want to call out one other thing that was just spectacular. We had a special guest speaker that just showed up the last minute with Baratunde Thurston,
 
-[00:10:43] Adam:  
+[00:10:53] Adam:  
 dude,
 
-[00:10:43] Kishore:  
+[00:10:53] Kishore:  
 producer of The Daily Show from The Onion.
 
 [00:10:56] Adam:  

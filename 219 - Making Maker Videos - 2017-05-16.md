@@ -781,13 +781,13 @@ And if you guys are going to Maker Faire, Adam's gonna be doing a talk on Sunday
 [00:36:46] Adam:  
 Sunday at noon.
 
-[00:36:46] Norm:  
+[00:36:47] Norm:  
 Noon. So we'll hope to see you there. The whole tested team will be there. So we'll see you at Maker Faire, and we'll have a lot of stuff from there.
 
-[00:36:46] Laura Kampf:  
+[00:36:54] Laura Kampf:  
 All right.
 
-[00:36:46] Norm:  
+[00:36:55] Norm:  
 Until then, bye.
 
 [00:36:56] Adam:  

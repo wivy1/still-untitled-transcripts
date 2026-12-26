@@ -547,13 +547,13 @@ in the mission here. I don't really, and from here to work and back, I don't rea
 [00:17:16] Norm:  
 We also chatted with some of the R2-D2 the Builders Club guys, the Astromech guys, and they, I know you have an R2 that's an ongoing project.
 
-[00:17:16] Adam:  
+[00:17:25] Adam:  
 Yeah.
 
-[00:17:16] Norm:  
+[00:17:25] Norm:  
 They opened one of their R2s up, so we did like a dissection anatomy. They have new control systems.
 
-[00:17:16] Will:  
+[00:17:30] Will:  
 The new controllers, seen? Oh my god!
 
 [00:17:32] Adam:  

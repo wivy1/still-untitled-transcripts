@@ -769,13 +769,13 @@ It's Isaac Asimov's magic. Right, it's sufficiently advanced technology.
 [00:19:07] Adam:  
 Well, so here's the thing that I'm interested in is I know that Joss Whedon is in charge of the whole Marvel universe,
 
-[00:19:07] Will:  
+[00:19:14] Will:  
 Phase Two.
 
-[00:19:07] Adam:  
+[00:19:15] Adam:  
 Right.
 
-[00:19:07] Norm:  
+[00:19:15] Norm:  
 Yeah. Kevin Feige, producer Joss Whedon. Yes.
 
 [00:19:19] Adam:  

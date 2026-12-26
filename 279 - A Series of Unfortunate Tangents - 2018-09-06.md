@@ -61,10 +61,10 @@ Tomorrow morning. Yes.
 [00:00:56] Adam:  
 Yes. So we're. I just got back from Los Angeles, where I was having a bunch of meetings and doing a bunch of work for the next show. What is the next show?
 
-[00:00:56] Will:  
+[00:01:06] Will:  
 What is the next show?
 
-[00:00:56] Adam:  
+[00:01:07] Adam:  
 I'm not prepared to talk about that just yet.
 
 [00:01:09] Unknown speaker:  
@@ -76,10 +76,10 @@ yeah,
 [00:01:09] Adam:  
 but it's another show for the Discovery family of networks.
 
-[00:01:09] Norm:  
+[00:01:13] Norm:  
 Okay.
 
-[00:01:09] Adam:  
+[00:01:14] Adam:  
 And I'm really excited about it, and yeah, we're putting together the team right now.
 
 [00:01:19] Will:  
@@ -220,16 +220,16 @@ Oh, okay.
 [00:04:32] Adam:  
 That I'm not going to go into more detail than that. It got tested in at least five different ways, and the artifacts of those tests are amazing. So yeah, I kept a couple of those
 
-[00:04:56] Will:  
+[00:04:57] Will:  
 There’s a spoiler.
 
-[00:04:56] Norm:  
+[00:04:58] Norm:  
 Something that's interesting is also when you started the original show. That set, like the blueprint room and everything that was an M five,
 
-[00:04:56] Adam:  
+[00:05:06] Adam:  
 yeah,
 
-[00:04:56] Norm:  
+[00:05:06] Norm:  
 you didn't have this cave, obviously.
 
 [00:05:09] Adam:  
@@ -658,10 +658,10 @@ Yeah,
 [00:15:08] Adam:  
 just like you want her hold, you want her riding shotgun, or you want to ride shotgun while she drives.
 
-[00:15:08] Norm:  
+[00:15:14] Norm:  
 Yes,
 
-[00:15:08] Adam:  
+[00:15:15] Adam:  
 whichever doesn't matter
 
 [00:15:16] Will:  
@@ -976,16 +976,16 @@ And was supposed to and you know embellished a little bit, but they had that con
 [00:24:10] Adam:  
 Okay, so you just watched this movie recently?
 
-[00:24:10] Norm:  
+[00:24:12] Norm:  
 Yeah.
 
-[00:24:10] Adam:  
+[00:24:12] Adam:  
 Okay, so let me just I’m going to peer into Norm’s brain here for a second.
 
-[00:24:10] Norm:  
+[00:24:15] Norm:  
 All right.
 
-[00:24:10] Adam:  
+[00:24:16] Adam:  
 How do you know this new fact that that's based on the cup? Did you then go research the movie?
 
 [00:24:20] Norm:  

@@ -910,16 +910,16 @@ No, he doesn't. You're totally right.
 [00:24:34] Will:  
 Compared to say Transformers 2, where you go into the Air and Space Museum and come out in Arizona.
 
-[00:24:34] Adam:  
+[00:24:39] Adam:  
 Yeah.
 
-[00:24:34] Will:  
+[00:24:39] Will:  
 Literally, that is a thing that happens.
 
-[00:24:34] Adam:  
+[00:24:42] Adam:  
 Wow.
 
-[00:24:34] Will:  
+[00:24:42] Will:  
 Yeah. Anyway,
 
 [00:24:44] Norm:  
@@ -1123,10 +1123,10 @@ I think it's a spoiler cast.
 [00:28:34] Will:  
 Okay.
 
-[00:28:34] Adam:  
+[00:28:35] Adam:  
 But still, anyone who hasn't seen Birdman would be pissed from some of the stuff.
 
-[00:28:34] Will:  
+[00:28:39] Will:  
 I'm so pissed. So pissed. Bye, guys.
 
 [00:28:42] Norm:  

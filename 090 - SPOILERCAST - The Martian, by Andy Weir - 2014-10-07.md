@@ -73,13 +73,13 @@ I have a couple somewhere.
 [00:01:32] Norm:  
 Right. If you want to cosplay at a convention or go for Halloween as Charlie Day's character,
 
-[00:01:32] Adam:  
+[00:01:38] Adam:  
 Right.
 
-[00:01:32] Norm:  
+[00:01:38] Norm:  
 that's a perfect companion piece.
 
-[00:01:32] Adam:  
+[00:01:40] Adam:  
 Absolutely.
 
 [00:01:41] Will:  
@@ -97,13 +97,13 @@ and you all you got to do is talk like this.
 [00:01:45] Norm:  
 And
 
-[00:01:45] Adam:  
+[00:01:46] Adam:  
 oh my god! So we've been doing a bunch of spoiler casts lately.
 
-[00:01:45] Will:  
+[00:01:51] Will:  
 Yeah.
 
-[00:01:45] Adam:  
+[00:01:51] Adam:  
 I'm going to love them. And as far as I can see from the comments, no one's really complaining.
 
 [00:01:55] Will:  
@@ -211,16 +211,16 @@ Let's talk about the book. The broad strokes are: it's an American astronaut str
 [00:05:18] Will:  
 The opening. It has, I think, one of my favorite opening lines of all time, which is just, " I'm pretty much fucked." Yeah.
 
-[00:05:18] Adam:  
+[00:05:23] Adam:  
 Well, I’m pretty much fucked.
 
-[00:05:18] Will:  
+[00:05:24] Will:  
 Yeah.
 
-[00:05:18] Adam:  
+[00:05:25] Adam:  
 Yeah.
 
-[00:05:18] Will:  
+[00:05:27] Will:  
 He is.
 
 [00:05:28] Adam:  
@@ -1774,13 +1774,13 @@ Let’s hear you. So, go ahead and post your dream cast for The Martian because 
 [00:43:42] Will:  
 I don't know about that. Well, they maybe. Who knows?
 
-[00:43:42] Adam:  
+[00:43:44] Adam:  
 The internet.
 
-[00:43:42] Will:  
+[00:43:45] Will:  
 Yeah, it's all out there. And that'll do it for us today, I suppose. I think we've talked about this. we’ve talked about this.
 
-[00:43:42] Adam:  
+[00:43:52] Adam:  
 I really think we've talked about it  enough.
 
 [00:43:54] Will:  

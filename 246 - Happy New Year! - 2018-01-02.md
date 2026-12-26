@@ -421,13 +421,13 @@ Prius.
 [00:10:24] Adam:  
 In no no no, we rented a Nissan Armada.
 
-[00:10:24] Norm:  
+[00:10:28] Norm:  
 What
 
-[00:10:24] Will:  
+[00:10:29] Will:  
 I thought that is
 
-[00:10:24] Adam:  
+[00:10:30] Adam:  
 It's a, it's seats eight.
 
 [00:10:32] Will:  
@@ -847,16 +847,16 @@ I mean, well, I mean, all along the film, it sets up, it sets something up. You 
 [00:20:22] Norm:  
 Going back, I know we're talking a little more on Shape of Water, but the creature in the Shape of Water as you realize, was partly designed by Mike Hill.
 
-[00:20:22] Adam:  
+[00:20:28] Adam:  
 Yes,
 
-[00:20:22] Norm:  
+[00:20:28] Norm:  
 Mike Hill did the design for that. Yeah,
 
-[00:20:22] Adam:  
+[00:20:30] Adam:  
 Oh, cool.
 
-[00:20:22] Norm:  
+[00:20:30] Norm:  
 Yeah,
 
 [00:20:31] Adam:  

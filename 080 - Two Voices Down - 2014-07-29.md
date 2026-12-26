@@ -577,13 +577,13 @@ Yeah, we talked for a while. He was very, very cool and very sweet. I mean, that
 [00:17:26] Will:  
 well, he's a maker too, kind of, right?
 
-[00:17:26] Adam:  
+[00:17:28] Adam:  
 Yes, yes.
 
-[00:17:26] Will:  
+[00:17:28] Will:  
 He is a person who, yeah. Anyway,
 
-[00:17:26] Adam:  
+[00:17:30] Adam:  
 I mean, that’s the other thing I love about coming to Comic Con is I get to meet a lot of my heroes and people that I admire, and they're all really sweet. Like you got it if you're here and you're actually mingling.
 
 [00:17:41] Will:  
@@ -679,10 +679,10 @@ It had all the masks from Batman. All all the Batman.
 [00:20:46] Adam:  
 Batman.
 
-[00:20:46] Norm:  
+[00:20:49] Norm:  
 All the cowls.
 
-[00:20:46] Adam:  
+[00:20:50] Adam:  
 It was mind blowing. Actually, standing there in front of the Joker's, I'm gonna hit the floor again today in a much more casual helm that will allow me to walk unmolested. And I'm going to spend some time with my camera, getting some reference material.
 
 [00:21:02] Will:  

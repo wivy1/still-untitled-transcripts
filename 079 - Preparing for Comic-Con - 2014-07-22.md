@@ -1360,10 +1360,10 @@ Deodorant.
 [00:31:36] Adam:  
 If you've ever played pool, seriously, you learn never to hold a drink in your left hand because that's your bridge hand. You don't want to get it wet.
 
-[00:31:36] Will:  
+[00:31:42] Will:  
 Yeah.
 
-[00:31:36] Adam:  
+[00:31:43] Adam:  
 By the same token, at Comic Con where I’m shaking hands with thousands of people, the trick is shake hands with your right hand, touch your face with your left.
 
 [00:31:51] Will:  

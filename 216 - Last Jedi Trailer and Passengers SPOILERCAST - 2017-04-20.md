@@ -268,16 +268,16 @@ And just a super important part of my culture growing up in the late '60s, early
 [00:05:36] Will:  
 I saw Peter, Paul, and Mary play at Wolf Trap once.
 
-[00:05:36] Adam:  
+[00:05:38] Adam:  
 What?
 
-[00:05:36] Will:  
+[00:05:38] Will:  
 Yeah,
 
-[00:05:36] Adam:  
+[00:05:38] Adam:  
 Wow.
 
-[00:05:36] Will:  
+[00:05:39] Will:  
 one of their last shows. That was incredible. Like it was, I kind of went into that as a my grandmother took me.
 
 [00:05:46] Adam:  
@@ -610,10 +610,10 @@ Yep. Exactly.
 [00:15:23] Norm:  
 And he wakes up because of some accident. Wakes up from cryo sleep, and he can't get back into cryo sleep, so he's going to end up dying on the ship.
 
-[00:15:23] Adam:  
+[00:15:30] Adam:  
 It's a malfunction.
 
-[00:15:23] Norm:  
+[00:15:31] Norm:  
 Malfunction.
 
 [00:15:31] Will:  
@@ -682,13 +682,13 @@ I think the film shows no
 [00:17:14] Adam:  
 [unclear: … / they not?] right. And so I tried. I tried to watch this recently.
 
-[00:17:14] Norm:  
+[00:17:17] Norm:  
 Yeah,
 
-[00:17:14] Adam:  
+[00:17:18] Adam:  
 in a hotel, it was somewhere, and I only got up to the moment at which he decided to wake her up, and I was like, I can't watch anymore.
 
-[00:17:14] Norm:  
+[00:17:26] Norm:  
 Well,
 
 [00:17:26] Will:  
@@ -838,7 +838,7 @@ Okay.
 [00:21:19] Norm:  
 Yeah.
 
-[00:21:19] Will:  
+[00:21:20] Will:  
 I guess that they cut out the reveal about him waking her up. They keep that mysterious and put that at the very end when she has a flip out after the ship is already damaged and. And goes through the whole thing.
 
 [00:21:32] Norm:  

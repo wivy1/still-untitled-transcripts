@@ -460,13 +460,13 @@ wow.
 [00:18:03] Norm:  
 But in the course of traveling, I also did a high-speed train.
 
-[00:18:03] Will:  
+[00:18:07] Will:  
 What?
 
-[00:18:03] Adam:  
+[00:18:07] Adam:  
 Oh,
 
-[00:18:03] Norm:  
+[00:18:08] Norm:  
 so we had a crazy way to get there because our flights got canceled. So Kishore and I actually flew to Paris from San Francisco. To we did Wow Air.
 
 [00:18:18] Will:  

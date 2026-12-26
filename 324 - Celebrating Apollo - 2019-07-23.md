@@ -973,7 +973,7 @@ At the MoMA.
 [00:35:46] Norm:  
 Oh wow! I gotta go.
 
-[00:35:46] Adam:  
+[00:35:47] Adam:  
 And they have an original Gemini suit from NASA Ames, and I'm going to go back and take some more pictures because I may end up remachining some of the stuff on my Gemini suit.
 
 [00:35:57] Will:  

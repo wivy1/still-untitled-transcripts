@@ -286,10 +286,10 @@ Okay.
 [00:06:41] Adam:  
 On top of a $1,000 upper muscle upper body muscle suit.
 
-[00:06:41] Norm:  
+[00:06:45] Norm:  
 Yes.
 
-[00:06:41] Adam:  
+[00:06:46] Adam:  
 Made by Flex Designs, the guys that we covered when I bought the full body from them. That's of course. So it looked incredible. It looked amazing. It looked incredible.
 
 [00:06:54] Will:  
@@ -334,13 +334,13 @@ oh man, that makes so much. I had no idea.
 [00:08:01] Unknown speaker:  
 Star Trek.
 
-[00:08:01] Adam:  
+[00:08:02] Adam:  
 Gonzo Gonzo made an appearance.
 
-[00:08:01] Will:  
+[00:08:04] Will:  
 What
 
-[00:08:01] Adam:  
+[00:08:05] Adam:  
 Gonzo is an old friend of Dave Goelz who performs. Gonzo is a good friend of ours and old friend of Michael's. And Gonzo showed up and sang. I'm going to go back there someday.
 
 [00:08:16] Will:  
@@ -352,13 +352,13 @@ With a full orchestra backing, he and Michael sang it together. Not a dry eye in
 [00:08:29] Will:  
 Wow!
 
-[00:08:29] Norm:  
+[00:08:30] Norm:  
 Yeah, did it feel like hosting like the Oscars type of thing where a different costume every time you go back, run backstage, have to tear things off, put things on.
 
-[00:08:29] Adam:  
+[00:08:38] Adam:  
 It was.
 
-[00:08:29] Norm:  
+[00:08:38] Norm:  
 Some of these costumes I saw were clever.
 
 [00:08:38] Adam:  
@@ -712,10 +712,10 @@ that makes sense
 [00:18:38] Adam:  
 and Fincher every time I hear about a new project of Fincher's I think how is that going to work I thought that when I heard he's going to make a Facebook movie
 
-[00:18:38] Will:  
+[00:18:46] Will:  
 Yeah.
 
-[00:18:38] Adam:  
+[00:18:47] Adam:  
 I think that now when I hear he's doing World War Z the sequel I'm like that's going to be fascinating
 
 [00:18:53] Norm:  

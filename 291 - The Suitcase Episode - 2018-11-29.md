@@ -82,10 +82,10 @@ Oh boy!
 [00:02:33] Norm:  
 But they were still in line five p.m. Who needed turkey on Thanksgiving night? And when the people in the kitchen said we're out, there was a near riot.
 
-[00:02:33] Adam:  
+[00:02:43] Adam:  
 And wow!
 
-[00:02:33] Norm:  
+[00:02:44] Norm:  
 And people were just like, " How?
 
 [00:02:47] Adam:  

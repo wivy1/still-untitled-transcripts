@@ -487,16 +487,16 @@ On the west coast, and then Melbourne, the San Francisco of Australia. I visited
 [00:14:14] Norm:  
 Oh, I saw some photos on Facebook. So this is the Walking with Dinosaurs people.
 
-[00:14:14] Adam:  
+[00:14:19] Adam:  
 Yeah,
 
-[00:14:14] Norm:  
+[00:14:19] Norm:  
 they do a stage show.
 
-[00:14:14] Adam:  
+[00:14:21] Adam:  
 Oh, oh,
 
-[00:14:14] Norm:  
+[00:14:21] Norm:  
 with Life-sized dinosaurs puppeted with people inside.
 
 [00:14:25] Adam:  

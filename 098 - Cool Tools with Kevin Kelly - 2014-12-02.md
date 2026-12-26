@@ -1978,10 +1978,10 @@ laptops. [unclear: I never purchasing Apple Care.]
 [01:01:39] Will:  
 Laptops, phones. I buy Apple Care because I drop
 
-[01:01:39] Adam:  
+[01:01:44] Adam:  
 Really?
 
-[01:01:39] Will:  
+[01:01:44] Will:  
 and I don't buy cases, so I buy the Apple Care instead of a case. Yeah.
 
 [01:01:49] Kevin:  

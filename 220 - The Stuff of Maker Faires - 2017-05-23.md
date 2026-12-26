@@ -397,16 +397,16 @@ Little valves.
 [00:15:30] Norm:  
 Half a dozen of them, and then he's also done a transmission, which he said he did because you can't explain
 
-[00:15:30] Will:  
+[00:15:35] Will:  
 Right.
 
-[00:15:30] Norm:  
+[00:15:36] Norm:  
 how a transmission works. You have to see it.
 
-[00:15:30] Will:  
+[00:15:38] Will:  
 Yeah.
 
-[00:15:30] Norm:  
+[00:15:38] Norm:  
 And so it's all cutaways.
 
 [00:15:39] Adam:  

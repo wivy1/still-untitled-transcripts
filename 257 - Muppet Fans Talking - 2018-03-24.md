@@ -199,7 +199,7 @@ Right.
 [00:05:29] Norm:  
 Grabbing around the bottle,
 
-[00:05:29] Adam:  
+[00:05:30] Adam:  
 but it also has to kind of build a model of the object in order to determine that, and it has to estimate the rough physics of that object,
 
 [00:05:37] Norm:  
@@ -964,10 +964,10 @@ Do you have a theme?
 [00:28:20] Will:  
 No, we're not. Look, we've sold literally hundreds of copies of the Foo Show. We're not in getting theme music made.
 
-[00:28:20] Adam:  
+[00:28:27] Adam:  
 No, no,
 
-[00:28:20] Will:  
+[00:28:28] Will:  
 not yet. No, no. We're mostly making cartoons.
 
 [00:28:30] Adam:  

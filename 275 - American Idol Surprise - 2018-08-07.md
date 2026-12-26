@@ -961,7 +961,7 @@ Yes.
 [00:24:05] Unknown speaker (Adam or Norm):  
 Yes.
 
-[00:24:05] Adam:  
+[00:24:10] Adam:  
 Spoiler. That is
 
 [00:24:15] Norm:  
@@ -1000,13 +1000,13 @@ we're what we feel that, yeah.
 [00:24:51] Adam:  
 Walter's the smartest man I ever met, and you don't realize that he decided to kill me five minutes. Bang.
 
-[00:24:51] Norm:  
+[00:24:56] Norm:  
 Yeah.
 
-[00:24:51] Will:  
+[00:24:57] Will:  
 Wow.
 
-[00:24:51] Adam:  
+[00:24:58] Adam:  
 So intense. Okay, number 10. Ozymandias is number 10.
 
 [00:25:01] Norm:  

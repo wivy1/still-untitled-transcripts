@@ -538,13 +538,13 @@ Bobby.
 [00:10:19] Will:  
 When Sam Jackson is describing what a spectacular person is, he says he passed on the Nobel Peace Prize.
 
-[00:10:19] Adam:  
+[00:10:26] Adam:  
 Who does that?
 
-[00:10:19] Will:  
+[00:10:26] Will:  
 Nobody's going to pass on the Nobel Peace Prize. It's it's only a Hydra agent would pass on.
 
-[00:10:19] Adam:  
+[00:10:30] Adam:  
 No, it’s happened. Somebody's passed on the Nobel Peace Prize.
 
 [00:10:32] Will:  
@@ -817,13 +817,13 @@ I don't. You put it all on the table. At least plenty of room for this. You can 
 [00:18:03] Will:  
 Okay.
 
-[00:18:03] Adam:  
+[00:18:04] Adam:  
 They used every pirate thing they thought of in Pirates of the Caribbean. They never thought there would be a sequel.
 
-[00:18:03] Will:  
+[00:18:10] Will:  
 Oh yeah,
 
-[00:18:03] Adam:  
+[00:18:11] Adam:  
 and they put it all on the table, and then they found all this other shit.
 
 [00:18:14] Will:  
@@ -2077,13 +2077,13 @@ Huh. Yeah.
 [00:50:20] Will:  
 Have you seen Glass?
 
-[00:50:20] Adam:  
+[00:50:22] Adam:  
 By the way,
 
-[00:50:20] Unknown speaker:  
+[00:50:22] Unknown speaker:  
 no.
 
-[00:50:20] Will:  
+[00:50:23] Will:  
 So I had multiple people tell me that the James McAvoy movie Split is spectacular.
 
 [00:50:30] Adam:  

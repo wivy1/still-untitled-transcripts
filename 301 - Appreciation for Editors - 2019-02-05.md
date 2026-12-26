@@ -889,13 +889,13 @@ Okay,
 [00:32:26] Adam:  
 yeah.
 
-[00:32:26] Will:  
+[00:32:27] Will:  
 I had the exact opposite experience. I watched Star Trek Discovery on the plane,
 
-[00:32:26] Adam:  
+[00:32:32] Adam:  
 yeah,
 
-[00:32:26] Will:  
+[00:32:33] Will:  
 and I hadn't watched Star Trek Discovery yet.
 
 [00:32:35] Norm:  
@@ -1045,10 +1045,10 @@ But Gene Hackman also comes out of that 1970s. I feel like he's a direct result 
 [00:36:16] Adam:  
 big roles because they were great actors, but they weren't just they weren't pretty.
 
-[00:36:16] Will:  
+[00:36:20] Will:  
 Yeah,
 
-[00:36:16] Adam:  
+[00:36:21] Adam:  
 and Hackman comes out of I think that that early indie film shift in the way we made movies.
 
 [00:36:28] Will:  

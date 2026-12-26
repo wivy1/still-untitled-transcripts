@@ -709,13 +709,13 @@ Ex- and okay, and then you killed the other Jedi's to get all the others. That i
 [00:15:10] Adam:  
 Well, there's a lot of Jedi's to take care of. Norm,
 
-[00:15:10] Norm:  
+[00:15:14] Norm:  
 Uh, okay, so hand prop.
 
-[00:15:10] Adam:  
+[00:15:16] Adam:  
 Yeah,
 
-[00:15:10] Norm:  
+[00:15:17] Norm:  
 I would have to go with a Star Trek Next Generation tricorder.
 
 [00:15:20] Adam:  
@@ -1090,10 +1090,10 @@ They are
 [00:24:04] Adam:  
 yes, but as a as I’m considering myself bona fide ILM model maker,
 
-[00:24:04] Norm:  
+[00:24:10] Norm:  
 yes,
 
-[00:24:04] Adam:  
+[00:24:10] Adam:  
 I am going to build this Falcon as if I was building it for the seventh movie.
 
 [00:24:14] Will:  

@@ -511,16 +511,16 @@ Pretty much. Ana Marie Cox on her Twitter feed. On particularly difficult days, 
 [00:30:03] Norm:  
 I'm going to change the topic,
 
-[00:30:03] Adam:  
+[00:30:04] Adam:  
 Yeah, go ahead.
 
-[00:30:03] Norm:  
+[00:30:05] Norm:  
 real quick. You mentioned theater,
 
-[00:30:03] Adam:  
+[00:30:06] Adam:  
 yeah,
 
-[00:30:03] Norm:  
+[00:30:06] Norm:  
 and working in local theater. Well, I'm sure we all saw the local theater
 
 [00:30:11] Adam:  

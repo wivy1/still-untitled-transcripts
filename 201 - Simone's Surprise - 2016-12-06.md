@@ -145,10 +145,10 @@ What?
 [00:03:50] Simone:  
 Yeah. It's like when whenever I build a project, [unclear: I think / I just… I think] GIF first.
 
-[00:03:50] Unknown speaker:  
+[00:03:55] Unknown speaker:  
 [unclear: Oh / Oh, that’s…].
 
-[00:03:50] Simone:  
+[00:03:56] Simone:  
 Like how is this going to translate into a GIF? And I think it's such a good rule of thumb because it means that your project has to be so self-explanatory and straightforward that
 
 [00:04:05] Adam:  
@@ -505,16 +505,16 @@ He was right about to go to the restroom, and I was like, Jamie, please. Can I t
 [00:13:21] Adam:  
 I think I've got a Mythbusters t-shirt upstairs for you if you want one.
 
-[00:13:21] Simone:  
+[00:13:26] Simone:  
 Please remedy this, Adam.
 
-[00:13:21] Adam:  
+[00:13:28] Adam:  
 I will totally.
 
-[00:13:21] Simone:  
+[00:13:28] Simone:  
 This disappointment.
 
-[00:13:21] Unknown speaker:  
+[00:13:29] Unknown speaker:  
 So she was on an episode of Mythbusters?
 
 [00:13:31] Will:  
@@ -694,13 +694,13 @@ You laugh,
 [00:17:28] Will:  
 but if you're here for five or six years,
 
-[00:17:28] Simone:  
+[00:17:30] Simone:  
 gosh,
 
-[00:17:28] Will:  
+[00:17:30] Will:  
 you're gonna wake up one morning. Because I grew up in the mountains of Tennessee, where it actually like it's not Scandinavia cold, but it gets snowy and
 
-[00:17:28] Adam:  
+[00:17:37] Adam:  
 cold. Simone wakes up every morning and chips the ice off of her bare feet in order to clomp to the bathroom.
 
 [00:17:43] Simone:  
@@ -769,10 +769,10 @@ It’s happened.
 [00:19:28] Adam:  
 No, if you ever so, if you ever meet Jamie,
 
-[00:19:28] Simone:  
+[00:19:31] Simone:  
 yeah,
 
-[00:19:28] Adam:  
+[00:19:32] Adam:  
 and you will again at some point, I suspect. You should talk to him about living on a boat because he lived on a sailboat for seven years.
 
 [00:19:39] Simone:  

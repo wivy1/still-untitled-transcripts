@@ -283,16 +283,16 @@ On the other podcast that I was doing, like both Kishore, Jeremy, and I all reco
 [00:08:30] Will:  
 I was playing video games on the internet,
 
-[00:08:30] Adam:  
+[00:08:32] Adam:  
 Shocking.
 
-[00:08:30] Will:  
+[00:08:33] Will:  
 on Twitch.
 
-[00:08:30] Adam:  
+[00:08:33] Adam:  
 What are the odds?
 
-[00:08:30] Will:  
+[00:08:34] Will:  
 Yeah, well, it was the tournament day where we were getting destroyed by people who are much better at video games than us.
 
 [00:08:39] Norm:  
@@ -1084,13 +1084,13 @@ Yeah.
 [00:27:28] Adam:  
 And I love every. That is the perfect movie up until
 
-[00:27:28] Norm:  
+[00:27:33] Norm:  
 Ares.
 
-[00:27:28] Adam:  
+[00:27:34] Adam:  
 the aftermath of her crossing no man's land.
 
-[00:27:28] Norm:  
+[00:27:36] Norm:  
 Yeah.
 
 [00:27:37] Will:  

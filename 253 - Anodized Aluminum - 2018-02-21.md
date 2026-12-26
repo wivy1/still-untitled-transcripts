@@ -136,13 +136,13 @@ And you talked about how he had gotten some of the effect by treating the mold b
 [00:03:22] Adam:  
 Yes, he actually paints his metallic paint into the silicone mold first, and then pours a colored resin behind it.
 
-[00:03:22] Norm:  
+[00:03:28] Norm:  
 Wow!
 
-[00:03:22] Adam:  
+[00:03:29] Adam:  
 In order to get a really like a deep blue that when it scratches doesn't start to look like something else.
 
-[00:03:22] Norm:  
+[00:03:35] Norm:  
 Yeah. So, what is the original connector part made of?
 
 [00:03:35] Adam:  

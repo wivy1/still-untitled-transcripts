@@ -586,13 +586,13 @@ No, it was awful job.
 [00:13:51] Adam:  
 Okay. See, I thought mine was terrible. Not terrible. It was physically taxing. The owners were nutty, Russ and Suzanne.
 
-[00:13:51] Will:  
+[00:13:59] Will:  
 That’s good.
 
-[00:13:51] Adam:  
+[00:14:00] Adam:  
 Probably still running it.
 
-[00:13:51] Will:  
+[00:14:00] Will:  
 Yeah. Like - I enjoyed the job. Just to be clear,
 
 [00:14:03] Adam:  

@@ -232,13 +232,13 @@ Really is.
 [00:07:16] Will:  
 Yeah,
 
-[00:07:16] Norm:  
+[00:07:17] Norm:  
 and it would be. I think it would miss the point to just just get the 15 people that immediately come to mind,
 
-[00:07:16] Adam:  
+[00:07:23] Adam:  
 Right?
 
-[00:07:16] Norm:  
+[00:07:23] Norm:  
 For sci-fi fans.
 
 [00:07:25] Adam:  

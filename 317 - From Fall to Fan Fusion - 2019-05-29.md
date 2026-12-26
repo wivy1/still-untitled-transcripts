@@ -1258,13 +1258,13 @@ I always make sure I have one Sabrett’s hot dog at least
 [00:34:01] Will:  
 Yeah, okay.
 
-[00:34:01] Adam:  
+[00:34:07] Adam:  
 because the New York Sabrett’s hot dog is,
 
-[00:34:01] Will:  
+[00:34:09] Will:  
 yeah,
 
-[00:34:01] Adam:  
+[00:34:09] Adam:  
 shizzle.
 
 [00:34:10] Will:  

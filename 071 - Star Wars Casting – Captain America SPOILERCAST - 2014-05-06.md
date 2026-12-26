@@ -97,13 +97,13 @@ That language. Yeah, it was very. It was easy to learn.
 [00:02:16] Will:  
 It wasn't as fast as typing with my thumbs now.
 
-[00:02:16] Adam:  
+[00:02:18] Adam:  
 No,
 
-[00:02:16] Will:  
+[00:02:19] Will:  
 but I think I was probably more accurate overall.
 
-[00:02:16] Adam:  
+[00:02:21] Adam:  
 Right, because I actually - a was an upside down v.
 
 [00:02:24] Will:  
@@ -682,10 +682,10 @@ So there’s a picture of all of them plus the new cast, including Adam Driver f
 [00:16:09] Norm:  
 No. Yes, it is -
 
-[00:16:09] Adam:  
+[00:16:17] Adam:  
 Max von Sydow.
 
-[00:16:09] Norm:  
+[00:16:18] Norm:  
 He’s not in the picture. He’s the only one that’s on the picture, but not shown.
 
 [00:16:21] Will:  
@@ -946,13 +946,13 @@ Is there dinosaurs in the new Transformers?
 [00:24:04] Will:  
 The new Transformers movie has the dinosaurs. It was in the Super Bowl trailer.
 
-[00:24:04] Norm:  
+[00:24:08] Norm:  
 Avoid all trailers.
 
-[00:24:04] Adam:  
+[00:24:09] Adam:  
 Actually, Speaking of not knowing anything before you go into a movie, can we segue here to Have you guys seen the Winter Soldier yet?
 
-[00:24:04] Will:  
+[00:24:15] Will:  
 Yes.
 
 [00:24:15] Norm:  
@@ -1018,16 +1018,16 @@ they really play the man out of time, and they cut the scenes out of the Avenger
 [00:25:40] Will:  
 And going back and visiting the love interest from the first movie, great.
 
-[00:25:40] Adam:  
+[00:25:44] Adam:  
 That was so heart wrenching.
 
-[00:25:40] Norm:  
+[00:25:45] Norm:  
 Yeah,
 
-[00:25:40] Adam:  
+[00:25:46] Adam:  
 really, just every moment.
 
-[00:25:40] Norm:  
+[00:25:47] Norm:  
 And she like, recognizes him again.
 
 [00:25:50] Adam:  

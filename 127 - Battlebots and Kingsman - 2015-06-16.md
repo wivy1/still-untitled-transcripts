@@ -790,10 +790,10 @@ Hmm.
 [00:25:46] Will:  
 I just got a message from my wife. The number one rule. Is that anyone can die? I think, like when they, so they kill Colin Firth two thirds of the way through the movie,
 
-[00:25:46] Adam:  
+[00:25:56] Adam:  
 Holy crap.
 
-[00:25:46] Will:  
+[00:25:56] Will:  
 and you're just like , wait, what? What happened just then?
 
 [00:25:58] Adam:  

@@ -583,13 +583,13 @@ it was crazy.
 [00:16:35] Will:  
 I wonder like, and you also wonder like you see the bits about like the suits that are virtual, right?
 
-[00:16:35] Adam:  
+[00:16:42] Adam:  
 Right.
 
-[00:16:35] Norm:  
+[00:16:43] Norm:  
 Right.
 
-[00:16:35] Will:  
+[00:16:43] Will:  
 So I mean, obviously [unclear: Downey has / the Hulk].
 
 [00:16:45] Adam:  
@@ -598,16 +598,16 @@ I don't think Robert Downey's put on an Iron Man suit for years.
 [00:16:49] Norm:  
 Oh, really?
 
-[00:16:49] Adam:  
+[00:16:50] Adam:  
 Yeah,
 
-[00:16:49] Norm:  
+[00:16:50] Norm:  
 first one.
 
-[00:16:49] Adam:  
+[00:16:51] Adam:  
 Yeah,
 
-[00:16:49] Norm:  
+[00:16:51] Norm:  
 the second one was already the you can see the virtual markers on his armbands, like the elbows, all the joints are all just CG.
 
 [00:16:58] Will:  
@@ -1168,10 +1168,10 @@ Yeah.
 [00:31:36] Adam:  
 Oh right, right, right.
 
-[00:31:36] Will:  
+[00:31:38] Will:  
 Favreau two is the one was written during a writer's strike. I think when there's no actual plotter,
 
-[00:31:36] Adam:  
+[00:31:41] Adam:  
 right? Genndy Tartakovsky plotted the battle sequence at the end of two.
 
 [00:31:46] Norm:  

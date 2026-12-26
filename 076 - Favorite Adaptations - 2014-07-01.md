@@ -85,13 +85,13 @@ I think that would have been amazing. The seventh and eighth,
 [00:01:01] Adam:  
 yeah, exactly. It's good enough for George.
 
-[00:01:01] Will:  
+[00:01:06] Will:  
 It's you know the naming a kid thing. I think we've talked about this before, but it was intense.
 
-[00:01:01] Adam:  
+[00:01:11] Adam:  
 Oh,
 
-[00:01:01] Will:  
+[00:01:12] Will:  
 like there is a lot of pressure to not stick a kid with a bad name. Like you don't want a
 
 [00:01:16] Adam:  

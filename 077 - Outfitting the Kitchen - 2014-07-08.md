@@ -133,13 +133,13 @@ It could be. Could be. But I realize though, it's nice to get that other side of
 [00:03:58] Will:  
 I would like to. That's what I want to believe.
 
-[00:03:58] Adam:  
+[00:04:00] Adam:  
 Yeah,
 
-[00:03:58] Will:  
+[00:04:00] Will:  
 is that if you're wearing a necktie, then you know you deserve my wrath. Otherwise, we're cool.
 
-[00:03:58] Norm:  
+[00:04:06] Norm:  
 Hey, what are these boxes in front of us?
 
 [00:04:08] Adam:  
@@ -1381,13 +1381,13 @@ Oh, you got one of those?
 [00:37:15] Adam:  
 Yeah, it's great. I actually love that thing.
 
-[00:37:15] Will:  
+[00:37:17] Will:  
 Does it actually work?
 
-[00:37:15] Adam:  
+[00:37:18] Adam:  
 We also have the motorized one that underneath your orange half, and that's great for making lime juice, lemon juice, and orange juice. Yeah, we use that thing all the time.
 
-[00:37:15] Will:  
+[00:37:26] Will:  
 Those squeezy ones are okay too.
 
 [00:37:27] Adam:  
@@ -1444,13 +1444,13 @@ Have we covered the peeled an entire head of garlic in 20 seconds technique?
 [00:38:32] Will:  
 The shaking. Yeah, I’ve never gotten that to work.
 
-[00:38:32] Adam:  
+[00:38:35] Adam:  
 Oh, what's? I get it to work every single time. So this is the thing.
 
-[00:38:32] Will:  
+[00:38:38] Will:  
 Yeah,
 
-[00:38:32] Adam:  
+[00:38:39] Adam:  
 take garlic, take a head of garlic. You want to peel it. I can do it in 20 seconds.
 
 [00:38:43] Norm:  
@@ -1483,7 +1483,7 @@ bowls. 16 inch.
 [00:38:53] Norm:  
 You put them between them.
 
-[00:38:53] Adam:  
+[00:39:01] Adam:  
 Between them, so like clam shell between them, holding onto the edges. Clang clang clang clang clang clang. It's loud as. So
 
 [00:39:07] Will:  
