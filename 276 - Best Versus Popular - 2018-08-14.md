@@ -758,7 +758,7 @@ but I think that they're floating a trial balloon. I think they're thinking abou
 they said as much.
 
 [00:20:50] Adam:  
-But the like they're announcing the category without announcing the metrics by which it gets decided.
+But like they're announcing the category without announcing the metrics by which it gets decided.
 
 [00:21:11] Norm:  
 The metric, the problem is in the title of the category. Is the word popular? So you're already the subset of films that are qualified. You already taking away the critical aspect, right? You're saying that the it's the only metric, the only thing that qualifies a film to be considered here is that it's successful in a non-critical arena.

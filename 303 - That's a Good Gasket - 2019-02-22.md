@@ -1121,7 +1121,7 @@ There has to be a German word for it
 Ooh, Wow!
 
 [00:35:37] Adam:  
-Yeah, I'm. I've done a quarter of them now.
+Yeah, I've done a quarter of them now.
 
 [00:35:40] Will:  
 What's your rate? You know, we've talked about

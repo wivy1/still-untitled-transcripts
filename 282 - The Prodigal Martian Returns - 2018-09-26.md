@@ -1157,7 +1157,7 @@ Next time over your house.
 Oh, it's also on an iPad. You can get the iPad app and it'll look it up.
 
 [00:30:32] Norm:  
-Oh yeah. So Predator six out the Predator 6 out of 10. A simple favor.
+Oh yeah. So the Predator 6 out of 10. A simple favor.
 
 [00:30:37] Will:  
 Oh yeah, that's the.

@@ -623,7 +623,7 @@ It is a 12-minute scene where you are literally watching six seasons of a show f
 come to a point,
 
 [00:16:57] Norm:  
-and it is and it's unexpected.
+and it's unexpected.
 
 [00:17:00] Adam:  
 The characters all do things that are deeply in line and unexpected. It is astoundingly tense.

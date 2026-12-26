@@ -266,7 +266,7 @@ this is a category I wanted to get nominated in several times and paid for campa
 It's funny because you watch that like I watched Survivor. I've watched a lot of Amazing Race over the years. Like watching somebody who's really adroit at that kind of hosting is because like it's not like I mean, Phil. Phil doesn't ask a lot of questions. He's not trying to get information out of the players. Yeah. But when Jeff Probst is trying to elicit the reaction he wants, he's playing those contestants like a piano.
 
 [00:08:19] Adam:  
-Yeah. No, it's so one of the weirdest days I ever spent as a as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
+Yeah. No, it's so one of the weirdest days I ever spent as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
 
 [00:08:41] Norm:  
 I remember this.
