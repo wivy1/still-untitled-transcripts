@@ -278,7 +278,7 @@ Right. So I made the MTV logo
 You requested from your cable company.
 
 [00:09:48] Adam:  
-Then I made an electric guitar, a big. No, I made electric bass with strings for the string, like actual like like chicken twine for the strings. Then I made I made a couple of like more. I made I think an alien face hugger. I made a record player, and the record player at that point I had gotten good enough with the cardboard where I was peeling off the brown paper off the top and wrapping it around. So this record player ended up being so highly detailed that it looked like a record player that you spray painted brown.
+Then I made an electric guitar, a big. No, I made electric bass with strings for the string, like actual like like chicken twine for the strings. Then I made a couple of like more. I made I think an alien face hugger. I made a record player, and the record player at that point I had gotten good enough with the cardboard where I was peeling off the brown paper off the top and wrapping it around. So this record player ended up being so highly detailed that it looked like a record player that you spray painted brown.
 
 [00:10:21] Norm:  
 Wow!

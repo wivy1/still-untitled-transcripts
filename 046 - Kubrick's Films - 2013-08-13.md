@@ -155,7 +155,7 @@ Is he?
 Yeah.
 
 [00:02:50] Adam:  
-I haven't seen him in. I haven't seen him in something since.
+I haven't seen him in something since.
 
 [00:02:52] Will:  
 He was in Taken, wasn't he?

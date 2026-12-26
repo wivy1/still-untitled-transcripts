@@ -440,7 +440,7 @@ Like Batman II had a lot of miniatures too.
 Yes, no, no, no. They both did. I guess I'm specifically going towards the matte painting stuff because there weren't a lot of matte painting master shots in Brazil.
 
 [00:15:21] Will:  
-He did he did a ton of matte paintings in the first Batman. I mean, all of Gotham was a matte painting,
+He did a ton of matte paintings in the first Batman. I mean, all of Gotham was a matte painting,
 
 [00:15:26] Adam:  
 and I mean, it's also because I also look. The other reason I go to bat for Brazil is while I think Anton Furst is a great production designer, he designed the first Batman film. I think that the design work on Gilliam's Brazil is so much better along the same lines.

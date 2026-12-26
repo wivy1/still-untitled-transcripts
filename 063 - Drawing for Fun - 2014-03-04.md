@@ -236,7 +236,7 @@ Yeah, I mean, they Gravity won a lot of awards.
 Yeah,
 
 [00:04:27] Will:  
-it also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for what it was kind of a, a risky commercial endeavor.
+it also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for what it was kind of a risky commercial endeavor.
 
 [00:04:40] Adam:  
 And on the other front, though, you have Dallas Buyers Club, in which Jared Leto and Matthew McConaughey both won for Best Actor, Best Supporting Actor, and this is my favorite: the makeup department won for makeup.
@@ -305,7 +305,7 @@ Isn't that? Yes, I am right. Yeah. At any rate, the Oscars were lovely.
 Yeah,
 
 [00:05:41] Adam:  
-but I don't have a. I don't have a segue. Just except. Hey, drawing.
+but I don't have a segue. Just except. Hey, drawing.
 
 [00:05:50] Will:  
 Sometimes you know the best animated category.
@@ -557,7 +557,7 @@ And he has these beautiful. Beautiful drawings he does, and I was looking at the
 Isn't it the same need when you replicate something to drawing it is just another layer on top of that in terms of replicating it? but in a 2D form?
 
 [00:10:14] Adam:  
-Well, that, that that that ends up being sort of. I've long said that building anything for me is. Is about putting it into my head and then understanding its totality and kind of spinning it around. And so for me, I just I look for complicated things to imbue into my head, like on plane rides and when on car drives and when I'm just like not working or not thinking about other stuff. It's that that obsession that it feeds and becomes a sort of a meditation. And the drawing, so actually inspired by Tom's drawings, and we'd covered my Mercury suit. I attempted to do some drawings of the Mercury suit, but it was too close. It was too close to Tom's drawings of his spacesuits, and I, that wasn't. I'd already sort of passed out of the Mercury mode at that point.
+Well, that ends up being sort of. I've long said that building anything for me is about putting it into my head and then understanding its totality and kind of spinning it around. And so for me, I just I look for complicated things to imbue into my head, like on plane rides and when on car drives and when I'm just like not working or not thinking about other stuff. It's that that obsession that it feeds and becomes a sort of a meditation. And the drawing, so actually inspired by Tom's drawings, and we'd covered my Mercury suit. I attempted to do some drawings of the Mercury suit, but it was too close. It was too close to Tom's drawings of his spacesuits, and I, that wasn't. I'd already sort of passed out of the Mercury mode at that point.
 
 [00:11:03] Will:  
 But it also wasn't something that you'd built.
@@ -716,7 +716,7 @@ it makes it accessible to me.
 Yeah,
 
 [00:16:27] Adam:  
-you know, if it's if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
+you know, if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
 
 [00:16:47] Norm:  
 And also, it's something where if you look at a blueprint, where you just it's very purposeful. On one end of the spectrum, it's beautiful, can be beautiful, and it has very specific purpose. And the other side, if you look at someone who's drawing a blowout diagram for the art's sake, you know, a lot of people like doing those cross sections,

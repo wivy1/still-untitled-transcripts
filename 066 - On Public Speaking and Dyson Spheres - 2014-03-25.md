@@ -188,7 +188,7 @@ Wow. Where’d it go? Don’t let me have it.
 Now you know the holodeck was invented as a purely a masturbatory device.
 
 [00:03:07] Adam:  
-Yeah, I'm. I'm sure.
+Yeah, I'm sure.
 
 [00:03:17] Will:  
 I mean, you'd think that in the future, you know, the thing that's changed in the 300 years is lubrication technology has advanced, or else they'd all be just chafed raw all the time.
@@ -518,7 +518,7 @@ You got to hear what they're laughing at, so you know.
 So I tend to speed up when I don't get feedback. That's one thing. I also think there is a couple of points in my South by Talk that I could have developed a little more, but overall, I am really, really happy with its layout and its trajectory and its main point. I felt really good about it as a document.
 
 [00:12:00] Will:  
-So, so then, does that just go into your briefcase of things that you can talk about or expand about on further length? or is that
+So then, does that just go into your briefcase of things that you can talk about or expand about on further length? or is that
 
 [00:12:00] Adam:  
 Well, I had given a. I said when we were at South by, I said I had done a version of the talk for a corporate client a few weeks before to kind of see how things were laying out. It's funny; I don't tend to give talks. I tend to. Workshop them to a goal, and then once I speak at that thing, I'll just park it. I could give it again, or I could even refine it and make it much better. But for some reason, there is a part of me that always feels like that's cheating, which is totally ridiculous, right? Because the first time I gave my Maltese Falcon talk was at a, an event that IDEO had, and Kevin Kelly came up from Cool Tools, from Wired, from everything. Kevin came up and said, " That's a nice little talk you worked on there. It's very personal and very engaging."
@@ -782,7 +782,7 @@ yeah,
 it's a brilliant technique. I found in this last tour of Behind the Myths some amazing places where I could slow way down, and the response was twice as much because I was I'm doing something I do every night. I have to remind myself that. It's still thrilling. It's still scary for the audience, and I can let them revel in that fear and that excitement, and draw that moment out and make something out of it instead of just going right past it.
 
 [00:24:15] Will:  
-So, so when you guys wrap up for another season of Behind the Myths, what's the so? This is probably what the third tour, really, kind of three and a half.
+So when you guys wrap up for another season of Behind the Myths, what's the so? This is probably what the third tour, really, kind of three and a half.
 
 [00:24:23] Adam:  
 Maybe. We’re, tickets go on sale soon. We're going to do Australia, New Zealand this summer, and then we're going to do. We're looking towards another North American tour in the late fall, November, December. So, yeah, I guess it would be the third and fourth leg of an ongoing tour.
@@ -842,7 +842,7 @@ time distortions. It's that and also, oh, only five minutes.
 Yeah, look, you know, the first time we did Letterman, it felt like it lasted all of about six seconds, and I'm sure that Dave could see all the jokes and responses coming from miles away because he's so he's you know when you practice anything, it slows down for you. But the key lesson to me is relax, relax, relax. Relax your body, relax your voice, relax your breathing, and you will do substantively better because you are more interesting to watch.
 
 [00:27:04] Will:  
-So, so hold on, I am going to go back again. Does that mean? I mean when you go in for a talk like South by, did you practice that? Were you practicing that in the hotel room? Were you practicing it before you came out, or had you just built the structure in your head and came and delivered it?
+So, hold on, I am going to go back again. Does that mean? I mean when you go in for a talk like South by, did you practice that? Were you practicing that in the hotel room? Were you practicing it before you came out, or had you just built the structure in your head and came and delivered it?
 
 [00:27:04] Adam:  
 I had built it. No, so it often depends upon how comfortable and familiar I am with the material I am putting down. With South by, I had been working it for so long that I didn't do a practice run through of the material until about three hours before, and I did it about probably 15 or 20 times.

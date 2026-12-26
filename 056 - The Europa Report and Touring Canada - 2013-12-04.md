@@ -167,7 +167,7 @@ There, there's a bar down in the financial district that has a very traditional 
 I like that Skype cut out just as when Adam when you mentioned the address, you said Namu on 18th, and then Skype cut the connection as if to protect Namu.
 
 [00:08:37] Adam:  
-No, I want I want them to have the business. They're not as busy as they should be.
+No, I want them to have the business. They're not as busy as they should be.
 
 [00:08:41] Will:  
 Excellent. So a couple of things we learned when we were in Bakersfield. One is that there are bus rules. Yes, I did not realize, but pooping on the bus is strictly forbidden.
@@ -335,7 +335,7 @@ But The first
 It's fucking terrible.
 
 [00:17:26] Norm:  
-The first two thirds is - is fantastic.
+The first two thirds is fantastic.
 
 [00:17:30] Adam:  
 I've heard about that.

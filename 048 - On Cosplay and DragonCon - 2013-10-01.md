@@ -98,7 +98,7 @@ right? Right,
 and that was very cool.
 
 [00:02:47] Adam:  
-So the models I have of the Strandbeests on my shelf that are my favorites are from this Japanese company that puts out a magazine that also includes a model kit, and they have all sorts of different models. They're cool model kits, like a one to one replica of. Of Galileo's first telescope, which I bought and I built, and I love it; it's great.
+So the models I have of the Strandbeests on my shelf that are my favorites are from this Japanese company that puts out a magazine that also includes a model kit, and they have all sorts of different models. They're cool model kits, like a one to one replica of Galileo's first telescope, which I bought and I built, and I love it; it's great.
 
 [00:03:04] Norm:  
 I think the kit is called Gakken, and it's like science for adults, is the translation.

@@ -932,7 +932,7 @@ And by normal people saying no, I'm not going to deal with the trolls. I'm going
 right?
 
 [00:25:31] Will:  
-That don't believe in things that are pretty obviously true. And I think by not taking time to participate in those conversations and not hit the report abuse button or the thumbs down button or whatever, we're contributing to the problem even by inaction. So I, I think you know good people should spend time in the comments.
+That don't believe in things that are pretty obviously true. And I think by not taking time to participate in those conversations and not hit the report abuse button or the thumbs down button or whatever, we're contributing to the problem even by inaction. So I think you know good people should spend time in the comments.
 
 [00:25:51] Adam:  
 I do too. You, and your point about good people spending time in the comments is well taken. It's a.

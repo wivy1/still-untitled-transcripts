@@ -545,7 +545,7 @@ and it was look, I have some insight into this. I know what it's like to walk in
 yeah,
 
 [00:15:40] Adam:  
-being in that position, and I, I, I know enough to know that it's 10 times that for Bill and Melinda that they get out of their car and they go and do something and they got to put a face on to meet the faces that they'll meet. They got to deal with this thing and they got to deal with the fact that everyone in the room is thinking about the fact that they're there and
+being in that position, and I know enough to know that it's 10 times that for Bill and Melinda that they get out of their car and they go and do something and they got to put a face on to meet the faces that they'll meet. They got to deal with this thing and they got to deal with the fact that everyone in the room is thinking about the fact that they're there and
 
 [00:15:56] Will:  
 they all want something. Like yeah,
@@ -608,7 +608,7 @@ So I have one last question,
 yeah,
 
 [00:18:49] Will:  
-and then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you when you're introduced to Bill,
+and then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you're introduced to Bill,
 
 [00:19:07] Adam:  
 what did I say? I said I shook his hand and I said it's really a pleasure to meet you. I'm a really big fan of your work. I'm that's

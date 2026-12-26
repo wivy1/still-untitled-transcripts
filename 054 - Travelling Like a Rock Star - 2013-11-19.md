@@ -428,7 +428,7 @@ The knife show. It's great.
 He sells Dells.
 
 [00:08:44] Adam:  
-It is fun if you. There we go. If you hang out with if you hang out with Mike Rowe, he will tell you all three of the stories for all three of the times he's been fired from the Home Shopping Network.
+It is fun if you. There we go. If you hang out with Mike Rowe, he will tell you all three of the stories for all three of the times he's been fired from the Home Shopping Network.
 
 [00:08:57] Norm:  
 Nun. I know the nun story.
@@ -929,7 +929,7 @@ just sitting there waiting. Oh, it's time. Okay.
 He's the Winter Soldier.
 
 [00:25:10] Will:  
-I have no internet, so I'm not. I'm not going to know when Canadian Thanksgiving is. I bet people will tell us in the comments.
+I have no internet, so I'm not going to know when Canadian Thanksgiving is. I bet people will tell us in the comments.
 
 [00:25:17] Adam:  
 Yes, tell us in the comments when Canadian Thanksgiving. We love Canada.

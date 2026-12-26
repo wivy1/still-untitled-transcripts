@@ -53,7 +53,7 @@ And I woke up this morning, and yeah, it was snowing outside. It was absolutely 
 Oh no! I, uh, yeah, we're having Skype issues. Don't worry, just charge on. Okay, it's all good.
 
 [00:01:45] Adam:  
-Um, yeah, I woke up this morning, and the flurries were gorgeous, and there was snow on the ground. I took some pictures. I'm in this wonderful hotel room way over on the West Side, and a beautiful view of the Hudson. So. It's just been wonderful. I walked across. I walked across town to go have coffee with a good friend of mine, and having dinner with some good friends tonight. So it's I'm getting all the wonderfulness that I want out of New York.
+Um, yeah, I woke up this morning, and the flurries were gorgeous, and there was snow on the ground. I took some pictures. I'm in this wonderful hotel room way over on the West Side, and a beautiful view of the Hudson. So. It's just been wonderful. I walked across town to go have coffee with a good friend of mine, and having dinner with some good friends tonight. So it's I'm getting all the wonderfulness that I want out of New York.
 
 [00:02:10] Will:  
 Oh, that's great. Are you going to go for a walk in the park? That's always a good snow day activity. Or do you think it's safe for you?
@@ -152,7 +152,7 @@ Oh yeah, no no no, New York is it's terrific. So I ate last night at the amazing
 Ooh, what did you have? Paint us a word picture, Adam.
 
 [00:04:56] Adam:  
-I started. I started with an appetizer of fried chicken, served with a duck liver pate and waffles with a bourbon maple syrup.
+I started with an appetizer of fried chicken, served with a duck liver pate and waffles with a bourbon maple syrup.
 
 [00:05:09] Will:  
 So the fanciest chicken and waffles you've ever had?
@@ -290,7 +290,7 @@ It's funny because I have the exact opposite problem. I am now in probably year 
 Yeah,
 
 [00:10:48] Will:  
-but like I, I want to find a nice jacket, and I keep buying them and wearing them for a week and then returning them because they're either too warm or too cold or not enough pockets or too many pockets or giant, big and bulky. Or it's a trick, it's a tricky piece of clothing.
+but like I want to find a nice jacket, and I keep buying them and wearing them for a week and then returning them because they're either too warm or too cold or not enough pockets or too many pockets or giant, big and bulky. Or it's a trick, it's a tricky piece of clothing.
 
 [00:11:05] Adam:  
 It is a tricky piece of clothing. But let me ask you some questions as the owner of at least 30 jackets. Um, maybe we can hone in on the perfect jacket for you. Like what do you want there? What are you looking for? Something that's good for any occasion?
@@ -443,7 +443,7 @@ Yeah.
 unless it's today.
 
 [00:16:47] Will:  
-Yeah, it, it is. Just to be clear, it was so cold my battery didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
+Yeah, it is. Just to be clear, it was so cold my battery didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
 
 [00:17:00] Adam:  
 Amazing.
