@@ -410,7 +410,7 @@ Oh, you hate every - You're laughing and you hate yourself.
 I'm so full of shit.
 
 [00:14:37] Will:  
-Yeah. Oh, this is this has gone to dark and horrible places. Okay, Raymond Chandler books.
+Yeah. Oh, this has gone to dark and horrible places. Okay, Raymond Chandler books.
 
 [00:14:44] Adam:  
 Raymond Chandler. Chabon.

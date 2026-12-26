@@ -1049,7 +1049,7 @@ Wow.
 Daisy chained.
 
 [00:26:21] Adam:  
-Small note: We've had the inventor of Ethernet, Bob Metcalfe, here in shop twice.
+Small note: We've had the inventor of Ethernet, Bob Metcalfe, here in the shop twice.
 
 [00:26:26] Will:  
 I feel like I've talked about this. This was in the other podcast
