@@ -616,22 +616,22 @@ Of course.
 [00:15:22] Norm:  
 happened. I think you can look at the Batman movies, where in the first Batman movie he did, Batman Begins. People complained in many reviews that you couldn't make out the fight scenes, and you can tell he responded to that in a Dark Knight and Dark Knight Rises by explicitly choreographing it in a way where you could make out the combat.
 
-[00:15:14] Adam:  
+[00:15:40] Adam:  
 Yeah.
 
-[00:15:14] Norm:  
+[00:15:40] Norm:  
 and when you talk about he has points in his movies, and the Dark Knight, I think everyone remembers the boat scene. You know, the theme being humanity is good,
 
-[00:15:14] Adam:  
+[00:15:48] Adam:  
 Right.
 
-[00:15:14] Norm:  
+[00:15:48] Norm:  
 And chaos cannot rule over the goodness of man. Way too heavy-handed,
 
-[00:15:14] Unknown speaker:  
-I thought so too.
+[00:15:53] Unknown speaker:  
+[unclear reply near this transition: I thought so too].
 
-[00:15:14] Norm:  
+[00:15:53] Norm:  
 and we get the same thing. in this movie.
 
 [00:15:54] Adam:  

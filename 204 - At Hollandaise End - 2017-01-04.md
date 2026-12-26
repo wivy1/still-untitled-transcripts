@@ -1124,7 +1124,7 @@ Yeah.
 It's your heart's right there, and it pulls all those strings. And as a love letter to a type of cinema. I still think the artist does it better.
 
 [00:29:58] Adam:  
-Ah I have never never seen the artist. I ought to. I have a screener for it from years ago.
+Ah I have never seen the artist. I ought to. I have a screener for it from years ago.
 
 [00:30:04] Will:  
 So the thing, there's a couple of things that I loved. I loved the cinematography where they use that that kind of technique with we’re dropping the lights down on everything except for the one thing you're supposed to be paying attention to. It's a very kind of musically thing, but they integrated that with modern technology in a really interesting way. The gimbal shot at the beginning on that opening dance number on the side of the freeway was unbelievable because I think that was one. I wasn't paying attention till it was too late to say, but it seemed like it was one long take.

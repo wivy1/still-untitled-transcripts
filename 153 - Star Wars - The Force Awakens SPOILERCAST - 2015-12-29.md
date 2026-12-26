@@ -422,7 +422,7 @@ If I get what you're saying is that you think that what Abrams did here is what 
 But also follow. I mean, the structure of you know you find some waif, some orphaned waif on a desert planet, and inject them into a resistance where they meet a big baddie, and some father figure is going to die. Boom! It's pretty much Star Wars.
 
 [00:09:21] Norm:  
-So I where I disagree, and I'm interested to hear what Will says about this. Is I think he does the first part right, but he doesn't no in no way makes it his own the same way that Cameron made Aliens his own.
+So where I disagree, and I'm interested to hear what Will says about this. Is I think he does the first part right, but he in no way makes it his own the same way that Cameron made Aliens his own.
 
 [00:09:34] Will:  
 Well.

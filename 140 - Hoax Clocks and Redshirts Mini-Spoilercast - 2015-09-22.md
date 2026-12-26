@@ -566,7 +566,7 @@ Yeah,
 his parents moved him to a school where he could learn about that stuff, and they said, " Hey, go do this. It's a great idea. "
 
 [00:15:10] Adam:  
-Look, all of this is to say the plural of anecdote it is is not evidence. No. But the idea of a 14-year-old kid who is doing everything right - he's indulging his passion. He is exploring a new field for him, electronics. He is building something. He is making something,
+Look, all of this is to say the plural of anecdote it is not evidence. No. But the idea of a 14-year-old kid who is doing everything right - he's indulging his passion. He is exploring a new field for him, electronics. He is building something. He is making something,
 
 [00:15:10] Norm:  
 and he's proud of it.

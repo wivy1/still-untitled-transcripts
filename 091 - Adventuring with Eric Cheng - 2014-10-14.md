@@ -680,7 +680,7 @@ And speaking of waste,
 Yes.
 
 [00:18:13] Norm:  
-you also went to Burning Man. And I was surprised that you, not I didn't see that much drone footage at Burning Man. Like you had the most prominent stuff, and you did some cool live feeds from that.
+you also went to Burning Man. And I was surprised that I didn't see that much drone footage at Burning Man. Like you had the most prominent stuff, and you did some cool live feeds from that.
 
 [00:18:24] Will:  
 Yeah.
