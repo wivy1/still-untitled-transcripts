@@ -578,7 +578,7 @@ This is your last con for a while.
 This is yeah. Next summer, I will not be attending San Diego Comic Con. I think the next con I go to is next August at Silicon Valley Comic Con.
 
 [00:29:29] Kishore:  
-So how's it? How do you? How do you feel? Is it going to be something you miss? Is it?
+So how's it? How do you feel? Is it going to be something you miss? Is it?
 
 [00:29:34] Adam:  
 I have so much on my plate right now. Finishing this book, and we're starting pre-production on the new show for the Science Channel, which will carry us deep into the spring. I have so much work. I'm not even thinking about costumes. I do have a couple I’m currently working on. But where those will get exhibited is anybody's guess.

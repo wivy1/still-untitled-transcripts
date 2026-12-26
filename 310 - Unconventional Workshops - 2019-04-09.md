@@ -254,7 +254,7 @@ Perfection paralysis.
 Yes. So I think it's great. Like no matter what, you're like in there doing it, and you're learning along the way.
 
 [00:08:16] Melissa:  
-But to be fair, I mean, I'm I'm thinking a lot of other people have this. I have days where it seems like nothing is happening. It's just it stretches on for like days or sometimes a week or more of nothing happened. But failures. But even then, that's something.
+But to be fair, I mean, I'm thinking a lot of other people have this. I have days where it seems like nothing is happening. It's just it stretches on for like days or sometimes a week or more of nothing happened. But failures. But even then, that's something.
 
 [00:08:16] Adam:  
 It is.

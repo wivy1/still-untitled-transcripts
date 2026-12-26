@@ -689,7 +689,7 @@ like literally no no we were in New York for a whole week and there was a bottle
 said Brooklyn
 
 [00:25:56] Norm:  
-that that was the from the borough right and so I you know a reason to go back is so Joey can go across the five boroughs and get samples and bring it back and a you know
+that was the from the borough right and so I you know a reason to go back is so Joey can go across the five boroughs and get samples and bring it back and a you know
 
 [00:26:08] Adam:  
 I have heard that you can take a sourdough starter from San Francisco to Denver and make sourdough bread with it a few times but at a certain point the local sourdough
