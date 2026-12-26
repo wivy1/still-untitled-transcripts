@@ -890,10 +890,10 @@ It feels like maybe an Empire guy might display that.
 Oh, I know. I realize it's almost a trophy case, and that's again. I'm sorry, we're describing this in the abstract. We will do a show and tell video. We'll shoot it today of this case, so it goes up soon. But what I did over the weekend is I came in and made a case for a costume I'm wearing very soon, and this was a. So I'll do it like this. I'll have this costume. This was a commission that came in, and we'll release a few videos about this very soon. But the costume is beautiful, and it's not just beautiful, and it doesn't just look like the one from the film, but it feels substantively great. And so I kept on thinking it's a superhero costume, and I kept on thinking, well, what would the superhero store
 
 [00:22:55] Norm:  
-their costume in. Their
+their costume in.
 
 [00:22:56] Adam:  
-costume in? Like that's a genuine question. You never see the case.
+Their costume in? Like that's a genuine question. You never see the case.
 
 [00:23:02] Will:  
 Well, like you see the comedian's closet in Watchmen, but you don't see, and you see where it's stored, where his costume is stored.
