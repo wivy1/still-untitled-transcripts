@@ -575,7 +575,7 @@ Mm-hmm. and then they had a CG model of the insight lander as it was hitting the
 the JPL mission control looks so much cooler than the ones in Houston dude like they had the purple lights it looks like a movie set LA movie magic
 
 [00:15:23] Norm:  
-and that panoramic photo you just showed us it looks much cooler than the close-ups that we saw.
+and that panorama photo you just showed us it looks much cooler than the close-ups that we saw.
 
 [00:15:29] Adam:  
 I will send these to you so you can post them underneath this.

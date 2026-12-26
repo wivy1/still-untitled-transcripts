@@ -314,7 +314,7 @@ It's a really good question. So understand that for the various vendors I had fo
 Cost plus labor. Yeah,
 
 [00:07:02] Adam:  
-because they now know how; they have the patterns,
+because they now know how to have the patterns,
 
 [00:07:02] Unknown speaker (Norm or Will):  
 right?
