@@ -372,9 +372,9 @@ Episode URL: https://www.youtube.com/watch?v=Eg9s6wRrzzI
 
 [00:33:20] Adam: This is not. This is spoiler free.
 
-[00:33:21] Will then Adam: We’re gonna do spoiler free? Yes, we are gonna.
+[00:33:21] Will: We’re gonna do spoiler free?
 
-[00:33:22] Adam: Let's talk spoiler free. We'll talk spoiler full because I'd like to. I want to go see it again.
+[00:33:22] Adam: Yes, we are gonna. Let's talk spoiler free. We'll talk spoiler full because I'd like to. I want to go see it again.
 
 [00:33:26] Norm: Yes,
 

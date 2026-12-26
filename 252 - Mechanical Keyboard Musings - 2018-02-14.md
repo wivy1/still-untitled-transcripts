@@ -866,7 +866,7 @@ Episode URL: https://www.youtube.com/watch?v=uO82pLisKA0
 
 [00:31:39] Norm: Choose your pill.
 
-[00:31:40] Will: Look, I'll take the Morpheus. I would have, Five years ago, I would unhesitatingly said I will take the red pill, but now there's some connotations to that that I'm not really comfortable with. So I would just like to be spoiled, please, gentlemen.
+[00:31:40] Will: Look, I'll take the Morpheus. I would have, Five years ago, I would have unhesitatingly said I will take the red pill, but now there's some connotations to that that I'm not really comfortable with. So I would just like to be spoiled, please, gentlemen.
 
 [00:31:50] Norm: Okay. All right, and for people out there, same deal with you.
 

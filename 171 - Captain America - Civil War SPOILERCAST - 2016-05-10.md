@@ -600,9 +600,9 @@ Episode URL: https://www.youtube.com/watch?v=kF8zh5FVYsQ
 
 [00:20:26] Unknown speaker: Not good.
 
-[00:20:26] Norm: And here's and the fact that you that's a potential downside of a movie being perfectly enjoyable but not having some resonance, and that you're saying that out of a superhero movie speaks to how great superhero movies have been. Well,
+[00:20:26] Norm: And here's and the fact that you that's a potential downside of a movie being perfectly enjoyable but not having some resonance, and that you're saying that out of a superhero movie speaks to how great superhero movies have been.
 
-[00:20:42] Will: at least a handful.
+[00:20:42] Will: Well, at least a handful.
 
 [00:20:43] Norm: No, I agree. That we can have some expectations.
 

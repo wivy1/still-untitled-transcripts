@@ -346,7 +346,9 @@ Episode URL: https://www.youtube.com/watch?v=ZDRfFlGrGwQ
 
 [00:10:38] Will: Yeah, you, like you went through and dug through the box to find it, just because the box wasn't at Hallmark doesn't mean your effort was worth, was not worthwhile.
 
-[00:10:45] Norm: I bought it three years ago for you. Right.
+[00:10:45] Adam: I bought it three years ago for you.
+
+[00:10:45] Norm: Right.
 
 [00:10:46] Will: Yes.
 

@@ -204,7 +204,9 @@ Episode URL: https://www.youtube.com/watch?v=lJ_kuenBTJk
 
 [00:08:13] Adam: Game night, okay, much. So you,
 
-[00:08:16] Will then Adam: It’s a sweet romantic comedy. Game Night, but tag, would you put tag in there?
+[00:08:16] Will: It’s a sweet romantic comedy.
+
+[00:08:17] Adam: Game Night, but tag, would you put tag in there?
 
 [00:08:17] Norm: Yeah.
 

@@ -212,7 +212,7 @@ Episode URL: https://www.youtube.com/watch?v=sx5WXicNkHc
 
 [00:07:59] Adam: And that's totally the case. And so on this set, I was watching me and all the other actors. Being like, oh, and the director would be like, fiddle with this pad and then turn and fiddle with that pad, and you'd be like, oh, you get your own routine. I'm like, I'll do A, B, C here, and then I'll do D and E here, and then I'll come back to number two.
 
-[00:08:15] Jeremy: That's like Galaxy Quest. It's all about Exactly. I remember the helm, whoever was flying.
+[00:08:15] Jeremy: That's what Galaxy Quest is all about. Exactly. I remember the helm, whoever was flying.
 
 [00:08:15] Norm: Yeah, Laredo.
 

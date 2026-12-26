@@ -52,7 +52,7 @@ Episode URL: https://www.youtube.com/watch?v=o5Gw3cAh41A
 
 [00:01:31] Adam: So New York Comic Con was phenomenal. I was there from Wednesday, from Tuesday evening all the way until Sunday. You guys showed up Wednesday,
 
-[00:01:41] Norm: Mm-hmm. and which is such a different thing. Last year it was literally one day almost in and out when we packed so much in. But nice having spaced out with two big panels that you did one with Neil deGrasse Tyson for Star Talk, which I got to say was one of my favorite panels I've seen. Period.
+[00:01:41] Norm: Mm-hmm. and which is such a different thing. Last year it was literally one day almost in and out when we packed so much in. But nice to have things spaced out with two big panels that you did one with Neil deGrasse Tyson for Star Talk, which I got to say was one of my favorite panels I've seen. Period.
 
 [00:01:41] Adam: Really?
 

@@ -614,7 +614,7 @@ Episode URL: https://www.youtube.com/watch?v=9_rhqdcgRzc
 
 [00:27:14] Norm: We had napkins.
 
-[00:27:55] Will: I have one like I stole one and put in my back pocket.
+[00:27:55] Will: I have one like I stole one and I put it in my back pocket.
 
 [00:27:58] Norm: That was very surreal.
 
