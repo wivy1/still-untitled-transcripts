@@ -266,7 +266,7 @@ We'll just go with it, yeah,
 And they tell each other stories about their life.
 
 [00:08:22] Adam:  
-Holy cow, It’s so tight. the way in which Black Mirror takes an idea and dives really deeply into all the aspects of it that could be messed up is amazing.
+Holy cow, the way in which Black Mirror takes an idea and dives really deeply into all the aspects of it that could be messed up is amazing.
 
 [00:08:34] Norm:  
 Which is why I like the original first two seasons a little more. I know it's trite to say than the U.S. one because the U.S. one they release like all these episodes at once, and I think the U.S. one is a little more like what? Hey, the story is what if cell phones, but too much. Like, I give me a little more depth, and I think the U.K. ones took some of those ideas a little further. There is one episode I think it was Emmy Award winning. That speaking of Blade Runner, Mackenzie Davis was in San Junipero. So that's the one I would recommend watching from the Netflix U.S. run.
