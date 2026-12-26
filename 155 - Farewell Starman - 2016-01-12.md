@@ -598,7 +598,7 @@ Oh my god.
 [00:27:31] Norm:  
 So they both go up on stage and they said, " I'm, I'm America Ferrera. I'm Eva Longoria, not Eva Mendes, and we're both not Rosario Dawson."
 
-[00:27:31] Adam:  
+[00:27:39] Adam:  
 Yes. And then one of them was like, " Well done, Selma."
 
 [00:27:42] Norm:  

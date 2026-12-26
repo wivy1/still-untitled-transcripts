@@ -628,7 +628,7 @@ Yeah.
 [00:18:55] Will:  
 The parking lot was open to makers and exhibitors and sponsors, and then they also ate some of the space from the parking lot and put more stuff there, which I thought was good.
 
-[00:18:55] Adam:  
+[00:19:08] Adam:  
 Great. I will tell you that having appeared at almost all the Maker Faires so far, I think all of them.
 
 [00:19:14] Will:  

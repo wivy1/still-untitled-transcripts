@@ -463,7 +463,7 @@ Was it feeling moving at high speed or slow motion?
 [00:22:20] Adam:  
 No, high speed and scary and like neck snapping and chains. But I mean, it is a dance, right? It is this dance with like 100 moves in less than 20 seconds, and all of them have their parts to play. And he's like, I mean, he's a giant.
 
-[00:22:20] Mark:  
+[00:22:36] Mark:  
 Yeah, he looks like a bear.
 
 [00:22:37] Adam:  

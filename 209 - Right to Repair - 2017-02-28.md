@@ -241,7 +241,7 @@ The yeah,
 [00:13:35] Adam:  
 wipe Wipeout is sort of the cartoon version of American Ninja Challenge, where you're running across large padded bridges that are spinning and stuff, and
 
-[00:13:35] Norm:  
+[00:13:43] Norm:  
 right, yeah, and they put the funky sound effects like when you get knocked into the water, like ooh. What about that that one that I think Fox did? Hole in the wall.
 
 [00:13:53] Will:  

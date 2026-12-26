@@ -1192,7 +1192,7 @@ beautifully done.
 [00:29:00] Will:  
 Yeah, and there's multiple things going on at the same time. You're cutting back and forth between two or three different activities at the same time. You feel like all of the throwaway characters are actually real characters. You know, the ones that are exploding constantly. And the big net thing is the dumbest thing I've ever seen,
 
-[00:29:00] Adam:  
+[00:29:18] Adam:  
 But it was really pretty. The big which,
 
 [00:29:19] Will:  

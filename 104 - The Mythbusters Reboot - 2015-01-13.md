@@ -505,7 +505,7 @@ Turns out, all that stuff that you write down when you're fucking around gets pu
 [00:17:43] Adam:  
 Yeah, exactly, exactly. So I mean, there's a lot of. Every time we finish an episode, all that footage goes to Australia, and some poor kid has to sit there and sift through hours and hours.
 
-[00:17:43] Will:  
+[00:17:55] Will:  
 And hours. I assume what, like 10 or 12 hours, 20 hours, probably.
 
 [00:17:58] Adam:  

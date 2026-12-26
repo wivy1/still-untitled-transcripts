@@ -373,7 +373,7 @@ The you can do it guy has feelings. Is the.
 [00:17:12] Adam:  
 I wrote to a friend of mine and I was like, I can't believe you have the energy to engage this shit, and he's like, it is. It is what I have to do.
 
-[00:17:12] Janet Varney:  
+[00:17:20] Janet Varney:  
 Yeah. And I respect and I appreciate. I like I do look at someone like Michael Ian Black, whom I adore, and I don't know if it's like this for him, but some people do sort of feed off of that, and they it's I don't know if it's like extrovert versus introvert, if it's that same kind of principle where you build momentum and you actually are energized by that kind of exchange versus other people who are sapped by it. Well, but I'm definitely sapped by it.
 
 [00:17:45] Adam:  

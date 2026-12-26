@@ -148,7 +148,7 @@ while it's going.
 [00:04:12] Will:  
 Wow. When Norm and I went to that DARPA thing, the robotics challenge, a few years ago, and we were talking to people, one of the things I didn't realize is that most of the robots like always stay over the center of gravity, which is not at all the way normal.
 
-[00:04:12] Adam:  
+[00:04:24] Adam:  
 Yeah, people don't walk like that.
 
 [00:04:25] Will:  

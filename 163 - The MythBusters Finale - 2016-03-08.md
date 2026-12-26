@@ -1003,7 +1003,7 @@ and you had Tory with a hand over the mouth, covering his beard, it's like Chris
 [00:30:15] Adam:  
 Yeah, it was really fun. And sorry, just to finish out this amazing week, the other thing that happened was I went and did Colbert.
 
-[00:30:15] Will:  
+[00:30:22] Will:  
 Hold on, just yeah, you took your pants off on Colbert.
 
 [00:30:25] Adam:  

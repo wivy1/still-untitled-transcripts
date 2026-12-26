@@ -70,7 +70,7 @@ and having conversations and having social experiences together. Sometimes there
 [00:01:57] Norm:  
 Yes. Yeah. So the tested live show was is part of the Bay Area Science Festival, and we've been part of it for four years now. As we predicted last week. Huge success!
 
-[00:01:57] Adam:  
+[00:02:10] Adam:  
 Yeah, it was really, really.
 
 [00:02:11] Kishore:  

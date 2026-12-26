@@ -664,7 +664,7 @@ They should have sent a poet. It's that Wired article that was in a Wired articl
 [00:15:18] Norm:  
 I the AI itself needs a human a person to move the pieces because they're playing.
 
-[00:15:18] Adam:  
+[00:15:24] Adam:  
 Right, there's somebody who is. It's not a robot that moves the pieces. There's a person there
 
 [00:15:28] Norm:  
