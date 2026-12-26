@@ -533,7 +533,7 @@ in New Jersey.
 Yes, the Bergen, New Jersey, version of Alien made by high school students with costumes and a full Xenomorph. They did the film exactly. Wait till Norm shows you the pictures.
 
 [00:30:23] Melissa:  
-I feel like I need to see this.
+I feel like I didn't get to see this.
 
 [00:30:25] Norm:  
 So it was.

@@ -185,7 +185,7 @@ And that's off of an uneven surface. It's not like they're in trays. Organized.
 I think it's in a bin, right? And robots have Ken's robots are up to like 200. At least last earlier this year, they were up to 200 objects per hour, which is a massive improvement over previous year. Yeah,
 
 [00:05:51] Will:  
-[unclear: be a human / Be the human / You can beat a human].
+[unclear: You can / You could / You] beat a human.
 
 [00:05:52] Adam:  
 However, there's some things they just can't pick up, like washers.

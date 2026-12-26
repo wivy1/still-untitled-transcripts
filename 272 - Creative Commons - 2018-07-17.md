@@ -1025,7 +1025,7 @@ and there's nothing you can do about either of those things.
 This is all, it's all really good. Let me see
 
 [00:31:50] Norm:  
-That you want people to make the bags.
+And your goal is that you want people to make the bags.
 
 [00:31:50] Will:  
 Yeah.

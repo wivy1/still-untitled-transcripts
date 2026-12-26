@@ -275,7 +275,7 @@ I literally have no idea what you are talking about.
 Patrick Stewart coming back?
 
 [00:08:13] Will:  
-Oh yeah, I did know about that, sorry.
+Oh yeah, I didn't know about that, sorry.
 
 [00:08:17] Norm:  
 On the other podcast that I was doing, like both Kishore, Jeremy, and I all recollected the moment we found out, and it will be for Star Trek fans one of those. Where were you when you found out Patrick Stewart was coming back?
@@ -1793,7 +1793,7 @@ Yeah.
 My point.
 
 [00:39:05] Will:  
-Norm, this was an exercise.
+Norm, this was an exercise for Norm’s edification.
 
 [00:39:05] Norm:  
 Totally, was that if we had problems coming up with our favorite? And the discussion is fun.

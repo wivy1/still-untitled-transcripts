@@ -173,7 +173,7 @@ Yeah,
 changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what that what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
 
 [00:06:49] Joey:  
-especially the third season. I mean, every episode they're going through some different existential crisis or becoming other people, and it seemed like a lot of the writers doing that must been a lot of fun just to be a part of or watch.
+especially the third season. I mean, every episode they're going through some different existential crisis or becoming other people, and it seemed like a lot of the writers’ room in that must have been a lot of fun just to be a part of or watch.
 
 [00:07:00] Adam:  
 I've started to listen to the podcast. Marc Evan Jackson's podcast of the Good Place. There's a so there's a podcast episode for each episode of the show. They actually discuss them in detail. And so apparently, I haven't listened to this one yet, but there's a whole episode when all the character. Okay, this is a little bit of a spoiler for the season, but it doesn't tell you anything about the plot. There's a an episode where all the characters become Janet.

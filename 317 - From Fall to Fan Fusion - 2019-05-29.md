@@ -1079,7 +1079,7 @@ So we didn't talk about the like speaking of props and costuming, like the end. 
 And that's a television show, yes,
 
 [00:29:47] Will:  
-I believe so. Yes, on the box office network. But I mean, there was a lot of kerfuffle about the end of the show.
+I believe so. Yes, on the Home Box Office network. But I mean, there was a lot of kerfuffle about the end of the show.
 
 [00:29:47] Adam:  
 Yeah,

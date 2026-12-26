@@ -866,7 +866,7 @@ That's the ability to make one or two more kits
 exactly.
 
 [00:27:50] Will:  
-Okay, Norm. You promised something last week.
+Okay, Norm. You promised something last week that we need to address.
 
 [00:27:50] Adam:  
 I did promise something, and you alluded to it earlier.
