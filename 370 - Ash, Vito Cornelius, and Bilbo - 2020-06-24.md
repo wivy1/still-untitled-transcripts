@@ -800,7 +800,7 @@ let's just put it that way.
 Novel materials, Adam.
 
 [00:24:36] Adam:  
-You know what? Actually, I speaking of novel materials. Ah, no, not too many exotic materials for that one. But there's a material that I used to use back in the early days of my prop construction in the '90s. That was made by Owens Corning, and it was a pink foam. They used to do commercial spots starring the Pink Panther.
+You know what? Actually, speaking of novel materials. Ah, no, not too many exotic materials for that one. But there's a material that I used to use back in the early days of my prop construction in the '90s. That was made by Owens Corning, and it was a pink foam. They used to do commercial spots starring the Pink Panther.
 
 [00:24:56] Will:  
 Yeah, I remember that stuff.

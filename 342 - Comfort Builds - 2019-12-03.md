@@ -899,7 +899,7 @@ All of the nooks. All of them.
 That's the dream. I know there are a lot of projects that you guys have been working on in the shop here that we cannot talk about. Yeah. But there are some that we can talk about. Jen, I'm staring at one right now. You, while I think, while Adam was traveling for the expanse, you worked on this incredible cart for the Cricut. Can you tell us about paint us the word picture because we will do a video about it. But paint us the word picture.
 
 [00:29:44] Jen Schachter:  
-It's. How do I describe this? It's just it's a simple plywood cart that kind of fits into the.
+It's. How do I describe this? It's just a simple plywood cart that kind of fits into the.
 
 [00:29:51] Adam:  
 I will say that we recently have been utilizing the. Do you say creecut? The cricket.
@@ -908,7 +908,7 @@ I will say that we recently have been utilizing the. Do you say creecut? The cri
 I say cricket.
 
 [00:29:57] Jen Schachter:  
-I say cricket too, but I don't. I don't know. We're not sure.
+I say cricket too, but I don't know. We're not sure.
 
 [00:30:00] Adam:  
 Y'all know what we mean. The Cricut vinyl cutter. It is a consumer version of a vinyl cutter. It's only a couple hundred bucks.

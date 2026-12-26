@@ -122,7 +122,7 @@ Well, and actually, when we were in Covenant, there was a hallway we saw a model
 They're kit bashing.
 
 [00:04:29] Adam:  
-They're kit bashing. Kit exactly. Kit bashing large set like they pulled the Rocinante and put it in storage and then pulled it back out and reassembled it.
+They're kit bashing. Exactly. Kit bashing large set like they pulled the Rocinante and put it in storage and then pulled it back out and reassembled it.
 
 [00:04:38] Norm:  
 Oh my god! And at the same time, because they have so many locations, whether it's spaceships, space station, Earth, right? Graphics teams are working nonstop to create all the kind of signage and labels.
