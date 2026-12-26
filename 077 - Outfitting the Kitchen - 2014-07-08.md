@@ -709,13 +709,13 @@ I think if you're in a small kitchen, the toaster oven is a waste of space.
 [00:20:34] Adam:  
 Oh, I'm not. I'm actually Julie and I have been using this thing so much. We're like, if you had a choice of one thing, this might be it.
 
-[00:20:34] Norm:  
+[00:20:42] Norm:  
 You could do a lot with the toaster oven.
 
-[00:20:34] Will:  
+[00:20:44] Will:  
 Okay,
 
-[00:20:34] Adam:  
+[00:20:45] Adam:  
 okay, okay. At any rate, when she was getting the toaster oven, she got an ice cream maker. We were making tons of ice cream, but that's not the point of my story. The point of my story was this guy's recipe said use X number of cups of this stuff or X ounces, and those two were totally different.
 
 [00:21:05] Will:  
