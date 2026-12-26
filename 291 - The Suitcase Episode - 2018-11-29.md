@@ -575,7 +575,7 @@ Mm-hmm. and then they had a CG model of the insight lander as it was hitting the
 the JPL mission control looks so much cooler than the ones in Houston dude like they had the purple lights it looks like a movie set LA movie magic
 
 [00:15:23] Norm:  
-and that panoramic photo you just showed us it looks much cooler than the close up. That we saw.
+and that panoramic photo you just showed us it looks much cooler than the close-ups that we saw.
 
 [00:15:29] Adam:  
 I will send these to you so you can post them underneath this.
@@ -584,7 +584,7 @@ I will send these to you so you can post them underneath this.
 Love to.
 
 [00:15:29] Adam:  
-It was really really neat. I was also honestly just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just they also again I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard it's just great and we got to see them walking around talking to people at the launch at the landing sorry
+It was really really neat. I was also honestly, I just love to point out a lot of women in Mission Control at JPL. That was delightful to see. The folks there. I know a few people at JPL. Obviously Bobak is a friend of the a friend of Tested. Adam Steltzner, Kevin Hand, and they just, they all. So, again, I love saying this like every scientist I know loves their jobs and the folks that I know at JPL man they love their jobs so hard it's just great and we got to see them walking around talking to people at the launch at the landing sorry
 
 [00:16:03] Will:  
 it has to be a little like I mean there's a I have to imagine there's a lot of tension that is then followed up by a like a minor celebration which is then followed up by okay time to get to work kind of

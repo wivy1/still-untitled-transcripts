@@ -350,7 +350,7 @@ and it's all articulated. I think too, yeah,
 and it comes out of the suit, and it
 
 [00:07:47] Norm:  
-depends on like how much of the fidelity you want. Like if there's something such as on the Martian helmet part where you're machining tons of pieces, yeah, it's gonna be unless you have a CNC, it's gonna take the same amount of time. Almost, because you'll figure out the process, or you could have it on make a mold and mold the pieces you've machined.
+depends on like how much of the fidelity you want. Like if there's something such as on the Martian helmet part where you're machining tons of pieces, yeah, it's gonna be unless you have a CNC, it's gonna take the same amount of time. Almost, because you'll figure out the process, or you could have it all and make a mold and mold the pieces you've machined.
 
 [00:08:07] Adam:  
 The other thing is that for all the parts that I did, and I did a huge amount of scratch building on this costume, even with all the vendors, I ended up doing a bunch of construction as well. I made four of everything that I needed, two of, and I've ended up with a third of every part that I made.

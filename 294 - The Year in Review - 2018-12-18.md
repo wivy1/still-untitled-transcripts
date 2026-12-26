@@ -542,7 +542,7 @@ It really is. I agree.
 Yeah. So share what you've made this year.
 
 [00:26:32] Adam:  
-Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, " Do you know about these guys? You know about these guys? You know about this person?" And it's just the best.
+Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, " Do you know about these guys? Do you know about these guys? Do you know about this person?" And it's just the best.
 
 [00:26:51] Kayte:  
 Well, and hearing from, I know that we've done a few garage kit builds this year, and hearing about the plight of some of them, the guys who make them, who a lot of people are making copies and recasting, and this is their livelihood. So it's been really nice to be able to buy the kits straight from these guys, put them together. Showcase it and help them get some more business as well.
