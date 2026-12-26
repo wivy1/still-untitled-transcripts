@@ -994,10 +994,10 @@ And that's the thing that I found the most affecting about it was they. Chazelle
 [00:24:18] Will:  
 The we Gina and I went and saw it in the screening, and Ariel was there. Afterwards, I think she said that it's it reminded her of the quote that he's famous for about being just the man on the at the point of 100,000 people, and that's very much what the film felt like.
 
-[00:24:18] Adam:  
+[00:24:33] Adam:  
 Absolutely,
 
-[00:24:18] Will:  
+[00:24:34] Will:  
 felt very true to what, like I know of him. It's not a particularly flattering portrayal of Neil Armstrong in a lot of ways.
 
 [00:24:39] Adam:  

@@ -571,10 +571,10 @@ totally, yeah, totally. So I just wanted to get that out there.
 [00:16:59] Norm:  
 Oh, absolutely. One thing that also happened since we recorded last episode was the release of a film that premiered at South by Southwest, I believe, last year. Muppet Guys. Talking.
 
-[00:16:59] Adam:  
+[00:17:11] Adam:  
 Yes.
 
-[00:16:59] Norm:  
+[00:17:11] Norm:  
 Now I saw you. You posted on Twitter that the folks involved in it, Frank Oz who directed it, and they did some sort of a red carpet online.
 
 [00:17:21] Adam:  

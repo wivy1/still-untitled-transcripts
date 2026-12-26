@@ -559,7 +559,7 @@ It's the best part about it is how unexpected it is, and also how it puts a lie 
 [00:22:34] Joey:  
 Right.
 
-[00:22:34] Adam:  
+[00:22:44] Adam:  
 She is a living embodiment of oh, if these are my parameters, that is what I'll work with to do something that is improbable and impossible to others, and like that's what she's doing.
 
 [00:22:56] Norm:  

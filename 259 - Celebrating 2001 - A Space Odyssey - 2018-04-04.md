@@ -181,10 +181,10 @@ What? Really?
 [00:06:14] Adam:  
 Yeah. DWR sells a glass top desk with floating drawers, and they have a specific model they sell, but the model they had in the store when I went there was slightly different, and it was much better than the production model, and it turned out to be a prototype, and I negotiated with them a little bit, and they were willing to sell me the prototype.
 
-[00:06:14] Will:  
+[00:06:32] Will:  
 Oh, that's awesome.
 
-[00:06:14] Adam:  
+[00:06:33] Adam:  
 Yeah. But side, that's a side.
 
 [00:06:35] Will:  

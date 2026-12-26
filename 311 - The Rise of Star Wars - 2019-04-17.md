@@ -451,10 +451,10 @@ It’s what everybody craves.
 [00:09:18] Norm:  
 Will Will's in this week to guest on this. Only a test, and so we decided to talk. Save all our Star Wars conversation for Still Untitled, but then we're gonna roll right after recording this into this is only a test. So if you are listening to this on Tuesday, you'll get essentially the second half of this podcast, the second two thirds
 
-[00:09:18] Jeremy:  
+[00:09:38] Jeremy:  
 on Thursday.
 
-[00:09:18] Norm:  
+[00:09:38] Norm:  
 On Thursday,
 
 [00:09:40] Will:  

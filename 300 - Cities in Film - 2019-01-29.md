@@ -457,10 +457,10 @@ The amount of technical wizardry involved in any Cirque du Soleil show is mind b
 [00:15:04] Norm:  
 Well, that's I think that's the thing that surprised me the most because I really only. Knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
 
-[00:15:04] Adam:  
+[00:15:13] Adam:  
 yeah,
 
-[00:15:04] Norm:  
+[00:15:13] Norm:  
 right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and yeah, it is that. But it's also like the biggest production company in the world.
 
 [00:15:26] Adam:  

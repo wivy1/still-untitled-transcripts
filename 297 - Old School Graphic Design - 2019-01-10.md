@@ -274,10 +274,10 @@ With larger, where did the designers like designing them? Like, what was the mos
 [00:07:51] Adam:  
 Was it there was always some really cool stuff going on? Like the Duffy Group released an annual report, I think, somewhere around 1987, where the cover was like a faux leather with like a tie and a feather in it.
 
-[00:07:51] Norm:  
+[00:08:03] Norm:  
 Wow!
 
-[00:07:51] Adam:  
+[00:08:04] Adam:  
 I mean, I actually managed to get one of these by calling the company and pretending to be an investor. That was what you did as a designer. Like you collect, you could only collect this stuff. That way,
 
 [00:08:14] Norm:  
@@ -364,10 +364,10 @@ You're a Quark person.
 [00:10:38] Adam:  
 I am. Not only am I Quark person, but I am. I'm like I need to find a Quark jockey because I have all I Quark is and what you're describing is QuarkXPress works the way pre digital designers think.
 
-[00:10:38] Will:  
+[00:10:53] Will:  
 Yeah,
 
-[00:10:38] Adam:  
+[00:10:53] Adam:  
 and that's the only way I can think. InDesign is literally a mystifying ordeal to me,
 
 [00:11:01] Will:  

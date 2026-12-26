@@ -1171,10 +1171,10 @@ So this is how I imagine a lot of these shows get made, right? Like people are o
 [00:28:19] Adam:  
 Well, and you can't ever like casting one of those characters that someone spent hundreds of hours living inside of is always going to disappoint. And as reference, I'll point out nobody thinks Tom Cruise's Jack Reacher is correct casting, even though the first Jack Reacher movie is fantastic.
 
-[00:28:19] Norm:  
+[00:28:36] Norm:  
 Yeah,
 
-[00:28:19] Adam:  
+[00:28:37] Adam:  
 it's just it's a better movie than it is a Jack Reacher.
 
 [00:28:39] Norm:  
