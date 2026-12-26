@@ -1036,10 +1036,10 @@ You see, you get - it hurts so bad. You can start to experiment with how well yo
 [00:30:49] Will:  
 Yeah, like it - it was - it was one of those ones. Like, eventually, I would get to the point that I wouldn't even scream loud enough to wake Gina up.
 
-[00:30:55] Adam then Will:  
-Yeah, you just really nice.
+[00:30:55] Adam:  
+Yeah, you're just really nice.
 
-[00:30:55] Will:  
+[00:30:56] Will:  
 I thought
 
 [00:30:56] Norm:  
@@ -1220,12 +1220,12 @@ living on the coast, highly recommended. I think that’s as I think that’s al
 You got Norm’s got a plane
 
 [00:33:59] Norm:  
-I'm gonna say, yeah, I do have plane catch, but I want to know because this is part. If you have lived in a funky house with interesting architecture,
+I'm gonna say, yeah, I do have a plane to catch, but I want to know because this is part. If you have lived in a funky house with interesting architecture,
 
-[00:33:59] Adam:  
+[00:34:07] Adam:  
 Yeah,
 
-[00:33:59] Norm:  
+[00:34:07] Norm:  
 and there are photos, share with us.
 
 [00:34:09] Adam:  

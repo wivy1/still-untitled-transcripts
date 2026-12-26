@@ -722,7 +722,13 @@ Yeah.
 Um. Okay.
 
 [00:32:23] Unknown speaker (Adam or Will):  
-I well, I guess that's as good a place to stop as any. Yeah.
+I
+
+[00:32:23] Adam:  
+Well, I guess that's as good a place to stop as any.
+
+[00:32:25] Unknown speaker (Adam or Will):  
+Yeah.
 
 [00:32:25] Will:  
 Hey, so oh, go ahead, Norm.
