@@ -127,7 +127,7 @@ Yeah, he's in his new apartment.
 [00:03:29] Will:  
 Oh man.
 
-[00:03:18] Adam:  
+[00:03:29] Adam:  
 He left yesterday in his car.
 
 [00:03:31] Norm:  
