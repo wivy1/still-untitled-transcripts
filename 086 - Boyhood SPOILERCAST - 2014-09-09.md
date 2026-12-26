@@ -647,7 +647,7 @@ And the amazing thing is,
 spoiler
 
 [00:14:30] Norm:  
-movie. By the way, no one.
+movie. By the way, no one really knew.
 
 [00:14:30] Will:  
 This is a spoiler cast.

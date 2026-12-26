@@ -581,7 +581,7 @@ it speaks to this level of the audience wouldn't care unless we make her a world
 Does she have to be super smart? Is that what it is?
 
 [00:19:15] Adam:  
-You turned her into a superhero.
+It turns her into a superhero.
 
 [00:19:15] Will:  
 Yeah,
@@ -599,7 +599,7 @@ Right. I mean, so and that one of them looks like Meg Ryan.
 I can buy that.
 
 [00:19:23] Adam:  
-I'm sure. Absolutely. I'm sure there are thousands of super attractive doctors all over the place. What I'm saying is, is the classic Hollywood sort of
+I'm sure. Absolutely. I'm sure there are thousands of super attractive doctors all over the place. What I'm saying is, is this classic Hollywood sort of
 
 [00:19:32] Will:  
 like, yeah, yeah.
@@ -791,7 +791,7 @@ Silence of the Lambs.
 Oh, you don't like Silence of the Lambs?
 
 [00:24:53] Adam:  
-No, I'd say Silence of the Lambs is an amazing and much better. I'm going back to the. That's better, even better than its source material. Thomas Harris's novels, Red Dragon, Silence of the Lambs, both terrific. And I actually read them both before the movies came out.
+No, I'd say Silence of the Lambs is an amazing and much better. I'm going back to the. That's better, even better than its source material. Thomas Harris's novels, Red Dragon, Silence of the Lambs, both terrific. And I actually had read them both before the movies came out.
 
 [00:24:53] Will:  
 Oh, really?

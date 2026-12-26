@@ -50,7 +50,7 @@ He Frank volunteered to host it. It was a perfect space. There was a
 he had a big pizza,
 
 [00:01:38] Norm:  
-and they the organized Brad Fyfe, who's one of the RPF guys.
+and they the organized Brad Fyfe, who was one of the RPF guys.
 
 [00:01:43] Adam:  
 Jedifyfe.

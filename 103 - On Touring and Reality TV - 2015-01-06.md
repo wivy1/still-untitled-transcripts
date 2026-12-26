@@ -1028,7 +1028,7 @@ Yeah, they're terrible.
 Right, right. They’re yelling at each other.
 
 [00:26:15] Will:  
-Gordon Ramsay and the big guy with the white glasses. Yeah, yeah.
+It's Gordon Ramsay and the big guy with the white glasses. Yeah, yeah.
 
 [00:26:17] Frank Ippolito:  
 I get weird flashbacks every time I see him.
