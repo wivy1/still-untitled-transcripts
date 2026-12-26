@@ -167,7 +167,7 @@ So we recently sent a crew to your space to do some filming, which will be revea
 Yeah,
 
 [00:03:45] Adam:  
-and I think it's a really great object lesson for listeners of Tested anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is tight and difficult to work in a way
+and I think it's a really great object lesson for listeners of Tested and anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is tight and difficult to work in a way
 
 [00:04:16] Melissa:  
 that's uncomfortable.

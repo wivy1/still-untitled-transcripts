@@ -494,7 +494,7 @@ Exactly.
 The work has a mind of its own.
 
 [00:22:34] Adam:  
-The and and and and taking that time to like, when people say, " What do you do?" And you can't think of what to make, and I'm like, " I make a new sorter."
+The and and and and taking that time to like, when people say, " What do you do when you can't think of what to make?" and I'm like, " I make a new sorter."
 
 [00:22:42] Kayte Sabicer:  
 Yeah.

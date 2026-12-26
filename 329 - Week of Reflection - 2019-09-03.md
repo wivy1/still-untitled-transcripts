@@ -713,7 +713,7 @@ Oh, the new series.
 The new and I rewatched the movie.
 
 [00:21:35] Adam:  
-Well, no, Twitter is loving
+Well, now Twitter is loving
 
 [00:21:36] Will:  
 Going bonkers for it. Yeah,

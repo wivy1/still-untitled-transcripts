@@ -755,7 +755,7 @@ And what I've been hearing is that.
 And I caught up about it, and it's. I'm telling you, it's. It the Orville is good now.
 
 [00:21:59] Adam:  
-And what you mean so what I've been, he their hearts in the right place, and they're making something genuine instead of making something that's in the response to something.
+And what you mean so what I've been... Like, their heart's in the right place, and they're making something genuine instead of making something that's in the response to something.
 
 [00:22:09] Max:  
 Like I can't wait to see the next episode.
