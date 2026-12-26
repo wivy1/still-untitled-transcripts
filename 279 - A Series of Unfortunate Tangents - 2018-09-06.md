@@ -1154,13 +1154,13 @@ what a name!
 That's a pretty amazing name. That is a
 
 [00:27:24] Norm:  
-challenging name. [unclear: I may be pronouncing it / I should be pronouncing it], but it's all the letters there.
+challenging name. I may be pronouncing it, but all the letters are there.
 
 [00:27:26] Adam:  
 I want him to do a movie with Hannibal Buress.
 
 [00:27:30] Will:  
-Yeah, I watched it. Yeah, and Burgess Meredith if he was undead. How are the Bosch books?
+Yeah, I'd watch it. Yeah, and Burgess Meredith if he was undead. How are the Bosch books?
 
 [00:27:36] Adam:  
 They're very enjoyable. It's an LA police homicide detective. Lots of procedural stuff. Well written, clearly. Look, he's totally inspired by Chandler. He mentions him in all three books I've read thus far, and I'm getting the reference. Like it's not just referencing Chandler, but also referencing specific books and specific frameworks.
