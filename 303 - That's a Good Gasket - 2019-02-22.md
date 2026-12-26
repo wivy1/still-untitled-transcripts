@@ -827,7 +827,7 @@ He's the best.
 I love him. And yeah, so my wife was like, " You get to see one of your math friends tonight," because she she's been making fun of me. I'll sit there with headphones on, watching Numberphile, and then deep dives into mathematics. And literally, about every 10 minutes, I'll go, " Oh, oh!" As some geometric thing is revealed of its symmetry to the pi and Fibonacci, and she's like, " You guys can get all emotional about math together."
 
 [00:26:10] Kishore:  
-He's he's incredible. the The video he did where he basically used a massive set of dominoes and set them up to perform calculations
+He's incredible. The video he did where he basically used a massive set of dominoes and set them up to perform calculations
 
 [00:26:19] Adam:  
 to make a computer,

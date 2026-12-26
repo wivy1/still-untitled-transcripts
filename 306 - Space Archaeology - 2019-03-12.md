@@ -545,7 +545,7 @@ So, if they go to globalxplorer dot org, so that's global and then X as an X mar
 She sent me a advance reader copy. I've just cracked it a couple days ago, and it's delightful. It's just like it's just reading it is very similar to hanging out with you. It's just as infectious and thrilling and fun.
 
 [00:33:14] Will:  
-Very cool. Okay, so now now the space movie.
+Very cool. Okay, so now the space movie.
 
 [00:33:17] Adam:  
 To popular culture, everyone.
@@ -575,7 +575,7 @@ I would do that.
 I will just say I liked it so much that we immediately came home and watched Guardians of the Galaxy to spend more time in that loving Marvel.
 
 [00:33:37] Will:  
-Well, it's funny because that that to me it took me a while to get there, but when we left, I couldn't figure out where I slotted it, and it's very much in the Guardians of the Galaxy vein. Yes, right, like it's telling a mostly standalone story that's kind of tangentially tied in, if you care, to the larger MCU storyline. But it's just a really nice character story about about this person who has extraordinary things happen to her.
+Well, it's funny because that to me it took me a while to get there, but when we left, I couldn't figure out where I slotted it, and it's very much in the Guardians of the Galaxy vein. Yes, right, like it's telling a mostly standalone story that's kind of tangentially tied in, if you care, to the larger MCU storyline. But it's just a really nice character story about about this person who has extraordinary things happen to her.
 
 [00:34:00] Adam:  
 Yeah, and it's

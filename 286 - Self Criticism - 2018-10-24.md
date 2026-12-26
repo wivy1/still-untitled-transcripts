@@ -638,7 +638,7 @@ I, speaking of people who can't make decisions, I've gotten all the way through 
 Yeah.
 
 [00:28:10] Will:  
-and I'm waiting for Gina to catch up now to watch season three. That that. You guys were right. You guys were right to say, " Hey, you should probably go watch more of this. It's good."
+and I'm waiting for Gina to catch up now to watch season three. That. You guys were right. You guys were right to say, " Hey, you should probably go watch more of this. It's good."
 
 [00:28:18] Adam:  
 Yeah.

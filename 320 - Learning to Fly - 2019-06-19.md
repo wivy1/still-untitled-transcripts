@@ -824,7 +824,7 @@ So I start to sweat into the mask. So I still haven't solved that exact problem 
 It’s so important.
 
 [00:22:05] Adam:  
-that that I couldn't play it.
+that I couldn't play it.
 
 [00:22:24] Will:  
 It's important for all VR stuff.

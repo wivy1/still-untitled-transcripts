@@ -518,7 +518,7 @@ Yeah.
 Which is a key part.
 
 [00:13:22] Norm:  
-and make videos about it, and we're very friendly online and very prolific about sharing your work. What is now? There are lots of people who who make foam, so you are closer to that world than than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who who make foam, who make with foam?
+and make videos about it, and we're very friendly online and very prolific about sharing your work. What is now? There are lots of people who make foam, so you are closer to that world than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who make foam, who make with foam?
 
 [00:13:42] Bill:  
 It's really fantastic. There have been a handful of small companies popping up who are suppliers now. We don't have to use floor mats anymore.
