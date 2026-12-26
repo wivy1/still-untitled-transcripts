@@ -425,7 +425,7 @@ Yeah, yeah. The sound of the third beep. Blah blah blah. Mm-hmm. Yeah. So, I cou
 Oh, so okay, so you had call waiting at least.
 
 [00:10:39] Will:  
-We had call waiting. Yeah, it wasn't the dark ages. We weren't, we didn't have to talk to [unclear: the baby / Mayan / me]
+We had call waiting. Yeah, it wasn't the dark ages. We weren't, we didn't have to talk to Ma Bell
 
 [00:10:43] Adam:  
 When I was that age, we did not have call waiting.
