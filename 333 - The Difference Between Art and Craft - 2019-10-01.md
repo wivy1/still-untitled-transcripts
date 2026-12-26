@@ -401,7 +401,7 @@ Yeah,
 exactly. That's perfect. So TwitchCon was lovely. San Diego was a fabulous, like 73 degrees and sunny
 
 [00:17:37] Will:  
-weather. So good, it's bad for your soul.
+Weather's so good, it's bad for your soul.
 
 [00:17:38] Norm:  
 You bought a costume too.

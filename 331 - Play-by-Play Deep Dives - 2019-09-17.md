@@ -962,7 +962,7 @@ Nice.
 Yeah, but ultimately, look. Right now in television, we're in this state where if you watch 12 hours of a show, in my experience, oftentimes like three of those hours feel almost disposable.
 
 [00:28:32] Will:  
-Yeah, that's what was so refreshing about Fleabag.
+Yeah, it's what was so refreshing about Fleabag.
 
 [00:28:33] Adam:  
 Yeah,
@@ -992,7 +992,7 @@ Yeah,
 but of one season? No, that's two seasons.
 
 [00:28:57] Will:  
-Oh, the first season might have been short, but the every season after that was 20, 20 something episodes.
+Oh, the first season might have been short, but every season after that was 20, 20 something episodes.
 
 [00:29:01] Norm:  
 Really? No, no, West Westworld.

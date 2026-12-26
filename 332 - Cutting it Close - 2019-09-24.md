@@ -1331,7 +1331,7 @@ Knox.
 That's right. That's right.
 
 [00:33:41] Norm:  
-Yeah. Yeah. I mean, they're all kind of that Hudsucker Proxy comic book. Like they're they are pulp comic characters.
+Yeah. Yeah. I mean, they're all kind of that Hudsucker Proxy comic book. Like they are pulp comic characters.
 
 [00:33:47] Will:  
 '40s, reminiscing of the '40s.

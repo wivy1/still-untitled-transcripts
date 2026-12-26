@@ -182,7 +182,7 @@ You know what?
 Three Kings.
 
 [00:13:21] Adam:  
-I just I watched the Peacemaker about. I watched Peacemaker about six months ago.
+I just watched the Peacemaker about six months ago.
 
 [00:13:25] Will:  
 Yeah.
