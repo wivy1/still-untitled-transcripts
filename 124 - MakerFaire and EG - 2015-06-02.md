@@ -52,7 +52,7 @@ I just take the girlfriend with me everywhere.
 [00:02:38] Will:  
 It's true. Our little Yoko.
 
-[00:02:41] SPEAKER_00:  
+[00:02:41] Unknown speaker:  
 Wow.
 
 [00:02:44] Will:  

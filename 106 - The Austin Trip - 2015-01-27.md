@@ -583,11 +583,8 @@ and you're in a public parking lot or a private parking lot.
 [00:17:34] Will:  
 Okay.
 
-[00:17:34] SPEAKER_03:  
-I
-
 [00:17:37] Adam:  
-the moment I saw him, I thought maybe we're not flying home in the morning. I mean, really,
+The moment I saw him, I thought maybe we're not flying home in the morning. I mean, really,
 
 [00:17:41] Will:  
 that could be. Right. How does the call to Julia go?
