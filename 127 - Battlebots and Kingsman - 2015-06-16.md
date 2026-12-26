@@ -110,7 +110,7 @@ Yeah. So that's a cool thing to check out right now.
 Totally.
 
 [00:01:54] Will:  
-We, Norm and I, [unclear: we're recording this in the past/we're recording this in the future we're recording this in the future we're recording this in the past], but last weekend, Norm and I spent two or three days. On location at the new incarnation of BattleBots,
+We, Norm and I, we're recording this in the past, but last weekend, Norm and I spent two or three days. On location at the new incarnation of BattleBots,
 
 [00:02:04] Adam:  
 and I am incredibly jealous. You were with many of my friends. I have been part of BattleBots since pre-BattleBots, since it was Robot Wars, in I think 1994, run by Marc Thorpe back in the Fort Mason Building B.
@@ -541,11 +541,11 @@ That's not a spoiler alert. That's just not a great. It's not a very good joke, 
 [00:18:46] Will:  
 it wasn't a very good joke, and it happens. It goes on way too long. Yeah, but then it is that kind of movie.
 
-[00:18:52] Unknown:  
-[unclear sequence: Adam: It is exactly; Norm: that’s my problem./Adam: It is; Norm: That is exactly that kind of movie.]
+[00:18:52] Adam:  
+It is.
 
 [00:18:53] Norm:  
-My problem with it. My problem is that I wanted a smart, self-aware take on the gentleman spy movie, the James Bond, without taking itself too seriously, and end up being an Austin Powers movie.
+And that's my problem with it. My problem is that I wanted a smart, self-aware take on the gentleman spy movie, the James Bond, without taking itself too seriously, and end up being an Austin Powers movie.
 
 [00:19:05] Adam:  
 Which I appreciate and I don't disagree with, but I felt that it's its self awareness and its meta approach to the James the campy James Bond was just the right amount of flavor. Now the difference, probably Norm, is that the movies they're talking about James Bond has definitely always had camp to it. Sean Connery, less so. Roger Moore, more. Pierce Brosnan, way too much.

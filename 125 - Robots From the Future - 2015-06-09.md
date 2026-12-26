@@ -791,7 +791,7 @@ And that's the stuff.
 It's a bunch of guys with broken hands.
 
 [00:27:37] Norm:  
-Like it's it is a combination of you know integration of the newest servos and how they're developing servos technology, not just stuff that we buy off the shelf. Yeah. Like they're using servos are [unclear: six hundred thousand dollars] each. Right. On those robots.
+Like it's it is a combination of you know integration of the newest servos and how they're developing servos technology, not just stuff that we buy off the shelf. Yeah. Like they're using servos are six hundred thousand dollars each. Right. On those robots.
 
 [00:27:50] Will:  
 Well, the APL guys were making their own motors. They said, which is amazing, right? They're doing all their own servos and stuff.

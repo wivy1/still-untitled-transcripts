@@ -593,7 +593,7 @@ they're most enthusiastic audiences for the for our stage show. I love Canada
 as a site. We are. We have even employed Canadians before. We love Canadians. You guys are okay.
 
 [00:18:30] Norm:  
-Okay. They also it's completely indifferent to our politics. They didn't even know the Republican primary was going on. [unclear: I had to run out and find a / I don’t want to find a].
+Okay. They also it's completely indifferent to our politics. They didn't even know the Republican primary was going on. I don't want to find out.
 
 [00:18:38] Will:  
 It's not. It's like eight months away.
