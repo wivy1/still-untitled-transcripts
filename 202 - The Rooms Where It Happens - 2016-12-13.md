@@ -515,7 +515,7 @@ And where do they film Westworld. Was that that was also Utah?
 That's different. Moab,
 
 [00:15:59] Will:  
-but that's like Painted Desert, got it, Utah, not 
+but that's like Painted Desert type of Utah, not 
 
 [00:15:59] Unknown:  
 Monument Valley.
