@@ -56,7 +56,7 @@ and they the organized Brad Fyfe, who was one of the RPF guys.
 Jedifyfe.
 
 [00:01:43] Norm:  
-Yeah, he. I think so. He got ordered the biggest pizza I've ever seen. I don't know how they bake this. It was
+Yeah, he. I think so. He ordered the biggest pizza I've ever seen. I don't know how they bake this. It was
 
 [00:01:51] Will:  
 literally
@@ -68,7 +68,7 @@ that wide.
 I don't know how they delivered it. It looked like it would have to come in a pickup truck bed. How did they deliver it?
 
 [00:01:56] Norm:  
-And it's square. And then had the their logo, RPF logo, in pepperoni on it, and I it was baked all at once.
+And it's square. And then had their logo, RPF logo, in pepperoni on it, and it was baked all at once.
 
 [00:02:05] Adam:  
 Wow,

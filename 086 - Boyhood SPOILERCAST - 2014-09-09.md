@@ -626,7 +626,7 @@ No, no, no,
 Okay,
 
 [00:13:52] Adam:  
-and it's just come out. So, somewhere 2001, 2002, he started making it. He cast a. I mean, most people must know this story, but he cast a six-year-old boy as the lead, and it was the film was about him growing up. And so they got together every year for a couple of weeks with a cast that includes Patricia Arquette, Ethan Hawke. And Lorelei Linklater, Richard Linklater's daughter.
+and it's just come out. So, somewhere 2001, 2002, he started making it. I mean, most people must know this story, but he cast a six-year-old boy as the lead, and the film was about him growing up. And so they got together every year for a couple of weeks with a cast that includes Patricia Arquette, Ethan Hawke. And Lorelei Linklater, Richard Linklater's daughter.
 
 [00:14:15] Norm:  
 Oh my! What a revelation!
