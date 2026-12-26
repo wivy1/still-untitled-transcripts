@@ -283,7 +283,7 @@ yeah and like a and a Hawaiian shirt that's like got a binder clip holding it to
 [00:09:29] Adam:  
 And I heard almost the identical thing. Damon Lindelof is a friend, and Damon said the same thing about working with him. It was like he got all the he said he got the fanboy stuff out of the way. in about two minutes.
 
-[00:09:40] Unknown speaker (Michael Green or Adam):  
+[00:09:40] Michael Green:  
 Get it out of the way. Because he has
 
 [00:09:42] Adam:  
