@@ -1343,7 +1343,7 @@ Yes,
 exactly.
 
 [00:33:51] Norm:  
-Speaking of Succession, HBO, there was the Emmys last night, so we want to give a congratulations,
+Speaking of Succession, HBO, there was the Emmys last night, so we want to give a big shout out to
 
 [00:33:58] Adam:  
 Phoebe Waller-Bridge,
