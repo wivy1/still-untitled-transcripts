@@ -863,7 +863,7 @@ oh,
 that's way in the Star Wars category.
 
 [00:25:22] Will:  
-But is it all the way in the Star Wars? Is like 10% out of the Star Wars? Is it 20% of the range?
+But is it all the way in the Star Wars? Is it like 10% out of the Star Wars? Is it 20% of the range?
 
 [00:25:26] Norm:  
 And the range is about five about a 5% sliver.
