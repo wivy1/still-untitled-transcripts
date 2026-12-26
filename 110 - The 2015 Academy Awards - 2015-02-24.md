@@ -932,7 +932,7 @@ Well, I think you are right. I think it tends to go that way. And to that end, I
 What about
 
 [00:22:19] Norm:  
-probably the best use of it? I mean. The practical combination, the practical and the special.
+probably the best use of it? I mean. The practical combination of the practical and the special.
 
 [00:22:24] Adam:  
 Yeah, absolutely, absolutely.
