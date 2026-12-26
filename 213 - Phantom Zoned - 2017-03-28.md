@@ -278,7 +278,7 @@ If you think about the mission of Tested as showing people who make cool things,
 Totally.
 
 [00:14:05] Norm:  
-especially the traveling ones because they have to fit everything in those boxes and those the semis and moving place to place.
+especially the traveling ones because they have to fit everything in those boxes and the semis and moving place to place.
 
 [00:14:15] Adam:  
 And they are expensive, so you want to make the show compact, and yet it's got to fill an auditorium. Yeah, look, I'm theater is where I got my start, and I'm a I still advocate that it is the single art form that will. It is the first art form that will survive an apocalypse completely intact.

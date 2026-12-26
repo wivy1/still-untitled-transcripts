@@ -554,13 +554,13 @@ Yeah,
 that's something we usually find funny.
 
 [00:21:08] Norm:  
-Yeah, yeah. Maybe maybe it's the Flight of the Conchords humor. Like we're already kind of accustomed to that humor. Yeah. But the film industry here has its own personality,
+Yeah, yeah. Maybe it's the Flight of the Conchords humor. Like we're already kind of accustomed to that humor. Yeah. But the film industry here has its own personality,
 
 [00:21:21] Adam:  
 Yeah.
 
 [00:21:21] Norm:  
-and is we're getting we're knee deep in it right now.
+and we're knee deep in it right now.
 
 [00:21:25] Adam:  
 And it's great that I love how well received Thor Ragnarok is because we need more weird tangents to our movie industry. We you know better and newer stranger voices always make the debate more interesting. That's just it's just a net good for everybody.

@@ -134,7 +134,7 @@ Yeah.
 Or else, then the whole thing breaks.
 
 [00:05:37] Adam:  
-Oh no! It Jen amazes me with her ability to juggle all of that, and it's a really an incredible achievement. And the finished piece is a work of art, and I really look forward to seeing once we release the files what other people do with it because Jen added color by using different types of plywood that she laser cut, but there's no reason someone couldn't cut this out of clear acrylic or plastic or any sort of material and then paint it and add other depths to it. Really, the sky's the limit. So I get very excited about seeing this, and she's also going to design a frame that holds all nine pieces in orientation.
+Oh no! Jen amazes me with her ability to juggle all of that, and it's a really an incredible achievement. And the finished piece is a work of art, and I really look forward to seeing once we release the files what other people do with it because Jen added color by using different types of plywood that she laser cut, but there's no reason someone couldn't cut this out of clear acrylic or plastic or any sort of material and then paint it and add other depths to it. Really, the sky's the limit. So I get very excited about seeing this, and she's also going to design a frame that holds all nine pieces in orientation.
 
 [00:06:15] Norm:  
 Yeah, I mean, this type of design it's made for remixing. It's supposed to evolve over time, also. But yeah, you're right, Will. Like that Saturday and Sunday, as we launched it, I was just getting ready to do my travels. I was following online, and we had done a post on Tested, and people were contributing answers to the scavenger hunt. So even if they weren't in Austin, they were helping to solve the puzzle.

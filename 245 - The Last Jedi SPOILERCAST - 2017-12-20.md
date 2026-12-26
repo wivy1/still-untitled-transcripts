@@ -218,13 +218,13 @@ which is incredibly powerful.
 So let's start with Adam's opinion, then, being the freshest off of viewing the first viewing.
 
 [00:07:20] Adam:  
-It's I. It's beautiful. It's amazing. I loved it. I. It is. I think, and I'm going to have to see it a couple more times, seriously. But I think it's the most cinematically beautiful of the of all the Star Wars movies. And what do we have now? Nine or 11 or something like that.
+It's beautiful. It's amazing. I loved it. It is. I think, and I'm going to have to see it a couple more times, seriously. But I think it's the most cinematically beautiful of all the Star Wars movies. And what do we have now? Nine or 11 or something like that.
 
 [00:07:38] Will:  
 I mean, yeah.
 
 [00:07:38] Adam:  
-It is the most cinematic. That shot where Luke is walking away from the flaming door. There's nothing about that that doesn't feel grounded in an act in a genuine reality, right? There's no bit about that that I felt like I'm looking at a matte painting or I'm looking at a composite shot. I just I see a man walking away from a burning gate.
+It is the most cinematic. That shot where Luke is walking away from the flaming door. There's nothing about that that doesn't feel grounded in an act in a genuine reality, right? There's no bit about that that I felt like I'm looking at a matte painting or I'm looking at a composite shot. I just see a man walking away from a burning gate.
 
 [00:08:00] Will:  
 It all feels real.

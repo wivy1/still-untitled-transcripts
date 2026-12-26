@@ -131,10 +131,10 @@ So one, I'm not happy because I don't have my phone with me. Two, I'm not happy 
 Yeah,
 
 [00:03:28] Adam:  
-I feel like this is a this is I, I feel like evolutionarily somehow I'm taking a wrong path. I
+I feel like evolutionarily somehow I'm taking a wrong path.
 
 [00:03:35] Norm:  
-would think that this is the space where you would feel happy, even without your phone.
+I would think that this is the space where you would feel happy, even without your phone.
 
 [00:03:39] Adam:  
 So you're absolutely right. We're going to get started. Silicon Valley Comic Con is coming up this weekend. We are furiously in the cave with a special guest working on some stuff for this weekend, and it's a great, it's a very fun build. And you're absolutely correct. The moment we get started working, I'm going to forget. I almost never pull out my phone while working in the shop,

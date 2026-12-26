@@ -767,7 +767,7 @@ Awesome.
 All right.
 
 [00:40:44] Norm:  
-Awesome. Well I think we're going to let you get back to. Back to work, Adam. We're gonna try doing this again, doing this video thing. I hope crossing fingers, it all worked out. I've been doing my best, miming, talking to floating screens. Yeah,
+Awesome. Well I think we're going to let you get back to work, Adam. We're gonna try doing this again, doing this video thing. I hope crossing fingers, it all worked out. I've been doing my best, miming, talking to floating screens. Yeah,
 
 [00:41:01] Will:  
 I've been trying to look to the same direction when I talk to you guys, so I don't know. We'll see how that goes.
