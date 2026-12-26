@@ -590,7 +590,7 @@ yeah,
 is that he's the only person that's performing at that level.
 
 [00:12:11] Adam:  
-Well, in that constraint that we've seen now, The - he's right now one of the masters of it. I mean, there are other people who are great physical performers, like Doug Jones, who has been in countless movies. If you look at his IMDb, he's been your favorite monster in every movie
+Well, in that constraint that we've seen now, he's right now one of the masters of it. I mean, there are other people who are great physical performers, like Doug Jones, who has been in countless movies. If you look at his IMDb, he's been your favorite monster in every movie
 
 [00:12:35] Norm:  
 in video games. Nolan North

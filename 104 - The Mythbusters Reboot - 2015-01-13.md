@@ -395,7 +395,7 @@ We've been really blessed, and we've had a series of awesome producers. And then
 And they don’t Speak the same language, and usually the biggest problem.
 
 [00:12:35] Will:  
-it's shorthand, right? It is literally that. Oh, we want to do the this shot, and I don't even have to tell Joey because he knows. Oh, he's working over his shoulder, and it's this is the way to do that.
+it's shorthand, right? It is literally that. Oh, we want to do this shot, and I don't even have to tell Joey because he knows. Oh, he's working over his shoulder, and this is the way to do that.
 
 [00:12:44] Adam:  
 And our camera crew, it's comprised of Scott Sorensen, who's our A camera. He started with us as a runner.
