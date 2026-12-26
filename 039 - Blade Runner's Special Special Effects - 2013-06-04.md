@@ -764,7 +764,7 @@ Absolutely.
 But I assume that the motion control camera was the thing that came along that made the multiple - doing more than one or two layers possible.
 
 [00:23:09] Adam:  
-Indeed, indeed. Before that, sometimes they would do multiple exposures where they would have half of the frame matted out black, and they'd shoot on sticks, and then they would. They would carefully take the camera and move it to another location using a guide piece of film as reference to their matte, and then re-expose on that film.
+Indeed, indeed. Before that, sometimes they would do multiple exposures where they would have half of the frame matted out black, and they'd shoot on sticks, and then they would carefully take the camera and move it to another location using a guide piece of film as reference to their matte, and then re-expose on that film.
 
 [00:23:31] Will:  
 Wow.
@@ -854,7 +854,7 @@ So I guess that'll do it for us.
 That is my paean to Blade Runner.
 
 [00:25:19] Will:  
-At some point, what we should do. We should do the thing where you say, okay, at the start of the film. Here's the point.
+At some point, we should do the thing where you say, okay, at the start of the film. Here's the point.
 
 [00:25:28] Adam:  
 Oh yeah, we'll do a commentary.

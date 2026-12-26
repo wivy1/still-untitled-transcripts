@@ -290,7 +290,7 @@ And you gave a talk on the big stage.
 Yes.
 
 [00:04:41] Will:  
-And then afterwards, we sat down and talked about like what the process is for speech writing, and when you are talking to a large crowd of people, because it's you know it's one of the more like if you look at the list of the most common fears, it's like fear of heights,
+And then afterwards, we sat down and talked about like what the process is for speech writing, and when you are talking to a large crowd of people, because you know it's one of the more like if you look at the list of the most common fears, it's like fear of heights,
 
 [00:04:52] Adam:  
 yeah,

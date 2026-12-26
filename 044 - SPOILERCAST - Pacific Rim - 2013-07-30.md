@@ -1049,7 +1049,7 @@ It's on the site.
 Oh, it is okay. Good.
 
 [00:28:59] Will:  
-I think we should. I think we should just go to the D box theater at like eight o'clock in the morning and record from the D box theater.
+I think we should just go to the D box theater at like eight o'clock in the morning and record from the D box theater.
 
 [00:29:07] Adam:  
 Amazing. Yes, that's great.

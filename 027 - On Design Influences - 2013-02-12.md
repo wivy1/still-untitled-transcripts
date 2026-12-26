@@ -854,7 +854,7 @@ Omelets, omelets in design.
 Omelets. So we're gonna have to. We should do a video of cooking.
 
 [00:25:38] Will:  
-Your kitchen's ready to cook in. We, I mean, we can put a camera on one side. It's good to go.
+Your kitchen's ready to cook in. I mean, we can put a camera on one side. It's good to go.
 
 [00:25:42] Adam:  
 Absolutely.
