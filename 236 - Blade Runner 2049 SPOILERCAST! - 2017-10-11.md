@@ -1172,7 +1172,7 @@ Yes, and
 [unclear: And I think the parity is / And I think the parity is. Which goes against the resistance].
 
 [00:34:23] Adam:  
-the parity is she. The first time you see her, with what seems like agency, she's on the roof and her programming is adapting to the rain and adding it to her outline. And then, boop, she's frozen because he's getting a call.
+the parody is she. The first time you see her, with what seems like agency, she's on the roof and her programming is adapting to the rain and adding it to her outline. And then, boop, she's frozen because he's getting a call.
 
 [00:34:39] Norm:  
 Right, and then at the end of the

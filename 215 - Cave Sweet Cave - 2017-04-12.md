@@ -653,7 +653,7 @@ Wow.
 So if you get there early, you can see the whole. You can stand there and just watch the whole process. It's being backstage for a movie production, and then you see a creature come to life.
 
 [00:18:35] Adam:  
-Oh, that's awesome. That's I would love to go next time. [unclear: Yeah. Tested is going / just if it is going / Yes, it is going] to something like that.
+Oh, that's awesome. That's I would love to go next time. Yeah. Tested is going to something like that.
 
 [00:18:40] Norm:  
 Yes, we'll figure it out.

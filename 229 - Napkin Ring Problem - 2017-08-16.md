@@ -113,7 +113,7 @@ It's like four degrees of separation.
 Yeah.
 
 [00:02:40] Norm:  
-They went to [unclear: Europe session / your obsession] on the site, and
+They went to Europe session on the site, and
 
 [00:02:45] Will:  
 yeah. So it happened, and I said, " Hey, that's me," out loud. It's like room of 20 people while this guy's giving his talk, and he
@@ -1331,10 +1331,10 @@ Not bad.
 Not bad.
 
 [00:28:50] Unknown speaker:  
-[unclear: That’s three / All. That’s awesome / …]
+That's awesome.
 
 [00:28:50] Unknown speaker:  
-[unclear: people on / That threw people on it / …]
+That's three people on it.
 
 [00:28:50] Will:  
 [unclear: it / …], and then like once you had it up and working, everything was kind of worked itself out.

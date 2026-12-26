@@ -539,7 +539,7 @@ Dude,
 is there a group?
 
 [00:16:20] Adam:  
-Wow, [unclear: is there trouble? No, the literally / The debt, literally]
+Wow, is there a tribe? [unclear: No, the literally / The debt, literally]
 
 [00:16:23] Norm:  
 yeah. What's like in Portland? People love the PDX airport carpet. Like there are certain like it's a weird thing because you don't think about it. Who designs? Who chooses the carpet for public buildings? for hotels.

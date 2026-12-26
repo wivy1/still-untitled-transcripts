@@ -902,7 +902,7 @@ the multi-sectioned
 [unclear: like snake thing / Dragon snake thing],
 
 [00:23:15] Adam:  
-yes, yeah. And the those time lapse of the animator moving all around it, animating all of its parts is like I could sit and watch that forever. Oh my god! Do you know what I sat and watched for 30 minutes last night?
+yes, yeah. And this time lapse of the animator moving all around it, animating all of its parts is like I could sit and watch that forever. Oh my god! Do you know what I sat and watched for 30 minutes last night?
 
 [00:23:30] Will:  
 I

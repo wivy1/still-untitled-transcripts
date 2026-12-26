@@ -998,7 +998,7 @@ Probably best.
 When Andrew and Grant from FBFX packed up that foam master, oh, sent it to me. They sent it in a Box a cardboard box that was lined in luan whose grain much better matched the grain from the Kubrick exhibit
 
 [00:26:57] Unknown [Adam / Will]:  
-[unclear: because it was British Luan / so you need like Norwegian first].
+because it was British [unclear: Luan / rule / …].
 
 [00:26:58] Norm:  
 Wow!
