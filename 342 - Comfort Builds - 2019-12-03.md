@@ -1121,7 +1121,7 @@ Yeah,
 we'll do a show and tell this week. I promise.
 
 [00:44:20] Norm:  
-Yeah, yeah, you'll see that soon on the site. I also feel like this project was the low hanging fruit in a list of projects since you had not you wanted not tackled other projects.
+Yeah, yeah, you'll see that soon on the site. I also feel like this project was the low hanging fruit in a list of projects since you had not, you wanted to not tackle the other project.
 
 [00:44:29] Adam:  
 Yeah, yeah. There's a lot of little things going on. So sometimes it's what I can get done in an afternoon. Sometimes I just really want to finish something in an afternoon. And weirdly, here during the weekdays, I'm doing much more infrastructural kind of stuff. So it's those occasional after occasional afternoons on the weekends where Sometimes I have the most sort of fun.

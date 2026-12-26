@@ -23,7 +23,7 @@ Hello, lads.
 Welcome back to San Francisco.
 
 [00:01:06] Adam:  
-Thank you. This is - is this going to go up next week?
+Thank you. Is this going to go up next week?
 
 [00:01:09] Norm:  
 It's going up like today.
