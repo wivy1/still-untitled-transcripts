@@ -656,13 +656,13 @@ Yes, I was gonna say it is. you told me probably my daughter, who's six, is mayb
 because there is some slow parts. Like they draw out the how, like how they try to build up the tension, and they do convey the tension of landing in the Sea of Tranquility way more even than First Man did. The First Man had the in the moment, but they do it in an intellectual level. From
 
 [00:36:23] Adam:  
-so they laid the groundwork for how complicated and how
+so they laid the groundwork for how complicated and how wow.
 
-[00:36:23] Adam then Norm then Will:  
-wow. And all that is really appreciated. First Man doesn’t
+[00:36:26] Norm:  
+And all that is really appreciated.
 
 [00:36:26] Will:  
-get into the like they had three seconds left when they finally when he finally finally touched down in the hole
+First Man doesn’t get into the like they had three seconds left when they finally when he finally finally touched down in the hole
 
 [00:36:31] Norm:  
 both that and also the return home yeah so the only thing I'll say it is it starts off like three hours before launch as they're suiting up and is a linear story with some parts sped up to when they return
