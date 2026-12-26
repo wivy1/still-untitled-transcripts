@@ -124,9 +124,9 @@ Episode URL: https://www.youtube.com/watch?v=XJ7mV9iVXF8
 
 [00:05:11] Danica: There's a dance. It's the Axl Rose dance called the Philly Dog from the '60s.
 
-[00:05:15] Adam: I was working it with you.
+[00:05:15] Adam: I was working it with you. I was there.
 
-[00:05:15] Unknown [Adam / Norm]: I was there.
+[00:05:17] Norm: I was there.
 
 [00:05:18] Danica: And thing two was also getting down. It was a whole line.
 
@@ -146,7 +146,7 @@ Episode URL: https://www.youtube.com/watch?v=XJ7mV9iVXF8
 
 [00:06:02] Norm: Mm-hmm.
 
-[00:06:03] Unknown [Adam / Norm]: and panning, yeah,
+[00:06:02] Adam: and panning, yeah,
 
 [00:06:03] Adam: like this in front of you,
 

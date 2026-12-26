@@ -842,7 +842,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:35:11] Adam: I don't. You know, I've already made them all. And so have we here. Right. So,
 
-[00:35:17] Will: [speaker unclear: Will / Adam] I mean, unless that's what they actually are, in which case, feel free if you have sources, we'll take citations.
+[00:35:17] Will: I mean, unless that's what they actually are, in which case, feel free if you have sources, we'll take citations.
 
 [00:35:17] Unknown speaker: Please.
 

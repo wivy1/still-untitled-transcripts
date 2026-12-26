@@ -46,7 +46,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:02:16] Will: Oh, yeah, Cinedouche."
 
-[00:02:17] Adam: And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized [unclear: Cinecstasy New York, Cinecstasy New York. I get / Sinectiki, New York’s connected in the eye. I got it] and I and I said it's actually [unclear: Cinecstasy / Synecdoche]." And
+[00:02:17] Adam: And I said, " I made the same thing. I had to look it up because I didn't get the joke, and then I realized [unclear: Cinecstasy New York, Cinecstasy New York. I get / Sinectiki, New York’s connected in the eye. I got it] and I and I said it's actually Synecdoche." And
 
 [00:02:29] Norm: as you were saying it, did you?
 
@@ -180,7 +180,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:08:24] Will: Yeah,
 
-[00:08:25] Adam: [speaker unclear: Will / Adam] and the teleprompter didn’t work.
+[00:08:25] Adam: and the teleprompter didn’t work.
 
 [00:08:26] Will: Fuck.
 
@@ -224,7 +224,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:09:36] Will: It's a normal. It's what the most
 
-[00:09:38] Norm: [speaker unclear: Norm / Will] having an audience.
+[00:09:38] Norm: having an audience.
 
 [00:09:38] Will: Jerry Sei-, there’s another Seinfeld joke. More people are afraid of talking in front of a crowd of people, speaking at the funeral, and being in it.
 
@@ -438,7 +438,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:17:15] Will: Oh,
 
-[00:17:15] Norm: [speaker unclear: Will / Norm] you just wanted to feel alive.
+[00:17:15] Norm: you just wanted to feel alive.
 
 [00:17:16] Will: So, so I, I, those moments when you have the thing that is precious to someone. We were at a meeting one time, and Margie poured water in her laptop.
 
@@ -478,7 +478,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:18:57] Will: Yeah.
 
-[00:18:58] Adam: [speaker unclear: Will / Adam] So you were a really good sport about it, but I was glad that you weren't there to witness me.
+[00:18:58] Adam: So you were a really good sport about it, but I was glad that you weren't there to witness me.
 
 [00:19:03] Norm: Yeah.
 

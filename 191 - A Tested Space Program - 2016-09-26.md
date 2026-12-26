@@ -156,7 +156,7 @@ Episode URL: https://www.youtube.com/watch?v=cVBdOZ9Sw6s
 
 [00:08:30] Will: Oh no!
 
-[00:08:32] Adam: So the drill freezes into place, and the astronauts in these bulky suits who are asking for coolant changes. So the [unclear: Grumman / grooming] employees are coming over and changing out the igloo in their backpack for fresh ice. It's brilliant.
+[00:08:32] Adam: So the drill freezes into place, and the astronauts in these bulky suits who are asking for coolant changes. So the Grumman employees are coming over and changing out the igloo in their backpack for fresh ice. It's brilliant.
 
 [00:08:46] Will: [unclear: Oh / Paul], is this the coolant rig that you guys built?
 
@@ -166,7 +166,7 @@ Episode URL: https://www.youtube.com/watch?v=cVBdOZ9Sw6s
 
 [00:08:50] Norm: What did the what was that like? Was that the were those alien? Like what was in that story? Who was changing the ice?
 
-[00:08:58] Adam: Oh, so it was [unclear: Grumman / grooming] employees. Okay. So the astronauts would just say, Grumman, can I get a change on my coolant? And the Grumman employees would come up and lift their backpack while they were working.
+[00:08:58] Adam: Oh, so it was Grumman employees. Okay. So the astronauts would just say, Grumman, can I get a change on my coolant? And the Grumman employees would come up and lift their backpack while they were working.
 
 [00:08:58] Norm: Got it. Got it.
 

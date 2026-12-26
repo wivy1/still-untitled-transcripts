@@ -174,7 +174,7 @@ Episode URL: https://www.youtube.com/watch?v=eQ9F3U3Pax8
 
 [00:07:28] Norm: designing,
 
-[00:07:28] Unknown speaker (Mark or Adam): designing,
+[00:07:28] Adam: designing,
 
 [00:07:28] Mark: and he does have the chops to follow up after Jordan Cronenweth, who was a just a genius and everything that he did. One of the reasons, actually, is a very, very small reason, but one of the reasons why I was excited when I heard that Denis Villeneuve was going to do it is because in the original film they did the city speak thing where people would kind of oscillate between different languages and whatnot, and coming from Montreal, famously people there speak in that manner because they go from English to French and Very often there's there's a lot of Italian, there's a lot of Greek, a lot of Vietnamese. They'll actually like bop around with like three, four different languages in some areas. And I was like, ah he may actually have the ear for something like that.
 

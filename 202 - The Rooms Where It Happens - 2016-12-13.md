@@ -398,7 +398,11 @@ Episode URL: https://www.youtube.com/watch?v=WODlxJdBW_U
 
 [00:18:51] Adam: Belle et la Bête, Beauty and the Beast, the Cocteau version. Just so I hadn't seen it, I had no idea how beautiful the Beast is in that film. How how much of a character, how much personality.
 
-[00:19:04] Will, then Adam, then Will: When was that made? Do you know? '30s. '30s?
+[00:19:04] Will: When was that made? Do you know?
+
+[00:19:06] Adam: '30s.
+
+[00:19:07] Will: '30s?
 
 [00:19:07] Adam: Okay. Yeah. I tell you, Vampire is one of the creepiest, weirdest movies you've ever seen. With like, it's not vampires as. Fang bloodsuckers. It's more like as like within Eastern Europe, as Guillermo was telling me, the vampire isn't always necessarily a monster. It's a monster possessed by a foul spirit. So it might not possess a monster. It might just be a foul spirit. So there's all these shadow plays. So you see lots of things like a one-legged soldier sits down on a bench and then his shadow gets up and leaves, and it's all done in camera, and you realize it's all stage technique, but it's super eerie and amazing.
 

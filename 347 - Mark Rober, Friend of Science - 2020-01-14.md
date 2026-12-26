@@ -882,7 +882,7 @@ Episode URL: https://www.youtube.com/watch?v=immZHfuXIws
 
 [00:40:54] Mark Rober: Excellent. That's good to know.
 
-[00:40:58] Norm: And good place to stop as any.
+[00:40:58] Norm: It's a good place to stop as any.
 
 [00:40:59] Adam: Yeah, I think people who violate social norms, beware. I have a request.
 
