@@ -530,7 +530,7 @@ Wow! Wait, hold on.
 One for Jamie, one for you.
 
 [00:11:20] Adam:  
-Yeah, there's one bus for me, one for Jamie. It's not like we have the whole bus. Really?
+Yeah, there's one bus for me and one for Jamie. It's not like we have the whole bus. Really?
 
 [00:11:24] Will:  
 Okay.
@@ -551,10 +551,10 @@ like the Air Force One. Yeah. It's like the under the nose.
 Exactly.
 
 [00:11:39] Will:  
-Okay, President. The
+Okay, President.
 
 [00:11:40] Adam:  
-back part of each bus is a suite. Ones for me, ones for Jamie.
+The back third of each bus is a suite. Ones for me, ones for Jamie.
 
 [00:11:43] Norm:  
 This is perfect. And I imagine most of these buses just have the one suite that aren't like buses with two suites.
