@@ -179,7 +179,7 @@ Focos, F O C O S. That thing is incredible. So you can take the depth pictures f
 And eight plus. Yep.
 
 [00:12:17] Will:  
-And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it's it is fascinating. Like I haven't. Focos, F O C O S.
+And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it is fascinating. Like I haven't. Focos, F O C O S.
 
 [00:12:34] Norm:  
 Focos.

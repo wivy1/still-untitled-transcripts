@@ -776,7 +776,7 @@ it was made for both? So I think it was done within the Chinese film industry. I
 It's a peculiar movie,
 
 [00:24:00] Norm:  
-and the stars of the film. It's there's no denying Matt Damon is the star of the film. He is the hero of the story.
+and the stars of the film. There's no denying Matt Damon is the star of the film. He is the hero of the story.
 
 [00:24:00] Jeremy:  
 Right. Speaking English exclusively.

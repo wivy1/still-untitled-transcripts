@@ -824,7 +824,7 @@ I've heard it's delightful and sweet,
 so delightful. Yeah, so those two were highly recommended.
 
 [00:25:52] Adam:  
-I finished season two of Master of None, Aziz Ansari's show. I you just started it?
+I finished season two of Master of None, Aziz Ansari's show. You just started it?
 
 [00:25:58] Simone:  
 I just started watching it. I'm like four episodes in on season one. I'm not a, I mean, like I like the unconventional format, but in fact the acting is so stale. I can't get over it.
