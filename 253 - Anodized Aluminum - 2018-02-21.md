@@ -643,13 +643,16 @@ Right, he goes to complex in New York, and he goes sneaker shopping, and I saw o
 [00:17:18] Will:  
 Oh my God, that's one less pair of those in the world.
 
-[00:17:20] Adam:  
-[unclear speaker: Adam or Will] God. Ah, and then of course it flashed up Tom Sachs Nike X Mars Yard shoes, $200.
+[00:17:20] Unknown speaker (Adam or Will):  
+God. Ah,
 
-[00:17:20] Unknown speaker (Norm or Adam):  
+[00:17:22] Adam:  
+and then of course it flashed up Tom Sachs Nike X Mars Yard shoes, $200.
+
+[00:17:28] Unknown speaker (Norm or Adam):  
 What?
 
-[00:17:20] Adam:  
+[00:17:28] Adam:  
 Well, that’s the retail price.
 
 [00:17:30] Norm:  

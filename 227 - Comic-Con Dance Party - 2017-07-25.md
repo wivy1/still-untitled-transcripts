@@ -991,8 +991,11 @@ They must have had it insured.
 [00:27:44] Norm:  
 Yeah, I'm sure, but still, it's still
 
-[00:27:46] Adam:  
-[unclear: you can’t replace / but still, it’s not the reveal]. Yeah.
+[00:27:46] Unknown speaker (Adam or Danica):  
+You can’t replace.
+
+[00:27:47] Adam:  
+Still, it’s not the reveal. Yeah.
 
 [00:27:48] Norm:  
 Exactly. Exactly. And they build again. They got to build another one again. Crazy. Blade Runner,
