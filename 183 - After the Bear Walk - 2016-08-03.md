@@ -61,7 +61,7 @@ And typically, like last year when we left for Comic Con, I remember Norm and I 
 [00:01:16] Norm:  
 Oh, yeah,
 
-[00:01:16] Will:  
+[00:01:31] Will:  
 piled it all in the truck, and then Norm set off for San Diego. And when we left here, it looked. I mean, this is a dense environment on a good day, but it was the messiest I've ever seen it when we left last year.
 
 [00:01:42] Adam:  

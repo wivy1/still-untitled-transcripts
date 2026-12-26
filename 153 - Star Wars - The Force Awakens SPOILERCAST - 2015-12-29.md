@@ -742,10 +742,10 @@ It's kind of like karaoke, though.
 [00:20:43] Norm:  
 It is a little bit. Yeah. In this movie, every time Harrison Ford was on screen, at least in the first time I watched it, I was like, okay, is he getting Han Solo right?
 
-[00:20:43] Will:  
+[00:20:51] Will:  
 Really?
 
-[00:20:43] Norm:  
+[00:20:51] Norm:  
 It took me. It took me, I think. A few scenes until he. Then I think the one where there are moments like when he when he's running down the halls and the way he's running, then I fell into it.
 
 [00:21:02] Adam:  

@@ -364,7 +364,7 @@ Well, it reminds me of you know back as a kid when you buy the fake like the kit
 [00:13:44] Adam:  
 Yes.
 
-[00:13:44] Norm:  
+[00:13:59] Norm:  
 Here you have many layers of interaction. Where looking at it, you see the detail, but you know that you know those cables are functional. The power here is functional.
 
 [00:14:08] Adam:  
