@@ -143,13 +143,7 @@ Oh yes, yeah, so there's a...
 stitching to make a large photograph.
 
 [00:03:24] Norm:  
-Yes. It's called the Brenizer,
-
-[00:03:25] Unknown speaker:  
-Brenizer
-
-[00:03:25] Norm:  
-method, and this guy invented it to do wedding photography. So if you shoot in manual and you shoot the very low, a wide aperture,
+Yes. It's called the Brenizer method, and this guy invented it to do wedding photography. So if you shoot in manual and you shoot the very low, a wide aperture,
 
 [00:03:32] Adam:  
 Yeah.
