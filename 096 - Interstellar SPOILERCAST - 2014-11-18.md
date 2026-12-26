@@ -668,7 +668,7 @@ the Anne Hathaway story.
 They gave you closure that you didn't need. They gave you closure of him being spat out.
 
 [00:16:39] Adam:  
-Closure and then closure.
+Closure and then closure and then closure.
 
 [00:16:40] Norm:  
 Yeah.

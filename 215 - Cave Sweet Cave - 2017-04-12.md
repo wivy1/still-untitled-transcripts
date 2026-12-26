@@ -1328,7 +1328,7 @@ No doubt, it seems neat. It seems like a neat place to go on vacation if you can
 You don't. It's neither here nor there to me.
 
 [00:37:44] Norm:  
-And here's my fear for this. Yeah. Is that like they're this what the lessons are to take away? The film is the film. It's out. It's been. It's going to no. It's going to either make its money or not.
+And here's my fear for this though is that like they're this what the lessons are to take away? The film is the film. It's out. It's been. It's going to no. It's going to either make its money or not.
 
 [00:37:53] Adam:  
 It's tanking. It's tanking.

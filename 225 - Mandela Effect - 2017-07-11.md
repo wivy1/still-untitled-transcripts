@@ -1325,7 +1325,7 @@ the heroes are fascists,
 and it makes it kind of amazing.
 
 [00:39:45] Jeremy:  
-I got to watch it again. I saw it once. I saw this is stupid. I didn't get how self referential it probably was.
+I got to watch it again. I saw it once. I said, this is stupid. I didn't get how self referential it probably was.
 
 [00:39:51] Norm:  
 The movie works on so many levels. I remember watching as a kid in middle school and being a new first rated R film, one of the first rated R films I saw, and loving it, not realizing that I was loving this satire. You watch it now, realizing it's satire, and it is. It's deep.
