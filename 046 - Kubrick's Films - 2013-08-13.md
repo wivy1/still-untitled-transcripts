@@ -1331,7 +1331,7 @@ he had no interest.
 Yeah, that's right.
 
 [00:33:42] Norm:  
-I wish because science fiction is where kind of
+I wish because science fiction is where I kind of associate with him.
 
 [00:33:45] Adam:  
 I would have
