@@ -413,7 +413,7 @@ Yeah.
 And that is super cool.
 
 [00:11:58] Adam:  
-It's really
+It really is.
 
 [00:11:59] Norm:  
 because they don't have to worry about the engineering when they're coming up with those stories,

@@ -965,7 +965,7 @@ Yeah. Or we make a plywood cover for it and turn it into, you know, an extra wor
 Could be.
 
 [00:31:58] Norm:  
-I don't think you need a cover at all. It's so invite. The Cricut sits. The machine sits on top of this cart. It nestles in, and you have these handles on the side, and it unfolds because the way it works is like you flip open the lid, and you then put on your vinyl sheet, 12 by up to 12 by 24, and it's inviting to use the way it's set up. Yeah,
+I don't think you need a cover at all. It's so inviting. The Cricut sits. The machine sits on top of this cart. It nestles in, and you have these handles on the side, and it unfolds because the way it works is like you flip open the lid, and you then put on your vinyl sheet, 12 by up to 12 by 24, and it's inviting to use the way it's set up. Yeah,
 
 [00:32:17] Adam:  
 we're gonna do a video on it. We're gonna have you walk through and do a little project because yeah, it's a great cart. It's just fabulous.

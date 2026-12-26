@@ -446,7 +446,7 @@ Do you know about this game?
 No.
 
 [00:13:44] Adam:  
-Okay. Set is a series of cards. You lay down, I think it's 9 or 12 cards, and they're different shapes that are different colors, and you can either have them be all the same shape. Or all the same color, or all different shapes, or all different colors, and it's one of these brain benders because you're thinking at two ends of a spectrum of matching.
+Okay. Set is a series of cards. You lay down, I think it's 9 or 12 cards, and there are different shapes that are different colors, and you can either have them be all the same shape. Or all the same color, or all different shapes, or all different colors, and it's one of these brain benders because you're thinking at two ends of a spectrum of matching.
 
 [00:14:04] Will:  
 Okay.
