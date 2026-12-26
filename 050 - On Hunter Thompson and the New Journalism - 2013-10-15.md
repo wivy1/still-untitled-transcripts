@@ -617,7 +617,7 @@ That's right,
 with not enough money to get a...
 
 [00:15:50] Will:  
-Right, no no wallet, no ID, no money, no shoes. And Steadman is the guy who did is the illustrator who did the. Ink drawings
+Right, no no wallet, no ID, no money, no shoes. And Steadman is the illustrator who did the. Ink drawings
 
 [00:15:57] Adam:  
 Yes.

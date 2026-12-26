@@ -359,7 +359,7 @@ Yeah, kind of. I do. I do. I do electronics and mechanical stuff, and I think th
 it's lovely to have a Swiss Army knife at your disposal.
 
 [00:13:10] Zach:  
-Absolutely, and every every extra blade in my Swiss Army knife, I get new new skills and new you know design techniques. As we were talking a little bit before the show, like that. Totally, just adds to your arsenal of you know what, how you think about design and all those sorts of things.
+Absolutely, and every every extra blade in my Swiss Army knife, I get new skills and new you know design techniques. As we were talking a little bit before the show, like that. Totally, just adds to your arsenal of you know what, how you think about design and all those sorts of things.
 
 [00:13:24] Adam:  
 Well, and I've talked about this on the podcast before, but one of my first really important building trainings was building paper models of famous landscapes in this series called " The World at Your Feet," which is a set of architectural models of all these world landmarks: the Taj Mahal, the Chrysler Building, the Brooklyn Bridge, all out of paper. Where it wasn't die cut or embossed, you literally had to cut and score everything yourself.

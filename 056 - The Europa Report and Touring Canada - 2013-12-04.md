@@ -209,7 +209,7 @@ It's like a, it's like living with a porta potty in your house.
 Yeah, pretty much. When you go to the, when you go into somebody else's boat and they have a broom handle next to the toilet, just in case you know the narrow throat of the toilet wasn't able to handle what you'd done to it, I realized I didn't want anything to do with that. Should we start a podcast? Should we talk about stuff?
 
 [00:10:31] Adam:  
-Yeah, why not? Why not? I'm I just watched a very cool movie last night called Europa Report, which is a super low budget mockumentary. I can't say it's a mockumentary because they're not mocking
+Yeah, why not? Why not? I just watched a very cool movie last night called Europa Report, which is a super low budget mockumentary. I can't say it's a mockumentary because they're not mocking
 
 [00:10:44] Will:  
 It's found footage.

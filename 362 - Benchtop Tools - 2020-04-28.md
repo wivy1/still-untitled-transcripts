@@ -212,7 +212,7 @@ Oh yeah, yeah. No, I've that was another that there and then. Then there was a w
 One simple trick. Yeah, yeah.
 
 [00:08:20] Will:  
-I did do the Dalgona coffee, the Instagram coffee, the with the you use a espresso powder or instant coffee powder, equal parts coffee powder, like two tablespoons of each coffee powder, sugar, and water, and then you beat it with like a hand mixer, a stick blender, whip it for four or five minutes, and it with it froths up like whipped cream almost. Yeah, and then you put that on top of either steamed milk if you want it warm or iced milk if you want it cold, and it kind of does something. But I feel like maybe my instant coffee had had... Look, I use the instant coffee when I make one particular chocolate cake, so it hasn't been touched in probably three years. And it was - I would describe it as prettier than it tasted.
+I did do the Dalgona coffee, the Instagram coffee, you use a espresso powder or instant coffee powder, equal parts coffee powder, like two tablespoons of each coffee powder, sugar, and water, and then you beat it with like a hand mixer, a stick blender, whip it for four or five minutes, and it froths up like whipped cream almost. Yeah, and then you put that on top of either steamed milk if you want it warm or iced milk if you want it cold, and it kind of does something. But I feel like maybe my instant coffee had had... Look, I use the instant coffee when I make one particular chocolate cake, so it hasn't been touched in probably three years. And it was - I would describe it as prettier than it tasted.
 
 [00:09:09] Adam:  
 Interesting.

@@ -683,7 +683,7 @@ Right,
 brought back into it.
 
 [00:15:12] Adam:  
-And I also disagree with the leaked email from Sony that Adam Driver is a terrible choice to put in the Star Wars film. I know. I think Adam Driver is a fantastic choice. He's a really dark and weird actor, and I think it's that kind of thing that's going to make you be like, oh, this is totally different. This isn't necessarily just a villainous villain chewing the scenery. This is someone who's going to help you understand the other side of the villainy and it make it more complex.
+And I also disagree with the leaked email from Sony that Adam Driver is a terrible choice to put in the Star Wars film. I know. I think Adam Driver is a fantastic choice. He's a really dark and weird actor, and I think it's that kind of thing that's going to make you be like, oh, this is totally different. This isn't necessarily just a villainous villain chewing the scenery. This is someone who's going to help you understand the other side of the villainy and make it more complex.
 
 [00:15:36] Will:  
 And from at least from his work on Girls, it seems like he's completely fearless.
