@@ -251,7 +251,7 @@ I followed it. I followed it slavishly in the early '90s when it was.
 Oh yeah,
 
 [00:10:11] Norm:  
-it was a whole phenomenon, and I think in our memory, our collective memory, it was a debacle because that's what all the media reporting was. And as I was like before we started documentary, we're like Danica and I were talking. Oh, this is the one where like they had to bail out in two weeks, right? And that sounds about right. And they made it two years. They made it the full two years. There was just you know there was controversy around it. But one of the things when you talk about Doing something special for your birthday. They mentioned in the documentary because everything had to be self-sustaining. They called the biosphere two because it was essentially a biodome. What they grew in there
+it was a whole phenomenon, and I think in our memory, our collective memory, it was a debacle because that's what all the media reporting was. And as I was like before we started documentary, we're like Danica and I were talking. Oh, this is the one where like they had to bail out in two weeks, right? And that sounds about right. And they made it two years. They made it the full two years. There was just you know there was controversy around it. But one of the things when you talk about Doing something special for your birthday. They mentioned in the documentary because everything had to be self-sustaining. They called it biosphere two because it was essentially a biodome. What they grew in there
 
 [00:10:45] Adam:  
 Right.

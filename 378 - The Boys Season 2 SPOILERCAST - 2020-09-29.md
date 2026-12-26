@@ -392,7 +392,7 @@ and that helps kind of bring everything more to a relatable, you know, a sense t
 You're also something else occurred to me. I realized that because it's a television show, their per episode budget is way lower than a feature film, so they probably have to parcel out how many. Homelander lands shots they could actually achieve within a season. I mean, we know that from talking to Bob Munroe about the expanse and what we do in the shadows. And I'm curious about the development. Like, does the team have in reserve? Like, we can do this many of this thing and that many of that thing.
 
 [00:27:01] Joey:  
-Like the old Superman show, they just keep reusing the same flying shot. All right, let's get back to the Homelander. Just we just have him on the green screen. We just use that, change him around.
+Like the old Superman show, they just keep reusing the same flying shot. All right, let's get back to that Homelander. Just we just have him on the green screen. We just use that, change him around.
 
 [00:27:10] Adam:  
 Exactly.
@@ -419,7 +419,7 @@ Deep cut Easter egg.
 Yeah, yeah. I do like that they give. Even though Homelander is the most powerful, they spend a ton of money with the deep, with his prosthetics, with the whale. Right. They built an incredible whale set for a gag.
 
 [00:27:45] Joey:  
-I mean, what was the last season a dolphin gag, and this they just upped it up to a whale.
+I mean, what was it last season? A dolphin gag, and this they just upped it up to a whale.
 
 [00:27:49] Adam:  
 And I mean, the whole that shot where they go inside the whale to go get Hughie, and he's standing next to the last beats of the whale's dying beating heart, and they're like, " Come on!" and he's like, " No, I'm good."

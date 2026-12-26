@@ -533,7 +533,7 @@ Oh, wow! You're just going back to the warmer.
 You're kind of a fan of that, huh?
 
 [00:28:01] Adam:  
-And to be honest, I watched Raiders all the way through maybe three weeks ago as comfort food in the middle one night, and I don't mind jumping right back in, man. It is one of the most important films in my in the in my mental canon. So yeah, we're going to watch that tonight.
+And to be honest, I watched Raiders all the way through maybe three weeks ago as comfort food in the middle of one night, and I don't mind jumping right back in, man. It is one of the most important films in my in the in my mental canon. So yeah, we're going to watch that tonight.
 
 [00:28:21] Will:  
 Do you? I mean, everybody has gaps in their film knowledge. Do you have big stuff that you like? Wish you'd watched at this point, or you feel like you've got you've hit the high points?
