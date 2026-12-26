@@ -77,13 +77,13 @@ Excuse me. The iPhone does its own stitching, but when you open up images in Bri
 Because the stitching isn't always perfect. There's...
 
 [00:01:44] Adam:  
-Well, it wasn't the stitching I had a problem with? It was just making the color really pop. The iPhone color tends to be a little muted.
+Well, it wasn't the stitching I had a problem with. It was just making the color really pop. The iPhone color tends to be a little muted.
 
 [00:01:51] Norm:  
 Yeah.
 
 [00:01:51] Adam:  
-As far as I can, as far as I'm concerned, and I haven't printed these things up, but on the screen there, it's a little muted. So I goose some of those panoramas just a little bit, and they just, they were gorgeous.
+As far as I'm concerned, and I haven't printed these things up, but on the screen there, it's a little muted. So I goosed some of those panoramas just a little bit, and they just, they were gorgeous.
 
 [00:02:02] Norm:  
 They're very high resolution.
