@@ -536,7 +536,7 @@ I thought he was very like he was the one I was watching him and Samantha Samara
 Mm-hmm.
 
 [00:12:07] Will:  
-pretty much exclusively. Like that's that's why I cared about the the patriarch and patriarch were spectacular. You didn't think so?
+pretty much exclusively. Like that's that's why I cared about the the patriarch and matriarch were spectacular. You didn't think so?
 
 [00:12:13] Adam:  
 No, I loved Andie MacDowell. Andie MacDowell was fantastic.

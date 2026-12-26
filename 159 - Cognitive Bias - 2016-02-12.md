@@ -422,7 +422,7 @@ Yeah, you've seen it. We've sent people far enough away that they can see the en
 Yeah. So this happened in late January, and their arguments range from oh only NASA has provided photos from the Earth, or you use you know lenses.
 
 [00:09:16] Adam:  
-How come I can see this city that's [unclear: thirty three hundred / thirty / thirty-three] 35 miles away, but it's not interrupted by the curvature of the Earth?
+How come I can see this city that's thirty-three, you know, 35 miles away, but it's not interrupted by the curvature of the Earth?
 
 [00:09:24] Will:  
 How how come, Adam?

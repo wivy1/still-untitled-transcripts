@@ -482,7 +482,7 @@ They didn't simulate time. No, that would have taken a long time.
 That might make it a little boring.
 
 [00:19:43] Adam:  
-It’s between [unclear: fourteen and thirty / fourteen and twenty-five] minutes between here and Europa.
+It’s between fourteen and thirty minutes between here and Europa.
 
 [00:19:43] Will:  
 Yeah, Europa's around Jupiter, right? Yeah, it's a long time.

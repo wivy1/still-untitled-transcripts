@@ -113,7 +113,7 @@ Well, this is the thing: is is that Bowie the place Bowie occupies, and you we s
 yeah,
 
 [00:02:09] Adam:  
-Bob Dylan, and fucking David Bowie. I, you know, when you when I go every time I hear something like " Changes" or " Space Oddity," I'm gobsmacked by both how innovative it is, how poppy it is, how [unclear: curt, vile / Kurt Vile; possible Kurt Weill], and theatrical it is, and how important it is. Every single one of these just feels completely. Every single one of his songs, whenever I hear them, feels completely current.
+Bob Dylan, and fucking David Bowie. I, you know, when you when I go every time I hear something like " Changes" or " Space Oddity," I'm gobsmacked by both how innovative it is, how poppy it is, how Kurt Weill and theatrical it is, and how important it is. Every single one of these just feels completely. Every single one of his songs, whenever I hear them, feels completely current.
 
 [00:02:37] Norm:  
 Yeah, he was like a hallway full of doors because he changed. He never rested.

@@ -821,7 +821,7 @@ Required that I do that every time. someone says Django.
 It's good. It's contractual. Sorry, but I didn't. I watched it when it came out on video. I don't know if I want to watch Django anymore.
 
 [00:23:13] Adam:  
-Django's intense upon a second viewing. Although I have watched Inglourious Basterds [unclear: many, many / three or four] times.
+Django's intense upon a second viewing. Although I have watched Inglourious Basterds many, many times.
 
 [00:23:19] Will:  
 I watched it. Like I watched it. Like I said, each one is a little bit less movie. Is this gonna continue that trend, or I gotta watch, watch this three or four times?

@@ -68,7 +68,7 @@ What's your favorite? Yeah, it's like the ultimate cocktail party podcast.
 In the last couple of weeks, he did a deep dive into the origins of the song " Who Let the Dogs Out," Right. Which turns out you think this is pretty simple. It gets you go so far down the rabbit hole, you lose track of where the rabbit hole is. Like this song goes back four four plus decades, and they have recordings.
 
 [00:01:57] Will:  
-Really? The Baha Boys? [Possible echo, speaker uncertain: "The Baha Boys,"] who let the dogs out from 1998
+Really? The Baha Boys? who let the dogs out from 1998
 
 [00:02:01] Adam:  
 It goes so far beyond them.

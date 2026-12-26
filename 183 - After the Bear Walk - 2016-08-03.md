@@ -92,7 +92,7 @@ Yeah, I've been in the dark for the last nine months.
 Why? Will, this is the first time you hadn't been to Comic Con in maybe four, five, six years, almost or something like that.
 
 [00:02:33] Will:  
-Probably since the Whiskey Media days. Yeah, [unclear: I think / I don't think] I went back then.
+Probably since the Whiskey Media days, because I don't think I went back then.
 
 [00:02:36] Norm:  
 And did you follow it at all?

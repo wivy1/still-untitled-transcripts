@@ -776,7 +776,7 @@ Now I have to talk about this. Okay, my favorite screwdriver in the world, like 
 When you pull the bits out, it's perfect for hose clamps.
 
 [00:29:18] Will:  
-Yeah, exactly. So and yeah, it's a [unclear: it's like a driver / Not a driver.] Yeah, yeah, like that is the only times I go for other screwdrivers, or when I need to get something that's that that barrel is too fat to get down into, or like I don't find that I end up having to screw that that much.
+Yeah, exactly. So and yeah, it's a, it's like a driver. Yeah, yeah, like that is the only times I go for other screwdrivers, or when I need to get something that's that that barrel is too fat to get down into, or like I don't find that I end up having to screw that that much.
 
 [00:29:35] Kevin:  
 Right, and that's because you probably have a cordless drill.

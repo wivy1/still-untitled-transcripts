@@ -395,7 +395,7 @@ and I turned a corner and I caught my hand on something, and the whole camera fe
 [unclear: Will: “Oh no!” / Adam: “Oh no!” / Norm: “Oh” - Will: “no!”].
 
 [00:11:49] Norm:  
-The camera's okay, but the [unclear: two thousand dollar / two thousand, one thousand dollar] lens I was attached to it picked it up. Okay, camera's okay. Look at the lens, spider webs. Whoa, spider living in there.
+The camera's okay, but the two thousand dollar lens that was attached to it picked it up. Okay, camera's okay. Look at the lens, spider webs. Whoa, spider living in there.
 
 [00:11:59] Unknown:  
 [speaker unclear: Adam / Will] [unclear: But it’s the / Oh].

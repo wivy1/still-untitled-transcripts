@@ -259,7 +259,7 @@ And when you're converting an analog sound signal into a digital signal, somethi
 [00:06:26] Norm:  
 But it's also the fact that you're recording directly to a master. There's no editing. There's no like even
 
-[00:06:32] Will:  
+[00:06:32] Norm:  
 with previous analog
 
 [00:06:33] Norm:  

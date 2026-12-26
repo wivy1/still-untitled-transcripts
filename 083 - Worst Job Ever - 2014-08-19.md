@@ -713,7 +713,7 @@ Yeah, yeah, yeah. This was when you could just get like cargo shorts and plaid s
 You should put that on your LinkedIn.
 
 [00:17:06] Will:  
-No, I’m not. Copy ever copy - retail specialist.
+No, I’m not. I’m a retail specialist.
 
 [00:17:12] Adam:  
 I also worked for a short time. I say that Jamie gave me my first job in special effects. It's not entirely true. I actually worked for a short time at a place in New York called Peter Wallach Enterprises, and Peter Wallach is a fantastic special effects guy who did some very important work in the '80s. He's Eli Wallach's son, first of all, and he did a really terrific short film in the early '80s called " Raygun's Nightmare" about Reagan, and it involved just like Mechagodzilla with television eyes. It was really beautiful. He also is probably most well known for the Sledgehammer video, Peter Gabriel's Sledgehammer video, done in claymation,

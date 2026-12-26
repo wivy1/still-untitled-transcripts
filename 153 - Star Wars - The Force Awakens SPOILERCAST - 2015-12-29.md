@@ -1124,7 +1124,7 @@ Maz, Maz, the character being
 Maz was wonderful. So Lupita Nyong’o’s.
 
 [00:30:52] Will:  
-I hope we see Maz. Well, in her face, they face cap. [unclear: They mowed up / They moped] her.
+I hope we see Maz. Well, in her face, they face-capped. They mo-capped her.
 
 [00:30:52] Adam:  
 Oh, did they?

@@ -488,7 +488,7 @@ That's really mean.
 Baymax’s soul.
 
 [00:12:26] Will:  
-These kids [unclear: were so / so / completion within Will’s whole clause]. excited to be [unclear: inside / in it / Baymax].
+These kids [unclear: are / were] so excited to be Baymax.
 
 [00:12:27] Adam:  
 I have no interest in scarring children. It's just in my nature to think of the darkest thing you could do with any given course, any given task.
