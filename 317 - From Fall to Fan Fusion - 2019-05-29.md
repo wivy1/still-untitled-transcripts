@@ -365,13 +365,7 @@ Oh, I don't want.
 I'm curious. For him, is it easier to write a story set 10 to 20 years in the future or a story set 1,000 years in the future?
 
 [00:09:58] Adam:  
-Yeah, I feel like it's easier to do the look. I'm not a science fiction author, so I have no answer. I mean, Bill Gibson is
-
-[00:10:04] Will:  
-talking about
-
-[00:10:04] Adam:  
-this a lot. 1,000 years is easier.
+Yeah, I feel like it's easier to do the look. I'm not a science fiction author, so I have no answer. I mean, it seems to me that 1,000 years is easier.
 
 [00:10:06] Will:  
 Bill Gibson said writing a science fiction story set in the present is the hardest thing he did.
