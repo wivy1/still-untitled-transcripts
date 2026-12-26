@@ -428,7 +428,7 @@ It's plumbed from two different places.
 No, just plumbs from the
 
 [00:12:27] Unknown:  
-[unclear: vicinity / in the vicinity / other side].
+In the vicinity.
 
 [00:12:28] Simone:  
 I mean, just like put a glass of water in there. I still won't drink it. I don't want it on my shirt.

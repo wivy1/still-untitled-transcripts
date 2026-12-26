@@ -2522,7 +2522,7 @@ I saw your list.
 Yeah.
 
 [01:13:51] Adam:  
-I saw your list on social media. [unclear speaker: Adam or Unknown] [unclear: I haven’t, I haven’t considered that / I’ve been thinking about it for about two weeks. I haven’t considered that] I haven't really thought
+I saw your list on social media. [unclear speaker: Adam or Unknown] I’ve been thinking about it for about two weeks. I haven’t considered that. I haven't really thought
 
 [01:13:55] Norm:  
 through that. What is this? The five movies.

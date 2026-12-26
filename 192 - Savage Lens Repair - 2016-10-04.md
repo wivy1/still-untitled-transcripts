@@ -794,7 +794,7 @@ They sell hipster cameras, so they still lots of business. They have those Russi
 You know, my son is taking black and white photography, and they're going to be developing in a you know black room, dark room. It's been so long; I forgot the term for dark room.
 
 [00:20:18] Will:  
-I have a digital one now. It’s on my laptop. I carry it with me everywhere. Can Can we talk about television a little bit?
+I have a digital one now. It’s on my laptop. I carry it with me everywhere. Can we talk about television a little bit?
 
 [00:20:25] Adam:  
 Absolutely. Sure.

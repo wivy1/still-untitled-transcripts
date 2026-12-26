@@ -203,7 +203,7 @@ Turns out, super villains always have good shops.
 Wow. Well, they're killing mosquitoes.
 
 [00:06:00] Adam:  
-I watched them kill mosquitoes. They killed mosquitoes with lasers in front of me as a demo. It was great. My friend Pablos Holman is is a project manager over there, and he gave me the grand tour. I met Nathan and saw the kitchen, and it was fun.
+I watched them kill mosquitoes. They killed mosquitoes with lasers in front of me as a demo. It was great. My friend Pablos Holman is a project manager over there, and he gave me the grand tour. I met Nathan and saw the kitchen, and it was fun.
 
 [00:06:15] Norm:  
 Did you tell him that you had the casting?
