@@ -449,7 +449,7 @@ Right?
 And
 
 [00:10:08] Adam:  
-I don't have to sign something. They didn't make me sign anything. I said I'm still going to talk about this. Is a problem. It's a problem that gets exploited every time a national border is crossed
+I don't have to sign something. They didn't make me sign anything. I said I'm still going to talk about this as a problem. It's a problem that gets exploited every time a national border is crossed
 
 [00:10:18] Will:  
 Or even if you live on. Oh, sorry, Norm. Even if you live on the border,

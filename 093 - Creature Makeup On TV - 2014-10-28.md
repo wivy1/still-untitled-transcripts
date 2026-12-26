@@ -797,7 +797,7 @@ creature geeks,
 hosted on Tested.
 
 [00:19:33] Will:  
-Yeah, when are you? What do you? At this time in the past when we're recording this, have you thought about what the schedule is going to be yet, or are you going to kind of play it by ear while you start out?
+Yeah, when are you? What do you? At this time in the past when we were recording this, have you thought about what the schedule is going to be yet, or are you going to kind of play it by ear while you start out?
 
 [00:19:33] Adam:  
 Do one a year.

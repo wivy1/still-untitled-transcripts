@@ -887,7 +887,7 @@ Oh,
 the sex scene.
 
 [00:28:19] Will:  
-Oh, it wasn't. It was. It was actually surprisingly crude joke in a movie that's devoid of crude jokes.
+Oh, it wasn't. It was. It was actually a surprisingly crude joke in a movie that's devoid of crude jokes.
 
 [00:28:25] Adam:  
 I thought that scene was terrible. 
