@@ -803,7 +803,7 @@ but like the quality of the work in those in that big room that you probably don
 It's a problem. I don't actually get to tour Maker Faire,
 
 [00:22:38] Will:  
-but it's we should put you in a stormtrooper costume so you can walk around one year. They have amazing. Like the quality in that room has gone up so much in the last 10 years, both because stuff's cheaper, like batteries, radios, motors, all that stuff is much less expensive. The internet has made a lot of stuff from China more readily available, and
+but we should put you in a stormtrooper costume so you can walk around one year. They have amazing. Like the quality in that room has gone up so much in the last 10 years, both because stuff's cheaper, like batteries, radios, motors, all that stuff is much less expensive. The internet has made a lot of stuff from China more readily available, and
 
 [00:23:01] Adam:  
 there are people putting up the front money to have stuff produced cheaply and in large numbers so that people can use.

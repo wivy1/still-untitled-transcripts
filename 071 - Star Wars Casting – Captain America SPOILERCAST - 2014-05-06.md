@@ -854,7 +854,7 @@ But that's a thing that I don't think I'd seen. I mean, I obviously I hadn't see
 Yes.
 
 [00:21:09] Will:  
-And you know that started with, I think, Star Wars, probably maybe Jaws, because they kind of there's kind of a Jaws.
+And you know that started with, I think, Star Wars, probably maybe Jaws, because there's kind of a Jaws.
 
 [00:21:16] Adam:  
 Yeah.
@@ -875,7 +875,7 @@ he’s -
 He should have matured.
 
 [00:21:27] Adam:  
-No, he's no longer going to necessarily be a charming rogue. But look, look at eight at Super Eight, right? It is such an homage to ET, and I'm one of the people who thinks it's actually a beautiful homage. I don't think it's just straight copying. I mean, granted, you have kids racing on bicycles towards the end, just like ET, but it's a beautiful homage.
+No, he's no longer going to necessarily be a charming rogue. But look at Super Eight, right? It is such an homage to ET, and I'm one of the people who thinks it's actually a beautiful homage. I don't think it's just straight copying. I mean, granted, you have kids racing on bicycles towards the end, just like ET, but it's a beautiful homage.
 
 [00:21:49] Will:  
 But how do kids get around?

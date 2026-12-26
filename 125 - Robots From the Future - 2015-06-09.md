@@ -92,7 +92,7 @@ and
 really,
 
 [00:01:56] Adam:  
-he's first of all, Children of Men. If you haven't seen it, it's Cuarón who did.
+First of all, Children of Men. If you haven't seen it, it's Cuarón who did.
 
 [00:02:01] Norm:  
 Yeah.

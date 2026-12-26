@@ -1019,7 +1019,7 @@ Yeah,
 it's academic purposes.
 
 [00:22:46] Adam:  
-So the GoPros were that Phantom was a big uptick. The GoPros were, and I think we bought one. And then as soon as we used it, the editors saw it. We bought two more, and then that next season we made a deal with GoPro and got like 16. And then the Hero Two came out, and Hero Three. I think the Hero Two was the year we got like 16 GoPros, and then the Hero Threes. Again, we use a mix of Hero Twos and Threes. We've broken and destroyed many.
+So the GoPros were that Phantom was a big uptick. The GoPros were, and I think we bought one. And then as soon as we used it and the editors saw it, we bought two more, and then that next season we made a deal with GoPro and we got like 16. And then the Hero Two came out, and Hero Three. I think the Hero Two was the year we got like 16 GoPros, and then the Hero Threes. Again, we use a mix of Hero Twos and Threes. We've broken and destroyed many.
 
 [00:23:11] Will:  
 I mean, the neat thing about them,
