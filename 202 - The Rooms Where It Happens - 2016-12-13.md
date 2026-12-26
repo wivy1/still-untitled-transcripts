@@ -220,8 +220,17 @@ Do you have the red A badge?
 [00:06:14] Adam:  
 The red A visitor. Yeah, I think so. Yeah, and it was, you know, it was super intense, man. Look, I want to state, tested community knows my politics, and I think I've seen frequently there are some tested members who disagree with my politics, but indulge me, and I, I feel like that's a wonderful and civilized thing. So I want to state outright, I'm about to explain my complicated emotions about this election, but I am not making a value judgment. I, we are all people, and I, I, I know that most people voted what they thought was the best for their country, and I appreciate that. So that's I want to get that out there first.
 
-[00:06:54] Unknown:  
-[unclear reply/speaker sequence: Adam “Yep”; Norm “But you were there working in addition to attending the party, which I’d love to hear about. You were there working. Yeah” / Will “Yep. But you were there working in addition to attending the party”; Adam “In addition to the party, I did”; Will “Working”]. I think a lot of people don't realize. I mean, you see the White House, whether it's portrayed in media or entertainment, as a place for a showy place, but it is also a place of work.
+[00:06:53] Unknown:  
+Yep.
+
+[00:06:54] Norm:  
+But you were there working in addition to attending the party,
+
+[00:06:57] Unknown:  
+[unclear reply/speaker sequence: “which I’d love to hear about. You were there working. Yeah” / Adam “In addition to the party, I did”; Will “Working”].
+
+[00:06:58] Norm:  
+I think a lot of people don't realize. I mean, you see the White House, whether it's portrayed in media or entertainment, as a place for a showy place, but it is also a place of work.
 
 [00:07:09] Adam:  
 Yeah, it's a place of work, and. It's tiny, and the Eisenhower Office Building next door is also. I mean, it's a big building, but there's a ton of people in it, and there's not a lot of space for all of them.

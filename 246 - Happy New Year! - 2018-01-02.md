@@ -517,10 +517,13 @@ Yes, so the yeah, kind of. Yeah, it's a little bit icy. You can see like patches
 [00:12:35] Will:  
 Could she walk on the top?
 
-[00:12:37] Unknown speaker (Norm or Will):  
-[unclear: Uh, on top of top of the snow / Uh, on top of the snow? On top of the snow].
+[00:12:37] Norm:  
+Uh, on top of the snow?
 
-[00:12:37] Will:  
+[00:12:38] Will:  
+On top of the snow?
+
+[00:12:39] Will:  
 Was it that kind of icy, or did she sink in?
 
 [00:12:40] Norm:  

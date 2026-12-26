@@ -277,8 +277,11 @@ like blonde, blonde, blonde, all the way past his shoulders.
 [00:07:37] Will:  
 Like the '70s or early '80s, probably?
 
-[00:07:49] Unknown speaker (Adam or Adam then Kayte):  
-[unclear: Actually, actually, yeah, early '70s. Early '70s, yeah / Actually, actually, yeah, early '70s. Wow / Actually, yeah, early '70s. Early '70s. Wow, wow].
+[00:07:50] Adam:  
+Actually, yeah, early '70s.
+
+[00:07:54] Unknown speaker (possibly Kayte):  
+[unclear brief reply: Wow / Yeah].
 
 [00:07:55] Kayte:  
 And where was that?
@@ -334,8 +337,11 @@ The double
 [00:08:57] Will:  
 the no no just the one sided one because
 
-[00:08:57] Unknown speaker (Will then Kayte then Will then Kayte, or Kayte):  
-[unclear: wow, Christmas trees aren’t two sided around. It’s not like a giant sequoia / Christmas trees aren’t too big. It’s not like a giant sequoia / Wow, Christmas trees are too big. Oh, I see. It’s around. It’s not like a giant sequoia].
+[00:08:59] Unknown speaker (Will then Kayte then Will then Kayte, or Kayte):  
+[unclear: wow, Christmas trees aren’t two sided around / Christmas trees aren’t too big / Wow, Christmas trees are too big. Oh, I see. It’s around].
+
+[00:09:03] Kayte:  
+It’s not like a giant sequoia.
 
 [00:09:05] Will:  
 Yeah, we're not lumberjacking. We're not cutting down the old growth.

@@ -170,7 +170,10 @@ Right.
 I want to be Adam Savage.
 
 [00:05:56] Unknown speaker (Kevin then Norm or Adam then Norm):  
-[unclear: Oh gosh. Yeah. Show me. Show me Adam’s future copy. Right / Yeah. Oh, that’s the future of me, right? / Yeah. Oh, that’s the future copy. Right].
+[unclear: Oh gosh. Yeah. Show me / Yeah. Oh].
+
+[00:06:17] Unknown speaker (Kevin or Norm or Adam):  
+That’s the future copy, right?
 
 [00:06:18] Unknown speaker (Norm or Kevin):  
 Right. Exactly.

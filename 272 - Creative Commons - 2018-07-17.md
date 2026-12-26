@@ -116,10 +116,10 @@ It was that was really awesome. That being said, everyone in Aspen drives a spee
 Well, okay. So having grown up in a small town where a large portion of the city's revenue comes from speeding tickets,
 
 [00:04:40] Unknown speaker (Adam and Will boundary):  
-[unclear exchange: [Adam] There were, every time I hit the road / [Adam] There were. [Will] And there's not enough traffic. [Adam] Yeah / [Unknown carry] And there's not enough traffic. Every time I hit the road].
+And there's not enough traffic.
 
 [00:04:42] Adam:  
-There was a cop having pulled someone over, so yeah, they that was a high priority for the local constabulary, and that's totally reasonable because apparently they had a lot of trouble with DUIs. Back in the day,
+Every time I hit the road, there was a cop having pulled someone over, so yeah, they that was a high priority for the local constabulary, and that's totally reasonable because apparently they had a lot of trouble with DUIs. Back in the day,
 
 [00:04:54] Will:  
 I can't imagine. Well, and also like if there's not enough people to fill the roads, like here you can't really speed because there's too many people,

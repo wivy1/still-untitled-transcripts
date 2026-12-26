@@ -1190,7 +1190,10 @@ Yeah.
 Well, I don't want to be out here no more.
 
 [00:32:48] Unknown speaker (Adam, Norm or Will):  
-[unclear: Why / They won't let me out]. I don't want to be out here no more. [unclear: Let me know]. How come I can't come back?
+Why? I don't want to be out here no more.
+
+[00:32:50] Adam:  
+How come I can't come back?
 
 [00:32:56] Norm:  
 We were going to talk about so many other things.

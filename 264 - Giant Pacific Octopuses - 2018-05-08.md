@@ -949,8 +949,14 @@ okay,
 [00:22:53] Unknown speaker (Adam or Norm):  
 Oh, nice.
 
-[00:22:53] Unknown speaker (Norm and Will boundaries):  
-[unclear: [Norm] it’s only place I can find '40s movies. [Will] in the '40s and the movies in the '30s and movies. [Norm] that are in the Criterion Collection / [Norm] It’s the only place I can find. [Will] So you can get Armageddon and The Rock there? [Norm] Movies from the '30s and movies that are in the Criterion Collection / [Norm] it’s the only place I can find '40s. [Will] movies in the '30s. [Norm] and movies that are in the criterion collection].
+[00:22:54] Norm:  
+It’s the only place I can find.
+
+[00:22:56] Unknown speaker (Norm and Will boundaries):  
+[unclear: movies from the '40s, movies from the '30s / Will “So you can get Armageddon and The Rock there?” / movies in the '30s].
+
+[00:23:00] Norm:  
+and movies that are in the Criterion Collection.
 
 [00:23:02] Adam:  
 Did you see someone on Reddit posted recently, or maybe it was Twitter, that they said that? Amazon's movie collection looks like they are perusing a random gar garage sale of VHS tapes.

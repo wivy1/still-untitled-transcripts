@@ -428,7 +428,13 @@ The 24-80,
 You know what stress Norm looks like?
 
 [00:12:24] Unknown:  
-[unclear: Adam: “Oh” - Norm: “yep. Yeah, everyone. It” - Will: “looks just like this. Actually” - Adam: “it gets very gentle. I notice” / Norm: “Yep. Yep” - Will: “It looks just like this, actually” - Adam: “It gets very gentle. I notice” / Adam: “Oh” - Will: “yeah, everyone’s just like this actually gets” - Adam: “very gentle. I noticed”].
+[unclear: Adam “Oh”; Norm “Yep. Yeah, everyone” / Norm “Yep. Yep” / Adam “Oh”; Will “yeah, everyone’s”].
+
+[00:12:24] Will:  
+It looks just like this, actually.
+
+[00:12:26] Adam:  
+It gets very gentle. I notice.
 
 [00:12:28] Norm:  
 I know. I'm going through the. I go through the 12 stages real quickly. Yeah, I just go right to the end. So [unclear: it's got to zoom].
