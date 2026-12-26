@@ -689,7 +689,7 @@ I remember we yeah we had a morning radio station on the PA that two students di
 We did. I was in the.
 
 [00:14:08] Norm:  
-It was all the like people who wanted to be DJs. We all had those friends. We all did friends.
+It was all the like people who wanted to be DJs. We all had those friends. We all had friends.
 
 [00:14:13] Will:  
 I was AV club.
