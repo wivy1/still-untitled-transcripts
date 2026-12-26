@@ -689,7 +689,7 @@ But he
 doesn't do full crazy Beetlejuice Michael Keaton.
 
 [00:16:53] Adam:  
-I would. I will submit to you that there is that we think that there might be a Michael Keatonness, but I don't think there is. I think Michael Keaton has repeatedly done kind of an amazing thing. He turned down a lot of money to keep playing the glib young man that he was playing in movies like Night Shift and other stuff like that.
+I will submit to you that there is that we think that there might be a Michael Keatonness, but I don't think there is. I think Michael Keaton has repeatedly done kind of an amazing thing. He turned down a lot of money to keep playing the glib young man that he was playing in movies like Night Shift and other stuff like that.
 
 [00:17:11] Unknown speaker:  
 Mm-hmm.
