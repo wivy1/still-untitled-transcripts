@@ -536,7 +536,7 @@ Yeah. No, that's another reason to love film, and yeah, there are so many now th
 Bullitt is the classic one.
 
 [00:30:02] Adam:  
-Yeah, Bullitt's the classic one, and I tell you, we almost did the chase scene from Bullitt on MythBusters using all the original locations, but never got a never got the permitting across the line.
+Yeah, Bullitt's the classic one, and I tell you, we almost did the chase scene from Bullitt on MythBusters using all the original locations, but never got the permitting across the line.
 
 [00:30:12] Will:  
 The actual route for the car chase is all over the place, right?

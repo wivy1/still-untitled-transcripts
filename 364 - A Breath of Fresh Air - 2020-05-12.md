@@ -452,13 +452,13 @@ Most of it, yeah. I think Berlin or Germany or maybe it was. It was definitely t
 Their vision of the future, which was undefined, how far into the future you were looking, but my guess is somewhere around 50 to 80 years. Was fascinating and really lovely. I really enjoyed that. I found it meaty and delicious all the way through.
 
 [00:33:15] Will:  
-So does does that mean Anthony Hopkins is Norm's age?
+So does that mean Anthony Hopkins is Norm's age?
 
 [00:33:19] Norm:  
 Something like that.
 
 [00:33:22] Adam:  
-Yeah, I think you're. I think you're.
+Yeah, I think you're.
 
 [00:33:23] Will:  
 Anthony Hopkins is a millennial, probably right.

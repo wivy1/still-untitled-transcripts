@@ -467,7 +467,7 @@ Well, it's funny because on Saturday I ended up with an extra like I ended up wi
 I was just getting to that point. I'm feeling the exact same thing, and I almost feel that more digitally. Even though when you design like a vector or something, you can iterate quickly. I find there's a lot of satisfaction in getting it close to right the first time. Of course, after you make something and you look at it, you have the physical object, you're going to notice things. But there's a really nice satisfaction of having something that you've designed either in paper or digitally. And then fabricate, and everything fitting perfectly.
 
 [00:24:48] Will:  
-Yeah. When you do the digital join on the box on the edges of a laser cut, and like you put the join together, you're like, " Oh man, that's like just it just friction holds in there. It feels so good."
+Yeah. When you do the digital join on the box on the edges of a laser cut, and like you put the join together, you're like, " Oh man, that's like it just friction holds in there. It feels so good."
 
 [00:24:58] Adam:  
 Let me tell you, at ILM, the goal and all of the laser cutting dudes were along this. The whole goal is: can you design the thing in CAD so that you only have to cut it once?

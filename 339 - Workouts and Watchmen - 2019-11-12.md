@@ -1307,7 +1307,7 @@ And it was like you start at like nine o'clock in the morning, you hit the ferry
 Yeah,
 
 [00:36:16] Will:  
-it's a really really walkable city. Get the you can get the get your Clipper card so you can ride BART and the Muni, and the cable cars and the streetcars and the whole thing and yeah, bring your walking shoes.
+it's a really really walkable city. Get the you can get your Clipper card so you can ride BART and the Muni, and the cable cars and the streetcars and the whole thing and yeah, bring your walking shoes.
 
 [00:36:31] Adam:  
 I think that when we do this episode, let's do some of our memories of doing those things.
