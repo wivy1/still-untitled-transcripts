@@ -254,7 +254,7 @@ Do we want to talk about a little bit and then transition to spoiler cast after 
 Sure,
 
 [00:07:25] Will:  
-we'll do no spoilers spoilers for a bit and then we'll warn you haven't seen it yet.
+we'll do no spoilers for a bit and then we'll warn you haven't seen it yet.
 
 [00:07:30] Adam:  
 That sounds good.

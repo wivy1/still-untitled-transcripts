@@ -344,7 +344,7 @@ Help me fix my. Help me, Obi Wan Kenobi. You're my only hope.
 for warm water.
 
 [00:12:08] Norm:  
-Adam, you started talking about your book and reading reviews, and you just came back from some travel. How how was the these stops in the book tour?
+Adam, you started talking about your book and reading reviews, and you just came back from some travel. How was the these stops in the book tour?
 
 [00:12:18] Adam:  
 Wonderful. I opened the book tour in Boston, and then into New York, where I read at Union Square, then to Toledo, Cleveland, and Pittsburgh. At every reading, the hunger for people to talk about the stuff that the book is about, about creative process, about contributing to your culture, about the difficulties we encounter on the bench, and how those are analogous to our lives. The questions are at a depth that I have not encountered before in public speaking, and I'm really enjoying, sort of laying myself bare too. I'm being much more Personal about the way in which I'm talking about this material, in the same way that I have on tested videos, frequently expressed. Wow, this build is kicking my ass, and I feel really dark right now, and I don't want to keep working. Just that expression of being honest about the difficulties is something that I prize, and I think it's one of my responsibilities as a citizen. So it's delightful to talk to crowds, and even especially the questions from young [unclear: kids / kids. kids] are pretty spectacular.
@@ -785,7 +785,7 @@ Right. It is having been there, it is a remarkable assemblage of the variety of 
 Yeah.
 
 [00:33:03] Kevin:  
-and you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the what's the word I want? All the new things. I mean, I was shown things that I did not have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
+and you would not have expected that. At least I did not expect that. Just the depth of the talent and the history of all the stuff that they've made over time, and all the what's the word I want? All the new things. I mean, I was shown things that I did not have not seen anywhere else. I'm like, they look like materials that maybe came from outer space or something in terms of what they're made of. Like I couldn't identify it, and so I was like, I couldn't identify how it was made. What is that process? And so there was this sort of wondrous variety of ways of making things that were present in that workshop.
 
 [00:33:52] Adam:  
 Well, and that mix between the old and the new,

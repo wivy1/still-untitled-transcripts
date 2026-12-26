@@ -20,7 +20,7 @@ Hey, nice job, guys.
 That was very well done.
 
 [00:00:07] Will:  
-These these tall boy diet cokes are really freaking me out, man.
+These tall boy diet cokes are really freaking me out, man.
 
 [00:00:10] Adam:  
 I know. It's it actually. My wife was like, Jesus, everything's got to be bigger in America.
@@ -155,7 +155,7 @@ it's very specific.
 But what were the creature movies that you loved growing up and what about you know the prosthetics and the makeup stuff because you know you work with Frank to do your Ackbar.
 
 [00:02:48] Adam:  
-Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because. I haven't. I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic prosthetic. I mean, it wasn't glued to my face; I wore it over. my head.
+Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to work with him on that because. I haven't. I've commissioned a lot of different things over time, but that was the first real movie quality prosthetic. I mean, it wasn't glued to my face; I wore it over. my head.
 
 [00:03:09] Will:  
 Could have glued it to your face.
@@ -614,7 +614,7 @@ It's up through episode issue 176 or 127
 right. And the neat thing about the stuff that happened, especially a lot of the things that were in the early '80s and required massive budgets in the '80s and '90s, is doable by people who are shooting films. On dramatically more modest budgets now,
 
 [00:20:58] Adam:  
-absolutely, and things that would you'd have to hire custom programmers to do back in the '90s, you can now do with Arduino for only a few dozen dollars. It's a tremendous record. It is like I said. I recorded so full disclosure. I recorded a video for their Kickstarter saying that this is a it's a record of an American craft through its maturity and its adulthood, and actually almost through through you know a period when there's not a lot of work happening on the practical effects side. And Cinefex still covers in great detail the digital side, the innovations, the animations, the physics simulations, interviews with the CG teams, and you know the difficulties and the compromises and the challenges that they have. It's a fantastic magazine. So yeah,
+absolutely, and things that would you'd have to hire custom programmers to do back in the '90s, you can now do with Arduino for only a few dozen dollars. It's a tremendous record. It is like I said. I recorded so full disclosure. I recorded a video for their Kickstarter saying that this is a it's a record of an American craft through its maturity and its adulthood, and actually almost through you know a period when there's not a lot of work happening on the practical effects side. And Cinefex still covers in great detail the digital side, the innovations, the animations, the physics simulations, interviews with the CG teams, and you know the difficulties and the compromises and the challenges that they have. It's a fantastic magazine. So yeah,
 
 [00:21:46] Norm:  
 I mean, it's one of those things when you like browse Wikipedia and you go to a movie that you like you go to Ghostbusters and you read the production part of like the subcategory, which is typically the most interesting part,
@@ -650,7 +650,7 @@ It seems expensive if you don't understand what you're getting,
 right? And but all you need to do is go and look and see that like issue one, issue seven, the Blade Runner issue might sell on eBay for like $150 or more in good condition. That trying to get this information in any other way would cost thousands and thousands of dollars.
 
 [00:23:28] Will:  
-Well, and the neat thing is they're putting them out as PDFs too. I think so. So you'll be able to they're OCR'd, so you'll be able to go through and search search for specific things that you're looking for. So you can find references to key set pieces and props and stuff like that. I'm really excited about it, and I mean, it seems to be going well for them.
+Well, and the neat thing is they're putting them out as PDFs too. I think so. So you'll be able to they're OCR'd, so you'll be able to go through and search for specific things that you're looking for. So you can find references to key set pieces and props and stuff like that. I'm really excited about it, and I mean, it seems to be going well for them.
 
 [00:23:45] Adam:  
 It does seem to be going well. They're on track. I'm gonna keep on tweeting about it. I really want this one to fund.

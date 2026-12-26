@@ -227,7 +227,7 @@ all of them.
 And in the course of maybe four months, one summer, read. All the political books, all Hell’s Angels, which is a personal favorite, Rum Diaries, all the stuff that was
 
 [00:04:00] Adam:  
-Rum Rum Diaries. I barely remember, although I did read it way back when.
+Rum Diaries. I barely remember, although I did read it way back when.
 
 [00:04:04] Will:  
 So there was a movie.
@@ -410,7 +410,7 @@ right
 and Thompson described it as gonzo journalism but the key difference between it and everything that came before it was that in their stories the journalist was Part of the story, they were not a fly on the wall. They were actively participating in the story. And Hell's Angels is a hilarious example. He even gets his ass kicked and stomped by a bunch of Hell's Angels in the middle of this book.
 
 [00:08:06] Will:  
-And in the middle of Hell's Angels and the Electric Kool Aid Acid Test, those two books cross cross paths.
+And in the middle of Hell's Angels and the Electric Kool Aid Acid Test, those two books cross paths.
 
 [00:08:11] Adam:  
 I did not realize that

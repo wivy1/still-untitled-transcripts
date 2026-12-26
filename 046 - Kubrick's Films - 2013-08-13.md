@@ -74,7 +74,7 @@ Yeah,
 your kids are pretty clever. They could be feeding you what you want to hear.
 
 [00:01:14] Adam:  
-John John Landis has a story about seeing the Sixth Sense in the movies. He was loving it.
+John Landis has a story about seeing the Sixth Sense in the movies. He was loving it.
 
 [00:01:19] Norm:  
 Mm-hmm.
@@ -287,7 +287,7 @@ totally familiar with it. But you don't need to be familiar with it to watch it 
 It's a fun airplane game to play, also. In those old airplanes.
 
 [00:05:01] Will:  
-watching watching the movie without the headphones on, yeah, it's great.
+watching the movie without the headphones on, yeah, it's great.
 
 [00:05:04] Adam:  
 It's great. It was really cool.
@@ -1223,7 +1223,7 @@ It's linear, but then there are the little passageways
 cut
 
 [00:30:22] Adam:  
-through. So I'm very interested to see what what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
+through. So I'm very interested to see what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
 
 [00:30:30] Will:  
 So what kind of stuff like they I didn't get to go unfortunately, but what kind of stuff did they what were you able to see there?
@@ -1349,7 +1349,7 @@ Yeah.
 I had first heard about AI in the Christ in the mid '90s. I heard rumors about AI early '90s. I heard rumors. about AI.
 
 [00:33:56] Will:  
-Kubrick's sci, sci, science fiction masterpiece.
+Kubrick's science fiction masterpiece.
 
 [00:33:58] Adam:  
 So when in 2000, when I actually got to work on it at Industrial Light and Magic, I could not have been more psyched. I would love to have seen Kubrick's original vision for AI,
@@ -1394,7 +1394,7 @@ We have the technology.
 Let's lock it down.
 
 [00:35:18] Adam:  
-I've got pieces of AI sets, over, over behind me. Yeah.
+I've got pieces of AI sets, over behind me. Yeah.
 
 [00:35:21] Will:  
 If we promise the audience, then we can't not do it.

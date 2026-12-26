@@ -530,7 +530,7 @@ Wow. [unclear: so that became more regular than the radio equipment / so that th
 I assume it was something like they were measuring Doppler because they want to know how fast things were going. But I guess they knew how because they have radar. But that's bonkers.
 
 [00:15:09] Adam:  
-Yeah. So Nicholas is full of wonderful stuff like that. We talked about the history of the spacesuit, the development, the design, how Hollywood's gotten it right and wrong. I would have loved to have had the Martian spacesuit there, still still being still working on it. But to me, it's I love pointing out to people that the spacesuit is the most futuristic part of the movie, The Martian.
+Yeah. So Nicholas is full of wonderful stuff like that. We talked about the history of the spacesuit, the development, the design, how Hollywood's gotten it right and wrong. I would have loved to have had the Martian spacesuit there, still being still working on it. But to me, it's I love pointing out to people that the spacesuit is the most futuristic part of the movie, The Martian.
 
 [00:15:31] Will:  
 Oh, far and away. Like the thing, so there's. I would love to look at like the last four or five years of spacesuits in film, like from
@@ -929,7 +929,7 @@ the ring.
 Well, but that's because the tennis ball is thicker than the beach ball.
 
 [00:22:13] Adam:  
-No. Okay. So again, picture picture that you're taking a tennis ball and coring out almost everything, but leaving enough of the tennis ball sphere.
+No. Okay. So again, picture that you're taking a tennis ball and coring out almost everything, but leaving enough of the tennis ball sphere.
 
 [00:22:22] Will:  
 Yes.
@@ -1055,7 +1055,7 @@ Okay. Now I take a beach ball, and I want to core it so that the resulting ring 
 Yeah.
 
 [00:23:57] Norm:  
-Any any similar height.
+Any similar height.
 
 [00:23:58] Adam:  
 Yeah. And to do that, you realize that the ring of the beach ball would be incredibly skinny.
@@ -1220,7 +1220,7 @@ four feet by eight feet. Yep. Wow. And they equipped gave us one with two heads,
 Whoa.
 
 [00:26:37] Norm:  
-So we plasma cut some some sheet metal.
+So we plasma cut some sheet metal.
 
 [00:26:37] Will:  
 Nice.

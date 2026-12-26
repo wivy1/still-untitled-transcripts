@@ -380,7 +380,7 @@ Oh no, no, no, no. This is Honest Trailers, so they're they say things like feat
 They do great voiceovers and oh,
 
 [00:08:49] Adam:  
-so good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why why things are so different have really told the story. And I look forward to some extra material someday on some DVD that show us.
+so good. And featuring none of the shots from this trailer. And actually, when you see all the shots from the trailer that aren't in the movie lined up none of the stories about why things are so different have really told the story. And I look forward to some extra material someday on some DVD that show us.
 
 [00:09:09] Will:  
 I hope that somebody will like release the deathbed. Here's the making of story, right? Like I just want to know
@@ -500,7 +500,7 @@ You seen the film?
 Okay, so then I'd love, and you, I'd love to.
 
 [00:12:49] Norm:  
-Okay, we have to enter spoiler cast territory, territory. Which like this is not real big warning because I don't think people are out there waiting to watch passengers and then listen to this podcast. I don't think they ever wanted a passenger spoiler cast. If we're going to get it,
+Okay, we have to enter spoiler cast territory. Which like this is not real big warning because I don't think people are out there waiting to watch passengers and then listen to this podcast. I don't think they ever wanted a passenger spoiler cast. If we're going to get it,
 
 [00:13:02] Adam:  
 no, and if you were waiting for passengers, really don't.
@@ -575,7 +575,7 @@ It's Titanic meets Guardians of the Galaxy.
 It's not. It's worse Stalker. No, it's single white female.
 
 [00:14:49] Norm:  
-Hold on, even even but before that, the basic story is it's a hard science fiction story of what a man's exploration into a colonization of a different world.
+Hold on, even but before that, the basic story is it's a hard science fiction story of what a man's exploration into a colonization of a different world.
 
 [00:14:57] Adam:  
 Well,
@@ -635,7 +635,7 @@ and then at the most dark moment of his soul, he becomes infatuated with another
 a really attractive blonde woman.
 
 [00:15:53] Norm:  
-And he can see her, and he becomes a very Sleeping Beauty type scenario where he then decides, decides makes the decision to wake her up and
+And he can see her, and he becomes a very Sleeping Beauty type scenario where he then decides makes the decision to wake her up and
 
 [00:16:02] Adam:  
 and pretend that she's been woken up under the same conditions he has,

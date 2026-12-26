@@ -128,7 +128,7 @@ very intimate. And some really radical and beautiful stuff gets exhibited. Peopl
 like a amuse-bouche.
 
 [00:05:14] Adam:  
-Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
+Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
 
 [00:06:03] Norm:  
 when did you realize this?
@@ -629,7 +629,7 @@ Yeah.
 The parking lot was open to makers and exhibitors and sponsors, and then they also ate some of the space from the parking lot and put more stuff there, which I thought was good.
 
 [00:18:55] Adam:  
-Great. I will tell you that having having appeared at almost all the Maker Faires so far, I think all of them.
+Great. I will tell you that having appeared at almost all the Maker Faires so far, I think all of them.
 
 [00:19:14] Will:  
 Yeah.
@@ -905,7 +905,7 @@ It's I mean the thing that I love about it is. So we've been to both New York Ma
 Yeah.
 
 [00:24:42] Will:  
-I think that they've done a good job in the last few years, at least, of actively at make of actively seeking out people who are who we haven't seen at this one before. Because it's hard to do something like this for 10 years with this massive number of exhibitors and keep keep all of those exhibits fresh from year to year. And they do a really good job of that.
+I think that they've done a good job in the last few years, at least, of actively at make of actively seeking out people who are who we haven't seen at this one before. Because it's hard to do something like this for 10 years with this massive number of exhibitors and keep all of those exhibits fresh from year to year. And they do a really good job of that.
 
 [00:25:40] Adam:  
 That's, I'm so sorry I didn't make it next year. I will make it. I promise. I'll see you there next year.
@@ -1010,7 +1010,7 @@ So you drew. You have these toolboxes.
 I have these toolboxes that I used professionally when I worked at Industrial Light and Magic. They were the end result of seven years of working as a model maker, year round, and honing and refining the tools that I needed to be able to work as fast and efficiently as humanly possible, so that I could be completely autonomous when I sat down at a table and I could have access to these tools as quickly as possible. These toolboxes are the zenith of my engineering of how to be the fastest possible model maker. I drew an elaborate drawing of both of my toolboxes, A and B, and included a list of every single tool and part and piece that was in all of them. I think at one point I tallied it up, and it was in the it was over $10,000 worth of tools in terms of The retail cost of each one new,
 
 [00:28:54] Will:  
-and those those toolboxes are so heavy. You put them on screw jacks.
+and those toolboxes are so heavy. You put them on screw jacks.
 
 [00:28:57] Adam:  
 I put them on dollies, and they weren't on screw jacks. They were on scissor lifts that you could lift up, and then a leaf lock into place.

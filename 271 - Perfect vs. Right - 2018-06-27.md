@@ -527,7 +527,7 @@ I gotta check that out.
 That's worth seeing.
 
 [00:14:50] Norm:  
-Random tangent. We got recommendations because I talk about model model trains and newfound love of miniature trains at Maker Faire this year. A bunch of people recommended, and I want to make it there eventually. In Germany, there was a giant miniature HO scale
+Random tangent. We got recommendations because I talk about model trains and newfound love of miniature trains at Maker Faire this year. A bunch of people recommended, and I want to make it there eventually. In Germany, there was a giant miniature HO scale
 
 [00:15:04] Adam:  
 Oh, wow.

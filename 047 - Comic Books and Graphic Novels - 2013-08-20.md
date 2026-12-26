@@ -269,7 +269,7 @@ so let's just talk about comic books.
 Okay.
 
 [00:07:13] Will:  
-I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have a like a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody, somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
+I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have a like a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
 
 [00:07:51] Adam:  
 Well, Dark Knight Returns, Dark Knight Rises is the last.
@@ -470,7 +470,7 @@ I'm putting it back into focus.
 Sorry, that was my bad.
 
 [00:11:47] Norm:  
-So, the comic books you guys all mention, and a lot of people did start with Frank Miller and Alan Moore with Dark Knight Rises, and that was a big turning point in the late '80s or late '80s or mid mid '80s.
+So, the comic books you guys all mention, and a lot of people did start with Frank Miller and Alan Moore with Dark Knight Rises, and that was a big turning point in the late '80s or late '80s or mid '80s.
 
 [00:11:59] Will:  
 It was
@@ -872,13 +872,13 @@ yeah,
 that's intense.
 
 [00:23:32] Norm:  
-So there are a lot of like modern comic writers who who do like dip their hands in everything,
+So there are a lot of like modern comic writers who do like dip their hands in everything,
 
 [00:23:37] Adam:  
 right?
 
 [00:23:37] Norm:  
-Who who write comic books and then also do TV shows and then have movies and stuff like that.
+Who write comic books and then also do TV shows and then have movies and stuff like that.
 
 [00:23:44] Will:  
 Well, it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
@@ -1205,7 +1205,7 @@ Wow.
 Drawing and writing and talking to them and. Spending time, validating, and conversing, and just being super, super present. That he's never seen anything like it.
 
 [00:29:35] Will:  
-Well, and just to be clear, Neil is one of those people that when you go to a signing, he'll be there until two o'clock in the morning if that's how how long it takes to get the last person signed.
+Well, and just to be clear, Neil is one of those people that when you go to a signing, he'll be there until two o'clock in the morning if that's how long it takes to get the last person signed.
 
 [00:29:43] Adam:  
 When I saw him at Comic Con, we were eating and talking about what he's been doing, and he had he said, " I've just signed 40,000 books."
@@ -1286,7 +1286,7 @@ And it's wonderful.
 I'm also a big fan of Mike Mignola. I've read almost everything he's ever written. And he's really good at delegating the writing and the character development to others and supervising that sort of stuff. And so the whole Hellboy, BPRD, Lobster Johnson universe is one that there's endless amounts of material to dive into.
 
 [00:31:55] Will:  
-It Just keeps there's there's you keep keep going deeper and deeper. My favorite series is probably, probably Preacher. If you've not read that, it's Garth Ennis wrote it. I don't, I think they did had multiple people drawing over the years, but it is grim and dark and awful, and it's for adults only. If you're under probably thirty.
+It Just keeps there's there's you keep going deeper and deeper. My favorite series is probably, probably Preacher. If you've not read that, it's Garth Ennis wrote it. I don't, I think they did had multiple people drawing over the years, but it is grim and dark and awful, and it's for adults only. If you're under probably thirty.
 
 [00:32:12] Norm:  
 It's under the Vertigo.

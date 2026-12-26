@@ -80,7 +80,7 @@ This is a conversation for another day. My dad lived in the attic when he was a 
 like Greg Brady's room,
 
 [00:02:25] Will:  
-kind of like Greg Brady's room, yeah. But it was all dormer dormer edges, and you went out to the edge, and there were.
+kind of like Greg Brady's room, yeah. But it was all dormer edges, and you went out to the edge, and there were.
 
 [00:02:30] Norm:  
 I watched that show.
@@ -137,7 +137,7 @@ Mm-hmm.
 And two and a half.
 
 [00:03:45] Will:  
-Well, one one foot equals one inch.
+Well, one foot equals one inch.
 
 [00:03:47] Adam:  
 Yeah, it's really straightforward. Yeah. So I would go half scale to that 1/24 scale, where a human would be three inches tall, and the house I grew up in would be. A really substantial model, but it's something I want to do. My mom sold the house I grew up in a few years ago because it's just too big to maintain.
@@ -230,7 +230,7 @@ It's post. It was post. Just to be clear, it's post enhanced 3D.
 Mm-hmm.
 
 [00:05:14] Will:  
-But they did a really, they did a much better job of it than I've ever seen with the post enhanced 3D before. So they didn't shoot it in 3D. It was done, done in post. I saw it in IMAX. It was awesome.
+But they did a really, they did a much better job of it than I've ever seen with the post enhanced 3D before. So they didn't shoot it in 3D. It was done in post. I saw it in IMAX. It was awesome.
 
 [00:05:24] Adam:  
 It is really, really beautiful, isn't it? And the 3D isn't overbearing. Sorry, that's the electrician.
@@ -656,7 +656,7 @@ Yeah. And the Russian one was like very like heavy and built. and that one was s
 Yeah.
 
 [00:17:09] Norm:  
-And they're just creative, like emblematic emblematic of their the cultures they came from. They had the U.S. one in the montage in the beginning was like a boxer.
+And they're just creative, like emblematic of their the cultures they came from. They had the U.S. one in the montage in the beginning was like a boxer.
 
 [00:17:17] Will:  
 Yeah. So when so was Gipsy Danger the Canadian one or was it another American one?
@@ -1061,7 +1061,7 @@ They're not everywhere.
 Let me know how that is.
 
 [00:29:10] Will:  
-Yeah, it's apparently it's not like the whole theater is D box. It's just like a row row or two of seats.
+Yeah, it's apparently it's not like the whole theater is D box. It's just like a row or two of seats.
 
 [00:29:14] Unknown speaker:  
 [unclear: D-Beats] in their D-Box.

@@ -131,7 +131,7 @@ It’s a voice killer.
 It is, but it's such great practice. Honestly, it's hard to read consistently, and you can get caught up. And so to get into the rhythm of not flubbing words and finding the characters, I'm even doing accents and stuff like that.
 
 [00:04:28] Norm:  
-It's a great practice in any any type.
+It's a great practice in any type.
 
 [00:04:29] Adam:  
 Yeah.
@@ -332,7 +332,7 @@ So you can.
 It's like pyramid,
 
 [00:13:13] Norm:  
-right? So at the top, that way you can put put your tools vertically,
+right? So at the top, that way you can put your tools vertically,
 
 [00:13:18] Adam:  
 Right.

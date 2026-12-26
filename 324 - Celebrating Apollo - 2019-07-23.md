@@ -512,7 +512,7 @@ Yes.
 is all that. Anyway, we're talking about video in space.
 
 [00:21:32] Adam:  
-So the one-day build on the floor couldn't have gone better. Microsoft Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I I split it on a couple of seams, hammering the outside of the window into it.
+So the one-day build on the floor couldn't have gone better. Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I I split it on a couple of seams, hammering the outside of the window into it.
 
 [00:21:53] Will:  
 Audible gasps in the crowd on that one. By the way, that was the when I tuned in just in time for that. I was like, oh wow, this is so. So that's how this is going to go.
@@ -701,7 +701,7 @@ Problem is the whole thing goes out. Funnily enough, there was a I ran into a ne
 Oh, that's really funny. I mean, anything else? I feel like there's an infinite number of things.
 
 [00:28:27] Adam:  
-These These are all the big highlights of the week. Tested's going to have a bunch of content on a bunch of different levels of conservation. Some new stuff we saw.
+These are all the big highlights of the week. Tested's going to have a bunch of content on a bunch of different levels of conservation. Some new stuff we saw.
 
 [00:28:36] Will:  
 Talked to the people who did the projections.

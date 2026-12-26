@@ -254,7 +254,7 @@ The whole idea of a target length for a podcast in itself is it makes no real se
 Right, right, right. But I just I noted that in the comments on the site, someone was like, " Oh, they're doing really short podcasts lately," and I was like, " Right."
 
 [00:04:23] Will:  
-That may have been. Sometimes people get confused too, because the other podcast that Norman and I do on Tested is super long. It's like a two, two or three hour spectacular.
+That may have been. Sometimes people get confused too, because the other podcast that Norman and I do on Tested is super long. It's like a two or three hour spectacular.
 
 [00:04:23] Adam:  
 I see.

@@ -395,7 +395,7 @@ You shouldn’t have to.
 Yeah.
 
 [00:19:02] Adam:  
-I also found early on in MythBusters, I was reading a forum forum commentary about the show when someone brought up my use of the word " actually," a word that I am definitely guilty of overusing. But this comment drove it home in this way that I've never been able to say that word since without thinking about that
+I also found early on in MythBusters, I was reading a forum commentary about the show when someone brought up my use of the word " actually," a word that I am definitely guilty of overusing. But this comment drove it home in this way that I've never been able to say that word since without thinking about that
 
 [00:19:23] Norm:  
 that comment.
@@ -410,7 +410,7 @@ right?
 And that's why I can't read that stuff because to me, I don't need to have. I need to not have that dialogue with some random randos in my head. If I'm going to be honest about the output, I want to not have it be sullied by that. I read all the tested comments because our tested community is really, even when we disagree, incredibly well spoken and civil, and that's really important.
 
 [00:19:48] Simone:  
-I think that's. Too like to me like I what what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
+I think that's. Too like to me like I what I've come to realize is that I care about the comments from the people that like what I do and not so much of the comments of people who don't like what I do because it's like oh you don't like it just like don't watch it
 
 [00:19:48] Laura Kampf:  
 yeah
@@ -467,7 +467,7 @@ But Not only are they afraid to get that feedback, but I've certainly had the ca
 Yeah, yeah, for sure.
 
 [00:23:07] Norm:  
-And that's it's a permission machine in the other sense. It gives feels like it gives people who may not know who they are yet permission to also be a troll because they want to get those those likes.
+And that's it's a permission machine in the other sense. It gives feels like it gives people who may not know who they are yet permission to also be a troll because they want to get those likes.
 
 [00:23:18] Adam:  
 But let's go back to the lovely world of inspiring young girls and boys to pick up tools and make things.

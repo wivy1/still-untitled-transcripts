@@ -308,7 +308,7 @@ Yes, it works really, really great with music. I think Superman, there's that tr
 The one that happens with Russell Crowe watching Krypton destroyed.
 
 [00:05:59] Norm:  
-Oh yes, and with the Hans Zimmer sound, that song. That has amazing dialogue, but when you watch a movie, you realize those, those perfect pitch pieces of dialogue, they're cut for the trailer and they're extended with extra words here and there -
+Oh yes, and with the Hans Zimmer sound, that song. That has amazing dialogue, but when you watch a movie, you realize those perfect pitch pieces of dialogue, they're cut for the trailer and they're extended with extra words here and there -
 
 [00:06:14] Adam:  
 And extra spaces between the words.

@@ -560,7 +560,7 @@ I am. Norm is a self-evident millennial.
 Yeah, that was a little cheese.
 
 [00:13:13] Will:  
-Like it's the thing. If you think about like the situations that they got the characters into in Breaking Bad, for example, and the way that that that team would write them out of those those situations,
+Like it's the thing. If you think about like the situations that they got the characters into in Breaking Bad, for example, and the way that that that team would write them out of those situations,
 
 [00:13:23] Norm:  
 peril,
@@ -1178,7 +1178,7 @@ I mean Chewbacca even got his medal of Yavin finally.
 I cried at that. I had legit tears when Chewbacca got the medal. I was like, this is the shittiest fan servicey thing ever, and I'm like, yes, he got the medal.
 
 [00:27:59] Norm:  
-Wedge Wedge Antilles. Popped in at the end.
+Wedge Antilles. Popped in at the end.
 
 [00:28:01] Will:  
 Where was he? I didn't see him.
@@ -1451,7 +1451,7 @@ That's a great one to watch.
 Yeah, so I figured we'll just buy like tranches of eight or nine tickets at Alamo, just around the corner, and just send people there as we
 
 [00:32:49] Will:  
-yeah buy buy out the theater,
+yeah buy out the theater,
 
 [00:32:49] Unknown speaker:  
 Exactly.
@@ -1469,7 +1469,7 @@ right.
 Like you know, what were the moments that people gasped, or and what was it? Did it feel like at the end?
 
 [00:33:08] Will:  
-Like at the end of Last Jedi, when we saw it, people cheered. People when when Rey lifts up the rocks and they're rescued and they're flying away, they people cheered in my theaters. Yeah, yeah. And then like they were somber. Well, but when you realize that the entirety of the rebellion is in the Millennium Falcon at the end of that movie, people were somber. It was a quiet walkout.
+Like at the end of Last Jedi, when we saw it, people cheered. People when Rey lifts up the rocks and they're rescued and they're flying away, they people cheered in my theaters. Yeah, yeah. And then like they were somber. Well, but when you realize that the entirety of the rebellion is in the Millennium Falcon at the end of that movie, people were somber. It was a quiet walkout.
 
 [00:33:21] Unknown speaker:  
 Yeah.

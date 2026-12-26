@@ -203,7 +203,7 @@ What is it about the brain that we like like regular angles and straight lines a
 I don't know, but I'll tell you, my intuition says it has something to do with the reason we love music too.
 
 [00:05:27] Norm:  
-Well, the reason we love music is pattern, pattern recognition, and well, and there are recent studies like we get the same type of this - the same triggers when we listen to music as other other pleasure activities.
+Well, the reason we love music is pattern recognition, and well, and there are recent studies like we get the same type of this - the same triggers when we listen to music as other pleasure activities.
 
 [00:05:40] Adam:  
 And I just, I love doing this. It's tough with the - with a flat surface and objects that aren't completely level, but I find it - this, I mean, whenever I'm having a conference call, this is what I'm doing. I'm in my space doing it, and actually, I have noticed that my knolling. If I'm having a difficult call, I still knoll. But if I'm having a call where I'm really upset and trying to communicate something emotional, like if I'm arguing a point with a loved one, or Jamie and I have had some difficult calls I, I don't know. I'm totally concentrated on the thing. But for me, this is sort of like a - it's sort of an ongoing -
@@ -548,7 +548,7 @@ You're asking why?
 So, and you're asking right? It's clear that you understand why. So, when we started doing MythBusters, which we were hired to do because of our special effects background, because building stuff was our living, and building stuff out of new materials every day was our living, made us uniquely suited to do MythBusters. But the why. Is always something that I've been interested in, and I have always been interested in science. But doing MythBusters made increase that by a couple of orders of magnitude. Knowing the why, knowing how what I'm doing fits into the bigger picture in terms of physics, and in terms of getting people interested in physics, and in terms of getting people to understand complicated things in a simple way, that why, because that was a part of yeah. So that was part of the reason that I kept getting hired as a model maker, and it's part of what makes me a good scientist on MythBusters.
 
 [00:20:21] Will:  
-Well, on whether you're making or doing science stuff on MythBusters, you have that you have to understand how the underlying how everything else works in relation. You don't have to, but it's easier. And I think a lot of those those skills overlap pretty strongly.
+Well, on whether you're making or doing science stuff on MythBusters, you have that you have to understand how the underlying how everything else works in relation. You don't have to, but it's easier. And I think a lot of those skills overlap pretty strongly.
 
 [00:20:35] Adam:  
 Absolutely. Yeah. Absolutely.
@@ -647,7 +647,7 @@ Look, let's also be realistic. The Mass production has brought untold benefit to
 Oh yeah.
 
 [00:24:59] Adam:  
-where we have washing machines and durable goods are so much less expensive that everyone can benefit from that. These are remarkable things that have happened in the past two, two or three generations. Clothing, food. It's unfortunate that when you use a free market to make calories cheaper, they're full of butter and fat, and everyone gets full of butter and fat.
+where we have washing machines and durable goods are so much less expensive that everyone can benefit from that. These are remarkable things that have happened in the past two or three generations. Clothing, food. It's unfortunate that when you use a free market to make calories cheaper, they're full of butter and fat, and everyone gets full of butter and fat.
 
 [00:25:20] Will:  
 Or they're engineered to make -

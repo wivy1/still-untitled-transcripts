@@ -800,7 +800,7 @@ Emoticons don't always convey the full emotion.
 And at one point, Cortex swooped into a debate on gender that was getting very heated, and she wrote a whole slew of comments going down this line have been deleted. If you want to keep your comment in this post, don't pre fuck them with this and that. And she listed these these. Parts of the argument that's not going to stay.
 
 [00:21:44] Will:  
-Well, and I mean, there's a strong argument for that kind of visible upfront moderation. I mean, like there's a there's tons of different theories about what what good moderation is, whether it's kind of the invisible gentle hand.
+Well, and I mean, there's a strong argument for that kind of visible upfront moderation. I mean, like there's a there's tons of different theories about what good moderation is, whether it's kind of the invisible gentle hand.
 
 [00:21:56] Adam:  
 I also assume cortex is a female, and I'm not sure. I could be wrong. Actually,

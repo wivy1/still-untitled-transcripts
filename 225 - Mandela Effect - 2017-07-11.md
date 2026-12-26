@@ -191,7 +191,7 @@ Yeah, I thought there were three, and so there was a lot of configurations. I th
 Yeah, yeah
 
 [00:04:08] Norm:  
-right. I mean, if someone wanted to make a you know a very bootstrap low end type of electronic prop or something where you put a card in a door opens or some some animatronic thing happens, they could use this without having to program.
+right. I mean, if someone wanted to make a you know a very bootstrap low end type of electronic prop or something where you put a card in a door opens or some animatronic thing happens, they could use this without having to program.
 
 [00:04:22] Jeremy:  
 No, the beauty is it looks like a regular switch. I mean, that was I'd never used those switches before. That was Adam's idea.
@@ -650,7 +650,7 @@ This is a conspiracy theory. It's my favorite conspiracy theory.
 Glimpses into the alternate realities. I want to believe that.
 
 [00:18:42] Adam:  
-So this is one of the theories of time that for every every every A B that there could be for a universe, there are infinite numbers of universes that create from every moment with every possibility being being pushed forward, and that the Large Hadron Collider is somehow affecting. The fabric of space-time in such a degree as to fold it, perhaps, or jump us, jump our tracks to one of our close-by realities. And in this reality, it turns out that it was all it was the Bernstein bears when I was a kid, and I have some residual quantum memory of this through the fabric of space-time. When in fact now it's Bernstein bears.
+So this is one of the theories of time that for every every every A B that there could be for a universe, there are infinite numbers of universes that create from every moment with every possibility being pushed forward, and that the Large Hadron Collider is somehow affecting. The fabric of space-time in such a degree as to fold it, perhaps, or jump us, jump our tracks to one of our close-by realities. And in this reality, it turns out that it was all it was the Bernstein bears when I was a kid, and I have some residual quantum memory of this through the fabric of space-time. When in fact now it's Bernstein bears.
 
 [00:19:22] Norm:  
 If this is true, it must be happening all the time, but only with significant events, cultural events, like Nelson Mandela dying or not dying.
@@ -797,7 +797,7 @@ as much as good as those are. I decided, yeah, let's watch this. And again, for 
 Yeah.
 
 [00:24:39] Adam:  
-I've always loved the idea that the American Western sort of died in America. Went to Japan, became a whole different genre under under Akira Kurosawa, paying homage to it and making it grow up, and then it goes to Italy where Sergio Leone brings it back to America through it. Like so, this idea of cultures moving and appropriating in an artistically reasonable way, parts of each other's culture that help us frame ourselves and understand ourselves. And again, I say this understanding that the debate about what is proper cultural appropriation and what is I can't remember the actual term of art right now is an important debate, and it's a reasonable debate to be having with all of this. And I wanted to see how the Great Wall did it.
+I've always loved the idea that the American Western sort of died in America. Went to Japan, became a whole different genre under Akira Kurosawa, paying homage to it and making it grow up, and then it goes to Italy where Sergio Leone brings it back to America through it. Like so, this idea of cultures moving and appropriating in an artistically reasonable way, parts of each other's culture that help us frame ourselves and understand ourselves. And again, I say this understanding that the debate about what is proper cultural appropriation and what is I can't remember the actual term of art right now is an important debate, and it's a reasonable debate to be having with all of this. And I wanted to see how the Great Wall did it.
 
 [00:24:39] Unknown speaker:  
 Yep.
@@ -1325,7 +1325,7 @@ the heroes are fascists,
 and it makes it kind of amazing.
 
 [00:39:45] Jeremy:  
-I got to watch it again. I saw it once. I saw this is stupid. I didn't get how self self referential it probably was.
+I got to watch it again. I saw it once. I saw this is stupid. I didn't get how self referential it probably was.
 
 [00:39:51] Norm:  
 The movie works on so many levels. I remember watching as a kid in middle school and being a new first rated R film, one of the first rated R films I saw, and loving it, not realizing that I was loving this satire. You watch it now, realizing it's satire, and it is. It's deep.

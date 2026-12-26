@@ -326,7 +326,7 @@ I think people are curious about fashion tastes and utility.
 I have a lot of jackets. When I said I have 30 jackets, I'm not covering my suit jackets. I'm not covering my blazers. That's a whole separate issue.
 
 [00:13:33] Will:  
-It's possible you have a jacket problem. We may may need to have a jacket intervention.
+It's possible you have a jacket problem. We may need to have a jacket intervention.
 
 [00:13:36] Adam:  
 No, like I said, I don't think I need an intervention. You know,
@@ -470,7 +470,7 @@ There was a movie, I guess it was Crazy, Crazy Stupid Love, where Ryan Gosling b
 Arbitrary number.
 
 [00:17:47] Will:  
-Obviously, it's an arbitrary, but it isn't much more than that. You need a pair, pair of good jeans. You need a couple of shirts that are universal. You need a jacket. You need a belt. You need a couple of pairs of shoes. And you're not looking at, especially if you accumulate over the course of a year, you're not looking at spending a ton of money to completely change the way you dress and deslobify, if you're just
+Obviously, it's an arbitrary, but it isn't much more than that. You need a pair of good jeans. You need a couple of shirts that are universal. You need a jacket. You need a belt. You need a couple of pairs of shoes. And you're not looking at, especially if you accumulate over the course of a year, you're not looking at spending a ton of money to completely change the way you dress and deslobify, if you're just
 
 [00:18:05] Adam:  
 no. And you know what's funny is that there is definitely a cultural bias to for men not to spend a lot of time on something like pants. But I will tell you, being married to someone who buys me the best pants in the world, that the difference between a pair of jeans with the right kind of fit and the pair of jeans that are almost the right kind of fit is huge. And I you know maybe it's just because I've become a little more conscious about that sort of thing, but I totally get how you know putting on a you know a pair of nice jeans with the right shoes and a good jacket cuts a silhouette that you feel really good about, and you know that changes your mood when you head out into the world. Do I sound like a chick? I might.

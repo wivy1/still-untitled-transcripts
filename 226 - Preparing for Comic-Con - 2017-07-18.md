@@ -545,7 +545,7 @@ I'll go even further and say that cons are popping up so fast and furiously all 
 It's ritualistic,
 
 [00:13:29] Adam:  
-yeah. And those those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding your you know your cosplayers of your of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
+yeah. And those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding your you know your cosplayers of your of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
 
 [00:13:44] Will:  
 Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons, and then stopped when I stopped working here full time.
@@ -983,7 +983,7 @@ Documenting the behind the scenes, and so often the stuff that goes in the makin
 Like you don't want to see the drama of the day that the guy blew glitter on the on the set, right? Like that's lost all time.
 
 [00:25:31] Adam:  
-Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.
+Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.
 
 [00:25:58] Will:  
 But I mean, that's that is a rare example of a time that Peter Jackson. Knew he was making something that was he was trying to make something for the ages, and I think in large part succeeded.

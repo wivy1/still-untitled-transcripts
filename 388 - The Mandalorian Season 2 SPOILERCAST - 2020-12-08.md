@@ -83,7 +83,7 @@ And you mentioned writers' room. That's very different from the way this show is
 And I'll also wager, if I had to hazard a guess there are directors that want a lot of feedback and directors that don't. I, from what I understand from the set, Favreau is a collaborative creator, as is Filoni. So I would assume that George also has a hand in this mix. They both have the deepest respect for him and actually talk a lot in interviews about how much perspective George is able to give them on the universe itself and in characters specifically.
 
 [00:03:37] Norm:  
-And Dave Filoni channels that; he really is like the conduit for which that original trilogy, all the themes that were brought up in the prequel trilogy as well, kind of get. Then channeled into this new era of Star Wars post Return of the Jedi. Chapter nine is called the Marshal, and the titular character is a not a bounty hunter, not a Mandalorian, but it's Timothy Olyphant wearing familiar armor. What did you guys think when when that was revealed to be the twist?
+And Dave Filoni channels that; he really is like the conduit for which that original trilogy, all the themes that were brought up in the prequel trilogy as well, kind of get. Then channeled into this new era of Star Wars post Return of the Jedi. Chapter nine is called the Marshal, and the titular character is a not a bounty hunter, not a Mandalorian, but it's Timothy Olyphant wearing familiar armor. What did you guys think when that was revealed to be the twist?
 
 [00:04:09] Adam:  
 I want to hear your thoughts, Joey. I just want to say right off the bat, I watched this alone, but one of the contests my wife and I have is of spotting actors from other shows that we're currently watching. So the moment the weird son from Fleabag showed up in the Crown, I just said, " Where's Claire? Where's Claire?" Right? And in this, the moment Timothy Olyphant said his first words, I turned to no one in the room and went, " That's Tim Olyphant."
@@ -116,7 +116,7 @@ Yeah,
 like there is no high noon in the Mandalorian for the most part. It's always raking beautiful light rays.
 
 [00:06:34] Joey:  
-There's an interesting conversation between Roger Deakins and Greig Fraser, who did who does a lot of the DP work for the Mandalorian. I can't remember how many episodes he's done, but they have a conversation about what it's like shooting in a real sunset and what it's like shooting on a sunset in the volume and how how the fault like the fall off of light is differently and like they there's little. Things you have to kind of consider. It's not just one because it is a, it's a different kind of source, different kind of light, and the properties there are different.
+There's an interesting conversation between Roger Deakins and Greig Fraser, who did who does a lot of the DP work for the Mandalorian. I can't remember how many episodes he's done, but they have a conversation about what it's like shooting in a real sunset and what it's like shooting on a sunset in the volume and how the fault like the fall off of light is differently and like they there's little. Things you have to kind of consider. It's not just one because it is a, it's a different kind of source, different kind of light, and the properties there are different.
 
 [00:07:01] Norm:  
 And as you're looking at some of the behind-the-scenes pictures from the first version of the volume they built, it's yes, you get reflections, and yes, you get bokeh and shifting perspective in the backgrounds. But lighting, they still have practical lights. You still have spots coming in because you can't get all those hard shadows without practicals somewhere. So it's a real film set still.
@@ -143,7 +143,7 @@ There's a thing that I know we're getting a little behind, maybe in terms of the
 Interesting
 
 [00:09:39] Norm:  
-for continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way, in The in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams so many sweeping camera moves, nonstop cameras going around around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
+for continuity for because one of the things when they started on the show was they wanted to film in a way that if George Lucas couldn't film it that way, in The in 1977, then they didn't want to. They wanted to look more like a original trilogy Star Wars than the kind of fast camera moves that you saw in the sequel trilogy. JJ Abrams so many sweeping camera moves, nonstop cameras going around characters. You don't see any of that here, and I think it's very intentional. And they gradually stepped away from that, I think. But that was one of their guiding principles.
 
 [00:10:13] Adam:  
 Well, that was that's a guiding principle of Dennis Muren's shot choices as an effects director. He's really specific, and I remember an interview with him after the first Lord of the Rings film came out. He said, " It's beautiful, and the effects work that Weta did was amazing." He has a problem when a camera in a movie does something that a real camera could not do.
@@ -188,7 +188,7 @@ Right. I mean, and as I was saying, that's something a lot of those early CG mov
 Right.
 
 [00:12:32] Joey:  
-In a similar way, these people weren't studying camera camera movement that we are traditionally used to of how something moves on a technocrane or a jib that our minds automatically kind of associate with being a camera, and then just Breaking all those rules and making it fly around, kind of instantly takes you someplace else. Or, yeah,
+In a similar way, these people weren't studying camera movement that we are traditionally used to of how something moves on a technocrane or a jib that our minds automatically kind of associate with being a camera, and then just Breaking all those rules and making it fly around, kind of instantly takes you someplace else. Or, yeah,
 
 [00:12:49] Adam:  
 I mean, it's hard to tell that you've been taken somewhere else, right? It's I liken this to when computers. I've and I've said this before on the podcast. I think I liken this to when computers were first being used for graphic design in the early '90s, and for like 10 years, everything was terrible. Like all design was just abysmal. I mean, do you remember Mondo 2000 is barely readable? Like bright red type on a black background. The stuff that made you want to like cut yourself.
@@ -233,7 +233,7 @@ Right. Yeah. So I had a mixed. I had like mixed responses to that. First, I want
 yeah,
 
 [00:15:14] Joey:  
-his relationship with that. I was like, oh, this is actually really kind of reminds me of some some season one stuff, where you get you give the peripheral characters in the universe some some time, some quiet time, some like time to humanize them, so to speak, and make them characters, which is kind of why that last shot sort of bugged me, right? So I'm talking about the shot where he finishes up, he's leaving somewhere, and we see a character turn around, and I was I did this twice during the season, but I turned to my wife and I was like. Oh, I don't like that. I don't want that. I don't want that. And I don't know. And then I was thinking about it, and I was like, well, you know what? Maybe this is a clone. Maybe this is like they're just giving us something to like kind of as a little.
+his relationship with that. I was like, oh, this is actually really kind of reminds me of some season one stuff, where you get you give the peripheral characters in the universe some time, some quiet time, some like time to humanize them, so to speak, and make them characters, which is kind of why that last shot sort of bugged me, right? So I'm talking about the shot where he finishes up, he's leaving somewhere, and we see a character turn around, and I was I did this twice during the season, but I turned to my wife and I was like. Oh, I don't like that. I don't want that. I don't want that. And I don't know. And then I was thinking about it, and I was like, well, you know what? Maybe this is a clone. Maybe this is like they're just giving us something to like kind of as a little.
 
 [00:16:01] Norm:  
 That would be really cool.
@@ -335,7 +335,7 @@ Oh, Grogu. Okay, chapter 11. This one, Bryce Dallas Howard directed. The one dir
 and you had a bunch of shipbuilding mon calamari.
 
 [00:22:05] Norm:  
-Yeah, yeah, wearing some some nice sweaters.
+Yeah, yeah, wearing some nice sweaters.
 
 [00:22:10] Joey:  
 Now, do any of you guys have any experience with the Clone Wars? I've never seen the show. I don't know much about it.
@@ -473,7 +473,7 @@ I mean, if anything,
 they came up with a new term for it, which they might have different plans.
 
 [00:29:17] Joey:  
-Like, and even whatever the prequels, whatever we can say about them, like Dave Filoni, there is a lot in the prequels that he loves dearly, and he pulls from all his favorite things from that. And I think ignoring ignoring everything is probably just not in his. Like he wants to still wants to.
+Like, and even whatever the prequels, whatever we can say about them, like Dave Filoni, there is a lot in the prequels that he loves dearly, and he pulls from all his favorite things from that. And I think ignoring everything is probably just not in his. Like he wants to still wants to.
 
 [00:29:36] Norm:  
 You had some great Tie Fighter fights in here. The great speeder chase. I mean, Carl Weathers did so well in directing the crazy action again. Look big budget. I love this. The new Tie Fighter. You know, it was it's they had in the previous season, but you've only seen in The Mandalorian the way it lands, the way it folds up its wings. That's a Doug Chiang piece of art that they had developed for, I believe, the new trilogy that they ended up just using for The Mandalorian.
@@ -548,7 +548,7 @@ Here's a picture.
 I came across. Time for you, Sarah.
 
 [00:32:45] Norm:  
-Um, yeah, Michael Biehn playing playing a grizzled soldier of fortune,
+Um, yeah, Michael Biehn playing a grizzled soldier of fortune,
 
 [00:32:50] Joey:  
 playing what Michael Biehn plays best.
@@ -569,7 +569,7 @@ yes, the dark saber, right? But that dark saber we haven't seen, yeah, yeah, yea
 Right, and the choreography, the way she moved, like the way the lightsabers lit her in that darkness, it just that felt very cinematic and very Star Wars.
 
 [00:33:29] Adam:  
-I am also assuming that they did a lot of harkening back to Clone Wars type fighting style. That Ahsoka Tano has a specific fighting style, and they were doing it. I loved the look of that episode. It felt very. It felt like an old western. It was exactly exactly what what you want in that kind of thing.
+I am also assuming that they did a lot of harkening back to Clone Wars type fighting style. That Ahsoka Tano has a specific fighting style, and they were doing it. I loved the look of that episode. It felt very. It felt like an old western. It was exactly what you want in that kind of thing.
 
 [00:33:47] Joey:  
 Yeah,
@@ -662,16 +662,16 @@ I know we don't want to give too many spoilers for the most recent episode, but 
 Rodriguez.
 
 [00:40:30] Adam:  
-I mean, just a rock solid and amazing action director. Apparently, was a late replacement. They had some issue. Maybe somebody's schedule got wronged, but he got brought in late and described it like all the other directors describe it as absolute fantasy camp to get to play play with the sandbox that Favreau and Filoni have built.
+I mean, just a rock solid and amazing action director. Apparently, was a late replacement. They had some issue. Maybe somebody's schedule got wronged, but he got brought in late and described it like all the other directors describe it as absolute fantasy camp to get to play with the sandbox that Favreau and Filoni have built.
 
 [00:40:54] Norm:  
-We've mentioned the Chef Show on the podcast before, and there was an episode, I think, in the most recent or two seasons ago, of Jon Favreau going and making pizza with veggie - vegan pizza with Robert Rodriguez at his kitchen, and he talks about some of his filmmaking philosophy, and a lot of that is borne out in this episode. If you watch how how this episode was filmed, yeah,
+We've mentioned the Chef Show on the podcast before, and there was an episode, I think, in the most recent or two seasons ago, of Jon Favreau going and making pizza with veggie - vegan pizza with Robert Rodriguez at his kitchen, and he talks about some of his filmmaking philosophy, and a lot of that is borne out in this episode. If you watch how this episode was filmed, yeah,
 
 [00:41:18] Adam:  
 oh, that's awesome! I totally
 
 [00:41:19] Norm:  
-so worth worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
+so worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
 
 [00:41:29] Adam:  
 Here's the thing that I get really excited about about watching this show is that I feel like I'm watching characters come to fruition rather than plots coming to fruition. Obviously, there is a plot, and we are participating in it, and there are some bottle episodes and some one offs, etc. But every single episode, I feel like I understand the characters better, and the new characters that I meet are constantly interesting, and even the villains are. I often really like the villains, even if I'm scared of them. You know.
@@ -722,7 +722,7 @@ I know it's like - is that the last of the tuning fork rifle? I love that thing.
 Well, he has a spear now, so that's got to factor in somehow. And then Boba Fett. So portrayal of Boba Fett. Love to hear what you guys thought, Joey. To tie back into the first episode of season two.
 
 [00:44:18] Joey:  
-Uh oh, yeah. I mean, I feel like you guys already heard kind of my thought on Boba Fett. It wasn't. It was. It wasn't that like I really liked this episode, and I really liked like almost everything about it. I just can't. I can't re what's the word? I can't like reboot the story in my mind and have him be alive, regardless of like what other what all the other little theories are. It doesn't digest Beskar armor or whatnot. It just felt a little bit too. I don't know. Too too fan driven. I don't. I don't want to. Mando, the character of Mando for me, when this season started, was kind of like giving the people who really liked Boba Fett somebody to kind of transfer that. Admiration over to, you know. We see this character, very, very, very side character that everyone just loved. Faceless man who we are now given this character who who earns and you know deserves our respect much more than we should to Boba Fett. In my opinion, again, these are very unpopular opinions I'm having, but bringing him in like that is just it's doing the Mando character a disservice, and also I just yeah, I don't want to go back into the past well like that.
+Uh oh, yeah. I mean, I feel like you guys already heard kind of my thought on Boba Fett. It wasn't. It was. It wasn't that like I really liked this episode, and I really liked like almost everything about it. I just can't. I can't re what's the word? I can't like reboot the story in my mind and have him be alive, regardless of like what other what all the other little theories are. It doesn't digest Beskar armor or whatnot. It just felt a little bit too. I don't know. Too too fan driven. I don't. I don't want to. Mando, the character of Mando for me, when this season started, was kind of like giving the people who really liked Boba Fett somebody to kind of transfer that. Admiration over to, you know. We see this character, very, very, very side character that everyone just loved. Faceless man who we are now given this character who earns and you know deserves our respect much more than we should to Boba Fett. In my opinion, again, these are very unpopular opinions I'm having, but bringing him in like that is just it's doing the Mando character a disservice, and also I just yeah, I don't want to go back into the past well like that.
 
 [00:45:32] Adam:  
 Counterpoint. Boba is such a weirdly important character in the Star Wars canon. You kind of can't do a show called Mandalorian without Boba showing up at some point. I mean, it would just it's like from a franchise standpoint, you'd be leaving money on the table.

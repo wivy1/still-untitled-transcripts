@@ -743,7 +743,7 @@ Well, I mean, they'd have to.
 Yeah, but every single shot, every single beat, every single line, they pre-visualized to a degree that they effectively shot and edited the movie before they even started principal photography.
 
 [00:18:46] Will:  
-So the amazing thing to me about that movie, though, it's an effects movie, but I think you could probably make a two two person play do it on stage with two people and lighting and projectors and some
+So the amazing thing to me about that movie, though, it's an effects movie, but I think you could probably make a two person play do it on stage with two people and lighting and projectors and some
 
 [00:18:58] Adam:  
 That would be amazing.
@@ -782,7 +782,7 @@ Yeah, I know. I know they did that, but I don't know if they, if the astronauts'
 I don't know about that.
 
 [00:19:29] Adam:  
-But the rig that they put the actors in to shoot their faces was totally amazing because everything about the film is where they are in space, and I don't mean just space, space. I mean what is the visual logic of the film, and where are people in relation to each other, and their levels of safety and danger. And that's something that good directors are really excellent at, like Spielberg, and there are directors like Michael Bay who really don't give a shit about where you are in space. It's just cut, cut, cut, cut, cut, and your mind kind of assembles its own space. So because that was so important in this, and because Cuarón likes the extended shots. He knew that the if they filmed the actors' faces to put them in the spacesuits, the light on them had to be very specific. Earth is over here, and the sun's over here, and reflection and bounce. So they built this film, this light box inspired by a Peter Gabriel show that they went to, where they saw these two foot LED panels that were addressable, so you could put put video on them or any color temperature of light you wanted out of them. And they built a nine by I think like 12 foot box lined with these panels. So one, they could put any color temperature they wanted on the actor's face. Two, they could actually put bands of the color, so you could light half their face, or you could actually move the band, so it looked like the actors spinning when they're not. And then inside that box, a robotic camera, which does the camera moves around these actors' faces, match moved to the already rendered CG astronauts in the shots. It gets better. Because the panels were fully addressable, if Sandra Bullock is looking at Earth over here, the space station here, and Clooney's here, in addition to the lights, they can actually put those in the box so she has eye lines to look at.
+But the rig that they put the actors in to shoot their faces was totally amazing because everything about the film is where they are in space, and I don't mean just space, space. I mean what is the visual logic of the film, and where are people in relation to each other, and their levels of safety and danger. And that's something that good directors are really excellent at, like Spielberg, and there are directors like Michael Bay who really don't give a shit about where you are in space. It's just cut, cut, cut, cut, cut, and your mind kind of assembles its own space. So because that was so important in this, and because Cuarón likes the extended shots. He knew that the if they filmed the actors' faces to put them in the spacesuits, the light on them had to be very specific. Earth is over here, and the sun's over here, and reflection and bounce. So they built this film, this light box inspired by a Peter Gabriel show that they went to, where they saw these two foot LED panels that were addressable, so you could put video on them or any color temperature of light you wanted out of them. And they built a nine by I think like 12 foot box lined with these panels. So one, they could put any color temperature they wanted on the actor's face. Two, they could actually put bands of the color, so you could light half their face, or you could actually move the band, so it looked like the actors spinning when they're not. And then inside that box, a robotic camera, which does the camera moves around these actors' faces, match moved to the already rendered CG astronauts in the shots. It gets better. Because the panels were fully addressable, if Sandra Bullock is looking at Earth over here, the space station here, and Clooney's here, in addition to the lights, they can actually put those in the box so she has eye lines to look at.
 
 [00:21:17] Will:  
 Wow!
@@ -1310,7 +1310,7 @@ It is the exact shape, like a Bugs Bunny right through the fence outline, and it
 and it sets the yeah, it's danger at beyond a human scale,
 
 [00:36:42] Adam:  
-beyond any scale. Right. So these these objects are flying 10 times faster
+beyond any scale. Right. So these objects are flying 10 times faster
 
 [00:36:49] Will:  
 than

@@ -101,7 +101,7 @@ Do they still do stuff? Do they still exist as a combo?
 Their fearless leader Mark Pauline used to have a shop. Normie, used to have a shop right at at Potrero and Chavez. He had,
 
 [00:04:44] Norm:  
-Right. and you did the interview with a bunch of them a couple years ago with a new collective down down there. The [Dogpatch?], the whole, yeah.
+Right. and you did the interview with a bunch of them a couple years ago with a new collective down there. The [Dogpatch?], the whole, yeah.
 
 [00:04:50] Adam:  
 So Mark Pauline relocated up to Petaluma, and he's still making stuff. He's still a mad scientist up there. A lot of the people that he worked with, I still am in contact. With a bunch of those guys, that many of them helped us on MythBusters. When we did the Tesla coil episode with the stun gun, that was Greg Leyh, the head electronics guy at SRL. They were a one. They're a really important machine art collective, and in the U.S., we don't celebrate that as much as we should.
@@ -128,7 +128,7 @@ I thought about what it is that would be really, really good for me. What it is 
 There's a never-ending amount of those.
 
 [00:06:39] Laura:  
-Yes, yes, like all all the sizes you could possibly ever need, and I love them, like the flat-head brass screws that are so delicate, and you always have to buy twice as many as you need because you will crack the heads or destroy the little, yeah.
+Yes, yes, like all the sizes you could possibly ever need, and I love them, like the flat-head brass screws that are so delicate, and you always have to buy twice as many as you need because you will crack the heads or destroy the little, yeah.
 
 [00:06:55] Adam:  
 So, sorry, discussing flathead screw slots and munging them because of. I don't know if you watched one of my Samaritan builds, but I discovered a thing called a gunsmith's screwdriver.
@@ -440,7 +440,7 @@ It could be the.
 Okay, good. 50 it is for me then.
 
 [00:30:14] Adam:  
-I was I my bugbear. I've been doing some carpentry this week, and my bugbear in carpentry is bevel bevel joints.
+I was I my bugbear. I've been doing some carpentry this week, and my bugbear in carpentry is bevel joints.
 
 [00:30:26] Laura:  
 Yes.

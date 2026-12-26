@@ -1307,7 +1307,7 @@ I know, but so these cityscape shots were very very labor intensive. I can tell 
 And it all says something. Blade Runner says that is the world that has L. A. Has become. It's unfamiliar, but there are parts that are familiar.
 
 [00:37:09] Adam:  
-And so what I felt with Ghost in the Shell was I'm looking at cityscapes in which they've just they've decided on a set of visual visual markers and they just keep on showing you, but no one's actually asking how is this long extended shot going to push your sense of the plot forward.
+And so what I felt with Ghost in the Shell was I'm looking at cityscapes in which they've just they've decided on a set of visual markers and they just keep on showing you, but no one's actually asking how is this long extended shot going to push your sense of the plot forward.
 
 [00:37:24] Will:  
 Well, at the end of when you watch the first five minutes of Blade Runner, it's really it was really clear to me that that was not a world that I wanted to inhabit.

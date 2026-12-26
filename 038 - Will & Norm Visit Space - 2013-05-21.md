@@ -26,7 +26,7 @@ It's, well, I mean, I feel like we just did this a minute or two ago, but it has
 I've been traveling. There's been a lot of flying around the country.
 
 [00:00:18] Will:  
-Since, since I last saw you, I saw a tux.
+Since I last saw you, I saw a tux.
 
 [00:00:22] Adam:  
 Yes.
@@ -1049,7 +1049,7 @@ Hot or ambient.
 Hot or ambient, yeah.
 
 [00:23:41] Norm:  
-And we ate it straight out, out of the package.
+And we ate it straight out of the package.
 
 [00:23:43] Adam:  
 Yeah.
@@ -1157,7 +1157,7 @@ Yeah.
 Twinkies?
 
 [00:26:18] Will:  
-I don't think they actually had Twinkies in space. The thing that we learned was that the thing that they get most excited about is fresh food. So when resupply missions come, the, the, like the Progress or the Dragon, space-SpaceX Dragon, or, or whatever, they'll load a relatively small amount, like one, one basically bag worth seven or eight kilos of apples and oranges and maybe, maybe sometimes like blueberries and stuff like that.
+I don't think they actually had Twinkies in space. The thing that we learned was that the thing that they get most excited about is fresh food. So when resupply missions come, the, the, like the Progress or the Dragon, space-SpaceX Dragon, or, or whatever, they'll load a relatively small amount, like one basically bag worth seven or eight kilos of apples and oranges and maybe, maybe sometimes like blueberries and stuff like that.
 
 [00:26:45] Adam:  
 They just go nuts for it.

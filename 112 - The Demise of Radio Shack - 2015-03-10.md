@@ -176,7 +176,7 @@ no, no. I mean, when you go to the Apple Store, the Apple employees know what th
 And they did make the attempt to pivot towards makers. They brought in Arduino. They repackaged and rebranded all of their electronics drawers to be much easier to sift to navigate through. I found I took note of that. I still noted that they were grossly under understocked. That it really felt like a token kind of thing. Like, right? I know there's an LED in this drawer, but it's not the one that I need, and it's not a one that's useful.
 
 [00:09:43] Will:  
-Well, and the stores were hot and cold based on location. I think based on the who the independent operator was, or whether who they were owned by. For example, there's a store. There's a Radio Shack in Sebastopol near Old Maker. Make Make magazines headquarters in Sebastopol. That is one of the best electronic shops I've ever been.
+Well, and the stores were hot and cold based on location. I think based on the who the independent operator was, or whether who they were owned by. For example, there's a store. There's a Radio Shack in Sebastopol near Old Maker. Make magazines headquarters in Sebastopol. That is one of the best electronic shops I've ever been.
 
 [00:10:01] Adam:  
 Oh wow!
@@ -266,7 +266,7 @@ They make it, and then and you can get it real cheap. And that is what people us
 and how could you? And you have this open question of how could that be supportable to keep a nationwide chain of franchises where you make sure that they all have a six inch, one foot, 18 inch, two foot, 36 inch, everything. It's not.
 
 [00:13:11] Will:  
-I mean, maybe the so two things. One, one somebody who's writing about RadioShack's demise pointed out that there's never been a nationwide electronics chain that survived.
+I mean, maybe the so two things. One, somebody who's writing about RadioShack's demise pointed out that there's never been a nationwide electronics chain that survived.
 
 [00:13:20] Adam:  
 Right,
@@ -284,7 +284,7 @@ Like 90% of the time.
 Impossible to compete with.
 
 [00:13:50] Will:  
-Yeah. So I mean it's a little scary because we're moving toward an Amazon-dominated mono mono retail,
+Yeah. So I mean it's a little scary because we're moving toward an Amazon-dominated mono retail,
 
 [00:13:57] Adam:  
 and that's I got a lot out of being a kid and wandering around hardware stores and looking at stuff. And hardware stores are one of those things that don't seem to be in I don't know I haven't looked into this, but I mean there's still plenty of little hardware stores around

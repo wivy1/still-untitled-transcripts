@@ -149,7 +149,7 @@ It wasn't even like that. They were just like, we don't have, we don't want to i
 Rick Baker,
 
 [00:04:05] Adam:  
-and then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I understand the territory. I know Doug, and
+and then they brought in people like D.C. Fontana, Nnedi Okorafor, Sana Amanat, and like these interviews were so so invigorating, and because those folks weren't on my first list radar, for me it was like this awesome treat of getting to unpack these other ways of looking at the same thing that I love. Right? I sit down with Doug Chiang, and it's not like I know exactly where it's going to go, but I understand the territory. I know Doug, and
 
 [00:04:05] Will:  
 we've a working relationship.

@@ -257,7 +257,7 @@ And it's like it's kind of. I've been reading your book with a headlamp at night
 They can find out more at AdamSavageBook dot com. That's where you can. I think there's some clickthroughs for preorders. There's a list of all the places I'm traveling around the country in the next couple of months and doing readings. Boston. There are still plenty of tickets. I don't know why people in Boston haven't heard that I'm coming there to read, but there are still tickets. Come on out, Boston! Boston.
 
 [00:06:30] Will:  
-Are you going to do different readings in each each town, or what? Do you have a strategy for this?
+Are you going to do different readings in each town, or what? Do you have a strategy for this?
 
 [00:06:34] Adam:  
 I haven't come up with one yet.
@@ -440,7 +440,7 @@ Keeping the fans happy.
 Yeah, and it also keeps me happy. I I need to come to my. This is one of my self soothing locations. But Stephanie, I wanted to talk to you because you and I were supposed to have lunch today, and then I press ganged you into being on the podcast.
 
 [00:13:17] Steph:  
-doing doing a podcast is just as good as lunch. We're just catching up with a bigger audience.
+doing a podcast is just as good as lunch. We're just catching up with a bigger audience.
 
 [00:13:22] Adam:  
 Stephanie is one of my fellow board members for Nation of Makers, and we're heading down to Chattanooga for NomCon soon,
@@ -452,7 +452,7 @@ June 14th through 16th. Yeah, it's coming up.
 Yeah,
 
 [00:13:29] Steph:  
-in between your book book tour appearances,
+in between your book tour appearances,
 
 [00:13:34] Adam:  
 we're actually just after that is when I leave for vacation with my wife.
@@ -656,13 +656,13 @@ Yes, it really is. That's exactly like that. That’s a beautiful analogy.
 Yeah, that's great.
 
 [00:22:10] Will:  
-How how do you feel? Like, I mean, one of the criticisms of the maker movement early on was that it was the you know the craftspeople, the holders of the woodworking, and this was the, it seems, I don't mean to pick on the woodworkers, but it seems like the woodworkers that complained to the folks at Make Magazine and other places early on was that you know makers are kind of come in and learn just as much as they need to do the project that they need, and then move on rather than taking 10,000 hours and delving down and learning all the mastery of you know Japanese joinery or whatever, whatever esoteric knowledge you were looking for. I mean, do you feel like that's still a thing, or? you think that we’ve moved past that now?
+How do you feel? Like, I mean, one of the criticisms of the maker movement early on was that it was the you know the craftspeople, the holders of the woodworking, and this was the, it seems, I don't mean to pick on the woodworkers, but it seems like the woodworkers that complained to the folks at Make Magazine and other places early on was that you know makers are kind of come in and learn just as much as they need to do the project that they need, and then move on rather than taking 10,000 hours and delving down and learning all the mastery of you know Japanese joinery or whatever, whatever esoteric knowledge you were looking for. I mean, do you feel like that's still a thing, or? you think that we’ve moved past that now?
 
 [00:22:49] Adam:  
 I, look, I, there is always going to be people who jealously protect their fiefdom. Actually, I interview Nick Offerman in this book, and he talks about being a theater carpenter in Chicago, where for years and years he didn't have a woodworking bench because he considered that a little too frou frou for someone who's making theater flats. And it wasn't until later, and he and I were commiserating because both of us came late to fine woodworking. I only in the past year and a half have I started to really make all of my joints super solid and took the extra time to dowel and rabbet and join and glue and make things really refined. Because well, now I am starting to see some of the things I built early on fall apart. Yeah. And I start to there is an elegance to that deep dive, but I am also a huge fan of the learning just enough to get this project done and moving on. I am a serial skill collector, and I am mediocre at almost everything I do. So, I don't agree with craftspeople who are like you shouldn't build a mandolin until you've trained for. Like, go buy a mandolin kit. I one of my I I remember meeting a musician who liked the man loved the mandolin so much he bought a kit and then ended up making four or five mandolins over a period of years. And the satisfaction he got out of that, I wouldn't want to take one iota of that satisfaction away from him because he was you know supposedly not doing it in the crafts person way.
 
 [00:24:13] Steph:  
-It's interesting you say that because like I also think that realistically, right? If you know there are journeymen and you know master craftsmen who who have the ability to spend X number of hours invested in taking the courses and things like that. And I just think that that the vast majority of people may not have those opportunities, but why penalize them for it? And so, what's great about The maker community, the way it is now, and the maker movement, the way that is now, is that, sure, you may learn a little bit about a particular thing through a project, but over time you may attain a mastery of it. It's just it looks differently. The process through which you go through looks differently because maybe you're developing that mastery over course of a series of projects, right? Versus just delving into one. The
+It's interesting you say that because like I also think that realistically, right? If you know there are journeymen and you know master craftsmen who have the ability to spend X number of hours invested in taking the courses and things like that. And I just think that that the vast majority of people may not have those opportunities, but why penalize them for it? And so, what's great about The maker community, the way it is now, and the maker movement, the way that is now, is that, sure, you may learn a little bit about a particular thing through a project, but over time you may attain a mastery of it. It's just it looks differently. The process through which you go through looks differently because maybe you're developing that mastery over course of a series of projects, right? Versus just delving into one. The
 
 [00:25:07] Adam:  
 mastery for the mastery's sake,
@@ -875,7 +875,7 @@ Really, really dedicated to the lowest possible threshold of entry and a very sp
 But I mean, and Nation of Makers made a basically, here's how to get started building a makerspace guide, right? I mean, there's a
 
 [00:36:14] Steph:  
-we have a set of yep, and we have a set of resources on the nationofmakers.us website that you know for organizations that are you know wanting to get connected to other makerspaces across the country, or do want to sort of access resources that are going to help them. Get started or scale what they're doing around making. The other places that I think could be really helpful, particularly for libraries or schools, Maker Ed, which is national nonprofit, and they're actually based here in Oakland. They have a really great resource library specifically focused. It's free, but it's specifically focused on youth makerspaces at makered. dot org. That's another great one, and then also Andrew's organization, Digital Harbor Foundation. They have some some really great resources as well, and focused on things that are from the Cadillac version of the makerspace, right? No, because we like to the point of like, not every community has the same set of resources, so like
+we have a set of yep, and we have a set of resources on the nationofmakers.us website that you know for organizations that are you know wanting to get connected to other makerspaces across the country, or do want to sort of access resources that are going to help them. Get started or scale what they're doing around making. The other places that I think could be really helpful, particularly for libraries or schools, Maker Ed, which is national nonprofit, and they're actually based here in Oakland. They have a really great resource library specifically focused. It's free, but it's specifically focused on youth makerspaces at makered. dot org. That's another great one, and then also Andrew's organization, Digital Harbor Foundation. They have some really great resources as well, and focused on things that are from the Cadillac version of the makerspace, right? No, because we like to the point of like, not every community has the same set of resources, so like
 
 [00:37:21] Norm:  
 or needs,

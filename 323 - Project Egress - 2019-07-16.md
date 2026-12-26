@@ -434,7 +434,7 @@ Yeah, everyone's different perspective from where you know where they were worki
 So it'll happen. I'm going through my Twitter feed. I'm like, oh, that looks familiar. It's from my shoot. That's from the other. That looks interesting. Yeah.
 
 [00:22:48] Jen Schachter:  
-Um. Yeah. Yeah. It's been fun. I have so many awesome pictures. There's a lot of time when you like you build the thing, and then once the cameras are rolling, there's a lot of kind of standing around waiting for things to be needed. So document document the process and everything that's happening. But I haven't been able to share them with anyone. So as I see the episodes coming up, I'm like, oh, now I can tell show people this cool thing that we were working on. But
+Um. Yeah. Yeah. It's been fun. I have so many awesome pictures. There's a lot of time when you like you build the thing, and then once the cameras are rolling, there's a lot of kind of standing around waiting for things to be needed. So document the process and everything that's happening. But I haven't been able to share them with anyone. So as I see the episodes coming up, I'm like, oh, now I can tell show people this cool thing that we were working on. But
 
 [00:23:09] Adam:  
 Delightful. I we threw you in the deep end on that show.

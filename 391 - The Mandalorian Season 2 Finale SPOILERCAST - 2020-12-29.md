@@ -512,7 +512,7 @@ Yeah,
 and it underscores that emotional connection.
 
 [00:24:16] Joey:  
-Yeah, it speaks to how like personal this has become for him, and how how important it is.
+Yeah, it speaks to how like personal this has become for him, and how important it is.
 
 [00:24:20] Norm:  
 I'm also glad that Grogu didn't jump in. It wasn't a deus ex Grogu machina, like being saved by a waving hand of a
@@ -953,7 +953,7 @@ We're gonna meet. We're gonna meet impulsive Yoda. Had to work out a lot. I did.
 Fantastic season overall. Like, I don't think any of us expected not only where this season would go, but that it was laying the groundwork for so much more.
 
 [00:46:54] Adam:  
-It's amazing how much bigger this season felt than last season. How how big the chase sequences were, how big the master shots and stuff, all the framing stuff just gave us such an incredible sense of place.
+It's amazing how much bigger this season felt than last season. How big the chase sequences were, how big the master shots and stuff, all the framing stuff just gave us such an incredible sense of place.
 
 [00:47:07] Norm:  
 And I hope the production team at Lucasfilm still do what they did with these two seasons, which are give directors a chance to make it their own, to write the episodes, to direct them, and have fresh directors as well as experienced ones. And the soundtrack's been great. I love the Göransson soundtrack,

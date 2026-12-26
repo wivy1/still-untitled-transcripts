@@ -131,7 +131,7 @@ No, no, we had nine people staying in the house. Yeah,
 Did you call Griswold?
 
 [00:01:18] Adam:  
-every every horizontal surface had a human on it.
+every horizontal surface had a human on it.
 
 [00:01:20] Will:  
 Did you put lights on the house? Make everybody come out? You go a little crazy.
@@ -602,7 +602,7 @@ Yeah, up the 90 degree turn.
 Yeah.
 
 [00:13:39] Adam:  
-Apparently, it's a much trickier problem than than we think it is.
+Apparently, it's a much trickier problem than we think it is.
 
 [00:13:43] Will:  
 Did you ever read Dirk Gently's Holistic Detective Agency?
@@ -668,7 +668,7 @@ We have not.
 Okay, so this is the company that it turns out was the company assembled for the Puerto Rican fundraising shows.
 
 [00:14:21] Norm:  
-Where Lin Manuel came back and did the one one more performance.
+Where Lin Manuel came back and did the one more performance.
 
 [00:14:27] Adam:  
 And the lead that we saw was his understudy.
@@ -728,7 +728,7 @@ Well, and there is one part of the libretto that's not in the cast recording, wh
 Yeah, the letter that's. That she reads him
 
 [00:16:14] Will:  
-well, and there is also a part. I think at the very end, there is a spoken spoken word part at the very end when Hamilton is talking when he's. I think it's. I think it's maybe his duel letter. I don’t think it’s in the cast recording either.
+well, and there is also a part. I think at the very end, there is a spoken word part at the very end when Hamilton is talking when he's. I think it's. I think it's maybe his duel letter. I don’t think it’s in the cast recording either.
 
 [00:16:29] Norm:  
 I am not there.
@@ -761,7 +761,7 @@ It's a remarkable piece of choreography on its whole, and also when you get into
 I love it.
 
 [00:17:32] Adam:  
-all, all three times he sings, it's effectively the same. It's
+all three times he sings, it's effectively the same. It's
 
 [00:17:35] Will:  
 the same song, yeah.
@@ -803,7 +803,7 @@ Still pretty no, it's still pretty heavy. And it's got a microphone built into i
 Wonderful.
 
 [00:18:17] Will:  
-I the candle situation I wasn't aware of. We talked about this a little bit before before the show, but the fact most of those candles are electric candles that they've gutted the electronics on.
+I the candle situation I wasn't aware of. We talked about this a little bit before the show, but the fact most of those candles are electric candles that they've gutted the electronics on.
 
 [00:18:28] Adam:  
 Except when she burns the letter.
@@ -1742,7 +1742,7 @@ That one's really good.
 I haven't seen that yet.
 
 [00:42:55] Adam:  
-I am really listen. I like I haven't yet. I've been saving it. I haven't watched the Eddie Murphy SNL performance. I mean, he's one of my favorite comedians, and my friends who are comedy writers in Hollywood, I know a couple people that know him say he is still the funniest guy. Alive, that you go over to his house as a professional comedy writer, and you're like, I shouldn't be doing this. When you see him do what he does while making breakfast, so I'm really glad he's got a big film coming out. I thought he was amazing in Showgirls, and I'd love to see him get some some more current.
+I am really listen. I like I haven't yet. I've been saving it. I haven't watched the Eddie Murphy SNL performance. I mean, he's one of my favorite comedians, and my friends who are comedy writers in Hollywood, I know a couple people that know him say he is still the funniest guy. Alive, that you go over to his house as a professional comedy writer, and you're like, I shouldn't be doing this. When you see him do what he does while making breakfast, so I'm really glad he's got a big film coming out. I thought he was amazing in Showgirls, and I'd love to see him get some more current.
 
 [00:43:28] Will:  
 Dreamgirls.

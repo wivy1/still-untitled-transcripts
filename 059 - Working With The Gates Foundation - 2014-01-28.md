@@ -77,7 +77,7 @@ Oh,
 and they can target very specific people, and he can design it and just shoo it in.
 
 [00:00:53] Will:  
-I don't like that. I like my machines dumb and unfriendly. Like the worst, one of my least favorite things of the last year is when you buy a new piece of consumer electronics and instead Instead of like saying, " Here is the EULA," it's all written in horrible lawyerese, and then it says, " This, this here is what this means." It means that if you don't like what we do, instead of suing us, you have to go to talk to a special man about how we disagree.
+I don't like that. I like my machines dumb and unfriendly. Like the worst, one of my least favorite things of the last year is when you buy a new piece of consumer electronics and instead of like saying, " Here is the EULA," it's all written in horrible lawyerese, and then it says, " This, this here is what this means." It means that if you don't like what we do, instead of suing us, you have to go to talk to a special man about how we disagree.
 
 [00:01:17] Adam:  
 Or the ATM that says, " Choose your language: English," and then it says, " You've chosen English. Press OK to choose English." I thought I just chose English by pressing yes.
@@ -341,7 +341,7 @@ you've talked a lot of smack about George,
 but he is a giant thinker, and his projects are beautiful. It can be the ranch is a magnificent thing. Something like 800 people work up there, and you can't see any of their cars, and you can't see any of the buildings from any of the other buildings, and it feels like a beautiful, idyllic place. And he's built it to be a respite. The Bill and Melinda Gates Foundation feels like a similar level of really big thinking of how to build an organization that I mean the type of advanced humanitarian and philanthropic stuff that they do there is incredible. And the environment that they've created for what something like 1,200 people to do it in is also incredible, and that is a great confluence because it's self-generating in terms of the energy.
 
 [00:08:19] Will:  
-And like the thing that you notice when you go to Microsoft or Google or any of the kind of these these places that tend to absorb the smart people is and it's unusual at least I feel like it's unusual for me. But you walk into one of these rooms and you realize that you're far from the smartest person in the room. Which I that kind of came out wrong, but the upshot is by building these environments for people to come work in, they are able to get people who are much more interested and are contributing at a much higher level.
+And like the thing that you notice when you go to Microsoft or Google or any of the kind of these places that tend to absorb the smart people is and it's unusual at least I feel like it's unusual for me. But you walk into one of these rooms and you realize that you're far from the smartest person in the room. Which I that kind of came out wrong, but the upshot is by building these environments for people to come work in, they are able to get people who are much more interested and are contributing at a much higher level.
 
 [00:08:49] Adam:  
 Absolutely,

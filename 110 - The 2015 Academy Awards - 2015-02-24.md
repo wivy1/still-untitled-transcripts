@@ -674,7 +674,7 @@ Did you? Did you? When I was watching Birdman, we didn't take. We like normally 
 Yeah,
 
 [00:15:18] Will:  
-because the tension. In that the tension that the so I was surprised that Birdman won because technical movies usually have a bad time, right? And that is the most technical, wonderful script and everything else aside, incredible cinematography. It is a technical achievement film, and I was surprised that people people that the Academy responded to it
+because the tension. In that the tension that the so I was surprised that Birdman won because technical movies usually have a bad time, right? And that is the most technical, wonderful script and everything else aside, incredible cinematography. It is a technical achievement film, and I was surprised that people that the Academy responded to it
 
 [00:15:39] Norm:  
 because it's a film about the Hollywood.
@@ -1031,7 +1031,7 @@ Not different distribution. I don't think you could say look at the Lego movie a
 Fascinating. Yeah, this is
 
 [00:25:06] Will:  
-and also they were competing against stop motion films by doing crappy CGI stop stop stop motion animation, which kind of
+and also they were competing against stop motion films by doing crappy CGI stop motion animation, which kind of
 
 [00:25:15] Adam:  
 where people didn’t quite realize

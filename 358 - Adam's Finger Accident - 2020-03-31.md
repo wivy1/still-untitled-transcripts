@@ -101,7 +101,7 @@ yeah.
 Will, what is your strategy for your beard? Are you going to grow it out as a quarantine beard? It's not a judgment thing. I just, I'm curious.
 
 [00:03:16] Will:  
-So, last last week would have been the week that traditionally, if I was on my business, I would have gone to get the haircut. So the hair is getting higher by the. I'm going to look like Conan O'Brien in another week or two, and the beard. For a while, I thought I was going to do like a mask trim, so I could just suction the mask onto the air, the clean skin area down the middle. But at this point, I'm just not ever leaving the house again. It seems like so it doesn't matter really what my beard looks like. I've been doing light oil and a brush after a shower, less frizzy, Grizzly Adams beard because it is large. And unfortunately, I don't have the my trimmer doesn't have things big enough for where I'm at now, so I have to freehand it.
+So, last week would have been the week that traditionally, if I was on my business, I would have gone to get the haircut. So the hair is getting higher by the. I'm going to look like Conan O'Brien in another week or two, and the beard. For a while, I thought I was going to do like a mask trim, so I could just suction the mask onto the air, the clean skin area down the middle. But at this point, I'm just not ever leaving the house again. It seems like so it doesn't matter really what my beard looks like. I've been doing light oil and a brush after a shower, less frizzy, Grizzly Adams beard because it is large. And unfortunately, I don't have the my trimmer doesn't have things big enough for where I'm at now, so I have to freehand it.
 
 [00:04:03] Adam:  
 Excuse me. I was really lucky in that three weeks ago I did an appearance, ah, for one of the cable networks - not Discovery - but I did an appearance on a show. And because I was heading down to LA to be on television for the first time in a while, I actually managed to snake in an appointment with my hairdresser, Marian. And so she gave me a haircut two and a half weeks ago. It's like I got a haircut four days before we all went under.
@@ -179,7 +179,7 @@ I've lost five pounds.
 Yeah, [unclear: I got it / I doubt it / I've got a few].
 
 [00:07:34] Adam:  
-Without without all that restaurant butter because we ate out a lot beforehand. I find that like Julia will make a beautiful chicken salad or something delightful in the fridge that you can eat for a few days. And I'll be like, for dinner, I'll put some chicken salad on a piece of toast and split it, and like that's suddenly fine for dinner with a snack later on, and that's probably half the amount of calories I normally eat.
+Without all that restaurant butter because we ate out a lot beforehand. I find that like Julia will make a beautiful chicken salad or something delightful in the fridge that you can eat for a few days. And I'll be like, for dinner, I'll put some chicken salad on a piece of toast and split it, and like that's suddenly fine for dinner with a snack later on, and that's probably half the amount of calories I normally eat.
 
 [00:08:01] Will:  
 I didn't realize how much I didn't realize how much a salt and butter we were eating in the food that we were buying at restaurants, and I also didn't really appreciate how much time. Well, how much our lunches are hard. It turns out because most of our lunches. I mean, we have a seven-year-old so we eat lunch every day.
@@ -881,7 +881,7 @@ Yeah, yeah. Let us know what you're reading. We'll talk about it next week, and 
 club and finally do that third episode of the Three Body Problem.
 
 [00:44:54] Norm:  
-Hey, that's right. Oh, Dark, Dark Forest and.
+Hey, that's right. Oh, Dark Forest and.
 
 [00:44:57] Will:  
 I don't know if I can make it through 1,000 pages of Cixin Liu.

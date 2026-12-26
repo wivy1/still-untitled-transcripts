@@ -857,7 +857,7 @@ Yeah,
 you have to live with that, and that's thing that's a thing you have to keep in mind. So, okay, this was kind of a downer at the end, but there's a lot of neat stuff.
 
 [00:27:51] Adam:  
-Yeah, it is really like I can't describe my joy at at at playing with this thing and filming. I I it really is. It the multi rotors have added tremendously to MythBusters' production value over the last couple of years. Duncan Clark, our our second camera op, does amazing stuff with it, and this copter copter quad drone
+Yeah, it is really like I can't describe my joy at at at playing with this thing and filming. I I it really is. It the multi rotors have added tremendously to MythBusters' production value over the last couple of years. Duncan Clark, our second camera op, does amazing stuff with it, and this copter copter quad drone
 
 [00:28:12] Will:  
 multi rotor

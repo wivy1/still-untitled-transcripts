@@ -293,7 +293,7 @@ I think I did a little bit. Yeah, we were. We never quite were this close after 
 and it was your first year at Comic Con too.
 
 [00:09:10] Ryan Kiser:  
-It's my very first year Comic Con. I did two two Comic Cons here.
+It's my very first year Comic Con. I did two Comic Cons here.
 
 [00:09:13] Norm:  
 Right, Silicon Valley Comic Con,
@@ -557,7 +557,7 @@ people love the GPS, the satellite imagery carpet.
 Yeah, and then when things go away, when these institutions go away, it's like the weird things that our town, our city, our group affiliates with. There's resistance to that.
 
 [00:16:52] Adam:  
-I think that one of the other things that makes Makes our jobs exciting and fun, and yours, as well, is that it's different every day.
+I think that one of the other things that makes our jobs exciting and fun, and yours, as well, is that it's different every day.
 
 [00:16:52] Unknown speaker (Norm or Ryan):  
 Absolutely,

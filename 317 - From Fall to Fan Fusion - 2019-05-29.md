@@ -641,7 +641,7 @@ It's such a good moment.
 One of the problems that movies that try and play with that comedy, real stakes and comedy stakes, have is it's easy to lose track of what stakes I am supposed to care about. And amazingly, Ragnarok does never it never loses which stakes are important and which stakes are jokey. And yet Jeff Goldblum, while being ludicrous and ridiculous, is still a scary villain. He's still dangerous.
 
 [00:16:31] Will:  
-So there is a great. If you want to know more about Chuck about Thor Ragnarok, there is a great podcast that a friend of the site Chuck Wendig and Anthony Carboni do called Thor Ragnarok Talk, and they break down. I think a minute of or two minutes of each, or maybe it's a five minute chunk of the of each each episode is only talking about five minutes. They get a guest each week.
+So there is a great. If you want to know more about Chuck about Thor Ragnarok, there is a great podcast that a friend of the site Chuck Wendig and Anthony Carboni do called Thor Ragnarok Talk, and they break down. I think a minute of or two minutes of each, or maybe it's a five minute chunk of the of each episode is only talking about five minutes. They get a guest each week.
 
 [00:16:31] Adam:  
 Wow!

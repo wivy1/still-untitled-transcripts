@@ -197,7 +197,7 @@ I can't stop this now. Am I awake?
 What do I do with my hands? What do I do with my hands? What do I do with my hands?
 
 [00:10:14] Adam:  
-Paul Paul F. Tompkins has this whole thing about being in a movie. How do arms go again? Trying to cross his arms on screen.
+Paul F. Tompkins has this whole thing about being in a movie. How do arms go again? Trying to cross his arms on screen.
 
 [00:10:21] Will:  
 Is it? Do I do right over left or is it left over right? That doesn't make sense.
@@ -503,7 +503,7 @@ All right, next question. Okay,
 next question.
 
 [00:19:05] Norm:  
-Oh, and graduate, graduate degree.
+Oh, and graduate degree.
 
 [00:19:07] Will:  
 Oh, graduate degrees. The same, same advice kind of applies.
@@ -851,7 +851,7 @@ So it was right before. So this was probably in what March of 2010, 2012, and we
 Yeah, we went out on our first tour that winter.
 
 [00:29:43] Will:  
-People ask us how how like you guys became involved with Tested.
+People ask us how like you guys became involved with Tested.
 
 [00:29:43] Adam:  
 Yeah.

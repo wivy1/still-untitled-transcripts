@@ -977,7 +977,7 @@ It had the best post credit, like during credit stuff I've seen in a long time,
 Like seven of them.
 
 [00:26:03] Will:  
-or something like that. That Stan Lee, the Stan Lee, when he popped up on the Planetoid, with those are those those guys are the Watchers, right? Okay, yeah.
+or something like that. That Stan Lee, the Stan Lee, when he popped up on the Planetoid, with those are those guys are the Watchers, right? Okay, yeah.
 
 [00:26:10] Adam:  
 Right. I can't. I can't.

@@ -155,10 +155,10 @@ his talk was wonderful, really, and off the top of his head too, which frankly b
 which makes me have more respect for comedians than ever before.
 
 [00:11:42] Adam:  
-Well, I told him I was like we were talking backstage, and I was like I was still working my talk this morning. Do you how how how long how late do you engage with the writing process? And he was like, " I am still doing it right here."
+Well, I told him I was like we were talking backstage, and I was like I was still working my talk this morning. Do you how long how late do you engage with the writing process? And he was like, " I am still doing it right here."
 
 [00:11:53] Kishore:  
-But how how have things been going down here?
+But how have things been going down here?
 
 [00:11:57] Norm:  
 Things been going great. I mean, so much. That's the other thing. Like, there's so much going on in the Bay Area this weekend. For all the how powerful yesterday was, you're here today, Kishore, wearing a Mayor McCheese cosplay and
@@ -236,7 +236,7 @@ I've done two incognitos, so I brought Totoro to display here.
 Yes,
 
 [00:14:45] Adam:  
-But yesterday there was another Totoro wandering around being being operated. It was built by and operated by a guy named Adam. And we found him, and he. We brought him back to the room, and Adam and I went out together as two Totoros.
+But yesterday there was another Totoro wandering around being operated. It was built by and operated by a guy named Adam. And we found him, and he. We brought him back to the room, and Adam and I went out together as two Totoros.
 
 [00:15:04] Kishore:  
 Totorai,
@@ -281,7 +281,7 @@ You've worn a lot of hot costumes.
 Yes.
 
 [00:17:28] Kishore:  
-How how did this stack up?
+How did this stack up?
 
 [00:17:29] Adam:  
 The Chewie isn't bad because the all the hair of the fur suit is latch hooked onto netting, so when I'm walking, I feel a cool breeze across my whole body. I'm also wearing Under Armour the cool garments, the ones that wick heat away from your body, and actually a couple years ago at one of my tours, the CEO of Under Armour came backstage, and we were talking about the micro dynamics of how that fabric is built that it wicks heat away. It's really cool. So that costume isn't that bad. The mask itself is totally hot as balls, and yeah, I pulled it off. I believe that even though it was like I wasn't in danger of getting heat stroke, I still lost two or three pounds in water weight in that 45 minutes.
@@ -413,10 +413,10 @@ That's amazing.
 And a keyboard hanging underneath.
 
 [00:21:36] Adam:  
-I haven't spoken to her since she did that. How, how did she find her first experience of doing a cosplay walk?
+I haven't spoken to her since she did that. How did she find her first experience of doing a cosplay walk?
 
 [00:21:42] Norm:  
-Great. It was like it wasn't intentionally in incognito, but it ended up being so because the computer blocks the sides of her face, and so people can't recognize her from the peripheral, even even looking straight on, because she's wearing makeup. There were many occasions she's not hiding. Many people. Cases where people walked up, took a photo, and then realized who she was,
+Great. It was like it wasn't intentionally in incognito, but it ended up being so because the computer blocks the sides of her face, and so people can't recognize her from the peripheral, even looking straight on, because she's wearing makeup. There were many occasions she's not hiding. Many people. Cases where people walked up, took a photo, and then realized who she was,
 
 [00:21:42] Adam:  
 yeah,

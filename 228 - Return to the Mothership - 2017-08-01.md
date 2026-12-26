@@ -221,7 +221,7 @@ A talent doing it in a smooth way. Like I feel like I can kind of notice when I 
 I think it was very impressive.
 
 [00:05:53] Adam:  
-So there's this thing I realized is that we have very good peripheral vision, but this the social contract is that if I'm not looking at you, I don't notice you. So you can still believe that I haven't picked you up on my radar if I'm looking 20 degrees off. But the fact is, is there are sometimes you've been in a restaurant where I was in a restaurant once where Richard Gere was eating dinner, and that was kind of like subsumed our table because it was Richard Gere, like right over there. He's totally amazing and hot and incredible actor, and we couldn't believe that he was there. I have experienced the smaller version of that with my level of fame, where I can tell people can't take their eyes off me, right? Like they're watching me, and I can pick it up. But the it gives me a little bit of a taste of what it's probably like to be a pretty girl, right? Where people are always like trying to smile at you in your periphery. And a friend of mine who is lovely, she said, " Yes, the hardest part for her was learning as a young girl, not as like you know 14, 15 years old, not to smile back." And because that was an invitation, and that look, this is a much deeper and more complex subject than than I am making it. But just suffice to say, my tiny little bit of notoriety gives me some inclination of what it's like to be lovely. There, that's my point.
+So there's this thing I realized is that we have very good peripheral vision, but this the social contract is that if I'm not looking at you, I don't notice you. So you can still believe that I haven't picked you up on my radar if I'm looking 20 degrees off. But the fact is, is there are sometimes you've been in a restaurant where I was in a restaurant once where Richard Gere was eating dinner, and that was kind of like subsumed our table because it was Richard Gere, like right over there. He's totally amazing and hot and incredible actor, and we couldn't believe that he was there. I have experienced the smaller version of that with my level of fame, where I can tell people can't take their eyes off me, right? Like they're watching me, and I can pick it up. But the it gives me a little bit of a taste of what it's probably like to be a pretty girl, right? Where people are always like trying to smile at you in your periphery. And a friend of mine who is lovely, she said, " Yes, the hardest part for her was learning as a young girl, not as like you know 14, 15 years old, not to smile back." And because that was an invitation, and that look, this is a much deeper and more complex subject than I am making it. But just suffice to say, my tiny little bit of notoriety gives me some inclination of what it's like to be lovely. There, that's my point.
 
 [00:07:16] Norm:  
 And creeped on.
@@ -506,7 +506,7 @@ Yeah.
 and that was every day last week, long days.
 
 [00:14:53] Simone:  
-It was a lot. It was like really long days. One call time was 4:30 a.m. Yeah. So, but it was so much. I felt. I mean, even though it took a lot of energy, it was also one of those projects that gives a lot of energy because I was really tired Friday, but just one night of sleep, I slept slept for 10, like 12 hours, and then I'm like, let's do it again.
+It was a lot. It was like really long days. One call time was 4:30 a.m. Yeah. So, but it was so much. I felt. I mean, even though it took a lot of energy, it was also one of those projects that gives a lot of energy because I was really tired Friday, but just one night of sleep, I slept for 10, like 12 hours, and then I'm like, let's do it again.
 
 [00:15:12] Adam:  
 I did so. I did the same thing yesterday. I slept until 11 a.m. and I haven't slept until 11 a.m. in probably 20 years.
@@ -779,7 +779,7 @@ yeah. I mean, like even just when I was at Silicon Valley Comic Con and on stage
 There is a lot of Star Trek.
 
 [00:24:33] Simone:  
-Yeah, there was a lot of Star Trek people in the audience, and they asked me like, " Who's your favorite?" Blah blah blah. I am like, I don't know. I need to, yeah, I need to educate myself in these, these areas.
+Yeah, there was a lot of Star Trek people in the audience, and they asked me like, " Who's your favorite?" Blah blah blah. I am like, I don't know. I need to, yeah, I need to educate myself in these areas.
 
 [00:24:47] Adam:  
 Understandable,
@@ -860,7 +860,7 @@ it's very heartwarming. There's a lot of heart in that series.
 Yeah, there really is. What's so What's coming up on Tested this week?
 
 [00:27:00] Norm:  
-We have the rest of our Comic Con videos coming up, including the last Incognito walks, some more booth tours. We just this week you had to watch this video, Adam. You were there for the unveiling unveiling of a magic wheelchair.
+We have the rest of our Comic Con videos coming up, including the last Incognito walks, some more booth tours. We just this week you had to watch this video, Adam. You were there for the unveiling of a magic wheelchair.
 
 [00:27:15] Adam:  
 Yes, oh my god, so inspiring!

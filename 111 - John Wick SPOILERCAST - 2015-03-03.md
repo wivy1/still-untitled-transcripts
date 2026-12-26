@@ -518,7 +518,7 @@ because
 of his like he never loses focus. It's almost like I love this word over the last couple of years, proprioception, right? Your ability to perceive what's going on around you, and if you watch old footage of Wayne Gretzky, the great one, playing hockey, you've never seen anyone with proprioception like that.
 
 [00:10:31] Will:  
-He always knows what's going on at every part part of the ice,
+He always knows what's going on at every part of the ice,
 
 [00:10:34] Adam:  
 every player on the ice, and what their trajectories are. And it watching John Wick shoot through that movie, watching Keanu's character shoot through the movie, is like that. It's like everywhere he goes, he knows exactly where everyone is.
@@ -872,7 +872,7 @@ Yeah,
 I didn't realize
 
 [00:20:04] Will:  
-they the kid misidentified the car. So he or maybe the maybe they got the wrong car for the movie. I don't know which one. But yeah, the kid, the when he speaks Russian back to the kid, I was like, oh wait, something else is happening here. Yeah. And then down down the road we go.
+they the kid misidentified the car. So he or maybe the maybe they got the wrong car for the movie. I don't know which one. But yeah, the kid, the when he speaks Russian back to the kid, I was like, oh wait, something else is happening here. Yeah. And then down the road we go.
 
 [00:20:22] Adam:  
 So delicious. I mean, it just all of that. My really really good friend of mine submits that one of the most efficient bits of storytelling in movie history is when John Cusack's character from Grosse Pointe Blank goes back to Grosse Pointe, Michigan. Goes to the cemetery, visits his dad's grave, pulls out a bottle of scotch, unscrews the top, and pours it on the grave.

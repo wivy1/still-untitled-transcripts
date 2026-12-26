@@ -1367,7 +1367,7 @@ the dirty universe, the
 dirty universe. They're built, everything's kludged together. I mean, and having worked on props from both. There was a lot of discussion at ILM. One of the key things we came up with as a descriptor for someone who was a model maker who might be working on one is in Star Trek, it's totally okay to have three identical greeblies next to each other, one, two, three in a row. In Star Wars, you would never do that. In Star Wars, it's one, two, a blank space where one fell off, and then a third one. It's always kludged, every bit of…
 
 [00:42:10] Will:  
-maintained versus versus found.
+maintained versus found.
 
 [00:42:13] Adam:  
 Right, utopian versus modded car culture from the '50s.
