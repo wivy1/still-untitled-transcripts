@@ -467,7 +467,7 @@ I understand.
 I was like, I could. I don't think I could drive it.
 
 [00:16:08] Norm:  
-No, he could, they could barely drive it.
+No, he could, they can barely drive it.
 
 [00:16:10] Will:  
 One person can drive it.

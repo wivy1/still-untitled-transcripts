@@ -845,7 +845,7 @@ Yeah.
 Those would probably be the best thing for me.
 
 [00:22:42] Will:  
-You can do Bluetooth though.
+I don't think you can do Bluetooth though.
 
 [00:22:43] Norm:  
 They sell
@@ -854,7 +854,7 @@ They sell
 no. They have those. They plug in.
 
 [00:22:45] Norm:  
-They sell wired earphones that go one. You can use one ear or just the other ear because there are two input, two output.
+They sell wired earphones that go one. You can use one ear or just the other ear because there are two input, two outputs.
 
 [00:22:53] Adam:  
 Right. Yeah. Notice that.

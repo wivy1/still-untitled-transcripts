@@ -740,7 +740,7 @@ Yes, Liev Schreiber.
 Liev Schreiber. I'm glad we teamwork that.
 
 [00:25:37] Adam:  
-Liev Schreiber, who is a real Vincent D'Onofrio analog as a terrific character actor who has also been a leading man in many many projects and is just a phenomenal crafts person as an actor. He's the star of Ray Donovan. He was Sabretooth in the Wolverine film. But if you're independent movie fan, Liev Schreiber's been in great things for 20 years. He's married to Naomi Watts.
+Liev Schreiber, who is a real Vincent D'Onofrio analog as a terrific character actor who has also been a leading man in many many projects and is just a phenomenal crafts person as an actor. He's the star of Ray Donovan. He was Sabretooth in the Wolverine film. But if you're an independent movie fan, Liev Schreiber's been in great things for 20 years. He's married to Naomi Watts.
 
 [00:26:04] Norm:  
 Yes.
