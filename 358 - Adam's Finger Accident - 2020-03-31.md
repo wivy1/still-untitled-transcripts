@@ -788,7 +788,7 @@ Oh yeah.
 I mean, it's terrible.
 
 [00:38:41] Will:  
-Toby's Toby's high pants, man. Oh.
+Toby's high pants, man. Oh.
 
 [00:38:45] Adam:  
 You got to see. You got to see Peter Krause's high pants in Sports Night. It's hilarious.

@@ -527,7 +527,7 @@ Well, that's awesome.
 Beyond this looks good and that looks good.
 
 [00:14:06] Will:  
-That sounds it sounds wonderful, and there's going to be a video. Yes,
+It sounds wonderful, and there's going to be a video. Yes,
 
 [00:14:10] Adam:  
 there's going to be a video, and it's not the last time we're going to visit the Met's collection.
