@@ -206,7 +206,7 @@ You try. You try to shake hands with the right hand. Touch your face with your l
 Yeah.
 
 [00:05:41] Norm:  
-Did you notice that you mentioned the trend of a lot of DSLRs and point and shoots midway through the tour?
+Did you notice that you mentioned the trend of a lot of DSLRs and point and shoots midway through the tour? Did that continue?
 
 [00:05:49] Adam:  
 That continued all the way through.

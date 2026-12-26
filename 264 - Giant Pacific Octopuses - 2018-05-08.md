@@ -290,10 +290,10 @@ That's a substantial because like previously we mostly just scrape on the surfac
 It's. I love the high low aspect of this because what they're doing to like send something to Mars to drill 16 feet into the surface is a gargantuan engineering feat. And yet you could also phrase it like we're going to drill no farther into Mars than your high school bedroom.
 
 [00:07:53] Will:  
-Yeah, and the
+Yeah.
 
 [00:07:54] Adam:  
-width of your high school bedroom.
+Than the width of your high school bedroom.
 
 [00:07:55] Will:  
 Look, look.

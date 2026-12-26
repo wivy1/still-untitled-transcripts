@@ -386,7 +386,7 @@ Nerds out there, or nerds sitting right next to me,
 Jeremy. Jeremy pointed that out to me this morning as I have a Mac shirt.
 
 [00:21:23] Kishore:  
-She just sat there with her face in there, or did she?
+Did she just sit there with her face in there, or did she?
 
 [00:21:26] Norm:  
 She had face paint.
