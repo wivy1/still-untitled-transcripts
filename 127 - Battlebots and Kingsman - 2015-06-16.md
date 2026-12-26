@@ -1022,7 +1022,7 @@ Right.
  Teamwork and teamwork becomes like here is an easy thread that you could have at the end. They never collaborate.
 
 [00:30:51] Adam:  
-No, they never did. You're right. You're. I totally agree with you. I can't disagree with any of that. I enjoyed sitting through this movie and watching it. I was like rousing all the way through. I totally agree. Those two are very, very bad.
+No, they never did. You're right. I totally agree with you. I can't disagree with any of that. I enjoyed sitting through this movie and watching it. I was like rousing all the way through. I totally agree. Those two are very, very bad.
 
 [00:31:03] Norm:  
 So just the missteps there, I think, soured the experience.
