@@ -1613,7 +1613,7 @@ If we don't get a podcast in before next week, I think we should get in.
 We should.
 
 [00:48:17] Adam:  
-We should get in whether we'll air next week.
+We should get another one here next week.
 
 [00:48:19] Norm:  
 Exactly. And you know. Could be a Star Wars discussion, or could just be a wrap up the end of the year and decade.
