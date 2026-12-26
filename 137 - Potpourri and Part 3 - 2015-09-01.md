@@ -716,7 +716,7 @@ billions, billions of people.
 They turned what used to be the moon into a ring of connected habitats around the yeah.
 
 [00:19:07] Norm:  
-From a structural standpoint, when you have a third of the book set basically, which has served the purpose of one being an epilogue and two, it could be its own book, and that's where you get a lot of the world building.
+From a structural standpoint, when you have a third of the book set basically, which has to serve the purpose of one being an epilogue and two, it could be its own book, and that's where you get a lot of the world building.
 
 [00:19:18] Adam:  
 And it could be the harbinger of the next set of books.

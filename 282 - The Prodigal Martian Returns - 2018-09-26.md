@@ -710,7 +710,7 @@ Hope it all fits.
 Yeah, no, it's all definitely going to fit. It's just it's making sure that I'm buttoned down on all the things. There's a ton of tiny details that, of course, I want to dial in and get right. So
 
 [00:19:44] Norm:  
-it's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you have you're just spending more time on that one part on that one when you're waiting for.
+it's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you're just spending more time on that one part when you're waiting for.
 
 [00:19:59] Adam:  
 Yep. Yeah. So I think I have what I have two days this week and three days next week. To wrap it all up. Oh
@@ -1076,7 +1076,7 @@ I think you actually - The Predator is the alt right of the Predator planet?
 Right, that's my question.
 
 [00:28:36] Norm:  
-The joke you're making is actually the reason these Predator movies don't feel great because the first film it was shrouded mystery. Like the reason the Predator is invisible isn't just because it's a cool effect; it's because they never want to show you what this monster looks like.
+The joke you're making is actually the reason these Predator movies don't feel great because the first film it was shrouded in mystery. Like the reason the Predator is invisible isn't just because it's a cool effect; it's because they never want to show you what this monster looks like.
 
 [00:28:50] Will:  
 Yeah,

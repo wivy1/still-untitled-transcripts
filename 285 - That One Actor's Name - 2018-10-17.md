@@ -437,7 +437,7 @@ Cabin in the Woods.
 He's also written a bunch of wonderful films.
 
 [00:10:06] Norm:  
-He wrote, co-wrote The Martian, the screenplay. He is big producer on the first season of Daredevil, which we all love.
+He wrote, co-wrote The Martian, the screenplay. He is a big producer on the first season of Daredevil, which we all love.
 
 [00:10:13] Will:  
 Did he work on Lost?
