@@ -236,7 +236,7 @@ there was no scoundrel in the prequels,
 no scoundrel, nobody to hold the plot up for its own ridicule,
 
 [00:05:18] Will:  
-and the aliens were less less approachable, they felt less human,
+and the aliens were less approachable, they felt less human,
 
 [00:05:22] Adam:  
 exactly. So Chewbacca, we should when you know if we're talking about creature effects, Chewbacca was built by one of the early mid-century gods of makeup effects, Stuart Freeborn, who also built Yoda
