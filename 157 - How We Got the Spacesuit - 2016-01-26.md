@@ -662,7 +662,10 @@ Yep.
 And Norm was just showing me some of the preliminary photogrammetry extractions of the data that we've got.
 
 [00:25:27] Unknown speaker:  
-It looks pretty darn good. Super cool. You can get amazing stuff out of that.
+It looks pretty darn good. Super cool.
+
+[00:25:28] Will:  
+You can get amazing stuff out of that.
 
 [00:25:29] Adam:  
 It's. I'm really, really excited about starting to 3D print some of this stuff and starting to do paint treatments. Frank has found one of the cool things about the Martian suits. Always, how to make something look weathered is difficult. I was talking like Yoda.
