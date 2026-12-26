@@ -215,7 +215,7 @@ Yeah, well, the signal’s strong. It's not me, personally.
 We’re not, right?
 
 [00:11:53] Dave Miller:  
-I know who doesn't.
+I know who does it.
 
 [00:11:55] Will:  
 I should have, yeah. Look at scientists.
