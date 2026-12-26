@@ -458,7 +458,7 @@ just you and Joey.
 Because well, we're sitting at dinner one night and he's drinking a wine and he's talking about it and then he reveals that he worked in a wine a couple of different wineries. I Joey is like one of the most rounded Renaissance people I've ever met, but he's super quiet about it. So you have to kind of pull every one of his skills and pieces of knowledge out of him.
 
 [00:13:06] Will:  
-Joey also, I think, spent a year working as a the Pink Ranger.
+Joey also, I think, spent a year working as the Pink Ranger.
 
 [00:13:12] Norm:  
 What? In his youth,

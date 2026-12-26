@@ -338,7 +338,7 @@ and it was back before it was on demand. It was at that ripe time where TV shows
 You didn't buy stuff; you recorded it on TV.
 
 [00:09:54] Norm:  
-Exactly, you recorded it, so you'd in syndication 178 episodes. You'd watch, and if you missed a night, you'd have to wait till the next cycle of syndication to watch that episode.
+Exactly, you recorded it, so in syndication, 178 episodes. You'd watch, and if you missed a night, you'd have to wait till the next cycle of syndication to watch that episode.
 
 [00:10:03] Will:  
 I just. I remember " Best of Both Worlds," the first part of the Locutus two parter, and like that aired in May, I think. And then we had to wait all summer.

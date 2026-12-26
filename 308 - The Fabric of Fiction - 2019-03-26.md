@@ -1472,10 +1472,10 @@ And even though I have all this stuff digitally, when I'm actually working on a 
 Often we'll come in and there'll be like a million pieces of paper out on the pool table.
 
 [00:47:02] Adam:  
-And I mean, another thing that I often do is I'll print things in one one one to one scale. So I do a lot of Photoshop work, making sure that I've sized the photo so that when I have the hard copy, it's exactly the size of what I need to build.
+And I mean, another thing that I often do is I'll print things in one to one scale. So I do a lot of Photoshop work, making sure that I've sized the photo so that when I have the hard copy, it's exactly the size of what I need to build.
 
 [00:47:15] Max:  
-So when you're working on a project, you have your reference images, and you've kind of broken it into chunks in your just mentally in terms of knowing where you're going to start.
+So when you're working on a project, you have your reference images, and you've kind of broken it into chunks just mentally in terms of knowing where you're going to start.
 
 [00:47:23] Adam:  
 Yeah.

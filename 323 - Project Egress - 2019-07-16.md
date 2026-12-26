@@ -176,7 +176,7 @@ Yeah.
 He's like, I didn't know this was that hard, and it's like it's beautiful. Every single one of these mechanical pieces. If you wanted to make a working hatch from his drawing, I believe you almost could.
 
 [00:08:42] Jen Schachter:  
-Oh, you absolutely could. I mean, he put all of the tolerances there for machining, and if you go, I mean, you can download this fully functioning model. It's a Fusion 360 file, and the entire every single mechanism articulates the latches set off all the linkages all the way around the door and
+Oh, you absolutely could. I mean, he put all of the tolerances there for machining, and if you go, I mean, you can download this fully functioning model. It's a Fusion 360 file, and every single mechanism articulates the latches set off all the linkages all the way around the door and
 
 [00:08:59] Adam:  
 The gearbox. He put he tweeted the gearbox the other day. He managed to reach out to the Smithsonian and find, in conjunction with them, one of the original mechanical drawings of the gearbox and built it actually. I mean, it's jaw dropping.
