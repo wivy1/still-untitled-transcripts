@@ -56,11 +56,11 @@ Episode URL: https://www.youtube.com/watch?v=tOPacgIAOuE
 
 [00:02:26] Simone: Oh.
 
-[00:01:26] Adam: where he met his future wife that night.
+[00:02:26] Adam: where he met his future wife that night.
 
-[00:01:26] Simone: Oh, really?
+[00:02:28] Simone: Oh, really?
 
-[00:01:26] Unknown speaker: That's a good story.
+[00:02:29] Unknown speaker: That's a good story.
 
 [00:02:30] Simone: Wow.
 

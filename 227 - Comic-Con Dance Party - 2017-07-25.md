@@ -176,7 +176,7 @@ Episode URL: https://www.youtube.com/watch?v=XJ7mV9iVXF8
 
 [00:07:32] Norm: Mm.
 
-[00:07:06] Adam: because it's 99. They don't have the megapixels.
+[00:07:33] Adam: because it's 99. They don't have the megapixels.
 
 [00:07:36] Norm: Not even a DSLR. It’s an SLR.
 
@@ -616,7 +616,7 @@ Episode URL: https://www.youtube.com/watch?v=XJ7mV9iVXF8
 
 [00:26:36] Adam: Yeah.
 
-[00:26:15] Norm: And this year, their big display was going to be a sixth scale Enterprise D bridge.
+[00:26:36] Norm: And this year, their big display was going to be a sixth scale Enterprise D bridge.
 
 [00:26:42] Adam: I did hear about this. So a sixth scale Enterprise D bridge. That means it fits 12 inch figures.
 

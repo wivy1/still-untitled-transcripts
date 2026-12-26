@@ -514,7 +514,7 @@ Episode URL: https://www.youtube.com/watch?v=RxII4cHg9pc
 
 [00:28:52] Kevin: Another one is screwdrivers. If you are gonna have a screwdriver, have a ratcheting screwdriver. It's like you know.
 
-[00:29:00] Will: Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big bigs Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. it goes back in.
+[00:29:00] Will: Now I have to talk about this. Okay, my favorite screwdriver in the world, like my 99% of the time screwdriver is the cheap four head, big big Phillips, small Phillips, big flat, small flat from Ace. Okay you flip the handle around, pop it out. it goes back in.
 
 [00:29:16] Adam: When you pull the bits out, it's perfect for hose clamps.
 

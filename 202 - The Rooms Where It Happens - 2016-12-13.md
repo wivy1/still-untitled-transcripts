@@ -804,7 +804,9 @@ Episode URL: https://www.youtube.com/watch?v=WODlxJdBW_U
 
 [00:34:33] Norm: There's a lot to talk about. We have a lot of great stuff on the site this week. We are finally publishing the completed build, Adam's Strandbeest build from the Exploratorium this past summer.
 
-[00:34:42] Norm then Adam: I can look forward to that. I can't wait for you guys to see this.
+[00:34:42] Norm: I can look forward to that.
+
+[00:34:42] Adam: I can't wait for you guys to see this.
 
 [00:34:43] Norm: on the site. In addition to not this most recent visit to the White House, but previously when you went to the White House South by South Lawn event, some videos from there are also going to be popping up on the site this week. So a lot of content throughout the rest of the year, and I think we're going to kick off next year with some exciting stuff from our trip from to Australia.
 

@@ -394,7 +394,7 @@ Episode URL: https://www.youtube.com/watch?v=uO82pLisKA0
 
 [00:13:31] Will: Wow.
 
-[00:13:12] Adam: We did.
+[00:13:31] Adam: We did.
 
 [00:13:32] Will: So did he come here?
 

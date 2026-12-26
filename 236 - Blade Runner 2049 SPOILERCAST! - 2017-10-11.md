@@ -794,9 +794,9 @@ Episode URL: https://www.youtube.com/watch?v=o5Gw3cAh41A
 
 [00:34:50] Norm: and but the same movement, and then he dies.
 
-[00:35:09] Will: I, okay, okay, I can go along with that. Going back
+[00:35:09] Will: I, okay, okay, I can go along with that.
 
-[00:35:13] Norm: to the Joi thing, she says. I love you, early in the film, and he says you don't have to say that because
+[00:35:12] Norm: Going back to the Joi thing, she says. I love you, early in the film, and he says you don't have to say that because
 
 [00:35:19] Adam: she says I love being here with you or something like that. She doesn’t say I love you
 

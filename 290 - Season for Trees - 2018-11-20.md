@@ -202,7 +202,7 @@ Episode URL: https://www.youtube.com/watch?v=L9K_IBjkaKI
 
 [00:08:09] Adam: right?
 
-[00:08:09] Will: Because they just show up at like six o'clock in the morning, ready to cut a tree, and then they get about halfway through cutting down a tree I don't want to cut a tree. Is anybody here cut a tree for me? And that was where I came in. Nice, it was a good time.
+[00:08:09] Will: Because they just show up at like six o'clock in the morning, ready to cut a tree, and then they get about halfway through cutting down a tree I don't want to cut a tree. Is there anybody here who can cut a tree for me? And that was where I came in. Nice, it was a good time.
 
 [00:08:41] Adam: It's a good job for a kid.
 

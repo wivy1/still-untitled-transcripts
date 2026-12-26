@@ -576,7 +576,7 @@ Episode URL: https://www.youtube.com/watch?v=nfjS1_-AQgo
 
 [00:23:41] Will: I love that it pulled it like he went through and pulled in everything from like the original his original Batman theme.
 
-[00:00:00] Unknown speaker: That was cool.
+[00:23:46] Unknown speaker: That was cool.
 
 [00:23:46] Norm: I think that he was unabashed about the fact that even though not within the same continuity, you can pull a John Williams theme and put it in a Zack Snyder movie.
 

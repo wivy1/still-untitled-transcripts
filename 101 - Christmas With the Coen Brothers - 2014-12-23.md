@@ -306,11 +306,11 @@ Episode URL: https://www.youtube.com/watch?v=SHHethbV3_E
 
 [00:09:03] Will: $10 a month,
 
-[00:09:04] Norm: and it's all kids. Like they make it so easy because it was advertised in comic books and Boys Life magazine for kids to sign up for these things and not. It's just the in-app purchases today. That's what it was. Magazine ads and mail order stuff was the in app purchase of 20 years
+[00:09:04] Norm: and it's all kids. Like they make it so easy because it was advertised in comic books and Boys Life magazine for kids to sign up for these things and not. It's just the in-app purchases today. That's what it was. Magazine ads and mail order stuff was the in app purchase of 20 years ago.
 
-[00:09:18] Will: ago. I think in app, I think the in app purchases are worse
+[00:09:18] Will: I think in app, I think the in app purchases are worse though.
 
-[00:09:21] Adam: though. Oh, I agree that they're worse.
+[00:09:21] Adam: Oh, I agree that they're worse.
 
 [00:09:22] Will: They're hitting psychological levers.
 
