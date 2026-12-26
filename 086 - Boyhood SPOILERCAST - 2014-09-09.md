@@ -662,7 +662,7 @@ people never really. I mean, they didn't promote it at all. IFC paid for it. The
 When he started this, he was coming off of Gattaca, probably right.
 
 [00:14:55] Adam:  
-Yeah, yeah, oh yeah. [unclear: It’s earlier. I think later.]
+Yeah, yeah, oh yeah. I think it's earlier. I think later.
 
 [00:14:58] Will:  
 Gattaca was late '90s, but this was this wasn't too far off of like peak Ethan Hawke,

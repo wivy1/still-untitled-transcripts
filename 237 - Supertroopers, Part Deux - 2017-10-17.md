@@ -632,7 +632,7 @@ But I guess that does it for this week.
 One last thing: I tweeted about this yesterday. There's a young girl who handmade her own Totoro costume from the designs from my one-day build using a lot of the same techniques, and she knocked it out of the park. I tweeted about it yesterday. Just check my Twitter feed because I love this, and I said this. I think the next, I'm not sure I'm able to make it to Silicon Valley Comic Con next year because of the spring tour, but definitely I'll be at San Diego Comic Con, and I really want to say this: Studio Ghibli cosplayers, let's have a meetup at San Diego Comic Con. All the Kikis and the Princess Mononokees, all the Totoros, the No Faces, the Cat Buses. I want to have a Big Studio Ghibli meetup because there's so much love for these costumes and for these franchises. Come on, you.
 
 [00:26:28] Norm:  
-[unclear: I don’t think / The] Wind Rises? Zero airplane.
+I don't know, The Wind Rises? Zero airplane.
 
 [00:26:33] Adam:  
 Yeah, yeah. So that's just I'm just putting that out there.

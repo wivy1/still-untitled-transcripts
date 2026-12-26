@@ -1073,7 +1073,7 @@ aren't you just taking an inch and a half section out of the middle of the beach
 But it's empty in the middle.
 
 [00:24:15] Adam:  
-[unclear: No, it’s empty / No, I’m left]. I'm removing the core.
+No, it’s empty. I'm removing the core.
 
 [00:24:17] Will:  
 Okay.

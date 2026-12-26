@@ -1205,7 +1205,7 @@ great. Yeah,
 yeah.
 
 [00:34:27] Norm:  
-Okay, that's a good place to [unclear: stop / start].
+Okay, that's a good place to stop.
 
 [00:34:27] Will:  
 Yeah.

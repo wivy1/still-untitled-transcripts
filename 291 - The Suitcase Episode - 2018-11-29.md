@@ -728,7 +728,7 @@ I just hope he's not the first one. That's all.
 You want some great steps for mankind?
 
 [00:20:11] Adam:  
-I do. I want [unclear: emotion / Motion]. I want. I'd rather. Yeah, it's got to be on behalf of humanity.
+I do. I want emotion. I want. I'd rather. Yeah, it's got to be on behalf of humanity.
 
 [00:20:16] Norm:  
 The best of us.

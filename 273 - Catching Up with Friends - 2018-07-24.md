@@ -695,7 +695,7 @@ Yes,
 and I caught glimpses. People who followed our friends Tom Spina and Fon Davis and Michael McMaster on Instagram.
 
 [00:20:01] Adam:  
-[unclear: I think the contribution / I did a Titan contribution] to Fon Davis's ship.
+I did a tiny contribution to Fon Davis's ship.
 
 [00:20:03] Norm:  
 The theme for this year is Star Wars, and they're building half dozen, basically Star Wars inspired wheelchairs that are fully decked out.
