@@ -458,10 +458,10 @@ so I I try to separate birthday and Christmas. So I go.
 You've suffered your whole life on that one.
 
 [00:22:49] Kayte:  
-I have.
+I have. It's
 
-[00:22:51] Kayte, then Adam:  
-It's buy Kayte two presents. Don't be a cheapskate.
+[00:22:51] Adam:  
+Buy Kayte two presents. Don't be a cheapskate.
 
 [00:22:54] Kayte:  
 And don't go out of town until the 23rd, because it's really hard to hang out with people. Like, oh, I'm going to get together for my birthday, and everybody's like, I'm on the East Coast. I’m here,

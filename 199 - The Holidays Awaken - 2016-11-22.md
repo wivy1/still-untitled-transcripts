@@ -430,7 +430,7 @@ Thank you. And we had a wonderful New Year's at the apartment that we that I had
 [00:09:52] Unknown speaker:  
 Wow.
 
-[00:09:32] Adam:  
+[00:09:52] Adam:  
 at the Metreon.
 
 [00:09:53] Will:  

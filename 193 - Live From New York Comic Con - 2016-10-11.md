@@ -793,8 +793,11 @@ Excellent.
 [00:22:45] Norm:  
 Some projects.
 
-[00:22:55] Adam / Norm:  
-Are you going to get any time to do a photo photo collection here? Oh no, I got to fly back.
+[00:22:55] Adam:  
+Are you going to get any time to do a photo collection here?
+
+[00:22:58] Norm:  
+Oh no, I got to fly back.
 
 [00:23:00] Adam:  
 You're on a red eye in four hours.
@@ -808,8 +811,11 @@ Jesus Christ, that's crazy.
 [00:23:04] John Scalzi:  
 I will. I will pray for you.
 
-[00:23:07] Adam / Norm:  
-All right. Thanks a lot. Bye guys. We'll see you guys next time.
+[00:23:07] Adam:  
+All right. Thanks a lot.
+
+[00:23:08] Adam / Norm:  
+Bye guys. We'll see you guys next time.
 
 [00:23:08] Norm:  
 and we'll see you next week.

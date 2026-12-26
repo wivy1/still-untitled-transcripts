@@ -472,13 +472,13 @@ so prosthetics.
 [00:13:04] Will:  
 So when you say appliance, do you mean the whole makeup, or do you just mean like if somebody needs bigger cheekbones and the dots in the forehead from Star Trek or whatever?
 
-[00:13:04] Frank:  
+[00:13:12] Frank:  
 It’s any of those things.
 
-[00:00:00] Unknown speaker:  
+[00:13:13] Unknown speaker:  
 Is it the whole thing?
 
-[00:13:04] Will:  
+[00:13:13] Will:  
 It could be any
 
 [00:13:14] Adam:  

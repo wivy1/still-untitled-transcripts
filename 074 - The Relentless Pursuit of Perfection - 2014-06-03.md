@@ -574,7 +574,7 @@ which is
 [00:19:40] Unknown speaker:  
 Think about that.
 
-[00:18:37] Adam:  
+[00:19:40] Adam:  
 it wouldn't exist without model making.
 
 [00:19:42] Unknown speaker:  

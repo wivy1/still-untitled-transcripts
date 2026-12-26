@@ -676,10 +676,10 @@ Right.
 [00:21:58] Andy:  
 It's like oh we move to the moon to escape persecution. I'm like if you can afford to go to the moon, you're not the persecuted.
 
-[00:21:33] Unknown speaker (Adam or Andy):  
+[00:22:06] Unknown speaker (Adam or Andy):  
 Okay. True.
 
-[00:21:33] Andy:  
+[00:22:08] Andy:  
 So, anyway, I get.
 
 [00:22:10] Adam:  

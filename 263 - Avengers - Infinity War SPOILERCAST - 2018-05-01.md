@@ -391,11 +391,8 @@ I would like people who saw it twice this week to raise their hands. Norm,
 [00:12:23] Will:  
 I didn't make it twice.
 
-[00:12:24] Adam:  
-I actually went.
-
-[00:00:00] Unknown speaker:  
-See you tomorrow morning.
+[00:12:25] Adam:  
+I actually went out in the morning.
 
 [00:12:27] Norm:  
 Yeah, so we'll do what we typically do in like.

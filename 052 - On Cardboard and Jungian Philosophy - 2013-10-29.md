@@ -253,9 +253,6 @@ also shocking.
 [00:08:37] Adam:  
 My teacher, I hope he's listening. Gary Benton was a fantastic mentor in high school. He was still at my high school when I visited it seven or eight years ago, and that's 30 years on. He let me try everything that I wanted to try, and gave me enough structure and enough looseness that I really did get to kind of stretch my wings. And somewhere in my junior year, the beginning of the junior year, my other art teacher, Diane Masumian. Gave us a project to build something out of corrugated cardboard and only corrugated cardboard, no paint, no nothing, just cardboard.
 
-[00:00:00] Unknown speaker:  
-Just cardboard.
-
 [00:09:16] Adam:  
 And I told my dad that was my assignment, and he literally like turned the car around and drove me to the art store near our house and bought me 10 36 by 48 inch sheets of corrugated cardboard.
 

@@ -298,8 +298,11 @@ Oh no, what they went through to find him was really significant. Now I'm fascin
 [00:11:33] Will:  
 The guy with no face.
 
-[00:11:34] Will, then Adam:  
-That one? Well, there's I I can't I think Spook Country is the one where they're tracking down the money, the container full of money.
+[00:11:34] Will:  
+That one?
+
+[00:11:35] Adam:  
+Well, there's I can't I think Spook Country is the one where they're tracking down the money, the container full of money.
 
 [00:11:41] Will:  
 Yeah, it's the yeah,
