@@ -365,7 +365,7 @@ Oh, they go actor's choice.
 I don't know. I have no idea.
 
 [00:08:41] Norm:  
-Yeah, it's all interesting behind the scenes on the production of this you know four hour broadcast that makes it fascinating.
+Yeah, there's a lot of interesting behind the scenes on the production of this you know four hour broadcast that makes it fascinating.
 
 [00:08:48] Will:  
 This is the first year in a long time that I'd seen the majority of the Best Picture nominees.

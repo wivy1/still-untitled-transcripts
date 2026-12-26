@@ -197,7 +197,7 @@ Nice.
 the people, what they would their holiday parties but it was fascinating.
 
 [00:06:44] Adam:  
-half dress Klingons.
+half dressed Klingons.
 
 [00:06:46] Norm:  
 Yeah, I mean you know it was just like
