@@ -106,16 +106,16 @@ what if it's all the matrix?
 [00:01:55] Will:  
 What if Avogadro's constant Avogadro's number was off by one? And you get to like the Planck constant.
 
-[00:01:55] Adam:  
+[00:02:03] Adam:  
 Right.
 
-[00:01:55] Will:  
+[00:02:04] Will:  
 Like our universe exists as it is because the the Planck constant is the Planck constant,
 
-[00:01:55] Adam:  
+[00:02:07] Adam:  
 right?
 
-[00:01:55] Will:  
+[00:02:08] Will:  
 Or maybe it's the other way around. Maybe we don't know. Maybe the Planck constant is why the yeah. I don't know.
 
 [00:02:12] Adam:  

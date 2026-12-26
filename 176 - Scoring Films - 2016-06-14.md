@@ -715,19 +715,19 @@ Okay,
 [00:18:45] Adam:  
 $50 a piece.
 
-[00:18:45] Norm:  
+[00:18:46] Norm:  
 Perfect.
 
-[00:18:45] Will:  
+[00:18:46] Will:  
 Cool.
 
-[00:18:45] Adam:  
+[00:18:47] Adam:  
 $48 a piece. Um, yeah, so they have a Y-wing fighter that is actually almost precisely the scale of the one I scratch built for Galoob Toys way back in the day.
 
-[00:18:45] Will:  
+[00:18:57] Will:  
 Wow.
 
-[00:18:45] Adam:  
+[00:18:57] Adam:  
 Um, they
 
 [00:18:58] Will:  

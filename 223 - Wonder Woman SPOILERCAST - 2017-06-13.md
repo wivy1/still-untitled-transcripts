@@ -766,10 +766,10 @@ Yes.
 [00:29:34] Norm:  
 Which is not explicitly said, but it's the one that yeah, and the one that feels the most and the one that's most angered by by her death. And also the time like. These these Amazons are immortal, right? They're the whole pretext that it's you know it's a flashback from modern day. So her training is could be centuries.
 
-[00:29:34] Adam:  
+[00:29:54] Adam:  
 Right.
 
-[00:29:34] Norm:  
+[00:29:54] Norm:  
 It doesn't. It's not 20 years. It's enough time to be a true warrior to read all these texts to learn all these languages, and
 
 [00:30:03] Adam:  

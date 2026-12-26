@@ -181,22 +181,22 @@ Happy trails.
 [00:03:04] Will:  
 No pants, guys.
 
-[00:03:04] Norm:  
+[00:03:05] Norm:  
 It will.
 
-[00:03:04] Will:  
+[00:03:06] Will:  
 Speaking of trails, what?
 
-[00:03:04] Adam:  
+[00:03:09] Adam:  
 No.
 
-[00:03:04] Norm:  
+[00:03:10] Norm:  
 Speaking of trails.
 
-[00:03:04] Will:  
+[00:03:10] Will:  
 I finally have seen the hateful eight.
 
-[00:03:04] Adam:  
+[00:03:12] Adam:  
 Ah,
 
 [00:03:12] Norm:  

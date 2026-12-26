@@ -697,13 +697,13 @@ quiet podcast.
 [00:20:01] Norm:  
 We also like taking recommendations from. From you guys,
 
-[00:20:01] Adam:  
+[00:20:03] Adam:  
 absolutely.
 
-[00:20:01] Norm:  
+[00:20:04] Norm:  
 What have you been enjoying reading, watching, listening to? Again, there's so much good stuff to go go around.
 
-[00:20:01] Will:  
+[00:20:10] Will:  
 Yeah. Okay, we'll see you guys next week. Thanks for watching. Like us on YouTube, Facebook, iTunes podcast, all the places you can. Just press that thumbs up or the thumb. It's fine. We love feedback. See you guys
 
 [00:20:22] Adam:  

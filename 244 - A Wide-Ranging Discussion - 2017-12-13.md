@@ -628,16 +628,16 @@ Those little monkeys?
 [00:19:10] Will:  
 Those things were popular a little bit last year. It was Hatchimals, which was the those animals that come in an egg, and then it's on a base and it rotates, and the beak pops in and out, and it actually chisels the eggshell away.
 
-[00:19:10] Adam:  
+[00:19:22] Adam:  
 Oh, it does!
 
-[00:19:10] Will:  
+[00:19:23] Will:  
 It was an amazing toy.
 
-[00:19:10] Adam:  
+[00:19:25] Adam:  
 Wow!
 
-[00:19:10] Will:  
+[00:19:25] Will:  
 Utterly bereft of anything to do with it once it's come out of the egg. So it's fun for 45 minutes on Christmas morning, and then it's like a really expensive tamagotchi.
 
 [00:19:33] Adam:  

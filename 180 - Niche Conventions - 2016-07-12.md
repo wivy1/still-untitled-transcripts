@@ -1081,16 +1081,16 @@ I went to Target. I found the guns. I yeah painted them black and gray. They loo
 [00:27:56] Norm:  
 I also feel like ahead of the movie's release, because once the movie's out there, like the amount of information just explodes exponentially.
 
-[00:27:56] Rebecca:  
+[00:28:04] Rebecca:  
 Yeah.
 
-[00:27:56] Norm:  
+[00:28:05] Norm:  
 Right. So the hunt is maybe more fun.
 
-[00:27:56] Rebecca:  
+[00:28:07] Rebecca:  
 Yeah.
 
-[00:27:56] Norm:  
+[00:28:07] Norm:  
 Before the movie comes out, because only a known quantity of like the official press images.
 
 [00:28:12] Adam:  

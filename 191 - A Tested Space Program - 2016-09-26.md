@@ -328,10 +328,10 @@ Okay.
 [00:12:52] Adam:  
 There'll be another mission, I think, in December, and another major gallery mission in January.
 
-[00:12:52] Norm:  
+[00:13:00] Norm:  
 Okay.
 
-[00:12:52] Adam:  
+[00:13:01] Adam:  
 And we, the YBCA, actually impromptu did a Facebook live stream of the landing of the mission on Saturday, and 65,000 people. Tuned in,
 
 [00:13:11] Norm:  

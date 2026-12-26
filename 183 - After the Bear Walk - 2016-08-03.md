@@ -301,16 +301,16 @@ Oh, you did!
 [00:07:58] Adam:  
 From a member of the practical effects crew on The Revenant.
 
-[00:07:58] Norm:  
+[00:08:01] Norm:  
 Oh.
 
-[00:07:58] Adam:  
+[00:08:02] Adam:  
 And she said we all loved your bear.
 
-[00:07:58] Norm:  
+[00:08:04] Norm:  
 Oh, wonderful!
 
-[00:07:58] Adam:  
+[00:08:05] Adam:  
 Here's some pictures of the blue upholstery foam bear head we strapped to our stunt man
 
 [00:08:10] Unknown speaker:  
@@ -1183,10 +1183,10 @@ Who reads it?
 [00:30:46] Adam:  
 It's a full cast recording.
 
-[00:30:46] Will:  
+[00:30:49] Will:  
 Ooh.
 
-[00:30:46] Adam:  
+[00:30:50] Adam:  
 So you get it's multiple players reading it. The guy that does Shadow is incredible. It's wonderful. That's actually I went back and forth reading the book and listening to that cast.
 
 [00:31:02] Norm:  

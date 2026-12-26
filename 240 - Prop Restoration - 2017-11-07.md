@@ -76,10 +76,10 @@ Yeah,
 [00:03:19] Unknown speaker:  
 Jon Berg.
 
-[00:03:19] Adam:  
+[00:03:20] Adam:  
 Yeah.
 
-[00:03:19] Tom Spina:  
+[00:03:20] Tom Spina:  
 like, oh, yeah. There's so many guys. You go back and look at these old Halloween shows that Bob would do, and they're just littered with these people who would become amazing effects industry leaders. Yeah. So restoration - I've got a great crew of people in New York with me that now restore stuff. We make things. We make big styrofoam things, like a giant 20-foot Statue of Liberty bust we did.
 
 [00:03:47] Adam:  

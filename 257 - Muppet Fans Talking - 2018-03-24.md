@@ -679,7 +679,7 @@ Yeah,
 [00:21:57] Will:  
 but if you look at what like the technological advances that we have now versus we had then the TV monitoring rigs that they used to do the puppeteering were phenomenally expensive back then. But the sets were tiny, like they're small sets.
 
-[00:21:57] Adam:  
+[00:22:12] Adam:  
 Really?
 
 [00:22:25] Will:  

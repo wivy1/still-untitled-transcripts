@@ -100,16 +100,16 @@ And it's Ridley has directed some of the most important special effects science 
 [00:03:28] Will:  
 I was, I mean, it's early to judge.
 
-[00:03:28] Adam:  
+[00:03:31] Adam:  
 I agree. I agree.
 
-[00:03:28] Will:  
+[00:03:33] Will:  
 I enjoyed the film immensely.
 
-[00:03:28] Adam:  
+[00:03:34] Adam:  
 I really did.
 
-[00:03:28] Will:  
+[00:03:36] Will:  
 It was what I. It was what I. As somebody who was a fan of the book, it was exactly what I wanted. I don't know how well it stands for somebody who hasn't read the book.
 
 [00:03:44] Adam:  
@@ -976,13 +976,13 @@ And that look on his face, that communication is happening. That is that connect
 [00:32:19] Adam:  
 There is one joke I've said a couple of dirty jokes to talk about. One is that he hadn't showered in over a year when they got him, and he goes, " What is this line?" He says in the book, " Apparently, I smell like a skunk took a shit in a pair of sweat socks."
 
-[00:32:19] Norm:  
+[00:32:33] Norm:  
 Yeah.
 
-[00:32:19] Will:  
+[00:32:35] Will:  
 That’s pretty good.
 
-[00:32:19] Adam:  
+[00:32:36] Adam:  
 The other thing is, is that now we're going to actually say some curses here. So, kids, stop listening.
 
 [00:32:41] Will:  

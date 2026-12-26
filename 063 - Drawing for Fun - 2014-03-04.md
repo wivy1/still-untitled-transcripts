@@ -19,13 +19,13 @@ and I am Norm.
 [00:00:11] Will:  
 Oh, you didn't tell me we weren't doing contractions this time, guys.
 
-[00:00:11] Adam:  
+[00:00:13] Adam:  
 Welcome, Earthlings.
 
-[00:00:11] Will:  
+[00:00:15] Will:  
 Hello, and welcome to Moviefone.
 
-[00:00:11] Adam:  
+[00:00:17] Adam:  
 I am the Stranger in This Land.
 
 [00:00:19] Will:  
@@ -535,13 +535,13 @@ Yeah. So I like to foment the obsessions, and I do this in lots of different way
 [00:09:31] Will:  
 It's breathtaking. I mean, both the diagrams and sketches and the plans, as well as the actual
 
-[00:09:31] Norm:  
+[00:09:38] Norm:  
 Not quite. So as you accumulate,
 
-[00:09:31] Will:  
+[00:09:39] Will:  
 finishing, yeah,
 
-[00:09:31] Norm:  
+[00:09:40] Norm:  
 photos, screenshots,
 
 [00:09:42] Adam:  

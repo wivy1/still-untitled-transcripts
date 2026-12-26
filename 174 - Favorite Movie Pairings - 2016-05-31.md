@@ -1156,16 +1156,16 @@ A literal once in a lifetime kind of moment.
 [00:23:41] Will:  
 It was really cool to see the reaction of people to the even the small chunk of one that they had at Maker Faire.
 
-[00:23:41] Adam:  
+[00:23:47] Adam:  
 Yeah,
 
-[00:23:41] Will:  
+[00:23:47] Will:  
 and it's not the first time Strandbeest inspired design has been at Maker Faire. Because,
 
-[00:23:41] Adam:  
+[00:23:50] Adam:  
 No, not at all.
 
-[00:23:41] Will:  
+[00:23:51] Will:  
 We interviewed somebody last year or the year before that built like Burning Man walking houses that used a Strandbeest locomotion thing.
 
 [00:23:58] Norm:  

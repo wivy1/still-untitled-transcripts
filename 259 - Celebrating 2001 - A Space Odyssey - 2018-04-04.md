@@ -586,22 +586,22 @@ No,
 [00:15:04] Norm:  
 well,
 
-[00:15:04] Adam:  
+[00:15:05] Adam:  
 did you?
 
-[00:15:04] Norm:  
+[00:15:06] Norm:  
 There were two people who may have done a race
 
-[00:15:04] Adam:  
+[00:15:08] Adam:  
 Oh.
 
-[00:15:04] Norm:  
+[00:15:09] Norm:  
 off in the distance.
 
-[00:15:04] Adam:  
+[00:15:10] Adam:  
 Okay,
 
-[00:15:04] Norm:  
+[00:15:11] Norm:  
 yeah, and
 
 [00:15:12] Adam:  
@@ -886,10 +886,10 @@ Oh,
 [00:22:34] Adam:  
 on the computer screen, like in high con,
 
-[00:22:34] Norm:  
+[00:22:37] Norm:  
 sure,
 
-[00:22:34] Adam:  
+[00:22:37] Adam:  
 high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire. Oh my
 
 [00:23:03] Will:  

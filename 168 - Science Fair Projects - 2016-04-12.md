@@ -148,13 +148,13 @@ really?
 [00:04:07] Will:  
 Yeah.
 
-[00:04:07] Norm:  
+[00:04:08] Norm:  
 If you brought a volcano
 
-[00:04:07] Will:  
+[00:04:09] Will:  
 Okay.
 
-[00:04:07] Norm:  
+[00:04:10] Norm:  
 to a science to a fair where you're supposed to do experiments, that was no good.
 
 [00:04:15] Will:  

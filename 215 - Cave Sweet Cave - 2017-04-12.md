@@ -706,10 +706,10 @@ Dude.
 [00:19:06] Norm:  
 one of the most intense things I have listened to in a book.
 
-[00:19:06] Adam:  
+[00:19:14] Adam:  
 Oh man.
 
-[00:19:06] Norm:  
+[00:19:15] Norm:  
 And it's essential reading and listening.
 
 [00:19:19] Will:  
@@ -1147,22 +1147,22 @@ Yeah, I know. No, it's one of these like you guys had, you have all this framewo
 [00:32:16] Will:  
 Or I mean, so there was a roundtable that I didn't read because I didn't want spoilers with the Hollywood Reporter. It was Hollywood Reporter and four Japanese American or Japanese actresses that work in America.
 
-[00:32:16] Adam:  
+[00:32:26] Adam:  
 Right.
 
-[00:32:16] Will:  
+[00:32:27] Will:  
 And the I read like the first two questions. Did you read the whole thing?
 
-[00:32:16] Norm:  
+[00:32:30] Norm:  
 Yeah.
 
-[00:32:16] Will:  
+[00:32:30] Will:  
 Okay.
 
-[00:32:16] Norm:  
+[00:32:30] Norm:  
 Yep.
 
-[00:32:16] Will:  
+[00:32:31] Will:  
 You should talk about it then.
 
 [00:32:32] Norm:  
@@ -1228,16 +1228,16 @@ I will go back in.
 [00:34:07] Will:  
 It's not a good movie.
 
-[00:34:07] Adam:  
+[00:34:08] Adam:  
 Okay.
 
-[00:34:07] Will:  
+[00:34:10] Will:  
 Like it's we're gonna we're getting into Fast and Furious territory here. It is is visually stunning, but they took so they took a Japanese property and then just put white people in it.
 
-[00:34:07] Adam:  
+[00:34:22] Adam:  
 Yeah.
 
-[00:34:07] Will:  
+[00:34:23] Will:  
 But they didn't make it about Japan.
 
 [00:34:25] Adam:  

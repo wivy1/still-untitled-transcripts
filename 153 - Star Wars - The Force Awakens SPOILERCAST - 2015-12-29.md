@@ -1867,16 +1867,16 @@ I didn’t read it
 [00:47:59] Norm:  
 you can turn off the podcast because it is like a DB Cooper moment. Where remember the Mad Men, where people thought Don Draper could have been DB Cooper,
 
-[00:47:59] Adam:  
+[00:48:08] Adam:  
 yeah,
 
-[00:47:59] Norm:  
+[00:48:08] Norm:  
 and it was so far fetched, but it made sense.
 
-[00:47:59] Adam:  
+[00:48:10] Adam:  
 Yeah,
 
-[00:47:59] Norm:  
+[00:48:11] Norm:  
 this one makes so much sense to me that if it ends up being true, I am going to be really disappointed.
 
 [00:48:14] Will:  

@@ -703,7 +703,7 @@ and when you watch it at home, even on like a 60 inch TV, it feels like toys fig
 [00:20:21] Adam:  
 Yeah.
 
-[00:20:21] Will:  
+[00:20:36] Will:  
 This like there's so much detail in each of these frames that even when you watch the 4K Ultra Blu-ray, whatever, at home, you're not going to get it at all.
 
 [00:20:45] Norm:  

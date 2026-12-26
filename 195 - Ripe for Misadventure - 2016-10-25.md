@@ -166,16 +166,16 @@ Yes. Let’s do it.
 [00:03:56] Will:  
 So we're going to do a version of Still Untitled in VR on the stage. At the same time.
 
-[00:03:56] Adam:  
+[00:04:00] Adam:  
 Yes.
 
-[00:03:56] Will:  
+[00:04:01] Will:  
 So, if you are sitting in the audience, Adam, Norm, and I are going to put on goggles, each of us. We're going to get into the Foo Studio, which is what I've been working on for the last year.
 
-[00:03:56] Adam:  
+[00:04:09] Adam:  
 Yep.
 
-[00:03:56] Will:  
+[00:04:10] Will:  
 And we're going to walk around, and we have. Do we want to give the whole thing?
 
 [00:04:14] Norm:  

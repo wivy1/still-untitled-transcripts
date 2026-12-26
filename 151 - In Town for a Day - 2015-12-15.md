@@ -79,7 +79,7 @@ So then a Thing Two drove me home last night after the show
 [00:03:05] Unknown speaker:  
 Oh, awesome.
 
-[00:03:05] Adam:  
+[00:03:09] Adam:  
 and we so I woke up again with the dogs and they're just ecstatic about it. And it's been amazing. We've had this amazing run on this show. Like the crowds have been incredible everywhere we go, and even when the house isn't fully sold, they're super noisy, and that's been really fun to perform for.
 
 [00:03:25] Will:  

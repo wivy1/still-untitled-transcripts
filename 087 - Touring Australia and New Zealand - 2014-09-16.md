@@ -832,16 +832,16 @@ That's okay. I'm okay with that.
 [00:23:20] Norm:  
 Wellington, interesting, because I've been there once,
 
-[00:23:20] Will:  
+[00:23:23] Will:  
 Yeah.
 
-[00:23:20] Norm:  
+[00:23:24] Norm:  
 and I was there in between the release of Two Towers and Return of the King,
 
-[00:23:20] Will:  
+[00:23:29] Will:  
 Yeah.
 
-[00:23:20] Norm:  
+[00:23:29] Norm:  
 and the city was actually decked out to celebrate the success of those movies and the cultural phenomenon. I think in the middle of one square they had a giant 30 foot statue of an orc or a troll or something. Was that city also in full Hobbit mode?
 
 [00:23:44] Adam:  

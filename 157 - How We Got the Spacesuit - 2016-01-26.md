@@ -178,13 +178,13 @@ yeah,
 [00:05:47] Norm:  
 at the Emmys.
 
-[00:05:47] Adam:  
+[00:05:48] Adam:  
 Oh no, sorry, the toilet at the Emmys was not one of those. The toilet at the TGI Fridays outside the Staples Center that was nasty.
 
-[00:05:47] Norm:  
+[00:05:57] Norm:  
 Okay,
 
-[00:05:47] Adam:  
+[00:05:58] Adam:  
 the one off the 405, 10 miles before the Staples Center, that one was a Denny's. Holy shit, that one was so bad.
 
 [00:06:06] Will:  

@@ -427,16 +427,16 @@ Remember, children, it's gross when children curse.
 [00:15:05] Will:  
 It's the one word. It's the best of the Inside Out jokes, right? I have the whole panel.
 
-[00:15:05] Adam:  
+[00:15:08] Adam:  
 What's that?
 
-[00:15:05] Will:  
+[00:15:09] Will:  
 When anger, when they get the grown-up control panel.
 
-[00:15:05] Adam:  
+[00:15:13] Adam:  
 Yes.
 
-[00:15:05] Will:  
+[00:15:13] Will:  
 Anger says, " Look, I've got all the curse words now." Yeah. Anyway, I've seen Inside Out too much.
 
 [00:15:21] Norm:  

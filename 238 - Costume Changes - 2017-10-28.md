@@ -631,16 +631,16 @@ A $100 Chevy Nova was my first car in 1990.
 [00:14:33] Norm:  
 Oh, man. It's one of those things where because he's a film director and diving into TV, even though this is, I believe, is HBO or Netflix.
 
-[00:14:33] Adam:  
+[00:14:41] Adam:  
 Netflix,
 
-[00:14:33] Norm:  
+[00:14:41] Norm:  
 right? So he did House of Cards for them.
 
-[00:14:33] Adam:  
+[00:14:43] Adam:  
 Yeah.
 
-[00:14:33] Norm:  
+[00:14:43] Norm:  
 And he was heavily involved. He directed like the first episode and heavily involved the first season. But kind of, he still executive produces, but doesn't have that day to day. So House of Cards today is has like echoes of Fincher.
 
 [00:14:56] Adam:  

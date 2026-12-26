@@ -628,22 +628,22 @@ and again, those aren't hard to get good quality ones for
 [00:18:50] Will:  
 $20 $20. Yeah, I mean, you can once you decide you're going to do this, go out and buy the Henckels. They're great.
 
-[00:18:50] Adam:  
+[00:18:55] Adam:  
 Absolutely,
 
-[00:18:50] Will:  
+[00:18:56] Will:  
 but the Victorinox is a lovely, lovely blade. They use it on America's Test Kitchen every week. It works.
 
-[00:18:50] Adam:  
+[00:19:01] Adam:  
 Right.
 
-[00:18:50] Will:  
+[00:19:01] Will:  
 It's a good. It's a good knife, and it holds its edge really well.
 
-[00:18:50] Adam:  
+[00:19:03] Adam:  
 Absolutely.
 
-[00:18:50] Norm:  
+[00:19:04] Norm:  
 Care of your care and well.
 
 [00:19:04] Adam:  

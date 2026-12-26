@@ -94,13 +94,13 @@ I actually sat my kids down the other night and played for them Carl Sagan's Pal
 [00:00:54] Norm:  
 So, a couple, and that's a great and a great speech and a great video. The pale blue dot. If you look on YouTube, a lot of people have put video behind it and great montages. I one of the famous speeches. Cosmos is very interesting. I'm really curious. The new Cosmos that Neil deGrasse Tyson.
 
-[00:00:54] Adam:  
+[00:01:13] Adam:  
 Yeah.
 
-[00:00:54] Norm:  
+[00:01:14] Norm:  
 It premiered at South by Southwest. He did a keynote, I think, before the day before you did a keynote. And it’s on Fox, which is interesting.
 
-[00:00:54] Adam:  
+[00:01:22] Adam:  
 Yes.
 
 [00:01:22] Will:  
@@ -406,13 +406,13 @@ Oh, wow!
 [00:10:11] Will:  
 It's all the magic is the technology, the remnants of the fallen technology, and yeah,
 
-[00:10:11] Adam:  
+[00:10:20] Adam:  
 fascinating.
 
-[00:10:11] Will:  
+[00:10:21] Will:  
 I know
 
-[00:10:11] Adam:  
+[00:10:22] Adam:  
 that's we've talked about Ferris Bueller's Day Off, right?
 
 [00:10:24] Will:  

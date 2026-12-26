@@ -808,16 +808,16 @@ without seeing how it can be developed.
 [00:26:01] Adam:  
 Oh no, no, no! I read a detailed 1,000-word article about how stupid it was to set Wonder Woman in World War One.
 
-[00:26:01] Norm:  
+[00:26:08] Norm:  
 Right, right.
 
-[00:26:01] Adam:  
+[00:26:09] Adam:  
 And it was like, and this was the moment that fact became noted,
 
-[00:26:01] Norm:  
+[00:26:15] Norm:  
 yeah.
 
-[00:26:01] Adam:  
+[00:26:15] Adam:  
 Like before anyone had seen any pictures of anything, and someone's like, " Well, I need to spend 1,000 words telling you why this should never happen, and this film will fail."
 
 [00:26:24] Norm:  

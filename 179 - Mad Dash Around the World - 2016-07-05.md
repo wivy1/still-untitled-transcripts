@@ -526,16 +526,16 @@ Episode of Still Untitled.
 [00:15:28] Norm:  
 But that exhibit, one of the reasons you learn a lot about the war and the people, the real people who participated, but they built these diorama scenes that are three times the size of normal humans.
 
-[00:15:28] Adam:  
+[00:15:41] Adam:  
 It's really disconcerting.
 
-[00:15:28] Norm:  
+[00:15:43] Norm:  
 Of the soldiers and the medic
 
-[00:15:28] Adam:  
+[00:15:44] Adam:  
 and they’re huge.
 
-[00:15:28] Norm:  
+[00:15:44] Norm:  
 Yes, three and a half times.
 
 [00:15:46] Unknown:  

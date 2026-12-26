@@ -1024,16 +1024,16 @@ Well, he doesn't, but somebody else does.
 [00:26:13] Unknown speaker:  
 He sends.
 
-[00:26:13] Adam:  
+[00:26:15] Adam:  
 Oh, that's right.
 
-[00:26:13] Will:  
+[00:26:16] Will:  
 And he tells the story of the that woman,
 
-[00:26:13] Adam:  
+[00:26:18] Adam:  
 right?
 
-[00:26:13] Will:  
+[00:26:19] Will:  
 Yeah. And they go back to the place that they met. That they were on Earth in the future in the fictional future.
 
 [00:26:24] Adam:  
@@ -1159,19 +1159,19 @@ Oh my god, Kira Nerys is the name of the character.
 [00:30:20] Adam:  
 And the actress's name? Come on, she's amazing. She's in Swimming with Sharks. She's been in a ton of
 
-[00:30:20] Will:  
+[00:30:25] Will:  
 so good.
 
-[00:30:20] Adam:  
+[00:30:26] Adam:  
 You know it doesn't hold up,
 
-[00:30:20] Will:  
+[00:30:27] Will:  
 really.
 
-[00:30:20] Adam:  
+[00:30:28] Adam:  
 Yeah, I just watched it a couple of years ago with Julia, and it's not quite.
 
-[00:30:20] Norm:  
+[00:30:32] Norm:  
 Oh. So Jenkins, the character who ends up being the lead writer,
 
 [00:30:32] Adam:  

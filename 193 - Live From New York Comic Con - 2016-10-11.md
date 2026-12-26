@@ -70,19 +70,19 @@ Yeah.
 [00:02:31] Adam:  
 It's all about performance.
 
-[00:02:31] Norm:  
+[00:02:32] Norm:  
 We should give credit because this costume one, we had to bring a costume in New York.
 
-[00:02:31] Adam:  
+[00:02:36] Adam:  
 Right.
 
-[00:02:31] Norm:  
+[00:02:37] Norm:  
 We're based in the West Coast.
 
-[00:02:31] Adam:  
+[00:02:38] Adam:  
 Right.
 
-[00:02:31] Norm:  
+[00:02:38] Norm:  
 And this summer, Adam was the bear from the Revenant at San Diego Comic Con.
 
 [00:02:43] John Scalzi:  
@@ -661,16 +661,16 @@ But then later on, I was like, I need a character to explain things. I'm going t
 [00:17:45] Adam:  
 And that turn that you reveal through him, where the audience, where the reader gets to experience a sort of a 180 degree shift in their clarity about a situation. It's one of those lovely.
 
-[00:17:45] John Scalzi:  
+[00:17:55] John Scalzi:  
 Yeah.
 
-[00:17:45] Adam:  
+[00:17:56] Adam:  
 It's like chills. It's a hard trick to pull off.
 
-[00:17:45] John Scalzi:  
+[00:17:59] John Scalzi:  
 Right.
 
-[00:17:45] Adam:  
+[00:18:00] Adam:  
 You paint yourself into a corner, and then suddenly,
 
 [00:18:02] John Scalzi:  

@@ -712,16 +712,16 @@ Tell your friends with drones to not be idiots.
 [00:20:05] Norm:  
 Don't be idiots.
 
-[00:20:05] Adam:  
+[00:20:06] Adam:  
 Really?
 
-[00:20:05] Norm:  
+[00:20:06] Norm:  
 Sorry. I mean, obviously, it's a just like in the states, illegal to fly in within national parks. So in Banff, you couldn't fly.
 
-[00:20:05] Adam:  
+[00:20:15] Adam:  
 Right, right, right.
 
-[00:20:05] Norm:  
+[00:20:16] Norm:  
 But outside, you know, where you can still see the beautiful mountains and fly over certain lakes, perfectly fine.
 
 [00:20:22] Will:  
