@@ -713,7 +713,7 @@ I got these on Amazon.
 Okay,
 
 [00:18:45] Adam:  
-$50 a piece.
+For $50 a piece.
 
 [00:18:46] Norm:  
 Perfect.
