@@ -614,7 +614,7 @@ I don't. I don't. I can't imagine a costume designer is trying to design with th
 Yeah, it's this weird symbiotic relationship between the fans and the content creators and the IP owners.
 
 [00:25:15] Adam:  
-Absolutely, absolutely, and that's what makes to me that's what makes Dragon Con so fun. It's sitting around and talking. I love it when I run into other people who've cosplayed costumes that I do that I've done because you've all done your time in the trenches, and most of those trenches are the same. But where they're different, things can get really cool, and you can learn really radically nifty things from each other.
+Absolutely, absolutely, and to me that's what makes Dragon Con so fun. It's sitting around and talking. I love it when I run into other people who've cosplayed costumes that I do that I've done because you've all done your time in the trenches, and most of those trenches are the same. But where they're different, things can get really cool, and you can learn really radically nifty things from each other.
 
 [00:25:38] Norm:  
 It's a convention that it's easier to get a ticket than Comic Con.
