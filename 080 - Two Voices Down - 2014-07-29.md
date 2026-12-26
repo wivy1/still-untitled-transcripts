@@ -440,7 +440,7 @@ One of my costuming heroes, Deborah Nadoolman Landis, showed up. Also, she is ma
 Oh my god!
 
 [00:12:22] Adam:  
-Oh, and she did she designed Indiana Jones' outfit. She did the costumes for 1941. She designed Michael Jackson's Thriller.
+Oh, and she designed Indiana Jones' outfit. She did the costumes for 1941. She designed Michael Jackson's Thriller.
 
 [00:12:31] Will:  
 Are you kidding? I didn't know that.

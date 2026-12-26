@@ -887,7 +887,7 @@ Mm-hmm.
 It was because they had that character in Daredevil.
 
 [00:27:16] Adam:  
-Yes. And then they yeah, and Daredevil was another one that was terrible. I mean, it just was. Daredevil is a great character. I love Daredevil. I mean, yeah, I love Daredevil.
+Yes. Yeah, and Daredevil was another one that was terrible. I mean, it just was. Daredevil is a great character. I love Daredevil. I mean, yeah, I love Daredevil.
 
 [00:27:27] Norm:  
 Frank Miller writing Daredevil. Great,

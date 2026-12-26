@@ -296,13 +296,13 @@ Yeah.
 Who has survived more campaigns than anyone else except for -
 
 [00:06:17] Adam:  
-oh no, well he's the one that he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
+oh no, well he's the one that first meets Tom Cruise when he wakes up in the morning and he's like you know I'm going to send you to the squad.
 
 [00:06:17] Will:  
 Yeah.
 
 [00:06:17] Adam:  
-So he’s in command of the of all the squads,
+So he’s in command of all the squads,
 
 [00:06:28] Norm:  
 and he monologues,

@@ -215,7 +215,7 @@ No, that's the
 that's the twist. I guess, yeah.
 
 [00:05:07] Norm:  
-It's dystopian in one side, and on the on other side, maybe not so much.
+It's dystopian in one side, and on the other side, maybe not so much.
 
 [00:05:10] Adam:  
 Oh!
