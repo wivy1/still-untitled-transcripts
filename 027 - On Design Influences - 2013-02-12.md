@@ -23,7 +23,7 @@ Yes.
 We are here. Another new angle, another location. We're at your home office.
 
 [00:00:13] Adam:  
-We're in my home office. If you can, can they, can they see the model on the wall?
+We're in my home office. If you can, can they see the model on the wall?
 
 [00:00:17] Will:  
 I think they saw it last time.
@@ -824,7 +824,7 @@ Whenever, sorry, yeah.
 Some of your art, your early art kind of has a little bit of, you can tell that Duchamp, right?
 
 [00:23:27] Adam:  
-Yeah, absolutely, some of my art, the found stuff has a lot of Duchamp influence, but I'd say the thing that, that, that would classify my early art more than anything else is steampunk, although that was, I was doing that in '91, '92. Well, I've said this here before.
+Yeah, absolutely, some of my art, the found stuff has a lot of Duchamp influence, but I'd say the thing that would classify my early art more than anything else is steampunk, although that was, I was doing that in '91, '92. Well, I've said this here before.
 
 [00:23:42] Unknown speaker:  
 Yeah.

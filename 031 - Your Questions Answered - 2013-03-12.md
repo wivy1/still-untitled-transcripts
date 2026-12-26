@@ -299,7 +299,7 @@ Well, you groom them
 In the deep end.
 
 [00:09:33] Adam:  
-I believe I might I might commission one of my old colleagues from ILM to put it together.
+I believe I might commission one of my old colleagues from ILM to put it together.
 
 [00:09:38] Norm:  
 Oh, professionals,

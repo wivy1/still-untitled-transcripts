@@ -101,7 +101,7 @@ For journalists to report to the world, and there would be press conferences, an
 Bryant Gumbel would be there.
 
 [00:01:55] Adam:  
-So how many, how many products are premiered at CES, like this year? Is there a number? Does someone compile?
+So how many products are premiered at CES, like this year? Is there a number? Does someone compile?
 
 [00:02:01] Norm:  
 I don't think there is a number. The number is, they only released, were there are 150,000 people there. At CES every day.
@@ -1082,7 +1082,7 @@ Wow.
 And the idea is that these, this can go in medical equipment.
 
 [00:21:36] Adam:  
-And how, how, how expensive is it to do it?
+And how expensive is it to do it?
 
 [00:21:38] Will:  
 $59 for a phone.
@@ -1445,7 +1445,7 @@ When it went back down, it took a second to kind of recess fully, but it seemed 
 Solving problems you don't have, yeah, since, yeah.
 
 [00:28:54] Will:  
-Gabe Newell talked about the cost of innovation for big companies on Chris Hard- on the Nerdist podcast the other day. I don't know if you, it's worth listening to. Gabe Newell's the founder of Valve Software and is, is a enormous nerd and a wonderful guy. But he was talking about how the inertia of large companies, in the context of their weird corporate structure, which we should talk about at a different time at Valve, and he essentially said, look, I don't think as the pace of innovation continues to increase and these companies keep getting bigger, I don't think monolithic big companies have a chance. They're, the opportunities for them to innovate is, are going to decrease as the pace of innovation increases because in order for them to get something going, the cost is so high and the number of people you have to get on board and that, that, that over time their innovation is going to go down compared to somebody like Parker who's building a pair of VR goggles in his garage because he went to school.
+Gabe Newell talked about the cost of innovation for big companies on Chris Hard- on the Nerdist podcast the other day. I don't know if you, it's worth listening to. Gabe Newell's the founder of Valve Software and is, is a enormous nerd and a wonderful guy. But he was talking about how the inertia of large companies, in the context of their weird corporate structure, which we should talk about at a different time at Valve, and he essentially said, look, I don't think as the pace of innovation continues to increase and these companies keep getting bigger, I don't think monolithic big companies have a chance. They're, the opportunities for them to innovate is, are going to decrease as the pace of innovation increases because in order for them to get something going, the cost is so high and the number of people you have to get on board and that over time their innovation is going to go down compared to somebody like Parker who's building a pair of VR goggles in his garage because he went to school.
 
 [00:29:50] Adam:  
 Interesting.

@@ -617,7 +617,7 @@ right?
 And I mean that's a fair amount of money for a set of kids' room shelves.
 
 [00:17:37] Adam:  
-It's also a great, when you're a beginning maker, and I'm thinking of I'm thinking of a guy or a girl who's like 17, 18, 19 years old. Birthdays and Christmases are a great time to ask.
+It's also a great, when you're a beginning maker, and I'm thinking of a guy or a girl who's like 17, 18, 19 years old. Birthdays and Christmases are a great time to ask.
 
 [00:17:49] Will:  
 Yeah,
