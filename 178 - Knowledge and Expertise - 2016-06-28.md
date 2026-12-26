@@ -911,7 +911,7 @@ How many cents are there in a dime? No dimes, and I still don't know actually.
 Ten.
 
 [00:30:29] Simone:  
-Okay. Yeah, I need to. But there's a lot of like I would want a handy like a good like book like what is Skittles?
+Okay. Yeah, I need to look. But there's a lot of like I would want to hand like a good like book like what is Skittles?
 
 [00:30:36] Adam:  
 What is Skittles?

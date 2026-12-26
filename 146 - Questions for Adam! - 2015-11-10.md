@@ -185,7 +185,7 @@ well over 100.
 But
 
 [00:05:15] Adam:  
-even if it's a plane, it has well over 150, 200 miles an hour. Right
+even if it's a plane, they're going well over 150, 200 miles an hour. Right
 
 [00:05:18] Will:  
 around 200 miles an hour. Especially if it's a triple seven or a 747 or 787,

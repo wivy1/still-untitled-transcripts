@@ -122,7 +122,7 @@ Yeah, he was like a hallway full of doors because he changed. He never rested.
 Yeah,
 
 [00:02:37] Norm:  
-he was always whatever cool was. He's he made it cool.
+he was always whatever cool was, because he made it cool.
 
 [00:02:44] Rebecca:  
 And having been born in the '80s, it is completely mind-boggling to me that " Space Oddity" at one point didn't exist, and David Bowie had to come along and make it. Like. It wasn't nothing like that was out there.
