@@ -1073,7 +1073,7 @@ Yeah. Yeah. I give him Johnny. What's Johnny Utah?
 Yeah.
 
 [00:27:03] Will:  
-Johnny Utah is, is. Ah, yeah. I mean, actually, Keanu's had like five, six roles that were perfect for him.
+Johnny Utah is. Ah, yeah. I mean, actually, Keanu's had like five, six roles that were perfect for him.
 
 [00:27:08] Adam:  
 Totally, he's got a Harrison Ford kind of spread in terms of like
@@ -1082,7 +1082,7 @@ Totally, he's got a Harrison Ford kind of spread in terms of like
 Yeah, really?
 
 [00:27:12] Adam:  
-iconic franchise making roles that are just are awesome.
+iconic franchise making roles that are just awesome.
 
 [00:27:17] Norm:  
 Back to comics.

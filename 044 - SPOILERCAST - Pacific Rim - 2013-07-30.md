@@ -464,7 +464,7 @@ And we got to have a small fish and a medium fish and a big fish,
 Right?
 
 [00:12:14] Will:  
-And these all felt real, and they did a really good job with the scale, so you knew when that. By the way, we're gonna this is gonna be a spoiler cast.
+And these all felt real, and they did a really good job with the scale, so you knew when that. By the way, this is gonna be a spoiler cast.
 
 [00:12:23] Adam:  
 Oh yeah,
@@ -482,10 +482,10 @@ Put that on the title.
 I'll put it in the title again.
 
 [00:12:26] Adam:  
-Yeah and you're totally right. I will say in IMAX, one of the things that you get to see really clearly, and I think the guys from ILM are all quite proud of this, and they should be, is the water pouring off the bots when it when the hands come together like that. and you watch the rain splatter off in scale. It is. Stunning, in IMAX.
+Yeah and you're totally right. I will say in IMAX, one of the things that you get to see really clearly, and I think the guys from ILM are all quite proud of this, and they should be, is the water pouring off the bots when the hands come together like that. and you watch the rain splatter off in scale. It is. Stunning, in IMAX.
 
 [00:12:47] Norm:  
-Oh, yeah, and you mentioned that the when he does that like that move, that is a perfect example of something that's impractical. A giant robot should never do that. But the fact there's this awesome you know fist bumping yourself kind of thing.
+Oh, yeah, and you mentioned that when he does that like that move, that is a perfect example of something that's impractical. A giant robot should never do that. But the fact there's this awesome you know fist bumping yourself kind of thing.
 
 [00:12:59] Will:  
 Why should the giant robot never do that?

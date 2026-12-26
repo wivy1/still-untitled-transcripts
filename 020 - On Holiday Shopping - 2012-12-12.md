@@ -389,7 +389,7 @@ Can you filter by distance from you?
 I think you can filter by country.
 
 [00:07:20] Norm:  
-Oh, it would be so more so much more convenient if you could do a radial.
+Oh, it would be so much more convenient if you could do a radial.
 
 [00:07:23] Adam:  
 Right, right, right.
@@ -416,7 +416,7 @@ Inside this price.
 People offering two-day shipping. And I will also say that one of the things that I love Etsy for, and we talked about it at a greater length in another podcast, but one of the things I loved, in the future, one of the things I love about Etsy is letterpress. Now, for those who don't know, letterpress is people who are printing things in the old way they used to with etched metal plates pressed into paper, and the difference is just massive. It looks. What's that?
 
 [00:07:56] Norm:  
-We, I have letterpress business cards. I've, I have here. I will show you.
+I have letterpress business cards. I have here. I will show you.
 
 [00:08:00] Adam:  
 Excellent.
@@ -425,7 +425,7 @@ Excellent.
 Very soon, yes.
 
 [00:08:01] Adam:  
-And they have a great texture to them. They, yeah, they have a dimensional texture.
+And they have a great texture to them. Yeah, they have a dimensional texture.
 
 [00:08:06] Will:  
 They feel like a cloth almost.
