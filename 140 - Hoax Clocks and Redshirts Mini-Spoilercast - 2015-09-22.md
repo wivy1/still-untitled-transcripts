@@ -677,7 +677,7 @@ I think this is a good place.
 I wanted to talk. I wanted to talk. Let's
 
 [00:17:29] Will:  
-talk about Redshirts. Yes.
+talk about Redshirts. We have some time. Yes.
 
 [00:17:31] Adam:  
 Yes. We have some time. We have all read the wonderful John Scalzi novel Redshirts. Is this a semi-spoiler cast?
