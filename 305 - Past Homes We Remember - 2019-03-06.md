@@ -671,7 +671,7 @@ And we're not in that position. Like the writers and the directors, the showrunn
 Well, and it's so easy. Look, Ben Acker, the other week, writer Ben Acker was here on the podcast, and I love Ben, and I love how. Ben is very opinionated. He has really specific ideas about character and plot and how they should work, and he also has such a deep compassion for creators. And we were about to talk about something, and he was like, " It's so hard to make something," and he's totally right. So I always want to couch these opinion fests in the with the caveat that like all of these people busted their ass for the better part of a decade to make this great show,
 
 [00:19:07] Norm:  
-and I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left [unclear: ∅ / us]
+and I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left
 
 [00:19:07] Adam:  
 I think you’re probably right.
