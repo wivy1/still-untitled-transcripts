@@ -86,7 +86,7 @@ That's not a bad idea.
 They speak one language.
 
 [00:01:53] Adam:  
-Yeah, yeah, yeah. That hadn't occurred to me. I also just picked up on eBay for a really good deal a full Battlestar Galactica, a flight suit.
+Yeah, yeah, yeah. That hadn't occurred to me. I also just picked up on eBay for a really good deal a full Battlestar Galactica flight suit.
 
 [00:02:00] Will:  
 The new or old?

@@ -224,7 +224,7 @@ We did meet him.
 I'm ground control. No, I mean, like if you met him in a random bar. What do you do? "I'm ground control." "Oh, really? That's funny." "No, I'm ground control."
 
 [00:05:08] Norm:  
-But he told a story when they were producing Apollo 13, how the set designers, production designers, gave him the tour around the facility, and he also got to visit the sets and see how authentic they were. To you know, the equipment doesn't get updated that frequently, and they're in the middle of doing that. But Ron Howard and his production team did a good job.
+But he told a story of when they were producing Apollo 13, how the set designers, production designers, gave him the tour around the facility, and he also got to visit the sets and see how authentic they were. To you know, the equipment doesn't get updated that frequently, and they're in the middle of doing that. But Ron Howard and his production team did a good job.
 
 [00:05:30] Adam:  
 Really? They said it was perfect?

@@ -674,13 +674,13 @@ Yeah.
 Right. So they have a Tremendous amount of intellectual understanding of how to clothe people in armor in ways where the actors don't like start to freak out after a couple of hours, and keep them light, keep them easy to make. The Russian suits - I don't know if you remember in the film, this thing comes down, so the actors. There were two helmets, one that that active actively moved on, and then as soon as that shot was done, they gave the actors actual video goggles so they could see what was going on. At Comic Con, I ran into the guy that played Charlie's brother in the opening scene, the one who gets plucked out, and he was telling me that those that gimbal rig that they were riding on,
 
 [00:18:35] Will:  
-and all of the all of that
+and all of that
 
 [00:18:37] Norm:  
 Was that practical?
 
 [00:18:37] Will:  
-yeah that was yeah but we the video was on the site.
+yeah that was yeah but the video was on the site.
 
 [00:18:40] Adam:  
 Excuse me.
