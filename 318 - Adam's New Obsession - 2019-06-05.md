@@ -743,7 +743,7 @@ Yeah.
 For your way, first order retrievability.
 
 [00:18:25] Will:  
-Exactly. The you know about the multiple port USB chargers, right? That you can go to Amazon and buy from Anker or any number of other places.
+Exactly. You know about the multiple port USB chargers, right? That you can go to Amazon and buy from Anker or any number of other places.
 
 [00:18:33] Adam:  
 Yeah,

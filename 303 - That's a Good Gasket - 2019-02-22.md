@@ -131,7 +131,7 @@ This is it's almost like show
 the gasket on that thing. It's a good gasket.
 
 [00:03:21] Kishore:  
-All right. Let's get to let's keep this gasket chat going.
+All right. Let's keep this gasket chat going.
 
 [00:03:25] Adam:  
 Okay, speaking of science fiction, I just finished Cixin Liu's new book. It's not a new book, a Ball Lightning.
@@ -149,7 +149,7 @@ Cixin Liu is the Three Body Problem author, just for context, if you don't remem
 And so he wrote this before the trilogy.
 
 [00:03:47] Adam:  
-He did actually. Frankly, I'm not, that was, That's why I was pausing in my head. I'm. I think he wrote it while writing the trilogy. I'm not positive.
+He did actually. Frankly, I'm not positive. That's why I was pausing in my head. I'm. I think he wrote it while writing the trilogy. I'm not positive.
 
 [00:03:54] Kishore:  
 Wow! How do you do that?
@@ -926,7 +926,7 @@ Apparently there are some games you join where you die almost immediately.
 It's just normal Tetris in the beginning. Like you're just playing normal kind of slow Tetris, making lines. The overall strategy is the meta for the overall strategy is a little bit different because it seems like instead of trying to build Tetrises and getting points, you're just trying to knock other people out, which generates more kind of a bigger multiplier for you for the number of lines.
 
 [00:29:54] Kishore:  
-But then when you get down to like that final 10, final five, you're playing like 3D chess.
+But then when you get down to like that final 10, final five, you're playing like 3D chess now.
 
 [00:29:59] Will:  
 It's frenetic at a level that I've never experienced with Tetris before.

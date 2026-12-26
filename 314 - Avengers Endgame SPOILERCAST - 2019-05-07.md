@@ -983,7 +983,7 @@ right.
 And Activating the retrieval protocol.
 
 [00:23:21] Will:  
-It's really the only Deus Ex Machina in the movie.
+It's really the only Deus Ex Machina in the movie, kind of.
 
 [00:23:25] Norm:  
 Kind of.
