@@ -614,7 +614,7 @@ So, why is it lumped as one thing, Chinese food? I mean, when you talk about aut
 Right, right, right.
 
 [00:25:46] Norm:  
-Champagne style. You can't call it champagne unless it's from the area. But there are restaurants and pizzerias in the United States that have the certification, but the certification doesn't really make sense because if you have to use buffalo mozzarella, right, from a certain region in Italy. It's only makes sense if it's fresh because it's you're in Italy close to there, right? [unclear: So isn’t / So isn’t it easy]
+Champagne style. You can't call it champagne unless it's from the area. But there are restaurants and pizzerias in the United States that have the certification, but the certification doesn't really make sense because if you have to use buffalo mozzarella, right, from a certain region in Italy. It's only makes sense if it's fresh because it's you're in Italy close to there, right? So isn’t it easy?
 
 [00:26:09] Adam:  
 It takes a week to get to you?

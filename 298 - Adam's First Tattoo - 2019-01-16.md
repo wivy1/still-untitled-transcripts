@@ -770,10 +770,10 @@ Right.
 Right. I think there, when people think of an archetypal Peter Parker,
 
 [00:26:27] Adam:  
-[unclear: I think of a teenager. / I Sam / Sam.]
+I think of a teenager.
 
 [00:26:28] Norm:  
-[unclear: Teenager, / Raimi, think he’s the Peter Parker / Raimi, even teenagers, except] because you grew up with the younger Peter Parker, and that's one of the reasons that that story of the Peter Parker in high school has been so resonant. That's why the Sam Raimi films they got it right with Tobey Maguire, maybe a little less so with the Andrew Garfield ones, but also Tom Holland, the coming of age, the John Hughes’s aspect of it all still resonates. But I grew up with the Peter Parker in the comics when Todd McFarlane was doing it and J. Michael Straczynski was doing it a little older, and that's a Peter Parker that I had never seen on screen either. A more mature someone who's been doing it for 10, 15 years,
+[unclear: Teenager, / ∅] except because you grew up with the younger Peter Parker, and that's one of the reasons that that story of the Peter Parker in high school has been so resonant. That's why the Sam Raimi films they got it right with Tobey Maguire, maybe a little less so with the Andrew Garfield ones, but also Tom Holland, the coming of age, the John Hughes’s aspect of it all still resonates. But I grew up with the Peter Parker in the comics when Todd McFarlane was doing it and J. Michael Straczynski was doing it a little older, and that's a Peter Parker that I had never seen on screen either. A more mature someone who's been doing it for 10, 15 years,
 
 [00:27:04] Adam:  
 yeah,

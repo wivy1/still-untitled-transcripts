@@ -806,7 +806,7 @@ Oh no, no, no. Okay, so Errol Morris is up there with Werner Herzog as to me, on
 Yeah, yeah.
 
 [00:32:49] Adam:  
-so that they can hear him. But it's how he interviewed Robert McNamara for Fog of War, which is a mind blowing documentary. So to me, I love that. Like I don't mind hearing Errol Morris call out from behind the [unclear: intercom / Interratron]
+so that they can hear him. But it's how he interviewed Robert McNamara for Fog of War, which is a mind blowing documentary. So to me, I love that. Like I don't mind hearing Errol Morris call out from behind the Interrotron
 
 [00:33:44] Norm:  
 Yeah,

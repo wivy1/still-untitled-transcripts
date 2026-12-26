@@ -215,7 +215,7 @@ Yeah,
 he's uncopyable.
 
 [00:04:13] Will:  
-I mean, which is evidenced by the fact that when people at Phil's shop made a casting for you and presumably some other folks, like you had to do work on it to get [unclear: it had to be brought / it had to be prop] to stand up and stuff like that. It's a difficult replication.
+I mean, which is evidenced by the fact that when people at Phil's shop made a casting for you and presumably some other folks, like you had to do work on it to get it had to be propped to stand up and stuff like that. It's a difficult replication.
 
 [00:04:30] Adam:  
 The machinists that put this together, it was months and months of work for a team of people to put together the I think five or six puppets that they made for the film. One of them is in Peter Jackson's collection.
