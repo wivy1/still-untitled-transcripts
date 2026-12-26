@@ -404,10 +404,10 @@ Okay, sounds good. You missed when I said this is an outrage. I will not stand f
 I literally got the plug in the computer, and the computer went boom, and I was like, " Yes!" and then it went boom, like Bugs Bunny, like Wile E. Coyote, who's my hero.
 
 [00:35:32] Mike Birbiglia:  
-But we, but sorry to get back at the Working It Out. It actually has the challenge of it has created a thing where I'm asking for advice. I'm running material that I never would have publicly even let people listen to the work in progress version of it. From getting advice from David Sedaris and Hannah Gadsby and Hasan Minhaj and Roy Wood Jr. and all these people who it's like you could call them like they're people I know, but would you call them? You know what I mean?
+But sorry to get back at the Working It Out. It actually has the challenge of it has created a thing where I'm asking for advice. I'm running material that I never would have publicly even let people listen to the work in progress version of it. From getting advice from David Sedaris and Hannah Gadsby and Hasan Minhaj and Roy Wood Jr. and all these people who it's like you could call them like they're people I know, but would you call them? You know what I mean?
 
 [00:36:08] Adam:  
-Yeah, totally. I and I love that. I love that. I love hearing comedians work stuff out, and also kind of work with. There's a little bit of a frisson between comedians when they're in a room together, like I loved the Green Room. Did you ever watch that show on Showtime?
+Yeah, totally. And I love that. I love that. I love hearing comedians work stuff out, and also kind of work with. There's a little bit of a frisson between comedians when they're in a room together, like I loved the Green Room. Did you ever watch that show on Showtime?
 
 [00:36:31] Mike Birbiglia:  
 Is it Green Room?

@@ -449,7 +449,7 @@ I love that.
 Is I think better than in some ways the visuals of the show itself.
 
 [00:10:34] Adam:  
-Again, actually, I so I have a theory about that one, which is they're not they have a lower budget.
+Again, actually, so I have a theory about that one, which is they're not they have a lower budget.
 
 [00:10:42] Norm:  
 Yeah, absolutely. Right?
@@ -464,7 +464,7 @@ Completely understandable.
 and to me that makes it feel very much like old Star Wars.
 
 [00:10:47] Norm:  
-Yes, yes. And the and but to your point, this movie I feel like the concept art and what they put on screen is equal.
+Yes, yes. But to your point, this movie I feel like the concept art and what they put on screen is equal.
 
 [00:10:55] Adam:  
 It's One to one.

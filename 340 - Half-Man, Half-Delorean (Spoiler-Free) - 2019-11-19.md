@@ -494,7 +494,7 @@ essentially.
 Yeah,
 
 [00:12:26] Will:  
-yeah. It's a it's just there's so much there like it's just I can watch each episode multiple times and find new things every single time. Yeah. Anyway,
+yeah. It's just there's so much there like it's just I can watch each episode multiple times and find new things every single time. Yeah. Anyway,
 
 [00:12:36] Adam:  
 so awesome. Okay. And then moving on from there to Disney Plus's new show,

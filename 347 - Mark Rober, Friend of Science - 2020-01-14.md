@@ -110,7 +110,7 @@ And we're in a transitional state. I got a new storage space, so we're trying to
 The problem is, you got so much freaking cool stuff, right?
 
 [00:02:09] Adam:  
-I just came to a an interesting maker's perspective, however, in which I keep everything because everything I keep because it's got some level of interest, to me.
+I just came to an interesting maker's perspective, however, in which I keep everything because everything I keep because it's got some level of interest, to me.
 
 [00:02:21] Mark Rober:  
 sparks joy,

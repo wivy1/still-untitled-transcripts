@@ -359,7 +359,7 @@ Go ahead. Yeah.
 Well, you can easily see in any like a show doing the next episode where it shows like a flashback of them too when they come to that that thing where they work together and like
 
 [00:26:47] Adam:  
-totally. It the show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.
+totally. The show really like trusts your intelligence to pick up this kind of these historical things and understand that there's a lot of layering underneath what's going on.
 
 [00:26:57] Norm:  
 And you find that toward the end, the conflict of the show ends up not being whether they're going to win, but whether they can trust in their system. And where Ted wants to believe in Roy's ability to step back and so that they can win. And Coach Beard has to tell him, you know, it is about winning for these people. And even though their whole mantra has been to let the people grow, and the more important thing is to let the players grow as people.
