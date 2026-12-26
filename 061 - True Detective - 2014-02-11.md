@@ -311,7 +311,7 @@ When he played Q.
 When he played Q, because he was English.
 
 [00:05:57] Adam:  
-Yeah, what did wait? Was that a Pierce Brosnan one? It
+Yeah, wait, was that a Pierce Brosnan one? It
 
 [00:06:00] Norm:  
 was the Pierce. It was the last.
