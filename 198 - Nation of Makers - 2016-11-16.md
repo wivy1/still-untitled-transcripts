@@ -170,7 +170,7 @@ I can pivot.
 You can pivot.
 
 [00:05:37] Norm:  
-You. Since we also podcasted last, you last week we talked about you putting on a Halloween costume.
+Since we also podcasted last week we talked about you putting on a Halloween costume.
 
 [00:05:44] Adam:  
 Yeah.
@@ -191,7 +191,7 @@ and I lent you this costume.
 Yeah, you lent me your Baymax, one of your Baymax costumes,
 
 [00:05:51] Adam:  
-an inflatable Baymax costume. Yeah, which is it's a holy grail of mine. Mine's not perfect, but it works.
+an inflatable Baymax costume. Yeah, it's a holy grail of mine. Mine's not perfect, but it works.
 
 [00:05:57] Will:  
 It's pretty good.

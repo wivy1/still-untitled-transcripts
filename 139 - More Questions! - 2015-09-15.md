@@ -77,7 +77,7 @@ But favorite and important are two different things.
 It's true. Pulp Fiction is one that I can enjoy all the way through at any moment.
 
 [00:01:52] Will:  
-I yes, and I can pick up Pulp Fiction at any point. I can stop it over at some point. I'm probably going to take my Blu-ray rip and edit so it's chronological just to see what happens.
+Yes, and I can pick up Pulp Fiction at any point and I can stop it over. At some point, I'm probably going to take my Blu-ray rip and edit so it's chronological just to see what happens.
 
 [00:02:02] Adam:  
 It doesn't quite work. I

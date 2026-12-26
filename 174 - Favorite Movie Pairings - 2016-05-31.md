@@ -695,7 +695,7 @@ Hey, so a couple weeks ago,
 And I’m still into this. Did we mention this on the podcast, or did we only talk about it in IRL, the Karl Urban Film Festival?
 
 [00:12:45] Norm:  
-Oh yeah, we did. We mentioned on the podcast. It was a good idea.
+Oh yeah, we did. We mentioned it on the podcast. It was a good idea.
 
 [00:12:47] Will:  
 I have further developments.
@@ -713,7 +713,7 @@ Okay, you have a way to fund it. I met Karl at the Paramount.
 So you have Karl.
 
 [00:12:56] Adam:  
-We have we corresponded. He's
+We corresponded. He's
 
 [00:12:58] Norm:  
 we have a theater here that we have

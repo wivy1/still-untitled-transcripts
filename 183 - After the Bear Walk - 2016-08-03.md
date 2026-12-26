@@ -1076,7 +1076,7 @@ It's an episode. It's a wonderful episode of Star Trek.
 I love what he did with Fast and Furious. He made that in from a pulpy kind of intentionally bad thing into something that's amazing.
 
 [00:25:57] Norm:  
-Well, intense, still intentionally,
+Well, still intentionally,
 
 [00:25:59] Will:  
 it's still intentionally bad.

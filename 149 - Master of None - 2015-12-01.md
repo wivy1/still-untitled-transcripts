@@ -656,7 +656,7 @@ But I really like. I really dig that that second episode, which involves dinner 
 That was the one that was like, I'll watch the rest of this because
 
 [00:18:30] Adam:  
-I got to the end of the first episode. Like, I actually Aziz's standup is better than this, but
+I got to the end of the first episode and like, I actually Aziz's standup is better than this, but
 
 [00:18:36] Will:  
 I.
@@ -671,7 +671,7 @@ No.
 No.
 
 [00:18:39] Norm:  
-No. No. No. Louis Louis show is just another form of standup, but really even better in that format.
+No. No. No. Louis's show is just another form of standup, but really even better in that format.
 
 [00:18:47] Adam:  
 Oh, I disagree with that assessment. But go ahead.

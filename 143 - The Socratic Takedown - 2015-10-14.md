@@ -620,7 +620,7 @@ But the reason I like it isn't just because it's really funny; it's really good 
 Oh wow! In the Futurama sense,
 
 [00:14:42] Norm:  
-yes, where Futurama has like really smart math and concepts. Here they take like tropes from science fiction novels, parallel universes, multiple timelines, Inception and all these tropes, and write it into this 23 minute episode in this really really funny way.
+yes, where Futurama has like really smart math and concepts. Here they take like tropes from science fiction novels, parallel universes, multiple timelines, Inception and all these tropes, and write it into this 23 minute episode, and that's a really, really funny way.
 
 [00:15:01] Adam:  
 Wow!
