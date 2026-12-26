@@ -641,7 +641,7 @@ He's great.
 And they had an amazing collaboration, an incredible collaboration. Curse of Lono is probably the most beautiful.
 
 [00:16:26] Will:  
-He wrote. He's written a couple things, and I I want to say they were like long magazine articles about his relationship with Hunter. One was not. It was right after Hunter killed himself.
+He wrote. He's written a couple things, and I want to say they were like long magazine articles about his relationship with Hunter. One was not. It was right after Hunter killed himself.
 
 [00:16:37] Adam:  
 Yeah.

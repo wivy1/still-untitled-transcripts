@@ -428,7 +428,7 @@ Gonzoroo, that was it, and it was the the big performance at DragonCon on the Sa
 But at w00tstock, you've also played the piano and sang, so it's something of like a... It's a guilty pleasure of yours.
 
 [00:13:20] Adam:  
-Absolutely, no, it really is. I love learning new things, and I we had a piano. We had to get rid of it because it was too big, and we're going to get another piano in the house because both my boys are very musical. And I I wanted to teach myself a song, so I wrote to John Roderick and said, " Could I teach myself your song?" The Commander Thinks Aloud, and he's like, " Absolutely!" And he, I've said this before somewhere, but he sent me the video of him playing the song and taught me how to play it. And so at Comic Con this year, I I broke it out with Finn on the drums and Paul and Storm providing backup vocals, Molly Lewis on the guitar. It was fantastic. It was really fun.
+Absolutely, no, it really is. I love learning new things, and I we had a piano. We had to get rid of it because it was too big, and we're going to get another piano in the house because both my boys are very musical. And I wanted to teach myself a song, so I wrote to John Roderick and said, " Could I teach myself your song?" The Commander Thinks Aloud, and he's like, " Absolutely!" And he, I've said this before somewhere, but he sent me the video of him playing the song and taught me how to play it. And so at Comic Con this year, I broke it out with Finn on the drums and Paul and Storm providing backup vocals, Molly Lewis on the guitar. It was fantastic. It was really fun.
 
 [00:14:03] Norm:  
 That's a video I think people can probably find on YouTube. Since filming is okay,
