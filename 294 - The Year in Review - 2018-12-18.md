@@ -275,10 +275,10 @@ Yes, yes, and that was honestly what I was looking forward to the entire time. I
 like you've made any progress, right?
 
 [00:13:23] Kayte:  
-You're doing so much, especially on something with internal and the lighting and the wiring, and you just feel like you're in the slog. But once you get to that weathering and the painting pass, it changes miles. People who had seen this blimp every single day would suddenly come in and go, " Oh, that looks really good." All I needed was some oil washes and some powder weathering pigments, and oh, it's great.
+You're doing so much, especially on something with internal and the lighting and the wiring, and you just feel like you're in the slog. But once you get to that weathering and the painting pass, it changes miles. People who had seen this blimp every single day would suddenly come in and go, " Oh, that looks really good." All I needed was some oil washes and some powder weathering pigments, and oh, it was great.
 
 [00:13:48] Adam:  
-and
+and, sorry.
 
 [00:13:49] Norm:  
 Sorry, since it's been you know tentatively completed because I know you guys are going to continue some work on it, mm-hmm you've been doing improvements. Like every time we stop by the cave, there's check out this thing you've done to it.
