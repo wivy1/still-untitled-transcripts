@@ -1157,7 +1157,7 @@ We'll talk about that next week, maybe. Yeah, we'll talk about next week.
 Norm's been on an epic. Just do a tease.
 
 [00:30:20] Norm:  
-we were all of them. Where all of us been traveling?
+we were all of them. All of us have been traveling.
 
 [00:30:23] Will:  
 You're gonna talk about this? I think you have the cool one, though.

@@ -527,7 +527,7 @@ Yeah,
 and
 
 [00:15:46] Will:  
-or or the the hook together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
+or or the the hooked together sentences, right? Anytime you see coverage over a confessional type video, that means that probably you know those people wear the same clothes in all their confessional videos for a reason, and they take something from episode 35 and something from episode three and jam them together, so you sound like a horrible person.
 
 [00:16:01] Adam:  
 And the stakes at the end of the commercial breaks and all of those conventions I think it's reasonable to want to give people a reason to tune back in after the commercial break, but it doesn't have to be the end of the world.

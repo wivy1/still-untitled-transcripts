@@ -332,7 +332,7 @@ yeah, no, they're totally unabashed about it. Yeah, they're like, yeah, thanks f
 Let me give you a close up look of my asshole.
 
 [00:09:38] Norm:  
-So, what are the things you're looking forward to doing now that you're back? Like, you want to come back for a long time.
+So, what are the things you're looking forward to doing now that you're back? Like, you wanted to come back for a long time.
 
 [00:09:42] Adam:  
 Thanks for keep bringing it back.
