@@ -1820,7 +1820,7 @@ That's fascinating.
 They're going to spur on.
 
 [00:39:53] Adam:  
-You're all thinking about it institutionally. Is they're like, how do we increase our cultural relevancy by with this via discussion
+You're all thinking about it institutionally as they're like, how do we increase our cultural relevancy by with this via discussion
 
 [00:39:59] Norm:  
 by the engagement

@@ -587,7 +587,7 @@ Oh, wow!
 Designed to go together.
 
 [00:17:36] Will:  
-Yeah, you have to figure out how to put it all together.
+And now you have to figure out how to put it all together.
 
 [00:17:38] Adam:  
 Yeah,

@@ -812,7 +812,7 @@ I read a lovely review of First Man the other day, talking about that it's a sha
 Yeah.
 
 [00:28:53] Adam:  
-because it's such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature. To enjoy
+because this is such a terrific movie. But then they pointed out that it fits perfectly between the movies The Right Stuff and Apollo 13, and I thought that would be a really great triple feature. To enjoy
 
 [00:29:05] Norm:  
 that'd be seven hours.
@@ -845,7 +845,7 @@ You could watch From the Earth to the Moon, the documentary series.
 Yes.
 
 [00:29:28] Adam:  
-Yeah. Yes.
+It does, yeah. Yes.
 
 [00:29:30] Norm:  
 But in terms of dramatic portrayals,

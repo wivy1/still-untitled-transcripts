@@ -1028,7 +1028,7 @@ Oh, okay. I didn't know.
 Briefly mentioned.
 
 [00:23:33] Will:  
-Okay, I missed that one. So I was
+Okay, I missed that one. So I was never
 
 [00:23:36] Ben:  
 there was one in their flashback was the Tobey Maguire.
@@ -1595,7 +1595,7 @@ Okay, hold on. What are you doing? It's the best.
 I've never gotten around to it. I'm sorry. I know it's. I have some gaps. In
 
 [00:37:40] Ben:  
-your time.
+What do you do with your time?
 
 [00:37:42] Norm:  
 Oh, oh boy!
