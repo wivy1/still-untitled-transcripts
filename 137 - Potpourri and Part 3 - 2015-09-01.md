@@ -221,7 +221,7 @@ But the thing I liked about it is it felt less like a skateboard, which I have n
 They're terrifying
 
 [00:07:29] Will:  
-and much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to turn..
+and much more like a wakeboard or a snowboard, where you're kind of gently carving because the wheel's a little bit underinflated, maybe, and you kind of rock from side to side.
 
 [00:07:37] Adam:  
 It also means that this giant wheel also means that it. Takes obstacles beautifully. Like I've ridden over stones and pieces of wood and short curbs like an inch. And it you just don't even feel. it.
