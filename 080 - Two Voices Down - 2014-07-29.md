@@ -296,7 +296,7 @@ Yeah, so it's all these people that. Individually, we had met separately and had
 And one,
 
 [00:09:54] Adam:  
-there's a guy we got to put up on the site. Brian Mix, did you get to?
+there's a guy we got to put up on the site. Brian Mix, did you get to see him?
 
 [00:09:58] Norm:  
 No,
@@ -317,7 +317,7 @@ sorry.
 He’s just so amazing.
 
 [00:10:04] Will:  
-Oh, and it was his wife and the
+Oh, and it was his wife in the
 
 [00:10:06] Adam:  
 his wife was Wilma Deering from Buck Rogers in the '30s.
