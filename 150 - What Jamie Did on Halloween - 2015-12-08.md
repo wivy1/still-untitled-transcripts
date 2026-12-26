@@ -289,7 +289,7 @@ Jennifer Jason Leigh. We haven't talked about her on the podcast, but she is one
 [00:06:02] Unknown speaker:  
 I never saw that.
 
-[00:06:02] Adam:  
+[00:06:24] Adam:  
 which is a really dark and intense, brilliant, lovely movie.
 
 [00:06:27] Will:  

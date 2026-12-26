@@ -1078,7 +1078,7 @@ I also have to remember, imagine just from a creator from the standpoint of the 
 [00:27:14] Adam:  
 right?
 
-[00:27:14] Will:  
+[00:27:36] Will:  
 And I have to imagine that's like that's very unlike most filmmaking.
 
 [00:27:39] Adam:  

@@ -985,7 +985,7 @@ Want to know the big prevailing fan theory? Because on the meta discussion level
 [00:29:29] Adam:  
 Yeah.
 
-[00:29:29] Norm:  
+[00:29:52] Norm:  
 and all that media. Does it ruin a show? Does it ruin your own enjoyment? I know you like binging.
 
 [00:29:57] Will:  

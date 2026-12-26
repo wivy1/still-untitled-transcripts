@@ -907,7 +907,7 @@ I mean, the thing that the difference in the questions were you could tell from 
 [00:32:36] Adam:  
 Yeah.
 
-[00:32:36] Will:  
+[00:33:01] Will:  
 So it worked for everyone.
 
 [00:33:02] Adam:  

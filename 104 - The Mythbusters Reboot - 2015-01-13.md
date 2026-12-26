@@ -181,7 +181,7 @@ You notice that if you watch a lot of these quadcopter montages, there are plent
 [00:04:49] Adam:  
 Yeah.
 
-[00:04:49] Norm:  
+[00:05:15] Norm:  
 They're learning how to use these well.
 
 [00:05:17] Will:  
@@ -556,7 +556,7 @@ yes the wait where were we oh editing it's right so look the world is full of ca
 [00:19:28] Will:  
 Mm-hmm.
 
-[00:19:28] Adam:  
+[00:19:48] Adam:  
 Button off when you're out of tape or Blu-ray.
 
 [00:19:51] Will:  

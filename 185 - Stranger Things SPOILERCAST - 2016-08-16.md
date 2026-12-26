@@ -1168,7 +1168,7 @@ And you know that voice of hers. I grew up with it, right? Yeah. I grew up with 
 [00:30:45] Rebecca:  
 Yeah,
 
-[00:30:45] Adam:  
+[00:31:06] Adam:  
 I think a lesser actress could have just gone histrionic continually.
 
 [00:31:10] Norm:  

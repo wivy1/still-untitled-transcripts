@@ -1039,7 +1039,7 @@ I didn't think you could make that kind of movie anymore. And I realized that I 
 [00:28:08] Adam:  
 right?
 
-[00:28:08] Will:  
+[00:28:28] Will:  
 And I definitely like the former more than the latter, and I never realized that before.
 
 [00:28:34] Adam:  

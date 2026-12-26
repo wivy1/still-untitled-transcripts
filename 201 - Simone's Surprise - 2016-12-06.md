@@ -334,7 +334,7 @@ And so I can't remember.
 [00:10:21] Unknown speaker:  
 Where was it?
 
-[00:10:21] Simone:  
+[00:10:42] Simone:  
 It was like an amusement park field.
 
 [00:10:45] Adam:  

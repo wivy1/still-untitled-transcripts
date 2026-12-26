@@ -358,7 +358,7 @@ And while we talk about shows like Black Mirror, and I know there's a resurgence
 [00:13:40] Unknown speaker:  
 Right.
 
-[00:13:40] Norm:  
+[00:14:01] Norm:  
 And something like Blade Runner. It really deserves to be experienced in theaters.
 
 [00:14:05] Adam:  
