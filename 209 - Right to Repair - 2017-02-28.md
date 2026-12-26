@@ -107,7 +107,7 @@ only only spiritually, yeah. But I'm in good company with all the props and the 
 Oh, good. I miss my shop.
 
 [00:02:51] Will:  
-I mean, all the time you spent there. I'm sure it's. I'm sure it's weird to be away now. So hey, can we talk about the thing that Norm and I did a couple of nights ago?
+I mean, all the time you spent there. I'm sure it's weird to be away now. So hey, can we talk about the thing that Norm and I did a couple of nights ago?
 
 [00:02:58] Adam:  
 Yeah, let's talk about that.

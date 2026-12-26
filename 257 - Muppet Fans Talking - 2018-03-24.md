@@ -683,7 +683,7 @@ but if you look at what like the technological advances that we have now versus 
 Really?
 
 [00:22:25] Will:  
-Yeah, they're like eight feet across most of them. It is, like is before they had the big, you know, the big the big intro with like the massive grid of all the Muppets in the on the green screen shoots and all that stuff composited together.
+Yeah, they're like eight feet across most of them. It is, like is before they had the big, you know, the big intro with like the massive grid of all the Muppets in the on the green screen shoots and all that stuff composited together.
 
 [00:22:25] Adam:  
 Yeah,

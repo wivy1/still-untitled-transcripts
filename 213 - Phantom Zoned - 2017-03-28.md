@@ -158,7 +158,7 @@ I said, " Isn't it awesome, Norm?"
 Oh yes, yeah, yeah. The movie is unbelievable.
 
 [00:04:48] Adam:  
-so I saw Chappelle perform at the Punchline in San Francisco years ago, and at some point the. He asked the audience what they wanted to talk about, and they said, " Hey, MythBusters." And he said, " I don't know what MythBusters is," and they all pointed at me, and he and I had a little interaction where he asked me what the show was about, and I said what it was, and he said, " What are you guys testing lately?" And I said, " This is years ago, so the Dick Cheney had just shot that guy in the face," and I said, " Well, we wanted to do the Dick Cheney shooting, but Discovery wouldn't let us," and then Chappelle did like 25 minutes of brilliant material on Dick Cheney, and it was it was totally mind blowing. So I asked, I was talking to Chris Hardwick about it later, and Chris has actually toured with Dave, and I said, " Did he just come up with that material off the top of his head, or did he have it somewhere sitting in his pocket?" And Chris said, " I have no idea." He said, " I toured with him, and I barely heard the same jokes twice." He said, " I I think it might be that he has a larger roster of material than anyone could possibly imagine, and he can spontaneously cough up 20 minutes of high quality material on anything you want to talk about at any time."
+so I saw Chappelle perform at the Punchline in San Francisco years ago, and at some point the. He asked the audience what they wanted to talk about, and they said, " Hey, MythBusters." And he said, " I don't know what MythBusters is," and they all pointed at me, and he and I had a little interaction where he asked me what the show was about, and I said what it was, and he said, " What are you guys testing lately?" And I said, " This is years ago, so the Dick Cheney had just shot that guy in the face," and I said, " Well, we wanted to do the Dick Cheney shooting, but Discovery wouldn't let us," and then Chappelle did like 25 minutes of brilliant material on Dick Cheney, and it was totally mind blowing. So I asked, I was talking to Chris Hardwick about it later, and Chris has actually toured with Dave, and I said, " Did he just come up with that material off the top of his head, or did he have it somewhere sitting in his pocket?" And Chris said, " I have no idea." He said, " I toured with him, and I barely heard the same jokes twice." He said, " I I think it might be that he has a larger roster of material than anyone could possibly imagine, and he can spontaneously cough up 20 minutes of high quality material on anything you want to talk about at any time."
 
 [00:06:04] Will:  
 Wow, that's amazing.
@@ -620,7 +620,7 @@ It's in my plan. Okay.
 Good. Okay. Cool.
 
 [00:33:08] Adam:  
-I want to build an MMU. I want to build the SAFER unit. I'm totally. I'm totally already gathering material for the mods for this new suit.
+I want to build an MMU. I want to build the SAFER unit. I'm totally already gathering material for the mods for this new suit.
 
 [00:33:15] Will:  
 Oh, nice. Awesome. Okay, Norm. What's on tested this week?

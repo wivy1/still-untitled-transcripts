@@ -986,7 +986,7 @@ We were talking about Comic Con. We're talking about Kubo. We're talking about p
 Documenting the behind the scenes, and so often the stuff that goes in the making of film that's all lost. It's not. I don't think in the studio's interest to archive that.
 
 [00:25:24] Will:  
-Like you don't want to see the drama of the day that the guy blew glitter on the on the set, right? Like that's lost all time.
+Like you don't want to see the drama of the day that the guy blew glitter on the set, right? Like that's lost all time.
 
 [00:25:31] Adam:  
 Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.

@@ -449,7 +449,7 @@ oh, go ahead, Norm.
 You're having both your book year in terms of you're writing a book with Drew Curtis and your bag year in the same year.
 
 [00:29:28] Adam:  
-It's true. I'm I might be. Am I taking up too much space? Should I should I scale it back a little bit?
+It's true. I'm I might be. Am I taking up too much space? Should I scale it back a little bit?
 
 [00:29:33] Norm:  
 No, no, that's great. It's like these are personal journeys and so satisfactory.

@@ -386,7 +386,7 @@ a tiny boat, a six foot long boat that is all made of parts, 90% made of parts t
 And you rode in one of these boats.
 
 [00:11:50] Norm:  
-And they have made three of them now. So design one, builds many times. He sells a kit. He sells the designs as well. And he he and his buddy and his dad made one, and they brought two of them out, and we took it out to a lake and drove around and. I'll show you some photos. I'll post some photos. You'll see a video actually in just a couple days on the site. We look like children, like grown children on these boats. Like it's like you know you know those power wheels or the power wheels. It looks like a power wheel except for a boat.
+And they have made three of them now. So design one, builds many times. He sells a kit. He sells the designs as well. And he he and his buddy and his dad made one, and they brought two of them out, and we took it out to a lake and drove around and. I'll show you some photos. I'll post some photos. You'll see a video actually in just a couple days on the site. We look like children, like grown children on these boats. Like it's like you know those power wheels or the power wheels. It looks like a power wheel except for a boat.
 
 [00:12:18] Will:  
 That sounds great.

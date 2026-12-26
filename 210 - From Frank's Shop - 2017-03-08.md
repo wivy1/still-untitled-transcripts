@@ -149,7 +149,7 @@ I and I, sorry, I'm in Pittsburgh right now. I had a day off in Pittsburgh yeste
 Yes.
 
 [00:05:20] Adam:  
-But because Thing One has been getting into photography, and I've lent him some of my old equipment to play with, and he's a really wonderful photographer, we went. He found a photography store near our hotel in Pittsburgh yesterday, so we went to Bernie's Photo, which is over on East Ohio Street in Pittsburgh. Norm, you know what you and I are wishing for when we walk into a photography store? We don't we don't just want them to have a bunch of Canon lenses. We want them to have some stuff for videos, some stuff for digital, some stuff for film, and some archival stuff. Bernie's is full stop the best photography store I've ever wandered into in my whole life.
+But because Thing One has been getting into photography, and I've lent him some of my old equipment to play with, and he's a really wonderful photographer, we went. He found a photography store near our hotel in Pittsburgh yesterday, so we went to Bernie's Photo, which is over on East Ohio Street in Pittsburgh. Norm, you know what you and I are wishing for when we walk into a photography store? We don't just want them to have a bunch of Canon lenses. We want them to have some stuff for videos, some stuff for digital, some stuff for film, and some archival stuff. Bernie's is full stop the best photography store I've ever wandered into in my whole life.
 
 [00:06:06] Frank Ippolito:  
 Wow!
