@@ -725,10 +725,10 @@ No, no, no. They thought Black Knight was one of the funniest things they've eve
 Sure,
 
 [00:31:05] Jeremy Williams:  
-but they didn't get the rest of it. It was over their head or too long in between. So we cut our losses at about an hour, switched over to Young Frankenstein, 
+but they didn't get the rest of it. It was over their head or too long in between. So we cut our losses at about an hour, switched over to Young Frankenstein, home run.
 
 [00:31:05] Unknown speaker (Adam or Jeremy):  
-Home run. Oh, yeah! Oh, fabulous!
+Oh, yeah! Oh, fabulous!
 
 [00:31:05] Jeremy Williams:  
 Because that's scary when it's not funny, and so there's something interesting all the time.
