@@ -149,7 +149,7 @@ Yeah.
 Wow, you're really getting it.
 
 [00:04:43] Will:  
-I'm well. I'm a well well-known dog petter. It turns out so. Hi, Maggie. Hi, Maggie.
+Well, I'm a well-known dog petter. It turns out so. Hi, Maggie. Hi, Maggie.
 
 [00:04:48] Adam:  
 So I - in terms of learning something, it is it often feels risky to start trying to make something you want with a skill you are just learning while you're doing it.

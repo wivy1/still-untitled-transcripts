@@ -401,7 +401,7 @@ I like to think that I do the same thing. I think about things for a while and t
 Well, figuring out what your career is.
 
 [00:12:42] Adam:  
-Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those. Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on.
+Yeah, figuring out what it is. But the one thing that people don't do, and this is the smartest way to work hard, as far as I'm concerned, is running a subroutine. And this is what I've always done: is the subroutine is could I be doing this more efficiently? And it's I do it constantly. Could I be doing this more efficiently? Could I be doing this faster? Where does what I'm doing fit into the bigger picture? Those. Those three questions are the questions I'm constantly, constantly scrolling through as I'm working on stuff.
 
 [00:13:11] Will:  
 Can I do this better, faster?

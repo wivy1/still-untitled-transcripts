@@ -107,7 +107,7 @@ it's got
 three feet,
 
 [00:01:40] Adam:  
-three pads on the bottom, but that actually don't hit the ground.
+three pads on the bottom, but they actually don't hit the ground.
 
 [00:01:43] Will:  
 Hmm.
