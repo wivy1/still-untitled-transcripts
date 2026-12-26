@@ -808,10 +808,10 @@ Yeah, I am so I do nothing at those things but be intimidated by how brilliant e
 [00:34:12] Norm:  
 Awesome!
 
-[00:34:12] Unknown speaker (Adam or Norm):  
+[00:34:12] Norm:  
 All right, thanks for watching.
 
-[00:34:12] Unknown speaker (Adam or Norm):  
+[00:34:14] Norm:  
 We'll see you next time.
 
 [00:34:14] Adam:  
