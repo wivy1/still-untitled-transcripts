@@ -806,7 +806,7 @@ Right, right, right. It was a very intense crowd to perform for, and of course, 
 no, no, no, no, no.
 
 [00:22:06] Adam:  
-and then I turned around and I said, calm down. It was a joke, and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and I stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
+and then I turned around and I said, calm down. It was a joke, and they all like oh. It's like you can that that relationship with the audience is a very interesting one, and stand up comedians really. That's the thing that I'm most fascinated by. What stand up comedians do is have that deep interaction with the audience in a way that most people find absolutely terrifying. But it's like a comedian sits up there and puts his head in the lion's mouth every night.
 
 [00:22:30] Will:  
 Well, sounds good. Lion's mouth head. Why would you not want to do that?
