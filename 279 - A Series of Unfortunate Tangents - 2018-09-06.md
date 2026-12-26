@@ -308,7 +308,7 @@ What a teaser.
 They hate that when I do that. I know.
 
 [00:07:10] Will:  
-Look, people are going to be able to freeze frame, and they'll get just like a three frames there because [unclear: you swung it out to the end / he swung it out instead of in]. So,
+Look, people are going to be able to freeze frame, and they'll get just like a three frames there because he swung it out to the end. So,
 
 [00:07:16] Adam:  
 so this is going out on Thursday morning.

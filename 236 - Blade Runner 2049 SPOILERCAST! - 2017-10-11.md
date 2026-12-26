@@ -1697,7 +1697,7 @@ they hammer a little bit hard because they have her quotes you know every every 
 I thought
 
 [00:50:50] Will:  
-I was you know 100% positive she was the kid [unclear: or I saw her / When you saw her? / [unclear speaker: Adam] Or a kid].
+I was you know 100% positive she was the kid or a kid.
 
 [00:50:50] Adam:  
 oh really

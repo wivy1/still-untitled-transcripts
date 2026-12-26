@@ -524,7 +524,7 @@ The interval of the beeping was a way of measuring the atmosphere.
 Oh, because if it gets hotter, the beeping's going to go slower and slower, something like that. That
 
 [00:14:59] Norm:  
-Wow. [unclear: so that became more regular than the radio equipment / so that the radio equipment would work]. Wow!
+Wow. So that became more regular than the radio equipment would work. Wow!
 
 [00:15:02] Will:  
 I assume it was something like they were measuring Doppler because they want to know how fast things were going. But I guess they knew how because they have radar. But that's bonkers.
