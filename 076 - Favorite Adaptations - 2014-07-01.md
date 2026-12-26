@@ -215,7 +215,7 @@ The one with the voiceover.
 Any of the cuts are. I think they're looking at. I mean, I know that Philip K. Dick and Ridley Scott fought bitterly. Throughout the course, about what the point of the movie was, and Philip K. Dick did not like the idea, if I remember correctly, that Harrison Ford is a replicant. But it's a central thesis; it's a central central theme of Blade Runner, and the thing that gives the film all of its meaning. So, to me, they're just totally different. They have some superficial comparators, but they're not the same material.
 
 [00:05:24] Will:  
-And like, there's two kind of different kinds of adaptations too. Like that that adaptation is is just here is the core concept.
+And like, there's two kind of different kinds of adaptations too. Like that adaptation is just here is the core concept.
 
 [00:05:33] Adam:  
 Right.
@@ -365,7 +365,7 @@ What gets me excited about what's happening with television now, where even more
 Well, Fargo, and
 
 [00:11:28] Will:  
-well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
+well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
 
 [00:11:28] Adam:  
 Oh, that's great.

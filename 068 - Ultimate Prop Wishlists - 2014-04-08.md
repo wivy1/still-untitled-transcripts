@@ -281,7 +281,7 @@ and I mean he is, especially like his ability to distill super complex, scary as
 yeah,
 
 [00:06:23] Will:  
-and make it clear and understandable is is is what he's phenomenal at,
+and make it clear and understandable is what he's phenomenal at,
 
 [00:06:38] Adam:  
 and also to bring humor and yeah, clarity and his wonderful avuncular attitude to it and make you comfortable. I mean, I just I can't get enough of facts are true whether you believe them or not. There's so he has so many of those.
@@ -1172,7 +1172,7 @@ I mean, I assume
 there are enough about where, but 10 years ago you could have picked up an Enigma for about $20,000.
 
 [00:25:55] Will:  
-That that actually seems like a it’s expensive
+That actually seems like a it’s expensive
 
 [00:25:58] Adam:  
 price.
@@ -1211,7 +1211,7 @@ When you say putting on is the final step.
 I mean, putting on and wearing somewhere,
 
 [00:26:52] Norm:  
-and that that then achieves the
+and that then achieves the
 
 [00:26:52] Adam:  
 Absolutely.

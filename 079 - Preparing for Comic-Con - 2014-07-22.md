@@ -425,7 +425,7 @@ There is a lot of that.
 Yeah, no, I know, and is and also I will point out that like if you are if you were on a '70s television show and that's the main acting job you had, you've got syndication, and then you've got the weekends of signing autographs, which are incredibly lucrative and make a very reasonable living doing this.
 
 [00:09:36] Norm:  
-There are entire conventions, not Comic Con, but ballrooms that are rented out in L.A. where it is the ballroom is is not adorned at all; it's just benches,
+There are entire conventions, not Comic Con, but ballrooms that are rented out in L.A. where it is the ballroom is not adorned at all; it's just benches,
 
 [00:09:45] Adam:  
 Yeah.
@@ -1529,7 +1529,7 @@ Well, I’m -
 Like going to -
 
 [00:34:51] Frank:  
-I’m reskinning Zoidberg. So if if since this is playing the Tuesday before Comic Con, yeah, you don’t think they have the I could -
+I’m reskinning Zoidberg. So if since this is playing the Tuesday before Comic Con, yeah, you don’t think they have the I could -
 
 [00:34:58] Norm:  
 Yes, yeah, yeah. Yes, you can, you may.

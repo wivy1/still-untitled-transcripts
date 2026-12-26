@@ -326,7 +326,7 @@ his wife was Wilma Deering from Buck Rogers in the '30s.
 So good. She had such an awesome jetpack. No,
 
 [00:10:12] Adam:  
-I know it was fantastic. Anyway, Brian is is an amazing maker of replicas. He's got a full size Maria from
+I know it was fantastic. Anyway, Brian is an amazing maker of replicas. He's got a full size Maria from
 
 [00:10:22] Norm:  
 Metropolis

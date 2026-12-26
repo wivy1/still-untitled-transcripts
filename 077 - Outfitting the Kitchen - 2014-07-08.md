@@ -554,7 +554,7 @@ If you have a restaurant supply store.
 I love restaurant supplies.
 
 [00:17:05] Will:  
-But you're going to pay more at the restaurant supply store because that stuff is is made to last.
+But you're going to pay more at the restaurant supply store because that stuff is made to last.
 
 [00:17:05] Adam:  
 Sure.
