@@ -502,9 +502,6 @@ In Iron Man they avoid that problem by having the climactic fight at a dock a, a
 [00:10:24] Adam:  
 Right.
 
-[00:10:24] Unknown speaker:  
-Iron Man three, you mean?
-
 [00:10:24] Will:  
 Iron Man three.
 

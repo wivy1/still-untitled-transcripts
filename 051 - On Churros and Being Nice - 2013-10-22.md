@@ -148,9 +148,6 @@ Comes from.
 [00:03:31] Will:  
 It's not in there.
 
-[00:03:32] Unknown speaker:  
-Are you going to bleep it?
-
 [00:03:32] Will:  
 I'm not gonna put it in there. There's no way.
 
