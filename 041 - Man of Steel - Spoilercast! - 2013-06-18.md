@@ -1619,7 +1619,7 @@ No, I haven't watched Mad Men.
 Ah. Okay, wait, wait. Before we wrap this up, I just want to say I'm crazy, crazy, stupid excited for Pacific Rim.
 
 [00:31:47] Will:  
-Yeah, no, I, I, I it's got all the things that I like, and Guillermo has yet to make a movie that I did not absolutely love.
+Yeah, no, it's got all the things that I like, and Guillermo has yet to make a movie that I did not absolutely love.
 
 [00:31:57] Adam:  
 Yes.

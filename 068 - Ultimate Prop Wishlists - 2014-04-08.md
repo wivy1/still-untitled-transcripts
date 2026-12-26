@@ -1013,7 +1013,7 @@ Oh, I mean, I, God, I just
 well, no, you build a coffee table around it, so,
 
 [00:21:01] Adam:  
-It's clear. and I, I have to say,
+It's clear. and I have to say,
 
 [00:21:01] Norm:  
 so you could, you, it’s always in front of you.

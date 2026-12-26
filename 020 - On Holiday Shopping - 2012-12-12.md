@@ -308,7 +308,7 @@ Ah, God, I just bought this really beautiful one about charnel houses, like hous
 Pretty grim.
 
 [00:05:51] Adam:  
-Yeah, but I it's I, I also purchased a couple of -
+Yeah, but I it's I also purchased a couple of -
 
 [00:05:53] Unknown speaker:  
 It's very -

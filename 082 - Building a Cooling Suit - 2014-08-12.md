@@ -212,7 +212,7 @@ And I felt like if I had put it on, put it in the freezer, I would have been abl
 Ooh, a little boost.
 
 [00:05:21] Adam:  
-Now here's the thing. I. I spent a weekend day here in the shop a couple weeks ago with the suit on, without the helmet, but with the suit on and with a cool shirt on. Regularly giving myself blasts, and I concluded that I didn't think it was up to the task of keeping me cool for the whole time on the floor. And I also didn't have thumbs in the costume. It literally would have been having to have like Norm reach out and grab my crotchel area to spritz this cold. It wasn’t going to work.
+Now here's the thing. I spent a weekend day here in the shop a couple weeks ago with the suit on, without the helmet, but with the suit on and with a cool shirt on. Regularly giving myself blasts, and I concluded that I didn't think it was up to the task of keeping me cool for the whole time on the floor. And I also didn't have thumbs in the costume. It literally would have been having to have like Norm reach out and grab my crotchel area to spritz this cold. It wasn’t going to work.
 
 [00:05:21] Will:  
 Get a remote.

@@ -497,7 +497,7 @@ I'm overly, I have too much brevity is my problem when I edit myself. I'm like, 
 Well, the tendency is to write for what you know, not write for what your audience knows.
 
 [00:10:53] Adam:  
-And so, frankly, I think that my keynote address at XOXO conference a couple of years ago is an example of a talk where I had a great point, and I just didn't establish it or develop it enough to drive it home. And I. I plan to work on that.
+And so, frankly, I think that my keynote address at XOXO conference a couple of years ago is an example of a talk where I had a great point, and I just didn't establish it or develop it enough to drive it home. And I plan to work on that.
 
 [00:10:53] Will:  
 it's on the site, by the way. If you want to check it out,

@@ -356,7 +356,7 @@ And they.
 and it was a fake article.
 
 [00:07:09] Norm:  
-Right. And they. They put two sets of comments in front of the subjects. One very pro, one very anti.
+Right. And they put two sets of comments in front of the subjects. One very pro, one very anti.
 
 [00:07:17] Adam:  
 Right.

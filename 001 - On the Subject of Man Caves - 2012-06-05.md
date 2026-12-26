@@ -65,7 +65,7 @@ Okay, right. It's sort of gender specific, and yeah, I don't want to perpetrate 
 Yeah, cooking the brontosaurus burger outside.
 
 [00:01:09] Adam:  
-No, yes, precisely. Just don't order the ribs that are really big, because otherwise your car will tip over. Um, no I don't love the term man cave, but I, I started - I was just going to call this my shop. I've called everything my shop. I've had rooms like this. I've had 15 of them in my life so far, and I've called them shops, and I have always referred to them. I've always referred to all of my shops as possibility engines.
+No, yes, precisely. Just don't order the ribs that are really big, because otherwise your car will tip over. Um, no I don't love the term man cave, but I started - I was just going to call this my shop. I've called everything my shop. I've had rooms like this. I've had 15 of them in my life so far, and I've called them shops, and I have always referred to them. I've always referred to all of my shops as possibility engines.
 
 [00:01:37] Norm:  
 That's very Reed Richards of you. Yeah.

@@ -752,7 +752,7 @@ There is time for them to do some romantic compendium, looking back at A.I., and
 Right, and the door at the end of Matrix Revolutions.
 
 [00:22:41] Adam:  
-But, but the - the issue about Blade Runner goes into incredible detail about the process of the in-camera effects, and when you look at it, the proof is in the pudding. There's just nothing that quite looks that fantastic.
+But, but the issue about Blade Runner goes into incredible detail about the process of the in-camera effects, and when you look at it, the proof is in the pudding. There's just nothing that quite looks that fantastic.
 
 [00:22:55] Will:  
 Was this something that they - clearly people had been doing in-camera effects with multiple exposures for a long time?

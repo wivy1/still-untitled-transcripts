@@ -422,7 +422,7 @@ The main problem is that I think in the English standard system, as ridiculous a
 I think so. Yeah.
 
 [00:32:10] Adam:  
-Yeah. I try and do those conversions on the fly. You know, how many kilometers per mile, how many centimeters per inch, and stuff like that. And we do sometimes try and weave the metric system in - in conjunction with the English measuring system, but it's just not enough. And I apologize for that.
+Yeah. I try and do those conversions on the fly. You know, how many kilometers per mile, how many centimeters per inch, and stuff like that. And we do sometimes try and weave the metric system in conjunction with the English measuring system, but it's just not enough. And I apologize for that.
 
 [00:32:31] Will:  
 Fantastic. Well, thank you so much, Adam. I don't have another one of these scheduled right now, but if you came in late or something, you'll be able to pick this up tomorrow. We'll have it on YouTube and on the iTunes feed for Still Untitled. Anything else you want to talk about while we're here? You have the whole internet.

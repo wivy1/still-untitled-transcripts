@@ -335,7 +335,7 @@ Yeah. Sandman
 early adopter of Sandman.
 
 [00:09:08] Will:  
-Sandman was one of those things that when when I. I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and like I just sit through, and I mean they're just gorgeous,
+Sandman was one of those things that when I picked up a trade, and I read the first like four pages, and I, by the time I got to the end of the first issue in the trade, I was on Amazon, and I'd ordered all of the absolutes that existed to date, and like I just sit through, and I mean they're just gorgeous,
 
 [00:09:25] Adam:  
 they're amazing. The compendium now the big

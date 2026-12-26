@@ -59,7 +59,7 @@ Oh yeah, no, it's there's it's paragraphs. It's really long.
 Wow. Is it nonsense or does it make? Is it?
 
 [00:00:46] Adam:  
-It makes a little bit of sense. It’s very long. It makes some sense. You’re giving them a big pass on. On sensibility because -
+It makes a little bit of sense. It’s very long. It makes some sense. You’re giving them a big pass on sensibility because -
 
 [00:00:46] Norm:  
 It’s poetry. At some point.
