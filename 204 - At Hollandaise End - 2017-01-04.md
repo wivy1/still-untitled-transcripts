@@ -1457,7 +1457,7 @@ Okay, it's incredible and really, really beautiful.
 Yep.
 
 [00:38:38] Norm:  
-Eminently watchable. One of those intense sequences ever, both in the cold open and also in like first third of the movie,
+Eminently rewatchable. One of those intense sequences ever, both in the cold open and also in like first third of the movie,
 
 [00:38:47] Adam:  
 dude. That that is unbelievable.

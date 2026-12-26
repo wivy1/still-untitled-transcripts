@@ -1094,7 +1094,7 @@ It does, and there are times I just want to be here and noodling without any pre
 Yeah, it slows everything down, and there's pressure to get it done, and the time that you have to shoot.
 
 [00:28:45] Adam:  
-Look, I also love building to story. I also love building to tell a story about building. I like that's. Absolutely thrilling, and we got a bunch of those in the can last week.
+Look, I also love building to story. I also love building to tell a story about building. That's absolutely thrilling, and we got a bunch of those in the can last week.
 
 [00:28:53] Norm:  
 Totally, yes. Cool.

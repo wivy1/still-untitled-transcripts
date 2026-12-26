@@ -800,7 +800,7 @@ So the thing for me over the years with the Tarantino films, I've realized, and 
 Jackie Brown improves on every viewing. I've said this before. I'll say it again. It's just like hanging out with Ordell and Jackie and Robert Forster, Max Cherry, all those guys. It's amazing.
 
 [00:22:36] Will:  
-Max Landis on Twitter was talking about Jackie Brown the other day. I think it's he said it's his favorite Tarantino film.
+Max Landis on Twitter was talking about Jackie Brown the other day. I think he said it's his favorite Tarantino film.
 
 [00:22:41] Adam:  
 It might be mine.

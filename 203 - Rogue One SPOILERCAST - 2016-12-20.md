@@ -1139,7 +1139,7 @@ And he literally K-2SO says that.
 Yeah.
 
 [00:27:37] Norm:  
-Says almost that he steals every scene. And you're right because Jar Jar wasn't me. Was an attempt of humor. But it was slapstick.
+Says almost that he steals every scene. And you're right because Jar Jar was an attempt of humor. But it was slapstick.
 
 [00:27:45] Adam:  
 It was slapstick and way off the mark.

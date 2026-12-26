@@ -215,7 +215,7 @@ The tiny living.
 Tiny living, yeah. Tiny workshop spaces.
 
 [00:04:11] Adam:  
-And yeah, I you know I've had both. I've had really small spaces. I've had really big workspaces. This isn't the biggest shop I've ever had, but it's the best. It's my for me. It's like the ideal size
+And yeah, you know I've had both. I've had really small spaces. I've had really big workspaces. This isn't the biggest shop I've ever had, but it's the best. For me, it's like the ideal size
 
 [00:04:24] Simone:  
 of your like hamster cage.

@@ -425,7 +425,7 @@ Boom!
 I'm really there's no way I'm going to remember that when we get to the naming of the episode, but maybe. What should we talk about today, gentlemen? We talked about talking about phones, and then I think we left it off at that. So this is the worst segue ever.
 
 [00:09:24] Adam:  
-So have you got? I, look. I'm going to talk about a show that neither of you have seen. Doll & Em.
+So have you got? Look. I'm going to talk about a show that neither of you have seen. Doll & Em.
 
 [00:09:29] Norm:  
 It's a hyper reality show, and it's Emily Mortimer.
