@@ -560,7 +560,7 @@ exciting
 there's a lot of like big technical universities in that area too that kind of feed into like Georgia Tech and Emory and all the kind of I mean, those are both Atlanta schools, but anyway,
 
 [00:16:49] Adam:  
-in another in another confluence of NOMCon, all of my it feels like all of my spheres are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
+in another confluence of NOMCon, all of my it feels like all of my spheres are joining together. Jen Schachter, who's long been a collaborator of ours, who built, designed, and built and engineered the Rosie the Riveter, along with We the Builders for NOMCon last year in Santa Fe, was actually one of my two key builders for Savage Builds.
 
 [00:17:14] Norm:  
 Oh, yeah, she's cool.

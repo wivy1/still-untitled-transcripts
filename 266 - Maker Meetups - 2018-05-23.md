@@ -719,7 +719,7 @@ level. you’re
 good. I asked him how long it takes him to set up the track, and he's like, " Well, we used to do it with sawhorses and shims, and that was bad. This is this is this still takes a long time, but it's a lot better." So,
 
 [00:23:20] Norm:  
-and then the second train group, I just fell in love with. This is the Europe European Train Enthusiasts, the Bay Area Garden Railroad Society. Big shout out to them. They are the ones inside the big expo hall, and they're the ones who build the miniatures, the electric trains.
+and then the second train group, I just fell in love with. This is the European Train Enthusiasts, the Bay Area Garden Railroad Society. Big shout out to them. They are the ones inside the big expo hall, and they're the ones who build the miniatures, the electric trains.
 
 [00:23:20] Adam:  
 Oh,
