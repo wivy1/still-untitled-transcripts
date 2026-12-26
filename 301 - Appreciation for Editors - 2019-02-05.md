@@ -119,7 +119,7 @@ No, the boats were made in Ketchikan.
 Okay,
 
 [00:02:57] Adam:  
-that was the second time we went. You know the one thing Ketchikan needs? A bridge. [unclear: That’s that’s where the / That’s where the supposed]
+that was the second time we went. You know the one thing Ketchikan needs? A bridge. That’s where the
 
 [00:03:05] Will:  
 Bridge to nowhere?

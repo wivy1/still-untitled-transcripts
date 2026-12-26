@@ -362,7 +362,7 @@ So tombs are places where bats like to live.
 Oh.
 
 [00:23:35] Sarah:  
-And so this very heavy [unclear: musty / fusty] dank basement full of wine that you probably don't want to drink. Dusty. Sometimes slightly of pee.
+And so this very heavy fusty dank basement full of wine that you probably don't want to drink. Dusty. Sometimes slightly of pee.
 
 [00:23:52] Will:  
 Okay. Nice. Are they sneezy places? Are they places you get in and sneeze a lot, or not really.

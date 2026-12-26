@@ -425,7 +425,7 @@ Yeah, and they don't need to pay for prints to be made. They don't need to pay t
 Yeah, but that stuff is nothing compared to the ads.
 
 [00:11:19] Norm:  
-It's still, I mean, it's [unclear: not compared to the ads / nothing compared to the theater chains]. Yes,
+It's still, I mean, it's not compared to the ads. Yes,
 
 [00:11:19] Will:  
 yeah,

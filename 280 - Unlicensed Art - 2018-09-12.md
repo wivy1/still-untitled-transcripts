@@ -335,7 +335,7 @@ Yeah, well, yeah. Sometimes some people it's a 35th.
 Well done.
 
 [00:09:23] Unknown speaker (Will or Adam):  
-[unclear: Sorry, Norm / You’re making Norm sweaty.]
+[unclear: We’re / You’re] making Norm sweaty.
 
 [00:09:24] Will:  
 Norm is blushing. We made Norm blush.
@@ -416,7 +416,7 @@ My question is, How important is it to be validated by having your work? Be offi
 I think if you want to sell it, it's very important because if you don't, the Disney will have you take it down
 
 [00:12:27] Norm:  
-[unclear: as a as a / I’m not even going to sell it as a] part of your professional career.
+As a part of your professional career.
 
 [00:12:27] Unknown speaker (Adam or Will):  
 I don't.

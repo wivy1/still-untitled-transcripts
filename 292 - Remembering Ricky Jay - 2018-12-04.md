@@ -23,7 +23,7 @@ Hey,
 out of order. Anytime you listen to the podcast and it starts off with not Will, you realize it's going to be a special guest.
 
 [00:00:53] Adam:  
-I'm in a different [unclear: character / territory]. Well, I guess if you're watching, you already know, but when you're listening, it's like a surprise.
+I'm in a different territory. Well, I guess if you're watching, you already know, but when you're listening, it's like a surprise.
 
 [00:00:59] Norm:  
 So, welcome, Jeremy. How are you doing?
