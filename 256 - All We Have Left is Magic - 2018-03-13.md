@@ -184,7 +184,7 @@ Yeah.
 [00:03:27] Unknown speaker (Adam or Norm):  
 Does it just?
 
-[00:03:30] Unknown speaker (Norm or Will):  
+[00:03:30] Norm:  
 piece piece by piece by piece
 
 [00:03:32] Adam:  
