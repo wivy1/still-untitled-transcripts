@@ -1141,7 +1141,7 @@ no, you shouldn't be listening to this.
 [00:32:56] Norm:  
 You shouldn't be listening. But when you finish the book, you can Google Seveneves illustrations and find the drawings. And people have done fan drawings as well of what they think.
 
-[00:32:56] Will:  
+[00:33:05] Will:  
 Oh, I haven’t seen that.
 
 [00:33:06] Norm:  
