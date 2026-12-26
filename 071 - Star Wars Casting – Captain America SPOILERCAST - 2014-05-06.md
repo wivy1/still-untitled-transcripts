@@ -991,19 +991,19 @@ See, I thought the first Thor, even though I've seen it a couple times, I think 
 [00:25:04] Will:  
 It's a little low budge.
 
-[00:25:04] Adam:  
+[00:25:05] Adam:  
 It’s super low budge. But second Thor movie, it's genuinely enjoyable. Yeah, really surprisingly fun.
 
-[00:25:04] Will:  
+[00:25:10] Will:  
 Yeah.
 
-[00:25:04] Adam:  
+[00:25:11] Adam:  
 But this Captain America film,
 
-[00:25:04] Will:  
+[00:25:13] Will:  
 it’s great.
 
-[00:25:04] Adam:  
+[00:25:15] Adam:  
 Chris Evans, is so good and so genuine. He and Scarlett Johansson have a bunch of some complicated things to act out -
 
 [00:25:27] Norm:  

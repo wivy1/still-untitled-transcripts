@@ -331,13 +331,13 @@ And more than that, though, it turned out that having read every issue of Cinefe
 [00:06:33] Will:  
 That special that they ran on CBS after Star Wars, like after the first airing of Star Wars on network TV, it was magical.
 
-[00:06:33] Adam:  
+[00:06:41] Adam:  
 Oh no, I know, and there's so much of that stuff. So at one point, I remember on the Industrial Light Magic internal web server, they have a list serve. So I posted, " Wow, I just saw Meet Joe Black. The car accident where Brad Pitt gets hit is insane." And then [unclear: Neha Wickramasekaran] who was a friend of mine at ILM, she was like, " Actually, she ran the archives for the video. And she said, 'Actually, we have that.'"
 
-[00:06:33] Will:  
+[00:07:04] Will:  
 Oh, so you could see the.
 
-[00:06:33] Adam:  
+[00:07:05] Adam:  
 And I was like, "Really?" So I got to borrow the video, go home, and watch it, and watch all five elements of the car crash: Brad moving, a briefcase flying, a fake car coming in, a real car coming in, the plates, and watch it all assemble.
 
 [00:07:19] Norm:  
@@ -616,22 +616,22 @@ Um, well, I mean, I think that's a little hard-won from being on MythBusters for
 [00:17:38] Will:  
 One of the things you did at the South by Talk that I've not seen you do before was a bunch of. You did slides.
 
-[00:17:38] Adam:  
+[00:17:43] Adam:  
 Yeah.
 
-[00:17:38] Will:  
+[00:17:44] Will:  
 And it's the thing that I think Larry Lessig does famously. Um, yeah. Will Wheat, not Will Wheat, Will Will Wright the creator of SimCity and Maxis stuff and all that, did a talk I think at the Spore launch at the Academy of Arts and Sciences.
 
-[00:17:38] Adam:  
+[00:17:59] Adam:  
 I remember hearing about this?
 
-[00:17:38] Will:  
+[00:17:59] Will:  
 That was, I think literally he was doing three slides a second for maybe 30 minutes. It was unbelievably like you were just getting the hint of an image.
 
-[00:17:38] Adam:  
+[00:18:07] Adam:  
 Yeah.
 
-[00:17:38] Will:  
+[00:18:08] Will:  
 And he probably blasted through 1,000 slides in a 20 minute talk.
 
 [00:18:11] Adam:  
@@ -724,7 +724,7 @@ sorry.
 [00:21:21] Unknown speaker:  
 I’m -
 
-[00:21:21] Will:  
+[00:21:39] Will:  
 There's a giraffe outside waiting for you.
 
 [00:21:42] Norm:  
@@ -850,13 +850,13 @@ I had built it. No, so it often depends upon how comfortable and familiar I am w
 [00:27:33] Will:  
 So you did that, so you know how long you were going to run and kind of find the beats on the slides?
 
-[00:27:33] Adam:  
+[00:27:36] Adam:  
 yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And one and then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.
 
-[00:27:33] Will:  
+[00:28:08] Will:  
 Yeah.
 
-[00:27:33] Adam:  
+[00:28:08] Adam:  
 You write something, you read it the next day, you're like, I'm a terrible writer.
 
 [00:28:12] Will:  

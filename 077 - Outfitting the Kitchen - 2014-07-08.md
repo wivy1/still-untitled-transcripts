@@ -322,16 +322,16 @@ exactly yes the
 [00:09:36] Norm:  
 left side of the page. Going back to tools, we've always said sometimes that in a shop, for example, you can buy really expensive tools and really nice tools, but all the tools do is help you speed up your time, and that technique can, in some cases,
 
-[00:09:37] Adam:  
+[00:09:50] Adam:  
 they actually they help you speed up your time and they aid in precision
 
-[00:09:37] Norm:  
+[00:09:53] Norm:  
 and precision and time.
 
-[00:09:37] Adam:  
+[00:09:54] Adam:  
 Two things.
 
-[00:09:37] Norm:  
+[00:09:55] Norm:  
 And does that apply also to the kitchen where you can do most with the essential tools that you have? You do mostly exactly the same thing, but. All the fancy gadgets that you buy, all they do is maybe reduce the time it takes or the amount of how careful you have to be.
 
 [00:10:10] Adam:  
@@ -1273,16 +1273,16 @@ A stick. Cheap. Cheap frying pan as well is good or cast iron. That's a good pla
 [00:35:31] Adam:  
 Good thermometer.
 
-[00:35:31] Will:  
+[00:35:41] Will:  
 Good thermometer.
 
-[00:35:31] Adam:  
+[00:35:42] Adam:  
 Peeler.
 
-[00:35:31] Will:  
+[00:35:43] Will:  
 A scale.
 
-[00:35:31] Adam:  
+[00:35:44] Adam:  
 A scale.
 
 [00:35:45] Will:  

@@ -58,7 +58,7 @@ So I watched the baby, which was fun too.
 [00:00:32] Adam:  
 That is mighty, mighty dad like.
 
-[00:00:32] Will:  
+[00:00:44] Will:  
 Oh, I am gonna cash that one in real soon. Like that's the kind of that's like yeah that's the business that you seriously put that in
 
 [00:00:51] Norm:  
@@ -151,13 +151,13 @@ she's a great interviewer.
 [00:02:31] Adam:  
 To a degree, that's almost hard to parse how good her timing actually is.
 
-[00:02:31] Will:  
+[00:02:34] Will:  
 So, yeah, it's like I record her show. It's on our TiVo, partly because my wife likes it, but partly because when she has an interview with somebody interesting, on she asks softball questions 90 90% of the time. But she's a really really good interviewer.
 
-[00:02:31] Adam:  
+[00:02:47] Adam:  
 She's
 
-[00:02:31] Will:  
+[00:02:47] Will:  
 like she gets the timing and she gets the pace of the whole thing, and it's good to watch.
 
 [00:02:52] Adam:  
@@ -184,7 +184,7 @@ She went really dark.
 [00:03:21] Adam:  
 I enjoyed the Oscars, and I actually thought that the spread of awards was pretty good. I'm really glad to see Spike Jonze.
 
-[00:03:21] Norm:  
+[00:03:35] Norm:  
 Oh yeah. Oh, for Her, yes,
 
 [00:03:37] Adam:  
@@ -193,22 +193,22 @@ that was great. I was really glad to see.
 [00:03:39] Norm:  
 Wait, Have we talked about Her yet?
 
-[00:03:39] Adam:  
+[00:03:40] Adam:  
 I have not seen it.
 
-[00:03:39] Norm:  
+[00:03:41] Norm:  
 Okay, okay.
 
-[00:03:39] Will:  
+[00:03:42] Will:  
 I haven't seen it either.
 
-[00:03:39] Adam:  
+[00:03:42] Adam:  
 We have to see it.
 
-[00:03:39] Will:  
+[00:03:43] Will:  
 I'm hoping it's going to be back in theaters again. It might still be in theaters here.
 
-[00:03:39] Norm:  
+[00:03:47] Norm:  
 Gravity won for best director.
 
 [00:03:49] Adam:  
@@ -370,22 +370,22 @@ Yeah,
 [00:06:43] Adam:  
 there were two omissions this year that I was shocked by.
 
-[00:06:43] Will:  
+[00:06:45] Will:  
 Who?
 
-[00:06:43] Adam:  
+[00:06:47] Adam:  
 Jonathan Winters,
 
-[00:06:43] Will:  
+[00:06:49] Will:  
 really?
 
-[00:06:43] Adam:  
+[00:06:49] Adam:  
 Not included.
 
-[00:06:43] Will:  
+[00:06:51] Will:  
 How do you?
 
-[00:06:43] Adam:  
+[00:06:52] Adam:  
 Dennis Farina.
 
 [00:06:53] Norm:  

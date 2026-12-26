@@ -853,16 +853,16 @@ standards.
 [00:21:18] Norm:  
 Low run, a Batman, right? When you when they first pitch Iron Man before Jon Favreau got was involved, the studio pitch was a billionaire who at night fights crime in a suit of armor, which is Batman,
 
-[00:21:18] Will:  
+[00:21:31] Will:  
 Right? Yeah.
 
-[00:21:18] Norm:  
+[00:21:32] Norm:  
 And then once Jon Favreau got in and got Robert Downey Jr. involved, then they said let's let's take a risk and stay true to the comics,
 
-[00:21:18] Will:  
+[00:21:38] Will:  
 Yeah.
 
-[00:21:18] Norm:  
+[00:21:38] Norm:  
 and bring you know Robert Downey Jr.'s personality to this and hope that sells it.
 
 [00:21:42] Will:  

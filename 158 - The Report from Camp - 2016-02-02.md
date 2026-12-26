@@ -340,10 +340,10 @@ Do You choose the slides.
 [00:08:53] Will:  
 You pick the slides out. You so you prepare your talk. It's about preparation. It's not an improv exercise.
 
-[00:08:53] Adam:  
+[00:08:58] Adam:  
 I see.
 
-[00:08:53] Will:  
+[00:08:58] Will:  
 Gotcha. And you tell your story, but you can't slow down or speed up. You have it's always five minutes.
 
 [00:09:03] Adam:  

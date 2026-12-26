@@ -679,22 +679,22 @@ to not make them equal.
 [00:15:01] Will:  
 What’s on film, right? That’s where you get end up.
 
-[00:15:01] Adam:  
+[00:15:04] Adam:  
 Exactly.
 
-[00:15:01] Will:  
+[00:15:04] Will:  
 I mean, the book is really explicit. Like, there’s no special powers. You don’t. You go back in time, but the power all comes from dying and living and dying and living.
 
-[00:15:01] Adam:  
+[00:15:14] Adam:  
 Right.
 
-[00:15:01] Will:  
+[00:15:14] Will:  
 In his case, like 270 times. In her case, 212.
 
-[00:15:01] Adam:  
+[00:15:18] Adam:  
 Right. Right.
 
-[00:15:01] Will:  
+[00:15:18] Will:  
 Something like that.
 
 [00:15:20] Adam:  

@@ -445,16 +445,16 @@ Oh, it's fantastic.
 [00:08:25] Adam:  
 Have you seen the second season?
 
-[00:08:25] Norm:  
+[00:08:26] Norm:  
 Oh, yeah.
 
-[00:08:25] Adam:  
+[00:08:27] Adam:  
 There are two moments in the second season. I won't spoil when they are.
 
-[00:08:25] Norm:  
+[00:08:30] Norm:  
 Uh huh.
 
-[00:08:25] Adam:  
+[00:08:31] Adam:  
 But if you watch the second season, you'll know which moments I mean.
 
 [00:08:33] Will:  

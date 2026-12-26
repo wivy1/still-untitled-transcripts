@@ -805,10 +805,10 @@ Oh, nice!
 [00:24:23] Will:  
 So when my computer's on, the monitor flips on, the USB power comes on, and I have like backlighting on the monitor, which both lights up my desk and helps reduce eye strain. Super duper! Like I love lighting. I love lighting hacks.
 
-[00:24:23] Adam:  
+[00:24:49] Adam:  
 That's so good.
 
-[00:24:23] Unknown speaker:  
+[00:24:50] Unknown speaker:  
 Cool.
 
 [00:24:50] Norm:  

@@ -649,16 +649,16 @@ Prop store has some beautiful things on display. They had a prop from Excalibur,
 [00:19:50] Norm:  
 They had suits. They had a full suit, and they had two suits that were going on auction. They had, and I met Darnell, who works at Legacy Effects at the party. He's one of the creative directors at Legacy who designed the suits. We got to see the suit where, from the beginning of Pacific Rim, where the fluid fills up.
 
-[00:19:50] Adam:  
+[00:20:11] Adam:  
 Yes.
 
-[00:19:50] Norm:  
+[00:20:11] Norm:  
 And it’s such a great effect.
 
-[00:19:50] Adam:  
+[00:20:15] Adam:  
 Yeah. And it's beautiful, and it's just a double layer.
 
-[00:19:50] Norm:  
+[00:20:17] Norm:  
 It's just a double layer. Yeah.
 
 [00:20:19] Adam:  

@@ -661,19 +661,19 @@ people never really. I mean, they didn't promote it at all. IFC paid for it. The
 [00:14:52] Will:  
 When he started this, he was coming off of Gattaca, probably right.
 
-[00:14:52] Adam:  
+[00:14:55] Adam:  
 Yeah, yeah, oh yeah. [unclear: It’s earlier. I think later.]
 
-[00:14:52] Will:  
+[00:14:58] Will:  
 Gattaca was late '90s, but this was this wasn't too far off of like peak Ethan Hawke,
 
-[00:14:52] Norm:  
+[00:15:03] Norm:  
 right? And they would say, " Oh, we're we're making a movie. You know, once a year, my buddies and I, we make a short film. " Is how they would describe it.
 
-[00:14:52] Adam:  
+[00:15:11] Adam:  
 Is it?
 
-[00:14:52] Norm:  
+[00:15:11] Norm:  
 We make we've come and if you think about it that way, it's like every year they made a short film, little vignettes.
 
 [00:15:17] Will:  

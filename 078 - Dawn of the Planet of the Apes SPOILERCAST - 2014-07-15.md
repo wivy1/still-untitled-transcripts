@@ -1261,13 +1261,13 @@ Oh my goodness, that was amazing.
 [00:28:24] Adam:  
 the best CG I've ever seen. Full stop, and everything in the frame is CG. By the way one of our builders on the on MythBusters, Joe worked on Iron Man one and two and a bunch of other Hollywood films, and he visited the set. All the exteriors were shot in Louisiana, and he visited the set, which was basically in this parking lot of the Ape Village.
 
-[00:28:24] Norm:  
+[00:28:48] Norm:  
 Oh, cool!
 
-[00:28:24] Adam:  
+[00:28:50] Adam:  
 It's one of the most impressive sets he has ever seen in his life. That Caesar's home with the long built
 
-[00:28:24] Norm:  
+[00:28:57] Norm:  
 full scale. They built
 
 [00:28:58] Adam:  

@@ -1363,25 +1363,25 @@ So there was this funny moment. So the way somebody texted me and said, " You kn
 [00:42:14] Will:  
 Like the room phone?
 
-[00:42:14] Adam:  
+[00:42:15] Adam:  
 Yeah.
 
-[00:42:14] Will:  
+[00:42:15] Will:  
 Nice.
 
-[00:42:14] Adam:  
+[00:42:16] Adam:  
 He was like, “I’m downstairs.”
 
-[00:42:14] Will:  
+[00:42:17] Will:  
 That’s amazing. That’s so good. Okay, now hold on. I’m gonna say this again.
 
-[00:42:14] Adam:  
+[00:42:24] Adam:  
 Yeah.
 
-[00:42:14] Will:  
+[00:42:25] Will:  
 And I’m gonna. Do you have anything else?
 
-[00:42:14] Adam:  
+[00:42:28] Adam:  
 No, I think that’s it.
 
 [00:42:29] Will:  

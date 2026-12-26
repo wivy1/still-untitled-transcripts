@@ -424,22 +424,22 @@ Hold on, the Casino Royale, the recent one, or the original one with Sean Conner
 [00:07:18] Norm:  
 Casino Royale with Daniel Craig.
 
-[00:07:18] Adam:  
+[00:07:19] Adam:  
 the original one was with Sean Connery. That was with Woody Allen.
 
-[00:07:18] Will:  
+[00:07:23] Will:  
 Oh, right. What's the Woody?
 
-[00:07:18] Adam:  
+[00:07:25] Adam:  
 And David Niven.
 
-[00:07:18] Will:  
+[00:07:26] Will:  
 What's the Sean Connery? Kim Basinger one
 
-[00:07:18] Adam:  
+[00:07:28] Adam:  
 that is Never Say Never Again.
 
-[00:07:18] Norm:  
+[00:07:29] Norm:  
 never, never, yeah, which is a Thunderball remake and not officially.
 
 [00:07:31] Adam:  
@@ -631,25 +631,25 @@ And HBO now has its own anthology series. Its new one that we've all watched. At
 [00:11:00] Adam:  
 Yes, I watched it last night.
 
-[00:11:00] Will:  
+[00:11:02] Will:  
 Ooh, it's great
 
-[00:11:00] Norm:  
+[00:11:03] Norm:  
 because there was no new episode last night.
 
-[00:11:00] Will:  
+[00:11:05] Will:  
 No,
 
-[00:11:00] Adam:  
+[00:11:05] Adam:  
 oh, so there’s only one episode.
 
-[00:11:00] Norm:  
+[00:11:07] Norm:  
 No, there's three episodes, but they skip. They skip the week.
 
-[00:11:00] Adam:  
+[00:11:09] Adam:  
 I see.
 
-[00:11:00] Will:  
+[00:11:09] Will:  
 They took the Super Bowl off.
 
 [00:11:10] Adam:  
@@ -1288,16 +1288,16 @@ I can't find the format that’s shot on.
 [00:25:29] Will:  
 rack focus and stuff like that.
 
-[00:25:29] Adam:  
+[00:25:32] Adam:  
 Yeah, I can't find it.
 
-[00:25:29] Norm:  
+[00:25:34] Norm:  
 Regardless, it's only been three episodes so far as of when we're recording this, and with eight episodes, five more episodes. I mean, it doesn't feel rushed, but it's also not moving at like a 24 episode glaciers pace.
 
-[00:25:29] Adam:  
+[00:25:49] Adam:  
 Right, right, right.
 
-[00:25:29] Norm:  
+[00:25:50] Norm:  
 It's you're eight hours.
 
 [00:25:51] Will:  
@@ -1348,16 +1348,16 @@ We totally will. And I will watch the episodes in order this time.
 [00:26:26] Will:  
 I'm going to go ahead and tell you that pilot is probably the strongest pilot I've ever seen.
 
-[00:26:26] Adam:  
+[00:26:31] Adam:  
 Wow.
 
-[00:26:26] Will:  
+[00:26:31] Will:  
 Like it is. It is. It holds up at a. I guess it's not a pilot because I'm sure that they had the whole show ready to go before they shot it. But it holds up as a story on its own. It left me wanting more at a level which I don't usually feel with hour long TV dramas.
 
-[00:26:26] Adam:  
+[00:26:49] Adam:  
 Yeah.
 
-[00:26:26] Will:  
+[00:26:49] Will:  
 And it was absolutely gorgeous. So
 
 [00:26:52] Adam:  

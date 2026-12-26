@@ -1255,10 +1255,10 @@ Yeah.
 [00:33:15] Adam:  
 Get shorty. And Guardians too, absolutely. If it's on, I'm just watching it all the way.
 
-[00:33:15] Norm:  
+[00:33:51] Norm:  
 Interesting.
 
-[00:33:15] Unknown speaker (Will or Norm or Adam):  
+[00:33:52] Unknown speaker (Will or Norm or Adam):  
 What do you think?.
 
 [00:33:53] Norm:  
