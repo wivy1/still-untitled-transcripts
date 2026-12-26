@@ -893,7 +893,7 @@ entertainment value.
 That was the loveliest thing about becoming friends with Hodgman was I remember him and my wife and I eating at a restaurant, and towards the end of the meal, all three of us were like, " It's delightful to to spend time with someone who takes television as seriously as we do."
 
 [00:22:55] Will:  
-Wow. Well, so then you also need somebody who's willing to [unclear: start the pop / 13 years ago] You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
+Wow. Well, so then you also need somebody who's willing to stir the pot. You need somebody who's going to be kind of a pain in the ass and who's going to make the principal decision. Yeah,
 
 [00:23:05] Adam:  
 you need a couple of you. I think you'd want a couple of like really professional critics.
