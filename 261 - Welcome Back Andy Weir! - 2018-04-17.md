@@ -230,7 +230,7 @@ Right, right, right,
 yeah. I mean, the expanse is great, but they're science fiction, in my opinion. And I'm a grumpy little cave troll, so take it for what it is. But I'm really annoyed that science fiction seems to have been like hijacked by dystopian miseryscapes of the future, where everything's got to be like you know plucky teens versus a fascist government. And I'm like, okay, there's a place for those stories.
 
 [00:07:44] Unknown speaker (Adam or Andy):  
-Are you talking about
+Are you talking about Ready Player One?
 
 [00:07:45] Norm:  
 Ready Player One.

@@ -244,9 +244,6 @@ I haven't actually seen the episode.
 [00:07:49] Adam:  
 That's okay.
 
-[00:07:49] Unknown speaker:  
-That's okay.
-
 [00:07:49] Will:  
 What was the? Did you climb through the hole in the cell?
 

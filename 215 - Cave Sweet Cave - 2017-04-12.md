@@ -697,14 +697,14 @@ And it's about three and a half hours.
 [00:19:06] Will:  
 Yeah.
 
-[00:19:06] Norm:  
-And it was
+[00:19:09] Norm:  
+And it was one of the most intense things
 
-[00:19:06] Adam:  
+[00:19:11] Adam:  
 Dude.
 
-[00:19:06] Norm:  
-one of the most intense things I have listened to in a book.
+[00:19:12] Norm:  
+I have listened to in a book.
 
 [00:19:14] Adam:  
 Oh man.
