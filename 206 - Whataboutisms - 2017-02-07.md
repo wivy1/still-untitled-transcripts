@@ -404,7 +404,7 @@ How's that?
 Dude, these three books just get better and better. Death's End is dense and in and intense. I'm about a third of the way in. I started it yesterday morning. I took yesterday off.
 
 [00:16:14] Simone:  
-[unclear: Ah, and read the book / To read the book? / True.]
+To read the book?
 
 [00:16:15] Adam:  
 just to not work in the shop because I got back from Amsterdam and I was here the next morning plowing away on a 12-hour day to get stuff done for Brain Candy. We're finishing up all the props for Brain Candy, and by the way the video of my ping pong machine gun, I have so radically improved it.

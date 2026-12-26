@@ -653,7 +653,7 @@ Yeah. I'm a small businessman. I know how this works. Here, let me send you a ch
 It's not freezing in San Francisco.
 
 [00:17:00] Simone:  
-[unclear: It’s not / No, It’s not] freezing in San Francisco.
+No, it’s not freezing in San Francisco.
 
 [00:17:02] Adam:  
 Look,
