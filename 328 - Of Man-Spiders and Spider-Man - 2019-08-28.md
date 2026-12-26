@@ -1142,7 +1142,7 @@ Well, I think that Favreau is never, ever, at all removed from being a fan.
 Yeah.
 
 [00:28:51] Adam:  
-Right. There's there's it's just he's I I just everything he does is infused with the feeling of can I can't believe I get to do this, and then delivers times five.
+Right. There's there's it's just he's I just everything he does is infused with the feeling of can I can't believe I get to do this, and then delivers times five.
 
 [00:29:09] Will:  
 Well, I think that's why. I think that's why Iron Man landed the way it did. I think that's why Iron Man two is is you know problems with script aside is still it's still entertaining.

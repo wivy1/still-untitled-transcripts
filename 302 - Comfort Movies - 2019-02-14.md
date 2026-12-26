@@ -872,7 +872,7 @@ the one villain Tom Cruise couldn't defeat was family.
 Someone asked us this question on Twitter, and I'll propose. I don't know if we've prepared for it, but what film that's not universally well received? I don't want to say bad films, but what film would you want to remake?
 
 [00:25:35] Adam:  
-Ah, so funnily enough, I I retweeted Boots Riley recently about this because he was saying, " Oh, if I was going to remake a movie, I'd remake a terrible movie."
+Ah, so funnily enough, I retweeted Boots Riley recently about this because he was saying, " Oh, if I was going to remake a movie, I'd remake a terrible movie."
 
 [00:25:43] Will:  
 It's that's the right call. Why go back and make something good again?

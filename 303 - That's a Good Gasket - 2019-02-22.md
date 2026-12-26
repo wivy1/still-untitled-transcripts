@@ -359,7 +359,7 @@ Smoky grape smell,
 and then you'll try to eat the grape, and I'll tell you that's a mistake.
 
 [00:08:35] Will:  
-It's Maillard reaction, not good with grapes. Okay, good to know. So, so the interesting. So, a I I had a real arc with this yesterday because I went from not knowing that this was a phenomenon
+It's Maillard reaction, not good with grapes. Okay, good to know. So, so the interesting. So, a I had a real arc with this yesterday because I went from not knowing that this was a phenomenon
 
 [00:08:49] Adam:  
 . It's all dad. Yeah,

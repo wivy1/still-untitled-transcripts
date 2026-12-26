@@ -1103,7 +1103,7 @@ It's the whole thing is it's. It's just a real. I would say it's a pleasure to w
 totally true.
 
 [00:33:39] Will:  
-Yeah, like it's a really it's an it's. I mean, it reminds me a lot of Mad Men, and in the attention that's given to the period and all that stuff, but it is intensely difficult to watch. I think the most we ever watched was like two episodes in a night, and I I we often would do like hey let's watch oh
+Yeah, like it's a really it's an it's. I mean, it reminds me a lot of Mad Men, and in the attention that's given to the period and all that stuff, but it is intensely difficult to watch. I think the most we ever watched was like two episodes in a night, and I we often would do like hey let's watch oh
 
 [00:34:07] Adam:  
 over over Thanksgiving over Thanksgiving week I think we watched all of season three in about a day and a half.

@@ -512,7 +512,7 @@ Yes.
 is all that. Anyway, we're talking about video in space.
 
 [00:21:32] Adam:  
-So the one-day build on the floor couldn't have gone better. Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I I split it on a couple of seams, hammering the outside of the window into it.
+So the one-day build on the floor couldn't have gone better. Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I split it on a couple of seams, hammering the outside of the window into it.
 
 [00:21:53] Will:  
 Audible gasps in the crowd on that one. By the way, that was the when I tuned in just in time for that. I was like, oh wow, this is so. So that's how this is going to go.
@@ -695,7 +695,7 @@ It's here is my tip: if you really want to get cool, don't be angry. That turned
 Yeah, it's one of those situations where you yelling at people isn't going to make anything any better. It's just going to make everything worse.
 
 [00:27:40] Adam:  
-Problem is the whole thing goes out. Funnily enough, there was a I ran into a neighbor of mine in the hotel at 1:30 in the morning. Yeah, my name my neighbor Anthony, who lives like a block from here, is was in a dance show right next door to our theater on the night that we were doing it. So I'm I'm I'm like I'm back at my room. It's 1:30 in the morning on Friday night, and I'm I've pushed the number on. I'm sitting there holding everything, my spacesuit, everything. I'm really tired, and I hear somebody go. Hold on, I gotta go talk to this guy. And I think, okay, here comes a fan interaction. I'm really, really tired, and I turn and it's my neighbor Anthony. He's just messing with me.
+Problem is the whole thing goes out. Funnily enough, there was a I ran into a neighbor of mine in the hotel at 1:30 in the morning. Yeah, my name my neighbor Anthony, who lives like a block from here, is was in a dance show right next door to our theater on the night that we were doing it. So I'm like I'm back at my room. It's 1:30 in the morning on Friday night, and I'm I've pushed the number on. I'm sitting there holding everything, my spacesuit, everything. I'm really tired, and I hear somebody go. Hold on, I gotta go talk to this guy. And I think, okay, here comes a fan interaction. I'm really, really tired, and I turn and it's my neighbor Anthony. He's just messing with me.
 
 [00:28:18] Will:  
 Oh, that's really funny. I mean, anything else? I feel like there's an infinite number of things.

@@ -275,7 +275,7 @@ So
 now you know.
 
 [00:07:23] Will:  
-I think that's. I mean, I I I'd encourage people to watch the behind the scenes thing that you did as well. It's like a six minute video shot in the shop over here, and you talk about the problems with working with 3D printed titanium.
+I think that's. I mean, I'd encourage people to watch the behind the scenes thing that you did as well. It's like a six minute video shot in the shop over here, and you talk about the problems with working with 3D printed titanium.
 
 [00:07:23] Unknown (Adam or Will):  
 Oh my god!
@@ -1415,7 +1415,7 @@ I thought there were two scenes with her dad in that episode too,
 sharing the cigarette,
 
 [00:37:44] Will:  
-sharing the cigarette and in the attic. That were just heartbreaking, and I'm I'm tearing up a little bit and getting chills at the same time. But it was it felt like the kind of relationship a person can have with another person only after 30 years, 40 years of shared history, and you don't get that on TV a lot.
+sharing the cigarette and in the attic. That were just heartbreaking, and I'm tearing up a little bit and getting chills at the same time. But it was it felt like the kind of relationship a person can have with another person only after 30 years, 40 years of shared history, and you don't get that on TV a lot.
 
 [00:38:01] Adam:  
 I will tell you that as a parent, that show has has deeply affected me. Having two adult children now,

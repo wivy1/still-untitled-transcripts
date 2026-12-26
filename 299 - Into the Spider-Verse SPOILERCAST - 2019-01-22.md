@@ -542,7 +542,7 @@ When Sam Jackson is describing what a spectacular person is, he says he passed o
 Who does that?
 
 [00:10:26] Will:  
-Nobody's going to pass on the Nobel Peace Prize. It's it's only a Hydra agent would pass on.
+Nobody's going to pass on the Nobel Peace Prize. It's only a Hydra agent would pass on.
 
 [00:10:30] Adam:  
 No, it’s happened. Somebody's passed on the Nobel Peace Prize.
@@ -1532,7 +1532,7 @@ Yeah, they're missing one. Yes, Doctor Wave. Sorry, they. He told me about the t
 Didn't they invent new form, like do ways to animate? Didn't they like patent?
 
 [00:36:44] Norm:  
-They're trying to patent, and I I don't think I don't know if it's invented, but they were probably the first to go do an extra pass of hand drawn pass, right? And
+They're trying to patent, and I don't think I don't know if it's invented, but they were probably the first to go do an extra pass of hand drawn pass, right? And
 
 [00:36:53] Will:  
 oh, on top

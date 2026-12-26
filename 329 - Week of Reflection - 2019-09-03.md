@@ -518,7 +518,7 @@ Hmm.
 It was really fun, and I got a lot of workout.
 
 [00:13:52] Will:  
-The thing that that game does that's lovely is each of the songs has kind of it's it's. It's it's I want to say mouthfeel, but that's not right. But the like the movements that it makes you do for each of the songs is subtly different in a way that
+The thing that that game does that's lovely is each of the songs has kind of it's. It's I want to say mouthfeel, but that's not right. But the like the movements that it makes you do for each of the songs is subtly different in a way that
 
 [00:14:04] Adam:  
 it is
@@ -785,7 +785,7 @@ Completely holds up.
 Okay,
 
 [00:23:36] Adam:  
-it is it is intense and weird in the best way. It's sort of in the look. I'm I'm this may be controversial, but like I think of Labyrinth as a half failed experiment. Like there's a lot about Labyrinth that leaves me a bit cold. It to me, Dark Crystal always felt like the zenith of the Muppets getting weird in the best way.
+it is it is intense and weird in the best way. It's sort of in the look. I'm this may be controversial, but like I think of Labyrinth as a half failed experiment. Like there's a lot about Labyrinth that leaves me a bit cold. It to me, Dark Crystal always felt like the zenith of the Muppets getting weird in the best way.
 
 [00:24:03] Norm:  
 Okay,

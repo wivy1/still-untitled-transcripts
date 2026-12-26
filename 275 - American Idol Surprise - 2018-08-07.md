@@ -125,7 +125,7 @@ I wish I could be that. I wish I could do that. Like 80 k
 of a drawing, and he's like, "
 
 [00:02:26] Will:  
-Gotta get rid of that." I I look I look I like I look at a piece of paper that like I wrote something on. I don't need the information on the paper. I'm like, " Yeah, I had a really nice lunch while I was writing this down and talking to this person. It'll remind me of that lunch." I'm like, " What the hell is wrong with you, man?"
+Gotta get rid of that." I look I look I like I look at a piece of paper that like I wrote something on. I don't need the information on the paper. I'm like, " Yeah, I had a really nice lunch while I was writing this down and talking to this person. It'll remind me of that lunch." I'm like, " What the hell is wrong with you, man?"
 
 [00:02:41] Adam:  
 No, I know I worked so hard on the Marie Kondo. Did this give me joy? No, thank you for help and getting rid of it.

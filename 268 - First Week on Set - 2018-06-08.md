@@ -965,7 +965,7 @@ Okay,
 it's it is it's the same kind of far future. Like, what happens if these dials that we don't have access to that we have grown up as being part of are no longer Relevant or interesting? Very. It's yeah. It's very good. Very similar to that.
 
 [00:30:07] Adam:  
-Yeah. And now that we're reaching the end of this podcast, I'm a little. I feel a little nervous that we brought Kayte on and we've basically talked the whole time. We haven't spoken very much, and I feel I I feel a little self conscious about that.
+Yeah. And now that we're reaching the end of this podcast, I'm a little. I feel a little nervous that we brought Kayte on and we've basically talked the whole time. We haven't spoken very much, and I feel a little self conscious about that.
 
 [00:30:19] Kayte:  
 Oh no, it's okay. I'm catching up with you guys.
