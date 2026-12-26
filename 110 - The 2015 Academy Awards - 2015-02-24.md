@@ -362,7 +362,7 @@ yeah,
 and among other things.
 
 [00:09:05] Norm:  
-What's one of the things that that kind of falls into his wheelhouse?
+What's one of the things that kind of falls into his wheelhouse?
 
 [00:09:10] Adam:  
 I thought that I thought those were some of the funnier jokes of the evening,

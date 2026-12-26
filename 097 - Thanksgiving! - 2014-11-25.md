@@ -293,7 +293,7 @@ It's a if there's a you know look if there's going to be a problem on the airpla
 no I don't want to even see them even if there's not a danger of burning fuel Norm what are you doing for Thanksgiving
 
 [00:05:58] Norm:  
-Thanksgiving for people in my I'm not gonna say generation my class in high school this is the right time last year this year probably next year where Thanksgiving is where people are getting married
+Thanksgiving for people in my I'm not gonna say generation my class in high school this is the right time last year this year and probably next year where Thanksgiving is where people are getting married
 
 [00:06:09] Adam:  
 ah really?
@@ -353,7 +353,7 @@ oh okay
 and then there are also like friends who are transplants because apparently in San Francisco everyone's a transplant
 
 [00:06:44] Adam:  
-yeah. No, there's lots of expatriate.
+yeah. Yeah, there's lots of expatriate.
 
 [00:06:47] Will:  
 You're the only native.

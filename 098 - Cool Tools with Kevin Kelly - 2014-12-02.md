@@ -851,7 +851,7 @@ Um. No, no. Go ahead. Sorry, I was just gonna say on the drill chuckless,
 Keyless chucking.
 
 [00:32:00] Will:  
-variable speed, keyless chuck, yeah, variable speed and variable torque. Probably the three things you want to look for,
+variable speed, keyless chuck, yeah, variable speed and variable torque probably are the three things you want to look for,
 
 [00:32:07] Kevin:  
 Right?
