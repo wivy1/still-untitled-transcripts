@@ -562,7 +562,7 @@ Yeah,
 [00:13:30] Adam:  
 and That rap didn't make it into the show because it was too long. But Miranda, apparently, at one point on his bucket list, he got to deliver that rant to Paul Giamatti.
 
-[00:13:47] Unknown speaker:  
+[00:13:46] Unknown speaker:  
 Wow.
 
 [00:13:46] Adam:  
@@ -715,7 +715,7 @@ Captain America.
 [00:16:30] Norm:  
 I don't think you can watch the movie.
 
-[00:16:38] Will:  
+[00:16:36] Will:  
 Yeah, you can. People came out of that movie and were like, " I'm Team Iron Man."
 
 [00:16:36] Adam:  
@@ -724,7 +724,7 @@ Really?
 [00:16:37] Unknown speaker:  
 Okay, hold on.
 
-[00:16:36] Will:  
+[00:16:37] Will:  
 That's the divide in politics in America.
 
 [00:16:39] Norm:  

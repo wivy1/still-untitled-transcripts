@@ -412,7 +412,7 @@ No, no, it's good. It's good. They set up the Fukushima situation. So that, beca
 [00:13:13] Norm:  
 Right.
 
-[00:13:05] Will:  
+[00:13:13] Will:  
 heavily irradiated, and people couldn't spend enough time in the radiation zone to get there and turn the valve.
 
 [00:13:18] Norm:  
@@ -424,7 +424,7 @@ And had they been able to turn the valve, it would have prevented the containmen
 [00:13:22] Norm:  
 Oh, my God.
 
-[00:13:18] Will:  
+[00:13:22] Will:  
 and it would have been much less of a bad disaster.
 
 [00:13:24] Norm:  
@@ -766,7 +766,7 @@ is that right? The only thing, the only one it can't do is right between the thu
 [00:27:12] Adam:  
 Oh, fascinating.
 
-[00:27:00] Norm:  
+[00:27:12] Norm:  
 to amputees and they've had some success with like a double amputee with two these arms performing simple tasks with training.
 
 [00:27:22] Will:  

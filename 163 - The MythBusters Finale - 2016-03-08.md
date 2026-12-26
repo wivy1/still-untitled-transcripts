@@ -229,10 +229,10 @@ Yeah.
 [00:08:07] Norm:  
 For research.
 
-[00:08:05] Will:  
+[00:08:07] Will:  
 Absolutely,
 
-[00:08:05] Norm:  
+[00:08:07] Norm:  
 because if you just need to study the distance between something for television, it's different. And in filming high speed, you find that there's like a perfect speed to demonstrate different things. Like you don't need
 
 [00:08:18] Adam:  
@@ -754,7 +754,7 @@ Wow.
 [00:23:10] Adam:  
 and I downshifted back to seventh and back into eighth gear to get the last bit.
 
-[00:23:04] Will:  
+[00:23:10] Will:  
 Wow!
 
 [00:23:16] Norm:  

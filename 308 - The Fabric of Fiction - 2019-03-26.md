@@ -1669,7 +1669,7 @@ right now. I don’t care. Don’t worry about it.
 [00:53:22] Unknown (Adam, Max or Will):  
 Thank you for being on.
 
-[00:53:20] Max:  
+[00:53:22] Max:  
 Buy a t-shirt. Buy a t-shirt. Thanks for having me.
 
 [00:53:24] Unknown (Adam or Will):  

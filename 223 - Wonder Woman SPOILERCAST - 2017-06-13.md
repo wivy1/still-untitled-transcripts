@@ -1030,7 +1030,7 @@ They're circling each other, and there was in my head there was a perfect opport
 [00:38:15] Adam:  
 Yeah.
 
-[00:38:08] Norm:  
+[00:38:16] Norm:  
 And be basically, you know, the white man in every war room.
 
 [00:38:19] Adam:  
@@ -1273,7 +1273,7 @@ A little wiggle room.
 [00:45:07] Adam:  
 Yeah.
 
-[00:45:06] Danica:  
+[00:45:07] Danica:  
 just in case they want to use it.
 
 [00:45:08] Adam:  

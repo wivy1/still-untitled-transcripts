@@ -967,13 +967,13 @@ Yeah, I’m saying the about one or two feet wide
 [00:20:08] Unknown speaker:  
 Yeah.
 
-[00:20:01] Norm:  
+[00:20:08] Norm:  
 for the studio scale for the animation.
 
-[00:20:01] Adam:  
+[00:20:11] Adam:  
 Yeah.
 
-[00:20:01] Norm:  
+[00:20:12] Norm:  
 And the one I saw in this big glass or acrylic case was at least four feet wide.
 
 [00:20:16] Adam:  
@@ -1453,7 +1453,7 @@ because I went to Huntsville, and they have a bin full of old gloves
 [00:32:33] Unknown speaker:  
 Yeah.
 
-[00:32:29] Adam:  
+[00:32:35] Adam:  
 and all this early NASA hardware is all natural materials that all just rots and deteriorates. So gloves stored like this is just going to be like this for the rest of its life.
 
 [00:32:42] Unknown speaker:  

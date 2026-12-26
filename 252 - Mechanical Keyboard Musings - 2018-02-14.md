@@ -193,13 +193,13 @@ Also, every now and then I go to. I just tried this on Amazon. You know how you 
 [00:05:24] Will:  
 Yeah.
 
-[00:05:07] Adam:  
+[00:05:24] Adam:  
 And so I'm looking at past orders today to try and figure out where these Nest cameras are, and I noticed that I've paid three seventy-five.
 
-[00:05:07] Unknown speaker:  
+[00:05:31] Unknown speaker:  
 Wow.
 
-[00:05:07] Adam:  
+[00:05:31] Adam:  
 For extended service on some dumb shit thing that I bought, so I did a return on it.
 
 [00:05:35] Will:  
@@ -1024,7 +1024,7 @@ Intel had a drone swarm. You should go watch the video. Just watch the video of 
 [00:24:39] Adam:  
 Okay.
 
-[00:24:35] Will:  
+[00:24:39] Will:  
 If you haven't seen it yet, it's amazing. They had like 250 or 300 drones or some ridiculous number flying in formation with lights on in the night, and they made a bunch of different shapes. And it was astounding.
 
 [00:24:49] Adam:  

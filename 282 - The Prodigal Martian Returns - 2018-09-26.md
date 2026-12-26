@@ -628,7 +628,7 @@ So yeah, and then I'm in LA. We're my wife and I are having a fundraiser for our
 [00:17:23] Norm:  
 No.
 
-[00:17:22] Adam:  
+[00:17:23] Adam:  
 It's amazing. It's a group of kids who are.
 
 [00:17:26] Will:  

@@ -814,16 +814,16 @@ Yeah, except for the you know yeah, other than the murder, mass murder problem.
 [00:25:55] Adam:  
 Other than that, yeah, super awesome to watch that. And yeah, that that was. Oh, and we went and saw Raiders last night at the Alamo Drafthouse.
 
-[00:26:05] Norm:  
+[00:26:04] Norm:  
 Ooh.
 
-[00:25:55] Adam:  
+[00:26:04] Adam:  
 with Kishore.
 
 [00:26:05] Norm:  
 Yes.
 
-[00:25:55] Adam:  
+[00:26:05] Adam:  
 That was.
 
 [00:26:05] Norm:  

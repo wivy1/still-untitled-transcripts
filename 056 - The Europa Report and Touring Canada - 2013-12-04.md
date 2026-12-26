@@ -469,7 +469,7 @@ Okay, yeah. I figured that out 10 minutes in, and I was like, ah, Christ! I can'
 [00:20:26] Unknown speaker:  
 Click.
 
-[00:20:25] Norm:  
+[00:20:26] Norm:  
 No, no, no! That's not the. That's not.
 
 [00:20:27] Will:  

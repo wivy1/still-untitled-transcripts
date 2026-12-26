@@ -727,13 +727,13 @@ We didn't bend it. It was a flat plate
 [00:21:29] Unknown speaker:  
 [unclear: Okay.]
 
-[00:21:29] Adam:  
+[00:21:30] Adam:  
 that Jamie machined by putting it on a turntable and putting an angle grinder on it for days.
 
-[00:21:10] Norm:  
+[00:21:35] Norm:  
 Oh my god!
 
-[00:21:10] Adam:  
+[00:21:38] Adam:  
 That's how he balanced it. So he had this extra room at Colossal Pictures, and it was just for days. It was over there going, and he checked it every hour or so, and it was just slowly machining this thing into perfect true.
 
 [00:21:51] Unknown speaker:  

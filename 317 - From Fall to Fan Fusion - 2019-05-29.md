@@ -712,10 +712,10 @@ No,
 [00:19:10] Will:  
 So that movie had rewrites. Gary Whitta, a friend of the site and Rogue One screenwriter, posted about yesterday. I'll dig out the link and send it to you, so you can put in the show notes, and you should absolutely read it because it goes through and it compares the original draft that somebody found, yeah, unearthed recently,
 
-[00:19:07] Adam:  
+[00:19:30] Adam:  
 right
 
-[00:19:07] Will:  
+[00:19:30] Will:  
 to the shooting script to what was actually shot, and it goes through and explains the beats in a really interesting way, and the way they de escalate like the way that movie escalates over time, so the threat is constantly ramping up versus like originally, for example, in the original script that was written by the credited screenwriter, who I can't remember who it is off the top of my head, they when Indy goes to his dad's house, he finds his housekeeper dead in the house, which immediately sets a tone that this is a life or death peril versus hey, my dad's missing, right? He's gone. He's gone off. He's gone off on a walkabout. There is the brotherhood Brotherhood of the Cruciform Sword was originally. A minion of the Sultan, who's working with the Nazis, so he's just a garden variety bad guy, Nazi Nazi stooge.
 
 [00:20:23] Adam:  

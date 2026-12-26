@@ -115,10 +115,10 @@ No, thing two moved to another city.
 [00:03:22] Will:  
 What?
 
-[00:03:23] Adam:  
+[00:03:22] Adam:  
 Yeah, he's now living down south in Los Angeles.
 
-[00:03:18] Will:  
+[00:03:26] Will:  
 Wow.
 
 [00:03:27] Adam:  
@@ -823,7 +823,7 @@ one of the Gabor, and Bob Newhart. I think
 [00:19:27] Norm:  
 rescuers.
 
-[00:19:26] Adam:  
+[00:19:27] Adam:  
 Yeah. I saw that when it came out too,
 
 [00:19:29] Will:  

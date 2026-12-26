@@ -766,13 +766,13 @@ Simone Giertz, who's our newest Tested team member. She's still in Sweden right 
 [00:23:51] Adam:  
 we’re having her kidnapped.
 
-[00:23:52] Will:  
+[00:23:51] Will:  
 She's going to be trundled into the back of a black sprinter and brought here.
 
-[00:23:51] Adam:  
+[00:23:54] Adam:  
 Perfect.
 
-[00:23:51] Will:  
+[00:23:55] Will:  
 Yeah. Yes. Some sort of canvas sack.
 
 [00:23:56] Adam:  

@@ -262,10 +262,10 @@ Proper
 [00:09:47] Adam:  
 the repeat visitors you the people you keep seeing in these videos clearly they're amazing. And there are some tournament hits, like one guy returns a ping pong volley from below the level of the table, and the ping pong ball crawls up and just touches the corner of the table, and then goes back down.
 
-[00:09:44] Unknown speaker:  
+[00:10:04] Unknown speaker:  
 Amazing.
 
-[00:09:47] Adam:  
+[00:10:05] Adam:  
 I mean, this is
 
 [00:10:07] Norm:  
@@ -1168,7 +1168,7 @@ Yeah. So you working on a project with a male mannequin?
 [00:33:39] Simone:  
 I am. That sounded a lot worse.
 
-[00:00:00] Unknown speaker:  
+[00:33:42] Unknown speaker:  
 It did.
 
 [00:33:42] Adam:  

@@ -1411,7 +1411,7 @@ So Iron Man three has like a 45 minutes climactic finale
 [00:27:56] Unknown speaker:  
 Really?
 
-[00:27:53] Will:  
+[00:27:58] Will:  
 that I could have taken a nap during. At some point, I was like, " Oh yeah, Iron Man, punch some guys."
 
 [00:28:03] Unknown speaker:  
@@ -1552,7 +1552,7 @@ Chris Pine now owns Kirk.
 [00:30:13] Unknown speaker:  
 Yeah.
 
-[00:30:12] Adam:  
+[00:30:14] Adam:  
 I really think that. Also, how this is interesting because it's come up a couple of times this summer. How great does Peter Weller look? Like oh Peter Weller is in Star Trek.
 
 [00:30:26] Will:  

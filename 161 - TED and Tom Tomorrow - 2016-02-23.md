@@ -88,7 +88,7 @@ well. So you just got back from a conference, and one of the things
 [00:02:18] Adam:  
 I did.
 
-[00:02:15] Will:  
+[00:02:18] Will:  
 not to bury the lead,
 
 [00:02:20] Adam:  
@@ -103,16 +103,16 @@ Yeah,
 [00:02:27] Will:  
 is to load up on decongestants
 
-[00:02:15] Unknown speaker:  
+[00:02:28] Unknown speaker:  
 [unclear: Yeah, you load up on decongestants]
 
-[00:02:27] Will:  
+[00:02:30] Will:  
 for the days prior to the conference,
 
 [00:02:32] Adam:  
 Oh.
 
-[00:02:27] Will:  
+[00:02:32] Will:  
 so you eliminate all postnasal drip, and then your vocal cords hold for a lot longer at the actual trade show.
 
 [00:02:39] Adam:  
@@ -505,10 +505,10 @@ Ooh.
 [00:15:57] Adam:  
 Chris Hadfield, astronaut, commander of the International Space Station, Damian Kulash, lead singer of OK Go, and the director of all their beautiful - co-director of all their beautiful videos.
 
-[00:15:29] Unknown speaker:  
+[00:16:07] Unknown speaker:  
 That video’s amazing.
 
-[00:15:57] Adam:  
+[00:16:08] Adam:  
 Yeah, we talked a lot about that. Bill T. Jones, dancer extraordinaire. Oh my! When these TED Talks go up, go and watch Bill T. Jones's dance performance from this year's TED. It will floor you. It is a piece of such honesty and such power that absolutely I aspire to the level of honesty he brought to it.
 
 [00:16:32] Will:  
@@ -694,7 +694,7 @@ no, he's not. This is the misconception. But he's a walking cartoon. He's a walk
 [00:23:44] Adam:  
 I guess it’s true.
 
-[00:23:39] Dan:  
+[00:23:44] Dan:  
 Like
 
 [00:23:45] Adam:  
@@ -766,7 +766,7 @@ And that that is the point. So I have 2016 Sparky popping in on 2014 Sparky, and
 [00:27:29] Adam:  
 That’s great.
 
-[00:27:17] Dan:  
+[00:27:30] Dan:  
 Except then he says, " Yeah." When he says that Jeb has dropped out, I had to rewrite it yesterday at the last minute. But he says Jeb has dropped out, and it's entirely possible the Republican nominee will be. And earlier Sparky says Carly Fiorina, a Scott Walker, and he says Donald Trump, and then there's a pause, and 2014 says, " Excuse me." 2014 Sparky says, " Maybe you're from a dystopian alternate timeline, which we may be living in."
 
 [00:28:02] Will:  

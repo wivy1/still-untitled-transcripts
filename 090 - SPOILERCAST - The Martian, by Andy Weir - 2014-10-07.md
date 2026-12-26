@@ -253,7 +253,7 @@ Yeah, he gets  left behind.
 [00:06:05] Unknown speaker:  
 Bad luck.
 
-[00:06:04] Will:  
+[00:06:05] Will:  
 The most hostile
 
 [00:06:06] Adam:  

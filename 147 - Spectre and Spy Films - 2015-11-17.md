@@ -79,7 +79,7 @@ Which with X Files X Files
 [00:03:41] Adam:  
 was up and down.
 
-[00:03:39] Unknown speaker:  
+[00:03:41] Unknown speaker:  
 Yeah.
 
 [00:03:41] Adam:  

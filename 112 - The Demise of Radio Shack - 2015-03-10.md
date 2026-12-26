@@ -457,7 +457,7 @@ Well, I think they had bad design on their - it turns out, if the diapers don't 
 [00:20:56] Norm:  
 Picture frames.
 
-[00:20:52] Will:  
+[00:20:56] Will:  
 people don't buy the diapers.
 
 [00:20:58] Norm:  

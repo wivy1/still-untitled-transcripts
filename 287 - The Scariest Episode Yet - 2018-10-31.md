@@ -1156,10 +1156,10 @@ right, right, right. And it's no longer infectious to humans.
 [00:29:11] Joe:  
 Yeah, exactly. It is adapted to the snake cell.
 
-[00:29:36] Will:  
+[00:29:13] Will:  
 Right.
 
-[00:29:36] Joe:  
+[00:29:14] Joe:  
 They could have done that. Viruses grow really fast. We sequenced that virus, and it's identical.
 
 [00:29:18] Will:  

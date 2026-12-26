@@ -433,7 +433,7 @@ she was so good,
 [00:09:37] Adam:  
 transcendent. I thought she was incredible.
 
-[00:00:00] Unknown speaker:  
+[00:09:39] Unknown speaker:  
 John Lithgow. John Lithgow.
 
 [00:09:40] Will:  

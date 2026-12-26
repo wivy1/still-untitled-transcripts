@@ -277,7 +277,7 @@ as the officiant. And my record I'm two for three. In terms of the divorce rate,
 [00:05:51] Adam:  
 No.
 
-[00:05:45] Rebecca:  
+[00:05:51] Rebecca:  
 What's yours? What's your rate?
 
 [00:05:53] Adam:  
@@ -505,10 +505,10 @@ All right.
 [00:12:50] Norm:  
 You got 12 minutes of podcast ready.
 
-[00:12:57] Rebecca:  
+[00:12:53] Rebecca:  
 Yeah.
 
-[00:12:55] Norm:  
+[00:12:53] Norm:  
 Go watch a show. Yeah. Come back.
 
 [00:12:55] Rebecca:  

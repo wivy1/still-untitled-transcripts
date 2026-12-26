@@ -784,13 +784,13 @@ Frank,
 [00:19:27] Adam:  
 Jeez, I’m a pro.
 
-[00:19:25] Will:  
+[00:19:28] Will:  
 creature geeks, right?
 
-[00:19:25] Adam:  
+[00:19:29] Adam:  
 Creature,
 
-[00:19:25] Will:  
+[00:19:30] Will:  
 creature geeks,
 
 [00:19:32] Frank:  

@@ -163,7 +163,7 @@ Except that there's almost nobody on those roads, from what I understand, and th
 [00:03:39] Will:  
 Wow, really?
 
-[00:03:41] Adam:  
+[00:03:40] Adam:  
 Yes.
 
 [00:03:40] Norm:  

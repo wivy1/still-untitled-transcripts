@@ -364,16 +364,16 @@ Right, right.
 [00:09:27] Will:  
 So then you break out from that and you go put Post-it cards on a big giant board. The it's a grid of rooms and times, and you put a you basically put either something you want to share or something you want to learn about. So you know those topics range from super serious stuff like alcoholism and you know drug policy reform to horseback archery. Some guy was like, I I wanted to learn a new skill and I like archery and I wanted to learn more about riding horses, so I wanted to learn about you know riding horseback archers like in the Mongolian steppes in the at the you know turn of the century before last. And you have an opportunity, kind of, and the this is important. One of the rules is that you can drop in, drop out. So if somebody gets up in the middle of a talk, nobody gets offended. You don't get your feelings hurt. It just means that I've had as much as I want to be. If there's any place you'd rather be that's not there, then you get up and leave, and it's no harm, no foul. So people talk about like how to set up a Kickstarter the right way how to like the right way to be a social to promote your stuff on social media without being kind of douchey about it. They talk about making coffee or making. There was one session that was just stupid liquid nitrogen tricks. So they had a Dewar full of liquid nitrogen, and a guy who does science presentations -
 
-[00:09:23] Norm:  
+[00:10:44] Norm:  
 Yeah.
 
-[00:09:23] Will:  
+[00:10:45] Will:  
 Said, " Here's here are 20 things that you can do that are safe and fun and illustrate interesting scientific principles using liquid nitrogen. Like like here's how to make liquid oxygen because it oxygen freezes out of the air
 
-[00:09:23] Norm:  
+[00:10:54] Norm:  
 Right, right.
 
-[00:09:23] Will:  
+[00:10:54] Will:  
 Or liquefies out of the air on the outside of a garbage bag if you put liquid nitrogen in the garbage bag." Um. Here's how to make a a nitrogen cannon with a two liter bottle that you drill a hole in the cap.
 
 [00:11:06] Norm:  

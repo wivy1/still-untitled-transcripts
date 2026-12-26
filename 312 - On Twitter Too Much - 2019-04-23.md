@@ -247,7 +247,7 @@ Yes,
 [00:06:24] Michael Green:  
 we'll do that.
 
-[00:06:27] Unknown speaker (Michael Green or Adam):  
+[00:06:25] Unknown speaker (Michael Green or Adam):  
 That’s fine.
 
 [00:06:25] Adam:  

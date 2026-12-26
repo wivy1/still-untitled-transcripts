@@ -409,7 +409,7 @@ What it's gonna be. Emma Gonzalez is standing up there for six minutes and 20 se
 [00:09:09] Will:  
 Yeah.
 
-[00:09:02] Adam:  
+[00:09:09] Adam:  
 was a masterpiece of rhetorical genius, and it was a really moving, moving thing that all those guys.
 
 [00:09:16] Norm:  

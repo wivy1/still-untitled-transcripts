@@ -910,7 +910,7 @@ The wing rig, is the best thing,
 [00:23:18] Adam:  
 Dude,
 
-[00:23:16] Will:  
+[00:23:18] Will:  
 I’ve ever done.
 
 [00:23:19] Adam:  

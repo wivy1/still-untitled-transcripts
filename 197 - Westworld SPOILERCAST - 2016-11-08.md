@@ -139,7 +139,7 @@ Yep.
 [00:03:26] Adam:  
 This there's lots of threes and fives in this one because it's like a calico. It's the yellow submarine, so there's all different colors.
 
-[00:03:34] Will:  
+[00:03:33] Will:  
 I can't wait to build
 
 [00:03:33] Norm:  

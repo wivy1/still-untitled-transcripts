@@ -478,10 +478,10 @@ Bingo.
 [00:11:44] Will:  
 And like this fits.
 
-[00:11:42] Unknown speaker:  
+[00:11:45] Unknown speaker:  
 There you go.
 
-[00:11:44] Will:  
+[00:11:46] Will:  
 I think the other thing people said was check Lifetime. So like those Hallmark movies.
 
 [00:11:53] Adam:  
@@ -1726,7 +1726,7 @@ Bodhi,
 [00:40:59] Will:  
 Bodhi,
 
-[00:40:49] Unknown speaker:  
+[00:40:59] Unknown speaker:  
 Mm-hmm.
 
 [00:40:59] Will:  

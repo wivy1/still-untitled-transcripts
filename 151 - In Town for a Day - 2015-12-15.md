@@ -889,10 +889,10 @@ and it’s not [unclear: blue], it’s not touch, it’s not activated.
 [00:28:10] Norm:  
 It's not capacitive touch.
 
-[00:28:12] Adam:  
+[00:28:11] Adam:  
 It’s not capacitive touch, right.
 
-[00:28:10] Norm:  
+[00:28:11] Norm:  
 It's a different sensor that they have on Bluetooth. Yes. So it doesn't work with the other or the older iPads. Now, totally, is something I could see coming to the other iPads in the future.
 
 [00:28:22] Will:  
@@ -1054,7 +1054,7 @@ hobby
 [00:31:09] Norm:  
 of yours.
 
-[00:31:08] Adam:  
+[00:31:09] Adam:  
 Yeah,
 
 [00:31:09] Will:  

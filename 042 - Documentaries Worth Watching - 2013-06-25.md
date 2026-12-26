@@ -1273,7 +1273,7 @@ I mean, that's the thing is, you people may have seen the picture of him on the 
 [00:27:42] Will:  
 Yeah.
 
-[00:27:40] Adam:  
+[00:27:42] Adam:  
 That it was all like a heist.
 
 [00:27:44] Will:  

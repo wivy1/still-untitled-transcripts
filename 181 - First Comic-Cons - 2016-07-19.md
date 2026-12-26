@@ -295,7 +295,7 @@ and it's to his 16-year-old son, and it's ludicrously powerful.
 [00:06:34] Rebecca:  
 Yeah.
 
-[00:06:29] Adam:  
+[00:06:34] Adam:  
 It's really changed it. It altered the way I saw the world.
 
 [00:06:40] Rebecca:  
@@ -1060,7 +1060,7 @@ No, we didn't have a shark. We did have a Bruce Jenner prior to Caitlyn,
 [00:24:11] Adam:  
 Nice.
 
-[00:24:05] Rebecca:  
+[00:24:12] Rebecca:  
 and Bruce Jenner was my girlfriend Maria, who was wearing a Wheaties box with her face sticking out.
 
 [00:24:19] Norm:  

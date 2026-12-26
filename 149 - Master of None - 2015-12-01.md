@@ -115,7 +115,7 @@ Oh, okay. I mean, they have anxiety. It's a real problem.
 [00:03:51] Unknown speaker:  
 It's a weird.
 
-[00:03:49] Adam:  
+[00:03:51] Adam:  
 I've been listening to nothing but Bond songs in my car all week. Wow. I've been listening to Skyfall. I've been listening to You Know My Name, which is
 
 [00:04:00] Will:  

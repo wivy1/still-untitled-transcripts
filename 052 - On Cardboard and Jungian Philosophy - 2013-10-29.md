@@ -529,7 +529,7 @@ because I thought. It's got to be more complicated than stealing, otherwise they
 [00:17:15] Norm:  
 doing the
 
-[00:17:16] Adam:  
+[00:17:15] Adam:  
 stealing?
 
 [00:17:15] Norm:  

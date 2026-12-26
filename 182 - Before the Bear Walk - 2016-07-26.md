@@ -718,7 +718,7 @@ to buy something,
 [00:27:45] Unknown speaker:  
 Oh my gosh, yeah.
 
-[00:27:44] Adam:  
+[00:27:45] Adam:  
 and so Friday morning is frankly a litany of disappointment for a large portion of attendees. I ran into like. As I'm signing autographs, I say, " How's your con going?" Easily 20% of people are going not so great up until now, but this is better. And it's always the same story. We waited for hours this morning, and it didn't come to fruition.
 
 [00:28:07] Simone:  

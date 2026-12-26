@@ -1306,10 +1306,10 @@ Yeah.
 [00:34:02] Will:  
 Audio book. Read the unabridged version. I don't think people do abridged versions, but just to be safe, and leave us feedback on iTunes if you like the show. Leave comments on YouTube.
 
-[00:33:58] Adam:  
+[00:34:11] Adam:  
 Yes.
 
-[00:33:58] Will:  
+[00:34:12] Will:  
 positive or negative, we like it all. We read comments. We may not respond to all of them, but we read them.
 
 [00:34:17] Adam:  

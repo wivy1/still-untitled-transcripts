@@ -1003,7 +1003,7 @@ yeah, it's in
 [00:27:33] Norm:  
 the rain slows down.
 
-[00:27:36] Adam:  
+[00:27:35] Adam:  
 Wow,
 
 [00:27:35] Will:  

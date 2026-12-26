@@ -100,7 +100,7 @@ Somebody, No, no. Somebody built Mechagodzilla.
 [00:02:02] Norm:  
 To fight Godzilla?
 
-[00:02:00] Will:  
+[00:02:02] Will:  
 He was. He was the defense.
 
 [00:02:04] Adam:  

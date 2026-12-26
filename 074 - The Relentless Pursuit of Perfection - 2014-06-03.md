@@ -124,7 +124,7 @@ And it's just Baker's Twitter account is phenomenal.
 [00:02:33] Will:  
 I have to follow him.
 
-[00:02:31] Adam:  
+[00:02:33] Adam:  
 I am retweeting him all the time.
 
 [00:02:36] Will:  
@@ -301,7 +301,7 @@ You can get into real trouble with the sander in ways that you don't realize. I 
 [00:09:42] Unknown speaker:  
 Yeah.
 
-[00:08:54] Adam:  
+[00:09:42] Adam:  
 and then I'd slow it down by shoving a piece of wood in and then I'd use it spinning down,
 
 [00:09:49] Will:  
@@ -613,7 +613,7 @@ Well, this is one of the things I like about like communal workspaces, whether i
 [00:21:07] Unknown speaker:  
 Yes.
 
-[00:21:02] Will:  
+[00:21:07] Will:  
 or something like that, where you go in, there is a bunch of people working on stuff. Everybody's for the most part, like you said, pretty pretty open about what they're doing and like giving advice. Oh, hey, I, I've never used this before. You know, what do you what did you know what should I know if I want to come in and do something like you are doing right now? And they're, everybody shares information, and as a result, everybody's stuff ends up better.
 
 [00:21:27] Adam:  
@@ -802,7 +802,7 @@ As long as it's constructive, constructive feedback is good,
 [00:29:37] Unknown speaker:  
 Right.
 
-[00:29:35] Will:  
+[00:29:37] Will:  
 negative or positive.
 
 [00:29:38] Adam:  

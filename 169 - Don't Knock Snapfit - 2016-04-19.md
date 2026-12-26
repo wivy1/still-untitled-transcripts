@@ -994,7 +994,7 @@ I don't know the answer to that. But congratulations to SpaceX for successfully
 [00:20:22] Will:  
 Oh, yeah.
 
-[00:20:17] Adam:  
+[00:20:23] Adam:  
 landing on their ocean going landing platform
 
 [00:20:26] Will:  
