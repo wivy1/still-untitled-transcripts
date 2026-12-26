@@ -872,7 +872,7 @@ I think Hollywood Reporter just did a small video story on Ryan Nagata's costume
 Oh, yeah,
 
 [00:30:10] Norm:  
-[unclear: tinsuit / Teen suit].
+Teen suit.
 
 [00:30:16] Adam:  
 Oh, fabulous!

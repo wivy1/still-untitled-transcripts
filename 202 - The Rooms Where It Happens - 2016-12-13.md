@@ -697,7 +697,7 @@ I was going to say,
 [00:23:08] Adam:  
 and Brazil specifically, as just it's so important, and we've talked about it. We watched the whole podcast,
 
-[00:23:15] Unknown speaker:  
+[00:23:15] Will:  
 Right.
 
 [00:23:15] Will:  

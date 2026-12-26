@@ -443,7 +443,7 @@ Well, I think it is a little like living in an RV. It's not quite as glam as tha
 So it's about you know. Living outdoors for a night.
 
 [00:08:10] Rebecca:  
-Yeah, and I mean, you get all of the. You can still do all the fun camping stuff. You can go hiking. You can make a living. You can make a fire. But yeah, it's just like for the night time, you get to live it up and not hurt your back.
+Yeah, and I mean, you get all of the. You can still do all the fun camping stuff. You can go hiking. You can make a fire. But yeah, it's just like for the night time, you get to live it up and not hurt your back.
 
 [00:08:25] Adam:  
 And it was lovely. I don't know about you, but I slept like a rock out there.

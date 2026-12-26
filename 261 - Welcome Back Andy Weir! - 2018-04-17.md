@@ -793,7 +793,7 @@ And I didn't have to put on the costume this morning.
 [00:24:11] Adam:  
 Really upsetting. Yeah, I just think like it's like you're looking through the back window of a
 
-[00:24:16] Unknown speaker (Norm or Adam):  
+[00:24:16] Adam:  
 VW bus or
 
 [00:24:17] Adam:  

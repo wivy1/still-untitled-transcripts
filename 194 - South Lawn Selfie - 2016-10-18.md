@@ -668,7 +668,7 @@ When I was in New York, I I I went. I haven't had time to like sightsee in New Y
 right?
 
 [00:21:56] Will:  
-And I left Sunday morning. I had a five o'clock flight. I had to check in my hotel at like eleven o'clock in the morning, and I had the day to kill.
+And I left Sunday morning. I had a five o'clock flight. I had to check out my hotel at like eleven o'clock in the morning, and I had the day to kill.
 
 [00:22:03] Adam:  
 Yeah,

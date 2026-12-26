@@ -656,7 +656,7 @@ Yeah, it's 60 to 80 feet. I did not know that.
 Does it still count as a miniature then?
 
 [00:19:00] Adam:  
-Well, so [unclear: when a term, when a / when I] coined the term bigature.
+Well, so Weta coined the term bigature.
 
 [00:19:03] Simone:  
 Bigature
