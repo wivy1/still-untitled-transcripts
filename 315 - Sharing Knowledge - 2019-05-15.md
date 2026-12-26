@@ -86,7 +86,7 @@ Well, so along those lines, I was giving a talk, a corporate talk. I was writing
 Right, it was actually very complicated.
 
 [00:03:18] Adam:  
-But as I was researching, as I was writing the story in, I thought, you know what? I should know [unclear: who he was having dinner with / who he was. who he was having dinner with]. Oh, okay. So let me look at Wikipedia. Oh, he was having dinner with Daniel Danny Hillis. Meanwhile, Danny's son was working for me in the shop that day. I was like, Asa, I didn't realize this is. Let's get your dad on the phone. I want to ask him about this.
+But as I was researching, as I was writing the story in, I thought, you know what? I should know who he was having dinner with. Oh, okay. So let me look at Wikipedia. Oh, he was having dinner with Daniel Danny Hillis. Meanwhile, Danny's son was working for me in the shop that day. I was like, Asa, I didn't realize this is. Let's get your dad on the phone. I want to ask him about this.
 
 [00:03:38] Norm:  
 Small world. I think it's a problem that Google and search in general doesn't do well because they your results are so much you know just feedback based on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
@@ -215,7 +215,7 @@ It is
 [unclear: just like that / And just like that]. It is precious too because at a flip of a switch, could all go away.
 
 [00:07:43] Kevin:  
-Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, [unclear: ∅ / science] scientists who share a paper. Every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
+Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, scientists who share a paper. Every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
 
 [00:07:43] Adam:  
 via YouTube.
@@ -449,7 +449,7 @@ Yeah,
 Kevin, you also publish books. You've written books. You got a new book, Recomendo.
 
 [00:19:16] Kevin:  
-Yeah, I have a little book, [unclear: Recomendo / Recomendo. Recomendo], which is the accumulation of a weekly newsletter that Mark Frauenfelder, boing boing, and Claudia, my assistant, and I put out. It's the funnest thing we do because it's coming from a newsletter called Recomendo, one M, which is a free newsletter of our six recommendations of cool stuff that week. Could be a tool, could be a destination, museum, could be something we heard, a movie, a tip, anything great. that we that week we recommend. And we made a little publish on demand book. So this is exploring the Amazon technology of print on demand. So when you order the book, they print the book for you.
+Yeah, I have a little book, Recomendo, which is the accumulation of a weekly newsletter that Mark Frauenfelder, boing boing, and Claudia, my assistant, and I put out. It's the funnest thing we do because it's coming from a newsletter called Recomendo, one M, which is a free newsletter of our six recommendations of cool stuff that week. Could be a tool, could be a destination, museum, could be something we heard, a movie, a tip, anything great. that we that week we recommend. And we made a little publish on demand book. So this is exploring the Amazon technology of print on demand. So when you order the book, they print the book for you.
 
 [00:19:16] Adam:  
 Yeah,
@@ -671,7 +671,7 @@ Well, so someone asked Jeff Tweedy about his wonderful new autobiography. Why do
 Yeah, that’s really good. So, will you be talking? You know what you're going to talk about? at Maker Faire.
 
 [00:28:50] Adam:  
-I don't. And this is - I've given lots of different talks, and actually, I don't know if I've credited you with this on this podcast, but you are my gateway drug to giving talks, Kevin. For the longest time, I would do public speaking. I did it for ILM, and then I was doing it for MythBusters. But it was mostly as a - you know - oh, here we go. This is a gig. I'll do this kind of talk. [unclear: And then / Yeah. Yeah. Yeah] we were at an IDEO quickie where people give quick eight-minute presentations, and I gave one [unclear: in / of] the Maltese Falcon. And I came down, and you said that was great. You should workshop that.
+I don't. And this is - I've given lots of different talks, and actually, I don't know if I've credited you with this on this podcast, but you are my gateway drug to giving talks, Kevin. For the longest time, I would do public speaking. I did it for ILM, and then I was doing it for MythBusters. But it was mostly as a - you know - oh, here we go. This is a gig. I'll do this kind of talk. And then we were at an IDEO quickie where people give quick eight-minute presentations, and I gave one in the Maltese Falcon. And I came down, and you said that was great. You should workshop that.
 
 [00:29:23] Kevin:  
 Right.
