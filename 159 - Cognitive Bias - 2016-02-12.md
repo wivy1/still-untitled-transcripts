@@ -508,10 +508,10 @@ you have to confront the fact that you are insignificant.
 [00:12:27] Norm:  
 Let’s be clear. That is scary.
 
-[00:12:28] Unknown speaker (Will or Adam):  
+[00:12:29] Adam:  
 We are insignificant, right? All of us.
 
-[00:12:28] Adam:  
+[00:12:31] Adam:  
 We are, as Tim Minchin says insignificant specks of carbon.
 
 [00:12:35] Norm:  
