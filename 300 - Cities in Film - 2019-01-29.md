@@ -293,7 +293,7 @@ Okay,
 is this show?
 
 [00:10:08] Adam:  
-The very top end is the last is is a U2 tour, which is like 85 trucks.
+The very top end is the last is a U2 tour, which is like 85 trucks.
 
 [00:10:14] Jen:  
 What?
@@ -305,7 +305,7 @@ Yeah, it’s so big.
 semi trucks.
 
 [00:10:17] Adam:  
-Semi trucks. It's it's that was I believe I was told at the time it was the largest tour in history. But Cirque du Soleil's got to travel with a lot of stuff, so I think it's like more than 20. I think it's less than 50. I'm going to say 35.
+Semi trucks. It's that was I believe I was told at the time it was the largest tour in history. But Cirque du Soleil's got to travel with a lot of stuff, so I think it's like more than 20. I think it's less than 50. I'm going to say 35.
 
 [00:10:32] Norm:  
 It is a 74
