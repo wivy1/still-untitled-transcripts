@@ -635,7 +635,7 @@ It's kind of all the same story, though. It's all about love, man.
 It's all about love, man.
 
 [00:20:05] Will:  
-Yeah. So. I mean, I'm always looking for more suggestions on kids' movie. Castle in the Sky is good. How Howl's Moving Castle? I remember being a little scary, right?
+Yeah. So. I mean, I'm always looking for more suggestions on kids' movie. Castle in the Sky is good. Howl's Moving Castle? I remember being a little scary, right?
 
 [00:20:14] Norm:  
 That was a little surreal.

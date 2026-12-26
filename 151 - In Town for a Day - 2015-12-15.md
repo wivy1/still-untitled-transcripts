@@ -1271,7 +1271,7 @@ Uh, well,
 fans are gonna love this.
 
 [00:35:15] Adam:  
-The biggest spoiler I've heard about the new Star Wars film from my friends. Is that it's good?
+The biggest spoiler I've heard about the new Star Wars film from my friends is that it's good.
 
 [00:35:21] Will:  
 Is that it's good?
@@ -1286,7 +1286,7 @@ Okay.
 I like scaring the crap out of people like that.
 
 [00:35:28] Will:  
-Yeah. The I'm super stoked. I'm going on Thursday night.
+Yeah. I'm super stoked. I'm going on Thursday night.
 
 [00:35:33] Adam:  
 I have tickets for Sunday because I'm out of town on Thursday night, and I've got a performance on Friday.

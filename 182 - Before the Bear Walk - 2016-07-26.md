@@ -92,7 +92,7 @@ I very much enjoy seeing Comic Con through somebody new's eyes because it's an o
 Yeah, yeah. I think I mean it was a lot of fun, and especially yesterday, we went to a lot of different parties, and I didn't really expect that aspect of it. I thought it was mainly just the convention and people walking around, but there's just so much stuff going around or going on around it. But I think I mean yesterday because we were filming. I was filming in the center for maybe four hours, and it's just like it's it demands so much processing power of your brain just to navigate big crowds and all the impressions, and it just like I don't know. I feel like I could stare into a wall for a long time and not be bored.
 
 [00:03:01] Norm:  
-I feel like how Superman feels. With all the sensory overload he gets when, with all the sounds that we have to like turn off things, turn off the smells when you're in the convention center, focus on your target and navigate.
+I feel like how Superman feels. With all the sensory overload he gets when, with all the sounds that we have to like turn off things, turn off your smell when you're in the convention center, focus on your target and navigate.
 
 [00:03:15] Adam:  
 Well, and every other year before this year, I've had to fly back from Comic Con on Sunday and be filming MythBusters on Monday.
