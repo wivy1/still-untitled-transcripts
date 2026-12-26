@@ -1949,7 +1949,7 @@ film states that completely, it’s in the text.
 [unclear: So you’re a cat, exactly right? Yeah / Exactly, right. And you’re born to give a soul].
 
 [00:56:29] Will:  
-[unclear: you have a soul, and you’re born. You have a soul / Born to give a soul]. Yeah, she says you’re okay without it,
+you have a soul, and you're born. You have a soul. Yeah, she says you’re okay without it,
 
 [00:56:32] Norm:  
 and that's just one. Both thematically, I think there's an issue with that because I don't think you can. That I don't think that really works. And then also mechanically, logistically, the replicants, even if they could make babies, there's, then the that's exactly what Wallace wants because Wallace wants them to make babies too, so he can enslave them.

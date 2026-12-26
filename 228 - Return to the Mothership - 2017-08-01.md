@@ -725,7 +725,7 @@ Yeah. just a robot chair,
 Just for your house.
 
 [00:22:45] Adam:  
-[unclear: gimbal chair / this was really] Because it really simulated. They did a really good job. So the chair will do something like it'll move you slightly off balance, but because the video is showing you something different than you're tilting to the left, it'll feel like you're sustaining a few G's in a low grade turn.
+A gimbal chair. Because it really simulated. They did a really good job. So the chair will do something like it'll move you slightly off balance, but because the video is showing you something different than you're tilting to the left, it'll feel like you're sustaining a few G's in a low grade turn.
 
 [00:23:03] Norm:  
 Yeah, the synchronization really needs to be there,

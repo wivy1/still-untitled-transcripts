@@ -317,7 +317,7 @@ Absolutely.
 So I can only see through the top of Totoro through a GoPro Hero Five, which is conveniently black, so you can't see it underneath Totoro's leaf hat, and we have that coverage. But then also, I have an old GoPro on the inside photographing me, and I hope that footage turns out great.
 
 [00:19:25] Norm:  
-It's like Iron Man, like when Tony Stark has [unclear: this shadow down in Junior's / his, down in Junior's] face, except you're much sweatier and smiling the entire time.
+It's like Iron Man, like when Tony Stark has [unclear: this / his] Robert Downey Jr.'s face, except you're much sweatier and smiling the entire time.
 
 [00:19:32] Kishore:  
 Wait, you just glossed it. Why do you need iPhones to power a Totoro?

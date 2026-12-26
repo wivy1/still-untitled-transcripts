@@ -479,7 +479,7 @@ That's.
 And then I was just like, and at least I got to, because there were a lot of people who didn't even get to be in the store. At least I got to be in the store. I actually watched the episode a couple of weeks ago. I'm not anywhere in it.
 
 [00:12:51] Adam:  
-[unclear: You’re not going on it / You’re not possible in it]?
+You can't?
 
 [00:12:52] Simone:  
 No, which is a bummer.

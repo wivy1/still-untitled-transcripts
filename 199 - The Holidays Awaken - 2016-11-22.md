@@ -155,7 +155,7 @@ it's all I can do.
 I’m voting for the Mariner. Yes,
 
 [00:04:51] Unknown speaker:  
-[unclear: I’m glad there’s Mariner / I’m a Mariner / Kevin Costner is Mariner].
+Kevin Costner is Mariner.
 
 [00:04:52] Will:  
 I totally went Aquaman for that one, man.
