@@ -196,7 +196,11 @@ Episode URL: https://www.youtube.com/watch?v=lJ_kuenBTJk
 
 [00:08:02] Norm: Everything is $100 million. Everything is the world at stake.
 
-[00:08:06] Will then Adam then Will: Bridesmaids, bridesmaids, bridesmaids is a hard R comedy.
+[00:08:06] Will: Bridesmaids,
+
+[00:08:07] Adam: bridesmaids,
+
+[00:08:08] Will: bridesmaids is a hard R comedy.
 
 [00:08:09] Adam: Bridesmaids is like seven years old.
 
@@ -366,7 +370,9 @@ Episode URL: https://www.youtube.com/watch?v=lJ_kuenBTJk
 
 [00:15:30] Will: stream. Annihilation.
 
-[00:15:31] Norm then Will: Yeah, I mean that came out of theaters first,
+[00:15:31] Norm: Yeah,
+
+[00:15:31] Will: I mean that came out of theaters first,
 
 [00:15:33] Will: but in other regions it was
 
@@ -836,7 +842,13 @@ Episode URL: https://www.youtube.com/watch?v=lJ_kuenBTJk
 
 [00:34:58] Will: Nice. Did they do 30 Rock? 30 Rock had to be done in L.A., right?
 
-[00:35:03] Adam then Will then Adam then Norm: That I don’t think so. No, 30 Rock was shot. Shot in New York? At, uh, um. Yep. It was.
+[00:35:03] Adam: That I don’t think so. No, 30 Rock was shot.
+
+[00:35:06] Will: Shot in New York?
+
+[00:35:07] Adam: At, uh, um.
+
+[00:35:08] Norm: Yep. It was.
 
 [00:35:09] Adam: It was shot at the studios in Queens.
 

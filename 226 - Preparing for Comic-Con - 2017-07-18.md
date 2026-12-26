@@ -662,7 +662,7 @@ Episode URL: https://www.youtube.com/watch?v=nu6b1KWTBXE
 
 [00:26:08] Adam: Yeah,
 
-[00:26:09] Will: and as a result, like he was able to say, " Look, Newline, you're betting your entire business on this thing. Let's take the time and document it."
+[00:26:09] Will: and as a result, like he was able to say, " Look, New Line, you're betting your entire business on this thing. Let's take the time and document it."
 
 [00:26:17] Adam: It's great. I mean, I think it's a I would like to see more of that. And even again, I was saying before about the animators. It's really hard to film an animator while they're doing their work. It is incredibly intense, mentally intensive, backbreaking, exhausting work, and you don't want a camera crew going. So tell me what you're doing now. Right now, I'm doing a newspaper flying across the street. Leave me alone. Yeah,
 

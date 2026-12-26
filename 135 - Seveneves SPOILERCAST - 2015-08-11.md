@@ -336,7 +336,9 @@ Episode URL: https://www.youtube.com/watch?v=8wx6PW7wBoo
 
 [00:15:58] Adam: I came upstairs during w00tstock. At this year's Comic Con, and I heard Pat reading on stage, and I was like, " Who do we know that has a voice that beautiful?"
 
-[00:16:08] Will: And then it was him. He's almost James Earl Jonesian. I wanted to just write, do an introduction for our stuff,
+[00:16:08] Adam: And then it was him.
+
+[00:16:09] Will: He's almost James Earl Jonesian. And I want him to just write, do an introduction for our stuff,
 
 [00:16:13] Adam: completely, and such a sweet guy. Anyway, he talks.
 

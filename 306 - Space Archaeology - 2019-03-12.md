@@ -218,9 +218,9 @@ Episode URL: https://www.youtube.com/watch?v=Eg9s6wRrzzI
 
 [00:22:50] Adam: when I visited the archives where the Declaration of Independence sits,
 
-[00:22:56] Will then Adam: Get out the black light? I
+[00:22:56] Will: Get out the black light?
 
-[00:22:57] Adam: said to the I said to the security guard, " So does this really drop down the shaft and get put in?"
+[00:22:57] Adam: I said to the I said to the security guard, " So does this really drop down the shaft and get put in?"
 
 [00:23:03] Sarah: I worked with Brendan Fraser on something about five or six years ago, and at one point he turned to me and he just I'm so sorry about the mummy. So sorry. I'm like, no, it was great. It's great. You made a librarian a heroine. Like, my field loves you.
 
@@ -492,9 +492,9 @@ Episode URL: https://www.youtube.com/watch?v=Eg9s6wRrzzI
 
 [00:38:09] Adam: I thought that Ellen Page was amazing, and I thought the guy that played the drug addicted son
 
-[00:38:14] Will then Adam: He’s great. Was, en- enraged me.
+[00:38:14] Will: He’s great.
 
-[00:38:14] Adam: I was so tired of his scenery chewing in the first episode.
+[00:38:14] Adam: Was, en- enraged me. I was so tired of his scenery chewing in the first episode.
 
 [00:38:19] Unknown speaker: Oh
 

@@ -374,7 +374,7 @@ Episode URL: https://www.youtube.com/watch?v=H-JRANrWelM
 
 [00:16:54] Will: yeah, yeah.
 
-[00:16:55] Norm: So you mentioned a little bit about the production, and one question from Anson is: Can you give a sample itinerary of like a filming day? Have you guys ever shot a full like behind the scenes? Here is what goes on actually a day of MythBusters.
+[00:16:55] Norm: So you mentioned a little bit about the production, and one question from Anson is: Can you give a sample itinerary of like a filming day? Have you guys ever shot a full like behind the scenes? Here is what goes on actually in a day of MythBusters.
 
 [00:17:09] Adam: We have a behind the scenes episode in the final season to show fans about what it really is like to make an episode of MythBusters. I don't know if I am allowed to say that, but I just did.
 

@@ -284,7 +284,9 @@ Episode URL: https://www.youtube.com/watch?v=L9K_IBjkaKI
 
 [00:13:19] Adam: I’ve been waiting for months for such a thing.
 
-[00:13:19] Kayte then Adam: You got it. Perfect.
+[00:13:21] Kayte: You got it.
+
+[00:13:21] Adam: Perfect.
 
 [00:13:23] Will: It's it's. I saved a couple of big chunks of like the heartwood of the of the tree. 
 
@@ -314,7 +316,11 @@ Episode URL: https://www.youtube.com/watch?v=L9K_IBjkaKI
 
 [00:14:10] Adam: It's so much fun. It looks.
 
-[00:14:12] Kayte then Will then Kayte: It looks really cool. It looks really satisfying. So satisfying, yeah.
+[00:14:12] Kayte: It looks really cool.
+
+[00:14:12] Will: It looks really satisfying.
+
+[00:14:14] Kayte: So satisfying, yeah.
 
 [00:14:15] Adam: Oh yeah, I love lathing with wood. It's really really fun.
 

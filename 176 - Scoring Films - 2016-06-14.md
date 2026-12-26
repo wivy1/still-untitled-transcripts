@@ -372,11 +372,11 @@ Episode URL: https://www.youtube.com/watch?v=Mt3TG1X6VRg
 
 [00:16:14] Adam: There you go.
 
-[00:16:14] Will: Yeah, I dialed that one in.
+[00:16:14] Will: Yeah, I had to dial that one in.
 
 [00:16:17] Adam: He also has a bit role, not a bit role. He also has a medium-sized role in Boys on the Side, movie from the not late '90s.
 
-[00:16:28] Will: When did Boys early '90s?
+[00:16:28] Will: I think that's early '90s.
 
 [00:16:30] Adam: Early '90s.
 

@@ -1096,7 +1096,7 @@ Episode URL: https://www.youtube.com/watch?v=YrLF1hZqTwk
 
 [00:38:06] Adam: Yep,
 
-[00:38:06] Will: for the first time in start an archipelago archipelago planet, but Jedha the density of that world and the way that it kind of captured what I as having never been to a market in the Middle East assume markets in the Middle East feel like.
+[00:38:06] Will: for the first time in sort of an archipelago archipelago planet, but Jedha the density of that world and the way that it kind of captured what I as having never been to a market in the Middle East assume markets in the Middle East feel like.
 
 [00:38:20] Adam: Yeah.
 

@@ -686,7 +686,7 @@ Episode URL: https://www.youtube.com/watch?v=tn2Pp6hklt4
 
 [00:34:21] Will: Got all the way down, drilled, drilled down to. We were talking about routing tables in the whole thing.
 
-[00:34:25] Adam: I was going to listen to that on the plane tonight. [unclear: It’ll take an hour / because I’m taking a red-].
+[00:34:25] Adam: I was going to listen to that on the plane tonight because I’m taking a red-
 
 [00:34:28] Will: That'll help you go to sleep. Yeah, you'll be right there. But yeah, it's on iTunes and Google and all the Spotify, wherever you get your podcasts. We're there now.
 

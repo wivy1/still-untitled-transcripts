@@ -238,7 +238,7 @@ Episode URL: https://www.youtube.com/watch?v=bfbsaO0lrVY
 
 [00:17:26] Simone: are you not allowed to talk about it?
 
-[00:17:29] Adam: Yeah. And actually, this is the way your body maintains as long as you needed to maintain. We got all the shots that we needed. We were doing slightly more than the average person, number of parabolas, so we got all the shots we needed. We did two at moon's gravity. We did a bunch in zero g. We experimented. We tried out a bunch of different stuff, and then we were like, " Okay, we're done. So let's get some b-roll." And that's when I was like, " Oh, it's happening!" And someone handed me a bag, and I threw up in it. And then I looked down in the bag and realized, " Oh, there's nothing keeping the vomit in this bag. I better close it." God. Because it could drift right out.
+[00:17:29] Adam: Yeah. And actually, this is the way your body maintains as long as you need it to maintain. We got all the shots that we needed. We were doing slightly more than the average person, number of parabolas, so we got all the shots we needed. We did two at moon's gravity. We did a bunch in zero g. We experimented. We tried out a bunch of different stuff, and then we were like, " Okay, we're done. So let's get some b-roll." And that's when I was like, " Oh, it's happening!" And someone handed me a bag, and I threw up in it. And then I looked down in the bag and realized, " Oh, there's nothing keeping the vomit in this bag. I better close it." God. Because it could drift right out.
 
 [00:18:04] Norm: You don't want to pop that bag. That would be bad.
 

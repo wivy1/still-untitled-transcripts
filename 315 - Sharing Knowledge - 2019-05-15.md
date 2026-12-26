@@ -184,7 +184,9 @@ Episode URL: https://www.youtube.com/watch?v=Zkj9iXjmUd0
 
 [00:10:07] Norm: Yeah, yeah. And they game them now by just updating that timestamp.
 
-[00:10:11] Adam then Norm: Oh, do they? So sites.
+[00:10:11] Adam: Oh, do they?
+
+[00:10:11] Norm: So sites.
 
 [00:10:11] Norm: it looks like it was written this past year, but it was probably written five years ago.
 

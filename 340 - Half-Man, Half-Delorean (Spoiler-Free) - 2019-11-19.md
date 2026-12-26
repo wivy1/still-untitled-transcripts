@@ -288,7 +288,7 @@ Episode URL: https://www.youtube.com/watch?v=WN1dSc4Zs0A
 
 [00:10:57] Will: Yeah.
 
-[00:10:57] Adam: which is, in general, in film history, not a high percentage. I think Lord of the Rings got it right, but Back to the Future was a eh, and this one was Matrix was definitely eh.
+[00:10:57] Adam: which is, in general, in film history, not a high percentage. I think Lord of the Rings got it right, but I think Back to the Future was a eh, and this one was Matrix was definitely eh.
 
 [00:11:09] Will: Yeah.
 

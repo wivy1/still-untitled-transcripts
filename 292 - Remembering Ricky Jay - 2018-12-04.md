@@ -98,9 +98,9 @@ Episode URL: https://www.youtube.com/watch?v=BWXnB7cKR08
 
 [00:04:00] Jeremy: it's a partnership
 
-[00:04:00] Norm: I think it’s going to be a
+[00:04:00] Norm: I think it’s going to be a partnership.
 
-[00:04:00] Norm, then Jeremy: partnership. That’s delightful.
+[00:04:01] Jeremy: That’s delightful.
 
 [00:04:01] Norm: I'm happy to defer.
 
@@ -252,7 +252,9 @@ Episode URL: https://www.youtube.com/watch?v=BWXnB7cKR08
 
 [00:10:31] Norm: but isn't one of the appeals of the book is the way the he problem solves and how every action is dissected?
 
-[00:10:37] Adam, then Norm: You get to see. Critical thinking.
+[00:10:37] Adam: You get to see.
+
+[00:10:38] Norm: Critical thinking.
 
 [00:10:38] Adam: His internal monologue is fascinating because he'll say things like, " I could see the guy rearing up for a swing, so I adjusted my left foot so that when he did, I bent down, which put my elbow in the perfect place to give him a kidney hit. That would bring down a normal guy, but this guy wanted more. I mean, it’s all this. The the physics and the momentum and the the the the constellation of signals he is processing in a fight is really delightful.
 
@@ -604,7 +606,9 @@ Episode URL: https://www.youtube.com/watch?v=BWXnB7cKR08
 
 [00:31:09] Norm: All right, thank you all so much for listening. I think we might have another episode next week. If not, happy holidays!
 
-[00:31:09] Norm, then Adam: and. Oh.
+[00:31:12] Norm: and.
+
+[00:31:14] Adam: Oh.
 
 [00:31:14] Adam: we will have another.
 

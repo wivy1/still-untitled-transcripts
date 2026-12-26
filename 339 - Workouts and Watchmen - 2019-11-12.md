@@ -130,7 +130,7 @@ Episode URL: https://www.youtube.com/watch?v=uMtcvClRsYg
 
 [00:02:56] Will: puzzle games, yeah,
 
-[00:02:57] Norm: adventure puzzle games, which did okay, and they actually were the people who brought forth like snap turning in VR, where you use the thumbstick and you snap and turn and not do a smooth turn, [unclear: that's comfortable / not comfortable]. They figured that out.
+[00:02:57] Norm: adventure puzzle games, which did okay, and they actually were the people who brought forth like snap turning in VR, where you use the thumbstick and you snap and turn and not do a smooth turn, that's comfortable. They figured that out.
 
 [00:03:10] Adam: Then they made it work.
 

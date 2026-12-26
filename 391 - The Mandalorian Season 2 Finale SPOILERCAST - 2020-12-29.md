@@ -514,7 +514,7 @@ Episode URL: https://www.youtube.com/watch?v=M_XYZSHz6DI
 
 [00:36:42] Joey: And so we can expect him to become kind of the Dave Filoni for this show. Is that the idea? Is he kind of going to be the showrunner ish? With
 
-[00:36:51] Norm: they haven't announced the specifics yet. It's still also Favreau and Filoni produce as well because I think all of this set in the same time frame will tie together for some type of big event. But I [unclear: can't/can] imagine he's have has a deep hand in it. And you know, if he's available, and it sort of sounds like he's interested. I for one, am very excited to see Danny Trejo definitely pop up in the Star Wars universe.
+[00:36:51] Norm: they haven't announced the specifics yet. It's still also Favreau and Filoni produce as well because I think all of this set in the same time frame will tie together for some type of big event. But I can imagine he's have has a deep hand in it. And you know, if he's available, and it sort of sounds like he's interested. I for one, am very excited to see Danny Trejo definitely pop up in the Star Wars universe.
 
 [00:37:17] Adam: Hilarious, and Lava Boy,
 

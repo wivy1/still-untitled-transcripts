@@ -346,7 +346,7 @@ Episode URL: https://www.youtube.com/watch?v=o5Gw3cAh41A
 
 [00:14:50] Will: Excellent, excellent.
 
-[00:14:51] Adam: Excellent. So yeah, that was with Paul and Storm and Travis McElroy and a bunch of others. Oh, cool. Oh,
+[00:14:51] Adam: Excellent. So yeah, that was with Paul and Storm and Travis McElroy and a bunch of other friends. Oh, cool. Oh,
 
 [00:14:57] Will: cool. Okay. So we get to the business at hand.
 
