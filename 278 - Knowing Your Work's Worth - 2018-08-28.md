@@ -1079,7 +1079,7 @@ Yeah, that particular project, which I'm very excited to share when everyone get
 and it's getting finished up. We did a panel with our friends Kit and Steve and you and Britt. And one of the things I asked you guys is, what is one skill for prop makers and costumers that because it's very competitive these days, everyone's trying to get into it, that is still needed and it's modeling. It's 3D modeling.
 
 [00:34:47] Bill:  
-3D modeling is a. It unlocks so many things for everything. You could turn a 3D model into papercraft. You could 3D print it. You could turn it into a sewing pattern. There's so many things you can do with a 3D model.
+3D modeling, it unlocks so many things for everything. You could turn a 3D model into Pepakura. You could 3D print it. You could turn it into a sewing pattern. There's so many things you can do with a 3D model.
 
 [00:34:58] Adam:  
 Actually, Darrell Maloney, Broken Nerd, new tested contributor, helped me out significantly because in order to make this helmet he was making for me, I bought a CG model of the helmet, and he spent a fair bit of time converting it to be printable.

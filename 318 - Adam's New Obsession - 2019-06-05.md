@@ -1031,7 +1031,7 @@ I think I got it on Amazon.
 Okay.
 
 [00:26:19] Norm:  
-Okay. Perfect. Also on Amazon, and I'll give a recommendation. Good Omens. I've started watching that halfway through that. This is the based on the Neil Gaiman, Terry Pratchett. Book
+Okay. Perfect. Also on Amazon, and I'll give a recommendation. Good Omens. I've started watching that halfway through that. This is based on the Neil Gaiman, Terry Pratchett. Book
 
 [00:26:27] Adam:  
 from 30 years ago. Neil was actually the showrunner,

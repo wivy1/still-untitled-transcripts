@@ -833,7 +833,7 @@ Yeah. Wow. But they do things with the sets here. There's a big library with thi
 Oh wow! Right. Wow.
 
 [00:24:58] Norm:  
-Puppets are running, and then they seamlessly transition into a talking scene. The camera moves around them. They're multi-camera setups. It's you know filmed in a way that. We've never seen a puppet show film, but still, all the puppets are front and center.
+Puppets are running, and then they seamlessly transition into a talking scene. The camera moves around them. They're multi-camera setups. It's you know filmed in a way that we've never seen a puppet show filmed, but still, all the puppets are front and center.
 
 [00:25:09] Will:  
 That's fascinating.

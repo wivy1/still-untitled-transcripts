@@ -206,7 +206,7 @@ Twisting a kitten’s neck.
 which you have in the first one because it's Corey Stoll playing just the mirror image. You know, the very classic the origin story. Well, the villain is just the mirror of the hero. Ant Man or Iron Man was the same. Iron Monger was just a mirror of Iron Iron Man, and God, Yellow Jacket was the villain's name in the first Ant Man. Yeah, I see. No one remembers because that's a very forgettable part of that movie.
 
 [00:04:58] Will:  
-Well, I mean, it sets up the whole thing because it's the. I mean, you need that for the for Michael Douglas and Paul Rudd to have a common enemy.
+Well, I mean, it sets up the whole thing because it's then, I mean, you need that for Michael Douglas and Paul Rudd to have a common enemy.
 
 [00:05:09] Adam:  
 Also, the I haven't read much about this, but the youngifying

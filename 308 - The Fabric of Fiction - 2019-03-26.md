@@ -695,7 +695,7 @@ Well, the cold open of the 2009,
 all three of them.
 
 [00:21:16] Adam:  
-One, I think the cold open of the 2009 is one of my favorite cold opens of. Is a good action movie. That's the that's
+One, I think the cold open of the 2009 is one of my favorite cold opens of a good action movie. That's the that's
 
 [00:21:21] Will:  
 the birth of Kirk.
