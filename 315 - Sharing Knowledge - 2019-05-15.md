@@ -695,7 +695,7 @@ This is a little. I mean, this is a chapter you didn't put in your book.
 Yeah, so I wrote a whole chapter on glues, and I thought I am not sure I can write a comprehensive chapter on the physics of glue. So I am just going to write a chapter on the eight glues that I use and why, and how they serve me within the context. And I give a disclaimer at the beginning about how you know your results may vary, and you may disagree with everything I am saying, and that could also be true. Yeah. And then someone tweeted to me after the book came out, " I love the chapter on glue. What about a chapter on tape?" And I thought, " Holy shit, I didn't think of that!" And I started writing it. I am now about you know 1,500 words into a chapter on tape. And I don't know whether it goes in the next edition of Every Tool's a Hammer or it's part of the next book.
 
 [00:31:01] Kevin:  
-Yeah, or maybe you could talk about it, Maker Faire.
+Yeah, or maybe you could talk about it at Maker Faire.
 
 [00:31:03] Adam:  
 Yes,
@@ -704,10 +704,10 @@ Yes,
 awesome. We'll have that probably on the site next week. The talk from Maker Faire.
 
 [00:31:08] Adam:  
-Oh my gosh! Yes, yes, indeed, absolutely. [unclear: I, I, I / I], every year I really look forward to the conversations I get to have with makers at Maker Faire.
+Oh my gosh! Yes, yes, indeed, absolutely. Every year I really look forward to the conversations I get to have with makers at Maker Faire.
 
 [00:31:16] Kevin:  
-What are you looking for at Norm Maker Faire? What are you going to seek out? Where you first?
+What are you looking for, Norm, at Maker Faire? What are you going to seek out? Where are you first?
 
 [00:31:20] Norm:  
 I always go to that the big expo hall.

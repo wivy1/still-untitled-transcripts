@@ -533,7 +533,7 @@ yeah,
 collaborate with them, and it's an idea that you came up with. I would say not too much far before we left.
 
 [00:15:00] Adam:  
-Well, the idea was we were going to go to Weta. We're going to cover all the different things that Weta does, and they're great at that. But we already did that, so how do we create a framework in which to show what they do without just rehashing what we did before? So I thought, let's make a short movie.
+Well, the idea was we were going to go to Weta. We were going to cover all the different things that Weta does, and they're great at that. But we already did that, so how do we create a framework in which to show what they do without just rehashing what we did before? So I thought, let's make a short movie.
 
 [00:15:14] Norm:  
 They're filmmakers.
