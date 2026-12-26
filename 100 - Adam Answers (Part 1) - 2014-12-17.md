@@ -725,7 +725,7 @@ pyro and water are always easier to do practically than to do in CG. But again, 
 That changes.
 
 [00:22:12] Adam:  
-That is constantly changing. I hope the answer is I hope. I really do hope. And Abrams is all you have to do is watch Super Eight to know that Abrams is is bottle raised on Spielberg and Lucas's film aesthetic and really understands them in a way that's totally deep and wonderful. I have the best hopes for the new Star Wars.
+That is constantly changing. I hope the answer is I hope. I really do hope. And all you have to do is watch Super Eight to know that Abrams is bottle raised on Spielberg and Lucas's film aesthetic and really understands them in a way that's totally deep and wonderful. I have the best hopes for the new Star Wars.
 
 [00:22:34] Norm:  
 Who are the other filmmakers? I mean, Guillermo for sure, but

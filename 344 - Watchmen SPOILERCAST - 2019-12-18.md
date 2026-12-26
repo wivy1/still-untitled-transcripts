@@ -263,7 +263,7 @@ Oh boy! I will say, I know you haven't seen Knives Out yet.
 No, I have not.
 
 [00:05:39] Norm:  
-So this is not necessarily a spoiler, but it is a another reason to see it. Is that Frank Oz has a part in it?
+So this is not necessarily a spoiler, but it is another reason to see it. Is that Frank Oz has a part in it?
 
 [00:05:48] Adam:  
 What?

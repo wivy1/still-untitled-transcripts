@@ -158,7 +158,7 @@ So is it beard? No beard.
 Now they're both bearded.
 
 [00:02:41] Adam:  
-I remember there's one one episode where I can't remember who it is that gets him hot and bothered. It must be Deanna Troi because I don't think it's Tasha Yar. But he never
+I remember there's one episode where I can't remember who it is that gets him hot and bothered. It must be Deanna Troi because I don't think it's Tasha Yar. But he never
 
 [00:02:51] Norm:  
 speaks her name
