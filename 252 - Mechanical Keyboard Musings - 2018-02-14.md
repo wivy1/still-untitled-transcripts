@@ -350,7 +350,7 @@ When Lego first came out with the space Legos, and you could buy that little sla
 Oh yeah, yeah, computer console.
 
 [00:08:47] Adam:  
-I had I never had enough of those for the secret. Control rooms that I was building in all of my playsets, and so I still have in my Legos too that I hand drew onto like a white Lego.
+I had I never had enough of those for the secret. Control rooms that I was building in all of my playsets, and so I still have in my Legos two that I hand drew onto like a white Lego.
 
 [00:09:01] Will:  
 If you with the right pressure, you could have been an evil mad scientist with the with a secret underground lair, couldn't you?

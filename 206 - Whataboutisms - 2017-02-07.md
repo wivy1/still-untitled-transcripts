@@ -806,7 +806,7 @@ And he's going to be on the show Building Lego with Simone and Adam in the futur
 It was really fun,
 
 [00:29:56] Norm:  
-and I mean, I'm surprised you didn't talk about voiceover animation. We got to get him back then.
+and I mean, I'm surprised you guys didn't talk about voiceover animation. We got to get him back then.
 
 [00:30:01] Simone:  
 Yeah, okay, yeah.
