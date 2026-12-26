@@ -266,7 +266,7 @@ Look, the fact is, is we've been paying deep attention in many of our different 
 He already made the new Star Wars.
 
 [00:03:41] Adam:  
-I love Star Trek. I love it, and he is exactly the right person to do it, having be having been so deeply inculcated with that Spielberg, Lucas, the early '80s aesthetic of theirs.
+I love Star Trek. I love it, and he is exactly the right person to do it, having been so deeply inculcated with that Spielberg, Lucas, the early '80s aesthetic of theirs.
 
 [00:03:53] Norm:  
 Yeah, he made a fan film, Super Eight.

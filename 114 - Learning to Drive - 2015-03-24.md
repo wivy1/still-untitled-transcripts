@@ -809,7 +809,7 @@ That turns out to be an automatic fail.
 Yeah.
 
 [00:20:53] Adam:  
-So the next time I took it in my neighbor, my neighbor's automatic.
+So the next time I took it in my neighbor's automatic.
 
 [00:20:58] Will:  
 So I learned to drive a manual transmission in a field in Northern Virginia with my aunt's Land Cruiser.

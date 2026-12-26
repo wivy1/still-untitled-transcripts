@@ -662,7 +662,7 @@ So the other thing that changed in the 10, 12 years since you guys started MythB
 I can't quite remember now, but yes. No, everything's on high def.
 
 [00:23:27] Will:  
-But I mean, the thing that's happened that I've noticed happening in the last couple of years on sports and news and stuff like that is that the TV com the TV companies in general, the production companies, I guess,
+But I mean, the thing that's happened that I've noticed happening in the last couple of years on sports and news and stuff like that is that the TV companies in general, the production companies, I guess,
 
 [00:23:39] Adam:  
 manufacturers.

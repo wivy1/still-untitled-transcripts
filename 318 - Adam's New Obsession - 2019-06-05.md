@@ -154,9 +154,6 @@ What is BookCon? I've never like
 [00:03:21] Adam:  
 annual convention about new published books. There were appearances.
 
-[00:03:23] Unknown speaker:  
-There were appearances.
-
 [00:03:24] Adam:  
 So I got to do a panel with Randall Munroe.
 
