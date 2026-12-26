@@ -101,7 +101,7 @@ It was a terrific hotel.
 fabulous. If you ever go to the Captain Cook again, there’s a fabulous breakfast that they do there.
 
 [00:02:47] Adam:  
-Oh no, we ate the breakfast there. [unclear: Was fantastic / It was fantastic].
+Oh no, we ate the breakfast there. It was fantastic.
 
 [00:02:48] Will:  
 The poached eggs with the salmon hash.

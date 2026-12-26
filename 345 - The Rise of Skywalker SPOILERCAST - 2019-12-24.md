@@ -44,7 +44,7 @@ This will go up Christmas Eve.
 It will go up on Christmas Eve.
 
 [00:00:27] Adam:  
-Tuesday, Christmas Eve. Happy, Merry Kwanzaa, Christmas Festivus, whatever feats of strength float your fancy. We wish you happy version of that.
+Tuesday, Christmas Eve. Happy, Merry Kwanzaa, Christmas Festivus, whatever feats of strength float your fancy. We wish you happy versions of that.
 
 [00:00:36] Norm:  
 Yeah,
@@ -53,13 +53,13 @@ Yeah,
 yeah. Have a good Festivus.
 
 [00:00:38] Norm:  
-A reflection of the on the year and also the decade. Even though I am sure everyone will say the decade's not over until next year.
+A reflection on the year and also the decade. Even though I am sure everyone will say the decade's not over until next year.
 
 [00:00:47] Will:  
 No, that's not true.
 
 [00:00:48] Norm:  
-No, whatever. It's fine. It's it's and by any metric, you can still look back the past 10 years.
+No, whatever. It's fine. And by any metric, you can still look back the past 10 years.
 
 [00:00:53] Will:  
 Did we finish the millennium at the end of 2000 or 1999?

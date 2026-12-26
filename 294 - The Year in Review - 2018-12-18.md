@@ -257,7 +257,7 @@ Oh, you think it was like a stop sign? That perfect reflection.
 It might have been three M material. It might have just been a white card. Frankly, a good DP could work with either.
 
 [00:12:06] Kayte:  
-When you when you see the photos of the original model, you can tell that they actually have this really. Great fine mesh as your screen that's right on there, and I love that texture and that look.
+When you see the photos of the original model, you can tell that they actually have this really. Great fine mesh as your screen that's right on there, and I love that texture and that look.
 
 [00:12:15] Adam:  
 That mesh is something that I want to have done in etched brass and put over ours. That’s the last finishing touch to make our screen look more pixelated.

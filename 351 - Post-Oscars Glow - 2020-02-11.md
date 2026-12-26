@@ -542,7 +542,7 @@ Is it really?
 So good.? Yeah.
 
 [00:11:47] Will:  
-I mean, I assume that right now throughout Hollywood there are executive assistants and associate producers collecting all the films that they've seen. All the Korean movies that they can watch as quickly as possible.
+I mean, I assume that right now throughout Hollywood there are executive assistants and associate producers collecting all the Korean movies that they can watch as quickly as possible.
 
 [00:11:57] Adam:  
 To find out how quickly they can purchase the U.S. rights

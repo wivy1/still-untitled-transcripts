@@ -1229,7 +1229,7 @@ Yeah.
 Because that's a bummer to me. Like the movie, when he destroys the helmet in the last movie, and he's like, and the Snoke says, " Hey, you got to let go of childish things, yada yada yada, get rid of all this stuff, get rid of the ridiculous helmet." It is a clear turning point for that character, and if he goes back to putting the helmet together and rebuilding the helmet because he needs that crutch, but
 
 [00:22:39] Norm:  
-you never see him put on the helmet in the trailer. Yeah, in fact, when you see him in the ship, it's just Kylo Ren, without helmet.
+you never see him put on the helmet in the trailer. Yeah, in fact, when you see him on the ship, it's just Kylo Ren, without helmet.
 
 [00:22:45] Will:  
 That's true.
@@ -1241,7 +1241,7 @@ So we don't know if he actually uses the helmet.
 Why is he rebuilding it if he’s not gonna wear it?
 
 [00:22:49] Jeremy:  
-You're the expert on that movie, but that it seems to me that the that emo Ren is so full of you know being fickle about who he wants to be.
+You're the expert on that movie, but it seems to me that that emo Ren is so full of you know being fickle about who he wants to be.
 
 [00:22:59] Will:  
 Yeah.

@@ -125,7 +125,7 @@ Well, so this is the thing: is we spent four days in Barcelona, two days in Gran
 What is your vacation strategy when you are like blocking? Like, how is four days? Is it a very impacted four days? Is it peaks and valleys?
 
 [00:04:22] Adam:  
-I have to say, we yeah, this is really good question. We structured this vacation incredibly well.
+I have to say, yeah, this is really good question. We structured this vacation incredibly well.
 
 [00:04:27] Will:  
 This was well heavily planned,

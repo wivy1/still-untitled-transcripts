@@ -41,7 +41,7 @@ for people with the audio, it's a starscape. That's what it is.
 His tie or his pajamas, or maybe his. I'm sure he wears one of those really long sleeping caps.
 
 [00:00:47] Will:  
-This is one of the - God, really? This is one of the 25th anniversary Hubble images. I don't remember which one, but I think it's the it's a nebula of some kind. It's nebulous what the picture is actually of. I have
+This is one of the - God, really? This is one of the 25th anniversary Hubble images. I don't remember which one, but I think it's a nebula of some kind. It's nebulous what the picture is actually of. I have
 
 [00:00:59] Adam:  
 nebulous. Well done.
