@@ -410,7 +410,7 @@ I will totally do that.
 People would lose their minds. Yeah.
 
 [00:10:59] Will:  
-The world's tallest. So a couple of things I learned is that like getting the fit of the costumes hard. The straps inside that hold it on, but they're too short for me.
+The world's tallest. So a couple of things I learned is that like getting the fit of the costumes hard. There's straps inside that hold it on, but they're too short for me.
 
 [00:11:08] Adam:  
 Yeah. Okay.

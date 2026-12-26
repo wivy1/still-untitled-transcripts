@@ -410,10 +410,10 @@ for a long time.
 I haven't researched enough to think about to see if I have an opinion about where the action movie got quick and to the point where you know all of those things that started to happen is really fascinating.
 
 [00:08:43] Will:  
-Well, we're far enough along now that we've reached like the postmodern version of that, where they're meta and they're self-aware, and
+Well, we're far enough along now that we've reached like the postmodern version of that, where they're meta and they're self-aware, and they.
 
 [00:08:48] Norm:  
-they the other guys, yeah, all the rock movies.
+The other guys, yeah, all the rock movies.
 
 [00:08:51] Adam:  
 I mean, people don’t realize that.

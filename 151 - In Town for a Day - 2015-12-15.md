@@ -665,7 +665,7 @@ The end of the fourth. I can't wait to see. We have to wait until like the first
 Well, and it's like the. How are we? You're at the end of the fourth episode. I'm like, well, I'm pretty sure this is going to keep going, but where does it go from here?
 
 [00:22:54] Will:  
-Oh, it, it's, it, The world opens up in a wonderful way.
+Oh, the world opens up in a wonderful way.
 
 [00:22:58] Adam:  
 I'm very excited about that. It's what I smell coming. I'm really psyched.

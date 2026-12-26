@@ -983,7 +983,7 @@ On it's only on the Wii U.
 Oh, okay. This is different then.
 
 [00:27:33] Will:  
-Yeah, I think you can pick levels to play or something on your phone. I haven't done any of that stuff. The thing that I there's two things I like about one is that it's basically infinite new Mario levels,
+Yeah, I think you can pick levels to play or something on your phone. I haven't done any of that stuff. There's two things I like about it. One is that it's basically infinite new Mario levels,
 
 [00:27:41] Adam:  
 right?
