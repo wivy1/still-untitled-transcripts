@@ -161,7 +161,7 @@ So, but you came from a six. You the last iPhone used was probably a five, right
 yeah,
 
 [00:03:42] Will:  
-across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and and it was fine. 20% left when I got there. With this one, it it chews through battery when it's on GPS, and there's been some stuff that's come out
+across to Oakland and back. So I was doing a ton of GPS work, and I didn't bring my charger with me. With the six plus, the last gen phone, I didn't really have to plug it in. Like I've driven to L.A. with it on GPS the entire time, and it was fine. 20% left when I got there. With this one, it chews through battery when it's on GPS, and there's been some stuff that's come out
 
 [00:04:01] Adam:  
 about the processor.
@@ -566,7 +566,7 @@ No, it's totally funny.
 it's totally funny, but it's also kind of intense.
 
 [00:12:49] Norm:  
-It it's emotionally intense at some parts, which is a surprise and a nice surprise. There's actually some trauma. This is a Adult Swim Cartoon Network show, and it is on its face a parody. Of the relationship between Doc Brown and Marty McFly, in Back to the Future,
+It's emotionally intense at some parts, which is a surprise and a nice surprise. There's actually some trauma. This is a Adult Swim Cartoon Network show, and it is on its face a parody. Of the relationship between Doc Brown and Marty McFly, in Back to the Future,
 
 [00:13:06] Will:  
 the thing that's just kind of hinted at, right?
@@ -590,7 +590,7 @@ And it's not it's interdimensional travel.
 Okay,
 
 [00:13:47] Norm:  
-is the the theme of Rick and Morty. So instead of Doc Brown and Marty McFly, it's Rick and Morty, and they're related. Rick is the grandfather of Morty, and their mannerisms have a little bit. They're a little bit of a version of Doc Brown and Marty McFly, but the show comes onto its own in the very second episode, and they go on these adventures. So it's very like Doctor Who, like you know how you have a super intelligent main character and his companion or her companion, and then they travel and they go on misadventures. But really, the idea is: what if Doc Brown was a super brilliant, drunk, crazy, psychotic, mad scientist?
+is the theme of Rick and Morty. So instead of Doc Brown and Marty McFly, it's Rick and Morty, and they're related. Rick is the grandfather of Morty, and their mannerisms have a little bit. They're a little bit of a version of Doc Brown and Marty McFly, but the show comes onto its own in the very second episode, and they go on these adventures. So it's very like Doctor Who, like you know how you have a super intelligent main character and his companion or her companion, and then they travel and they go on misadventures. But really, the idea is: what if Doc Brown was a super brilliant, drunk, crazy, psychotic, mad scientist?
 
 [00:14:26] Will:  
 Wow!
@@ -614,7 +614,7 @@ he's yeah.
 Oh yeah, it's an important question.
 
 [00:14:36] Norm:  
-But the reason I like it isn't just because it's really funny; it it's really good science fiction.
+But the reason I like it isn't just because it's really funny; it's really good science fiction.
 
 [00:14:40] Will:  
 Oh wow! In the Futurama sense,
@@ -674,7 +674,7 @@ that's the premise of the show that he was on but now it's 30 years later and he
 and so it starts off really strong but isn't
 
 [00:16:18] Will:  
-I like I, I haven't gotten all the way through the second season I know a lot of people really liked it I thought that the first like five or six episodes are spectacular but yeah it's worth watching like it's fun it's like 30 minutes it's the kind of thing that I put on at ten o'clock if I want to watch something else before I go to sleep it's great for that
+I like I haven't gotten all the way through the second season I know a lot of people really liked it I thought that the first like five or six episodes are spectacular but yeah it's worth watching like it's fun it's like 30 minutes it's the kind of thing that I put on at ten o'clock if I want to watch something else before I go to sleep it's great for that
 
 [00:16:35] Adam:  
 okay and now speaking of animals hold on

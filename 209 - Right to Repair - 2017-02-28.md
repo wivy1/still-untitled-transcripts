@@ -113,7 +113,7 @@ I mean, all the time you spent there. I'm sure it's. I'm sure it's weird to be a
 Yeah, let's talk about that.
 
 [00:03:00] Will:  
-We went to an escape room in Japan Town called Escape from the Puzzle Room, and I think Norm, I, I mean, I've I've talked about escape rooms before because I did did I've done a bunch over the years, but I think this was your first time, right?
+We went to an escape room in Japan Town called Escape from the Puzzle Room, and I think Norm, I mean, I've talked about escape rooms before because I did I've done a bunch over the years, but I think this was your first time, right?
 
 [00:03:14] Norm:  
 It was my very first time doing an escape room, and it is was an amazing experience. I've been thinking about it for the past couple days. Adam, have you done one of these before?
@@ -197,7 +197,7 @@ Well, I mean, the thing I'll say is that if you're in a group that's full of ran
 oh no I can assemble a team
 
 [00:11:41] Will:  
-yeah I I know one of our friends in the East Bay would definitely be into it he did the one in the briefcase with me and is I'm pretty sure hooked so
+yeah I know one of our friends in the East Bay would definitely be into it he did the one in the briefcase with me and is I'm pretty sure hooked so
 
 [00:11:52] Adam:  
 well also the total team of tested contributors right now is about a dozen as well.
@@ -230,7 +230,7 @@ I puzzles.
 I totally, yeah, and it's not to say that's the right model, but I was also surprised at how sustainable a show was that no one won for a long time.
 
 [00:13:18] Will:  
-Oh, it was great because no one won it. I mean, that was I I as soon as somebody started as soon as people started winning, it got much less interesting to me.
+Oh, it was great because no one won it. I mean, that was I as soon as somebody started as soon as people started winning, it got much less interesting to me.
 
 [00:13:27] Adam:  
 I always personally just on a side note, I always personally wanted to try Wipeout.
@@ -356,7 +356,7 @@ Well, I mean, yeah. Oh, go ahead, Adam.
 No, no, no, no. I was just about to agree vigorously with Norm. To me I purchase a piece of hardware. I have spent my whole life making my toys better by taking them apart and adding features. And it's not like I am. There are things I'm itching to add to the iPhone, but by every means necessary, if this screen cracks, I should be able to purchase a replacement kit on, online and repair it myself.
 
 [00:20:58] Will:  
-Well, I mean, that's just it. It's, I mean, so Apple is a weird example for this because we live in San Francisco, where there's like 16 Apple stores. And it probably all have AppleCare, so when we smash our screen, we just go in and pay them $50, and they give us a new, new screen. But swapping a screen on an iPhone is a relatively easy thing that pretty much anybody who has decent fine motor controls and the right screwdriver can do. It's not hard. Like you pop the old one off, you take the touch ID sensor off, you unhook all the cables, and then you put the new the cables back where they were. And like the odds of if you're relatively careful and you can say screw a screwdriver, screw the screws on your eyeglasses back in if they fall out without scratching up the lenses or the frames, you're probably okay fixing an iPhone. Same thing for stuff like dishwashers. I my the motor in my dishwasher just broke, and I'm looking at $500 to have somebody come do it, or two hundred and fifty to get the part and do it myself. And I'd rather have the $250 and not and blow the afternoon. Yeah. Wrestling with the dishwasher, I think I I haven't entirely decided on that. If you guys want to prove that right to repair is important, you should come over to the house. Fix my dishwasher. We'll we'll yeah we'll we'll make a video and let everybody know.
+Well, I mean, that's just it. It's, I mean, so Apple is a weird example for this because we live in San Francisco, where there's like 16 Apple stores. And it probably all have AppleCare, so when we smash our screen, we just go in and pay them $50, and they give us a new, new screen. But swapping a screen on an iPhone is a relatively easy thing that pretty much anybody who has decent fine motor controls and the right screwdriver can do. It's not hard. Like you pop the old one off, you take the touch ID sensor off, you unhook all the cables, and then you put the new the cables back where they were. And like the odds of if you're relatively careful and you can say screw a screwdriver, screw the screws on your eyeglasses back in if they fall out without scratching up the lenses or the frames, you're probably okay fixing an iPhone. Same thing for stuff like dishwashers. I my the motor in my dishwasher just broke, and I'm looking at $500 to have somebody come do it, or two hundred and fifty to get the part and do it myself. And I'd rather have the $250 and not and blow the afternoon. Yeah. Wrestling with the dishwasher, I think I haven't entirely decided on that. If you guys want to prove that right to repair is important, you should come over to the house. Fix my dishwasher. We'll we'll yeah we'll we'll make a video and let everybody know.
 
 [00:22:12] Adam:  
 That is, will that's great. I will cancel the tour right now and I'll be at your house tomorrow.
@@ -428,7 +428,7 @@ I just got. Yeah, go ahead.
 No, no. Go ahead, Adam.
 
 [00:25:01] Adam:  
-Oh, I was just saying. I just got the the Eero, the the mesh network wireless in my house. Hmm.
+Oh, I was just saying. I just got the Eero, the mesh network wireless in my house. Hmm.
 
 [00:25:09] Will:  
 Is that? Do you like it? Yeah, that's Eero.
@@ -470,7 +470,7 @@ We understood that we had a simpatico rhythm from the very first piece to camera
 Yeah,
 
 [00:28:11] Will:  
-he's an awesome performer, so I I could see like I can see how that would like you yeah, you guys work together well.
+he's an awesome performer, so I could see like I can see how that would like you yeah, you guys work together well.
 
 [00:28:18] Norm:  
 Are you guys internally recording any of the shows just to review? Did you guys ever do that for the last last tour?
@@ -653,7 +653,7 @@ That's a terrible mistake to make.
 It is.
 
 [00:33:56] Will:  
-Well, but I mean, if you're nominated, they call you. So she she couldn't have not known, right?
+Well, but I mean, if you're nominated, they call you. So she couldn't have not known, right?
 
 [00:34:01] Norm:  
 It was yeah, just for the. Public, yeah,
@@ -662,7 +662,7 @@ It was yeah, just for the. Public, yeah,
 yeah,
 
 [00:34:04] Adam:  
-wow. But still I I don't have any predictions. I've seen a lot of the films this year. I loved La La Land. I absolutely loved loved loved it. I have not seen Moonlight. I'm dying to see it. Um. Yeah, I know that there's some great stuff. I I'm not even sure I'm going to get to watch them tonight. Uh. Right, if I got a direct feed, I could watch the West Coast feed up until Showtime.
+wow. But still I don't have any predictions. I've seen a lot of the films this year. I loved La La Land. I absolutely loved loved loved it. I have not seen Moonlight. I'm dying to see it. Um. Yeah, I know that there's some great stuff. I'm not even sure I'm going to get to watch them tonight. Uh. Right, if I got a direct feed, I could watch the West Coast feed up until Showtime.
 
 [00:34:36] Will:  
 Hmm. Oh, right. You have to work.

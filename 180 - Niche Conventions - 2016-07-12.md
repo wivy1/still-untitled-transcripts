@@ -170,7 +170,7 @@ I don't know. So Rebecca's been doing convention circuit, traveling.
 Right, the cost of flying to Minneapolis. So do you think it might not be July Fourth weekend next year?
 
 [00:04:04] Rebecca:  
-I am positive it won't be. Because I I I need to see the July Fourth parade. I need to see the fireworks. I don't need to be at a conference.
+I am positive it won't be. Because I need to see the July Fourth parade. I need to see the fireworks. I don't need to be at a conference.
 
 [00:04:15] Adam:  
 My dogs. Did we talk about my dogs on July Fourth? Huxley, Maggie doesn't really care, but Huxley sits there because we're in the mission.
@@ -1172,7 +1172,7 @@ I am a little bit into it.
 Little bit.
 
 [00:29:53] Adam:  
-We we've made a comprehensive list now of the costumes in my shop, and we're working through archiving them, serial numbering everything. We'll do a piece on this on tested, but I think the number is close to 70 complete costumes.
+We've made a comprehensive list now of the costumes in my shop, and we're working through archiving them, serial numbering everything. We'll do a piece on this on tested, but I think the number is close to 70 complete costumes.
 
 [00:30:09] Rebecca:  
 God, and that's just complete. That's not even like a random head here,

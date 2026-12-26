@@ -164,7 +164,7 @@ hard pressure suits, and those pressure.
 And there's like an X Prize type competition that they run just for different components of the suits, the gloves, the helmets.
 
 [00:03:53] Adam:  
-It's a fascinating endeavor. I'm wondering, I, I'm actually curious because I haven't looked into this how NASA has started to incorporate potentially 3D printing in terms of making the suits, because presumably now you could get incredibly accurate measurements and scans of your astronauts and refine and accelerate the process of making suit parts for them.
+It's a fascinating endeavor. I'm wondering, I'm actually curious because I haven't looked into this how NASA has started to incorporate potentially 3D printing in terms of making the suits, because presumably now you could get incredibly accurate measurements and scans of your astronauts and refine and accelerate the process of making suit parts for them.
 
 [00:04:13] Will:  
 Well, but those suits are all sewn by hand by somebody in Ohio or something, right?

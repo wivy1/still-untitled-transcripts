@@ -56,7 +56,7 @@ Well, you can never, I never know what I sound like anyway.
 I, uh...
 
 [00:01:06] Norm:  
-When when you turn on your your radio voice or whatever we'll call it, do you know what that sounds like?
+When you turn on your radio voice or whatever we'll call it, do you know what that sounds like?
 
 [00:01:12] Adam:  
 Yes. No. I totally. I can tell what it feels like coming out of me.
@@ -107,7 +107,7 @@ That's what I wondered. It sounded like
 no, no,
 
 [00:02:25] Adam:  
-no, no. But I so I I my sons and I watched a bunch of the eclipse from the roof of my house, and then and I I actually took a selfie with them.
+no, no. But I so I my sons and I watched a bunch of the eclipse from the roof of my house, and then and I actually took a selfie with them.
 
 [00:02:25] Norm:  
 Nice.
@@ -176,7 +176,7 @@ right?
 To use the
 
 [00:04:27] Norm:  
-and and I think the the best. I mean, people were tweeting their photos, but the best thing, even if you didn't have the glasses, it was cool to walk down the street and see. You can see who was picking out who if you were wearing the glasses. Of course, you're looking up. A lot of people were holding out their colanders. They were looking at shadows from trees.
+and I think the best. I mean, people were tweeting their photos, but the best thing, even if you didn't have the glasses, it was cool to walk down the street and see. You can see who was picking out who if you were wearing the glasses. Of course, you're looking up. A lot of people were holding out their colanders. They were looking at shadows from trees.
 
 [00:04:44] Adam:  
 Oh yeah, they were doing pinhole cameras. And yeah,
@@ -197,7 +197,7 @@ It was thrilling to have something that was not politics that involved everyone 
 No, and a great, great everyone a shared experience for everyone in North America. Did you know? Do you know people who went up to path of totality?
 
 [00:05:48] Adam:  
-I do. I have actually good friends that that months ago planned a long weekend to Nashville, which was in the path of the totality, and enjoyed it immensely. My relatives up in Oregon were were inviting me. I I just I couldn't take the time, unfortunately.
+I do. I have actually good friends that that months ago planned a long weekend to Nashville, which was in the path of the totality, and enjoyed it immensely. My relatives up in Oregon were inviting me. I just I couldn't take the time, unfortunately.
 
 [00:06:08] Norm:  
 Yeah, lots of I think yeah people made up their made the way up to the Oregon coast.
@@ -329,7 +329,7 @@ So, in addition to this, totally separate, I have been I've been doing some fair
 Yeah. I mean, I almost don't believe you. That looks so store bought. It's unbelievable.
 
 [00:09:07] Adam:  
-I. A couple weeks ago, I tweeted some photos of a handmade compass I made because I've been sort of obsessed with these NASA parts. These are for my A7L suit that Ryan Nagata built. I wanted to make all aluminum hardware for it, and I decided to dive in. And I I used that compass and did a bunch of drawings at home. And this is all part of sort of getting rid of my fear of the mill because a few about a year and a half ago, I did some machining on there for some spacesuit parts that I kept on screwing up.
+I. A couple weeks ago, I tweeted some photos of a handmade compass I made because I've been sort of obsessed with these NASA parts. These are for my A7L suit that Ryan Nagata built. I wanted to make all aluminum hardware for it, and I decided to dive in. And I used that compass and did a bunch of drawings at home. And this is all part of sort of getting rid of my fear of the mill because a few about a year and a half ago, I did some machining on there for some spacesuit parts that I kept on screwing up.
 
 [00:09:07] Norm:  
 Yep.
@@ -425,7 +425,7 @@ And do you do an outline in longhand or in the computer?
 no no never never no I haven't. That's a good question. No, I use my notes app now. Yeah, that's about it. And when programming, it's all done on the keyboard as well. I know you are almost an artist with your writing.
 
 [00:15:38] Adam:  
-I well, I, I to me, it's I, I plotted all the Mythbusters episodes on a whiteboard, and I have to plot as I am EPing a show for a friend of ours. I had to write the plot out in longhand on paper just because that's how I am paced to think about a script
+I well, I to me, it's I plotted all the Mythbusters episodes on a whiteboard, and I have to plot as I am EPing a show for a friend of ours. I had to write the plot out in longhand on paper just because that's how I am paced to think about a script
 
 [00:15:53] Jeremy Williams:  
 like Eminem.
@@ -617,7 +617,7 @@ I think Electric Sleep.
 Electric Sleep. Nice little allusion there that they did to get. Yeah. No, I had. I have not seen the trailer for that.
 
 [00:20:14] Norm:  
-It looks good, and I, I think this resurgence. I mean, there's there's Black Mirror, which is fantastic, but this resurgence of anthology series, anthology sci-fi,
+It looks good, and I think this resurgence. I mean, there's there's Black Mirror, which is fantastic, but this resurgence of anthology series, anthology sci-fi,
 
 [00:20:24] Adam:  
 which is super exciting because we, I grew up on the Twilight Zone and Tales of Ordinary Madness, Outer Limits, and it's really exciting that this is happening. If you want to feel better about the world, if you need that as a pill just to take, you should watch a trailer for a film called Patti Cake$.
@@ -677,7 +677,7 @@ It's whatever you watch at that age.
 Wow.
 
 [00:21:34] Jeremy Williams:  
-Yeah, they just had artsy artsy scenes in that film. You know, when they did the Redux of Apocalypse Now, I I thought, how in the world can they make an old film look this good? But the smoke that they, the color of the smoke that they made from - I don't know how they could recreate that from the negatives. But wow, does that film look good now?
+Yeah, they just had artsy artsy scenes in that film. You know, when they did the Redux of Apocalypse Now, I thought, how in the world can they make an old film look this good? But the smoke that they, the color of the smoke that they made from - I don't know how they could recreate that from the negatives. But wow, does that film look good now?
 
 [00:21:55] Adam:  
 The new master is we watched not the Redux but the color of what we were watching was incredible.
@@ -911,7 +911,7 @@ Yeah,
 beautiful work.
 
 [00:28:15] Norm:  
-And I think people in San Francisco, there's a screening of The Incredibles that we might be at at the Alamo Drafthouse. They're doing the screening.
+And I think people in San Francisco, there's a screening of The Incredibles that we might be at the Alamo Drafthouse. They're doing the screening.
 
 [00:28:23] Adam:  
 When is that? Saturday?
@@ -929,7 +929,7 @@ Thursday. Just go to the Alamo Drafthouse in Mission, and you can find out more 
 That's a rare opportunity to see The Incredibles in the theater again.
 
 [00:28:31] Adam:  
-And as John Landis once said to me, it has the best James Bond soundtrack of any James Bond movie. Yeah. It's a Michael Giacchino, friend of tested. Michael Giacchino direct, did did the score for The Incredibles, and it's incredible.
+And as John Landis once said to me, it has the best James Bond soundtrack of any James Bond movie. Yeah. It's a Michael Giacchino, friend of tested. Michael Giacchino direct, did the score for The Incredibles, and it's incredible.
 
 [00:28:45] Norm:  
 Yeah, yeah. It was right after he did Alias, yeah, which is like you know spy show. But I think that's the one that people took notice and their ears perked up and said, " Who is this composer?"

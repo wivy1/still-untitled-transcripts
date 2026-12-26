@@ -62,7 +62,7 @@ Yes. Okay. Cool.
 Yeah, the large men with the wooden wooden sticks.
 
 [00:01:15] Adam:  
-Hey, I I brought a piece of new technology into my house.
+Hey, I brought a piece of new technology into my house.
 
 [00:01:18] Will:  
 Ooh, this is always a big thing for you. Hold on, let me can I guess? Did you get an instant pot?
@@ -548,7 +548,7 @@ Would you like to know more?
 Subscribe to my newsletter, millennialpreferences dot net. No, it's yeah. Anyway,
 
 [00:13:37] Norm:  
-and and all of that really seems the the pulse. Pop culture and the outsider status of pop culture of nerd culture, for lack of a better phrase, bleeding into pop culture seems to have culminated this weekend with the release of the movie Ready Player One.
+and all of that really seems the pulse. Pop culture and the outsider status of pop culture of nerd culture, for lack of a better phrase, bleeding into pop culture seems to have culminated this weekend with the release of the movie Ready Player One.
 
 [00:13:53] Will:  
 That was a really nice segue.
@@ -896,7 +896,7 @@ is a month and a half away.
 Yeah, be there on that Sunday, giving my standard Sunday talk. I am looking forward to it.
 
 [00:20:57] Will:  
-Cool. Excellent. There's good stuff this year. They're doing new sections. If you haven't been before, like they they're doing sections devoted to new stuff that has never been at Maker Faire before. That I don't think I can talk about yet, but
+Cool. Excellent. There's good stuff this year. They're doing new sections. If you haven't been before, like they're doing sections devoted to new stuff that has never been at Maker Faire before. That I don't think I can talk about yet, but
 
 [00:21:08] Adam:  
 yeah,

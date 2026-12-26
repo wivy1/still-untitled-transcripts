@@ -326,10 +326,10 @@ And nonstop is very entertaining.
 He's kind of become like the old Jason Statham.
 
 [00:05:50] Adam:  
-Statham, yeah, right, and nobody's doing this better than him right now. So as far as I'm concerned, Taken Three can be terrible. But Liam deserves his his his awesome success, and I'll watch them all.
+Statham, yeah, right, and nobody's doing this better than him right now. So as far as I'm concerned, Taken Three can be terrible. But Liam deserves his awesome success, and I'll watch them all.
 
 [00:06:03] Norm:  
-So these are, there's a trend, and revenge flicks are not new because you you had the you know the the Bronson
+So these are, there's a trend, and revenge flicks are not new because you had the you know the Bronson
 
 [00:06:09] Adam:  
 Death Wish films,
@@ -344,7 +344,7 @@ right,
 a serious actor, and wants to, and now they want to cast him in the dude getting his revenge, who's expert at killing.
 
 [00:06:27] Adam:  
-This is this is how I this is my fantasy. If if I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
+This is this is how I this is my fantasy. If I could like you know upload into the Matrix and choose my future, that would be it. I'd love to.
 
 [00:06:35] Norm:  
 That's what I am saying.
@@ -530,7 +530,7 @@ And so, part of the thing that appealed to me is that because they know that we'
 I got caught while you were scratching my balls.
 
 [00:11:15] Will:  
-Right. Right. Exactly. Like it's a good turn, and that's the other the the mirror image of this. This is minor minorest of speed bumps, and and yeah,
+Right. Right. Exactly. Like it's a good turn, and that's the other the mirror image of this. This is minor minorest of speed bumps, and yeah,
 
 [00:11:24] Adam:  
 with literally the bad guy going, no, no, I'm quite confident he will be killed while I don't have to watch.
@@ -680,7 +680,7 @@ right? And John Wick, which is sort of gesturally, one entire wink and a nod at 
 No one's going to look at the camera. There's not going to be a quip, no quips,
 
 [00:14:18] Will:  
-right or anything. But it it reminds me of when you go to a fancy restaurant and you have like a deconstructed version of something that's super familiar to you, and and then it reassembles in your mouth.
+right or anything. But it reminds me of when you go to a fancy restaurant and you have like a deconstructed version of something that's super familiar to you, and then it reassembles in your mouth.
 
 [00:14:28] Adam:  
 Yeah,
@@ -1112,7 +1112,7 @@ I know, like so much more.
 It seems like more. There are some very funny bits in the supercut as he's pumping bullets into someone and they're not quite dead, and it's where it decides to call them dead.
 
 [00:27:20] Will:  
-So, so I guess the first 20 or so you really pay attention to, and then after that, it just seems like
+So I guess the first 20 or so you really pay attention to, and then after that, it just seems like
 
 [00:27:25] Adam:  
 we didn't even talk about the cop showing up.
@@ -1262,7 +1262,7 @@ We all like this movie a lot.
 We love this movie. I can't wait till you. I want to borrow the Blu-ray from you because I want to see extra materials.
 
 [00:30:09] Will:  
-Absolutely. Yeah, I want to. I want to know how they did a lot of the the like. There's a. I want to know if they talk about the the world.
+Absolutely. Yeah, I want to. I want to know how they did a lot of the like. There's a. I want to know if they talk about the world.
 
 [00:30:16] Adam:  
 Yeah.

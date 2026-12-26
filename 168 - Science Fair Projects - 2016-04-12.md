@@ -488,7 +488,7 @@ No no tree pissing. Okay. It's a very nice building [unclear: in in ferns / in, 
 Nice.
 
 [00:12:37] Will:  
-Oh my god, this is going just worse, way worse than I imagined. so so they reached out and wanted me to come talk about technology, and just they never had anybody talk about technology, and they do weekly luncheons with like a speaker. So sometimes they have the conductor of the symphony come in. Sometimes they have you know it's usually arts and education.
+Oh my god, this is going just worse, way worse than I imagined. so they reached out and wanted me to come talk about technology, and just they never had anybody talk about technology, and they do weekly luncheons with like a speaker. So sometimes they have the conductor of the symphony come in. Sometimes they have you know it's usually arts and education.
 
 [00:13:02] Norm:  
 focused. It's kind of like a Commonwealth Club of California.
@@ -551,7 +551,7 @@ I mean, at first they started asking about things in the talk, and then it branc
 I mean, securing the Internet of Things is it's particularly getting me because I have lots of things that work like that. And you know they work great most of the time.
 
 [00:15:03] Will:  
-Well, we we used it as an opportunity. I used it as an opportunity to talk about encryption and the value of encryption and and the value of things that are secured from the ground up from the get go versus things like Windows where they tack on internet security 20 years into the product's lifecycle.
+Well, we used it as an opportunity. I used it as an opportunity to talk about encryption and the value of encryption and and the value of things that are secured from the ground up from the get go versus things like Windows where they tack on internet security 20 years into the product's lifecycle.
 
 [00:15:18] Adam:  
 But and it's also it's a philosophy of security.

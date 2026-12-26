@@ -155,7 +155,7 @@ It was a place where nomadic people came and met.
 Yeah, and now it's this giant metropolis full of some of the most remarkable architecture I have ever seen.
 
 [00:04:35] Will:  
-I mean, I I hear you. when you think about Dubai, you think about enormous.
+I mean, I hear you. when you think about Dubai, you think about enormous.
 
 [00:04:38] Norm:  
 Buildings where cars can fly through one and then through another and through another one.
@@ -419,7 +419,7 @@ And then we got to Qasr Al Sarab Desert Resort, which is really one of the lovel
 Yeah.
 
 [00:13:49] Adam:  
-Or I think we said how long has it been here, and they said more than five years. It's old. And we had asked our concierge to to set us up with a reservation here, and I will tell you, I am very famous in the UAE. Just everyone seems to watch Mythbusters. It was it was very welcoming, and everyone was awesome. But clearly, the concierge had called the Qasr Al Sarab Hotel and said extra special dinner for famous guy. Wow. And so when we got there, instead of having lovely dinner in the air conditioned restaurant, they had basically set us up a table in the sand at the outskirts of the hotel.
+Or I think we said how long has it been here, and they said more than five years. It's old. And we had asked our concierge to set us up with a reservation here, and I will tell you, I am very famous in the UAE. Just everyone seems to watch Mythbusters. It was it was very welcoming, and everyone was awesome. But clearly, the concierge had called the Qasr Al Sarab Hotel and said extra special dinner for famous guy. Wow. And so when we got there, instead of having lovely dinner in the air conditioned restaurant, they had basically set us up a table in the sand at the outskirts of the hotel.
 
 [00:13:49] Will:  
 Wow.
@@ -455,13 +455,13 @@ Yeah.
 Where you're just like, I just want to sit inside and drink water all day. I'll see you.
 
 [00:15:58] Adam:  
-Well, and and let's be clear, like there's a difference between living in a hot city where you work in an air conditioned office and doing what I do, which is go to a hot place and work outside all day. And really, you you have to learn how to give over to the heat. It will slow you down, but it doesn't have to stop you. And as long as you're cool, as long as you're staying relatively okay about it,
+Well, and let's be clear, like there's a difference between living in a hot city where you work in an air conditioned office and doing what I do, which is go to a hot place and work outside all day. And really, you you have to learn how to give over to the heat. It will slow you down, but it doesn't have to stop you. And as long as you're cool, as long as you're staying relatively okay about it,
 
 [00:16:19] Norm:  
 and hydrated.
 
 [00:16:19] Will:  
-Do do you find yourself like moving more slowly and stuff like that a little bit?
+Do you find yourself like moving more slowly and stuff like that a little bit?
 
 [00:16:23] Adam:  
 Yeah, yeah, totally.
@@ -767,7 +767,7 @@ Yosemite,
 Yosemite. That's Yosemite, and I'm like, which Yosemite? It's like that thing that looks like a little ditch over there. Wow.
 
 [00:21:44] Will:  
-So, so. Okay, I'm not going to say that, but we'll talk about it later. Yeah, it's amazing. It's amazing. Like growing up on the East Coast and then coming out here and seeing what mountains out here look like.
+So. Okay, I'm not going to say that, but we'll talk about it later. Yeah, it's amazing. It's amazing. Like growing up on the East Coast and then coming out here and seeing what mountains out here look like.
 
 [00:21:57] Adam:  
 The terrain, yeah,
@@ -785,7 +785,7 @@ I went to visit my parents in Northern Virginia. My wife and daughter went off a
 How was that?
 
 [00:22:08] Will:  
-It was nice for like three days, and then I was kind of lonely and sad, and the dog kept laying by the door waiting for for everybody to come home. It's kind of kind of grumpy.
+It was nice for like three days, and then I was kind of lonely and sad, and the dog kept laying by the door waiting for everybody to come home. It's kind of kind of grumpy.
 
 [00:22:25] Adam:  
 Such an admonition. It's like when Julia's out of town, I come home and the dogs run right past me at the door.
@@ -917,7 +917,7 @@ or LA to DC rather. But
 oh, right. Jesus Christ! An hour and four minutes.
 
 [00:26:07] Will:  
-Yeah, as I I had gotten off a plane two days before, and it took five hours. Yeah, so I was envious.
+Yeah, as I had gotten off a plane two days before, and it took five hours. Yeah, so I was envious.
 
 [00:26:12] Adam:  
 You go for lunch?
@@ -971,7 +971,7 @@ Literally, the first thing everybody does. You're like, 'Hey, I see a bird over 
 Look at the tops of birds.
 
 [00:27:39] Will:  
-' That's our Joey." But anyway, you go into the space the space room, which is another almost as big hangar. The centerpiece there is the is the is the space shuttle Discovery. There's off on the side. There's like the the Close Encounters of the Third Kind model, the shooting model of the spaceship. It's like five five feet around, six feet around. It's huge.
+' That's our Joey." But anyway, you go into the space the space room, which is another almost as big hangar. The centerpiece there is the is the is the space shuttle Discovery. There's off on the side. There's like the Close Encounters of the Third Kind model, the shooting model of the spaceship. It's like five five feet around, six feet around. It's huge.
 
 [00:28:10] Adam:  
 Okay, so that's right, right, right. There's there were two models made. One of them I worked on at ILM briefly. I think just wiring a light or two in it. That was this big, and so that was the really close shooting.
@@ -1043,7 +1043,7 @@ Right?
 There's the Wright Brothers plane. Holy shit!
 
 [00:30:47] Will:  
-There's Chuck Yeager's Bell X-1. It's not the one from the Right Stuff. No, it's the one. Like, like. It's that stuff that's funny. I saw that as a kid. I understood what it was, but I didn't appreciate it. And I,
+There's Chuck Yeager's Bell X-1. It's not the one from the Right Stuff. No, it's the one. Like. It's that stuff that's funny. I saw that as a kid. I understood what it was, but I didn't appreciate it. And I,
 
 [00:31:01] Adam:  
 when you realize, that they're, yeah, holding on to this heritage and keeping it. In one of my fantasies in my dotage, I'll be doing scale models for the Smithsonian.

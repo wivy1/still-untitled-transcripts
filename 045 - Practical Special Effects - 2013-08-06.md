@@ -485,7 +485,7 @@ Okay. I mean, it's genuinely terrible.
 Yeah.
 
 [00:16:46] Adam:  
-I but I will say that look, if I ever meet the director, I want to just say clearly you. Wanted to make an homage to Blade Runner because there's some direct scenes: a woman being shot at, running through glass. And but I I do think that the master shots of the city in the background were freaking gorgeous.
+I but I will say that look, if I ever meet the director, I want to just say clearly you. Wanted to make an homage to Blade Runner because there's some direct scenes: a woman being shot at, running through glass. And but I do think that the master shots of the city in the background were freaking gorgeous.
 
 [00:17:09] Will:  
 You mean like with the
@@ -653,7 +653,7 @@ right? And but all you need to do is go and look and see that like issue one, is
 Well, and the neat thing is they're putting them out as PDFs too. I think so. So you'll be able to they're OCR'd, so you'll be able to go through and search search for specific things that you're looking for. So you can find references to key set pieces and props and stuff like that. I'm really excited about it, and I mean, it seems to be going well for them.
 
 [00:23:45] Adam:  
-It does seem to be going well. They're on track. I I'm gonna keep on tweeting about it. I really want this one to fund.
+It does seem to be going well. They're on track. I'm gonna keep on tweeting about it. I really want this one to fund.
 
 [00:23:50] Will:  
 We're two weeks in the past recording this, so hopefully, maybe by the time you see this, it's already been funded.

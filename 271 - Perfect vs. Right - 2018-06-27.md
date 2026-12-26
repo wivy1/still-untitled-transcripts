@@ -485,7 +485,7 @@ It's the one where they in at the World's Fair. It was called, I think it was ca
 it's effectively a scale miniature. I can't remember what scale,
 
 [00:13:53] Norm:  
-but you rode over it. Well, was was in the World's Fair. You like you were on it. It was a ride,
+but you rode over it. Well, was in the World's Fair. You like you were on it. It was a ride,
 
 [00:14:00] Adam:  
 right?
@@ -572,7 +572,7 @@ yeah. Things like the cloisters will be easier on a weekday than a weekend.
 Got it.
 
 [00:15:46] Adam:  
-I also I I strongly recommend the Empire State Building if you've never been.
+I also I strongly recommend the Empire State Building if you've never been.
 
 [00:15:51] Kishore:  
 Empire State Building is wonderful.
@@ -632,7 +632,7 @@ but I want to have expectations set in that it's not a traditional magic show.
 It is almost an anti-magic show.
 
 [00:17:11] Kishore:  
-Yeah, I I think calling it a magic show is sort of a weird disservice to what it actually is. It's really it's you're going to a one man show.
+Yeah, I think calling it a magic show is sort of a weird disservice to what it actually is. It's really it's you're going to a one man show.
 
 [00:17:20] Adam:  
 It's a one man show, 70 minutes long with six tricks in it, and every one of them. I mean, like Michael Weber, who directed Brain Candy and is a wonderful magic designer and magician in his own right, has this you know conversational gambit. He'll be like, " There's only X number of tricks," and then he'll lay out for you the categorical top lines of these like seven different kinds of tricks. And you realize, oh wow, he's really right. There's only these kinds of these number of tricks. It still feels like all six tricks, in and of itself, are different than anything I have seen. And as much as I know about magic over the years, there is there's one trick in there I still don't know how they do it. I have like literally no idea at all.
@@ -650,7 +650,7 @@ No, just immerse yourself.
 Happen.
 
 [00:18:14] Kishore:  
-And I, when I saw it, I I got tickets sort of last minute, and I was sitting near the back, and Frank Oz was sitting next to me, like he was just sitting like two chairs down from you.
+And I, when I saw it, I got tickets sort of last minute, and I was sitting near the back, and Frank Oz was sitting next to me, like he was just sitting like two chairs down from you.
 
 [00:18:25] Adam:  
 Frank Oz directed in and of itself.
@@ -782,7 +782,7 @@ That is totally true, and I really appreciate Derren Brown being part of a long 
 I would just imagine you just like the whole time going through the thing, having like a big grin on your face, like you're going to experience something amazing.
 
 [00:28:35] Adam:  
-If I do a trick, I am nothing but just. A litany of tells. I blink before I do the move. I do all sorts of crap. I'm just I'm terrible, but I you know it is that it is exactly that thing of of holding of hope like holding someone really tightly and doing giving them something really remarkable.
+If I do a trick, I am nothing but just. A litany of tells. I blink before I do the move. I do all sorts of crap. I'm just I'm terrible, but I you know it is that it is exactly that thing of holding of hope like holding someone really tightly and doing giving them something really remarkable.
 
 [00:28:57] Kishore:  
 I think the other thing is he was doing that show in front of like whatever 2,000 people, and there was nothing more intimate than watching that moment one on one with one person on stage and that level of intimacy in an age where everything feels like the opposite of intimacy these days felt really special and kind.
@@ -836,7 +836,7 @@ Cause I'm out of time.
 I know you're well ahead of your normal schedule, but I get how you're out of time. Does it feel any better to be Potentially done with your Comic Con costume three weeks before Comic Con.
 
 [00:30:36] Adam:  
-This has happened before. The alien spacesuit. When I made that, I was finished effectively a month before Comic Con, and it sat in the shop. And all I I was in full production at that point. So I came by the shop every morning at like seven in the morning with a cup of coffee and sort of tossed a little on it just to dirty it up and kind of weather it in.
+This has happened before. The alien spacesuit. When I made that, I was finished effectively a month before Comic Con, and it sat in the shop. And all I was in full production at that point. So I came by the shop every morning at like seven in the morning with a cup of coffee and sort of tossed a little on it just to dirty it up and kind of weather it in.
 
 [00:30:54] Kishore:  
 And the excitement of unveiling it doesn't doesn't wane in the fact that you have this period.
@@ -917,7 +917,7 @@ So, yeah, the first film that got Steven - I'm going to tell a story that ties b
 Ultron.
 
 [00:34:39] Adam:  
-Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, " Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the stuff that that becomes mine as an artist to weave into what you've built. Yeah. And I I really loved the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
+Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wrote a book about the making of the movie, and he talked about the rehearsal process with Spader. And one of the things Spader, the actor, told Soderbergh was in the rehearsal process, " Listen, there's going to be a point in this process when the character becomes mine and not yours, and it's the point at which I'm going to be layering in the stuff that that becomes mine as an artist to weave into what you've built. Yeah. And I really loved the consciousness that he had about that, and it is exactly the same place I'm at with the Falcon. There's a point at which this is not a prop replica as much as it is my sculpture about the prop replica. And I know that is a super fine, fine distinction. Adam Rogers from Wired and I were talking about it the other night because it's one of our favorite subjects to sit around and talk about.
 
 [00:35:37] Kishore:  
 Does your language change then too? Do you say this is my Falcon as opposed to the Falcon?
@@ -980,7 +980,7 @@ for a carry-on
 for your carry-on.
 
 [00:38:23] Adam:  
-Yeah, I I I'm not sure how this is gonna go. I look. The last time I transported a prop replica that was surpassingly important to me by plane, they lost it for four days.
+Yeah, I'm not sure how this is gonna go. I look. The last time I transported a prop replica that was surpassingly important to me by plane, they lost it for four days.
 
 [00:38:33] Norm:  
 Yeah, I remember.

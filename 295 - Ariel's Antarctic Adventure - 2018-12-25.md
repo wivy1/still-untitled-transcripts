@@ -53,7 +53,7 @@ that's pretty awesome.
 He had a lot of like he sounded kind of like he might have been a janitor. I think what you were doing was a little more sciencey. So I'm kind of I'm really curious. Like first off, like how did you how how does one get to go to Antarctica?
 
 [00:01:29] Ariel:  
-I mean, for me, it was certainly difficult. I spent five years trying to get a grant, and this grant was the NSF Antarctic Artists and Writers Grant, which is amazing because it's a grant that you know they send artists and writers down to Antarctica and they get to explore and do a bunch of awesome stuff. And so I figured, well, this might be you know my really good shot because I went to art school, and even though I do all the sciencey stuff now I I still do artsy stuff as well. So I applied for this for five years, and I finally finally got it. So so my path was was a little bit strenuous. But
+I mean, for me, it was certainly difficult. I spent five years trying to get a grant, and this grant was the NSF Antarctic Artists and Writers Grant, which is amazing because it's a grant that you know they send artists and writers down to Antarctica and they get to explore and do a bunch of awesome stuff. And so I figured, well, this might be you know my really good shot because I went to art school, and even though I do all the sciencey stuff now I still do artsy stuff as well. So I applied for this for five years, and I finally finally got it. So my path was a little bit strenuous. But
 
 [00:02:03] Will:  
 but I mean that that doesn't sound It doesn't like he. I know a lot of people apply a lot to get to go just for any period of time. So, what was your pitch? You were you. I'm going to go down and document stuff. I'm going to make art with things that are only available materials that are only available in Antarctica.
@@ -92,13 +92,13 @@ Yeah, totally. I would love to hear from you about one what the living condition
 Yeah, that's what I'm. I'm curious about, like, yeah, this. I want the space shuttle question. What's it like to be in space, Ariel? What's like to be in Antarctica?
 
 [00:05:12] Ariel:  
-As I said, it's both you know weird and not. I you know I did really relate it a lot to the recent movie that that we reviewed on Offworld, First Man. Because it's about Neil Armstrong and it's about like you know he's got this whole personal life, and then like towards the end of the film he goes to the moon, and in the entire lead up to that, he's just a guy and so he lands on the moon and he looks around and I don't know. I feel like that movie gave like a sense of being like, well, this is weird, but I've got work to do, and and you just get on with it. And so that was sort of my experience is like going to Antarctica, and I was like, this is weird. It looks surreal. Everyone's going to think it looks surreal, but I have to go do some microscope work.
+As I said, it's both you know weird and not. I you know I did really relate it a lot to the recent movie that that we reviewed on Offworld, First Man. Because it's about Neil Armstrong and it's about like you know he's got this whole personal life, and then like towards the end of the film he goes to the moon, and in the entire lead up to that, he's just a guy and so he lands on the moon and he looks around and I don't know. I feel like that movie gave like a sense of being like, well, this is weird, but I've got work to do, and you just get on with it. And so that was sort of my experience is like going to Antarctica, and I was like, this is weird. It looks surreal. Everyone's going to think it looks surreal, but I have to go do some microscope work.
 
 [00:06:03] Norm:  
 And there are hundreds of people alongside on the base doing the work. Like for them, it's day to day, even though it's in a remote place. Just like. You know the astronauts on ISS, on station. It's also just their job as well.
 
 [00:06:16] Ariel:  
-Yeah. So so life actually at McMurdo Station. So McMurdo Station is the United States base. It's the largest base on all of Antarctica. And in the summer, which is when I went, it can host up to 1,000 people, like a whole lot of people. Yeah.
+Yeah. So life actually at McMurdo Station. So McMurdo Station is the United States base. It's the largest base on all of Antarctica. And in the summer, which is when I went, it can host up to 1,000 people, like a whole lot of people. Yeah.
 
 [00:06:31] Will:  
 But I mean, that's still a tiny town by like North American standards.
@@ -140,7 +140,7 @@ It's tents, not you're not digging holes in the ground like caves to hunker in t
 You just use rocks around the area to sort of weigh down the tent, and then yeah, you drive stakes into the ground and you know normal camping stuff. Which is funny because like I'm not much of a camper at all. I'm more of a glamper, but yeah.
 
 [00:08:36] Norm:  
-So, so Will's analogy for McMurdo Base it wasn't 1,000 people; they were up to 1,000,
+So, Will's analogy for McMurdo Base it wasn't 1,000 people; they were up to 1,000,
 
 [00:08:36] Ariel:  
 up to
@@ -182,10 +182,10 @@ That really is like the Thing.
 So it goes from like 900 to 150 ish. And so once the summer starts up, all these people who have sort of been in hermit mode and in eternal darkness, suddenly there's all these people who are like really excited. It's like, who are you? How are you doing? And they're a bit like, whoa! Like I have to wait in line for food, and all these people are too joyful, and you know stuff like that. So
 
 [00:12:30] Will:  
-what? So so okay. So you said the people there in the winter have a lot of video games and stuff like that. What like when you're packing for Antarctica, like how much stuff do you like when you get there? This like here's the last person's coat. This one looks like it'll fit you. Smack it on. Are you responsible for bringing everything that you're going to need and like survival gear and the whole thing?
+what? So okay. So you said the people there in the winter have a lot of video games and stuff like that. What like when you're packing for Antarctica, like how much stuff do you like when you get there? This like here's the last person's coat. This one looks like it'll fit you. Smack it on. Are you responsible for bringing everything that you're going to need and like survival gear and the whole thing?
 
 [00:12:48] Ariel:  
-So essentially, there is like a quartermaster of sorts in New Zealand when you land in New Zealand from the U.S. And they give you all of your external gear. So they give you a big parka. They give you know some snow overalls. They give you gloves and goggles and boots that are way too huge for everyone and are really cumbersome, but So all your external stuff they give you, they issue you, but everything that goes beneath that you have to bring yourself. So you've got to do all your base layers, all your mid layers, you know, everything else, sunglasses, everything like that. And for me, as someone who doesn't go skiing or snowboarding and doesn't go camping, I had to do a lot of shopping before I went and buy a lot of gear that I knew nothing about prior. But now I just had a friend who was going to spend a few days in Antarctica, and I was just like, oh yeah, you definitely want these socks and you want this base layer pant, and so now I I feel like I know what to bring.
+So essentially, there is like a quartermaster of sorts in New Zealand when you land in New Zealand from the U.S. And they give you all of your external gear. So they give you a big parka. They give you know some snow overalls. They give you gloves and goggles and boots that are way too huge for everyone and are really cumbersome, but So all your external stuff they give you, they issue you, but everything that goes beneath that you have to bring yourself. So you've got to do all your base layers, all your mid layers, you know, everything else, sunglasses, everything like that. And for me, as someone who doesn't go skiing or snowboarding and doesn't go camping, I had to do a lot of shopping before I went and buy a lot of gear that I knew nothing about prior. But now I just had a friend who was going to spend a few days in Antarctica, and I was just like, oh yeah, you definitely want these socks and you want this base layer pant, and so now I feel like I know what to bring.
 
 [00:13:50] Will:  
 Is there like a message board or a subreddit or something that like people who like where you can like? Yeah, I mean, because there’s no Amazon Prime. You can't if you forget something, you are kind of boned.
@@ -260,7 +260,7 @@ Yeah, so if you don't have an excess baggage allowance, I think it's like only l
 Like a backpacking
 
 [00:19:02] Ariel:  
-Trip. So I had an excess baggage allowance because I was bringing down microscopes, so I had a hundred hundred dollars, 100 pounds extra of baggage that I was able to bring down, but I had to pay some excess baggage fees and and things like that, and so yeah, to to make the trip down to Antarctica because you had asked about that before, you take a plane to New Zealand.
+Trip. So I had an excess baggage allowance because I was bringing down microscopes, so I had a hundred hundred dollars, 100 pounds extra of baggage that I was able to bring down, but I had to pay some excess baggage fees and things like that, and so yeah, to make the trip down to Antarctica because you had asked about that before, you take a plane to New Zealand.
 
 [00:19:24] Will:  
 Just a normal commercial,
@@ -356,7 +356,7 @@ There is bacteria living in it, though, which is why it's really interesting to 
 Just geologists walking around.
 
 [00:27:49] Ariel:  
-So so the dry valleys, you can actually walk on the continent itself, which is what makes it exciting.
+So the dry valleys, you can actually walk on the continent itself, which is what makes it exciting.
 
 [00:27:55] Norm:  
 Is there fauna? Is it soft? Is it like rock?
@@ -392,7 +392,7 @@ Tell us about the underwater stuff.
 Yeah, I was going to say that. Yeah, I want to say I want to hear.
 
 [00:30:17] Ariel:  
-Okay, so the coolest thing to do in in McMurdo. That anyone can do. You don't have to be a scientist to do this. Is there is a thing called the ob tube, which is known as the observation tube, and the ob tube is literally a pipe that is barely the width of a human that they insert into the sea ice, and you can crawl down this pipe, and it's I don't know, I don't know, it's maybe three to four times my height or something. Look
+Okay, so the coolest thing to do in McMurdo. That anyone can do. You don't have to be a scientist to do this. Is there is a thing called the ob tube, which is known as the observation tube, and the ob tube is literally a pipe that is barely the width of a human that they insert into the sea ice, and you can crawl down this pipe, and it's I don't know, I don't know, it's maybe three to four times my height or something. Look
 
 [00:30:43] Will:  
 Tall enough to be a scary ladder.
@@ -470,7 +470,7 @@ Yeah, it was. It was gross.
 That's great.
 
 [00:34:59] Will:  
-That's I I I mean we can keep asking questions for hours. Yeah, we'll have to have you back, Ariel, when Adam's back. I think.
+That's I mean we can keep asking questions for hours. Yeah, we'll have to have you back, Ariel, when Adam's back. I think.
 
 [00:35:06] Norm:  
 And Ariel, I know this is an ongoing project because not only did you document a lot, you filmed videos of yourself, and you're waiting for samples to come back from the trip to do further work on it. But eventually, this stuff will, and your stories will make their way not only on your YouTube channel but also on your website and the site you're setting up. Is that
@@ -482,7 +482,7 @@ Right. Yeah, yeah, absolutely. So I'll be working on all this stuff for the mont
 Thanks for sending us the postcard from Antarctica too. Yeah, really awesome.
 
 [00:35:47] Will:  
-Yeah, I I can't wait to hear more. I can't wait to see what the rest of the trip was like. This is amazing. Thanks so much, Ariel.
+Yeah, I can't wait to hear more. I can't wait to see what the rest of the trip was like. This is amazing. Thanks so much, Ariel.
 
 [00:35:53] Norm:  
 Well, welcome back. And this will be the final podcast for this year.

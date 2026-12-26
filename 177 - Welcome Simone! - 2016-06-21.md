@@ -263,7 +263,7 @@ I did, yeah,
 like a couple of blocks from here.
 
 [00:05:37] Simone:  
-A couple of blocks, yeah. I was right in the Mission, and I was working at a hardware company. So I am not. I mean, I my my specialty has become building shitty robots, and I started working with hardware or like just building stuff with hardware about two and a half years ago. I just got an Arduino board, and it was like love at first blink. I just loved it, so I started teaching myself about it, and then after about six months, I got a A job as like a maker in residence at a company here in San Francisco. So I moved here from Sweden, and then I moved back after a year. And I was just like, I don't know what to do with my life. I was so I just a typical, typical like 25 year old. What am I supposed to do? How do I find purpose? And I moved back home to Sweden, and I try to cut back on all of my costs so I could free up as much time as possible to spend on the things I found interesting. And that was when like the Queen of Shitty Robots was born because I just started building useless machines because I thought it was a lot of fun. It was a good learning process, and I think like when you take out the necessity of having to build something useful, you just have a lot more freedom. Like if you set out to do something shitty or something useless, you can't really fail, or like failing is accidentally building something useful.
+A couple of blocks, yeah. I was right in the Mission, and I was working at a hardware company. So I am not. I mean, I my specialty has become building shitty robots, and I started working with hardware or like just building stuff with hardware about two and a half years ago. I just got an Arduino board, and it was like love at first blink. I just loved it, so I started teaching myself about it, and then after about six months, I got a job as like a maker in residence at a company here in San Francisco. So I moved here from Sweden, and then I moved back after a year. And I was just like, I don't know what to do with my life. I was so I just a typical, typical like 25 year old. What am I supposed to do? How do I find purpose? And I moved back home to Sweden, and I try to cut back on all of my costs so I could free up as much time as possible to spend on the things I found interesting. And that was when like the Queen of Shitty Robots was born because I just started building useless machines because I thought it was a lot of fun. It was a good learning process, and I think like when you take out the necessity of having to build something useful, you just have a lot more freedom. Like if you set out to do something shitty or something useless, you can't really fail, or like failing is accidentally building something useful.
 
 [00:06:48] Adam:  
 Well, but what you're also doing, I feel like, is you're telling an elaborate joke, and it's like a it's a special form of comedy because it's a long form joke that exists on more than a verbal level.
@@ -542,7 +542,7 @@ The Late Show.
 or not the Late Show.
 
 [00:13:51] Simone:  
-The Late Show. It's yeah. So I I just moved to San Francisco. I came here like the day before yesterday, and I flew from Stockholm to L. A. Where I was at an internal YouTube conference, and then I was in Vancouver to pick up my visa because you can't pick up your U. S. Visa in the states because why make it easy? And then I flew to New York. To be on the Late Show,
+The Late Show. It's yeah. So I just moved to San Francisco. I came here like the day before yesterday, and I flew from Stockholm to L. A. Where I was at an internal YouTube conference, and then I was in Vancouver to pick up my visa because you can't pick up your U. S. Visa in the states because why make it easy? And then I flew to New York. To be on the Late Show,
 
 [00:14:13] Norm:  
 wow!
@@ -818,7 +818,7 @@ that's a great way to put it.
 Yeah, because I mean, you are you're building it, and you're learning so much about the project. And I think that's why. I mean, I start building at a very early stage, so I have an idea. I maybe do a sketch, and then I start building, and then you just learn so much about the project that you wouldn't be able to anticipate.
 
 [00:26:01] Adam:  
-Right, and that's what I I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here? And of course, the question implies that your life is a linear drive to this moment.
+Right, and that's what I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here? And of course, the question implies that your life is a linear drive to this moment.
 
 [00:26:21] Simone:  
 But that's the thing; I've been kind of surprised because I mean, I'm really happy with where I'm at now, and it all seems like the steps I've done a lot of very random things that, in some way, directly or indirectly, led up to this. But you can kind of see how a lot of like the different things I've done in my life have contributed into some way in what I'm doing right now.

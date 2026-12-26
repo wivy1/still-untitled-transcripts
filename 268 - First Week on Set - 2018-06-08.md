@@ -119,7 +119,7 @@ He did.
 It was awesome to watch.
 
 [00:03:13] Will:  
-So it's funny, like you say that you kind of calmly guide him through that. There's a coffee forum I read, and about every three months, a new barista comes on, like a third wave barista. I got a job in my local town shop, and they they're letting we're over extracting the espresso here.
+So it's funny, like you say that you kind of calmly guide him through that. There's a coffee forum I read, and about every three months, a new barista comes on, like a third wave barista. I got a job in my local town shop, and they're letting we're over extracting the espresso here.
 
 [00:03:27] Adam, Kayte uncertain:  
 Oh, yeah.
@@ -161,7 +161,7 @@ We ended up calling up Ritual, and we hired a barista baristo to come over for a
 Like 90% of it is getting your grind right, and then once you've done that, then everything else kind of works itself out.
 
 [00:04:58] Adam:  
-And I I actually I bought a grinder that kind of failed. It was a conical burr grinder, which I that was easy to figure out that that's the best grinder for a consistent grind. And then I bought one, and it wasn't quite great. And I think I brought it and gave it to You or Norm? I can't remember.
+And I actually I bought a grinder that kind of failed. It was a conical burr grinder, which I that was easy to figure out that that's the best grinder for a consistent grind. And then I bought one, and it wasn't quite great. And I think I brought it and gave it to You or Norm? I can't remember.
 
 [00:05:13] Will:  
 Rancilio Rocky, I think is What you had before, right?
@@ -290,7 +290,7 @@ right
 there's none of that no they're really nice
 
 [00:08:18] Adam:  
-so I I we're late with the podcast this week
+so I we're late with the podcast this week
 
 [00:08:22] Will:  
 I know Norm's slacking as always
@@ -593,7 +593,7 @@ Yeah, you have to figure out how to put it all together.
 Yeah,
 
 [00:17:38] Kayte:  
-has it been confirmed? It's 100% complete. Has has everybody finished it?
+has it been confirmed? It's 100% complete. Has everybody finished it?
 
 [00:17:42] Adam:  
 Last I checked in, it was like 95% complete. So they felt confident we were going to get all the pieces.
@@ -872,7 +872,7 @@ Yes.
 And so they built all these costumes for six foot three Tom Selleck, and then they had to. Deborah Nadoolman Landis told me that when Harrison Ford came on, they had one jacket in the beginning because that's all they had time to make before he arrived. Yeah, but Harrison Ford is so amazing, and he's on this set, and he says. Yeah, I don't really like being in front of people. I know that seems weird, but I'm just not comfortable being in front of people. And that sort of low affect he can have in interviews, and he's like, " This being on camera, this this is I find this pretty easy. Not the acting part, but just like the it doesn't it doesn't bother him. Yeah, he's like, I can do my job here. I just don't like being in front of people.
 
 [00:25:38] Will:  
-Yeah, that that every time I watch that movie, I I see the last time I watched, I noticed the one of the I think it's the first one when he's teaching class and he the girl in the front row blinks and her eyes she's written like I love you on her eyelids or something.
+Yeah, that that every time I watch that movie, I see the last time I watched, I noticed the one of the I think it's the first one when he's teaching class and he the girl in the front row blinks and her eyes she's written like I love you on her eyelids or something.
 
 [00:25:51] Adam:  
 Yeah,
@@ -971,7 +971,7 @@ Yeah. And now that we're reaching the end of this podcast, I'm a little. I feel 
 Oh no, it's okay. I'm catching up with you guys.
 
 [00:30:22] Will:  
-We we'll give you 15 minutes. The floor is yours, Kayte. Just fill the air. We're here. It's all good.
+We'll give you 15 minutes. The floor is yours, Kayte. Just fill the air. We're here. It's all good.
 
 [00:30:27] Adam:  
 I don't want to talk about the project you're working on because I kind of want to keep it secret until we have a reveal.

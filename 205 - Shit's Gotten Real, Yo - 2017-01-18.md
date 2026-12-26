@@ -173,7 +173,7 @@ It totally does.
 Yeah.
 
 [00:09:37] Adam:  
-No, I I loved all the weird. I have my image of sketchfest over the last half dozen years is of randomly weird and peculiar people sitting in the captain's chair behind me,
+No, I loved all the weird. I have my image of sketchfest over the last half dozen years is of randomly weird and peculiar people sitting in the captain's chair behind me,
 
 [00:09:37] Janet Varney:  
 Uh-huh.
@@ -203,7 +203,7 @@ It's like these great confluences of different people.
 Absolutely.
 
 [00:10:08] Adam:  
-Cool. But I, yeah, I, I, I wanted to bring up because this is a big thing that happened last week, and I can't believe it's only been one week. I was in Chicago last week for Obama's farewell address.
+Cool. But I, yeah, I wanted to bring up because this is a big thing that happened last week, and I can't believe it's only been one week. I was in Chicago last week for Obama's farewell address.
 
 [00:10:19] Will:  
 Oh, you! I didn't know you were actually there.
@@ -374,7 +374,7 @@ The you can do it guy has feelings. Is the.
 I wrote to a friend of mine and I was like, I can't believe you have the energy to engage this shit, and he's like, it is. It is what I have to do.
 
 [00:17:12] Janet Varney:  
-Yeah. And I respect and I appreciate. I like I do look at someone like Michael Ian Black, whom I adore, and I don't know if it's like this for him, but some people do sort of feed off of that, and they it's I I don't know if it's like extrovert versus introvert, if it's that same kind of principle where you build momentum and you actually are energized by that kind of exchange versus other people who are sapped by it. Well, but I'm definitely sapped by it.
+Yeah. And I respect and I appreciate. I like I do look at someone like Michael Ian Black, whom I adore, and I don't know if it's like this for him, but some people do sort of feed off of that, and they it's I don't know if it's like extrovert versus introvert, if it's that same kind of principle where you build momentum and you actually are energized by that kind of exchange versus other people who are sapped by it. Well, but I'm definitely sapped by it.
 
 [00:17:45] Adam:  
 Let's talk about this one thing because Andy Richter. I saw him on Sunday because I did his wife's podcast with Susan Orlean, and Andy was saying. I keep tweeting the political stuff, and people keep writing to me and telling me, " Stick to the funny shit."
@@ -398,7 +398,7 @@ That's correct. That's correct. And that's - I mean - that's the experience. Tha
 most said word on media
 
 [00:19:17] Janet Varney:  
-and so on some level and I, I do I I I feel the same way. I'm more interested in connecting with and understanding this the way this all went down and really getting a sense of like oh these are all the reasons why this happened, much more so than just you know pooping on people who felt that way. I totally get that I live in a bubble and I totally get that there's a lot of rhetoric that went out about you know Hillary that seemed right and maybe I'm wrong and you know the people that believe that are right. I don't I guess I don't know. I wasn't there you know
+and so on some level and I do I feel the same way. I'm more interested in connecting with and understanding this the way this all went down and really getting a sense of like oh these are all the reasons why this happened, much more so than just you know pooping on people who felt that way. I totally get that I live in a bubble and I totally get that there's a lot of rhetoric that went out about you know Hillary that seemed right and maybe I'm wrong and you know the people that believe that are right. I don't I guess I don't know. I wasn't there you know
 
 [00:19:17] Adam:  
 right.
@@ -686,7 +686,7 @@ I have no idea.
 Oh, that's. Great.
 
 [00:30:37] Will:  
-I've I've done that in Vegas before, but never had the whole like like that's amazing.
+I've I've done that in Vegas before, but never had the whole like that's amazing.
 
 [00:30:43] Adam:  
 And the flip side of that is a comic con a few years ago. I've told the story in the podcast, but you haven't heard it. So
@@ -962,7 +962,7 @@ I've known him for like 15 years now, and this is, I think, the first one.
 I think it's a good sign. I think people who work as hard as Norm deserve to take some time off.
 
 [00:36:10] Will:  
-I I couldn't agree more. So he'll be back in a couple of weeks, and I think we're going to try to do at least one more, a couple more before you you head out. So
+I couldn't agree more. So he'll be back in a couple of weeks, and I think we're going to try to do at least one more, a couple more before you head out. So
 
 [00:36:18] Adam:  
 yeah, we will.

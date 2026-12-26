@@ -281,7 +281,7 @@ It looks really good when you're wearing it. Like it looks like a spacesuit.
 And it's the orange safety vest of the space program, right? I mean, it is the workhorse, the basic. It's the it is the most ubiquitous of all of the spacesuits.
 
 [00:14:00] Will:  
-Probably more hours spent in those than any other spacesuit in in except for maybe the the Soviet stuff.
+Probably more hours spent in those than any other spacesuit in except for maybe the Soviet stuff.
 
 [00:14:06] Adam:  
 And I was on the RPF, and somebody was working on making themselves a helmet, and I posted the draw. I made a drawing of all the parts in the ear of the ACES helmet, and there's like 28 parts in the ear, and I had to figure out every single one by staring at those drawings for hours and weeks. And I made a drawing of it, and I posted it, and the guy was like, " Holy cow! I am sure this is the only source of this information on the internet." And I realized, no, he's totally right. No, it's nobody else's except the makers of the helmet at David Clark Company understand this structure, and I don't even understand it engineer-wise. I just understand it visually.
@@ -290,7 +290,7 @@ And I was on the RPF, and somebody was working on making themselves a helmet, an
 Yeah.
 
 [00:14:49] Adam:  
-So I started to collate what I learned from the orange suit, and I'm I I may end up making a series of drawings of this. This is something that I'm considering right now. Of like taking all that institutional knowledge I built and putting it somewhere. Because Mary Robinette Kowal was doing some research about Snoopy caps, and the guy, the archivist at NASA, said to her, " Well, if you really want this straight dope, you should call Ryan Nagata." And this is the best thing, right? Like,
+So I started to collate what I learned from the orange suit, and I'm I may end up making a series of drawings of this. This is something that I'm considering right now. Of like taking all that institutional knowledge I built and putting it somewhere. Because Mary Robinette Kowal was doing some research about Snoopy caps, and the guy, the archivist at NASA, said to her, " Well, if you really want this straight dope, you should call Ryan Nagata." And this is the best thing, right? Like,
 
 [00:15:18] Will:  
 yeah.
@@ -392,7 +392,7 @@ I mean, and maybe that's the thing is that like when you have a really confident
 Yeah, yeah. We're going to make half Gladiator, half Tommy Boy.
 
 [00:20:14] Norm:  
-I think it's why people are so resistant to remakes because so often in a remake, a director wants to try to recreate the feelings that they had when they saw the original, and through their lens. But the characters are are so versatile. I mean, think about superheroes, right? Captain America. Also, between one and two, he went from war movie, adventure film, Joe Johnston to Russo brothers spy movie.
+I think it's why people are so resistant to remakes because so often in a remake, a director wants to try to recreate the feelings that they had when they saw the original, and through their lens. But the characters are so versatile. I mean, think about superheroes, right? Captain America. Also, between one and two, he went from war movie, adventure film, Joe Johnston to Russo brothers spy movie.
 
 [00:20:40] Adam:  
 Well, I mean, and it's why I am always a supporter of why remake great movies. Don't remake great movies. Don't remake Point Break. Don't waste our time. Remake bad movies.
@@ -404,7 +404,7 @@ Yeah,
 right. And like, I know that there's a lot of love for the original Sabrina the Teenage Witch, but the reboot with Kiernan Shipka is so brilliant to go super dark with that idea, and just take it a completely different direction.
 
 [00:21:07] Norm:  
-Well, you also think of Buffy. Buffy was the first one who did that as as a remake, but completely different with a very specific vision that that Whedon had. You mentioned Alien and Aliens, and I think that is one of the topics that gets argued over in terms of which one is better in a series that you're participating in. On on.
+Well, you also think of Buffy. Buffy was the first one who did that as a remake, but completely different with a very specific vision that that Whedon had. You mentioned Alien and Aliens, and I think that is one of the topics that gets argued over in terms of which one is better in a series that you're participating in. On on.
 
 [00:21:27] Will:  
 Wow, that was an amazing segue.
@@ -440,7 +440,7 @@ performative conversation.
 Performative conversation, exactly. And I I one of the things that I love doing is both bringing all of the like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
 
 [00:23:25] Will:  
-That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the thing that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
+That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the thing that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
 
 [00:24:03] Adam:  
 Nice.
@@ -473,7 +473,7 @@ Oh, interesting!
 The Vast of Night.
 
 [00:25:10] Will:  
-I watched all of Space Force the other day. Oh, how the Netflix Steve Carell thing? Yeah Steve Carell is awesome. Lisa Kudrow is hilarious. Like, it it's - the show is real all over the like. It doesn't feel Greg Daniels-y in the way that like King of the Hill or something like that. That is usually the humor is like sometimes like the tone is all over the place. Like, there's there's they're definitely it's constantly dragging on Trump. You know, the - so the setup is the president makes an executive order to create this new Branch of the military, and the guy who thinks he's going to be in charge of the air force is suddenly in charge of this, and has to move to some podunk town in Colorado to be the leader of the people that get there. And John Malkovich is his unhinged in the most delightful possible way because he plays like the rock. He plays like this the you know Carell plays the military guy, and Malkovich plays the science you know the scientist the rocket scientist.
+I watched all of Space Force the other day. Oh, how the Netflix Steve Carell thing? Yeah Steve Carell is awesome. Lisa Kudrow is hilarious. Like, it's - the show is real all over the like. It doesn't feel Greg Daniels-y in the way that like King of the Hill or something like that. That is usually the humor is like sometimes like the tone is all over the place. Like, there's there's they're definitely it's constantly dragging on Trump. You know, the - so the setup is the president makes an executive order to create this new Branch of the military, and the guy who thinks he's going to be in charge of the air force is suddenly in charge of this, and has to move to some podunk town in Colorado to be the leader of the people that get there. And John Malkovich is his unhinged in the most delightful possible way because he plays like the rock. He plays like this the you know Carell plays the military guy, and Malkovich plays the science you know the scientist the rocket scientist.
 
 [00:26:13] Adam:  
 Oh, I didn't realize Malkovich was in it. That's awesome.
@@ -491,7 +491,7 @@ they're horrible character caricatures. Like they're unfunny. Um, not not you kn
 right.
 
 [00:26:32] Will:  
-It's there's it feels like it was I I don't know. It just feels like it needed a little more time maybe to like get tone consistent across, or they tried to four quadrant and make like make it you know own the libs and the alt right people at the same time. And they just missed part of it. I don't know, but Steve, it's nice to see Steve Carell being Steve Carell, in a it's a good format for him.
+It's there's it feels like it was I don't know. It just feels like it needed a little more time maybe to like get tone consistent across, or they tried to four quadrant and make like make it you know own the libs and the alt right people at the same time. And they just missed part of it. I don't know, but Steve, it's nice to see Steve Carell being Steve Carell, in a it's a good format for him.
 
 [00:26:59] Adam:  
 I love that guy.
@@ -581,7 +581,7 @@ I've seen Citizen Kane dozens of times. Never the commentary.
 The his comment. It was on the 50th anniversary DVD, I think, and it was it is it was exceptional. It's really good. I didn't know he did one for Casablanca.
 
 [00:30:23] Adam:  
-So a couple of times ago, when we went to Weta Workshop, Norm, I sat on the plane to New Zealand next to John Gaeta effects director of the Matrix films and a bazillion other things, right? Just a god of academia, effects directing, right? And We knew we we've known each other peripherally. I mean, I worked for him on the Matrix sequels, but like he didn't know me from Adam back then. But we are professionally friendly. But this is the first time we'd had the chance to really sit and talk. And so I got to ask him about my favorite DVD commentary, which is the commentary for the Matrix. I don't know if I've talked about it on the podcast.
+So a couple of times ago, when we went to Weta Workshop, Norm, I sat on the plane to New Zealand next to John Gaeta effects director of the Matrix films and a bazillion other things, right? Just a god of academia, effects directing, right? And We knew we've known each other peripherally. I mean, I worked for him on the Matrix sequels, but like he didn't know me from Adam back then. But we are professionally friendly. But this is the first time we'd had the chance to really sit and talk. And so I got to ask him about my favorite DVD commentary, which is the commentary for the Matrix. I don't know if I've talked about it on the podcast.
 
 [00:31:05] Unknown speaker:  
 No.

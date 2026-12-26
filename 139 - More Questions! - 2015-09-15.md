@@ -155,7 +155,7 @@ but it's you don't notice the first let's say time or two you watch it.
 But there's this point at which, in the middle of like the triple cross, Ordell just closes his. He's like, " Why did that happen? Why did that happen?" And he closes his eyes and he opens it up and he goes, " Is that Jackie Brown?" And you're like, " Oh man, he's smarter than I thought he was. This is scary." That stuff is great. Pam Grier is amazing. Robert Forster. I mean, I want to tell you, Jackie Brown is a masterpiece. I say that about a lot of things, but really, I'm usually right.
 
 [00:04:20] Will:  
-You have you have pretty good taste, it turns out. You know, if if I had to pick favorites, it's Pulp Fiction and Jackie Brown and Kill Bill
+You have you have pretty good taste, it turns out. You know, if I had to pick favorites, it's Pulp Fiction and Jackie Brown and Kill Bill
 
 [00:04:31] Adam:  
 Kill Bill
@@ -308,7 +308,7 @@ that's very useful feature to me.
 Yeah, it's because like there's six people that I talk to all the time. Yeah, it also has like your next appointment and that kind of stuff, and maybe restaurants around you or movies around you. It seems like that might be getting smarter based on how I use the device, and it seems like it'd be more useful on the phone than it is probably on the tablet. I haven't put it on the phone yet.
 
 [00:09:21] Adam:  
-Well, I mean, I I think that there's the location-based stuff is really exciting to me. Like, hey, can you let me know when my kid is on their way home? And find my friends actually does that. You can actually say, which is one of the ways I track my kids. Find my friends says you can actually set set it to say, oh, my kid's at the high school. Please let me know when he leaves this building. Text me.
+Well, I mean, I think that there's the location-based stuff is really exciting to me. Like, hey, can you let me know when my kid is on their way home? And find my friends actually does that. You can actually say, which is one of the ways I track my kids. Find my friends says you can actually set set it to say, oh, my kid's at the high school. Please let me know when he leaves this building. Text me.
 
 [00:09:43] Will:  
 And so, use do you do use the family sharing stuff that they put in iOS 8? So if you add your find my iPhone, no, no, you don't have to do any of that. If you do families, then you can go to details on the text page, and it just shows you where your people are.
@@ -356,7 +356,7 @@ I've talked about this on the podcast before. I'm very clear that if you ask for
 Well, you are like Norm and I get a little tiny taste of this, especially if we go to cons and stuff like that where we're more recognizable. But it seems like the neighborhood that you live in is very Kind of generally accommodating, like oh yeah, yeah. People are just - it's just like you're part of the background fixture of the neighborhood now,
 
 [00:11:11] Adam:  
-and I am, and people are really chill, and that's that - that's fine in this neighborhood. Look, I'm a fanboy myself and I - I almost and I've told this story too, but I - I remember almost every time I'm meeting someone to whom I'm very important, and they're telling me about it. Is I remember meeting Peter Gabriel when I was like 24, and there are he was so crazy important to me. I remember every second of like the 98 seconds we were talking, and you know I bought all of his albums, and that was an important interaction to me, and I'm interested in making the interaction good with a fan. The thing I I want them they I enjoy a very nice life because of the fans, and I this is the least I can do is is be nice. So there is sometimes an unspoken. Desire from the person you're meeting to achieve in the fastest way possible some kind of deep connection, and that becomes difficult to manage sometimes because it's not necessarily going to happen. But at the same time I really appreciate that the show we made has resonance, and it had resonance for you. And you want to tell me about that. I definitely, I I really, really, genuinely appreciate hearing about that.
+and I am, and people are really chill, and that's that - that's fine in this neighborhood. Look, I'm a fanboy myself and I - I almost and I've told this story too, but I - I remember almost every time I'm meeting someone to whom I'm very important, and they're telling me about it. Is I remember meeting Peter Gabriel when I was like 24, and there are he was so crazy important to me. I remember every second of like the 98 seconds we were talking, and you know I bought all of his albums, and that was an important interaction to me, and I'm interested in making the interaction good with a fan. The thing I want them they I enjoy a very nice life because of the fans, and I this is the least I can do is is be nice. So there is sometimes an unspoken. Desire from the person you're meeting to achieve in the fastest way possible some kind of deep connection, and that becomes difficult to manage sometimes because it's not necessarily going to happen. But at the same time I really appreciate that the show we made has resonance, and it had resonance for you. And you want to tell me about that. I definitely, I really, really, genuinely appreciate hearing about that.
 
 [00:12:33] Will:  
 The thing that I love well, two things you said a long time ago, I think on the podcast even about meeting somebody that you were really excited to meet, and then you started talking, and you realized that they were also equally excited to meet you, and all awkwardness melted away.
@@ -389,7 +389,7 @@ But even when you go up and meet someone. Who doesn't know you? Which happens to
 Right?
 
 [00:13:13] Will:  
-Like I, it's always awkward on both sides, right? Like there's an awkwardness to both sides of an interaction with somebody, and like my goal when I'm meeting somebody who's excited to meet me is to make them as comfortable as possible and to get a positive interaction. And I love finding out what they're what people are into because that's the other thing is like we do kind of live in a bubble where a in San Francisco and things are a little weirdier, yeah. But also I I don't get to interact with normal people on a day to day basis. So when I meet somebody and they talk about how they like knitting like non non three dimensional spaces, and I'm like, this is something I know apps or implanting brain probes in the brains of rats to control them to remote control living creatures.
+Like I, it's always awkward on both sides, right? Like there's an awkwardness to both sides of an interaction with somebody, and like my goal when I'm meeting somebody who's excited to meet me is to make them as comfortable as possible and to get a positive interaction. And I love finding out what they're what people are into because that's the other thing is like we do kind of live in a bubble where a in San Francisco and things are a little weirdier, yeah. But also I don't get to interact with normal people on a day to day basis. So when I meet somebody and they talk about how they like knitting like non non three dimensional spaces, and I'm like, this is something I know apps or implanting brain probes in the brains of rats to control them to remote control living creatures.
 
 [00:13:54] Adam:  
 Nice.
@@ -986,7 +986,7 @@ yeah
 and I saw him and it was really all I could do to be like man I'm really glad you're doing the Muppets don't fuck it up or I will come for you.
 
 [00:27:52] Adam:  
-Okay. Don't worry he knows and yeah Bill has the Bill has I I love Bill he's a good friend and Bill actually said one of my favorite phrases ever about my dog Huxley who I've talked about endlessly Huxley is a reincarnated Rinpoche I'm convinced of it he's here to teach us about unconditional love and. Yeah, as Bill Prady said to me one day, Huxley is the answer to the question, " Who's a good doggy?"
+Okay. Don't worry he knows and yeah Bill has the Bill has I love Bill he's a good friend and Bill actually said one of my favorite phrases ever about my dog Huxley who I've talked about endlessly Huxley is a reincarnated Rinpoche I'm convinced of it he's here to teach us about unconditional love and. Yeah, as Bill Prady said to me one day, Huxley is the answer to the question, " Who's a good doggy?"
 
 [00:28:22] Will:  
 Okay, knowing that, I feel a little bit better about the Muppets.
@@ -1010,7 +1010,7 @@ All right,
 Tom Clark. This is well. Maybe we'll do two more. But Tom Clark, Tom Tac 98 says, " Do you have any favorite stationery or notebooks for people returning to school?"
 
 [00:28:43] Adam:  
-People returning to school right now. I am addicted to field notes. I have like eight of them, and in fact, I, I mean, I have eight full field notes sitting by my bed, waiting for me to transcribe the important shit from them on like seven different subjects into my Evernote, so that I have access to it.
+People returning to school right now. I am addicted to field notes. I have like eight of them, and in fact, I mean, I have eight full field notes sitting by my bed, waiting for me to transcribe the important shit from them on like seven different subjects into my Evernote, so that I have access to it.
 
 [00:29:01] Will:  
 Why don't you just take a picture, or you just want them searchable?
@@ -1034,7 +1034,7 @@ I was.
 You were the red haired kid that drowned or almost drowned.
 
 [00:29:49] Adam:  
-So, so this is great. This is a great way to end this podcast.
+So this is great. This is a great way to end this podcast.
 
 [00:29:52] Will:  
 This is going to get crazy.

@@ -62,7 +62,7 @@ I didn't
 plenty of time to watch that.
 
 [00:01:12] Will:  
-So I, yeah, I I like I wanted to go back and go see both of those movies and just have not had time. Detective Pikachu out. I want. I kind of want to see that
+So I, yeah, I like I wanted to go back and go see both of those movies and just have not had time. Detective Pikachu out. I want. I kind of want to see that
 
 [00:01:21] Adam:  
 It's out?
@@ -188,7 +188,7 @@ that could be
 put more weight into it.
 
 [00:05:36] Will:  
-I just I feel like like if you look at Thor as the example, right? It opens it opens. I mean, we were talking about this before the show. It opens a little bit slow. It's not. It isn't just an absolute barn burner. It isn't like the opening of Guardians two,
+I just I feel like if you look at Thor as the example, right? It opens it opens. I mean, we were talking about this before the show. It opens a little bit slow. It's not. It isn't just an absolute barn burner. It isn't like the opening of Guardians two,
 
 [00:05:36] Adam:  
 yeah,
@@ -365,7 +365,7 @@ Oh, I don't want.
 I'm curious. For him, is it easier to write a story set 10 to 20 years in the future or a story set 1,000 years in the future?
 
 [00:09:58] Adam:  
-Yeah, I I feel like it's easier to do the look. I'm not a science fiction author, so I have no answer. I mean, Bill Gibson is
+Yeah, I feel like it's easier to do the look. I'm not a science fiction author, so I have no answer. I mean, Bill Gibson is
 
 [00:10:04] Will:  
 talking about
@@ -491,7 +491,7 @@ dude.
 I watched it twice in theaters.
 
 [00:12:52] Adam:  
-So this is the thing: is I didn't I I didn't know what we were going to get. I didn't, you know, you never know what
+So this is the thing: is I didn't know what we were going to get. I didn't, you know, you never know what
 
 [00:12:52] Will:  
 Christoph Waltz is.
@@ -1109,7 +1109,7 @@ Really,
 it's all HBO is owned by Oh yeah, AT and T now.
 
 [00:30:09] Will:  
-Yeah, it was amazing. Like like the work that the people that worked on that show did was the most amazing I've ever seen in terms of props and costumes.
+Yeah, it was amazing. Like the work that the people that worked on that show did was the most amazing I've ever seen in terms of props and costumes.
 
 [00:30:09] Norm:  
 Really,
@@ -1352,7 +1352,7 @@ So please check that out. It is the scratch building and kit bashing of a spaces
 There's already someone on Twitter who's done like a high end CG version of it. Super sweet.
 
 [00:35:49] Norm:  
-Yeah, and and same with you. Did a video a week and a half ago about Nilo's art with Brandon from Prop Store, and one of the artists or one of the pieces that you liked, someone turned that into a model as well.
+Yeah, and same with you. Did a video a week and a half ago about Nilo's art with Brandon from Prop Store, and one of the artists or one of the pieces that you liked, someone turned that into a model as well.
 
 [00:36:00] Adam:  
 I saw that, and they 3D printed it already.

@@ -131,7 +131,7 @@ oh, did they
 a lot of those side Kinjas got rolled back up into the sites a few weeks ago
 
 [00:03:49] Adam:  
-it is the thing that makes me kind of sad because it's one of the like reading about how crazy well so I I love reading about worst restaurant customers like I can't stop reading about that have I already talked about this
+it is the thing that makes me kind of sad because it's one of the like reading about how crazy well so I love reading about worst restaurant customers like I can't stop reading about that have I already talked about this
 
 [00:03:49] Will:  
 no
@@ -152,7 +152,7 @@ I had a guy who had to go change a poopy diaper on the seat one time, and the fl
 Yeah, and the worst part is is that I've seen photos of the poopy diaper stuck in the window pocket, the seat pocket of the seat in front of you.
 
 [00:04:40] Will:  
-No, no. So, so I was thinking about this yesterday on the air because I was I flew back from Chicago last night, and I went to the bathroom two or three times on the flight because I drank a lot of coffee. Whatever, doesn't matter. And every time I went to the bathroom, the person in front of me hadn't flushed the toilet, and it was the kind of sink that you have to push the drain to drain the water out after you wash your hands. So then there was a giant pool of water both times. I. Like in the old days, they used to there used to be a little sign that said, " Wipe the sink out with a towel when you're done using that that kind of sink," because it’s, it leaves a horrible, gross soap scum thing there, and it's just like common decency for the person who comes after you in what is already one of the most tense social circumstances.
+No, no. So I was thinking about this yesterday on the air because I was I flew back from Chicago last night, and I went to the bathroom two or three times on the flight because I drank a lot of coffee. Whatever, doesn't matter. And every time I went to the bathroom, the person in front of me hadn't flushed the toilet, and it was the kind of sink that you have to push the drain to drain the water out after you wash your hands. So then there was a giant pool of water both times. I. Like in the old days, they used to there used to be a little sign that said, " Wipe the sink out with a towel when you're done using that that kind of sink," because it’s, it leaves a horrible, gross soap scum thing there, and it's just like common decency for the person who comes after you in what is already one of the most tense social circumstances.
 
 [00:05:22] Norm:  
 And flushing the toilet on the airplane is one of the coolest things. You see the vacuums.
@@ -590,7 +590,7 @@ It's career ending.
 It’s a, yeah. That it's not always career ending, but it certainly is. Like if I knew someone that did that for something, look, I had yeah. I mean, you just when you have intellectual property, you want the people you hire who build and work on that to protect it. So no, no, no effects company is ever going to let you have that thing. It's just that's just not going to happen. It has to come through official channels. No, don’t get me wrong; there are plenty of places in which stuff gets auctioned, and that that you know that's one of the ways in which the RPF members and I all get that kind of stuff, get that kind of data. But as for reaching out directly to the effects company, that's not the that's they have no interest in helping you on that.
 
 [00:22:00] Will:  
-And so the studios have. So, so, and there's there's other ways to get stuff too. So, for example, we went to the hand prop museum a few years ago, where they rent stuff out for that that's not bespoke for a film. So, for example, if Quentin Tarantino wants a pipe for a film, he'll call hand prop and look at 55 pipes and pick the one that he wants for Christoph Waltz's character or whatever
+And so the studios have. So, and there's other ways to get stuff too. So, for example, we went to the hand prop museum a few years ago, where they rent stuff out for that that's not bespoke for a film. So, for example, if Quentin Tarantino wants a pipe for a film, he'll call hand prop and look at 55 pipes and pick the one that he wants for Christoph Waltz's character or whatever
 
 [00:22:20] Adam:  
 A big meerschaum, for instance.
@@ -614,7 +614,7 @@ And Tarantino's prop masters are all very much about that. I talked to Samm Levi
 And it's like a weird Midas touch because the moment that Tarantino or the actor decides it's going to be in the film, the value of that object, both from a historical perspective and a monetary perspective, just balloons.
 
 [00:23:25] Will:  
-Yeah, well, so so, but things do get out in the real world because the studio frequently does auctions, right? So they'll they have only so much space in the warehouse.
+Yeah, well, so, but things do get out in the real world because the studio frequently does auctions, right? So they'll they have only so much space in the warehouse.
 
 [00:23:32] Adam:  
 They do auctions, and they’re, yeah, sometimes directors have stuff destroyed at the end of films. Kubrick was famous for that.

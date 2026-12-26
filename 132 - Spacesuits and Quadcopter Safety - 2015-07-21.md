@@ -386,7 +386,7 @@ Yeah, but I think Project Runway is structured reality because it's the same. Ag
 Ooh.
 
 [00:11:39] Adam:  
-I I want them to win. I mean, here they, Antiques Roadshow and MythBusters are like at this neglected end of the cable spectrum, where the network shows like Shark Tank and Undercover Boss are just going to keep on winning this thing. It makes me a little sad.
+I want them to win. I mean, here they, Antiques Roadshow and MythBusters are like at this neglected end of the cable spectrum, where the network shows like Shark Tank and Undercover Boss are just going to keep on winning this thing. It makes me a little sad.
 
 [00:12:10] Will:  
 I would love it if Antiques Roadshow wins, just so that they can walk up and be like, " Well, this looks like a 1973 era." Hmm. Your grandmother used to drink a lot of scotch.
@@ -794,7 +794,7 @@ Yeah,
 and fear is what. Defines his character.
 
 [00:22:53] Adam:  
-Yeah, no, it's ridiculous, ridiculous. So I'm worried that Batman v Superman will have a couple. I mean, and even Man of Steel has the. Look, I I get the I'm not sure what Batman's running towards in the Batman v Superman film, except I can only imagine it might be the crumbling city that's crumbling as Batman and Superman, General Zod. Sorry, Superman and General Zod are destroying a city with their fist fight.
+Yeah, no, it's ridiculous, ridiculous. So I'm worried that Batman v Superman will have a couple. I mean, and even Man of Steel has the. Look, I get the I'm not sure what Batman's running towards in the Batman v Superman film, except I can only imagine it might be the crumbling city that's crumbling as Batman and Superman, General Zod. Sorry, Superman and General Zod are destroying a city with their fist fight.
 
 [00:22:53] Norm:  
 Yep.
@@ -872,7 +872,7 @@ I disagree.
 You didn't like it?
 
 [00:24:32] Adam:  
-I actually thought I, I thought this is a movie that has no plot. They haven't figured out any plot, and that's the reason I'm not smelling one in this trailer whatsoever.
+I actually thought this is a movie that has no plot. They haven't figured out any plot, and that's the reason I'm not smelling one in this trailer whatsoever.
 
 [00:24:41] Will:  
 So I was looking at caricatures, and I liked all of them except for kind of ironically the Will Smith one.
@@ -1277,7 +1277,7 @@ Yes, you invoked Worf.
 I did, and it's I actually was yeah.
 
 [00:38:29] Norm:  
-That episode is poking fun at Star Wars because the the antagonist in that episode or the the one of the guest star is a Han Solo like character.
+That episode is poking fun at Star Wars because the antagonist in that episode or the one of the guest star is a Han Solo like character.
 
 [00:38:39] Adam:  
 Oh, I forgot about that specifically.
@@ -1292,7 +1292,7 @@ has shown up in TNG
 has shown up in Star Star
 
 [00:38:50] Adam:  
-Trek. Well, and and so the the line I referred to is Worf is like. Telling the captain the security situation, he's like, " Sir, they're firing lasers at us," and it sounds like you know stone tools.
+Trek. Well, and so the line I referred to is Worf is like. Telling the captain the security situation, he's like, " Sir, they're firing lasers at us," and it sounds like you know stone tools.
 
 [00:39:01] Norm:  
 They're like, they're firing lasers, and Picard's like, " That won't even get past our navigational shield." I guess regulations do call for a yellow alert,

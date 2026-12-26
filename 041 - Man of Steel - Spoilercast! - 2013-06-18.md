@@ -335,7 +335,7 @@ Yes, okay, yeah.
 I was really pleased about it.
 
 [00:06:38] Norm:  
-The trailer promised a Superman movie that was full of action that we've never seen before, and had a, had, had ties to his, his Kryptonian father and his Earth father.
+The trailer promised a Superman movie that was full of action that we've never seen before, and had a, had, had ties to his Kryptonian father and his Earth father.
 
 [00:06:52] Adam:  
 Two great pieces of casting, by the way.
@@ -449,7 +449,7 @@ Yeah.
 Okay. That shock.
 
 [00:08:39] Adam:  
-I will say, and I don't know if this is one of the complaints. I haven't read any of the reviews of it. That, a lot, I, I did read one review in the New York Times today, and they said the last 25 minutes are exhausting and the action is so over the top. And I agree that it's exhausting, but I think it works. However -
+I will say, and I don't know if this is one of the complaints. I haven't read any of the reviews of it. That, a lot, I did read one review in the New York Times today, and they said the last 25 minutes are exhausting and the action is so over the top. And I agree that it's exhausting, but I think it works. However -
 
 [00:08:57] Norm:  
 That's what you're paying for.
@@ -860,7 +860,7 @@ It's like Robin Hood.
 Oh, so he's just this dude.
 
 [00:17:37] Norm:  
-He he's a farm boy.
+He's a farm boy.
 
 [00:17:38] Adam:  
 Yeah, he's a farm boy.
@@ -977,7 +977,7 @@ And there was a bunch of, there was a two or three actors from Battlestar Galact
 Oh yeah, Helo. Yeah,
 
 [00:19:26] Adam:  
-Helo, and, and the guy that used to play the head of the com deck in, uh, uh, in Battlestar Galactica, the one who turned out to be gay, is also in that same scene that Helo's in.
+Helo, and the guy that used to play the head of the com deck in, uh, uh, in Battlestar Galactica, the one who turned out to be gay, is also in that same scene that Helo's in.
 
 [00:19:35] Norm:  
 Oh wow! I didn't realize that.
@@ -998,7 +998,7 @@ Yeah, but everyone played their parts well. I only thought that the beginning fe
 Well, they didn't want to make the Green Lantern mistake.
 
 [00:19:52] Norm:  
-Well, I, I wanted more more space stuff.
+Well, I wanted more more space stuff.
 
 [00:19:54] Adam:  
 I thought it was okay. I thought that pacing was fine. You know i was very relieved that there weren't large chunks of the movie that made me go like that.
@@ -1340,7 +1340,7 @@ Between that and Glee and Rock Band,
 yes,
 
 [00:26:46] Will:  
-like Rock Band. Rock Band is one of those things that for me, I I hear Rock Band songs now.
+like Rock Band. Rock Band is one of those things that for me, I hear Rock Band songs now.
 
 [00:26:53] Adam:  
 Yeah,

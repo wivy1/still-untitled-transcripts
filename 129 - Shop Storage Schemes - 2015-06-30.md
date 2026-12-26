@@ -119,7 +119,7 @@ We want to do a -
 Yeah.
 
 [00:03:57] Norm:  
-It's a big book. So they, they're out there, it's we are going to go talk about it.
+It's a big book. So they're out there, it's we are going to go talk about it.
 
 [00:04:02] Adam:  
 We are. We're going to have a spoilercast. my wife is now reading it, and I'm actually one of the ways we read books sometimes is we'll read to each other. So I've been I read to her for about an hour and a half last night.
@@ -344,7 +344,7 @@ And get a high density.
 Yes.
 
 [00:13:20] Norm:  
-But they're all all the handles are accessible. why things at the top and why things are things for when you you're standing and things when you're sitting?
+But they're all all the handles are accessible. why things at the top and why things are things for when you're standing and things when you're sitting?
 
 [00:13:28] Adam:  
 Ah, no, I didn't think of it quite like that in terms of standing and sitting, but I did think how what's the highest density I can achieve of these tools? So I spent a lot of time, and it was actually kind of disruptive to my shop because I don't want to be hasty about something like this. I want to be able to build it once.
@@ -401,7 +401,7 @@ I’m very happy with this stand. I pre-buy. One of my techniques in this shop. 
 makes him crazy.
 
 [00:15:15] Adam:  
-Has has enjoyed, but he's done it in his shop.
+Has enjoyed, but he's done it in his shop.
 
 [00:15:18] Will:  
 Yeah.
@@ -434,10 +434,10 @@ Okay, so along with the,
 I know that math might not quite work out.
 
 [00:16:20] Will:  
-It's all good. Nobody's checking. It's the internet. They don't care about the minute details of a conversation. So along with that, you also have a big rack that has all of your Allen wrenches, your screwdrivers, your your small screwdrivers, not the big screwdrivers. Like bits and and calipers and stuff like that.
+It's all good. Nobody's checking. It's the internet. They don't care about the minute details of a conversation. So along with that, you also have a big rack that has all of your Allen wrenches, your screwdrivers, your small screwdrivers, not the big screwdrivers. Like bits and calipers and stuff like that.
 
 [00:16:39] Adam:  
-What this started out was I wanted in in any in any advanced shop, you don't just have drill indices. You actually have what are called Drill, drill, drill bit drawers. I think they're called Huot dispensers. Is the main main maker of them. You can buy them on Amazon. They're not cheap. These drawers are about $100 a piece. These sets of drawers.
+What this started out was I wanted in any advanced shop, you don't just have drill indices. You actually have what are called Drill, drill, drill bit drawers. I think they're called Huot dispensers. Is the main main maker of them. You can buy them on Amazon. They're not cheap. These drawers are about $100 a piece. These sets of drawers.
 
 [00:17:00] Will:  
 It's like a tall. It's it's like a three and a half or four foot tall.
@@ -494,7 +494,7 @@ So. So the other thing that you've done recently that I absolutely love, and it'
 Go ahead.
 
 [00:19:01] Will:  
-But the the airline the the carts for foods in airlines that are the narrow width that fit down the aisle you can get them on eBay. Prior to this episode, they were not terribly expensive
+But the airline the carts for foods in airlines that are the narrow width that fit down the aisle you can get them on eBay. Prior to this episode, they were not terribly expensive
 
 [00:19:11] Adam:  
 They’re about $250 a piece,

@@ -269,7 +269,7 @@ I I'm too. I mean, I really. It's been hard to leave because I'm so comfortable 
 Yeah,
 
 [00:25:16] Simone:  
-I'm gonna throw them away now. I'm ready. I'm sorry. I still have my winning goal or my winning target, so I, I feel like that's enough memorabilia. But I've just been sorting through things and packing up my house, and packing up the workshop is a fucking pain. Oh my god, there's so much stuff.
+I'm gonna throw them away now. I'm ready. I'm sorry. I still have my winning goal or my winning target, so I feel like that's enough memorabilia. But I've just been sorting through things and packing up my house, and packing up the workshop is a fucking pain. Oh my god, there's so much stuff.
 
 [00:25:35] Adam:  
 I can't imagine. I think about it all the time, and I still can't quite imagine it.
@@ -371,7 +371,7 @@ Scraps looks so adorable. She's so much calmer than when I first met her, like t
 Yeah, she's definitely. I mean, they just go through so much development from. But also, she had such a rough start in life. I got her when she was three and a half months, and she's eight months now. Um, yeah, she's definitely starting to settle in. She's so pesky, though. Oh my god, she hates people. That's the tough part. Yeah, and it's hard to get around. But she definitely, if somebody were to come into the garden here, she would bark nonstop for two hours. So we're working on it. Yeah. Definitely working actively on trying to change her frame of mind, but she does not like people.
 
 [00:28:58] Adam:  
-Are you, um, are you thinking about covering the move as as a video piece potentially?
+Are you, um, are you thinking about covering the move as a video piece potentially?
 
 [00:29:04] Simone:  
 Ideally, I would have, but there's just it's just there's just too many things going on, and I haven't filmed any of the packing up, um, right now. I'm hoping to film as I set up the workshop. Yeah,

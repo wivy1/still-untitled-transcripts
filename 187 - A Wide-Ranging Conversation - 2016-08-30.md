@@ -23,7 +23,7 @@ I've got my. I am wearing my fedora.
 Okay, very good. So, Tom, if you don't know Tom, Tom is a sculptor. He has made amazing art, and you kind of I shall let you describe because I always feel like a jerk describing other people's work.
 
 [00:01:06] Tom:  
-So so I have a, my name is Tom Sachs I'm a sculptor that's my priority is always sculpture but I investigate other cultures and amplify them to make them my own so I have my own space program and in 2007 we landed on the moon at Gagosian Gallery in Beverly Hills our two astronauts landed on the moon Jack hammered up the Richard Meier floor brought a sample back and tested it and found it we did petrographic analysis and found that in fact our moon rocks were made of concrete in 2012 we went to Mars at the Park Avenue Armory and we found life
+So I have a, my name is Tom Sachs I'm a sculptor that's my priority is always sculpture but I investigate other cultures and amplify them to make them my own so I have my own space program and in 2007 we landed on the moon at Gagosian Gallery in Beverly Hills our two astronauts landed on the moon Jack hammered up the Richard Meier floor brought a sample back and tested it and found it we did petrographic analysis and found that in fact our moon rocks were made of concrete in 2012 we went to Mars at the Park Avenue Armory and we found life
 
 [00:01:51] Will:  
 I think you need to I think
@@ -68,7 +68,7 @@ This is so far away from my usual line of thoughts. Like, I have a lot of people
 And you're an artist.
 
 [00:04:59] Simone:  
-I'm not. I I'm not cool enough to be an artist. I feel
+I'm not. I'm not cool enough to be an artist. I feel
 
 [00:05:02] Tom:  
 you're an artist because your robots are self proclaimed shit. What do you call these shitty robots?
@@ -101,7 +101,7 @@ the thing. Right, and it all kind of mushes together. So I was three,
 okay,
 
 [00:07:39] Tom:  
-when it happened, but I don't really remember. But I I watched Star Trek, and I've seen
+when it happened, but I don't really remember. But I watched Star Trek, and I've seen
 
 [00:07:50] Simone:  
 Just as good, yeah,
@@ -119,7 +119,7 @@ Well,
 or all of them?
 
 [00:07:55] Tom:  
-No, the original and Next Generation, but mainly the original. I think I I could be quizzed on pretty I'm pretty thorough. And I got to go to a shuttle launch, and I got to watch both disasters. And as a kid, I was definitely the right age to have had the vision that we all did - that going to space would be an everyday thing.
+No, the original and Next Generation, but mainly the original. I think I could be quizzed on pretty I'm pretty thorough. And I got to go to a shuttle launch, and I got to watch both disasters. And as a kid, I was definitely the right age to have had the vision that we all did - that going to space would be an everyday thing.
 
 [00:08:23] Will:  
 Right, we'd all be living in toroid habitats.
@@ -266,7 +266,7 @@ Oh, that's awesome!
 And sort screws with us.
 
 [00:13:21] Will:  
-So, so this is something you talked about this in the talking room with Adam. I guess a couple years ago now,
+So this is something you talked about this in the talking room with Adam. I guess a couple years ago now,
 
 [00:13:21] Tom:  
 Yeah.
@@ -395,7 +395,7 @@ I
 what was your motivation?
 
 [00:22:40] Tom:  
-I did it because I I love punk culture, and like I was introduced to ska and new wave, and it was a way of adapting to the things that inspired me, which is the music and the clothes. And the clothes were available because it was the '80s, so you could get clothes from the '60s. Now, if you go to the thrift shops, you get buying clothes from the '90s.
+I did it because I love punk culture, and like I was introduced to ska and new wave, and it was a way of adapting to the things that inspired me, which is the music and the clothes. And the clothes were available because it was the '80s, so you could get clothes from the '60s. Now, if you go to the thrift shops, you get buying clothes from the '90s.
 
 [00:23:01] Simone:  
 It's early 2000s,
@@ -479,7 +479,7 @@ it feels good.
 Okay, yeah. It was like I was playing.
 
 [00:25:21] Will:  
-It, It's fun until you have to do it twice a day,
+It's fun until you have to do it twice a day,
 
 [00:25:23] Simone:  
 Hmm.
@@ -542,7 +542,7 @@ This will be a great video. Everybody will love this. It's what they've been wan
 Fuck feminine robots.
 
 [00:25:48] Will:  
-I think that's as good a place as any to. To to wrap it up today, we should we should explain why Adam's not here. I realize,
+I think that's as good a place as any to. To wrap it up today, we should we should explain why Adam's not here. I realize,
 
 [00:26:09] Simone:  
 and why you're wearing headphones and we're not wearing headphones.

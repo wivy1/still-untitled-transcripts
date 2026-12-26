@@ -59,7 +59,7 @@ And fantastic! In a World is a really funny, sweet, weird, awesome movie.
 Oh man, I assumed that the person who made that voice was like a Vocaloid that had been created by the movie studios out of like 300 people.
 
 [00:01:56] Norm:  
-It's it's like the the person who still does the " Let's Get Ready to Rumble" trademark, who gets paid $1 million to say it at every high-profile boxing match. There was one person who was the go-to person for trailers.
+It's like the person who still does the " Let's Get Ready to Rumble" trademark, who gets paid $1 million to say it at every high-profile boxing match. There was one person who was the go-to person for trailers.
 
 [00:02:08] Will:  
 Wow!
@@ -650,7 +650,7 @@ This year, so she had a fever the other day, and she was having nightmares. So I
 like snuggling with a light bulb, isn't it?
 
 [00:19:44] Will:  
-Oh my god! She's like, Dad, you're so cool. I'm like, Jesus Christ, you're you're like 104 degrees. It's time to go get an ice bag to put on your other side. Anyway, she said, Dad, I really want I want this thing. It's a little thing that you can make muffins and and cakes in, and I want to be able to make that with my. I was like, You want an oven? And she was like. No, not a big kid, and we went through the whole thing. She described exactly how an easy bake oven works.
+Oh my god! She's like, Dad, you're so cool. I'm like, Jesus Christ, you're you're like 104 degrees. It's time to go get an ice bag to put on your other side. Anyway, she said, Dad, I really want I want this thing. It's a little thing that you can make muffins and cakes in, and I want to be able to make that with my. I was like, You want an oven? And she was like. No, not a big kid, and we went through the whole thing. She described exactly how an easy bake oven works.
 
 [00:19:44] Adam:  
 Wow,
@@ -914,7 +914,7 @@ Well, so okay, was it you that told me about projecting on the trees, or was tha
 People do it on the trees.
 
 [00:25:06] Will:  
-So, so yeah, so okay, so what they are is they're like a laser projector with like a kaleidoscope prism or something in front of it that breaks it out into a A big, giant, wide pattern, right? And the and you can set it to rotate or not. So either it's solid state rotating or there's a mechanical thing in the front. I haven't looked at enough to know, but they they look. I think they don't look great when you aim them right at your house.
+So yeah, so okay, so what they are is they're like a laser projector with like a kaleidoscope prism or something in front of it that breaks it out into a big, giant, wide pattern, right? And the and you can set it to rotate or not. So either it's solid state rotating or there's a mechanical thing in the front. I haven't looked at enough to know, but they look. I think they don't look great when you aim them right at your house.
 
 [00:25:27] Norm:  
 It looks like your house is herpes.
@@ -1028,7 +1028,7 @@ Yeah, well, and. And thanks, Adam. Now I'm like replaying the movie. I'm like, s
 You chose poorly.
 
 [00:28:26] Will:  
-The thing that I was surprised by. So I I want I told there's this post the other day about Rowan Atkinson's bit in there where he's doing this long drawn out wrapping job.
+The thing that I was surprised by. So I want I told there's this post the other day about Rowan Atkinson's bit in there where he's doing this long drawn out wrapping job.
 
 [00:28:39] Norm:  
 He's Mr. Bean.
@@ -1364,7 +1364,7 @@ Oh, and I have not seen it yet, and I have it queued up on my super drive on Blu
 I may have to borrow that from you after -.
 
 [00:34:52] Adam:  
-Yeah, yeah, yeah. I I'm I'm really looking forward to it. I mean, obviously Spirited Away is one of my favorite, and I don't have I said this before, but I am actually plotting a new Miyazaki cosplay for San Diego.
+Yeah, yeah, yeah. I'm really looking forward to it. I mean, obviously Spirited Away is one of my favorite, and I don't have I said this before, but I am actually plotting a new Miyazaki cosplay for San Diego.
 
 [00:35:04] Norm:  
 What a tease!
@@ -1433,7 +1433,7 @@ By all accounts, he is a super nice guy.
 I know Danny just the littlest bit. I've met him a few times. We share some. We have mutual friends in common. And yes, by every account, one of the most delightful. He and Rhea are among the most delightful people.
 
 [00:36:45] Will:  
-He's good in literally like his his manic turns in Always Sunny are the funniest things that's been on TV in the last 15 years. I think.
+He's good in literally like his manic turns in Always Sunny are the funniest things that's been on TV in the last 15 years. I think.
 
 [00:36:53] Adam:  
 You know, this is we've talked about this before, but it's like there are actors you put them in your thing; they're just going to make your thing better. Karl Urban in Ragnarok, right? Like that's a role that a lot of people could have just fulfilled, but he brings something more and lovely to it. He's a Skurge.
@@ -1490,7 +1490,7 @@ if he plays a supporting role it's going to be a banger.
 Did we finish talking at all about Mind Hunter, or did I just talk about watching the first?
 
 [00:38:05] Norm:  
-I I don't think I haven't still haven't seen it yet. No, there were a couple of shows. I'm actually holding off and watching a lot of great Netflix shows because I have a new TV coming, and so I feel like like Fifth Element was on TV a couple days ago, and I'm like I can't watch this right now because I have the 4K Blu-ray. And I'm gonna wait till my TV comes before I watch it again.
+I don't think I haven't still haven't seen it yet. No, there were a couple of shows. I'm actually holding off and watching a lot of great Netflix shows because I have a new TV coming, and so I feel like Fifth Element was on TV a couple days ago, and I'm like I can't watch this right now because I have the 4K Blu-ray. And I'm gonna wait till my TV comes before I watch it again.
 
 [00:38:21] Will:  
 I we so we started watching The Americans finally,
@@ -1511,7 +1511,7 @@ And the first like three episodes of that are unbelievable.
 See, I thought the pilot was left me really uninvolved. It was, and then I thought I should watch the next two because I've judged a lot of shows on their pilot and have been wrong.
 
 [00:38:38] Will:  
-I thought the pilot was hard to watch in a lot of important for for a lot of reasons.
+I thought the pilot was hard to watch in a lot of important for a lot of reasons.
 
 [00:38:43] Adam:  
 And I'm a huge Keri Russell fan, and I don't mean that in any kind of creepy way. I just think she's a terrific actress,
@@ -1751,7 +1751,7 @@ Here we go.
 The big mighty LOD.
 
 [00:44:07] Will:  
-It's yeah. It was a like I read I I read a ton of those essays in college.
+It's yeah. It was a like I read I read a ton of those essays in college.
 
 [00:44:15] Adam:  
 Yeah, I read all of Thompson'
@@ -2066,7 +2066,7 @@ read the medium posts because it's not even just about his process. it's about c
 it's about their process and how they did. Why they did it and why it was good? I think. I mean, I read that and I understood more about why it was good than watching 10 hours of those videos.
 
 [00:51:27] Adam:  
-I also really appreciated his his field testing, his failure testing of YouTube's algorithms for how to put clips of movies into your video essay without getting the DMCA takedown.
+I also really appreciated his field testing, his failure testing of YouTube's algorithms for how to put clips of movies into your video essay without getting the DMCA takedown.
 
 [00:51:27] Will:  
 Yeah,

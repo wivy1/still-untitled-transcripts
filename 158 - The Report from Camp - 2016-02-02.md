@@ -203,7 +203,7 @@ flashlight.
 Right. Like, look, I'm, I am the worst. Like, I put all the smart bulbs and all that stuff in my house last year, and when the smart bulbs stop, stop talking to my hub in December, basically, I wasn't able to turn on lights. I wasn't able to control the lights in my kids' room because I'd taken her agency away.
 
 [00:04:51] Adam:  
-So mad. I got the hue and I got the puck, and I, I pretty much only use that lamp in my living room when I have a party, which is whatever. It's not every weekend, so every single time I want to turn on this goddamn lamp, someone has to go to the basement and push a. Button makes me so mad.
+So mad. I got the hue and I got the puck, and I pretty much only use that lamp in my living room when I have a party, which is whatever. It's not every weekend, so every single time I want to turn on this goddamn lamp, someone has to go to the basement and push a. Button makes me so mad.
 
 [00:05:09] Norm:  
 It's a great social experiment.
@@ -299,10 +299,10 @@ well and it is sort of one of the things about the EG conference that I've loved
 I mean that's
 
 [00:07:28] Adam:  
-yeah you know I'm going to TED and I'm really looking forward to it they they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
+yeah you know I'm going to TED and I'm really looking forward to it they're very insistent when you go to ted that you stay the whole week so I am but it is sort of like a conference without a conference
 
 [00:07:39] Will:  
-that I mean that's exactly it so the the structure of the foo camp and ord camp I I don't know how different foo camp and ord camp are but the way ord camp works is you you show up
+that I mean that's exactly it so the structure of the foo camp and ord camp I don't know how different foo camp and ord camp are but the way ord camp works is you show up
 
 [00:07:48] Adam:  
 are they going to fight someday in a rumble
@@ -566,7 +566,7 @@ Yeah. Anyway, so that's it. That's what I did this weekend.
 Interesting.
 
 [00:15:59] Adam:  
-That's I I. I that's really I've been wanting to go to one of those for years. I've never had the time. I you you're inspiring me to want to accept the next time an invitation comes in for a foo or.
+That's I I. I that's really I've been wanting to go to one of those for years. I've never had the time. I you're inspiring me to want to accept the next time an invitation comes in for a foo or.
 
 [00:16:11] Will:  
 Well, I'll remind you next year. As long as they keep inviting me, I'll keep going. It's entirely worthwhile. So anyway,

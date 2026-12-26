@@ -281,7 +281,7 @@ one glove
 right up here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
 
 [00:10:54] Andy Weir:  
-Right, and that I I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're I mean they they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
+Right, and that I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're I mean they they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
 
 [00:11:22] Adam:  
 Okay. Oh, so is that what you're thinking that this might be about 40 or 50 years in the future?
@@ -449,7 +449,7 @@ exactly. And so I did that for like 10 years, just writing things, posting it up
 These readers, they come back to your site and see updates. You were serializing the writing process.
 
 [00:18:28] Andy Weir:  
-Yeah. So when anybody liked my stuff, they could they they could sign up for my mailing list and stuff like that. A few years back,
+Yeah. So when anybody liked my stuff, they could sign up for my mailing list and stuff like that. A few years back,
 
 [00:18:34] Adam:  
 I don't think people realize that it has a long and illustrious history. Right. Mark Twain serialized several of his books, and so did Dickens.
@@ -533,7 +533,7 @@ Well, I didn't even realize at the time how well it was selling. I was like, it'
 It makes the front page.
 
 [00:23:03] Andy Weir:  
-Yeah, people are like, oh, I don't know what I want. What are the top 10 sci-fi? Oh, I'll take it. And then from there, that got the attention of Random House, or Crown Publishing, which is part of Random House, and they said they wanted to make a print edition. So there's an editor at at Crown named Julian Pavia, and he was like, hmm, I want to make a print version of this book. I like it, but I wanna I want an opinion from someone outside the company. And so he talked to a colleague of his named David Fugate, and David's a literary agent, and he said, " David, I want you to take a look at this and tell me whether you think this is something that is publishable. I want external opinion." David read it and said, " Like, yes, I think it's publishable." Then he came to me and said, " Like, do you need an agent?" I'm like, " Yes," and he's like, " Okay." And he turns around to Julian, " Let's talk about how much you're going to pay for this."
+Yeah, people are like, oh, I don't know what I want. What are the top 10 sci-fi? Oh, I'll take it. And then from there, that got the attention of Random House, or Crown Publishing, which is part of Random House, and they said they wanted to make a print edition. So there's an editor at Crown named Julian Pavia, and he was like, hmm, I want to make a print version of this book. I like it, but I wanna I want an opinion from someone outside the company. And so he talked to a colleague of his named David Fugate, and David's a literary agent, and he said, " David, I want you to take a look at this and tell me whether you think this is something that is publishable. I want external opinion." David read it and said, " Like, yes, I think it's publishable." Then he came to me and said, " Like, do you need an agent?" I'm like, " Yes," and he's like, " Okay." And he turns around to Julian, " Let's talk about how much you're going to pay for this."
 
 [00:23:51] Adam:  
 Wow!
@@ -635,7 +635,7 @@ Okay.
 But he said, " How did you get the realistic sense of being an astronaut so right?" Does he know any of us?
 
 [00:26:22] Andy Weir:  
-No, I don't. Not not at the time that I wrote the book. Now now I I have talked to a lot of them. I've gotten like emails and gone back and forth with a number of astronauts. I didn't know any at the time. It's just I'm a space dork, so I've seen like a million documentaries. Like if it is a documentary that has anything to do with spaceflight or manned spaceflight, I will watch it.
+No, I don't. Not not at the time that I wrote the book. Now I have talked to a lot of them. I've gotten like emails and gone back and forth with a number of astronauts. I didn't know any at the time. It's just I'm a space dork, so I've seen like a million documentaries. Like if it is a documentary that has anything to do with spaceflight or manned spaceflight, I will watch it.
 
 [00:26:43] Adam:  
 But the thing that I find surprising about the way you cover the astronauts, and I know that there's lots in the literature of NASA about their evolving understanding of the personality type that makes a good astronaut. Some of the early Apollo missions were evidence of them not getting that right. And yet there is a lot that they keep close to their vest about things that have gone wrong. So it's hard to find those stories. And I've met a lot of space nuts, but rarely have I come across someone who clearly loves every aspect from the technology to the engineering to also the psychology. And you get deep into the psychology of the entire Ares crew in a way that that I that I find really fascinating. So you must all of that's fascinating to you.
@@ -800,7 +800,7 @@ sol, which is if you do the unit analysis on it is actually just a power,
 right?
 
 [00:33:24] Andy Weir:  
-You could just say watts, right? Right, but kilowatt hours per sol is poignant because it's like how many can he generate? How much does he use? And there's day night, and they said like. We the I I had lunch when I was there. I had dinner with a bunch of the Curiosity guys, and they said like we use that all the that we need to know that all the time. It's just for them. It's watt hours per sol.
+You could just say watts, right? Right, but kilowatt hours per sol is poignant because it's like how many can he generate? How much does he use? And there's day night, and they said like. We the I had lunch when I was there. I had dinner with a bunch of the Curiosity guys, and they said like we use that all the that we need to know that all the time. It's just for them. It's watt hours per sol.
 
 [00:33:46] Adam:  
 Right.
@@ -911,10 +911,10 @@ Okay, so then the book does really well, and you start getting calls from I gues
 Yeah.
 
 [00:37:32] Adam:  
-Have have any of those interactions? Caused you to want to go back and change things that you had originally put in?
+Have any of those interactions? Caused you to want to go back and change things that you had originally put in?
 
 [00:37:41] Andy Weir:  
-No, no, really not. So, so 99.999% of the interactions I have with them is just positive feedback.
+No, no, really not. So 99.999% of the interactions I have with them is just positive feedback.
 
 [00:37:50] Adam:  
 Yeah,
@@ -1058,7 +1058,7 @@ Yeah, he mentioned like we get one f word. We're using it in the first 30 second
 Yeah, exactly. That's great. I'm I'm glad to know because it belongs there.
 
 [00:41:56] Andy Weir:  
-Belongs there. Yeah, his his language alone would would push it into R territory, but that's okay. They're just gonna soften it up a little bit.
+Belongs there. Yeah, his language alone would push it into R territory, but that's okay. They're just gonna soften it up a little bit.
 
 [00:42:03] Adam:  
 Well, and it really it that's one of the things that also feels genuinely real about it is that when you understand Watney's Watney's particular character quirks that make him the ideal member of the crew to go through this ordeal on a whole host of levels. Did you try any of stuff like this? Like, did you try growing potatoes or eating them for a bunch of days?
@@ -1100,7 +1100,7 @@ No, not yet.
 Get on that.
 
 [00:43:21] Andy Weir:  
-Well, I I imagine the studio Fox will make one.
+Well, I imagine the studio Fox will make one.
 
 [00:43:25] Adam:  
 I'm sure they will. Yeah. Was there a point at which you're writing these? As you're thinking through the exercise of what could go wrong and how would you fix it, and then what could go wrong and how would you fix it, were there points where you went to a dead end, where you went down a path that was just too difficult to fix? So you backtrack.
@@ -1238,7 +1238,7 @@ He was a Gemini astronaut and an Apollo astronaut. He was the commander of Apoll
 Bridging whole eras
 
 [00:48:41] Andy Weir:  
-astronaut, right? Okay. He he's got a lot of interesting stories to him, but my favorite is Apollo 16 when they're launching. You know they have bio monitors on and they monitor you know everybody's heart rate and everything, breathing rate, heart rate, blood pressure, everything. Of course, during the launches, everybody's heart rate spikes, right? Right. So you go like Apollo 11 when it was launching Armstrong, Aldrin, Connors, their Collins, sorry their heart rates like spiked up to 140, 150.
+astronaut, right? Okay. He's got a lot of interesting stories to him, but my favorite is Apollo 16 when they're launching. You know they have bio monitors on and they monitor you know everybody's heart rate and everything, breathing rate, heart rate, blood pressure, everything. Of course, during the launches, everybody's heart rate spikes, right? Right. So you go like Apollo 11 when it was launching Armstrong, Aldrin, Connors, their Collins, sorry their heart rates like spiked up to 140, 150.
 
 [00:49:11] Adam:  
 Yeah.
@@ -1286,7 +1286,7 @@ And it this valve popped and let the air out, and they all just died of asphyxia
 Oh. You're gathering together this information. Is it all in here? Are you using a program or a set? What's your organizational philosophy for gathering this to be able to utilize?
 
 [00:51:15] Andy Weir:  
-Well, the cool anecdotes, like I was just saying, that's just up here because that's cool. All the math and science. So I I had files and spreadsheets, and so I know like I mentioned, I know like what the date was.
+Well, the cool anecdotes, like I was just saying, that's just up here because that's cool. All the math and science. So I had files and spreadsheets, and so I know like I mentioned, I know like what the date was.
 
 [00:51:29] Adam:  
 Right.
@@ -1319,7 +1319,7 @@ Wow.
 I don't know. Maybe maybe five is. If they're both, if you're perfectly lined up at the closest point, I'm not sure what it is, but it's some single digit number of minutes.
 
 [00:52:04] Adam:  
-So has has has NASA asked for your help with?
+So has NASA asked for your help with?
 
 [00:52:08] Andy Weir:  
 No,

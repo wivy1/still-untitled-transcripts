@@ -128,7 +128,7 @@ and if you're asking people to fly in from elsewhere, asking them to fly home on
 No, that sucks.
 
 [00:03:40] Adam:  
-Yeah. So, so I have this thing. When I was first building stuff here in San Francisco, I'd go to a hardware store and I'd go, " ah, I'm building a prop and I need a chrome ring about this big." And the guy would go, " We don't have any of those."
+Yeah. So, I have this thing. When I was first building stuff here in San Francisco, I'd go to a hardware store and I'd go, " ah, I'm building a prop and I need a chrome ring about this big." And the guy would go, " We don't have any of those."
 
 [00:03:52] Will:  
 Yeah.
@@ -233,7 +233,7 @@ Well,
 each anniversary has a material.
 
 [00:06:39] Norm:  
-Yes, associated. Do you adhere to that as as someone who makes things? Do you say no? I'm going to eschew that and and do my own thing.
+Yes, associated. Do you adhere to that as someone who makes things? Do you say no? I'm going to eschew that and do my own thing.
 
 [00:06:47] Adam:  
 A little of both,
@@ -464,7 +464,7 @@ But then they also clearly take like a blind eye to things like RPF runs, where 
 It does. It does. It does. It does. It does.
 
 [00:14:24] Will:  
-in terms of the fact that they can go anywhere in the world and in exchange for a donation get some stormtroopers to show up and and stormtrooper around their their event is great. It's good for them.
+in terms of the fact that they can go anywhere in the world and in exchange for a donation get some stormtroopers to show up and stormtrooper around their event is great. It's good for them.
 
 [00:14:35] Adam:  
 And I will tell you that when we put a storm when we put a Star Wars gag in the touring show that Jamie and I did, Lucasfilm was actually very easy to deal with on that front. No money exchanged hands. It was a limited license to do this thing. They saw video of what we wanted to do. They gave us parameters. The funniest one was, oh, if you have lightsabers on stage, you’re not allowed... you’re not allowed to actually cross them and
@@ -494,7 +494,7 @@ Yeah, some. I mean clearly that's the hill that they decided to die on for their
 Maybe they just don't want to deal with somebody doing a fake decapitation with a lightsaber.
 
 [00:15:18] Adam:  
-I look. I I'm going to ignore that comment and move forward. Look, your question speaks to a thing that I don't think that anyone who wants to draw something that they want to draw should feel inhibited to do it because it's somebody else's IP. I love DeviantArt for all the exploration, the deep, even the Rule 34 Four exploration of other people's IP.
+I look. I'm going to ignore that comment and move forward. Look, your question speaks to a thing that I don't think that anyone who wants to draw something that they want to draw should feel inhibited to do it because it's somebody else's IP. I love DeviantArt for all the exploration, the deep, even the Rule 34 Four exploration of other people's IP.
 
 [00:15:39] Will:  
 Tumblr is good at that too. It turns out, yeah,
@@ -512,7 +512,7 @@ sure, right? Yeah,
 you make what you can't not make because you are a fan of these things, and then you can, after doing that, maybe get bored of it, and maybe that's you start making derivatives, and then becomes original.
 
 [00:16:00] Adam:  
-So, so obviously, the internet's packed with people doing doing exactly this, but there is the other half of this equation which you were talking about in the beginning, Will, which is you make prints of your own thing, and somebody else rips it and is selling it somewhere else in the world as theirs.
+So, obviously, the internet's packed with people doing doing exactly this, but there is the other half of this equation which you were talking about in the beginning, Will, which is you make prints of your own thing, and somebody else rips it and is selling it somewhere else in the world as theirs.
 
 [00:16:15] Norm:  
 Yeah,
@@ -599,7 +599,7 @@ Wow.
 I hope you don't see mythbuster using
 
 [00:21:07] Adam:  
-Mythbuster logos and calling it like myth busting camp about you know here's why abstinence is better than any. I mean, it was was one of those like
+Mythbuster logos and calling it like myth busting camp about you know here's why abstinence is better than any. I mean, it was one of those like
 
 [00:21:16] Will:  
 at that point you take them to court and you the all you ask for out of them is for them to go back and teach those same kids the actual truth. 17 children were born at that camp. The next year, it turns out.
@@ -1115,7 +1115,7 @@ It's not bad.
 Yeah,
 
 [00:33:47] Adam:  
-it's I I I couldn't be more pleased with this. The production shirt, well, the logo will be actually slightly lower than it is on the shirt I'm wearing. This is one of the prototypes they sent across.
+it's I couldn't be more pleased with this. The production shirt, well, the logo will be actually slightly lower than it is on the shirt I'm wearing. This is one of the prototypes they sent across.
 
 [00:33:56] Will:  
 So we have there's a tested in the NASA worm font.

@@ -701,7 +701,7 @@ They are very upset about it.
 That's interesting that you say that on both sides of the spectrum, there are they're making both arguments.
 
 [00:18:02] Adam:  
-They are, and I I spent a fair bit of time reading reading a bunch of it, and I have to say there are people for whom look, Hollywood makes the most appallingly sexist movies. It can, right?
+They are, and I spent a fair bit of time reading reading a bunch of it, and I have to say there are people for whom look, Hollywood makes the most appallingly sexist movies. It can, right?
 
 [00:18:19] Will:  
 It's totally. I've seen Transformers three
@@ -788,7 +788,7 @@ It was at least two weeks with the women within the harem of Immortan Joe to tal
 but she also did research in African countries where people are ritually raped and stuff like that. And. And that was the specific brunt of that. That seemed like the reason she was there.
 
 [00:22:07] Adam:  
-And and that is a terrific step in the right direction for a major director of an expensive, big blockbuster tentpole film to bring in a a renowned feminist to talk to the cast about putting real depth into this story rather than the surface depth of oh I watched her get raped in Act One, therefore in Act Three I get to watch her kill the guy.
+And that is a terrific step in the right direction for a major director of an expensive, big blockbuster tentpole film to bring in a a renowned feminist to talk to the cast about putting real depth into this story rather than the surface depth of oh I watched her get raped in Act One, therefore in Act Three I get to watch her kill the guy.
 
 [00:22:30] Will:  
 Right.
@@ -959,7 +959,7 @@ yes
 on camera with names about something other than a man. This is
 
 [00:26:20] Will:  
-yeah, this is. But but I mean, the Bechdel test is the thinnest of of like criteria
+yeah, this is. But I mean, the Bechdel test is the thinnest of like criteria
 
 [00:26:26] Adam:  
 because it's shocking that it's so hard to pass it.
@@ -989,7 +989,7 @@ I thought she was totally underserved.
 And this It’s a really good contrast.
 
 [00:26:47] Adam:  
-Her complexity was was both boring and inexplicable at times.
+Her complexity was both boring and inexplicable at times.
 
 [00:26:52] Norm:  
 You know, the very character of a warrior princess itself is a trope. You know that,
@@ -1169,7 +1169,7 @@ Oh, really?
 Yeah, yeah, and this it's just. It's eye candy, mechanics candy.
 
 [00:31:59] Norm:  
-Some of the best stuff are the the contractors who built the cars did a lot of their own shooting before they they shipped the cars out and drove them out to set. Wow! And you can see these, you know, those tanks being tested.
+Some of the best stuff are the contractors who built the cars did a lot of their own shooting before they shipped the cars out and drove them out to set. Wow! And you can see these, you know, those tanks being tested.
 
 [00:32:09] Adam:  
 Yeah,

@@ -434,7 +434,7 @@ That's like a goddamn lunar module.
 And it's effectively a queen size bed, or you know, a larger full, larger than full size bed.
 
 [00:07:45] Norm:  
-At, at which point does camping like that with power, water, deployable housing just become like living in an RV?
+At which point does camping like that with power, water, deployable housing just become like living in an RV?
 
 [00:07:52] Adam:  
 Well, I think it is a little like living in an RV. It's not quite as glam as that, but in a zombie apocalypse, I'd certainly rather have my 4x4 than an RV to get out of those muddy fire roads when you're running from zombies.
@@ -683,7 +683,7 @@ When things feel really different when you're moving, and when the thing you do 
 Right, right, right.
 
 [00:17:20] Rebecca:  
-but yeah in arcades we would have these crazy spaceship style things where you lift up on hydraulics and yeah if you like lean one way or the other and I was a huge flight simulator nerd and so getting to feel what it feels like when you go to the left or the right it's it it's a very different experience you know
+but yeah in arcades we would have these crazy spaceship style things where you lift up on hydraulics and yeah if you like lean one way or the other and I was a huge flight simulator nerd and so getting to feel what it feels like when you go to the left or the right it's a very different experience you know
 
 [00:17:42] Adam:  
 Excuse me.

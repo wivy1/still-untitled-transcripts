@@ -98,7 +98,7 @@ the robots are their own people.
 It's an important distinction. I just like the way they look.
 
 [00:01:42] Will:  
-So so we should apologize for the jackhammering first.
+So we should apologize for the jackhammering first.
 
 [00:01:44] Norm:  
 Yes, they're still going on.
@@ -221,7 +221,7 @@ Amazing
 are these kits and sets.
 
 [00:04:29] Adam:  
-So, so did you get any? That's where you
+So did you get any? That's where you
 
 [00:04:31] Norm:  
 got. Yeah, I did get some there, and also use that as an opportunity to kind of inventory and
@@ -692,7 +692,7 @@ yeah, yeah, they're probably
 one-off gauges from NASA. I mean, I guess in the far future when we do go beyond the solar system, that would be a very nice thing to have. That would be the compass home, like always let you know what direction the blue dot is.
 
 [00:12:57] Will:  
-Well, so so it was interesting the Apollo 11 thing because it got me thinking about like the rise of augmented reality and how that's going to impact like
+Well, so it was interesting the Apollo 11 thing because it got me thinking about like the rise of augmented reality and how that's going to impact like
 
 [00:13:06] Adam:  
 right

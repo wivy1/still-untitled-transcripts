@@ -419,7 +419,7 @@ Yeah, I think that's one of the nice things. I mean, you were showing me around 
 Yeah, and when I have I hold fundraisers in this space occasionally, and one of the things I do in that fundraiser is just spend two hours answering questions about anything anyone's pointing at, and that's the thing is, as filled as this space is, I have a story about every object in here. It's why I have trouble remembering shit. So, so Shenzhen, is there something about it you anticipated that didn't come to fruition, or some aspect of it that really surprised you?
 
 [00:13:57] Simone:  
-I think overall, I mean, as I said before, I kind of expected there to be a little bit more of a structure to it. That it's like, okay, this is the area where you can buy this type of stuff, and and there is like a little bit of it, but it's also just very. I mean, I don't. I'm not sure about this, but I don't think that there's an overall organization that like organizes the market that there is. It's just individual shops and people renting. It's very organic, and so there's not really an overall structure to it, and I think that really surprised me. Hmm. But but yeah,
+I think overall, I mean, as I said before, I kind of expected there to be a little bit more of a structure to it. That it's like, okay, this is the area where you can buy this type of stuff, and there is like a little bit of it, but it's also just very. I mean, I don't. I'm not sure about this, but I don't think that there's an overall organization that like organizes the market that there is. It's just individual shops and people renting. It's very organic, and so there's not really an overall structure to it, and I think that really surprised me. Hmm. But yeah,
 
 [00:14:29] Adam:  
 and it's way more anarchic than you thought.
@@ -455,7 +455,7 @@ Right.
 They. They. Yeah.
 
 [00:15:40] Simone:  
-I mean, I I feel that that just would like I mean I I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like. Oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because I feel in some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
+I mean, I feel that that just would like I mean I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like. Oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because I feel in some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
 
 [00:16:05] Adam:  
 Well, and it's I think this comes down to one of these things I think about a lot, which is expertise isn't about knowledge; it's knowledge of what are the proper questions to ask,
@@ -518,7 +518,7 @@ No.
 I'm wondering what the auto completes for that would be.
 
 [00:18:26] Adam:  
-In the I I do know because people told me that in the first few years of MythBusters, the most frequent autocomplete for searches of my and Jamie's name is, " Are they married?"
+In the I do know because people told me that in the first few years of MythBusters, the most frequent autocomplete for searches of my and Jamie's name is, " Are they married?"
 
 [00:18:36] Simone:  
 Oh, what?
@@ -578,7 +578,7 @@ Yeah, they totally.
 People are very weird. Gosh.
 
 [00:20:00] Adam:  
-They totally are. So I, I have no interest in seeing in reading that.
+They totally are. So I have no interest in seeing in reading that.
 
 [00:20:04] Simone:  
 seeing that
@@ -875,7 +875,7 @@ Did you see Captain America, the first one?
 No.
 
 [00:29:04] Adam:  
-Okay. So, so in it, what Norm is referring to is
+Okay. So in it, what Norm is referring to is
 
 [00:29:07] Simone:  
 You didn’t see the Captain America, the first one. No,
@@ -905,7 +905,7 @@ because moving here from Sweden, it's a lot. Because I mean, also it's I have a 
 Okay, yeah, so that's it.
 
 [00:30:24] Simone:  
-How many cents are there in a dime? No dimes, and I I still don't know actually.
+How many cents are there in a dime? No dimes, and I still don't know actually.
 
 [00:30:28] Adam:  
 Ten.

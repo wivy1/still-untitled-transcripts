@@ -155,7 +155,7 @@ It turns out. I'm doing. Yep. It turns out I am unemployed. Unemployment 2016. T
 Sorry, Norm.
 
 [00:04:23] Adam:  
-No, I I'm actually not going to make a thing out of that because you know it's I've had a successful television show for 13 years, so to say I'm unemployed is I felt like dissing and shitting on people who are genuinely unemployed and looking for work, and I don't want to do that because being unemployed is tough and not simple.
+No, I'm actually not going to make a thing out of that because you know it's I've had a successful television show for 13 years, so to say I'm unemployed is I felt like dissing and shitting on people who are genuinely unemployed and looking for work, and I don't want to do that because being unemployed is tough and not simple.
 
 [00:04:42] Will:  
 Yes, I'm a little bit on the other side of it.
@@ -167,7 +167,7 @@ What you mean to say is you don't have the same regimented schedule as you used 
 My schedule has changed radically, and many plans are being made.
 
 [00:04:52] Will:  
-Going from having basically no free time. I mean, I, I, I thought I had no free time for a long time. Then I met you, and I realized you really had no free time. But. Like just anytime the amount of free time you have expands, even if it comes with a decrease in the amount of available funds, it turns out you can do some constructive stuff with it.
+Going from having basically no free time. I mean, I thought I had no free time for a long time. Then I met you, and I realized you really had no free time. But. Like just anytime the amount of free time you have expands, even if it comes with a decrease in the amount of available funds, it turns out you can do some constructive stuff with it.
 
 [00:05:11] Adam:  
 Absolutely, I'm I'm I'm just opening my head up to building things over. So over the last three days, for instance, I've been making a piece of Apollo hardware with my new sewing machine. I'll end up doing a piece on tested about it. We'll shoot that next week. But it was just it's been liberating just to come in here for two or three hours and do something, and then go back home and chill out, take the dogs down to the park, have a latte,
@@ -290,7 +290,7 @@ You are.
 Can I get a recommendation? Do I know anybody? Put in a good word for me. I'm out there.
 
 [00:08:22] Adam:  
-Yeah, I, I, maybe I'll ask Chris to write me a letter.
+Yeah, I, maybe I'll ask Chris to write me a letter.
 
 [00:08:24] Unknown speaker:  
 Yeah.
@@ -401,7 +401,7 @@ and she writes about San Francisco history.
 She writes a lot about about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
 
 [00:12:13] Will:  
-I can't wait to read that. That sounds fabulous. I I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's [unclear: Shi Shen Lu / Shixian Lu / Shishen Liu] C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's it's in the same way that Murakami books
+I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's [unclear: Shi Shen Lu / Shixian Lu / Shishen Liu] C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's it's in the same way that Murakami books
 
 [00:12:41] Adam:  
 Oh, nice.
@@ -689,7 +689,7 @@ it's a, it's.
 I haven't seen it. It
 
 [00:19:01] Norm:  
-was it was good. I, I thought it it didn't land.
+was it was good. I thought it didn't land.
 
 [00:19:04] Will:  
 I the it did not the premise did not deliver on the premise.
@@ -1064,13 +1064,13 @@ the late great Robin Williams, even
 when they're not shooting at you, yeah.
 
 [00:29:30] Will:  
-The the late great Robin Williams on Letterman. The first time I ever remember seeing a video game mentioned on like mainstream media was he was on Letterman right after, right at the start of the CBS Letterman show.
+The late great Robin Williams on Letterman. The first time I ever remember seeing a video game mentioned on like mainstream media was he was on Letterman right after, right at the start of the CBS Letterman show.
 
 [00:29:40] Adam:  
 No,
 
 [00:29:40] Will:  
-and he said, " What do you do with your spare time?" And he said, " Well, I play this game called Quake. I download it for my computer, and I I fire it up. I jump into a level, and then next thing I know, I'm looking at the world sideways because when you get killed, your head blows off, and you look at the world sideways. So yeah, and then Robin Williams, yeah.
+and he said, " What do you do with your spare time?" And he said, " Well, I play this game called Quake. I download it for my computer, and I fire it up. I jump into a level, and then next thing I know, I'm looking at the world sideways because when you get killed, your head blows off, and you look at the world sideways. So yeah, and then Robin Williams, yeah.
 
 [00:29:56] Norm:  
 And over the past the weekend, the first episode MythBusters revealed aired. Yes,
@@ -1100,7 +1100,7 @@ That's all. I mean, it turns out the best way to make sure you get people who ar
 Dave Eggers told me that they do a lot of that at Eight Two Six. They. It's a wonderful methodology for finding out if someone has the dovetails right with the organization, as it were.
 
 [00:32:26] Will:  
-If if you can do the lowest level job, then you can. Yeah, you can. It'll work itself. It works itself up as you keep promoting people into their level of of competence.
+If you can do the lowest level job, then you can. Yeah, you can. It'll work itself. It works itself up as you keep promoting people into their level of competence.
 
 [00:32:35] Adam:  
 This morning, I had Thing One doing some sorting for me of some Apollo level documentation that I had for my spacesuit, and he was like, " This is really tedious." I'm like, " This is 95% of the special effects industry. What you're doing right now."

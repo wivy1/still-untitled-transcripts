@@ -362,7 +362,7 @@ So back to the Samaritan. I will tell you. I will tell you that this is actually
 God, it's got to weigh a ton too.
 
 [00:05:57] Adam:  
-It it's pretty close to this weight.
+It's pretty close to this weight.
 
 [00:05:57] Will:  
 Okay.
@@ -980,7 +980,7 @@ Uh huh.
 Oh wow.
 
 [00:21:56] Adam:  
-So, so yeah, and this is something that's interesting to note about the pro level high speed cameras is they'll say we can shoot up to 100,000 frames per second. Yeah. But the critical data that you want to know is what's the highest frame rate you can shoot full frame broadcast quality, and on the Phantom we own, I think it's like 7,000.
+So yeah, and this is something that's interesting to note about the pro level high speed cameras is they'll say we can shoot up to 100,000 frames per second. Yeah. But the critical data that you want to know is what's the highest frame rate you can shoot full frame broadcast quality, and on the Phantom we own, I think it's like 7,000.
 
 [00:22:17] Will:  
 Yeah. That's that's really good.

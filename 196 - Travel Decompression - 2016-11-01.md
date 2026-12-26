@@ -155,7 +155,7 @@ No,
 I have never done the plastic bag,
 
 [00:05:35] Adam:  
-and this no, I never, I I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and. I this brought me to such a point of rage for my culture.
+and this no, I never, I almost never do either. But this woman had a whole bunch of liquids toiletries in a nine by nine inch bag, and so no, this is I am not exaggerating. He made he got her an eight inch bag, and he handed it to her, and he stood there with his arms crossed, watching her while she put everything in, and he wouldn't let her go until the eight by eight inch bag could close all the way, and. I this brought me to such a point of rage for my culture.
 
 [00:06:11] Norm:  
 17 square inches. Right, by the way,
@@ -242,7 +242,7 @@ So I was there three days before you, and I was at an Airbnb over. In the like t
 Were you in Buda side or Pest side?
 
 [00:09:08] Joey Fameli:  
-Pest side. So the the Pest side is the the flatter
+Pest side. So the Pest side is the flatter
 
 [00:09:12] Adam:  
 urban
@@ -275,7 +275,7 @@ like we saw some really awesome shit in Budapest.
 And I heard the exchange rate wasn't so bad.
 
 [00:10:16] Adam:  
-The exchange rate was terrific. We ate on the last night at a Michelin star restaurant called Costes around the corner from our hotel. It was fantastic. We the the the the menu was all in Hungarian, and they were like, " If you'd like, you can get the you can get the chef's tasting menu, and you can choose, or we can choose." And we were all like, " You guys choose!" And boy, was that a good choice,
+The exchange rate was terrific. We ate on the last night at a Michelin star restaurant called Costes around the corner from our hotel. It was fantastic. We the menu was all in Hungarian, and they were like, " If you'd like, you can get the you can get the chef's tasting menu, and you can choose, or we can choose." And we were all like, " You guys choose!" And boy, was that a good choice,
 
 [00:10:39] Joey Fameli:  
 which is like the my ideal way to eat.
@@ -542,7 +542,7 @@ So, usually when we're out eating at restaurants or just grabbing a quick bite o
 Do you have the hand crank?
 
 [00:18:37] Joey Fameli:  
-Yeah, we do. Yeah, I do a like a a mixer for the dough itself, and then I usually prepare like one one traditional dough, one squid ink pasta dough, and then you know take a shower about a half hour later, everything's ready, and just start sit there for a couple hours with Andrea. Usually, she has like a little seat. My my wife will sit next to me and just kind of chat, and I'll just sit there with semolina flour everywhere, just rolling out pasta.
+Yeah, we do. Yeah, I do a like a mixer for the dough itself, and then I usually prepare like one one traditional dough, one squid ink pasta dough, and then you know take a shower about a half hour later, everything's ready, and just start sit there for a couple hours with Andrea. Usually, she has like a little seat. My my wife will sit next to me and just kind of chat, and I'll just sit there with semolina flour everywhere, just rolling out pasta.
 
 [00:18:58] Adam:  
 It's the best.
@@ -587,7 +587,7 @@ Oh yeah, Let’s try it out.
 I would love to try your pasta. I homemade pasta is like unless you've actually tried it, it's almost like candy. I mean, it's so luscious and it's really hard. I mean, you've had it in restaurants because most restaurants that serve pasta seriously now are making their own pasta,
 
 [00:19:51] Joey Fameli:  
-and I won't order pasta out unless it's made in house. Yeah, I won't do the box pasta eating out because I I can do that at home.
+and I won't order pasta out unless it's made in house. Yeah, I won't do the box pasta eating out because I can do that at home.
 
 [00:19:57] Adam:  
 So and the one that I'm obsessed with lately is the cacio e pepe, the simple butter and salt pasta spaghetti at Locanda here in the Mission District. Oh, it's I mean, it's comfort food times 90. It's just so so delicious. I also cooked yesterday. Julia was got some some chicken that she'd cooked up with some spices and thought, oh, we could have chicken sandwiches for dinner. And then she didn't make the chicken sandwiches, but I had bought one of those grills for like serious grilled cheese making, like a big 16 by 20 inch. No, like a it's a big restaurant griddle.
@@ -671,7 +671,7 @@ Oh, to be clear, to be sure. But for right now, this will work. I, you saw I fix
 You should keep a little, just a little, some kind of hammer or knife. If that Wi-Fi connection fails, you could just in case of emergency, so you can see.
 
 [00:22:40] Adam:  
-Yeah, that's true. I need something. I this costume, unlike any other, I have so much room inside and both my hands free. It's kind of amazing. I almost want to put out a little tray so I could have like a sandwich and some fries and be like I I put a GoPro mount so that we can have a GoPro covering my face. Because we really should have had interior shots of my journey as Totoro.
+Yeah, that's true. I need something. I this costume, unlike any other, I have so much room inside and both my hands free. It's kind of amazing. I almost want to put out a little tray so I could have like a sandwich and some fries and be like I put a GoPro mount so that we can have a GoPro covering my face. Because we really should have had interior shots of my journey as Totoro.
 
 [00:23:04] Norm:  
 [unclear: Let me / You may / …] lit up a little bit. You know what we need is. Have you seen the artist who does his cross sections of creatures?
@@ -695,7 +695,7 @@ Okay. Okay, I'm gonna reach out. I'll commission Brad to draw a Totoro cross sec
 but with you and with your full harness inside. Yeah,
 
 [00:23:25] Adam:  
-and this would be my goal here is, and again, I'll say this in person. I said it on the in the comments, but I I the Totoro build video is my favorite build video we've yet done, and your editing and shooting is awesome. I watched the whole thing, and I I don't watch all of my videos. I don't watch them all the way through. It was a longer one, but I found I really loved the pacing, and since I watch so many of other people's build videos online, and I love complaining that no one knows how to edit, it doesn't even matter because I just love watching people build shit. But I feel like that Totoro build is for my money, like the kind of builds I like to watch, a real gold standard, and so I'm hoping more people watch it and make their own Totoros.
+and this would be my goal here is, and again, I'll say this in person. I said it on the in the comments, but I I the Totoro build video is my favorite build video we've yet done, and your editing and shooting is awesome. I watched the whole thing, and I don't watch all of my videos. I don't watch them all the way through. It was a longer one, but I found I really loved the pacing, and since I watch so many of other people's build videos online, and I love complaining that no one knows how to edit, it doesn't even matter because I just love watching people build shit. But I feel like that Totoro build is for my money, like the kind of builds I like to watch, a real gold standard, and so I'm hoping more people watch it and make their own Totoros.
 
 [00:24:08] Norm:  
 Yeah,

@@ -251,7 +251,7 @@ that used to be my first shop.
 So I didn't know if for Junior, because very clearly for Junior, a lot of this production design, set design was informed by the stuff you had and stuff you wanted to infuse with, and also, of course being true to what you did when the other show. How was that different? Or like this? This felt like I remember when you were setting up. It was a truckload of stuff that it was
 
 [00:05:38] Adam:  
-a truckload. It frankly, it was hard to get the density that I wanted because I want the I I always want the set to not feel like a set.
+a truckload. It frankly, it was hard to get the density that I wanted because I want the I always want the set to not feel like a set.
 
 [00:05:38] Norm:  
 Yeah.
@@ -320,7 +320,7 @@ Yeah.
 Yeah. So it's great that Wednesday was such a slow news day.
 
 [00:07:25] Will:  
-Look, the thing I I want to say was Patton Oswalt, but it probably wasn't. Whoever came up with the remember when you woke up this morning that was three years ago thing. Right. Never been more true. Like the last 10 days have been bananas for news.
+Look, the thing I want to say was Patton Oswalt, but it probably wasn't. Whoever came up with the remember when you woke up this morning that was three years ago thing. Right. Never been more true. Like the last 10 days have been bananas for news.
 
 [00:07:38] Adam:  
 my personal favorite. Hold on, I got to find this
@@ -344,7 +344,7 @@ Keep looking it up.
 Find, how do I even search for something?
 
 [00:07:54] Will:  
-I just, I I just replied and asked if he maybe a witch hunt was in order.
+I just replied and asked if he maybe a witch hunt was in order.
 
 [00:07:58] Adam:  
 Oh, I saw that. Paul, there we go. So, his response to Trump tweeting treason is no, but thanks for offering.
@@ -692,7 +692,7 @@ Yeah, turns out they're working. They're working. There's gonna be some prequels
 like Star Wars.
 
 [00:15:26] Will:  
-Like I saw it, and I I watched the first maybe 15 minutes, and I had to pause it and look, and I was like, " Is this directed by Steven Soderbergh?"
+Like I saw it, and I watched the first maybe 15 minutes, and I had to pause it and look, and I was like, " Is this directed by Steven Soderbergh?"
 
 [00:15:35] Adam:  
 Well, this is the thing you said it's not a Soderbergh film, and I submit actually it is because they effectively copied Ocean's Eleven almost shot for shot, like sequence for sequence.
@@ -911,7 +911,7 @@ No Is it really that bad
 It's okay
 
 [00:22:39] Adam:  
-So I I retract that as a full stop statement
+So I retract that as a full stop statement
 
 [00:22:43] Norm:  
 I counter with collateral
@@ -1082,7 +1082,7 @@ Well, they're like 20 minutes long, so it's a little bit easier. Because it's yo
 still I'm merciless.
 
 [00:25:47] Will:  
-Yeah, I would just go straight to the like the setup's really interesting. The characters are good. The first few episodes, they clearly had no idea what kind of show they're making, and then like they they had to get through world building or whatever, and then it it picks up really nicely. All right, but I I would just skip straight to the fourth episode probably and start watching if you're interested in new Matt Groening, Futurama style show about fantasy. It's clearly very Game of Thrones slash maybe a little bit Lord of the Rings, but mostly Game of Thrones inspired.
+Yeah, I would just go straight to the like the setup's really interesting. The characters are good. The first few episodes, they clearly had no idea what kind of show they're making, and then like they had to get through world building or whatever, and then it picks up really nicely. All right, but I would just skip straight to the fourth episode probably and start watching if you're interested in new Matt Groening, Futurama style show about fantasy. It's clearly very Game of Thrones slash maybe a little bit Lord of the Rings, but mostly Game of Thrones inspired.
 
 [00:26:13] Adam:  
 I'm going to go to a different type of media now.
@@ -1124,7 +1124,7 @@ That is, I'm, I'm really impressed.
 this is why I go on the wikis after watching everything.
 
 [00:27:07] Will:  
-Hold on, I thought you're not talking about the guy who played the the alien host in the first one.
+Hold on, I thought you're not talking about the guy who played the alien host in the first one.
 
 [00:27:14] Adam:  
 In the first
@@ -1190,7 +1190,7 @@ And all people focus on is Tom Cruise isn't you know six foot five or something.
 Look, that fight scene in Jack Reacher is one of the best filmed fight scenes ever. And if you can't call it to memory, I'll show it to you right after this podcast because it's really good.
 
 [00:29:26] Will:  
-So, so I watched that Jack Ryan thing on Amazon the other day.
+So, I watched that Jack Ryan thing on Amazon the other day.
 
 [00:29:29] Norm:  
 John Krasinski,
@@ -1241,7 +1241,7 @@ It is so. Terrible.
 Yeah, it's really, but it's really grim. The puzzle upside down puzzle.
 
 [00:30:05] Adam:  
-It's really I I know more about why Freddy Got Fingered got made than the accountant.
+It's really I know more about why Freddy Got Fingered got made than the accountant.
 
 [00:30:10] Will:  
 Have you ever seen Paycheck?
@@ -1499,7 +1499,7 @@ I need to go back and rewatch that.
 You know what, Crouching Tiger is still a perfect movie.
 
 [00:35:30] Will:  
-Oh, I I don't doubt that at all.
+Oh, I don't doubt that at all.
 
 [00:35:31] Adam:  
 Absolutely perfect movie, and Michelle Yeoh is the original badass of badasses. She is just so great. And do you know that she doesn't? I can't remember whether it's I can't remember she speaks one type of Chinese, but not the other, and so had to do her lines phonetically.
@@ -1532,7 +1532,7 @@ huh?
 Yeah, totally amazing.
 
 [00:35:59] Will:  
-So I didn't. I haven't read the Jack Reacher book yet because I I've been tearing through novels. Over the last couple of weeks,
+So I didn't. I haven't read the Jack Reacher book yet because I've been tearing through novels. Over the last couple of weeks,
 
 [00:35:59] Adam:  
 what which novels?
@@ -1580,7 +1580,7 @@ and it's got like empire building. It's very like. Yeah, it's good. It's very go
 Oh, I don't know about these.
 
 [00:37:18] Will:  
-So Mary, I met Mary at Ord Camp earlier this year, and she's like in the Pat Rothfuss kind of like she she's in that kind of Chicago, Wisconsin
+So Mary, I met Mary at Ord Camp earlier this year, and she's like in the Pat Rothfuss kind of like she's in that kind of Chicago, Wisconsin
 
 [00:37:18] Adam:  
 Yeah.
@@ -1601,7 +1601,7 @@ Yeah, no, sounds like my jam.
 I thoroughly enjoyed. I'm almost like I've been staying up until two o'clock in the morning reading books, which is fabulous. Unusual for me now that I have to get up at a decent hour.
 
 [00:38:13] Adam:  
-I I've been having a love affair with just reading regularly because it is such a nice way to finish the night, and I sleep much better.
+I've been having a love affair with just reading regularly because it is such a nice way to finish the night, and I sleep much better.
 
 [00:38:21] Will:  
 Turns out,

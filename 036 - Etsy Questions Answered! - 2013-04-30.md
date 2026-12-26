@@ -206,7 +206,7 @@ I don't know, but I'll tell you, my intuition says it has something to do with t
 Well, the reason we love music is pattern, pattern recognition, and well, and there are recent studies like we get the same type of this - the same triggers when we listen to music as other other pleasure activities.
 
 [00:05:40] Adam:  
-And I just, I, I love doing this. It's tough with the - with a flat surface and objects that aren't completely level, but I find it - this, I mean, whenever I'm having a conference call, this is what I'm doing. I'm in my space doing it, and actually, I have noticed that my knolling. If I'm having a difficult call, I still knoll. But if I'm having a call where I'm really upset and trying to communicate something emotional, like if I'm arguing a point with a loved one, or Jamie and I have had some difficult calls I, I don't know. I'm totally concentrated on the thing. But for me, this is sort of like a - it's sort of an ongoing -
+And I just, I love doing this. It's tough with the - with a flat surface and objects that aren't completely level, but I find it - this, I mean, whenever I'm having a conference call, this is what I'm doing. I'm in my space doing it, and actually, I have noticed that my knolling. If I'm having a difficult call, I still knoll. But if I'm having a call where I'm really upset and trying to communicate something emotional, like if I'm arguing a point with a loved one, or Jamie and I have had some difficult calls I, I don't know. I'm totally concentrated on the thing. But for me, this is sort of like a - it's sort of an ongoing -
 
 [00:06:18] Will:  
 Rather than click your pen.
@@ -275,7 +275,7 @@ I after, just on the topic of going along because we haven't talked about this, 
 Technology.
 
 [00:07:46] Will:  
-Yeah, we we've been experimenting with using Norm's Canon 6D to shoot.
+Yeah, we've been experimenting with using Norm's Canon 6D to shoot.
 
 [00:07:51] Adam:  
 Right.
@@ -521,7 +521,7 @@ D A L. Yeah. I only know that -
 Is that the two-sided of the brain thing?
 
 [00:17:34] Adam:  
-I I'm not sure. I know it as a word used in that wonderful fake GE turbo encabulator video. Oh, we should do a whole. We should do a whole.
+I'm not sure. I know it as a word used in that wonderful fake GE turbo encabulator video. Oh, we should do a whole. We should do a whole.
 
 [00:17:44] Will:  
 We need to watch this.

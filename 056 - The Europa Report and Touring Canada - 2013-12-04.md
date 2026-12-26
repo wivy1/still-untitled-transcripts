@@ -614,7 +614,7 @@ That's just that's funny. Brad Pitt's in that too, right?
 Yeah.
 
 [00:22:44] Adam:  
-I mean, I I've been really glad with the ascent of Joaquin Phoenix. You know the sibling of the super famous is sort of an ignominious position. See Jim Belushi's appearances on Lifetime Network. But you know Joaquin is, I think, one of the best actors going right now. And at this, I also think that wait, who are we just talking about?
+I mean, I've been really glad with the ascent of Joaquin Phoenix. You know the sibling of the super famous is sort of an ignominious position. See Jim Belushi's appearances on Lifetime Network. But you know Joaquin is, I think, one of the best actors going right now. And at this, I also think that wait, who are we just talking about?
 
 [00:23:12] Norm:  
 Casey Affleck.

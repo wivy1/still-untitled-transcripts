@@ -71,7 +71,7 @@ So.
 You want to give the recap for season one, Norm?
 
 [00:02:08] Norm:  
-Yeah, yeah. So this show, if you haven't watched it, it is based on a comic book written by Garth Ennis. It's really this kind of over-the-top gritty take on what it would be like if a Justice League equivalent were all filled with immoral superheroes, right? This is these these supes, as they call them, kind of are public-facing in in their goody-two-shoes, but in their private lives, they're kind of all assholes. And
+Yeah, yeah. So this show, if you haven't watched it, it is based on a comic book written by Garth Ennis. It's really this kind of over-the-top gritty take on what it would be like if a Justice League equivalent were all filled with immoral superheroes, right? This is these these supes, as they call them, kind of are public-facing in their goody-two-shoes, but in their private lives, they're kind of all assholes. And
 
 [00:02:38] Adam:  
 one of the things I love about this construction is that, of course, every superhero movie is a - finishes on the idea that the superpower isn't what makes a superhero special; it's the true, pure morality of their heart and their love for their fellow humans and their families, right? And this just is like the other side of that coin. Yeah, if that is what makes you super, what the hell is it like if you're not? If you're not morally straight and true, and you don't have empathy, and the results are some of the most frightening villains I've ever considered seriously in like narratives.

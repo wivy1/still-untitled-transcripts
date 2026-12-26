@@ -269,7 +269,7 @@ so let's just talk about comic books.
 Okay.
 
 [00:07:13] Will:  
-I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have a like a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I, I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody, somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
+I I'm a late. I was a late entry to comic books. Like we, my father had a big box of like '50s era Batman's Detective Comics, I guess, and stuff like that that were you know had been obviously much loved and read as a child. Yeah. But like I, I didn't. I grew up in the. I was living in a rural area, so I didn't have a like a corner store. I could go down and pick up the weekly comic books at. And they. I don't think they even sold them in the grocery store, which is weird, I guess. So I didn't really get into comics until I was an adult, fully like the Watchmen. Somebody, somebody loaned me a copy of Dark Knight Rises, and I was like, " This is amazing. Why have I not been - Returns. Sorry. See, I told you I'm terrible at this.
 
 [00:07:51] Adam:  
 Well, Dark Knight Returns, Dark Knight Rises is the last.
@@ -509,7 +509,7 @@ Right, right.
 At the time, in the early '90s, when comics were flourishing and people were doing you know a million number ones and you'd sell 1 million issues on a comic book every month. That's insane. Batman doesn't sell 100,000 copies on a good month. The kids, as I was back then, we read the Spider Mans and the Spawns, and that was the world of comic books. And but it's like movies; you can go back and you can watch, read the classics, and have appreciation for this lineage and for the diversity of comics.
 
 [00:12:54] Adam:  
-Yeah. Well, and my my sister gave me a lot of early advice about comics to read. She is an avid comic book reader. She manages a climbing gym in, in back east.
+Yeah. Well, and my sister gave me a lot of early advice about comics to read. She is an avid comic book reader. She manages a climbing gym in back east.
 
 [00:13:06] Will:  
 Okay.
@@ -674,7 +674,7 @@ And he, but anyway, so Darick Robertson. Somebody asked him on Twitter and this 
 Right.
 
 [00:18:38] Will:  
-And they, they're just normal people. They don't have massive followings. People have conversations with them about the stuff that they make and don't, and as long as you're kind of respectful and nice, then they're there. But somebody asked him if Comic Con was ruined because it was so big, and if you can have a big con that's just about comics, and then he listed two or three like Emerald City
+And they're just normal people. They don't have massive followings. People have conversations with them about the stuff that they make and don't, and as long as you're kind of respectful and nice, then they're there. But somebody asked him if Comic Con was ruined because it was so big, and if you can have a big con that's just about comics, and then he listed two or three like Emerald City
 
 [00:18:56] Adam:  
 Yeah.
@@ -713,7 +713,7 @@ came out come out and the idea is that it's set in this like a universe that whe
 it's a meta, metaverse kind of yeah
 
 [00:19:35] Norm:  
-It, it's about people who are archaeologists of pop culture of the 20th century so a secret organization and they study artifacts like Godzilla and they the myths of like Hong Kong revenge dramas I think you really like it.
+It's about people who are archaeologists of pop culture of the 20th century so a secret organization and they study artifacts like Godzilla and they the myths of like Hong Kong revenge dramas I think you really like it.
 
 [00:19:48] Will:  
 but it's a universe where that stuff's real
@@ -881,7 +881,7 @@ right?
 Who who write comic books and then also do TV shows and then have movies and stuff like that.
 
 [00:23:44] Will:  
-Well, it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
+Well, it's kind of a thing that it's it seems like there it's a medium where there's enough stuff happening at any given time that if you are a movie director into movies or into comics and you want to come in and write something like Green Arrow for a while, right? You totally can.
 
 [00:23:59] Adam:  
 Yeah, it does seem to accommodate that quite well, and it's a. I think that the earlier I was saying about the translation between comic books and novels and movies, that comic books and movies are much more aligned in terms of a plot that's driven by both the visual and the written.

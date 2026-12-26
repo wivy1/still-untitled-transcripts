@@ -62,7 +62,7 @@ and Doctor The- Well, so the one thing that I will say about your opening questi
 So it was a formative show for you. It was
 
 [00:00:54] Adam:  
-Totally. Gil Gerard. And Erin Gray, I I watched it. It was -
+Totally. Gil Gerard. And Erin Gray, I watched it. It was -
 
 [00:00:54] Will:  
 Who the hell's Gil Gerard?
@@ -113,7 +113,7 @@ Right, and I'm kind of not intentionally
 some in our audience. I'm asking for a friend who might not know the premise of the show. I know the premise.
 
 [00:01:45] Will:  
-Okay, so so since Norm, you know the premise. We'll let you explain it.
+Okay, so since Norm, you know the premise. We'll let you explain it.
 
 [00:01:49] Adam:  
 I think the official title is Buck Rogers in the 25th Century.

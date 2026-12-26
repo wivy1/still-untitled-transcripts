@@ -659,7 +659,7 @@ And. I was walking around. It's like movie bars. So you're walking around in thi
 Right.
 
 [00:15:12] Will:  
-And and you're like, this is the like these are these. It's like an artifice of a thing from a movie. It's it's the same kind of level of artifice, except for it actually works. You can go and get drinks there.
+And you're like, this is the like these are these. It's like an artifice of a thing from a movie. It's it's the same kind of level of artifice, except for it actually works. You can go and get drinks there.
 
 [00:15:12] Adam:  
 Right.
@@ -698,7 +698,7 @@ yeah, the guy who made the your Blade Runner stumos kit.
 Yeah, no, dude, it's it's beautiful, beautiful stuff, and beautiful design challenges that they that they confront. And I would love to go work with those guys in a heartbeat.
 
 [00:16:51] Norm:  
-Right, talk about makers at at the most elite level.
+Right, talk about makers at the most elite level.
 
 [00:16:54] Adam:  
 And you're right, actually, the engineering challenges that Disney World and Disneyland achieve and succeed at is astonishing in terms of movement of people, but also providing of an experience. I love Boing Boing's regular fascination and obsession with the haunted house.
@@ -1130,7 +1130,7 @@ Okay.
 At any rate,
 
 [00:26:41] Norm:  
-yeah. So, so I think I at least remember all the costumes had in elementary school because if you didn't have a costume, that's it.
+yeah. So I think I at least remember all the costumes had in elementary school because if you didn't have a costume, that's it.
 
 [00:26:41] Adam:  
 Oh, really?

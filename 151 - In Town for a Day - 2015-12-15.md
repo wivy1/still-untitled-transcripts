@@ -41,7 +41,7 @@ And the clever little guy was like, " I think we should take the scenic route." 
 Where, Stockton's like middle central? I don't.
 
 [00:02:24] Adam:  
-Geographically. I'm I I only know it as like way past the 5 interchange off of 580.
+Geographically. I'm I only know it as like way past the 5 interchange off of 580.
 
 [00:02:30] Will:  
 But it's not as far as like Fresno or something.
@@ -50,7 +50,7 @@ But it's not as far as like Fresno or something.
 No, no, no, no, not nearly, and it's north, northern.
 
 [00:02:35] Will:  
-Okay, so you didn't go over one, like I, I've been driving back and forth to LA a lot lately.
+Okay, so you didn't go over one, like I've been driving back and forth to LA a lot lately.
 
 [00:02:38] Adam:  
 Yeah,
@@ -170,7 +170,7 @@ Oh, yeah.
 We’ve been there.
 
 [00:05:25] Adam:  
-So hilariously, I had this whole cognitive disconnect. I didn't realize I, I didn't quite fully realize I was heading over to the Balboa, where I know this place. So I walked in. I just walked into the lobby, and started walked down into the auditorium, and someone was like, " Hey, Adam," and I was like, " Hi," and then I realized they were talking in a level of familiarity that wasn't just a fan. And then I looked around, and I was like, " Oh, wait a minute! I know this house. I've just never been in the lobby."
+So hilariously, I had this whole cognitive disconnect. I didn't realize I didn't quite fully realize I was heading over to the Balboa, where I know this place. So I walked in. I just walked into the lobby, and started walked down into the auditorium, and someone was like, " Hey, Adam," and I was like, " Hi," and then I realized they were talking in a level of familiarity that wasn't just a fan. And then I looked around, and I was like, " Oh, wait a minute! I know this house. I've just never been in the lobby."
 
 [00:05:49] Norm:  
 You never go in through the front. Always through the side door.
@@ -356,7 +356,7 @@ expansion into space
 They have almost only one conceit, which is a thruster system, a mechanism for traveling making travel between Earth and Mars as far as you could go, not take eight months.
 
 [00:12:27] Will:  
-Well, what what their conceit is, and he gets into this in the book, but it's hard science fiction, which is what you you pointed out.
+Well, what what their conceit is, and he gets into this in the book, but it's hard science fiction, which is what you pointed out.
 
 [00:12:32] Norm:  
 Yeah,
@@ -488,7 +488,7 @@ right?
 So
 
 [00:16:11] Adam:  
-no, it doesn't. And I I enjoy. I think that I kept I kept finding each time we bounced into a different faction. I am like, oh, cool! I get to find out what's happening next in this one. Oh, cool! I get to find out what's happening next in this one,
+no, it doesn't. And I enjoy. I think that I kept finding each time we bounced into a different faction. I am like, oh, cool! I get to find out what's happening next in this one. Oh, cool! I get to find out what's happening next in this one,
 
 [00:16:23] Norm:  
 which is kind of that Game of Thrones model when you have so many storylines happening at the same time. You jumping back and forth, and eventually, hopefully, there'll be episodes where you don't need to see. They'll devote more time, and it's less about bouncing and checking in.
@@ -989,7 +989,7 @@ Yeah.
 Really.
 
 [00:30:15] Will:  
-So, so if you have a drawing app, you can't use the pencil the way that Apple's applications use the pencil,
+So if you have a drawing app, you can't use the pencil the way that Apple's applications use the pencil,
 
 [00:30:21] Norm:  
 and the latency is noticeably slower.

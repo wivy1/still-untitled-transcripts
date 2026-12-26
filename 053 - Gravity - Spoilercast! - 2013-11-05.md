@@ -185,7 +185,7 @@ Or maybe I mean, you could argue that like the first half of Sunshine or somethi
 Yeah,
 
 [00:03:17] Will:  
-kind of sets the same kind of hits, but it is a an absolute ride. It starts with this incredibly long, super tense. Like the shot was so long that I, I mean, I knew it was coming, so I had read the whatever the Entertainment Weekly preview, whatever. But you, you're not used to a shot that long. It's like the scene at the end of what was the movie about with Nicole Kidman where she plays the homicidal weather weather girl?
+kind of sets the same kind of hits, but it is a an absolute ride. It starts with this incredibly long, super tense. Like the shot was so long that I mean, I knew it was coming, so I had read the whatever the Entertainment Weekly preview, whatever. But you're not used to a shot that long. It's like the scene at the end of what was the movie about with Nicole Kidman where she plays the homicidal weather weather girl?
 
 [00:03:45] Adam:  
 Oh,
@@ -686,7 +686,7 @@ It's super intense. And then the close ups of the of her face as she's sitting t
 Yeah.
 
 [00:17:12] Will:  
-And you you're with her as she comes as she brings it back under control. She as Clooney talks her down.
+And you're with her as she comes as she brings it back under control. She as Clooney talks her down.
 
 [00:17:18] Adam:  
 Yes. And now the other thing about it that's totally amazing is that pretty much that entire sequence, that whole 18 minute opening sequence, totally CG.
@@ -1127,7 +1127,7 @@ And Wait for the pressurization in the air. yeah.
 The bursting out they did I think one too many times. The flap on the hatch.
 
 [00:31:53] Adam:  
-The, I, I loved the last one, although the motion, the kinematics on that motion felt just a little ragdolly,
+The, I loved the last one, although the motion, the kinematics on that motion felt just a little ragdolly,
 
 [00:31:59] Will:  
 a little bouncy
@@ -1205,7 +1205,7 @@ Yes,
 never let go.
 
 [00:33:14] Adam:  
-His his knowledge that it's time to let go and his delivery of that really there’s a thing that about movie stars at that caliber, and I guess he is, you know, the top one. They just know when to not do, you know, just to it's too much, and not to overact, not to oversell, but just to let the moment take it.
+His knowledge that it's time to let go and his delivery of that really there’s a thing that about movie stars at that caliber, and I guess he is, you know, the top one. They just know when to not do, you know, just to it's too much, and not to overact, not to oversell, but just to let the moment take it.
 
 [00:33:37] Will:  
 The difference between that and Cliffhanger. No!
@@ -1400,7 +1400,7 @@ she came back to Earth and is reborn.
 everything else?
 
 [00:38:06] Adam:  
-No, I, I don't accept that. Well, so here's the problem I had. She's in the capsule. It lands in the water. It fills up with water. Can't she can't get out?
+No, I don't accept that. Well, so here's the problem I had. She's in the capsule. It lands in the water. It fills up with water. Can't she can't get out?
 
 [00:38:14] Will:  
 You know

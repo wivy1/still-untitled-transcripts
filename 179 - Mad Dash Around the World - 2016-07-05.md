@@ -221,7 +221,7 @@ When you say something like ILM there are many different departments. There is W
 right?
 
 [00:04:51] Norm:  
-There is a lot of special the the computer effects. But the the place that we wanted to see was Weta Workshop, which is the all the fabricators who build the sets, the costumes,
+There is a lot of special the computer effects. But the place that we wanted to see was Weta Workshop, which is the all the fabricators who build the sets, the costumes,
 
 [00:05:11] Will:  
 armor for Lord of the Rings,
@@ -566,7 +566,7 @@ No,
 yeah, three times. Yeah,
 
 [00:16:10] Adam:  
-so so we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
+so we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
 
 [00:16:27] Norm:  
 Yeah, and it's hyper realistic and super realistic. This is

@@ -59,7 +59,7 @@ Oh, I thought you were going to say casual.
 No,
 
 [00:01:17] Kishore:  
-it it actually is too good at what it does. It like keeps stuff too hot. It's like like six hours later, it's like still burning hot.
+it actually is too good at what it does. It like keeps stuff too hot. It's like six hours later, it's like still burning hot.
 
 [00:01:25] Will:  
 Nice. So the secret is to not preheat that. Like you make a pour over coffee or something, you preheat the mug.
@@ -95,7 +95,7 @@ Oh. Yeah, we're a gateway drug for all sorts of thermal mug aficionados.
 I have credit card receipts to prove that.
 
 [00:01:49] Will:  
-The Zojirushi is one of those weird companies because I I don't know that this is true. Somebody's going to probably correct me, but my headcanon for why they make Like rice cookers and thermal mugs and big coffee urns and all sorts of weird stuff. And the only thing I can tell in common with them is that they all have gaskets. Like they have these really fine rubber gaskets.
+The Zojirushi is one of those weird companies because I don't know that this is true. Somebody's going to probably correct me, but my headcanon for why they make Like rice cookers and thermal mugs and big coffee urns and all sorts of weird stuff. And the only thing I can tell in common with them is that they all have gaskets. Like they have these really fine rubber gaskets.
 
 [00:02:10] Adam:  
 Right.
@@ -413,10 +413,10 @@ that playing " Who's on First" by Abbott and Costello for my boys when they were
 I am just. I am. I am silently. Silence does not indicate compliance.
 
 [00:09:59] Adam:  
-At any rate, let's watching them take it in and get that they get it and enjoy the humor of the language play. So much fun! So I, I totally see where you are going with this.
+At any rate, let's watching them take it in and get that they get it and enjoy the humor of the language play. So much fun! So I totally see where you are going with this.
 
 [00:10:10] Will:  
-Yeah, like you have a perfect audience. They laugh at everything, and as a result, your your sense of what is truly funny and what is not truly funny is is it's a dull knife. It goes from being very sharp and and rapier like when you are in your mid 30s to, uh, well,
+Yeah, like you have a perfect audience. They laugh at everything, and as a result, your sense of what is truly funny and what is not truly funny is is it's a dull knife. It goes from being very sharp and rapier like when you are in your mid 30s to, uh, well,
 
 [00:10:24] Kishore:  
 It's gone too far when you go to your wife. You are like, I think I should try stand up.
@@ -632,7 +632,7 @@ I don't. I wonder if the geometry really makes a difference.
 Well, I mean, if you think about like anyway, baffles. This is a fascinating, fascinating talk.
 
 [00:18:57] Adam:  
-I finished Russian Doll. We talked about it last week, and I, I almost want to watch the whole thing again.
+I finished Russian Doll. We talked about it last week, and I almost want to watch the whole thing again.
 
 [00:19:05] Will:  
 I you
@@ -662,7 +662,7 @@ right, right, right.
 And then I just went into it, and then I'm hooked. 20 Minutes in, and it's that sort of Netflix model pushing stuff out. Where I just have none of this pre hype knowledge, anything else.
 
 [00:19:48] Adam:  
-I love this show. It makes me so excited about science fiction and narrative. And I I love how, like I was saying to this last week on the podcast, the rules are weird and inscrutable, but they feel consistent.
+I love this show. It makes me so excited about science fiction and narrative. And I love how, like I was saying to this last week on the podcast, the rules are weird and inscrutable, but they feel consistent.
 
 [00:20:01] Will:  
 Well, that's the important thing. Like if you like, imagine not to be reductive, but look at Groundhog Day. If the rules in Groundhog Day aren't really really straightforward and relatively easy to understand, I mean, really consistent rather and easy to understand, even if they're not necessarily straightforward, it the whole thing falls apart. Yeah, like you have to be consistent with science fiction.
@@ -917,7 +917,7 @@ And the thing is, it turns out that can expand even further. So if when you get 
 You're getting excited, Will.
 
 [00:28:56] Will:  
-I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And and it ends up being like this really mentally stimulating, like you doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But but yeah, it ends up being really really complicated and interesting. So
+I know, I know. The squares. I've been thinking about it since I played it last night. The squares are each like a little mini representation of the other players' board, so you can see the other 98 players' boards pretty much all the time, just little tiny thumbnails of them. And it ends up being like this really mentally stimulating, like you doing the Tetris part, which is hard and gets going really really fast by the end, but also managing whether you're attacking people to like knock. There's this whole other badge thing we haven't even talked about. Doesn't matter. But yeah, it ends up being really really complicated and interesting. So
 
 [00:29:27] Kishore:  
 the game must have crazy phases because early when there's so many players. It must have like a rhythm to it. ,
@@ -968,7 +968,7 @@ Watch Russian Doll.
 Yeah. Well, you had a podcast you wanted to plug that you've been listening to. You said, "
 
 [00:30:32] Adam:  
-Oh, I just listened to the most recent episode of The Dropout about Elizabeth Holmes and Theranos. " Ooh. Which is like, I, I don't curse a lot on this podcast on purpose, but the amount of fuckery that went on at Theranos and still goes on because, as far as I can tell, Holmes is still maintaining that she was innocent of any fraud, and it is impossible to read into Theranos and conclude that that is remotely possible.
+Oh, I just listened to the most recent episode of The Dropout about Elizabeth Holmes and Theranos. " Ooh. Which is like, I don't curse a lot on this podcast on purpose, but the amount of fuckery that went on at Theranos and still goes on because, as far as I can tell, Holmes is still maintaining that she was innocent of any fraud, and it is impossible to read into Theranos and conclude that that is remotely possible.
 
 [00:31:07] Will:  
 So Theranos, just to, so in case people don't know, is a company, is a startup that claimed to develop a blood test that would do
@@ -1085,7 +1085,7 @@ There's gotta be a name for that.
 No, it's the sound creep of this dumb open source music.
 
 [00:34:37] Kishore:  
-I blame Jad from Radio Lab because I I feel like the he's the one that invented like the random sounds just emerging during podcasts.
+I blame Jad from Radio Lab because I feel like the he's the one that invented like the random sounds just emerging during podcasts.
 
 [00:34:45] Adam:  
 It's driving me crazy.

@@ -188,7 +188,7 @@ Let me say from the get go that. And I told the Australians I would keep their s
 Of course. It has to be, right?
 
 [00:04:04] Adam:  
-I I was not prepared for how beautiful it actually was. And look, we live in San Francisco. It is a gorgeous city, and we think of it as like a city on the water because the water is part of every view, and the bridges are part of the the lore and the physical layout of the city. But not like Australian cities are part of the water. They are deeply in and of the water with little ferries that run everywhere and waterways and houses running. It's like Sausalito everywhere. The density of San Francisco, but it looks like Sausalito.
+I was not prepared for how beautiful it actually was. And look, we live in San Francisco. It is a gorgeous city, and we think of it as like a city on the water because the water is part of every view, and the bridges are part of the lore and the physical layout of the city. But not like Australian cities are part of the water. They are deeply in and of the water with little ferries that run everywhere and waterways and houses running. It's like Sausalito everywhere. The density of San Francisco, but it looks like Sausalito.
 
 [00:04:39] Will:  
 Yeah,
@@ -203,7 +203,7 @@ City.
 every city,
 
 [00:04:41] Adam:  
-Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's million different places and microclimates and stuff. And the people were ridiculously friendly. Like I, I, I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
+Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
 
 [00:05:13] Will:  
 But how how did they let the other people know that they were driving poorly? It
@@ -251,7 +251,7 @@ It's not. Respectful, and not to say that they were disrespectful. It's just I t
 Hello, San Francisco.
 
 [00:07:20] Adam:  
-I mean, it's just it's a great way of of bringing the audience closer. They they love that discussion. Australia, that that's not really you know sure yeah
+I mean, it's just it's a great way of bringing the audience closer. They love that discussion. Australia, that that's not really you know sure yeah
 
 [00:07:28] Will:  
 they don't have a real sense of pride about the place that they live.
@@ -476,7 +476,7 @@ You stayed until he’s through the metal detector, picks up his bag, turns and 
 57B.
 
 [00:12:33] Will:  
-Well, and and there's multiple stages of that too. Like a direct flight to Seattle, where you don't have to make a big change in a huge multi-terminal airport, is a completely different thing than like flying through Chicago or or Atlanta or. Even yeah, even Dallas,
+Well, and there's multiple stages of that too. Like a direct flight to Seattle, where you don't have to make a big change in a huge multi-terminal airport, is a completely different thing than like flying through Chicago or or Atlanta or. Even yeah, even Dallas,
 
 [00:12:47] Adam:  
 Chicago, or LAX.
@@ -596,7 +596,7 @@ They're narrow.
 They're narrow.
 
 [00:16:19] Will:  
-I've never been to Australia. Like like no shoulders or like the lanes are small.
+I've never been to Australia. Like no shoulders or like the lanes are small.
 
 [00:16:22] Adam:  
 No, there's lots of shoulders, but the lanes are narrow.
@@ -746,7 +746,7 @@ There's that one. That's a shooting stage. There's another shooting stage. That'
 Yeah.
 
 [00:20:46] Adam:  
-it's just. I mean, of course, you get in the cab. You say I'm going to Weta workshop, and they're like, " Oh, okay." They they know exactly where that is.
+it's just. I mean, of course, you get in the cab. You say I'm going to Weta workshop, and they're like, " Oh, okay." They know exactly where that is.
 
 [00:21:06] Will:  
 Yeah.
@@ -761,7 +761,7 @@ I yeah I assume you have a little bit different experience than than a civilian 
 Yeah.
 
 [00:21:42] Will:  
-but okay, so so I think we should at some point spend a whole time talking about
+but okay, so I think we should at some point spend a whole time talking about
 
 [00:21:55] Adam:  
 We should, and I have pictures. I actually have some pictures, so let’s do a podcast about Weta.
@@ -893,7 +893,7 @@ right? And New Zealand is like what 16 million people or something. It's it's ve
 Right? I knew it was not many. Off by a factor of four. Nice job, Will. Did you like? I find when I go someplace, when I go back to you know visit family in rural parts of the East Coast, which is still much more dense than that, I kind of have like almost space shock the crush of humanity coming back on me when I come to San Francisco, which isn't a super duper dense city by like northeast standards. Did you have any kind of
 
 [00:27:45] Adam:  
-the culture shock I had coming back was actually just I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great. I'll tell you, the hamburger has has been. Brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
+the culture shock I had coming back was actually just I really found the populace of New Zealand and Australia both from a direct audience interaction point of view, from a meet and greet point of view. We have meet and greets after every every performance, and then from the indirect of just walking through all the cities because we went walking everywhere. We went to really good food. We had great. I'll tell you, the hamburger has been. Brought to a high art form in Australia, and I'm not being facetious. There's some really good food happening in all of the cities we went to.
 
 [00:28:22] Will:  
 Describe the hamburger, the best one.
@@ -947,7 +947,7 @@ yeah. In Perth, it's a lot of mining. There's a lot of people making a lot of mo
 You're talking about the fracking boom, right?
 
 [00:29:48] Adam:  
-Yeah, the fracking boom in North Dakota. So coming back into the United States, where in general, walking down the street here in San Francisco, especially in my neighborhood in the Mission, there's a certain level of aggression. And it's I don't mean to say I want to be careful about saying this. I don't mean to say Americans are aggressive. It's more just like there was a gentility to the populace of Australia, New Zealand that I I found I I don't. Find in my city right now, and that makes me kind of sad.
+Yeah, the fracking boom in North Dakota. So coming back into the United States, where in general, walking down the street here in San Francisco, especially in my neighborhood in the Mission, there's a certain level of aggression. And it's I don't mean to say I want to be careful about saying this. I don't mean to say Americans are aggressive. It's more just like there was a gentility to the populace of Australia, New Zealand that I found I don't. Find in my city right now, and that makes me kind of sad.
 
 [00:30:22] Will:  
 It's the thing that I found the last time I went to Canada is something as simple as when the crosswalk is counting down and it has 10 seconds left, and somebody's in turning right out of the street that that that it has the green light right now.
@@ -1022,13 +1022,13 @@ Yeah.
 and kind of calm her back down. So
 
 [00:32:03] Adam:  
-and and we we just lay down and let the dogs lick our faces for like an hour.
+and we just lay down and let the dogs lick our faces for like an hour.
 
 [00:32:08] Will:  
 I'm sure they were thrilled to see you.
 
 [00:32:09] Adam:  
-They're practically you know how Huxley, my bigger dog, when he gets excited, he kind of squirms from side to side. We were like joking, he's going to hurt his back like bending with glee. And actually, when I I sat down in our foyer. To receive him and like, oh, come here and lick my face. He kind of, he has all sorts of different excited sounds. He can be like when he sees people he particularly loves. But when we came home after five weeks, he was like, it was such a you. I've never heard the sound. It was like, oh God, why did you go away for so long?
+They're practically you know how Huxley, my bigger dog, when he gets excited, he kind of squirms from side to side. We were like joking, he's going to hurt his back like bending with glee. And actually, when I sat down in our foyer. To receive him and like, oh, come here and lick my face. He kind of, he has all sorts of different excited sounds. He can be like when he sees people he particularly loves. But when we came home after five weeks, he was like, it was such a you. I've never heard the sound. It was like, oh God, why did you go away for so long?
 
 [00:32:52] Will:  
 Do they get mopey? Do the like my dad's dog when he
@@ -1094,7 +1094,7 @@ Recipes?
 We found a recipe, and it's a little like okonomiyaki except with no egg. There's no egg in the batter. So it cooks totally differently.
 
 [00:34:20] Will:  
-So just like flour and and water and and cornstarch.
+So just like flour and water and cornstarch.
 
 [00:34:23] Adam:  
 I think so, and I can't remember the actual ingredients because Julia mixed that part up. But you, what you do after you make this pancake with mung beans and shrimp and pork and some seasoning, is you then take a thing of lettuce, a leaf of lettuce, and you put the bit of the pancake on there with some mint, and you dip it in this sweet sauce and eat it. Oh, it's phenomenal! And it was like every Asian meal we had was like introducing us to a new type of cuisine.

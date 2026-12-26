@@ -32,7 +32,7 @@ Welcome back.
 Not as well dressed as you, sir.
 
 [00:00:49] Adam:  
-Well, I I am wearing my Tom Sachs Space Program uniform.
+Well, I am wearing my Tom Sachs Space Program uniform.
 
 [00:00:55] Will:  
 Is this from the Europa mission?
@@ -362,7 +362,7 @@ So this is essentially a replica of the hero Boromir sword.
 It's a replica of the hero Boromir sword, and it is in every way a real sword. It is sharp as a razor. It is like until the advent of guns, anyone in history would have wanted this sword.
 
 [00:10:36] Will:  
-So, so you've had you have a history of handing me things and watching my reaction to them and being amused by them.
+So, you've had you have a history of handing me things and watching my reaction to them and being amused by them.
 
 [00:10:42] Adam:  
 Yes.
@@ -797,7 +797,7 @@ God, that must have been huge.
 What's studio scale for those?
 
 [00:21:11] Norm:  
-There's no real studio scale because they're CG, but They they're calling them studio scale because it's what if he was to make them today a studio scale so
+There's no real studio scale because they're CG, but They're calling them studio scale because it's what if he was to make them today a studio scale so
 
 [00:21:19] Will:  
 five feet long
@@ -833,7 +833,7 @@ yeah totally Weta is doing resin kits oh man when we visited them in January the
 yeah, yeah
 
 [00:21:59] Norm:  
-moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
+moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
 
 [00:22:23] Adam:  
 Wow!

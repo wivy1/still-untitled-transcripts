@@ -41,7 +41,7 @@ Yeah.
 Ah, we're talking about the Oscars today.
 
 [00:01:45] Will:  
-Yeah. So, so what? I I stopped. I I watched the first three awards and was like, " Well, this is. I got all I need. I'm good."
+Yeah. So, so what? I stopped. I watched the first three awards and was like, " Well, this is. I got all I need. I'm good."
 
 [00:01:45] Adam:  
 Oh.
@@ -134,7 +134,7 @@ We’ve done so. We've done spoiler casts of two of the frontrunners, the two fr
 Boyhood, and Birdman. And I thought one of the reasons coming leading up to these Oscars, it will be at least the most one of the more interesting Oscars in recent memory was because it was such a top toss up.
 
 [00:03:39] Will:  
-Yeah, I I was really surprised. So I watched. I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
+Yeah, I was really surprised. So I watched. I still haven't seen Boyhood, which makes me a bad person. I know, but I watched Birdman this weekend, and I was. Maybe at the end of this, let's let's do a brief addendum to the Birdman spoiler cast because I want to talk about it a little bit with you guys.
 
 [00:03:55] Adam:  
 But I also realized when Patricia Arquette won, I felt a pang because ah, Emma Stone's performance was so good. Emma Stone's going to win a couple of Oscars.
@@ -449,7 +449,7 @@ As there has a female black president,
 yeah,
 
 [00:10:57] Norm:  
-runs organization, and they they recruit new members. They offer invitations to new members every year.
+runs organization, and they recruit new members. They offer invitations to new members every year.
 
 [00:11:04] Will:  
 Where do they invite members? Is it just people from the film community?
@@ -476,7 +476,7 @@ for nominated. Most likely, you'll get invited, but they it's their prerogative.
 Right.
 
 [00:11:30] Norm:  
-maker and and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the the diversity issue.
+maker and you still need to prove yourself, your craft, then they can choose to. But they are cognizant of the the diversity issue.
 
 [00:11:38] Adam:  
 Did you notice, by the way? Sorry to interrupt, but on the red carpet, they did a pass to Deborah Nadoolman Landis's costume exhibit.
@@ -497,7 +497,7 @@ Yeah, it was a nice little five minute segment during the red carpet.
 Oh, so it's gone. It's gone at the end of oh end of March.
 
 [00:11:55] Adam:  
-End of March. Yeah, I I'm actually toying around with the idea of heading down this week for a one day just to go see.
+End of March. Yeah, I'm actually toying around with the idea of heading down this week for a one day just to go see.
 
 [00:12:01] Will:  
 This is your last last hurrah before you start shooting again.
@@ -767,7 +767,7 @@ I was talking to Andy Ihnatko from the Chicago Sun Times on Twitter about this a
 Yeah, totally.
 
 [00:17:34] Will:  
-Like, like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the in the in the rafters, right?
+Like they could have cut it any time after the Ed Norton Emma Stone scene on the roof, and you would have been like, " This is a fine movie. This is good. We're good.” You know, I am sorry, not not there in the in the in the rafters, right?
 
 [00:17:55] Norm:  
 Right.
@@ -809,7 +809,7 @@ Oh, that’s funny.
 I think that I am pretty positive that that actually happened, and we got along great. I mean, he's a really nice guy.
 
 [00:19:14] Will:  
-Linklater is one of those directors whose entire range of work, like I, I literally I will watch anything that he makes.
+Linklater is one of those directors whose entire range of work, like I literally I will watch anything that he makes.
 
 [00:19:21] Adam:  
 Yeah,
@@ -833,7 +833,7 @@ that’s not an
 achievement. Can you imagine?
 
 [00:19:33] Will:  
-So, I, I think that that might have hurt him because I mean, if you're a 70 year old white guy who's voting for Oscars, it just looks like a stunt.
+So, I think that that might have hurt him because I mean, if you're a 70 year old white guy who's voting for Oscars, it just looks like a stunt.
 
 [00:19:43] Adam:  
 Actually, no, it was he was with the bookies. He was neck and neck with Birdman all the way to the end. If Birdman hadn't existed, it would have been a shoo-in.
@@ -926,7 +926,7 @@ They were all fantastic movies, and they were all with some of the best special 
 What one? So, special effects usually goes to novelty, right? The thing that pushes things forward and is the newest.
 
 [00:22:08] Adam:  
-Well, I, I, I think you are right. I think it tends to go that way. And to that end, I realized Interstellar was kind of the one that had to win in a field crowded with superhero space epics.
+Well, I think you are right. I think it tends to go that way. And to that end, I realized Interstellar was kind of the one that had to win in a field crowded with superhero space epics.
 
 [00:22:19] Will:  
 What about
@@ -941,7 +941,7 @@ Yeah, absolutely, absolutely.
 Well, and they made Iceland look like another planet, and they made whatever the other - I can't remember what the other location was - but
 
 [00:22:30] Adam:  
-yeah, Gargantua, the beautiful, the the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
+yeah, Gargantua, the beautiful, the black hole. I don't disagree with their choice. It seems like the right choice, but this was a rare year in which there were no. Sometimes there's like a multiple choice. There's always a throwaway answer. Sometimes it feels like there's a lot of those, and this year actually it felt like, like I said, a crowded field of really good contenders for many of the categories.
 
 [00:22:53] Will:  
 I mean, if you look at the work that they did with makeup and effect, and the prosthetic arm on Winter Soldier alone,

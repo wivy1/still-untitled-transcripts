@@ -617,13 +617,13 @@ They are suing the U.S. government for not taking care of the environment. They 
 How can I help?
 
 [00:17:41] Adam:  
-Well, I I'll send you the download the donate link, and we can put it in line after this.
+Well, I'll send you the download the donate link, and we can put it in line after this.
 
 [00:17:47] Norm:  
 Sure, Yeah, absolutely.
 
 [00:17:47] Adam:  
-We we've been supporting them for a long time. We've been helping them out, and now we're throwing a fundraiser for them. So a couple of the plaintiffs will come. So I'm really excited about it.
+We've been supporting them for a long time. We've been helping them out, and now we're throwing a fundraiser for them. So a couple of the plaintiffs will come. So I'm really excited about it.
 
 [00:17:56] Will:  
 That's awesome. That's that that is exactly the kind of thing that we need to be doing.
@@ -689,7 +689,7 @@ Yeah, no, it's all definitely going to fit. It's just it's making sure that I'm 
 it's funny because like while you're I don't want to without saying what the costume is while you're working on one part of it and waiting for another part, it's like you have you're just spending more time on that one part on that one when you're waiting for.
 
 [00:19:59] Adam:  
-Yep. Yeah. So so I think I have what I have two days this week and three days next week. To wrap it all up. Oh
+Yep. Yeah. So I think I have what I have two days this week and three days next week. To wrap it all up. Oh
 
 [00:20:05] Norm:  
 my gosh!
@@ -713,7 +713,7 @@ Mm-hmm.
 And you had some really specific thoughts about how 3D printing was inadequate for a lot of the work that you were doing at the time.
 
 [00:20:30] Adam:  
-and it wasn't a natural fit for the long time because I I like making things,
+and it wasn't a natural fit for the long time because I like making things,
 
 [00:20:35] Will:  
 yeah,
@@ -842,7 +842,7 @@ Dominic Monaghan,
 Dominic something, yes, yes,
 
 [00:25:17] Adam:  
-terrific. But I, I just found it very enjoyable. I normally get mad about bad, dumb plot stuff, and that movie I just found regularly enjoyable.
+terrific. But I just found it very enjoyable. I normally get mad about bad, dumb plot stuff, and that movie I just found regularly enjoyable.
 
 [00:25:28] Norm:  
 Adam, let me recommend you watch Michael Fassbender's Assassin's Creed film.
@@ -884,7 +884,7 @@ Exactly, yeah, yeah and they actually had a mode that you could flip on to just 
 that's all I want out of any game
 
 [00:26:23] Will:  
-yeah no no I know that's what you're looking for yeah I I hope that like
+yeah no no I know that's what you're looking for yeah I hope that like
 
 [00:26:28] Adam:  
 What do I have to buy to enjoy that

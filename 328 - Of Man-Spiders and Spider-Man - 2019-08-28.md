@@ -164,7 +164,7 @@ We were burning on it for a solid week and a half, and The costume came out way 
 Well, first of all, volume one Star Lord, and we see a lot of like Infinity War Star Lord, the short jacket. You like the long jacket.
 
 [00:03:20] Adam:  
-I so I had managed to the Star Lord's costume is what I I guess I'd call a slow burn costume. It wasn't one that I was driven to make right away, but I going through the RPF and I I have to post over to the RPF and ask who sold me this coat because I went back through my DMs and I couldn't find where I got this coat. But this coat came up. I did enough cursory research on it to realize it was highly accurate, and I hadn't seen a lot of really accurate long volume one coats, so I grabbed it.
+I so I had managed to the Star Lord's costume is what I guess I'd call a slow burn costume. It wasn't one that I was driven to make right away, but I going through the RPF and I have to post over to the RPF and ask who sold me this coat because I went back through my DMs and I couldn't find where I got this coat. But this coat came up. I did enough cursory research on it to realize it was highly accurate, and I hadn't seen a lot of really accurate long volume one coats, so I grabbed it.
 
 [00:03:53] Will:  
 You'd been working. You got the coat. It was a while ago.
@@ -308,7 +308,7 @@ Good thing you don't get claustrophobic.
 Hey, speaking of that, we saw Lou Ferrigno at the con.
 
 [00:07:12] Will:  
-Man, I I'm going to go ahead and say like. One of the first things as a child, I was really terrified of, was the Lou Ferrigno Incredible Hulk.
+Man, I'm going to go ahead and say like. One of the first things as a child, I was really terrified of, was the Lou Ferrigno Incredible Hulk.
 
 [00:07:12] Adam:  
 Oh, really?
@@ -335,7 +335,7 @@ Can I say Lou Ferrigno looks great?
 Yeah.
 
 [00:07:31] Adam:  
-Yeah. Yeah. He looks fabulous. He he's, I mean, I I'm not sure how old he is, but he looks 20 years younger than that.
+Yeah. Yeah. He looks fabulous. He's, I mean, I'm not sure how old he is, but he looks 20 years younger than that.
 
 [00:07:37] Will:  
 He keeps popping up. He popped up in cameos, for what are the Hulks? Was the Ed Norton one?
@@ -674,7 +674,7 @@ and also the production value of that daily school news thing, where they pull f
 Oh, yeah.
 
 [00:13:45] Norm:  
-and like promo art from the Avengers was was perfect. Low res art, very highly pixelated.
+and like promo art from the Avengers was perfect. Low res art, very highly pixelated.
 
 [00:13:45] Will:  
 Yeah,
@@ -767,7 +767,7 @@ I was like, " Where are you?" And it's some in cup. Yeah, he's like, " Can you j
 I did think that Homecoming did a better job of feeling like a teen, like a John Hughes movie, or a classic '80s coming-of-age movie.
 
 [00:15:42] Adam:  
-Right. I yeah. I just I I agree. I concur.
+Right. I yeah. I just I agree. I concur.
 
 [00:15:46] Will:  
 I mean, Homecoming. Homecoming is about asking a girl out on a date.
@@ -797,7 +797,7 @@ Tom Holland is amazing.
 He's really good.
 
 [00:16:24] Adam:  
-He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I I loved the Sam Raimi one and two Spider-Man
+He's my favorite Spider-Man hands down, and I'm a early Tobey Maguire adopter. I loved the Sam Raimi one and two Spider-Man
 
 [00:16:24] Will:  
 Yep.
@@ -806,7 +806,7 @@ Yep.
 films, and Tom Holland is just I think the most proto perfect Spider-Man.
 
 [00:18:03] Will:  
-So, so do we want to talk about spoilers?
+So, do we want to talk about spoilers?
 
 [00:18:04] Norm:  
 Yeah, let's go right in. There are many spoilers to talk about.
@@ -884,7 +884,7 @@ Yep.
 Yeah, and this movie continues to reinforce that. But this movie is about that struggle of him feeling like he needs to fill the void that was left by Tony Stark, and also find the father figure that Tony Stark that he lost when Tony Stark dies.
 
 [00:20:43] Adam:  
-And also, he's a. I think that this the desire to keep it small is is right. It's from some trauma, right? Like, and that's pretty clearly part of the character is his his sense of fortitude. Is that he wants? He needs to keep it small, and he needs to still somehow be 16. That's a tremendous amount of self awareness for a kid in the middle of adolescence who also happens to be an Avenger.
+And also, he's a. I think that this the desire to keep it small is is right. It's from some trauma, right? Like, and that's pretty clearly part of the character is his sense of fortitude. Is that he wants? He needs to keep it small, and he needs to still somehow be 16. That's a tremendous amount of self awareness for a kid in the middle of adolescence who also happens to be an Avenger.
 
 [00:21:11] Norm:  
 And to the credit of you know the Marvel Studios and the writers and the filmmakers, they can communicate all that with. Out having to show Ben Parker's Uncle Ben's death,
@@ -935,7 +935,7 @@ she does a lot of face acting, like there's a lot of expressiveness.
 Yeah,
 
 [00:22:16] Will:  
-it's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a lot with her eyes in this bit, and it's clearly like I I agree. I don't. I think now that you say that, I see it, but I hadn't thought about it.
+it's the thing. Watching the movie three times, I'm like, oh, wow, she's doing a lot with her eyes in this bit, and it's clearly like I agree. I don't. I think now that you say that, I see it, but I hadn't thought about it.
 
 [00:22:32] Adam:  
 So that's an interesting thing that like maybe he doesn't see that she's more like him than he realizes. But she's fantastic in both movies. I just I she's very compelling and very real, and they don't just make her a cardboard cutout at all.
@@ -965,7 +965,7 @@ They're awesome,
 which work for their the AR story mechanic.
 
 [00:23:56] Will:  
-So, so there is a couple. I think that the scene that was the CG scene where Tony, where Spider Man fights Mysterio, and he realizes
+So, there is a couple. I think that the scene that was the CG scene where Tony, where Spider Man fights Mysterio, and he realizes
 
 [00:24:07] Norm:  
 in Berlin,
@@ -983,7 +983,7 @@ and he gets hit by the train.
 Yes,
 
 [00:24:12] Will:  
-yeah, is my one of my favorite. Like, like we've seen a lot of those kind of dream sequence fighty things.
+yeah, is my one of my favorite. Like, we've seen a lot of those kind of dream sequence fighty things.
 
 [00:24:12] Norm:  
 Right, right, yeah.
@@ -1040,7 +1040,7 @@ yeah
 yeah what I also like was that you know with the mysterious reveal right one of the best parts about the comics whenever comics try to make like a superhero real they just add more support cast right? No, Iron Man the realistic version of Iron Man has like a team of 100 technicians that helps him put him on and this is what they did for the villain a realistic version of how a villain works well he has a whole support team that he directs he's a director and they I love that him going back to the steaming of the cape right that the vanity of that that that bit was so funny
 
 [00:25:56] Will:  
-well that and the whole idea of his his actual supervillain costume being a 3D motion capture suit
+well that and the whole idea of his actual supervillain costume being a 3D motion capture suit
 
 [00:25:56] Norm:  
 yeah what's wrong with my hand?
@@ -1406,7 +1406,7 @@ There was a moment in that build when I was watching on the live stream when you
 It is,
 
 [00:36:23] Norm:  
-yeah. And then there are so many other videos from that DC trip that are still rolling out from visits to the the hazy repair center, the the seeing Alan Eustace’s suit under incredible display, and also I think Close Encounters. You guys did something with that
+yeah. And then there are so many other videos from that DC trip that are still rolling out from visits to the hazy repair center, the seeing Alan Eustace’s suit under incredible display, and also I think Close Encounters. You guys did something with that
 
 [00:36:41] Will:  
 model that was yeah,

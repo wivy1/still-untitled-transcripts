@@ -56,7 +56,7 @@ just work the
 hair." And that voice,
 
 [00:01:18] Will:  
-work the beard. He did. He did the first w00tstock. I went. He read from his children's book, the one that's like it seems like a normal, wholesome children's book, and then you get to the part where it's like, if you're reading with your child, you might not want to go past this point. And then I I had what I would describe as the single most embarrassing celebrity interaction I've ever had with Pat at backstage at w00tstock, and he was very generous and kind, and I continued to be horrified by my behavior.
+work the beard. He did. He did the first w00tstock. I went. He read from his children's book, the one that's like it seems like a normal, wholesome children's book, and then you get to the part where it's like, if you're reading with your child, you might not want to go past this point. And then I had what I would describe as the single most embarrassing celebrity interaction I've ever had with Pat at backstage at w00tstock, and he was very generous and kind, and I continued to be horrified by my behavior.
 
 [00:01:44] Adam:  
 What did you do?
@@ -89,7 +89,7 @@ Well, I got very lucky that when I got I sort of started coming to game conferen
 I was there.
 
 [00:02:45] Max:  
-You were on that episode, and I remember watching that. Was I didn't really know what Giant Bomb was because I I wasn't from the video game world, and I remember watching that video, and then it just exploded. And I was like, " Who are these guys?
+You were on that episode, and I remember watching that. Was I didn't really know what Giant Bomb was because I wasn't from the video game world, and I remember watching that video, and then it just exploded. And I was like, " Who are these guys?
 
 [00:02:56] Will:  
 " We sold out Amazon of cards before.
@@ -746,7 +746,7 @@ Okay. I'm gonna. I'm telling you, I have good. I just want to assert that I have
 Here’s a hot take.
 
 [00:21:50] Max:  
-I'm just saying. I I'm saying I just caught up with it because all the I was hearing a lot of buzz about the Orville.
+I'm just saying. I'm saying I just caught up with it because all the I was hearing a lot of buzz about the Orville.
 
 [00:21:55] Adam:  
 And what I've been hearing is that.
@@ -785,10 +785,10 @@ amazing.
 It's really good. It's really good.
 
 [00:22:40] Adam:  
-In preparation for the interview with Ty and Daniel, I rewatched all three seasons of The Expanse, which is even better the second time. Honestly, I I love that show. I mean, I also am, I think, a sort of honorary part of the extended family. So, full disclosure, I've been on the show. I was killed at the end of season two, and I know those guys really, all those folks, really well. But it's a terrific. It's a terrific. It's terrific. It's like my favorite kind of sci fi.
+In preparation for the interview with Ty and Daniel, I rewatched all three seasons of The Expanse, which is even better the second time. Honestly, I love that show. I mean, I also am, I think, a sort of honorary part of the extended family. So, full disclosure, I've been on the show. I was killed at the end of season two, and I know those guys really, all those folks, really well. But it's a terrific. It's a terrific. It's terrific. It's like my favorite kind of sci fi.
 
 [00:23:09] Will:  
-It's one of those things they they've they took the source material in the books and they made a really honest imagine reimagining of that that also is very true to the original from what I've seen.
+It's one of those things they've they took the source material in the books and they made a really honest imagine reimagining of that that also is very true to the original from what I've seen.
 
 [00:23:21] Adam:  
 Yeah, it really is. It's terrific.
@@ -800,7 +800,7 @@ Um, what? I mean, so the Expanse is not an optimistic show. I've been racking my
 I'm not sure I agree with that. I actually think ultimately the Expanse is quite optimistic about people.
 
 [00:23:35] Will:  
-Ultimately, well, so I I think most modern science fiction is optimistic about people as a singular and pessimistic about people as a plural as a whole.
+Ultimately, well, so I think most modern science fiction is optimistic about people as a singular and pessimistic about people as a plural as a whole.
 
 [00:23:47] Adam:  
 I'd actually counter that. I think that that that the thrust at the end of season three is the opposite of that.
@@ -815,7 +815,7 @@ that. There are some bad eggs,
 okay,
 
 [00:23:56] Adam:  
-but that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, so they really do like collective action helps save the day at the end of season three. Spoilers.
+but that ultimately people will figure out a way to do the right thing, and it's not always in the hands solely of the hero. So, they really do like collective action helps save the day at the end of season three. Spoilers.
 
 [00:24:11] Will:  
 This is one of the things that Scalzi's new trilogy, or I suppose the trilogy series, the Collapsing Empire books, deals with because it's basically a society that is very fragile and is faced up against what seems to be a society. Ending calamity, and the whole series seems to be about how they're approaching this problem, how the society is, and there
@@ -872,7 +872,7 @@ Shit, it's love, death, and robots. I believe.
 Okay, should I watch it?
 
 [00:25:24] Will:  
-See I I'm three in like it's the seven the anthologies are 17 minutes. I would definitely watch the second one like that. The second one tells the story of these three different, very different robots. One is like a Tars Stars kind of interstellar robot. One is
+See I'm three in like it's the seven the anthologies are 17 minutes. I would definitely watch the second one like that. The second one tells the story of these three different, very different robots. One is like a Tars Stars kind of interstellar robot. One is
 
 [00:25:39] Adam:  
 Tars.
@@ -920,7 +920,7 @@ on the water planet. Yeah.
 Oh my god, when he's carrying out of the yeah, I'm chill. I chills. Amazing. My Tars is my favorite part of interstellar.
 
 [00:26:27] Will:  
-So so. The second episode of Love, Death, Robots is basically three very disparate robots. One is like your typical kind of iRobot humanoid murderbot. One is like a little friendly baby monitor robot, and one is the tar style. And they're just tourists through the post-apocalypse, and they're like taking pictures, like picking up stuff, and like wondering what did humans use this for? Oh, meat bags. Very it's very Bender, Bending Rodriguez meets like hard gritty sci-fi that I found utterly charming. I would bet that that's one of the Scalzi ones, but I don't know for sure.
+So. The second episode of Love, Death, Robots is basically three very disparate robots. One is like your typical kind of iRobot humanoid murderbot. One is like a little friendly baby monitor robot, and one is the tar style. And they're just tourists through the post-apocalypse, and they're like taking pictures, like picking up stuff, and like wondering what did humans use this for? Oh, meat bags. Very it's very Bender, Bending Rodriguez meets like hard gritty sci-fi that I found utterly charming. I would bet that that's one of the Scalzi ones, but I don't know for sure.
 
 [00:26:58] Max:  
 There's a lot of content to watch now.
@@ -1052,7 +1052,7 @@ And the only difference between it happening and it not happening is that you ca
 You could barely give bestow a higher compliment on the show. Honestly, that is the exactly what we were. That's the story we were always trying to tell.
 
 [00:30:25] Max:  
-Well, I I it came through to me, and it was I I really feel like it. I learned it was. I mean, yeah, it was. It made a big impression on me. But here is my.
+Well, I I it came through to me, and it was I really feel like it. I learned it was. I mean, yeah, it was. It made a big impression on me. But here is my.
 
 [00:30:33] Will:  
 This is more of a comment than a question.
@@ -1343,7 +1343,7 @@ Yeah, it was like a one megapixel or 0.6 megapixel digital camera or something.
 So that Canon sold bundled software with that for surfing on your Finder through your photos, and Bridge is like the super advanced version of that.
 
 [00:42:44] Max:  
-And and so when you say you have folders of images, there there or you use Bridge to sort of break out the folders and view everything.
+And so when you say you have folders of images, there there or you use Bridge to sort of break out the folders and view everything.
 
 [00:42:50] Adam:  
 And I do that because I can't stand that iTunes or sorry that iPhoto grids a separate file structure on top of my Finder.
@@ -1391,7 +1391,7 @@ Yeah,
 Google will do that, but you have to give them to them, and that bothers me philosophically.
 
 [00:45:05] Will:  
-So, so you're licensing the way the at least when I signed up for Google Photos, the way the Google Photos license is that they can use them in a way that lets them use them to learn how to machine recognize what's in pictures.
+So, you're licensing the way the at least when I signed up for Google Photos, the way the Google Photos license is that they can use them in a way that lets them use them to learn how to machine recognize what's in pictures.
 
 [00:45:19] Adam:  
 Yeah,
@@ -1586,7 +1586,7 @@ shirt. No, they're going to be screen printed. Just to be clear, the normal Cott
 It's a good shirt. I've been admiring that shirt.
 
 [00:50:46] Adam:  
-I I'm really psyched about this. And it was one of those we sit around here, Kristen and I and Norm and Will and other folks, and we like talk about what the next Cotton Bureau shirt's going to be. And then it's you know the one of the things I love, and Jamie and I always love this is you can argue and discuss and brainstorm ways to do things. And then when the right idea shows up in the room, if you're paying attention, everyone knows.
+I'm really psyched about this. And it was one of those we sit around here, Kristen and I and Norm and Will and other folks, and we like talk about what the next Cotton Bureau shirt's going to be. And then it's you know the one of the things I love, and Jamie and I always love this is you can argue and discuss and brainstorm ways to do things. And then when the right idea shows up in the room, if you're paying attention, everyone knows.
 
 [00:51:10] Will:  
 Yeah.

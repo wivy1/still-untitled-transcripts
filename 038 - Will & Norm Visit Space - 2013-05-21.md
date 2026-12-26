@@ -107,7 +107,7 @@ Well, they're the guys who are cutting it, right? Yeah.
 It's the only show that works with that format in America.
 
 [00:01:57] Adam:  
-And, and it's the very much the, the British and the Australians would call it taking the piss out. Always needling anybody in your vicinity because that's how you show affection.
+And it's the very much the British and the Australians would call it taking the piss out. Always needling anybody in your vicinity because that's how you show affection.
 
 [00:02:07] Will:  
 Yeah.
@@ -179,7 +179,7 @@ Home of Mission Control, among other things.
 The real Mission Control.
 
 [00:03:49] Will:  
-The real one. And yeah, and, and we, we got to see all sorts of awesome stuff at Mission Control.
+The real one. And yeah, and we got to see all sorts of awesome stuff at Mission Control.
 
 [00:03:56] Norm:  
 The quote is, "Houston, we've had a problem."
@@ -512,7 +512,7 @@ Hold on, we got to talk about the space shuttle first.
 Oh, yes. Oh my goodness.
 
 [00:10:47] Will:  
-Because my dream as a small child I, I had that book that had the fold-out thing in the inside that was the control panel of the space shuttle. Yeah, and I never thought I'd be able to climb up when they retired them all. I thought my opportunity to get in into a cockpit of a spaceship had gone from very very low of a space shuttle had gone from very very small to gone when they retired them all because they're
+Because my dream as a small child I had that book that had the fold-out thing in the inside that was the control panel of the space shuttle. Yeah, and I never thought I'd be able to climb up when they retired them all. I thought my opportunity to get in into a cockpit of a spaceship had gone from very very low of a space shuttle had gone from very very small to gone when they retired them all because they're
 
 [00:11:07] Adam:  
 right, but
@@ -590,7 +590,7 @@ Fucking want this.
 So would you make the whole rest of the suit to go with it then?
 
 [00:12:28] Adam:  
-Well, I, I, I actually have an Etsy seamstress making me a pair of Mercury suits right now.
+Well, I actually have an Etsy seamstress making me a pair of Mercury suits right now.
 
 [00:12:33] Will:  
 Nice.
@@ -989,7 +989,7 @@ Like there was a musty flavor in meat that you kind of don't want.
 It's like you're eating a mummy.
 
 [00:22:07] Will:  
-And then the texture was also really bad. So it, it kind of broke apart in these weird chunks that were. It was really bad. It was just like, like it was. It was one of those things. Like it didn't strike you. There was some other stuff we had that struck you as bad more, more quickly. This, after about 20 seconds, both of the chefs were looking for some place to spit because they were like, " This is this is resetting my level for bad taste."
+And then the texture was also really bad. So it kind of broke apart in these weird chunks that were. It was really bad. It was just like, like it was. It was one of those things. Like it didn't strike you. There was some other stuff we had that struck you as bad more, more quickly. This, after about 20 seconds, both of the chefs were looking for some place to spit because they were like, " This is this is resetting my level for bad taste."
 
 [00:22:29] Adam:  
 Now Traci told me about some freeze-dried shrimp.
@@ -1064,7 +1064,7 @@ So a lot of the pasta and stuff, because this had a little bit of like noodley, 
 Right.
 
 [00:23:52] Will:  
-The thing about the shrimp was it hit your mouth and it kind of exploded into a bunch of little tiny pieces. So you had this really strong like fish food flavor. It starts at the front of your mouth and kind of slowly encompasses your entire head. And then what happened is, like a spoonful of cinnamon, it just started absorbing all the moisture in your mouth. Oh, no! So it kept getting bigger and the taste at the same time was getting somehow a little more stagnant and worse. So like it, it was like a five-minute experience, and it was the kind of thing that, that, that you really wanted the most pungent-tasting thing you could imagine to just kind of flush out of your head.
+The thing about the shrimp was it hit your mouth and it kind of exploded into a bunch of little tiny pieces. So you had this really strong like fish food flavor. It starts at the front of your mouth and kind of slowly encompasses your entire head. And then what happened is, like a spoonful of cinnamon, it just started absorbing all the moisture in your mouth. Oh, no! So it kept getting bigger and the taste at the same time was getting somehow a little more stagnant and worse. So like it was like a five-minute experience, and it was the kind of thing that, that, that you really wanted the most pungent-tasting thing you could imagine to just kind of flush out of your head.
 
 [00:24:31] Adam:  
 Traci was telling me about watching all of you guys like,
@@ -1169,7 +1169,7 @@ And yeah, even so, for the Russian flights, the Russians are in charge of that, 
 very exciting. It's I love talking to anyone who works at NASA. We've always had just the best relationship with them. Going down to the NASA Ames, and like I said, I was so jealous. You guys get to go. Oh, it's fantastic. Down to Houston.
 
 [00:27:32] Norm:  
-If, if you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and, and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.
+If, if you, I mean, even if you can't make it, they do tours. If you don't live in Houston or Ames, like people - we saw tour groups walking around and a lot of public areas, but if you know someone who works at NASA, what we found is that everyone we talked to, they could just talk, and they're so into what they do.
 
 [00:27:48] Adam:  
 That's the best part.

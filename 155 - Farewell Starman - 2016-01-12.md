@@ -197,7 +197,7 @@ he was gender fluid before gender fluid was a thing.
 He was gender fluid and gave he was a. I've often enjoyed saying that I like to feel like in my best I can be a permission machine for a 10 year old me to go ahead and let the freak flag fly. Yeah, but Bowie's confidence at that fluidity - I think he announced that he was gay in 1973 as part of space as part of Ziggy Stardust. And there are some accounts that it was a cynical attempt to get more attention for the album, but really, in the arc of his life, none of that matters. He really was so weird and so bizarre. And so confident at it that he transcended any opinions you could have about it, because at the same time it was totally public. It was also completely personal, and it was his, and he owned it totally.
 
 [00:07:05] Rebecca:  
-Yeah, I I watched Man Who Fell to Earth in college, and I remember thinking I've never been so bored by a movie that, while still finding the central protagonist so so completely captivating.
+Yeah, I watched Man Who Fell to Earth in college, and I remember thinking I've never been so bored by a movie that, while still finding the central protagonist so so completely captivating.
 
 [00:07:22] Adam:  
 Well, and let's talk about you know I caught a bit of the Golden Globes last night. So Lady Gaga won for Best Comedy Actress for Best Actress for American Horror Story. Now I haven't seen the show. Friends of mine who've watched it have said she's unbelievably terrible, and I I but watching her speech, if you. She's often. I am bringing this up because Lady Gaga is often compared to David Bowie for like the weirdness and the you know the persona that goes way beyond music.
@@ -395,7 +395,7 @@ Now, if you are a functioning human being, I will tell you that you might find i
 I was about to say the same thing.
 
 [00:13:44] Adam:  
-Was unable to watch more than one episode at a time, and I needed at least half an hour, if not a day, sometimes. To breathe. It is a very slow-moving show with tons of character building, and this is a complaint that I have heard, and I I don't disagree with it. There's not a tremendous amount of plot going on, and yet the dive that it makes into what it is to survive an abusive relationship, which is pretty much what this show is all about. All the characters are surviving varying degrees of abusive relationships, whether it's their mother, their ex, their current,
+Was unable to watch more than one episode at a time, and I needed at least half an hour, if not a day, sometimes. To breathe. It is a very slow-moving show with tons of character building, and this is a complaint that I have heard, and I don't disagree with it. There's not a tremendous amount of plot going on, and yet the dive that it makes into what it is to survive an abusive relationship, which is pretty much what this show is all about. All the characters are surviving varying degrees of abusive relationships, whether it's their mother, their ex, their current,
 
 [00:13:44] Rebecca:  
 yeah,
@@ -506,7 +506,7 @@ Right. Right.
 Yeah, and again, that's a human trait, and to me, that's a much more realistic villain is one who doesn't think of themselves as the cackling evil overlord. It's yeah. He just he thinks that he's doing what's best for Jessica, and that's what an abuser does.
 
 [00:20:45] Adam:  
-Yeah, and and he yeah, and he comes from himself a pretty messed up childhood,
+Yeah, and he yeah, and he comes from himself a pretty messed up childhood,
 
 [00:20:52] Rebecca:  
 which is gray actually.
@@ -518,7 +518,7 @@ Very gray, yes.
 And I like that it's left gray. You. There are times when you sympathize with him deeply, and then there are times where you're like, " Wait, was he lying about that? Did he?"
 
 [00:21:03] Adam:  
-So so this whole thing, I I really want to give. Props! Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
+So this whole thing, I really want to give. Props! Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
 
 [00:21:19] [unclear: Rebecca / Adam]:  
 not even the Hemsworths. Especially the
@@ -533,7 +533,7 @@ Yeah.
 And one of the things he says is the character has a range of awareness that startles you, but it belongs to them by right because it belongs to the world they live in. And this is a really interesting thing. Her, her. I'm not. I've heard friends of mine say she's never asking for help. Now there's a bit of that that's like Miller's Crossing, where the main character doesn't let anyone pay his debts. That's a very Chandler Marlowe kind of thing, and Jessica Jones falls right in line with that in this terrific way. Especially the wonderful relationship she has with Luke Cage. I think that that's a very sad and intense relationship, and I look forward to seeing how it develops next year. But this is just like I can't gush enough about all of the aspects of this show. And I look, I agree with the people who complain that there's not enough plot. It is a very slow moving show, and I think that they were addressing a sort of a deep foundation here, and I can't wait to see what they do for another season.
 
 [00:23:42] Rebecca:  
-Yeah, I don't care about the plot thing. Like the character development is just so satisfying to me. And when you talk about the noir tropes that it pays homage to, what Spins it all on its head is that Jessica's a woman, and in in noir films, she would be the one in the slinky dress, but she's not; she's the man. And it throughout Jessica Jones. One thing I didn't really notice until I was most of the way through the series is that she never once uses her sexuality to get her anywhere. Never once.
+Yeah, I don't care about the plot thing. Like the character development is just so satisfying to me. And when you talk about the noir tropes that it pays homage to, what Spins it all on its head is that Jessica's a woman, and in noir films, she would be the one in the slinky dress, but she's not; she's the man. And it throughout Jessica Jones. One thing I didn't really notice until I was most of the way through the series is that she never once uses her sexuality to get her anywhere. Never once.
 
 [00:23:42] Adam:  
 Yeah.
@@ -650,7 +650,7 @@ Yeah,
 and wrote this beautiful pilot about himself at 14, in which within the pilot, all the kids he's hanging out with are played by children. And at our reading, we had many children, including a couple of people I already knew, but Hodgman playing himself as an adult, playing 14-year-old Hodgman, and it was
 
 [00:29:38] Rebecca:  
-so I I laughed until I was crying. And what I really loved is that he introduced it. I love the whole concept of this podcast. I can't wait for it to come out. But he talked a little bit about why. It didn't get picked up, and he said that they pitched it to I think it was FX, and FX was like, " We really like it," and they bought it in the end. But they said it's we tend to go edgier, and he said, " So you're saying that a 45 year old man almost kissing a 13 year old girl is not edgy?"
+so I laughed until I was crying. And what I really loved is that he introduced it. I love the whole concept of this podcast. I can't wait for it to come out. But he talked a little bit about why. It didn't get picked up, and he said that they pitched it to I think it was FX, and FX was like, " We really like it," and they bought it in the end. But they said it's we tend to go edgier, and he said, " So you're saying that a 45 year old man almost kissing a 13 year old girl is not edgy?"
 
 [00:30:09] Adam:  
 I was thinking about that too because there's this point towards the end where they're slow dancing, and I was like, " This is going to be really." Actually, it wouldn't be that hard to shoot. The director in me is thinking, right? You do the slow dance where they're both sort of arced away, and then it's not too creepy, especially if the girl has her own sort of. You cast somebody and you direct them well, and then that won't be too creepy. But he's right,
@@ -764,7 +764,7 @@ That he's like, well, you wouldn't have said it that like her poker face is to r
 Yeah,
 
 [00:32:11] Adam:  
-it's not as simple as you can reach out and pluck someone up and they'll be okay. I think that I feel like they're going to continue the theme of damaged relationships. Have damaged relationships that harm us have long tails, and they have tails that can affect others. And when you reach out to save someone, you form a relationship with them, and you can become affected by those relationships. And I I feel like that's what the second season is going to explore.
+it's not as simple as you can reach out and pluck someone up and they'll be okay. I think that I feel like they're going to continue the theme of damaged relationships. Have damaged relationships that harm us have long tails, and they have tails that can affect others. And when you reach out to save someone, you form a relationship with them, and you can become affected by those relationships. And I feel like that's what the second season is going to explore.
 
 [00:33:19] Rebecca:  
 That's so well put, and I agree. And I really, one of the things that I loved most about that ending was the it brought her relationship with her sister, her adopted sister. Their relationship, I mean, it's like Frozen in how suddenly we haven't talked about it at all. But to me, it's a huge part of the show. Is Their bond as women and as sisters and as friends,

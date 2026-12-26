@@ -248,7 +248,7 @@ Can roll out the entire floor of a house.
 I was fascinated. I was watching. It would actually take more than my house to roll out my collection of Legos, more than the square footage of my house. However, I did watch some people sorting a bat, massive batch of Lego, and they I forgot that Lego builders sort by color.
 
 [00:15:28] Will:  
-Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in bins. We we've talked to a couple people about this. It's a it's a personal preference.
+Mm-hmm. It depends. They don't all, but most of them do. Some some some put parts in bins. We've talked to a couple people about this. It's a it's a personal preference.
 
 [00:15:37] Adam:  
 Norm. When society comes back again, we got to bring Angus MacLane back to finish that to finish the build that we'd started with him.
@@ -452,7 +452,7 @@ Got it.
 And that's. I mean, that goes back to the beginning. It's the decreasing the amount of friction and the threshold to getting something started and breaking that seal, the dam of getting something started. That's I think across the country and the world, people are staying at home who are finding it difficult to feel motivated. Like the recommendation is just try and do it, and it's the same for you know all the tips we give to every any maker who's asked questions for the past eight years, right? Like the hardest thing to do is get started, and it's magnified now.
 
 [00:29:20] Will:  
-and it's it's okay. Like it's okay to stop paying attention to the big bad thing that's happening and focus on your your thing, no matter how small or trivial it seems in comparison.
+and it's it's okay. Like it's okay to stop paying attention to the big bad thing that's happening and focus on your thing, no matter how small or trivial it seems in comparison.
 
 [00:29:30] Adam:  
 It's not just okay. It's not just okay. It's really necessary to do what you can to lower your stress level. Elevated stress levels mean lowered immune systems, weakened immune systems. That's a straight up, that's straight up direct relationship. Making sure we're getting enough sleep, which is still really hard for me. I'm still having probably three three nights of insomnia per week.
@@ -515,7 +515,7 @@ John Krasinski of The Office has started an amazing YouTube channel called Some 
 And they're doing a show on Friday, right?
 
 [00:32:06] Norm:  
-I don't know about that, but they all got together to do a video conference sing along of the first song for a fan, and it's 100% worth watching. It's you're crying throughout. There's an amazing Miyazaki four part documentary that NHK over in Japan has now made. Public, and I'll put the link in the show notes. It was available earlier, but now across the world, they've brought it back. It's also subtitled in a bunch of different languages. If English isn't your first language, and so that's really great to watch. A lot of people are doing fundraisers and doing money for charity. Lady Gaga is doing a a concert thing on Friday, but also Phoebe Waller-Bridge is bringing the Fleabag stage show that she did in London as a streamable. And in the US, I believe it's in Amazon. You're able to donate money and watch that.
+I don't know about that, but they all got together to do a video conference sing along of the first song for a fan, and it's 100% worth watching. It's you're crying throughout. There's an amazing Miyazaki four part documentary that NHK over in Japan has now made. Public, and I'll put the link in the show notes. It was available earlier, but now across the world, they've brought it back. It's also subtitled in a bunch of different languages. If English isn't your first language, and so that's really great to watch. A lot of people are doing fundraisers and doing money for charity. Lady Gaga is doing a concert thing on Friday, but also Phoebe Waller-Bridge is bringing the Fleabag stage show that she did in London as a streamable. And in the US, I believe it's in Amazon. You're able to donate money and watch that.
 
 [00:32:59] Adam:  
 Oh, I am so on that.

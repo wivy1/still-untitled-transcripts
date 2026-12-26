@@ -92,7 +92,7 @@ He, yeah, he, the amazing fabrication, and he also spacesuit aficionado.
 Yeah,
 
 [00:02:23] Norm:  
-so he brought his Mercury, his his new Apollo suit.
+so he brought his Mercury, his new Apollo suit.
 
 [00:02:27] Adam:  
 Oh, his Apollo suit isn't finished.
@@ -170,7 +170,7 @@ Speaking of obsession, research.
 Yes. Well, I wanted to talk about research because all three of us are people who have done it for a living and do it as a hobby and really enjoy. Really enjoy delving into a subject and learning and gathering what we can about it on a deep level, and I just I wanted to talk about that because we've talked some about my research techniques, but I'd like to talk about your guys as well.
 
 [00:04:09] Will:  
-Well, so when I one of the things I realized really quickly in college was that having access to a lib the university library at a major American major you know university wherever it is in this of course I went to so to date myself I went to college in the fall of 1993. So we when we checked into school we were the first wave of kids that were issued a Unix or a VAX account. We had access to Usenet, IRC, Gopher, Archie, Telnet, like basic console shell commands. Lynx, I don't think they had on the system at that point because nobody could use. Why would you use the web? It makes no sense. And email, so so so we had
+Well, so when I one of the things I realized really quickly in college was that having access to a lib the university library at a major American major you know university wherever it is in this of course I went to so to date myself I went to college in the fall of 1993. So we when we checked into school we were the first wave of kids that were issued a Unix or a VAX account. We had access to Usenet, IRC, Gopher, Archie, Telnet, like basic console shell commands. Lynx, I don't think they had on the system at that point because nobody could use. Why would you use the web? It makes no sense. And email, so we had
 
 [00:04:51] Adam:  
 The web was for amateurs,
@@ -320,7 +320,7 @@ Wow!
 And so then I add this name, and the moment I add this name, I find hundreds of the bottle I'm looking for, and it turns out to be absolutely trivial to find the very specific lid and type and size of bottle that I wanted all along. It's Rumpelstiltskin. Once you know the name, you break the spell.
 
 [00:12:02] Will:  
-I mean, it's one of the things I do. I feel like I always feel. Like I'm being obnoxious because I know you're really busy, but a lot of times I'll be like, " Hey, what's that thing that's in your shop on the wall? What's the bendy? What's the bendy wood that you use? What's the what's the bendy composite wood you use?" Because that's Lewon. Just yeah, for the record, I I had no idea how to spell Lewon, so I typed, " How do you spell Lewon?" and spelled it L-E-W-O-N or something like that, and it ended up Google was like, " Oh, you mean L? Do you mean L-U-A-N?"
+I mean, it's one of the things I do. I feel like I always feel. Like I'm being obnoxious because I know you're really busy, but a lot of times I'll be like, " Hey, what's that thing that's in your shop on the wall? What's the bendy? What's the bendy wood that you use? What's the what's the bendy composite wood you use?" Because that's Lewon. Just yeah, for the record, I had no idea how to spell Lewon, so I typed, " How do you spell Lewon?" and spelled it L-E-W-O-N or something like that, and it ended up Google was like, " Oh, you mean L? Do you mean L-U-A-N?"
 
 [00:12:32] Adam:  
 Yeah.

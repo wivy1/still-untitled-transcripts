@@ -80,7 +80,7 @@ I want to say I love I. We know television writers and we've hung out with a lot
 And you mentioned writers' room. That's very different from the way this show is run because there is no writers' room. Many shows often are you know showrunner directors and writers are singular. Here you have the showrunners. Jon Favreau, Dave Filoni, essentially acting as the core writing team. And in fact, for the first six episodes, five of them are written by Jon Favreau. This is really out of his mind. Obviously, with the world building that Dave Filoni has done with Rebels and Clone Wars,
 
 [00:03:06] Adam:  
-And I, I'll also wager, if I had to hazard a guess there are directors that want a lot of feedback and directors that don't. I, from what I understand from the set, Favreau is a collaborative creator, as is Filoni. So I would assume that George also has a hand in this mix. They both have the deepest respect for him and actually talk a lot in interviews about how much perspective George is able to give them on the universe itself and in characters specifically.
+And I'll also wager, if I had to hazard a guess there are directors that want a lot of feedback and directors that don't. I, from what I understand from the set, Favreau is a collaborative creator, as is Filoni. So I would assume that George also has a hand in this mix. They both have the deepest respect for him and actually talk a lot in interviews about how much perspective George is able to give them on the universe itself and in characters specifically.
 
 [00:03:37] Norm:  
 And Dave Filoni channels that; he really is like the conduit for which that original trilogy, all the themes that were brought up in the prequel trilogy as well, kind of get. Then channeled into this new era of Star Wars post Return of the Jedi. Chapter nine is called the Marshal, and the titular character is a not a bounty hunter, not a Mandalorian, but it's Timothy Olyphant wearing familiar armor. What did you guys think when when that was revealed to be the twist?
@@ -233,7 +233,7 @@ Right. Yeah. So I had a mixed. I had like mixed responses to that. First, I want
 yeah,
 
 [00:15:14] Joey:  
-his his relationship with that. I was like, oh, this is actually really kind of reminds me of some some season one stuff, where you get you give the peripheral characters in the universe some some time, some quiet time, some like time to humanize them, so to speak, and make them characters, which is kind of why that last shot sort of bugged me, right? So I'm talking about the shot where he finishes up, he's leaving somewhere, and we see a character turn around, and I was I did this twice during the season, but I turned to my wife and I was like. Oh, I don't like that. I don't want that. I don't want that. And I don't know. And then I was thinking about it, and I was like, well, you know what? Maybe this is a clone. Maybe this is like they're just giving us something to like kind of as a little.
+his relationship with that. I was like, oh, this is actually really kind of reminds me of some some season one stuff, where you get you give the peripheral characters in the universe some some time, some quiet time, some like time to humanize them, so to speak, and make them characters, which is kind of why that last shot sort of bugged me, right? So I'm talking about the shot where he finishes up, he's leaving somewhere, and we see a character turn around, and I was I did this twice during the season, but I turned to my wife and I was like. Oh, I don't like that. I don't want that. I don't want that. And I don't know. And then I was thinking about it, and I was like, well, you know what? Maybe this is a clone. Maybe this is like they're just giving us something to like kind of as a little.
 
 [00:16:01] Norm:  
 That would be really cool.
@@ -371,7 +371,7 @@ being like they almost considered him like a cultist like completely lost in his
 right.
 
 [00:24:10] Joey:  
-He's starting to his his identity is starting to kind of reform as he's parenting this small child, and
+He's starting to his identity is starting to kind of reform as he's parenting this small child, and
 
 [00:24:17] Norm:  
 and not just him. It's every Mandalorian we met in season one,
@@ -413,7 +413,7 @@ Apollo 13. Bryce Dallas Howard, Ron Howard homage.
 No.
 
 [00:25:06] Joey:  
-So so when he when it's because the ship's so messed up when he comes into the planet it's almost like a shot by shot remake of how the landing capsule for an Apollo 13 kind of comes in just by like all the visuals and
+So when he when it's because the ship's so messed up when he comes into the planet it's almost like a shot by shot remake of how the landing capsule for an Apollo 13 kind of comes in just by like all the visuals and
 
 [00:25:19] Adam:  
 oh my gosh I totally
@@ -473,7 +473,7 @@ I mean, if anything,
 they came up with a new term for it, which they might have different plans.
 
 [00:29:17] Joey:  
-Like, and even whatever the prequels, whatever we can say about them, like Dave Filoni, there is a lot in the prequels that he loves dearly, and he pulls from all his his favorite things from that. And I think ignoring ignoring everything is probably just not in his. Like he wants to still wants to.
+Like, and even whatever the prequels, whatever we can say about them, like Dave Filoni, there is a lot in the prequels that he loves dearly, and he pulls from all his favorite things from that. And I think ignoring ignoring everything is probably just not in his. Like he wants to still wants to.
 
 [00:29:36] Norm:  
 You had some great Tie Fighter fights in here. The great speeder chase. I mean, Carl Weathers did so well in directing the crazy action again. Look big budget. I love this. The new Tie Fighter. You know, it was it's they had in the previous season, but you've only seen in The Mandalorian the way it lands, the way it folds up its wings. That's a Doug Chiang piece of art that they had developed for, I believe, the new trilogy that they ended up just using for The Mandalorian.
@@ -569,7 +569,7 @@ yes, the dark saber, right? But that dark saber we haven't seen, yeah, yeah, yea
 Right, and the choreography, the way she moved, like the way the lightsabers lit her in that darkness, it just that felt very cinematic and very Star Wars.
 
 [00:33:29] Adam:  
-I am also assuming that they did a lot of harkening back to Clone Wars type fighting style. That Ahsoka Tano has a specific fighting style, and they were doing it. I loved the look of that episode. It felt very. It felt like like an old western. It was exactly exactly what what you want in that kind of thing.
+I am also assuming that they did a lot of harkening back to Clone Wars type fighting style. That Ahsoka Tano has a specific fighting style, and they were doing it. I loved the look of that episode. It felt very. It felt like an old western. It was exactly exactly what what you want in that kind of thing.
 
 [00:33:47] Joey:  
 Yeah,
@@ -827,7 +827,7 @@ With this helmet off, just or yeah, there's a lot of interesting storytelling op
 Or he's going to show up to the rest of the Mandalorians from his own clan, take his helmet off, and be treated like the maskers versus the anti-maskers in your family.
 
 [00:50:32] Adam:  
-I I'm really looking forward to and jonesing for a second season of the gallery of a deep dive into every aspect of this because there's the master like you were saying early on, and the master shots in this second season are way more ambitious than they were in the first season. And there's just some beautiful, beautiful filmmaking in this wonderful 30-minute series.
+I'm really looking forward to and jonesing for a second season of the gallery of a deep dive into every aspect of this because there's the master like you were saying early on, and the master shots in this second season are way more ambitious than they were in the first season. And there's just some beautiful, beautiful filmmaking in this wonderful 30-minute series.
 
 [00:50:57] Norm:  
 Yeah, yeah, amazing. All right, thank you, Joey, for getting back online with us. Sorry about that power outage.

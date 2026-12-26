@@ -218,7 +218,7 @@ I mean, if anything, the big leap is the thing that happens in the opening scene
 yeah, and you do something from a dramatic standpoint. You know, when you are reading the book, we love The Martian because it is an exercise in one solving one problem after another, and to get that type of thing across in under two hour film is difficult. And it while there are montage sequences of problem solving, the Ridley and the writer does allow Matt Damon to verbalize and give you enough science. So even if you didn't read the book, you get the sense that he's doing the math, and he's it's not just spewing nonsense; it's real math, real problem solving.
 
 [00:07:04] Will:  
-Yeah, but I, I. I hesitate. Like this isn't a science movie, right? I mean, it is a science movie, but it's a. It stands alone. The science is what makes it plausible and believable, and gives it weight that makes it feel like the greatest adventure story of mankind's ever had, rather than, you know, a science fiction like tale of survival, right? Like there's a difference between a movie like Wild, which is about a harrowing human story, and the pulpy kind of tales of survival from the '50s. You know what I mean. And this feels more like something that that is real that could happen to a real person.
+Yeah, but I hesitate. Like this isn't a science movie, right? I mean, it is a science movie, but it's a. It stands alone. The science is what makes it plausible and believable, and gives it weight that makes it feel like the greatest adventure story of mankind's ever had, rather than, you know, a science fiction like tale of survival, right? Like there's a difference between a movie like Wild, which is about a harrowing human story, and the pulpy kind of tales of survival from the '50s. You know what I mean. And this feels more like something that that is real that could happen to a real person.
 
 [00:07:46] Norm:  
 Yeah, it's it's then then straight up science fiction.
@@ -260,7 +260,7 @@ Now we're
 hearing things. We're hearing Lewis tell their situation. Okay, this makes a lot of sense in the books, but just show it.
 
 [00:09:49] Will:  
-The other thing that I thought was really interesting, just from a technical standpoint, is it seemed like they used diegetic cameras a lot. And I am not sure if that's the right term for this. That diegetic might only apply to audio, but the cameras that exist in the universe in the world, either as the the things that he's using the console with the, the gimbal mounted shoulder camera on the spacesuit. Or presumably something facing the inside of. his suit.
+The other thing that I thought was really interesting, just from a technical standpoint, is it seemed like they used diegetic cameras a lot. And I am not sure if that's the right term for this. That diegetic might only apply to audio, but the cameras that exist in the universe in the world, either as the things that he's using the console with the gimbal mounted shoulder camera on the spacesuit. Or presumably something facing the inside of. his suit.
 
 [00:10:10] Norm:  
 I was a little afraid because I don't know for people who like, man, it's a mass movie, mass market movie. The way they filmed it, because they use like the in situ cameras, it almost evoked it from filmmaking. Sounds like a horror movie,
@@ -629,7 +629,7 @@ It was.
 She gets Annie right. She does, and they didn't need to caricature her.
 
 [00:21:05] Will:  
-Yeah. Right. The the so there were a lot of loving nods. I feel like the screen in the back of Donald Glover's computer on on Rich Parnell's computer when he's doing the initial calculation in his office. I'm pretty sure that was Andy's simulation, the one that he did to figure out the orbital mechanics.
+Yeah. Right. The the so there were a lot of loving nods. I feel like the screen in the back of Donald Glover's computer on Rich Parnell's computer when he's doing the initial calculation in his office. I'm pretty sure that was Andy's simulation, the one that he did to figure out the orbital mechanics.
 
 [00:21:21] Norm:  
 That’s very nice.
@@ -767,7 +767,7 @@ But they did get right, and I know there's a complaint of gravity because they h
 hair. I mean, that's the way. That's the way.
 
 [00:23:53] Norm:  
-That's astronauts do in space. And in Gravity. The hair when she first got on the space station, it does not go out, and that was a big complaint that people had about the the bad science of gravity. And so they had Jessica Chastain's hair down when they were in the the we'll call it the banana because just like Seveneves, that was the banana.
+That's astronauts do in space. And in Gravity. The hair when she first got on the space station, it does not go out, and that was a big complaint that people had about the bad science of gravity. And so they had Jessica Chastain's hair down when they were in the we'll call it the banana because just like Seveneves, that was the banana.
 
 [00:24:10] Will:  
 Yeah.
@@ -926,7 +926,7 @@ And I thought that, to be honest, that rescue of him getting tangled up in her w
 Yeah, the whole Iron Man bit from Iron Man on was the only place the movie lost me.
 
 [00:30:55] Norm:  
-And I felt like because you had a whole movie of build up, and you get I, I get from a plot point that okay, after 500 days of intense survival, this is the last thing, and there's still problems. You got to solve things on the spot. It was also a great moment because you had the 12 minute delay to Earth to use that to cut in the Truman Show.
+And I felt like because you had a whole movie of build up, and you get I get from a plot point that okay, after 500 days of intense survival, this is the last thing, and there's still problems. You got to solve things on the spot. It was also a great moment because you had the 12 minute delay to Earth to use that to cut in the Truman Show.
 
 [00:31:15] Adam:  
 Yep.
@@ -1205,7 +1205,7 @@ to be a The liaison to the family for the astronaut who's up in space.
 Yeah, yeah, I thought it was. I thought it was lovely.
 
 [00:38:22] Adam:  
-I found it incredibly moving, really, really exciting, and I, I can't imagine the mixture of emotions that Andy Weir is going through.
+I found it incredibly moving, really, really exciting, and I can't imagine the mixture of emotions that Andy Weir is going through.
 
 [00:38:31] Will:  
 Oh, I mean,

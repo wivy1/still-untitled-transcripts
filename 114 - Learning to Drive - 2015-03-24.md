@@ -218,7 +218,7 @@ Cause.
 It's funny. I kind of knew how you shifted up through the gears. Actually, Thing Two has sat in the passenger seat and shifted for me. And I think the Fiat is a great car for him to learn on because it's a pretty tight little clutch window, which is great to learn on a tighter rather than looser clutch.
 
 [00:06:12] Will:  
-Yeah, I I learned on a pickup truck, and well, actually, I learned on a tractor, which is the loosest of clutch windows. Yeah, and then from there, everything feels like a sports car.
+Yeah, I learned on a pickup truck, and well, actually, I learned on a tractor, which is the loosest of clutch windows. Yeah, and then from there, everything feels like a sports car.
 
 [00:06:20] Adam:  
 You can mail a letter to the clutch, and the clutch will respond.
@@ -356,7 +356,7 @@ I think it's both,
 and also mobility across class systems, right? So it's not like you have these rich people sitting in giant eggs while they get taken to work, while the poor people are in heavy-duty buses, but you're able to spread that around the populace.
 
 [00:08:49] Norm:  
-And we have some understanding of how you know Google's testing autonomous cars, and and logistically it makes sense. A car sharing economy makes sense. A system, infrastructure, where you know your your car isn't being wasted in a garage,
+And we have some understanding of how you know Google's testing autonomous cars, and logistically it makes sense. A car sharing economy makes sense. A system, infrastructure, where you know your car isn't being wasted in a garage,
 
 [00:09:03] Adam:  
 right?
@@ -413,7 +413,7 @@ You have a different. You have a little bit of an unusual commute situation.
 I do. It changes all the time.
 
 [00:10:01] Norm:  
-Did did your son go through driver's school and have to watch the infamous video?
+Did your son go through driver's school and have to watch the infamous video?
 
 [00:10:07] Will:  
 Oh, blood on the highway.
@@ -464,7 +464,7 @@ right?
 But still, still my fault, so and my mistake.
 
 [00:11:17] Adam:  
-One of the things I've been telling them from the get go, the moment like it was coming, it was visible in the distance, the idea that they'd be driving. I've been saying, be predictable. It is the single safest thing you can do is to be predictable to the people around you, and to make sure that your behavior seems is predictable. I remember when I was first driving, that changing lanes was was completely terrifying.
+One of the things I've been telling them from the get go, the moment like it was coming, it was visible in the distance, the idea that they'd be driving. I've been saying, be predictable. It is the single safest thing you can do is to be predictable to the people around you, and to make sure that your behavior seems is predictable. I remember when I was first driving, that changing lanes was completely terrifying.
 
 [00:11:44] Norm:  
 Yeah, yes,
@@ -521,7 +521,7 @@ Basically, you're one one little kid with a boomerang away from the end times.
 Well, and then you know they watch me making lefts and right turns off of my corner here in the Mission, which is like a freaking Frogger game.
 
 [00:12:51] Will:  
-Well, so so part of it though has to be teaching them, like ingraining habits. Like one of the things that I had to learn when I moved to a city where there's a lot of pedestrian traffic that I'd never encountered driving in the suburbs and even like mid-sized American countries where people state cities where people don't walk.
+Well, so part of it though has to be teaching them, like ingraining habits. Like one of the things that I had to learn when I moved to a city where there's a lot of pedestrian traffic that I'd never encountered driving in the suburbs and even like mid-sized American countries where people state cities where people don't walk.
 
 [00:13:05] Adam:  
 Right.
@@ -569,7 +569,7 @@ you glance quickly and then glance again.
 Nice with the situational awareness. We got corrected on the site in the comments for me saying proprioception. That they were like proprioception is your sense of your own body in space. Situational awareness is your sense of other bodies in space.
 
 [00:14:26] Will:  
-Well, so so I mean that's one of those things that amazes me about the capacity of the human brain, right? It's like you've done the thing where you're on the road trip, and after you get going for a while, you just know okay, the red Camry's behind me, the blue pickup truck's in front of me. There's a guy coming up on the left, and there's an 18 wheeler in the right lane, and you don't even have to think after you've been driving for a while.
+Well, so I mean that's one of those things that amazes me about the capacity of the human brain, right? It's like you've done the thing where you're on the road trip, and after you get going for a while, you just know okay, the red Camry's behind me, the blue pickup truck's in front of me. There's a guy coming up on the left, and there's an 18 wheeler in the right lane, and you don't even have to think after you've been driving for a while.
 
 [00:14:43] Adam:  
 You just are able to place those pieces on a board in your head and have a sense of where they're moving and how how they're moving.
@@ -821,7 +821,7 @@ So I learned to drive a manual transmission in a field in Northern Virginia with
 He says. Every time you got a story like that.
 
 [00:21:06] Will:  
-You have no idea. So, so when I got back to Tennessee, and we were driving my mom's car, which was a manual transmission Jeep, she let me drive because I had a permit and all that. And I got to a hill to a stop sign on a hill on a busy road, and some people that I went to school with that were acquaintances but not friends, and maybe cordial, maybe not. Kind of a weird high school relationship. Pulled up directly on the bumper behind me when they saw that it was me at the stop sign, Oh. and it wasn't. It didn't have a pull brake. It had a foot. It had a foot e brake because it was a Jeep. It was a bad. That was a bad time.
+You have no idea. So when I got back to Tennessee, and we were driving my mom's car, which was a manual transmission Jeep, she let me drive because I had a permit and all that. And I got to a hill to a stop sign on a hill on a busy road, and some people that I went to school with that were acquaintances but not friends, and maybe cordial, maybe not. Kind of a weird high school relationship. Pulled up directly on the bumper behind me when they saw that it was me at the stop sign, Oh. and it wasn't. It didn't have a pull brake. It had a foot. It had a foot e brake because it was a Jeep. It was a bad. That was a bad time.
 
 [00:21:43] Adam:  
 That was a bad time.

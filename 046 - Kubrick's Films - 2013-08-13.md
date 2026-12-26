@@ -182,7 +182,7 @@ These are the two French cop roles I got in my head. It's Taken and Catch Me If 
 The gendarmes.
 
 [00:03:08] Will:  
-So I, I don't know if your analogy holds, Norm.
+So I don't know if your analogy holds, Norm.
 
 [00:03:11] Norm:  
 He was in Godzilla.
@@ -1373,7 +1373,7 @@ I
 I think it would have been a more challenging and difficult film from Kubrick.
 
 [00:34:49] Will:  
-We we've talked about this before, and that's that is a film that is on my list of things to go back and rewatch because I haven't seen it about 10 years, and I remember liking it a lot more than everybody else liked it at the time, despite some pretty serious flaws and some just generally weird stuff. But yeah, I want to go back and revisit that.
+We've talked about this before, and that's that is a film that is on my list of things to go back and rewatch because I haven't seen it about 10 years, and I remember liking it a lot more than everybody else liked it at the time, despite some pretty serious flaws and some just generally weird stuff. But yeah, I want to go back and revisit that.
 
 [00:35:07] Adam:  
 Maybe we should sit down and watch it and comment.

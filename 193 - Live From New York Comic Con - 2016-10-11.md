@@ -308,7 +308,7 @@ Right. Exactly.
 Arizona in Seattle, Emerald City.
 
 [00:08:12] John Scalzi:  
-Yeah, and and it's it's kind of a great thing because you do get the thing where you get to see the friends that you know. You do get to meet people that you admire. I mean, I met you for the first time at at San Diego at w00tstock.
+Yeah, and it's kind of a great thing because you do get the thing where you get to see the friends that you know. You do get to meet people that you admire. I mean, I met you for the first time at San Diego at w00tstock.
 
 [00:08:12] Adam:  
 Yep.
@@ -482,7 +482,7 @@ Yeah, and it was just like, I'm like, damn, that is a commitment.
 Yes.
 
 [00:13:29] John Scalzi:  
-Because that's not easy to do. Well, you you're a maker, you know how it is.
+Because that's not easy to do. Well, you're a maker, you know how it is.
 
 [00:13:29] Adam:  
 I do, so.
@@ -626,7 +626,7 @@ And then so writing the novelization had to write. Okay, I guess that was must h
 right, exactly.
 
 [00:16:43] John Scalzi:  
-I have a t. I have a t-shirt that I made specific, which says, " I am here to usurp your narrative." And the reason that I have that t-shirt is it is a tribute to the minor characters that once you start writing them, they. Take over and have a life of their own, because when I'm writing my books, I will find characters that I I just need somebody there.
+I have a t. I have a t-shirt that I made specific, which says, " I am here to usurp your narrative." And the reason that I have that t-shirt is it is a tribute to the minor characters that once you start writing them, they. Take over and have a life of their own, because when I'm writing my books, I will find characters that I just need somebody there.
 
 [00:17:06] Adam:  
 Right.

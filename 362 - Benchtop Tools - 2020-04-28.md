@@ -98,7 +98,7 @@ yeah.
 Because it's just arriving, just so good. We actually have. Go ahead.
 
 [00:04:02] Will:  
-Oh, I was going to say on Saturday I actually made pizza. I made dough and everything. So I got up in the morning. I was like, I want to do pizza, and like the delivery experience wasn't great the last time. So, so I dug out. I usually like when I have a day when I'm not going to leave it overnight to proof. I do. There's a James Beard quick dough recipe that's like two hours, and it uses some olive oil and some stuff you're not supposed to put in pizza dough. But I had enough time to do their long recipe, which I'd never done before, and it's very similar to the Roberta's. It's just flour and yeast and salt,
+Oh, I was going to say on Saturday I actually made pizza. I made dough and everything. So I got up in the morning. I was like, I want to do pizza, and like the delivery experience wasn't great the last time. So I dug out. I usually like when I have a day when I'm not going to leave it overnight to proof. I do. There's a James Beard quick dough recipe that's like two hours, and it uses some olive oil and some stuff you're not supposed to put in pizza dough. But I had enough time to do their long recipe, which I'd never done before, and it's very similar to the Roberta's. It's just flour and yeast and salt,
 
 [00:04:31] Adam:  
 yeah,
@@ -212,7 +212,7 @@ Oh yeah, yeah. No, I've that was another that there and then. Then there was a w
 One simple trick. Yeah, yeah.
 
 [00:08:20] Will:  
-I did do the Dalgona coffee, the Instagram coffee, the with the you use a espresso powder or instant coffee powder, equal parts coffee powder, like two tablespoons of each coffee powder, sugar, and water, and then you beat it with like a hand mixer, a stick blender, whip it for four or five minutes, and it with it froths up like whipped cream almost. Yeah, and then you put that on top of either steamed milk if you want it warm or iced milk if you want it cold, and it kind of does something. But I I feel like maybe my instant coffee had had... Look, I use the instant coffee when I make one particular chocolate cake, so it hasn't been touched in probably three years. And it was - I would describe it as prettier than it tasted.
+I did do the Dalgona coffee, the Instagram coffee, the with the you use a espresso powder or instant coffee powder, equal parts coffee powder, like two tablespoons of each coffee powder, sugar, and water, and then you beat it with like a hand mixer, a stick blender, whip it for four or five minutes, and it with it froths up like whipped cream almost. Yeah, and then you put that on top of either steamed milk if you want it warm or iced milk if you want it cold, and it kind of does something. But I feel like maybe my instant coffee had had... Look, I use the instant coffee when I make one particular chocolate cake, so it hasn't been touched in probably three years. And it was - I would describe it as prettier than it tasted.
 
 [00:09:09] Adam:  
 Interesting.
@@ -335,7 +335,7 @@ Yeah, that the yeah, I remember that one.
 And that one also took a lot of work to get it up to snuff, to get it to be really rigid and square and perfect.
 
 [00:17:10] Will:  
-I I feel like when when we first started coming into your shop, there were a lot of machine tools that you didn't use that much because you -
+I feel like when we first started coming into your shop, there were a lot of machine tools that you didn't use that much because you -
 
 [00:17:17] Adam:  
 oh yeah, well there was that series. There was a series two Bridgeport that someone was trying to give me for a long time that was like set up for CNC, and I ended up giving it back. I didn't. That was more more machine than I needed or wanted to deal with.
@@ -575,7 +575,7 @@ yeah,
 and with him, you realize, you know, it again it plays with that idea of free will versus versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
 
 [00:29:27] Adam:  
-It's wonderful. It's really great television. I I'm really liking the second season way better than the first. And by the way, all the money is on the screen.
+It's wonderful. It's really great television. I'm really liking the second season way better than the first. And by the way, all the money is on the screen.
 
 [00:29:36] Will:  
 Yeah. Oh. Like. I mean. It's it's the thing Norman and I said after we saw the Game of Thrones exhibition years and years ago, when when like you see these those the costumes that they were making and the attention that they put into those costumes.

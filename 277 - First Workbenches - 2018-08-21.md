@@ -74,7 +74,7 @@ Actually, it is not. No, I had another surprise one while I was working on the T
 thinking from an editorial perspective, the magazine lots of text. If you’ve never picked up a Cinefex, it's a interesting form factor. I think these days they cover maybe four or five films per issue. They go deep dives, and yeah, you have your before after VFX shots. They love the green screen and what it looks like before and after celebrating the people in that department, but they also love. Photos of people working on the practical effects, right? Because
 
 [00:02:11] Adam:  
-and I, I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.
+and I literally grew up on Cinefex, looking at people, and then later on having the wonderful grace to work with and for some of those people that I grew up seeing in the pages of Cinefex.
 
 [00:02:25] Kayte Sabicer:  
 Yeah, it's such a great way to form your idols and actually even be informed of this process. Because I mean, as a kid, it's not always like straightforward. I wasn't aware that model making was a thing until you start to see these behind the scenes. Or if you've ever seen Movie Magic, the old TV show, ah, I mean, there's an episode of Phil Tippett on that one that just changed my life. So yeah, this is that it was very very cool.
@@ -212,10 +212,10 @@ There are regular holes in the lots because there are definitely certain issues,
 to find. Oh yeah. The Blade Runner issue. That Blade Runner issue is is expensive if you can find it.
 
 [00:08:46] Kayte Sabicer:  
-Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just [unclear: found a box of those magazines that you were just talking about / found a box of those magazines that you were just talking about, and I was like, oh my God, I’m going to]. Like like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"
+Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just [unclear: found a box of those magazines that you were just talking about / found a box of those magazines that you were just talking about, and I was like, oh my God, I’m going to]. Like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"
 
 [00:09:01] Adam:  
-Actually, as an aside, Freddie's over at my storage space. I, I'll have to find it. I have when I completed my collection, I ended up with a bunch of doubles because I had to buy some lots. I'll bring in my doubles later on this week, so you guys can sift through them and have them because I think I have about 30 30 issues that are doubled up.
+Actually, as an aside, Freddie's over at my storage space. I'll have to find it. I have when I completed my collection, I ended up with a bunch of doubles because I had to buy some lots. I'll bring in my doubles later on this week, so you guys can sift through them and have them because I think I have about 30 30 issues that are doubled up.
 
 [00:09:20] Kayte Sabicer:  
 Holy moly!
@@ -227,7 +227,7 @@ An office collection would be awesome.
 I'll just take a vacation week, just look at Cinefex the whole time.
 
 [00:09:27] Adam:  
-It's I. It really like, way back before I was doing television, I worked for Lucasfilm, and they started to send me out to do public speaking on behalf of Lucasfilm. I mentioned to the PR department that I was potentially good at it, and in 2000, they sent me to the Breckenridge, Colorado Film Festival, and in this small auditorium, I, I I built a slide deck with actual slides and a slide projector from Lucasfilm Archives, and I built a talk, and then I took questions from the audience, and this is I'm like. A 30-year-old model maker, right? 33-year-old model maker. I don't, and yet, because I had read every single episode of Cine- every single issue of Cinefex, I had this ability to put these pieces together for the audience to really help them understand the arc of how some of the effects that we're using today are still some of the oldest effects that anyone's used in film.
+It's I. It really like, way back before I was doing television, I worked for Lucasfilm, and they started to send me out to do public speaking on behalf of Lucasfilm. I mentioned to the PR department that I was potentially good at it, and in 2000, they sent me to the Breckenridge, Colorado Film Festival, and in this small auditorium, I built a slide deck with actual slides and a slide projector from Lucasfilm Archives, and I built a talk, and then I took questions from the audience, and this is I'm like. A 30-year-old model maker, right? 33-year-old model maker. I don't, and yet, because I had read every single episode of Cine- every single issue of Cinefex, I had this ability to put these pieces together for the audience to really help them understand the arc of how some of the effects that we're using today are still some of the oldest effects that anyone's used in film.
 
 [00:10:33] Norm:  
 Yeah,
@@ -317,7 +317,7 @@ Oh, cool!
 Like they're like, oh, we didn't know you. He was interested in that and this and that, and it just came naturally in that conversation.
 
 [00:13:15] Kayte Sabicer:  
-I was pleasantly surprised. He mentioned he is sort of a connoisseur of old photo booths, and I I have a deep interest, but I my knowledge is seriously lacking. But he talked about a booth he has that just sounds perfectly amazing to me and it like prints out the actual old photo in the frame with the old process like from the 1930s. I want to say.
+I was pleasantly surprised. He mentioned he is sort of a connoisseur of old photo booths, and I have a deep interest, but I my knowledge is seriously lacking. But he talked about a booth he has that just sounds perfectly amazing to me and it like prints out the actual old photo in the frame with the old process like from the 1930s. I want to say.
 
 [00:13:40] Adam:  
 yeah. Well, I mean, so there's a famous photo of Robert Johnson with a cigarette hanging out of his mouth, and what Jack told us was that was taken in this very specific type of photo booth that he's got the one of the earliest examples of it, has it up and running.
@@ -326,7 +326,7 @@ yeah. Well, I mean, so there's a famous photo of Robert Johnson with a cigarette
 That is amazing. I would love to see that someday.
 
 [00:13:58] Adam:  
-Just a delightful visit from an awesome maker, and I I I got to sit backstage and watch him perform last night. Was really that's also awesome. Like talk to a maker and then go watch him hold court at the Bill Graham Civic Auditorium for an incredibly wonderful, grateful crowd. And holy hell, do he and his band put on a show!
+Just a delightful visit from an awesome maker, and I got to sit backstage and watch him perform last night. Was really that's also awesome. Like talk to a maker and then go watch him hold court at the Bill Graham Civic Auditorium for an incredibly wonderful, grateful crowd. And holy hell, do he and his band put on a show!
 
 [00:14:16] Kayte Sabicer:  
 Now they
@@ -350,7 +350,7 @@ Oh, yep.
 Okay. And so if you while you're in the venue, you cannot access your phone, but if you go out into the hallway, you can unlock it and access your phone.
 
 [00:14:39] Norm:  
-Oh, that's I I like that.
+Oh, that's I like that.
 
 [00:14:40] Adam:  
 Oh, he talked, Jack talked extensively about how much better that made the shows.
@@ -374,7 +374,7 @@ Yep.
 And no one's just lingering for 45 minutes. It's all good.
 
 [00:15:09] Adam:  
-And and when you watch him on stage, it's really clear. He's he prizes that connection with the audience as a performer and storyteller. He he wants to be with them and he wants to close that gap.
+And when you watch him on stage, it's really clear. He's he prizes that connection with the audience as a performer and storyteller. He wants to be with them and he wants to close that gap.
 
 [00:15:20] Kayte Sabicer:  
 Yes.
@@ -470,13 +470,13 @@ My techniques changed, and I built it for how I thought I was going to use it, a
 It's funny, as you said, I made it just deep enough, and I thought, oh, this measurement is easy with a tape measure. You can put your arm out and going, yeah, that's comfortable. But this one, I've gotten that my welding table there is too deep, and I've been thinking the top weighs like 200 pounds, and it's so tiring to think about changing that. After, I've toyed with just plasma cutting off the front foot, but yeah, depth of the workbench is really really important.
 
 [00:21:30] Kayte Sabicer:  
-And then I, I ended up moving away from stained glass a little more, and I set up I started renting a studio space closer to where I work and everything, and I got an amazing drafting table from Phil Tippett. He was like, here, take this, and as his daughter described it, it's pre-stained with red wine and frustration. So it was exactly everything I wanted. So now, and by then, I knew exactly what I need. I need storage for this. I needed ways to store glue and paint. So it was a It was great that by the time I did that, I had learned all the things I needed.
+And then I ended up moving away from stained glass a little more, and I set up I started renting a studio space closer to where I work and everything, and I got an amazing drafting table from Phil Tippett. He was like, here, take this, and as his daughter described it, it's pre-stained with red wine and frustration. So it was exactly everything I wanted. So now, and by then, I knew exactly what I need. I need storage for this. I needed ways to store glue and paint. So it was a It was great that by the time I did that, I had learned all the things I needed.
 
 [00:22:04] Adam:  
 That's that process of watching the watcher, of monitoring your own usage patterns. Yes, it's constantly ongoing, isn't it?
 
 [00:22:13] Kayte Sabicer:  
-It is 100%. Every time I think I get a handle on it, I mean, I, I'm sure you see that because I'm seeing you. I come in and I go, " Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, " Well, that wasn't necessary, was it?" Until I go, " Oh, no, this is much better. I didn't even know it could be better."
+It is 100%. Every time I think I get a handle on it, I mean, I'm sure you see that because I'm seeing you. I come in and I go, " Oh, this shop is perfect and it's perfectly organized," and yet I'll come in days and you'll have changed a bunch of things, and I'm thought, " Well, that wasn't necessary, was it?" Until I go, " Oh, no, this is much better. I didn't even know it could be better."
 
 [00:22:31] Norm:  
 It's all informed by the work.
@@ -776,7 +776,7 @@ Yeah, she's fantastic.
 She's amazing.
 
 [00:32:27] Kayte Sabicer:  
-That was my first time meeting her, and I just I I'm over the moon. Definitely a fan.
+That was my first time meeting her, and I just I'm over the moon. Definitely a fan.
 
 [00:32:31] Norm:  
 Yeah, lots of things to look forward to. And if you haven't checked it out, we now have a new contributor on our team, Darrell Maloney,

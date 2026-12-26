@@ -515,7 +515,7 @@ well, and then I was like, hmm, Have I done all of these? Let me just make sure 
 Hmm.
 
 [00:13:49] Adam:  
-It was really fun, and I, I got a lot of I got a lot of workout.
+It was really fun, and I got a lot of workout.
 
 [00:13:52] Will:  
 The thing that that game does that's lovely is each of the songs has kind of it's it's. It's it's I want to say mouthfeel, but that's not right. But the like the movements that it makes you do for each of the songs is subtly different in a way that
@@ -767,7 +767,7 @@ Well, as I said he said this movie is all practical effects. Well, he had a lot 
 right? Right? Right.
 
 [00:22:42] Norm:  
-So, so, but he's apparently a big puppet guy and been working with Jim Henson Company, the Workshop, to develop this series with Jim Henson's daughter, and it is one all the fabrication stuff. I think there is a whole documentary that's coming out about the making of this series. I can't wait to watch that. But all the fabrication looks astounding. The fact that it's All then shot under you know modern cameras and modern lighting just elevates the whole thing. It doesn't hide the fact that people are you know puppeteers are working with it, and they give full credit in the credits. It's not only the voice actor; every character has two credits: voice actor and puppeteer. And the puppeting really shines.
+So, but he's apparently a big puppet guy and been working with Jim Henson Company, the Workshop, to develop this series with Jim Henson's daughter, and it is one all the fabrication stuff. I think there is a whole documentary that's coming out about the making of this series. I can't wait to watch that. But all the fabrication looks astounding. The fact that it's All then shot under you know modern cameras and modern lighting just elevates the whole thing. It doesn't hide the fact that people are you know puppeteers are working with it, and they give full credit in the credits. It's not only the voice actor; every character has two credits: voice actor and puppeteer. And the puppeting really shines.
 
 [00:23:23] Will:  
 So I have a as a great fan of the Muppets, I have never actually watched The Dark Crystal.
@@ -794,7 +794,7 @@ Okay,
 like taking. The device of their institutional knowledge of puppeteering and creating separate worlds and creating one that was so different and weird that you like you went along
 
 [00:24:13] Norm:  
-has its own rules. It's the pace is it's it's a slow movie for children, but perfectly paced for for adults.
+has its own rules. It's the pace is it's it's a slow movie for children, but perfectly paced for adults.
 
 [00:24:20] Will:  
 Can I watch it with the six year old?
@@ -935,7 +935,7 @@ and where Hero and House Flying Daggers and Great Wall are colorful.
 Yeah,
 
 [00:26:33] Norm:  
-this is a monochromatic. It's it's color, but it's all the the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
+this is a monochromatic. It's color, but it's all the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
 
 [00:26:50] Adam:  
 Wow.
@@ -1013,7 +1013,7 @@ Yeah.
 he's a wonderful filmmaker.
 
 [00:27:38] Will:  
-So I I had to make a single night trip to L. A. This week, which but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
+So I had to make a single night trip to L. A. This week, which but spent a lot of time driving on the five. It turns out, which is nice because I got to listen to about 12 hours of fall.
 
 [00:27:49] Adam:  
 Yeah.
@@ -1067,7 +1067,7 @@ Yeah,
 not even computers. Like all the devices go away except for glasses.
 
 [00:29:20] Will:  
-Yeah. It's it's it is definitely worth reading. I want to when I finish it, I want to dig in and and talk about it more because there's a lot happening there.
+Yeah. It's it's it is definitely worth reading. I want to when I finish it, I want to dig in and talk about it more because there's a lot happening there.
 
 [00:29:29] Adam:  
 Yeah, we should see if we can get Neal down here.

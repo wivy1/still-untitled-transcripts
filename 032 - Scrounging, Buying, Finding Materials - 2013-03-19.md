@@ -407,7 +407,7 @@ Get a solenoid and a motor for $20.
 Yeah.
 
 [00:10:32] Will:  
-I wonder if the other places like appliance junkyards. I I've not seen one here, but when I was in Tennessee, there were places where you would take your old washing machine and they'd kind of like sit for a while and then they'd all get sold to the scrap metal guy.
+I wonder if the other places like appliance junkyards. I've not seen one here, but when I was in Tennessee, there were places where you would take your old washing machine and they'd kind of like sit for a while and then they'd all get sold to the scrap metal guy.
 
 [00:10:45] Adam:  
 Oh, I didn't know that.

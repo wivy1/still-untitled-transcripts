@@ -320,7 +320,7 @@ Because after you sent me those pictures and there was this text chain that went
 Oh.
 
 [00:06:52] Will:  
-And so I went and bought the Blu-ray, and it's it's in my queue to to rewatch.
+And so I went and bought the Blu-ray, and it's in my queue to rewatch.
 
 [00:07:13] Adam:  
 It's remarkable. It's remarkable how much that film holds up. The opening pre-credit salvo of the air traffic controllers talking about a UFO is still one of my favorite movie openings ever.
@@ -980,7 +980,7 @@ But I took pictures the entire way, and I took pictures with my old Nikon film c
 right?
 
 [00:23:41] Will:  
-Which led to some funny things, like me waking up in the him waking up in the back seat with me hanging my head out the window and my knee on the steering wheel, doing irresponsible things, taking wide angle shots of of like multiple rows of of cloud banks. But there is, I guess, my point is on that on a trip of that length, you are going to see amazing things.
+Which led to some funny things, like me waking up in the him waking up in the back seat with me hanging my head out the window and my knee on the steering wheel, doing irresponsible things, taking wide angle shots of like multiple rows of cloud banks. But there is, I guess, my point is on that on a trip of that length, you are going to see amazing things.
 
 [00:23:41] Norm:  
 Yeah.
@@ -1280,7 +1280,7 @@ up at four o'clock in the morning. You mean stayed up all night?
 Well, you stayed up all night because you are insane. But you and Gary and Wes, I think, and I were in the car, and you and Wes were asleep in the back, and Gary was laying down in the bench, just DJing music the whole way. And he had just told us that he his wife was pregnant. And it was one of those. It was one of those ones like this is a like change is coming. Right.
 
 [00:32:03] Adam:  
-Really, really, it's that long. Those long periods of time really do sort of again. It's a real chapter heading. You remember so many details, and they they are reminiscent of a time. Actually, I know we're wrapping it up, but I just also wanted to point out my my son's almost exclusively DJed our entire trip.
+Really, really, it's that long. Those long periods of time really do sort of again. It's a real chapter heading. You remember so many details, and they are reminiscent of a time. Actually, I know we're wrapping it up, but I just also wanted to point out my my son's almost exclusively DJed our entire trip.
 
 [00:32:22] Will:  
 It's amazing having that as a yeah.

@@ -92,13 +92,13 @@ Hey, yeah, enjoy your turkey, guys.
 Enjoy, because what happens around the Thanksgiving table, but lots and lots of talk.
 
 [00:02:24] Norm:  
-Now I I don't know if you were saying that facetiously.
+Now I don't know if you were saying that facetiously.
 
 [00:02:26] Adam:  
 No, I'm actually thinking about the fact that look the elephant in the room is that this country is very divided right now, and I don't mean white and black. I mean people or whatever other delineation you want. I mean very specifically, half of this country is really happy about who just got elected president, and the other half is not. And those two halves are likely to meet across the dinner table this week.
 
 [00:02:51] Will:  
-I I'll go ahead and say I have never been. I love my family dearly. They're in the East Coast. I grew up in the South. I have never been less more glad that I live 2,500 miles away. And for me, San Francisco Thanksgivings are always about friends, not family.
+I'll go ahead and say I have never been. I love my family dearly. They're in the East Coast. I grew up in the South. I have never been less more glad that I live 2,500 miles away. And for me, San Francisco Thanksgivings are always about friends, not family.
 
 [00:02:51] Norm:  
 Oh, yeah.
@@ -140,7 +140,7 @@ it's a lot of work, and as a therapist of mine once said, " Your family aren't p
 Yeah,
 
 [00:04:06] Adam:  
-and you know emotions are going to run high because they're already running high. And I I I guess I I I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want. To have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
+and you know emotions are going to run high because they're already running high. And I guess I want to exhort anyone listening to just realize that you know the person across from you might disagree with them vehemently, but they're just a person and they have the they suffer just like we all do. And ultimately we do want. To have a better world for our kids, and many of us just have we have varying, widely different ways of how we think that's going to be possible.
 
 [00:04:37] Will:  
 Some people it would be really nice if it's a lot warmer, and we all have water wings and gills. But other people want to elect a fascist. So it’s all good.
@@ -185,7 +185,7 @@ Norm,
 not really. You,
 
 [00:05:21] Will:  
-Norm. When all I remember is that when we went to Texas once for a shoot, we were driving through what I would describe as a fairly normal part of suburban America, and Norm looked around and saw, " Man, it's a lot of strip malls, isn't it?" And I said, " Welcome to America." And he said, " I don't know how people live here. It's like, well, it's the same as you and I do. They go to work, they eat food, you know, they they you know enjoy more barbecue here maybe than we do."
+Norm. When all I remember is that when we went to Texas once for a shoot, we were driving through what I would describe as a fairly normal part of suburban America, and Norm looked around and saw, " Man, it's a lot of strip malls, isn't it?" And I said, " Welcome to America." And he said, " I don't know how people live here. It's like, well, it's the same as you and I do. They go to work, they eat food, you know, they you know enjoy more barbecue here maybe than we do."
 
 [00:05:43] Norm:  
 It's all related through the lens of pop culture. Oh, this is a lot like The Walking Dead.
@@ -743,7 +743,7 @@ I think bridesmaids is a gross out comedy.
 You're right. Bridesmaids is much more dramatic than it leads you to believe it will be. Yeah,
 
 [00:15:46] Norm:  
-and and it's almost like the romance part of it is merely functional now, as opposed to a part of the the writing.
+and it's almost like the romance part of it is merely functional now, as opposed to a part of the writing.
 
 [00:15:53] Adam:  
 Anyway, I miss the classic romantic comedy.
@@ -1262,7 +1262,7 @@ Yes,
 they have like all sorts of.
 
 [00:24:53] Norm:  
-It's almost Japanese, like plate. Is it the the plates and and cups and
+It's almost Japanese, like plate. Is it the plates and cups and
 
 [00:24:58] Adam:  
 right? But it's not just Japanese. They have some that are also like East Coast kind of you know waspy gifts. They've got.

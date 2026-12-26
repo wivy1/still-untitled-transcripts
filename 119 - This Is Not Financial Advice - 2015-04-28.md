@@ -128,7 +128,7 @@ yeah, I didn't realize that when I first moved here.
 nestled like seven or eight of them or something in our seven by seven space. It's a little ridiculous.
 
 [00:01:56] Will:  
-I I don’t I mean so here's the thing I look at the almond trees and I look at the the citrus orchards. And I look at golf courses, frankly, as things that we've already invested tons of water in.
+I I don’t I mean so here's the thing I look at the almond trees and I look at the citrus orchards. And I look at golf courses, frankly, as things that we've already invested tons of water in.
 
 [00:02:07] Adam:  
 Yeah.
@@ -824,7 +824,7 @@ No.
 Oh.
 
 [00:20:06] Adam:  
-Yes. Yes. It was brown. I was like, no, because I I can't believe we haven't talked about this on the podcast before, but yeah, I painted clouds all over it.
+Yes. Yes. It was brown. I was like, no, because I can't believe we haven't talked about this on the podcast before, but yeah, I painted clouds all over it.
 
 [00:20:16] Will:  
 Oh.

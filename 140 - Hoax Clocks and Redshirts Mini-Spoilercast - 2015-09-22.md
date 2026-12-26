@@ -302,7 +302,7 @@ We're recording this on Friday morning.
 Yeah, and then yesterday morning, it all came crashing through. I started seeing it on the Twitter feed, and I got several emails. My son even emailed me, " Hey, you should tweet about that Ahmed kid if you haven't already."
 
 [00:07:44] Will:  
-I I saw it on on Wednesday night and was like, " This can't, this can't be happening. this this can't possibly be the whole story," because you know sometimes you see these things and it's like somebody's good at social media and and like there's there's another side to the story that maybe you're not getting all of. Oh, I don't think that's the case this time.
+I I saw it on on Wednesday night and was like, " This can't, this can't be happening. this this can't possibly be the whole story," because you know sometimes you see these things and it's like somebody's good at social media and like there's another side to the story that maybe you're not getting all of. Oh, I don't think that's the case this time.
 
 [00:08:00] Adam:  
 Well, so let's let's go through. Because if you're on the internet listening to this and somehow you've missed it, which is would be astonishing.
@@ -374,7 +374,7 @@ Well, also his account that one of the officers walked in, saw him, and said, " 
 Ridiculous.
 
 [00:09:19] Will:  
-So that I mean, I I can't imagine what kind of amazing bastard you have to be to look at this scrawny 14-year-old nerd
+So that I mean, I can't imagine what kind of amazing bastard you have to be to look at this scrawny 14-year-old nerd
 
 [00:09:28] Norm:  
 wearing a NASA shirt. Yes.
@@ -476,7 +476,7 @@ That's the new way of laying down the presidential acceptance.
 Yeah.
 
 [00:12:05] Adam:  
-And I I corresponded a little bit with Anil Dash, who's been running interference for the family, and he said the response has been tremendously positive, which is very heartening.
+And I corresponded a little bit with Anil Dash, who's been running interference for the family, and he said the response has been tremendously positive, which is very heartening.
 
 [00:12:17] Will:  
 It's really nice,
@@ -890,7 +890,7 @@ and it's like oh yeah, and then this guy's over here,
 yeah,
 
 [00:22:51] Will:  
-and and like the the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
+and like the setup when he first goes into the science lab and he's sitting there and he's talking to people and he turns around and everybody's gone. He's like where the hell did everybody go? And then dramatic moment happens, right?
 
 [00:22:51] Adam:  
 Right.
@@ -902,7 +902,7 @@ It's all the whole story is told, and you see you can see it coming from a mile 
 And to be clear, that sorry, you were going to say something.
 
 [00:23:17] Norm:  
-Oh no! I was gonna say, like the the characters approach their situation with logic in in possibly illogical situation.
+Oh no! I was gonna say, like the characters approach their situation with logic in possibly illogical situation.
 
 [00:23:17] Will:  
 Impeccable logic,
@@ -1106,7 +1106,7 @@ It's light. It's light. It's light, not in terms of narrative or dramatic sense,
 It's also like you know we were saying he doesn't take an easy way out. It's rigorous. I mean, he chooses. He figures out how to grid on top of this reality, and it's he rigorously holds to it.
 
 [00:28:57] Will:  
-Like like so, I was listening to the Untitled Rothfuss podcast the other day, which just wrapped up. It's a wonderful wonderful show. If you haven't listened to it, they talked about what makes good science fiction, and part of it is that there's a logically consistent internal narrative.
+Like so, I was listening to the Untitled Rothfuss podcast the other day, which just wrapped up. It's a wonderful wonderful show. If you haven't listened to it, they talked about what makes good science fiction, and part of it is that there's a logically consistent internal narrative.
 
 [00:28:57] Adam:  
 Yeah.
@@ -1169,7 +1169,7 @@ You know it doesn't hold up,
 really.
 
 [00:30:20] Adam:  
-Yeah, I just, I, I just watched it a couple of years ago with Julia, and it's not quite.
+Yeah, I just watched it a couple of years ago with Julia, and it's not quite.
 
 [00:30:20] Norm:  
 Oh. So Jenkins, the character who ends up being the lead writer,
@@ -1292,7 +1292,7 @@ The conceit would be there, but not the exact story. I would love to see it as a
 Yeah,
 
 [00:32:02] Will:  
-like oh, yeah, or I, I mean, I, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
+like oh, yeah, or I mean, I think here is the thing. Lower decks is one of my favorite Trek episodes because it tells a story that you don't expect to see, and I think that there is an interesting story about what it's like to live day to day in the future.
 
 [00:32:02] Adam:  
 Yeah,

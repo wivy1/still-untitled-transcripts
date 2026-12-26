@@ -128,7 +128,7 @@ Oh, everyone, everyone was sitting [alternative wording: a lot of blank, thousan
 It was all like this. Everyone was like, and I was like, " You all look like I feel." and everyone was like, " Yeah, pretty much." Wow!
 
 [00:09:13] Norm:  
-And and that's because you know there's a there's so much, and we're all internalizing it, and as active as we can be, and it's it's very draining, right? Which is why we know that a lot of people tune in and watch what we make as a way to kind of balance what's going on in the world and in their own lives. And
+And that's because you know there's a there's so much, and we're all internalizing it, and as active as we can be, and it's it's very draining, right? Which is why we know that a lot of people tune in and watch what we make as a way to kind of balance what's going on in the world and in their own lives. And
 
 [00:09:35] Adam:  
 well, right right, right. I mean, I very much appreciate that people feel like the videos that we're putting out are a safe space to kind of down regulate, and that that's a that feels important, right? That's - I use these videos that I watch for the same exact reason. Kind of get my head straight, and every day carries with it so many weird, hidden, strange feelings, and it was fascinating to see the whole tested team kind of feel downtrodden because it. We're three months into this. We're it's about the 12th week. Am I right?
@@ -161,13 +161,13 @@ Yeah, yeah, but and I don't think it's any anything close to equivalent. But I c
 Yeah.
 
 [00:12:14] Will:  
-And I I thought this was I thought these were stories. The point is I thought these were stories of how horrible it was during the about
+And I thought this was I thought these were stories. The point is I thought these were stories of how horrible it was during the about
 
 [00:12:20] Adam:  
 You thought they were stories of privation and what they are is stories of banding together
 
 [00:12:25] Will:  
-And they're stories, they're wonderful stories about humanity finding ways to make the best of an awful situation. So yeah, like Gina and my daughter decorated the hallway in our house. They do this thing at school every week, every year called Ocean's Week, where they study a different part of the ocean, and they usually decorate the entire school. And they were like, let's just decorate the hallway. So I'll post some pictures on Twitter later, but they made jellyfish out of like paper lanterns and papered the whole wall. And there's coral reefs and there's tide pools and the whole thing. And it's like every time I walk down the hallway, it makes me smile. So, so do something ridiculous in your house is what I'm saying.
+And they're stories, they're wonderful stories about humanity finding ways to make the best of an awful situation. So yeah, like Gina and my daughter decorated the hallway in our house. They do this thing at school every week, every year called Ocean's Week, where they study a different part of the ocean, and they usually decorate the entire school. And they were like, let's just decorate the hallway. So I'll post some pictures on Twitter later, but they made jellyfish out of like paper lanterns and papered the whole wall. And there's coral reefs and there's tide pools and the whole thing. And it's like every time I walk down the hallway, it makes me smile. So do something ridiculous in your house is what I'm saying.
 
 [00:13:01] Adam:  
 On that front, we hung a bunch of pictures in our basement, in our garage recently because we freed up a wall. And one of the things that we did not move from that is the seal that my son Thing One painted and stapled together as a kind of paper pillow for exactly that project at Miraloma at this point, like 12 years ago.
@@ -197,7 +197,7 @@ It's taking stock, right? Yeah, taking stock of all the things you've accumulate
 indeed.
 
 [00:15:25] Will:  
-It it's funny the paper towel paper towels have become kind of a metaphor for the way we've changed in our house because you know we used to use paper towels completely thoughtlessly and you need something to wipe up three dots of water on the counter you grab a paper towel you swipe and it goes in the compost I'm like wow what a Christ what an asshole Cady Coleman at ORD Camp a few years ago did a talk, and she was telling us how she and Kjell, Kjell Lindgren, were talking about how they bathed and how they use consumable stuff on the space station. And Cady said she would get a paper towel when she was on orbit, and she would use it. She'd use one little tiny corner one day, and then she'd fold it up and put it someplace in a Ziploc and use it the next day to wipe her mouth when she was eating lunch or whatever. And then and she would use every single piece of the paper towel. That's amazing. And during the first like two two months of this, when paper goods were in kind of tight supply, I think we used two rolls of paper towels, and most of them were for things that like you really don't want to use. Like we got out a bunch of rags and you know got some dish rags out and started using that stuff for more things than we ever would before. Really, no change. No, I mean, it meant that when we washed the towels every other day, there was a few more things in the washing machine using paper towel paper nap sorry cloth towels cloth napkins
+It's funny the paper towel paper towels have become kind of a metaphor for the way we've changed in our house because you know we used to use paper towels completely thoughtlessly and you need something to wipe up three dots of water on the counter you grab a paper towel you swipe and it goes in the compost I'm like wow what a Christ what an asshole Cady Coleman at ORD Camp a few years ago did a talk, and she was telling us how she and Kjell, Kjell Lindgren, were talking about how they bathed and how they use consumable stuff on the space station. And Cady said she would get a paper towel when she was on orbit, and she would use it. She'd use one little tiny corner one day, and then she'd fold it up and put it someplace in a Ziploc and use it the next day to wipe her mouth when she was eating lunch or whatever. And then and she would use every single piece of the paper towel. That's amazing. And during the first like two two months of this, when paper goods were in kind of tight supply, I think we used two rolls of paper towels, and most of them were for things that like you really don't want to use. Like we got out a bunch of rags and you know got some dish rags out and started using that stuff for more things than we ever would before. Really, no change. No, I mean, it meant that when we washed the towels every other day, there was a few more things in the washing machine using paper towel paper nap sorry cloth towels cloth napkins
 
 [00:16:46] Adam:  
 Yeah.
@@ -239,7 +239,7 @@ Yeah, still going every night.
 And with the veto-proof majority of the City Council of Minneapolis voting to overhaul the police department, it feels like a glimmer of real hope. It feels like the possibility of genuine change, and the number of people carefully explaining what defund the police means on Twitter - that it does not mean we are not going to have any policemen. There are certain - at least some libertarians arguing for that, but I don't think anybody is seriously advocating that as a real-world solution to our problems. And that's not what defund the police means. It makes me, again, the discussion feels substantively slightly different, and that feels hopeful.
 
 [00:18:17] Will:  
-It, it's on one hand, I agree. On the other hand, I watched for four years, half of the people on my feed saying that when Colin Kaepernick took a knee and sports athletes took knees, they were being rude to the police or the flag or whatever nonsense Republicans think. And on the other hand, it was it could not have been made more clear by everyone involved.
+It's on one hand, I agree. On the other hand, I watched for four years, half of the people on my feed saying that when Colin Kaepernick took a knee and sports athletes took knees, they were being rude to the police or the flag or whatever nonsense Republicans think. And on the other hand, it was it could not have been made more clear by everyone involved.
 
 [00:18:39] Adam:  
 I know
@@ -332,7 +332,7 @@ Ronin, I can't give any -
 You don't like Ronin? That's that's the Mamet film that you don't like?
 
 [00:22:55] Adam:  
-Ronin, Ronin does Ronin commits this. This cardinal sin, which is the I I have a friend who can't abide movies that have the title of the movie in the movie.
+Ronin, Ronin does Ronin commits this. This cardinal sin, which is the I have a friend who can't abide movies that have the title of the movie in the movie.
 
 [00:23:10] Will:  
 Oh,
@@ -434,7 +434,7 @@ Yes, this one's called Making Waves. It is super high quality. It's directed by 
 How exciting. How awesome.
 
 [00:27:51] Norm:  
-Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and and then. Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for Pixar because Ben Burtt wasn't available.
+Gary Rydstrom of Jurassic Park and Pixar fame, their careers, and basically they all came from that same school of like Walter Murch with George Lucas and Ford Coppola, and then. Ben Burtt was hired for Star Wars because Walter Murch wasn't available, and Gary Rydstrom was hired for Pixar because Ben Burtt wasn't available.
 
 [00:28:13] Adam:  
 Wow!

@@ -65,7 +65,7 @@ we got a long way to go to get there.
 Well, and honestly, the only place that it gets slow for me is in the final scene in the three three helicopter helicarrier fights. Like the whole tortured bit with Bucky is the weakest part of the whole movie.
 
 [00:01:21] Adam:  
-It drags just a tiny bit, yeah. But but I mean the Denouement with Robert Redford. I love watching Jenny Agutter kick some ass.
+It drags just a tiny bit, yeah. But I mean the Denouement with Robert Redford. I love watching Jenny Agutter kick some ass.
 
 [00:01:30] Will:  
 Yep.
@@ -347,10 +347,10 @@ Yeah, they're coming for you. But anyway, so.
 What did you think? I got 20 minutes into Hotel Artemis and I turned it off. I stopped. I was like, if all of these characters are shitbirds, I don't care about them.
 
 [00:08:51] Will:  
-So, so that's the thing: is they don't end up. Almost all the characters end up getting redemptive arcs.
+So, that's the thing: is they don't end up. Almost all the characters end up getting redemptive arcs.
 
 [00:08:56] Adam:  
-Ah, so I, I stopped once I met Sofia Boutella.
+Ah, so I stopped once I met Sofia Boutella.
 
 [00:08:57] Will:  
 And they don't telegraph that at all.
@@ -401,7 +401,7 @@ as she bounces between the rooms.
 Oh, interesting.
 
 [00:09:29] Will:  
-And I I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again. Just because the set design and the world is exceptional.
+And I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again. Just because the set design and the world is exceptional.
 
 [00:09:40] Norm:  
 You know what you said about everything you said about that movie, including. That it's ensemble cast, bouncing between rooms, set design could apply also to Bad Times at El Royale.
@@ -506,7 +506,7 @@ Oh, another play
 or an immersive theater.
 
 [00:11:38] Will:  
-Like, just to be clear, I think I I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Sofia. Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
+Like, just to be clear, I think I really like Hotel Artemis. I felt rewarded at the end for pushing through. Right. Okay. I had the same moment early on when Sofia Sofia. Boutella is talking to Charlie Day in the bar. Like these, these characters are all bad. Everybody here is bad,
 
 [00:11:53] Adam:  
 and it's almost like they're wearing cards that go, " I'm bad."
@@ -566,7 +566,7 @@ no? Beyonce Beyonce was supposed to be
 That, that tracks.
 
 [00:13:23] Norm:  
-And and I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the stages up for one extra day and then get all your shots in
+And I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the stages up for one extra day and then get all your shots in
 
 [00:13:46] Adam:  
 was what was I thought was really cool and incredibly efficient, right? So they have these incredible shots. From the trailer and in the movie, where you see them on stage in front of 80,000 people,
@@ -581,7 +581,7 @@ So what they did was they managed to grab five to seven minute slots between ban
 Yeah,
 
 [00:13:59] Adam:  
-right. Brilliant, brilliant, brilliant. But even more than that, apparently the sound ops were running like 30 separate signals all at once, mixing, grabbing all the ambient sound, and they had they they had a way that they had. You know how in CG, John Knoll I think pioneered this technique of bringing out the silver ball that they put in the middle of the set, and that allows them to extrapolate.
+right. Brilliant, brilliant, brilliant. But even more than that, apparently the sound ops were running like 30 separate signals all at once, mixing, grabbing all the ambient sound, and they had a way that they had. You know how in CG, John Knoll I think pioneered this technique of bringing out the silver ball that they put in the middle of the set, and that allows them to extrapolate.
 
 [00:14:42] Norm:  
 It’s called
@@ -614,7 +614,7 @@ Oh, okay, got it.
 And it's not like that tight because there's a lot of movement. The sound doesn't move around the theater like that, but definitely feels like the best in theater concert experience you could have. They paid so close attention to the sound.
 
 [00:15:38] Adam:  
-I've watched the video of of Bradley Cooper and Lady Gaga singing " Shallow" like 25 times. I like can’t stop watching it.
+I've watched the video of Bradley Cooper and Lady Gaga singing " Shallow" like 25 times. I like can’t stop watching it.
 
 [00:15:43] Norm:  
 And that's not that may be the best song in the film, but it's like there are two other songs in the film that are just as good.
@@ -839,7 +839,7 @@ Hannibal Buress, yeah.
 Hannibal Buress and Jeremy Renner, right.
 
 [00:20:09] Will:  
-and and Jeremy Renner is the only one of them that's never been tagged. So they're all like, like your hot tub time machine. They're all in different places in their life.
+and Jeremy Renner is the only one of them that's never been tagged. So they're all like, like your hot tub time machine. They're all in different places in their life.
 
 [00:20:18] Adam:  
 That's what it looks like.
@@ -1190,7 +1190,7 @@ Good job, Norman.
 That's he's got the youngest brain.
 
 [00:27:49] Will:  
-Yeah, I I never would have gotten that one.
+Yeah, I never would have gotten that one.
 
 [00:27:51] Adam:  
 No, I didn't. Yeah, was not even going to get close. But sorry, X-15.
@@ -1214,7 +1214,7 @@ Oh.
 And I think exhausting is good. We describe the three main flight sequences because the way that Damien Chazelle and his cinematography cinematographer works on this is makes you feel like you're in the cockpit, in the space. It's very claustrophobic.
 
 [00:28:46] Adam:  
-I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where Two people and who are excellent at their jobs stop and are like, " Wow, like, right?" And I, I, I connected with that moment because I've been there with Hyneman.
+I will have to tell you in a tiny way in which I've been lucky enough in my life to sit in devices that I have built to do ridiculous things. The movie is full of these little moments of camaraderie between naturally untalkative astronauts. These moments where Two people and who are excellent at their jobs stop and are like, " Wow, like, right?" And I connected with that moment because I've been there with Hyneman.
 
 [00:28:46] Will:  
 Yeah,
@@ -1229,7 +1229,7 @@ This is far out.
 Yeah, and it that felt again every one of the emotional beats in the film felt so infused and had such roots through the plot and through the movie and through its characters.
 
 [00:29:31] Will:  
-Well, so I, I was like, one of the things that struck me not not to skip around, but I mean that moment, the moment after they land on the moon, they're the first two men on the moon. They've survived this incredible journey. They're at the head of 100,000 people, and they kind of look at each other, smile, and shake hands, and then go go back to work.
+Well, so I was like, one of the things that struck me not not to skip around, but I mean that moment, the moment after they land on the moon, they're the first two men on the moon. They've survived this incredible journey. They're at the head of 100,000 people, and they kind of look at each other, smile, and shake hands, and then go go back to work.
 
 [00:29:46] Adam:  
 And the way in which again Chazelle makes you realize that these we were recently working on some pieces of Mercury hardware here in the shop, and one of the things that's shocking when you lay that out, and you guys both had this experience, is oh my god, this thing was a tin can. Oh
@@ -1298,7 +1298,7 @@ Long.
 and there's a long pan that goes all the way around, and that's the only time it's a steady.
 
 [00:32:31] Adam:  
-It's just on sticks. Wow. I also i I really appreciated the family sequences, the the way in which the movie treats children. The children aren't in the movie for much more than like maybe five or eight minutes of screen time all told.
+It's just on sticks. Wow. I also really appreciated the family sequences, the way in which the movie treats children. The children aren't in the movie for much more than like maybe five or eight minutes of screen time all told.
 
 [00:32:47] Unknown speaker (Will or Adam):  
 They're present, but they're
@@ -1370,7 +1370,7 @@ I but I'm not so sure. I find myself very curious about the next about the rest 
 well, there's a thread. There's one thread thematically from Whiplash to La La Land to First Man, and it's that these professions and these accomplishments that are glamorized in public. He pulls the curtain back. A little bit on that, whether it's from musicians to acting Hollywood to the heroes in our space history, he does he definitely pulls that curtain a little back.
 
 [00:36:06] Will:  
-I mean, it's definitely not like the thing. The thing Gina said after we saw this was that it seemed like the kind of movie that couldn't be made until now, right? It's a more honest, raw look at this time in history. It was now 40, 50 years ago than we maybe were capable of it when we were kids. And I'm I kind of feel like Chazelle's taking a like the Danny Boyle path, right? Like instead of getting bogged down in one genre and becoming a genre director, he seems to be kind of like spreading his wings and trying a little bit of everything, which I I really appreciate.
+I mean, it's definitely not like the thing. The thing Gina said after we saw this was that it seemed like the kind of movie that couldn't be made until now, right? It's a more honest, raw look at this time in history. It was now 40, 50 years ago than we maybe were capable of it when we were kids. And I'm I kind of feel like Chazelle's taking a like the Danny Boyle path, right? Like instead of getting bogged down in one genre and becoming a genre director, he seems to be kind of like spreading his wings and trying a little bit of everything, which I really appreciate.
 
 [00:36:43] Adam:  
 I do too. I do too. I so I as a space nut, I really enjoyed this film. As a film nut, I thought it was really lovely, and I thought I was surprised as a person with kids how sensitively it really showed the toll on a family of that kind of endeavor.
@@ -1424,7 +1424,7 @@ yeah,
 and were asking the same question.
 
 [00:38:17] Adam:  
-Look, I I didn't think that that moment was necessary. I understood why in Hollywood's desire for a script that ties up and neatly creates circles, because Hollywood loves scripts that call back to themselves. That that was a satisfying moment for the film to have, but I didn't think it was necessary.
+Look, I didn't think that that moment was necessary. I understood why in Hollywood's desire for a script that ties up and neatly creates circles, because Hollywood loves scripts that call back to themselves. That that was a satisfying moment for the film to have, but I didn't think it was necessary.
 
 [00:38:17] Will:  
 Yeah,
@@ -1571,7 +1571,7 @@ It's worth it. It's worth the wait. It's worth the wait. Thank you so much, Will
 Of course.
 
 [00:42:14] Norm:  
-I I don't know if I'll be around next week. I I may be.
+I don't know if I'll be around next week. I may be.
 
 [00:42:22] Will:  
 You could be off.

@@ -293,7 +293,7 @@ Yeah, you know about that. Yes. So then they also had a bunch of hazards in. Thi
 and that was a place where BattleBots, I thought, sort of lost the plot a little bit. Was that the hazards became so difficult to surmount? That they became the opponent, and I don't think that the arena should be the primary opponent.
 
 [00:11:03] Will:  
-I mean, the arena, in my eyes, the arena should exist to to keep everybody honest and and keep it fun, 
+I mean, the arena, in my eyes, the arena should exist to keep everybody honest and keep it fun, 
 
 [00:11:03] Adam:  
 To level the playing field,
@@ -686,7 +686,7 @@ And I, I had dinner with some of my closest friends last night, and they watched
 Our friend Jeremy had the same reaction,
 
 [00:22:32] Adam:  
-right? Yeah. And your reaction to Kingsman I I don't ever begrudge anyone not loving something that I loved. I think these things, these very specific genre pieces, which John Wick and Kingsman are,
+right? Yeah. And your reaction to Kingsman I don't ever begrudge anyone not loving something that I loved. I think these things, these very specific genre pieces, which John Wick and Kingsman are,
 
 [00:22:45] Will:  
 or the other way around, to be fair, loving something that I didn't love.
@@ -764,7 +764,7 @@ Right?
 Which. Hasn't aged well, but was really I think it's still lovely.
 
 [00:24:56] Adam:  
-And to be clear, Austin Powers is what killed the Bond camp, and they were very clear about that. That's why Bond got dark when they brought Daniel Craig in. And I love the new Dark Bond. I think Daniel Craig is currently my favorite. Daniel Craig and Sean Connery, I I view as I can't compete them against each other because it's totally apples and oranges. But I love them both equally.
+And to be clear, Austin Powers is what killed the Bond camp, and they were very clear about that. That's why Bond got dark when they brought Daniel Craig in. And I love the new Dark Bond. I think Daniel Craig is currently my favorite. Daniel Craig and Sean Connery, I view as I can't compete them against each other because it's totally apples and oranges. But I love them both equally.
 
 [00:25:19] Will:  
 And Bourne too. Bourne had a big impact too, because Bourne was a Bond movie that wasn't about Bond, basically.

@@ -47,7 +47,7 @@ Exactly.
 [unclear: I’ve / I have the same thing].
 
 [00:00:21] Adam:  
-spent the last couple of days in pre-production on the next show I'm working on for Science Channel. The production team is amazing. I love the people that I'm working with. We've just been we've just spent like seven and a half solid hours bandying back and forth a bunch of episodic plans and stuff, and it's really exciting. This is just a tease because I I can't give out much information at this point, but we're going to have a really really fun shoot.
+spent the last couple of days in pre-production on the next show I'm working on for Science Channel. The production team is amazing. I love the people that I'm working with. We've just been we've just spent like seven and a half solid hours bandying back and forth a bunch of episodic plans and stuff, and it's really exciting. This is just a tease because I can't give out much information at this point, but we're going to have a really really fun shoot.
 
 [00:00:50] Norm:  
 But this gives you the sense of that mental state you're in that people never get to see. They think that making a TV show is all fun and games, showing up and you know blowing things up, but it's a lot of if it just lives in your head.
@@ -74,7 +74,7 @@ love Scott.
 They are the most importantly dangerous kind of cameraman, camera people, because they're editors and producers as well as being camera people. And unfortunately, reality television is rife with a lot of camera people who are excellent at their jobs, but their jobs are usually to button on at the beginning of the day and button off at the end and cover everything that happens in the middle. And the kind of storytelling that we like to do, it benefits so much from a Joey or a Scott who thinks like an editor and cuts. So that every shot has something moving in it as a rhythm that can be used for cutting,
 
 [00:03:04] Will:  
-purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.
+purposeful. And even more importantly, like they're paying attention to what's going on around them enough so that if something amazing is, if they if they get the sense, if Joey gets the sense that something amazing is going to happen, he's aware of what's going on around him enough that he gets set up to get that shot when it happens, and that's super rare.
 
 [00:03:21] Adam:  
 And then once you have that thing, you have to make sure that you've covered around it so that when you put that episode into your video, it is surrounded by narrative that helps it make sense. Like that that's non trivial.
@@ -161,7 +161,7 @@ along everything, everything about it sucked.
 And this is a realization that you came to. Not in the day, and you actually - I think - you answered a question about this at New York Comic Con in the Q and A. It was an aha moment you had, like middle of the night, very similar to when you did the Exploratorium project for your Strandbeest.
 
 [00:07:12] Adam:  
-Yeah, and frankly, I was pissed. I thought I I did some pre work on this one day build so that we could get it done in a day because I really wanted to.
+Yeah, and frankly, I was pissed. I thought I did some pre work on this one day build so that we could get it done in a day because I really wanted to.
 
 [00:07:22] Will:  
 Every once in a while, they happen in one day. Every once in a while.
@@ -281,7 +281,7 @@ a little bit.
 I don't trust people that don't feel like a fraud.
 
 [00:13:02] Will:  
-Well, I mean it's it's one of those things. It's it's kind of it's a Dunning Kruger thing, right? It's the opposite of that, where as as you learn more. About any particular field, the thing that becomes more clear to you is how much more there is to know.
+Well, I mean it's it's one of those things. It's it's kind of it's a Dunning Kruger thing, right? It's the opposite of that, where as you learn more. About any particular field, the thing that becomes more clear to you is how much more there is to know.
 
 [00:13:15] Adam:  
 Yeah. So, speaking on that front, there's a talk which I've been meaning to for us to put up on Tested, and right after this, I'll send it to you so that we can put it up. My friend Sacha Judd is a wonderful speaker, and she gave this talk last time she was in San Francisco about diverse working in diverse groups. And she was really her talk was sort of a meta analysis of different studies about diverse groups, and the three universals she found about working with diversity in groups is that on average diverse more diverse groups produce better work. On average, that is just a truth. Diverse groups are less confident in their results than homogenous groups, which would also follow. It is deeply scientific to be skeptical of your own results, to have lower confidence. Right. Too much confidence is a danger sign, and third, it's harder. To work in diverse groups, there is no magic bullet. There's no way to make it easier. The fact is, you will do better work, and while you'll have less confidence in that work, that's a good place to go because you're being rigorous, and that rigor requires effort, and the effort can't be made simpler. And yet again, diversity produces better results.
@@ -290,7 +290,7 @@ Yeah. So, speaking on that front, there's a talk which I've been meaning to for 
 It's one of the when I so
 
 [00:14:36] Adam:  
-she said that she laid out this beautiful talk, and I I want to link to put on
+she said that she laid out this beautiful talk, and I want to link to put on
 
 [00:14:36] Will:  
 Yeah, yeah. the site. I'd love to watch that. When I started at Ars Technica a long time ago, I was working for a bunch of people who went to Harvard Divinity School, and their stated goal when we started that website was, " Hey, we don't want to ever publish a mistake, right? " And it's the web, right? It's the web in like 1998, so you could edit pages.
@@ -323,7 +323,7 @@ Yeah.
 There's no way to pivot to talk about another topic, but Will, before podcast started, you told me you did something fun this past weekend. I want to hear about. You went to a concert.
 
 [00:18:01] Will:  
-Oh yeah, so some mutual friends of ours, Palette Swap Ninja, which is Dan Amrich and Judd. I don't remember what what Jude's last name is, but they they do a Weird Al style parody band that does a lot of Different parodies of video game stuff, mostly is where they started. But see, last year for the 40th anniversary of Star Wars and the 50th anniversary of Sgt. Pepper, they released an album that kind of went big on the internet called " Princess Leia's Stolen Death Star Plans."
+Oh yeah, so some mutual friends of ours, Palette Swap Ninja, which is Dan Amrich and Judd. I don't remember what what Jude's last name is, but they do a Weird Al style parody band that does a lot of Different parodies of video game stuff, mostly is where they started. But see, last year for the 40th anniversary of Star Wars and the 50th anniversary of Sgt. Pepper, they released an album that kind of went big on the internet called " Princess Leia's Stolen Death Star Plans."
 
 [00:18:32] Norm:  
 It was a song by song riff on the Beatles remake of the Beatles album with original lyrics by them telling the story of Star Wars.
@@ -656,7 +656,7 @@ Maya Rudolph is look. I don't think I've ever seen Maya Rudolph in anything that
 no, she's fine in that. She's terrific. She's
 
 [00:28:34] Will:  
-a bad character. I don't like the character, but I like Maya. I like Maya Rudolph. Yeah that movie. Like she, she's fantastic in Good Place. Yeah, it's really, really good.
+a bad character. I don't like the character, but I like Maya. I like Maya Rudolph. Yeah that movie. Like she's fantastic in Good Place. Yeah, it's really, really good.
 
 [00:28:34] Adam:  
 Love that show.
@@ -881,7 +881,7 @@ okay,
 as that film. I think Lady Gaga is amazing. I'm a big fan.
 
 [00:34:52] Will:  
-I have no doubt. Like, like, yeah, yeah. But she's
+I have no doubt. Like, yeah, yeah. But she's
 
 [00:34:54] Adam:  
 a terrific actress.

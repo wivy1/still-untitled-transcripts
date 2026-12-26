@@ -203,7 +203,7 @@ He did talk about the waterfall, the city of Theed. But the thing I specifically
 The stadium. I did not. That, that happened about, about 8 or 10 months before I showed up.
 
 [00:03:26] Norm:  
-Ah, so the, the fun story he told was that when they were building that stadium, and this is the, the big Jabba stadium -
+Ah, so the fun story he told was that when they were building that stadium, and this is the big Jabba stadium -
 
 [00:03:32] Adam:  
 Yeah.
@@ -317,7 +317,7 @@ Oh my God.
 For that crowd scene.
 
 [00:05:29] Adam:  
-But, but the - wow, so many models, and yet, and, and all these pods crashing were practical effects, throwing them out there on the slab at ILM and filming them in high speed, and, you know, the big story when Episode I came out was the advances in digital technology, and we, the model makers from ILM, could tell you that. Just the majority of the time, you'd have news footage of shots from Episode I with George talking about the incredible advances of digital effects. Those shots would be practical -
+But, but the - wow, so many models, and yet, and all these pods crashing were practical effects, throwing them out there on the slab at ILM and filming them in high speed, and, you know, the big story when Episode I came out was the advances in digital technology, and we, the model makers from ILM, could tell you that. Just the majority of the time, you'd have news footage of shots from Episode I with George talking about the incredible advances of digital effects. Those shots would be practical -
 
 [00:05:58] Will:  
 So, okay.
@@ -560,7 +560,7 @@ I was trying to say.
 Last week, this was a one in a million. Yeah. Like, we got to look, like, one day for three years. Remember that segue on Man of Steel? That was a good segue.
 
 [00:10:45] Norm:  
-So we, we've talked a lot about our favorite movies and notable movies and movies that people should watch and get, but not the documentaries that we like.
+So we've talked a lot about our favorite movies and notable movies and movies that people should watch and get, but not the documentaries that we like.
 
 [00:10:52] Adam:  
 Ah, right.
@@ -704,7 +704,7 @@ And he says it in this way that is so unbelievably humble and yet -
 Confident.
 
 [00:16:23] Adam:  
-You understand he believes it entirely, and at that point you're like, "Oh, wow. I, I see, I see something about him that I didn't understand before, and I see it to a degree that I find really invigorating and intense." and I, I won't spoil what the big reveal is. I mean, I'm sure a lot of people - you can wiki it and get spoiled for you, but watch When We Were Kings. I showed it to my kids a couple years ago. My wife had never seen it. She was completely gobsmacked by how incredible it is. It is the origin of the term rope-a-dope, if I'm not correct.
+You understand he believes it entirely, and at that point you're like, "Oh, wow. I, I see, I see something about him that I didn't understand before, and I see it to a degree that I find really invigorating and intense." and I won't spoil what the big reveal is. I mean, I'm sure a lot of people - you can wiki it and get spoiled for you, but watch When We Were Kings. I showed it to my kids a couple years ago. My wife had never seen it. She was completely gobsmacked by how incredible it is. It is the origin of the term rope-a-dope, if I'm not correct.
 
 [00:16:59] Will:  
 Oh, really?
@@ -719,7 +719,7 @@ That was kind of his whole - that was the way he fought all fights.
 That nobody thought he could win the type of fight that he turned the fight into.
 
 [00:17:18] Will:  
-Really? I, I'm going to go track it.
+Really? I'm going to go track it.
 
 [00:17:20] Adam:  
 At one point, you see George Foreman practicing, and he's hitting this heavy bag. Have you ever hit a heavy bag?
@@ -1328,7 +1328,7 @@ Are you talking about spacesuit?
 Yeah,
 
 [00:28:50] Will:  
-yeah. We we've talked about that before.
+yeah. We've talked about that before.
 
 [00:28:52] Adam:  
 Have we on the podcast?

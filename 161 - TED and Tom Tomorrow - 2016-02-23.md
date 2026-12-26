@@ -284,7 +284,7 @@ there you go.
 Yeah,
 
 [00:09:15] Adam:  
-yeah, exactly. In terms, and I, it was very intense. And when I do something like this, so again, you said I do lots of talks. Like when I speak at Maker Faire, I I don't rehearse a lot, and I do that because I want the Maker Faire, I want the Maker Faire talk to be raw and unfinished. I want people to see behind the curtain and see me potentially failing or having dead spots because that's cool, and I you know I want to give permission to fail.
+yeah, exactly. In terms, and I, it was very intense. And when I do something like this, so again, you said I do lots of talks. Like when I speak at Maker Faire, I don't rehearse a lot, and I do that because I want the Maker Faire, I want the Maker Faire talk to be raw and unfinished. I want people to see behind the curtain and see me potentially failing or having dead spots because that's cool, and I you know I want to give permission to fail.
 
 [00:09:44] Will:  
 Yeah.
@@ -593,7 +593,7 @@ It is one thousandth of the diameter of a proton.
 That's right.
 
 [00:20:18] Will:  
-Like like a like a cement truck driving by three miles away or something is enough to jack up the reading if it's not all isolated.
+Like a cement truck driving by three miles away or something is enough to jack up the reading if it's not all isolated.
 
 [00:20:25] Adam:  
 It's amazing.
@@ -824,7 +824,7 @@ the entire thing in each segment of it. If you break it apart or whatever, that'
 Oh my gosh!
 
 [00:30:08] Dan:  
-Because it’s like This bundle of energy that is just waiting to [unclear: rip / rip, to rip] the slipcover apart if you don't have it contained properly. And reading over, I had to read over everything I've ever written, which was a task. I wasn't sure when I went into that project, like almost two years ago, if I was going to just want to burn it all and then sort of maybe salt the earth around it to make sure that no one ever saw it. But it mostly, I think, it really actually holds up even the earlier stuff. And I think the reason it holds up is that I've always got. I’m thinking about the immediate moment, but I'm also kind of thinking about how this is going to read a year from now or something when the whatever the specific topic is has has been forgotten.
+Because it’s like This bundle of energy that is just waiting to [unclear: rip / rip, to rip] the slipcover apart if you don't have it contained properly. And reading over, I had to read over everything I've ever written, which was a task. I wasn't sure when I went into that project, like almost two years ago, if I was going to just want to burn it all and then sort of maybe salt the earth around it to make sure that no one ever saw it. But it mostly, I think, it really actually holds up even the earlier stuff. And I think the reason it holds up is that I've always got. I’m thinking about the immediate moment, but I'm also kind of thinking about how this is going to read a year from now or something when the whatever the specific topic is has been forgotten.
 
 [00:30:56] Norm:  
 It's useful to be. oh, sorry.

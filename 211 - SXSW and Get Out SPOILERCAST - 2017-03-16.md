@@ -35,7 +35,7 @@ Oh, cool! What did you do in South by this year?
 I did a panel on Monday afternoon with Sonya Pryor-Jones director of Fab Lab outreach around the country a good friend of mine, and somebody I met through my association with the White House Office of Science and Technology Policy and Andrew Coy, former senior director of Making under President Obama. Senior advisor for making, and we had a wonderful hour-long panel that I'm I'm really pleased about because it really it gave a really great perspective about where the maker movement is currently, where it's going, what the possibilities are, and why it's important. And then I also visited a couple of makerspaces yesterday, Tuesday. That may not be yesterday when you're listening to this, but on Tuesday of this week, I visited a couple of makerspaces to do some videos about what they're doing and what they're working on.
 
 [00:02:40] Will:  
-Cool. Anything? So so you so you did Joey come with you? Did you get somebody?
+Cool. Anything? So you so you did Joey come with you? Did you get somebody?
 
 [00:02:46] Adam:  
 No, no. We used we brought out Burke and Tyson from Whalerock. There's
@@ -89,7 +89,7 @@ Holy hell, dude! It looks like something we could put together in a basement som
 Oh yeah,
 
 [00:05:30] Will:  
-it's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It it's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
+it's like it's real. Like it's before they do the open. They had the opening with all the Muppets where they green screen the million Muppets into the big shot. Like before they have that one. They do that same thing, but only with like two rows of Muppets, and it wasn't green screen. It looked like it was practical. It's just it's fascinating to go back and watch that and see like it. It's a time capsule, right?
 
 [00:06:13] Adam:  
 Yeah. No, and you know now some of those guys are friends of mine, and listening to them sit around a dinner table and reminisce about how much fun it was and how goofy Jim Henson was, and how much camaraderie and love and I mean the crazy stories they have traveling all around the world doing performances at the Royal Albert Hall and you know movie openings and premieres and just it's was a really really fun evening. That Muppet film premiered on Monday this week, and they did a panel with Dave Goelz and Frank Oz and other wonderful Muppeteers, and the panel was moderated by, of all people, Austin's own Robert Rodriguez.
@@ -110,7 +110,7 @@ Well, I mean, you realize actually, I it seemed sort of. Incongruous at first wh
 That's so that's probably a little old. My daughter's just four, so probably a couple of years for that. You think, or is that getting close?
 
 [00:07:31] Adam:  
-Wow, I think it's you're pretty close because it's it's super cartoony, and yeah, I it's been a long time because my boys are now adults, but yeah. So South by was was super fun. I did not get enough sleep. I was out with good friends every night, and so it was it was exactly as that sort of thing should be memorable, sleep deprived, and crazy fun.
+Wow, I think it's you're pretty close because it's it's super cartoony, and yeah, I it's been a long time because my boys are now adults, but yeah. So South by was super fun. I did not get enough sleep. I was out with good friends every night, and so it was it was exactly as that sort of thing should be memorable, sleep deprived, and crazy fun.
 
 [00:07:57] Will:  
 Well, so since since we last spoke, I've seen. A bunch of I went to GDC. I've seen a bunch of movies. I finally saw John Wick two, which I think you guys talked about last week. Which I, so I won't get into it too much. Although I will say that I think that they kind of they did the thing I was worried about, and they overexplained. Right? They there was too much. I wanted less of the world and more of John Wick just being a badass.
@@ -134,7 +134,7 @@ No, and I mean also the wonderful. How little the first one explained, like why 
 Oh, yeah, yeah, like. So the thing I will say that I loved is I thought that the action they did a really phenomenal job shooting these really intricate, complex fight scenes, and they were easy to follow. All the stuff that I expect.
 
 [00:09:26] Adam:  
-And last week I kind of complained that I thought it wasn't as good as the first one, and I'm I I watched some behind the scenes stuff, and honestly, I, I I realized the action is meticulously crafted. It's just it's I have a difficult time caring when I'm not as into the drama.
+And last week I kind of complained that I thought it wasn't as good as the first one, and I'm I watched some behind the scenes stuff, and honestly, I realized the action is meticulously crafted. It's just it's I have a difficult time caring when I'm not as into the drama.
 
 [00:09:42] Will:  
 The sequence in the tunnels coming out of the Italy assassination, especially where like it was neat to see him do an assassination right. That was yeah like see him working and that at that point he wasn't under the eight ball. Things went kind of sour there, but not in a way that could have been planned.
@@ -149,7 +149,7 @@ like and that that whole sequence when he's preparing when he's covering his ass
 Yeah.
 
 [00:09:56] Will:  
-Yeah. But but yeah, I I don't know. I I enjoyed it. I thought it was good. I'll I'll see the third one.
+Yeah. But yeah, I don't know. I enjoyed it. I thought it was good. I'll I'll see the third one.
 
 [00:09:56] Adam:  
 Okay. Yeah. No. I will totally see the third one. I before we started talk before we start to talk about another movie that you and I both want to get to. I want to tell you that I've had a couple of lovely headphone experiences on this tour.
@@ -221,7 +221,7 @@ So I was talking to a friend a few weeks ago who showed me his AirPods. He was l
 Yeah.
 
 [00:13:25] Will:  
-And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
+And I was like, " Okay, that that is a that is a really satisfying like open pop close pop open pop close." Totally. But he said he was complaining he had complained about battery life because what happens is every time you open and close it, they turn on. So it was it was actually impacting the battery life of the case thing, flipping it open and closed, and he had to go to the Apple store. And anyway, yeah, I was
 
 [00:13:48] Adam:  
 oh wow,
@@ -245,7 +245,7 @@ yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Bea
 what really? Yeah, I'm adventurous, but that sounds scary.
 
 [00:15:31] Will:  
-I mean, I I've eaten stuff that I've picked up out of the woods before, but it's been stuff that I knew was okay. Not I went with somebody who knew what they were doing, right? And that's always the way foraging works. There you go. Just don't don't go pick mushrooms out of the cow field and expect to not die. Is is always my rule. So,
+I mean, I've eaten stuff that I've picked up out of the woods before, but it's been stuff that I knew was okay. Not I went with somebody who knew what they were doing, right? And that's always the way foraging works. There you go. Just don't don't go pick mushrooms out of the cow field and expect to not die. Is is always my rule. So,
 
 [00:15:51] Adam:  
 I was reading recently, and I can't remember why I was reading about this, but I was reading about the deadliest mushroom, which is apparently the death cap mushroom.
@@ -329,7 +329,7 @@ And the worst one I think so far is the goat's head. They're these little things
 Really.
 
 [00:18:01] Will:  
-And they're just kind of all they they're like gum gum like you know those little balls that fall off of gum trees in the summertime in the fall.
+And they're just kind of all they're like gum gum like you know those little balls that fall off of gum trees in the summertime in the fall.
 
 [00:18:01] Adam:  
 Yeah. Yeah.
@@ -401,7 +401,7 @@ much much scarier than I. So like I went into it. Yeah, I expected.
 So I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just. Don't pay attention to anything about and go see it. Turn off the podcast now.
 
 [00:22:06] Will:  
-Yeah, I think that's. I think that's. If you have, it's definitely worth your your you know $20, whatever it costs to go to the movies now. And I would encourage you to turn off the podcast now and come back later.
+Yeah, I think that's. I think that's. If you have, it's definitely worth your you know $20, whatever it costs to go to the movies now. And I would encourage you to turn off the podcast now and come back later.
 
 [00:22:17] Adam:  
 In fact, I'll even say, you know what, we should put in the paragraph that announces this podcast up on Tested. We should tell you that you can you listen to the podcast for the first like 18 or 19 minutes. I don't know exactly what the

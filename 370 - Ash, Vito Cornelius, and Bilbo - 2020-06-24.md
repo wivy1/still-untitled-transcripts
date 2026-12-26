@@ -407,7 +407,7 @@ The that because so I'm bad at character actors often, and I think it's fair to 
 Totally.
 
 [00:12:15] Will:  
-So so like it's you know you see the familiar face, but then there's this character that has a really crucial early role that sets a lot of the tone for the rest of that movie, and that's where I was like, oh, this guy's really good. I've seen him before. I wonder where what he was.
+So like it's you know you see the familiar face, but then there's this character that has a really crucial early role that sets a lot of the tone for the rest of that movie, and that's where I was like, oh, this guy's really good. I've seen him before. I wonder where what he was.
 
 [00:12:34] Adam:  
 He is one of those actors that I throw on the list with Don Cheadle and Gene Hackman and Aaron Eckhart. That if they're in a movie, that movie's better because they're there.
@@ -422,7 +422,7 @@ These are character actors
 that are like they're so versatile and they add a presence to a film.
 
 [00:12:52] Adam:  
-And they they're real craftspeople, right? Like you're always like. Oh, that's Ian Holm. You're always doing that, right?
+And they're real craftspeople, right? Like you're always like. Oh, that's Ian Holm. You're always doing that, right?
 
 [00:13:00] Will:  
 Yeah.
@@ -548,7 +548,7 @@ And like while we're talking about comedy, I think it's important if we're going
 Yes.
 
 [00:16:26] Will:  
-Look, when you go back and so taking over Batman from Tim Burton after Tim Burton like got a bazillion dollars to make Edward Scissorhands or whatever, and moved on to make so so he would do Batman Returns, taking over a dark, gritty version of Batman. I think Batman Forever is okay. I like Batman Forever. It's like a flashback to the '60s Batman. It's all campy and bright and colorful and fun and silly and goofy and all the things that the Tim Burton one wasn't.
+Look, when you go back and so taking over Batman from Tim Burton after Tim Burton like got a bazillion dollars to make Edward Scissorhands or whatever, and moved on to make so he would do Batman Returns, taking over a dark, gritty version of Batman. I think Batman Forever is okay. I like Batman Forever. It's like a flashback to the '60s Batman. It's all campy and bright and colorful and fun and silly and goofy and all the things that the Tim Burton one wasn't.
 
 [00:17:01] Adam:  
 I get that. I just can't watch it, but I also like. I also like. Schumacher's two Batman films are famous. There are a lot of what gets talked about when he gets brought up, and he's so much deeper and more important of a filmmaker than those two films.
@@ -824,7 +824,7 @@ Yeah, and I. I used that stuff endlessly in the '90s for theater props and film 
 Yeah.
 
 [00:26:10] Adam:  
-It's lighter than air. It's affected by static. You end up covered in it. Everything in your life ends up covered in it, and I don't love it unless you have tons of. Dust mitigation, and the Dow foam was much better on that front. So I I bought a bunch. It was one inch thick. I had to laminate a ton, and the build worked out great. But I was sad that the material that I had counted on for so long was no longer.
+It's lighter than air. It's affected by static. You end up covered in it. Everything in your life ends up covered in it, and I don't love it unless you have tons of. Dust mitigation, and the Dow foam was much better on that front. So I bought a bunch. It was one inch thick. I had to laminate a ton, and the build worked out great. But I was sad that the material that I had counted on for so long was no longer.
 
 [00:26:38] Will:  
 Wow.

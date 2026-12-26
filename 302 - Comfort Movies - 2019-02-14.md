@@ -245,7 +245,7 @@ right?
 And getting to do deep prep, like they do on a show like Fresh Air, is super duper fun.
 
 [00:08:00] Adam:  
-Yeah, totally, totally. So, so what's going on this week? I will tell you. I've been watching lots of comfort movies.
+Yeah, totally, totally. So, what's going on this week? I will tell you. I've been watching lots of comfort movies.
 
 [00:08:10] Will:  
 Okay.
@@ -257,7 +257,7 @@ Okay. And by comfort movies, I'm saying we've been watching movies that are fami
 Mm-hmm.
 
 [00:08:22] Will:  
-So, so, so, hold on. Let's go back to this comfort movie thing before we get down to the list. You're looking for movies that you know you're not going to be disappointed by. Maybe that are familiar enough that you're going to like. You can look for deeper beats and find new things in.
+So, hold on. Let's go back to this comfort movie thing before we get down to the list. You're looking for movies that you know you're not going to be disappointed by. Maybe that are familiar enough that you're going to like. You can look for deeper beats and find new things in.
 
 [00:08:22] Adam:  
 Yep.
@@ -308,7 +308,7 @@ Yeah, no, it's bizarre. So we watch Casino Royale with Daniel Craig and Eva Gree
 And that is one I think where it drags a little bit toward the end. It's much stronger in the first two thirds than I think in the last third. Once they get to them on vacation in Venice,
 
 [00:09:51] Adam:  
-and you know what, I will point out to you. I think I I I might have agreed with you in the abstract, but that whole vacation in Venice to the denouement of her betrayal - spoilers.
+and you know what, I will point out to you. I think I might have agreed with you in the abstract, but that whole vacation in Venice to the denouement of her betrayal - spoilers.
 
 [00:10:04] Will:  
 10-year-old movie.
@@ -944,7 +944,7 @@ And but so going back to the first film, I remember a friend of mine saying, " O
 I don't dislike the first movie,
 
 [00:27:57] Adam:  
-so I don't. I find it. I find it okay, but not incredible. Like I, I don't. I didn't care as much about the characters as I wanted to.
+so I don't. I find it. I find it okay, but not incredible. Like I don't. I didn't care as much about the characters as I wanted to.
 
 [00:28:05] Will:  
 The second one was the one that I like. It's been a really long time since I've seen anything.
@@ -959,7 +959,7 @@ I,
 Johnny Knoxville.
 
 [00:28:12] Will:  
-Oh no, I, I must like the first one then. It's definitely not the Johnny Knoxville, Lara, Lara
+Oh no, I must like the first one then. It's definitely not the Johnny Knoxville, Lara, Lara
 
 [00:28:18] Norm:  
 Flynn Boyle,
@@ -1163,7 +1163,7 @@ Wow.
 Producers.
 
 [00:31:22] Adam:  
-So so anyone writing this down, someone should pay us a lot of money for this shit.
+So anyone writing this down, someone should pay us a lot of money for this shit.
 
 [00:31:27] Will:  
 Yeah. Yeah. Yeah. This is consulting.
@@ -1190,7 +1190,7 @@ Yes, yeah.
 Which one's my favorite? My favorite is George Lazenby.
 
 [00:31:59] Will:  
-Yeah, really, sir. It's so good. I, I'm with Norm on this.
+Yeah, really, sir. It's so good. I'm with Norm on this.
 
 [00:31:59] Norm:  
 Yeah.
@@ -1208,7 +1208,7 @@ But you have to put them in the context of their time.
 And Lazenby, no, I don't.
 
 [00:32:13] Will:  
-Okay, I, I do. You don't. Do whatever the hell you want. I feel like Lazenby's was such a departure from Connery, and set such a unique tone. It was a real bummer that they sacked him and hired Roger Moore.
+Okay, I do. You don't. Do whatever the hell you want. I feel like Lazenby's was such a departure from Connery, and set such a unique tone. It was a real bummer that they sacked him and hired Roger Moore.
 
 [00:32:28] Norm:  
 He only did the one.

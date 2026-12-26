@@ -386,7 +386,7 @@ I think that there's a lot of people, fans, superhero fans, comic book fans, who
 yeah,
 
 [00:12:04] Norm:  
-and people go to theaters because, for better or worse, they want to see a live-action film most of the time. That's why Spider-Man: Far From Home or Homecoming did did so well, right? And those are fine movies, but I think animation has a stigma, right? It's the same reason that very few animated films have been nominated for Best Picture, and there's still yet to be one that has surpassed that and been won Best Picture at the Oscars. This elevates the art form and is just a great movie.
+and people go to theaters because, for better or worse, they want to see a live-action film most of the time. That's why Spider-Man: Far From Home or Homecoming did so well, right? And those are fine movies, but I think animation has a stigma, right? It's the same reason that very few animated films have been nominated for Best Picture, and there's still yet to be one that has surpassed that and been won Best Picture at the Oscars. This elevates the art form and is just a great movie.
 
 [00:12:32] Adam:  
 It's a really great movie, and it deals in beautiful ways with intersectionality. Miles is a person of color, and it's a it just it felt as beautiful as watching Hamilton in some ways to me of seeing. Such a different way of approaching culture and doing a deep dive into some remarkable place.
@@ -398,7 +398,7 @@ Well, it's a modernizing of the story without being aggressive about it, because
 Yeah,
 
 [00:13:06] Norm:  
-and and I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker, when when you know when Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
+and I think that's been one of the strong points about Spider-Man as a character. It's a relatability. When Peter Parker, when when you know when Peter Parker was being written decades ago, it was because the kids reading it could relate to it.
 
 [00:13:20] Adam:  
 Right.
@@ -722,7 +722,7 @@ And when once you've done it, it's fine. So I don't think you need the added 3D 
 No, I didn't feel like I needed that. Who is Kingpin again?
 
 [00:25:24] Norm:  
-Uh oh! The actor I I don't know.
+Uh oh! The actor I don't know.
 
 [00:25:26] Adam:  
 Oh no! I looked it up. It's a really great actor. Hold on! I know you're yelling. at me.

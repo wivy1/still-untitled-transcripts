@@ -92,7 +92,7 @@ Kevin Costner. That's right. And that's who he would have. Yeah,
 Like brothers.
 
 [00:02:51] Will:  
-I mean, it's funny because it's like the right stuff, right? Like Ed Harris and John Glenn. I I've met John Glenn in person, and I still picture Ed Harris in right stuff when I think of John Glenn.
+I mean, it's funny because it's like the right stuff, right? Like Ed Harris and John Glenn. I've met John Glenn in person, and I still picture Ed Harris in right stuff when I think of John Glenn.
 
 [00:03:03] Adam:  
 Hey, so as a slight tangent to this, Apollo 13. In addition to the wonderful Kevin Bacon and Tom Hanks, has Bill Paxton, the late and the great. And I've been catching a lot of Bill Paxton in movies.

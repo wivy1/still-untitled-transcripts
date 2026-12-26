@@ -143,7 +143,7 @@ They have one of the suits from I think Apollo 17 at Udvar-Hazy.
 And for context, I've never been there, but you've always recommended going there. That is a massive facility.
 
 [00:03:27] Will:  
-So, so like it's a tough. I have to imagine. Like I'm sure the conservators can talk about this at length, but like the challenge of what you put at the flagship on the mall, which is a relatively, it's a huge museum,
+So, like it's a tough. I have to imagine. Like I'm sure the conservators can talk about this at length, but like the challenge of what you put at the flagship on the mall, which is a relatively, it's a huge museum,
 
 [00:03:27] Adam:  
 right?
@@ -236,7 +236,7 @@ You could tell the sneakerheads in the Twitter replies on that thread. Oh, reall
 I got. I wore Tom's Tom's regular Mars Yard shoes the whole week, and the two times people noticed it was like young men on the street, like, " Hey, man, nice sneaks."
 
 [00:08:05] Will:  
-One of the things from the build was I heard somebody on on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
+One of the things from the build was I heard somebody on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
 
 [00:08:23] Adam:  
 and this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I host helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
@@ -515,10 +515,10 @@ is all that. Anyway, we're talking about video in space.
 So the one-day build on the floor couldn't have gone better. Microsoft Microsoft Prototype Design Group provided the base, which was just so beautifully built and so simple, and the main core of the door, which was gorgeous. Although I I split it on a couple of seams, hammering the outside of the window into it.
 
 [00:21:53] Will:  
-Audible gasps in the crowd on that one. By the way, that was the when I I tuned in just in time for that. I was like, oh wow, this is so. So that's how this is going to go.
+Audible gasps in the crowd on that one. By the way, that was the when I tuned in just in time for that. I was like, oh wow, this is so. So that's how this is going to go.
 
 [00:22:01] Adam:  
-This was the only time I was looking at the tools. And I I was a little bit performative about it because every time I stopped doing what I was doing and I went and looked at the tools, I could tell there was like a pause in the room, and people were like, " What's he going to grab next?" And so I'm holding this window up, and I've been grinding it, and it's not quite working. It's not quite working, but I got it sort of in, so it's wedged in, but it's not good. And I'm looking down, down, down, down, and I pick up the mallet, and I hear like the whole crowd going, " Here we go!"
+This was the only time I was looking at the tools. And I was a little bit performative about it because every time I stopped doing what I was doing and I went and looked at the tools, I could tell there was like a pause in the room, and people were like, " What's he going to grab next?" And so I'm holding this window up, and I've been grinding it, and it's not quite working. It's not quite working, but I got it sort of in, so it's wedged in, but it's not good. And I'm looking down, down, down, down, and I pick up the mallet, and I hear like the whole crowd going, " Here we go!"
 
 [00:22:33] Will:  
 So did you crack the? I couldn't tell if you cracked the window or cracked the door.
@@ -569,7 +569,7 @@ lovely.
 But everybody, everybody, turned, I mean, Evan and Katelyn turned out these like mood strut covered in mood paint. So when you held onto it, the heat changed the color.
 
 [00:23:27] Will:  
-Did did Kate do the galaxy paint on her piece?
+Did Kate do the galaxy paint on her piece?
 
 [00:23:29] Adam:  
 I Kate did the galaxy paint on her piece. Sophie Wong did hers like a piece of fine jewelry with wire wraps. Mel painted hers painted theirs in dazzle paint.
@@ -689,7 +689,7 @@ So my room was 80 degrees. I look, it
 It felt nice after being outside all day.
 
 [00:27:02] Adam:  
-It's here is my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and and that was my only issue. I didn't tweet their name when I was complaining about the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
+It's here is my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and that was my only issue. I didn't tweet their name when I was complaining about the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
 
 [00:27:35] Will:  
 Yeah, it's one of those situations where you yelling at people isn't going to make anything any better. It's just going to make everything worse.
@@ -914,7 +914,7 @@ I have not yet
 that movie's. I thoroughly enjoyed it.
 
 [00:33:36] Adam:  
-Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
+Awesome! I cannot wait. I cannot wait. Oh, also, four of my spacesuits for the San Francisco listeners. Four of my spacesuits are on display at the San Francisco Museum of Modern Art as part of Joseph Becker's, the curator there, a wonderful art installation called Far Out about space habitats and the future thinking, the ways in which we posited how to live in space. It's a beautiful exhibit, and they custom dressed my brand new EVA, which we haven't even done a tested video on my 2001 my Mercury and. Which the fourth one?
 
 [00:33:36] Norm:  
 Aces,

@@ -506,7 +506,7 @@ I mean, look. I can sometimes. I remember leaving. I remember leaving Crouching 
 Oh yeah.
 
 [00:15:06] Adam:  
-And and calling my my buddy Davey and I said he's like what did you think and I was like oh man one of my top 10 just got bumped
+And calling my buddy Davey and I said he's like what did you think and I was like oh man one of my top 10 just got bumped
 
 [00:15:16] Will:  
 Gina and I literally walked left the IMAX for that and turned around and went and bought tickets and went back and watched it again
@@ -554,7 +554,7 @@ But
 I don't count that.
 
 [00:16:16] Norm:  
-That was not Marvel Studios. Marvel Studios started with 2008 Iron Man 1. So, so I will before we jump in that I'll also say, for those that you don't know, Kishore who watched it with Adam at a 7 p.m. showing, stuck around and watched it immediately after at the 10:45. That was the one I was at.
+That was not Marvel Studios. Marvel Studios started with 2008 Iron Man 1. So I will before we jump in that I'll also say, for those that you don't know, Kishore who watched it with Adam at a 7 p.m. showing, stuck around and watched it immediately after at the 10:45. That was the one I was at.
 
 [00:16:31] Will:  
 The next morning he went to the next day he went to a three o'clock as well.
@@ -626,7 +626,7 @@ I'd like to talk about Josh Brolin's performance as Thanos.
 Yeah.
 
 [00:18:01] Adam:  
-Which I was blown away by. I mean, I I had. Okay, I did see a section of one of the trailers of a close-up of Thanos's face on a television somewhere in a bar, and I was like, " Eh, wonder how that's going to go."
+Which I was blown away by. I mean, I had. Okay, I did see a section of one of the trailers of a close-up of Thanos's face on a television somewhere in a bar, and I was like, " Eh, wonder how that's going to go."
 
 [00:18:16] Norm:  
 It's a tough character,
@@ -686,7 +686,7 @@ That I kind of feel like I need to go back and watch it at least once more, mayb
 No, me too.
 
 [00:20:10] Will:  
-to kind of be able to pay attention to costumes and stuff. Because I I like a lot of the costume design. Obviously, builds on the work from the previous 17 movies in the franchise. There were no obvious CG. Like if you think about Ultron, that opening sequence was really spectacularly bad CG. The one where they're attacking the castle and taking out the last Hydra.
+to kind of be able to pay attention to costumes and stuff. Because I like a lot of the costume design. Obviously, builds on the work from the previous 17 movies in the franchise. There were no obvious CG. Like if you think about Ultron, that opening sequence was really spectacularly bad CG. The one where they're attacking the castle and taking out the last Hydra.
 
 [00:20:34] Adam:  
 Several shots in that they're like
@@ -719,7 +719,7 @@ right? Cobie Smulders. She has a moment where she meets somebody. She's like she
 Right.
 
 [00:21:57] Will:  
-She meets him. She's like, " Who the hell is this?" And and I saw that. I was like, " Oh, right. They do this a lot. This is a like. There's a supercut of superheroes meeting other superheroes.
+She meets him. She's like, " Who the hell is this?" And I saw that. I was like, " Oh, right. They do this a lot. This is a like. There's a supercut of superheroes meeting other superheroes.
 
 [00:22:07] Adam:  
 Well, and this movie has got like at least 10 of those moments.
@@ -824,7 +824,7 @@ I would say most of people going probably didn't know.
 Oh, I assumed everybody was dead. No, I assumed they were. I assumed this was the last Marvel Cinematic Universe movie that they were killing off everybody at the end of it, and it'd be like. Just Black Widow and the Hulk hanging out in the Quinjet. No, there was
 
 [00:24:57] Adam:  
-it's. It hit the first credit, smashed a black of the first credit, and I went, " What?" And and and and, Kishore's there taking off his 3D glasses, and he went, " Yep."
+it's. It hit the first credit, smashed a black of the first credit, and I went, " What?" And, Kishore's there taking off his 3D glasses, and he went, " Yep."
 
 [00:25:11] Will:  
 So, so,
@@ -923,7 +923,7 @@ I wanted. Can I go visit? Listen, between the next two movies, can I go stay a c
 It's really nice.
 
 [00:26:42] Adam:  
-First of all, I I just I want Linda Cardellini, who plays Hawkeye's wife, who was the best thing on Mad Men in that second to last season. I'd like her to be one of my best friends. I just think she's totally awesome. And I think Hawkeye would also be an awesome friend. I just think it'd be great to hang out with.
+First of all, I just I want Linda Cardellini, who plays Hawkeye's wife, who was the best thing on Mad Men in that second to last season. I'd like her to be one of my best friends. I just think she's totally awesome. And I think Hawkeye would also be an awesome friend. I just think it'd be great to hang out with.
 
 [00:26:58] Will:  
 He has a tractor you can fix.
@@ -947,7 +947,7 @@ and yeah, that's
 you will have the Captain America dying or Tony Stark dying.
 
 [00:27:11] Will:  
-Oh, dude, I I think they're all going to have to go outside time to reset the timeline, and they'll end up trapped outside the universe.
+Oh, dude, I think they're all going to have to go outside time to reset the timeline, and they'll end up trapped outside the universe.
 
 [00:27:16] Adam:  
 I, yeah. So I found that really intense.
@@ -956,7 +956,7 @@ I, yeah. So I found that really intense.
 Now you didn't have the Max Landis death is not real in comics feel. We're like, okay, now like eight people have died. There, that means it's not real.
 
 [00:27:29] Adam:  
-No, no, no. Actually, I will tell you as as the as the. I didn't buy. I didn't take any of the. I didn't really take any of the deaths on the chin. Not even Loki's. And
+No, no, no. Actually, I will tell you as the as the. I didn't buy. I didn't take any of the. I didn't really take any of the deaths on the chin. Not even Loki's. And
 
 [00:27:41] Will:  
 Loki's Loki's was the hard Loki's and Gamora's were both rough, I thought.
@@ -1085,7 +1085,7 @@ I was that that was one thing that I kept on being disappointed and like, come o
 save it for second part.
 
 [00:30:00] Will:  
-I mean that's the thing is I loved I I loved the idea of Ruffalo and the Hulk having like having a real problem with each other.
+I mean that's the thing is I loved I loved the idea of Ruffalo and the Hulk having like having a real problem with each other.
 
 [00:30:07] Adam:  
 Ruffalo tries to bring the Hulk out. I love the Hulk comes out and goes no and comes back to Ruffalo girl and Ruffalo goes no
@@ -1106,7 +1106,7 @@ It's Ruffalo
 Ruffalo really
 
 [00:30:23] Adam:  
-So I I watched I read that long oral history of Avengers
+So I watched I read that long oral history of Avengers
 
 [00:30:31] Norm:  
 yeah
@@ -1274,13 +1274,13 @@ Yeah,
 of all the things you expected, of all the things I was like, I thought he died, but no, he gets sucked through some sort of vortex in the Tesseract.
 
 [00:35:13] Adam:  
-I you know I read a piece this weekend that that took a counterpoint and said for Marvel to make this movie a total cliffhanger was the most cynical money grab ever, and I I could understand that is a reasonable interpretation, but what I felt at the end of it was wow, they did something new. How like number one, they started out with Iron Man, and I love reading Kevin Feige talking about how he worked with Whedon and the Russo's and all these different amazing. Creative talents to figure out how to create a bigger film universe, and they created the largest franchise universe in film that anyone's made in terms of all the different places it goes.
+I you know I read a piece this weekend that that took a counterpoint and said for Marvel to make this movie a total cliffhanger was the most cynical money grab ever, and I could understand that is a reasonable interpretation, but what I felt at the end of it was wow, they did something new. How like number one, they started out with Iron Man, and I love reading Kevin Feige talking about how he worked with Whedon and the Russo's and all these different amazing. Creative talents to figure out how to create a bigger film universe, and they created the largest franchise universe in film that anyone's made in terms of all the different places it goes.
 
 [00:35:56] Norm:  
 15 billion in counting,
 
 [00:35:57] Adam:  
-and so many, so many of their, so much of what they've done is kind of new for franchise, for films that are great, for films with good emotional cores, for films that showcase the individuality of the directors like Taika Waititi and the Russo brothers. So I ended this, and I still hold that they did something new, and that's why they did it. They did it because this is a different way to to make a blockbuster.
+and so many, so many of their, so much of what they've done is kind of new for franchise, for films that are great, for films with good emotional cores, for films that showcase the individuality of the directors like Taika Waititi and the Russo brothers. So I ended this, and I still hold that they did something new, and that's why they did it. They did it because this is a different way to make a blockbuster.
 
 [00:36:21] Norm:  
 I would argue that's not a different way because it's also what they did with Lord of the Rings and The Hobbit and Empire Strikes Back.
@@ -1523,7 +1523,7 @@ No, I am so excited.
 He's dead. So
 
 [00:42:16] Adam:  
-yeah, what? Yeah, I, I, I don't disagree with you. I thought that the emotional aspects of the Black Panther fight, like the horror of the Wakanda general realizing they're just killing themselves to get through the barrier, that those little moments this film delivers in spades to help sink into you. The gravity of what's happening.
+yeah, what? Yeah, I don't disagree with you. I thought that the emotional aspects of the Black Panther fight, like the horror of the Wakanda general realizing they're just killing themselves to get through the barrier, that those little moments this film delivers in spades to help sink into you. The gravity of what's happening.
 
 [00:42:39] Norm:  
 Well, it's also a problem that I think directors face when you have characters of vastly different power scales, right? The Russo brothers, who did Winter Soldier and Civil War, a lot of that, like the best fight, is in Winter Soldier when they're running across the freeway and Bucky with a knife fighting Captain America. That great fast pace action choreography,
@@ -1709,7 +1709,7 @@ Oh right.
 Yeah. Contrasted with just both in performance, the capture, the rendering. This is on levels of Gollum, and I think it's going to be a big milestone in performance capture characters.
 
 [00:49:19] Adam:  
-It's time. Look, I I will say if Oscar time comes around and Brolin gets an award and Andy Serkis does not, I will be enraged because Andy has been the absolute The Shackleton, the Peary, the Amundsen of this zone of acting performance. But I agree with you. It is.
+It's time. Look, I will say if Oscar time comes around and Brolin gets an award and Andy Serkis does not, I will be enraged because Andy has been the absolute The Shackleton, the Peary, the Amundsen of this zone of acting performance. But I agree with you. It is.
 
 [00:49:40] Will:  
 What did Serkis do this year?
@@ -1721,7 +1721,7 @@ And War for Planet of the Apes is the most.
 Is that last year?
 
 [00:49:44] Adam:  
-Yeah, no, I know. I I'm not. Okay. I'm just saying, if Brolin wins and Andy Serkis isn't somewhere in the world already having gotten a big award for that, that would be sad to me. That would be an injustice. But the Academy needs to wake up to the idea that there are new ways that performance can be celebrated because these are brand. This is a brand new field.
+Yeah, no, I know. I'm not. Okay. I'm just saying, if Brolin wins and Andy Serkis isn't somewhere in the world already having gotten a big award for that, that would be sad to me. That would be an injustice. But the Academy needs to wake up to the idea that there are new ways that performance can be celebrated because these are brand. This is a brand new field.
 
 [00:50:07] Will:  
 I mean, I have to imagine that this is an incredibly difficult thing to do to sit in a small room with a bunch of dots on your face, looking at a camera that's three feet away from you.
@@ -1745,7 +1745,7 @@ What do you think? I'm curious what Josh Brolin wears for the mocap sessions. Is
 Well, that so. Norm pointed this out earlier, but like as Thanos got as the glove got more powerful, Thanos was wearing less and less clothing. The whole way through the movie.
 
 [00:50:37] Adam:  
-oh, interesting. It's so I I can't wait to see I can't wait to see more detailed shots of the filming gauntlet. I I've not been a fan up till now, but now I'm a fan.
+oh, interesting. It's so I can't wait to see I can't wait to see more detailed shots of the filming gauntlet. I've not been a fan up till now, but now I'm a fan.
 
 [00:50:53] Will:  
 You're ready to go.

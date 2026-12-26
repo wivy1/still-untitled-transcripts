@@ -341,7 +341,7 @@ I am at a cocktail party and there's a guy there going ah Con Air no again I rem
 Yeah,
 
 [00:08:03] Adam:  
-because I got precisely what I paid my $10 for. Con Air was exactly as advertised, and Pacific Rim is exactly as advertised. It is a genre film. The plot is an arrow. It is, and it is a just a beautiful ride. I I've loved it each time that I've seen it. I love that Guillermo writes strong female characters. Mako is a terrific character
+because I got precisely what I paid my $10 for. Con Air was exactly as advertised, and Pacific Rim is exactly as advertised. It is a genre film. The plot is an arrow. It is, and it is a just a beautiful ride. I've loved it each time that I've seen it. I love that Guillermo writes strong female characters. Mako is a terrific character
 
 [00:08:31] Norm:  
 and great casting.
@@ -437,7 +437,7 @@ I still think of it as a really crucial. And to me, it's a sign of a great direc
 And the rooms in Pacific Rim, were pretty great. Like Idris Elba's room with just like for some reason, the sunset right behind him.
 
 [00:11:24] Adam:  
-Sunset behind it, and the the stream running through. Yeah, I really I enjoyed the spit out of it. I love the monsters. I love their their the glowing roar, the advance of their weaponry.
+Sunset behind it, and the stream running through. Yeah, I really I enjoyed the spit out of it. I love the monsters. I love their their the glowing roar, the advance of their weaponry.
 
 [00:11:39] Will:  
 Well, the bioluminescence stuff, like very clearly, these are monsters that came from the bottom of the ocean. Even if they came from some parallel dimension or through some sort of horrible wormhole or something like that, like these are deep sea monsters. It had it's funny because it made me think of the sequence in Episode One when they go through the center of Naboo,

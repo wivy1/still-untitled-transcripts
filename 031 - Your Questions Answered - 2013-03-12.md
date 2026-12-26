@@ -527,7 +527,7 @@ I love this car. I did a lot of work on it. Did all the carpeting, interior myse
 Headliner and the whole thing.
 
 [00:18:01] Adam:  
-It's beautiful. I've got some great stickers on it. I love it. It's just sitting in a parking lot. Here in the mission, waiting for me to find an engine and to send it to go swap out. I'll tell you, and I know this is blasphemous, but since I'm in my mid 40s and like I, I don't like bending over to tie my shoes anymore because I'm old. I'm, I would almost consider throwing an automatic in it. Now I know there's a bunch of Land Cruiser owners that just clutch their pearls out there, but I, I wanna, I want a daily driver.
+It's beautiful. I've got some great stickers on it. I love it. It's just sitting in a parking lot. Here in the mission, waiting for me to find an engine and to send it to go swap out. I'll tell you, and I know this is blasphemous, but since I'm in my mid 40s and like I don't like bending over to tie my shoes anymore because I'm old. I'm, I would almost consider throwing an automatic in it. Now I know there's a bunch of Land Cruiser owners that just clutch their pearls out there, but I, I wanna, I want a daily driver.
 
 [00:18:28] Will:  
 Send your angry letters to.
@@ -557,7 +557,7 @@ It's more expensive to go from gas to diesel, but they'd still you'd still have 
 Okay.
 
 [00:18:49] Adam:  
-To do that, I, I want to stay with diesel.
+To do that, I want to stay with diesel.
 
 [00:18:52] Will:  
 Yeah.
@@ -785,7 +785,7 @@ Well, we didn't know you back then.
 Oh, you're really glad you didn't know me back then.
 
 [00:25:38] Will:  
-Oh, you wouldn't have tolerated our BS back then. The other thing I was going to say is, if you want to do, find a way to do stuff and have have other people help fund your habit. So on the RPF, a lot of times, and in other places, like our friend Harrison Krix's Volpin Props has built a business of making props basically by having people commission stuff, and he's learned a lot of stuff along the way.
+Oh, you wouldn't have tolerated our BS back then. The other thing I was going to say is, if you want to do, find a way to do stuff and have other people help fund your habit. So on the RPF, a lot of times, and in other places, like our friend Harrison Krix's Volpin Props has built a business of making props basically by having people commission stuff, and he's learned a lot of stuff along the way.
 
 [00:25:57] Adam:  
 Absolutely.

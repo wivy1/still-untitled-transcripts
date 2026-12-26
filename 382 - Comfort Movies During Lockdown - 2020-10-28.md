@@ -134,7 +134,7 @@ There's just there. There's a yeah. It feels like a weirdly safe space because t
 I mean that that whole thing, that whole Marvel franchise, how easily it could have just gone to hell. Like just to wrap your, to, as filmmakers to wrap your mind around that many moving elements and moving parts and moving actors, like A-list actors, and make it all work the way they did. I mean, whether whether you like those movies or not, like the fact that they were able to do what they did is just mind blowing.
 
 [00:05:33] Norm:  
-Can you yeah? Can you unsee the gaffe though in the effects the one thing that continuity error that bugs me every time? Okay, I, I'm gonna unleash it for you and for those listening,
+Can you yeah? Can you unsee the gaffe though in the effects the one thing that continuity error that bugs me every time? Okay, I'm gonna unleash it for you and for those listening,
 
 [00:05:45] Joey:  
 for those
@@ -155,7 +155,7 @@ Oh, I'm sure that's exactly what it was.
 But it's Ant-Man literally in one scene. He's in the van with Hope, and then. At the same time, they cut to the wide, and he's in the back as a giant.
 
 [00:06:59] Adam:  
-Yeah, yeah, that's. I I'll see it next time, but it won't bother me. The thing that I love about watching something so many times is that you start to watch for other stuff, you start to ping on other details, and then it starts to sink into you how many hundreds of thousands of person hours went into every one of these sequences. Like there's a meeting and drawings about this guy and these two together and this one, and I mean, probably every beat of that was some like vigorous meeting in which someone was a champion for some aspect of it.
+Yeah, yeah, that's. I'll see it next time, but it won't bother me. The thing that I love about watching something so many times is that you start to watch for other stuff, you start to ping on other details, and then it starts to sink into you how many hundreds of thousands of person hours went into every one of these sequences. Like there's a meeting and drawings about this guy and these two together and this one, and I mean, probably every beat of that was some like vigorous meeting in which someone was a champion for some aspect of it.
 
 [00:07:36] Norm:  
 And yet, things fall through the cracks. You guys, either you guys follow the filmmaker David Sandberg. He directed the horror films like Annabelle, and then also Shazam. He makes great YouTube videos. Joe, you've seen those, right?
@@ -431,7 +431,7 @@ Hard lights hitting everything.
 Jamie's got guns.
 
 [00:28:54] Joey:  
-It it's interesting now. Because production's happening again, and everyone's kind of wearing everyone's being safe, wearing masks. But there still is a lot of insurance things to jump through. I know we had two days that were very different than what eventually happened because the crew had to be brought down quite a bit. The areas that we were shooting had to be cleared by like COVID compliance managers. So from my end, it's look, it's nice to like that you have at least production companies or insurance companies who are kind of keeping an eye and making sure people are being safe and shooting correctly. But on the other hand wow, definitely, definitely is even when you're doing something with a production company. Now it's feeling much more like you know back in the day, like a lot, lot less people, bare, bare bones crew, carrying everyone's.
+It's interesting now. Because production's happening again, and everyone's kind of wearing everyone's being safe, wearing masks. But there still is a lot of insurance things to jump through. I know we had two days that were very different than what eventually happened because the crew had to be brought down quite a bit. The areas that we were shooting had to be cleared by like COVID compliance managers. So from my end, it's look, it's nice to like that you have at least production companies or insurance companies who are kind of keeping an eye and making sure people are being safe and shooting correctly. But on the other hand wow, definitely, definitely is even when you're doing something with a production company. Now it's feeling much more like you know back in the day, like a lot, lot less people, bare, bare bones crew, carrying everyone's.
 
 [00:29:44] Adam:  
 Oh, interesting.
@@ -449,7 +449,7 @@ It does kind of feel like film school, except the expectation of quality is stil
 I'm curious across maybe two or three productions. Are you finding the safety precautions to be consistent and that they make you feel safe?
 
 [00:30:14] Joey:  
-Um, not so much. Oh, that's. Yeah, I did work on one where it was a little. It's. I think it all kind of depends on how I guess responsible the production company is. The music video company that I shot with they they've been in the business for 20 25 years, so they know. They know how things can go south really quickly if you don't kind of follow certain rules, especially when it comes to like working under. I mean, there it was all non-union crew, but they've worked with union before. They know how to like you know. Really iron out things and then some of the, I guess, newer production companies, or even just like folks who have been hired, and then an AD is given the job of making sure people have the masks above their nose can sometimes be a little bit less, a little less so. You have people you're talking real close, pull a mask down.
+Um, not so much. Oh, that's. Yeah, I did work on one where it was a little. It's. I think it all kind of depends on how I guess responsible the production company is. The music video company that I shot with they've been in the business for 20 25 years, so they know. They know how things can go south really quickly if you don't kind of follow certain rules, especially when it comes to like working under. I mean, there it was all non-union crew, but they've worked with union before. They know how to like you know. Really iron out things and then some of the, I guess, newer production companies, or even just like folks who have been hired, and then an AD is given the job of making sure people have the masks above their nose can sometimes be a little bit less, a little less so. You have people you're talking real close, pull a mask down.
 
 [00:31:11] Adam:  
 I can't believe that the nose thing is still a thing. It's making me crazy.

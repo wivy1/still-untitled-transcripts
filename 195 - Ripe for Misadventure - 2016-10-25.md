@@ -266,7 +266,7 @@ or more actually, almost two years ago. I was. I'm a completist, so. I started t
 like pamphlets,
 
 [00:05:38] Adam:  
-pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
+pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
 
 [00:07:26] Norm:  
 How big on the frame was that?
@@ -374,10 +374,10 @@ Did you? Oh, go ahead, Norm.
 You said that you don't remember the exact sequence of search and things that got you to that result. Is that process? Do you think that's interesting to people?
 
 [00:10:20] Adam:  
-Well, you know it is because I I start out. I actually realize now that I tell this story that it's this that I realized was a map. It's this sort of drawing that I realized must be a map, and that I recognize when I saw the eBay auction. So, I I realized, oh, I'm looking for a map. I'm looking for a printed map. I'm probably looking for an illustrated map that I've seen on like placemats in diners and stuff like that. So I started looking at Colorado Lodge map, those sort of things, and then I started getting more specific. I started looking by cities, and then So you end up doing this oscillation between highly specific search terms and then highly general search terms, and sometimes you look at stuff and you realize, I mean, every now and then you'll search like Colorado Lodge and you'll find out that's a maker of skateboards or something, and then it's all skateboards, and you're like, okay, wrong direction. Let's minus skateboards. Let's do a Boolean search and kind of remove that.
+Well, you know it is because I start out. I actually realize now that I tell this story that it's this that I realized was a map. It's this sort of drawing that I realized must be a map, and that I recognize when I saw the eBay auction. So, I realized, oh, I'm looking for a map. I'm looking for a printed map. I'm probably looking for an illustrated map that I've seen on like placemats in diners and stuff like that. So I started looking at Colorado Lodge map, those sort of things, and then I started getting more specific. I started looking by cities, and then So you end up doing this oscillation between highly specific search terms and then highly general search terms, and sometimes you look at stuff and you realize, I mean, every now and then you'll search like Colorado Lodge and you'll find out that's a maker of skateboards or something, and then it's all skateboards, and you're like, okay, wrong direction. Let's minus skateboards. Let's do a Boolean search and kind of remove that.
 
 [00:11:17] Norm:  
-I find sometimes it's more satisfying when those journeys take you take the long way than if there was one little identifying marker where at the end, oh, I could just search this and and got to it, and finding those weird connections and and all the peripheral information that you then learn in that long way journey.
+I find sometimes it's more satisfying when those journeys take you take the long way than if there was one little identifying marker where at the end, oh, I could just search this and got to it, and finding those weird connections and all the peripheral information that you then learn in that long way journey.
 
 [00:11:17] Adam:  
 Oh, totally
@@ -386,7 +386,7 @@ Oh, totally
 that's the more satisfying result.
 
 [00:11:38] Adam:  
-Well, and I suspected just knowing what, so I knew that researchers went out into the U.S. for Kubrick and came back with all sorts of pictures, information, and ephemera, and that he said, all right, so here I want a bulletin board thing, and just Put up some things that you've gotten on your journeys from folder 75, right? I'm sure that's exactly how that direction went. So knowing that, I was the auction only showed this page and I I wanted to see what was inside. So when I got it, having spent hours looking at the like Blu-ray screen grab of The Shining, when I opened it up, and I saw that, right? I recognized that that was clearly an illustration of a building that must have been in some sort of old town tourist trap type of place. That reveal in my house at that time was super thrilling.
+Well, and I suspected just knowing what, so I knew that researchers went out into the U.S. for Kubrick and came back with all sorts of pictures, information, and ephemera, and that he said, all right, so here I want a bulletin board thing, and just Put up some things that you've gotten on your journeys from folder 75, right? I'm sure that's exactly how that direction went. So knowing that, I was the auction only showed this page and I wanted to see what was inside. So when I got it, having spent hours looking at the like Blu-ray screen grab of The Shining, when I opened it up, and I saw that, right? I recognized that that was clearly an illustration of a building that must have been in some sort of old town tourist trap type of place. That reveal in my house at that time was super thrilling.
 
 [00:11:38] Will:  
 That’s really good.
@@ -1097,7 +1097,7 @@ the performers, but also
 the guests.
 
 [00:26:53] Adam:  
-Frankly, a lot of that redounds to women tied in chairs and being abused, or the implication of abuse. And frankly, there's Look, I I don't have a problem with horror movies per se, but like this, there's enough imagery in the world of women being harmed that I don't need to see anymore.
+Frankly, a lot of that redounds to women tied in chairs and being abused, or the implication of abuse. And frankly, there's Look, I don't have a problem with horror movies per se, but like this, there's enough imagery in the world of women being harmed that I don't need to see anymore.
 
 [00:27:11] Will:  
 We really need to watch West. You need to watch Westworld.

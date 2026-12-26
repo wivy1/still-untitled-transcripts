@@ -32,7 +32,7 @@ Yeah, you can't say no to this. Yeah, just he needs a webcam.
 Yeah, so I'm trying to allocate at least a couple days a week that I don't schedule any meetings so that I can get some unbroken periods of time to build, and that that that's working well for me.
 
 [00:01:10] Will:  
-I I've noticed the same thing, and you my normal day job is quiet to dead right now, so I've been doing other stuff instead, just because I like I need to feel like I'm doing something. So like we I help help with school in the morning, and then you know do maintenance on day job stuff, and then I fire up a stream or go build something or work on some project that's been sitting ignored at the house for the last you know two to five years. And I've gotten a lot of I've changed a lot of light switches. It's been very exciting, really really thrilling stuff.
+I've noticed the same thing, and you my normal day job is quiet to dead right now, so I've been doing other stuff instead, just because I like I need to feel like I'm doing something. So like we I help help with school in the morning, and then you know do maintenance on day job stuff, and then I fire up a stream or go build something or work on some project that's been sitting ignored at the house for the last you know two to five years. And I've gotten a lot of I've changed a lot of light switches. It's been very exciting, really really thrilling stuff.
 
 [00:01:41] Norm:  
 No, but it's really
@@ -50,7 +50,7 @@ Right, and trying to read the tiny, tiny, tiny, minuscule, microscopic print on 
 I mean, look at one point, the aliens are going to find that, and they'll have figured out whatever language they'll have one language they understand, and that Lutron switch is going to let them decode all of the other languages. So,
 
 [00:02:19] Adam:  
-so, so we had so one of the issues I've been having lately is some interesting difficulties with Zoom. We've had it here in the cave with the amount of throughput on my internet service, but we had a fascinating problem this weekend. We set up a Zoom chat with our whole family, and we sent out a link to everybody, and then we set up our iMac in the living room so that we could sit there in the living room and be looking at a nice big screen with everyone's face and gallery view. And just as I was setting it up, we accidentally, as we were clicking stuff, we accidentally removed me from the meeting. And my account was the one that was the iMac, and there was no way to get me back into the meeting. Like I had been denied access, and re-granting me access was impossible.
+so we had so one of the issues I've been having lately is some interesting difficulties with Zoom. We've had it here in the cave with the amount of throughput on my internet service, but we had a fascinating problem this weekend. We set up a Zoom chat with our whole family, and we sent out a link to everybody, and then we set up our iMac in the living room so that we could sit there in the living room and be looking at a nice big screen with everyone's face and gallery view. And just as I was setting it up, we accidentally, as we were clicking stuff, we accidentally removed me from the meeting. And my account was the one that was the iMac, and there was no way to get me back into the meeting. Like I had been denied access, and re-granting me access was impossible.
 
 [00:03:18] Will:  
 So you had to recreate the whole thing.
@@ -317,7 +317,7 @@ Well, the Kurosawa collection on there is the thing I started browsing at first,
 Oh, yeah.
 
 [00:19:48] Will:  
-He did like a bunch of hard-boiled kind of detective kind of crime stories that I added to the list of things I want to watch because I I I kind of I feel like I saw one of those when I was in as part of like a theater a film series when I was in college at the school theater, but I had completely forgotten about it and am excited about digging back into that stuff too.
+He did like a bunch of hard-boiled kind of detective kind of crime stories that I added to the list of things I want to watch because I kind of I feel like I saw one of those when I was in as part of like a theater a film series when I was in college at the school theater, but I had completely forgotten about it and am excited about digging back into that stuff too.
 
 [00:20:11] Adam:  
 Also, if you go through some of the interviews, you can find a whole set of interviews that I did with Guillermo del Toro. There they're up there. I flew to Toronto a few years ago and sat down with Guillermo for an afternoon, and that was cut into a bunch of small interviews.

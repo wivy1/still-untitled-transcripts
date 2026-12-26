@@ -614,7 +614,7 @@ Yeah, at night, and we were very lucky. It wasn't. It wasn't the sea was very ca
 Did you take Dramamine or anything as a preemptive?
 
 [00:15:54] Norm:  
-I didn't need to. I I'm totally good.
+I didn't need to. I'm totally good.
 
 [00:15:56] Adam:  
 Oh,
@@ -848,7 +848,7 @@ Yeah, we didn't suffer at all.
 Try my pastries.
 
 [00:18:58] Will:  
-So, so, do you have did you have a like shower and toilet inside your cabin, or do you have to go out?
+So, do you have did you have a like shower and toilet inside your cabin, or do you have to go out?
 
 [00:19:04] Norm:  
 No, no, we had shower, shower and bathroom. It.
@@ -1145,7 +1145,7 @@ compress it down to 80k, and send one photo home every day.
 Wow.
 
 [00:24:23] Will:  
-What I I have to imagine for somebody like you who is, you are traditionally the most connected person I know.
+What I have to imagine for somebody like you who is, you are traditionally the most connected person I know.
 
 [00:24:31] Norm:  
 Yeah. It took a time. It took a while.
@@ -1184,7 +1184,7 @@ Yeah, oh, definitely. It was also really humbling to be with a really Amazing gr
 Mm-hmm.
 
 [00:25:03] Norm:  
-so musicians and and amazing photographers and videographers, some some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
+so musicians and amazing photographers and videographers, some some YouTubers who just do incredible work, and to watch them work was really really inspiring. It's really like a kick in the pants, like get stuff done. Late at night, one of the guys there, a musician named Danny Michel, a friend of Chris's, they would bring out their guitars just at like eleven p.m. and a bottle of whiskey, and you know play guitar in the lounge.
 
 [00:25:36] Adam:  
 I love the dedicated musician Chris really is. That's awesome,
@@ -1214,7 +1214,7 @@ oh my gosh,
 not good. That's not what you want.
 
 [00:26:19] Norm:  
-I met the I I believe the northernmost tested fan.
+I met the I believe the northernmost tested fan.
 
 [00:26:23] Will:  
 Really?

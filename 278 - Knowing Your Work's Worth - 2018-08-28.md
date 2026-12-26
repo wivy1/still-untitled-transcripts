@@ -440,7 +440,7 @@ Yeah.
 Because with day to day, I'm I work this close to my face, both on props and the business, and sometimes you lose. You lose sight of things. Well, this is great to have more perspective on the team.
 
 [00:11:23] Adam:  
-I I totally agree. this This day, I've been doing a lot of writing and interviewing for the book that I'm working on, but also I’ve built a thing for myself, and it's but it's it ends up becoming sometimes a way I'm avoiding the administrative boring details. Just go like maybe I'll refinish the scabbard.
+I totally agree. this This day, I've been doing a lot of writing and interviewing for the book that I'm working on, but also I’ve built a thing for myself, and it's but it's it ends up becoming sometimes a way I'm avoiding the administrative boring details. Just go like maybe I'll refinish the scabbard.
 
 [00:11:38] Bill:  
 Yeah, yeah, yeah. Your Highlander scabbard,
@@ -518,7 +518,7 @@ Yeah.
 Which is a key part.
 
 [00:13:22] Norm:  
-and and make videos about it, and we're very friendly online and very prolific about sharing your your work. What is now? There are lots of people who who make foam, so you are closer to that world than than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who who make foam, who make with foam?
+and make videos about it, and we're very friendly online and very prolific about sharing your work. What is now? There are lots of people who who make foam, so you are closer to that world than than we are. But what's the landscape like right now for prop makers, hobbyist prop makers, and costumers who who make foam, who make with foam?
 
 [00:13:42] Bill:  
 It's really fantastic. There have been a handful of small companies popping up who are suppliers now. We don't have to use floor mats anymore.
@@ -581,7 +581,7 @@ Hmm, not quite sure I understand.
 Are you still?
 
 [00:15:46] Adam:  
-So, no, I, I hear where you're going, and I actually think the answer is the reverse. When you only have access to one version of a material that's all half inch thick floor mats or camping mats, you have to do a lot of dancing around that limitation,
+So, no, I hear where you're going, and I actually think the answer is the reverse. When you only have access to one version of a material that's all half inch thick floor mats or camping mats, you have to do a lot of dancing around that limitation,
 
 [00:16:01] Bill:  
 The texture on one side.
@@ -740,7 +740,7 @@ what happened to all of it?
 Kickstarter success.
 
 [00:22:44] Adam:  
-Yeah. So so back in the day, I had a loft space, and a guy I knew who was a television producer called me up, and he goes, " Hey, um, I need to build some flats. Could I rent your space to build some flats?" And I said, " Yeah." And he's like, " Cool, I'm willing to pay this." And I was like, " Cool, all right, $200 a day to rent my thing." And he's like, " Now I'm hoping that you can do the building." And I was like, " What?" He's like, " No, I'm willing to pay. I'm willing to pay." And it was a full room set, a full room as a set. And I think he wanted to pay me like $9,000 or something like that. No, wait, yeah, something like that. And to me, that sounded like an absolute Midas King's ransom worth of money. But I called up my friend Todd Bright. Was an experienced scenic artist, and I was like, " Todd, what's wrong with this picture?" And he's like, " Oh, they're totally screwing you. That is easily a $20,000 job, and not even forget about the show. They are totally screwing you, given the who it was and what they were doing it for, because it was for a big corporate job." And he's like, " And thank God he counseled me through negotiating a reasonable price for this."
+Yeah. So back in the day, I had a loft space, and a guy I knew who was a television producer called me up, and he goes, " Hey, um, I need to build some flats. Could I rent your space to build some flats?" And I said, " Yeah." And he's like, " Cool, I'm willing to pay this." And I was like, " Cool, all right, $200 a day to rent my thing." And he's like, " Now I'm hoping that you can do the building." And I was like, " What?" He's like, " No, I'm willing to pay. I'm willing to pay." And it was a full room set, a full room as a set. And I think he wanted to pay me like $9,000 or something like that. No, wait, yeah, something like that. And to me, that sounded like an absolute Midas King's ransom worth of money. But I called up my friend Todd Bright. Was an experienced scenic artist, and I was like, " Todd, what's wrong with this picture?" And he's like, " Oh, they're totally screwing you. That is easily a $20,000 job, and not even forget about the show. They are totally screwing you, given the who it was and what they were doing it for, because it was for a big corporate job." And he's like, " And thank God he counseled me through negotiating a reasonable price for this."
 
 [00:23:52] Norm:  
 Wow. Yeah.
@@ -890,7 +890,7 @@ Oh yeah, yeah,
 yeah. You can only make so many commissions for and for individuals to meet at DragonCon to hand off a prop. But if you're going to make a blueprint or a pattern, that's you know $5 or $10 for a blueprint can go a long way.
 
 [00:27:27] Bill:  
-You can help a lot more people. Our goal is to help people have that experience for themselves to get them along the road to start their journey into prop and costume making. I do very much enjoy seeing someone with a prop that I made and seeing them just elated with it in their costume, walking around at DragonCon. There's people I see every year at DragonCon who have props that I made, and they still bring them out. They they're seven years ago, they still bring them out. That does bring me an incredible amount of joy. I
+You can help a lot more people. Our goal is to help people have that experience for themselves to get them along the road to start their journey into prop and costume making. I do very much enjoy seeing someone with a prop that I made and seeing them just elated with it in their costume, walking around at DragonCon. There's people I see every year at DragonCon who have props that I made, and they still bring them out. They're seven years ago, they still bring them out. That does bring me an incredible amount of joy. I
 
 [00:27:59] Adam:  
 can't even imagine.
@@ -938,7 +938,7 @@ yeah. It's always a lovely tying it all in.
 You soak it in, you're like that looks nice, and then you look closer. I missed a spot. All right, get the sandpaper.
 
 [00:29:15] Adam:  
-I did. I did a spaceship building workshop at TED a few years ago, and they, I, I said I needed a classroom for 40 people with tables laid out like this, and I need a room that I can spray paint in because having done this before, I realize I it doing kit bashing is nothing until you prime what you've been kit bashing, and then all of a sudden it comes together. And so they couldn't find a fully evacuatable room, so they just rented the room next door in the convention center, and they turned it into a murder room, like they coated the whole carpet in that plastic, and they coated the walls in plastic, and I wore a respirator and used up like 15 cans of gray primer in there. It was. It really looked like a complete Dexter set right away.
+I did. I did a spaceship building workshop at TED a few years ago, and they, I said I needed a classroom for 40 people with tables laid out like this, and I need a room that I can spray paint in because having done this before, I realize I it doing kit bashing is nothing until you prime what you've been kit bashing, and then all of a sudden it comes together. And so they couldn't find a fully evacuatable room, so they just rented the room next door in the convention center, and they turned it into a murder room, like they coated the whole carpet in that plastic, and they coated the walls in plastic, and I wore a respirator and used up like 15 cans of gray primer in there. It was. It really looked like a complete Dexter set right away.
 
 [00:30:02] Norm:  
 That would have been a fun thing to live stream into. Oh man! Just walking in.
@@ -1070,7 +1070,7 @@ That's it.
 Is the thing? The thing I love about you is that you start off with foam, but one of the projects that we just did, I don't want to spoil it. You went to computer model, 3D printing, laser cutting mold making, casting, sanding. Machining and all those came together for one thing.
 
 [00:33:53] Bill:  
-Yeah, that particular project, which I'm very excited to share when everyone gets to see it, I think that one pulled in just about every skill I have. Now, my background, my my formal training is in 3D modeling and animation. So when 3D printing became a thing and I got my first printer, I I was like, I'm Tony Stark. I really like I can visualize it, I can model it, and that machine will make it real. That was my I am Iron Man moment. Nice. So yeah, this particular project was all 3D printing, lots of sanding, lots of mold making. It took me about six months off and on to finish it, but it
+Yeah, that particular project, which I'm very excited to share when everyone gets to see it, I think that one pulled in just about every skill I have. Now, my background, my formal training is in 3D modeling and animation. So when 3D printing became a thing and I got my first printer, I was like, I'm Tony Stark. I really like I can visualize it, I can model it, and that machine will make it real. That was my I am Iron Man moment. Nice. So yeah, this particular project was all 3D printing, lots of sanding, lots of mold making. It took me about six months off and on to finish it, but it
 
 [00:34:31] Norm:  
 and it's getting finished up. We did a panel with our friends Kit and Steve and you and Britt. And one of the things I asked you guys is, what is one skill for prop makers and costumers that because it's very competitive these days, everyone's trying to get into it, that is still needed and it's modeling. It's 3D modeling.

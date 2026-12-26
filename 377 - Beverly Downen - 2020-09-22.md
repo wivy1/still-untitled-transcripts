@@ -65,7 +65,7 @@ Exactly, and then you get to you know interact with everyone and say, " Oh, I've
 Yeah,
 
 [00:04:01] Beverly:  
-but for now we have we have virtual things, and I I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I I kind of I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's it's exciting. It's like a like another metamorphosis, I guess.
+but for now we have we have virtual things, and I for one, I’m really glad to be seeing a lot of the conventions pivoting into the virtual realm and figuring that out. And I kind of I hope that that continues well past the time when we get to go physically back to conventions, because I think there's a lot of value to bringing the virtual audience to a convention. I don't know. It's it's exciting. It's like a like another metamorphosis, I guess.
 
 [00:04:30] Norm:  
 Yeah, especially for the. Well, I was gonna say, especially the folks who never get a chance to go to Dragon Con or Comic Con, just kind of see it from the outside. I know we know this is all gonna be temporary, but like all these lessons learned can definitely be beneficial to the wider wider fan community.
@@ -104,7 +104,7 @@ Totally, yeah, that's like the perfect way to put that too. Absolutely.
 There's every now and then the group shares a laugh, and I forget that we're not in the same room because we're all giggling about the same stupid thing, and somehow that feels super. That feels like the hug that I miss so much.
 
 [00:08:42] Beverly:  
-exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
+exactly. Yeah, I - I never thought that I would be able to connect in that way with people and that. So I'm - I'm - I'm an extroverted introvert, and so going to conventions I can do, but I can only do so for a certain amount of time before I'm like, I need to shut down. So I never expected to be craving. These kinds of more in-depth conversations with people, certainly not in a digital format, because I just don't like talking on the phone. I don't know, but it's different. It's a different world now. I can do this. I've been looking forward to this. This is really fun. I love this. Uh. Yeah. So it's 2020 has been really weird.
 
 [00:09:30] Adam:  
 I totally agree. The A/B testing that 2020 is requiring is extensive.
@@ -122,7 +122,7 @@ Yeah, absolutely. Um, yeah, I saw that you were doing that. I was like, oh, that
 I do. I think there's lots of things that can be worked out about the structures of it. People tend to be so nervous they don't pay attention to the timer, and I have the ability to tack on 10 seconds at a time. And sometimes I'm sitting there. Because some kid is telling me about this Lego thing they're doing, and I just like they ended up getting an extra 90 seconds simply because I was like, " I gotta hear the end of this story." So there are some small things like that, but the main takeaway for me was I was surprised how how much that connection felt like it was there. Speaking of cons and cosplay do you have a new coping mechanism without the deadlines of cons for finishing costumes? Have you been finishing them at a slower rate? What's the process in your shop like?
 
 [00:11:35] Beverly:  
-It's so slow. And at first, I was like, so any maker who is presented with a whole bunch of like you know time to do things, like okay, I've got to make the most of this time, and I I'm going to get all this stuff done, and I'm going to maybe learn another language at the same time. But who knows? I'm just going to like add it all, and but like it's stressful days, and as a maker, if you are if there's stress in your life that is very present and all the time, it's hard to find that place in your heart that wants to create, you know, that can disconnect.
+It's so slow. And at first, I was like, so any maker who is presented with a whole bunch of like you know time to do things, like okay, I've got to make the most of this time, and I'm going to get all this stuff done, and I'm going to maybe learn another language at the same time. But who knows? I'm just going to like add it all, and but like it's stressful days, and as a maker, if you are if there's stress in your life that is very present and all the time, it's hard to find that place in your heart that wants to create, you know, that can disconnect.
 
 [00:12:08] Adam:  
 You mean the existential dread of everything, right?
@@ -140,7 +140,7 @@ which is the best.
 Totally [wording uncertain: is it / is a / isn't] totally how I want to relax.
 
 [00:12:25] Beverly:  
-I know it's not helping anything. Um, uh, yeah, so I, I, I have been. It's been a kind of a struggle with no deadline, so I've been giving myself little deadlines, which worked for a little bit and I was able to finish a couple of smaller projects. I did a corset that was inspired by Spirited Away, Haku from Spirited Away. It was a project for Plaid Effects, and my friend and I are going to be doing these ball gown costumes at some point. We were going to do it for MobileCon this year, but MomoCon was canceled, so we didn't get get to go there. But that just means I get to spend more time on something something awesome for that. And then I just finished my second build of Hela, the helmet. I just finished that, which I wanted to have done for Emerald City. And like looking back on that, I'm like, I was never going to be able to finish that
+I know it's not helping anything. Um, uh, yeah, so I have been. It's been a kind of a struggle with no deadline, so I've been giving myself little deadlines, which worked for a little bit and I was able to finish a couple of smaller projects. I did a corset that was inspired by Spirited Away, Haku from Spirited Away. It was a project for Plaid Effects, and my friend and I are going to be doing these ball gown costumes at some point. We were going to do it for MobileCon this year, but MomoCon was canceled, so we didn't get get to go there. But that just means I get to spend more time on something something awesome for that. And then I just finished my second build of Hela, the helmet. I just finished that, which I wanted to have done for Emerald City. And like looking back on that, I'm like, I was never going to be able to finish that
 
 [00:13:22] Norm:  
 back in the spring.
@@ -230,13 +230,13 @@ Yeah.
 Because she's seeing the deepest part of this hobby in. In me, do you have that experience with your husband as well?
 
 [00:19:11] Beverly:  
-Oh, totally, absolutely. Yeah, I, I definitely do. I think that having the having this part of your life that is like just so close to your heart all the time, and like you're immersed in it all the time, and then but you're also you are sharing this space and these these ideas and these these events and like all the behind the scenes things that happen, you share all those things. I share all those things with my husband who is the most tolerant and supportive man. I I'm so lucky to have him. He and the fact that he is an artist in his own right as well, which is I'm I'm very fortunate for. But yeah, it's so when we're talking about the photo shoots I have to back up just a smidge because we just basically last year right after New York Comic Con, we moved to a new house, and that this house has this space that I have for my shop. So so that means that I don't. I'm not building things in my dining room anymore. So he doesn't have to visually look at it. It's not in his face all the time anymore.
+Oh, totally, absolutely. Yeah, I, I definitely do. I think that having the having this part of your life that is like just so close to your heart all the time, and like you're immersed in it all the time, and then but you're also you are sharing this space and these these ideas and these these events and like all the behind the scenes things that happen, you share all those things. I share all those things with my husband who is the most tolerant and supportive man. I I'm so lucky to have him. He and the fact that he is an artist in his own right as well, which is I'm I'm very fortunate for. But yeah, it's so when we're talking about the photo shoots I have to back up just a smidge because we just basically last year right after New York Comic Con, we moved to a new house, and that this house has this space that I have for my shop. So that means that I don't. I'm not building things in my dining room anymore. So he doesn't have to visually look at it. It's not in his face all the time anymore.
 
 [00:20:15] Adam:  
 Yeah.
 
 [00:20:15] Beverly:  
-So so that telling him the stories of my projects and like how things are going has become more of like, hey, tell me about your day. He doesn't necessarily have to see it all the time anymore. So that's been actually really great that we can separate
+So that telling him the stories of my projects and like how things are going has become more of like, hey, tell me about your day. He doesn't necessarily have to see it all the time anymore. So that's been actually really great that we can separate
 
 [00:20:28] Adam:  
 Yeah.
@@ -365,7 +365,7 @@ Well, and I think the confidence that you're talking about is a confidence that 
 Right. Yeah.
 
 [00:31:55] Adam:  
-And I I. I mostly shoot what happened videos rather than how-to videos. But whenever I do do a how-to video, I feel a huge amount of pressure.
+And I mostly shoot what happened videos rather than how-to videos. But whenever I do do a how-to video, I feel a huge amount of pressure.
 
 [00:32:06] Beverly:  
 Yeah.

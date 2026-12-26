@@ -32,7 +32,7 @@ And it's the end of the workday there. It's like six o'clock, five o'clock.
 Yes, exactly. It's six o'clock. It's almost the end of my workday, but I think I will keep going a little longer because I had a fantastic workday, and I don't want it to end.
 
 [00:00:26] Adam:  
-Oh, okay. So we I I participated a little bit in an amazing thing you did last week for Lenovo called for all of us Fridays, where you built a steel wool powered Catherine wheel, spraying sparks 30 meters into the German sky last last Friday.
+Oh, okay. So we I participated a little bit in an amazing thing you did last week for Lenovo called for all of us Fridays, where you built a steel wool powered Catherine wheel, spraying sparks 30 meters into the German sky last last Friday.
 
 [00:00:47] Laura:  
 It was fantastic. Yeah, I was asked to build something spectacular, and my neighbor is a scrap scrapyard guy, so he brought me a huge motor a couple weeks ago. And I wanted to do something with this motor. It has 2.8 horsepower, so it's like three phase. It's very, very powerful, very, very awesome. And then I played around with lights and fire and all these things. And eventually, I remembered that if you put steel wool on fire and you spin it around, or you expose it to oxygen, it just sparks and lights up like crazy. So I basically built this huge propeller for the motor that has a big cage that I could pack with probably half a kilo of steel wool, and then spin it around. And it was more impressive and intense than I anticipated. To be honest.
@@ -170,7 +170,7 @@ Yeah, but I I work with Festool, and they have the Systainers, and they have the
 Totally checks out.
 
 [00:10:13] Laura:  
-It just, it was such a good information for me to understand that I can't deal with preset colors. I I cannot. I I don't know. I just can't understand the different color codes. I need to make my own. That was a big understanding for me.
+It just, it was such a good information for me to understand that I can't deal with preset colors. I I cannot. I don't know. I just can't understand the different color codes. I need to make my own. That was a big understanding for me.
 
 [00:10:28] Adam:  
 I totally get that, and there's a way in which for us as makers, figuring out your point of view, like we're always looking at a piece of furniture and wondering, oh, what's my point of view on this thing that I'm making? But equally importantly, there's a point of view in process and organization. Yeah. And when you come across one of those things of Oh, I can't deal with this.
@@ -374,7 +374,7 @@ We're here for you.
 It is just so important to stick to the stuff that you can work with, and that's something that I learned from you and also from Tom. You're so specific about certain things. No, it has to be this pencil. I can only work with this pencil. And I always felt like there are certain things that I need to have in order to do my job good. But expressing these things when working in teams, I also always felt like a diva. But it is - it's not like I'm asking for 100 white roses. I just need this certain kind of gaffer's tape. Otherwise, it won't look the way I want it to look. So being okay with being very specific, like the Paper Mate pencils, you are a big fan of those too, right? I need to have them. Otherwise, I can't write.
 
 [00:25:35] Adam:  
-I, I'm totally there with you. I, people keep sending me beautiful mechanical pencils.
+I'm totally there with you. I, people keep sending me beautiful mechanical pencils.
 
 [00:25:39] Laura:  
 No, I want them. Yeah, it's interesting.
@@ -530,7 +530,7 @@ Yes.
 Oh my! I want to live next door to you, Laura.
 
 [00:35:45] Laura:  
-Yeah, I I found the perfect. Did I mention that my neighbor is a scrap scrappy? So he drives by my shop with a truckload full of trash, quote unquote. Ah, it's so wonderful. That's all I want.
+Yeah, I found the perfect. Did I mention that my neighbor is a scrap scrappy? So he drives by my shop with a truckload full of trash, quote unquote. Ah, it's so wonderful. That's all I want.
 
 [00:35:59] Adam:  
 It's all you got. You got it. It's the brass ring.

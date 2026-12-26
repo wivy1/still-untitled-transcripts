@@ -182,7 +182,7 @@ Yeah,
 so so gorgeous. At 6 a.m. with raking sunlight across the valley, it was the perfect time.
 
 [00:06:02] Will:  
-Is the, I, I, I'm bad about my Shining stuff, but is the Overlook is actually there, right?
+Is the, I'm bad about my Shining stuff, but is the Overlook is actually there, right?
 
 [00:06:08] Adam:  
 So the Overlook is based on a couple of different hotels. The exterior is based on one. The interior is based on the Ahwahnee Hotel. But yes,
@@ -443,7 +443,7 @@ But that's and that's actually the thing. It's actually kind of something she sa
 Well, it sounds like you know when we talk about a thing like in and of itself, it's a not a magic show. It's a one man show.
 
 [00:12:17] Adam:  
-And many times, some of the most interesting explorations of an art form happened at its margins, and this is absolutely in that case. And she has it's a fascinating routine because she's a wonderful comedian. She really knows how to take a joke and set it up and deliver the punchline and nail it and move the audience around and all of that. But she also is an incredible storyteller with a really powerful and Upsetting story to tell, and it's an important story. And I, I found it. Some of the ways in which she tells that story involve repetitive, rhetorical phrases that feel quite mannerist, and yet they're super moving. So on an intellectual level, I'm like, I heard that already, and it's a little. And then just part of me, I'm just like, ugly crying.
+And many times, some of the most interesting explorations of an art form happened at its margins, and this is absolutely in that case. And she has it's a fascinating routine because she's a wonderful comedian. She really knows how to take a joke and set it up and deliver the punchline and nail it and move the audience around and all of that. But she also is an incredible storyteller with a really powerful and Upsetting story to tell, and it's an important story. And I found it. Some of the ways in which she tells that story involve repetitive, rhetorical phrases that feel quite mannerist, and yet they're super moving. So on an intellectual level, I'm like, I heard that already, and it's a little. And then just part of me, I'm just like, ugly crying.
 
 [00:13:04] Unknown speaker (Will or Norm):  
 I'll have to watch this.
@@ -500,7 +500,7 @@ Made by a master.
 [unclear: [Adam] Yeah. [Will] Yeah / [Will] Yeah. Yeah].
 
 [00:13:51] Will:  
-Like I, I watched that, and I was like, okay, this is a movie that literally wouldn't have been able to be made if Spielberg hadn't been attached to it.
+Like I watched that, and I was like, okay, this is a movie that literally wouldn't have been able to be made if Spielberg hadn't been attached to it.
 
 [00:13:56] Adam:  
 Well, and this is the thing: It's like, even if you don't like, but even Spielberg's, even the movies of Spielberg's that I don't like are masterpiece, are masterfully put together, like Soderbergh, like Michael Mann.
@@ -563,7 +563,7 @@ That they came out within three months of each other. Three months.
 Yeah,
 
 [00:16:21] Will:  
-and so so I came like I saw
+and so I came like I saw
 
 [00:16:23] Adam:  
 So important for two so totally different reasons.
@@ -644,7 +644,7 @@ Amazing.
 And I was just I saw it and I was like, what the hell did I just like?
 
 [00:18:25] Adam:  
-So so I have a specific moment of Akira in which I realized that all the rules were gone.
+So I have a specific moment of Akira in which I realized that all the rules were gone.
 
 [00:18:32] Will:  
 Okay.
@@ -785,7 +785,7 @@ Okay, I was going to say, make if you have time, you should make sure you go bec
 I can't wait.
 
 [00:23:08] Will:  
-I can't wait. And they're so private and so like we tried to get into see Laika years and years ago and just yeah, like they they just don't. I mean, a they're working all the time and and but b
+I can't wait. And they're so private and so like we tried to get into see Laika years and years ago and just yeah, like they just don't. I mean, a they're working all the time and but b
 
 [00:23:18] Adam:  
 I can't wait.
@@ -794,13 +794,13 @@ I can't wait.
 the fact that they're bringing their stuff down there to show off is rad.
 
 [00:23:22] Adam:  
-So so before I want to talk about one I want to talk about Comic Con because we're going to release a bunch of stuff at my panel at Comic Con and there's a bunch of stuff going on. But before that, I wanted to mention that last week, yeah, a week ago I released a new set of products on AdamSavage.com.
+So before I want to talk about one I want to talk about Comic Con because we're going to release a bunch of stuff at my panel at Comic Con and there's a bunch of stuff going on. But before that, I wanted to mention that last week, yeah, a week ago I released a new set of products on AdamSavage.com.
 
 [00:23:41] Norm:  
 Yeah,
 
 [00:23:41] Adam:  
-I released new black versions of the EDC one sailcloth bag. I released a new smaller and less expensive version called the EDC two in white recycled upcycled sailcloth. I released some patches for specific use cases for the bag. Whether you're a writer or a painter or a coder, actually, I don't have a coding patch. And I, I took a.
+I released new black versions of the EDC one sailcloth bag. I released a new smaller and less expensive version called the EDC two in white recycled upcycled sailcloth. I released some patches for specific use cases for the bag. Whether you're a writer or a painter or a coder, actually, I don't have a coding patch. And I took a.
 
 [00:24:04] Will:  
 What's the coding one? Just like some brackets.
@@ -824,7 +824,7 @@ No, I know.
 I the iconographic visual of a keyboard.
 
 [00:24:39] Adam:  
-I don't think that well. So I think that a keyboard and a cup of coffee tells the story in a way that I I don't know, that maybe that's maybe I'm overgeneralizing.
+I don't think that well. So I think that a keyboard and a cup of coffee tells the story in a way that I don't know, that maybe that's maybe I'm overgeneralizing.
 
 [00:24:48] Will:  
 You're doing the model makers' read for programmers.
@@ -944,7 +944,7 @@ And I buy his books because I want him to keep writing new books.
 Yeah,
 
 [00:29:34] Will:  
-and because I like I like supporting the artists whose work I, I enjoy.
+and because I like I like supporting the artists whose work I enjoy.
 
 [00:29:39] Adam:  
 Second question.
@@ -974,19 +974,19 @@ Yeah,
 but what should I charge for the PDF?
 
 [00:30:04] Will:  
-Well, so so you're what you're doing is you're charging for the plans. Does that money go to you, or is that like between because like there's a whole raft of people that are working on this project?
+Well, so you're what you're doing is you're charging for the plans. Does that money go to you, or is that like between because like there's a whole raft of people that are working on this project?
 
 [00:30:13] Adam:  
-It's it it basically is the profit that both Marcos Mafia and I make on those plans.
+It's it basically is the profit that both Marcos Mafia and I make on those plans.
 
 [00:30:18] Will:  
-Okay, so that means it's supporting the people that are yeah. Okay, I I mean I feel like that's a fair price. A $15 for plans. I I bought, well, like I just I'm about to spend way more money than that on plans for a playhouse for my kid.
+Okay, so that means it's supporting the people that are yeah. Okay, I mean I feel like that's a fair price. A $15 for plans. I bought, well, like I just I'm about to spend way more money than that on plans for a playhouse for my kid.
 
 [00:30:31] Adam:  
 Less than a standard retail split for that in order because 15 was the number I wanted to hit. I didn't want to go to I didn't want to go higher.
 
 [00:30:37] Will:  
-Yeah. Okay. So so then in that case, like that seems like a fair price. I would say. I mean, there's a bunch of ways you could do the plans. You could put the plans up and just say, " Hey, you know, we're going to charge you five, 10, whatever,
+Yeah. Okay. So then in that case, like that seems like a fair price. I would say. I mean, there's a bunch of ways you could do the plans. You could put the plans up and just say, " Hey, you know, we're going to charge you five, 10, whatever,
 
 [00:30:48] Adam:  
 right?
@@ -1034,13 +1034,13 @@ I mean, yeah, and one of the ways you kind of ensure that is by having life-size
 Here's one other last question: Is, uh, no, no, I think that's it.
 
 [00:32:11] Will:  
-Maybe, maybe you, maybe you put maybe instead of saying, " Hey, make click, click this donate donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you you see the product of this thing
+Maybe, maybe you, maybe you put maybe instead of saying, " Hey, make click, click this donate donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
 
 [00:32:32] Adam:  
 and make that part of the transaction. I'd rather it be voluntary.
 
 [00:32:35] Will:  
-Well, I I think it's always voluntary.
+Well, I think it's always voluntary.
 
 [00:32:37] Norm:  
 Right, right. That's the customer service thing. I went to the Natural History Museum and the Brooklyn Museum when I was in New York, and those are both optional. You pay what you think it's worth to you, but you don't just walk in. You still have to wait in line and go up to a counter, and the person says, " How much would you like to donate?" And if you ask them how much do people usually donate, they don't answer. They say, " How much is it worth to you? How much time you think you'll spend here?" You have to think about it, and then and look the person in the eye.
@@ -1064,7 +1064,7 @@ I love that plan so much.
 The that's funny. I didn't realize. I remember going to the Natural History Museum. I didn't remember doing that. That's oh yeah, like I I that's nice because then people who can't afford as much can go as opposed to like our San Francisco museums where everything is really really expensive everywhere you go. So anyway, okay.
 
 [00:33:36] Adam:  
-I sort of gravitate. I think about when I see a digital download that I feel is too much money because there's a lot on Etsy. I come across them all the time and some of them are reasonable. Some of them I feel are can be unreasonable. I think I have in my head an idea for a price. I think we will make a PDF available. I appreciate talking through this with you guys because it literally has been like we've been inundated with emails asking about this, and I really, it's been necessary to address it, even within all the melee of what's been going on. And I was literally kind of like lying awake last night trying to figure out how to solve this. But I I I think that making the PDF available is like I want more people to try sewing.
+I sort of gravitate. I think about when I see a digital download that I feel is too much money because there's a lot on Etsy. I come across them all the time and some of them are reasonable. Some of them I feel are can be unreasonable. I think I have in my head an idea for a price. I think we will make a PDF available. I appreciate talking through this with you guys because it literally has been like we've been inundated with emails asking about this, and I really, it's been necessary to address it, even within all the melee of what's been going on. And I was literally kind of like lying awake last night trying to figure out how to solve this. But I think that making the PDF available is like I want more people to try sewing.
 
 [00:34:20] Unknown speaker, Will or Norm:  
 Yeah,
@@ -1181,7 +1181,7 @@ a waddle of Totoro, Totoro. Yeah,
 but that doesn't include the emotional aspect of what it means to see. When I was walking by Byrite Ice Cream as Totoro two years ago on Halloween, the guy behind the counter lost his freaking mind.
 
 [00:36:38] Will:  
-Oh, I can't. I. I would love I on Halloween or something like when they're doing the they're doing a screening of Totoro at at they do it every summer
+Oh, I can't. I. I would love I on Halloween or something like when they're doing the they're doing a screening of Totoro at they do it every summer
 
 [00:36:49] Adam:  
 yeah
@@ -1349,7 +1349,7 @@ Yeah. And I'm bringing the Onewheel XR. I plan to explore San Diego a little mor
 real slowly, in a massive crowd of people.
 
 [00:40:14] Adam:  
-Did Did you see my tweet? I wore out the XR for the first time this weekend on Saturday. I did a 16 mile trip.
+Did you see my tweet? I wore out the XR for the first time this weekend on Saturday. I did a 16 mile trip.
 
 [00:40:21] Unknown speaker (Norm or Adam):  
 Wow!

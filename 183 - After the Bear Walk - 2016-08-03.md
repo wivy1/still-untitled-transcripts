@@ -98,7 +98,7 @@ Probably since the Whiskey Media days, because I don't think I went back then.
 And did you follow it at all?
 
 [00:02:39] Will:  
-So so the last three weeks, I was on an East Coast trip. I had to go for business.
+So the last three weeks, I was on an East Coast trip. I had to go for business.
 
 [00:02:39] Norm:  
 Three weeks.
@@ -137,7 +137,7 @@ life was cheap.
 In company, right, right, in the '60s and '70s, companies would sell like just like you could buy your house in a box. They would sell your playground in a box to counties and small cities, and they would be incredible. That whole futuristic age, giant robots that kids would climb on, and
 
 [00:03:47] Adam:  
-we we they they built one in my hometown in I think 1984, and it was all out of recycled lumber, and it was all bolted together, and it was really elaborate. Isn't
+we they built one in my hometown in I think 1984, and it was all out of recycled lumber, and it was all bolted together, and it was really elaborate. Isn't
 
 [00:03:56] Will:  
 truck tires?
@@ -170,7 +170,7 @@ playgrounds of today, I think, are probably better designed and probably more in
 don't know that they're more fun.
 
 [00:04:36] Norm:  
-I think they lack the imagination that the the playgrounds of old gave you, like the the spaceships and the airplanes that you climb in
+I think they lack the imagination that the playgrounds of old gave you, like the spaceships and the airplanes that you climb in
 
 [00:04:45] Adam:  
 a metal frame.
@@ -347,7 +347,7 @@ And his feet, his leathery feet, really captured me, and that's what started me 
 Did you take a picture of that photo?
 
 [00:09:05] Adam:  
-I will, and I'll get it to you because I I have them on my computer.
+I will, and I'll get it to you because I have them on my computer.
 
 [00:09:05] Norm:  
 Great, great, great.
@@ -683,7 +683,7 @@ Gal Gadot,
 the actress, yes,
 
 [00:16:09] Adam:  
-beautiful, really, really, and she's got a kind of a right mix of innocence and badassery that I I thought was pretty impressive.
+beautiful, really, really, and she's got a kind of a right mix of innocence and badassery that I thought was pretty impressive.
 
 [00:16:17] Norm:  
 It's going to be a movie that I think will compare well to Thor, which was another you know fish out of water story, except on a much bigger scale. So Thor was like nice little comedic moments because he's a fish out of water. They built that whole Arizona town
@@ -962,7 +962,7 @@ It's like it's the set design and the art design and all that on that movie is u
 All the clips I've seen, I really like him. I mean, look, he's a terrific actor.
 
 [00:23:46] Will:  
-Like I, I look at that and think that they're doing the same thing they did with the MCU Marvel Cinematic Universe, where they're saying, " Look, here is a different set of rules. Batman uses guns here. You know, his parents clearly didn't get killed by yeah. Like, there’s a bunch of stuff going on.
+Like I look at that and think that they're doing the same thing they did with the MCU Marvel Cinematic Universe, where they're saying, " Look, here is a different set of rules. Batman uses guns here. You know, his parents clearly didn't get killed by yeah. Like, there’s a bunch of stuff going on.
 
 [00:23:59] Norm:  
 It’s an old, bitter Batman, so he's Oh.
@@ -1043,7 +1043,7 @@ Outdoor IMAX with the entire cast came out to be interviewed. Conan O'Brien host
 Oh my God.
 
 [00:24:40] Adam:  
-Michael Giacchino's unbelievably beautiful score. It was. It was a wonderful, wonderful evening out. We actually sat. It was it was very bittersweet. We sat behind Anton Yelchin's parents, his family. They were really solid unit. And J. J. Abrams gave a very, very beautiful and loving tribute to Anton. We took a moment of silence that was intense, right? I mean, because it was important to remember that, like as J. J. said, someone's missing, and let's take a moment to to think about that.
+Michael Giacchino's unbelievably beautiful score. It was. It was a wonderful, wonderful evening out. We actually sat. It was it was very bittersweet. We sat behind Anton Yelchin's parents, his family. They were really solid unit. And J. J. Abrams gave a very, very beautiful and loving tribute to Anton. We took a moment of silence that was intense, right? I mean, because it was important to remember that, like as J. J. said, someone's missing, and let's take a moment to think about that.
 
 [00:25:38] Norm:  
 Well, have you seen the movie?
@@ -1103,7 +1103,7 @@ Wow! I just like he did the score for Inside Out, which is I think my favorite s
 Well, and John Landis is John Landis says the Incredibles is the best James Bond score that's ever been
 
 [00:28:02] Will:  
-Oh my God, it’s so good. It's and and Zootopia. If you've not heard the Zootopia score, it's it's just outstanding.
+Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia score, it's it's just outstanding.
 
 [00:28:10] Norm:  
 [unclear: Also / Did you use Zootopia also]?
@@ -1151,13 +1151,13 @@ Yeah. She had some really good questions for Jay Justice and for the audience.
 She really did.
 
 [00:29:57] Adam:  
-Yeah, she really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? where they Venn, as it were, and that was great. I saw the sorry. The other thing I got excited about was I saw Neil Gaiman. Who's a friend? And I saw him on the carpet at at the EW party with his entire American Gods cast.
+Yeah, she really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? where they Venn, as it were, and that was great. I saw the sorry. The other thing I got excited about was I saw Neil Gaiman. Who's a friend? And I saw him on the carpet at the EW party with his entire American Gods cast.
 
 [00:30:24] Will:  
 Oh my god!
 
 [00:30:25] Adam:  
-And Michael Green, who's one of the, is the writer of that, also wrote the new Blade Runner film. So he introduced himself to me on the carpet, and I I couldn't get any, I couldn't get a single fact out of him.
+And Michael Green, who's one of the, is the writer of that, also wrote the new Blade Runner film. So he introduced himself to me on the carpet, and I couldn't get any, I couldn't get a single fact out of him.
 
 [00:30:36] Will:  
 I have you read American Gods, Norm?
@@ -1310,7 +1310,7 @@ It's a big book, better better make it two.
 And the other thing we want to talk about next time you're here is Stranger Things.
 
 [00:32:39] Will:  
-Well, but next time we're here is probably going to be in about five minutes now for us. Next week, So, so, three two weeks from now we'll talk about Stranger Things.
+Well, but next time we're here is probably going to be in about five minutes now for us. Next week, So, three two weeks from now we'll talk about Stranger Things.
 
 [00:32:45] Adam:  
 Stranger Things, yeah, because I'm super excited. I just finished it. Your two episodes in right now.

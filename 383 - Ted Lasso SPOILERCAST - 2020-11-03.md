@@ -110,7 +110,7 @@ Well, and more than that, like the hour long shows, I find a lot of I find there
 that's like mostly Netflix shows, right?
 
 [00:06:22] Norm:  
-yeah totally Netflix they they're on that model one they want you to start and watch 80% 80% plus of the season in one go but this isn't the type of show to watch day by day or week by week because there's a water cooler moment because there's plot points to digest this is purely it's like a pie you know delicious cake a baked good where I'm savoring a slice and like trying to eat smaller slices of it as I get closer to the end so that there will still be some left
+yeah totally Netflix they're on that model one they want you to start and watch 80% 80% plus of the season in one go but this isn't the type of show to watch day by day or week by week because there's a water cooler moment because there's plot points to digest this is purely it's like a pie you know delicious cake a baked good where I'm savoring a slice and like trying to eat smaller slices of it as I get closer to the end so that there will still be some left
 
 [00:06:54] Adam:  
 so let me tell you I'm now three quarters of the way through it again. We watched two episodes the other night. I skipped episode one. I just I didn't feel like I needed it. We watched two, three, four, and five. Yeah, I think we're now on episode six. So before we get to the spoilers, and by the way, watching it again, totally great. Like nothing about it feels slow or grindy. It's like we're starting to. And when we get to spoilers, I'm looking forward to talking, unpacking some of the really amazing interpersonal dynamics they've written in. But I'm curious because I had a very specific reaction to it. Did either of you guys get weepy watching any of the episodes?
@@ -224,7 +224,7 @@ I thought, do you have to have a special permit to have a seven year old on set 
 The character is Roy Kent.
 
 [00:15:38] Adam:  
-Roy Kent. Roy Kent is like he is the Americans' platonic like perception of what the kind of like fighting around the world British soccer player is, right? Like he's just like he's always looking out from under the hood of his eyes, is like a raptor. He's got this stance that is always kind of like leaning forward a little bit, like he's just like ready to throw a punch. But he turns out to be he's the captain of the team, and he turns out to be Ted Lasso's linchpin. And the first moment that made me cry in the show is Ted and his his coach Beard, his right hand show up. They're learning about the team, and Ted finally starts winding up Roy Kent. And Coach Beard says, " Why are you winding him up?" And he says, " The first domino of this team has to fall inside that man's heart. If we're going to make it impact, the first domino on this team's got to fall right inside that man's heart." And like. I paused and turned to my wife, and I was like, " That's one of the loveliest things I've ever seen."
+Roy Kent. Roy Kent is like he is the Americans' platonic like perception of what the kind of like fighting around the world British soccer player is, right? Like he's just like he's always looking out from under the hood of his eyes, is like a raptor. He's got this stance that is always kind of like leaning forward a little bit, like he's just like ready to throw a punch. But he turns out to be he's the captain of the team, and he turns out to be Ted Lasso's linchpin. And the first moment that made me cry in the show is Ted and his coach Beard, his right hand show up. They're learning about the team, and Ted finally starts winding up Roy Kent. And Coach Beard says, " Why are you winding him up?" And he says, " The first domino of this team has to fall inside that man's heart. If we're going to make it impact, the first domino on this team's got to fall right inside that man's heart." And like. I paused and turned to my wife, and I was like, " That's one of the loveliest things I've ever seen."
 
 [00:16:44] Joey:  
 Yeah, I think he's one of the first to actually. He's the most of the kind of the slow burn into becoming a good dude. Like you see him stepping up for his his his teammates who are being bullied, kind of being the voice of Ted Lasso, even though he doesn't want to, knowing that it's the right thing to do and kind of helping move his team in the right direction. Yeah, he's a pretty amazing character.
@@ -398,7 +398,7 @@ Yep, yep. And actually, so there is this other thing which is you get to watch R
 And also, I mean, we haven't talked about it at all, but Ted's Ted's personal life, what Ted's going through, right? Like, there is no solution to that problem, and we have to like, you have to like, he has to come to terms with that. They're like, he can't fix this thing, even though you know he's trying to give her the space by going to. Where he's at her coming up, like at some point, it was heartbreaking for me just watching this, like him realize this isn't this is over, and I can't do anything about this, and it's unhealthy to try at this point.
 
 [00:31:37] Adam:  
-It is that is a really intense thing to witness his his emotional landscape. Again, he is not a he's not perfect in any by any metric by any stretch of the imagination, but he's also okay with himself in a way that I have met few people who are that okay with themselves. You know,
+It is that is a really intense thing to witness his emotional landscape. Again, he is not a he's not perfect in any by any metric by any stretch of the imagination, but he's also okay with himself in a way that I have met few people who are that okay with themselves. You know,
 
 [00:31:53] Joey:  
 yeah, having that dinner with the reporter, or like just spending the day with the reporter, like he's like just embodiment of what the entire country thinks of him when all these people, and he's just he's okay, just like going to the dinner and saying, hey, the waiter at this restaurant, you should meet this guy. You two are great guys. You be friends. Like, wow, what a,
@@ -431,13 +431,13 @@ But it also gives Ted a chance to tell Jamie, " Nice work on passing the ball be
 character. [Bro, unclear] is a character.
 
 [00:34:06] Joey:  
-Yeah. I mean, it says something about his his coaching as it his coaching as like transcended just his team, right? It's like he's inflicted something in this character in his own character for him to go on and succeed in ways.
+Yeah. I mean, it says something about his coaching as it his coaching as like transcended just his team, right? It's like he's inflicted something in this character in his own character for him to go on and succeed in ways.
 
 [00:34:20] Adam:  
 What he says to the reporter, he says, " My goal here is to make each of these young men the best versions of themselves, both on and off the court." And he really one of the things that's remarkable to watch with Sudeikis as he as I watch the show a second time is how much this kind of Gee Willikers mask he wears is belied by this sort of incredible watchfulness in his eyes, scene after scene. And when people say things that are surprising or awful to each other, you watch him just like he'll just blink a little bit and show you he's taking in this weird thing. And later on, he's going to respond to it, but Sudeikis is doing all this great subtle stuff.
 
 [00:35:04] Norm:  
-Yeah, it speaks to the confidence in the showrunners also, where they can really slow play their ending. It ends with so many hanging threads where they they're basically really confident they're going to. Be able to extend the story, right? Like very, it could very have been easy, easily have been their victory have been like not being relegated. They don't necessarily win the game, but they ended that tie, and you almost end there. But the
+Yeah, it speaks to the confidence in the showrunners also, where they can really slow play their ending. It ends with so many hanging threads where they're basically really confident they're going to. Be able to extend the story, right? Like very, it could very have been easy, easily have been their victory have been like not being relegated. They don't necessarily win the game, but they ended that tie, and you almost end there. But the
 
 [00:35:26] Joey:  
 There's ties in soccer.

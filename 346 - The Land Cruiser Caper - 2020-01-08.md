@@ -1526,7 +1526,7 @@ I thought it was very cool, much like Ad Astra. Like looking at Brad Pitt is ver
 It's very relaxing. I think we all can agree.
 
 [00:36:08] Will:  
-Just like man, he looks a little bit older, but wow, it's like he's Clooneying at a really high level. He's so pretty. So, but I I don't. Like it feels like a really odd story to do the Inglourious Basterds treatment on, and alt history, a thing that happened. Like I don't understand why that story had to be. I knew I I love that Tarantino went and made a movie set in the '70s that he shot like a movie made in the '70s.
+Just like man, he looks a little bit older, but wow, it's like he's Clooneying at a really high level. He's so pretty. So, but I don't. Like it feels like a really odd story to do the Inglourious Basterds treatment on, and alt history, a thing that happened. Like I don't understand why that story had to be. I knew I love that Tarantino went and made a movie set in the '70s that he shot like a movie made in the '70s.
 
 [00:36:38] Adam:  
 I totally agree with that.
@@ -1562,7 +1562,7 @@ I
 And this is a really specific thing. It just it made me feel strange. I got what he was like. I've read interviews with Tarantino about how he was attempting to establish Cliff Booth's character. And by the way, Cliff Booth, one of the greatest names that's ever been come up with, but. It still that scene made me feel really sad.
 
 [00:38:18] Will:  
-He seemed it like it was especially sad to take somebody who was was very much in the kind of John Wayne shitty older area era of Hollywood, misogynist, racist. Generally, like great actor, not a great guy.
+He seemed it like it was especially sad to take somebody who was very much in the kind of John Wayne shitty older area era of Hollywood, misogynist, racist. Generally, like great actor, not a great guy.
 
 [00:38:32] Adam:  
 Yeah,
@@ -1580,7 +1580,7 @@ played by Leonardo DiCaprio was very much in the John Wayne school of Western ac
 right?
 
 [00:38:50] Will:  
-And and to have him come in or his proxy come in and and make Bruce Lee seem like a chump was profoundly uncool.
+And to have him come in or his proxy come in and make Bruce Lee seem like a chump was profoundly uncool.
 
 [00:38:59] Adam:  
 Totally,
@@ -1853,7 +1853,7 @@ I agree.
 in a way that you can't. I mean, I don't think Disney would allow a an episode nine to.
 
 [00:45:52] Will:  
-So I think the difference between Star Wars and Marvel for Disney is that they they'd make enough stuff with Marvel that they let people do that stuff. Like with if you look at Thor Ragnarok and Guardians two, there is a lot of very self aware humor in there that that they're clearly making a comic book movie and they're aware of it. And I feel like Star Wars doesn't get the freedom to do that because they only do one movie a year.
+So I think the difference between Star Wars and Marvel for Disney is that they'd make enough stuff with Marvel that they let people do that stuff. Like with if you look at Thor Ragnarok and Guardians two, there is a lot of very self aware humor in there that that they're clearly making a comic book movie and they're aware of it. And I feel like Star Wars doesn't get the freedom to do that because they only do one movie a year.
 
 [00:46:13] Adam:  
 But yeah, but I also think that it's a. I think that it speaks to a deep philosophy about what's important about filmmaking because I think that the I think it's really clear that the big successes within the MCU are often attributable to the specific visions of each of the directors in those seats. Whether it's the Russo brothers or Taika Waititi or

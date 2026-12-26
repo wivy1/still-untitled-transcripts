@@ -257,10 +257,10 @@ You do?
 also can’t ride skateboards, but that felt like the future.
 
 [00:08:13] Adam:  
-We gotta, I gotta get, I I gotta try one of those.
+We gotta, I gotta get, I gotta try one of those.
 
 [00:08:15] Will:  
-So so the thing that I was bummed about that though is you use a remote control to control speed, so you have like a thing in your hand,
+So the thing that I was bummed about that though is you use a remote control to control speed, so you have like a thing in your hand,
 
 [00:08:15] Adam:  
 right?
@@ -392,7 +392,7 @@ Other people's reaction.
 That's what I see. That's the thing. I can't ride it in public because it really is like it's [unclear: over/overly,] over the top. Look at me.
 
 [00:11:00] Will:  
-Well, so so like riding around.
+Well, so like riding around.
 
 [00:11:01] Norm:  
 Last thing you need.
@@ -476,7 +476,7 @@ Yes. Well, well. I know. I have an email to the founder, and we'll get you.
 Let's let's get one over here. I’m gonna ride it around.
 
 [00:12:53] Will:  
-We we'll bring Jeremy over. We'll race. You guys can race.
+We'll bring Jeremy over. We'll race. You guys can race.
 
 [00:12:56] Adam:  
 That sounds fabulous.
@@ -671,7 +671,7 @@ Yes.
 Yeah, [unclear: uh,] No doubt. [unclear: Yeah./-]
 
 [00:16:45] Norm:  
-No doubt. And and maybe loosely based on, or just an institutionalized communicator.
+No doubt. And maybe loosely based on, or just an institutionalized communicator.
 
 [00:16:50] Will:  
 [unclear: Yeah,/It’s,] I mean, Neil deGrasse Tyson is the archetype that is that started with Carl Sagan, right? The science communicator.
@@ -806,7 +806,7 @@ Yeah,
 I, we're not at a point in real life where if that was happening, if the moon blew up and we had two years ago, I don't think we could do it.
 
 [00:22:04] Will:  
-We talked about it a little bit. I don't know if you listened to the podcast, but did you feel like I I really left the end of part one thinking that the effort to build the ark, the cloud ark, was a panacea to keep the people on the ground [unclear: um,/-] from revolting from to keep chaos at bay as long as possible.
+We talked about it a little bit. I don't know if you listened to the podcast, but did you feel like I really left the end of part one thinking that the effort to build the ark, the cloud ark, was a panacea to keep the people on the ground [unclear: um,/-] from revolting from to keep chaos at bay as long as possible.
 
 [00:22:22] Adam:  
 To give people something to do and to something to focus. on.
@@ -830,7 +830,7 @@ or everybody starts murdering everybody.
 So, without going to all the specific plot points, what were the things you liked and disliked about the third part of the book?
 
 [00:22:48] Will:  
-So, I thought that the third part of the book could have easily been an Arthur Clarke-style 2001 epilogue. At 5,000 years in the future, and then it [unclear: it/-] opens with a descendant of Dinah stepping out of the cradle onto the [unclear: the/-] new primordial Earth, and seeing a cheetah eat a lion or something, a lion eat a elk or something, and then close. I understand why he like. I think I I got the strong feeling reading the third part. I know a lot of people didn't like it. I got the strong feeling reading the third part that Neal Stephenson had a strong vision for what he wanted that to be.
+So, I thought that the third part of the book could have easily been an Arthur Clarke-style 2001 epilogue. At 5,000 years in the future, and then it [unclear: it/-] opens with a descendant of Dinah stepping out of the cradle onto the [unclear: the/-] new primordial Earth, and seeing a cheetah eat a lion or something, a lion eat a elk or something, and then close. I understand why he like. I think I got the strong feeling reading the third part. I know a lot of people didn't like it. I got the strong feeling reading the third part that Neal Stephenson had a strong vision for what he wanted that to be.
 
 [00:23:22] Adam:  
 Oh, I think so too. Especially when you read the interviews and see that, and we talked about this on the podcast that Neal had developed this as a video game, as a television series, as a film, and it was very. I think that when you talk about developing that stuff. There's a lot to develop in the first two parts, but the third is where I think a lot of his
@@ -887,10 +887,10 @@ Well, and then the hard drives start failing, and you know the nothing that we b
 I think it would be like a movie, you know, a three movie. But even as a movie, the tone and what the first two books you know is this combination of Interstellar and Gravity and The Martian. It's so tonally different than the third book. It's the third part of the book that to make that into some type of popular media would be very difficult.
 
 [00:26:40] Will:  
-Well, they even changed the. I mean, you have to, but that third book wouldn't have worked if he hadn't earned it with the first two parts. That's the thing. So like I I. I don't know. I would love to see more of the world of Seveneves. I
+Well, they even changed the. I mean, you have to, but that third book wouldn't have worked if he hadn't earned it with the first two parts. That's the thing. So like I don't know. I would love to see more of the world of Seveneves. I
 
 [00:26:51] Adam:  
-I would love to see. I'd love to see it as a TV series. I'd love to see it as a game. I recognize that it was stylistically radically different. I was I I wanted to know more about the art, like I've often said, that theater is the first art form that will survive an apocalypse. That will will come back after an apocalypse.
+I would love to see. I'd love to see it as a TV series. I'd love to see it as a game. I recognize that it was stylistically radically different. I was I wanted to know more about the art, like I've often said, that theater is the first art form that will survive an apocalypse. That will will come back after an apocalypse.
 
 [00:27:10] Will:  
 You've seen the Postman.
@@ -1148,7 +1148,7 @@ Oh, I haven’t seen that.
 The different aspects of the future looks like.
 
 [00:33:09] Will:  
-So, so the one thing that I thought was interesting that he didn't get into at all is the concept of a multi generation product project. Right. When you're talking about something that takes 5,000 years, you're looking at 50 or 60 generations or more
+So the one thing that I thought was interesting that he didn't get into at all is the concept of a multi generation product project. Right. When you're talking about something that takes 5,000 years, you're looking at 50 or 60 generations or more
 
 [00:33:22] Norm:  
 Right.
