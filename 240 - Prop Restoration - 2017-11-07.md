@@ -222,7 +222,7 @@ Episode URL: https://www.youtube.com/watch?v=eorK2QKIG38
 
 [00:13:25] Norm: why he remembers that
 
-[00:13:26] Tom Spina: exactly. Yeah, and just that's like there's no way to get that latex off without that's like a wax job.
+[00:13:26] Tom Spina: exactly. Yeah, and just that's like there's no way to get that latex off with that. That's like a wax job.
 
 [00:13:33] Adam: No, I've done that.
 

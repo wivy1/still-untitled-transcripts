@@ -70,7 +70,7 @@ Episode URL: https://www.youtube.com/watch?v=JIZ8c6mEa4Q
 
 [00:01:51] Norm: Wow.
 
-[00:01:51] Will: So yeah, like she's learning things and she's learning how to climb trees and all the stuff that city kids don't get to do.
+[00:01:51] Will: So yeah, like she's learning things and she's learning how to climb trees and all the stuff that city kids don't get to do so much.
 
 [00:02:15] Norm: They teach them tricks.
 

@@ -292,7 +292,7 @@ Episode URL: https://www.youtube.com/watch?v=N0HAUj41D9o
 
 [00:24:02] Will: Because didn't you go to Huntsville too?
 
-[00:24:05] Adam: Well, I went to Huntsville a couple years ago. We didn't play Huntsville this time. And it was amazing. Kjell Lindgren, astronaut Kjell Lindgren, took me around in the morning. I visited the neutral buoyancy lab. I watched an astronaut climbing into one of the new Z two suits, where you enter through the backpack.
+[00:24:05] Adam: Well, I went to Huntsville a couple years ago. We didn't want to play Huntsville this time. And it was amazing. Kjell Lindgren, astronaut Kjell Lindgren, took me around in the morning. I visited the neutral buoyancy lab. I watched an astronaut climbing into one of the new Z two suits, where you enter through the backpack.
 
 [00:24:25] Will: are these the skin ones or the hard shell ones?
 
