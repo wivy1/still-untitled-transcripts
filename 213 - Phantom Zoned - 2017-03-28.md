@@ -350,7 +350,7 @@ Yeah, I was astounded that they had a movie with that kind of budget, that that 
 If anything, I thought that several people in my party thought that that they did not explicate that section enough that they did not earn the leap from holding up cards to now we're conversing.
 
 [00:19:28] Norm:  
-It really was. They montage that, and then it went to exposition and telling you a lot of what you were supposed to understand about that language. But it's difficult. I don't know how they would have written that in that the revelation of understanding that language.
+It really was. They montaged that, and then it went to exposition and telling you a lot of what you were supposed to understand about that language. But it's difficult. I don't know how they would have written that in that the revelation of understanding that language.
 
 [00:19:43] Will:  
 Well, I mean, I took that to mean that there wasn't supposed to be that there was no revelatory moment. It was just a lot of hard work over a long period of time.

@@ -446,7 +446,7 @@ So I have three tips for those people who do that. Yeah,
 Because you’ve been on both sides.
 
 [00:10:53] Norm:  
-Yeah, if you're going to take a, if you're there and you want a photo, some I know the. Feeling is if you don't get the photo, you're going to have a miss opportunity, and you know you're going to miss.
+Yeah, if you're going to take a, if you're there and you want a photo, some I know the. Feeling is if you don't get the photo, you're going to have a missed opportunity, and you know you're going to miss.
 
 [00:11:01] Adam:  
 Because I totally understand that.

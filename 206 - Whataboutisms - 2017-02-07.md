@@ -716,7 +716,7 @@ You could take an old episode and redub your voice on top.
 Yeah, so I've done that with my friend. We actually, this is a fun game. I can recommend it. We, my friend Daniel Beauchamp and I, used to watch Adventure Time episodes that we hadn't watched before without the audio, and we'd do our own voiceovers and improvise on top of it. It's trippy because even watching it with the voice, you have no idea what's going on. So without the audio, it's even more confusing, and it's really fun to. Yeah.
 
 [00:28:07] Adam:  
-Yeah, I bet.
+Yeah, I'll bet.
 
 [00:28:07] Simone:  
 Yeah, but um, yeah. So I'd done that, but I'd want to do an official voice, but now it's too late.

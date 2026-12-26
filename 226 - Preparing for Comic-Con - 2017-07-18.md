@@ -842,7 +842,7 @@ Just, just like that is a movie I could watch a scene dissection of almost every
 And strangely, I felt like a lot of the extra material stuff I saw about Kubo was unsatisfying because it didn't give me enough of that.
 
 [00:21:14] Will:  
-I like usually when I watch enough films, effects films at this point, and I know enough about how that stuff works,
+I like usually when I've watched enough films, effects films at this point, and I know enough about how that stuff works,
 
 [00:21:20] Adam:  
 yeah,

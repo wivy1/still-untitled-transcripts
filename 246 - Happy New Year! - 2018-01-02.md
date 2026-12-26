@@ -695,7 +695,7 @@ and Hawaii, right?
 Hawaii, yeah. So Payne is a. I kept watching downsizing, thinking, " Is this a Steven Soderbergh film? Because it felt just as deeply competent and like. I also I was going back and forth thinking, is is it that or is it a Spike Jonze film? Right, it could have been either one in terms of how. Yeah,
 
 [00:17:18] Norm:  
-I like both of those.
+I like both of those things.
 
 [00:17:19] Adam:  
 That's this intersection that we're talking about
