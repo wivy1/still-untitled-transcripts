@@ -872,7 +872,7 @@ Tinker Tailor Soldier
 Spy, both the television series on the BBC and the Gary Oldman reboot, both fantastic.
 
 [00:20:53] Will:  
-The movie that is a really rewards multiple viewings too.
+The movie really rewards multiple viewings too.
 
 [00:20:59] Adam:  
 Oh, does it really?
@@ -881,10 +881,10 @@ Oh, does it really?
 Oh, there's so much to unwrap in there when you start thinking about it.
 
 [00:21:02] Adam:  
-I want to see Benedict Cumberbatch in his first big breakout role. I mean, he'd had some small ones before that, but that was his. That was his
+I want to see Benedict Cumberbatch in his first big breakout role. I mean, he'd had some small ones before that, but that was his
 
 [00:21:09] Norm:  
-pre-Sherlock around the same time. Yeah, I think there's a definitely there's the fantasy of the world traveler, the loner, the world of espionage.
+pre-Sherlock around the same time. Yeah, I think definitely there's the fantasy of the world traveler, the loner, the world of espionage.
 
 [00:21:20] Adam:  
 Yeah,

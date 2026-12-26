@@ -344,7 +344,7 @@ When you're writing as a team it's like I read the books years ago, or at least 
 Yeah.
 
 [00:11:47] Will:  
-And they're really interesting because they mix. Well, I don't want. I don't want to talk. Let's talk about it in a generic. Let's do the thing we do with spoiler cast. We talk about it in a generic way, and then we'll spoil some stuff before the end of the show.
+And they're really interesting because they mix. Well, I don't want to talk. Let's talk about it in a generic. Let's do the thing we do with spoiler cast. We talk about it in a generic way, and then we'll spoil some stuff at the end of the show.
 
 [00:11:58] Adam:  
 They posit a future with a lot of how do I say this? They're very sophisticated in the way they plot forward the various natural consequences of various futures vectors
@@ -554,7 +554,7 @@ Like, and that's exactly it. I mean, that's the push pull, is the asteroid peopl
 And it's believable that you know they look the same with slight differences, but culturally and from what their sense of who they are, identity wise, is is not.
 
 [00:18:57] Adam:  
-So this is the biggest thing that I think is really exciting about it. Is its ambition is really high, and it seems to me right now on the basis of four episodes that. They are up to the challenge, and it's that's really exciting to me about television right now in general.
+So this is the biggest thing that I think is really exciting about it. Is its ambition is really high, and it seems to me right now on the basis of four episodes that. They are up to the challenge, and that's really exciting to me about television right now in general.
 
 [00:19:14] Will:  
 Oh yeah,

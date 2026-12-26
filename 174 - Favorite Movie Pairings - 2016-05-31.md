@@ -1154,7 +1154,7 @@ That’s awesome.
 A literal once in a lifetime kind of moment.
 
 [00:23:41] Will:  
-It was really cool to see the reaction of people to the even the small chunk of one that they had at Maker Faire.
+It was really cool to see the reaction of people to even the small chunk of one that they had at Maker Faire.
 
 [00:23:47] Adam:  
 Yeah,

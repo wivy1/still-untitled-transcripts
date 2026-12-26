@@ -1196,7 +1196,7 @@ Ooh.
 So you get it's multiple players reading it. The guy that does Shadow is incredible. It's wonderful. That's actually I went back and forth reading the book and listening to that cast.
 
 [00:31:02] Norm:  
-And I hear it's they cut out a lot of the just the they make it more like a theatrical reading, like a script reading, and a lot of the he said stuff like is taken out.
+And I hear they cut out a lot of the just the they make it more like a theatrical reading, like a script reading, and a lot of the he said stuff like is taken out.
 
 [00:31:13] Adam:  
 I think you might be right. I can't quite remember.
@@ -1208,7 +1208,7 @@ So it’s not unabridged. I don't know how I feel about that.
 It's not exactly abridged.
 
 [00:31:18] Adam:  
-It's not exactly abridged because all the description is there. There's just the. He said, " She said, 'That's gone.'
+It's not exactly abridged because all the description is there. There's just the "he said, she said," that's gone.
 
 [00:31:24] Norm:  
 Right? You know.
