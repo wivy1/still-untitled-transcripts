@@ -908,7 +908,7 @@ Wow.
 Yeah, I it was going on so long, I was like, looking, I'm like, we gotta. I think we have to go back out.
 
 [00:20:28] Will:  
-You have any more?
+Do you have any more bits?
 
 [00:20:29] Adam:  
 [unclear: We don’t have more / Where’s Jamie?] I went to Jamie's dressing room. Well, dude, we got to go back out, and he's like, " Why? Like they're clapping." Yep, we got to do a curtain call. What's a curtain call, dude? Follow me. We go back out. We walk out. Whoa! They go crazy. We bow. We say good night, and then it dies down.

@@ -398,7 +398,7 @@ Yes, well, they asked it on the website.
 Okay. [unclear: Don / Don’t]
 
 [00:14:43] Adam:  
-reading comments. How messed up is that?
+I'm reading comments. How messed up is that?
 
 [00:14:45] Will:  
 You shouldn't. The

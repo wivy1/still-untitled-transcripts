@@ -596,7 +596,7 @@ And so it's going to be steady even if you're walking down a very slight slight 
 Well, so on MythBusters, because MythBusters is broadcast in HD, we have a contractual requirement to have a certain amount of footage be in broadcast quality HD.
 
 [00:11:41] Will:  
-So that means 1080p and
+So that means 1080p and the same bit rate
 
 [00:11:42] Adam:  
 yes, but it means that everything we use falls into that category except for the GoPros.

@@ -977,7 +977,7 @@ I mean, unless they’re carrying iPads. I don't know. Yeah,
 I think my only problem structurally, and I love everything in this book, is I wish the third part was just a separate book that he didn't feel bound by the fact that he needed to put everything. in the third.
 
 [00:29:09] Adam:  
-Well, but I didn’t want to end.
+Well, but I didn’t want to end after the second part.
 
 [00:29:09] Will:  
 Yeah, you couldn’t have ended
