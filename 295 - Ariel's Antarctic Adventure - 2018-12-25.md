@@ -157,10 +157,10 @@ I mean, I have to imagine if a if you've been there for a while, new faces are r
 [00:10:33] Ariel:  
 Yeah, like so, this is really something no one can relate to except for myself. But when I was there, I was like, oh, it's like like getting to spend the night at NASA.
 
-[00:10:33] Will:  
+[00:10:42] Will:  
 Yeah.
 
-[00:10:33] Ariel:  
+[00:10:44] Ariel:  
 Like I mean, I don't know. It just felt like you get to be in this cool place where everyone is interesting and fascinating, and you're there 24/7, and yeah, you get to learn about all this amazing stuff. And this is from the scientists and you know the janitors alike, because there are a bunch of people there doing science, but there are a lot of people there just with interesting stories that are working on the wastewater plant or working in the new and not the nuclear power plant, the power plant. And you know people who are doing really interesting stuff, and I loved hearing stories about how people found their way to Antarctica, and you know it was a broad range.
 
 [00:11:22] Norm:  

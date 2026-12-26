@@ -217,10 +217,10 @@ It is
 [00:07:43] Kevin:  
 Right. So one of, but it's not just in the making world. My point was that even in like the world of science, like if I wanted to find out something very technical, what I look for is a journal club, and a journal club is informal groups of people in the technical world, scientists who share a paper. Every week, so one person decides that they're going to read this paper and they're going to report on that paper to all their other members of their journal club
 
-[00:07:43] Adam:  
+[00:08:12] Adam:  
 via YouTube.
 
-[00:07:43] Kevin:  
+[00:08:13] Kevin:  
 And they'll some of them are recording that on YouTube and putting it up. And so there's nothing better to have a paper explained than having somebody who's just read it try to explain it to all their peers.
 
 [00:08:23] Adam:  

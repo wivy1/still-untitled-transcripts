@@ -505,10 +505,10 @@ What?
 [00:18:15] Adam:  
 I'm not sure exactly how you. So, look when you make when you develop a TV show, one of the things that everyone hopes for is that your show gets syndicated. That's mostly in network television because you can make residuals. Another thing is to franchise your show. So Ricky Gervais came up with The Office in England. It ran in the United States, but it also runs in like I don't know eight or nine other countries. And Ricky gets paid an executive producer fee for every single episode in every single one of those countries. This is like how people like Dick Wolf have unbelievable gobs of money.
 
-[00:18:15] Norm:  
+[00:18:46] Norm:  
 Right.
 
-[00:18:15] Adam:  
+[00:18:47] Adam:  
 And when you develop a game show like Ninja Warrior, you want to be able to put it up in other countries. Apparently, they're now not waiting; they're just setting it up in one place and bringing in other countries of competitors and filming all at once.
 
 [00:19:02] Norm:  

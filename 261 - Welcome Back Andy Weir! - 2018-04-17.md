@@ -556,7 +556,7 @@ Here's the question: You were saying that you have a more difficult time because
 [00:17:34] Andy:  
 Mm-hmm.
 
-[00:17:34] Adam:  
+[00:17:51] Adam:  
 but I'm often surprised when movies bypass those and I don't care about them. We were just up in the green room, and I was I saw Mads Mikkelsen, who I'm a huge fan of, and I said, " You're my favorite Bond villain." And that's actually my favorite Bond movie, even though the poker in Casino Royale is abysmally terrible at poker. And I'm a poker player, so it should offend me to my core. And yet, I just don't care. Like I watch the movie, I'm like, Ah, this is great.
 
 [00:18:15] Norm:  

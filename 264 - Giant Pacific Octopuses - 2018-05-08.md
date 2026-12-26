@@ -145,10 +145,10 @@ well. And it's interesting because the two that you didn't have the AL seven. I 
 [00:03:13] Adam:  
 But the Gemini's are still very they're almost featureless in a way compared to the Mercury and the Apollo era suits, and that's kind of that's always been the thing that I found less fascinating about them. But now I've been starting to just I'm reading through Dressing for Altitude, that wonderful book. It's a book that's super expensive if you buy a print copy, which I did a few years ago. But you can also download a PDF of the entire book. It's for free.
 
-[00:03:13] Unknown speaker (Will or Norm):  
+[00:03:41] Unknown speaker (Will or Norm):  
 Oh wow!
 
-[00:03:13] Adam:  
+[00:03:42] Adam:  
 And it goes all the way from the very first pressure suits from high flying pilots like Wiley Post and the development of the David Clark Company and the U2 suit and pressure suits, and it's fascinating because the problems they had in the beginning of developing all this were the problems that they've had all the way through. Like they encountered the first problems they encountered, they still have.
 
 [00:04:02] Will:  
