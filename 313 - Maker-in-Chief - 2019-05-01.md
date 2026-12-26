@@ -169,10 +169,10 @@ But I mean like I remember there was a period where like look this book thing's 
 [00:02:28] Adam:  
 Yeah, so it's a long story which is not worth telling. But ultimately, I got down to the hard work of writing this book last in January, last January, and delivered the final manuscript. I think just before the end of 2018.
 
-[00:02:28] Will:  
+[00:02:48] Will:  
 Wow.
 
-[00:02:28] Adam:  
+[00:02:49] Adam:  
 It was a slog. It was really intense. I could not be happier. It's a very different book than I thought I was going to write. Even in the middle, I thought its structure would be. Different.
 
 [00:02:58] Will:  

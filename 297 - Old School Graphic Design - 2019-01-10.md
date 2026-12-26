@@ -133,7 +133,7 @@ a type of drawing I really excelled at in high school. I love to do still freeha
 [00:03:15] Unknown speaker (Will or Norm):  
 Yeah, yeah, yeah.
 
-[00:03:15] Adam:  
+[00:03:24] Adam:  
 And we were talking about the early days of graphic design because I learned graphic design in New York in the mid '80s. My first job was operating a stat camera, so when you wanted things blown up or reduced, Xerox machines didn't even do it back then.
 
 [00:03:43] Will:  

@@ -1348,7 +1348,7 @@ I and then the other thing was I felt like I didn't I had to go and look on IMDb
 [00:34:45] Adam:  
 Yeah.
 
-[00:34:45] Will:  
+[00:35:00] Will:  
 or Gordon Gordon Cooper, but he was Deke Slayton, right? And you pick that up throughout the thing, but it was a little bit it was a little bit unclear.
 
 [00:35:10] Norm:  

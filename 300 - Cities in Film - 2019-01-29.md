@@ -577,10 +577,10 @@ It does, but it does, but I mean, the American Office ended up working because i
 [00:20:10] Norm:  
 Right, the Jim Halpert, right, the character. I think you know the guy was hired because he look he could do the expressions that Martin Freeman could do looking at the camera. They did his hair exactly the same, but then it really became John Krasinski came into his own, right? And that's why Americans love the American version.
 
-[00:20:10] Adam:  
+[00:20:32] Adam:  
 Yeah,
 
-[00:20:10] Norm:  
+[00:20:32] Norm:  
 it's very different. Yeah, I think you're right. The type of humor, there's some stuff that like that plays overseas, maybe harder to watch here.
 
 [00:20:39] Adam:  
