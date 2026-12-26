@@ -1034,7 +1034,7 @@ Oh.
 Which neither of you watched it?
 
 [00:25:01] Norm:  
-I watched [unclear: season two / two seasons],
+I watched season two,
 
 [00:25:02] Will:  
 season one.

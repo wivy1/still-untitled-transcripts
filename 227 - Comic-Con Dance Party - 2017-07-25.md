@@ -647,7 +647,7 @@ Comic Con?
 It's a constant melee.
 
 [00:21:06] Norm:  
-Yeah, we're kind of in our own bubble of doing the things, doing the panels you're doing, seeing the things we do. I did some see some [unclear: posters / cool stuff] Do you have a chance to walk the floor a little bit?
+Yeah, we're kind of in our own bubble of doing the things, doing the panels you're doing, seeing the things we do. I did some cool stuff. Do you have a chance to walk the floor a little bit?
 
 [00:21:15] Adam:  
 No, no, I have not yet had a chance to walk the floor. That's where this may come in. My rocketeer helmet has in the past given me a casual walk around kind of ability.

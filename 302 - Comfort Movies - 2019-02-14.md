@@ -920,7 +920,7 @@ I mean, we kind of have we kind of get that with monster movies now, with your P
 I mean, it's. I remember a friend of mine talking about the original Men in Black. So the Men in Black series is a really interesting series because I happen to think the third movie in the series is the best one of the three by far.
 
 [00:27:23] Will:  
-Is that the one [unclear: time travel one with the Charles as / one with the Thanos as / one with Josh Brolin]?
+Is that the one with the Thanos as?
 
 [00:27:23] Adam:  
 Yes, yeah,

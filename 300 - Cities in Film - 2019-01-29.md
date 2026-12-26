@@ -935,7 +935,7 @@ Yeah, I think the book was so successful. Like some company did just just made t
 Yeah.
 
 [00:31:37] Norm:  
-[unclear: Version / For China], but I don't think it's the one we want. I don't think that movie that that book adapts well.
+Version, but I don't think it's the one we want. I don't think that movie that that book adapts well.
 
 [00:31:48] Adam:  
 I. A giant sprawling novels like that are. It's very difficult to boil them into a couple of hours or even three or four hours.

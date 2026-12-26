@@ -968,7 +968,7 @@ Christina.
 What's that?
 
 [00:26:12] Will:  
-[unclear: 'Not Elena Christensen' / 'Not Atlanta Christian'].
+'Not Elena Christensen'.
 
 [00:26:13] Adam:  
 And then, sorry, I'm. It's a Mike Binder film.

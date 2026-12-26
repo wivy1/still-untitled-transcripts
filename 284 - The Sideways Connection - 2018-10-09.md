@@ -200,7 +200,7 @@ I think it's less actual floor space than San Diego Convention Center, but same 
 And Javits is a gigantic convention center, but a Comic Con stretches it to its absolute limit.
 
 [00:09:50] Kishore:  
-But I tell you, the best part is I've made some. Poor choices as exiting San Diego Comic Con over the years, where it's like, am I going to go to that theme bar and get the [unclear: twenty dollars / 20, eight dollar] nachos that are like Firefly themed for no reason? But now, when you spill out of this con, you're in New York.
+But I tell you, the best part is I've made some. Poor choices as exiting San Diego Comic Con over the years, where it's like, am I going to go to that theme bar and get the twenty-dollar nachos that are like Firefly themed for no reason? But now, when you spill out of this con, you're in New York.
 
 [00:10:07] Adam:  
 Yeah, yeah, it’s totally true.

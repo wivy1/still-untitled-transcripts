@@ -332,7 +332,7 @@ I don't know that. I don't know whether San Francisco's on the. We're still rout
 the past, the
 
 [00:09:23] Adam:  
-[unclear: past year / successor] yeah. So the bus only on the last day, on the sixth day, can the buses drive long distances? Because they have to. There's all these rules about driving
+past year yeah. So the bus only on the last day, on the sixth day, can the buses drive long distances? Because they have to. There's all these rules about driving
 
 [00:09:32] Norm:  
 Rules of the road.
