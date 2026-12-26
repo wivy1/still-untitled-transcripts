@@ -29,7 +29,7 @@ This is the second take. I apologize.
 I can't work under these conditions. How are you guys doing today?
 
 [00:00:15] Norm:  
-We're doing doing well. Everyone's looking good. Will, you're in a new location per usual.
+We're doing well. Everyone's looking good. Will, you're in a new location per usual.
 
 [00:00:21] Adam:  
 You're in the hat shop.
@@ -50,7 +50,7 @@ I'm using real lenses.
 Oh man,
 
 [00:00:41] Norm:  
-yeah, yeah. Anyone can do it. It's not not that difficult. I mean, we're if we're going to be doing this a long time, might as well set up the gear to do it and look look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
+yeah, yeah. Anyone can do it. It's not not that difficult. I mean, we're if we're going to be doing this a long time, might as well set up the gear to do it and look good in the zooms. But if you're watching the video, Adam, you are not just wearing a maybe Savage Industry T-shirt or Tested T-shirt, but you're also wearing. Like an apron. What is that?
 
 [00:01:03] Adam:  
 I am. I started wearing it last week, and it's changed my life. I have like three aprons hanging behind the door in the bathroom, and I have never - Come on. All right. Maggie came by to say hi, and I've never been an apron wearer in a shop. I was back in ILM days. I had a Ben Davis that went down to the knee, you know, that buckled behind your legs, and I really liked that one. But for the most part, I haven't worn an apron forever. And then last week, I was noticing I was doing all this specific machining. I've been losing my calipers and losing my pen and my sharpie and stuff, and I pulled this one off, and I'm just loving wearing the apron, and I'm just wearing it all day long now. It feels great, and I take it off, and my pants aren't covered with dust, my pockets aren't filled with sawdust. It's delightful.
@@ -92,7 +92,7 @@ Well, and I've got this. It's funny that you say that because I've been doing so
 It's always interesting when something, your understanding of something that you're really familiar with, that fundamentally changes, which is doesn't happen that often.
 
 [00:04:26] Adam:  
-Well, so I mean, I used to talk about the. I've talked at length about the research process on MythBusters, where I would engage with some canon of material I had no idea about, and I would investigate it until I had a point of view. And the moment I had a point of view about it, then I had something to contribute, right? And that was that realizing that that's what was happening. Realizing that I was investigate going through the investigation until I had a point of view. Was a great feeling that moment at which a little flag pops up in the mailbox of your head and says, " There's a new message here." But I have rarely experienced a new point of view for something I have so much history with, and yet new usage, new new way of looking at it, and all of a sudden, it's like I went from digital calipers to dial calipers because I wanted to know which side of the line I was on. I wanted a more physical approach to the numbers that I was using.
+Well, so I mean, I used to talk about the. I've talked at length about the research process on MythBusters, where I would engage with some canon of material I had no idea about, and I would investigate it until I had a point of view. And the moment I had a point of view about it, then I had something to contribute, right? And that was that realizing that that's what was happening. Realizing that I was investigate going through the investigation until I had a point of view. Was a great feeling that moment at which a little flag pops up in the mailbox of your head and says, " There's a new message here." But I have rarely experienced a new point of view for something I have so much history with, and yet new usage, new way of looking at it, and all of a sudden, it's like I went from digital calipers to dial calipers because I wanted to know which side of the line I was on. I wanted a more physical approach to the numbers that I was using.
 
 [00:05:26] Norm:  
 It's really easy to get stuck in a workflow and take a process for granted because there's so many. Yeah, and once you're happy with something, you know, why bother changing it? But yeah, taking a step back is hard to do.
@@ -164,7 +164,7 @@ Wow,
 he's pretty old in North by Northwest.
 
 [00:07:30] Adam:  
-John Landis told told me that the old Hollywood stars like Cary Grant literally glowed like they had a light inside them. Like it was really like it was so. It there was such a aura around them, and I was like, " What about someone like Bill - George Clooney?" He was like, " Ha, no, Bill Clinton's the closest we got."
+John Landis told me that the old Hollywood stars like Cary Grant literally glowed like they had a light inside them. Like it was really like it was so. It there was such a aura around them, and I was like, " What about someone like Bill - George Clooney?" He was like, " Ha, no, Bill Clinton's the closest we got."
 
 [00:07:52] Norm:  
 And even though
@@ -416,7 +416,7 @@ Yes. So I didn't turn on subtitles. My favorite scene was the when Cary Grant co
 Yeah.
 
 [00:16:54] Will:  
-And they they're they've. They've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it's it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
+And they they're they've. They've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it's it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
 
 [00:17:35] Norm:  
 It's I Love Lucy, right?
@@ -455,7 +455,7 @@ to. Just rejected over and over again.
 Welcome to my world.
 
 [00:18:38] Norm:  
-It's also it's about journalism, and it's about the perception of the media, and it's funny when you when they're in the Hall of Justice, and all those other journalists are riffing with each other, and then the farce that becomes how they want to tell their angles for the story, right? Like that's something that even. 20 years ago would be difficult to understand, like how important it was for those those newspaper writers, like how they the story they told about a crime was how the entire city would understand it, and they were still writing clickbait.
+It's also it's about journalism, and it's about the perception of the media, and it's funny when you when they're in the Hall of Justice, and all those other journalists are riffing with each other, and then the farce that becomes how they want to tell their angles for the story, right? Like that's something that even. 20 years ago would be difficult to understand, like how important it was for those newspaper writers, like how they the story they told about a crime was how the entire city would understand it, and they were still writing clickbait.
 
 [00:19:14] Adam:  
 They totally were writing clickbait, and the film does not think much of journalists. In fact, it's opening salvo is that text that says, " Oh, this shouldn't." It literally is like wink, wink, wacka, wacka, telling you this has no resemblance to modern day reporters. Wink, wink.

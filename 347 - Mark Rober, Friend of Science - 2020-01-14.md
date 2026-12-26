@@ -62,7 +62,7 @@ Maybe we shouldn't say that. Yeah,
 I'm gonna. There'll be parts of this episode I'm going to bleep out. Names, locations,
 
 [00:01:05] Mark Rober:  
-which, which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back. and edit it.
+which by the way, this can I take a timeout to say? If I do say something and it's like I want to rephrase it, I can go back. and edit it.
 
 [00:01:11] Norm:  
 100%.
@@ -1199,7 +1199,7 @@ Oh, just like to decompress.
 I guess after the firehose of production when I finished MythBusters, Paget Brewster told me that I was going to become unhinged. She was like, I was on a show for six years, and when I stopped, like the whole world changed, and I wasn't ready for it. And so this is one production cycle, but. Still at the end of it, you're going to be like, so like plan a trip away somewhere or give yourself some time off.
 
 [00:37:35] Mark Rober:  
-Well, For MythBusters, then was it like how how how many months were you on and then off?
+Well, For MythBusters, then was it like how many months were you on and then off?
 
 [00:37:40] Norm:  
 It was just nonstop.

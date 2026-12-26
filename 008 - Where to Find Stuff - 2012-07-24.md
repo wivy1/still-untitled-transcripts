@@ -230,7 +230,7 @@ Well, we'll do that. Let's do a video. That'll be fun.
 I will totally do that.
 
 [00:08:19] Will:  
-And then, if you want to do stuff that maybe requires a little more chemistry, like vacuum forming and molding and making resins and stuff like that, like where where do you go for that kind of stuff?
+And then, if you want to do stuff that maybe requires a little more chemistry, like vacuum forming and molding and making resins and stuff like that, like where do you go for that kind of stuff?
 
 [00:08:28] Adam:  
 Well, so vacuum forming is a really tricky thing because it is the soul of the special effects industry. Everyone in special effects uses vacuum formers. I'm sorry, I'm a little hoarse.
@@ -452,7 +452,7 @@ There are hacker spaces and things like that, in most major cities now, at least
 Yeah.
 
 [00:17:51] Will:  
-That I'm aware of, where you can join, join, become a member. Whether it's something like TechShop, that's a real business, or just a maker space.
+That I'm aware of, where you can join, become a member. Whether it's something like TechShop, that's a real business, or just a maker space.
 
 [00:17:58] Adam:  
 And there was nothing like that when I was starting out. Yeah, I mean, we were just looking for garbage day in various neighborhoods and going to trash pick other people's electronics, hardware.

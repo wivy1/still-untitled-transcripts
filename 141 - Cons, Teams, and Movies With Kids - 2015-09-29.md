@@ -356,7 +356,7 @@ Marina. She was absolutely hilarious, lovely. Was introduced to me by Jonathan F
 Right.
 
 [00:09:39] Adam:  
-And he said, " This is Adam Savage from MythBusters," and she was like, " This can't be Adam Savage because this gentleman in front of me is very handsome." And I saw that exact bond between all those guys. Frakes, Frakes is just - I mean, they are a family, and you only need to spend a few minutes around Aaron Douglas to for him to talk about all of the cast members of BSG, what they went through. I mean, and Aaron has wonderful stories about really the cast helping Ron Moore to write their parts and story trajectories, and incredible. Like, if you have a favorite scene. Of real intense acting, and you bring it up to them, they'll have a story about it. Any of the cast members will. I mean, they have a bond and a real pride of that show. I mean, it's wonderful.
+And he said, " This is Adam Savage from MythBusters," and she was like, " This can't be Adam Savage because this gentleman in front of me is very handsome." And I saw that exact bond between all those guys. Frakes is just - I mean, they are a family, and you only need to spend a few minutes around Aaron Douglas to for him to talk about all of the cast members of BSG, what they went through. I mean, and Aaron has wonderful stories about really the cast helping Ron Moore to write their parts and story trajectories, and incredible. Like, if you have a favorite scene. Of real intense acting, and you bring it up to them, they'll have a story about it. Any of the cast members will. I mean, they have a bond and a real pride of that show. I mean, it's wonderful.
 
 [00:10:27] Will:  
 And I have to imagine. I mean, I've worked in some intense work environments before. Nothing. I think probably like a TV production that goes on for five years. But you know, when you work with the same group of people for a long period of time even if you don't socialize outside of work, you develop this intense relationship that carry that you carry with you for a long time.
@@ -596,7 +596,7 @@ She understands that Woody first wants to hurt Buzz and then wants to save Buzz,
 Have you started to introduce any difficult ones? Like, I mean, Castle in the Sky is sort of the entry level to me for the plot gets a little more complicated and things get a little more difficult.
 
 [00:18:47] Will:  
-Haven't tried that. She doesn't, so she's watched like Nemo, which is which has kind of two plots going simultaneously, and she gets that. She gets that Nemo is in one place and that Marlin and Dory are going to find him. And like she doesn't, she reacts pretty well to what I would consider kind kind of scary stuff, like the shark bits, a little bit scary. The part where Nemo gets stuck in the tube is pretty scary.
+Haven't tried that. She doesn't, so she's watched like Nemo, which is which has kind of two plots going simultaneously, and she gets that. She gets that Nemo is in one place and that Marlin and Dory are going to find him. And like she doesn't, she reacts pretty well to what I would consider kind of scary stuff, like the shark bits, a little bit scary. The part where Nemo gets stuck in the tube is pretty scary.
 
 [00:19:11] Adam:  
 Yeah.
@@ -704,7 +704,7 @@ Charlie from Pacific Rim
 Charlie Day no, no, Charlie Hunnam
 
 [00:22:54] Norm:  
-Hunnam Hunnam he is is I believe King Arthur
+Hunnam he is is I believe King Arthur
 
 [00:22:57] Adam:  
 oh that's a great choice Charlie Day I love Charlie but not so much

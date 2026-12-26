@@ -221,7 +221,7 @@ It's how he hears it in his head.
 Yes, when they wrote it.
 
 [00:04:34] Adam:  
-unless unless it's T. S. Eliot, you should never listen to T. S. Eliot reading the Love Song of J. Alfred Prufrock.
+unless it's T. S. Eliot, you should never listen to T. S. Eliot reading the Love Song of J. Alfred Prufrock.
 
 [00:04:40] Rebecca:  
 Done.
@@ -527,7 +527,7 @@ No.
 I was at a party with you, I think, and LeVar Burton walked in. I was talking to someone else, and he walked up to us, and I turned and was like, " Oh, hello!" And he's like, " Hello, I'm LeVar," and I was like, " I know who you are. LeVar, huge Reading Rainbow fan."
 
 [00:12:21] Norm:  
-Is that the first time you met met LeVar Burton?
+Is that the first time you met LeVar Burton?
 
 [00:12:23] Rebecca:  
 Yeah, and he
@@ -662,7 +662,7 @@ Super nice, and so
 We build BSG models here.
 
 [00:14:14] Norm:  
-That's right. Yeah. And then we so we tested entourage along with you know Kishore and Indre from Inquiring Minds. We were going to go to after a big panel to the Aaron Douglas party, and Adam, our producer, knows Aaron, and so we got to his hotel room, knocked door, no one picked up, like no one answers. Oh, maybe it's loud in there, and they couldn't hear. So call call Aaron up. Dialed it, no one picked up, and then we're hovering. How long should we hover out here? We just go to another party, and then down the elevator we hear the door open. The elevator - it's the service elevator, so you know it's someone special when it's a service elevator at DragonCon. And first, and then out comes Jamie Bamber, Apollo. Okay, he's got to be here for the party. But then behind him, it's Gaius, and then Tricia Helfer, and then it's Adama comes out, and it's
+That's right. Yeah. And then we so we tested entourage along with you know Kishore and Indre from Inquiring Minds. We were going to go to after a big panel to the Aaron Douglas party, and Adam, our producer, knows Aaron, and so we got to his hotel room, knocked door, no one picked up, like no one answers. Oh, maybe it's loud in there, and they couldn't hear. So call Aaron up. Dialed it, no one picked up, and then we're hovering. How long should we hover out here? We just go to another party, and then down the elevator we hear the door open. The elevator - it's the service elevator, so you know it's someone special when it's a service elevator at DragonCon. And first, and then out comes Jamie Bamber, Apollo. Okay, he's got to be here for the party. But then behind him, it's Gaius, and then Tricia Helfer, and then it's Adama comes out, and it's
 
 [00:15:07] Adam:  
 Edward,

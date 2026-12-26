@@ -464,7 +464,7 @@ Both of us had tried. Yeah. Past the point of your like. I'm gonna hurt somethin
 Yeah, right.
 
 [00:13:06] Adam:  
-And so Norm, it was sitting sitting on Norm's desk.
+And so Norm, it was sitting on Norm's desk.
 
 [00:13:11] Norm:  
 Yeah, and then I walked went to a video shoot, and when we came back,

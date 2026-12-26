@@ -278,7 +278,7 @@ And so it's like right after it wasn't raining as you were riding, but it rained
 And it was like a movie set, and it was like 40 minutes of silence.
 
 [00:06:25] Will:  
-And just those those like windy paved roads in Central Park with no people on them
+And just those like windy paved roads in Central Park with no people on them
 
 [00:06:29] Adam:  
 Really?
@@ -641,7 +641,7 @@ I mean, that's the thing. One of the ways that you can understand both the makin
 we get things out of our system that way.
 
 [00:17:21] Will:  
-Well, yeah, and how how prop making departments are a hotbed of learning how to do a ton with very very little.
+Well, yeah, and how prop making departments are a hotbed of learning how to do a ton with very very little.
 
 [00:17:27] Adam:  
 Absolutely,
@@ -1226,7 +1226,7 @@ yes Regan was phenomenal Regan and Scone were a couple they cosplayed together a
 this is a Hela headdress or
 
 [00:33:14] Adam:  
-no no no no for a totally different character had layered Layered textures, and what she'd done was she'd cut each layer out of like one millimeter sticky backed craft foam on the Cricut,
+no no no no for a totally different character had layered textures, and what she'd done was she'd cut each layer out of like one millimeter sticky backed craft foam on the Cricut,
 
 [00:33:28] Will:  
 oh,
@@ -1283,7 +1283,7 @@ Yes, she did, and Tay-Tay was the musical. actor.
 Yeah,
 
 [00:34:43] Adam:  
-I did not get to meet or see either of those insanely talented, awesome women, but that is fine because I got to hang out with Louis, who's been makeup supervisor for like over 20 years. I made some friends with other of the makeup people at SNL through through some mutual friends. Awesome Rick Baker and his family. It was a magical night because I got to have dinner with Rick and Sylvia, and then I went to Travis McElroy's party, and then I met up with them at the after party and got to hear that, like when Don Cheadle was on SNL, they bought an Iron Man costume and it arrived and it was. Not as good as they were hoping, and so they downloaded plans for an Iron Man costume offline to build in craft foam and built it in two days flat.
+I did not get to meet or see either of those insanely talented, awesome women, but that is fine because I got to hang out with Louis, who's been makeup supervisor for like over 20 years. I made some friends with other of the makeup people at SNL through some mutual friends. Awesome Rick Baker and his family. It was a magical night because I got to have dinner with Rick and Sylvia, and then I went to Travis McElroy's party, and then I met up with them at the after party and got to hear that, like when Don Cheadle was on SNL, they bought an Iron Man costume and it arrived and it was. Not as good as they were hoping, and so they downloaded plans for an Iron Man costume offline to build in craft foam and built it in two days flat.
 
 [00:35:30] Will:  
 Wow!

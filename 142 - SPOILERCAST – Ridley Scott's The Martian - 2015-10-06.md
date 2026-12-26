@@ -431,7 +431,7 @@ Kind of. There was no steering wheel blasting.
 in 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of. the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
 
 [00:13:24] Will:  
-some some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
+some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
 
 [00:13:31] Adam:  
 I think you're totally fine in fact actually I think the Mars is a character in this.
@@ -584,7 +584,7 @@ Oh, oh, that's the joke. Oh, I didn't realize that. That's great.
 Didn't even occur to me.
 
 [00:20:21] Norm:  
-Yeah, Mitch, Mitch is Sean Bean. He's Boromir. Oh my goodness.
+Yeah, Mitch is Sean Bean. He's Boromir. Oh my goodness.
 
 [00:20:24] Adam:  
 Sorry, I don't mean to yell. That was
@@ -1073,7 +1073,7 @@ It's just like weird casting things. The one final thing, the big, I think, the 
 I, that's the kind of thing that I find difficult to judge because I have really strong feelings about the way the book ended. I felt like the book kind of just trailed. It was such a hard stop after such a delightfully paced path that I needed something. Yeah, I don't know that what they tacked on is great. I, but I was not unhappy with it.
 
 [00:36:01] Norm:  
-One one way to
+One way to
 
 [00:36:02] Will:  
 and it was nice to see him back on Earth.
@@ -1106,7 +1106,7 @@ Let's fan edit.
 Okay. DVD comes out.
 
 [00:36:29] Will:  
-A few more things. The guy who's the head of JPL, Bruce Bruce Ng,
+A few more things. The guy who's the head of JPL, Bruce Ng,
 
 [00:36:34] Adam:  
 wonderful.
@@ -1211,7 +1211,7 @@ I found it incredibly moving, really, really exciting, and I can't imagine the m
 Oh, I mean,
 
 [00:38:32] Adam:  
-I mean, one year. It was a almost almost a year ago that I interviewed him
+I mean, one year. It was a almost a year ago that I interviewed him
 
 [00:38:37] Will:  
 right now, yeah.

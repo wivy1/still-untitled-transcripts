@@ -749,7 +749,7 @@ And it's exactly that. I mean, I the red. I mean, that's the plot description.
 And what I love is that Scalzi goes all in. He pushes all his chips in. He doesn't do the. It turns out the shirt has some quality to it, or there's a lot of ways you could go down this. He goes full freaking meta on this.
 
 [00:19:19] Norm:  
-It's a deconstruction of the trope, and I'm not exactly. I mean, partly why why stories are written that way back, referring to 1960s, early '70s science fiction, and then, I mean, there is a point where we have to spoil.
+It's a deconstruction of the trope, and I'm not exactly. I mean, partly why stories are written that way back, referring to 1960s, early '70s science fiction, and then, I mean, there is a point where we have to spoil.
 
 [00:19:35] Adam:  
 I think we're right there.

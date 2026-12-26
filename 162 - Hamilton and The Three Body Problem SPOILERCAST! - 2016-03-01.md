@@ -74,7 +74,7 @@ Oh yeah. No different things ring through my head. Maybe the most - I don't want
 You're talking about Madison, Washington, and Madison, Washington, Jefferson, and Franklin to a lesser extent.
 
 [00:03:55] Adam:  
-Yeah. But then the mental giants that they were. I mean, seriously, I remember this one of the first things I remember my dad telling me about American history is the thing you have to understand is the founding fathers were all of them geniuses. Like we're not even qualifying that. Like it's astounding, and this really sort of shows that. And Miranda read the book Hamilton Chernoff's biography of Hamilton in 2009, and he said his first thought was, " I can't believe no one's written a musical about this before." But then it turns out that Hamilton grew up in Saint Croix in the Caribbean, and when he was 17, a hurricane destroyed his island, and he wrote a poem about it. And the poem got him a trip to America. People people on the island were like, " Oh, this kid is such an amazing writer. He's he should go to New York." And this is what Miranda says: is there is nothing more rap than a kid from the streets moving up because of his because of the power of the word?
+Yeah. But then the mental giants that they were. I mean, seriously, I remember this one of the first things I remember my dad telling me about American history is the thing you have to understand is the founding fathers were all of them geniuses. Like we're not even qualifying that. Like it's astounding, and this really sort of shows that. And Miranda read the book Hamilton Chernoff's biography of Hamilton in 2009, and he said his first thought was, " I can't believe no one's written a musical about this before." But then it turns out that Hamilton grew up in Saint Croix in the Caribbean, and when he was 17, a hurricane destroyed his island, and he wrote a poem about it. And the poem got him a trip to America. People on the island were like, " Oh, this kid is such an amazing writer. He's he should go to New York." And this is what Miranda says: is there is nothing more rap than a kid from the streets moving up because of his because of the power of the word?
 
 [00:04:57] Will:  
 Yeah.
@@ -179,7 +179,7 @@ Well, so when we, when occasionally we put out calls for books, and this is one 
 And it's pretty dense,
 
 [00:07:43] Will:  
-epic, but it's dense, and it jumps back and forth in places and times. The framework story is takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me. Because it parallels our kind of modern American rejection of science and scientific scientific study,
+epic, but it's dense, and it jumps back and forth in places and times. The framework story is takes place on Earth over the last 60 years or so, starting in the Chinese Cultural Revolution, which happened in the late '50s, started in the late '50s, early '60s. We've talked about it a little bit. It's interesting to me. Because it parallels our kind of modern American rejection of science and scientific study,
 
 [00:08:09] Adam:  
 such as the cultural revolution.
@@ -581,7 +581,7 @@ It's like the third time you go to the video game, I am like, really, we're goin
 Exactly, because the moment he unravels the three body solution, and he intuits the idea that oh, the world of the video game is supposed to represent a world not like Earth. It's a world where there are three suns, and he solves that problem. And as a reader, you solve the problem along with him. The the then you become invested as he does in that world.
 
 [00:20:51] Will:  
-The problem is literally so. The problem works through basic physics. And mirrors ancient cultures, moves forward each each time with Earth's ancient cultures, and then the moment you realize around that third or fourth time that oh they're trying to solve this because they want to know they want to be able to predict you know when the third sun is going to come up that's going to fry their what fry you know raise the heat I mean they all have to hibernate and not because I think the bit the biological bit we haven't talked about and people who read the book know is that if you don't if they don't dehydrate properly if the sun comes out before they dehydrate properly then they all die
+The problem is literally so. The problem works through basic physics. And mirrors ancient cultures, moves forward each time with Earth's ancient cultures, and then the moment you realize around that third or fourth time that oh they're trying to solve this because they want to know they want to be able to predict you know when the third sun is going to come up that's going to fry their what fry you know raise the heat I mean they all have to hibernate and not because I think the bit the biological bit we haven't talked about and people who read the book know is that if you don't if they don't dehydrate properly if the sun comes out before they dehydrate properly then they all die
 
 [00:21:27] Adam:  
 yeah
@@ -830,7 +830,7 @@ the failures are way more interesting than the success, as is frequently the cas
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
 
 [00:27:42] Will:  
-That was a amazing part that explains how how computers work.
+That was a amazing part that explains how computers work.
 
 [00:27:47] Norm:  
 Right, gates,
@@ -860,7 +860,7 @@ Yeah, exactly. And it answers like that. That was set up, I think, by Stephen Ki
 And I love the convention that he's going back to buy cheap meat.
 
 [00:28:34] Will:  
-Exactly. Yeah, it's super good. This is the same kind of thing. Like the initial setup that I thought this book was going for was, you know, what what if there are aliens around us all the time talking to us, and we just don't know,
+Exactly. Yeah, it's super good. This is the same kind of thing. Like the initial setup that I thought this book was going for was, you know, what if there are aliens around us all the time talking to us, and we just don't know,
 
 [00:28:47] Adam:  
 right?

@@ -779,7 +779,7 @@ What else has gone on this week?
 Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's the New York. We're we're
 
 [00:26:29] Adam:  
-yeah. It's all all hands getting ready for New York.
+yeah. It's all hands getting ready for New York.
 
 [00:26:31] Norm:  
 Yeah, our team's going to be there.
@@ -833,7 +833,7 @@ I don't know if you've read.
 Yeah.
 
 [00:27:51] Adam:  
-So I read Washington Square last year, and I hadn't read much Henry James in a long time. And the thing that's amazing about him, and it's similar to like Moby Dick, is how how modern it feels, and how how much that's Henry James. This feels similarly dense with the psychology of the people that he's writing about, but the conceit is that the Underground Railroad is an actual
+So I read Washington Square last year, and I hadn't read much Henry James in a long time. And the thing that's amazing about him, and it's similar to like Moby Dick, is how modern it feels, and how much that's Henry James. This feels similarly dense with the psychology of the people that he's writing about, but the conceit is that the Underground Railroad is an actual
 
 [00:28:18] Will:  
 railroad,
@@ -929,7 +929,7 @@ I finished a video game last week. That's. Do you know what SCP the SCP is?
 Uh-uh.
 
 [00:30:44] Will:  
-Okay, so I'm going to look it up because I didn't know about this until I started playing this. The SCP Is a fictional organization documented by a web-based collaborative collaborative fiction project, where the webs in the website's fictional setting, the foundation is responsible for locating and containing individuals, entities, locations, and objects that violate natural law. So it's like the good episodes of the X Files, but it's written in a what's the thing the beautiful the fiction writing thing where you write a sentence, hand it off to the next person.
+Okay, so I'm going to look it up because I didn't know about this until I started playing this. The SCP Is a fictional organization documented by a web-based collaborative fiction project, where the webs in the website's fictional setting, the foundation is responsible for locating and containing individuals, entities, locations, and objects that violate natural law. So it's like the good episodes of the X Files, but it's written in a what's the thing the beautiful the fiction writing thing where you write a sentence, hand it off to the next person.
 
 [00:31:12] Norm:  
 Exquisite corpse.
@@ -1025,7 +1025,7 @@ It’s techpod.content.town. I record every week an episode, a single deep dive 
 Yeah.
 
 [00:34:21] Will:  
-Got all the way down, drilled, drilled down to. We were talking about routing tables in the whole thing.
+Got all the way down, drilled down to. We were talking about routing tables in the whole thing.
 
 [00:34:25] Adam:  
 I was going to listen to that on the plane tonight because I’m taking a red-

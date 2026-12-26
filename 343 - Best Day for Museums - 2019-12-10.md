@@ -29,7 +29,7 @@ Where the hell were you?
 Slightly shorter.
 
 [00:00:07] Will:  
-I went to no. It's I've got to go get it. It's reached the point that I can't maintain it myself, and I have to go consult consult a professional immediately following this podcast.
+I went to no. It's I've got to go get it. It's reached the point that I can't maintain it myself, and I have to go consult a professional immediately following this podcast.
 
 [00:00:16] Adam:  
 Oh wow.
@@ -515,7 +515,7 @@ Oh,
 she plays like a special ops person. I think
 
 [00:11:13] Norm:  
-yes. Name, name, escapes me. No, no, no.
+yes. Name escapes me. No, no, no.
 
 [00:11:18] Adam:  
 You remembered it last week on the podcast.
@@ -527,7 +527,7 @@ Yes, you did.
 Okay, sorry.
 
 [00:11:20] Norm:  
-Yes, it's going to come to me. I thought that was exactly five five minutes from now. I would say.
+Yes, it's going to come to me. I thought that was exactly five minutes from now. I would say.
 
 [00:11:24] Will:  
 Five minutes after we start recording,
@@ -680,7 +680,7 @@ It's you know we're gonna move it over to the tested offices. You know that's wh
 we could just be on the set. It'll be a new podcast.
 
 [00:15:52] Norm:  
-These things are all we have conversations off off podcast about this. We shall. We shall. This past weekend, I was also at the Dickens Fair.
+These things are all we have conversations off podcast about this. We shall. We shall. This past weekend, I was also at the Dickens Fair.
 
 [00:17:08] Adam:  
 Oh yes, I saw baby's first Dickens Fair. [Coach - unclear].

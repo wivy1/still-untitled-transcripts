@@ -113,7 +113,7 @@ Every assertion
 Critical thing. Deconstruct.
 
 [00:03:11] Adam:  
-any any assertion gets gets combed over.
+any assertion gets combed over.
 
 [00:03:14] Will:  
 Well, it's the thing that we lose going from a monthly publication, and Norman and I both started at monthly publications. Going from a monthly publication down to hey, how fast can we get this on the web and out there for the hot takes?
@@ -719,7 +719,7 @@ And they've been over the what 80 years that they've been doing this. Sometimes 
 Yeah, movies that didn't even get considered.
 
 [00:20:14] Will:  
-Yeah, yeah, movies movies that we look at now are like what
+Yeah, yeah, movies that we look at now are like what
 
 [00:20:17] Adam:  
 super important
@@ -740,7 +740,7 @@ Oh, you can absolutely do that.
 I think that I had a theory when I read that, and the internet had this, and Twitter had its way with the Academy of saying things like, " Oh yeah, what about the category of best movie no one under 43 has seen?"
 
 [00:20:40] Will:  
-Yeah, I liked. I liked. Let's see, least popular movie, which is what they're going to rename best best unpopular movie, which they're going to rename the new
+Yeah, I liked. I liked. Let's see, least popular movie, which is what they're going to rename best unpopular movie, which they're going to rename the new
 
 [00:20:49] Norm:  
 best picture, new
@@ -761,7 +761,7 @@ they said as much.
 But the like they're announcing a category without announcing the metrics by which it gets decided.
 
 [00:21:11] Norm:  
-The metric, the problem is in the title of the category. Is the word popular? So you're already the subset of films that are qualified. You already already taking away the critical aspect, right? You're saying that the it's the only metric, the only thing that qualifies a film to be considered here is that it's successful in a non-critical arena.
+The metric, the problem is in the title of the category. Is the word popular? So you're already the subset of films that are qualified. You already taking away the critical aspect, right? You're saying that the it's the only metric, the only thing that qualifies a film to be considered here is that it's successful in a non-critical arena.
 
 [00:21:31] Will:  
 But if you look at like a film like The Big Sick that came out at the end of last year and had a fairly limited run for most of 2017 and then opened up wide in January, like does selling out 500 theaters a week is that popular?
@@ -1028,7 +1028,7 @@ Okay,
 and I am going to give you five options for each year. These are movies that made a lot of money, which is by one metric a way you be considered the top of
 
 [00:26:23] Adam:  
-your list. Let's see how how obvious this becomes.
+your list. Let's see how obvious this becomes.
 
 [00:26:32] Norm:  
 Yeah, exactly.
@@ -1124,7 +1124,7 @@ Coco, man, I might actually Coco. If you look at the film, it's going to stand t
 Yeah.
 
 [00:28:19] Will:  
-And B, it takes a character that had been overly serious and makes him a comic comic foil, and then makes him a tragic hero, all in one like 90 minute roller coaster.
+And B, it takes a character that had been overly serious and makes him a comic foil, and then makes him a tragic hero, all in one like 90 minute roller coaster.
 
 [00:28:19] Adam:  
 Yeah.
@@ -1481,7 +1481,7 @@ Mm-hmm.
 Right? Is that if they're gonna pick if the category is for popular film, then they have to pick the one within that criteria
 
 [00:33:55] Adam:  
-that it was selected. Which is the rating system that takes takes the fan ratings?
+that it was selected. Which is the rating system that takes the fan ratings?
 
 [00:34:00] Norm:  
 Both Metacritic and Rotten Tomatoes have a fan rating section.
@@ -1841,7 +1841,7 @@ Yeah, exactly.
 Yes, Mouse.
 
 [00:40:16] Will:  
-The thing I will say is that I don't know what the Academy ballots look like, but I vote on several game award things, and the balloting for that stuff like is so incredibly specific about the constraints of the categories, and like depending on especially on the more on the technical stuff, but even on the broad stuff like best best VR game or whatever, you have such specific criteria that they're going to know whether the like what's the judge of popular. Here's the list of movies that can be considered popular for this year, and it's not going to be. I don't think it will be a hey you know I people really love The Rock versus Chris Pratt was super funny in that dance scene at the beginning of Guardians of the Galaxy.
+The thing I will say is that I don't know what the Academy ballots look like, but I vote on several game award things, and the balloting for that stuff like is so incredibly specific about the constraints of the categories, and like depending on especially on the more on the technical stuff, but even on the broad stuff like best VR game or whatever, you have such specific criteria that they're going to know whether the like what's the judge of popular. Here's the list of movies that can be considered popular for this year, and it's not going to be. I don't think it will be a hey you know I people really love The Rock versus Chris Pratt was super funny in that dance scene at the beginning of Guardians of the Galaxy.
 
 [00:40:59] Norm:  
 And fundamentally, I think the awards in general are too focused on the people who watch awards and care about awards are too focused on crowning a winner than celebrating the field. And I know the Oscars wants to celebrate the field. I think as people who enjoy movies enjoy, like thinking about movies and watching movies, we want to celebrate achievements in filmmaking, not necessarily crown a winner.

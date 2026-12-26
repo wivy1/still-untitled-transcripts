@@ -287,7 +287,7 @@ The President of the United States, also -
 Right. Right. I'm really looking forward to the Blu-ray. I'm really looking forward to seeing. And I saw an interview with Spielberg where he said, "Yeah, you know what? Raiders is one of my movies. I have no, I have no, nothing I want to change about it."
 
 [00:08:44] Norm:  
-And it's one of these few movies he can watch over and over again as the movie movie he made himself.
+And it's one of these few movies he can watch over and over again as the movie he made himself.
 
 [00:08:48] Adam:  
 Yeah, yeah. It's great. It's great. I love the big German wanting to have the fist fight in front of the flying wing.
@@ -506,7 +506,7 @@ Yeah.
 So, yeah. Raiders is just it's so important. It's such a wonderful, vital still.
 
 [00:15:10] Norm:  
-Other, other movies that you think come close?
+Other movies that you think come close?
 
 [00:15:13] Adam:  
 As far as adventure films?

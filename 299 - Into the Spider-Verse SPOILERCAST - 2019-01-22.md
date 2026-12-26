@@ -983,7 +983,7 @@ Yeah,
 is there? It could be anyone under that mask. That version of receiving that, like it doesn't matter. Cut that out.
 
 [00:22:28] Adam:  
-No, no, no, no. So this is actually I've thought about this because I think that that is the ultimate lesson of any superhero movie: is that the superpower is not what makes makes them a force; it is their ethos, it is the morality.
+No, no, no, no. So this is actually I've thought about this because I think that that is the ultimate lesson of any superhero movie: is that the superpower is not what makes them a force; it is their ethos, it is the morality.
 
 [00:22:43] Unknown speaker:  
 Right.
@@ -1031,7 +1031,7 @@ Briefly mentioned.
 Okay, I missed that one. So I was
 
 [00:23:36] Ben:  
-there was one one in their flashback was the Tobey Maguire.
+there was one in their flashback was the Tobey Maguire.
 
 [00:23:39] Norm:  
 Yes, the Chris Pine Spider-Man was supposed to be the Uber Spider-Man, the Spider-Man as we in pop culture understand Spider-Man to be.
@@ -1328,7 +1328,7 @@ You like the slash order, not the cuts order. Wow, bold. But yeah, back to the S
 Back to the Spider Verse, I guess. Is there any inkling of what those guys might tackle next? Because the idea that this could have a follow up is really exciting.
 
 [00:31:19] Norm:  
-They've already talked about a sequel is in the works. Plus, I think at least two spinoffs: a Spider Gwen spinoff, and they are talking about, I believe, Spider Spider Ham having maybe like a TV show or something.
+They've already talked about a sequel is in the works. Plus, I think at least two spinoffs: a Spider Gwen spinoff, and they are talking about, I believe, Spider Ham having maybe like a TV show or something.
 
 [00:31:30] Ben:  
 Better, I mean, John Mulaney's the funniest human.
@@ -1514,7 +1514,7 @@ yeah,
 yeah.
 
 [00:36:09] Will:  
-Wave, Wave told me our friend friend of the site wave told me once about
+Wave, Wave told me our friend of the site wave told me once about
 
 [00:36:16] Ben:  
 Spider Man villain name.
@@ -1973,7 +1973,7 @@ called Kid Midnight at kidmidnightcomic.com. And what it is, it's the autobiogra
 Okay.
 
 [00:45:32] Ben:  
-So it's a Batman and Robin story from Robin's point of view, and Robin's Kid Midnight is his name, and he sidekicks for the Raven, who says to crime never more. And his thing is, he started this web his auto bio web comic because in a couple years he's going to have to decide whether to put on the mantle and fight crime or go to art school, and he's freaking out. And it started as that, like it started as a artist friend of mine, Natalie Nourigat, drew fan art of Robin, and it looked out of her autobiographical web comic comic from her time in college between Gears, and I was like, man, I would read the hell out of Robin's autobiocomic, and she said, me too. Too bad DC probably wouldn't go for it, and I was like, well, I have a sideways version of Robin. What do you think? And we started it there, and then another friend of mine, who's coincidentally named Robin, was tweeting about adoptee representation in the world, and it occurred to me that I hadn't given it due consideration, and I asked Robin, do do you do you mind if I talk to you about this? Because I don't want to do this poorly, and it informed everything, and now it's about so much more than I set out to do, and I feel like it's because of that, because of this. It's not one to one with me, but I know the stuff to be true. It's some of my most I feel like mature writing I've ever done. I'm excited by it constantly.
+So it's a Batman and Robin story from Robin's point of view, and Robin's Kid Midnight is his name, and he sidekicks for the Raven, who says to crime never more. And his thing is, he started this web his auto bio web comic because in a couple years he's going to have to decide whether to put on the mantle and fight crime or go to art school, and he's freaking out. And it started as that, like it started as a artist friend of mine, Natalie Nourigat, drew fan art of Robin, and it looked out of her autobiographical web comic from her time in college between Gears, and I was like, man, I would read the hell out of Robin's autobiocomic, and she said, me too. Too bad DC probably wouldn't go for it, and I was like, well, I have a sideways version of Robin. What do you think? And we started it there, and then another friend of mine, who's coincidentally named Robin, was tweeting about adoptee representation in the world, and it occurred to me that I hadn't given it due consideration, and I asked Robin, do do you do you mind if I talk to you about this? Because I don't want to do this poorly, and it informed everything, and now it's about so much more than I set out to do, and I feel like it's because of that, because of this. It's not one to one with me, but I know the stuff to be true. It's some of my most I feel like mature writing I've ever done. I'm excited by it constantly.
 
 [00:47:00] Will:  
 Where can people find it?

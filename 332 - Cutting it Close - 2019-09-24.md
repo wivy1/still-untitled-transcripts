@@ -644,7 +644,7 @@ It was actually because Jack. It was because the pilot and Jet. Yeah, no, it was
 Okay.
 
 [00:17:20] Adam:  
-Okay, those those situations are. I love it when you find someone who's willing to join you on the journey of getting you there all the time.
+Okay, those situations are. I love it when you find someone who's willing to join you on the journey of getting you there all the time.
 
 [00:17:32] Will:  
 Those people made me a customer for life. Those people made me a customer for life because that guy recklessly drove to get me to the airport on time and let me be cheap and not pay $1,000

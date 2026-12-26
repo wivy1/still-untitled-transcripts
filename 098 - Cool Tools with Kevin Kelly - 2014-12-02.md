@@ -110,7 +110,7 @@ So you spoke at XO earlier this year.
 That's right.
 
 [00:03:25] Will:  
-And talked kind of about the future. I think is the if I had to guess. Yeah. If I had to encompass everything into one one gap, you talked a little bit about travels, and then you talked about cool tools a lot, which we've had on the site before. I think everybody here is is a fan of what you've done with this book.
+And talked kind of about the future. I think is the if I had to guess. Yeah. If I had to encompass everything into one gap, you talked a little bit about travels, and then you talked about cool tools a lot, which we've had on the site before. I think everybody here is is a fan of what you've done with this book.
 
 [00:03:45] Adam:  
 We bought two cases of these from Kevin last year and gave them away to everyone for Christmas.
@@ -164,7 +164,7 @@ Yeah. Totally like that.
 Yeah, so this idea that that tools are kind of handle at one end and opportunity at the other, I think is the main message of this book, Cool Tools, which is it's aimed at young people really to open up and say, hey there's so much more possibilities in the world than you think there are, and that the college is even going to tell you. And here is here's a thing that shows you how you can run for public office and win, or here's how to
 
 [00:08:32] Will:  
-build build a treehouse,
+build a treehouse,
 
 [00:08:32] Kevin:  
 build a treehouse. Yeah, here's how to build your own home,
@@ -221,7 +221,7 @@ You said at XO, and I think that you copy edited the whole book in like three th
 What?
 
 [00:10:38] Kevin:  
-This whole this is like I don't know 500,000 words or something or more. We copied it in 48 hours because we you know we distributed it to a number of different freelancers who around the world working you know different time zones, and they copied the entire book in 48 hours two two cycles.
+This whole this is like I don't know 500,000 words or something or more. We copied it in 48 hours because we you know we distributed it to a number of different freelancers who around the world working you know different time zones, and they copied the entire book in 48 hours two cycles.
 
 [00:10:38] Will:  
 Wow.
@@ -431,7 +431,7 @@ Yeah, it's amazing,
 and they're 99.99% as good. I don't get me wrong. I love my Mitutoyo and my Starrett calipers, and over the years, as a machinist, I have learned the value of really good ones. But as an entry level thing that allows you to measure the thickness of a human hair for $7, you can get a great digital caliper.
 
 [00:18:15] Kevin:  
-Yeah, and the way for the listeners, this is kind of like a sliding a ruler, like a slide rule. There's two two parts to it that slide along, and then there's a little readout that gives you the measurement of the width that you're trying to measure. So you squeeze the little what do you call it the prongs, the two prongs, and it will read the length that inside or outside of what you're trying to measure. And so
+Yeah, and the way for the listeners, this is kind of like a sliding a ruler, like a slide rule. There's two parts to it that slide along, and then there's a little readout that gives you the measurement of the width that you're trying to measure. So you squeeze the little what do you call it the prongs, the two prongs, and it will read the length that inside or outside of what you're trying to measure. And so
 
 [00:18:46] Will:  
 You can do depth too.
@@ -470,10 +470,10 @@ There are no better nippers than these.
 Nippers are wires. You use them for straight edge wire snips.
 
 [00:19:34] Adam:  
-Knipex makes a host of tools, and in general, if they make a tool, they make one of the best versions of that tool. And they used to be about $60 for a set of the pressure pliers that would cut piano wire all day long and never dent. But now they make flush cutters and nippers. They make wire strippers. I just bought a pair of their wire strippers. They're cheaper than Greenlee's, cheaper than than a couple of the others that I've spent like $100 on. And better,
+Knipex makes a host of tools, and in general, if they make a tool, they make one of the best versions of that tool. And they used to be about $60 for a set of the pressure pliers that would cut piano wire all day long and never dent. But now they make flush cutters and nippers. They make wire strippers. I just bought a pair of their wire strippers. They're cheaper than Greenlee's, cheaper than a couple of the others that I've spent like $100 on. And better,
 
 [00:19:59] Kevin:  
-yeah. I also have the wrenches. They have a set of kind of like channel lock wrenches that adjust the mouth of it, and they're otherwise they're kind of just two two levers handles, and they are indestructible. They're hefty. They're very precise, and so
+yeah. I also have the wrenches. They have a set of kind of like channel lock wrenches that adjust the mouth of it, and they're otherwise they're kind of just two levers handles, and they are indestructible. They're hefty. They're very precise, and so
 
 [00:20:17] Adam:  
 fully parallel.
@@ -536,7 +536,7 @@ which is perfect for stripping a wire.
 Yeah.
 
 [00:21:42] Kevin:  
-So another another tool that I would put in this box is a metallic sharpie, a sharpie the silver silver color. It's fantastic because lots of things you want to write on are already dark or black.
+So another tool that I would put in this box is a metallic sharpie, a sharpie the silver color. It's fantastic because lots of things you want to write on are already dark or black.
 
 [00:21:42] Adam:  
 Yeah,
@@ -944,7 +944,7 @@ Well, so the thing I did when I switched over was, I just every time I replaced 
 Right.
 
 [00:33:10] Will:  
-for a year. And at the end of that year, there's I don't think there's any any non rechargeable batteries left in the house.
+for a year. And at the end of that year, there's I don't think there's any non rechargeable batteries left in the house.
 
 [00:33:22] Adam:  
 It's time to do that. Yeah, it's just time.
@@ -1148,7 +1148,7 @@ So,
 They’ll hear about it, I’m sure.
 
 [00:38:48] Kevin:  
-Another another one I like is an auto centering punch. This is a very small hand tool. Center punch is is something that you use to make a little dent in, say, metal or something to show you where to drill a hole or to begin something.
+Another one I like is an auto centering punch. This is a very small hand tool. Center punch is is something that you use to make a little dent in, say, metal or something to show you where to drill a hole or to begin something.
 
 [00:39:01] Adam:  
 Helps guide the drill.
@@ -1571,7 +1571,7 @@ So that that fits in your coin pocket. So so so
 That’s lovely.
 
 [00:50:38] Kevin:  
-You don't need to have one this small. I like the ones that use one, one double A.
+You don't need to have one this small. I like the ones that use one double A.
 
 [00:50:48] Adam:  
 Yeah, that's my favorite size.
@@ -1586,7 +1586,7 @@ I have to say I love a good headlamp. Like a headlamp is a.
 I'm a recent. Convert to headlamp.
 
 [00:51:08] Will:  
-Yeah, the headlamp is essentially a third third arm when you're working on stuff, whether it's camping or even like working on the digging around under my desk to find a cable or building a PC or whatever. Getting that, having that ability to aim that light without doing the weird shoulder thing and having both hands free still is really good.
+Yeah, the headlamp is essentially a third arm when you're working on stuff, whether it's camping or even like working on the digging around under my desk to find a cable or building a PC or whatever. Getting that, having that ability to aim that light without doing the weird shoulder thing and having both hands free still is really good.
 
 [00:51:26] Kevin:  
 And you use kind of like a camping style headlamp,
@@ -1943,7 +1943,7 @@ God, AV equipment. It's essential.
 Yeah, yeah, yeah,
 
 [01:00:47] Kevin:  
-totally. Even my plumber, plumber came to my house. He was working on some kind of fancy faucet. He was on his iPad looking at the manual.
+totally. Even my plumber came to my house. He was working on some kind of fancy faucet. He was on his iPad looking at the manual.
 
 [01:00:55] Adam:  
 Oh, that's great.

@@ -293,7 +293,7 @@ Sometimes I'm pausing.
 I love doing that too, right?
 
 [00:08:19] Adam:  
-Sometimes I'm pausing to look at pictures of who who the players are, also, and doing other research about this game of the century, that game of the century.
+Sometimes I'm pausing to look at pictures of who the players are, also, and doing other research about this game of the century, that game of the century.
 
 [00:08:27] Will:  
 Well, it's funny because this is the place that like watching sports fails. Like the sports commentators, it's funny because the folks that make a video game called Dota do this big international tournament every few years, and they run multiple commentary streams. They run one for people who don't understand the game at all, and then they run others for people who like have played the game and understand basic strategy and stuff like that. And it's like that's the kind of thing that I think you miss on physical sports a lot of times. Like baseball commentators shoot for the median, right? Like they don't explain the strategy of pulling the pitcher at this point.
@@ -1082,7 +1082,7 @@ You're in the bubble, Lemon.
 Yeah. Yeah.
 
 [00:31:42] Norm:  
-I would say that some of them reveal some some surprising intellect or machinations that they are running by the end.
+I would say that some of them reveal some surprising intellect or machinations that they are running by the end.
 
 [00:31:48] Adam:  
 Indeed, huh? But for the most, well, so I think that's covered the kind of
@@ -1160,7 +1160,7 @@ Laser beams from his eyes.
 Yeah, cold breath.
 
 [00:33:29] Norm:  
-Played by a New Zealander, Antony Starr. [unclear: 'cape has']. His his costume is basically the American flag. His name is Homelander.
+Played by a New Zealander, Antony Starr. [unclear: 'cape has']. His costume is basically the American flag. His name is Homelander.
 
 [00:33:35] Will:  
 Homelander.

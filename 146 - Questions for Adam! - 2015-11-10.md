@@ -95,7 +95,7 @@ yeah,
 built inside its head about where it goes, and it goes right to fricking Hawaii.
 
 [00:03:21] Will:  
-Well, I mean, if I had the option to drop, drop, drop the anchor and go to Hawaii whenever I wanted, I would probably do that too. But the thing that always amazes me about the ocean is there's a few billion more years of evolution that have happened there, so it is a much more intense evolutionary, complex, competitive environment than we see on land.
+Well, I mean, if I had the option to drop the anchor and go to Hawaii whenever I wanted, I would probably do that too. But the thing that always amazes me about the ocean is there's a few billion more years of evolution that have happened there, so it is a much more intense evolutionary, complex, competitive environment than we see on land.
 
 [00:03:38] Norm:  
 Don't knock Aquaman. That's all that stuff,
@@ -572,7 +572,7 @@ What are they going to do? Fire you?
 So on an average day, let's say it's a location shoot. We did some work with a helicopter down in Pacifica a couple of weeks ago.
 
 [00:17:32] Will:  
-So this is a San Francisco. Like you have two two kinds of location shoots too, right? You have some that are local that you can drive to. You sleep in your house.
+So this is a San Francisco. Like you have two kinds of location shoots too, right? You have some that are local that you can drive to. You sleep in your house.
 
 [00:17:38] Adam:  
 Most that are like that. 95% are local and drivable.

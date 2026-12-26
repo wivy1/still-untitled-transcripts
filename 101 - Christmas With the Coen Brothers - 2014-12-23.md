@@ -263,7 +263,7 @@ Past drunk,
 I've never done that. I don't drink.
 
 [00:04:23] Norm:  
-But it's not drinking, but just like sleepy. Yeah. Like any any time.
+But it's not drinking, but just like sleepy. Yeah. Like any time.
 
 [00:04:28] Adam:  
 Yeah. Oh
@@ -434,7 +434,7 @@ you. I just didn't steal magazines; I paid for them. It's much easier. You like 
 way they get you, I don't know if they still do this now, but you get the like the first issue comes with some awesome model or some awesome trinket.
 
 [00:08:28] Adam:  
-Yeah, I got a model, model T Ford,
+Yeah, I got a model T Ford,
 
 [00:08:30] Norm:  
 right? And you get, and I got a space a F-14 fighter jet. I remember a small one in fifth grade, and it's like the best thing ever. But you don't want,
@@ -854,7 +854,7 @@ We do. We do do little exchanges on Christmas morning, and sometimes one of the 
 That's a good thing.
 
 [00:16:26] Adam:  
-Yeah, music music gift.
+Yeah, music gift.
 
 [00:16:28] Will:  
 It's the kind of gift that you'll buy and you immediately will regret. But oh, I guess you can plug headphones in. Yeah,

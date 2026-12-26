@@ -158,7 +158,7 @@ Yeah.
 a low f number, you can make a, use a small camera like an APS-C size sensor camera and make it look like a large format photo.
 
 [00:03:40] Will:  
-And there are tools that actually help, help, help this, help you do this in a...
+And there are tools that actually help this, help you do this in a...
 
 [00:03:44] Norm:  
 Yeah. Photoshop can do it, yeah.
@@ -188,7 +188,7 @@ And I understand why they do it, but you're right; it's lame, and you're much be
 yeah,
 
 [00:04:25] Will:  
-than, than using their goofy thing.
+than using their goofy thing.
 
 [00:04:27] Adam:  
 That software's gotten so good.
@@ -353,7 +353,7 @@ right? But. This is the episode where Jayne, the warmongering tough guy, gets th
 I can't remember.
 
 [00:08:04] Adam:  
-Can't remember. But, and he puts it on and it's totally incongruous. And the Jayne hat, which is this Peruvian multicolored hat, has been a crafting project since, since it showed up. I mean, when you go to Comic-Con, you see hundreds of people wearing them. I have one that's for a finger, for my thumb. I have a little one someone knitted.
+Can't remember. But, and he puts it on and it's totally incongruous. And the Jayne hat, which is this Peruvian multicolored hat, has been a crafting project since it showed up. I mean, when you go to Comic-Con, you see hundreds of people wearing them. I have one that's for a finger, for my thumb. I have a little one someone knitted.
 
 [00:08:28] Will:  
 And people, like, you, their plans, their knitting instructions on the internet. Like the whole thing is, it's, it is owned by the people in the eyes of everyone except for 20th Century Fox.
@@ -362,7 +362,7 @@ And people, like, you, their plans, their knitting instructions on the internet.
 Immediately identifiable to the character, but something that's still a regular object that you would feel comfortable wearing.
 
 [00:08:46] Adam:  
-Absolutely, and so I'm, like I said, you know, it has been a craft project since the beginning, since, since it aired.
+Absolutely, and so I'm, like I said, you know, it has been a craft project since the beginning, since it aired.
 
 [00:08:55] Will:  
 Yeah,
@@ -407,7 +407,7 @@ Right.
 Which is.
 
 [00:10:16] Adam:  
-and MythBusters has run into this many, many, many, many times. We just did an episode. I can't really give too many details away about it, but we used two very commonly used products, and one of them we got a trade out with. That means that they supplied us with a bunch of the material, and we'll mention it and show the logo of the maker on air, and that's fine. The other one, their PR department was totally excited to participate in our episode. Their legal department shut it down completely, and this idea of brand control is a really it's pervasive within within corporate culture. And it's nefarious, and it's antithetical. I think it's antithetical to what I think of as proper business practice. And proper business practice is you're dealing with the people that use your product. Yeah. And the idea that you can totally control how everyone uses that product and then you know talks about how they use it in the world is ludicrous.
+and MythBusters has run into this many, many, many, many times. We just did an episode. I can't really give too many details away about it, but we used two very commonly used products, and one of them we got a trade out with. That means that they supplied us with a bunch of the material, and we'll mention it and show the logo of the maker on air, and that's fine. The other one, their PR department was totally excited to participate in our episode. Their legal department shut it down completely, and this idea of brand control is a really it's pervasive within corporate culture. And it's nefarious, and it's antithetical. I think it's antithetical to what I think of as proper business practice. And proper business practice is you're dealing with the people that use your product. Yeah. And the idea that you can totally control how everyone uses that product and then you know talks about how they use it in the world is ludicrous.
 
 [00:11:22] Norm:  
 And in the case of some brands and products like Kleenex or Xerox or Duck Tape, you know, these are brands, but they're also the same words we use to describe those category of products as a whole.
@@ -485,7 +485,7 @@ Hey, they funded a movie. They we got a movie.
 Wow, and there's a lot that actually begrudgingly and kicking and screaming because of the fan outreach. I mean, that the idea that the that Serenity got made is one of my favorite. Things in the world until this Veronica Mars thing. I think those are both great examples of the fans really getting companies to wake up and see what's possible that they haven't thought of. But anyway, sorry, the internet rumor mill.
 
 [00:15:05] Will:  
-No, no, no. And then the other theory is that just some lawyer needed needed more work and wanted to justify his existence at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
+No, no, no. And then the other theory is that just some lawyer needed more work and wanted to justify his existence at Fox. The third theory that I mean we don't know we know that pretty much every seller on Etsy has gotten that was selling these has gotten takedowns
 
 [00:15:23] Adam:  
 Right.
@@ -578,7 +578,7 @@ But it's the legal precedent and the definition of fair use is mostly establishe
 Right.
 
 [00:18:12] Will:  
-than than to risk making it not vague in a way that's detrimental to their business practices.
+than to risk making it not vague in a way that's detrimental to their business practices.
 
 [00:18:16] Adam:  
 Well, and the other one is to really make a qualifying assessment of what the best business practices for them are.

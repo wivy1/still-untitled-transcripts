@@ -263,7 +263,7 @@ straight neo business.
 I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
 
 [00:05:52] Will:  
-I'm I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm just like it's just muscle memory where the bullets go now.
+I'm I expected to kind of be worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm just like it's just muscle memory where the bullets go now.
 
 [00:06:07] Adam:  
 I'm particularly fond of the ones where dudes show up in multiples way far away and you can you know.
@@ -386,7 +386,7 @@ now.
 Yeah,
 
 [00:09:25] Will:  
-because I I'm just this the richness of this world. It's every character in this world, even even like the secondary and tertiary characters, like Angela's husband and the kids and these other people, like they all have. They each have their story,
+because I I'm just this the richness of this world. It's every character in this world, even like the secondary and tertiary characters, like Angela's husband and the kids and these other people, like they all have. They each have their story,
 
 [00:09:42] Adam:  
 yeah, and they're each of the actors is being given a lot of room to bring something real and what feels like very real and genuine to each of the roles. And by the way. Regina King's husband is such a ringer for playing a young Del Delroy Lindo.
@@ -926,7 +926,7 @@ Right. So in but they're gonna they the fans have spoken. Yeah, they're going ba
 yeah, it's great. All right.
 
 [00:26:58] Norm:  
-And she comes from a family of Imagineers, and it is unprecedented access into Imagineering and the history. You see, there's footage, archival footage from the '50s of. Anaheim being being orange groves and being bulldozed and them building the 20 foot mounds around the edge of the perimeter of Disneyland and then laying down the railroad track
+And she comes from a family of Imagineers, and it is unprecedented access into Imagineering and the history. You see, there's footage, archival footage from the '50s of. Anaheim being orange groves and being bulldozed and them building the 20 foot mounds around the edge of the perimeter of Disneyland and then laying down the railroad track
 
 [00:27:22] Adam:  
 Amazing wow.
@@ -995,7 +995,7 @@ I hate the binge.
 He lets it gestate and watches an episode and thinks about it for a few days, just like you do.
 
 [00:29:22] Will:  
-I mean, think. Well, we're both old, but think about like I think about the like I'm I'm you mentioned Wil Wheaton, so I'm going to bring up TNG. But like think I think about that wait between Best of Both Worlds Part One and Best of Both Worlds Part Two, which was like May to August, maybe. But I spent that whole summer thinking, wondering what what the hell they how are they how is Picard going to get out of this? How are they going to get Picard out of the.
+I mean, think. Well, we're both old, but think about like I think about the like I'm I'm you mentioned Wil Wheaton, so I'm going to bring up TNG. But like think I think about that wait between Best of Both Worlds Part One and Best of Both Worlds Part Two, which was like May to August, maybe. But I spent that whole summer thinking, wondering what the hell they how are they how is Picard going to get out of this? How are they going to get Picard out of the.
 
 [00:29:45] Norm:  
 Who shot Mister Burns?
@@ -1031,7 +1031,7 @@ A lot of fun. And this weekend is DesignerCon. I'll be down in Anaheim. Wow, bac
 You've got to get me some Jason Freeny exclusives.
 
 [00:31:01] Norm:  
-I'm going to look look for a bunch. Expect a bunch of text messages, images,
+I'm going to look for a bunch. Expect a bunch of text messages, images,
 
 [00:31:04] Adam:  
 Yeah, yeah, yeah.

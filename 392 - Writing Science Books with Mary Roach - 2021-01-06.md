@@ -77,7 +77,7 @@ They're live streaming. There's like a dashcam, right?
 Yeah, right. But right, but it wasn't exactly the perspective I wanted. That you know, it comes. I wanted it from off to the side, so you could see it actually taking off. Yeah, but now so it's on the so it's yeah on the way to Mars.
 
 [00:03:15] Adam:  
-But Mary, you like all of us have survived the last nine months or so in lockdown, and I'm just I'm curious how how you've been coping, how it's all been going for you.
+But Mary, you like all of us have survived the last nine months or so in lockdown, and I'm just I'm curious how you've been coping, how it's all been going for you.
 
 [00:03:27] Mary Roach:  
 For me, the timing was. I don't mean to say anything positive about COVID, but the timing was okay because I wasn't researching, I wasn't traveling, researching. I wasn't in that phase because that would have completely derailed me for a year. I would have been able. I would have been just hamstrung. So I was at the end of a project. I was finishing writing. I was going over edits. I was doing all that crap. Finished that, and then had a couple. I did a adaptation of a Packing for Mars for middle grades, so that
@@ -317,7 +317,7 @@ It was. It turned out to be beneficial that I’d read the book because I was wa
 Don't be afraid. She's just gonna play chess.
 
 [00:21:00] Adam:  
-Here's a really weird one I came across. The woman that plays her her alcoholic mother in Queen's Gambit is, in fact, the director of Can You Ever Forgive Me?
+Here's a really weird one I came across. The woman that plays her alcoholic mother in Queen's Gambit is, in fact, the director of Can You Ever Forgive Me?
 
 [00:21:14] Norm:  
 And the Mister Rogers and
@@ -380,7 +380,7 @@ No, I know. I go and yeah, I go back because I've started putting it on Goodread
 You're doing a writer's version of what everyone in LA does because no one in LA will say a movie is a piece of shit because they all know how hard it is to make a movie and they forgive everybody because it's hard to make a movie
 
 [00:25:43] Mary Roach:  
-exactly. And you spend two two years on a book. Well, some people spend two years on a book or more or less, whatever you spent you, but you whatever however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
+exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent you, but you whatever however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
 
 [00:26:03] Norm:  
 Then you're asked to take out to condense it into one fourth the length. Right?
@@ -632,7 +632,7 @@ Oh, yeah, yeah. At least you get to go through the Salt Flats, right? I love thi
 Yes. Up above Salt Lake. Yeah.
 
 [00:39:55] Mary Roach:  
-Yeah. Love the Salt Flats. That's the highlight for me. I don't remember a lot about that trip. I was 21. But the Salt Flats are just amazing. Yeah. So yeah, road road road trip. Yeah, we were Ed and I were going to drive down to see his mom and but it was just the well, do we stay in hotels? We don't. We don't. And do we didn't want to do the back then people were quarantining for two weeks
+Yeah. Love the Salt Flats. That's the highlight for me. I don't remember a lot about that trip. I was 21. But the Salt Flats are just amazing. Yeah. So yeah, road trip. Yeah, we were Ed and I were going to drive down to see his mom and but it was just the well, do we stay in hotels? We don't. We don't. And do we didn't want to do the back then people were quarantining for two weeks
 
 [00:40:19] Adam:  
 Right.

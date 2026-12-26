@@ -44,7 +44,7 @@ yeah, absolutely. My wife and I are going on a Christmas trip starting early nex
 I mean, you both had just finished the Star Child from 2001: Space Odyssey, and you guys had so much fun. I could tell working on that. That this, and I had seen this sitting on your shelf, Adam, for years, taunting, kind of taunting you,
 
 [00:01:40] Adam:  
-super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, " I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
+super taunting. I mean, yeah, it is a when you buy a kit like this, it is not like there's instructions of a tab A, slot B. I got a bunch of parts and a folder with like 400 photos, right? And then I added to that folder with screenshots and other things, and then actually. There's an anonymous human who reached out in the middle of this project, and this is serious. This is I still don't know who this person is. They reached out in the middle of the project and said, " I hear you're working on the Blade Runner blimp. Perhaps these photos will be of use to you." And they're incredibly high resolution ektachrome scans.
 
 [00:02:19] Norm:  
 You had your own deep throat.
@@ -209,7 +209,7 @@ I love the and it rattles. You can hear it. It's actually a really noisy part of
 I actually had these ornaments as a kid that you could plug into your Christmas lights on the tree, and so it was like little elves that were hammering in their workshop, and the sound of that motor going was because when I was a kid, I used to like to go lay by the Christmas tree at night and I'd fall asleep to it, and so the sound of that motor going was of a little motor whirring is just like oh something's working in there and I love it.
 
 [00:08:55] Adam:  
-Well, and sorry, that's the other part of the two screens, the two advertising screens on the blimp. They are two auto playing monitors, photo photo frames, and one of them plays that a new life awaits you on the off world colonies, but the other one just Play sort of ambient noise that the Asian woman saying what sounds like ET phone home.
+Well, and sorry, that's the other part of the two screens, the two advertising screens on the blimp. They are two auto playing monitors, photo frames, and one of them plays that a new life awaits you on the off world colonies, but the other one just Play sort of ambient noise that the Asian woman saying what sounds like ET phone home.
 
 [00:09:16] Kayte:  
 It does sound like that.
@@ -281,7 +281,7 @@ You're doing so much, especially on something with internal and the lighting and
 and
 
 [00:13:49] Norm:  
-Sorry, since since it's been you know tentatively completed because I know you guys are going to continue some work on it, mm-hmm you've been doing improvements. Like every time we stop by the cave, there's check out this thing you've done to it.
+Sorry, since it's been you know tentatively completed because I know you guys are going to continue some work on it, mm-hmm you've been doing improvements. Like every time we stop by the cave, there's check out this thing you've done to it.
 
 [00:14:00] Adam:  
 Well, so and I went through many iterations of how to display it. At first, I thought that it might. Sail around the pool table, and I designed, I built this whole idea in my head of a of an oval track around the pool table, so the blimp would go, and you could turn it on. And then once it was done, it was so singularly beautiful that I didn't want to add an extra show to it. I wanted it to be something that you could just really grok and see. And so I bought on eBay a chunk of inch and a quarter thick steel plate, plasma cut out of a piece of trench plate, and I could tell that it's trench plate because I ground a bunch of asphalt off the top of it.
@@ -512,7 +512,7 @@ Yeah, it doesn't even matter that you're not at the panels. You're not seeing al
 Yeah, yeah, they're great ways to get together with the people that I love.
 
 [00:24:38] Norm:  
-Yeah we're recording this a week before you're actually listening to this, but as you're listening to this right now, we actually have some members of the tested family in office. Bill Doran's coming. I think he might actually already have been here, but he's coming by the studio do some projects with us. And then Darrell Maloney is going to be in the shop in this shop the whole week. We'll be doing some some builds with him.
+Yeah we're recording this a week before you're actually listening to this, but as you're listening to this right now, we actually have some members of the tested family in office. Bill Doran's coming. I think he might actually already have been here, but he's coming by the studio do some projects with us. And then Darrell Maloney is going to be in the shop in this shop the whole week. We'll be doing some builds with him.
 
 [00:24:58] Adam:  
 Can't wait to see what Darrell builds. It's going to be so awesome.

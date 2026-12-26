@@ -752,7 +752,7 @@ I what I'm fascinated by is the fact that I'm not sure your question refines the
 Right.
 
 [00:17:15] Adam:  
-You see what I'm saying? You're actually thinking that there's going to be a separation between between people who go for the image and splash of Iron Man and agree with his politics, and I don't think that there's.
+You see what I'm saying? You're actually thinking that there's going to be a separation between people who go for the image and splash of Iron Man and agree with his politics, and I don't think that there's.
 
 [00:17:26] Will:  
 I think either you feel Iron Man deep in your heart. Yeah, exactly.
@@ -1037,7 +1037,7 @@ they got their money's worth when they paid for Robert Downey Jr.
 Really, I thought
 
 [00:24:15] Will:  
-well, and I was excited to see Robert Downey Jr. Not jammed into the Iron Man suit the entire time. Like they actually spent. Like Robert Downey Jr. being Tony Stark is much more interesting to me than Robert Downey Jr. being being Iron Man at this point. Like
+well, and I was excited to see Robert Downey Jr. Not jammed into the Iron Man suit the entire time. Like they actually spent. Like Robert Downey Jr. being Tony Stark is much more interesting to me than Robert Downey Jr. being Iron Man at this point. Like
 
 [00:24:30] Adam:  
 I think he feels the same way.
@@ -1073,7 +1073,7 @@ Oh yeah, it's great.
 I did still keep hearing Tony Zhou’s Every Frame a Painting about Jackie Chan's fight scene choreography because the Russo brothers also cut on the punches. Like American directors,
 
 [00:25:23] Norm:  
-and they crank up their their shutter, so everything was a little bit faster. That scene in the airport. I mean, I I would only say and it’s a masterpiece of choreography and and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
+and they crank up their shutter, so everything was a little bit faster. That scene in the airport. I mean, I I would only say and it’s a masterpiece of choreography and and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
 
 [00:25:39] Will:  
 More than eight, it's 12,
@@ -1442,7 +1442,7 @@ That's the hardest superhero acting in the business. She has to like move her fi
 She defeats people with gang signs.
 
 [00:34:40] Will:  
-Just like she has like a little bit of a gimpy hand, I guess. Yeah, so the Black Black Widow Black Panther standoff is is clearly setting something up. I thought Scarlett Johansson got to do some some like she gets to do her best work in the Captain America movies. I think
+Just like she has like a little bit of a gimpy hand, I guess. Yeah, so the Black Black Widow Black Panther standoff is is clearly setting something up. I thought Scarlett Johansson got to do some like she gets to do her best work in the Captain America movies. I think
 
 [00:34:54] Adam:  
 I love her

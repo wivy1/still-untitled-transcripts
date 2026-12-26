@@ -374,7 +374,7 @@ finger cups,
 finger cups for creating the mise en place for a recipe. So the way my wife and I cook, she cooks more than I do. She is the much better cook, and so frequently I will be her prep cook. And the way I prep for her is, she'll hand me a recipe, and I will line up every single ingredient in the order in that it's written, and literally down to the butter, and I'll get it to room temperature, and it's all sitting water, pinch of salt. It's all lined up in little bowls, so all she has to do is dunk, dunk, dunk, dunk, dunk, dunk, dunk, and roll.
 
 [00:11:57] Will:  
-Just to be clear, that's how most restaurants work too. You do all your prep work. The difference is that they have the shared shared ingredients for all the stuff that they're making in one or two or three stations, but. It lets you work much more efficiently. Like so, I mean, I think the first place to start is a good knife.
+Just to be clear, that's how most restaurants work too. You do all your prep work. The difference is that they have the shared ingredients for all the stuff that they're making in one or two or three stations, but. It lets you work much more efficiently. Like so, I mean, I think the first place to start is a good knife.
 
 [00:12:12] Adam:  
 A good, absolutely, obviously, a good knife, a good frying pan, a good deeper,
@@ -497,7 +497,7 @@ But that's the kind of thing that that if you once you start cooking, you'll qui
 Yes,
 
 [00:15:41] Will:  
-my wife and I like to make pizza, so we bought a fancy pizza pizza stone, right?
+my wife and I like to make pizza, so we bought a fancy pizza stone, right?
 
 [00:15:41] Adam:  
 Right, right,

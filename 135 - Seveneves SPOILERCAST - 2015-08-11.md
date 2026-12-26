@@ -71,7 +71,7 @@ Okay, so the book opens with the moon exploding.
 That is the first line. It says the moon blew up without warning.
 
 [00:03:12] Will:  
-Right, and at that point, like normally, normally, if I have any criticism, I have two criticisms of most Neal Stephenson books, and I love Neal Stephenson books. I've been reading them for decades now. Usually, they start a little slow and they end a little weird, right? Yeah, like that is a common thread in the Neal Stephenson and Neal's oeuvre.
+Right, and at that point, like normally, if I have any criticism, I have two criticisms of most Neal Stephenson books, and I love Neal Stephenson books. I've been reading them for decades now. Usually, they start a little slow and they end a little weird, right? Yeah, like that is a common thread in the Neal Stephenson and Neal's oeuvre.
 
 [00:03:32] Adam:  
 In his canon,
@@ -143,7 +143,7 @@ and there's literally nothing you can do about it.
 There is nothing that can be done about this.
 
 [00:05:42] Will:  
-How how how would you maintain social order?
+How would you maintain social order?
 
 [00:05:46] Adam:  
 Yes.
@@ -248,7 +248,7 @@ As soon as one chunk hits another and breaks it into two, then that's going to k
 And I haven't actually checked to make sure that the science is good on this, but I trust Neal to be at least close enough to you know. And
 
 [00:08:42] Adam:  
-he got this idea working, working for Bezos Space Company, tracking orbital debris
+he got this idea working for Bezos Space Company, tracking orbital debris
 
 [00:08:49] Will:  
 near Earth. Yeah,
@@ -410,7 +410,7 @@ right? So what he does, what the Elon Musk character does, is he goes up to Izzy
 He just comes and knocks on the door.
 
 [00:13:38] Adam:  
-He comes and knocks on the door, and he commandeers his own ship to go get an asteroid asteroid full of water and bring it back to Izzy.
+He comes and knocks on the door, and he commandeers his own ship to go get an asteroid full of water and bring it back to Izzy.
 
 [00:13:47] Will:  
 Right. At great personal expense.
@@ -686,7 +686,7 @@ We've gotten to the end of part one. Now that the hard rain has killed all of hu
 I just didn't know where my phone was. I got nervous.
 
 [00:20:58] Will:  
-You got to know where your towel is. Yeah, there's this amazing moment when they're like the enormity of hey all all of our 50,000 years of shared history is bundled up in these tiny little dinky spaceships
+You got to know where your towel is. Yeah, there's this amazing moment when they're like the enormity of hey all of our 50,000 years of shared history is bundled up in these tiny little dinky spaceships
 
 [00:21:15] Adam:  
 right

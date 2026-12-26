@@ -74,7 +74,7 @@ And it came from a friend of a friend who.
 A faux, faux, faux.
 
 [00:01:46] Norm:  
-So it maybe have ties to the original, may have some some connection to the buckle.
+So it maybe have ties to the original, may have some connection to the buckle.
 
 [00:01:52] Adam:  
 Yeah, no, no, no. It's [unclear: a,/-] it is exact in almost every single detail. I feel that looking at pictures I have in my archives of the original, [unclear: um,/-] and knowing the long and exhausting history on the RPF of the search for this buckle, [unclear: um,/-] and some of the scandals around it, I believe this might be one of the replica buckles. But the replica buckle is also made out of steel with an almost identical finish in every single way. Also, another RPF member who I know, [unclear: uh,/-] Matt Munson, [unclear: uh,/-] is a deep Rocketeer addict, and also when he saw the buckle at the party at Comic Con, [unclear: um,/-] also felt like I did that it was probably more likely one of the replicas.
@@ -491,7 +491,7 @@ Yeah.
 Oh,
 
 [00:13:01] Will:  
-having having easy last mile.
+having easy last mile.
 
 [00:13:03] Norm:  
 It gets you. It gets you out more, but not necessarily.
@@ -692,7 +692,7 @@ and how effective it is,
 and how effective and poisonous it is.
 
 [00:17:43] Will:  
-And and [unclear: I,/-] it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
+And and [unclear: I,/-] it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
 
 [00:18:00] Adam:  
 and it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]
@@ -701,7 +701,7 @@ and it was fascinating to me as they went 5,000 years in the future that you had
 [unclear: It/Well, it] was racism. Yeah, I mean, it was look, it was unabashed racism. Yeah, these people are opportunists. These people help everyone. These people. Yeah, and that's like I found that part. Well, first off, I loved the idea that they had spent a significant portion of the last 5,000 years blasting comets back onto the surface and doing things, reseeding it to make Earth habitable, making these doing these massive engineering projects on a multi generational scale.
 
 [00:18:41] Adam:  
-And if you're going to jump 5,000 years. In the future, [unclear: I/Yeah. Right.] you're going to wonder, well, how how do these things progress? At what point do they reach the kind of point of no return of the ring around Earth? Because when they jump 5,000 years in the future, humanity still living 99.9% of it in space in a ring that.
+And if you're going to jump 5,000 years. In the future, [unclear: I/Yeah. Right.] you're going to wonder, well, how do these things progress? At what point do they reach the kind of point of no return of the ring around Earth? Because when they jump 5,000 years in the future, humanity still living 99.9% of it in space in a ring that.
 
 [00:18:58] Norm:  
 Billions and
@@ -749,7 +749,7 @@ But I mean,
 that's all the fun part.
 
 [00:20:39] Will:  
-It sets the stage for an even greater conflict. Because I think what I think. My thought at the end of this was that the differences in the seven seven Eves races, the races that spawned from the seven characters at the end of part two,
+It sets the stage for an even greater conflict. Because I think what I think. My thought at the end of this was that the differences in the seven Eves races, the races that spawned from the seven characters at the end of part two,
 
 [00:20:39] Norm:  
 right,
@@ -944,7 +944,7 @@ art
 art
 
 [00:27:38] Will:  
-oh right right theater theater is the first thing that comes back after the apocalypse
+oh right right theater is the first thing that comes back after the apocalypse
 
 [00:27:41] Adam:  
 right. And I really believe, and when I say theater, I don't mean putting on full costumes and doing a dance routine, but I mean telling each other stories and making those stories have a greater impact. The development of storytelling, theater is just the natural extension of storytelling, [unclear: Storytelling/-] as film is, as any other art form is. And I would be interested to see what kind of art would survive after 5,000 years. What it would look like. What it would feel.

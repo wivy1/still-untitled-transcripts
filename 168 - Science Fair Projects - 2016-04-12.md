@@ -521,7 +521,7 @@ because we're carrying a very powerful computer in our pocket,
 exactly. Yeah.
 
 [00:13:44] Norm:  
-And they were building them at scale very cheaply. So how, how did you get hooked up with this?
+And they were building them at scale very cheaply. So how did you get hooked up with this?
 
 [00:13:48] Will:  
 A friend of a friend. So somebody said they were looking for somebody, and somebody recommended me, and I went in and met them a few weeks ago, and it was we hit it off. But the interesting thing about the talk wasn't the talk so much as the questions I got afterwards. So this is a club of, I mean, I would say that the median age was probably in the mid 50s, Mm-hmm, and there were people all the way up into their early 90s, and people as young as probably Norm's age. The questions I got were fascinating because it was questions I we don't get exposed to normals that often, yeah. And these were people they were asking the Q and A at the end they used as an opportunity just to ask a nerd about general tech questions. So I got questions about one of the first questions I got was about securing the Internet of Things, which I thought was fascinating,
@@ -575,7 +575,7 @@ We but we use that to talk about encryption and Apple and the Department of Just
 Oh, nice.
 
 [00:15:38] Will:  
-And we had it was. So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who who like what kind of questions they get. Because I think,
+And we had it was. So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who like what kind of questions they get. Because I think,
 
 [00:16:17] Adam:  
 yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-

@@ -236,7 +236,7 @@ like it's very possible now if you are a graphic artist, whether 2D artist or 3D
 Oh yeah, now it's a service.
 
 [00:09:27] Adam:  
-Rapid rapid prototyping has now become man rapid manufacturing.
+Rapid prototyping has now become man rapid manufacturing.
 
 [00:09:31] Zach:  
 Absolutely,
@@ -266,7 +266,7 @@ Yeah. Perfect timing for people buying stuff, shopping for the holidays. Shot a 
 Were you able to? Did you obtain any really cool figures? Or kits?
 
 [00:10:01] Norm:  
-I got a couple couple stuff. No no kits. I was there for one day, and some of that stuff I'll be showcasing later.
+I got a couple stuff. No no kits. I was there for one day, and some of that stuff I'll be showcasing later.
 
 [00:10:07] Adam:  
 Okay.
@@ -278,7 +278,7 @@ Doing videos on them.
 Nice.
 
 [00:10:08] Norm:  
-Yeah. But saw saw friends like Jason Freeny was there. A lot of like artists I admire from afar. Also, just got a chance. Oh, my favorite is, I know you're a big Disney guy, Adam. But when I used to go Disneyland, and when people still go Disneyland, like one of the big souvenirs you can buy are these miniatures of like the areas of Disneyland.
+Yeah. But saw friends like Jason Freeny was there. A lot of like artists I admire from afar. Also, just got a chance. Oh, my favorite is, I know you're a big Disney guy, Adam. But when I used to go Disneyland, and when people still go Disneyland, like one of the big souvenirs you can buy are these miniatures of like the areas of Disneyland.
 
 [00:10:28] Adam:  
 Oh wow!
@@ -320,7 +320,7 @@ And he just works out of Ventura and has been doing it. He never goes to convent
 I'd love, love to see that whole process. Yeah. Because I'm sure it's a very different process than 3D printing and sending it off to a contract manufacturer.
 
 [00:11:36] Norm:  
-And it's all you can tell in the work; it's all hand hand done.
+And it's all you can tell in the work; it's all hand done.
 
 [00:11:39] Adam:  
 That's super cool.
@@ -434,7 +434,7 @@ right? And the cast smells worse.
 Does it really?
 
 [00:15:36] Zach:  
-When you cut it. Yeah, no, there's a weird difference in smell. So yeah, there's always weird things when you actually do it enough, and you're like, oh yeah, yeah. But anyways, yeah, all all of those fun things that you learn, and but oh yeah, and then again you think about these processes so different, and then you go, oh, well, you get used to you know laser cutter, and then oh, well, I’ll do something bigger than my bed, which is only you know 12 by 24. So you get a big you know CNC router. Then all of the stuff that you kind of got familiar with is all out the window. Now you have a kerf that's you know big,
+When you cut it. Yeah, no, there's a weird difference in smell. So yeah, there's always weird things when you actually do it enough, and you're like, oh yeah, yeah. But anyways, yeah, all of those fun things that you learn, and but oh yeah, and then again you think about these processes so different, and then you go, oh, well, you get used to you know laser cutter, and then oh, well, I’ll do something bigger than my bed, which is only you know 12 by 24. So you get a big you know CNC router. Then all of the stuff that you kind of got familiar with is all out the window. Now you have a kerf that's you know big,
 
 [00:16:02] Unknown speaker (Adam or Norm):  
 Right, right.
@@ -605,7 +605,7 @@ So it can get really, really.
 And Is it factory specific? Like every factory does it their own way, and that's why you have to buy it from them. So they do the
 
 [00:19:45] Zach:  
-yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over over center kind of latches or you know living hinges and all these different things.
+yeah. I mean, it depends on the machines that they have. So there's the machines. You know, if it's just a single pass where it's you know two plates that come together and you squirt plastic in it, you know, that's one thing. But most of the time, there's extra bits and pieces that move in and out to give you those complex features, like you know the over center kind of latches or you know living hinges and all these different things.
 
 [00:20:04] Adam:  
 I worked for a company called Zoob, which has ball and socket joints. You remember that toy?
@@ -716,7 +716,7 @@ Yeah, and that goes back to DesignerCon because these are what the people I talk
 Yeah,
 
 [00:23:26] Zach:  
-yeah. I deal with that all the time because people people want to say, " Oh, how much is it going to cost to build a thing?" And I go, " Well, it depends. Are you going to build 2 or 2,000 or 2 million?"
+yeah. I deal with that all the time because people want to say, " Oh, how much is it going to cost to build a thing?" And I go, " Well, it depends. Are you going to build 2 or 2,000 or 2 million?"
 
 [00:23:36] Adam:  
 Well, that's a, my friend Kevin Binkert has SMP here in the city, and he has people call him up and say, " Hey, ballpark, what does it cost to machine something?" He's like, " That's not a question. Yeah, that's not. There's no. There's no actual question in the sentence you spoke.
@@ -1013,7 +1013,7 @@ wow, yeah, good, good, good luck.
 I know.
 
 [00:33:22] Zach:  
-Yeah doing doing potluck, so that's nice. Just kind of you know going over to friends and make it easy.
+Yeah doing potluck, so that's nice. Just kind of you know going over to friends and make it easy.
 
 [00:33:28] Adam:  
 I don't miss flying with infants.
@@ -1052,7 +1052,7 @@ or they're eating like the whole time or or sleeping like then then it's easy an
 very wiggly
 
 [00:33:54] Zach:  
-yeah bring bring some entertaining things.
+yeah bring some entertaining things.
 
 [00:33:56] Adam:  
 There is also there is a period where red eyes work for them, and then there is a period where red eyes stop working for them and.
@@ -1091,7 +1091,7 @@ Yeah, but yeah, they would totally game the system.
 I was gonna apologize to everyone on the flight coming up.
 
 [00:34:40] Zach:  
-Well, yeah, bring bring some like extra snacks for people around, and be like, you know what, you know, thank you for putting up with my
+Well, yeah, bring some like extra snacks for people around, and be like, you know what, you know, thank you for putting up with my
 
 [00:34:47] Adam:  
 distraction. Here's some earplugs. Here's a cookie.

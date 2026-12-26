@@ -101,7 +101,7 @@ Wow.
 looking at colleges with my son and having some meetings.
 
 [00:03:16] Will:  
-New New York
+New York
 
 [00:03:16] Adam:  
 and New York in the first week in October is literally like the greatest place on earth.
@@ -278,7 +278,7 @@ right? I want to put in some other functionality that I won't talk about just ye
 and be in that world
 
 [00:08:26] Adam:  
-and be in that world and let's just be there together. And I was doing a dance and I had no idea how how it looked, but when I saw the tapes, I was like, oh, the dance looks great.
+and be in that world and let's just be there together. And I was doing a dance and I had no idea how it looked, but when I saw the tapes, I was like, oh, the dance looks great.
 
 [00:08:34] Will:  
 You need the music playing, like it needs to play. the-
@@ -326,7 +326,7 @@ I don't know. I just that's a mashup. I reject this. I reject this.
 No, I just my heart explodes to thinking how much I love the idea of someone is like I've got to take Miyazaki and Tron and put them together.
 
 [00:09:43] Will:  
-Yeah, that's two two great tastes. Why wouldn't you?
+Yeah, that's two great tastes. Why wouldn't you?
 
 [00:09:46] Adam:  
 You might add Hannibal Lecter for a for the ultimate hat trick.
@@ -491,7 +491,7 @@ I mean, we were contributing.
 The Obama Library in Chicago, yeah.
 
 [00:17:46] Adam:  
-Maybe maybe they just want an S or an X. Yeah, who knows? Um, yeah, it absolutely unparalleled and wonderful. And then of course tested. And I went to Pittsburgh and covered a bunch of different makerspaces there, and took a look at how Pittsburgh is looking to equalize opportunities for kids to have the ability to go to makerspaces and learn learn the magic of being able to make something.
+Maybe they just want an S or an X. Yeah, who knows? Um, yeah, it absolutely unparalleled and wonderful. And then of course tested. And I went to Pittsburgh and covered a bunch of different makerspaces there, and took a look at how Pittsburgh is looking to equalize opportunities for kids to have the ability to go to makerspaces and learn the magic of being able to make something.
 
 [00:18:15] Will:  
 Well, one of when I was at Maker Faire, I hung out at the Glowforge booth for a little bit and met some people, and I talked to like three, I think three librarians who were in different kinds of libraries. Like one was a small town rural, one was a big city
@@ -686,7 +686,7 @@ So it's a it's basically the train station where the trains come in from New Jer
 Sure,
 
 [00:22:20] Will:  
-and it's right under the it's in the same one World Trade one one World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
+and it's right under the it's in the same one World Trade one World Trade Center, and it is the most gorgeous piece of modern architecture that I have ever seen in person.
 
 [00:22:32] Norm:  
 What? How big is it?
@@ -704,7 +704,7 @@ It's I mean it's probably two or three football fields long.
 Wow.
 
 [00:22:39] Will:  
-It's deep. It's four stories deep in the ground as the floor when you walk in. So you so when you walk up to it outside, it looks like a whale skeleton, right? It's like this. It's like this. These these arch spars that cross and then. Extend beyond the crossing point, and there's glass in between them, and it just it literally looks like a giant skeleton of this building, and those go down into the ground. So you walk into a relatively small number of doors upstairs, because I think the idea is that most of the people who visit this facility are coming in on one train and leaving on another train, probably never see the sun except for through the skylights and floor area, and the big central concourse area is a two story like shopping mall, of course, because it's America, but it's the spars all the way down, and there's glass, and when you stand on the floor, it simultaneously feels like a set from a science fiction movie, and like you're the smallest part of this incredible machine, like it's really it's a fascinating experience. You when you walk in off the street, it's you, you're on a platform where you have this view of the entire thing. You can see all the people walking down below, but they're so far away that they look tiny.
+It's deep. It's four stories deep in the ground as the floor when you walk in. So you so when you walk up to it outside, it looks like a whale skeleton, right? It's like this. It's like this. These arch spars that cross and then. Extend beyond the crossing point, and there's glass in between them, and it just it literally looks like a giant skeleton of this building, and those go down into the ground. So you walk into a relatively small number of doors upstairs, because I think the idea is that most of the people who visit this facility are coming in on one train and leaving on another train, probably never see the sun except for through the skylights and floor area, and the big central concourse area is a two story like shopping mall, of course, because it's America, but it's the spars all the way down, and there's glass, and when you stand on the floor, it simultaneously feels like a set from a science fiction movie, and like you're the smallest part of this incredible machine, like it's really it's a fascinating experience. You when you walk in off the street, it's you, you're on a platform where you have this view of the entire thing. You can see all the people walking down below, but they're so far away that they look tiny.
 
 [00:23:51] Norm:  
 Oh my gosh! So does the Vegas thing where everything seems close. But it takes a long time to get to one end to another.
@@ -818,7 +818,7 @@ He is astro underscore Mike on Twitter. A delightful, an amazing man. He's got a
 oh, that had to be great!
 
 [00:26:28] Adam:  
-Oh, it was. Tom was like, " I don't even know where to begin. There's so much to go over, but you know, and starting the download. And Mike just totally got it and loved it. And yeah, it was a very energetic and fun, uh, dinner dinner conversation we had last night.
+Oh, it was. Tom was like, " I don't even know where to begin. There's so much to go over, but you know, and starting the download. And Mike just totally got it and loved it. And yeah, it was a very energetic and fun, uh, dinner conversation we had last night.
 
 [00:26:43] Norm:  
 That exhibit's still going on. People should. I haven't been. Haven't had a chance to go back.
@@ -908,7 +908,7 @@ Vote, vote,
 vote or die.
 
 [00:28:09] Norm:  
-And one one last shout out. Last week, I was down in L. A. and I visited Prop Store, and Phil Tippett, our friend Phil Tippett, is auctioning off much of his ephemera props from his whole history of filmmaking. Not a lot of the stuff he wants to keep for himself, like the super prize stuff, but the full size Cain is being auctioned off.
+And one last shout out. Last week, I was down in L. A. and I visited Prop Store, and Phil Tippett, our friend Phil Tippett, is auctioning off much of his ephemera props from his whole history of filmmaking. Not a lot of the stuff he wants to keep for himself, like the super prize stuff, but the full size Cain is being auctioned off.
 
 [00:28:29] Will:  
 Really,

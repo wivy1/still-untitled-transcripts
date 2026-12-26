@@ -101,7 +101,7 @@ right, right, right.
 Like it would be simpler to do in the old days
 
 [00:01:28] Will:  
-before before the services.
+before the services.
 
 [00:01:30] Adam:  
 Anyway,
@@ -842,7 +842,7 @@ Here we go.
 Go ahead, Adam.
 
 [00:22:50] Adam:  
-I have loved Lady Trieu as a brand new character whose whose position within the cosmology of heroes and villains is unknown until now, and I thought the actress was so amazing in that role, so weirdly believable, like. Just perfection in terms. Wait, actually, even more believable as a genius gazillionaire than Jeremy Irons.
+I have loved Lady Trieu as a brand new character whose position within the cosmology of heroes and villains is unknown until now, and I thought the actress was so amazing in that role, so weirdly believable, like. Just perfection in terms. Wait, actually, even more believable as a genius gazillionaire than Jeremy Irons.
 
 [00:23:23] Norm:  
 Yes, yes, 100%. Use her, the confidence that she had, the wryness of her delivery, and the lines they gave her, and especially in the finale, because you do have a flashback to the first time she confronts Jeremy Irons and reveals his legacy, her lineage. The turn where she goes from playing naive to be lured in and a fan of his to saying, " Well, that's just a rerun." Is is wonderful acting.
@@ -854,7 +854,7 @@ Yes, I agree.
 I love. I still love Jeremy Irons' portrayal as descent into Superman. Howard Hughes.
 
 [00:24:01] Adam:  
-Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation encapsulation in the bubble on Europa, and the sending of all of his. Minions, his Adam and Eve's into the
+Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation in the bubble on Europa, and the sending of all of his. Minions, his Adam and Eve's into the
 
 [00:24:22] Will:  
 thousands or tens of thousands of them to
@@ -1001,7 +1001,7 @@ but it's real and it's terrifying.
 She was not terrifying.
 
 [00:28:51] Adam:  
-She was not terrifying, and it's the only only point in the series where I felt like I didn't see the thing I thought that should was was the likely thing to happen there, but. Holy hell! I also loved this aspect of the writing of both her character and Adrian Veidt of both of them being crazy intelligent, and the realization that like she spun up the Seventh Kavalry to believe that they were doing something only to be serving her needs, also to hide herself from Doctor Manhattan.
+She was not terrifying, and it's the only point in the series where I felt like I didn't see the thing I thought that should was was the likely thing to happen there, but. Holy hell! I also loved this aspect of the writing of both her character and Adrian Veidt of both of them being crazy intelligent, and the realization that like she spun up the Seventh Kavalry to believe that they were doing something only to be serving her needs, also to hide herself from Doctor Manhattan.
 
 [00:29:20] Will:  
 Just to mask it, yeah.
@@ -1520,7 +1520,7 @@ I'm I've watched a couple of episodes multiple times already.
 Really,
 
 [00:44:57] Will:  
-I'm interested in going back and watching the whole thing from start to finish, knowing knowing the entire sequence and seeing what's different this go round.
+I'm interested in going back and watching the whole thing from start to finish, knowing the entire sequence and seeing what's different this go round.
 
 [00:45:03] Adam:  
 It's uh, yeah, and you know there were times when I was watching Ron Moore's reboot of Battlestar Galactica, and I was thinking, wow. This is some of the most intense social commentary I've ever come across in narrative form. Watchmen was like that times three.
@@ -1529,7 +1529,7 @@ It's uh, yeah, and you know there were times when I was watching Ron Moore's reb
 Well, it's 15 years later too.
 
 [00:45:27] Adam:  
-Yeah, yeah. And I think that Ron Moore, they owe a debt of gratitude to Ron Moore and other other people, especially within the science fiction realm, because it really seems to be this great Trojan horse that gets social commentary past your cognitive filters of like I am teaching you a lesson.
+Yeah, yeah. And I think that Ron Moore, they owe a debt of gratitude to Ron Moore and other people, especially within the science fiction realm, because it really seems to be this great Trojan horse that gets social commentary past your cognitive filters of like I am teaching you a lesson.
 
 [00:45:46] Will:  
 I don't. This is very thoughtful way.

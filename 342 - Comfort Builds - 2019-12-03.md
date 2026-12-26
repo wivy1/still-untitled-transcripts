@@ -134,7 +134,7 @@ You can,
 and not so expensive. But the fake tree technology and how well I appreciate the artifice what they've done, and they're very load bearing. The branches are all load bearing.
 
 [00:02:59] Adam:  
-That's something that Julia pointed out too. Is you can put ornaments way out at the end of things because you can. Turn the wire up, and it'll hold on to stuff. And you're totally right. You get a lot more balance. Look, every every year our tree looks like a Hallmark card.
+That's something that Julia pointed out too. Is you can put ornaments way out at the end of things because you can. Turn the wire up, and it'll hold on to stuff. And you're totally right. You get a lot more balance. Look, every year our tree looks like a Hallmark card.
 
 [00:03:14] Jen Schachter:  
 Oh,
@@ -185,7 +185,7 @@ Who uses colored lights on a tree? I mean, I'm traditional. I use the white.
 Yeah. Well, it's the holidays officially. Last time we had you on the podcast, Jen, you had just moved to San Francisco. You guys, of course, had worked on Project Egress together. That was the big thing. And how have things been?
 
 [00:04:53] Jen Schachter:  
-Things have been good. I feel like I live here now. I feel adjusted because I got here and it was like immediately dive into into Egress and. That whole
+Things have been good. I feel like I live here now. I feel adjusted because I got here and it was like immediately dive into Egress and. That whole
 
 [00:05:02] Adam:  
 we threw you into the deep end between Savage Builds and Egress. Yeah,
@@ -212,7 +212,7 @@ Yeah, yeah, yeah. Oh
 yeah, yeah.
 
 [00:06:40] Norm:  
-It's fun to kind of like happen upon it sometimes too. Like you're just going to go get a [unclear: breeder/bird] on Mission, and suddenly there's a big parade. Oh, it's the Day of the Dead festival, and it's just wonderful just to stand around and watch. Adam, what are your big recommendations? I know we promised people some some picks for people who may be traveling the Bay Area,
+It's fun to kind of like happen upon it sometimes too. Like you're just going to go get a [unclear: breeder/bird] on Mission, and suddenly there's a big parade. Oh, it's the Day of the Dead festival, and it's just wonderful just to stand around and watch. Adam, what are your big recommendations? I know we promised people some picks for people who may be traveling the Bay Area,
 
 [00:06:54] Adam:  
 yeah,

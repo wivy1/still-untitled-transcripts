@@ -176,7 +176,7 @@ Totally.
 And then so then you assemble it. It's all this brightly colored. There's like four or five different colors of plastic, right?
 
 [00:03:14] Norm:  
-Right, and the thing we were most impressed by is not only are there different colors of plastic, but just the injection molding technology that they have. You can have one one big piece one frame that's made of maybe four different types of plastic, four different colors, and in an injection molded. So you have the rubberized piece alongside.
+Right, and the thing we were most impressed by is not only are there different colors of plastic, but just the injection molding technology that they have. You can have one big piece one frame that's made of maybe four different types of plastic, four different colors, and in an injection molded. So you have the rubberized piece alongside.
 
 [00:03:35] Adam:  
 Oh, it's co-molded.
@@ -260,7 +260,7 @@ No Gunpla.
 I mistakenly thought it was short for Gundam play, but it's Gundam plastic. It's short for plastic, so I assume it's pronounced that way.
 
 [00:05:07] Will:  
-Well, because when I was a kid, those Those toys were made of metal,
+Well, because when I was a kid, those toys were made of metal,
 
 [00:05:11] Adam:  
 Micronauts. Remember Micronaut?
@@ -398,7 +398,7 @@ No, he's much more affable.
 Peter has is much more affable. Yeah, and I suspect that Michael Ironsides is probably a really awesome guy.
 
 [00:07:29] Will:  
-He seems like he might be kind of a teddy bear when he's off off camera.
+He seems like he might be kind of a teddy bear when he's off camera.
 
 [00:07:32] Adam:  
 Exactly. Um,
@@ -608,7 +608,7 @@ which basically it's narrated by Buzz Aldrin. I think they go through and they u
 Right. Oh, but the Capcom
 
 [00:10:53] Will:  
-from Capcom and like all all that stuff. The amazing thing about it is that it puts you in the cockpit of both the Columbia command module. And the lem at different times, and you can like because it's VR, you can just lean forward and look at the knobs and dials.
+from Capcom and like all that stuff. The amazing thing about it is that it puts you in the cockpit of both the Columbia command module. And the lem at different times, and you can like because it's VR, you can just lean forward and look at the knobs and dials.
 
 [00:11:09] Adam:  
 Wow,
@@ -758,7 +758,7 @@ Okay, so he built a, but he basically built the
 Oh, right. He built a console that is, yeah.
 
 [00:14:08] Will:  
-It's just the end of the pinball machine that you interact with, and he uses it when he's playing the VR pinball game. Lines it up and works works brilliantly. There's a whole world of those kinds of crazy sim games. There was a great article, and I think The Guardian the other day about about people who play things like London Subway Simulator and Bus Driving Simulator and Euro Truck Simulator and Farm Simulator. And I think that all there's a cottage industry in building custom control panels for like your London subway train, so that you have a you have all the physical switches and knobs and dials in the right place.
+It's just the end of the pinball machine that you interact with, and he uses it when he's playing the VR pinball game. Lines it up and works brilliantly. There's a whole world of those kinds of crazy sim games. There was a great article, and I think The Guardian the other day about about people who play things like London Subway Simulator and Bus Driving Simulator and Euro Truck Simulator and Farm Simulator. And I think that all there's a cottage industry in building custom control panels for like your London subway train, so that you have a you have all the physical switches and knobs and dials in the right place.
 
 [00:14:42] Adam:  
 I totally agree

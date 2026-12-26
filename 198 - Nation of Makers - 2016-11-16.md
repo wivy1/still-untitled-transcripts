@@ -59,13 +59,13 @@ Yeah, so it's for the first season of the Foo Show.
 Yep.
 
 [00:01:52] Will:  
-Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. it seems, seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
+Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. it seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
 
 [00:02:32] Norm:  
 And this experience in virtual reality and also outside of virtual reality.
 
 [00:02:36] Will:  
-Well, so yeah, that's the thing that's exclusive to Kickstarter backers. So if you have a VR headset, great, that's the preferred way to do it, whether it's a Vive or a Rift. And we'll have some news about other platforms like PSVR and Google Daydream and Gear VR, probably for 2017. If you don't have a VR headset yet because you haven't shelled out $ 800 for a Vive, which is a lot of money, then we have a 2D client that works kind of like a video game where you can control it with a mouse and keyboard or a game pad. And we're going to release the experimental preview, completely undocumented. Programmer UI. I did a lot of the design work on the controls version, and we're releasing that as an exclusive to Kickstarter backers. And then we'll iterate; they'll get iterations as we add new things to it, and then eventually we'll release it for everybody on Steam, and probably probably just Steam actually for that.
+Well, so yeah, that's the thing that's exclusive to Kickstarter backers. So if you have a VR headset, great, that's the preferred way to do it, whether it's a Vive or a Rift. And we'll have some news about other platforms like PSVR and Google Daydream and Gear VR, probably for 2017. If you don't have a VR headset yet because you haven't shelled out $ 800 for a Vive, which is a lot of money, then we have a 2D client that works kind of like a video game where you can control it with a mouse and keyboard or a game pad. And we're going to release the experimental preview, completely undocumented. Programmer UI. I did a lot of the design work on the controls version, and we're releasing that as an exclusive to Kickstarter backers. And then we'll iterate; they'll get iterations as we add new things to it, and then eventually we'll release it for everybody on Steam, and probably just Steam actually for that.
 
 [00:03:28] Adam:  
 That's really cool. That's really cool.
@@ -293,7 +293,7 @@ which was I I was like I don't think I can wear the costume at the mall. She sai
 So did you bring it to the mall and then put it on?
 
 [00:08:44] Will:  
-I went, went to the mall with the unitard on underneath a pair of like gym shorts. Gym shorts and a t shirt, and then I got inside the costume, took the gym shorts and the t shirt off,
+I went to the mall with the unitard on underneath a pair of like gym shorts. Gym shorts and a t shirt, and then I got inside the costume, took the gym shorts and the t shirt off,
 
 [00:08:54] Norm:  
 and is there
@@ -716,7 +716,7 @@ And the point of pride of that community.
 Absolutely, and this is the kind of thing. There are places. There are businesses like this popping up all over the country, and we need to promote more of them and help kids understand that this is something that you can totally do, and this is sustainable. There are ways to make it sustainable, and we can help.
 
 [00:21:01] Will:  
-I mean, those those are those were some of my favorite stories that we found at Tested the Taylor Stitches and the. I mean, even the coffee places, like the all the people in the last 10 years that have taken a business that you know sends people to Central America and Africa to find coffee. Growers bring them. It's all, yeah. It's amazing,
+I mean, those are those were some of my favorite stories that we found at Tested the Taylor Stitches and the. I mean, even the coffee places, like the all the people in the last 10 years that have taken a business that you know sends people to Central America and Africa to find coffee. Growers bring them. It's all, yeah. It's amazing,
 
 [00:21:21] Adam:  
 and also to help get the word out about what you're doing, and find sponsors, and find partners, and find people to come and attend and use the spaces. And this isn't like I keep on punching up about the kids, but I mean that's because I specifically believe that you know we really need to focus on the 10 year olds, the 11 year olds, the grade school kids. That’s why I want to get them as young as possible to come and learn how to make. But maker spaces are great for everybody. Maker spaces, hackerspaces, places like Tech Shop, even absolutely, there are so many businesses and so many ideas and so many inventions being started from these spaces, and we need to just keep increasing it.
@@ -896,7 +896,7 @@ Did you like it?
 I did.
 
 [00:27:29] Will:  
-Who who writes those?
+Who writes those?
 
 [00:27:29] Adam:  
 Lee Childs?

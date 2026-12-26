@@ -188,7 +188,7 @@ We don't even necessarily need to bring cameras. Yeah, we can bring cameras, or 
 We can just show up with coffee, if you want.
 
 [00:04:16] Will:  
-Yeah, Norm Norm's a good grip.
+Yeah, Norm's a good grip.
 
 [00:04:17] Norm:  
 We'll bring a robot.
@@ -350,7 +350,7 @@ With Spot.
 Yeah.
 
 [00:09:31] Norm:  
-Talk talk about that.
+Talk about that.
 
 [00:09:32] Adam:  
 We the first day we had him. At the end of that day, I was like, I want to take him home. I want to run him around my house. He's got to climb the stairs of my house, and so it was raining, and he is relatively water resistant. And we walked him from here to the house. It's a few blocks, and I mean the most amazing.
@@ -617,7 +617,7 @@ Harper and some of those guys.
 And. My son, thing two, was playing with us, and he was like 19 at the time. And the only time I was a werewolf, he could tell I was the werewolf because he was the seer, and I somehow managed to convince people that not only was I not a werewolf, but he was not the seer, and it unhinged him being so duplicitously like slammed by me in competition.
 
 [00:18:28] Will:  
-We play one night ultimate, which is basically no sleeps. You just do. You get one one night of werewolf, and then it's done. And they build a bunch of extra rules roles.
+We play one night ultimate, which is basically no sleeps. You just do. You get one night of werewolf, and then it's done. And they build a bunch of extra rules roles.
 
 [00:18:36] Adam:  
 Oh, wow.
@@ -911,7 +911,7 @@ God, it's so tough to talk about it without talking about the big moments.
 So it's a film in which these two families intersect, and it is the intersection is mostly about class, more than it is about sexuality or romance or friendship. However, those all play some role in it, but it's really deeply about class to me. That's what I took away from it, and I'm not actually sure what the film stance on class is. Right, that's the kind of the ambiguity that's baked right into the entire thing.
 
 [00:26:24] Norm:  
-And or who who you are supposed to be rooting for?
+And or who you are supposed to be rooting for?
 
 [00:26:28] Adam:  
 Well, that changes moment by moment.
@@ -1496,7 +1496,7 @@ Yes,
 that actually happens in this movie. There we go. That's just look. I don't think we can even start to go into the plot lines of the third act of this film because it's so interwoven and so convoluted and bizarre. But people are murdered in the open at a party, and blood is spraying everywhere, and there are body counts and runs through the rain with houses sinking, and it's completely batshit.
 
 [00:40:21] Norm:  
-And as batshit it is, the what's important about this film. Is the subtext that slowly surfaces the relationship between the father the Kim father and the Park father? How those those bonds, like that relationship, is you see what's beneath the surface,
+And as batshit it is, the what's important about this film. Is the subtext that slowly surfaces the relationship between the father the Kim father and the Park father? How those bonds, like that relationship, is you see what's beneath the surface,
 
 [00:40:42] Adam:  
 yeah.

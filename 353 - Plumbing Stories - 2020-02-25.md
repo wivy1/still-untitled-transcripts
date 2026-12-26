@@ -140,7 +140,7 @@ I feel like I was born to record a safety video for an airline, and I think ever
 You would be the best bad example ever. Like the way, like the you could be the guy carrying like four bags down the aisle of the airline as you're trying to get on the slide.
 
 [00:02:50] Adam:  
-If you can't show all the bad stuff happening, it could be like each each scene begins with me looking like Wile E. Coyote just after the bad thing has happened. Right, the top half of my body is charred.
+If you can't show all the bad stuff happening, it could be like each scene begins with me looking like Wile E. Coyote just after the bad thing has happened. Right, the top half of my body is charred.
 
 [00:03:02] Will:  
 Well, there's a there's the in Vegas. The how to go through security video is all of the Vegas acts as of like 1998 probably.
@@ -701,7 +701,7 @@ And the Wi-Fi was off for the first two hours.
 Ah. Okay.
 
 [00:14:14] Norm:  
-And they have a system where they can not only do a PA announcement for everyone, but they can also do pop-ups. And so there was a pop-up that came on that says, " Sorry, the Wi-Fi is down." And I was like, " Oh my god, I I prepared for this flight with the assumption that Wi-Fi is going to be up. I need my Wikipedia while I'm watching these movies. I need to go to my deep dives. How am I going to pass 11 hours of time? But turns out they can. The pop-ups are they can whoever is running them can type into a keyboard. And so two hours into the flight, when everyone was asleep after the supper service, pop-up. I fix all caps. I fixed the Wi-Fi exclamation exclamation mark. Please be gentle exclamation mark. I was like, I need to grab my phone and take a picture of this because because I could tweet it.
+And they have a system where they can not only do a PA announcement for everyone, but they can also do pop-ups. And so there was a pop-up that came on that says, " Sorry, the Wi-Fi is down." And I was like, " Oh my god, I I prepared for this flight with the assumption that Wi-Fi is going to be up. I need my Wikipedia while I'm watching these movies. I need to go to my deep dives. How am I going to pass 11 hours of time? But turns out they can. The pop-ups are they can whoever is running them can type into a keyboard. And so two hours into the flight, when everyone was asleep after the supper service, pop-up. I fix all caps. I fixed the Wi-Fi exclamation exclamation mark. Please be gentle exclamation mark. I was like, I need to grab my phone and take a picture of this because I could tweet it.
 
 [00:14:58] Will:  
 Oh yeah, that's so good. Did it go away?
@@ -728,7 +728,7 @@ Yeah. What's the plane Wi-Fi fix solution?
 Not all heroes wear capes.
 
 [00:15:12] Adam:  
-Norm and I we had a meal in Auckland Airport. We had a two two hour layover in Auckland before leaving, and we shared a meal there. And by the way, popo dumplings.
+Norm and I we had a meal in Auckland Airport. We had a two hour layover in Auckland before leaving, and we shared a meal there. And by the way, popo dumplings.
 
 [00:15:24] Will:  
 Oh man!
@@ -890,7 +890,7 @@ and it's all about having the right parts.
 Yes,
 
 [00:19:28] Adam:  
-and lining them up. So, but there is always something you don't expect. Like you'll turn off the water, and you think it's only going to be for 10 minutes. But as you are trying to undo the spigot that you are about to replace on the system, the nipple holding it on cracks, and all of a sudden you have to pull out the welder and weld the thing to that, and then spray some Kroil on there and let it soak for an hour, and then you can hit it with a mallet and slowly you start to like I've been there with all of that stuff, and that's what you pay an expert for. They can see those mistakes before, before you cause them, and they also go to the hardware store once, whereas every home plumber goes to the hardware store like seven times for any repair, no matter how small.
+and lining them up. So, but there is always something you don't expect. Like you'll turn off the water, and you think it's only going to be for 10 minutes. But as you are trying to undo the spigot that you are about to replace on the system, the nipple holding it on cracks, and all of a sudden you have to pull out the welder and weld the thing to that, and then spray some Kroil on there and let it soak for an hour, and then you can hit it with a mallet and slowly you start to like I've been there with all of that stuff, and that's what you pay an expert for. They can see those mistakes before you cause them, and they also go to the hardware store once, whereas every home plumber goes to the hardware store like seven times for any repair, no matter how small.
 
 [00:20:09] Will:  
 Well, so my all-time worst - I've made a bad mistake plumbing error was the night before Thanksgiving. We had. I think 20 people coming that year, so we had a table set up in the backyard for a bazillion people, and we, an unnamed person in our family, ran a bunch of potato peels down the garbage disposal, and the potato.
@@ -908,7 +908,7 @@ Okay, they don't
 sweet potatoes are fibrous and they get and
 
 [00:20:37] Adam:  
-I know limes limes are an absolute nightmare.
+I know limes are an absolute nightmare.
 
 [00:20:39] Will:  
 Look, this here is the secret tip.

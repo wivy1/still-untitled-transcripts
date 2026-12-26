@@ -209,7 +209,7 @@ Yeah, yeah, it’s totally true.
 If you’re lucky enough to have the time, because some people are there working 12, 14 hours, or they're not staying in the city. But if you're lucky enough to be in the city, we had a good time because sure, Joey, and I walked through New York Saturday night.
 
 [00:10:24] Adam:  
-Saturday at the end of the at the end of my requirements, I was walking over to the Hammerstein Ballroom, and I was at the talent exit there on 34th Street. And by the way, a big tip of the hat to the crew that runs New York Comic Con. They run it like a Swiss watch. I found everyone that we dealt with there to be incredibly professional and amazing. We got to where we needed to go in plenty of time. It was There was no stress put upon us by anything to do with the con itself. All the stress we endured was self self generated.
+Saturday at the end of the at the end of my requirements, I was walking over to the Hammerstein Ballroom, and I was at the talent exit there on 34th Street. And by the way, a big tip of the hat to the crew that runs New York Comic Con. They run it like a Swiss watch. I found everyone that we dealt with there to be incredibly professional and amazing. We got to where we needed to go in plenty of time. It was There was no stress put upon us by anything to do with the con itself. All the stress we endured was self generated.
 
 [00:10:24] Unknown speaker (Adam or Norm):  
 Yeah,
@@ -500,7 +500,7 @@ It's really bad.
 Don't put it low on your list.
 
 [00:28:02] Norm:  
-I think it's three three villains. James Franco is a villain, and
+I think it's three villains. James Franco is a villain, and
 
 [00:28:06] Adam:  
 Thomas Haden Church.
@@ -605,7 +605,7 @@ Right.
 because on the day that I have free, I know the thing that I’m going to gravitate toward. And it used to be the video games, and there was a time when it was the autograph signings or getting artists to do sketches or the big panel in Hall H in San Diego, and now I find that I'm going to just find the individual people and the toy stuff. That's like that's why I like the DesignerCon. That's why like these big cons let me find realize I should be at DesignerCon and Dragon Con, and if those are the only two I went to every year, I'd be pretty happy.
 
 [00:30:45] Adam:  
-Well, I also really appreciate that at every con, that the culture of the people that are there is radically different. That these These aren't all of a piece. They are each one of them exemplifying different subgroups and different subcultures that are finding each other, and they have such different energy. I thought that the first year we did Crunchyroll,
+Well, I also really appreciate that at every con, that the culture of the people that are there is radically different. That these aren't all of a piece. They are each one of them exemplifying different subgroups and different subcultures that are finding each other, and they have such different energy. I thought that the first year we did Crunchyroll,
 
 [00:31:05] Norm:  
 yeah, Expo, yeah, yeah,

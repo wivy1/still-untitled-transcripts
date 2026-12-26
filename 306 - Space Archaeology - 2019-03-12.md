@@ -68,7 +68,7 @@ Yeah. So so we use pretty standard off-the-shelf remote sensing software. So it'
 And in addition, you're crowdsourcing. This discovery process - that's one of the things I find most exciting about this - is you're giving civilians a chance to join in the journey.
 
 [00:03:15] Sarah:  
-So yeah, so there are only a couple hundred of us space archaeologists around the world. Maybe maybe there's a couple thousand, but you look look at where we've lived over the last you know several hundred thousand years. There are millions of people. There are millions and millions of archaeological sites out there to discover. And so, a couple years ago, I started an organization called GlobalXplorer, and it's an online citizen science crowdsourcing platform, and it allows anyone in the world to help look at satellite imagery and find sites. And we've had I think about 84,000, 85,000 people from over 100 countries, and they found almost 30,000 potential archaeological features in Peru alone.
+So yeah, so there are only a couple hundred of us space archaeologists around the world. Maybe maybe there's a couple thousand, but you look at where we've lived over the last you know several hundred thousand years. There are millions of people. There are millions and millions of archaeological sites out there to discover. And so, a couple years ago, I started an organization called GlobalXplorer, and it's an online citizen science crowdsourcing platform, and it allows anyone in the world to help look at satellite imagery and find sites. And we've had I think about 84,000, 85,000 people from over 100 countries, and they found almost 30,000 potential archaeological features in Peru alone.
 
 [00:03:53] Adam:  
 And I mean, one of the things you were showing me last time I visited the lab in Alabama was that you could easily see from the satellite imagery a site that had already been discovered and looted. And that was the thing is like if there are details tell me if I'm wrong about this but if there are details that are visible from the ground someone has dug in to try and find stuff and what you're finding is all these really pristine potential sites that are pristine that no one has discovered yet
@@ -539,7 +539,7 @@ yes.
 Before we go talk about Captain Marvel, in case sometimes people bail out when we start talking about movies they haven't seen yet. So, where can people find out more about you and Open Explorer, Sarah?
 
 [00:32:37] Sarah:  
-So, if they go to globalxplorer dot org, so that's global and then X as an X marks the spot. Explorer dot org. I also have a book coming out this summer, Shameless Self Promotion. Archaeology from Space: How the Future Shapes Our Past. So it's the story of space archaeology and my grand vision for how the past should help help us think about our future existence on this rock.
+So, if they go to globalxplorer dot org, so that's global and then X as an X marks the spot. Explorer dot org. I also have a book coming out this summer, Shameless Self Promotion. Archaeology from Space: How the Future Shapes Our Past. So it's the story of space archaeology and my grand vision for how the past should help us think about our future existence on this rock.
 
 [00:33:01] Adam:  
 She sent me a advance reader copy. I've just cracked it a couple days ago, and it's delightful. It's just like it's just reading it is very similar to hanging out with you. It's just as infectious and thrilling and fun.
@@ -572,7 +572,7 @@ I liked it.
 I would do that.
 
 [00:33:28] Adam:  
-I will just say I liked it so much that we immediately came home and watched Guardians of the Galaxy to spend more more time in that loving Marvel.
+I will just say I liked it so much that we immediately came home and watched Guardians of the Galaxy to spend more time in that loving Marvel.
 
 [00:33:37] Will:  
 Well, it's funny because that that to me it took me a while to get there, but when we left, I couldn't figure out where I slotted it, and it's very much in the Guardians of the Galaxy vein. Yes, right, like it's telling a mostly standalone story that's kind of tangentially tied in, if you care, to the larger MCU storyline. But it's just a really nice character story about about this person who has extraordinary things happen to her.
@@ -641,7 +641,7 @@ Audio and film?
 audio and film from the past.
 
 [00:35:46] Adam:  
-How, how long is it?
+How long is it?
 
 [00:35:47] Norm:  
 It's hour and a half, and there is just very few. I am just giving; I don't there are no spoilers, but the way it's presented, I want to spoil the way it's presented.

@@ -176,13 +176,13 @@ He actually was telling me he got some crap at one conference he had he was lead
 Yeah.
 
 [00:02:49] Norm:  
-Oh my god! But the show is really interesting from a production standpoint. I've seen the first three episodes. Yeah. They're out right now. The more might be out by the time this podcast podcast comes out. But it's very dramatic. Just a lot of special effects.
+Oh my god! But the show is really interesting from a production standpoint. I've seen the first three episodes. Yeah. They're out right now. The more might be out by the time this podcast comes out. But it's very dramatic. Just a lot of special effects.
 
 [00:02:49] Adam:  
 Oh really?
 
 [00:02:49] Norm:  
-Um, well, I'll describe one one or two scenes. There's one scene in the first episode where he stands in front of the Big Bang. Neil deGrasse Tyson puts on sunglasses and watches the Big Bang happen in front of him.
+Um, well, I'll describe one or two scenes. There's one scene in the first episode where he stands in front of the Big Bang. Neil deGrasse Tyson puts on sunglasses and watches the Big Bang happen in front of him.
 
 [00:03:17] Will:  
 The pictures I saw of the set reminded me of the cigarette smoking guy from the Mass Effect games.

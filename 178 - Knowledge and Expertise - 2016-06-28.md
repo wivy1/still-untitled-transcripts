@@ -56,7 +56,7 @@ I think you're expecting too much of their brain capacity.
 It sounds like that's a philosophy that you could apply not only to internet commenting but to conversation in general.
 
 [00:01:44] Adam:  
-Yes, one could one one could absolutely. Some people have a way with words, and some people don't.
+Yes, one could one could absolutely. Some people have a way with words, and some people don't.
 
 [00:01:56] Norm:  
 Hey Adam, I noticed, and we had this in last week's episode. You have some. Eyes on the table.
@@ -98,7 +98,7 @@ ish. Yeah,
 you spent time living there.
 
 [00:02:21] Simone:  
-I yeah, I've lived in China for one and a half years. I speak Mandarin Chinese, but in Shenzhen they speak Cantonese. But some people, yeah, most most people can get around on Mandarin as well. But I visited the electronics market there, and a lot of like different hardware startups in Shenzhen. There is a lot of fun stuff going on there, but the electronics market was just like I don't know. It was there was so much stuff.
+I yeah, I've lived in China for one and a half years. I speak Mandarin Chinese, but in Shenzhen they speak Cantonese. But some people, yeah, most people can get around on Mandarin as well. But I visited the electronics market there, and a lot of like different hardware startups in Shenzhen. There is a lot of fun stuff going on there, but the electronics market was just like I don't know. It was there was so much stuff.
 
 [00:02:45] Norm:  
 Like how big is that? Like is it when you say market,
@@ -146,7 +146,7 @@ Can you buy individual things, or do you have to buy in bulk?
 You can buy both, so that's like one of the main benefits. I think it's. I mean, it's individual for [unclear: meat stand / me to stand] but I think that's the one of the biggest differences from Shenzhen from different or from other electronics places is that you can buy everything from just one piece to like 500,000 pieces. So a lot of hardware startups go there to source parts, and also a lot of makers go there just to check out random cool shit that they can build with.
 
 [00:04:30] Norm:  
-I bet there's got to be a business of people who who just play the middleman who have their database of what's there.
+I bet there's got to be a business of people who just play the middleman who have their database of what's there.
 
 [00:04:36] Simone:  
 Oh, totally.
@@ -455,7 +455,7 @@ Right.
 They. They. Yeah.
 
 [00:15:40] Simone:  
-I mean, I feel that that just would like I mean I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like. Oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because I feel in some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
+I mean, I feel that that just would like I mean I've done I haven't done electronics or hardware for that long, but I still I really forgotten what it was like in the beginning, and I found some of my notes from the projects that I did in the start and some of the questions I had, and it just I'm like. Oh my god, I was so clueless, and it's such a great feeling because you feel that you've done some sort of progress. Because I feel in some part of me feels I haven't learned anything, and then when you're looking back, you're like, " Wow."
 
 [00:16:05] Adam:  
 Well, and it's I think this comes down to one of these things I think about a lot, which is expertise isn't about knowledge; it's knowledge of what are the proper questions to ask,
@@ -863,7 +863,7 @@ Prime Suspect.
 Okay.
 
 [00:28:17] Adam:  
-Oh my God, the Prime Suspect shows are amazing, and there's like five of five different series, and they're long. Each one is five or six hours long or more, and they're about an aging female detective in the British police department, the English police department, dealing with being being female, dealing with male dominated industry, dealing with growing older, and it's wonderful. And again, you do get a character that can contradict themselves over the course of the thing.
+Oh my God, the Prime Suspect shows are amazing, and there's like five of five different series, and they're long. Each one is five or six hours long or more, and they're about an aging female detective in the British police department, the English police department, dealing with being female, dealing with male dominated industry, dealing with growing older, and it's wonderful. And again, you do get a character that can contradict themselves over the course of the thing.
 
 [00:28:51] Norm:  
 I feel like we all need those Captain America notebooks. Writing down the pop culture references, you see the Winter Soldier, and then listing out all the things, the holes that we each need to fill for ourselves.

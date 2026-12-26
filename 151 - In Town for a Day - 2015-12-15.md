@@ -248,7 +248,7 @@ Who's this production team? I mean, I know obviously it's a Marvel, Marvel.
 it's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.
 
 [00:08:12] Norm:  
-Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's not like Daredevil at all. It doesn't need to
+Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's not like Daredevil at all. It doesn't need to
 
 [00:08:32] Adam:  
 no
@@ -356,7 +356,7 @@ expansion into space
 They have almost only one conceit, which is a thruster system, a mechanism for traveling making travel between Earth and Mars as far as you could go, not take eight months.
 
 [00:12:27] Will:  
-Well, what what their conceit is, and he gets into this in the book, but it's hard science fiction, which is what you pointed out.
+Well, what their conceit is, and he gets into this in the book, but it's hard science fiction, which is what you pointed out.
 
 [00:12:32] Norm:  
 Yeah,
@@ -365,7 +365,7 @@ Yeah,
 the conceit is that they have a thruster system that lets them accelerate, speeding up half of the trip and slowing down the other half of the trip. Right. I think in the TV show, that's for two reasons. One is so they don't have to do a bunch of expensive zero G stuff. Two is that it means that it takes three months to get from you know Earth to Jupiter instead of you know 18 months or two years.
 
 [00:12:54] Norm:  
-Right, right, right. And then from a storytelling perspective, perspective you can extrapolate that. So what does it mean if you have a spaceship? Where you are accelerating and decelerating for almost equally half the time, well, then you get artificial gravity that way,
+Right, right, right. And then from a storytelling perspective you can extrapolate that. So what does it mean if you have a spaceship? Where you are accelerating and decelerating for almost equally half the time, well, then you get artificial gravity that way,
 
 [00:13:08] Will:  
 Right.
@@ -407,7 +407,7 @@ living in domes,
 yeah,
 
 [00:13:58] Will:  
-they've had a little bit of bone loss. They're all really tall. It seems like they speak a little bit of a different dialect than than than the Earth humans.
+they've had a little bit of bone loss. They're all really tall. It seems like they speak a little bit of a different dialect than the Earth humans.
 
 [00:14:04] Adam:  
 Yeah.
@@ -425,7 +425,7 @@ So, did you think the first episode? So, I watched this with my wife. Did you th
 I didn't think it was hard to follow. I didn't find it hard to follow. I was. I realized that the first episode setting me up for everything else, and in fact, we're not even close to any kind of resolution by the fourth episode. I mean, you're just still spinning out the various tendrils of what's going to end up coming into play.
 
 [00:14:43] Norm:  
-It really is only at the fourth episode that you get a sense of the scope of the political drama at play and what the cultural relationships are and why why those cultures are interesting.
+It really is only at the fourth episode that you get a sense of the scope of the political drama at play and what the cultural relationships are and why those cultures are interesting.
 
 [00:14:53] Adam:  
 Yeah, and again, in that social commentary, this is the first series since BSG where I feel like really talking about using the science fiction to deeply delve into social commentary.
@@ -437,7 +437,7 @@ Well, and I would say the end of the fourth episode is very knowing what I know 
 Yeah.
 
 [00:15:08] Will:  
-The end of the fourth episode is the same place that the end of that pilot, that two two night miniseries, the four hour miniseries for BSG.
+The end of the fourth episode is the same place that the end of that pilot, that two night miniseries, the four hour miniseries for BSG.
 
 [00:15:17] Adam:  
 Yeah,
@@ -647,7 +647,7 @@ Ooh.
 Yes. Very very exciting one day build. And then my family being out on tour, it's been. I'm just. I'm still kind of glowing from how much activity there's been on this tour. But anyway, back to the expanse. Do you guys want to talk about any? Spoilers specifically.
 
 [00:22:13] Will:  
-I think Norm's right. I think where would you say you guys have both watched the first first four episodes?
+I think Norm's right. I think where would you say you guys have both watched the first four episodes?
 
 [00:22:13] Unknown speaker:  
 Yeah.
@@ -1196,7 +1196,7 @@ Then you should watch all the Rocky movies except number five, and then watch Cr
 So you know that. Did you see the figure now that Sylvester Stallone is currently older than Burgess Meredith was in the original Rocky?
 
 [00:33:43] Will:  
-Well, Luke Campbell, Mark Mark Hamill, is as old as Alec Guinness was in Star Wars.
+Well, Luke Campbell, Mark Hamill, is as old as Alec Guinness was in Star Wars.
 
 [00:33:48] Adam:  
 I also will tell you that I mentioned the signature of all things by Elizabeth Gilbert in the, one of our podcasts. I finished it; it's phenomenal.
@@ -1340,7 +1340,7 @@ And it's it was easier to get a New Year's Eve babysitter this year than a Star 
 Holy cow!
 
 [00:36:35] Will:  
-So yeah, if you think they're going to sell some some movie tickets,
+So yeah, if you think they're going to sell some movie tickets,
 
 [00:36:38] Adam:  
 okay.
@@ -1382,7 +1382,7 @@ Which is now available, and can I just say what a kind of fantasy camp it was to
 Brian was so good.
 
 [00:37:32] Adam:  
-And watch them take, take our ideas and make them so much better, and so useful, and so tactile, and I mean, it's just this is yeah, this is like bucket list material. So much fun!
+And watch them take our ideas and make them so much better, and so useful, and so tactile, and I mean, it's just this is yeah, this is like bucket list material. So much fun!
 
 [00:37:45] Will:  
 I was so stoked that we got to work with those guys. It was super cool, and they did the sky blue paper, which is one of my favorite colors that they made so far. So

@@ -284,7 +284,7 @@ Very very excited. Wait, I also actually I want to take the opportunity. So very
 oh yeah!
 
 [00:10:47] Adam:  
-It would be so important, and that's when I mean that's where some of the real emotion of the book happens, and the trailer, trailer feels like it accurately communicates that as well.
+It would be so important, and that's when I mean that's where some of the real emotion of the book happens, and the trailer feels like it accurately communicates that as well.
 
 [00:10:58] Will:  
 Well, the thing that's amazing about that cut we've talked about this at length, so I am not going to go into it. But the you get the feeling that you are part of one of the 7 billion people on Earth who want him to live,
@@ -863,13 +863,13 @@ Commentaries in general, like I, commentaries are the reason I own 1,000 plus mo
 Yeah, yeah.
 
 [00:31:04] Will:  
-Like I, I sit and my wife and I will watch the movie, and then three weeks later we'll go back and rewatch with the commentary, or sometimes immediately following. The thing I would say is that I had a really interesting conversation. I had a conversation with some friends a few weeks ago about how talking about things regularly and in a, in like a defined context changes your ability to understand the thing. So some friends of mine have a game podcast called, called Idle Thumbs. They're also game makers, but there, the thing that they talked about is that their Like the act of talking about video games critically every week for five years has given them a better ability to have a conversation about making video games.
+Like I, I sit and my wife and I will watch the movie, and then three weeks later we'll go back and rewatch with the commentary, or sometimes immediately following. The thing I would say is that I had a really interesting conversation. I had a conversation with some friends a few weeks ago about how talking about things regularly and in a, in like a defined context changes your ability to understand the thing. So some friends of mine have a game podcast called Idle Thumbs. They're also game makers, but there, the thing that they talked about is that their Like the act of talking about video games critically every week for five years has given them a better ability to have a conversation about making video games.
 
 [00:31:42] Adam:  
 Absolutely,
 
 [00:31:42] Will:  
-because they're they like they have a shared they have shared language they have shared shared language for things that may or may not have names, and then they also have this the part of their brain that deals with language is better at that particular part of language.
+because they're they like they have a shared they have shared language they have shared language for things that may or may not have names, and then they also have this the part of their brain that deals with language is better at that particular part of language.
 
 [00:31:55] Adam:  
 Right, right, right.

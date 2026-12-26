@@ -398,7 +398,7 @@ yep
 Jamie Hyneman works out
 
 [00:08:32] Adam:  
-Jamie Jamie Hyneman works out every goddamn day and that's why he's going to outlive all of us
+Jamie Hyneman works out every goddamn day and that's why he's going to outlive all of us
 
 [00:08:38] Will:  
 wow

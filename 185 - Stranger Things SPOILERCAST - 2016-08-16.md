@@ -278,7 +278,7 @@ as the officiant. And my record I'm two for three. In terms of the divorce rate,
 No.
 
 [00:05:45] Rebecca:  
-What, what's yours? What's your rate?
+What's yours? What's your rate?
 
 [00:05:53] Adam:  
 I'm not actually sure. I'm not in contact with some of the people that I married. It’s it's probably. Probably 60-40 didn’t last.
@@ -662,7 +662,7 @@ the overture for the entire arc, and that's magnificent.
 And also it was the wrap up for it too. Like, here's what we just saw, and what we might see in season two. Right. There's a lot of fan theories about the you know the strange flowers in the cave and the princess. That's what they mention at the end. They're playing D and D. He wraps up the campaign, and they say, " Well, but what about these?" Three things, and so it was the like stuck up princess or something, the strange flowers in the cave, and one other thing, and so everybody's trying to figure out what each of these things refers to and how they're going to you know pay off in season two.
 
 [00:17:47] Adam:  
-Well, and not only are the relationships with the kids amazing, but the acting. I mean, yeah, the pilot is astounding for being as cinema, cinema, from a cinematography standpoint, acting, directing, writing, everything. It is as sophisticated as any Spielberg film from that era.
+Well, and not only are the relationships with the kids amazing, but the acting. I mean, yeah, the pilot is astounding for being as cinema, from a cinematography standpoint, acting, directing, writing, everything. It is as sophisticated as any Spielberg film from that era.
 
 [00:18:03] Norm:  
 Well, was the show
@@ -1385,7 +1385,7 @@ what's going on there. Oh, you're trying to get the internet.
 What do you guys think about the fact that they're going to do a season two, and what are your hopes and fears for a season two? Because a lot of people say that they wish this would have been a self-contained and a perfect note, even though there's all this background material that the Duffer Brothers did. Write down about their thoughts about the upside down and the monster.
 
 [00:35:43] Adam:  
-Jalopnik even did a long post about how how perfectly correct all the cars in the show are, except for Barb's cabriolet, which is a couple of years too too new. But they pointed out that only serious fanatics would have recognized the bumper detail that signified it as an '86, as opposed to an '82.
+Jalopnik even did a long post about how perfectly correct all the cars in the show are, except for Barb's cabriolet, which is a couple of years too too new. But they pointed out that only serious fanatics would have recognized the bumper detail that signified it as an '86, as opposed to an '82.
 
 [00:36:01] Norm:  
 Stranger Things is really hot right now. What's the car angle?
@@ -1433,7 +1433,7 @@ Is really impressive,
 and especially if you go back and watch it again. I watched it all the way through, and then my boyfriend watched it, and so I watched it with him, and so there. In those early episodes, you don't really know what's going on. You don't know where she's coming from. You don't really know what she's supposed to be feeling. And so when you go back and watch it, it's like, oh wow, yeah, she completely nailed everything. That's you see her whole history in her face. Yeah, beautiful.
 
 [00:38:01] Adam:  
-It's like watching The Sixth Sense again. Actually, Haley Haley Osment's acting is far better when you know the surprise. Yeah, and you get to see the complexity he's weaving into his performance than when you don't know. I submit most movies with a big twist are better when you know the twist.
+It's like watching The Sixth Sense again. Actually, Haley Osment's acting is far better when you know the surprise. Yeah, and you get to see the complexity he's weaving into his performance than when you don't know. I submit most movies with a big twist are better when you know the twist.
 
 [00:38:16] Norm:  
 On the second time.

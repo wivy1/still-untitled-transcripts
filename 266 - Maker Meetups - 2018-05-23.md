@@ -293,7 +293,7 @@ So they're doing a helium air mixture. It took them a long time to figure out ho
 Wouldn't he use a Venturi?
 
 [00:06:16] Will:  
-I missed that part because I was chasing a five-year-old. But the upshot was one tank of gas lasts a really long time, and the bubble mixture that they devised is very robust. So the bubbles hold their shape. So they had boxes that were maybe three feet by three three feet or two feet by two feet. Yeah. That had a bubbler in the bottom that was making the bubbles form, and then that would force up the bubbles in a structure in a matrix. Yeah. And then they had forms like oh it was like a Play-Doh Fun Factory. Wow. So the forms at the top would shape them into stars or mushrooms or whatever, and then they just cut them off. They were solid enough they could cut them off with a piece of PVC pipe, and then they just kind of float up and go where the wind took them.
+I missed that part because I was chasing a five-year-old. But the upshot was one tank of gas lasts a really long time, and the bubble mixture that they devised is very robust. So the bubbles hold their shape. So they had boxes that were maybe three feet by three feet or two feet by two feet. Yeah. That had a bubbler in the bottom that was making the bubbles form, and then that would force up the bubbles in a structure in a matrix. Yeah. And then they had forms like oh it was like a Play-Doh Fun Factory. Wow. So the forms at the top would shape them into stars or mushrooms or whatever, and then they just cut them off. They were solid enough they could cut them off with a piece of PVC pipe, and then they just kind of float up and go where the wind took them.
 
 [00:06:16] Unknown speaker (Will or Norm):  
 That's magic.
@@ -443,7 +443,7 @@ this week
 that'll go up on the site on last Thursday because a lot of people come from all over the country who are working hard to bring making and maker culture to the most marginalized communities that really need it. A couple of my fellow board members from Nation of Makers and I held an event for 40 people here in the cave. That was just a long conversation. With some of the old people from Obama's Office of Science and Technology Policy, some people I knew, many people that I didn't - a really, really fruitful conversation - and all of that - and kind of engendered by the fact that they're all here for Maker Faire.
 
 [00:15:43] Will:  
-It's, it's. I mean, they call it the world's greatest show and tell, but I think that really undersells what what you get out of coming to this event.
+It's, it's. I mean, they call it the world's greatest show and tell, but I think that really undersells what you get out of coming to this event.
 
 [00:15:51] Adam:  
 [unclear: Share in person / To share and tell / It’s a shame],
@@ -626,7 +626,7 @@ But the coolest thing I saw the trains. I met some wonderful train folks.
 Steam trains?
 
 [00:20:44] Norm:  
-There are two two train groups at Maker Faire.
+There are two train groups at Maker Faire.
 
 [00:20:46] Will:  
 What really? I only saw one.

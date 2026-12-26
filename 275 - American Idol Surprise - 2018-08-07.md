@@ -1139,7 +1139,7 @@ So, like the idea of the capsule episode being the one that they pick is really 
 Oh, I don't remember this one.
 
 [00:27:15] Will:  
-So they focused on people who work. Yeah, it's like red shirts, yeah, basically. They focus on people who work work in different parts of the ship, and it's very good.
+So they focused on people who work. Yeah, it's like red shirts, yeah, basically. They focus on people who work in different parts of the ship, and it's very good.
 
 [00:27:22] Adam:  
 When is Redshirts being made into a movie? John Scalzi.

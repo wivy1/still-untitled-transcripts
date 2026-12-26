@@ -11,7 +11,7 @@ Hi, welcome to the Untitled Adam Savage Show.
 Yet to be named.
 
 [00:00:03] Will:  
-Yet, yet to be named. I'm Will. Adam's here, of course.
+Yet to be named. I'm Will. Adam's here, of course.
 
 [00:00:06] Adam:  
 Hello.

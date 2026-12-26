@@ -197,7 +197,7 @@ jazzy song. And so you get some more, you know, a dance with the camera person a
 Go ahead. Sorry,
 
 [00:10:02] Norm:  
-I was going to say one one thing that I had wished for, and I was kind of hoping for, is that they had to and to try to bring some of that tension of a live performance was to have a single shot for one song, and I would have chosen " Burn." I would have, if, to let a camera linger for three minutes, and you get the full range of emotion, and you get that tension of not breaking for a cut. I would have loved to have seen that.
+I was going to say one thing that I had wished for, and I was kind of hoping for, is that they had to and to try to bring some of that tension of a live performance was to have a single shot for one song, and I would have chosen " Burn." I would have, if, to let a camera linger for three minutes, and you get the full range of emotion, and you get that tension of not breaking for a cut. I would have loved to have seen that.
 
 [00:10:30] Adam:  
 And you talked about " Burn." I one of the other things that comes across is just how mind-blowingly remarkable the entire cast and ensemble cast is in the show. It is astounding to see how much power and voice comes out of the small frame of Renée Elise Goldsberry.
@@ -356,7 +356,7 @@ That's the thing is when you just learn the libretto, King George becomes this t
 Yeah.
 
 [00:16:37] Adam:  
-Right. Like you just get to that at a certain point. You're like, I know the tune. I know the tune. I know the tune, and I understand where it fits in the narrative. And then I went and saw it, and Groff. It's really hard, even for the film version, to communicate just what a rock Groff is in that first song, that first appearance of King George, when he stands up there and he does not move. A millimeter, and then at a certain point late in the song, he moves his shoulders to the beat. And in the theater, it was so funny; you had trouble breathing. That's how how well he held that movement in reserve to release it like a weapon. It was incredible.
+Right. Like you just get to that at a certain point. You're like, I know the tune. I know the tune. I know the tune, and I understand where it fits in the narrative. And then I went and saw it, and Groff. It's really hard, even for the film version, to communicate just what a rock Groff is in that first song, that first appearance of King George, when he stands up there and he does not move. A millimeter, and then at a certain point late in the song, he moves his shoulders to the beat. And in the theater, it was so funny; you had trouble breathing. That's how well he held that movement in reserve to release it like a weapon. It was incredible.
 
 [00:17:18] Norm:  
 And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's a flamboyant song, right? And listening to it, you know the way as some people had imagined that performance in their head, you could not choreograph it that perfectly to have that rising emotion in it to make it pure comedy. And they in the edit too, the choice to get right up close to his face so you see the spit as well,
@@ -365,7 +365,7 @@ And what did this [unclear: 'fractural'/'fractal'] choice too? Because it's a fl
 and you could see the spit in the theater too. It was super visible in the theater. My wife is actually wondering; she thought that they sprayed him down before he went out to make him especially sweaty.
 
 [00:17:52] Norm:  
-Oh my gosh! I think theater theater performers are just that. Like they could
+Oh my gosh! I think theater performers are just that. Like they could
 
 [00:17:59] Adam:  
 be. By the way, if you're a Jonathan Groff stan like I am. And we should include a link to this. There is an incredible version of Jonathan Groff at a Broadway fundraiser, doing a version of Anything Goes with the entire dance troupe from Anything Goes, and it shows off just what a powerhouse stage talent Jonathan Groff is. In case you didn't already get it from his depiction of King George, he does the entire lead dance from Anything Goes, and it's super super charming.
@@ -374,7 +374,7 @@ be. By the way, if you're a Jonathan Groff stan like I am. And we should include
 No big fan from Glee. It's even his work on the Frozen stuff, and yeah, it's he's so good. Did you watch it with captions or without captions? That is
 
 [00:18:45] Adam:  
-without without captions. I didn't need the captions.
+without captions. I didn't need the captions.
 
 [00:18:48] Norm:  
 It doesn't matter. I don't think that was a big family decision.
@@ -698,7 +698,7 @@ There is something I've been meaning to mention to you. Hold on, just a second. 
 I have not,
 
 [00:36:52] Adam:  
-dude. I am sending this to you, and this is something we can talk about next next next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is a is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
+dude. I am sending this to you, and this is something we can talk about next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is a is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
 
 [00:37:34] Norm:  
 Oh, that's awesome!

@@ -41,7 +41,7 @@ Thanks for having me.
 People who may not know, or people actually, if you watch Tested for a long time, you've seen Eric because Eric, you're the guy that like introduced us to. A lot of cool tech.
 
 [00:01:59] Adam:  
-That's been our friendship since since its inception. Eric brought a Lytro camera over to the MythBusters set. But at this point, like 10 years ago or more,
+That's been our friendship since its inception. Eric brought a Lytro camera over to the MythBusters set. But at this point, like 10 years ago or more,
 
 [00:02:09] Eric Cheng:  
 something like that. It's hard to remember now.
@@ -131,7 +131,7 @@ Well, at the same time, I also think like one of the things I love about your ed
 and letting like sound, ambient sound, kind of create the mood and the piece itself.
 
 [00:09:25] Adam:  
-Exactly. So to get to just to go back to where the story was, after we cut our little thing and started talking to you, we all shot that first video in this in the Oculus series here in the cave as a kind of a test, just to like let's try this all out. And you guys were placing camera. I mean, there was the main camera, the main like stereo camera, like that one there. That was We knew that was going to be the middle of the whole thing, but then you had all these other shots, and there's this way of like, I hope this will work later. I hope this is useful to me at some point in the future. And you place cameras all over the place. So let let's talk about that process of choosing where to put those cameras before you'd even built an editing pipeline.
+Exactly. So to get to just to go back to where the story was, after we cut our little thing and started talking to you, we all shot that first video in this in the Oculus series here in the cave as a kind of a test, just to like let's try this all out. And you guys were placing camera. I mean, there was the main camera, the main like stereo camera, like that one there. That was We knew that was going to be the middle of the whole thing, but then you had all these other shots, and there's this way of like, I hope this will work later. I hope this is useful to me at some point in the future. And you place cameras all over the place. So let's talk about that process of choosing where to put those cameras before you'd even built an editing pipeline.
 
 [00:10:09] Joey Fameli:  
 Right. So I mean, well, just to put this in context, if you haven't seen, we did an eight part series, featuring eight different makers, where we um, yeah just traveled around and went into their workshops and had them build stuff. And Norman and I -
@@ -281,10 +281,10 @@ Okay, well, so I'm on Toy Story nine.
 Oh, and by the way, at that point in time, I think the entire internet was only like 20 terabytes. Yeah. Back in the '90s.
 
 [00:21:07] Eric Cheng:  
-So it's another passionate area of mine, which is storage and backup. But the sort of family capture stuff. So I did interviews of my wife's parents and you know my kids. Like my wife, you know, the day before we went to the hospital to give birth, all in this format. And when I go back and look at those videos, it really does feel like I'm back in that moment. And so I'm not sure what it's like for other people to go. And I think anyone who cares about somebody who sees sees that person in this format will feel like they're there in front of them. And we see it in the tested piece. We see it in other pieces where someone's talking to camera. But there's something at a different level when it's when I when there's something when there's like. A precious feeling to that capture. And so I'm thinking of this as archiving for the future. You know, what are the moments that I can capture for my kids? And so that is a lot of what drives me to push immersion and intimacy in the format as much as possible.
+So it's another passionate area of mine, which is storage and backup. But the sort of family capture stuff. So I did interviews of my wife's parents and you know my kids. Like my wife, you know, the day before we went to the hospital to give birth, all in this format. And when I go back and look at those videos, it really does feel like I'm back in that moment. And so I'm not sure what it's like for other people to go. And I think anyone who cares about somebody who sees that person in this format will feel like they're there in front of them. And we see it in the tested piece. We see it in other pieces where someone's talking to camera. But there's something at a different level when it's when I when there's something when there's like. A precious feeling to that capture. And so I'm thinking of this as archiving for the future. You know, what are the moments that I can capture for my kids? And so that is a lot of what drives me to push immersion and intimacy in the format as much as possible.
 
 [00:21:59] Norm:  
-And even if it's like the only people who that will connect to or relate to the most is family, it for them it's it matters that much. I mean, even for the makers, some of the people who now because we shot this over the past year and now they've seen it, some some of them have moved spaces or have changed their spaces drastically. For them, it is a time capsule
+And even if it's like the only people who that will connect to or relate to the most is family, it for them it's it matters that much. I mean, even for the makers, some of the people who now because we shot this over the past year and now they've seen it, some of them have moved spaces or have changed their spaces drastically. For them, it is a time capsule
 
 [00:22:17] Adam:  
 Right, right, right.
@@ -425,7 +425,7 @@ I mean, because there was all a lot of new data. You having to stitch things tog
 right. Editing itself requires a massive sort of dump into your head and wrapping your head around all this material, and then you're doing that at the same time as you're using technology that's brand new and some of it's buggy and not necessarily perfect.
 
 [00:32:16] Joey Fameli:  
-Right. Yeah. I mean, just getting getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
+Right. Yeah. I mean, just getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
 
 [00:32:41] Adam:  
 So did you have to keep uploading sample videos up to the headset to watch them, or does can it be part of the pipeline?
@@ -572,7 +572,7 @@ Yes, this is the ZCam K1 Pro. This is what we used, and this is we have rigged u
 Micro Four Thirds sensor,
 
 [00:39:19] Joey Fameli:  
-Micro Four Thirds sensor. Yeah, two two fixed lenses.
+Micro Four Thirds sensor. Yeah, two fixed lenses.
 
 [00:39:22] Adam:  
 And you can't adjust the parallax on that, can you?
@@ -611,7 +611,7 @@ Sure. That's the Vuze XR. This is the Insta 360 Evo, also a hybrid stereo 180 an
 Wow.
 
 [00:40:19] Eric Cheng:  
-And so there are a few of these cameras now. Actually, these are all the cameras that are out right now as we're filming this. This is it. And this is a Kandao QooCam, which has three three different lenses, so you can shoot in 180 mode here. Audience is over there, and then. You can flip it up here and shoot in 360. So these are smaller sensor consumer cameras, generally much less costly than something like this, and they all shoot in formats that look pretty good in headset. You can get close to what we shot. Of course, I think the larger sensor makes things a lot cleaner and sharper in general.
+And so there are a few of these cameras now. Actually, these are all the cameras that are out right now as we're filming this. This is it. And this is a Kandao QooCam, which has three different lenses, so you can shoot in 180 mode here. Audience is over there, and then. You can flip it up here and shoot in 360. So these are smaller sensor consumer cameras, generally much less costly than something like this, and they all shoot in formats that look pretty good in headset. You can get close to what we shot. Of course, I think the larger sensor makes things a lot cleaner and sharper in general.
 
 [00:40:55] Norm:  
 Lighting matters a lot.
@@ -662,7 +662,7 @@ which this one doesn't have.
 Wow.
 
 [00:42:18] Eric Cheng:  
-Yeah. So the first gen one, the one we're shooting with here, has adjustable aperture, and then they revved it with a different lens that is fixed at f 2.5, which is very challenging because it's very stroby. All the shutter shutter exposures, the exposures are super short.
+Yeah. So the first gen one, the one we're shooting with here, has adjustable aperture, and then they revved it with a different lens that is fixed at f 2.5, which is very challenging because it's very stroby. All the shutter exposures, the exposures are super short.
 
 [00:42:32] Norm:  
 Yeah, there's so many of these little interesting lessons learned about, like you know, if one eye sees a light but the other eye doesn't see the light because then you know your brain doesn't
@@ -758,7 +758,7 @@ Try.
 I think with any of these, I think you do one session, you record once, take it to editing, view it. Like you've already learned so much. Like you'll walk out of there learning so much.
 
 [00:47:15] Adam:  
-It's iterative. You just got to keep on trying things. And some of them are not going to work, and some of them are going to be make you sick, and some of them are going to be awesome and transformative. And I think your experience of describing. What it's like to see your family because you've been doing this for so much longer than than us and most people. That emotional experience. It's important to remember that the first time people were watching film, and they filmed a train coming towards the screen, people were running out of the theater watching footage of a train come towards the screen because that was such a new experience to them. The optical illusion felt real, and so there was an emotional connection to that, even in what looks super primitive to us now. And that emotional connection to using technology for storytelling is driving the innovation we've been talking about all podcast. It's really exciting. It's just a super exciting space to be in.
+It's iterative. You just got to keep on trying things. And some of them are not going to work, and some of them are going to be make you sick, and some of them are going to be awesome and transformative. And I think your experience of describing. What it's like to see your family because you've been doing this for so much longer than us and most people. That emotional experience. It's important to remember that the first time people were watching film, and they filmed a train coming towards the screen, people were running out of the theater watching footage of a train come towards the screen because that was such a new experience to them. The optical illusion felt real, and so there was an emotional connection to that, even in what looks super primitive to us now. And that emotional connection to using technology for storytelling is driving the innovation we've been talking about all podcast. It's really exciting. It's just a super exciting space to be in.
 
 [00:48:09] Eric Cheng:  
 It is, and the pace at which it's evolving is also staggering. I mean, it's so amazing to look back. Before we might have had to look back years or decades to see fundamental change, and I feel like we are. We are now seeing it sort of on a you know one or two year cycle where the cameras evolve like formats are changing underneath. And one of the challenges in this space is that you know in normal media 4K is currently sort of the upper practical limit. You know a lot of consumer cams, our phones shoot 4K. Most people don't play back in 4K, but typically all of the devices that you would use in the ecosystem handle it. We are sort of starting at 4K in this space, and so one of the challenges has been figuring out how to you know play back 5K, 6K

@@ -443,7 +443,7 @@ Awesome.
 I know. Would that be awesome? Like, well, that looks ludicrous.
 
 [00:07:21] Norm:  
-Walk walk us through your thought process as you’re -
+Walk us through your thought process as you’re -
 
 [00:07:23] Adam:  
 So, what I think when I see that trailer is, I think he says, " We're going to go someplace you don't expect, which is great. Of course, we want that, but we're going to keep to the conventions that make you feel comfortable in this space. Whoop, whoop, whoop, whoop, whoop, of of the sounds of things.
@@ -524,7 +524,7 @@ I can't quite remember the actual speed, but we played around with them. No, a l
 Oh, really?
 
 [00:09:37] Adam:  
-Yeah. But interesting. So I think that what Look, all we can do is we can look at Abrams' previous work and see, see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
+Yeah. But interesting. So I think that what Look, all we can do is we can look at Abrams' previous work and see that he loves this early '80s Spielberg Lucas aesthetic and storytelling device. He's brought in Larry Kasdan to write that script. So again, he's going back to the roots of Star Wars, and he's also going to add in new stuff that's going to freshen it up. And I don't think there's any director right now who is better qualified than J.J. Abrams to do all of the above.
 
 [00:10:16] Will:  
 He has a amazing history of taking existing, coming into existing franchises and making them his own while not losing the essence. Like if you look what he did with Mission Impossible three, which we haven't talked about,
@@ -671,7 +671,7 @@ Harrison Ford isn't fat on the couch. Well, I also think Mark Hamill's beard loo
 But it has to be bad, or it wouldn't be interesting.
 
 [00:14:50] Adam:  
-And if and I know that Damon Lindelof doesn't have anything to do with this movie, but he did say as soon as you're spending $200 million at a movie, the fate of the universe has to be hanging in the balance. So clearly, we're probably meeting them when they're all old and don't want to be galvanized, and you get to watch these these three characters
+And if and I know that Damon Lindelof doesn't have anything to do with this movie, but he did say as soon as you're spending $200 million at a movie, the fate of the universe has to be hanging in the balance. So clearly, we're probably meeting them when they're all old and don't want to be galvanized, and you get to watch these three characters
 
 [00:15:09] Frank:  
 like reluctantly get

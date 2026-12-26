@@ -107,7 +107,7 @@ Yeah.
 I'm going to love them. And as far as I can see from the comments, no one's really complaining.
 
 [00:01:55] Will:  
-I mean, people people like them so much they've asked us to actually break it out, make its own separate podcast, and we just do a regular spoiler cast. I don't know that we can do that just logistically, because it's hard enough getting just one podcast done. But it's going to be another spoiler cast.
+I mean, people like them so much they've asked us to actually break it out, make its own separate podcast, and we just do a regular spoiler cast. I don't know that we can do that just logistically, because it's hard enough getting just one podcast done. But it's going to be another spoiler cast.
 
 [00:02:10] Adam:  
 We want to do another spoiler cast this time about the just an amazing book, an incredible achievement, and it's called The Martian.
@@ -1163,7 +1163,7 @@ Yeah,
 no, of course. I feel like it's going to end up feeling a little like touching the void, like almost, almost abusive in terms of like, Jesus, can anything else happen to this guy? But there's nothing unrealistic about what happens to him.
 
 [00:31:02] Will:  
-I think. I mean, in fact, actually, the narrative structure is more than that. It's here's what I'm going to do, and then time passes, and then well, that doesn't work, right? Like it's so there's a lot of replication in the book from one one section to the next that that I think can be that will be condensed nicely.
+I think. I mean, in fact, actually, the narrative structure is more than that. It's here's what I'm going to do, and then time passes, and then well, that doesn't work, right? Like it's so there's a lot of replication in the book from one section to the next that that I think can be that will be condensed nicely.
 
 [00:31:02] Adam:  
 Yes.

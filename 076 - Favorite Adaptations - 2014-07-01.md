@@ -98,7 +98,7 @@ like there is a lot of pressure to not stick a kid with a bad name. Like you don
 It's pronounced Ozwipe.
 
 [00:01:21] Norm:  
-And there's a great Key and Peele bit about names names in schools. Key and Peele.
+And there's a great Key and Peele bit about names in schools. Key and Peele.
 
 [00:01:26] Adam:  
 Oh, yeah. Oh, Jay Quellan.
@@ -287,7 +287,7 @@ the cuts are the heart. Like if you look at what came out of those Harry Potter 
 you wanted more songs
 
 [00:08:47] Will:  
-more song yeah and where the fuck was Tom Bombadil man that Peter Jackson is an asshole no but the Harry Potter books and the movies like those those movies I watched after I read most of the books and they looked like I imagined that world because of the descriptions that Jo Rowling wrote in the books like they were incredibly faithful and really really good I also really liked the Watchmen movie which I know is controversial amongst comic book fans but
+more song yeah and where the fuck was Tom Bombadil man that Peter Jackson is an asshole no but the Harry Potter books and the movies like those movies I watched after I read most of the books and they looked like I imagined that world because of the descriptions that Jo Rowling wrote in the books like they were incredibly faithful and really really good I also really liked the Watchmen movie which I know is controversial amongst comic book fans but
 
 [00:09:37] Adam:  
 it's controversial because Moore hates it
@@ -365,7 +365,7 @@ What gets me excited about what's happening with television now, where even more
 Well, Fargo, and
 
 [00:11:28] Will:  
-well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those those books are wonderful, wonderful fantasy books. They are written like his prose is is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
+well, and there are huge adaptations. Like there's a Pat Rothfuss's Kingkiller Chronicles, Chronicle, Chronicle. Anyway, those books are wonderful, wonderful fantasy books. They are written like his prose is is good for good fiction, not good for genre fiction. He's a wonderful, wonderful writer. He's very kind of has a twisted perspective on things that I find delightful. And they're making a series in the Game of Thrones style. Of those books,
 
 [00:11:28] Adam:  
 Oh, that's great.
