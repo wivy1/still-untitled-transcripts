@@ -1201,7 +1201,7 @@ You’re saying they’re attractive people?
 [00:27:41] Adam:  
 Yeah, but I mean, if you've ever met like a movie star in real life, yeah, they're usually twice as attractive in person. I mean, it's like, look. I met Rick Santorum, and he's handsome.
 
-[00:27:52] Norm:  
+[00:27:52] Will:  
 Look, I’ve met directors who are twice as attractive as you expect them to be, right?
 
 [00:27:52] Adam:  
