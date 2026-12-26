@@ -115,7 +115,7 @@ Fair. I just yeah, he's perfect for that. He's the man. He's the man for that.
 [00:02:52] Adam:  
 That's John is totally awesome for that.
 
-[00:02:52] Unknown speaker (Adam or Will):  
+[00:02:52] Adam:  
 So before we started recording,
 
 [00:02:58] Unknown speaker (Will or Norm):  

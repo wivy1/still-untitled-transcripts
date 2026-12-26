@@ -268,7 +268,7 @@ It's funny because you watch that like I watched Survivor. I've watched a lot of
 [00:08:19] Adam:  
 Yeah. No, it's so one of the weirdest days I ever spent as a as a television talent was in a prep for the Emmys. I don't know six seven years ago. The L. A. Times paid for four Emmy nominees to spend a couple of hours chatting. So it was me, Phil Keoghan, Heidi Klum, and Padma Lakshmi.
 
-[00:08:41] Unknown speaker:  
+[00:08:41] Norm:  
 I remember this.
 
 [00:08:41] Will:  
