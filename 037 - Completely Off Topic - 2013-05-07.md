@@ -797,7 +797,7 @@ So The Stunt Man is a really dark movie starring Peter O'Toole as a crazy direct
 Thanks, Internet.
 
 [00:16:49] Adam:  
-Thanks, Internet. But it's a weird and great movie. It's, it's, like I said, it's dark and it's about filmmaking and about crazy monomaniacal, megalomaniacal directors and stunt work and people getting hurt, and it's, it's terrific.
+Thanks, Internet. But it's a weird and great movie. It's, like I said, it's dark and it's about filmmaking and about crazy monomaniacal, megalomaniacal directors and stunt work and people getting hurt, and it's, it's terrific.
 
 [00:17:06] Will:  
 Right. Well -
@@ -920,7 +920,7 @@ While Norm's looking that up, I got a shout out to the Simpsons commentaries.
 Oh, really?
 
 [00:19:54] Will:  
-When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But, but especially like season three when they hit the hard stride and like Conan was writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
+When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But especially like season three when they hit the hard stride and like Conan was writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
 
 [00:20:24] Adam:  
 So it's Ed Zwick.
@@ -929,7 +929,7 @@ So it's Ed Zwick.
 Oh, okay.
 
 [00:20:26] Adam:  
-Right. Now Ed Zwick is one of the creators of Thirtysomething and of Once and Again, and he plays the child psychiatrist for Evan Rachel Wood in Once and Again, and in the commentary you get to watch this lovely scene where he's doing therapy with her, and it's difficult. She's, she's not very cooperative, and he's a very good psychologist, psychiatrist. And in the commentary he goes, "I like to think of this as the thing I can tell my kids. This is a scene I got to act opposite Evan Rachel Wood."
+Right. Now Ed Zwick is one of the creators of Thirtysomething and of Once and Again, and he plays the child psychiatrist for Evan Rachel Wood in Once and Again, and in the commentary you get to watch this lovely scene where he's doing therapy with her, and it's difficult. She's not very cooperative, and he's a very good psychologist, psychiatrist. And in the commentary he goes, "I like to think of this as the thing I can tell my kids. This is a scene I got to act opposite Evan Rachel Wood."
 
 [00:20:57] Unknown speaker:  
 Oh.

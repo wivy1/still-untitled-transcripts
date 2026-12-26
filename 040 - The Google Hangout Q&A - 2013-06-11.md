@@ -56,7 +56,7 @@ No, no, no. You only ever see, I think he's got a knife and a pistol that he pul
 Is there an opportunity for the bug - the best bug-out bag? Like, is it Jason Bourne's? Is it the one from Spartan? Like, who - who does the best "Oh shit! I've got to get out of here" bag?
 
 [00:02:27] Adam:  
-That's a good question. I - right now, I mean, for me, it's - it's hard to top the Jason Bourne bag. I mean, I love that movie so much. Owning that bag and filling it with all that stuff is so thrilling. I - I have a whole shelf in the cave devoted to it. I just - I love that thing.
+That's a good question. I - right now, I mean, for me, it's hard to top the Jason Bourne bag. I mean, I love that movie so much. Owning that bag and filling it with all that stuff is so thrilling. I have a whole shelf in the cave devoted to it. I just - I love that thing.
 
 [00:02:41] Will:  
 Cool.
@@ -296,7 +296,7 @@ That - okay, where you are geographically, I have no idea, and I can't help you.
 Fantastic. 68 Jason wants to know what type of boxes - what's the next box? You've made the microscope box, the Blade Runner carry, and you seem like you're in a box kick for a while. Yeah. Are there more boxes in the future?
 
 [00:17:54] Adam:  
-Yes, actually, there's - so there's one that's been sort of kicking my butt. I built this box. I really like its form factor. It's about - I don't know - it's about 20 inches tall and about this by this in its footprint, and it opens in the front, and the problem I've been having with it is, I finished the box. I really like it, and I've got some hardware for it and some pieces for it, but I don't know what the box's history is, so I don't know how - where to take it from here. And I'm actually - it's kind of moving through my head like a sculpture would. I'm trying to figure out what the box's history is, and I - I currently have this idea that it should look like it was, let's say, liberated from the basement of the Vatican. Like my idea is that this box was on some shelf deep in the catacombs underneath the Vatican. Like an artifact from one of those Da Vinci Code movies.
+Yes, actually, there's - so there's one that's been sort of kicking my butt. I built this box. I really like its form factor. It's about - I don't know - it's about 20 inches tall and about this by this in its footprint, and it opens in the front, and the problem I've been having with it is, I finished the box. I really like it, and I've got some hardware for it and some pieces for it, but I don't know what the box's history is, so I don't know how - where to take it from here. And I'm actually - it's kind of moving through my head like a sculpture would. I'm trying to figure out what the box's history is, and I currently have this idea that it should look like it was, let's say, liberated from the basement of the Vatican. Like my idea is that this box was on some shelf deep in the catacombs underneath the Vatican. Like an artifact from one of those Da Vinci Code movies.
 
 [00:18:46] Will:  
 It's a Dan Brown box.
@@ -308,7 +308,7 @@ A Dan Brown box, right? And so to that end, I've actually bought some Vatican ep
 Fantastic. Hilux Taco asks, "Have you built the bag from The Professional yet?" I guess, is that a go bag? That's like a weapon bag, right?
 
 [00:19:23] Adam:  
-That is a - it's actually a shooting case. It's Leon's bag from The Professional. It holds like four or five handguns and a bunch of grenades and a bunch of silencers. I actually commissioned - well, I went so far as to get ready to commission someone from the Replica Prop Forum to build that case for me. And then they were - they had a terrible family emergency happen that they were - they had to turn the commission down. And I'm hoping that everything's going smoothly with their family. They passed on the job to someone else, but that person hasn't contacted me. So I'm - I'm hoping at some point to commission that because I've always loved Leon's case from The Professional.
+That is a - it's actually a shooting case. It's Leon's bag from The Professional. It holds like four or five handguns and a bunch of grenades and a bunch of silencers. I actually commissioned - well, I went so far as to get ready to commission someone from the Replica Prop Forum to build that case for me. And then they were - they had a terrible family emergency happen that they were - they had to turn the commission down. And I'm hoping that everything's going smoothly with their family. They passed on the job to someone else, but that person hasn't contacted me. So I'm hoping at some point to commission that because I've always loved Leon's case from The Professional.
 
 [00:20:04] Will:  
 The weapons hold. I assume that you're going to know what this means because I don't. But the weapons hold says, "Adam, are you interested in space-saving modern architecture?" Is that IKEA reference? Space-saving modern architecture.
@@ -368,7 +368,7 @@ It gets better. So, a friend I used to work with, his name is Cundo Rabaudi, and
 So somewhere there's a room with like thousands and thousands of heads.
 
 [00:26:04] Adam:  
-Precisely, there was a room with thousands of - I - I don't even remember how many thousands of Jack, but there was Jack and Sally and every other character in this locked room at Skellington Productions, because they were the most important assets. People had spent years making these, and Cundo's idea was, "What if you went into that room with a handful of glitter?"
+Precisely, there was a room with thousands of - I don't even remember how many thousands of Jack, but there was Jack and Sally and every other character in this locked room at Skellington Productions, because they were the most important assets. People had spent years making these, and Cundo's idea was, "What if you went into that room with a handful of glitter?"
 
 [00:26:26] Will:  
 Oh my God! Oh, that's terrible.

@@ -437,7 +437,7 @@ I'm in the city. This is this neighborhood.
 This is your neighborhood.
 
 [00:07:44] Adam:  
-Sorry. So he said, I, I mentioned Reservoir Dogs, and he says, " You know, Reservoir Dogs is is City on Fire. " It's a Japanese film,
+Sorry. So he said, I mentioned Reservoir Dogs, and he says, " You know, Reservoir Dogs is is City on Fire. " It's a Japanese film,
 
 [00:07:53] Will:  
 Never seen it.

@@ -500,7 +500,7 @@ So that's a technology problem.
 Yeah,
 
 [00:11:11] Will:  
-like that. That is very clearly a technology problem. And the way I look at it is, I, I look at this, at what PopSci has changed, and they're saying hey one they're saying one thing. I think that I mean I'm not going to pretend to put words in people's mouth, but the excuse that they gave for killing comments doesn't hold up to it, and I think this is another example of the decades long battle of old school editorial and you know dead tree publications and the gravitas associated with each versus the kind of controlled semi controlled chaos of the web.
+like that. That is very clearly a technology problem. And the way I look at it is, I look at this, at what PopSci has changed, and they're saying hey one they're saying one thing. I think that I mean I'm not going to pretend to put words in people's mouth, but the excuse that they gave for killing comments doesn't hold up to it, and I think this is another example of the decades long battle of old school editorial and you know dead tree publications and the gravitas associated with each versus the kind of controlled semi controlled chaos of the web.
 
 [00:11:46] Adam:  
 Right.
