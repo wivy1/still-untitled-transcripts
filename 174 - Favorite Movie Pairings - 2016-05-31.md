@@ -1259,7 +1259,7 @@ Some limitation.
 Yeah.
 
 [00:27:07] Norm:  
-Well, cool. Yeah, every Strandbeest is a failure of his original plan, and that isn’t, is the success.
+Well, cool. Yeah, every Strandbeest is a failure of his original plan, and that is the success.
 
 [00:27:12] Adam:  
 Right, right, right.
