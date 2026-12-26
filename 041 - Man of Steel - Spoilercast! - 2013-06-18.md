@@ -725,7 +725,7 @@ Yeah.
 And apparently it's great.
 
 [00:15:08] Unknown speaker:  
-Well, the thing ...
+Well...
 
 [00:15:08] Norm:  
 He's invited very few people, select friends.

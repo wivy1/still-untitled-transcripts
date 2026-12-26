@@ -305,7 +305,7 @@ It was the footnotes. It was the ridiculous opening footnotes. Seemed I don't kn
 Yeah.
 
 [00:11:37] Will:  
-I love that. I, the thing is I love what Dave Eggers does and what he is.
+I love that. The thing is I love what Dave Eggers does and what he is.
 
 [00:11:41] Adam:  
 Yes.
@@ -314,7 +314,7 @@ Yes.
 But I didn't like the book. So you gave me a recommendation a minute ago. I'll go back and hit that.
 
 [00:11:46] Adam:  
-I would also try and re-read it. I mean, look, I there's a lot of my favorite authors whose books, like I've read a ton of Jonathan Lethem.
+I would also try and re-read it. I mean, look, there's a lot of my favorite authors whose books, like I've read a ton of Jonathan Lethem.
 
 [00:11:53] Will:  
 Mm-hmm.
