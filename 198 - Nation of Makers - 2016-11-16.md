@@ -1376,10 +1376,10 @@ DesignerCon.
 And are you going to be selling stuff there?
 
 [00:36:52] Norm:  
-There will be friends of ours who will be selling stuff. We have a booth.
+There will be friends of ours who will be selling stuff. We'll have a booth.
 
 [00:36:55] Will:  
-Cool. Yeah. We have a booth.
+Cool. Yeah. We have a booth?
 
 [00:36:56] Norm:  
 We'll have a booth.

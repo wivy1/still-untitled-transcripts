@@ -274,6 +274,9 @@ And I didn't come with, up with that until Monday night, late at like midnight.
 [00:09:13] Will:  
 Panel one,
 
+[00:09:14] Unknown speaker:  
+Right.
+
 [00:09:14] Dan:  
 there you go.
 

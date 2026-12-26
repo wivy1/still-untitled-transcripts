@@ -548,7 +548,7 @@ Yeah, no, you did tell me that's bizarre. How on earth they got them? I
 yeah, my friend Rick Sayre, was early employee at Pixar. Used to have screenings for his friends of weird movies, and he was like, " Just come out. You're going to see this nearly pornographic Muppet film, and it's going to change your life."
 
 [00:40:52] Johnny Fraser-Allen:  
-Yeah, those are the films that when I think when Bernard Hill was offered the part of Thad, and he called Peter and said, " I've just watched." He didn't know who Peter was, so those are the two films he watched. He told Peter, and then he said, " Peter was on the other line, and there was a pause, and just said, 'Oh, you didn't.'"
+Yeah, those are the films that when I think when Bernard Hill was offered the part of Théoden, and he called Peter and said, " I've just watched." He didn't know who Peter was, so those are the two films he watched. He told Peter, and then he said, " Peter was on the other line, and there was a pause, and just said, 'Oh, you didn't.'"
 
 [00:41:10] Norm:  
 But he came out. And on that note, we've gone for hours and hours. Thank you both so much for that. We have so much we're filming here that we can't wait to share with our audience. I know that you guys can't wait to share with the world.
