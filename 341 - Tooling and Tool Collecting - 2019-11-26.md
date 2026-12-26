@@ -175,9 +175,6 @@ It was a lovely set. Again, we visited a lot of sets on tested, and a movie set 
 [00:07:26] Norm:  
 It's the Toronto film community.
 
-[00:07:27] Unknown speaker (Zach or Norm):  
-It's a small world.
-
 [00:07:28] Adam:  
 So I just texted him and was like, " I'm on your set." He was like, " Who is this?"
 

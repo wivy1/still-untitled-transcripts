@@ -290,7 +290,7 @@ Big Lebowski.
 isn't the main goal, and you spend a lot more time just learning about the dumb weirdness of each of the characters.
 
 [00:20:12] Joey:  
-Yeah, and even like the old I mean, you're a Raymond Chandler fan, but looking back the Big Sleep, it's like those kind of noir movies where it's Chinatown. Like there was this one thing happening in the back, but it's really you're spending a lot of time with one or two people and kind of getting to know them, and like, I don't know, something comforting in that right now for me.
+Yeah, and even like the old I mean, you're a Raymond Chandler fan, but looking back the Big Sleep, it's like those kind of noir movies where it's Chinatown. Like there was this one thing happening in the back, but it's really you're spending a lot of time with one or two people and kind of getting to know them, and like, I don't know, there's something comforting in that right now for me.
 
 [00:20:31] Adam:  
 Yeah, Yeah.
