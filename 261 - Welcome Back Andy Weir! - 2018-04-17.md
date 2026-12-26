@@ -236,7 +236,7 @@ Are you talking about Ready Player One?
 Well, okay, fair. That's very fair. That's very fair. I don't like dystopia, but I love Ready Player One.
 
 [00:07:53] Unknown speaker (Norm or Adam):  
-Yeah, I saw on Twitter. You like that movie?
+Yeah, I saw on Twitter. You like that?
 
 [00:07:53] Andy:  
 Yeah, yeah. It's I'm very much like I loved the book. I love the movie. And so there's kind of an exception to every rule. I hate dystopia. I loved Ready Player One. I hate novels with a strong political message, but I love The Handmaid's Tale. I hate so there's for anything I for any blanket statement I make, you can find an exception.

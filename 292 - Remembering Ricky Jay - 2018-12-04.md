@@ -581,7 +581,7 @@ I did actually at one point throw a card so hard I gave my cameraman a cut on hi
 Really?
 
 [00:19:17] Unknown speaker (Norm or Jeremy):  
-Was it at at the lens like you’re doing one of those?
+Was it at the lens like you’re doing?
 
 [00:19:19] Adam:  
 Yeah, I was, but I mean, [unclear: my my / at the, my my] crew will tell you that during that week I was just throwing cards constantly at everything. I was like an ADHD kid. I was an ADHD kid. Let's be clear.
