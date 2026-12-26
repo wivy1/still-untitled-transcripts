@@ -569,7 +569,7 @@ I'm pretty sure that's probable
 There's two, I think, that they made by hand, so they're the most expensive cheap Teslas ever. Wow! Because you know their process, right? They first they carve out the body shape with a giant industrial mill, and then they take all the components of one and build it by hand, like engineers not on the line, to make sure that it all goes together and works, and then do the road tests and stuff like that.
 
 [00:10:25] Norm:  
-I'm sorry, I forced the segue. I want to continue talking about model the
+I'm sorry, I forced the segue. I want to continue talking about model the cockpits.
 
 [00:10:28] Will:  
 oh really
