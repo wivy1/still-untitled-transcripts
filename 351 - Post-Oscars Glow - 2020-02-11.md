@@ -1070,7 +1070,7 @@ Yeah, and then they took like a two-day sailboat ride to get to Kitty Hawk.
 Wow!
 
 [00:28:11] Adam:  
-Yes, it's the Outer Banks; it's way the hell out there. And I went and looked at it on Google Earth. It's a full-blown town, city now with people and museums, of course, like that. Yeah. Yeah. Yeah. Back then, it was like there was like a few dozen people there, and they were way out at the bleeding edge of
+Yes, it's the Outer Banks; it's way the hell out there. And I went and looked at it on Google Earth. It's a full-blown town, city now with people and museums, of course, like that. Yeah. Yeah. Yeah. But back then, it was like there was like a few dozen people there, and they were way out at the bleeding edge of
 
 [00:28:29] Will:  
 wow,

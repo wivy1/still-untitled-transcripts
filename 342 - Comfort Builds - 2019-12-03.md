@@ -404,7 +404,7 @@ Yeah, Mandalorian. Yeah, continuing on that.
 Yeah, I love the last episode. Was basically Magnificent Seven, or at least like the major plot points of
 
 [00:12:51] Norm:  
-right. And there was this online kind of discussion, I'll call it that, about its influences, and people were saying it's a western. No, it's not a western. It's a samurai film.
+right. And there was this online kind of discussion, I'll call it that, about its influences, and people are saying it's a western. No, it's not a western. It's a samurai film.
 
 [00:13:01] Adam:  
 Those two things are completely conjoined in American film because of Kurosawa and Sergio Leone,

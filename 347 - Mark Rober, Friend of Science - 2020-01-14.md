@@ -902,7 +902,7 @@ But so it landed on its edge.
 That's much more annoying.
 
 [00:27:54] Adam:  
-14 times out of 10,000. So the machine I built, I would build, would have to be able to accommodate that. We try it with a nickel and see if a nickel lands on its edge out of 100. It's going to be less than 14 out of 100, 10,000.
+14 times out of 10,000. So the machine I build, I would build, would have to be able to accommodate that. We try it with a nickel and see if a nickel lands on its edge out of 100. It's going to be less than 14 out of 100, 10,000.
 
 [00:28:07] Mark Rober:  
 Yeah,

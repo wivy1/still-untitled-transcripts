@@ -278,7 +278,7 @@ Doing videos on them.
 Nice.
 
 [00:10:08] Norm:  
-Yeah. But saw friends like Jason Freeny was there. A lot of like artists I admire from afar. Also, just got a chance. Oh, my favorite is, I know you're a big Disney guy, Adam. But when I used to go Disneyland, and when people still go Disneyland, like one of the big souvenirs you can buy are these miniatures of like the areas of Disneyland.
+Yeah. But saw friends like Jason Freeny was there. A lot of like artists I admire from afar. Also, just got a chance. Oh, my favorite is, I know you're a big Disney guy, Adam. But when I used to go to Disneyland, and when people still go to Disneyland, like one of the big souvenirs you can buy are these miniatures of like the areas of Disneyland.
 
 [00:10:28] Adam:  
 Oh wow!
