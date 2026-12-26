@@ -4,9 +4,11 @@
 **Duration:** 23m 57s  
 Episode URL: https://www.youtube.com/watch?v=GhB227QD9pY
 
-[00:00:00] Norm: Welcome to Still Untitled, the Adam Savage Project. This is Norm, letting you know this week we have a very special episode. This past weekend, the Tested crew was at Bay Area Maker Faire, and as is tradition, Adam spent Sunday morning giving his annual Sunday sermon, and that's what this episode will be devoted to. So please enjoy.
+[00:00:00] Norm:  
+Welcome to Still Untitled, the Adam Savage Project. This is Norm, letting you know this week we have a very special episode. This past weekend, the Tested crew was at Bay Area Maker Faire, and as is tradition, Adam spent Sunday morning giving his annual Sunday sermon, and that's what this episode will be devoted to. So please enjoy.
 
-[00:01:04] Adam: I feel like Diana Ross in Central Park. That's an old reference. Hello Maker Faire! Hello makers! You guys are so awesome for coming out in the rain. Holy hell, I want one of these so badly. Oh my gosh, I'm so so excited to see you guys and to be here. This is I don't know how many years I've been doing this now at Maker Faire, but each year I've talked about some aspect of my experience or some aspect of the maker experience, the internal exercise of making, and this is an important conversation to me because when we make stuff, when we desire to achieve a thing, and really making is so much more than just Putting physical objects together. This is the crowd that knows that deeper than most anybody.
+[00:01:04] Adam:  
+I feel like Diana Ross in Central Park. That's an old reference. Hello Maker Faire! Hello makers! You guys are so awesome for coming out in the rain. Holy hell, I want one of these so badly. Oh my gosh, I'm so so excited to see you guys and to be here. This is I don't know how many years I've been doing this now at Maker Faire, but each year I've talked about some aspect of my experience or some aspect of the maker experience, the internal exercise of making, and this is an important conversation to me because when we make stuff, when we desire to achieve a thing, and really making is so much more than just Putting physical objects together. This is the crowd that knows that deeper than most anybody.
 
 Making is any time you use your point of view to bring something extant out of you into the world. And when you do that, you become a contributor to your culture. You become part. We become part of our culture by doing that, by sharing our experience, by recapitulating the world through our bodies, through our hands, through our voices, through dancing, whatever it is that you are doing. When you're doing something from nothing, you are making. And sharing my experience is really important to me. I believe what Emerson said that to know that what is true for you and your secret heart is true for everybody, and our each of our individual experiences are are universal. And the more we share them, the more we understand each other.
 
@@ -34,9 +36,11 @@ Now, I've had other experiences in the making of things. Early on in my maker li
 
 And hold on, I have to check my notes because I've made a bunch of notes this morning, and I've lost my place just a little bit. Hang on, and it's raining.
 
-[00:11:22] Unknown (Adam or audience): Ha, ha, ha.
+[00:11:22] Unknown (Adam or audience):  
+Ha, ha, ha.
 
-[00:11:23] Adam: Okay, here we go. Let's see, where are we at? Happiness. Right. Okay.
+[00:11:23] Adam:  
+Okay, here we go. Let's see, where are we at? Happiness. Right. Okay.
 
 So, my wife was telling me this morning about a Harvard happiness study, in which they asked a whole bunch of young people what would make them truly happy, and literally like half of the respondents said being rich or famous would make them happy. Aside from the rich part, aside from the famous part, it turns out that over the many years of this happiness study, which has been going on for a tremendous amount of time, what actually - what really made people happy, what actually increased their happiness, was the quality and the depth of the relationships they had with the people around them, their partners, their family, their friends, their community, and that is what I wanted to talk about this about the outward facing of making.
 
@@ -80,8 +84,11 @@ And to be able to see that, and to see their experience, and to understand how d
 
 So that's my Sunday sermon today. Listen to each other, try and understand each other's experience, and fill that space with love. I love you guys.
 
-[00:23:10] Norm: Thanks for listening this week.
+[00:23:10] Norm:  
+Thanks for listening this week.
 
-[00:23:40] Unidentified reaction (Norm or audience): Whoo!
+[00:23:40] Unidentified reaction (Norm or audience):  
+Whoo!
 
-[00:23:40] Norm: We'll see you next week.
+[00:23:40] Norm:  
+We'll see you next week.
