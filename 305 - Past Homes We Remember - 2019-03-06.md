@@ -182,7 +182,7 @@ And so,
 oh man,
 
 [00:03:19] Norm:  
-It's been spun as a story about him trying to outs Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
+It's been spun as a story about him trying to oust Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
 
 [00:03:30] Adam:  
 It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,

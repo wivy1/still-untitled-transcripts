@@ -1247,7 +1247,7 @@ Absolutely.
 And I thought like, you know what it reminded me of the bit in. Avengers, when it's you know the Hulk grabs Loki. Loki's trying to negotiate with Hulk. He's like, " I'm gonna, you have no idea who I am." And then the Hulk just grabs him, just whams him back and forth.
 
 [00:31:27] Norm:  
-Crowd pleasing, unexpected.
+Crowd pleasing and expected.
 
 [00:31:28] Will:  
 Right, and they clearly took that aesthetic and kind of yeah, it still feels like a comic book movie in a very good way, and yeah, it was a lovely film.
