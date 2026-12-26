@@ -1340,7 +1340,7 @@ So awesome! And I tell you that when I make a BB-8, because it's I figure that's
 Oh yeah,
 
 [00:35:03] Will:  
-lighter thumbs. So the thing I love most about BB-8 is that he. Fixes the design problems with R2. R2 is clearly designed to walk around on metal smooth floors.
+So the thing I love most about BB-8 is that he. Fixes the design problems with R2. R2 is clearly designed to walk around on metal smooth floors.
 
 [00:35:14] Adam:  
 Yes, with no stairs.
