@@ -1328,7 +1328,7 @@ Right. That is the power dynamic of a slave owner relationship.
 Yeah. Robin Wright invests that part with so much awesome. She does all these secondary pauses of like, mm, mm, yeah, okay, now I understand this for what this is. All right, moving on.
 
 [00:37:42] Will:  
-Well, and the beats that give you a moment to process what you just got is the thing that that like that that that I just can't imagine having the presence of mind while you're in a scene to come in and say, look, we need to give the audience a moment. Like I know what my reaction to this would be.
+Well, and the beats that give you a moment to process what you just got is the thing that, like, I just can't imagine having the presence of mind while you're in a scene to come in and say, look, we need to give the audience a moment. Like I know what my reaction to this would be.
 
 [00:37:58] Adam:  
 Well, and when you're talking about that, yeah, that's where Harrison Ford's performance.

@@ -482,7 +482,7 @@ Yeah, across all the characters.
 Talk about world building. Yeah, that was one of the best examples of world building I've ever seen.
 
 [00:13:29] Will:  
-So, I mean that that moment, the reveal,
+So, I mean, that moment, the reveal,
 
 [00:13:34] Adam:  
 coming through the forest.

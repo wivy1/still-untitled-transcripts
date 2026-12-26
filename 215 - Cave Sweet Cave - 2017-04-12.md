@@ -1475,7 +1475,7 @@ It's a high stress job.
 It is, and I've said this before in the podcast. I really think that because special effects movies budgets are so heavily disproportionate to a standard film's budget, so much more goes into the visuals that I think a lot more people pay attention to the wrong parts of the film, and you end up with movies like the Total Recall reboot.
 
 [00:41:32] Norm:  
-Oh my God, I was just thinking about
+Oh my God, I was just thinking about that.
 
 [00:41:33] Adam:  
 which was visually, honestly, visually ludicrously sophisticated, and in fact, some of the best imitation of the Blade Runner universe I have yet seen on film.
