@@ -239,7 +239,7 @@ his relationship with that. I was like, oh, this is actually really kind of remi
 That would be really cool.
 
 [00:16:02] Joey:  
-[We want to see / we won't see], exactly.
+We won't see, exactly.
 
 [00:16:03] Adam:  
 Could still be.
