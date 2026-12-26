@@ -1115,7 +1115,7 @@ Yeah, yeah, right. It's Istanbul,
 New York.
 
 [00:32:41] Adam:  
-[unclear: It’s a, it’s a/It’s a] road on the spice route, right? It's yeah,
+It's a road on the spice route, right? It's yeah,
 
 [00:32:46] Norm:  
 wow, yeah, it's fantastic.
