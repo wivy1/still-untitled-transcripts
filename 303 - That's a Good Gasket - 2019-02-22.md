@@ -1124,7 +1124,7 @@ Ooh, Wow!
 Yeah, I'm. I've done a quarter of them now.
 
 [00:35:40] Will:  
-What's your rate? Yeah, I we've talked about
+What's your rate? You know, we've talked about
 
 [00:35:42] Adam:  
 . Sorry, I have my cheat sheet around here somewhere. I'm able to sign 100 in less than four minutes.

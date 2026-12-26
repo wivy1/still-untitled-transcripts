@@ -287,7 +287,7 @@ To make the mechanics work, but when it works, the bird's wings will go up, will
 Oh, cool.
 
 [00:08:37] Adam:  
-both flaps up and down and moves forward and back.
+It both flaps up and down and moves forward and back.
 
 [00:08:40] Will:  
 Where did you find the
