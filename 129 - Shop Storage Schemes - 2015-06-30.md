@@ -278,7 +278,7 @@ So in the paradigm of storage, that's a trade off between volume and surface are
 Surface area is a key thing. I don't have a lot of it in this shop, so it doesn't work for me. I have the large back wall, but I actually like that it's whiteboards. And people have noticed things written on those whiteboards and various stuff.
 
 [00:11:00] Will:  
-Joey loves those whiteboards. It's his favorite.
+Joey loves those whiteboards. They're his favorite.
 
 [00:11:02] Adam:  
 Really?
