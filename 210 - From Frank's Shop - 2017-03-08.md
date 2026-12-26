@@ -401,7 +401,7 @@ Yes, and boy, has he given a main character who is this is again I've quoted Ray
 So, is there an aspect of a of comedy or weirdness in it that harkens to Jordan Peele's previous work?
 
 [00:19:21] Frank Ippolito:  
-No, I mean, there's there's some uncomfortable jokes, but I don't think it's not a comedy at all.
+No, I mean, there's some uncomfortable jokes, but it's not a comedy at all.
 
 [00:19:27] Adam:  
 Like it's not a comedy, but there are a couple of absolute belly laughs. Right, I mean, he definitely plays with a little Tarantino, where in the midst of really horrifying stuff, he gives you a couple of belly laughs, especially with a couple of his phone calls to his mate.
