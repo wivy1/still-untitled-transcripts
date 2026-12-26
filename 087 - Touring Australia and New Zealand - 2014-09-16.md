@@ -1175,7 +1175,7 @@ Jeez.
 Did you have the roadies on since you weren’t on the buses and had that? Did you like when you were on the U S. tour? You kind of asked the guys who are on the crew, setting up and taking down, helping you guys do the show every night, and they all knew like awesome places to eat around the country.
 
 [00:36:54] Adam:  
-No, in this case, most of us were brand new, and we Julia's got the nose for that. She goes to different food blog sites and she's got the nose and goes and finds the good stuff every time.
+No, in this case, most of us were brand new, and we Julia's got the nose for that. She goes to different food blog sites and she's got the nose and goes and finds the good stuff every single time.
 
 [00:37:05] Will:  
 The Southern Hemisphere equivalent of Chowhound or whatever.
@@ -1196,7 +1196,7 @@ Oh, nice!
 The food was fantastic. That is one thing that they that the touring companies really do also strive for is excellent catering.
 
 [00:37:55] Will:  
-I mean, I have to imagine that makes it like if you are eating if you are doing this for 30 days in a row, 26 or 30 days, like eating bad food is the most demoralizing thing in the world, and it’ll get everybody
+I mean, I have to imagine that makes it like if you are eating if you are doing this for 30 days in a row, 26 to 30 days, like eating bad food is the most demoralizing thing in the world, and it’ll get everybody
 
 [00:38:07] Adam:  
 Very inexpensive morale.

@@ -485,7 +485,7 @@ Absolutely Absolutely, especially the scientific accuracy was great. People are 
 Right, right.
 
 [00:20:05] Andy Weir:  
-If I come up with like, ooh, I the cool plot point here, but I need to set up for it in these previous chapters, I reserve the right to make those changes. And I eventually finished, and I'm like, okay, I'm done. Now on to my next project, and I started to get emails saying like, oh hey, I really like The Martian, but I really hate reading it in a bunch of web pages. Can you make an e-reader version?
+If I come up with like, ooh, I have a cool plot point here, but I need to set up for it in these previous chapters, I reserve the right to make those changes. And I eventually finished, and I'm like, okay, I'm done. Now on to my next project, and I started to get emails saying like, oh hey, I really like The Martian, but I really hate reading it in a bunch of web pages. Can you make an e-reader version?
 
 [00:20:24] Adam:  
 Right,
