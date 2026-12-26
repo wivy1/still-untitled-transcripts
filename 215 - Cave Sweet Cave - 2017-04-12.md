@@ -611,13 +611,13 @@ there is no scale in that, and two, you are paying for the opportunity to contri
 And frankly, painting stuff is super thrilling.
 
 [00:16:58] Will:  
-Yeah, it's really,
+Yeah, it's really fun.
 
 [00:16:58] Adam:  
 really, really fun. Even if you don't, if you're not good at sculpting, it's worth trying painting. I, when I painted my King Kong and my Fay Wray, that's where I learned that figure painting is done in the same way that we put on clothes, which means you like you paint the naked body first, and then you paint the clothes on top, and you each successive article of clothing is the lay like the outermost layer is the last thing you paint. And it was like I went with some YouTube tub torial tub tutorials in order to understand that, and then again, just as I've said many many times, the weathering and the final tying in of stuff is some of the most fun to do.
 
 [00:17:39] Will:  
-Well, when Frank came up and did we did a week of build with the sculpt. I think you bought those at Monsterpalooza too.
+Well, when Frank came up and did we did a week of build with the sculpts. I think you bought those at Monsterpalooza too.
 
 [00:17:39] Adam:  
 Yeah, exactly. Yeah,

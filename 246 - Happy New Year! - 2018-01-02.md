@@ -941,7 +941,7 @@ miscast, I think, a little bit in the leads, but I thought story wise was fantas
 I still haven't finished it. I got about 45 minutes in and I couldn't take the dialogue.
 
 [00:23:07] Norm:  
-I'll tell you this: getting I got new TV over this past month,
+I'll tell you this: I got a new TV over this past month,
 
 [00:23:07] Adam:  
 4K,
