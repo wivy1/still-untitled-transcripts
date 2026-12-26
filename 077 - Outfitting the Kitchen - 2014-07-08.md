@@ -118,7 +118,7 @@ Really, I can see that.
 [00:03:22] Adam:  
 He said Alan Moore taught him how to be gracious. Alan Moore sits and gives an interaction and talks to every single person who comes up to his table for an autograph, and is just a picture of grace. It's funny because most of the time we read about Alan Moore on the internet, we're reading about what a cantankerous bastard he is.
 
-[00:03:22] Norm:  
+[00:03:40] Norm:  
 Is this Alan Moore circa early '90s? Yeah,
 
 [00:03:42] Adam:  

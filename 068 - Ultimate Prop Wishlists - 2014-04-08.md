@@ -1201,7 +1201,7 @@ old cray memory.
 [00:26:23] Norm:  
 And to be clear, we don't need the original. We're not about talking about owning the original prop or the original object, but a replica of something emblematic of that.
 
-[00:26:23] Adam:  
+[00:26:32] Adam:  
 This is true. Well, when it comes to costume, it's always this. there's stuff in progress that I still want to put on, like. Alien spacesuit still not quite finished. Close, still not quite finished. Iron Man Mark Three armor still not quite finished.
 
 [00:26:48] Norm:  
