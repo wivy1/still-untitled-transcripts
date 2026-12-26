@@ -749,7 +749,7 @@ fabulous. Do you have one of those?
 I have three of them.
 
 [00:21:26] Will:  
-Yeah, they're they're you you literally stick it into whatever you're trying to measure. It registers before you can look.
+Yeah, they're you literally stick it into whatever you're trying to measure. It registers before you can look.
 
 [00:21:32] Adam:  
 Yep.

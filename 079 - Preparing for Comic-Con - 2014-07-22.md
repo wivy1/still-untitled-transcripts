@@ -251,7 +251,7 @@ And this point, you're a veteran of probably what seven or eight Comic Cons,
 something like that. I can't remember the first one, but yeah, something like that.
 
 [00:03:51] Will:  
-Norm, you've you've been to -
+Norm, you've been to -
 
 [00:03:53] Norm:  
 This is my 10th.

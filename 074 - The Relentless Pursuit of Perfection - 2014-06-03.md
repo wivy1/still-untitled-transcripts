@@ -242,7 +242,7 @@ yeah
 um
 
 [00:05:49] Adam:  
-and it's also came up when I wrote out the Ten Commandments for Maker Faire about measuring carefully and about loose and tight tolerance I I I played it for my wife the other night and when I said that phrase in the speech the difference between knowing when to use a loose tolerance and a tight tolerance is everything that separates the craftsman from the novice is she said wow and I was like, I know. I hadn't really really. I hadn't realized that until I'd written down that list, and then understood. No, that really is one of the most key things because anybody who takes enough time can make a violin or a couch. Time is usually the only limiting factor. Even if you have no skill, you can slowly work through every part and every piece and kind of figure it out.
+and it's also came up when I wrote out the Ten Commandments for Maker Faire about measuring carefully and about loose and tight tolerance I played it for my wife the other night and when I said that phrase in the speech the difference between knowing when to use a loose tolerance and a tight tolerance is everything that separates the craftsman from the novice is she said wow and I was like, I know. I hadn't really really. I hadn't realized that until I'd written down that list, and then understood. No, that really is one of the most key things because anybody who takes enough time can make a violin or a couch. Time is usually the only limiting factor. Even if you have no skill, you can slowly work through every part and every piece and kind of figure it out.
 
 [00:06:36] Norm:  
 Especially tools only reduce the amount of time it takes.

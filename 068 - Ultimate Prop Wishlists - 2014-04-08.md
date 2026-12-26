@@ -497,7 +497,7 @@ Yeah. She’s gorgeous. She’s still gorgeous.
 Super gorgeous.
 
 [00:11:19] Adam:  
-Just radically altered her her appearance.
+Just radically altered her appearance.
 
 [00:11:28] Will:  
 Yes.

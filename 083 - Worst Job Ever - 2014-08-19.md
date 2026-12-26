@@ -551,7 +551,7 @@ Oh, you a friend of mine’s sister referred to the menu as ski lodge food.
 So I worked at a place called Bullfinches that is exactly the same.
 
 [00:12:48] Adam:  
-And I I want my kids to work in the food service industry as an early job. It is a fantastic experience of what it's like to deal with customers, to deal with people, to deal with your own low place in the hierarchy, which we all should experience, because you go out the rest of your life and you be a good tipper because you know what that person's going through.
+And I want my kids to work in the food service industry as an early job. It is a fantastic experience of what it's like to deal with customers, to deal with people, to deal with your own low place in the hierarchy, which we all should experience, because you go out the rest of your life and you be a good tipper because you know what that person's going through.
 
 [00:13:11] Will:  
 Well, it's yeah, so. So my dad had a friend who ran Bullfinches, and he wanted me to get work before I was probably legally allowed to work. I was probably 16 years old, yeah. And he called his friend, was like, " Hey, my kid will come in and do lunches for just tips."
