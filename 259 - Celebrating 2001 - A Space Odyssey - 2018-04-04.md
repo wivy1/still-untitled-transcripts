@@ -119,7 +119,7 @@ Yeah, that's exactly. This happened last night. We were at dinner, and I wanted 
 It's not even as something is like I take pictures. Like if I make a note on something, yeah, I never transcribe the note or anything. Where I just take a picture of it and slam it in Evernote, and then. It's there with the location data and all that stuff tagged in, like it's like a mental catalog of the things that I need to remember, but I'm never going to remember.
 
 [00:03:14] Adam:  
-Part of your memory palace,
+It's part of your memory palace,
 
 [00:03:15] Will:  
 yeah, it is part of the memory palace. That's absolutely right. So you look a little cowed, you look a little subdued. You okay? Do you need a hug?

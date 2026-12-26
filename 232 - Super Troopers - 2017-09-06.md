@@ -359,7 +359,7 @@ I see somebody who spent you know weeks or months on this you know creating some
 And that's totally that. I think if there's anything that's a requirement with us, it's that. Like, I love it when you bring me something that a fan has made, and then you get super excited about sending them something back.
 
 [00:10:54] Ryan Kiser:  
-Yeah. Right.
+Yeah. Definitely. Right.
 
 [00:10:54] Adam:  
 About like, oh, let's put something together. Right, and that is precisely like. This is a relationship that we have,

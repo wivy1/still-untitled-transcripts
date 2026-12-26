@@ -551,7 +551,7 @@ But
 I don't count that.
 
 [00:16:16] Norm:  
-That was not Marvel Studios. Marvel Studios started with 2008 Iron Man 1. So I will before we jump in that I'll also say, for those that you don't know, Kishore who watched it with Adam at a 7 p.m. showing, stuck around and watched it immediately after at the 10:45. That was the one I was at.
+That was not Marvel Studios. Marvel Studios started with 2008 Iron Man 1. So I will before we jump in that I'll also say, for those of you who don't know, Kishore who watched it with Adam at a 7 p.m. showing, stuck around and watched it immediately after at the 10:45. That was the one I was at.
 
 [00:16:31] Will:  
 The next morning he went to the next day he went to a three o'clock as well.
@@ -563,7 +563,7 @@ Really?
 Yeah. And then,
 
 [00:16:36] Will:  
-just enjoying his time off.
+He's enjoying his time off.
 
 [00:16:37] Norm:  
 One bit of advice though, for people who may not have seen it yet, if you're deciding on the format, this one is a movie that I think worth seeing in IMAX, and I would even dare say 3D because it's the first studio film that's shot entirely in IMAX cameras.

@@ -572,7 +572,7 @@ Joe, are you going to do anything in the week while we're here? Any anything?
 I've been running every day.
 
 [00:21:45] Joey:  
-I'm gonna run. I run everywhere. Usually, yeah, I bring some jogging shoes and just and that's how I see places. But I'm trying to surf. Taking surf lessons because we have like nine p.m. days here, so they do an evening classes.
+I'm gonna run. I run everywhere. Usually, yeah, I bring some jogging shoes and just and that's how I see places. But I'm trying to surf. Taking surf lessons because we have like nine p.m. days here, so I'll be doing evening classes.
 
 [00:21:59] Norm:  
 Oh wow, that's the other weird thing. The sun sets at nine here.
