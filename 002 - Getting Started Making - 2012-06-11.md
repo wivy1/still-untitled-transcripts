@@ -389,13 +389,13 @@ I found a Makita drill with a battery and a charger that someone had thrown out 
 Oh, wow. So they - you just take it apart?
 
 [00:18:36] Adam:  
-They just, they threw it away.
+They just threw it away.
 
 [00:18:37] Will:  
 Oh, that's crazy.
 
 [00:18:38] Adam:  
-So, you know, that, that, that sort of stuff. The other thing to recognize is that - and there's a model-making book in my head. I will write it one day, I promise, but one of the things that I have in is a whole chapter on the cheap way to do something. You want to cast a material, well, there's nothing cheaper than plaster of Paris and every store and every hardware store in the country has it.
+So, you know, that sort of stuff. The other thing to recognize is that - and there's a model-making book in my head. I will write it one day, I promise, but one of the things that I have in is a whole chapter on the cheap way to do something. You want to cast a material, well, there's nothing cheaper than plaster of Paris and every store and every hardware store in the country has it.
 
 [00:19:01] Will:  
 Yeah.
