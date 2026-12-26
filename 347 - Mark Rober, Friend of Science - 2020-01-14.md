@@ -599,10 +599,10 @@ Right. Yeah.
 You are not brand new, and you are not just creating more problems. You are actually building right solutions for them.
 
 [00:18:50] Mark Rober:  
-Yeah, no, that's good to hear because that is like one thing. Like I still edit all my own videos, which people think is crazy, but it's like that's I like that.
+Yeah, no, that's good to hear because that is like one thing. Like I still edit all my own videos, which people think is crazy, but it's like I like that.
 
 [00:18:57] Norm:  
-That's I think that's the fun part.
+I think that's the fun part.
 
 [00:18:58] Mark Rober:  
 Yeah, and so it's like you know I see this thing that YouTubers do sometimes. This is like a little bit of a soapbox for me, but it's like they have a little bit of success and they feel like, oh well, the script is I need to scale up and I need to now hire an editor and someone behind the camera and someone to write and they need to make it bigger and bigger.
