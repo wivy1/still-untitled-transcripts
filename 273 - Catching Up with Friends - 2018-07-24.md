@@ -175,7 +175,7 @@ But I feel like they're also - they must have. That was one of the things we tal
 [00:04:18] Adam:  
 The shit only they understand.
 
-[00:04:18] Simone:  
+[00:04:34] Simone:  
 I mean, I have that with Diana, both having like channels on YouTube and being female science communicators. We’re like, oh my god, this thing happened, and it's just such a good thing. And they must really have that as well to a crazy extent.
 
 [00:04:47] Adam:  

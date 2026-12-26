@@ -82,10 +82,10 @@ Oh,
 [00:02:07] Norm:  
 they love gathering. There's one event happening this year. I'm so bummed I won't be able to make. I think Kishore’s actually going. San Francisco has an immersive theater experience, a speakeasy, which I think we're talking about.
 
-[00:02:07] Adam:  
+[00:02:18] Adam:  
 Yeah,
 
-[00:02:07] Norm:  
+[00:02:18] Norm:  
 you spend like four hours in 1920s a 1920s speakeasy somewhere in North Beach of San Francisco. It's all era appropriate, and they're doing events for sketch fest with comedians on the stage. I think John Hodgman's doing it.
 
 [00:02:34] Will:  
