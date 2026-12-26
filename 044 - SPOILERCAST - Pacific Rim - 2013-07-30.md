@@ -587,13 +587,13 @@ Well, Cloverfield did that too. Just to be clear.
 Oh, did it really? Oh, right.
 
 [00:14:50] Will:  
-Yeah, because Cloverfield
+Yeah, because Cloverfield had
 
 [00:14:51] Adam:  
 all
 
 [00:14:51] Will:  
-had the things. Yeah.
+the things. Yeah.
 
 [00:14:53] Adam:  
 I also loved. There's a scene where Mako and Charlie Hunnam are talking, and in the background, Gipsy Danger - it's a great name - is having its chest reattached, and you see the backside of it. From an engineering perspective, they really worked hard to create a narrative of construction and design on the thing that would hold up to some scrutiny.
