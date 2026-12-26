@@ -233,7 +233,7 @@ there. Yeah, okay.
 So first of all, thank you, Will, for taking the reins of the podcast.
 
 [00:04:41] Will:  
-[unclear: Of course. It was fun. I appreciate it]. I love the feedback. Was all great. Everybody loved everything that we did while you guys were gone. I think we should bring Tom back as a regular member of the cast whenever he's in San Francisco, because you know I feel like YouTube could really use [unclear: that. Yeah. It could use] some more art.
+It was fun. I loved it. The feedback was all great. Everybody loved everything that we did while you guys were gone. I think we should bring Tom back as a regular member of the cast whenever he's in San Francisco, because you know I feel like YouTube could really use [unclear: that. Yeah. It could use] some more art.
 
 [00:04:55] Adam:  
 Yes, indeed. It was very fun to watch all that happening from the road, and from the road, I just endured the most energetic road trip I have ever undergone.

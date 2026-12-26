@@ -7,8 +7,8 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 [00:00:53] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 
-[00:00:56] Unknown:  
-[unclear: Adam: “I’m Adam” / unnamed speaker: “I’m Adam” - Will: “I’m” - Adam: “Adam”].
+[00:00:56] Adam:  
+I'm Adam.
 
 [00:00:57] Norm:  
 And I'm Norm.
@@ -587,10 +587,10 @@ Yes, great.
 Yeah,
 
 [00:15:25] Unknown:  
-[speaker unclear: Norm / Adam] [unclear: but now I want to get rid of the  / but now it’s time to],
+[speaker unclear: Norm / Adam] But still want to get rid of the filter.
 
 [00:15:25] Adam:  
-[unclear: filter. Still / still] get this edge off. And I was thinking that maybe the glass had wedged.
+Still get this edge off. And I was thinking that maybe the glass had wedged.
 
 [00:15:30] Will:  
 Yeah,

@@ -53,7 +53,7 @@ I'll need some.
 Maybe. Maybe.
 
 [00:01:24] Adam:  
-one of my favorite parts of we got to do a video about this. Yeah, his replica of the brass [unclear: Oh. His] flashlight with the correct [unclear: the velcro / uh / Of the Velcro] acid etching in the side. He did it all himself.
+one of my favorite parts of we got to do a video about this. Yeah, his replica of the brass flashlight with the correct acid etching in the side. He did it all himself.
 
 [00:01:37] Will:  
 God, That’s beautiful. and serial number one seven zero one because he's an enormous nerd.

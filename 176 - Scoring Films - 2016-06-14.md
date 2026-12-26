@@ -269,7 +269,7 @@ Yeah,
 the violins are all together. The basses, the stand up basses, and the cellos are all together. The percussionists are all in the way back behind not a wall, but there is like a barrier of glass to again hopefully sequester much of their sound so it doesn't spill into the other mics. And then it's not like everyone has an individual mic either. There, I don't think that actually
 
 [00:10:05] Unknown speaker:  
-[unclear, speaker Adam/Will: could be the case / probably just boom].
+[speaker unclear: Adam / Will] probably just boom.
 
 [00:10:05] Will:  
 Like I got to imagine they boom the horn section.
