@@ -25,16 +25,16 @@ Norm and Chan.
 [00:01:52] Will:  
 Norm and Chan. Um, okay, so we did this a few episodes ago. I know.
 
-[00:01:52] Adam:  
+[00:01:57] Adam:  
 Yes.
 
-[00:01:52] Will:  
+[00:01:57] Will:  
 When you were on tour, we had a little catch up about what we'd been doing, what you could, you'd been doing. But you've been gone again.
 
-[00:01:52] Adam:  
+[00:02:03] Adam:  
 I have,
 
-[00:01:52] Will:  
+[00:02:03] Will:  
 as happens. And then we were gone.
 
 [00:02:05] Adam:  
@@ -751,16 +751,16 @@ and use the same joystick
 [00:21:31] Will:  
 and use the same joystick that I use at home.
 
-[00:21:31] Adam:  
+[00:21:33] Adam:  
 Wow,
 
-[00:21:31] Will:  
+[00:21:34] Will:  
 I mean, literally, they. This is one of those movie things. It's like the Griffin wheel, you know that knob?
 
-[00:21:31] Adam:  
+[00:21:38] Adam:  
 Yeah,
 
-[00:21:31] Will:  
+[00:21:38] Will:  
 it's in all sorts of movies, like Pacific Rim. Dozens of Griffin has a page that lists all the movies they've seen it in.
 
 [00:21:45] Adam:  
@@ -793,13 +793,13 @@ The attendance? What kind of stuff? I mean, aside from the fact that it's gettin
 [00:22:20] Will:  
 the quality, the overall quality of the work, not necessarily shown by people like Shawn Thorsson who makes the Warhammer armor and has been consistently awesome all the way through.
 
-[00:22:20] Adam:  
+[00:22:29] Adam:  
 Yeah,
 
-[00:22:20] Will:  
+[00:22:29] Will:  
 but like the quality of the work in those in that big room that you probably don't get to walk around in there because I think it would be you'd be a hazard.
 
-[00:22:20] Adam:  
+[00:22:35] Adam:  
 It's a problem. I don't actually get to tour Maker Faire,
 
 [00:22:38] Will:  
@@ -868,13 +868,13 @@ wow, it's not digital. Like there's no, doesn't lock itself up after you know ex
 [00:24:12] Adam:  
 Isn’t that beautiful?
 
-[00:24:12] Will:  
+[00:24:13] Will:  
 That's amazing. Google brought one of their hard drive destroying robots. So when they retire hard drives from their cloud,
 
-[00:24:12] Adam:  
+[00:24:19] Adam:  
 yeah,
 
-[00:24:12] Will:  
+[00:24:20] Will:  
 basically it goes through this process where they put it in, they run the firmware wiping on it, and then they put it in a shredder and a robot does all the drive moving. So they somebody at Google had programmed one of the robots to play the knife game from Aliens
 
 [00:24:32] Norm:  

@@ -127,13 +127,13 @@ Popstar is real dumb.
 [00:03:24] Norm:  
 Yeah,
 
-[00:03:24] Will:  
+[00:03:26] Will:  
 it's it's. Yeah, I don't know. Like it's a little bit. It's pretty dumb, but all over the place in a not bad way.
 
-[00:03:24] Adam:  
+[00:03:34] Adam:  
 Mm-hmm.
 
-[00:03:24] Will:  
+[00:03:34] Will:  
 Okay, the [unclear: cast's / cat's] really good, so it's got that going for it.
 
 [00:03:37] Adam:  

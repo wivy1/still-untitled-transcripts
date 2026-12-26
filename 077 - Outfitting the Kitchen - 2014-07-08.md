@@ -163,16 +163,16 @@ well, thank you.
 [00:04:40] Adam:  
 My loss is your gain.
 
-[00:04:40] Will:  
+[00:04:41] Will:  
 They look a lot like the Oxo.
 
-[00:04:40] Adam:  
+[00:04:43] Adam:  
 Yeah.
 
-[00:04:40] Will:  
+[00:04:44] Will:  
 The kind of oval square.
 
-[00:04:40] Norm:  
+[00:04:46] Norm:  
 So when you were looking for them, was it because of the lid had that certain?
 
 [00:04:49] Adam:  
@@ -580,13 +580,13 @@ Yeah,
 [00:17:55] Will:  
 I love the thin like it's just like a single layer of that laminate stuff that they like glue together.
 
-[00:17:55] Adam:  
+[00:18:02] Adam:  
 Yeah.
 
-[00:17:55] Will:  
+[00:18:02] Will:  
 And you can put it on top like when you're cooking when you're cutting chicken or something like that. You can put it on either on the counter by the sink, which is convenient, or you can put on top of your other cutting board so you don't have to. Wash the chicken every single time.
 
-[00:17:55] Norm:  
+[00:18:14] Norm:  
 You don't want to put meat on the wood,
 
 [00:18:15] Will:  
@@ -607,16 +607,16 @@ I was going to say mixing bowls. Nested mixing bowls are another can’t miss.
 [00:18:33] Adam:  
 Nested mixing bowls are worth their weight in gold.
 
-[00:18:33] Will:  
+[00:18:38] Will:  
 Yeah,
 
-[00:18:33] Adam:  
+[00:18:38] Adam:  
 you can never have too many bowls.
 
-[00:18:33] Will:  
+[00:18:40] Will:  
 Right.
 
-[00:18:33] Adam:  
+[00:18:40] Adam:  
 A big and small. You can never have too many cutting boards.
 
 [00:18:44] Will:  
@@ -1615,28 +1615,28 @@ Baking sheet. I'll tell you one thing that I've started to do now that we all ha
 [00:41:07] Will:  
 Hold on.
 
-[00:41:07] Adam:  
+[00:41:08] Adam:  
 Yes,
 
-[00:41:07] Will:  
+[00:41:08] Will:  
 I’ve got one better.
 
-[00:41:07] Adam:  
+[00:41:09] Adam:  
 Yeah.
 
-[00:41:07] Will:  
+[00:41:10] Will:  
 Every recipe that we make that we like, we take a photo of. Or we go to the website and send it to Evernote. Oh, I have an Evernote notebook full of recipes.
 
 [00:41:19] Adam:  
 That's really good.
 
-[00:41:19] Will:  
+[00:41:20] Will:  
 With the complete everything we've made for the last since I started doing this six months ago, and you can share them with people via email. It's really easy.
 
-[00:41:19] Adam:  
+[00:41:28] Adam:  
 I like that.
 
-[00:41:19] Will:  
+[00:41:29] Will:  
 It's a and then we just have it. It's on the iPad when you're in the kitchen. The iPad is a surprisingly indestructible kitchen device.
 
 [00:41:35] Adam:  

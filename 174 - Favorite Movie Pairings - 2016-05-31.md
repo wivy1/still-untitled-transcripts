@@ -637,13 +637,13 @@ And you get one page of the notebook. I want to know what's on the other pages.
 [00:11:53] Adam:  
 Well, so do you know about that that notebook? What was on the pages of that notebook changed depending on the market they showed.
 
-[00:11:53] Unknown speaker:  
+[00:12:00] Unknown speaker:  
 Really?
 
-[00:11:53] Will:  
+[00:12:01] Will:  
 Really?
 
-[00:11:53] Adam:  
+[00:12:01] Adam:  
 Oh, you got to look it up.
 
 [00:12:02] Norm:  

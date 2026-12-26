@@ -298,16 +298,16 @@ Well, but I think it starts out that way, and I think about let's say because he
 [00:07:56] Adam:  
 Yeah.
 
-[00:07:56] Will:  
+[00:08:03] Will:  
 he's on Mars for a year and a half.
 
-[00:07:56] Adam:  
+[00:08:04] Adam:  
 Yeah.
 
-[00:07:56] Will:  
+[00:08:05] Will:  
 he about three or four months in. I think it becomes his way of keeping sane.
 
-[00:07:56] Adam:  
+[00:08:09] Adam:  
 Oh, absolutely,
 
 [00:08:10] Will:  
@@ -331,16 +331,16 @@ jump to NASA.
 [00:08:31] Norm:  
 That's weird. What's going on?
 
-[00:08:31] Adam:  
+[00:08:32] Adam:  
 Right.
 
-[00:08:31] Norm:  
+[00:08:33] Norm:  
 I thought it was in this guy's head.
 
-[00:08:31] Adam:  
+[00:08:34] Adam:  
 Yeah.
 
-[00:08:31] Norm:  
+[00:08:34] Norm:  
 very, and then suddenly you got a very, and then he experiments with different ways of formatting the chapters,
 
 [00:08:40] Adam:  
@@ -469,16 +469,16 @@ Yeah, classy.
 [00:12:23] Norm:  
 So I was saying, the one thing that became really apparent was that it's his first book, and he obviously focused a lot on the story and the technical aspects.
 
-[00:12:23] Adam:  
+[00:12:31] Adam:  
 Yeah.
 
-[00:12:23] Norm:  
+[00:12:31] Norm:  
 There's a lot of the structure in terms of the writing, like ending a chapter with a punchline that he repeats a couple times.
 
-[00:12:23] Adam:  
+[00:12:36] Adam:  
 Yeah.
 
-[00:12:23] Norm:  
+[00:12:37] Norm:  
 Well, it's fine.
 
 [00:12:38] Will:  
@@ -547,16 +547,16 @@ And every bit of it is is riveting. I was so I read it the first time, like I sa
 [00:15:00] Norm:  
 Things that unite humanity,
 
-[00:15:00] Adam:  
+[00:15:02] Adam:  
 Right?
 
-[00:15:00] Norm:  
+[00:15:02] Norm:  
 I mean, talk about and to spend hundreds of millions to save one person. It's the theme of the book at the end.
 
-[00:15:00] Adam:  
+[00:15:08] Adam:  
 Yeah.
 
-[00:15:00] Norm:  
+[00:15:08] Norm:  
 which talks about my journey. It's as much about survival as but why we why people united to do this.
 
 [00:15:15] Will:  

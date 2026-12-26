@@ -541,13 +541,13 @@ because we I eagerly watched the first two episodes, and I have to say, it felt 
 [00:09:13] Will:  
 I kind of thought that towards -
 
-[00:09:13] Adam:  
+[00:09:14] Adam:  
 Pedaling in place.
 
-[00:09:13] Will:  
+[00:09:15] Will:  
 the end of last season because I like that's not we didn't intend to come here and trash talk Girls.
 
-[00:09:13] Adam:  
+[00:09:22] Adam:  
 Don't. I'm not trash talking anything because I love Lena Dunham. It just feels like the first two episodes I watched, I was like, ah, these characters are doing the same things they were last season.
 
 [00:09:30] Norm:  

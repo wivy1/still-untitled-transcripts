@@ -223,16 +223,16 @@ Norm took a picture at a friend of ours' wedding of my daughter when she was lit
 [00:07:18] Norm:  
 all right. So you took a long nap. You woke up with the dogs.
 
-[00:07:18] Adam:  
+[00:07:21] Adam:  
 Yep.
 
-[00:07:18] Norm:  
+[00:07:21] Norm:  
 And I know you weren't disconnected off the grid because you were what you had internet.
 
-[00:07:18] Adam:  
+[00:07:25] Adam:  
 Yeah.
 
-[00:07:18] Norm:  
+[00:07:26] Norm:  
 But there were rituals, home rituals and shop rituals. Are you? Did you? Are you reback engaged?
 
 [00:07:32] Adam:  
@@ -844,7 +844,7 @@ Hit or miss with that.
 [00:24:48] Adam:  
 Yeah.
 
-[00:24:48] Will:  
+[00:24:53] Will:  
 But you can get. I mean, you can get tickets. You can get single tickets. You can get pairs of tickets for. I mean, they're crazy expensive. They're a couple hundred bucks each.
 
 [00:25:00] Adam:  
@@ -1516,16 +1516,16 @@ I just, I look at this stuff, and you think about the unbelievable amount of mon
 [00:42:34] Norm:  
 Well, also when we talk about adaptations,
 
-[00:42:34] Will:  
+[00:42:35] Will:  
 It's a huge bummer.
 
-[00:42:34] Norm:  
+[00:42:35] Norm:  
 even reboots, what like the thinking is that they the movie will find success, the machine will find success because of the recognizability, the fandom, and without understanding of
 
-[00:42:34] Adam:  
+[00:42:48] Adam:  
 right
 
-[00:42:34] Norm:  
+[00:42:49] Norm:  
 what that is,
 
 [00:42:50] Will:  

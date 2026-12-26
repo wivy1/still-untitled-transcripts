@@ -541,16 +541,16 @@ He's a good friend of Wally.
 [00:16:26] Norm:  
 Yes, yes.
 
-[00:16:26] Adam:  
+[00:16:27] Adam:  
 Yeah.
 
-[00:16:26] Norm:  
+[00:16:27] Norm:  
 [unclear: Wave helped / we’ve helped] connect him with the Pixar folks for WALL-E.
 
-[00:16:26] Adam:  
+[00:16:32] Adam:  
 Love it.
 
-[00:16:26] Norm:  
+[00:16:32] Norm:  
 There are discussions and interviews he does in the book about you know why serif fonts are you know why there are no serif fonts in science fiction essentially right like right when you think
 
 [00:16:44] Adam:  

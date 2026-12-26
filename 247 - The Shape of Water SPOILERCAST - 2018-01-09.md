@@ -1366,13 +1366,13 @@ Oh, she's the best.
 [00:34:42] Norm:  
 Our first guest is Dr. Jill Tarter from the SETI Institute, as we discuss the movie Contact, which was partly based on her work.
 
-[00:34:42] Adam:  
+[00:34:49] Adam:  
 Awesome.
 
-[00:34:42] Norm:  
+[00:34:50] Norm:  
 And then. Next week we might be off. We might be doing hopefully something remote. Yeah, we might be doing some traveling. Yeah, so we'll be on location next week, and you'll have to wait till next week to find out where.
 
-[00:34:42] Adam:  
+[00:35:02] Adam:  
 Yep.
 
 [00:35:03] Will:  

@@ -622,16 +622,16 @@ with your tweet. [unclear: I'm more uplisted / I'm more on listening than]
 [00:32:09] Adam:  
 Oh, my flying spaghetti monster! I need to see this. Wow.
 
-[00:32:09] Norm:  
+[00:32:12] Norm:  
 Yeah,
 
-[00:32:09] Adam:  
+[00:32:12] Adam:  
 that was my tweet, my big tweet. Do you think we should convince them to do RoboCop next month?
 
-[00:32:09] Kayte:  
+[00:32:16] Kayte:  
 Please.
 
-[00:32:09] Adam:  
+[00:32:19] Adam:  
 I don't know if that's high school. Well, Alien itself is not really.
 
 [00:32:22] Kayte:  
@@ -805,16 +805,16 @@ What's coming up on the site this week?
 [00:38:53] Norm:  
 I have no idea because it will air in two weeks. Oh, yes, probably Monsterpalooza, probably this weekend. I don't know, maybe depending on which date it airs, it'll be great stuff. I'm not going to make promises on things.
 
-[00:38:53] Adam:  
+[00:39:04] Adam:  
 No, I think that's totally reasonable, Norm.
 
-[00:38:53] Norm:  
+[00:39:06] Norm:  
 The future is yet to be.
 
-[00:38:53] Adam:  
+[00:39:07] Adam:  
 It is.
 
-[00:38:53] Norm:  
+[00:39:08] Norm:  
 All right, see you next time.
 
 [00:39:09] Adam:  

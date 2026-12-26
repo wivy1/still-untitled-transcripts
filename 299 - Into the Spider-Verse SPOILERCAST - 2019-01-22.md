@@ -1243,13 +1243,13 @@ Well, and each one got shorter than the one before.
 [00:28:14] Ben:  
 Right, but like if you open a comic book, that first page, you have a paragraph or two that is the origin of the character, as much as you need to know for this story.
 
-[00:28:14] Will:  
+[00:28:22] Will:  
 Right.
 
-[00:28:14] Ben:  
+[00:28:23] Ben:  
 That's. I mean, you could always just here's all. We don't need more origin stories. I think that's well covered.
 
-[00:28:14] Will:  
+[00:28:30] Will:  
 Yeah.
 
 [00:28:31] Unknown speaker:  
@@ -1822,16 +1822,16 @@ dying to watch.
 [00:41:40] Ben:  
 It's so intricate.
 
-[00:41:40] Will:  
+[00:41:41] Will:  
 You've convinced me.
 
-[00:41:40] Ben:  
+[00:41:41] Ben:  
 It takes place a lot in Frankfurt in the first season, and so there is a lot of subtitles, and the scenes that aren't subtitled require the same amount of attention.
 
-[00:41:40] Will:  
+[00:41:49] Will:  
 Ooh!
 
-[00:41:40] Ben:  
+[00:41:50] Ben:  
 It's great.
 
 [00:41:51] Adam:  

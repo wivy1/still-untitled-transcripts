@@ -541,13 +541,13 @@ Gemini mission where the astronauts yanked off all their telemetry because they 
 [00:21:49] Will:  
 You know the space lab story, right?
 
-[00:21:49] Adam:  
+[00:21:51] Adam:  
 Which is that?
 
-[00:21:49] Will:  
+[00:21:51] Will:  
 Space lab two or three. I can't remember which one mutinied, and they basically said, " Look, we're not working for the next day or two."
 
-[00:21:49] Adam:  
+[00:21:57] Adam:  
 Right. Yes. Yeah.
 
 [00:21:57] Will:  

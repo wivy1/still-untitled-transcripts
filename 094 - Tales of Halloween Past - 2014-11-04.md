@@ -268,16 +268,16 @@ suffice to say the Ok Go's newest video is shockingly great
 [00:07:29] Norm:  
 you said the Honda approached them they work with Honda's advertising agency because if you haven't seen the video they ride these scooters
 
-[00:07:29] Adam:  
+[00:07:35] Adam:  
 Which I want.
 
-[00:07:29] Norm:  
+[00:07:36] Norm:  
 I know I went through the exact same phase where once I saw the video I immediately went to Honda's website and like where can I buy one of these how much they cost
 
-[00:07:29] Adam:  
+[00:07:42] Adam:  
 They’re not available.
 
-[00:07:29] Norm:  
+[00:07:42] Norm:  
 Not available
 
 [00:07:43] Will:  

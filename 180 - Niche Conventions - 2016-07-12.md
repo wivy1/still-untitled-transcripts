@@ -1219,13 +1219,13 @@ I am very excited.
 [00:30:38] Rebecca:  
 Do we want to talk about that?
 
-[00:30:38] Adam:  
+[00:30:39] Adam:  
 Yes, you have never been to Comic Con.
 
-[00:30:38] Rebecca:  
+[00:30:40] Rebecca:  
 I haven't,
 
-[00:30:38] Adam:  
+[00:30:41] Adam:  
 which is weird because in my memory palace, I have us hanging out there at least several times.
 
 [00:30:46] Rebecca:  
@@ -1264,13 +1264,13 @@ Basically, Adam, I spent this entire week playing Pokemon, so yes.
 [00:31:51] Adam:  
 Oh, right.
 
-[00:31:51] Norm:  
+[00:31:52] Norm:  
 I was walking downtown this weekend, and you could tell the hordes of. Like people, oh, is that a tour group outside the SF MOMA? No,
 
-[00:31:51] Rebecca:  
+[00:31:59] Rebecca:  
 nope.
 
-[00:31:51] Norm:  
+[00:31:59] Norm:  
 They were just all their phones
 
 [00:32:01] Rebecca:  

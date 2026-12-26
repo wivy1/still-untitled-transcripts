@@ -103,10 +103,10 @@ Yeah.
 [00:02:15] Danica:  
 But I'm okay, like not going there very often. Like it was an experience I wanted to have, and it's beautiful culture, and I love old things, and that part was really cool. But like limited visitation.
 
-[00:02:15] Adam:  
+[00:02:26] Adam:  
 Yeah.
 
-[00:02:15] Danica:  
+[00:02:26] Danica:  
 Prague, we want to go back actually to Czech Republic and do more exploring. And we want to live in Amsterdam. Like Amsterdam was the most amazing city.
 
 [00:02:35] Adam:  
@@ -796,16 +796,16 @@ I don't know if they listed in the film.
 [00:30:21] Norm:  
 when we saw it. It was funny because we saw it with Czech subtitles,
 
-[00:30:21] Adam:  
+[00:30:26] Adam:  
 right?
 
-[00:30:21] Norm:  
+[00:30:27] Norm:  
 And they did not subtitle the language the languages in English.
 
-[00:30:21] Adam:  
+[00:30:32] Adam:  
 Oh,
 
-[00:30:21] Norm:  
+[00:30:33] Norm:  
 so
 
 [00:30:33] Adam:  

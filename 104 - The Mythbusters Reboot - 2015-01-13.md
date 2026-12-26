@@ -337,16 +337,16 @@ No and that's been really, really entertaining because we have the time to go in
 [00:10:17] Will:  
 Well, you showed Jamie, Jamie's giant ridiculous drill hole, having a spherical hole driller.
 
-[00:10:17] Adam:  
+[00:10:24] Adam:  
 Wasn't that awesome?
 
-[00:10:17] Will:  
+[00:10:24] Will:  
 That was rad.
 
-[00:10:17] Adam:  
+[00:10:25] Adam:  
 Yeah,
 
-[00:10:17] Will:  
+[00:10:26] Will:  
 I mean that was super good. And I feel like that's another one of those things that wouldn't have been shown, or maybe would have just been in the background.
 
 [00:10:31] Adam:  
@@ -610,16 +610,16 @@ I mean, I just remember our first cameraman, Paul Henry, who's An amazing, amazi
 [00:21:55] Will:  
 That's it, and that and when you're starting out and you haven't done because Norman and I did this too, like we started out with no video experience basically.
 
-[00:21:55] Adam:  
+[00:22:01] Adam:  
 Yeah.
 
-[00:21:55] Will:  
+[00:22:02] Will:  
 And there are three months of videos on that YouTube channel that are pretty bad.
 
-[00:21:55] Adam:  
+[00:22:06] Adam:  
 Well, it's like
 
-[00:21:55] Will:  
+[00:22:07] Will:  
 at best.
 
 [00:22:07] Adam:  
@@ -853,16 +853,16 @@ that were you know in the we're about to be recycled. Let's accelerate the proce
 [00:30:11] Will:  
 Well it's a matter of time. Hey, so we asked for some questions from the audience.
 
-[00:30:11] Adam:  
+[00:30:14] Adam:  
 Okay, yeah.
 
-[00:30:11] Will:  
+[00:30:15] Will:  
 Before we started, let's see. People are asking about episodes on Hulu. The new episode, the old episodes are on Hulu now. They're off Netflix.
 
-[00:30:11] Adam:  
+[00:30:24] Adam:  
 Yeah.
 
-[00:30:11] Will:  
+[00:30:25] Will:  
 Are is this new season going to be on Hulu as well? Or do you don’t know?
 
 [00:30:27] Adam:  

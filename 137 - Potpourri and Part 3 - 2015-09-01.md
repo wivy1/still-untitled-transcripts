@@ -151,10 +151,10 @@ Like a toolbox?
 [00:06:12] Adam:  
 No, just like a little, almost like a pencil box.
 
-[00:06:12] Will:  
+[00:06:15] Will:  
 Oh wow!
 
-[00:06:12] Adam:  
+[00:06:15] Adam:  
 And just absolutely gorgeously done. And the dovetails are all slightly uneven.
 
 [00:06:21] Will:  

@@ -1291,19 +1291,19 @@ This is season three.
 [00:30:19] Norm:  
 Season three.
 
-[00:30:19] Will:  
+[00:30:20] Will:  
 Okay. All right.
 
-[00:30:19] Norm:  
+[00:30:21] Norm:  
 All right. Episode five or number five, Chappelle Show.
 
-[00:30:19] Will:  
+[00:30:26] Will:  
 Ooh!
 
-[00:30:19] Adam:  
+[00:30:26] Adam:  
 Ah.
 
-[00:30:19] Norm:  
+[00:30:27] Norm:  
 This is episode
 
 [00:30:28] Will:  

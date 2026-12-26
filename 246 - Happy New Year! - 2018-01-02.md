@@ -355,16 +355,16 @@ and even places where you can go to their shop. There are some, yeah, a lot of m
 [00:08:44] Will:  
 Nice, that Tillamook factory tour. If you are ever there,
 
-[00:08:44] Adam:  
+[00:08:48] Adam:  
 is it great?
 
-[00:08:44] Will:  
+[00:08:48] Will:  
 It's, I mean, it's not a tour. You just can walk in, and they have the factory open with glass on the top.
 
-[00:08:44] Adam:  
+[00:08:53] Adam:  
 Yeah,
 
-[00:08:44] Will:  
+[00:08:53] Will:  
 but you get to see how the cheese is made and all the machinery and the conveyor belts and all that stuff. If it's running, it's highly recommended.
 
 [00:09:00] Adam:  
@@ -511,7 +511,7 @@ Yeah,
 [00:12:23] Will:  
 [unclear: we took a dog / Did you put it in the dog?]
 
-[00:12:23] Norm:  
+[00:12:30] Norm:  
 Yes, so the yeah, kind of. Yeah, it's a little bit icy. You can see like patches of snow.
 
 [00:12:35] Will:  

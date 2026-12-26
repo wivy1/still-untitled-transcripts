@@ -1228,10 +1228,10 @@ and
 [00:39:02] Will:  
 highly recommend.
 
-[00:39:02] Adam:  
+[00:39:03] Adam:  
 And yes, the spacesuits completely completely obsess me. I want to make one. I need to make one.
 
-[00:39:02] Norm:  
+[00:39:09] Norm:  
 Yeah, get that fancy new GoPro.
 
 [00:39:11] Adam:  

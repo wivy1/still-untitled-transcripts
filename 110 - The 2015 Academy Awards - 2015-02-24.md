@@ -490,7 +490,7 @@ At the Academy? Yeah, and they went and interviewed her, and they covered the ex
 [00:11:38] Norm:  
 Oh, wow!
 
-[00:11:38] Adam:  
+[00:11:50] Adam:  
 Yeah, it was a nice little five minute segment during the red carpet.
 
 [00:11:53] Will:  

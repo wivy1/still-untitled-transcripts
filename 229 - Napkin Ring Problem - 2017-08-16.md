@@ -178,16 +178,16 @@ Oh, that's awesome. Yeah, that's really cool.
 [00:03:58] Norm:  
 Yeah. But since then, we also published a video that I want to ask you about because I wasn't on this shoot, Adam.
 
-[00:03:58] Adam:  
+[00:04:04] Adam:  
 Yeah.
 
-[00:03:58] Norm:  
+[00:04:05] Norm:  
 And it's when you went to Detroit to visit a bunch of makerspaces.
 
-[00:03:58] Adam:  
+[00:04:08] Adam:  
 Yes.
 
-[00:03:58] Norm:  
+[00:04:08] Norm:  
 And one makerspace you visited was actually a factory of sorts. It's a record factory.
 
 [00:04:14] Will:  
@@ -970,16 +970,16 @@ Okay, I get this.
 [00:22:46] Adam:  
 And you've got this ring,
 
-[00:22:46] Will:  
+[00:22:47] Will:  
 a thin strip.
 
-[00:22:46] Adam:  
+[00:22:48] Adam:  
 Now the tennis ball ring. The tennis ball ring and the beach ball ring are both the same height.
 
-[00:22:46] Will:  
+[00:22:53] Will:  
 Okay.
 
-[00:22:46] Adam:  
+[00:22:54] Adam:  
 If they're both the same height, they are the same volume, and this continues no matter how big the sphere is.
 
 [00:23:00] Will:  

@@ -202,13 +202,13 @@ So it's Silicon Valley Comic Con, and everyone here listening is obviously or kn
 [00:14:10] Kishore:  
 Buzz Aldrin was here, right?
 
-[00:14:10] Norm:  
+[00:14:12] Norm:  
 That's right.
 
-[00:14:10] Kishore:  
+[00:14:13] Kishore:  
 Let's just talk about like the fact that a man who was on the moon was here, and he had like he brought. Didn't they bring the augmented reality, Buzz Aldrin, where you can like have him like point and yell at you?
 
-[00:14:10] Norm:  
+[00:14:24] Norm:  
 Yes.
 
 [00:14:27] Adam:  

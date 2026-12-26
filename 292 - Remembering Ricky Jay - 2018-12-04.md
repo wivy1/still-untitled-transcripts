@@ -496,10 +496,10 @@ Wow.
 [00:15:18] Unknown speaker (Norm or Jeremy):  
 Yeah,
 
-[00:15:18] Norm:  
+[00:15:19] Norm:  
 and consultations in general for storytelling too. Like, how do you trick an audience to care about this thing?
 
-[00:15:18] Adam:  
+[00:15:24] Adam:  
 And such a wonderful, wonderful actor. I mean, I love him in the movie Heist. is one of my favorite David Mamet films with Sam Rockwell, Rebecca Pidgeon, Danny DeVito, and Ricky Jay is just is one of their team.
 
 [00:15:39] Jeremy:  

@@ -409,13 +409,13 @@ one after the other.
 [00:09:16] Adam:  
 I went New Year's Day. I went New Year's Day by myself, and it was just after Julia and I had Julia and I met. Actually, Julia and I met 13 years ago this week.
 
-[00:09:16] Norm:  
+[00:09:26] Norm:  
 Wow!
 
-[00:09:16] Adam:  
+[00:09:27] Adam:  
 We just celebrated the 13th anniversary of our first date.
 
-[00:09:16] Will:  
+[00:09:30] Will:  
 Nice job!
 
 [00:09:31] Adam:  
@@ -958,16 +958,16 @@ you get the gift of my presence on Thanksgiving if you're lucky.
 [00:19:06] Norm:  
 I you I mean after Thanksgiving Black Friday is when people buy stuff and I buy use that as a time to buy gifts.
 
-[00:19:06] Will:  
+[00:19:12] Will:  
 Yeah.
 
-[00:19:06] Norm:  
+[00:19:12] Norm:  
 Right. Also a Christmas tree because I think that's the earliest you could buy your Christmas tree.
 
-[00:19:06] Adam:  
+[00:19:16] Adam:  
 Ah.
 
-[00:19:06] Norm:  
+[00:19:16] Norm:  
 The Friday after Thanksgiving is
 
 [00:19:18] Adam:  

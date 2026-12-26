@@ -1816,13 +1816,13 @@ Awesome.
 [00:47:22] Adam:  
 We are working on some really, really fun tested stuff for later on this year. There's a whole bunch of really, really cool stuff coming down the pike, and we're also filming some content that will actually not be aired for another year.
 
-[00:47:22] Will:  
+[00:47:34] Will:  
 What?
 
-[00:47:22] Adam:  
+[00:47:35] Adam:  
 Yeah, doing some franchise stuff. That's very exciting.
 
-[00:47:22] Will:  
+[00:47:38] Will:  
 Okay.
 
 [00:47:39] Norm:  

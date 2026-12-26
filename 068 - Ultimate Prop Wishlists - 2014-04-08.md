@@ -844,19 +844,19 @@ and it's got the grease pencil writing on it. It's wonderful.
 [00:17:38] Unknown speaker:  
 Exactly.
 
-[00:17:36] Norm:  
+[00:17:39] Norm:  
 I love that.
 
-[00:17:36] Adam:  
+[00:17:39] Adam:  
 Yeah.
 
-[00:17:36] Norm:  
+[00:17:39] Norm:  
 But I love the idea of the fake electronics on the inside of helmets and masks.
 
-[00:17:36] Adam:  
+[00:17:45] Adam:  
 Yeah. The Darth Vader did a beautiful job in that in episodes two and three.
 
-[00:17:36] Norm:  
+[00:17:50] Norm:  
 I saw that in person this past weekend.
 
 [00:17:52] Adam:  
@@ -1405,7 +1405,7 @@ No, no, no. I mean. But yeah, I would assume that there is a lot of unflown left
 [00:31:36] Adam:  
 yeah, you are probably,
 
-[00:31:36] Will:  
+[00:31:50] Will:  
 At some point go out into the world.
 
 [00:31:52] Adam:  

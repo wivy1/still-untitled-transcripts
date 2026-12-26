@@ -241,16 +241,16 @@ and that got me excited about this movie.
 [00:06:58] Norm:  
 And working with the same director of photography, Roger Deakins,
 
-[00:06:58] Mark:  
+[00:07:01] Mark:  
 Yeah.
 
-[00:06:58] Norm:  
+[00:07:01] Norm:  
 who we all, I mean, legendary. Director of photography, cinematographer, but recently with movies like Skyfall and Sicario and the things we've seen in the trailers at least,
 
-[00:06:58] Mark:  
+[00:07:12] Mark:  
 yeah,
 
-[00:06:58] Norm:  
+[00:07:13] Norm:  
 over on this side of the table,
 
 [00:07:14] Adam:  

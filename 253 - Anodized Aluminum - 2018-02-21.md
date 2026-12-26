@@ -790,16 +790,16 @@ I'm so glad you're enjoying it. Season two gets very hairy and weird and wonderf
 [00:22:23] Will:  
 I was gonna go see on Sunday, early man.
 
-[00:22:23] Adam:  
+[00:22:27] Adam:  
 Oh yeah,
 
-[00:22:23] Will:  
+[00:22:28] Will:  
 and because Gina wants to see I, Tonya, and it's only in theaters. We watched. We're in the pre-Oscar
 
-[00:22:23] Adam:  
+[00:22:34] Adam:  
 Right.
 
-[00:22:23] Will:  
+[00:22:34] Will:  
 ramp-up time, so we watched three billboards. I
 
 [00:22:36] Adam:  

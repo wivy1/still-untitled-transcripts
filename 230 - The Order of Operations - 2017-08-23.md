@@ -520,13 +520,13 @@ Yeah, Having gone to CES
 [00:17:59] Adam:  
 It's just amazing
 
-[00:17:59] Norm:  
+[00:18:01] Norm:  
 for 10 years. And when you went like Beats, which now Apple owns, was a monster cable product.
 
-[00:17:59] Adam:  
+[00:18:08] Adam:  
 Mm-hmm.
 
-[00:17:59] Norm:  
+[00:18:09] Norm:  
 And seeing the booth change from Monster to Beats to now, you know that small announcement part of Apple is crazy.
 
 [00:18:16] Adam:  
@@ -652,16 +652,16 @@ for the first time for him
 [00:21:13] Adam:  
 for the first time for him.
 
-[00:21:13] Norm:  
+[00:21:14] Norm:  
 Wow.
 
-[00:21:13] Adam:  
+[00:21:15] Adam:  
 And yeah probably the 10th time for me.
 
-[00:21:13] Norm:  
+[00:21:17] Norm:  
 Yeah.
 
-[00:21:13] Adam:  
+[00:21:18] Adam:  
 That shot of Martin Sheen coming out of the water is literally - I can tell you - it's the shot that made me fall in love with film as an art form at 17. I was like, " What is happening?"
 
 [00:21:25] Jeremy Williams:  

@@ -676,13 +676,13 @@ Yes.
 [00:18:16] Adam:  
 And so I mentioned this at Comic Con. Bandai has made some Star Wars kits,
 
-[00:18:16] Norm:  
+[00:18:21] Norm:  
 Mm-hmm.
 
-[00:18:16] Adam:  
+[00:18:22] Adam:  
 including a really magnificently detailed Millennium Falcon that's this big.
 
-[00:18:16] Norm:  
+[00:18:27] Norm:  
 Mm-hmm.
 
 [00:18:27] Will:  

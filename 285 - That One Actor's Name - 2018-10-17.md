@@ -163,7 +163,7 @@ and why was Ant Man?
 [00:02:57] Unknown speaker (Will or Norm):  
 Yeah,
 
-[00:02:57] Norm:  
+[00:03:14] Norm:  
 or why wasn't Wasp involved in Civil War?
 
 [00:03:18] Will:  

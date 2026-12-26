@@ -568,10 +568,10 @@ right?
 [00:24:17] Norm:  
 Growing up and how he brought his family's food to schools, and that's not the food that looked appealing because it looked different. And I think I could relate to that. Growing up, I wanted Lunchables, right?
 
-[00:24:17] Will:  
+[00:24:31] Will:  
 Right,
 
-[00:24:17] Norm:  
+[00:24:32] Norm:  
 you wanted the you wanted what everyone else had.
 
 [00:24:33] Will:  

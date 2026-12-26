@@ -43,19 +43,19 @@ No, I can't either.
 [00:01:00] Will:  
 It is. I watched it again to make sure.
 
-[00:01:00] Adam:  
+[00:01:03] Adam:  
 Okay.
 
-[00:01:00] Will:  
+[00:01:04] Will:  
 I saw it in theaters, and it came out on video the other day. and I watched it again.
 
-[00:01:00] Adam:  
+[00:01:08] Adam:  
 All right.
 
-[00:01:00] Will:  
+[00:01:09] Will:  
 You should watch Paddington too.
 
-[00:01:00] Adam:  
+[00:01:10] Adam:  
 Okay.
 
 [00:01:11] Norm:  
@@ -304,16 +304,16 @@ like scaffold rusted scaffoldings. And yeah,
 [00:08:32] Adam:  
 exactly. I finally, I because I don't know, I was an idiot, I couldn't get around to it, but I finally watched the last two episodes of the Good Place,
 
-[00:08:32] Will:  
+[00:08:40] Will:  
 oh,
 
-[00:08:32] Adam:  
+[00:08:40] Adam:  
 season two.
 
-[00:08:32] Will:  
+[00:08:41] Will:  
 Oh, Okay,
 
-[00:08:32] Adam:  
+[00:08:42] Adam:  
 I just missed those two. What's that?
 
 [00:08:44] Will:  

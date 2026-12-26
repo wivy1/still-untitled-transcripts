@@ -262,10 +262,10 @@ Yeah,
 [00:05:11] Norm:  
 but it's not like I grew up in a house where the TV was in like the kitchen, like dining room almost.
 
-[00:05:11] Adam:  
+[00:05:18] Adam:  
 Yeah.
 
-[00:05:11] Norm:  
+[00:05:19] Norm:  
 You ate food and watched the TV, and the more I think about it, people, it's better to say, like. I would love living at home where you couldn’t see the TV in any of the public. spaces.
 
 [00:05:28] Adam:  

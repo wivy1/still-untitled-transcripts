@@ -526,13 +526,13 @@ No, this is a David Fincher show.
 [00:12:25] Adam:  
 So I also came across, and I'll have to get you the link so we can post it here. I just I watched. There is a thing called the director’s series, and I am forgive me for not knowing the name of the filmmaker who put this together, but he's making multi part series on different directors.
 
-[00:12:25] Norm:  
+[00:12:41] Norm:  
 Okay,
 
-[00:12:25] Adam:  
+[00:12:41] Adam:  
 and there is seven and a half hours on Fincher.
 
-[00:12:25] Norm:  
+[00:12:45] Norm:  
 Wow,
 
 [00:12:46] Will:  
@@ -1192,16 +1192,16 @@ I'm sorry. This podcast is going up late this week, but come to the live show an
 [00:29:06] Norm:  
 And we have more stuff from Adam's trip to Blade Runner set. We our embargo is lifted, so they're going to be rolling out starting next week.
 
-[00:29:06] Adam:  
+[00:29:14] Adam:  
 Cool.
 
-[00:29:06] Norm:  
+[00:29:14] Norm:  
 Yeah.
 
-[00:29:06] Adam:  
+[00:29:15] Adam:  
 So much fun.
 
-[00:29:06] Norm:  
+[00:29:16] Norm:  
 Awesome.
 
 [00:29:17] Adam:  

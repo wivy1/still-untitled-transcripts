@@ -106,16 +106,16 @@ at least, yeah. We talk about segments, we talk about ideas for team members, pe
 [00:03:13] Kishore:  
 A little classier, a little more eclectic.
 
-[00:03:13] Norm:  
+[00:03:16] Norm:  
 Yeah,
 
-[00:03:13] Kishore:  
+[00:03:16] Kishore:  
 fit the vibe of the show.
 
-[00:03:13] Norm:  
+[00:03:17] Norm:  
 Totally.
 
-[00:03:13] Kishore:  
+[00:03:18] Kishore:  
 What do you think, Adam? Coming in, like this show is a little bit different than what you're used to touring with Brain Candy and some of the other shows because it's really a variety show.
 
 [00:03:27] Adam:  
@@ -481,13 +481,13 @@ Do you have permission to tell one more?
 [00:18:05] Adam:  
 Absolutely, right here, please.
 
-[00:18:05] Kishore:  
+[00:18:09] Kishore:  
 There's a lot more, so meaningful. We held a hands-on science day in the North Bay.
 
-[00:18:05] Adam:  
+[00:18:16] Adam:  
 Yes,
 
-[00:18:05] Kishore:  
+[00:18:17] Kishore:  
 and I think most people know.
 
 [00:18:20] Adam:  

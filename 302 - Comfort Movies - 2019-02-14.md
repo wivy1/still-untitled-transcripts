@@ -118,16 +118,16 @@ Yeah, and it's not that one is better than the other. It's just that that's the 
 [00:02:58] Will:  
 Well, and part of it is that you learned a lot of your stuff in a place where materials weren't particularly scarce.
 
-[00:02:58] Adam:  
+[00:03:03] Adam:  
 Yes.
 
-[00:02:58] Will:  
+[00:03:03] Will:  
 For example, when you were at ILM, time was the valuable resource, and you guys were burning materials and everything else to get to do the most you could in the time you had.
 
-[00:02:58] Adam:  
+[00:03:11] Adam:  
 To be sure,
 
-[00:02:58] Will:  
+[00:03:11] Will:  
 and that definitely is carried over to your current style of building. I think
 
 [00:03:15] Adam:  
@@ -1003,16 +1003,16 @@ Oh yeah,
 [00:28:52] Adam:  
 yeah. The first look. So much of the first one is great, but I think that I'm talking about it as like I feel like the first one misses on a bunch of levels that would be great to remake. And I’m excited. I’m excited about the Tessa Thompson,
 
-[00:28:52] Will:  
+[00:29:05] Will:  
 Chris Hemsworth.
 
-[00:28:52] Adam:  
+[00:29:05] Adam:  
 Chris Hemsworth reboot with Emma Thompson.
 
-[00:28:52] Will:  
+[00:29:08] Will:  
 That's exciting.
 
-[00:28:52] Norm:  
+[00:29:09] Norm:  
 Yeah, soft reboot,
 
 [00:29:09] Will:  

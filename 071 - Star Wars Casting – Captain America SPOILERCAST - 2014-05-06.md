@@ -610,13 +610,13 @@ it's a great event if you're anywhere near the Bay Area I think it's like $30 a 
 [00:14:47] Adam:  
 and I ran into someone recently who asked me oh is it good for my seven or nine year old
 
-[00:14:47] Will:  
+[00:14:51] Will:  
 Yes.
 
-[00:14:47] Adam:  
+[00:14:51] Adam:  
 and I was like yes go there really you will blow your children's minds there's no age at which it's too young well we like a toddler might not No, there's still going to be unbelievable stuff. There’s still stuff for every age of kids.
 
-[00:14:47] Will:  
+[00:15:03] Will:  
 As long as they can hold their own head up and focus at things more than three feet away. Your kids are probably in a perfect age.
 
 [00:15:09] Adam:  
@@ -1111,16 +1111,16 @@ He’s coming back. That was a great car chase scene, also.
 [00:27:14] Will:  
 Oh, the Sam Jackson in the supercar.
 
-[00:27:14] Adam:  
+[00:27:16] Adam:  
 Oh, dude!
 
-[00:27:14] Norm:  
+[00:27:17] Norm:  
 Yes, that was a great car chase scene.
 
-[00:27:14] Adam:  
+[00:27:18] Adam:  
 Really, really, really great. But -
 
-[00:27:14] Norm:  
+[00:27:21] Norm:  
 they got Robert Redford to say " Hail Hydra," which wow! Things you never thought that Robert Redford would ever say in a movie.
 
 [00:27:27] Will:  
@@ -1168,16 +1168,16 @@ I don't want to know that you're telling me. Like, I mean, my favorite is the op
 [00:29:12] Will:  
 Well, but so it sets that up really well. It wasn't so actiony as to be exhausting.
 
-[00:29:12] Adam:  
+[00:29:19] Adam:  
 No,
 
-[00:29:12] Will:  
+[00:29:19] Will:  
 like by the end of Iron Man three, I just wanted to take a nap because I'd seen like 65 robot suits beat the shit out of each other.
 
-[00:29:12] Adam:  
+[00:29:25] Adam:  
 Well,
 
-[00:29:12] Will:  
+[00:29:25] Will:  
 and I was good. Like I had all I needed.
 
 [00:29:27] Adam:  

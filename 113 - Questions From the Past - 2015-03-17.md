@@ -1078,16 +1078,16 @@ But then we're answering a different question. Question.
 [00:38:00] Will:  
 Yeah, that is a different question. So that'll do it for us on questions this week. If you have a question, as always, the email address is podcast@tested.com. Use the subject line " Questions for Adam."
 
-[00:38:00] Adam:  
+[00:38:10] Adam:  
 For Adam.
 
-[00:38:00] Will:  
+[00:38:11] Will:  
 So we know where they should go.
 
-[00:38:00] Adam:  
+[00:38:13] Adam:  
 Oh man!
 
-[00:38:00] Will:  
+[00:38:14] Will:  
 And God, that makes such a good noise.
 
 [00:38:14] Adam:  

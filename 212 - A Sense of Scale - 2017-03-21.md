@@ -613,10 +613,10 @@ yeah,
 [00:24:04] Adam:  
 yeah.
 
-[00:24:04] Will:  
+[00:24:05] Will:  
 Wow.
 
-[00:24:04] Adam:  
+[00:24:06] Adam:  
 They have four separate bays for assembling shuttles with like fold-down platforms that have cutouts that match whatever ship they're working on. I stood over a tiny hole over the tippy top of which would have poked the top of a Saturn rocket.
 
 [00:24:22] Will:  

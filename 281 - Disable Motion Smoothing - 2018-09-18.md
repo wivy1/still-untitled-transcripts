@@ -253,13 +253,13 @@ I will say after after what do you call it? The Amazing Race won for best host f
 [00:07:35] Will:  
 Phil Seems pretty good.
 
-[00:07:35] Adam:  
+[00:07:36] Adam:  
 Oh, he's wonderful. He's fantastic. But I really appreciate that RuPaul's been taking home best host for the last four years.
 
-[00:07:35] Will:  
+[00:07:42] Will:  
 I mean,
 
-[00:07:35] Adam:  
+[00:07:43] Adam:  
 this is a category I wanted to get nominated in several times and paid for campaigns. Jamie and I did, and it never came to fruition. But like, I'm glad there's some new blood, and RuPaul's a terrific recipient and well deserved.
 
 [00:07:57] Will:  
@@ -481,10 +481,10 @@ Mm-hmm.
 [00:16:44] Will:  
 Yeah. It’s paced really badly, and there's a lot of weird stuff in there.
 
-[00:16:44] Adam:  
+[00:16:50] Adam:  
 Yeah.
 
-[00:16:44] Will:  
+[00:16:51] Will:  
 But it's still a really important movie to me.
 
 [00:16:53] Norm:  

@@ -622,13 +622,13 @@ Okay. We did do the local like there was some downtime, so we drove around the l
 [00:14:02] Unknown speaker (Norm, Adam or Will boundary):  
 [unclear: [Norm] space kale. Base murals / [Adam or Will] Scusi Kyle? [Norm] Space murals / [Norm] space].
 
-[00:14:02] Norm:  
+[00:14:09] Norm:  
 No, didn't get to drive that far up.
 
-[00:14:02] Adam:  
+[00:14:11] Adam:  
 Okay,
 
-[00:14:02] Norm:  
+[00:14:11] Norm:  
 yeah, but it was awesome. It was a great experience.
 
 [00:14:14] Adam:  

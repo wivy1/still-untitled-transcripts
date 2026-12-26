@@ -502,13 +502,13 @@ Well, I mean, and having somebody who shoots and edits makes a big difference. E
 [00:21:20] Adam:  
 no,
 
-[00:21:20] Will:  
+[00:21:27] Will:  
 but having them think about how the edit's going to go together as they're shooting
 
-[00:21:20] Adam:  
+[00:21:29] Adam:  
 Yes.
 
-[00:21:20] Will:  
+[00:21:29] Will:  
 is all that. Anyway, we're talking about video in space.
 
 [00:21:32] Adam:  

@@ -625,13 +625,13 @@ Oh my god.
 [00:20:25] Norm:  
 Yeah.
 
-[00:20:25] Tom Spina:  
+[00:20:26] Tom Spina:  
 No, but so Nathan's that was another big one on Long Island.
 
-[00:20:25] Adam:  
+[00:20:31] Adam:  
 Oh, okay, right.
 
-[00:20:25] Tom Spina:  
+[00:20:31] Tom Spina:  
 There was a Nathan's that was like old school, you know, the Coney Island print art around the top,
 
 [00:20:39] Adam:  
@@ -649,16 +649,16 @@ so good.
 [00:21:02] Adam:  
 Only game I ever played is right over there, and it's Millipede.
 
-[00:21:02] Tom Spina:  
+[00:21:05] Tom Spina:  
 Oh, really?
 
-[00:21:02] Adam:  
+[00:21:05] Adam:  
 And that one I actually have a chip on there, so I can switch between Millipede and Centipede. If you want to play Millipede, except shittier.
 
-[00:21:02] Tom Spina:  
+[00:21:11] Tom Spina:  
 Right.
 
-[00:21:02] Adam:  
+[00:21:12] Adam:  
 Yes, I said it. I totally said it. Boom! Centipede sucks.
 
 [00:21:16] Norm:  

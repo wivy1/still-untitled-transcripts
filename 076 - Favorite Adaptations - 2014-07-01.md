@@ -217,16 +217,16 @@ Any of the cuts are. I think they're looking at. I mean, I know that Philip K. D
 [00:05:24] Will:  
 And like, there's two kind of different kinds of adaptations too. Like that that adaptation is is just here is the core concept.
 
-[00:05:24] Adam:  
+[00:05:33] Adam:  
 Right.
 
-[00:05:24] Will:  
+[00:05:33] Will:  
 There are robots. It's the future. Things are bad. Life is precious.
 
-[00:05:24] Adam:  
+[00:05:37] Adam:  
 Right.
 
-[00:05:24] Will:  
+[00:05:38] Will:  
 Move on.
 
 [00:05:39] Adam:  
@@ -379,16 +379,16 @@ And you mentioned Game of Thrones, that is a perfect example of an adaptation no
 [00:12:17] Adam:  
 And I will tell you, I do have a favorite adaptation.
 
-[00:12:17] Norm:  
+[00:12:21] Norm:  
 Okay.
 
-[00:12:17] Adam:  
+[00:12:22] Adam:  
 Which is the original six-hour BBC adaptation of Jane Austen's * Pride and Prejudice*, starring Jennifer Ehle and Colin Firth.
 
-[00:12:17] Will:  
+[00:12:32] Will:  
 Wow!
 
-[00:12:17] Adam:  
+[00:12:33] Adam:  
 And
 
 [00:12:34] Will:  
@@ -631,7 +631,7 @@ All of that stuff is shot for shot.
 [00:19:48] Adam:  
 Yeah, yeah.
 
-[00:19:48] Will:  
+[00:20:00] Will:  
 And it's awesome in the French movie and terrible in the Bridget Fonda movie.
 
 [00:20:03] Adam:  

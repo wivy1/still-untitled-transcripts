@@ -1198,13 +1198,13 @@ I see Andy Dahl, the main character, main extra. I see is Justin Long.
 [00:30:50] Adam:  
 Martin Starr has to be in there somewhere.
 
-[00:30:50] Norm:  
+[00:30:52] Norm:  
 Mm-hmm.
 
-[00:30:50] Will:  
+[00:30:53] Will:  
 Who's Martin Starr?
 
-[00:30:50] Adam:  
+[00:30:54] Adam:  
 Martin Starr is the other misanthrope from Silicon Valley with the beard.
 
 [00:30:59] Norm:  
@@ -1372,13 +1372,13 @@ Man I've escaped from Alcatraz.
 [00:33:08] Norm:  
 I know. I’ve heard.
 
-[00:33:08] Will:  
+[00:33:09] Will:  
 You know what? I have some good news for you on this one, Adam.
 
-[00:33:08] Adam:  
+[00:33:11] Adam:  
 What's that?
 
-[00:33:08] Will:  
+[00:33:12] Will:  
 We're doing still untitled. We're doing two episodes that night. You can take the boat to and from the island.
 
 [00:33:17] Adam:  

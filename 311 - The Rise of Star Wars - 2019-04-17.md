@@ -1243,13 +1243,13 @@ Why is he rebuilding it if he’s not gonna wear it?
 [00:22:49] Jeremy:  
 You're the expert on that movie, but that it seems to me that the that emo Ren is so full of you know being fickle about who he wants to be.
 
-[00:22:49] Will:  
+[00:22:59] Will:  
 Yeah.
 
-[00:22:49] Jeremy:  
+[00:22:59] Jeremy:  
 That it doesn't surprise me at all that he's doing something else. He's putting his helmet back together.
 
-[00:22:49] Will:  
+[00:23:04] Will:  
 Yeah. His plan maybe didn't work out.
 
 [00:23:06] Jeremy:  

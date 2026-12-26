@@ -1207,16 +1207,16 @@ The people I have good friends whose taste I admire who like that show an awful 
 [00:31:14] Norm:  
 we're in the middle of a, just a torrent of great movies,
 
-[00:31:14] Will:  
+[00:31:19] Will:  
 yeah.
 
-[00:31:14] Norm:  
+[00:31:20] Norm:  
 In theaters, well reviewed movies. So I know we haven't done a big spoiler cast for a big movie, but there’s homework for you guys.
 
-[00:31:14] Will:  
+[00:31:28] Will:  
 Yeah,
 
-[00:31:14] Norm:  
+[00:31:28] Norm:  
 Spider Man.
 
 [00:31:29] Adam:  

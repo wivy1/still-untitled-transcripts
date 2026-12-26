@@ -34,16 +34,16 @@ what?
 [00:01:28] Norm:  
 Well, the guy who did the voice. He passed away several years ago.
 
-[00:01:28] Adam:  
+[00:01:30] Adam:  
 In a World.
 
-[00:01:28] Norm:  
+[00:01:31] Norm:  
 Yeah, and then there was a
 
-[00:01:28] Adam:  
+[00:01:32] Adam:  
 That guy?
 
-[00:01:28] Norm:  
+[00:01:32] Norm:  
 yes. In a World. And then there was also a movie written, directed, I want to say, by Lake Bell.
 
 [00:01:38] Adam:  
@@ -127,10 +127,10 @@ just a little bit.
 [00:03:03] Will:  
 That that always like as a kid who grew up in the south, I was in the mountains. We got snow, but like once I moved down in the valley, you get six inches of snow in Atlanta.
 
-[00:03:03] Adam:  
+[00:03:14] Adam:  
 Yeah,
 
-[00:03:03] Will:  
+[00:03:14] Will:  
 and pretty much the world ends. I mean, there's there's there's no coming back from that. It's all over.
 
 [00:03:18] Adam:  

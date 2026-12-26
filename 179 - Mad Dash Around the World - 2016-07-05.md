@@ -874,13 +874,13 @@ and problem solving.
 [00:28:00] Will:  
 What's gonna happen after?
 
-[00:28:00] Adam:  
+[00:28:01] Adam:  
 Well, it's going to stay at the Exploratorium on display for the rest of the Theo Jansen exhibit.
 
-[00:28:00] Will:  
+[00:28:05] Will:  
 Okay.
 
-[00:28:00] Adam:  
+[00:28:06] Adam:  
 And then, yeah, your guess is as good as mine.
 
 [00:28:08] Will:  

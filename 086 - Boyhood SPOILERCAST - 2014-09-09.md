@@ -349,16 +349,16 @@ Yes,
 [00:07:25] Will:  
 that's amazing.
 
-[00:07:25] Adam:  
+[00:07:26] Adam:  
 Oh, it's mind blowing.
 
-[00:07:25] Will:  
+[00:07:27] Will:  
 That is astounding. But and movie posters like if you haven't looked at real movie posters and I hadn't until fairly recently.
 
-[00:07:25] Adam:  
+[00:07:35] Adam:  
 Yeah.
 
-[00:07:25] Will:  
+[00:07:35] Will:  
 I didn't realize that they were a double sided thing. At some point, a lot of times.
 
 [00:07:39] Norm:  
@@ -541,10 +541,10 @@ Yes,
 [00:12:29] Adam:  
 of various things
 
-[00:12:29] Norm:  
+[00:12:32] Norm:  
 exactly
 
-[00:12:29] Adam:  
+[00:12:33] Adam:  
 other places in the culture. So the nerd thing would be you need it would be like subreddits. You'd need hundreds and hundreds of them.
 
 [00:12:42] Norm:  
@@ -553,13 +553,13 @@ Mm-hmm.
 [00:12:42] Will:  
 Well, but each subreddit filters up to one filters up one recommendation. Like you spend six months working on your subreddit's recommendation,
 
-[00:12:42] Adam:  
+[00:12:52] Adam:  
 right?
 
-[00:12:42] Will:  
+[00:12:52] Will:  
 You pump that up to the next to the genre subreddit.
 
-[00:12:42] Adam:  
+[00:12:54] Adam:  
 This would make who gets inducted into the Rock and Roll Hall of Fame look like child's play.
 
 [00:12:59] Norm:  

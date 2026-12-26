@@ -490,16 +490,16 @@ I didn’t realize that was happening. That was yeah.
 [00:13:14] Will:  
 Oh yeah. So they go out and they send them out in the world. They send them to art museums or the botanical gardens or something and tell them to design a custom print.
 
-[00:13:15] Adam:  
+[00:13:22] Adam:  
 Yeah.
 
-[00:13:15] Will:  
+[00:13:22] Will:  
 And then they get that print made over like a 24 hour. I mean, it's television 24 hours, so who knows how long it actually takes,
 
-[00:13:15] Adam:  
+[00:13:28] Adam:  
 right?
 
-[00:13:15] Will:  
+[00:13:28] Will:  
 But I wondered if that stuff can apply to things like the custom textiles and stuff like that.
 
 [00:13:32] Adam:  
@@ -715,16 +715,16 @@ Perfect. Without a doubt.
 [00:19:02] Norm:  
 We just published a video today. It was shot yesterday because you called us over and wanted to shoot something really quick about a model kit you had bought, and it was a little bit of a PSA.
 
-[00:19:02] Adam:  
+[00:19:14] Adam:  
 Yeah.
 
-[00:19:02] Norm:  
+[00:19:15] Norm:  
 But I want to talk about it.
 
-[00:19:02] Adam:  
+[00:19:16] Adam:  
 Sure.
 
-[00:19:02] Norm:  
+[00:19:16] Norm:  
 And the video is all like you bought a model kit online as you do.
 
 [00:19:20] Adam:  
@@ -1033,16 +1033,16 @@ I don't think Thor one sucks.
 [00:29:51] Will:  
 Thor, yeah, Thor one. Thor has an arc. He's disgraced.
 
-[00:29:51] Adam:  
+[00:29:56] Adam:  
 It's totally true.
 
-[00:29:51] Will:  
+[00:29:57] Will:  
 There's character development.
 
-[00:29:51] Norm:  
+[00:29:58] Norm:  
 It's true.
 
-[00:29:51] Will:  
+[00:29:58] Will:  
 He has one of the worst Marvel girlfriends of all time.
 
 [00:30:02] Norm:  
@@ -1072,13 +1072,13 @@ I feel like Thor is the heart of the MCU. That's what Avengers Infinity War show
 [00:30:19] Norm:  
 I think, Thor one, the first Thor was a fish out of water story that was really funny, and I think the Thor movies have all been have been at their best when they're really been lighthearted.
 
-[00:30:19] Adam:  
+[00:30:31] Adam:  
 Yeah,
 
-[00:30:19] Will:  
+[00:30:32] Will:  
 agreed.
 
-[00:30:19] Norm:  
+[00:30:32] Norm:  
 Even the Warriors three, comic, and then that's why Thor Ragnarok really leading into it, awesome, and I think Thor one does that better than Thor two.
 
 [00:30:42] Adam:  
@@ -1429,16 +1429,16 @@ only one that I've choked up at. Yeah, really,
 [00:37:13] Adam:  
 and it gets worse every time you see it. Michael B. Johnson
 
-[00:37:13] Norm:  
+[00:37:18] Norm:  
 Jordan.
 
-[00:37:13] Adam:  
+[00:37:18] Adam:  
 Jordan Michael B. Jordan is such an amazing villain because I agree with him.
 
-[00:37:13] Will:  
+[00:37:24] Will:  
 Oh, he's right.
 
-[00:37:13] Adam:  
+[00:37:24] Adam:  
 He's totally right. That is one of the most complicated things you could do to give a villain that you like. Well, he's got to go, but man,
 
 [00:37:31] Norm:  
@@ -1489,16 +1489,16 @@ Another movie you could just put on and watch all the way through.
 [00:39:02] Adam:  
 Agreed.
 
-[00:39:02] Will:  
+[00:39:03] Will:  
 Yeah.
 
-[00:39:02] Adam:  
+[00:39:04] Adam:  
 So Erik Singer is really worth watching, and he's come out with a new one breaking down 28 accents. And he talks about Black Panther.
 
-[00:39:02] Will:  
+[00:39:13] Will:  
 Oh, cool!
 
-[00:39:02] Adam:  
+[00:39:14] Adam:  
 It's really terrific.
 
 [00:39:15] Will:  
@@ -1600,16 +1600,16 @@ Probably.
 [00:40:47] Norm:  
 Maybe here's what we can do: we can each of us independently we'll have a we'll just write our top 10 out of 20. Wait,
 
-[00:40:47] Adam:  
+[00:40:53] Adam:  
 all right, yeah.
 
-[00:40:47] Norm:  
+[00:40:54] Norm:  
 I think it's harder to
 
-[00:40:47] Adam:  
+[00:40:56] Adam:  
 yeah
 
-[00:40:47] Norm:  
+[00:40:56] Norm:  
 pick the like the bottom.
 
 [00:40:58] Adam:  

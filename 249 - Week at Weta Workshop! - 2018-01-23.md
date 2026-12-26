@@ -34,16 +34,16 @@ Yeah, yeah. We are here working on some projects, but also covering, and this fe
 [00:00:25] Richard:  
 Well, for the first time ever, we've got to hang out properly in the weekend.
 
-[00:00:25] Adam:  
+[00:00:29] Adam:  
 Yes.
 
-[00:00:25] Richard:  
+[00:00:30] Richard:  
 Which has been nice. I was able to invite you out to play trains, which I think was something that surprised you
 
-[00:00:25] Adam:  
+[00:00:37] Adam:  
 Amazing.
 
-[00:00:25] Richard:  
+[00:00:38] Richard:  
 because you didn't know that was coming, and that was great fun.
 
 [00:00:39] Adam:  

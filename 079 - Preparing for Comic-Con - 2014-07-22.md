@@ -361,10 +361,10 @@ Let me read the description.
 [00:06:58] Norm:  
 There’s a sign here, and I’ll show you this photo. Like this shelf of Star Wars figures, and the sign says, “At the convention, Comic Con attendees can buy collectibles like action figures, prop replicas, and special commemorative items. Sometimes the objects are toys. Sometimes they’re investments.”
 
-[00:06:58] Adam:  
+[00:07:16] Adam:  
 Wow!
 
-[00:06:58] Will:  
+[00:07:16] Will:  
 I mean - But that’s true. That’s one of the seven Comic Cons.
 
 [00:07:18] Frank:  
@@ -1117,13 +1117,13 @@ I guess so. I'm still trying to figure out how it all works, but I'm just going 
 [00:28:18] Will:  
 And it's something you showed us after you took a plane ride, and you were like, hey, look what I put together on the plane. And Norm and I both kind of hit the floor, and we're like, that's that that people would like that. That is a thing that we think people would like. So we're going to see.
 
-[00:28:18] Adam:  
+[00:28:32] Adam:  
 Awesome.
 
-[00:28:18] Will:  
+[00:28:32] Will:  
 Um, well, of course, we’ll be at Comic Con with the normal stuff. You’re going to do it.
 
-[00:28:18] Adam:  
+[00:28:36] Adam:  
 We’re going to Adam Incognito Thursday.
 
 [00:28:37] Will:  

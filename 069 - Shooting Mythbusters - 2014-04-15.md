@@ -163,16 +163,16 @@ Okay.
 [00:02:27] Adam:  
 Then there was a quiz, and then there was the main entree in which the chefs had an hour to prepare a cooked entree with chicken.
 
-[00:02:27] Will:  
+[00:02:36] Will:  
 Ooh.
 
-[00:02:27] Adam:  
+[00:02:36] Adam:  
 It was really fun. Last year we did it in my house.
 
-[00:02:27] Will:  
+[00:02:39] Will:  
 Okay.
 
-[00:02:27] Adam:  
+[00:02:40] Adam:  
 And it was crazy
 
 [00:02:41] Will:  
@@ -181,16 +181,16 @@ where we did the omelet video
 [00:02:42] Adam:  
 where we did the omelet video. We had eight people cooking.
 
-[00:02:42] Will:  
+[00:02:44] Will:  
 Wow.
 
-[00:02:42] Adam:  
+[00:02:45] Adam:  
 Four chefs and four sous chefs plus a sit-down dinner for 25 people.
 
-[00:02:42] Will:  
+[00:02:50] Will:  
 Oh my God.
 
-[00:02:42] Adam:  
+[00:02:50] Adam:  
 In the house and it worked, but it was like, boy, it's a big thing to do that in your own house.
 
 [00:02:54] Will:  
@@ -826,10 +826,10 @@ What's that?
 [00:17:35] Will:  
 They're one of the only things that exists still that you can still get that will take the weird video output format that the NES, the original Nintendo, and the Super Nintendo, because they only did every other line. So. If you put something that's a modern capture device and hook it up to that, it's gonna look. I have no fucking idea what to do with this.
 
-[00:17:35] Adam:  
+[00:17:54] Adam:  
 Wow!
 
-[00:17:35] Will:  
+[00:17:54] Will:  
 You can pipe it through one of those old old Sony clamshells, and it fixes it.
 
 [00:17:58] Adam:  

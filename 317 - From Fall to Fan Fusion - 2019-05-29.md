@@ -850,16 +850,16 @@ That's the trick to get the actors comfortable wearing these suits all day.
 [00:24:40] Adam:  
 Well, it turns out what a huge expense on a Marvel film. Deborah Nadoolman Landis told me this: a huge expense in the Marvel universe is getting the actors out of their costumes so they can eat.
 
-[00:24:40] Norm:  
+[00:24:48] Norm:  
 Oh wow.
 
-[00:24:40] Adam:  
+[00:24:49] Adam:  
 And getting them back in.
 
-[00:24:40] Norm:  
+[00:24:50] Norm:  
 Yeah.
 
-[00:24:40] Adam:  
+[00:24:50] Adam:  
 Like you lose, you could lose a couple of hours of production time with that. And so they started making cap suits more wearable. And apparently, by Winter Soldier at Civil War, he's like, " Oh, this is super comfortable. I can wear this all day long. I don't need to take it off."
 
 [00:24:58] Unknown speaker:  

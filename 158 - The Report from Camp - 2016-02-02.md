@@ -682,10 +682,10 @@ Oh, oh, that's great.
 [00:19:49] Adam:  
 You're right. Norm's right. It's every page is packed with stuff like that, and it's San Francisco based. Right, he did most of his career here.
 
-[00:19:49] Will:  
+[00:19:55] Will:  
 Awesome.
 
-[00:19:49] Adam:  
+[00:19:56] Adam:  
 I think that's as good a place as any to.
 
 [00:19:58] Will:  

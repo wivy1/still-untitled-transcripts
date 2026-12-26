@@ -226,13 +226,13 @@ Yeah. We took a beautiful, beautiful vision of a utopian future and sullied it
 [00:03:46] Norm:  
 I like that in science fiction movies. Many science fiction movies, such as Sunshine and that pilot TV pilot, Ron Moore TV pilot, Virtuality. The idea of virtual reality being used for long. It’s a space journeys is used as a psychological treatment.
 
-[00:03:46] Adam:  
+[00:04:03] Adam:  
 Yes.
 
-[00:03:46] Norm:  
+[00:04:03] Norm:  
 Stimulus. And that is a very -
 
-[00:03:46] Adam:  
+[00:04:04] Adam:  
 That makes all, that makes tons of sense.
 
 [00:04:06] Norm:  
@@ -379,19 +379,19 @@ totally terrified of that.
 [00:07:53] Will:  
 Because the thing is, no matter how well you prepare for that kind of interview, Norm knows because you just did it.
 
-[00:07:53] Norm:  
+[00:07:57] Norm:  
 I know,
 
-[00:07:53] Will:  
+[00:07:58] Will:  
 right?
 
-[00:07:53] Norm:  
+[00:07:58] Norm:  
 We'll talk.
 
-[00:07:53] Adam:  
+[00:07:58] Adam:  
 I wasn't that bad, was I?
 
-[00:07:53] Norm:  
+[00:07:59] Norm:  
 No, no, no, no. South by first of all, I never. Had stood in front of 3,500 people.
 
 [00:08:04] Adam:  

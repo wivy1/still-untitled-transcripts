@@ -364,13 +364,13 @@ when you were on tour,
 [00:10:36] Adam:  
 Tested needs to cover him.
 
-[00:10:36] Norm:  
+[00:10:37] Norm:  
 Yes, when you were on tour last year, yeah, you stopped by his house, and I mean, so many people from the replica prop forum. Yeah, the guys who run it. I mean,
 
-[00:10:36] Adam:  
+[00:10:45] Adam:  
 Art Andrews and his wife.
 
-[00:10:36] Will:  
+[00:10:47] Will:  
 Oh, really? Yeah. I did get to meet him. I'm so bummed.
 
 [00:10:49] Norm:  
@@ -496,28 +496,28 @@ And she said, as the mother who knows every stitch of her costume, she says, " I
 [00:14:11] Will:  
 Oh, that's awesome!
 
-[00:14:11] Adam:  
+[00:14:12] Adam:  
 It was so fantastic.
 
-[00:14:11] Will:  
+[00:14:13] Will:  
 You guys spent a long time walking up and down. You were.
 
-[00:14:11] Adam:  
+[00:14:17] Adam:  
 I took her behind the velvet ropes.
 
-[00:14:11] Will:  
+[00:14:18] Will:  
 You took her behind the ropes, and yeah, it was good. Guillermo totally Norm's so right. He was so excited.
 
 [00:14:27] Adam:  
 Yeah. Yeah. I mean, we are very similar. I mean, if Guillermo wasn't making movies, he'd be making stuff in a shop just like I am.
 
-[00:14:27] Will:  
+[00:14:35] Will:  
 Yeah.
 
-[00:14:27] Adam:  
+[00:14:35] Adam:  
 I mean, and he does when he's not making movies. He's actually painting and putting together stuff, and I mean, hand making his own stuff, just the same for the same exact reasons.
 
-[00:14:27] Will:  
+[00:14:45] Will:  
 That’s fantastic.
 
 [00:14:46] Adam:  
@@ -613,13 +613,13 @@ Both probably.
 [00:18:35] Adam:  
 And What's that?
 
-[00:18:35] Will:  
+[00:18:36] Will:  
 Both of the incognito walks are on the site right now.
 
-[00:18:35] Norm:  
+[00:18:38] Norm:  
 What were the things that you saw?
 
-[00:18:35] Adam:  
+[00:18:39] Adam:  
 Right, right, right. Yes. I Chronicles Cain robot that they're producing from Phil Tippett's original master. The villain robot from RoboCop two, not the best movie, but one of my all time favorite robots in movie history.
 
 [00:18:54] Will:  
@@ -715,16 +715,16 @@ I still contend that there are six or seven different comic cons. There's the to
 [00:21:40] Adam:  
 There's the artist alley.
 
-[00:21:40] Will:  
+[00:21:41] Will:  
 Artist’s alley. Yeah, it's. I mean, it's just it never stops. And then there's all the stuff that happens around it that you don't have to go for to go to the con for.
 
-[00:21:40] Adam:  
+[00:21:51] Adam:  
 Yeah.
 
-[00:21:40] Norm:  
+[00:21:51] Norm:  
 Best best cosplay you saw.
 
-[00:21:40] Adam:  
+[00:21:55] Adam:  
 Oh, best cosplay.
 
 [00:21:56] Will:  
@@ -883,13 +883,13 @@ And they were taking pictures, and then they're chimping with the pictures that 
 [00:26:32] Will:  
 Oh God, I saw a newt yesterday on the way out of the hotel.
 
-[00:26:32] Adam:  
+[00:26:37] Adam:  
 A Newt,
 
-[00:26:32] Will:  
+[00:26:37] Will:  
 newt from Aliens, who was legitimately eight years old, and she was she had a cat. It was perfect. It was so good.
 
-[00:26:32] Adam:  
+[00:26:46] Adam:  
 I hope she walked around saying things like mostly.
 
 [00:26:50] Will:  

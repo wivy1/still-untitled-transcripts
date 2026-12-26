@@ -1231,16 +1231,16 @@ This is just sloppy. I apologize.
 [00:30:22] Norm:  
 This is the Moonlight year. Okay, the year Moonlight won. Okay, of the top grossing films, the five I am going to call out: Rogue One,
 
-[00:30:22] Will:  
+[00:30:31] Will:  
 Okay.
 
-[00:30:22] Norm:  
+[00:30:31] Norm:  
 Finding Dory,
 
-[00:30:22] Will:  
+[00:30:32] Will:  
 Yep.
 
-[00:30:22] Norm:  
+[00:30:33] Norm:  
 Captain America: Civil War.
 
 [00:30:35] Will:  
@@ -1630,16 +1630,16 @@ I don't think so.
 [00:36:28] Norm:  
 No, no, no, no, no, no. Will Smith, no, no, no, no, no.
 
-[00:36:28] Will:  
+[00:36:32] Will:  
 All right,
 
-[00:36:28] Norm:  
+[00:36:33] Norm:  
 one more year.
 
-[00:36:28] Will:  
+[00:36:34] Will:  
 Let's go one more year,
 
-[00:36:28] Norm:  
+[00:36:34] Norm:  
 and that we'll end it right there. The year is 2014, where the best picture winner was Birdman.
 
 [00:36:40] Adam:  

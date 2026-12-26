@@ -145,10 +145,10 @@ Sure.
 [00:04:04] Adam:  
 But I'm going to store him up. Because he's
 
-[00:04:04] John Scalzi:  
+[00:04:06] John Scalzi:  
 Because.
 
-[00:04:04] Adam:  
+[00:04:07] Adam:  
 yeah, it's like a happiness machine. How can you ever be sad? if Totoro is standing in your house waiting for you to get home.
 
 [00:04:12] John Scalzi:  
@@ -157,13 +157,13 @@ This is a very very good question.
 [00:04:13] Norm:  
 If it was another creature, that'd be terrifying. That size, that furry. But no,
 
-[00:04:13] John Scalzi:  
+[00:04:18] John Scalzi:  
 Yeah.
 
-[00:04:13] Norm:  
+[00:04:18] Norm:  
 Totoro is like a happy surprise.
 
-[00:04:13] John Scalzi:  
+[00:04:20] John Scalzi:  
 Right. Exactly.
 
 [00:04:21] Adam:  
@@ -478,13 +478,13 @@ A Jaeger. Yeah. The Hodgman was telling you.
 [00:13:29] John Scalzi:  
 Yeah, and it was just like, I'm like, damn, that is a commitment.
 
-[00:13:29] Adam:  
+[00:13:33] Adam:  
 Yes.
 
-[00:13:29] John Scalzi:  
+[00:13:34] John Scalzi:  
 Because that's not easy to do. Well, you're a maker, you know how it is.
 
-[00:13:29] Adam:  
+[00:13:37] Adam:  
 I do, so.
 
 [00:13:39] Norm:  

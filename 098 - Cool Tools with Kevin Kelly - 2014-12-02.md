@@ -1024,16 +1024,16 @@ A good ratio between batteries and chargers.
 [00:34:11] Will:  
 Oh, I have a four-port charger, and then I have a million batteries, and that that seems to be plenty.
 
-[00:34:11] Kevin:  
+[00:34:15] Kevin:  
 Right.
 
-[00:34:11] Will:  
+[00:34:16] Will:  
 Yeah. The trick is to have a bucket next to the charger that's the uncharged,
 
-[00:34:11] Kevin:  
+[00:34:19] Kevin:  
 Right?
 
-[00:34:11] Will:  
+[00:34:20] Will:  
 And just whenever you think about it, just dump, switch them over,
 
 [00:34:22] Kevin:  

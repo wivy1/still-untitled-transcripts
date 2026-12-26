@@ -136,7 +136,7 @@ Cloud Atlas, a lovely film, not a great film.
 [00:03:14] Adam:  
 Yeah,
 
-[00:03:14] Will:  
+[00:03:20] Will:  
 But it, but it's good. This is a hot mess, but I absolutely love it. It is.
 
 [00:03:25] Norm:  
@@ -376,16 +376,16 @@ You could have just stopped with Channing Tatum.
 [00:07:48] Adam:  
 No, I love Channing Tatum.
 
-[00:07:48] Will:  
+[00:07:49] Will:  
 I do too. Usually,
 
-[00:07:48] Adam:  
+[00:07:50] Adam:  
 he's terrific. Yeah, I didn't even think he was bad in this movie, and I love Mila Kunis. I think she's a terrific actress.
 
-[00:07:48] Will:  
+[00:07:57] Will:  
 Always good
 
-[00:07:48] Adam:  
+[00:07:58] Adam:  
 and lovely, lovely person.
 
 [00:08:00] Norm:  

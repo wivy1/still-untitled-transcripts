@@ -1510,13 +1510,13 @@ Heroes. Heroes. Yeah. And then there's stuff from Lost here. Oh my god! I mean, 
 [00:44:03] Norm:  
 And outside of museum exhibits, which have great catalogs of their own you're not going to find a lot of institutions that are set up to keep these, right? Mopop or Museum Pop Culture in Seattle, Museum of Moving Image in New York, maybe the Academy Museum when that opens up. But those are very expensive,
 
-[00:44:03] Adam:  
+[00:44:19] Adam:  
 yeah,
 
-[00:44:03] Norm:  
+[00:44:19] Norm:  
 to run. And so this is one of the few chances to actually see these out in the open, and have it
 
-[00:44:03] Unknown speaker (Norm or Will):  
+[00:44:26] Unknown speaker (Norm or Will):  
 [unclear: appreciated / Very cool].
 
 [00:44:26] Will:  

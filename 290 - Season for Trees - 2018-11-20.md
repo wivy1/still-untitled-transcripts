@@ -898,13 +898,13 @@ It's a fun night. It's not a fun next day.
 [00:30:27] Will:  
 No, I always wanted to go to the Top Chef meals when they did them here.
 
-[00:30:27] Kayte:  
+[00:30:30] Kayte:  
 Yeah, yeah.
 
-[00:30:27] Will:  
+[00:30:31] Will:  
 But it always seems fast. Like, it always seems fascinating. I am sure that the food is is like by the time you get served or whatever, it's going to be you are going to look at cold, cold, cold meals,
 
-[00:30:27] Adam:  
+[00:30:42] Adam:  
 Yeah, that’s got to. be really intense too.
 
 [00:30:44] Will:  

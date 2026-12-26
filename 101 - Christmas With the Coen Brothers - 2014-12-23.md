@@ -1501,16 +1501,16 @@ My God, Dick Wolf could pay for that channel with some change from his couch.
 [00:30:55] Will:  
 Well, and then the other weird thing about Law and Order is because they had all those crossovers with Homicide and all the other stuff.
 
-[00:30:55] Adam:  
+[00:31:00] Adam:  
 Yeah.
 
-[00:30:55] Will:  
+[00:31:00] Will:  
 Like there's connections between the Wire universe and SVU and all the places they did the '90s crossovers with all.
 
-[00:30:55] Adam:  
+[00:31:06] Adam:  
 It's true.
 
-[00:30:55] Will:  
+[00:31:07] Will:  
 It's a wonderful. I never really got into Law and Order. It's another one. The
 
 [00:31:10] Adam:  

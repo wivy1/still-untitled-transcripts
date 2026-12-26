@@ -505,16 +505,16 @@ it opens up this door of possibilities.
 [00:21:58] Adam:  
 It's Rumpelstiltskin.
 
-[00:21:58] Kevin:  
+[00:22:00] Kevin:  
 It is.
 
-[00:21:58] Adam:  
+[00:22:01] Adam:  
 You break the spell, and right, it adds this whole new in the same way that a spider's web is potentially an extension of its nervous system.
 
-[00:21:58] Kevin:  
+[00:22:09] Kevin:  
 Right,
 
-[00:21:58] Adam:  
+[00:22:09] Adam:  
 the tools are extensions of our ability to act.
 
 [00:22:12] Kevin:  
@@ -709,13 +709,13 @@ What are you looking for at Norm Maker Faire? What are you going to seek out? Wh
 [00:31:20] Norm:  
 I always go to that the big expo hall.
 
-[00:31:20] Kevin:  
+[00:31:22] Kevin:  
 Okay.
 
-[00:31:20] Norm:  
+[00:31:23] Norm:  
 There's the dark room. There's the stuff outside. The expo halls where people have small 10 by 10 booths. And last year they had a big train group, European train.
 
-[00:31:20] Adam:  
+[00:31:32] Adam:  
 Oh yeah, I love that model trains. Seven and a half inch scale or HO or small
 
 [00:31:37] Unknown speaker (Norm then Kevin or Norm then Kevin then Norm):  

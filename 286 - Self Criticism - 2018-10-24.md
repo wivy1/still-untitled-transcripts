@@ -712,16 +712,16 @@ which is so watchable and so incredible - an incredible deep dive. The interview
 [00:31:06] Norm:  
 Is Martin Scorsese? He put himself in the documentaries.
 
-[00:31:06] Adam:  
+[00:31:08] Adam:  
 He doesn't.
 
-[00:31:06] Norm:  
+[00:31:09] Norm:  
 Okay, good.
 
-[00:31:06] Adam:  
+[00:31:09] Adam:  
 No,
 
-[00:31:06] Norm:  
+[00:31:10] Norm:  
 and that's one of my pet peeves about documentaries when the filmmaker. I mean, for Scorsese, I'll watch it all day. But like when a first-time documentary filmmaker puts themselves. In
 
 [00:31:19] Will:  

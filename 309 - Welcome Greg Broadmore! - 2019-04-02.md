@@ -295,10 +295,10 @@ Yeah,
 [00:13:20] Will:  
 it grows.
 
-[00:13:20] Adam:  
+[00:13:21] Adam:  
 Yeah,
 
-[00:13:20] Will:  
+[00:13:21] Will:  
 and that was she was rapt like it was one of the most affecting demos to watch because she was just like Dad, Dad, there's there's trees growing over here. There's I don't know what this is called, but there's a thing growing over here. Look at this, [unclear: it’s done, you should take it off and end it / It’s a dummy. Just take it off and ending the thing / and I’m taking off and ending the thing]
 
 [00:13:37] Greg:  
@@ -607,13 +607,13 @@ So the fireplace was made for Wuzhen, the city in Shanghai. So that was for that
 [00:26:13] Adam:  
 How did you we haven't brought him on the podcast? But Andrew Stanton, who's the director of John Carter of Mars,
 
-[00:26:13] Greg:  
+[00:26:21] Greg:  
 among other things,
 
-[00:26:13] Adam:  
+[00:26:22] Adam:  
 among many other things, is a friend of Tested, and I feel like you guys would get along famously talking about extraterrestrial design.
 
-[00:26:13] Greg:  
+[00:26:30] Greg:  
 Yeah, yeah, absolutely.
 
 [00:26:32] Will:  

@@ -592,13 +592,13 @@ That's Robert Downey Jr.
 [00:22:47] Adam:  
 Right, but the thing, yes, exactly. The thing I love about that is they're participating. I don't care how bad the costume is at all. There are some people who are walking around with stuff up close. It's all paper mache and duct tape.
 
-[00:22:47] Will:  
+[00:23:00] Will:  
 That’s great.
 
-[00:22:47] Adam:  
+[00:23:00] Adam:  
 Still fantastic.
 
-[00:22:47] Will:  
+[00:23:01] Will:  
 I mean, that guy spent as much time on his paper mache and duct tape costume.
 
 [00:23:05] Adam:  

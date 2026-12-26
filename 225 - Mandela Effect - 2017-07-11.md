@@ -868,10 +868,10 @@ No, no
 [00:27:05] Adam:  
 No. And here's the thing about it that's really interesting because I watched it. I'm a huge fan of Crouching Tiger. I mean, when Crouching Tiger came out, my best friend and I got on the phone, and he's like, " What did you think?" And I was like, " Shoot, man, one of my top five just got bumped."
 
-[00:27:05] Jeremy:  
+[00:27:18] Jeremy:  
 Wow,
 
-[00:27:05] Adam:  
+[00:27:19] Adam:  
 like that's how much I love that movie. And I watched it again recently, and it is still a masterpiece.
 
 [00:27:24] Norm:  

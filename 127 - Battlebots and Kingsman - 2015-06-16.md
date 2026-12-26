@@ -634,16 +634,16 @@ oh, I mean,
 [00:21:07] Adam:  
 type of way in which action is sped up and slowed down, so you see things like people staring at things flying through the air, 
 
-[00:21:07] Norm:  
+[00:21:14] Norm:  
 Matthew Vaughn.
 
-[00:21:07] Adam:  
+[00:21:15] Adam:  
 mid-fight,
 
-[00:21:07] Will:  
+[00:21:15] Will:  
 The director.
 
-[00:21:07] Adam:  
+[00:21:16] Adam:  
 very competently done.
 
 [00:21:18] Norm:  
@@ -1072,16 +1072,16 @@ Brand of weird. Yeah,
 [00:31:58] Norm:  
 that's that was good writing there because it was so uncharacteristic at that point. 
 
-[00:31:58] Adam:  
+[00:32:01] Adam:  
 Yeah,
 
-[00:31:58] Norm:  
+[00:32:02] Norm:  
  for his character, that you were taken aback not just by the what was actually going on, but by why. 
 
-[00:31:58] Adam:  
+[00:32:09] Adam:  
 Yeah,
 
-[00:31:58] Norm:  
+[00:32:09] Norm:  
  it was going on, and then explains you that was the villain's plot, and that's what made Sam Jackson so diabolical.
 
 [00:32:14] Adam:  

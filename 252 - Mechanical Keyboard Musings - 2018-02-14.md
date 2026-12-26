@@ -517,16 +517,16 @@ no no no there's a okay
 [00:11:41] Will:  
 that's that is apparently apocryphal
 
-[00:11:41] Adam:  
+[00:11:44] Adam:  
 really
 
-[00:11:41] Will:  
+[00:11:44] Will:  
 or unconfirmable
 
-[00:11:41] Adam:  
+[00:11:45] Adam:  
 oh wow
 
-[00:11:41] Will:  
+[00:11:46] Will:  
 because by the time QWERTY came into existence jamming keys like that wasn't really that much of a problem
 
 [00:11:52] Norm:  
@@ -904,16 +904,16 @@ I can't. Remember.
 [00:22:17] Will:  
 I don't like those as much as I like the first one.
 
-[00:22:17] Adam:  
+[00:22:18] Adam:  
 There's like four trilogies now.
 
-[00:22:17] Will:  
+[00:22:19] Will:  
 Well, then pattern recognition, whatever the middle ones called.
 
-[00:22:17] Adam:  
+[00:22:22] Adam:  
 Spook country.
 
-[00:22:17] Will:  
+[00:22:23] Will:  
 Spook country, and those three. Those are my favorites. The Cayce Pollard ones are amazing.
 
 [00:22:28] Adam:  

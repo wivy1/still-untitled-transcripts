@@ -34,16 +34,16 @@ At what did Past you do?
 [00:00:31] Will:  
 Past Me came in at like 9:30 last night and thought, ah, gas station's on the wrong side of the road. I'll just get gas on the way. I can get up five minutes earlier, and then I got up. I forgot.
 
-[00:00:31] Adam:  
+[00:00:41] Adam:  
 Right.
 
-[00:00:31] Will:  
+[00:00:42] Will:  
 And -
 
-[00:00:31] Adam:  
+[00:00:42] Adam:  
 Get into the car.
 
-[00:00:31] Will:  
+[00:00:43] Will:  
 I get in the car, and it’s like 16 miles to empty. I was like -
 
 [00:00:45] Norm:  
@@ -124,16 +124,16 @@ It's really bad with a fuel injected. Car to let your car run out of gas. Just t
 [00:02:03] Adam:  
 Yeah, no, I know. I did that. In my friend lent me a Jaguar mid '80s XJ6, which is -
 
-[00:02:03] Will:  
+[00:02:10] Will:  
 Oh, that’s a gorgeous car.
 
-[00:02:03] Adam:  
+[00:02:11] Adam:  
 That is a. I tell you, it’s a terrible city car.
 
-[00:02:03] Will:  
+[00:02:14] Will:  
 Oh, of course.
 
-[00:02:03] Adam:  
+[00:02:15] Adam:  
 But it is the ultimate car to drive to L.A. from San Francisco.
 
 [00:02:18] Will:  
@@ -406,10 +406,10 @@ Oh, yeah.
 [00:08:50] Will:  
 So and didn't like we had to put seatbelts in and the whole thing. So then I went out and he was like, " Well, okay, so here's here's the money we made from fixing this and selling this, " and I went and bought like a pickup truck,
 
-[00:08:50] Adam:  
+[00:09:03] Adam:  
 Nice.
 
-[00:08:50] Will:  
+[00:09:03] Will:  
 A Ford you know Ranger pickup truck. Manual transmission, and it was a wonderful car. It was an amazing car to learn how to drive in because it was -
 
 [00:09:11] Norm:  

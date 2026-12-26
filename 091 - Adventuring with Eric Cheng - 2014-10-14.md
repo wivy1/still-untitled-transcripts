@@ -676,16 +676,16 @@ Speaking of other adventures, it will burn.
 [00:18:11] Norm:  
 And speaking of waste,
 
-[00:18:11] Adam:  
+[00:18:12] Adam:  
 Yes.
 
-[00:18:11] Norm:  
+[00:18:13] Norm:  
 you also went to Burning Man. And I was surprised that you, not I didn't see that much drone footage at Burning Man. Like you had the most prominent stuff, and you did some cool live feeds from that.
 
-[00:18:11] Will:  
+[00:18:24] Will:  
 Yeah.
 
-[00:18:11] Norm:  
+[00:18:24] Norm:  
 I thought that this year would have been the year.
 
 [00:18:26] Eric Cheng:  

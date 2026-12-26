@@ -730,16 +730,16 @@ that's absolutely true.
 [00:24:39] Will:  
 Then you should a this is a lesson that our friend Brian taught me much too late to do me any good. But you should keep your expenses as low as possible.
 
-[00:24:39] Adam:  
+[00:24:48] Adam:  
 Yeah.
 
-[00:24:39] Will:  
+[00:24:49] Will:  
 As long as you can, I know that's with people coming out of school with $200,000 worth of debt.
 
-[00:24:39] Adam:  
+[00:24:54] Adam:  
 Yeah.
 
-[00:24:39] Will:  
+[00:24:54] Will:  
 That is a
 
 [00:24:55] Adam:  

@@ -1276,13 +1276,13 @@ So they own your
 [00:36:01] Will:  
 well half of it. at least.
 
-[00:36:01] Norm:  
+[00:36:02] Norm:  
 They own your DNA.
 
-[00:36:01] Will:  
+[00:36:03] Will:  
 Yeah.
 
-[00:36:01] Norm:  
+[00:36:03] Norm:  
 So people are speculating that people go to the park and donate their DNA. They use that DNA to construct a new host.
 
 [00:36:10] Will:  

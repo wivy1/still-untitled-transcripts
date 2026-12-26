@@ -556,16 +556,16 @@ of course.
 [00:11:17] Norm:  
 and what they're going to tweak to it. But with the face stuff, because these motion capture rigs are dots on faces plus cameras
 
-[00:11:17] Adam:  
+[00:11:24] Adam:  
 Yeah.
 
-[00:11:17] Norm:  
+[00:11:24] Norm:  
 pointing at their faces,
 
-[00:11:17] Adam:  
+[00:11:25] Adam:  
 Yeah.
 
-[00:11:17] Norm:  
+[00:11:25] Norm:  
 it's mostly the actor.
 
 [00:11:27] Adam:  
@@ -1330,16 +1330,16 @@ Yeah,
 [00:30:36] Norm:  
 yeah, a very different movie from that. The rise of the planet of the apes.
 
-[00:30:36] Adam:  
+[00:30:39] Adam:  
 Yeah,
 
-[00:30:36] Norm:  
+[00:30:40] Norm:  
 the story that they wanted to tell. Caesar. It's 10 years later.
 
-[00:30:36] Adam:  
+[00:30:43] Adam:  
 Yeah. Uh.
 
-[00:30:36] Norm:  
+[00:30:44] Norm:  
 First of all, so Caesar's an old man. He's an old ape. It's generations have come by. Yeah.
 
 [00:30:49] Adam:  
@@ -1480,16 +1480,16 @@ Yes, you can.
 [00:33:30] Will:  
 Friendster,
 
-[00:33:30] Adam:  
+[00:33:31] Adam:  
 all of that.
 
-[00:33:30] Will:  
+[00:33:32] Will:  
 The Live Journal, and all of these places. We are Pinterest. Pin us on Pinterest. We'd love that.
 
-[00:33:30] Adam:  
+[00:33:37] Adam:  
 Pinterest, yes.
 
-[00:33:30] Will:  
+[00:33:38] Will:  
 Yeah, yeah. We'll be back next week with another episode of Still Untitled. We'll see you guys later.
 
 [00:33:41] Adam:  

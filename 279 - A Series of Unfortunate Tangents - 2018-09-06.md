@@ -421,16 +421,16 @@ the measure of a good picture, right?
 [00:10:08] Adam:  
 Did you ever see Brainstorm?
 
-[00:10:08] Will:  
+[00:10:10] Will:  
 No,
 
-[00:10:08] Adam:  
+[00:10:11] Adam:  
 Christopher Walken and Natalie Wood.
 
-[00:10:08] Norm:  
+[00:10:12] Norm:  
 Hmm.
 
-[00:10:08] Adam:  
+[00:10:13] Adam:  
 Terrific movie. Louise Fletcher, Cliff Robertson. Terrific movie. Actually directed by Doug Trumbull. One of I think the one of two movies he directed
 
 [00:10:23] Norm:  
@@ -1042,16 +1042,16 @@ season one.
 [00:25:03] Adam:  
 I we have we can't quite binge it. We find in my house
 
-[00:25:03] Norm:  
+[00:25:08] Norm:  
 it's brutal
 
-[00:25:03] Adam:  
+[00:25:08] Adam:  
 because it's too much. It's too exhausting.
 
-[00:25:03] Norm:  
+[00:25:11] Norm:  
 Yeah,
 
-[00:25:03] Adam:  
+[00:25:12] Adam:  
 I gotta like, I watch an episode and a half, and I'm like, I gotta go to sleep.
 
 [00:25:16] Norm:  

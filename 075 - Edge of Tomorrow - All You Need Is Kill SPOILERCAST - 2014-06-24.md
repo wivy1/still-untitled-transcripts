@@ -67,16 +67,16 @@ Yeah, and so my method for dealing with the amount of stuff that I have is that 
 [00:02:32] Will:  
 Yeah, no, but it's like that part of the problem with the smartphone connected world.
 
-[00:02:32] Adam:  
+[00:02:37] Adam:  
 Yes,
 
-[00:02:32] Will:  
+[00:02:38] Will:  
 is that nobody has nobody. You don't have the zero time.
 
-[00:02:32] Adam:  
+[00:02:42] Adam:  
 Yeah,
 
-[00:02:32] Will:  
+[00:02:43] Will:  
 that whether it was when you used to mow the lawn, now I have a podcast on.
 
 [00:02:46] Adam:  
@@ -259,13 +259,13 @@ no,
 [00:05:44] Norm:  
 or read the manga, so Will can fill in how it might differ from a source material. This is a blacklist movie.
 
-[00:05:44] Adam:  
+[00:05:51] Adam:  
 What do you mean, a blacklist movie?
 
-[00:05:44] Norm:  
+[00:05:52] Norm:  
 So it was on the blacklist of films that were not made in Hollywood.
 
-[00:05:44] Adam:  
+[00:05:56] Adam:  
 Ah.
 
 [00:05:57] Will:  
@@ -1138,16 +1138,16 @@ Yeah, Olga Kharlampievskaya.
 [00:26:24] Norm:  
 Yes, she’s Russian.
 
-[00:26:24] Adam:  
+[00:26:26] Adam:  
 Yes.
 
-[00:26:24] Norm:  
+[00:26:27] Norm:  
 She was in Quantum of Solace as the one who gets the vengeance.
 
-[00:26:24] Adam:  
+[00:26:30] Adam:  
 Yes.
 
-[00:26:24] Norm:  
+[00:26:31] Norm:  
 She is the female lead in Oblivion. Unless you’re talking about the other female lead.
 
 [00:26:37] Adam:  
@@ -1348,16 +1348,16 @@ Might be. Well, maybe we have to do it on Saturday or something.
 [00:30:07] Will:  
 We’ll figure something out. But we will definitely be back around Comic Con, if not sooner.
 
-[00:30:07] Adam:  
+[00:30:13] Adam:  
 Oh yes.
 
-[00:30:07] Will:  
+[00:30:13] Will:  
 And as always, like us on iTunes, YouTube. Give us reviews, feedback. We love feedback, comments, whatever.
 
-[00:30:07] Adam:  
+[00:30:20] Adam:  
 We love you.
 
-[00:30:07] Will:  
+[00:30:21] Will:  
 We’ll see you guys later.
 
 [00:30:22] Adam:  

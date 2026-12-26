@@ -127,13 +127,13 @@ right? Right. So one of the things that was never answered was like, well, how d
 [00:11:36] Adam:  
 No.
 
-[00:11:36] Evan:  
+[00:11:37] Evan:  
 So and that led to another plot point for me. I created this class of workers in Wakanda called extraction masters. Who basically we know how to coax it out.
 
-[00:11:36] Adam:  
+[00:11:48] Adam:  
 Right.
 
-[00:11:36] Evan:  
+[00:11:49] Evan:  
 And it's funny. I didn't have the time or the space to kind of put my theory of how they would do it, but just it's just like we know how to do it. They know how to do it.
 
 [00:11:57] Adam:  

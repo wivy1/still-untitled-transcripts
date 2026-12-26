@@ -127,16 +127,16 @@ What?
 [00:03:42] Will:  
 No GIFs.
 
-[00:03:42] Simone:  
+[00:03:43] Simone:  
 GIFs.
 
-[00:03:42] Will:  
+[00:03:43] Will:  
 The graphics interchange format, as invented in the early '80s.
 
-[00:03:42] Adam:  
+[00:03:47] Adam:  
 A GIF. Yeah.
 
-[00:03:42] Simone:  
+[00:03:47] Simone:  
 [unclear: GIFs / The GIF]. That's my livelihood, dude.
 
 [00:03:50] Will:  
@@ -1174,16 +1174,16 @@ Because it's warmer and it's
 [00:28:57] Will:  
 because there's snow instead of ice.
 
-[00:28:57] Adam:  
+[00:28:58] Adam:  
 Ah,
 
-[00:28:57] Will:  
+[00:28:59] Will:  
 so where I learned to ski, you skied on. Solid sheets of packed ice that were made by machines.
 
-[00:28:57] Simone:  
+[00:29:04] Simone:  
 Yeah,
 
-[00:28:57] Will:  
+[00:29:05] Will:  
 and if like if you're really good and fast, it's really exciting. But I'm not an alpine skier, so
 
 [00:29:10] Adam:  

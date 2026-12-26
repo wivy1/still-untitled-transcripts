@@ -805,16 +805,16 @@ um, yeah, and then I'm trying to have a conversation with someone while I'm just
 [00:22:56] Will:  
 I mean, that but that we literally. I mean, I watch that happen a dozen. I'm sure you've seen that happen hundreds of times at this point.
 
-[00:22:56] Adam:  
+[00:23:02] Adam:  
 Absolutely.
 
-[00:22:56] Will:  
+[00:23:03] Will:  
 and like it's it happens to.
 
-[00:22:56] Adam:  
+[00:23:05] Adam:  
 Everybody who walks in.
 
-[00:22:56] Will:  
+[00:23:07] Will:  
 I assume that if it doesn't happen, something either they're completely overwhelmed and just kind of frozen, which you've talked about before, or they're bad people and you shouldn't associate with them.
 
 [00:23:14] Adam:  

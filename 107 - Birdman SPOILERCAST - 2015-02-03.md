@@ -208,19 +208,19 @@ that seems grim.
 [00:05:03] Adam:  
 Wow!
 
-[00:05:03] Norm:  
+[00:05:04] Norm:  
 No, that's the
 
-[00:05:03] Will:  
+[00:05:06] Will:  
 that's the twist. I guess, yeah.
 
-[00:05:03] Norm:  
+[00:05:07] Norm:  
 It's dystopian in one side, and on the on other side, maybe not so much.
 
-[00:05:03] Adam:  
+[00:05:10] Adam:  
 Oh!
 
-[00:05:03] Norm:  
+[00:05:10] Norm:  
 And how do people's lives adapt to that?
 
 [00:05:12] Will:  

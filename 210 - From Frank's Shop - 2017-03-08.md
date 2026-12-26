@@ -301,16 +301,16 @@ And then that's the only time that happens in the movie that he's three steps ah
 [00:14:34] Norm:  
 You're right that the latter half absolutely
 
-[00:14:34] Frank Ippolito:  
+[00:14:36] Frank Ippolito:  
 Forestwick.
 
-[00:14:34] Norm:  
+[00:14:36] Norm:  
 he's on the run. Yeah, and the first half I thought was more enjoyable when he was setting up and the ruins when he was in Italy.
 
-[00:14:34] Frank Ippolito:  
+[00:14:45] Frank Ippolito:  
 Yeah.
 
-[00:14:34] Norm:  
+[00:14:45] Norm:  
 Um.
 
 [00:14:46] Adam:  

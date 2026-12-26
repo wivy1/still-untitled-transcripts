@@ -646,16 +646,16 @@ Ron Erickson found that out the hard way.
 [00:20:01] Adam:  
 It is really yes,
 
-[00:20:01] Will:  
+[00:20:02] Will:  
 Yeah.
 
-[00:20:01] Adam:  
+[00:20:03] Adam:  
 It is really hard to operate one of those things. And now we've got motors that can potentially keep a camera stable under the most completely adverse conditions for $5,000,
 
-[00:20:01] Will:  
+[00:20:14] Will:  
 yeah,
 
-[00:20:01] Adam:  
+[00:20:14] Adam:  
 $6,000,
 
 [00:20:15] Will:  

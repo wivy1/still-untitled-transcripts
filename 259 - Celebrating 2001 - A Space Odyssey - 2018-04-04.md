@@ -259,13 +259,13 @@ My mom's phone number is like Pong; it can't be replicated digitally because it'
 [00:08:19] Will:  
 Well, yeah, the thing is, your fingers just know how to dial, you don't even have to look at them? Probably right, but yeah, like I don't think there is anything wrong with you being distressed that you don't have access to this information that you have outsourced to a machine,
 
-[00:08:19] Adam:  
+[00:08:34] Adam:  
 right?
 
-[00:08:19] Will:  
+[00:08:34] Will:  
 And like I think phones are a superpower, right?
 
-[00:08:19] Adam:  
+[00:08:38] Adam:  
 Yeah, this is true. Yeah, it’s self-evolution.
 
 [00:08:40] Will:  

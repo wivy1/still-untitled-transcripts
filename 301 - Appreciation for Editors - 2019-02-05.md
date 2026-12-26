@@ -610,16 +610,16 @@ Just turn the sound off.
 [00:24:53] Adam:  
 No, watch them in another language with subtitles.
 
-[00:24:53] Will:  
+[00:24:56] Will:  
 Oh,
 
-[00:24:53] Adam:  
+[00:24:56] Adam:  
 because terrible dialogue is not so bad when you're reading it.
 
-[00:24:53] Will:  
+[00:24:59] Will:  
 Oh, that's interesting.
 
-[00:24:53] Adam:  
+[00:25:00] Adam:  
 This was it was a trick he taught me for seeing * Final Fantasy: The Spirits Within*. Yeah.
 
 [00:25:05] Will:  
@@ -1126,16 +1126,16 @@ Great. I think I read another John Grisham movie book that I didn't hate.
 [00:38:03] Will:  
 Dude, no, there's a lot that you don't hate, but those are the three good ones.
 
-[00:38:03] Adam:  
+[00:38:06] Adam:  
 Yeah, yeah, yeah, yeah.
 
-[00:38:03] Will:  
+[00:38:07] Will:  
 That's my that's. Send your comments to norman@tested.com.
 
-[00:38:03] Adam:  
+[00:38:11] Adam:  
 Is the Rainmaker Grisham?
 
-[00:38:03] Will:  
+[00:38:12] Will:  
 It’s about insurance? It's great. It's fab. Nothing. It's the best book about insurance I've ever read.
 
 [00:38:17] Adam:  

@@ -670,16 +670,16 @@ It was a lovely bit of exposition, and the shot of the marching band blipping ba
 [00:13:45] Norm:  
 and also the production value of that daily school news thing, where they pull from Getty images with the Getty logo there,
 
-[00:13:45] Will:  
+[00:13:53] Will:  
 Oh, yeah.
 
-[00:13:45] Norm:  
+[00:13:54] Norm:  
 and like promo art from the Avengers was perfect. Low res art, very highly pixelated.
 
-[00:13:45] Will:  
+[00:13:58] Will:  
 Yeah,
 
-[00:13:45] Norm:  
+[00:13:58] Norm:  
 yeah, that rang true.
 
 [00:14:00] Adam:  
