@@ -329,7 +329,7 @@ Well, it's way outside his normal. Dive, and yet I love Reamde. In the same way 
 and Summerland and Chabon.
 
 [00:08:57] Adam:  
-Right, right, right. It falls outside their normal canon, but it's still really I love. I love.
+Right, right, right. It falls outside their normal canon, but it's still really, I loved it.
 
 [00:09:03] Norm:  
 Do you say anything about the plot?

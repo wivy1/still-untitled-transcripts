@@ -107,7 +107,7 @@ So I was thinking about hipsters this week.
 Okay. Wait, how did that story end? Did he just look in and left? There was no interaction, no engagement.
 
 [00:02:02] Rebecca:  
-Great story, Adam.
+Great story, great story.
 
 [00:02:04] Adam:  
 Here's what happened: is he was staring through the door, trying. I was aware of him trying to figure out why, what was in this, what was, why is, what's going on through that door? And then he turned to watch me stand up behind one of my trash bins and went, " Oh, like, oh, that's why."
