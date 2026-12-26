@@ -607,7 +607,7 @@ Yeah,
 [00:17:07] Will:  
 yeah, Adam radio, Adam podcast voice, Adam stage voice, Adam sitting in the shop voice are all the same,
 
-[00:17:07] Norm:  
+[00:17:11] Norm:  
 All the same, which is great.
 
 [00:17:13] Adam:  
@@ -736,7 +736,7 @@ Yes, that's a, got a long history.
 [00:21:51] Norm:  
 Yes, and even though it wasn't the same person, you know, it was a great famous speech, but it's evoking those images a shared sense of imagery.
 
-[00:21:51] Will:  
+[00:21:58] Will:  
 or animating them even sometimes.
 
 [00:21:59] Norm:  
@@ -811,7 +811,7 @@ Okay.
 [00:25:00] Adam:  
 We are Jamie and I don't want to do the same thing every single day. So
 
-[00:25:00] Will:  
+[00:25:05] Will:  
 Jamie is notoriously against doing the same thing every day. So just to be clear,
 
 [00:25:08] Adam:  

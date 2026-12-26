@@ -679,7 +679,7 @@ so they released
 [00:16:09] Adam:  
 So there’s a picture of all of them plus the new cast, including Adam Driver from Girls. Yep. Is it Max von Sydow?
 
-[00:16:09] Norm:  
+[00:16:16] Norm:  
 No. Yes, it is -
 
 [00:16:17] Adam:  
@@ -1237,7 +1237,7 @@ And those are complex environments. they’re talking about in terms of the high
 [00:31:29] Adam:  
 Absolutely, Whedon does that beautifully in Avengers again. Just fighting across all of New York, and you never feel like you don't know where everyone is.
 
-[00:31:29] Will:  
+[00:31:36] Will:  
 It’s only a four square block radius. It's very small, actually.
 
 [00:31:38] Norm:  

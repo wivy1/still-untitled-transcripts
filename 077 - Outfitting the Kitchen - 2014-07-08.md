@@ -106,7 +106,7 @@ That were different
 [00:02:55] Adam:  
 than the plays. Yeah, I know. I remember reading him saying, " There's not a single form of Hitchhiker's Guide that's that's similar to any other form."
 
-[00:02:55] Will:  
+[00:03:03] Will:  
 Oh no, no, it's all wonderful. It's all really good. There's a great bit about shoes.
 
 [00:03:07] Adam:  
@@ -1546,7 +1546,7 @@ it's a bit nutty
 [00:39:45] Will:  
 he took a drywall mud bucket and put the put a 10 pounds of potatoes in there
 
-[00:39:45] Adam:  
+[00:39:54] Adam:  
 and filled it with water
 
 [00:39:54] Will:  

@@ -505,7 +505,7 @@ Are you conservative?
 [00:09:22] Will:  
 No, I live in San Francisco. Even our conservatives are Democrats. Our liberals are Greens or Libertarians, or they just burn things down.
 
-[00:09:22] Adam:  
+[00:09:30] Adam:  
 Right. We had a Republican governor, and he was the best Democratic governor we've had in 20 years.
 
 [00:09:34] Will:  

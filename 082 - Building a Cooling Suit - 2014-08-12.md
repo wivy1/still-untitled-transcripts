@@ -262,7 +262,7 @@ with the fog that with the degree to which it was foggy, that would have helped 
 [00:07:48] Will:  
 When you took that helmet off and I stuck my hand up inside it to hold it felt like a swamp.
 
-[00:07:48] Adam:  
+[00:07:54] Adam:  
 Oh, it was crazy.
 
 [00:07:54] Will:  

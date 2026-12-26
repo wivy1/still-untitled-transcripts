@@ -916,7 +916,7 @@ for actors. They watch the movie possibly for the first time, unless they're hea
 [00:19:54] Will:  
 And I mean, I assume a lot of times they're just working on the movie and they're working on a green screen or in a mocap suit, yeah. And then they go away and come back and they see themselves as apes,
 
-[00:19:54] Norm:  
+[00:20:01] Norm:  
 yeah. So they get to watch it here, and it was at the Palace of Fine Arts, a lovely theater. It's one of the buildings that was made for the World's Fair,
 
 [00:20:01] Will:  

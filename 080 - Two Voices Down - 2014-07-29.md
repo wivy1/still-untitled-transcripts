@@ -19,7 +19,7 @@ I'm Norm. I sound all right.
 [00:00:15] Adam:  
 You sound just fine, Will. You sound like you're ready to narrate movie trailers and.
 
-[00:00:15] Will:  
+[00:00:19] Will:  
 In a world with no sunshine.
 
 [00:00:22] Adam:  
