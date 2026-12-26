@@ -557,7 +557,7 @@ And didn't work, right? And I discovered that getting turned away from a party f
 It never feels good.
 
 [00:12:43] Adam:  
-I was like, " Wow, that that sucks." I I don't. So that's when I decided to throw my own party every Friday at Comic Con. That way, I get to see the people I want to see, right? And that's why Incognito is happening this year.
+I was like, " Wow, that that sucks." I don't. So that's when I decided to throw my own party every Friday at Comic Con. That way, I get to see the people I want to see, right? And that's why Incognito is happening this year.
 
 [00:12:54] Norm:  
 Great segue.
@@ -1529,7 +1529,7 @@ Well, I’m -
 Like going to -
 
 [00:34:51] Frank:  
-I’m reskinning Zoidberg. So if if since this is playing the Tuesday before Comic Con, yeah, you don’t think they have the I could I could -
+I’m reskinning Zoidberg. So if if since this is playing the Tuesday before Comic Con, yeah, you don’t think they have the I could -
 
 [00:34:58] Norm:  
 Yes, yeah, yeah. Yes, you can, you may.

@@ -803,7 +803,7 @@ Order of magnitude cheaper. I worked like three nights a week usually, just inst
 Wow.
 
 [00:20:23] Will:  
-And it was it was I had a lot of time to myself. I had lots of books, and I was able to do like study stuff because there's a lot of downtime with that. But it was horrible, like like not sleeping on three nights a week, and then going out drinking two nights a week. That leaves -
+And it was I had a lot of time to myself. I had lots of books, and I was able to do like study stuff because there's a lot of downtime with that. But it was horrible, like like not sleeping on three nights a week, and then going out drinking two nights a week. That leaves -
 
 [00:20:40] Adam:  
 Trying to keep -
@@ -1064,7 +1064,7 @@ Amazing.
 pre-Ethernet.
 
 [00:26:42] Will:  
-Well, it's still Ethernet, but it's pre what we think is anyway. So it's it's a it's a conductive daisy chained thing.
+Well, it's still Ethernet, but it's pre what we think is anyway. So it's a conductive daisy chained thing.
 
 [00:26:42] Adam:  
 Yeah.
@@ -1196,7 +1196,7 @@ So one of my favorite interviews with anybody ever was when Oprah interviewed Co
 Yeah.
 
 [00:31:50] Will:  
-And it's a. It's on. I'm sure it's on YouTube. If it's not, you should go find it. It's a wonderful interview. But at the end, he basically says, " She says, 'What, what would you tell people if you could teach them anything?' It's like, 'You should trade work for money, not time.' And you know, meaning he he would rather get paid $50 to clean out a chicken coop than get paid eight out eight ten dollars an hour to do the exact same work. So then, whether it's completed is on his schedule, not on someone else's, and he doesn't end up sitting waiting for something. You know, and he is a guy who literally went across the Southwest cleaning out people's garages and chicken coops and mucking stalls so that he had time to write.
+And it's a. It's on. I'm sure it's on YouTube. If it's not, you should go find it. It's a wonderful interview. But at the end, he basically says, " She says, 'What, what would you tell people if you could teach them anything?' It's like, 'You should trade work for money, not time.' And you know, meaning he would rather get paid $50 to clean out a chicken coop than get paid eight out eight ten dollars an hour to do the exact same work. So then, whether it's completed is on his schedule, not on someone else's, and he doesn't end up sitting waiting for something. You know, and he is a guy who literally went across the Southwest cleaning out people's garages and chicken coops and mucking stalls so that he had time to write.
 
 [00:32:39] Adam:  
 Yeah, you know that's funny because as soon as I had established myself in the theater industry and then in the special effects industry, I did as much freelance work out of my own shop as I did work for other people, and I vastly preferred it. It allowed me to be home for the first three years of my kids' lives.
@@ -1259,7 +1259,7 @@ My job was prostate massager on bulls.
 We -
 
 [00:34:21] Will:  
-I don’t know. I mean, I I -
+I don’t know. I mean, I -
 
 [00:34:33] Norm:  
 that's a good one.

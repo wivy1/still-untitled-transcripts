@@ -629,7 +629,7 @@ It is.
 Or at least, till the next person figures it out.
 
 [00:22:08] Norm:  
-And it's like you're you're never. It's not like you're guy. It's not linear. You're not ahead of someone or behind someone.
+And it's like you're never. It's not like you're guy. It's not linear. You're not ahead of someone or behind someone.
 
 [00:22:08] Adam:  
 No.
