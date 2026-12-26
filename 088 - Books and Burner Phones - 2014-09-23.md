@@ -892,11 +892,11 @@ Like I miss the page turning.
 [00:20:47] Adam:  
 It's funny because I was thinking this directly segues into something that I was thinking while reading one of the books I read Wild by Cheryl Strayed. Which is just about to be a movie starring Reese Witherspoon.
 
-[00:20:47] Will:  
+[00:20:58] Will:  
 Okay.
 
-[00:20:47] Adam:  
-I'm - I've just got chills thinking about the book. I can't recommend it enough. Cheryl Strayed. Her last name isn't originally Strayed. S T R A Y E D. But when she got divorced none of this is a real spoiler. Basically, she was in her early 20s and her mom died, and her she kind of had a meltdown over a few years, and her life sort of fell apart, and she her marriage dissolved. And when she was signing her divorce papers, it said, " What's your new name?" And she realized, " I can choose anything." So she wrote Strayed, Cheryl Strayed, because she considered that's what she did. She strayed from the path.
+[00:20:59] Adam:  
+I've just got chills thinking about the book. I can't recommend it enough. Cheryl Strayed. Her last name isn't originally Strayed. S T R A Y E D. But when she got divorced none of this is a real spoiler. Basically, she was in her early 20s and her mom died, and her she kind of had a meltdown over a few years, and her life sort of fell apart, and she her marriage dissolved. And when she was signing her divorce papers, it said, " What's your new name?" And she realized, " I can choose anything." So she wrote Strayed, Cheryl Strayed, because she considered that's what she did. She strayed from the path.
 
 [00:21:39] Will:  
 Yeah.
