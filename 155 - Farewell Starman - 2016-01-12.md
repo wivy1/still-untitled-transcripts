@@ -202,13 +202,13 @@ Yeah, I watched Man Who Fell to Earth in college, and I remember thinking I've n
 [00:07:22] Adam:  
 Well, and let's talk about you know I caught a bit of the Golden Globes last night. So Lady Gaga won for Best Comedy Actress for Best Actress for American Horror Story. Now I haven't seen the show. Friends of mine who've watched it have said she's unbelievably terrible, and I I but watching her speech, if you. She's often. I am bringing this up because Lady Gaga is often compared to David Bowie for like the weirdness and the you know the persona that goes way beyond music.
 
-[00:07:22] Rebecca:  
+[00:07:59] Rebecca:  
 Yeah.
 
-[00:07:22] Adam:  
+[00:07:59] Adam:  
 And I say, besides those words I just spoke, no way. She stood up there at her acceptance speech, and it was like a it was a liturgy of need, and it was I felt gross watching it.
 
-[00:07:22] Rebecca:  
+[00:08:14] Rebecca:  
 Yeah.
 
 [00:08:14] Adam:  

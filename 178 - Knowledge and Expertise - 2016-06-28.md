@@ -856,13 +856,13 @@ right? But in television, you do have that in long form format - 12 hours to tel
 [00:28:17] Norm:  
 I haven’t seen it.
 
-[00:28:17] Adam:  
+[00:28:18] Adam:  
 Prime Suspect.
 
-[00:28:17] [unclear speaker: Norm / Simone]:  
+[00:28:19] [unclear speaker: Norm / Simone]:  
 Okay.
 
-[00:28:17] Adam:  
+[00:28:19] Adam:  
 Oh my God, the Prime Suspect shows are amazing, and there's like five of five different series, and they're long. Each one is five or six hours long or more, and they're about an aging female detective in the British police department, the English police department, dealing with being female, dealing with male dominated industry, dealing with growing older, and it's wonderful. And again, you do get a character that can contradict themselves over the course of the thing.
 
 [00:28:51] Norm:  

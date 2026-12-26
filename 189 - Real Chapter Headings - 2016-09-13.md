@@ -964,22 +964,22 @@ Yeah, that's yeah. So
 [00:23:41] Will:  
 so we ended up driving and taking turns driving and just drove straight through.
 
-[00:23:41] Adam:  
+[00:23:45] Adam:  
 Wow.
 
-[00:23:41] Will:  
+[00:23:46] Will:  
 Which I wouldn't recommend. It's not a good way to do that.
 
-[00:23:41] Adam:  
+[00:23:48] Adam:  
 No.
 
-[00:23:41] Will:  
+[00:23:48] Will:  
 But I took pictures the entire way, and I took pictures with my old Nikon film camera,
 
-[00:23:41] Adam:  
+[00:23:53] Adam:  
 right?
 
-[00:23:41] Will:  
+[00:23:53] Will:  
 Which led to some funny things, like me waking up in the him waking up in the back seat with me hanging my head out the window and my knee on the steering wheel, doing irresponsible things, taking wide angle shots of like multiple rows of cloud banks. But there is, I guess, my point is on that on a trip of that length, you are going to see amazing things.
 
 [00:24:11] Norm:  

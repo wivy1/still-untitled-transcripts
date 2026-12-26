@@ -511,10 +511,10 @@ I'll go watch the movie.
 [00:14:33] Adam:  
 Oh, there is also sorry. There's one cameo in Spotlight, which I really liked. Richard Jenkins, who many people would know as the other guy besides Bradley Whitford, Whitford in Cabin in the Woods.
 
-[00:14:33] Norm:  
+[00:14:45] Norm:  
 Oh.
 
-[00:14:33] Adam:  
+[00:14:46] Adam:  
 Yeah, Richard Jenkins. You've seen him in a million.
 
 [00:14:48] Will:  
@@ -946,16 +946,16 @@ This is the big one from like six years ago.
 [00:25:01] Adam:  
 It's phenomenal.
 
-[00:25:01] Will:  
+[00:25:03] Will:  
 Really,
 
-[00:25:01] Adam:  
+[00:25:03] Adam:  
 he's a wonderful writer. It's. Great historical writing. He pauses every now and then to go. Let's just tally up the amount of crap he had to deal with before he was 17. Here's what happened. Okay, now you know they really, really, really lovely writing and tremendous scholarship. He went through all 20,000 pages of Hamilton's writings. I mean,
 
-[00:25:01] Will:  
+[00:25:25] Will:  
 wow,
 
-[00:25:01] Adam:  
+[00:25:26] Adam:  
 yeah, astounding, huge. He refers to assumptions made by other historians and gives his take on them. It's a very well rounded biography.
 
 [00:25:38] Norm:  

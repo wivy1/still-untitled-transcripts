@@ -382,7 +382,7 @@ This makerspace Thinkbox is a philosophy. Really specifically, like they don't h
 [00:09:40] Will:  
 Yeah.
 
-[00:09:40] Adam:  
+[00:10:29] Adam:  
 Right. So they it's geared towards that rapid prototyping aspect. But also when you show up at the front desk, you show your license and you move yourself over to the laser cutter, get on the list.
 
 [00:10:40] Will:  
@@ -469,16 +469,16 @@ yeah.
 [00:12:36] Norm:  
 That's also specifically that that type of machine is something that it's not new, so it's not going to be difficult to get someone trained
 
-[00:12:36] Adam:  
+[00:12:45] Adam:  
 Right.
 
-[00:12:36] Norm:  
+[00:12:45] Norm:  
 to teach and use it.
 
-[00:12:36] Adam:  
+[00:12:47] Adam:  
 Yeah,
 
-[00:12:36] Norm:  
+[00:12:47] Norm:  
 and I think you know there's going to be a huge opportunity in the next 10 15 years as kids who grew up with 3D printers who know how to use it and those type of CNC machines then get to work in environments so they're not having to learn new technologies like teachers today and maintain them.
 
 [00:13:03] Adam:  
