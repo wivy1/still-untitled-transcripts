@@ -1342,9 +1342,6 @@ That was good. Yeah. It's a absolutely lovely book. It's a it has language. I th
 [00:36:50] Adam:  
 It's not gratuitous.
 
-[00:36:50] Unknown speaker:  
-It's not gratuitous. It's not gratuitous.
-
 [00:36:51] Will:  
 A lot of people,
 
