@@ -455,10 +455,10 @@ Right. So the filter to inspect the lens, we need to remove the filter, but beca
 It fell right on the edge.
 
 [00:12:56] Will:  
-[unclear: Oh, and it bent the / Oh, and it bent it to the threads / the lip of the],
+the lip of the,
 
 [00:12:56] Unknown:  
-[speaker unclear: Adam / Norm / Will] [unclear: filter / completion absent in the M threads alternative].
+[speaker unclear: Adam / Norm / Will] filter.
 
 [00:12:57] Norm:  
 Bent it, so the threads are stuck. It was almost impossible to twist it off. No one could do it.

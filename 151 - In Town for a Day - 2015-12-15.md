@@ -971,7 +971,7 @@ fifty-three,
 Um, penultimate,
 
 [00:30:02] Norm:  
-Mm hmm. But they don't tap into Apple Notes that that API level. [unclear: Access of latency / excess of latency]
+Mm hmm. But they don't tap into Apple Notes that that API level. excess of latency
 
 [00:30:10] Will:  
 is that because Apple's not opening it, or is it? Oh, that's lame.
