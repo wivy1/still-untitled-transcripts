@@ -470,10 +470,10 @@ WonderCon was good. It's run by the same people who do San Diego Comic Con, and 
 Your kickoff of con season,
 
 [00:09:56] Norm:  
-and I love conventions less so for the show floor these days and what's on the floor, and more for just seeing people and seeing
+and I love conventions less so for the show floor these days and what's on the floor, and more for just seeing people and seeing people that you know,
 
-[00:10:08] Adam:  
-people that you know, people that you like, people that you admire
+[00:10:09] Adam:  
+People that you like, people that you admire
 
 [00:10:10] Norm:  
 exactly. And whether they're droid builders or cosplayers or just people who I've met at conventions, that ends up being most of what I do at these conventions because the floor, honestly, it's a lot of the same stuff, and I'm really interested to see as people are organizing conventions how they're going to shift from you know just a lot of the Funko toys or these mystery loot boxes that people are selling and. And what? When do we hit peak convention? I don't know what that what it is. Yeah,
