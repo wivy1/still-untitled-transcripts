@@ -434,10 +434,10 @@ Well, one you know Apollo 8 did that and around the moon and that was one of the
 It was a Jim Lovell,
 
 [00:20:04] Dave Miller:  
-yeah, and it took the photo of Bill Anders took the photo of Earthrise, which you know changed our whole perspective.
+yeah, and Bill Anders took the photo of Earthrise, which you know changed our whole perspective.
 
 [00:20:14] Will:  
-All of humanity minus two people in this picture,
+All of humanity minus two people in this one picture,
 
 [00:20:15] Dave Miller:  
 That's right. Yeah, that's right. Minus three.
@@ -449,7 +449,7 @@ All three. Yeah.
 Don't forget to ask about the super secret.
 
 [00:20:21] Will:  
-Oh yeah, right. So the secret happening tomorrow.
+Oh yeah, right. Something secret happening tomorrow.
 
 [00:20:23] Adam:  
 Super secret thing.
@@ -467,7 +467,7 @@ Okay, so tomorrow we've been thinking explore. Sorry.
 Oh no, it's tomorrow for you guys, but it'll be in the past for the people listening at home. So congratulations.
 
 [00:20:37] Dave Miller:  
-So if you watch the movie Interstellar, you understand this all. So okay.
+So if you watch the movie Interstellar, you understand us all. So okay.
 
 [00:20:41] Will:  
 It’s a documentary,

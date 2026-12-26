@@ -1289,13 +1289,13 @@ They so
 yeah, the Benjamin Button’s treatment.
 
 [00:31:01] Will:  
-So that that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
+So that whole like the thing that was interesting to me about this movie structurally is that it simultaneously closed up a lot of the loose threads from
 
 [00:31:12] Norm:  
 Ultron
 
 [00:31:12] Will:  
-Phase One. Of the Marvel, like the like you said, the Tony Stark arc feels like it could be over at this point, right? I mean, I don't think it is, obviously, but they opened up a new arc in the future and dumped off a lot of the baggage in the form of Gwyneth Paltrow and
+Phase One. Of the Marvel, like you said, the Tony Stark's arc feels like it could be over at this point, right? I mean, I don't think it is, obviously, but they opened up a new arc in the future and dumped off a lot of the baggage in the form of Gwyneth Paltrow and
 
 [00:31:29] Adam:  
 I’m sad Gwyneth wasn't in this movie. I love her Pepper Potts.

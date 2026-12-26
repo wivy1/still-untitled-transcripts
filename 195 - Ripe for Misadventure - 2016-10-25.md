@@ -635,7 +635,7 @@ No, no, no. It was like the internship, or yeah, I can't even remember. But I re
 Okay, so I think that Kevin Costner's loop. Through the post-apocalypse,
 
 [00:17:56] Adam:  
-you mean the Postman and Waterworld?
+you mean in the Postman and Waterworld?
 
 [00:17:57] Will:  
 I know that they are not good films. I acknowledge that, okay. But I would argue that Kevin Costner turns in good, good to great performances in both of those otherwise terrible movies.
@@ -1406,7 +1406,7 @@ all about materials.
 I think that you can use some other materials. I want to do one that's inflatable with the armor on the outside.
 
 [00:34:24] Adam:  
-Oh wow! There's a few people. I've seen people who've done it. Yeah, no, there's some gorgeous stuff on that front out there.
+Oh wow! There's a few people. I've seen people who've done that. Yeah, no, there's some gorgeous stuff on that front out there.
 
 [00:34:29] Will:  
 But we've been. We have a. I think we have an interesting approach.
