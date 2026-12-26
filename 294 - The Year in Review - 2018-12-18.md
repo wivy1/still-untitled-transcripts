@@ -539,7 +539,7 @@ Yes, I. So this was my first real year with Tested, and I'm I was really surpris
 It really is. I agree.
 
 [00:26:30] Norm:  
-Yeah. So share what you've made this year.
+Yeah. So share what you've made this year. We'd love to see.
 
 [00:26:32] Adam:  
 Please share what you've made. Yeah, we love seeing that. We love putting together those galleries of things. We love highlighting wonderful makers. I love my Twitter feed. Whenever I post something like about Machination Studios or some of those guys, I get extra tweets from people going, " Do you know about these guys? Do you know about these guys? Do you know about this person?" And it's just the best.
