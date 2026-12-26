@@ -746,7 +746,7 @@ Oh, so you know.
 What's Sorry to bother you.
 
 [00:21:51] Adam:  
-Sorry to bother you. Is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out? It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie [unclear: and telling / And I was like, oh, my God. And telling] me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
+Sorry to bother you. Is Boots Riley's film starring Lakeith Stanfield from Atlanta and from Get Out? It's apparent. I have been steadfastly not learning anything about it because I've been hearing it's so amazing. Actually, at Sketchfest about three or four years ago, Boots Riley was here in the cave telling me about his screenplay for this movie and telling me that he had shown it to Dave Eggers, who said it was the best screenplay he'd ever seen, and then published it. Wow! And now it is out, and I like I. I've been a little busy, but I cannot wait to see it. Everyone I know who's seen it says it is completely astounding - an experience.
 
 [00:22:34] Norm:  
 Shot in the Bay Area, shot in Oakland, set in Oakland.

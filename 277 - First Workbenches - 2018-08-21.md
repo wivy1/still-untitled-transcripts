@@ -212,7 +212,7 @@ There are regular holes in the lots because there are definitely certain issues,
 to find. Oh yeah. The Blade Runner issue. That Blade Runner issue is is expensive if you can find it.
 
 [00:08:46] Kayte Sabicer:  
-Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just [unclear: found a box of those magazines that you were just talking about / found a box of those magazines that you were just talking about, and I was like, oh my God, I’m going to]. Like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"
+Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just found a box of those magazines that you were just talking about. Like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"
 
 [00:09:01] Adam:  
 Actually, as an aside, Freddie's over at my storage space. I'll have to find it. I have when I completed my collection, I ended up with a bunch of doubles because I had to buy some lots. I'll bring in my doubles later on this week, so you guys can sift through them and have them because I think I have about 30 30 issues that are doubled up.
@@ -407,7 +407,7 @@ So I'm working on a. I don't know if we're revealing the title just yet, so I wo
 Yeah. Some of these people, you have long, great relationships with, some are new friends of yours. Is it just as easy to jump into a conversation? Do you prompt them? Like, how do you get them? To jive in that moment.
 
 [00:17:58] Adam:  
-So, interviewing people is something I've done a lot of. I did it on the talking room. I do it here at City Arts and Lectures, and in San Francisco at the Commonwealth Club. And it's never easy for me. I always find interviewing to be stressful because I want to have another question right away. And as people are talking, I'm coming up with other questions. [unclear: So I’m furiously writing while trying to listen / So I’m furiously writing them and I’m like, okay, I’m going to do this, I’m going to do this, I’m going, while trying to listen] while trying to think of the next question. Because my terror is they'll finish and I'll go, huh, cool.
+So, interviewing people is something I've done a lot of. I did it on the talking room. I do it here at City Arts and Lectures, and in San Francisco at the Commonwealth Club. And it's never easy for me. I always find interviewing to be stressful because I want to have another question right away. And as people are talking, I'm coming up with other questions. So I’m furiously writing while trying to listen while trying to think of the next question. Because my terror is they'll finish and I'll go, huh, cool.
 
 [00:18:30] Norm:  
 And that three seconds will feel like an eternity,
