@@ -121,9 +121,6 @@ glowing fingers and everything.
 [00:02:31] Adam:  
 And it's just Baker's Twitter account is phenomenal.
 
-[00:02:33] Will:  
-I have to follow him.
-
 [00:02:33] Adam:  
 I am retweeting him all the time.
 
