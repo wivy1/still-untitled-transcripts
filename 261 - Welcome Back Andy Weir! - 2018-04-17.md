@@ -232,9 +232,6 @@ yeah. I mean, the expanse is great, but they're science fiction, in my opinion. 
 [00:07:44] Unknown speaker (Adam or Andy):  
 Are you talking about Ready Player One?
 
-[00:07:45] Norm:  
-Ready Player One.
-
 [00:07:46] Andy:  
 Well, okay, fair. That's very fair. That's very fair. I don't like dystopia, but I love Ready Player One.
 
