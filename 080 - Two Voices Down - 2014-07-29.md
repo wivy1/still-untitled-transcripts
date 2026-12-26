@@ -62,13 +62,13 @@ It turned out so Steve Kim, who did the Pixel guys for our for the initial relau
 We had stickers.
 
 [00:01:19] Will:  
-And we never used them because we were like, ah, it's a little infringey. But then we were like, it's a Comic Con party. We're never going to sell the shirts. Sorry, guys. So we uh yeah, we made the we made a T-shirt.
+And we never used them because we were like, ah, it's a little infringey. But then we were like, it's a Comic Con party. We're never going to sell the shirts. Sorry, guys. So we uh yeah, we made a T-shirt.
 
 [00:01:33] Adam:  
 So awesome! I forgot to grab one, so I have to make sure I get one.
 
 [00:01:33] Will:  
-We will if we don't have enough, we may do a small small run.
+We will if we don't have enough, we may do a small run.
 
 [00:01:33] Norm:  
 [unclear: Try to run].

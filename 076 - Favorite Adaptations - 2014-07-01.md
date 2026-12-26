@@ -170,7 +170,7 @@ There is an internet, Adam.
 Well, I mean, but it's the whole names are important things. I can't remember that's a quote from a movie. Names are powerful things. It's like Dune or something, right?
 
 [00:03:25] Adam:  
-It's what one of the protesters yells at Noam Chomsky in the movie, The Manufacturing Manufacturing Consent, which
+It's what one of the protesters yells at Noam Chomsky in the movie, The Manufacturing Consent, which
 
 [00:03:34] Will:  
 [unclear: I don't think]
