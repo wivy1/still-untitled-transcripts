@@ -410,7 +410,7 @@ We talked about the little jokes that they put on copy that they expect no one t
 Yeah.
 
 [00:09:13] Will:  
-They wrote journal pages for the character in the game, and they're all there. And then we also got to see a little bit about how behind the scenes stuff, like how the in a video game, not everything has a back, right? Because lots of you are not going to interact with. And we pulled all that stuff off, and we're able to look at that and show how that stuff works. And it gives you both a real appreciation for the amount of love and effort that goes into making that game,
+They wrote journal pages for the character in the game, and they're all there. And then we also got to see a little bit about how behind the scenes stuff, like how the in a video game, not everything has a back, right? Because lots of you are not going to be able to interact with. And we pulled all that stuff off, and we're able to look at that and show how that stuff works. And it gives you both a real appreciation for the amount of love and effort that goes into making that game,
 
 [00:09:34] Adam:  
 yeah.

@@ -269,7 +269,7 @@ and there's some tangible aspect to those characters.
 It really does, and I wanted what I want to do with Totoro is over various cons, I would like to deepen the experience of the costuming. So I think I want to add a sound system, so I can make Totoro sounds that have a real rumbling bass. Actually, Jeremy's coming by today to talk to me about this. I want some smaller Totoros behind me, like following me.
 
 [00:07:58] Will:  
-I mean, that should be easy,
+I mean, that should be easy to do.
 
 [00:07:59] Adam:  
 right? I want to put in some other functionality that I won't talk about just yet because it’ll be a surprise. But like the idea is just continuing to, again, sometimes you dress up because you want an experience for yourself of what it's like to be a superhero, and I totally get that. And the Miyazaki characters is kind of like it's more like I'm dressing up to give other people the experience of what it's like to look up and there's Totoro

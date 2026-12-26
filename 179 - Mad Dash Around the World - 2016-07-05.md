@@ -221,7 +221,7 @@ When you say something like ILM there are many different departments. There is W
 right?
 
 [00:05:01] Norm:  
-There is a lot of special the computer effects. But the place that we wanted to see was Weta Workshop, which is the all the fabricators who build the sets, the costumes,
+There is a lot of special the computer effects. But the place that we wanted to see was Weta Workshop, which is the all the fabricators who built the sets and the costumes,
 
 [00:05:11] Will:  
 armor for Lord of the Rings,
@@ -242,7 +242,7 @@ Let him hang out.
 That's amazing.
 
 [00:06:11] Norm:  
-Yeah. Like you know, a lot of you hear about a lot of these effects shops, whether it's for digital or practical, where there's not a lot of permanent people there. It's a lot of freelancing, contracted workers, where because they go from project to project. That's where the money is.
+Yeah. Like you know, a lot of you hear about a lot of these effects shops, whether it's for digital or practical, where there's not a lot of permanent people there. There's a lot of freelance and contracted workers, where because they go from project to project. That's where the money is.
 
 [00:06:22] Adam:  
 Yes.
