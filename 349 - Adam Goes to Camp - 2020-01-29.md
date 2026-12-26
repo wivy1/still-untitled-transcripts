@@ -875,13 +875,13 @@ The range you're aiming for is like a 5% chunk of the overall semicircle. Oh
 wow, that's awesome.
 
 [00:25:33] Will:  
-It's a it is like I so I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
+It is like so I got to play with a bunch of journalists and pedants and writers. A pedant, and it was delightful.
 
 [00:25:41] Norm:  
 Best People play games with
 
 [00:25:43] Will:  
-well to play the to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
+well to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
 
 [00:25:55] Norm:  
 Well, the same way that Codenames works.

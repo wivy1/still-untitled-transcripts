@@ -260,7 +260,7 @@ Wow, really?
 Yeah,
 
 [00:06:16] Norm:  
-and it's and people are in their own groups, and so everyone has their own little stories, and we're getting glimpses of each of them every time we're in a different room, a different part of the shop. It's like we're popping into, you know, a Harry Potter movie.
+and people are in their own groups, and so everyone has their own little stories, and we're getting glimpses of each of them every time we're in a different room, a different part of the shop. It's like we're popping into, you know, a Harry Potter movie.
 
 [00:06:28] Will:  
 Do they have like a family? One of the things I loved when we talked to David Chang years ago is I learned about the family dinner at restaurants where they sit down at the end of service and they talk about what went right and what did. I wonder do they have a family dinner kind of equivalent there?

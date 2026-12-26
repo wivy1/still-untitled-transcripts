@@ -1079,7 +1079,7 @@ Yeah. No, I agree. And so for like, I've quoted letters to a young poet by Rilke
 Oh.
 
 [00:35:50] Adam:  
-so he goes over his translations after they've been done and. I think I don't know whether he what the full process is, but I know that the translation gets is okay.
+so he goes over his translations after they've been done and. I think I don't know whether he what the full process is, but I know that the translation gets his okay.
 
 [00:36:00] Will:  
 Oh, that's fascinating.
@@ -1091,7 +1091,7 @@ And I, yeah,
 huh?
 
 [00:36:03] Adam:  
-I it it's very plausible that just off the top of my head that Chabon and Murakami are my two favorite writers of all time.
+It's very plausible that just off the top of my head that Chabon and Murakami are my two favorite writers of all time.
 
 [00:36:12] Will:  
 The Chabon is definitely my one of my favorites.
