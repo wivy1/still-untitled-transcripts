@@ -275,7 +275,7 @@ Should that part light up?
 No. Weird. Hard to believe that a. I mean, I can do it on double A's. Here it is.
 
 [00:05:59] Norm:  
-[unclear: There's another / There's a little / There's no] power here.
+There’s another power here.
 
 [00:06:01] Will:  
 Oh.

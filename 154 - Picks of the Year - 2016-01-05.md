@@ -890,7 +890,7 @@ Really,
 yeah.
 
 [00:25:36] Will:  
-Well, that makes a lot of sense. [unclear: That movie would have worked / I mean, that movie wouldn’t have worked if it’s great]
+Well, that makes a lot of sense. I mean, that movie wouldn’t have worked
 
 [00:25:38] Adam:  
 if I remember correctly. That's his editor going. Here's what we should do. Everything of this that you shot is prologue, and then we cut to that the Irish band screaming while he's doing exercises in prison, and it's just so great.

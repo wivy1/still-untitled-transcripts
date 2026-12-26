@@ -548,7 +548,7 @@ Yeah.
 Right.
 
 [00:13:12] Will:  
-Oh, too many. [unclear: What was too many secrets / yeah, what is, um, Cosmodrome]?
+Oh, too many. What is it? Too many secrets.
 
 [00:13:15] Adam:  
 But what's the

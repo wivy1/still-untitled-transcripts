@@ -494,7 +494,7 @@ I haven't seen it, but hold on, let me guess.
 You seen the film?
 
 [00:12:43] Will:  
-[unclear: You seen the film? / I’ve seen the film?]
+I’ve seen the film.
 
 [00:12:46] Adam:  
 Okay, so then I'd love, and you, I'd love to.
@@ -1187,7 +1187,7 @@ Anyway, yes, the Science March is happening on Saturday. That's very exciting. W
 is so cool.
 
 [00:29:18] Adam:  
-[unclear: Steve Wozniak / I’m going to be back / …] this weekend,
+Steve Wozniak this weekend,
 
 [00:29:20] Will:  
 this is so cool. What you're doing?

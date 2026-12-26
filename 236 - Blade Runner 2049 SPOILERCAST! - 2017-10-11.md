@@ -800,7 +800,7 @@ right?
 Like if you look at the structure of the first movie, not a lot happens, and if you break down, and we're in spoiler territory now, what Ryan Gosling does, what K does in this film, it's he's following a logical progression of events based on his job, but there's no Big meeting the girl,
 
 [00:23:49] Will:  
-[unclear: falling in love / Well, it’s a noir].
+falling in love.
 
 [00:23:50] Norm:  
 Like, yeah, it's no, it's noir.
