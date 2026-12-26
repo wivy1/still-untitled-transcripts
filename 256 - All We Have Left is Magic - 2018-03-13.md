@@ -752,7 +752,7 @@ There was some slow. Oh, sorry, first season. There was
 The second season was so long. It felt like two.
 
 [00:20:55] Adam:  
-But you know, anything that exposes the world to Evan Rachel Wood and her incredible acting, I'm. We've been fans of hers since she was a genius on Once and Again. She's in, just an unbelievable talent, and actually, the entire cast of that James Marsden and
+But you know, anything that exposes the world to Evan Rachel Wood and her incredible acting, I'm. We've been fans of hers since she was a genius on Once and Again. She's just an unbelievable talent, and actually, the entire cast of that James Marsden and
 
 [00:21:15] Will:  
 Thandie Newton,
@@ -767,7 +767,7 @@ Yeah,
 she's my favorite character on that show.
 
 [00:21:21] Will:  
-I have no like the performances are incredible. Yeah, like the show just made me feel really, really bad about humanity in general.
+I have no like the performances were incredible. Yeah, like the show just made me feel really, really bad about humanity in general.
 
 [00:21:21] Adam:  
 Oh, completely, that’s.

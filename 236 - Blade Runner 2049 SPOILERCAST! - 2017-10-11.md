@@ -239,7 +239,7 @@ a little twisted, right? Yes, exactly right.
 They put Canadian bacon instead of normal bacon on their breakfast sandwiches.
 
 [00:05:40] Norm:  
-I would say that New Yorkers are unabashed, like the New Yorker attendees are unabashed about asking for selfies with people in costume.
+I will say that New Yorkers are unabashed, like the New Yorker attendees are unabashed about asking for selfies with people in costume.
 
 [00:05:40] Adam:  
 Yeah,

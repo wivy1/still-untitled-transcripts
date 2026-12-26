@@ -179,13 +179,13 @@ Focos, F O C O S. That thing is incredible. So you can take the depth pictures f
 And eight plus. Yep.
 
 [00:12:17] Will:  
-And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it's it is fascinating. Like I have it. Focos, F O C O S.
+And eight plus, yeah, and you can rotate them so you can see the slices that the depth camera gives the picture, and it's it is fascinating. Like I haven't. Focos, F O C O S.
 
 [00:12:34] Norm:  
 Focos.
 
 [00:12:34] Will:  
-Spell it. Yeah. It's a couple of bucks, I think. Maybe it has microtransactions. So what else is going on? Let's see. I watched. We talked about Thor last week, I guess.
+Is how you spell it. Yeah. It's a couple of bucks, I think. Maybe it has microtransactions. So what else is going on? Let's see. I watched. We talked about Thor last week, I guess.
 
 [00:12:48] Adam:  
 Yeah.
