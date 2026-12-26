@@ -164,7 +164,7 @@ And you've seen new things every time.
 Absolutely. I even got to sit down with Terry Gilliam at DragonCon about three years ago and talk a lot about Brazil and about the making of and other movies that he liked. And -
 
 [00:04:36] Will:  
-So, so the - like I think the only version of Brazil I've ever seen was that one that came out on the Criterion discs. That was the Terry Gilliam Ultimate Cut, whatever. Which is -
+So the - like I think the only version of Brazil I've ever seen was that one that came out on the Criterion discs. That was the Terry Gilliam Ultimate Cut, whatever. Which is -
 
 [00:04:44] Adam:  
 Yes.

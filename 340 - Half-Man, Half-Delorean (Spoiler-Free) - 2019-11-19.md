@@ -902,7 +902,7 @@ I really appreciate that you know that.
 Yeah.
 
 [00:26:09] Norm:  
-Points for Will, so there's a lot of backlash. All every episode Simpson, I think Disney has come out to say that starting next year they're going to reformat the Simpsons, the four by three, and not 16 by nine, because right now it's as it is broadcast on cable, which is scaled up to HD, but you get lose the top and the bottom, and you lose many jokes. Oh,
+Points for Will, so there's a lot of backlash. All every episode Simpson, I think Disney has come out to say that starting next year they're going to reformat the Simpsons, the four by three, and not 16 by nine, because right now it's as it is broadcast on cable, which is scaled up to HD, but you lose the top and the bottom, and you lose many jokes. Oh,
 
 [00:26:26] Will:  
 the famous example is the

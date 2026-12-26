@@ -155,7 +155,7 @@ and then somebody else is operating the other arm from presumably behind.
 Sometimes or sometimes it's just like a Bear in the Big Blue House. It's on a pivot to the other hand, so it looks natural.
 
 [00:02:35] Will:  
-It's in it's incredible how much humanity came out in a character
+It's incredible how much humanity came out in a character
 
 [00:02:42] Adam:  
 with such a technically challenged puppeteering job, especially for decades.

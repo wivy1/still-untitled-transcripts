@@ -623,7 +623,7 @@ Casey Affleck.
 Yeah.
 
 [00:23:13] Adam:  
-Casey Affleck. Casey Affleck is, I lost my train of thought. Casey Affleck is fantastic. I, he's really, really, really good, and you know he played goofballs for a long time. But he's got real chops.
+Casey Affleck. Casey Affleck is, I lost my train of thought. Casey Affleck is fantastic. He's really, really, really good, and you know he played goofballs for a long time. But he's got real chops.
 
 [00:23:23] Will:  
 He directs too, doesn't he? Or no, he's just an actor. He's just an actor. I'm looking now. Sorry.

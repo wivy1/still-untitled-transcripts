@@ -131,7 +131,7 @@ Within the fifteen twenty feet you're going between camera one, two, and three, 
 Yeah, no, it's its own thing. I mean, like. Yeah. When I try to describe it to people, I go, it's a cross between interactive and a talk show and a stand up comedy show. Like it's just it's not a thing that exists. It's just this thing that's pandemic created, which of course is you know Adam what you what you've dealt with your whole career, which is like facing a series of obstacles and then being like, how do we do this in a way. That not only makes it as good as it would be, but maybe even better.
 
 [00:09:22] Adam:  
-Well, I'm curious because it changes all things about timing, doesn't it? You don't get an immediate feedback; it's delayed by a half second. So, you're are you? I would, I mean, I'm not a standup comedian, but I imagine that when you get certain kinds of feedback, you can surf on that like a wave. But the delay, that's not there. So, does it change your whole kind of procedure? Yeah.
+Well, I'm curious because it changes all things about timing, doesn't it? You don't get an immediate feedback; it's delayed by a half second. So, are you? I would, I mean, I'm not a standup comedian, but I imagine that when you get certain kinds of feedback, you can surf on that like a wave. But the delay, that's not there. So, does it change your whole kind of procedure? Yeah.
 
 [00:09:45] Mike Birbiglia:  
 So, the surfing of it all is not there, or it is delayed. It is delayed. I, surfing is not a great analogy for me because I'm terrible at surfing.

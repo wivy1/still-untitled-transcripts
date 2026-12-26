@@ -383,7 +383,7 @@ Oh, wow.
 and they're pissed about it, and it's on camera. So that was actually you never quite get the inside baseball. Wow. So I was grateful for that. It was they're very enjoyable candy like episodes.
 
 [00:08:28] Norm:  
-Yeah, and I think for a lot of the making of stuff we do a lot of coverage of behind the scenes stuff, and a lot of times it's in promotion of the thing that's still out there, or people still have working relationships. And they there is to some degree a sugarcoating.
+Yeah, and I think for a lot of the making of stuff we do a lot of coverage of behind the scenes stuff, and a lot of times it's in promotion of the thing that's still out there, or people still have working relationships. And there is to some degree a sugarcoating.
 
 [00:08:41] Will:  
 There's a publicist in the room.

@@ -335,7 +335,7 @@ Those movies. That's the conversation.
 Absolutely, absolutely. I mean, I know a lot of filmmakers too who aren't very impressed with Tarantino, and I understand some of their complaints. Sometimes to a filmmaker who really, really understands the history of all the films that Tarantino is pulling from, sometimes it feels like he's literally just grabbing screenshots from all his favorite movies and assembling them. But as a viewer sitting through it, I'm totally transported.
 
 [00:09:46] Norm:  
-So when you watch Django, when I watch it, was very close to Inglourious Basterds. I felt like he was using a lot of the same. Like he kind of mastered his craft in Inglourious Basterds and kind of just refining it now. Yeah. They're different movies -
+So when you watch Django, when I watch it, was very close to Inglourious Basterds. I felt like he was using a lot of the same. Like he kind of mastered his craft in Inglourious Basterds and kind of just refining it now with Django. Yeah. They're different movies -
 
 [00:10:00] Adam:  
 Totally.
