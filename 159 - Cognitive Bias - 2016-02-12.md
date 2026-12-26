@@ -394,7 +394,7 @@ Episode URL: https://www.youtube.com/watch?v=psbNIyxgRQQ
 
 [00:14:30] Will: It's.
 
-[00:14:31] Norm: But going back to why people believe these things, and it's their need to believe in the conspiracy theory and need to believe in only the things they see, is because you can't comprehend the bigger world and the bigger context is kind of scary. All all these things that you can't see, right? And so, [unclear: what’s on the phone / there was a phone] You have a poster I think in the cave about. I think it's about argumentation.
+[00:14:31] Norm: But going back to why people believe these things, and it's their need to believe in the conspiracy theory and need to believe in only the things they see, is because you can't comprehend the bigger world and the bigger context is kind of scary. All all these things that you can't see, right? And so, there was a phone, um, you have a poster I think in the cave about. I think it's about argumentation.
 
 [00:14:57] Adam: I have all the cognitive biases,
 

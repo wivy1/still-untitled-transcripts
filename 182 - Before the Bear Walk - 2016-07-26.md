@@ -250,7 +250,7 @@ Episode URL: https://www.youtube.com/watch?v=Hql4LDNPwUc
 
 [00:14:48] Adam: Right.
 
-[00:14:48] Norm: There's [unclear: no cat / no maquette]. There's no consideration about the weight and the geometry and how it could actually fit in the real world, but So it's a real challenge for model makers.
+[00:14:48] Norm: There's no maquette. There's no consideration about the weight and the geometry and how it could actually fit in the real world, but So it's a real challenge for model makers.
 
 [00:14:56] Adam: Yes.
 

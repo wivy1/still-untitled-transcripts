@@ -316,7 +316,7 @@ Episode URL: https://www.youtube.com/watch?v=nwE8f6ZSXlM
 
 [00:21:26] Adam: Or just someone's showing them the chords, and when they learn them, and then they look and they realize, oh, this is a C D B, right? They're just they're extrapolating from their practical experience. You want to learn to play the guitar. I grew up where I just remember dropping out of piano lessons because it was just all instruction and no songs.
 
-[00:21:44] Will: Yeah, up down.
+[00:21:44] Will: Yeah, up down, up down, up down.
 
 [00:21:46] Adam: And I don't think that that's a proper way to learn. You have to you if you learn a song within a week, you playing a song, and that's a thing. It's an object. It's something that you now have.
 

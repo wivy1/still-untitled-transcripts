@@ -150,7 +150,7 @@ Episode URL: https://www.youtube.com/watch?v=H-JRANrWelM
 
 [00:05:39] Norm: Well, they got two. At least two survived.
 
-[00:05:41] Adam: This is right. It's a hobby with like a [unclear: forty percent / 4%] mortality rate.
+[00:05:41] Adam: This is right. It's a hobby with like a 4% mortality rate.
 
 [00:05:44] Will: Right. I saw a jetpack video of a guy flying inside a mall the other day. Like it looked like he was in a multi-tier mall with a he was in the downward flying the old school kind yeah type of thing and that was terrifying. This sounds much much worse.
 

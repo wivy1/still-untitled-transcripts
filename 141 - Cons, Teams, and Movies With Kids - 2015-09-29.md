@@ -462,9 +462,9 @@ Episode URL: https://www.youtube.com/watch?v=rI-jpUn4_a4
 
 [00:22:47] Adam: are they really
 
-[00:22:47] Norm: yes I believe is
+[00:22:47] Norm: yes I believe
 
-[00:22:49] Will: it a live action redo or what
+[00:22:49] Will: is it a live action redo or what
 
 [00:22:50] Norm: Charlie from Pacific Rim
 

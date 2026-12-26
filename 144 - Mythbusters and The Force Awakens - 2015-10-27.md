@@ -464,7 +464,7 @@ Episode URL: https://www.youtube.com/watch?v=kiCNb2XCOCI
 
 [00:22:51] Will: I saw that on Twitter.
 
-[00:22:52] Norm: More there's a lot said in the trailer and [unclear: not shown / a lot shown] visually, but I think said thematically more about what it didn't show. With what it didn't show, and what it didn't show was one Luke. Although you do see what everyone assumes is Luke's hands on
+[00:22:52] Norm: More there's a lot said in the trailer and not shown visually, but I think said thematically more about what it didn't show. With what it didn't show, and what it didn't show was one Luke. Although you do see what everyone assumes is Luke's hands on
 
 [00:23:08] Adam: R two D
 
