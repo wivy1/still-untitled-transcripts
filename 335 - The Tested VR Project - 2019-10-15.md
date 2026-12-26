@@ -394,7 +394,7 @@ from a pipeline perspective,
 [00:30:06] Unknown speaker:  
 yeah, from a creative, from a creators'
 
-[00:30:08] Unknown speaker (Adam or Norm):  
+[00:30:08] Adam:  
 perspective, I'm not sure how much would be added.
 
 [00:30:11] Joey Fameli:  

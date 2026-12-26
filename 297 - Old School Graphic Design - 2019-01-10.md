@@ -235,8 +235,11 @@ yeah. But so when you got an annual report in its raw form from your client, it 
 [00:07:12] Norm:  
 Literally a job that you drag. The corner of a box and drag on a computer today,
 
-[00:07:17] Unknown speaker (Will or Adam):  
-right? Or you just press down on the font size [unclear: and drag / and it fits] Oh
+[00:07:17] Will:  
+right? Or you just press down on the font size
+
+[00:07:20] Unknown speaker (Will or Adam):  
+[unclear: and drag / and it fits] Oh
 
 [00:07:20] Adam:  
 no no no! So I had to. So what you did was you counted up at least you counted up the specific number of characters and spaces.
@@ -736,7 +739,7 @@ Oh, wow.
 [00:24:31] Will:  
 and when the money for the security guy for that set of $500,000 earrings ran out, that shoot was over, and they had to do the rest of that.
 
-[00:25:00] Unknown speaker (Adam or Norm):  
+[00:25:00] Adam:  
 Those were in two scenes; they had to shoot those two scenes back to back.
 
 [00:25:00] Will:  
