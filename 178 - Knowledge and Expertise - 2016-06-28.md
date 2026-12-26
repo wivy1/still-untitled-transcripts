@@ -53,7 +53,7 @@ I totally agree with you.
 I think you're expecting too much of their brain capacity.
 
 [00:01:38] Norm:  
-It sounds like that's a philosophy that you could apply not only to internet commenting but to conversation in general.
+It sounds like that's a philosophy that you can apply not only to internet commenting but to conversation in general.
 
 [00:01:44] Adam:  
 Yes, one could one could absolutely. Some people have a way with words, and some people don't.
@@ -65,7 +65,7 @@ Hey Adam, I noticed, and we had this in last week's episode. You have some. Eyes
 I do.
 
 [00:02:00] Norm:  
-I know that you are using them in a future project, but I also notice you got these eyes from Shenzhen,
+I know that you are using them in the future project, but I also notice you got these eyes from Shenzhen,
 
 [00:02:07] Adam:  
 yes,

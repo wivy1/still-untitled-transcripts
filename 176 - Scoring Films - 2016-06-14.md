@@ -29,7 +29,7 @@ I think Thing Two picked this up for me at Comic Con last year.
 Oh, oh, so a lightly licensed shirt,
 
 [00:01:32] Adam:  
-lightly, yeah, exactly. And I actually I'm not wearing it because of the logo. I'm wearing it because it's a nice shirt. I like it.
+lightly, yeah, exactly. And actually, I'm not wearing it because of the logo. I'm wearing it because it's a nice shirt. I like it.
 
 [00:01:39] Norm:  
 I favor nice shirts all the time now. Over it doesn't matter what's on it.

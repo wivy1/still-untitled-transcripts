@@ -266,7 +266,7 @@ It's the thing that we've kind of lost in large portions of America as like shop
 Yeah, and it's difficult because, like Norm is saying, here the work is very catch as catch can. ILM shut down its model shop, and while there are a couple of other model shops up in Marin that have tried to keep the work going and are doing pretty well, it's still there are sometimes downtimes of like 10 months for a big shop, and you just got to send everybody home. So Richard busts his ass to keep work coming into Weta, and I mean I can't. I've never seen anyone. I think that I'm busy, until I'm standing next to Richard, and then I'm like, I've never been busy compared to this gentleman.
 
 [00:07:33] Will:  
-Well, there's a there's busy for you, and there's busy for a team of people you employ,
+Well, there's busy for you, and then there's busy for a team of people you employ,
 
 [00:07:33] Adam:  
 right?
