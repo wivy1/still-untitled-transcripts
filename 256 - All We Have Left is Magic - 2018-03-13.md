@@ -428,13 +428,13 @@ he doesn't like the. He wants magic to be something. More essential and more pur
 Penn and Teller hate love magic, but hate magicians. I think
 
 [00:11:56] Adam:  
-so. There's there is a little in the same way that Penn and Teller were a left turn for magic, and they really push magic in a new direction. I think I Derek is the same kind of amazing A new direction. In and of itself, is a 70 minute show with six magic tricks in it.
+so. There's there is a little in the same way that Penn and Teller were a left turn for magic, and they really pushed magic in a new direction. I think I Derek is the same kind of amazing A new direction. In and of itself, is a 70 minute show with six magic tricks in it.
 
 [00:12:15] Will:  
 Wow!
 
 [00:12:17] Adam:  
-And every one of them is the likes of which you haven't seen.
+And every one of them is the likes of what you haven't seen.
 
 [00:12:20] Will:  
 You’re

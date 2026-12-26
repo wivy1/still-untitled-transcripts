@@ -812,7 +812,7 @@ and that Yoda was a puppet was completely. I'm getting chills.
 Yeah.
 
 [00:28:19] Adam:  
-That Yoda was a puppet was totally clear to me and come perfectly right.
+That Yoda was a puppet was totally clear to me and perfectly right.
 
 [00:28:24] Will:  
 Oh yeah.

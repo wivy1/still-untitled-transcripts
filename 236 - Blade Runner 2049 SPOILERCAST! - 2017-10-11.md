@@ -2339,16 +2339,16 @@ Okay, like I don't know anybody who's making consistently better movies.
 Not right now.
 
 [01:09:59] Will:  
-Yeah.
+At this point. Yeah.
 
 [01:10:05] Norm:  
 it's how we felt about Christopher Nolan 10 years ago.
 
 [01:10:09] Adam:  
-Hey, I
+Hey,
 
 [01:10:09] Will:  
-like Interstellar.
+I like Interstellar.
 
 [01:10:10] Adam:  
 Norm, how about this? How about this fact that that was the most expensive movie Ryan Gosling's been in? That was the biggest budget film he’s been in.
