@@ -257,7 +257,7 @@ No, it's totally like that. So we talk about you know that every crew is differe
 Cool.
 
 [00:12:50] Norm:  
-I mean, you going on this these tours and seeing how these shows get put on. It makes me want to go behind the scenes on more of the shows that visit San Francisco, and we've done it the one time with The Lion King.
+I mean, you going on these tours and seeing how these shows get put on. It makes me want to go behind the scenes on more of the shows that visit San Francisco, and we've done it the one time with The Lion King.
 
 [00:13:05] Adam:  
 Yeah,

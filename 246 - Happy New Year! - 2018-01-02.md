@@ -947,7 +947,7 @@ I'll tell you this: I got a new TV over this past month,
 4K,
 
 [00:23:07] Norm:  
-4K HDR, which means like movie experiences. I'm just like massage. Give me the what? Give me the best you got. Massage my eyeballs. I don't care if the movie's good. Just give give me the visuals.
+4K HDR, which means like movie experiences. I'm just like massage. Give me the what? Give me the best you got. Massage my eyeballs. I don't care if the movie's good. Just give me the visuals.
 
 [00:23:21] Adam:  
 Wow, do you have to down crank its resolution to watch older movies? Because I find

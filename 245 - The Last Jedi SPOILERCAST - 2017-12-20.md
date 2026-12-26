@@ -491,7 +491,7 @@ So I saw it in the real IMAX in 3D.
 Yeah,
 
 [00:19:07] Will:  
-I saw it in at the Drafthouse on 35 mil or their digital version of that.
+I saw it at the Drafthouse on 35 mil or their digital version of that.
 
 [00:19:13] Norm:  
 No, Sony projector.

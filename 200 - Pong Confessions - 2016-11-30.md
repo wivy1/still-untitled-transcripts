@@ -233,7 +233,7 @@ Look, it’s certainly. Go ahead.
 Yeah, I'm wondering. Are you talking about the Tumba Ping-Pong Show? Because it was like this YouTube channel that started going viral, like two years back, where they do all these like crazy tricks with ping-pong, and it's actually some of my Swedish friends who run it. Oh. But they do.
 
 [00:09:06] Adam:  
-I think this is more ping- Pongfinity seems to be a compendium of a lot of these.
+I think this is more... Pongfinity seems to be a compendium of a lot of these.
 
 [00:09:10] Simone:  
 Yeah.
@@ -251,7 +251,7 @@ No, I don't think so.
 I'm not. I'm not mentioning any names, but people I know.
 
 [00:09:33] Adam:  
-Look, when we talk about fake, there's two kinds of fake. There's is it CG, and my answer to that is I think steadfastly no. And the other question is is is it fake because they took 1,000 tries and only showed a successful one. That's not fake.
+Look, when we talk about fake, there's two kinds of fake. There's is it CG, and my answer to that is I think steadfastly no. And the other question is, is it fake because they took 1,000 tries and only showed a successful one. That's not fake.
 
 [00:09:45] Unknown speaker:  
 That's something else.
