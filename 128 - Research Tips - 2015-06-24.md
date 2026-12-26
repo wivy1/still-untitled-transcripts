@@ -500,7 +500,7 @@ I had to snake my bath my tub this morning. Now, using the snake, there's a knac
 Yeah, there is totally a knack.
 
 [00:18:56] Will:  
-It's it's about slow turns and letting the weight of the thing push the the just an inch or two at a time, and then not pushing so far that you go beyond the hair plug into what I like to think of as the poo zone. That was bad.
+It's it's about slow turns and letting the weight of the thing push just an inch or two at a time, and then not pushing so far that you go beyond the hair plug into what I like to think of as the poo zone. That was bad.
 
 [00:19:10] Adam:  
 Yeah.

@@ -854,7 +854,7 @@ Churches ask to do that too, except, and they drive hard, but it's not a require
 That’s true.
 
 [00:23:06] Adam:  
-It's not a requirement to go sit in Sunday service by any means. And there are hundreds of millions of people that get that are that receive huge benefits personally and in their community for doing that, and that is a real positive plus. Okay, I I totally agree with that. When you there are meditators who go seek a Buddhist meditation teacher, and they may find one in a foreign country. Those teachers don't ask for money. They may ask for donations to keep the center going, but they don't ask for money. When you get to a place like Scientology, where it costs to get to the higher levels hundreds of thousands of dollars, then I think it's time to get a little suspicious. And there's no greater money racket than being a church because all your property, all book sales, are tax free.
+It's not a requirement to go sit in Sunday service by any means. And there are hundreds of millions of people that get that are that receive huge benefits personally and in their community for doing that, and that is a real positive plus. Okay, I totally agree with that. When you there are meditators who go seek a Buddhist meditation teacher, and they may find one in a foreign country. Those teachers don't ask for money. They may ask for donations to keep the center going, but they don't ask for money. When you get to a place like Scientology, where it costs to get to the higher levels hundreds of thousands of dollars, then I think it's time to get a little suspicious. And there's no greater money racket than being a church because all your property, all book sales, are tax free.
 
 [00:23:53] Will:  
 Right,
