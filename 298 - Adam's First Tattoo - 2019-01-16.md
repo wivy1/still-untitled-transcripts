@@ -278,7 +278,7 @@ No, that's like '80s
 or the. I mean, if you grew up in the '70s, you would have it in the '80s potentially.
 
 [00:09:20] Adam:  
-You would have you'd have the Adam West Batman logo, Yeah, yeah. and then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
+You'd have the Adam West Batman logo, Yeah, yeah. and then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
 
 [00:09:33] Norm:  
 right? You could get the nipples tattooed on.

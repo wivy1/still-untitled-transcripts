@@ -461,7 +461,7 @@ we've talked about Raiders a ton.
 Yeah, we talked about Raiders. Have we talked much about Brazil? I mean,
 
 [00:14:27] Will:  
-you talked about Brazil a little bit. I've my memories of Brazil are really hazy because I there's like so many versions of that movie available now.
+you talked about Brazil a little bit. My memories of Brazil are really hazy because there's like so many versions of that movie available now.
 
 [00:14:34] Adam:  
 Right.

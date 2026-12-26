@@ -467,7 +467,7 @@ Absolutely ridiculous.
 I want to see the movie with the raccoon. Damn it!
 
 [00:12:27] Adam:  
-But I wasn't gonna. I wasn't gonna back down. I want to see the movie. Yeah. Like so, we got non refundable tickets. I don't care. We're gonna walk to the theater. We're gonna buy the tickets, and we did.
+But I wasn't gonna back down. I want to see the movie. Yeah. Like so, we got non refundable tickets. I don't care. We're gonna walk to the theater. We're gonna buy the tickets, and we did.
 
 [00:12:35] Will:  
 What you're saying is the path you walked to get to this point has been a challenge, fraught with peril.
