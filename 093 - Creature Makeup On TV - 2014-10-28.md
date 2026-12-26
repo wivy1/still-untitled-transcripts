@@ -539,7 +539,7 @@ It was those are astonishing.
 Those are Greg Cannom did those makeups. Yeah, him and his crew, and you know I'm sure he's got. There's a lot of people, but Greg Cannom’s shop did all that stuff.
 
 [00:14:18] Norm:  
-So when you're watching a movie or a TV show, what are the things you look for and say, " Oh, that's a really good job with that makeup," or that that the way they made that skin move.
+So when you're watching a movie or a TV show, what are the things you look for and say, " Oh, that's a really good job with that makeup," or that the way they made that skin move.
 
 [00:14:27] Adam:  
 The first I'm just saying as a layperson on this, I always notice if the hair is bad, and it's really one of those weird like some people spend a lot on the makeup and then not a lot on the hair, and you're like, " What the hell are you guys doing?"
@@ -557,7 +557,7 @@ Depends. Depends. I'm just ballpark, right?
 Spitball.
 
 [00:14:51] Frank:  
-And then you go. And then it's going to cost another $4,000 for hair, and they go, " What? What? But custom wig, like a good custom wig, costs $3,000, $4,000, depending on length and color and all this.
+And then you go. And then it's going to cost another $4,000 for hair, and they go, " What? What? But a custom wig, like a good custom wig, costs $3,000, $4,000, depending on length and color and all this.
 
 [00:15:04] Will:  
 It's not a thing you can do quickly. You just have to put the plug, the hair in, and plugs, right?

@@ -806,7 +806,7 @@ Yeah. Small SUV.
 Did you get in trouble with that? Did you almost tip it over?
 
 [00:19:54] Norm:  
-No. Oh no, that that car you could.
+No. Oh no, that car you could.
 
 [00:19:56] Will:  
 Yeah, that was a that was those were scary.

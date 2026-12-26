@@ -746,7 +746,7 @@ It is, and it's in the end. Have you ever read A Hundred Years of Solitude?
 No,
 
 [00:17:05] Adam:  
-it's totally worth reading. Worth reading is the shittiest encomium I could possibly give. It's an amazing book, but one of the things I love most about it, I've read it twice. Is that when you're done with it? There's so much that happens in the book you don't remember it all. It feels like a memory inside you, like the stories your family has.
+it's totally worth reading. Worth reading is the shittiest encomium I could possibly give. It's an amazing book, but one of the things I love most about it, and I've read it twice, is that when you're done with it, there's so much that happens in the book you don't remember it all. It feels like a memory inside you, like the stories your family has.
 
 [00:17:29] Will:  
 You internalize.
