@@ -1013,7 +1013,7 @@ of those I’ve read. But so first, I have to say that. I had no idea how diffic
 So, in what ways is it more work? Like, what were the surprising parts?
 
 [00:25:30] Will:  
-So the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic [unclear: what the / what, what the] Kickstarter folks described as a classic Kickstarter Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
+So the big thing is that like getting the video right is there is a really specific tone, and I and after we finish the campaign, [unclear: I I’m happy / I I’ll, I’m happy] to come out and talk more about that stuff, so it doesn't look like I'm shilling for my thing. But it's like you have, I made a classic what the Kickstarter folks described as a classic Kickstarter Kickstarter mistake by making the first video about what we need as a company to do the thing that we want to do instead of making it about what the people who are backing the Kickstarter want to get from that Kickstarter.
 
 [00:26:01] Adam:  
 Yeah, yeah,
@@ -1223,7 +1223,7 @@ Adam Savage. Yeah, I just have an eye patch.
 That would be cool. You could rock an eye patch.
 
 [00:30:42] Adam:  
-I could rock an eye patch. I had an eye patch when I was a kid. I think I tweeted this photo years ago. I'll have to find it again. I had [unclear: a a / a, a, a] scratched cornea and I had a patch for a couple of days and I was looking at this patch and I was like, That looks. That doesn't look weird enough. So I cut a big full size eye out of a fashion magazine and I pasted it on my patch.
+I could rock an eye patch. I had an eye patch when I was a kid. I think I tweeted this photo years ago. I'll have to find it again. I had a scratched cornea and I had a patch for a couple of days and I was looking at this patch and I was like, That looks. That doesn't look weird enough. So I cut a big full size eye out of a fashion magazine and I pasted it on my patch.
 
 [00:31:02] Will:  
 Oh my god!
@@ -1232,7 +1232,7 @@ Oh my god!
 That’s terrifying.
 
 [00:31:02] Will:  
-[unclear: You’ve always been you / You, you, You’ve always been you]. Yeah.
+You’ve always been you. Yeah.
 
 [00:31:06] Adam:  
 I was like 16, and my whole family was like, " We can't look at you. "
@@ -1277,7 +1277,7 @@ it was not what I expected. I didn't realize how much of it would be on the insp
 It’s stuff from his house,
 
 [00:32:23] Adam:  
-right? Yeah, the designers that he loves, and then [unclear: the the / the the the] I said this last week, but the LACMA brought pieces out of its permanent collection that augmented and helped deepen the commentary. Just [unclear: a great look / to look / a great. Really cool]. LACMA is an amazing place. I went there twice in two days and was not remotely bored. It's a fantastic museum.
+right? Yeah, the designers that he loves, and then I said this last week, but the LACMA brought pieces out of its permanent collection that augmented and helped deepen the commentary. Just [unclear: a great look / to look / a great. Really cool]. LACMA is an amazing place. I went there twice in two days and was not remotely bored. It's a fantastic museum.
 
 [00:32:44] Will:  
 I've never like gone in there and come out and be like, well, that was a waste of time.
