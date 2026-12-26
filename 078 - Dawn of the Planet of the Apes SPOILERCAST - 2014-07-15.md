@@ -761,7 +761,7 @@ Yes, I think it's a seven, and we both gave it a seven because it's spectacular.
 Yeah,
 
 [00:16:39] Norm:  
-this movie I didn't feel it was tense and suspenseful and beautiful, but it wasn't didn't have the fun.
+this movie I didn't feel it was tense and suspenseful and beautiful, but it didn't have the fun.
 
 [00:16:59] Will:  
 Is it? Is it?
