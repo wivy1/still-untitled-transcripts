@@ -143,7 +143,7 @@ Some of the stuff is going to show up on tested over the next few months.
 Yep.
 
 [00:02:55] Adam:  
-I will say this: I'll give this teaser. The last time we went to Weta, we covered multiple departments at Weta and the particular genius that they bring to each of their projects. This time we did the same thing, but instead of doing it as a series of separate pieces, this time we came with a framework. That's all I'm going to say. We came with a framework under which we could watch the different departments execute their genius.
+I will say this: I'll give this teaser. The last time we went to Weta, we covered multiple departments at Weta and their particular genius that they bring to each of their projects. This time we did the same thing, but instead of doing it as a series of separate pieces, this time we came with a framework. That's all I'm going to say. We came with a framework under which we could watch the different departments execute their genius.
 
 [00:03:21] Norm:  
 Which is not to say we didn't also do what we did last time and cover some of their existing projects.

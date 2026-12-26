@@ -260,7 +260,7 @@ Oh, for your brand to be so strong that consumes other like things? Right. Who's
 Green Lantern.
 
 [00:06:38] Will:  
-Nobody says Green Lantern now. Nobody says Green Lantern.
+Nobody says Green Lantern, Adam. Nobody says Green Lantern.
 
 [00:06:42] Adam:  
 I just like Ryan Reynolds.

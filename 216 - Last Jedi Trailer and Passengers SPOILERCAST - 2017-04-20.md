@@ -533,7 +533,7 @@ and Jon Spaihts also was one of the first writers on Prometheus, and this was a 
 famous, famous yearly compendium of unproduced genius scripts,
 
 [00:13:51] Norm:  
-which now has become a famous. I mean, Little Miss Sunshine came out of this, Social Network came out of it. But this is back in 2006 and 7 when Passengers was on the top of the blacklist. It was a film that Hollywood deemed could not be made because it was too expensive. The script, sometimes as great as the story as it could be, it was too expensive to make.
+which now has become a famous. I mean, Little Miss Sunshine came out of this, Social Network came out of it. But this is back in 2006 and 7 when Passengers was on the top of the blacklist. It was a film that Hollywood deemed could not be made because it was too expensive. The script, sometimes as great of a story as it could be, it was too expensive to make.
 
 [00:13:51] Adam:  
 Right.

@@ -617,7 +617,7 @@ and. Not because the movie's great, but because the design of that airplane - it
 Yeah.
 
 [00:19:33] Norm:  
-You ask them to draw.
+If you ask them to draw.
 
 [00:19:34] Adam:  
 Yeah.

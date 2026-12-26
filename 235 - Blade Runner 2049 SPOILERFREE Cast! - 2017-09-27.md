@@ -521,7 +521,7 @@ have all been disappointed so many times.
 That’s just it, like on paper, everything to me, I was like, well, this all looks like like it looks like they're paying respects to the things that they should be paying respects to. They were going trying to make things look the same at the same time, like forge ahead with like a newer vision of the future. Good actors, everybody seems like top notch. But at the same time, you're always kind of like you can put all the right ingredients together and still burn the cake.
 
 [00:27:29] Adam:  
-Yeah, no, totally. And we've seen it. I mean our friend from Pixar, Angus MacLane, says to said to us, " Your movie wants to be bad. Your job as a, it's trying as hard as to be bad. Your job as a director is to stop that from happening."
+Yeah, no, totally. And we've seen it. I mean our friend from Pixar, Angus MacLane, says to said to us, " Your movie wants to be bad. Your job is, it's trying as hard as to be bad. Your job as a director is to stop that from happening."
 
 [00:27:44] Norm:  
 The two things you said that are going to stick with me going into it because I don't want to hear any more.
