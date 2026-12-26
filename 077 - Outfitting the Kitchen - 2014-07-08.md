@@ -1235,7 +1235,7 @@ I made some tempura fried hot dogs the other night.
 Oh, good. That's
 
 [00:33:46] Adam:  
-I and tempura. Turns out, it no one quite tells you this clearly, but tempura is ludicrously simple. Just
+And tempura, it turns out, no one quite tells you this clearly, but tempura is ludicrously simple. Just
 
 [00:33:46] Norm:  
 is it all on the batter?
