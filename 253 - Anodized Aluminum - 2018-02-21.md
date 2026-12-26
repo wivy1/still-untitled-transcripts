@@ -629,7 +629,7 @@ It delivers the promise of that scene.
 yeah, but what I wanted to point out was that I found a there was a story that that was making the rounds yesterday of Michael B. Jordan going to a sneaker shop in L. A. And going sneaker shopping as
 
 [00:16:49] Norm:  
-New York.
+In New York.
 
 [00:16:49] Adam:  
 What's that?

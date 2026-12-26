@@ -230,13 +230,13 @@ In terms of size,
 yeah, or size or stature.
 
 [00:05:03] Adam:  
-So it's. I think it seats about 4,000, but because of the way structure of this performance they block off some sections that can't see properly. So I think we had 3,600 in the hall.
+So it's. I think it seats about 4,000, but because of the way the structure of this performance they block off some sections that can't see properly. So I think we had 3,600 in the hall.
 
 [00:05:03] Norm:  
 All right.
 
 [00:05:03] Adam:  
-There's a lively hall. You can really hear the audience from the stage. That is incredible.
+It was a lively hall. You can really hear the audience from the stage. That is incredible.
 
 [00:05:22] Norm:  
 And for your emceeing purposes, it was very interactive.

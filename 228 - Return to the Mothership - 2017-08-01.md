@@ -173,7 +173,7 @@ Bill Prady’s party, which is a really fun gathering of a lot of like the frien
 It's most of it's the place where yeah. Besides w00tstock, that's where I catch up with all my favorite people,
 
 [00:03:45] Norm:  
-and it was really funny because you know you have a lot of people you guys say hi to. The tested team, we kind of huddled together and ate our desserts
+and it was really funny because you know you have a lot of people you gotta say hi to. The tested team, we kind of huddled together and ate our desserts
 
 [00:03:45] Adam:  
 Yeah.

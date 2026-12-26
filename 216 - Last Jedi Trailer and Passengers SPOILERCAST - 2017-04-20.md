@@ -320,10 +320,10 @@ That's definitely the last trailer I'm watching.
 I think they succeeded. So there's a lot of debate right now. So it was unveiled at Star Wars Celebration, which we unfortunately were not at this year, Orlando. Bring it back to Anaheim. That makes it much easier for us when it's in Anaheim.
 
 [00:06:39] Will:  
-I’m sure, that's what their primary concern is. Can we get Norm there and Adam?
+I’m sure, that's what their primary concern is. Can we get Norm there?
 
 [00:06:42] Norm:  
-But they unveiled this trailer, two minute trailer. Teaser, you gotta call it a teaser. But unlike the Force Awakens' first teaser, where we saw all the new characters for the first time and the Falcon finally flying after you know decades, and BB-8 and all these new characters, this was just letting you know the story's continuing and a gentle reminder. Here are the breadcrumbs for the main course. Come December,
+And Adam. But they unveiled this trailer, two minute trailer. Teaser, you gotta call it a teaser. But unlike the Force Awakens' first teaser, where we saw all the new characters for the first time and the Falcon finally flying after you know decades, and BB-8 and all these new characters, this was just letting you know the story's continuing and a gentle reminder. Here are the breadcrumbs for the main course. Come December,
 
 [00:07:07] Adam:  
 you know that the trailer opens as you are sure the movie does with the training sequence between Luke and Rey. You don't know what Luke means at the end of the trailer when he says the Jedi must go. Must go, and
