@@ -23,7 +23,7 @@ and I'm Norm.
 There was nothing, no shenanigans during that intro.
 
 [00:00:15] Will:  
-I'm Glad that that the madness has stopped.
+I'm Glad that the madness has stopped.
 
 [00:00:20] Adam:  
 It hasn't stopped. It's paused.
@@ -500,7 +500,7 @@ And I mean, when you are 19 years old, or at least when I was 19 years old. I di
 No,
 
 [00:15:05] Will:  
-I didn't realize both how much more complex I thought everything was than I actually than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
+I didn't realize both how much more complex I thought everything was than I actually than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
 
 [00:15:38] Adam:  
 Yeah,
@@ -698,7 +698,7 @@ But a startup or is it?
 Yeah, effectively. And then I quit that job and I hounded ILM until they hired me and when I finally got up to Industrial Light and Magic, I wanted to make a splash, so I brought in my toolboxes, which were these insanely elaborate doctor's kits, and I that was about two months, and then the doctor's kits started to fail because there's just too many tools in them, so I remade them in aluminum, and I did that in one night, like one crazy night.
 
 [00:23:06] Will:  
-Those one night. Like a good one night is is a wonderful thing.
+Those one night. Like a good one night is a wonderful thing.
 
 [00:23:10] Adam:  
 This is in pre this is pre children, right? So I was up until like three in the morning. I riveted so many rivets in my toolboxes I couldn't write with a pencil the next morning, and I didn't even know about it. I just picked up a pencil and it just didn't work. But then, so the toolboxes that was absolutely getting me. People were talking about it and all the Adam in those toolboxes. And then a really good friend of mine now, Michael Lynch, is one of the great supervisors I've I'll ever have. He's just a wonderful guy. He comes over and he goes you should probably put those up on scissor lifts so they're higher so you can reach them. And I was like, challenge accepted. So Friday night I went home and I built them, and Monday morning I came in with rolling dollies with scissor lifts under my aluminum toolkits. And the thing is, is that ever after, Mike tells the story, and the next morning he came in.

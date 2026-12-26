@@ -68,7 +68,7 @@ Yeah, I have a Southern lawyer name. I'm Verlin William Smith III. So if I was a
 Wow. Nice, Esquire.
 
 [00:00:48] Will:  
-Esquire. That that was always the family joke because my family thought my father was insane when he wanted to name me a third.
+Esquire. That was always the family joke because my family thought my father was insane when he wanted to name me a third.
 
 [00:00:48] Adam:  
 A third.

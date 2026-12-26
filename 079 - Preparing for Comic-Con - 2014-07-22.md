@@ -974,7 +974,7 @@ Yeah, it's not too late to RSVP if you're a member. You can go to Tested. We'll 
 Exactly.
 
 [00:25:38] Will:  
-The venue has a limited size, so that that that space is limited. So get there early if you want to get in before the general admission folk. But yeah, it's gonna be it's a cool party. We have
+The venue has a limited size, so that that space is limited. So get there early if you want to get in before the general admission folk. But yeah, it's gonna be it's a cool party. We have
 
 [00:25:49] Adam:  
 The space is limited. It's gonna be crowded.

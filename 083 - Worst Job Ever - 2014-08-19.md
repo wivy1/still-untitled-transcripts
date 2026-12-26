@@ -176,7 +176,7 @@ Yes, and I didn't. I didn't let the. I didn't switch over the because it's got a
 Oh, of course.
 
 [00:03:16] Adam:  
-And I didn’t do the switch over, and that that fuel pump, which ran dry and failed, cost me $1,600.
+And I didn’t do the switch over, and that fuel pump, which ran dry and failed, cost me $1,600.
 
 [00:03:29] Norm:  
 So when you run out of gas, it sputters, and then you just pressing accelerator does nothing. You pull.
@@ -239,7 +239,7 @@ It's not that much more expensive. It's that's always harder to get in and out o
 I’ve got my secret station that no one goes to.
 
 [00:04:55] Will:  
-Oh, that's good. That that won't last.
+Oh, that's good. That won't last.
 
 [00:04:56] Norm:  
 Are you interested at all in electric cars?
@@ -473,7 +473,7 @@ Well, I just I thought that yeah, I thought that's a great you know we get a lot
 I bet yours is better than mine.
 
 [00:10:30] Adam:  
-But truly terrible jobs is is I mean we've all had to suffer some difficult employment.
+But truly terrible jobs is I mean we've all had to suffer some difficult employment.
 
 [00:10:37] Will:  
 Okay, I'm gonna ask to ask a questionnaire.

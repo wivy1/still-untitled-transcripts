@@ -1100,7 +1100,7 @@ Oh yeah,
 who's incredible at explaining in great detail both the method and the science of what you are doing. So it's not like you have to parse a tremendous amount of like, like I don't know what he means by this. He'll actually tell you. But they're not simple recipes like when his cookbook Ad Hoc at Home, which is supposedly his simple recipes, it's like there’s not a single one of those without 30 ingredients,
 
 [00:30:43] Will:  
-four days of prep. You have to start by going out to the farm and getting the meat fresh from the cow. Crime. Alice Waters' Art of Simple Food or Art of Simple Cooking, I can't remember, is is a it's a classic cookbook. It is the exact opposite of Tom of the Thomas Keller book. It's three, maybe four ingredients per recipe. It's here’s how to poach a piece of salmon and then there’s a lot of it. It's very Berkeley in a lot of ways,
+four days of prep. You have to start by going out to the farm and getting the meat fresh from the cow. Crime. Alice Waters' Art of Simple Food or Art of Simple Cooking, I can't remember, is a it's a classic cookbook. It is the exact opposite of Tom of the Thomas Keller book. It's three, maybe four ingredients per recipe. It's here’s how to poach a piece of salmon and then there’s a lot of it. It's very Berkeley in a lot of ways,
 
 [00:30:43] Adam:  
 yeah.

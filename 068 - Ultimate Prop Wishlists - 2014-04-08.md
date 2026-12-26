@@ -233,7 +233,7 @@ And I, I, I know my right. That's fascinating. I, do you feel like it's also? I'
 And therefore you have to put the dramatic music in, all the special effects in.
 
 [00:05:14] Adam:  
-I wonder if I'll feel like that when I watch that because that that tends to. We've gotten crap before. We have a piece that was in our show for a long time called the warning science content, and we'd say warning science content, and we'd sit down and do what we'd called a fireside chat where Jamie and I were sitting. Oh, did you know that actually there was a molasses flood in Boston in the late 19th century, something like that? And we got crap for it. It was like, why are you saying warning science content? That makes people afraid of science. And we were like, no, that's the whole joke. The whole joke.
+I wonder if I'll feel like that when I watch that because that tends to. We've gotten crap before. We have a piece that was in our show for a long time called the warning science content, and we'd say warning science content, and we'd sit down and do what we'd called a fireside chat where Jamie and I were sitting. Oh, did you know that actually there was a molasses flood in Boston in the late 19th century, something like that? And we got crap for it. It was like, why are you saying warning science content? That makes people afraid of science. And we were like, no, that's the whole joke. The whole joke.
 
 [00:05:42] Will:  
 Yeah, but people don't get those jokes.
