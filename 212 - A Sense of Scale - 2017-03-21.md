@@ -89,7 +89,7 @@ What?
 Jen, go ahead
 
 [00:02:49] Norm:  
-Yeah, so this is something that we've been working on on and off for like the weeks leading up to South by Southwest. Jen Schachter, who was here at the cave, we recorded a podcast with her. She was embedded with us for a week at our office to do a prototyping of this puzzle. So basically, Adam and Andrew Coy charged her with designing this this beautiful art piece, laser cut art piece that she then split into nine pieces and seeded in nine different places in Austin. And we launched the scavenger hunt, I think the Friday or Saturday morning before your talk, Adam, and it culminated that Tuesday. And I saw photos, and it looked like it was a huge success.
+Yeah, so this is something that we've been working on on and off for like the weeks leading up to South by Southwest. Jen Schachter, who was here at the cave, we recorded a podcast with her. She was embedded with us for a week at our office to do a prototyping of this puzzle. So basically, Adam and Andrew Coy charged her with designing this beautiful art piece, laser cut art piece that she then split into nine pieces and seeded in nine different places in Austin. And we launched the scavenger hunt, I think the Friday or Saturday morning before your talk, Adam, and it culminated that Tuesday. And I saw photos, and it looked like it was a huge success.
 
 [00:03:28] Adam:  
 It was a huge success. We got to meet all nine parties that found the puzzle pieces. Many of them had solved the clues for most of the clues, but it was complete success. Starting with Jen and her amazing ability to design, engineer, and construct. She's a triple threat, and the finished piece is magnificent. We'll post that up on Tested along with the video meeting the makers,

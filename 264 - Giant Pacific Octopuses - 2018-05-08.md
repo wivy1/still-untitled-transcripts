@@ -854,7 +854,7 @@ or making it interesting.
 I, um, yeah, maybe I don't know. We'll see in a couple weeks.
 
 [00:20:29] Norm:  
-Yeah, that that is in a couple weeks.
+Yeah, that is in a couple weeks.
 
 [00:20:30] Will:  
 I watched the Lost in Space reboot on

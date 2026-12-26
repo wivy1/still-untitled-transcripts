@@ -290,7 +290,7 @@ And we've been privy to so many different categories of reboots. The Total Recal
 And on the flip side, very successes as well. Star Trek, we always talk about the J.J. Abrams Star Trek, where yes, a reboot, but built into the continuity, so the fans feel like it is a there's a direct story thread tying to the original, even an actor.
 
 [00:10:45] Adam:  
-And Star Wars, I feel like when Abrams did Force Awakens, he's very specifically talking to that level of disappointment, and he's like, I'm gonna take you back to the Star Wars that you loved. I think it's one of the reasons that George didn't like it because he was like, I just I did that, and it's true. He is literally like he's mining that same place for the to take you back to it, and it was exactly right
+And Star Wars, I feel like when Abrams did Force Awakens, he's very specifically talking to that level of disappointment, and he's like, I'm gonna take you back to the Star Wars that you loved. I think it's one of the reasons that George didn't like it because he was like, I just I did that, and it's true. He is literally like he's mining that same place to take you back to it, and it was exactly right
 
 [00:11:11] Norm:  
 as a seed to push it forward.

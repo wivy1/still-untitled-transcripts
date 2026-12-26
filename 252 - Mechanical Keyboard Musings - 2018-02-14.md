@@ -1244,7 +1244,7 @@ You if you ever hear that, right? You like you're waiting for it, and you'll fig
 And I think I would even go one step further and to preface, like going into the show cold is highly recommended. But interestingly, Adam, you were spoiled.
 
 [00:30:31] Adam:  
-I was spoiled. I was reading a metafilter thread about it, and the metafilter thread spoiled. There's a spoiler in the first season. There's a spoiler, and it's a it's fascinating. Okay. And you have a theory. I have a theory. So it got spoiled for me, and the spoiling of that spoiler made me want to watch it.
+I was spoiled. I was reading a metafilter thread about it, and the metafilter thread spoiled. There's a spoiler in the first season. There's a spoiler, and it's fascinating. Okay. And you have a theory. I have a theory. So it got spoiled for me, and the spoiling of that spoiler made me want to watch it.
 
 [00:30:51] Will:  
 So I didn't know that there was a spoiler coming into this conversation today.

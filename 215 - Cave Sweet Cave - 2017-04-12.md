@@ -455,7 +455,7 @@ This is with the Museum of Tolerance, you have to drive by the Museum of Toleran
 Yeah, the freeway, the it's like the oldest freeway in LA, the one between LA and Pasadena, and I love it.
 
 [00:13:17] Will:  
-I, but every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that are, like, I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
+But every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that are, like, I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
 
 [00:13:32] Adam:  
 But so so

@@ -722,7 +722,7 @@ I mean,
 enough buckets here.
 
 [00:23:06] Will:  
-Look, it's. It's. I think it would be an instructive process.
+Look, I think it would be an instructive process.
 
 [00:23:11] Adam:  
 I think you're totally right, but really the trick would maybe to bring
@@ -740,7 +740,7 @@ Oh, I think you need. I think you need guidance. I think we definitely need guid
 What else has been going on?
 
 [00:23:23] Norm:  
-Well, we released two one day builds. I don't know if we talk about want to talk about those.
+Well, we released two one day builds. I don't know if we want to talk about those.
 
 [00:23:27] Adam:  
 I love
@@ -758,7 +758,7 @@ Yes, which I got this past week.
 a Twitter stream of epic proportions of a million different versions of the same thing. I love and not not inspired by my build. Clearly, everyone's building this exactly.
 
 [00:23:40] Norm:  
-Everyone has the problem of in their workbench, in their own workspace, wherever it's at your in your shop or in your garage or at your desk, needing better lighting.
+Everyone has the problem of in their workbench, in their own workspace, wherever it's in your shop or in your garage or at your desk, needing better lighting.
 
 [00:23:49] Will:  
 There's never enough light anywhere.

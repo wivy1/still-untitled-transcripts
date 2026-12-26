@@ -773,10 +773,10 @@ I mean, it's
 amazing.
 
 [00:19:27] Will:  
-It is the, it is probably the first film that I saw that I was like, oh right, you have to see this. It's like that, and Lawrence of Arabia, and those kind of like '60s huge epic cinema scope.
+It is probably the first film that I saw that I was like, oh right, you have to see this. It's like that, and Lawrence of Arabia, and those kind of like '60s huge epic cinema scope.
 
 [00:19:39] Adam:  
-So what do you? There's been. It is the we're now at the 50th anniversary of the release of 2001, and it's a super important movie and really important to remember. A couple of things that I find really shocking: there are no motion control shots in 2001.
+So what do you? There's been. We're now at the 50th anniversary of the release of 2001, and it's a super important movie and really important to remember. A couple of things that I find really shocking: there are no motion control shots in 2001.
 
 [00:19:54] Will:  
 They hadn't invented motion control yet.
