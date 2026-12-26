@@ -74,10 +74,10 @@ So the whole time we were working on that project, you were building a moon city
 Yeah, I was. It was still. I was in the early stages back then, and I was actually working on a different novel that I. Oh. I got about 70,000 words into a completely different novel before I realized one day, " Oh dear, this sucks."
 
 [00:01:47] Norm:  
-That that was the one that you had teased or mentioned when we did the talking room
+That that was the one that you had teased or mentioned when we did the talking room a while ago?
 
 [00:01:50] Andy:  
-probably a while ago. Yeah,
+Probably, yeah,
 
 [00:01:52] Norm:  
 What was percolating in your head?
