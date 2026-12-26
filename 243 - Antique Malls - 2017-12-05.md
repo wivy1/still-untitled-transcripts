@@ -140,7 +140,7 @@ Yeah, it's totally amazing to me. I this is, it feels like I'm witnessing the gr
 I mean, it could be that they want 4K video, and the phones aren't super great at that yet. Maybe I don't know. That's really interesting.
 
 [00:10:10] Norm:  
-Question: Do they are they using flash or no flash?
+Question: Are they using flash or no flash?
 
 [00:10:14] Adam:  
 That depends. Every meet and greet is we're always at the mercy of the venue and what the place they have to take photos. For the most part, it's bright enough, so it's not that they're specifically bringing a flash to the equation.

@@ -1106,13 +1106,13 @@ Yeah, squeeze through every hole and find food.
 Yeah, yeah. So I got to be part of the acclimatization of this octopus and feed it and like wrap around my hand. It was.
 
 [00:26:08] Norm:  
-Well, we set up for you. Like, we got to go behind the doors, right, of the academy, where it's research labs, and we walk in this tank. I think put on like little booties over our feet. It looked like a giant tank. It was maybe the diameter of this table, yeah, almost. And then it came up, and you put your hand there, and it wrapped its arms around you.
+Well, we'll set up for you. Like, we got to go behind the doors, right, of the academy, where it's research labs, and we walk in this tank. I think put on like little booties over our feet. It looked like a giant tank. It was maybe the diameter of this table, yeah, almost. And then it came up, and you put your hand there, and it wrapped its arms around you.
 
 [00:26:27] Adam:  
 It's like, what is this?
 
 [00:26:29] Will:  
-I'm. This is fascinating to me.
+This is fascinating to me.
 
 [00:26:32] Adam:  
 It's mind blowing because there's a real intelligence there. It's looking at you. It's literally doing this, like.

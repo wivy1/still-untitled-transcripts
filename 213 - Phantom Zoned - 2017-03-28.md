@@ -80,13 +80,13 @@ When Steve Carell they drive down to the housing and people are just like buying
 I think you just don't have Middle America reference outside of film.
 
 [00:01:47] Norm:  
-This is exactly what why I'm out here to go around. And then I met a fan at a yeah
+This is exactly why I'm out here to go around. And then I met a fan at a yeah
 
 [00:01:47] Adam:  
 to soak it in
 
 [00:01:47] Norm:  
-to. To meet people,
+To meet people,
 
 [00:01:47] Unknown speaker:  
 Metaphorically.

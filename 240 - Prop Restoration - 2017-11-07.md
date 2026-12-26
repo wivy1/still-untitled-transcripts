@@ -1160,7 +1160,7 @@ Yes. Absolutely,
 yeah. So, yeah, can't wait. There's a weird thing on Netflix. They're doing an after show, so there's actually a lot of
 
 [00:31:33] Adam:  
-yes beyond, and I haven't even I haven't gone near it.
+yes beyond, and I haven't even gone near it yet.
 
 [00:31:33] Tom Spina:  
 Yeah,
@@ -1175,7 +1175,7 @@ I love.
 I can't wait.
 
 [00:31:45] Adam:  
-It feels there's a way in which it feels culturally like I'm getting to watch a movie like The Thing again.
+There's a way in which it feels culturally like I'm getting to watch a movie like The Thing again.
 
 [00:31:52] Tom Spina:  
 Yeah,

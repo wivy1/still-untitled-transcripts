@@ -1043,7 +1043,7 @@ movie.
 I don't know.
 
 [00:27:59] Will:  
-I started reading * Neuromancer*. It is it's astounding. Like the do you want me to spoil the one thing that William Gibson completely missed?
+I started reading * Neuromancer*. It's astounding. Like, do you want me to spoil the one thing that William Gibson completely missed?
 
 [00:27:59] Adam:  
 Yeah,

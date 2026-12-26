@@ -758,7 +758,7 @@ Let's talk spoilers.
 Let's do it.
 
 [00:23:56] Adam:  
-Okay, so we're now waving. If you don't want this movie spoiled, and you really shouldn't let it get spoiled for you should go in cold.
+Okay, so we're now waving. If you don't want this movie spoiled, and you really shouldn't let it get spoiled for you, you should go in cold.
 
 [00:24:02] Norm:  
 It's a spoiler movie. On our other podcast, we have an LED light that we switch on.
@@ -773,7 +773,7 @@ Spoiler lamp?
 Yeah, spoiler lamp.
 
 [00:24:08] Adam:  
-Well, I could make a spoiler lamp.
+Well, I can make a spoiler lamp.
 
 [00:24:08] Will:  
 Yeah, I mean that's like 10 minutes.

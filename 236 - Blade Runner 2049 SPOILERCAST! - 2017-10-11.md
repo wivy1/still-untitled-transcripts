@@ -719,7 +719,7 @@ Miniatures for the
 yeah, but I mean, like the billboards and the yeah,
 
 [00:21:54] Adam:  
-the but a surprising amount of the cityscapes were built by Weta Workshop in actual miniatures.
+But a surprising amount of the cityscapes were built by Weta Workshop in actual miniatures.
 
 [00:21:59] Will:  
 Really?
@@ -737,7 +737,7 @@ And brilliant. Uh, okay.
 Okay.
 
 [00:22:07] Adam:  
-Let's go into some spoiler territory.
+Let's drift into some spoiler territory.
 
 [00:22:09] Norm:  
 All right, so go watch the film.
