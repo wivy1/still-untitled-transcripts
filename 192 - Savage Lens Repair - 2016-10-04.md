@@ -380,7 +380,7 @@ Getting the cadence and the rhythm right is the difference between something tha
 And everyone lives in their own reality distortion field. How you perceive yourself completely different. But I was going to say, even an audience of one can be stressful. And yesterday, you did something without an audience and to huge success. You fixed my camera lens. What?
 
 [00:11:31] Adam:  
-What? Oh, so Norm, Norm got the brand new camera,
+What? Oh, so Norm got a brand new camera,
 
 [00:11:34] Norm:  
 and I was walking into the cave

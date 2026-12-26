@@ -200,7 +200,7 @@ It's end to end. I mean, and it's. I mean, we often talk about makers, kind of g
 right?
 
 [00:03:39] Norm:  
-Right, and the type, and the their workshop is their philosophy, and it's beautiful. A lot of those workspaces.
+Right, and the type, and their workshop is their philosophy, and it's beautiful. A lot of those workspaces.
 
 [00:03:46] Adam:  
 Well, it's a developing philosophy, right? It changes over the years. I am sure the way you organize your space has changed over the years as you've. Gotten to understand yourself better.
@@ -815,7 +815,7 @@ Yeah, being, I mean, being flexible. And I see, I mean, I still see the build pr
 that's a great way to put it.
 
 [00:25:45] Simone:  
-Yeah, because I mean, you are you're building it, and you're learning so much about the project. And I think that's why. I mean, I start building at a very early stage, so I have an idea. I maybe do a sketch, and then I start building, and then you just learn so much about the project that you wouldn't be able to anticipate.
+Yeah, because I mean, you're building it, and you're learning so much about the project. And I think that's why. I mean, I start building at a very early stage, so I have an idea. I maybe do a sketch, and then I start building, and then you just learn so much about the project that you wouldn't be able to anticipate.
 
 [00:26:01] Adam:  
 Right, and that's what I love that type of normalization of because it's not like, well I'm sure you get this question of like, " Wow, Simone, you're doing so great! How did you get to? How did you get here? And of course, the question implies that your life is a linear drive to this moment.

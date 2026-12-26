@@ -89,13 +89,13 @@ Yeah, right. I myself have been taking pictures. I've been i've built every day 
 fourth day,
 
 [00:02:13] Adam:  
-fourth day. I've I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
+fourth day. I want to build something every day, whether it means that if I'm in the middle of nowhere and I grab a coat hanger and my Leatherman and make something, yeah, that's what I do. But I'm going to build something and take a picture of it every single day.
 
 [00:02:27] Norm:  
 There's a psychology to the streak. of continuing to do something, whether it's for fitness or for creating something or making something. Jerry Seinfeld used to do it. He used to have a big calendar on his wall and mark a big X for every day he wrote right a joke. And then if you don't, once you have that hole there, like your brain doesn't want to. No, what bells against it?
 
 [00:02:45] Will:  
-It's yeah. I mean, it's never stopping is an important thing.
+Yeah. I mean, it's never stopping is an important thing.
 
 [00:02:49] Adam:  
 How did you guys ring in the new year?

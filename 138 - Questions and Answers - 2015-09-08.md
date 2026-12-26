@@ -899,7 +899,7 @@ You have to internalize it. Yeah, yeah,
 exactly. I think that will almost.
 
 [00:33:02] Will:  
-I think that's good. Yeah. What did did you like Hugo?
+I think that's good. Yeah. What did you like Hugo?
 
 [00:33:05] Adam:  
 I have not seen Hugo.
