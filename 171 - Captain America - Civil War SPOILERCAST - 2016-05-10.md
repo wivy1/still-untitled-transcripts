@@ -869,7 +869,7 @@ Yeah, the the big fight at the airport is incredible, dude. The little fight, th
 I don't have any spectacular, astonishing powers. They're holding back.
 
 [00:20:00] Norm:  
-Wait, so hold on. We've done a great job not spoiling. Yeah, we good. Okay, so
+Wait, so hold on. We've done a great job not spoiling. That's good. Okay, so
 
 [00:20:04] Will:  
 that's
