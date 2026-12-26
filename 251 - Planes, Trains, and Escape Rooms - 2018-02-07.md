@@ -557,7 +557,7 @@ Oh, that's awesome!
 I am sad, and I am totally impressed. That's a train is my favorite way to travel of all the modes of transport.
 
 [00:11:43] Will:  
-I've never gone on a long train ride. I've always wanted to, and it's so hard to. I'll tell you, like
+I've never gone on a long train ride. I've always wanted to, and it's so hard to say. I'll tell you, like
 
 [00:11:48] Norm:  
 when you think of trains, because people, of course, Amtrak is fine way to commute, right? People do the and when you think of trains like Bart, it is row by row. You are sitting, and it's like an airplane.

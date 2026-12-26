@@ -227,7 +227,7 @@ plug and play. Yeah, take something off the shelf, adapt it. It's all hidden beh
 we could just put a laptop back there.
 
 [00:05:19] Norm:  
-Now that's the real old school brute force method. Putting a laptop behind everything. Oh, I have an old laptop, and then that's just waste of power.
+Now that's the real old school brute force method. Putting a laptop behind everything. Oh, I have an old laptop, and then that's just a waste of power.
 
 [00:05:26] Adam:  
 Well, I mean, so one of my dream props is the Voight-Kampff machine from Blade Runner, and if you can see some of the behind the scenes photos of the crafts people and tech people working on the Voight-Kampff machine, which had three different monitors, which in the 1979, 1980, these were done with tiny CRT monitors,
