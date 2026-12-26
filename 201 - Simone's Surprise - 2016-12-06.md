@@ -947,13 +947,13 @@ want to do it as a build.
 [unclear: Totally / Yeah].
 
 [00:24:06] Adam:  
-I spent. I spent a good portion this week making new shelves for one of my walls, and making some cabinets, and making some enclosures and stuff. [unclear: And it’s been really / Mm-hmm. Mm-hmm. Mm-hmm. Mm-hmm. It’s highly] productive. But I have to say, I felt guilty not filming any of it.
+I spent. I spent a good portion this week making new shelves for one of my walls, and making some cabinets, and making some enclosures and stuff. And it’s been really productive. But I have to say, I felt guilty not filming any of it.
 
 [00:24:06] Unknown speaker:  
 [unclear: Oh / Oh, gosh].
 
 [00:24:18] Simone:  
-[unclear: yes / Well]. I do that too. [unclear: I’m like / Yeah. I’m like], I could have done this, but I just want to do it on the fly, like right now. [unclear: And then it’s you / And then it’s / Yep. Yep. Then it’s, yeah],
+Well. I do that too. I’m like, I could have done this, but I just want to do it on the fly, like right now. [unclear: And then it’s you / And then it’s / Yep. Yep. Then it’s, yeah],
 
 [00:24:25] Unknown speaker:  
 selfish, selfish people.
@@ -1265,7 +1265,7 @@ That exhibition was so beautiful. We you weren't here last week when we talked a
 oh, I'm sorry.
 
 [00:32:07] Adam:  
-[unclear: No / It would No], it was really, really thrilling and beautiful. And [unclear: there’s a great book from it / there’s a great book There’s a great book from it].
+No, it was really, really thrilling and beautiful. And there’s a great book from it.
 
 [00:32:10] Will:  
 Yeah,

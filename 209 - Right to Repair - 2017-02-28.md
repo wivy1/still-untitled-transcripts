@@ -488,7 +488,7 @@ We also do you know, we do a meet and greet every night after the show, and it u
 Oh, wow.
 
 [00:29:00] Adam:  
-And far from being intense or tiring, I find it super, super invigorating. I just love, I love that interaction after the show. For some reason, I mean, I people are so enthusiastic, and there's also now this really awesome mix of people who grew up on Vsauce and people who grew up on MythBusters, and some of them are the same, and some of them are totally different. So it's lovely seeing the different responses we're getting. Lots of parents [unclear: and kids]
+And far from being intense or tiring, I find it super, super invigorating. I just love, I love that interaction after the show. For some reason, I mean, I people are so enthusiastic, and there's also now this really awesome mix of people who grew up on Vsauce and people who grew up on MythBusters, and some of them are the same, and some of them are totally different. So it's lovely seeing the different responses we're getting. Lots of parents with kids
 
 [00:29:31] Norm:  
 yeah, we got a

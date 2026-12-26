@@ -53,7 +53,7 @@ You know what it’s coming to.
 Yeah.
 
 [00:01:21] Adam:  
-I would like to say that my friends Jessica and Leah, who host a wonderful show on BFF FM called TV on the Radio, every Sunday morning at 10 a.m. I often tweet that I'm listening to it, and I've been a guest on it many times. Had their top 10 list yesterday: top 10 television shows. [unclear: And that’s a tough list / this year].
+I would like to say that my friends Jessica and Leah, who host a wonderful show on BFF FM called TV on the Radio, every Sunday morning at 10 a.m. I often tweet that I'm listening to it, and I've been a guest on it many times. Had their top 10 list yesterday: top 10 television shows this year. And that’s a tough list.
 
 [00:01:43] Norm:  
 How do you do that?
