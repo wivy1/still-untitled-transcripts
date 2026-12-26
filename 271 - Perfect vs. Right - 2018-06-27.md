@@ -836,7 +836,7 @@ Cause I'm out of time.
 I know you're well ahead of your normal schedule, but I get how you're out of time. Does it feel any better to be Potentially done with your Comic Con costume three weeks before Comic Con.
 
 [00:30:36] Adam:  
-This has happened before. The alien spacesuit. When I made that, I was finished effectively a month before Comic Con, and it sat in the shop. And all I was in full production at that point. So I came by the shop every morning at like seven in the morning with a cup of coffee and sort of tossed a little on it just to dirty it up and kind of weather it in.
+This has happened before. The alien spacesuit. When I made that, I was finished effectively a month before Comic Con, and it sat in the shop. And I was in full production at that point. So I came by the shop every morning at like seven in the morning with a cup of coffee and sort of tossed a little on it just to dirty it up and kind of weather it in.
 
 [00:30:54] Kishore:  
 And the excitement of unveiling it doesn't wane in the fact that you have this period.

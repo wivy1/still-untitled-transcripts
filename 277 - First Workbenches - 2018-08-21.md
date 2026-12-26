@@ -467,7 +467,7 @@ Self healing.
 Yes, so that as the glass would slip and gouge the surface, it wouldn't create anything sharp that would scratch the next round. And if it got too uneven, I could iron it smooth. So it was just all about like making this space work exactly for me. And it got to a point where that desk was no longer viable anymore. I came up with new solutions.
 
 [00:20:46] Adam:  
-Well, why wasn't it no? Why was it no longer viable? You, basically, did you wear it out or did your techniques change?
+Well, why was it no longer viable? Basically, did you wear it out or did your techniques change?
 
 [00:20:51] Kayte Sabicer:  
 My techniques changed, and I built it for how I thought I was going to use it, and then. As I used it, I discovered you know it would be better if it were longer this way. Or if it wasn't as deep, I noticed I made it a little too deep. One side of it wasn't being utilized enough, so I started redesigning.
