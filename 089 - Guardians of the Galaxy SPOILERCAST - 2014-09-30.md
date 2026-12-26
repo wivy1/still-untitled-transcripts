@@ -952,13 +952,13 @@ immediately.
 [00:23:28] Adam:  
 Yeah.
 
-[00:23:28] Will:  
+[00:23:29] Norm:  
 it's the type of you know Indiana Jones or and Han Solo type character.
 
-[00:23:28] Adam:  
+[00:23:34] Adam:  
 Right.
 
-[00:23:28] Will:  
+[00:23:34] Norm:  
 You're going to expect, and that title opening title sequence where he's singing and with the headphones on and dancing and picks up the creatures, and then bam, Guardians of the Galaxy. That sets the tone right there.
 
 [00:23:46] Adam:  
