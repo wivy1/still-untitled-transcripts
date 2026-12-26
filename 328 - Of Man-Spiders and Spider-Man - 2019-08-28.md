@@ -439,7 +439,7 @@ was fabulous.
 [00:09:25] Norm:  
 And we ran into last year, Mike and Shelly, this couple who cosplay together. They did a Totoro that you repaired last year, and she was Darkseid, and this year they unveiled a man spider, so not Spider Man, but a man spider.
 
-[00:09:25] Will:  
+[00:09:39] Will:  
 Oh, I saw a picture of that. Yeah,
 
 [00:09:40] Norm:  
