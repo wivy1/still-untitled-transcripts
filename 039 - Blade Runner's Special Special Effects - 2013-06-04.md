@@ -377,7 +377,7 @@ Okay.
 And I'm thinking about this because I just went and saw the Stanley Kubrick exhibit at LACMA. And if you get a chance to see the Stanley Kubrick exhibit, it's unbelievable.
 
 [00:10:28] Will:  
-But LACMA is the -
+But LACMA is the L.A. -
 
 [00:10:29] Adam:  
 The L.A. County Museum of Art.
