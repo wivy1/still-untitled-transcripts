@@ -442,10 +442,10 @@ we're in a unique situation on that front.
 [00:17:01] Adam:  
 But I was just thinking about people who might come to this podcast this week, last week because of the AMA I did in R Makers, and I wanted to say, and I've said this on the podcast before, back when I was working at Industrial Light and Magic, and I got in at the end of the wire, at the end of an era, and got to work with many of my heroes in a place that I'd been dreaming about working since I was 11 years old. It was Valhalla, and there wasn't a single job that I worked on at ILM that didn't, at some point in it, include the feeling from me of like, wow, someone's going to come up behind me and tap me on the shoulder and tell me to go home because I don't know, clearly don't know what the hell that I'm doing.
 
-[00:17:01] Will:  
+[00:17:40] Will:  
 Yeah.
 
-[00:17:01] Adam:  
+[00:17:41] Adam:  
 That feeling happened on every build, and I just learned that that's part of the process, and so that's the way I dealt with it is I intellectually understood. This is part of the process. You've just got to push past this, and it'll be fine in a day or so.
 
 [00:17:56] Will:  

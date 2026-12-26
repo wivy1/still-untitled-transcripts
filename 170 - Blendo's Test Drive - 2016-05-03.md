@@ -115,7 +115,7 @@ I am just yeah. I am not going to give any spoilers or anything. I will say that
 [00:01:52] Will:  
 Yeah,
 
-[00:01:52] Adam:  
+[00:02:02] Adam:  
 was another guest judge, and so was Jessica Chobot. It was. There is a lovely thing that happens on a good show when you can just tell with every crew member that you meet that it's a good production, and BattleBots is totally that. Like everyone on that production is loving the job, loving the material, loving the contestants, loving the show, and it just it exudes.
 
 [00:02:28] Will:  

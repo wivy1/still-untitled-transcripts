@@ -625,10 +625,10 @@ But it's still uphill. You ever get to fight it every time?
 [00:15:51] Adam:  
 You have to fight it every single time. Every scientist worth their salt fights it constantly. There's a great bit in Hadfield's book, An Astronaut's Guide to Life on Earth, where he's in a NASA meeting. They're going over a they're you know going over a test that they'd done, and Chris said, " I think that the results of the next one is going to be blah blah blah." He had something to say about the next test. And everyone kind of like okay, cool. And then somebody in the meeting said, " Don't, don't be swayed by Chris's level of intelligence and his authority. Let's you know make sure you test it yourself."
 
-[00:15:51] Will:  
+[00:16:30] Will:  
 Yeah.
 
-[00:15:51] Adam:  
+[00:16:30] Adam:  
 And Chris was a little bit pissed off, but he heard this and he realized, no, this is the deepest scientific way of approaching the thing. He does carry a tremendous amount of authority with what he says, and that shouldn't sway you.
 
 [00:16:43] Will:  

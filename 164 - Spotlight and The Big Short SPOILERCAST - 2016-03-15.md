@@ -331,10 +331,10 @@ Right. Long long form means it's got a lot of words, not that somebody spent six
 [00:08:24] Norm:  
 Right. Exactly. When in when Michael Keaton, who plays their editor, the Spotlight's editor, when he says, " Okay, I'm gonna need more time with this," and they're working on one story,
 
-[00:08:24] Adam:  
+[00:08:32] Adam:  
 yeah,
 
-[00:08:24] Norm:  
+[00:08:33] Norm:  
 which will be in print for that one one weekend, and they're doing it for nine months.
 
 [00:08:37] Adam:  

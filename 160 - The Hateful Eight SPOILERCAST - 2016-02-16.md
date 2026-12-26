@@ -688,10 +688,10 @@ Oh, like actually cold, cold, cold. Not cold emotionally.
 [00:12:42] Norm:  
 No, both. At times, both. I like the cabin atmosphere to it. What I really wanted to, after watching it, was because the story of how this movie got made is also interesting, right? Because the script was leaked,
 
-[00:12:42] Unknown speaker:  
+[00:12:56] Unknown speaker:  
 right?
 
-[00:12:42] Norm:  
+[00:12:57] Norm:  
 And he said he would never do the movie because the script was leaked. And then
 
 [00:13:00] Adam:  
