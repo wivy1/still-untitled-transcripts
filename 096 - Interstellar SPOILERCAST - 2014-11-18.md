@@ -371,7 +371,7 @@ best robot ever,
 is really unbelievably cool, and it's one of those. How come no one's ever thought about this? I'm sure there's probably some NASA designs exactly like that. It's the robot is effectively monolithic. It's a high degree of artificial intelligence. There's a lot to. There's a lot that is played around within the film with its humor settings and its trust settings and its honesty settings, and they talk about this. The first humor setting is what's the humor setting you've got? This can you set it at 90%? Sure, I'll tell you a joke while I blow you out of the airlock. The robot says yes. I mean, and instantly I fell in love with the robot as a character.
 
 [00:08:11] Will:  
-But at the same time, the robot, the the monolithic design of the robot, and the the joke about blowing him out of the airlock gives you a deep sense of dread. If you've ever watched a movie about robots going awry.
+But at the same time, the robot, the monolithic design of the robot, and the the joke about blowing him out of the airlock gives you a deep sense of dread. If you've ever watched a movie about robots going awry.
 
 [00:08:21] Adam:  
 I actually that was the moment I stopped worrying about the robot as a villain.

@@ -302,7 +302,7 @@ We're recording this on Friday morning.
 Yeah, and then yesterday morning, it all came crashing through. I started seeing it on the Twitter feed, and I got several emails. My son even emailed me, " Hey, you should tweet about that Ahmed kid if you haven't already."
 
 [00:07:44] Will:  
-I I saw it on on Wednesday night and was like, " This can't, this can't be happening. this this can't possibly be the whole story," because you know sometimes you see these things and it's like somebody's good at social media and like there's another side to the story that maybe you're not getting all of. Oh, I don't think that's the case this time.
+I I saw it on Wednesday night and was like, " This can't, this can't be happening. this this can't possibly be the whole story," because you know sometimes you see these things and it's like somebody's good at social media and like there's another side to the story that maybe you're not getting all of. Oh, I don't think that's the case this time.
 
 [00:08:00] Adam:  
 Well, so let's go through. Because if you're on the internet listening to this and somehow you've missed it, which is would be astonishing.

@@ -788,7 +788,7 @@ It was at least two weeks with the women within the harem of Immortan Joe to tal
 but she also did research in African countries where people are ritually raped and stuff like that. And. And that was the specific brunt of that. That seemed like the reason she was there.
 
 [00:22:07] Adam:  
-And that is a terrific step in the right direction for a major director of an expensive, big blockbuster tentpole film to bring in a a renowned feminist to talk to the cast about putting real depth into this story rather than the surface depth of oh I watched her get raped in Act One, therefore in Act Three I get to watch her kill the guy.
+And that is a terrific step in the right direction for a major director of an expensive, big blockbuster tentpole film to bring in a renowned feminist to talk to the cast about putting real depth into this story rather than the surface depth of oh I watched her get raped in Act One, therefore in Act Three I get to watch her kill the guy.
 
 [00:22:30] Will:  
 Right.

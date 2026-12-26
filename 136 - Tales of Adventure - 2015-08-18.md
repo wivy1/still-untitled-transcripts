@@ -797,7 +797,7 @@ Oh yeah. And then like when I got there, instead of getting up in the morning an
 Good morning, favorite parent.
 
 [00:22:45] Will:  
-Oh, just oh, right in the heart." Um, but we we uh we were in Northern Virginia, or actually kind of Northern Virginia east of or west of D.C. Um, in what's this really pastoral kind of farmland? It's horse and cow and pig country mostly. And my parents have a little farm there that they bought when they retired, and and it's the place we talked about the log cabin that they found inside the farmhouse. That's where that is, and we spent some time with them. But I got to go to the Air and Space Museum extension while I was in D.C.
+Oh, just oh, right in the heart." Um, but we we uh we were in Northern Virginia, or actually kind of Northern Virginia east of or west of D.C. Um, in what's this really pastoral kind of farmland? It's horse and cow and pig country mostly. And my parents have a little farm there that they bought when they retired, and it's the place we talked about the log cabin that they found inside the farmhouse. That's where that is, and we spent some time with them. But I got to go to the Air and Space Museum extension while I was in D.C.
 
 [00:23:16] Adam:  
 Oh,

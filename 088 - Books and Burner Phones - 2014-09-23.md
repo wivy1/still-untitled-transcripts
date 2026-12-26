@@ -347,7 +347,7 @@ and we love how kind of not cool it is, right? It means that it's quiet, and I l
 Oh, that was your first mistake. No, I lost my phone yesterday.
 
 [00:07:24] Adam:  
-She said, " Uh, I said, what's the bill?" And she said, " $12,500." And I was like, "Good. What?" And then she said, " So I started the first right, the first stage of dealing with death with, was denial, right? I was like, okay, what can we do? Can we backdate it? Give me a give me an international plan, backdate it, right? Which has worked for me in the past for for bad charges. And then by the way, the cell phone companies will often, frequently backdate things that you got overcharged for and couch them under a policy you can pay much less for, like pennies on the dollar.
+She said, " Uh, I said, what's the bill?" And she said, " $12,500." And I was like, "Good. What?" And then she said, " So I started the first right, the first stage of dealing with death with, was denial, right? I was like, okay, what can we do? Can we backdate it? Give me a give me an international plan, backdate it, right? Which has worked for me in the past for bad charges. And then by the way, the cell phone companies will often, frequently backdate things that you got overcharged for and couch them under a policy you can pay much less for, like pennies on the dollar.
 
 [00:07:59] Will:  
 How much do you pay? What do you think to get you to pay?

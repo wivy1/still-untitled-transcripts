@@ -368,7 +368,7 @@ Lots. So, so they do two sides. First, they offer a very large prize. It's like 
 right?
 
 [00:12:13] Will:  
-And and you get a bunch of different approaches from people, universities, and groups from around the world. So, this challenge that they were running this weekend was the finals for the search and rescue robot challenge. The I think probably the first time they've done this, but I'm not sure about that. And the final the the challenge itself is a course; it's an obstacle course. So the robots start.
+And and you get a bunch of different approaches from people, universities, and groups from around the world. So, this challenge that they were running this weekend was the finals for the search and rescue robot challenge. The I think probably the first time they've done this, but I'm not sure about that. And the final the challenge itself is a course; it's an obstacle course. So the robots start.
 
 [00:12:38] Adam:  
 Robots have to be of a certain form factor.

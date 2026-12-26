@@ -827,7 +827,7 @@ I was really surprised by the Simpsons episode, like the by the outcome of the H
 I was surprised by both outcomes.
 
 [00:29:35] Will:  
-I I never imagined that you'd get the toilets to to flush in geyser form. And I was shocked that I mean I don't think Homer would have survived.
+I I never imagined that you'd get the toilets to flush in geyser form. And I was shocked that I mean I don't think Homer would have survived.
 
 [00:29:44] Adam:  
 I don't think he would have survived, but I was shocked at the lack of damage on that second hit.
