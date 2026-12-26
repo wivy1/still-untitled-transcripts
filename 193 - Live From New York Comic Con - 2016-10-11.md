@@ -116,10 +116,10 @@ Oh, my goodness.
 And we recorded my camera feed.
 
 [00:03:35] Unknown:  
-Right. So
+Right.
 
-[00:03:36] Adam:  
-when people hugged me, their faces literally buried in the fur at the bottom of the frame.
+[00:03:35] Adam:  
+So when people hugged me, their face is literally buried in the fur at the bottom of the frame.
 
 [00:03:41] John Scalzi:  
 Right. And then and they come back and they're just. Oh, I hugged Totoro.

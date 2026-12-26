@@ -167,10 +167,10 @@ Yes.
 Okay.
 
 [00:04:00] Adam:  
-And then New Zealand is five hours behind.
+And then New Zealand is five hours behind, but it’s tomorrow.
 
 [00:04:03] Will:  
-Also tomorrow. I know that New Zealand is where you go if you want to buy phones before anybody else. That's where the iFixit guys go.
+I know that New Zealand is where you go if you want to buy phones before anybody else. That's where the iFixit guys go.
 
 [00:04:10] Norm:  
 But also very expensive,

@@ -599,10 +599,10 @@ And speaking of No Face, did you see that photo at Halloween? The little girl in
 No,
 
 [00:15:19] Norm:  
-really, this is the best thing. So okay, okay, it's a sequence of images, and if you search " No Face costume little girl Halloween," you'll find it. So it's a little girl. She's No Face. It's the most adorable No Face because it's it
+really, this is the best thing. So okay, okay, it's a sequence of images, and if you search " No Face costume little girl Halloween," you'll find it. So it's a little girl. She's No Face. It's the most adorable No Face because it's
 
 [00:15:31] Adam:  
-feels really that feels right too.
+It feels really that feels right too.
 
 [00:15:34] Norm:  
 Yeah, but the best part here's the best part is the follow up picture, and then here's like the inspiration of a perfect drawing.
