@@ -898,10 +898,10 @@ It's on your own time.
 [00:21:24] Adam:  
 I always feel a little guilty when I don't film.
 
-[00:21:24] Unknown [Adam / Will]:  
+[00:21:26] Unknown [Adam / Will]:  
 Let's talk about it.
 
-[00:21:24] Adam:  
+[00:21:27] Adam:  
 Stuff that I'm making. I among the things I became obsessed with from the Stanley Kubrick exhibit, one of them was his director's chair.
 
 [00:21:35] Will:  
