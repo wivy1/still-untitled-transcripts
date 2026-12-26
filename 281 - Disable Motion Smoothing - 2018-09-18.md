@@ -665,10 +665,10 @@ Oh, there's absolutely bad DVDs, Back to the Future, yeah, all sorts of stuff.
 And the discs now, the UHDs with HDR, they are only as good as they are because the market demands it because the people on the AVS forums are demanding the quality. There are the people.
 
 [00:24:15] Adam:  
-That's really good point.
+That's a really good point.
 
 [00:24:15] Will:  
-Well, and there is 15 years, 15 or 20 years of history of those those people saying, " Hey, look, man! Like, remember anamorphic DVDs? People were like, 'Hey, if we squinched the pixels, then you'll get an extra 20 lines of resolution on either side, and it looks better on a 16:9 television.'"
+Well, and there is 15 years, 15 or 20 years of history of those those people saying, " Hey, look, man! Like, remember anamorphic DVDs? People were like, 'Hey, if we squinch the pixels, then you'll get an extra 20 lines of resolution on either side, and it looks better on a 16:9 television.'"
 
 [00:24:30] Adam:  
 Look, I think that you should be watching the film at home with whatever black bars gets you to the correct aspect ratio that the DP was looking through the eyepiece to frame for.
