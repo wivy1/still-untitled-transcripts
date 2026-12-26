@@ -28,8 +28,6 @@ Episode URL: https://www.youtube.com/watch?v=WcrD0uVxpTw
 
 [00:02:20] Will: because I spent a significant portion of my formative years in both Radio Shack and also screwdriver shops, like early PC - the places you would go to buy PC parts before the internet.
 
-[00:02:18] Unknown speaker: and Radio Shack.
-
 [00:02:31] Adam: Screwdriver shops.
 
 [00:02:32] Will: Yeah, you call them screwdriver shops.

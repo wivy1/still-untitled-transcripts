@@ -94,8 +94,6 @@ Episode URL: https://www.youtube.com/watch?v=wwDWNzFx0RQ
 
 [00:03:20] Adam: Yeah, and Clive Owen I think is also an amazing actor, and I can't watch enough of him. And he's incredible in this movie. He's a super ambivalent hero.
 
-[00:03:20] Unknown speaker: He's an ambivalent hero.
-
 [00:03:29] Will: I saw that movie in theaters and walked out just weeping, like openly weeping. Yeah, most of the theater was. I kind of looked around. I was like, anybody who's not really -
 
 [00:03:36] Adam: it's not that bad. The second time,

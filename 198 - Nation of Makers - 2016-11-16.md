@@ -102,7 +102,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:05:25] Unknown: Wait, what?
 
-[00:00:00] Unknown: That was a nice segue.
+[00:05:26] Unknown: That was a nice segue.
 
 [00:05:27] Adam: Norm is the segue master. He's like the Jedi.
 
@@ -518,7 +518,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:23:42] Norm: And yeah, I think I forget their name.
 
-[00:23:46] Adam: So this is in Thailand, I [speaker unclear: Norm / Adam] believe.
+[00:23:46] Adam: So this is in Thailand, I believe.
 
 [00:23:50] Norm: Yes,
 
@@ -670,7 +670,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:30:09] Adam: William Gibson Yeah.
 
-[00:30:09] Will: the Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is. This is literally the best way I've ever spent an airplane [speaker unclear: Adam / Will] ride.
+[00:30:09] Will: the Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is. This is literally the best way I've ever spent an airplane ride.
 
 [00:30:17] Adam: It feels so much better than just blearily like waiting for the Wi-Fi to get faster.
 
@@ -814,7 +814,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:34:37] Norm: it's not when you're horseback riding. It's what gives you the pop up of your legs, your pants.
 
-[00:34:40] Adam: So so so Norm will take some pictures. We'll also put up a little post about these and find out what they [speaker unclear: Will / Adam] are.
+[00:34:40] Adam: So so so Norm will take some pictures. We'll also put up a little post about these and find out what they are.
 
 [00:34:44] Will: Like the just so everybody knows the leather. If you ride horses, feel like the knee roll leather on a on like an English saddle,
 
@@ -836,7 +836,7 @@ Episode URL: https://www.youtube.com/watch?v=oSrBoBbUItk
 
 [00:35:09] Will: they're horrible.
 
-[00:35:09] Adam: Yeah, I just don't care to read [speaker unclear: Will / Adam] them.
+[00:35:09] Adam: Yeah, I just don't care to read them.
 
 [00:35:11] Will: I regret [speaker unclear: Adam / Will] everything.
 

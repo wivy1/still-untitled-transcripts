@@ -830,7 +830,7 @@ Episode URL: https://www.youtube.com/watch?v=nu6b1KWTBXE
 
 [00:31:41] Adam: Baby Driver.
 
-[00:31:42] Norm: [unclear: Have you seen? Yep / I’ve seen. Yep / Haven’t seen it].
+[00:31:42] Norm: I've seen. Yep.
 
 [00:31:43] Will: Okay.
 

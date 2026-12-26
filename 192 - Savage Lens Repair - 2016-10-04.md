@@ -404,7 +404,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:15:42] Adam: Yeah,
 
-[00:15:42] Will: and not you can't just squeeze it in and pull [speaker unclear: Adam / Will] it out.
+[00:15:42] Will: and not you can't just squeeze it in and pull it out.
 
 [00:15:44] Adam: Hard brass too, as I determined when I took it to the bandsaw and I cut a notch out of either side. [unclear: No, just / Now just]
 
@@ -694,7 +694,7 @@ Episode URL: https://www.youtube.com/watch?v=sesS15z-bCs
 
 [00:29:20] Adam: Oh God, yeah.
 
-[00:29:20] Will: I the new one just came out. The third one just came [speaker unclear: Norm / Will] out.
+[00:29:20] Will: I the new one just came out. The third one just came out.
 
 [00:29:24] Norm: Translate, English translation.
 

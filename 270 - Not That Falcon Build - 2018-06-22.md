@@ -894,7 +894,7 @@ Episode URL: https://www.youtube.com/watch?v=Li9uopkpAL4
 
 [00:33:17] Adam: One of my all time favorite lines in the show is when she says, " You never thank me," and he says.
 
-[00:33:22] Unknown speaker (Norm or Adam): That's what the money's for.
+[00:33:22] Adam: That's what the money's for.
 
 [00:33:24] Will: Yeah. Oh yeah. Oh yeah.
 

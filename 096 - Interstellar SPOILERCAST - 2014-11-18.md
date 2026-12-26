@@ -344,7 +344,7 @@ Episode URL: https://www.youtube.com/watch?v=PAVw7X3z4-M
 
 [00:13:04] Will: Here's the thing:
 
-[00:00:00] Unknown speaker: None of it made sense because it was in a time loop.
+[00:13:04] Unknown speaker: None of it made sense because it was in a time loop.
 
 [00:13:04] Norm: With even the logic of its own movie.
 

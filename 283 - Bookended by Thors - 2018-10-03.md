@@ -598,7 +598,7 @@ Episode URL: https://www.youtube.com/watch?v=6nxrD54z4QE
 
 [00:28:02] Adam: and then we're going to rank them out later?
 
-[00:28:05] Unknown (Norm/Will): Oh no, no, no, no.
+[00:28:05] Norm: Oh no, no, no, no.
 
 [00:28:08] Will: Look, I think we can just safely say it's bookended on either side by Thor movies.
 
