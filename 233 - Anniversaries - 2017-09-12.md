@@ -173,7 +173,7 @@ My favorite bit of comeuppance that I got was in my interview with DC, as I said
 Did you watch those? Like those hold up really well.
 
 [00:05:49] Adam:  
-No, I haven't. But like, those are genuine storylines that they considered canon.
+No, I haven't. But like, those are genuine storylines that they consider canon.
 
 [00:05:53] Will:  
 They're all streaming on, I think, Netflix or Hulu or something like now. And I sat down when I went through and rewatched the whole TOS a few years ago.

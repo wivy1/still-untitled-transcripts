@@ -632,7 +632,7 @@ That's like when we used to drive to Vegas for CES and we would just.
 Tehachapi.
 
 [00:14:56] Will:  
-Yeah, we would get through Tehachapi and we coming through the Mojave or the High Desert there, and then you get to the part where it's the deep valleys and the sun would be behind us and the moon would be in front of us rising, and it was just
+Yeah, we would get through Tehachapi and then we'd go coming through the Mojave or the High Desert there, and then you get to the part where it's the deep valleys and the sun would be behind us and the moon would be in front of us rising, and it was just
 
 [00:15:07] Adam:  
 Yeah,

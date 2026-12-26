@@ -632,7 +632,7 @@ If you watch that video, he's a sculptor here who built out a model for a tablet
 And look, obviously, we're covering some of the amazing artisanship and craftsmanship that that that Weta brings to everything that they do. We are doing it in a different way than we did it last time, and the way that we're doing it differently is really exciting for all of us to participate in.
 
 [00:24:10] Joey:  
-We were given a good opportunity of being familiar here, have been friendly with the people here, and having some great ideas.
+We were given a good opportunity of being familiar here, of being friendly with the people here, and having some great ideas.
 
 [00:24:15] Adam:  
 We couldn't have done this last time on our first tour.
