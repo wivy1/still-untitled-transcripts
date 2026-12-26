@@ -970,16 +970,16 @@ right?
 [00:22:00] Ben:  
 And then you build a movie around it, and that's genius and executed perfectly. Like everybody gets to understand it. Here is my question:
 
-[00:21:49] Adam:  
+[00:22:09] Adam:  
 Yeah,
 
-[00:21:49] Ben:  
+[00:22:09] Ben:  
 I get the sentiment of it could be anyone under that mask, which is what the whole point of that movie is, and that's great.
 
-[00:21:49] Adam:  
+[00:22:17] Adam:  
 Yeah,
 
-[00:21:49] Ben:  
+[00:22:18] Ben:  
 is there? It could be anyone under that mask. That version of receiving that, like it doesn't matter. Cut that out.
 
 [00:22:28] Adam:  

@@ -103,7 +103,7 @@ A tethered balloon was used to take images of the site. So and it's actually arc
 [00:06:00] Unknown speaker, possibly Sarah:  
 What?
 
-[00:05:49] Sarah:  
+[00:06:01] Sarah:  
 Yeah. So so so in World War One, a lot of obviously they were recruiting people from all over Europe to. To fight in the war, and several individuals who are amateur photographers were going on, essentially flying in airplanes over different sites in the Middle East. And because they were interested archaeologists, they were taking pictures. They showed them to their commanding officers, and they went, " Wait a minute! You can take pictures of sites from airplanes? Hmm, this could be interesting." So, so archaeology is one of the things that really kicked off aerial reconnaissance for the military.
 
 [00:06:41] Will:  
