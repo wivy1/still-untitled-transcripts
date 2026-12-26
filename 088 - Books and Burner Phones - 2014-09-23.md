@@ -919,7 +919,7 @@ The story of the walk, and it's incredibly moving. And what, you know, she overp
 [00:22:04] Will:  
 Oh wow!
 
-[00:22:04] Adam:  
+[00:22:27] Adam:  
 Right, you lighten your load as you go. Right, and that is a key part of backpacking. But now
 
 [00:22:34] Will:  

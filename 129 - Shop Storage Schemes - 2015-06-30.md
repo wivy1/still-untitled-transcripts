@@ -88,7 +88,7 @@ He's kind of like Danny Boyle in that each of his books is a slightly different 
 [00:02:55] Adam:  
 right?
 
-[00:02:55] Will:  
+[00:03:22] Will:  
 That's a science fiction book that happened in the past. But it's he's fabulous and this is really good.
 
 [00:03:28] Adam:  

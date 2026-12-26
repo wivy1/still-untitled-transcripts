@@ -919,10 +919,10 @@ Beets are awesome and taste good.
 [00:28:44] Adam:  
 Oh, they love beets down under, and I don't. And in New Zealand, they love beets significantly. They were in a lot of the food we were eating. The fries, the I mean, I don't mean to say that it's all stadium food because it's not
 
-[00:28:44] Will:  
+[00:29:01] Will:  
 Right.
 
-[00:28:44] Adam:  
+[00:29:02] Adam:  
 But in general, the populace was incredibly happy. I mean, really, I just that was really notable. It is just good-natured countries.
 
 [00:29:14] Will:  

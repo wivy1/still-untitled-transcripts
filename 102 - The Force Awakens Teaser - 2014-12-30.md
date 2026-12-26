@@ -1045,10 +1045,10 @@ like.
 [00:26:39] Norm:  
 I think that I mean we can talk about it goes back to fandom and why people get so passionate about these things, especially when it comes to speculation and teasers for movies. It's because they, everyone, part of being a fan is having a vision in your head of how something you passion, something you're passionate about, can be realized.
 
-[00:26:39] Adam:  
+[00:26:57] Adam:  
 Right.
 
-[00:26:39] Norm:  
+[00:26:57] Norm:  
 And we're not directors because we don't have the ability to realize it in film form and edit it and manage all of that. But when they see something that's different from what you realize, then you know, something a little bit is lost. And I don't know.
 
 [00:27:11] Frank:  

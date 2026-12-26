@@ -409,7 +409,7 @@ One of the things I usually recommend people, because I talked to a couple of fr
 [00:15:50] Adam:  
 Yeah.
 
-[00:15:50] Will:  
+[00:16:04] Will:  
 And I said, " Look, the general advice for everybody that's going to college the first year is, unless you want to be an engineer or a doctor or a lawyer or something that has a well-defined track that requires four or five years of school and you have to take stuff in a specific order, take that first semester and just take a ton of 100-level survey courses in a bunch of different disciplines, and you might find something that you absolutely love that you didn't even know existed. So, worst case, out of four years, you learn how to learn how to learn things, and you find an avocation.
 
 [00:16:34] Adam:  
