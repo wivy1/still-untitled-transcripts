@@ -1502,7 +1502,7 @@ So if you're one of the like seven people listening to this who hasn't seen Guar
 now we should have said this at the beginning.
 
 [00:37:00] Adam:  
-Yeah, you really should have told us at the beginning. Yeah, otherwise, no, we still would have said everything.
+Yeah, you really should have told us at the beginning. Yeah, otherwise, you know, we still would have said everything.
 
 [00:37:04] Norm:  
 I think the movie it's still worth watching.
