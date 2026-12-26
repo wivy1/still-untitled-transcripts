@@ -68,7 +68,7 @@ Frankly, I'd say Seveneves is classifiable as hard science fiction.
 Absolutely.
 
 [00:02:28] Adam:  
-And Neal has. Neal has always been one of my favorite writers. Snow Crash, Diamond Age, even Interface, and the other
+And Neal has always been one of my favorite writers. Snow Crash, Diamond Age, even Interface, and the other
 
 [00:02:39] Will:  
 Zodiac.
@@ -80,7 +80,7 @@ What's that?
 Zodiac.
 
 [00:02:40] Adam:  
-Zodiac, the pseudonymous books he wrote. I read all of that stuff. He's become a friend over the past few years, and knowing him is just as awesome as reading him. He is a an amazing and Wonderful guy.
+Zodiac, the pseudonymous books he wrote. I read all of that stuff. He's become a friend over the past few years, and knowing him is just as awesome as reading him. He is an amazing and Wonderful guy.
 
 [00:02:55] Will:  
 He's kind of like Danny Boyle in that each of his books is a slightly different genre. I mean, he definitely hews more toward science fiction and kind of stuff that I, as a nerd, find core. But it's like the what is it the Baroque Cycle is this sprawling historical fiction thing. I think it's the idea is if William Gibson wrote Pattern Recognition as a science fiction book that happened in the current day.
