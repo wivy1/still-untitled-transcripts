@@ -1244,7 +1244,7 @@ No, it was okay. In our defense, we kept bankers hours. We were home by six o'cl
 Oh, really?
 
 [00:38:25] Adam:  
-That's how. That's how. That's how I survived such a long-term
+That's how I survived such a long-term
 
 [00:38:31] Mark Rober:  
 true

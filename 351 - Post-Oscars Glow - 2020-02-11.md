@@ -905,7 +905,7 @@ And we know Tony Stark's is stored in nanotechnology that ignores the conservati
 Well, but or in the hall of armors, yeah,
 
 [00:23:15] Adam:  
-all the hall of armors, yes. But as far as like, I am traveling. I'm Scott Lang. Where does Ant Man's what is the case that Ant Man's suit goes in?
+Or the hall of armors, yes. But as far as like, I am traveling. I'm Scott Lang. Where does Ant Man's what is the case that Ant Man's suit goes in?
 
 [00:23:23] Will:  
 I think Scott Lang just wears it underneath his normal clothes because he's a dork.

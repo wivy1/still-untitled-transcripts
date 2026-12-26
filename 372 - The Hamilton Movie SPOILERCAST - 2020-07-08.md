@@ -56,7 +56,7 @@ and then in early 2016 at Sketchfest here, and I remember it was at the backstag
 Yes,
 
 [00:03:31] Adam:  
-and that turned out to be less than 60 days later. And I said, " When is that going to be released?" And he's like, " 5 or 10 years. 5 or 10 years." And here we are. It's almost five years. It actually the scheduled release date was five years later.
+and that turned out to be less than 60 days later. And I said, " When is that going to be released?" And he's like, " 5 or 10 years. 5 or 10 years." And here we are. It's almost five years. Actually, the scheduled release date was five years later.
 
 [00:03:46] Norm:  
 It's oh my gosh! Wow, you're right. It was right toward the end of their run. So yeah. 2016, before all the original cast, the Broadway cast not the workshop or the off Broadway, but
