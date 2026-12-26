@@ -71,7 +71,7 @@ The traffic is boring, especially when you've got to go over the hill and stuff 
 I gave you the opening.
 
 [00:01:00] Will:  
-[unclear: You could have read with Norm, I'm sure / You got rid with Norm, I'm sure / You were gonna get rid with Norm, I'm sure; contextual candidate: ridden].
+You could have ridden with Norm, I'm sure.
 
 [00:01:01] Norm:  
 The option was presented.

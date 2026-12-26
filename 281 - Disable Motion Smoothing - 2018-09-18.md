@@ -830,7 +830,7 @@ If you owned a DVD that was region coded, which they almost all of them are,
 you'd have to buy a region
 
 [00:29:13] Unknown speaker:  
-[unclear: coded player / coded. You’d have exactly that problem].
+You’d have exactly that problem.
 
 [00:29:14] Will:  
 It takes about 30 seconds to strip the region lock from a from with a DVD drive. It's really easy to rip DVDs.

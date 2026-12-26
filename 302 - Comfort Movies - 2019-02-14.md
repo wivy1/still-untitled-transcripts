@@ -716,7 +716,7 @@ and I watched the first two episodes. It is fantastic.
 It's really good.
 
 [00:20:44] Norm:  
-Absolutely right. Yeah, it almost reads like a plays like a web comic. [unclear: Well, or not a graphic novel / or a graphic novel].
+Absolutely right. Yeah, it almost reads like a plays like a web comic. Well, it’s not a graphic novel.
 
 [00:20:51] Will:  
 I didn't realize it was Gillian Anderson as the mom. It took me a long time to pick that up, and she is. She is very funny.

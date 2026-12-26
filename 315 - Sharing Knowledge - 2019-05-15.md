@@ -119,7 +119,7 @@ Wow.
 I mean there's going to be within this information economy that we're continuing to exist in. I think there'll be lots of different ways in which we do that.
 
 [00:04:48] Norm:  
-Right. The incognito mode is a that is a premium. I mean, it we do not experience the world that way. For it's rarer and rarer. Everything we experience [unclear: ∅ / in the] world is influenced by our interactions with it.
+Right. The incognito mode is a that is a premium. I mean, it we do not experience the world that way. For it's rarer and rarer. Everything we experience in the world is influenced by our interactions with it.
 
 [00:05:00] Adam:  
 Yeah.
