@@ -1112,7 +1112,7 @@ turns out that the villain and
 so why write it in if you're not going to explore it?
 
 [00:31:36] Adam:  
-[unclear: Never/I know]. And then the vil. It turns out the villain also a white guy, played by the kid
+I know. And then it turns out the villain also a white guy, played by the kid
 
 [00:31:41] Norm:  
 Michael Pitt.

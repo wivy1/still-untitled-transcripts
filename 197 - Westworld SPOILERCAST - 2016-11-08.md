@@ -809,7 +809,7 @@ It's dense. It is a dense show, not just in the dialogue and the scenes. Every p
 the piano playing robot, the player piano that plays without a program. I mean, all these all of these wonderful wonderful bits. The way that you get to see the characters go through their loops, and you see that while you see the same loop repeatedly in many different scenarios, it's always a little bit different.
 
 [00:24:55] Will:  
-That's the incredible acting [unclear: chat]. Like, how do you how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
+That's the incredible acting [unclear: chat]. Like, how does Evan Rachel Wood bump into the drop the can? At the same place in the same time. I mean,
 
 [00:25:02] Adam:  
 oh, so let me actually. I'll give you one that's going to be a little bit of a spoiler for you, but with Thandie Newton, there's a sequence later on. I think it's episode three or
