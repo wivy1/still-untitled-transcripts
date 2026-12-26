@@ -1097,7 +1097,7 @@ I think Will Smith is a. I think you know he's a genuine movie star, and I think
 He's good in everything.
 
 [00:24:07] Adam:  
-Wonderful.
+He's wonderful.
 
 [00:24:08] Will:  
 Yeah, he's a good guy.

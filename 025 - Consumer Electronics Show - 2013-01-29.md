@@ -443,7 +443,7 @@ What about projectors?
 They do have 4K projectors.
 
 [00:08:42] Adam:  
-But just in general, projectors. They do have. That's where everything's going, right? Everyone's just going to get rid of their TVs and project on their wall.
+But just in general, projectors are... That's where everything's going, right? Everyone's just going to get rid of their TVs and project on their wall.
 
 [00:08:48] Norm:  
 Not, not now. Most people -

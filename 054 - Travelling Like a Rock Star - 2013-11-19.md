@@ -461,13 +461,13 @@ I yeah. It turns out people don't have a sense of humor.
 Well, and people just get excited about what's on TV. Yes, exactly. Like I don't. I mean, yeah. Okay. We're here the Saturday before you go on tour.
 
 [00:09:48] Adam:  
-We are. I'm leaving Monday for Texas, and I won't come back to my house or this shop until really almost New Year's.
+We are. I'm leaving on Monday for Texas, and I won't come back to my house or this shop until really almost New Year's.
 
 [00:09:58] Will:  
 Wow.
 
 [00:09:58] Adam:  
-That is a long, long time. I'm rapidly trying to get all these things in line to ship out to different people. I've got projects on the burner. I've got commissions going out. I've got trades happening, and I'm doing all this packing and.
+That is a long, long time. I'm rapidly trying to get all these things in line to ship out to different people. I've got projects on the burner. I've got commissions going out. I've got trades happening, and I'm doing all this packing and organizing.
 
 [00:10:12] Will:  
 Does that have Fallon written on it?

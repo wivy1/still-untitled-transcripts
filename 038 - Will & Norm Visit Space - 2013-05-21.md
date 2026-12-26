@@ -1094,7 +1094,7 @@ Yeah. She said that once they develop a recipe, then basically it's like they sp
 Right.
 
 [00:25:14] Will:  
-And sometimes they have like dietary requirements for astronauts, like some, some of the astronauts once they get to space have to be on a low-sodium diet -
+And sometimes they have like dietary requirements for the astronauts, like some, some of the astronauts once they get to space have to be on a low-sodium diet -
 
 [00:25:20] Adam:  
 Right.
