@@ -262,10 +262,10 @@ Will,
 [00:04:54] Will:  
 I quite liked the movie despite the giant flaws in the plot, and. I think I'm going to go and tell you. I love Matt Damon. I think Matt Damon is fucking awesome.
 
-[00:04:54] Adam:  
+[00:05:02] Adam:  
 I love Matt Damon.
 
-[00:04:54] Will:  
+[00:05:03] Will:  
 He did not need to be in that movie at all.
 
 [00:05:05] Norm:  
