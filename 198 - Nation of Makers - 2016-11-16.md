@@ -460,7 +460,7 @@ Because like the little kids can see through the clear window,
 [00:12:01] Norm:  
 Ah.
 
-[00:11:57] Will:  
+[00:12:01] Will:  
 and if they look inside and they see a person there, then they're like, and you completely ruin it for them.
 
 [00:12:06] Norm:  
@@ -505,7 +505,7 @@ Well, and it's really it's lovely to just be be in a place where people are exci
 [00:12:53] Adam:  
 Yeah.
 
-[00:12:47] Will:  
+[00:12:54] Will:  
 meeting someone who's not you,
 
 [00:12:55] Adam:  

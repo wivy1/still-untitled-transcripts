@@ -826,7 +826,7 @@ yeah,
 [00:17:43] Will:  
 I love those kind of industry specific nightmare blogs. Yeah, they're really good.
 
-[00:17:49] Norm:  
+[00:18:25] Norm:  
 Speaking of plumbing,
 
 [00:18:26] Will:  

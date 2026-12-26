@@ -1375,5 +1375,5 @@ And for lots of people, you would have many crossovers. Right.
 [00:43:40] Norm:  
 [unclear: That front / not fun] And so right, right, right. But in Riley, the main character, little girl, it's a mix. So what is that? Is that Pixar's way of saying that it's she's still developing?
 
-[00:43:40] Adam:  
+[00:43:49] Adam:  
 I think so. I think that's a really lovely way of saying that.

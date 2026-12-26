@@ -172,7 +172,7 @@ So, is this all new material, Adam?
 [00:10:44] Adam:  
 Yeah.
 
-[00:10:41] Will:  
+[00:10:44] Will:  
 Is everything everything from scratch for this one? So, people have seen you before, then this is a whole new show.
 
 [00:10:49] Adam:  

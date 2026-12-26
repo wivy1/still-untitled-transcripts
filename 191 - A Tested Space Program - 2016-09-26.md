@@ -334,7 +334,7 @@ Okay.
 [00:12:52] Adam:  
 And we, the YBCA, actually impromptu did a Facebook live stream of the landing of the mission on Saturday, and 65,000 people. Tuned in,
 
-[00:12:52] Norm:  
+[00:13:11] Norm:  
 yeah, and that's gonna be archived so you guys can watch that. Amazing.
 
 [00:13:15] Adam:  

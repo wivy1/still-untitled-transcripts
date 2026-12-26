@@ -835,7 +835,7 @@ but the rooms were converted. We had like fancy meals, not buffets, but like we 
 [00:18:52] Adam:  
 Amazing.
 
-[00:18:46] Norm:  
+[00:18:52] Norm:  
 there was an Austrian pastry chef who made desserts for lunch and dinner every day.
 
 [00:18:55] Will:  

@@ -424,7 +424,7 @@ and you still had like 10, 15 minutes left.
 [00:08:34] Norm:  
 30 minutes. You can. You five minutes had gone by.
 
-[00:08:34] Adam:  
+[00:09:01] Adam:  
 Oh yeah.
 
 [00:09:02] Will:  
@@ -577,7 +577,7 @@ Yeah.
 [00:16:10] Adam:  
 Science Teachers Association. Whenever we spoke in there California Science Fair gave the keynote there a couple of years in a row, and those the geek crowds are the people, right? But at the same time, you know the response that the responses that you get in different markets for different jokes during the Behind the Myths tour is totally a fascinating education in what people respond to.
 
-[00:16:10] Will:  
+[00:16:39] Will:  
 You mean Texas and New York laugh at different jokes?
 
 [00:16:42] Adam:  

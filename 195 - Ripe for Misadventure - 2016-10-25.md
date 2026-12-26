@@ -391,7 +391,7 @@ Well, and I suspected just knowing what, so I knew that researchers went out int
 [00:11:38] Will:  
 That’s really good.
 
-[00:11:38] Adam:  
+[00:12:31] Adam:  
 It's a it's archaeology and it deeply satisfies this completist's brain.
 
 [00:12:37] Norm:  

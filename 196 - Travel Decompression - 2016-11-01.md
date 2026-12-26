@@ -142,7 +142,7 @@ take out all the containers, swab them all, put them all through the gas chromat
 [00:05:13] Unknown speaker:  
 [unclear: and then put them all back / Check the volume].
 
-[00:05:13] Adam:  
+[00:05:19] Adam:  
 Yeah, all that, everything. And then this one woman had Heathrow's requirement was that all your toiletries, all your liquids, fit in a single eight by eight inch Ziploc baggie,
 
 [00:05:32] Norm:  
@@ -229,7 +229,7 @@ Yeah, it was much more. It was much prettier than I imagined it being, and it ha
 [00:08:31] Adam:  
 yeah,
 
-[00:08:23] Joey Fameli:  
+[00:08:31] Joey Fameli:  
 like element, but architecturally it was just gorgeous.
 
 [00:08:35] Adam:  
@@ -268,7 +268,7 @@ A lot of the travel that we've been doing to Australia, New Zealand, and Budapes
 [00:09:34] Joey Fameli:  
 Yeah,
 
-[00:09:34] Adam:  
+[00:10:09] Adam:  
 like we saw some really awesome shit in Budapest.
 
 [00:10:14] Norm:  

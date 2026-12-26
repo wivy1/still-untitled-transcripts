@@ -817,7 +817,7 @@ god, you are killing me over here. I have to wait till the end of this podcast t
 [00:26:57] Norm:  
 Yeah.
 
-[00:26:57] Will:  
+[00:27:08] Will:  
 Like the fact that the Quest can plug into a PC this November is very exciting.
 
 [00:27:12] Adam:  

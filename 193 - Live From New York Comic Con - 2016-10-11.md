@@ -742,7 +742,7 @@ Sure. Well, I mean, it is. It is easy, especially if you do a lot of conventions
 [00:20:57] Norm:  
 Yeah.
 
-[00:20:57] John Scalzi:  
+[00:22:03] John Scalzi:  
 that that moment is a good moment for them. And when you make it a good moment for them, it becomes a good moment for you.
 
 [00:22:08] Norm:  

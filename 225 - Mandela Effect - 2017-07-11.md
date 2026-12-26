@@ -4,7 +4,7 @@
 **Duration:** 43m 39s  
 Episode URL: https://www.youtube.com/watch?v=sx5WXicNkHc
 
-[00:00:00] Norm:  
+[00:00:46] Norm:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Norm.
 
 [00:00:49] Adam:  

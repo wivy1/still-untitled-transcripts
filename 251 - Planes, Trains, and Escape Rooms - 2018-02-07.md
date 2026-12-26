@@ -1276,7 +1276,7 @@ awesome. Well, that does it this week for Still Untitled.
 [00:31:50] Will:  
 Yeah.
 
-[00:31:47] Norm:  
+[00:31:50] Norm:  
 we'll be back next week, and we're filming a bunch of stuff this week. So yeah, yeah, you guys will see some stuff of that on the site.
 
 [00:31:57] Adam:  

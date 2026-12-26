@@ -118,16 +118,16 @@ Boy, are your arms tired?
 [00:01:47] Adam:  
 Yes. So we raised just a shade over $70,000 for our children's trust.
 
-[00:01:47] Norm:  
+[00:01:53] Norm:  
 Wow, that's awesome.
 
-[00:01:47] Adam:  
+[00:01:54] Adam:  
 Well, there were matching grants involved, but we were able to hit a whole bunch of thresholds. And yeah, it was a really, really lovely fundraiser. We threw it in the Chateau Marmont, my favorite hotel in L. A. Donated donated their penthouse for the fundraiser.
 
-[00:01:47] Will:  
+[00:02:12] Will:  
 Oh, that's awesome!
 
-[00:01:47] Adam:  
+[00:02:13] Adam:  
 And it was really gorgeous.
 
 [00:02:15] Will:  

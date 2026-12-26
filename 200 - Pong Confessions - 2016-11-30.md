@@ -547,10 +547,10 @@ Yes,
 [00:18:26] Adam:  
 from Hellboy there, and I couldn't quite tell from the photos people had sent me if he was exhibiting the mecha hand that I made and gave him, or if the one on exhibit was the original. And it turned out it was the original built by Mike Elizalde and the amazing people at Spectral Motion. So he had yeah, that was a terrific exhibit. It was really really lovely to go through. Obviously I ran into a lot of fans in that exhibit. I got to talk to a lot of people who love Tested. Hey, I'm giving you a shout out. Oh, there's my compressor going.
 
-[00:18:19] Unknown speaker:  
+[00:18:56] Unknown speaker:  
 What’s that?
 
-[00:18:26] Adam:  
+[00:18:56] Adam:  
 That's my compressor. It's muffled. That's the quiet mode.
 
 [00:18:59] Simone:  
@@ -631,7 +631,7 @@ I never realized his last name was Family until I we were checking into the forc
 [00:20:58] Simone:  
 What?
 
-[00:20:50] Adam:  
+[00:20:59] Adam:  
 and she was like, " Mr. Family is already here," and I'm like, " Family?"
 
 [00:21:02] Simone:  
@@ -730,7 +730,7 @@ It's really, uh, yeah, it's very illuminating, and you feel it's why I like rele
 [00:23:51] Simone:  
 Hmm.
 
-[00:23:36] Adam:  
+[00:23:51] Adam:  
 That really helps because you look at your favorite people's output, and you like it's easy to feel way overawed.
 
 [00:23:57] Simone:  

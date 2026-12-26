@@ -655,7 +655,7 @@ It's the same size sensor, it's an updated sensor, but it has dual native ISO, s
 [00:42:06] Unknown speaker (Adam, Norm, or Eric Cheng):  
 Oh wow,
 
-[00:42:06] Eric Cheng:  
+[00:42:15] Eric Cheng:  
 which this one doesn't have.
 
 [00:42:18] Unknown speaker (Adam, Norm, or Eric Cheng):  

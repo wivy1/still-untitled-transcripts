@@ -253,7 +253,7 @@ first. Frequently, they are delivering, they're delivering something and it's $1
 [00:08:23] Norm:  
 That's like a movie thing. That's just a movie thing.
 
-[00:08:23] Adam:  
+[00:08:35] Adam:  
 No, no, it's constant, constant. You got to actually. There was a website for a while. I don't know if it's still up called TipThePizzaBoy dot com.
 
 [00:08:43] Will:  
@@ -481,7 +481,7 @@ right, right. So, and then they're making some that are different sizes for the 
 [00:16:54] Will:  
 From a studio, for sure.
 
-[00:16:54] Adam:  
+[00:17:30] Adam:  
 From a studio. I've gotten it from Mike Elizalde at Spectral Motion when I was making my Mecha Hand, Guillermo del Toro, and Mike hooked me up with everything I needed to know about that.
 
 [00:17:40] Norm:  

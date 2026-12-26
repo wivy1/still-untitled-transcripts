@@ -847,7 +847,7 @@ And then I went to the airport, got in a plane, flew a red eye to. Boston met up
 [00:17:49] Will:  
 Wow.
 
-[00:17:49] Adam:  
+[00:18:32] Adam:  
 And then I flew to Toronto for a week.
 
 [00:18:34] Norm:  

@@ -1153,7 +1153,7 @@ right yeah
 [00:21:35] Norm:  
 yeah I mean that's yeah. That's how. That's the PG, the Dick Wolf way to talk about that topic. In True Detective, that stuff, I I don't think I don't know if it's in the episode you watch, but there was a Fincher-esque montage where you see a lot of photos and stuff.
 
-[00:21:35] Adam:  
+[00:22:03] Adam:  
 Well, I thought the credits are amazing.
 
 [00:22:04] Norm:  

@@ -109,7 +109,7 @@ like in the South and the Northeast as a kid, and just by osmosis, you get the f
 [00:04:04] Adam:  
 Yes,
 
-[00:04:04] Will:  
+[00:04:42] Will:  
 so it's it's a it's a weird weird business.
 
 [00:04:45] Adam:  

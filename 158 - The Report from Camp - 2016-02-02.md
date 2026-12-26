@@ -388,7 +388,7 @@ but it's not open to the public.
 [00:11:24] Will:  
 It's so it's not. It's applications. And usually they get people by having nominations. So it started out as like 75 people eight years ago, and this year there were 350 or 400 people there.
 
-[00:11:24] Adam:  
+[00:11:34] Adam:  
 oh, that's a lot. That's a lot more than I thought.
 
 [00:11:36] Will:  

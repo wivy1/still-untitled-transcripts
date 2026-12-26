@@ -175,7 +175,7 @@ Fantastic theater to see it in.
 [00:02:18] Will:  
 This was good.
 
-[00:02:16] Adam:  
+[00:02:18] Adam:  
 And we were in the back row, which is exactly right, right? Yeah, because only like six rows.
 
 [00:02:23] Will:  
@@ -286,7 +286,7 @@ So, I have no idea what they filmed with Carrie Fisher and how they were able to
 [00:05:21] Norm:  
 True.
 
-[00:05:10] Adam:  
+[00:05:22] Adam:  
 and how well that felt. All the performances were stunning. The music is actually some of the - it's like maybe my favorite Star Wars score ever.
 
 [00:05:30] Will:  
@@ -403,7 +403,7 @@ the movie review line that I hate so much now is. It's not for everyone. Like, w
 [00:09:04] Will:  
 It's a mixed bag.
 
-[00:08:57] Norm:  
+[00:09:05] Norm:  
 Right?
 
 [00:09:06] Will:  
@@ -436,7 +436,7 @@ And we will. I also thought more and more these big tentpole films, even if they
 [00:10:04] Unknown speaker:  
 Mm-hmm.
 
-[00:09:40] Adam:  
+[00:10:08] Adam:  
 And now it's like all of those master shots really do feel like those paintings brought to life with all the depth and all the beautiful variants and incredible detail.
 
 [00:10:18] Norm:  
@@ -892,7 +892,7 @@ So, this you have actually alighted on the one problem I had with the film overa
 [00:22:01] Will:  
 Yeah.
 
-[00:21:32] Adam:  
+[00:22:01] Adam:  
 and the studio was against him on that, and. We all agreed after seeing that. I still i watched the movie recently. That's like the most important part of that movie. You need that for that character building and to have that space to recover.
 
 [00:22:14] Will:  
@@ -1285,7 +1285,7 @@ I hate like kind of going back to Endgame, but Endgame really is another great p
 [00:29:07] Adam:  
 Mm-hmm.
 
-[00:29:01] Norm:  
+[00:29:08] Norm:  
 But Endgame ended amazingly, and then had its extended epilogue that lay the seeds for all this interesting stuff: Thor, Guardians of the Galaxy, New Captain America, Old Captain America,
 
 [00:29:21] Adam:  
@@ -1474,7 +1474,7 @@ Like at the end of Last Jedi, when we saw it, people cheered. People when when R
 [00:33:21] Unknown speaker:  
 Yeah.
 
-[00:33:08] Will:  
+[00:33:29] Will:  
 People were really thoughtful, and it was intense. So we didn't get that today. No cheering today.
 
 [00:33:33] Adam:  

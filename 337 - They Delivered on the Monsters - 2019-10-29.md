@@ -166,7 +166,7 @@ Yeah.
 [00:06:45] Unknown (Adam or Norm):  
 Yeah.
 
-[00:06:43] Norm:  
+[00:06:46] Norm:  
 But you didn't leave feeling with travel FOMO, right?
 
 [00:06:48] Adam:  

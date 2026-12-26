@@ -4,7 +4,7 @@
 **Duration:** 41m 4s  
 Episode URL: https://www.youtube.com/watch?v=XJ7mV9iVXF8
 
-[00:00:00] Norm:  
+[00:01:00] Norm:  
 Welcome to Still Untitled: The Adam Savage Project. I'm Norm.
 
 [00:01:03] Adam:  
@@ -304,7 +304,7 @@ and how far we've come to almost two decades later, with people off-the-shelf ca
 [00:08:21] Adam:  
 Yeah,
 
-[00:08:09] Norm:  
+[00:08:21] Norm:  
 it's essentially the same thing.
 
 [00:08:22] Adam:  
@@ -499,7 +499,7 @@ Yes. Oh right, we haven't talked about that officially
 [00:14:52] Norm:  
 We haven’t.
 
-[00:14:50] Adam:  
+[00:14:53] Adam:  
 under the aegis of the site.
 
 [00:14:54] Norm:  
@@ -892,7 +892,7 @@ Yeah. So he works at Quantum Mechanix.
 [00:26:03] Adam:  
 Yes.
 
-[00:26:01] Norm:  
+[00:26:03] Norm:  
 He runs their. They're shop in Florida. The model shop.
 
 [00:26:07] Adam:  
@@ -1096,13 +1096,13 @@ And yeah, so Blade Runner's there, and it's like you don't even need a Comic Con
 [00:30:59] Adam:  
 Yeah.
 
-[00:30:51] Norm:  
+[00:30:59] Norm:  
 the convention. Like they had Star Trek Discovery had all their costumes and props. Right in the Gaslamp District,
 
 [00:31:04] Adam:  
 Yeah.
 
-[00:30:51] Norm:  
+[00:31:05] Norm:  
 just walk into a pop-up.
 
 [00:31:06] Adam:  

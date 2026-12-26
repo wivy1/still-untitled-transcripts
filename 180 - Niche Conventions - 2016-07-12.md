@@ -463,7 +463,7 @@ Aww. Okay, but wait, I'm sorry.
 [00:09:32] Norm:  
 No, no,
 
-[00:09:32] Adam:  
+[00:10:05] Adam:  
 Now, let’s get back on track.
 
 [00:10:06] Rebecca:  

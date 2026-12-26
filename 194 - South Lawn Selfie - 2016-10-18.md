@@ -499,13 +499,13 @@ Well, one of when I was at Maker Faire, I I hung out at the Glowforge booth for 
 [00:18:30] Adam:  
 Yeah.
 
-[00:18:15] Will:  
+[00:18:31] Will:  
 like central library, but they were talking about adding makerspaces to the library because one of the challenges of being a librarian in a world where you can just go to Amazon and buy whatever book you want
 
 [00:18:40] Adam:  
 Right.
 
-[00:18:15] Will:  
+[00:18:40] Will:  
 and have it instantly is that libraries are a little bit less relevant now.
 
 [00:18:44] Adam:  
@@ -649,7 +649,7 @@ And so we, Ty and Daniel and some other really close friends, [unclear: um / Ann
 [00:21:44] Norm:  
 Nice.
 
-[00:21:34] Adam:  
+[00:21:44] Adam:  
 a good portion of the evening.
 
 [00:21:45] Will:  

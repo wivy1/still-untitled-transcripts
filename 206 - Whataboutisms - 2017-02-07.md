@@ -370,10 +370,10 @@ I am wearing a trip patch that you gave me, which I'm really
 [00:15:28] Adam:  
 designed by my friend Isaac Hathaway. So actually, my son's best friend, and I say sons plural. He's both of my son's best friend.
 
-[00:15:28] Simone:  
+[00:15:35] Simone:  
 Really?
 
-[00:15:28] Adam:  
+[00:15:35] Adam:  
 Yeah,
 
 [00:15:36] Unknown speaker:  

@@ -577,10 +577,10 @@ Wow,
 [00:14:32] Norm:  
 his beard gets a little fuller after the cock, and there's a pocket that appears on his shirt.
 
-[00:14:32] Unknown speaker:  
+[00:14:59] Unknown speaker:  
 It's very weird.
 
-[00:14:32] Norm:  
+[00:15:00] Norm:  
 I know.
 
 [00:15:01] Adam:  

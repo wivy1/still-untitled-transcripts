@@ -118,7 +118,7 @@ so today's date is, I think it's the 28th or 29th, even.
 [00:02:12] Adam:  
 All right.
 
-[00:02:07] Norm:  
+[00:02:13] Norm:  
 When this podcast comes out, the new iPhone is expected to be announced on the 21st.
 
 [00:02:19] Adam:  
@@ -850,7 +850,7 @@ Well, these are this is the challenge of Twitter, right? Twitter gives us a uniq
 [00:22:40] Norm:  
 right?
 
-[00:22:23] Will:  
+[00:22:41] Will:  
 So, so this is a problem that literally when Carl Sagan was doing the same thing in the '70s and early '80s, there was no. This wasn't an issue for him because there was no venue for this kind of communication.
 
 [00:22:51] Adam:  

@@ -358,7 +358,7 @@ The last one. I so I don't think you.
 [00:07:20] Adam:  
 I think the last one was two years ago.
 
-[00:07:21] Will:  
+[00:07:22] Will:  
 Two years ago was the last big one,
 
 [00:07:22] Adam:  
@@ -607,10 +607,10 @@ and that you can hear the sound changes as you move away from the mic.
 [00:13:47] Will:  
 Yes. So the other question we get about this stuff when your mom didn't ask this one is why do we wear headphones? And it's specifically so that you if you’re, if you turn to talk to Norm you learn and you learn which way to aim to
 
-[00:13:51] Adam:  
+[00:14:02] Adam:  
 yeah
 
-[00:13:51] Will:  
+[00:14:02] Will:  
 turn your head.
 
 [00:14:03] Adam:  

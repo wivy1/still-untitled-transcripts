@@ -535,7 +535,7 @@ Oh, that's great, but I mean that kind of started with Curb, right? Or Entourage
 [00:12:25] Adam:  
 Mm-hmm.
 
-[00:12:21] Will:  
+[00:12:26] Will:  
 I mean, when Bob Saget popped up in Entourage as Bob Saget,
 
 [00:12:30] Adam:  

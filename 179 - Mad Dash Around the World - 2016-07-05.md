@@ -568,7 +568,7 @@ yeah, three times. Yeah,
 [00:16:10] Adam:  
 so so we saw. I wasn't able to get to the exhibit because the line was so long, but they had one of the figures in the shop that they were working on, and it's like every hair is punched. They use multiple grades depending on where it is on the face. Wow, the heads are giant. These figures, it's very disconcerting.
 
-[00:16:10] Norm:  
+[00:16:27] Norm:  
 Yeah, and it's hyper realistic and super realistic. This is
 
 [00:16:30] Will:  

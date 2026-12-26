@@ -424,7 +424,7 @@ Or I think we said how long has it been here, and they said more than five years
 [00:13:49] Will:  
 Wow.
 
-[00:13:49] Adam:  
+[00:14:41] Adam:  
 Looking at the sunset. I mean, it was unfathomably gorgeous.
 
 [00:14:44] Will:  
@@ -703,7 +703,7 @@ flying, flying within the flight path of Newark, Newark International Airport. D
 [00:19:57] Will:  
 They're not listening to our podcast. The people who are doing this aren't listening to this.
 
-[00:19:50] Adam:  
+[00:20:01] Adam:  
 Stop it! Tell your friends.
 
 [00:20:02] Will:  

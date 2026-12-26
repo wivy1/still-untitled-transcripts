@@ -634,7 +634,7 @@ I mean, it was certainly that way for me.
 [00:18:44] Unknown speaker:  
 Mhm.
 
-[00:18:44] Steph:  
+[00:19:44] Steph:  
 My gateway was sewing. As a kid growing up, and then I realized, oh, e-textiles are really cool. I know the sewing part. I know very little about the programming part and the electronics part, But why don't I give it a try? I know part of it, but not all of it. Okay. And then that led me to doing stuff with 3D printing. So I mean, it's I think it it's also about sort of just taking the risk and to your point
 
 [00:20:10] Adam:  

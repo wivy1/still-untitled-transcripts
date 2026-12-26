@@ -748,7 +748,7 @@ Please do. I miss all of you very much, and I have the worst FOMO.
 [00:36:12] Laura Kampf:  
 [unclear: Oh.]
 
-[00:36:07] Simone:  
+[00:36:12] Simone:  
 But yeah, I'm happy to see that you're hanging out. I like all of you very much.
 
 [00:36:19] Norm:  

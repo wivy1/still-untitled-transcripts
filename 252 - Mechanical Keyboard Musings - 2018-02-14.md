@@ -79,7 +79,7 @@ and because of some confusion with me when they did the automatic transfer, it d
 [00:02:08] Adam:  
 Right.
 
-[00:01:29] Will:  
+[00:02:09] Will:  
 She was like, " Look, you clearly know what you're doing.
 
 [00:02:10] Adam:  
@@ -565,7 +565,7 @@ He had a PC Junior keyboard that he had rewired with an Arduino to be Bluetootha
 [00:12:45] Adam:  
 Wow.
 
-[00:12:16] Will:  
+[00:12:45] Will:  
 It was pretty amazing.
 
 [00:12:46] Adam:  
@@ -1126,7 +1126,7 @@ They were running like the demo videos. Like one of the demo videos that I saw, 
 [00:27:22] Norm:  
 Wow,
 
-[00:27:01] Will:  
+[00:27:23] Will:  
 Norm, you were running through some some
 
 [00:27:25] Norm:  
@@ -1138,7 +1138,7 @@ pines,
 [00:27:27] Norm:  
 yeah,
 
-[00:27:01] Will:  
+[00:27:27] Will:  
 like near gold. It looked like it was Golden Gate Park. I don’t think
 
 [00:27:30] Norm:  
@@ -1462,7 +1462,7 @@ Yeah, I, I still have one episode left of the second season. I was watching them
 [00:35:32] Will:  
 Fascinating.
 
-[00:35:17] Adam:  
+[00:35:33] Adam:  
 Yeah, very exciting show. Really beautifully written, and holy hell, Ted Danson's amazing.
 
 [00:35:38] Will:  

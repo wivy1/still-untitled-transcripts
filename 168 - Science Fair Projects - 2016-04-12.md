@@ -163,7 +163,7 @@ I brought a robot in fourth grade to the like the regional science fair. There w
 [00:04:22] Norm:  
 Yeah.
 
-[00:04:15] Will:  
+[00:04:22] Will:  
 built a little box to control and all that. And they wanted absolutely nothing to do with that.
 
 [00:04:27] Norm:  

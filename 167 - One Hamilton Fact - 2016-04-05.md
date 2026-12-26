@@ -391,7 +391,7 @@ So, we talked about the game for a little bit. We showed a clip, and then in the
 [00:08:28] Adam:  
 Wow.
 
-[00:08:13] Will:  
+[00:08:28] Will:  
 that they've been working on for two years
 
 [00:08:30] Norm:  
@@ -409,7 +409,7 @@ We talked about the little jokes that they put on copy that they expect no one t
 [00:09:13] Adam:  
 Yeah.
 
-[00:09:03] Will:  
+[00:09:13] Will:  
 They wrote journal pages for the character in the game, and they're all there. And then we also got to see a little bit about how behind the scenes stuff, like how the in a video game, not everything has a back, right? Because lots of you are not going to interact with. And we pulled all that stuff off, and we're able to look at that and show how that stuff works. And it gives you both a real appreciation for the amount of love and effort that goes into making that game,
 
 [00:09:34] Adam:  
@@ -568,7 +568,7 @@ Lin Manuel Miranda was in it, and more than that, in a wonderful fantasy camp da
 [00:14:31] Unknown speaker:  
 Ah.
 
-[00:14:22] Adam:  
+[00:14:32] Adam:  
 We went bowling. I didn't bowl, but there is a Broadway bowling league.
 
 [00:14:37] Will:  
@@ -820,7 +820,7 @@ da. And you saw it, but you listened to the soundtrack without seeing it. Now th
 [00:21:48] Adam:  
 Really?
 
-[00:21:41] Norm:  
+[00:21:48] Norm:  
 devoted to Hamilton. One of which are from these comedy writers who have never seen the show and still are obsessed like you are.
 
 [00:21:55] Adam:  

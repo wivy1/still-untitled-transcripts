@@ -1336,7 +1336,7 @@ Oh yeah, Joey went to the Arctic. That's five.
 [00:33:36] Adam:  
 There's that too.
 
-[00:33:34] Will:  
+[00:33:37] Will:  
 You went to CERN?
 
 [00:33:39] Norm:  

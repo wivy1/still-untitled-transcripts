@@ -196,7 +196,7 @@ So that was it. Was really fun. I spent a full week in Toronto on the set,
 [00:04:39] Norm:  
 Oh, cool.
 
-[00:04:35] Adam:  
+[00:04:40] Adam:  
 getting to walk through the spaceships. They built some really big sets, and
 
 [00:04:45] Norm:  
@@ -865,7 +865,7 @@ And I didn't think there were places that it definitely leapt out at me,
 [00:21:12] Adam:  
 Oh.
 
-[00:21:08] Will:  
+[00:21:12] Will:  
 like the initial reveal.
 
 [00:21:13] Adam:  
