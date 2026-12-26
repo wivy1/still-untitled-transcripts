@@ -227,7 +227,7 @@ Yeah,
 yeah. We'll get just to automate the process.
 
 [00:14:41] Norm:  
-Try to get that in touch, Adam. You were you did a couple incognitos.
+Try to get that in touch, Adam. You did a couple incognitos.
 
 [00:14:45] Adam:  
 I've done two incognitos, so I brought Totoro to display here.

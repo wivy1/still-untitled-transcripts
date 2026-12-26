@@ -77,7 +77,7 @@ good to go.
 Regulate.
 
 [00:01:30] Ryan Kiser:  
-Yes. I always tell like young PAs and any time any production, it's just like you're going to mess up, right? It just it's inevitable. You're going to mess up. It just make people happy as you do it, and they're going to forget that you messed up.
+Yes. I always tell like young PAs at any time any production, it's just like you're going to mess up, right? It just it's inevitable. You're going to mess up. It just make people happy as you do it, and they're going to forget that you messed up.
 
 [00:01:42] Norm:  
 Yeah,
