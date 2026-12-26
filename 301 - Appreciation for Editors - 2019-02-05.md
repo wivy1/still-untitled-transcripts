@@ -827,7 +827,7 @@ What’s that?
 He was the cinematographer.
 
 [00:30:49] Adam:  
-Oh, really? Yes, I think you’re right. Such an amazing film.
+Oh, really? Okay, I think you’re right. Such an amazing film.
 
 [00:30:51] Norm:  
 It’s an incredible film..
