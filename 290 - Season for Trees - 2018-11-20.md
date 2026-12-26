@@ -917,7 +917,7 @@ Yeah, that’s got to. be really intense too.
 But I think it's got to be super intense. Like, it's always fun. One of the things when we used to go to the coffee convention, the Specialty Coffee Convention of America, where you have like the world's best baristas making coffee, is the most interesting coffee I've ever had. Is when baristas are showing off for their peers, right?
 
 [00:31:01] Adam:  
-[unclear: Yeah, yeah / Yeah].
+Yeah, yeah.
 
 [00:31:02] Will:  
 And the same thing happens when you see chefs showing off for their peers or whatever.
