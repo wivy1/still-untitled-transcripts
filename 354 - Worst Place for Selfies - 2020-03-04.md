@@ -161,7 +161,7 @@ concrete lawn art
 because the Buddha is neutral.
 
 [00:03:57] Adam:  
-The Buddha is neutral. [Possible echo, speaker uncertain: "The Buddha is neutral."] And you can't like he put a chain on it so you can't steal it. Right?
+The Buddha is neutral. And you can't like he put a chain on it so you can't steal it. Right?
 
 [00:04:01] Norm:  
 Yes, but it's not. It wasn't gonna be like you know a cross or something. Right?

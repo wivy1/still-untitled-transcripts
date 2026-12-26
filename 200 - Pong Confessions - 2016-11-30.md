@@ -470,7 +470,7 @@ Did you get any gut punches?
 Um, yeah, no. There's definitely some parts that I I got weepy at. I'm a crier. I found it really moving, and so so we were down in L.A. We had a lovely Thanksgiving dinner. My mom was there. My 82-year-old mom, who none of us can keep up with, she is just a lightning bolt. And I went and saw. I went to LACMA the L.A. County Museum of Art, where I went to see the Guillermo exhibit, only to find out that it was sold out. So I went again. So I went to LACMA twice.
 
 [00:15:14] Norm:  
-Wait, they sell out of [unclear: an / it]? [unclear: You can. / You can? / You can sell]
+Wait, they sell out of it? You can?
 
 [00:15:16] Unknown speaker:  
 [unclear: Yeah, so LACMA has limited exhibit / out of tickets for an exhibit?]

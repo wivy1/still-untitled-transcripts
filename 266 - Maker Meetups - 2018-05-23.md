@@ -11,10 +11,10 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I'm Adam.
 
 [00:00:46] Norm:  
-And I'm Norm.
+And I'm Norm. Thank you, Will, for not blowing up the mic.
 
 [00:00:48] Unknown speaker (Will or Adam or Norm):  
-Thank you, Will, for not blowing up the mic. You said I was so...
+You said I was so...
 
 [00:00:49] Adam:  
 understated. I barely knew you were there.

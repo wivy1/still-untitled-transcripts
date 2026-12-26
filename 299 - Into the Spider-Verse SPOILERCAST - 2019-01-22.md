@@ -1724,7 +1724,7 @@ because they went over every shot and hand drew the whole thing.
 The rotoscoping is my favorite part.
 
 [00:39:38] Unknown speaker:  
-All the ways. Yeah. You were saying, Ben? You like it's shows that you like.
+All the ways, all the ways. Yeah. You were saying, Ben? You like it's shows that you like.
 
 [00:39:44] Ben:  
 Yes,

@@ -188,7 +188,7 @@ Oh yeah, yeah, no, and I actually I have an interesting idea for it, which is I 
 Seems like it should be like a hologram or something.
 
 [00:05:47] Adam:  
-Person opening it, yeah, a reticular a hologram, maybe a laser cut mandala out of like translucent colored acrylic, some varying.
+Person opening it, yeah, a lenticular, a hologram, maybe a laser cut mandala out of like translucent colored acrylic, some varying.
 
 [00:05:57] Will:  
 Maybe a huge kaleidoscope that just keeps turning and makes you know.
