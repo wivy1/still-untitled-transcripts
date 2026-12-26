@@ -122,7 +122,7 @@ You always wish that you could do it again, knowing what you know after wrapping
 Right, right, right. Yeah,
 
 [00:05:26] Norm:  
-yeah, yeah. And this is the midst of a one-day build that you've sandwiched all your production meetings in between. You start your day at one-day build.
+yeah, yeah. And this is the midst of a one-day build that you've sandwiched all your production meetings in between. You started a one-day build.
 
 [00:05:36] Adam:  
 We shot a one-day build on Friday.
