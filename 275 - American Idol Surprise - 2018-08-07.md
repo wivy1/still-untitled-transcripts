@@ -863,7 +863,7 @@ If you do an hour, 10.
 Yeah.
 
 [00:22:01] Norm:  
-yeah, yeah. But with the with enough preparation, the basis.
+yeah, yeah. But with enough preparation, the basis.
 
 [00:22:05] Adam:  
 The first person I want on the team is Will Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Will's gut reaction to stuff is always like a hot take that I want to know about.

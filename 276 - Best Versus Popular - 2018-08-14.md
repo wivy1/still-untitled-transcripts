@@ -845,10 +845,10 @@ Except that I think that the one thing Oscars don't need more of is song and dan
 I don’t know. This is why you are not in charge of programming the Oscars, Adam.
 
 [00:22:57] Norm:  
-It loves being in the '20s. I forever stuck in the '20s.
+It loves being in the '20s. It's forever stuck in the '20s.
 
 [00:23:01] Will:  
-So here is the thing: a lot of the criticism of a popular movie category is are the exact same things that we said 10 years ago when they rolled out the Best Animated Feature category, right? And with a few exceptions, they've done a pretty good job with that.
+So here is the thing: a lot of the criticism of a popular movie category are the exact same things that we said 10 years ago when they rolled out the Best Animated Feature category, right? And with a few exceptions, they've done a pretty good job with that.
 
 [00:23:01] Unknown speaker:  
 Mm-hmm.

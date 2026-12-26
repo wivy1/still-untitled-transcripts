@@ -1595,7 +1595,7 @@ Oh, okay.
 With '50s era technology, and it is I think it's very much your jam.
 
 [00:38:04] Adam:  
-Yeah, no, sounds like my jam.
+Yeah, no, it sounds like my jam.
 
 [00:38:06] Will:  
 I thoroughly enjoyed. I'm almost like I've been staying up until two o'clock in the morning reading books, which is fabulous. Unusual for me now that I have to get up at a decent hour.

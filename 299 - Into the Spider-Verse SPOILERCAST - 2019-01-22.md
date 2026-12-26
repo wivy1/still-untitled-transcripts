@@ -179,7 +179,7 @@ Well, actually, could you put this before the other stuff and then do the other 
 Ben is you're here because of Sketchfest.
 
 [00:02:51] Ben:  
-Agree, strong agree. I was here for the San Francisco Sketchfest, which I. I love and will come when invited. I did a handful of shows. I read worst first chapters in a show called Worst First Chapters, where you read terrible prose from a book that doesn't exist. It was two great times. I helped Busy Philipps do her Busy Tonight Live program.
+Agree, strong agree. I was here for the San Francisco Sketchfest, which I love and will come when invited. I did a handful of shows. I read worst first chapters in a show called Worst First Chapters, where you read terrible prose from a book that doesn't exist. It was two great times. I helped Busy Philipps do her Busy Tonight Live program.
 
 [00:03:16] Adam:  
 She's the best.
