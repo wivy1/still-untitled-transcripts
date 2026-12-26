@@ -896,7 +896,7 @@ model kits.
 Model kits. Like this one has a wind powering a drivetrain, right?
 
 [00:17:03] Norm:  
-Yeah, there's a crankshaft in the middle, and this model actually that that we have on the table here was inspired by I think the large metal or wooden one that he built, not out of PVC piping.
+Yeah, there's a crankshaft in the middle, and this model actually that we have on the table here was inspired by I think the large metal or wooden one that he built, not out of PVC piping.
 
 [00:17:13] Adam:  
 I think the one he built is out of cardboard.

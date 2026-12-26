@@ -392,7 +392,7 @@ They have that Darth Vader melted helmet.
 They have the very high end collectible market for Lucasfilm.
 
 [00:15:12] Norm:  
-And it's the reason to go to convention like this because you can see pictures, because you watch videos, like even our videos. But to see it in person, you get to admire the detail like no other experience.
+And it's the reason to go to convention like this because you can see pictures, you can watch videos, like even our videos. But to see it in person, you get to admire the detail like no other experience.
 
 [00:15:23] Adam:  
 Absolutely.

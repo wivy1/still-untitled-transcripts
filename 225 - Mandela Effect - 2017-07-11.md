@@ -1079,7 +1079,7 @@ He looks just sullen and depressed.
 This is not a movie you go to see in that same Buster Keaton style to see him do his own stunts, despite the fact that he does them. This
 
 [00:33:14] Norm:  
-is taken.
+is Taken.
 
 [00:33:15] Jeremy:  
 The yeah, it is. It's his.

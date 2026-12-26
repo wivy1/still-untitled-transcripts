@@ -80,7 +80,7 @@ And you can get some scale.
 And I tend to go from a wa-. I tend to get my orthographic shots. I tend to pull back a bunch, but you're right. That could. I mean, there's always a problem with translating from a photograph to the real thing. You always end up either too large or too small, or with distances messed up because parallaxing is more radical than you realize.
 
 [00:02:23] Will:  
-Well, you need the right lens. Like, there's a reason that that they have that a lot of people use a 50 millimeter Nikon lens Exactly. from the '60s still to do this stuff.
+Well, you need the right lens. Like, there's a reason that they have that a lot of people use a 50 millimeter Nikon lens Exactly. from the '60s still to do this stuff.
 
 [00:02:31] Adam:  
 And I use my 50 for reference, but yeah, it's a good question.
