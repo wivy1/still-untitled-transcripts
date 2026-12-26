@@ -113,7 +113,7 @@ you'd have to work pretty hard.
 What do you mean, put your head inside the towel loop?
 
 [00:04:09] Adam:  
-Well, so it's like a machine, right? And a long cloth terry cloth towel comes out and goes back into it. And the way it works is, I think it's like 50 feet long, and you do it. They launder it every day or something.
+Well, so it's like a machine, right? And a long cloth terry cloth towel comes out and goes back into it. And the way it works is, I think it's like 50 feet long, and you do it, and they launder it every day or something.
 
 [00:04:21] Norm:  
 Okay,
