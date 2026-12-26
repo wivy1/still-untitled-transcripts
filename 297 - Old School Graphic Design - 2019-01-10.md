@@ -1079,7 +1079,7 @@ Yeah. Well, so then there's all the design guides like the New York City subway,
 the NASA ones,
 
 [00:33:34] Adam:  
-the bicentennial. I was hanging out with a graphic designer the other day who was asking me, " Do you have this one? Do you have this one? Do you have this one? " All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
+the bicentennial. I was hanging out with a graphic designer the other day who was asking me, " Do you have this one? Do you have this one? Do you have this one? " All those design guides put. I mean, and the New York City subway is maybe one of the most beautiful examples, but also the London Tube design is a masterpiece, and for different reasons with different executions, all that stuff is really great to dive into.
 
 [00:33:56] Will:  
 Like it's part of the one of the things that I always love is finding out how. Like that, the how of the mechanics of things that you're super familiar, like how things work behind the scenes in ways that you don't usually get exposed to.

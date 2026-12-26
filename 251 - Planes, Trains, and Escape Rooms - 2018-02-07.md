@@ -539,7 +539,7 @@ okay,
 a 300 piece puzzle, and had cocktails, wine tasting with some of the train enthusiasts.
 
 [00:11:17] Adam:  
-You were the youngest people on the train by by 25 years,
+You were the youngest people on the train by 25 years,
 
 [00:11:19] Norm:  
 by far. Oh yes, yeah, yes. A lovely gentleman we met, Eric, who's a school teacher and has ridden every long train ride across country, called it his favorite route. And they shut down that parlor car because of how expensive it is to maintain. It was the last ride.
@@ -776,7 +776,7 @@ So interactive,
 it's all it becomes a game.
 
 [00:18:47] Adam:  
-Well, and he's a comedy writer, so by by definition, he's an amazing charades player. And this was that was really fun.
+Well, and he's a comedy writer, so by definition, he's an amazing charades player. And this was that was really fun.
 
 [00:18:55] Will:  
 That's awesome.

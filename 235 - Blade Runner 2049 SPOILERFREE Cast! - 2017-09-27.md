@@ -320,7 +320,7 @@ I may have seen. I think I've seen it about 130 times. But it's and I will count
 And I realize I tell a lie. I don't think I've seen it a dozen times in the theaters. I think it's maybe even twice as much as that because I've seen most. Of the interim new versions as they've come out, starting in 1992 with that first weird work release, like compromise cut that was not Ridley Scott's director's cut, but it was advertised as such. And then Ridley Scott launched his director's cut, but then that was 1997, and then 10 years later came back to do the definitive director's. I mean, there's at least five theatrical versions that are in the Super DVD set, and I think I saw four of them in the theater.
 
 [00:13:28] Mark:  
-Oh my god! Well, you're you're lucky. You you actually saw the Blade Runner equivalent of seeing the Beatles on Ed Sullivan show by seeing that original work print because I I heard that after that came out, it essentially got like almost confiscated by the studio and has not been released.
+Oh my god! Well, you're lucky. You actually saw the Blade Runner equivalent of seeing the Beatles on Ed Sullivan show by seeing that original work print because I heard that after that came out, it essentially got like almost confiscated by the studio and has not been released.
 
 [00:13:46] Adam:  
 I thought it was part of the master DVD set. I didn’t
@@ -362,7 +362,7 @@ Um. So
 yeah, so how can we ask you or have you talk about this film without giving away the content?
 
 [00:14:43] Adam:  
-I'm gonna try. I I've done some work with Alcon over the past year.
+I'm gonna try. I've done some work with Alcon over the past year.
 
 [00:14:48] Norm:  
 Yeah, we have to be upfront about that.
@@ -572,7 +572,7 @@ Okay,
 okay,
 
 [00:29:20] Adam:  
-and I I I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.
+and I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.
 
 [00:29:35] Mark:  
 And she and she's very cloaked in mystery for a lot of us at this point because we see her in the trailers, and there's and in you know in terms of like she's very visually like she really stands out. Even her weaponry that's been shown off at Comic Con and whatnot has been very distinctive and and whatnot. So a lot of people are wondering what is up with her. You know.
@@ -656,7 +656,7 @@ But how do you process your relationship with the film now? Post film, are you g
 I have been. I have been. I’ve watched. I've actually been watching the trailers every night to like enjoy that to enjoy the little piece of that experience that I can. I can't wait to see it again and really start to unpack some of the some of the metaphorical, allegorical imagery and plot stuff. That that goes on in the film because it's this it's quite sophisticated and I really I'm excited about about what they've left there because it also feels like I don't know I have no idea what their plans are but it feels like we could continue in this world.
 
 [00:34:30] Mark:  
-Well, it's been like 40 years too. I mean, it's just it's kind of overwhelming a little bit to to see like when like that first teaser trailer that came out where he's walking along in the snow and slush, and those of us who have paid attention knew that they originally wanted to do snow and slush, and they couldn't do it with the big the big street cleaners. It's like you, I don't know what it just felt like everything was like kind of coming rushing back.
+Well, it's been like 40 years too. I mean, it's just it's kind of overwhelming a little bit to see like when like that first teaser trailer that came out where he's walking along in the snow and slush, and those of us who have paid attention knew that they originally wanted to do snow and slush, and they couldn't do it with the big the big street cleaners. It's like you, I don't know what it just felt like everything was like kind of coming rushing back.
 
 [00:34:55] Adam:  
 Well, specifically, the reason that would resonate to you is because Villeneuve is from your hometown, and Villeneuve said in my Blade Runner, it's gonna snow.

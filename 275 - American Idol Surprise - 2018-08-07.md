@@ -1448,7 +1448,7 @@ Yeah.
 Is
 
 [00:33:21] Norm:  
-yeah. I'll tell you. Number three is is Game of Thrones. And I know you haven't watched it.
+yeah. I'll tell you. Number three is Game of Thrones. And I know you haven't watched it.
 
 [00:33:25] Will:  
 It's when

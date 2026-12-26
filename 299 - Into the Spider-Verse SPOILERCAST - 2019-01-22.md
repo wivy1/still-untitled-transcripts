@@ -947,7 +947,7 @@ What's that?
 Patriot Act.
 
 [00:20:58] Adam:  
-Patriot Act, and it made me feel old because while I appreciate his wonderful charisma and terrific writing, it just had a tonality and a speed that made me feel ancient because I had no interest in watching that. I get that it's quality; it's just not for my generation. And I was a little afraid of Spider Verse that it might because it is at so many times at this frenetic pace that sometimes can can initiate that. And yet, I also thought there was all this great quietude in it, all these great breaths that gave you time to reset before the next big thing happened.
+Patriot Act, and it made me feel old because while I appreciate his wonderful charisma and terrific writing, it just had a tonality and a speed that made me feel ancient because I had no interest in watching that. I get that it's quality; it's just not for my generation. And I was a little afraid of Spider Verse that it might because it is at so many times at this frenetic pace that sometimes can initiate that. And yet, I also thought there was all this great quietude in it, all these great breaths that gave you time to reset before the next big thing happened.
 
 [00:21:36] Ben:  
 Walking into it, I was a little. I was like, " How do you do?" The great thing about Miles Morales's origin in the comics is that Peter Parker, Spider-Man, is his uncle Ben. Right.
@@ -1445,7 +1445,7 @@ yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm th
 Oh, right, okay.
 
 [00:34:03] Will:  
-But you know the you know there's any number of those kind of witty bon mots that go back and forth like four lines too long. And then the scene with the roommate when they're in Miles Morales' dorm room is is some like straight up '30s style silent movie physical comedy genius.
+But you know the you know there's any number of those kind of witty bon mots that go back and forth like four lines too long. And then the scene with the roommate when they're in Miles Morales' dorm room is some like straight up '30s style silent movie physical comedy genius.
 
 [00:34:23] Adam:  
 So much fun and such

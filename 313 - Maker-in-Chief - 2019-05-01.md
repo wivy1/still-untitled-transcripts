@@ -794,7 +794,7 @@ my boss,
 whose pickup line is " Have you considered public service?" It's such an inspiring place to be. I was there at the end of 2016 as everyone was wrapping up, and no one was behaving like they were wrapping up. That is a was an incredibly dedicated team of individuals trying to in every way trying to make the world, world better.
 
 [00:30:32] Steph:  
-Yeah, and I think what I am really happy about is that of course, when you're in a role like that, you know, the calendar is is really driving a sense of urgency, right? Like you are either going to be there for four years or you are going to be there for eight years, but you know you are not going to be there forever, right? So you are really there. There is this, and you probably felt too like a certain sense of electricity and energy because people are just working their butts off because they know that
+Yeah, and I think what I am really happy about is that of course, when you're in a role like that, you know, the calendar is really driving a sense of urgency, right? Like you are either going to be there for four years or you are going to be there for eight years, but you know you are not going to be there forever, right? So you are really there. There is this, and you probably felt too like a certain sense of electricity and energy because people are just working their butts off because they know that
 
 [00:31:03] Adam:  
 In a building where you couldn't tell what time of day it was because everyone was at their desk whether it was 10 a 10 a m. or 10 p m.

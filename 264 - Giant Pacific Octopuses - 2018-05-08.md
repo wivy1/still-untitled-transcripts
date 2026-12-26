@@ -503,7 +503,7 @@ Oh boy,
 Oh, man!
 
 [00:11:15] Norm:  
-They did tower rollback at at 10, 11 p.m., 11:30 p.m. and then they filled it up, and we got out there at 2 a.m. and the cold and the fog, and we saw nothing.
+They did tower rollback at 10, 11 p.m., 11:30 p.m. and then they filled it up, and we got out there at 2 a.m. and the cold and the fog, and we saw nothing.
 
 [00:11:28] Adam:  
 No.

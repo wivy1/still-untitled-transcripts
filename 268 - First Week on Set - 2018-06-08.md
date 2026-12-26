@@ -170,7 +170,7 @@ Rancilio Rocky, I think is What you had before, right?
 Yeah, and then I bought. A newer one, a better one that was. I can't. I don't think it was Wire Cutter, but I found a bunch of different sites that are like, oh, this is definitely the best. Prosumer version.
 
 [00:05:26] Will:  
-The Baratza Vario is is I think the bee's knees.
+The Baratza Vario is I think the bee's knees.
 
 [00:05:29] Adam:  
 Well, then I was over at a friend of mine's house who's a chef, and they had the same exact one,
@@ -1109,7 +1109,7 @@ Yeah,
 great. Yeah, and I guess we'll be back next week with more. Kayte, where can people find you if they? Your Instagram or
 
 [00:33:06] Kayte:  
-yeah, Instagram is is the thing I use the most. I post a lot of like progress shots of everything I'm working on. So it's just my name, which is spelled weird. So K A Y T E S A B I C E R.
+yeah, Instagram is the thing I use the most. I post a lot of like progress shots of everything I'm working on. So it's just my name, which is spelled weird. So K A Y T E S A B I C E R.
 
 [00:33:16] Adam:  
 Sabicer. Sabicer.

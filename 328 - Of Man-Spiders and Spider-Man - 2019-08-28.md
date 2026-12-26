@@ -1202,7 +1202,7 @@ It's like the matrix.
 That's the thing. I think you had an incredible creative team of Phil Lord, Chris Miller for Into the Spider Verse. They were giving a lot of creative freedom, and I think that's a reason to be optimistic. You don't. The strength of Spider Man isn't in that he's in the MCU. Isn't in that he's a part of Infinity War and Endgame. Those that's gravy.
 
 [00:30:43] Adam:  
-However, the contrast between the Andrew Garfield Spider Man movies and the Tom Holland is is really significant. I mean, I love Andrew Garfield as an actor, but I Tom Holland just blows him out of the water.
+However, the contrast between the Andrew Garfield Spider Man movies and the Tom Holland is really significant. I mean, I love Andrew Garfield as an actor, but I Tom Holland just blows him out of the water.
 
 [00:30:54] Will:  
 There's a thing that Tom Holland does, but

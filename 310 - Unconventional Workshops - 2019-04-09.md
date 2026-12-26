@@ -167,7 +167,7 @@ So we recently sent a crew to your space to do some filming, which will be revea
 Yeah,
 
 [00:03:45] Adam:  
-and I think it's a really great object lesson for listeners of Tested anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is is tight and difficult to work in a way
+and I think it's a really great object lesson for listeners of Tested anyone who comes across this podcast because. We all have limitations in our spaces. I'd love to be able to drive my car in my space. It's too small for two people, right? It becomes really, really tight when two people are moving around. Everybody's space presents different challenges, and I've asked people to tweet their tiny shops, their closet sewing kits, and things like that because I find it really inspiring. But your space is tight and difficult to work in a way
 
 [00:04:16] Melissa:  
 that's uncomfortable.
@@ -281,7 +281,7 @@ that's a different part of the digital. Yeah, that's.
 I will tell you, there's a dirty secret about creation, which is that those those moments of elation, they only get farther apart, specifically because the better you get, the more you demand of yourself, the more you pursue excellence, the more you have to confront all of your own spielkas, all of your own stuff, and it means that those Those high points are even more satisfying, and in the middle, you kind of develop the ability to muscle through all that shit. I mean, it's just there's no way around it. Like everyone, nobody escapes from that line. There's nobody who's just like every day is an unfettered joy. There's none of that. There's nobody who has time to just work in their shop all the time. You get a big shop, you've got to sudden somehow fund it, so you got to do work out of it. You got to bring people in. You don't have enough time to complete all the projects. You've got to collaborate. There's always something that feels less than perfect, but that's the nature of making anything.
 
 [00:10:24] Melissa:  
-And I feel like you know a lot of people think, well, I should be always wired and be be positive all the time. And I feel like that's great. It'd be great if we -
+And I feel like you know a lot of people think, well, I should be always wired and be positive all the time. And I feel like that's great. It'd be great if we -
 
 [00:10:33] Adam:  
 Wouldn't it?

@@ -311,7 +311,7 @@ Right. Murderers' row. That's a brilliant expression. We should keep that. We ha
 70 70. Well, that explains a lot,
 
 [00:10:46] Sam Farrell:  
-right? And then we cover the whole you know gamut from you know folk art, books, furniture, musical instruments, posters, paintings, movie props, and so there's that that sort of puzzle. Putting that puzzle together is is one of the most fun. Other than the actual shoot day, that's one of the most fun days there is.
+right? And then we cover the whole you know gamut from you know folk art, books, furniture, musical instruments, posters, paintings, movie props, and so there's that that sort of puzzle. Putting that puzzle together is one of the most fun. Other than the actual shoot day, that's one of the most fun days there is.
 
 [00:11:06] Norm:  
 And then when it comes to the shoot day, what does the layout of the space look like? We get glimpses of that in the show.
@@ -509,7 +509,7 @@ because he can't hang up. Yeah, it's like a telemarketing thing.
 Totally amazing how effective that is.
 
 [00:25:05] Sam Farrell:  
-Yeah, so we get that, and we also have. I mean, I have to say, everybody is is almost 100% wonderful, and we
+Yeah, so we get that, and we also have. I mean, I have to say, everybody is almost 100% wonderful, and we
 
 [00:25:13] Adam:  
 obviously. But I just wonder: is there someone whose picture you have on the wall of the van that says, " Don't let this guy in"?

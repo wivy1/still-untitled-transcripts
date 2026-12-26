@@ -209,7 +209,7 @@ Yeah.
 Right. So, and just in the same way, it was a revelation when someone explained to me. I was having a fight with my then girlfriend. This is 30 years ago. I was having a fight with his girlfriend, and a friend said, " Well, that's what it is when you share a life with someone. You share all the good stuff and all the bad stuff. So you you get dark and crappy and feel awful sometimes, and that's part of the life you're sharing with someone." And I was like, " Oh yeah, so it is. So there's no way to turn it around." I left here. I dutifully cleaned the shop. That felt like I was achieving something, and then I went home and I I went upstairs onto the deck of the back of our house. My wife was out there, and she took one look at my face and she went hard day. She could totally see it, and I was like, oh yeah, man, I just totally screwed something up. Ah, it was so awful, just spinning my wheels. Thought I'd get a lot more done, didn't get it done, and then we figured out what we were gonna have for dinner. And within a couple of hours, I felt pretty fine. And then, literally at like one o'clock that morning, I was like, oh, two different types of aluminum, you dummy.
 
 [00:09:41] Will:  
-Well, I mean, but like that cleaning the shop is is a key thing there, right? Like when I have a day that I spend all day doing something, and then I get to the end and it doesn't work out, and I feel like I wasted an entire day, which is like on my scale of worst feelings, it's like something bad happens to my kid, and then that one, right?
+Well, I mean, but like that cleaning the shop is a key thing there, right? Like when I have a day that I spend all day doing something, and then I get to the end and it doesn't work out, and I feel like I wasted an entire day, which is like on my scale of worst feelings, it's like something bad happens to my kid, and then that one, right?
 
 [00:09:58] Adam:  
 When you have get it done itis,
@@ -218,7 +218,7 @@ When you have get it done itis,
 yeah,
 
 [00:09:58] Adam:  
-and you want to achieve a thing by by a time, yeah, that sucks.
+and you want to achieve a thing by a time, yeah, that sucks.
 
 [00:10:05] Will:  
 And like when I come home, I mean when I say come home, I mean walk across the hall from my office to the kitchen to see Gina. She will look at me and be like, " Look, you need to go out and mow the lawn or something." And it's just that act of doing something like so that I feel like I did something productive that day.

@@ -215,7 +215,7 @@ Yeah.
 There are regular holes in the lots because there are definitely certain issues, especially the early ones, are very difficult
 
 [00:08:38] Adam:  
-to find. Oh yeah. The Blade Runner issue. That Blade Runner issue is is expensive if you can find it.
+to find. Oh yeah. The Blade Runner issue. That Blade Runner issue is expensive if you can find it.
 
 [00:08:46] Kayte Sabicer:  
 Actually, someone the other day just said to me, " Oh, you know, one day I was walking down the street and I just found a box of those magazines that you were just talking about. Like tons of them. Not recent though; they were all like the old ones from like the '70s and '80s. And I was just like, 'Where are they?'"

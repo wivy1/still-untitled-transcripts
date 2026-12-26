@@ -92,7 +92,7 @@ So so either archaeologists you know for the last couple hundred years they've y
 Wow!
 
 [00:05:28] Sarah:  
-So yeah, a lot of things are still found completely by by chance. But what the satellites allow us to do is really pinpoint exactly where to go. And it's not even a new technology per se. One of the first instances of an archaeologist using remotely sensed data was at Stonehenge in 1906.
+So yeah, a lot of things are still found completely by chance. But what the satellites allow us to do is really pinpoint exactly where to go. And it's not even a new technology per se. One of the first instances of an archaeologist using remotely sensed data was at Stonehenge in 1906.
 
 [00:05:49] Adam:  
 Oh wow!

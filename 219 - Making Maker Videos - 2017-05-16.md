@@ -647,7 +647,7 @@ I usually try to improve my shop and try some try to find something that I can m
 I totally agree. Yeah.
 
 [00:33:27] Laura Kampf:  
-Yeah, I mean, I can tell by by the way.
+Yeah, I mean, I can tell by the way.
 
 [00:33:28] Adam:  
 I finally I realize it's about probably 15 to 20 percent of what I do in the shop is just infrastructure. Just figuring out a new place to put a shelf, or looking at that - that pile's been there for three months. Maybe I need to make a shelf space for it.
