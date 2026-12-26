@@ -512,7 +512,7 @@ Why Winter Soldier is disqualified?
 Why?
 
 [00:09:59] Ben:  
-Because it's the best.
+Because it's the best one.
 
 [00:10:00] Will:  
 Because Robert Redford was nominated for the Peace Nobel Peace Prize and he passed. It's an asinine line. It ruins the whole movie. Pulls the whole thing down to number two.

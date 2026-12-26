@@ -830,7 +830,7 @@ Jake Johnson.
 Ed Helms,
 
 [00:20:05] Will:  
-yeah, and I can't remember other guys.
+yeah, and I can't remember the other guy.
 
 [00:20:05] Unknown speaker (Norm or Will):  
 Hannibal Buress,

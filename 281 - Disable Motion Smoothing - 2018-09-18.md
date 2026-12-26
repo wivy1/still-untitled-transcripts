@@ -179,7 +179,7 @@ award. Well done.
 I'm like, ooh,
 
 [00:06:27] Will:  
-there we go. If we ever, if there's ever a podcasting award for best segue, I feel like,
+there you go. If we ever, if there's ever a podcasting award for best segue, I feel like,
 
 [00:06:32] Norm:  
 ah man, that's like a lower tier podcast award.
