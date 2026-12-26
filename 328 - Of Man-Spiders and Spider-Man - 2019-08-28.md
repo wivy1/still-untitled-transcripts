@@ -1402,7 +1402,7 @@ It is, but there's a way in which when you when you're in your own head trying t
 [00:36:09] Will:  
 There was a moment in that build when I was watching on the live stream when you were trying to get the window in, I think, and you just picked up the mallet and started working on it. And there were gasps, like the audience gasped, and then when it went in, they were like, " Ooh, it's very good. It's very satisfying."
 
-[00:36:09] Adam:  
+[00:36:23] Adam:  
 It is,
 
 [00:36:23] Norm:  
