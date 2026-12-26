@@ -314,10 +314,10 @@ any any technology sufficiently advanced is
 this magic. This the magic technology in this book that reveals a lot of things set up in the thriller aspects of the first half of the book is that the aliens have developed a technology where they can unfold a single proton into nine 11 dimensions, and if you think about an 11th-dimensional being, and so you can think about in terms like folding origami, right? A If something exists in three dimensions and you unfold it to two dimensions, it is bigger. In one dimension, a line, you know, it is even bigger. Something that's 11 dimensions, an 11-dimensional proton unfolded into two dimensions, can then be encoded to be a programming computer.
 
 [00:13:10] Adam:  
-And this is they go to great. If that sounds confusing, go ahead and still read the book because they make it very palatable.
+And this is they go to great. If that sounds confusing, go ahead and still read the book because they make it very palatable how this is remotely possible.
 
 [00:13:18] Will:  
-How this is remotely possible? There's a great video that explains higher dimensional space and the idea that you know one dimension is a point, two dimensions is a line, three dimensions is a plane, four dimensions is a plane moving through time, five dimensions is a point that is a plane moving through time, six dimensions is a line that is a series of planes moving through time, and that will help you understand the sophons more than anything else.
+There's a great video that explains higher dimensional space and the idea that you know one dimension is a point, two dimensions is a line, three dimensions is a plane, four dimensions is a plane moving through time, five dimensions is a point that is a plane moving through time, six dimensions is a line that is a series of planes moving through time, and that will help you understand the sophons more than anything else.
 
 [00:13:42] Adam:  
 So so they build these multi-dimensional protons, which they encode as computers and can send

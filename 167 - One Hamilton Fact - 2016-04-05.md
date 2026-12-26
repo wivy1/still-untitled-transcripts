@@ -533,10 +533,10 @@ Yeah, it's it was amazing.
 Is it a cargo? Another kind of like he's kind of got a cargo cult thing going a lot of times, right?
 
 [00:13:37] Adam:  
-There are a bunch of toolkits. There are there's a beautiful piece. I tweeted it a foam core mop bucket, but the McDonald's ergonomic back saving mop bucket is like the minimum amount of work McDonald's realized how to get you to do your job without ruining your body so
+There are a bunch of toolkits. There are there's a beautiful piece. I tweeted it a foam core mop bucket, but the McDonald's ergonomic back saving mop bucket is like the minimum amount of work McDonald's realized how to get you to do your job without ruining your body so you can work longer.
 
 [00:13:57] Will:  
-you can work longer, so they can increase their profits.
+So they can increase their profits.
 
 [00:13:59] Adam:  
 Yeah, okay, and then. I saw Hamilton.
