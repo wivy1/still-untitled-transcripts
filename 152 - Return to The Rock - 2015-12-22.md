@@ -227,7 +227,7 @@ So let me give you a comparison.
 Space is in our name.
 
 [00:11:59] Dave Miller:  
-You probably saw the. You probably saw the. I assume this whole crowd went out and saw the super moon lunar eclipse.
+You probably saw the. I assume this whole crowd went out and saw the super moon lunar eclipse.
 
 [00:12:06] Adam:  
 Yeah, yeah.

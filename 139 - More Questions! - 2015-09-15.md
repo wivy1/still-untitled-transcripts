@@ -749,7 +749,7 @@ Well, first we should ask the rules, right? Are the rules? Are you a notable per
 Yeah.
 
 [00:22:39] Will:  
-Because that makes that's a real important distinction, and is it? Is it? Do you bring the knowledge that you have for like, if you go back into medieval era, can you bring modern medicine and penicillin?
+Because that's a real important distinction, and is it? Is it? Do you bring the knowledge that you have for like, if you go back into medieval era, can you bring modern medicine and penicillin?
 
 [00:22:50] Adam:  
 Let's assume that you are actually a mover and a shaker in that universe.

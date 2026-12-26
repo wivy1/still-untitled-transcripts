@@ -1385,7 +1385,7 @@ what's going on there. Oh, you're trying to get the internet.
 What do you guys think about the fact that they're going to do a season two, and what are your hopes and fears for a season two? Because a lot of people say that they wish this would have been a self-contained and a perfect note, even though there's all this background material that the Duffer Brothers did. Write down about their thoughts about the upside down and the monster.
 
 [00:35:43] Adam:  
-Jalopnik even did a long post about how perfectly correct all the cars in the show are, except for Barb's cabriolet, which is a couple of years too too new. But they pointed out that only serious fanatics would have recognized the bumper detail that signified it as an '86, as opposed to an '82.
+Jalopnik even did a long post about how perfectly correct all the cars in the show are, except for Barb's cabriolet, which is a couple of years too new. But they pointed out that only serious fanatics would have recognized the bumper detail that signified it as an '86, as opposed to an '82.
 
 [00:36:01] Norm:  
 Stranger Things is really hot right now. What's the car angle?
