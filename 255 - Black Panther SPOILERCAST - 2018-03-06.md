@@ -110,7 +110,7 @@ Well, I enjoyed the Oscars last night. I, you know, it is often a grind, and thi
 Like the they looking at the list of winners, I got I have very few complaints, which is unusual,
 
 [00:02:47] Norm:  
-isn't it? I mean, leading up to the Oscars past couple years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?
+isn't it? I mean, leading up to the Oscars past couple of years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?
 
 [00:03:03] Adam:  
 Except that this year, apparently, there was a bunch of writing about how the Best Picture category was really, really hard to predict this year.

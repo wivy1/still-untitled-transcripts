@@ -887,7 +887,7 @@ Yeah,
 right. It's like the end of Die Hard. Shoots the glass
 
 [00:28:35] Norm:  
-Adam, what have you been working on lately? I know last week we talked about the chair project that, and we'll be doing more more coverage of that. But you've been working on some other stuff too, right?
+Adam, what have you been working on lately? I know last week we talked about the chair project that, and we'll be doing more coverage of that. But you've been working on some other stuff too, right?
 
 [00:28:45] Adam:  
 Yes, we are. So we just did a video where we were lathing some wooden bowls with a wonderful maker in the East Bay, and that will go up on Tested. I am finishing. I lathe half of a bowl in on that video. I'm finishing that, so I pulled my wood lathe out. This is hilarious because everyone in the tested crews has come by the shop today and gone. I didn't know you had a wood lathe.
