@@ -1097,7 +1097,7 @@ so there's a whole
 it bothers
 
 [00:31:50] Norm:  
-and we will have a whole several podcasts about
+and we will have a whole separate podcast about
 
 [00:31:52] Will:  
 Anthony Hopkins really a robot
