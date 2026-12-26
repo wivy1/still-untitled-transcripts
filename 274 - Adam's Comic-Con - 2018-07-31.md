@@ -125,7 +125,7 @@ Yeah.
 It's really cool.
 
 [00:04:52] Adam:  
-That was really neat. So I am still dressed for this, and since Mel and I are working on the on a cockpit thing we're working on here in the shop,
+That was really neat. So I am still dressed for this, and since Mel and I are working on a cockpit thing we're working on here in the shop,
 
 [00:05:00] Norm:  
 Secret project.

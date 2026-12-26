@@ -653,7 +653,7 @@ Um, yeah.
 So we're finally doing the MCU list, is what you're saying.
 
 [00:16:23] Adam:  
-It's time to talk about about space.
+It's time to talk about space.
 
 [00:16:26] Will:  
 The final frontier.

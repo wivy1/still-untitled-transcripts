@@ -995,7 +995,7 @@ Even for a time travel movie, it's really saying something.
 Yeah.
 
 [00:23:29] Will:  
-So okay. So that that whole sequence with Scott
+So okay. So that whole sequence with Scott
 
 [00:23:31] Adam:  
 is true. This is true. I keep I've been watching a lot of movies lately that violate Pixar's axiom that it's fine to use a coincidence to get your character into trouble, but it's never okay to use one to get them out.

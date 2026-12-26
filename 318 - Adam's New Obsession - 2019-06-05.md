@@ -791,7 +791,7 @@ Yeah,
 yeah, it was a nightmare.
 
 [00:19:46] Will:  
-Yeah, so so they make travel ones that have the fast fast USB C charge, and then also like four USB A ports for your other. It's very good. Highly recommended.
+Yeah, so they make travel ones that have the fast fast USB C charge, and then also like four USB A ports for your other. It's very good. Highly recommended.
 
 [00:19:55] Norm:  
 I know that this week, since we all have that device and you're into it, I know we talked about potentially doing a rec room quest,
