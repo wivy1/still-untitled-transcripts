@@ -1151,7 +1151,7 @@ Ah, wait. Hey, Norm, I'm going to derail this for a second. Will you grab that p
 Yes.
 
 [00:23:20] Adam:  
-I want to show you what I picked up at a garage sale the other day. This is. This is an astonishing collection of vinyl that my kids and I picked up at a garage sale.
+I want to show you what I picked up at a garage sale the other day. This is an astonishing collection of vinyl that my kids and I picked up at a garage sale.
 
 [00:23:28] Will:  
 Here, scooch it to the middle. Yeah, I'll scooch the laptop over.

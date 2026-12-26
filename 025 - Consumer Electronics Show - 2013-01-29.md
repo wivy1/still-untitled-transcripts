@@ -1439,7 +1439,7 @@ It was. It was. It looked like -
 Very, very flat when I couldn't see any of the seams.
 
 [00:28:37] Will:  
-When it went back down, it took a second to kind of recess fully, but it seemed like it was. It seemed it was, it was definitely interesting. I, I don't like. I think that solves the problem that I don't have at this point, but it looked cool.
+When it went back down, it took a second to kind of recess fully, but it seemed like it was. It seemed it was definitely interesting. I, I don't like. I think that solves the problem that I don't have at this point, but it looked cool.
 
 [00:28:50] Adam:  
 Solving problems you don't have, yeah, since, yeah.
