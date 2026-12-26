@@ -152,7 +152,7 @@ Yeah.
 a low f number, you can make a, use a small camera like an APS-C size sensor camera and make it look like a large format photo.
 
 [00:03:40] Will:  
-And there are tools that actually help this, help you do this in a...
+And there are tools that actually help you do this in a...
 
 [00:03:44] Norm:  
 Yeah. Photoshop can do it, yeah.

@@ -269,7 +269,7 @@ Oh man, we're blowing so many opening episode anecdotes. Okay, what? So she didn
 She hadn't watched it.
 
 [00:08:29] Will:  
-you. You mainlined what like the last three seasons of the show in two weeks or something,
+You mainlined what like the last three seasons of the show in two weeks or something,
 
 [00:08:33] Adam:  
 yeah, something like that. And I just prepared the interview and have it all fresh in my head. I watched it all in a very compressed space of time, and then a few months ago, my wife got back got into it. Not back into it; she got into it. She watched the pilot and she was like, " Oh, this is good." And I was like, " Yeah." So she went through season one. She went through season two. I now have a whole new appreciation for season two, which is really sort of like the relationship-building season. Season three is a little unfocused. Season four, the showdown, chess match with Gus and Walt. One of the greatest seasons of television ever.
