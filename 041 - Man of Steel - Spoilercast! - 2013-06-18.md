@@ -1538,7 +1538,7 @@ Yeah. They own them in a way that you can't detach them.
 Totally. Totally wonderful.
 
 [00:30:02] Will:  
-But you and you look at and you see the original characters, but you don't remember like it's not parody. It's not
+But you look at and you see the original characters, but you don't remember like it's not parody. It's not
 
 [00:30:10] Adam:  
 yeah.

@@ -680,13 +680,13 @@ Oh yeah,
 and you're hearing it. It's just like this whole extra level of tension.
 
 [00:16:56] Will:  
-It's super intense. And then the close ups of the of her face as she's sitting there, you watch the panic come on her face. You she spins out of the. Yeah. You actually get a pretty good sense of how terrifying it would be to not have any control at all over your momentum and your motion.
+It's super intense. And then the close ups of her face as she's sitting there, you watch the panic come on her face. She spins out of the. Yeah. You actually get a pretty good sense of how terrifying it would be to not have any control at all over your momentum and your motion.
 
 [00:17:12] Adam:  
 Yeah.
 
 [00:17:12] Will:  
-And you're with her as she comes as she brings it back under control. She as Clooney talks her down.
+And you're with her as she comes as she brings it back under control as Clooney talks her down.
 
 [00:17:18] Adam:  
 Yes. And now the other thing about it that's totally amazing is that pretty much that entire sequence, that whole 18 minute opening sequence, totally CG.
