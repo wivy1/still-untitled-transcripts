@@ -392,7 +392,7 @@ There's infallibility, I think, that works great in book form. Yeah, but it's to
 Didn't they make a second movie?
 
 [00:11:11] Adam:  
-Jeffrey Dean Morgan. Jeffrey Dean Morgan's just a little bit old, but could do a could have that kind of stature. Tom Hardy is an actor, I think, who could play Jack Reacher pretty well.
+Jeffrey Dean Morgan. Jeffrey Dean Morgan's just a little bit old, but could have that kind of stature. Tom Hardy is an actor, I think, who could play Jack Reacher pretty well.
 
 [00:11:22] Norm:  
 All right.

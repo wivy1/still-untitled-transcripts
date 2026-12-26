@@ -227,7 +227,7 @@ which to me is just like that's just dumb. I mean, look, I'll do it again. I'll 
 So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not. prepared.
 
 [00:09:41] Norm:  
-We've all. Everyone in this room has done Comic Con. We've done big pop culture conventions. We've done in terms of video games. We've done like PAX and E3 and. But it is a different flavor of convention.
+Everyone in this room has done Comic Con. We've done big pop culture conventions. We've done in terms of video games. We've done like PAX and E3 and. But it is a different flavor of convention.
 
 [00:09:53] Adam:  
 So I did not walk the floor at TwitchCon.

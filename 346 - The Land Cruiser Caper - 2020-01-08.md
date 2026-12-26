@@ -680,7 +680,7 @@ In Puerto Rico, doing the rehearsals with the main cast, so that Lin could helic
 Yeah,
 
 [00:14:39] Adam:  
-and that guy whose name escapes me right now, and I'm really sorry about that. He was basically it was a phenomenal cast. I thought it was the super super tight because I saw the previous San Francisco show, which was great, but I felt that the Puerto Rican cast was way tighter with each other.
+and that guy whose name escapes me right now, and I'm really sorry about that. He was basically it was a phenomenal cast. I thought it was super super tight because I saw the previous San Francisco show, which was great, but I felt that the Puerto Rican cast was way tighter with each other.
 
 [00:14:55] Norm:  
 We are Broadway nerds for this show.
@@ -1325,7 +1325,7 @@ It is so from a he won best director at the Golden Globes, and the film won you 
 Yeah, yeah.
 
 [00:29:05] Norm:  
-And I don't necessarily think it's the my favorite film of the year, but if the award is for achievement in filmmaking, I think it is well deserved of that because. I will say the conceit of it being a single shot is distracting at times,
+And I don't necessarily think it's my favorite film of the year, but if the award is for achievement in filmmaking, I think it is well deserved of that because. I will say the conceit of it being a single shot is distracting at times,
 
 [00:29:20] Adam:  
 Oh.

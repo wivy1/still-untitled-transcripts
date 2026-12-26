@@ -263,7 +263,7 @@ Yeah.
 I don't know.
 
 [00:06:47] Adam:  
-I also i went to for the first time. I visited the Mill Valley Film Festival last week.
+I also, for the first time, visited the Mill Valley Film Festival last week.
 
 [00:06:53] Norm:  
 Ah, how's that?

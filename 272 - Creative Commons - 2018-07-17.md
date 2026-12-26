@@ -635,7 +635,7 @@ And they this he was like you got to come to this thing, and he was the guy who 
 ahead of the curve, guy.
 
 [00:18:11] Will:  
-it was good to be friends with this guy. But yeah, we went down and we watched a couple of animated films, and one of them was Akira at the student at the at like the student center.
+it was good to be friends with this guy. But yeah, we went down and we watched a couple of animated films, and one of them was Akira at like the student center.
 
 [00:18:20] Adam:  
 Amazing.
