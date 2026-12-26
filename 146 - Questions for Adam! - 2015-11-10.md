@@ -509,13 +509,13 @@ Yeah, right. Absolutely. And it's difficult for an editor in another building to
 so you're saying you want to be involved.
 
 [00:14:57] Norm:  
-And we should also give a shout out to the forget his name. Sorry the Popular Mechanics editor
+And we should also give a shout out to the, I forget his name. Sorry the Popular Mechanics editor
 
 [00:15:02] Adam:  
 Jim Meigs.
 
 [00:15:03] Norm:  
-Jim Meigs, who wrote an editorial for the New York Times this week as we're recording the podcast, talking about why we should thank MythBusters. And he goes, he I think he puts in the words a great in really appropriate detail why the storytelling that you guys did resonated. And
+Jim Meigs, who wrote an editorial for the New York Times this week as we're recording the podcast, talking about why we should thank MythBusters. And he goes, I think he puts in the words a great in really appropriate detail why the storytelling that you guys did resonated. And
 
 [00:15:22] Adam:  
 and over the years, we fought off a lot of storylines that weren't organic. It didn't make sense, or they seemed to make superficial sense, but when you actually started to execute them, it Feels weird, and you got to be ready to listen to that. I watch a lot of reality television these days, and what I see is that's good enough. We can use that to move on.

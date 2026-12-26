@@ -158,7 +158,7 @@ Yeah,
 right. It's like summer camp.
 
 [00:09:00] Janet Varney:  
-Yeah, that's what I think. Fred Armisen said that, and boy, we have. He said that on the record in an interview, and we have just we trot that quote right
+Yeah, that's what I think. Fred Armisen said that, and boy, we have. He said that on the record in an interview, and we have just we trot that quote out
 
 [00:09:08] Will:  
 on the poster

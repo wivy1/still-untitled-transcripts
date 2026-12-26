@@ -1139,13 +1139,13 @@ totally agree. And the getting and maybe that's what makes the reveal of the tit
 Right.
 
 [00:33:27] Adam:  
-For good or ill, they have decided to make that that call. And when you realize that you're done with this stressful part and you get to move forward, it's such a relief.
+For good or ill, they have decided to make that call. And when you realize that you're done with this stressful part and you get to move forward, it's such a relief.
 
 [00:33:37] Will:  
 And then there's this amazing adventure in the third
 
 [00:33:39] Adam:  
-third part, and the adventure is wonderful. I want to read sequels. I want to see more about.
+third part, and the adventure is wonderful. I want to read sequels. I want to see more about this.
 
 [00:33:44] Will:  
 I will read as many books as he produces in this yeah in this world

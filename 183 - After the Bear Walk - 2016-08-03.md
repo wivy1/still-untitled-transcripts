@@ -1166,7 +1166,7 @@ Oh my god!
 And Michael Green, who's one of the, is the writer of that, also wrote the new Blade Runner film. So he introduced himself to me on the carpet, and I couldn't get any, I couldn't get a single fact out of him.
 
 [00:30:36] Will:  
-I have you read American Gods, Norm?
+Have you read American Gods, Norm?
 
 [00:30:39] Norm:  
 I have read a long time ago.

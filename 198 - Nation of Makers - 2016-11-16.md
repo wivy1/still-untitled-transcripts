@@ -215,7 +215,7 @@ It’s
 Very impressive. The inflatable costumes have reached a fairly high art form at this point.
 
 [00:06:28] Norm:  
-I saw inflatables like I have an giant inflatable Jabba the Hut. The fan runs nonstop. Oh, yeah. Because if you don't, the fan stops and it starts deflating. So you're inside that as it runs. Now, what's is there a second skin on the inside or is it just are you just exposed?
+I saw inflatables like I have an giant inflatable Jabba the Hut. The fan runs nonstop. Oh, yeah. Because if you don't, the fan stops and it starts deflating. So you're inside that as it runs. Now, is there a second skin on the inside or is it just are you just exposed?
 
 [00:06:43] Adam:  
 I told him to get white a white Lycra jumpsuit.

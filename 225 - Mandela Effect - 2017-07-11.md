@@ -91,9 +91,6 @@ No.
 [00:01:33] Adam:  
 Yeah. No, we just got it.
 
-[00:01:33] Unknown speaker:  
-All right.
-
 [00:01:33] Adam:  
 It's on the left panel here.
 
