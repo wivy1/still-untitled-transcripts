@@ -1544,7 +1544,7 @@ But you and you look at and you see the original characters, but you don't remem
 yeah.
 
 [00:30:10] Will:  
-It's just they're cast very well. They're making them their own.
+It's just they're making them their own.
 
 [00:30:12] Adam:  
 Chris Pine now owns Kirk.
