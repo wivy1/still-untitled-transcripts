@@ -506,7 +506,7 @@ next question.
 Oh, and graduate degree.
 
 [00:19:07] Will:  
-Oh, graduate degrees. The same, same advice kind of applies.
+Oh, graduate degrees. The same advice kind of applies.
 
 [00:19:10] Adam:  
 Yeah, I think so.

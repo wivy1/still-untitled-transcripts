@@ -170,7 +170,7 @@ I worked on the sixth season of Buffy the Vampire Slayer. It was like one of my 
 So did you work on Hush? Is that the sixth season?
 
 [00:03:49] Frank:  
-No. That was after it was after Hush. It was. It was an episode where they have all these egg pods in Spike's bedroom down in his cave or whatever, and these little creatures come out, and there was like a big creature, and they were hunting it down.
+No. It was after Hush. It was an episode where they have all these egg pods in Spike's bedroom down in his cave or whatever, and these little creatures come out, and there was like a big creature, and they were hunting it down.
 
 [00:04:02] Adam:  
 Is this the post moving network season?

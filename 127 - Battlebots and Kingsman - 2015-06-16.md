@@ -515,7 +515,7 @@ Yes.
 Norm hated it.
 
 [00:17:38] Norm:  
-I thought that there was some. I thought there were some elements that were really good, but overall, I did not like it.
+I thought there were some elements that were really good, but overall, I did not like it.
 
 [00:17:43] Adam:  
 Let's be really clear: we are not going to make this a spoiler cast until the end of this, and then we'll make a very brief spoiler cast. So, if you haven't seen the movie and you want to, we are going to talk about some general aspects of the genre approach, and really work hard not to spoil anything. And we're going to hold those spoilers until the end of this discussion, and then talk about some specific plot points. But. I think as a as an overarching thing, it is a genre piece, and it is very specifically, and it states it outright in the movie a couple times. They miss the campy James Bond days of Roger Moore specifically, but
