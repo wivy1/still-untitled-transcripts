@@ -256,16 +256,16 @@ What is the piece of brown paper?
 [00:05:38] Adam:  
 This is fascinating. This is a really lovely thing. This came about. I never found a place to talk about this, but when I was researching the Shining Maze, which is now a year and a half ago,
 
-[00:05:38] Norm:  
+[00:05:51] Norm:  
 yeah,
 
-[00:05:38] Adam:  
+[00:05:52] Adam:  
 or more actually, almost two years ago. I was. I'm a completist, so. I started to look at every aspect of the maze. I got access to some amazing archival materials from behind the scenes on The Shining, some ektachromes that allowed me to see things like the Shining maze plaque on the back of the maze that's in the exhibit that no one knew about. All of this is really, really cool stuff. But I was also looking at the kiosk in the full size maze fascia that's in the movie, and you get to see Wendy and Danny and Mr. Ullman walk past this kiosk, and it's like a well, there's two things: there's a magazine kiosk, and then there's also a sort of like a here's your Shining maze sort of like the bulletin board at any dog park kind of thing. And hanging on this kiosk are a bunch of different things,
 
-[00:05:38] Norm:  
+[00:06:46] Norm:  
 like pamphlets,
 
-[00:05:38] Adam:  
+[00:06:47] Adam:  
 pamphlets and other stuff. And so I started to think, I started to realize when I was looking at the references and influences of the Shining maze that Kubrick sent his people. To like Colorado and to places like that around the United States to look at lodges and what they're what they would have, so they all brought back tremendous volumes of reference material, and I started to think about that, and I was like, you know what, I see this, I see, I think it's this that I saw. So right, I could make out that it was clearly a map of something. So I started to think, I wonder if I could find that map.
 
 [00:07:26] Norm:  

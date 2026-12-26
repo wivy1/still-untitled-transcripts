@@ -1999,7 +1999,7 @@ you can go and see. But I was like, it's a autobiographical web comic of a teen 
 [00:47:32] Adam:  
 right?
 
-[00:47:32] Ben:  
+[00:48:25] Ben:  
 Like this is the to take that and go, but it's a web comic, so it's all the small moments, right? And so, what does heroism look like in your day to day? And it's setting aside your stuff to be in service to others, and so there's like a real warm connective thing between all these characters. There, they don't know because they're in it what necessarily their trauma is and looks like, but they know that they love their friends and their family. So it's this, it's so much fun to write.
 
 [00:48:58] Adam:  

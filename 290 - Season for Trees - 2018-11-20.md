@@ -193,16 +193,16 @@ But the spatchcocking, if you haven't done it, America's Test Kitchen redid Juli
 [00:05:25] Adam:  
 Wow.
 
-[00:05:25] Will:  
+[00:05:49] Will:  
 A few years ago, and that kind of opened me up to spatchcocking, and it is the thing that's neat about that is you actually debone the thighs and then you put some sage and salt and pepper in there and kind of tie it up like a roulade.
 
-[00:05:25] Kayte:  
+[00:06:01] Kayte:  
 Wow.
 
-[00:05:25] Will:  
+[00:06:01] Will:  
 And you end up with a really like perfectly cooked thigh, perfectly cooked breast, and the entirety of the stuffing goes underneath the turkey.  So it all gets the turkey drips into it. Not great for your people.
 
-[00:05:25] Kayte:  
+[00:06:13] Kayte:  
 No, no, no. I mean, my family loves it.
 
 [00:06:15] Will:  
@@ -712,28 +712,28 @@ so amazing.
 [00:25:39] Will:  
 The new the American Ninja Warrior the adult version is very very good. This they take three age ranges starting at like 9 and going up to 15 or 16, I think, and they kind of bracket them out in groups, and then they do head to head races against each other, and they each get like two passes through the course, so nobody's single eliminated. It's really really good. They do a good job telling the kids stories, but there's also a lot of like there's a lot of actual time on the obstacle course, which is kind of my one complaint about American Ninja Warrior
 
-[00:25:39] Adam:  
+[00:26:06] Adam:  
 Right.
 
-[00:25:39] Will:  
+[00:26:07] Will:  
 the grown up version is it's a lot of talking about how awesome the people are and maybe not so much of them running the obstacle courses, but they put the kids they put these nine year olds on the same Obstacles as the grownups do.
 
-[00:25:39] Adam:  
+[00:26:18] Adam:  
 Wow,
 
-[00:25:39] Will:  
+[00:26:19] Will:  
 and like they don't chain 12 of them together,
 
-[00:25:39] Adam:  
+[00:26:22] Adam:  
 right?
 
-[00:25:39] Will:  
+[00:26:22] Will:  
 But like the some of the older kids do the wall where you chin up up one side the triangle inside the pyramid down the other side and stuff like that, and it's incredible. And it's the thing that's most fascinating to me about it is how the how chill the kids are about the competition while also being really intense about the competition, like
 
-[00:25:39] Kayte:  
+[00:26:42] Kayte:  
 right,
 
-[00:25:39] Will:  
+[00:26:43] Will:  
 like they they'll they're going as hard as they can until they either wipe out or get to the end, and then they're they like they hug the competitor at the end, and it's like it's really positive and good and awesome.
 
 [00:26:53] Kayte:  

@@ -511,7 +511,7 @@ But beyond that, you don't know what it means. And I kind of broke it down to be
 [00:13:04] Adam:  
 right?
 
-[00:13:04] Will:  
+[00:13:31] Will:  
 And have become really cheap and really accessible, and the way that they're changing our lives, like quadcopters and VR exist explicitly because smartphones got really cheap, and the components-
 
 [00:13:41] Adam:  

@@ -298,16 +298,16 @@ It’s going to -
 [00:11:25] Adam:  
 no, no. We're not going to eat at the automat.
 
-[00:11:25] Unknown speaker:  
+[00:11:28] Unknown speaker:  
 Yeah.
 
-[00:11:25] Adam:  
+[00:11:28] Adam:  
 But Budapest also has a very thriving film culture. There's three big film studios in Budapest. The Martian was shot there. Hellboy Two was shot there. There's the crews that work there are itinerant. They work all over Europe. They've worked on every movie you can think of.
 
-[00:11:25] Unknown speaker:  
+[00:11:47] Unknown speaker:  
 Yeah, awesome.
 
-[00:11:25] Adam:  
+[00:11:47] Adam:  
 And I found the people very. I found the. I mean, not to say that this is surprising because I really didn't have an impression of Budapest in my head. It's very cosmopolitan city, very similar in size to San Francisco, 800,000 people with several million in the greater urban area. Interestingly, and look, I don't know if I'm being totally off the mark, but the Buda side is the hilly side with all these big sort of castles on it. As you're driving up the Danube, and I arrived at night, so the buildings are all lit up, just gorgeous. And in a way, that sort of felt a little like Pittsburgh to me. Pittsburgh sits on a river where there's this big hill, and a lot of houses sit up top of that palisades above Pittsburgh. And weirdly, Budapest felt a little like Pittsburgh. Maybe I'm the first one to point that out.
 
 [00:12:35] Joey Fameli:  

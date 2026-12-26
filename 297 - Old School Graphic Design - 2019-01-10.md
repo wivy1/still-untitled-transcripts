@@ -598,7 +598,7 @@ alloy is is fascinating to make millions of copies of newspapers a day.
 [00:17:11] Adam:  
 Yeah.
 
-[00:17:11] Will:  
+[00:17:56] Will:  
 The other one, another good place to start on font stuff. Probably I know everybody here has seen it, but Helvetica is a good place to start if you're interested in that kind of stuff and want to learn more. The one thing I'll tell you is, if you learn about kerning, it will literally haunt you because you will see problems with it everywhere. It will make you very angry.
 
 [00:18:14] Adam:  

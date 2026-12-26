@@ -1192,22 +1192,22 @@ and 3D printed ones, he sees it as the viral, the meme nature of it. These are h
 [00:25:15] Will:  
 We, at some point, we should do an episode about pieces of art that exist because of the limitations, and talk about this and jaws and all because like there’s an interesting talking to a lot of creative people lately,
 
-[00:25:15] Adam:  
+[00:25:26] Adam:  
 yeah.
 
-[00:25:15] Will:  
+[00:25:28] Will:  
 People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways. Which I is is something that I had always understood, like conceptually,
 
-[00:25:15] Adam:  
+[00:25:47] Adam:  
 yeah,
 
-[00:25:15] Will:  
+[00:25:48] Will:  
 but didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is is like, yeah, it's interesting.
 
-[00:25:15] Norm:  
+[00:25:57] Norm:  
 Got a sneeze.
 
-[00:25:15] Will:  
+[00:25:57] Will:  
 Gesundheit.
 
 [00:25:58] Adam:  

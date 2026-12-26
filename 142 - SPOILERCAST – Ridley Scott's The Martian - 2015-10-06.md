@@ -826,7 +826,7 @@ Which isn't to say it's a bad movie; it's a great movie. So, if you listen to li
 [00:25:58] Adam:  
 right?
 
-[00:25:58] Norm:  
+[00:26:53] Norm:  
 And now we're going far away. It could be the last time we're going away. We're so close to coming home, but we're what we're sacrificing is all this connection with our friends and family and of humanity to rescue the guy we left behind. Which again, not not it's not a bad thing. They omitted it. It's just what I'd hoped.
 
 [00:27:10] Will:  

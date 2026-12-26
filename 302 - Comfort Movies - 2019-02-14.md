@@ -1396,34 +1396,34 @@ dude. That is, if you want some really awesomeness right now, go call it up. It'
 [00:36:37] Will:  
 There's like, look, the nice thing about that is once you watch that on YouTube, it's going to fill your recommended feed with a bunch of other live Prince shows.
 
-[00:36:37] Adam:  
+[00:36:44] Adam:  
 Right.
 
-[00:36:37] Will:  
+[00:36:45] Will:  
 There's the Prince performance at Bob Dylan's. 25th anniversary
 
-[00:36:37] Adam:  
+[00:36:50] Adam:  
 Oh, really?
 
-[00:36:37] Will:  
+[00:36:50] Will:  
 concert in Madison Square Garden. I think it's 25th. It's the one. It's the one that closes with like Kris Kristofferson and Eric Clapton and a bunch of old guys playing. It doesn't matter.
 
-[00:36:37] Adam:  
+[00:36:59] Adam:  
 Yeah,
 
-[00:36:37] Will:  
+[00:37:00] Will:  
 he does a he plays at that and it is astounding. Like it's just
 
-[00:36:37] Adam:  
+[00:37:04] Adam:  
 amazing.
 
-[00:36:37] Will:  
+[00:37:04] Will:  
 And he's like it's like in '93 or '92 or something probably. So
 
-[00:36:37] Adam:  
+[00:37:08] Adam:  
 Kills me.
 
-[00:36:37] Will:  
+[00:37:08] Will:  
 He's young and he's just he just comes out and wails. There's the one where at the end he just throws the guitar up in the air and it never comes down. Like still don't like I assume that there's some poor bastard hanging from the rafters.
 
 [00:37:19] Adam:  

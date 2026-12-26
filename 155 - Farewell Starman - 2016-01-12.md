@@ -211,10 +211,10 @@ And I say, besides those words I just spoke, no way. She stood up there at her a
 [00:07:22] Rebecca:  
 Yeah.
 
-[00:07:22] Adam:  
+[00:08:14] Adam:  
 It was. It was just theater, and there was nothing personal really about it. There was nothing. There was no cultural connection about it. It upset me.
 
-[00:07:22] Norm:  
+[00:08:24] Norm:  
 Hmm, Speaking. Oh, sorry. What did you say?
 
 [00:08:25] Rebecca:  
@@ -544,13 +544,13 @@ She there is a there is one moment where she needs to get some information [uncl
 [00:23:42] Adam:  
 Yeah.
 
-[00:23:42] Rebecca:  
+[00:24:41] Rebecca:  
 And I really admire that because it makes it more appropriate to the noir aspect where she is the central character, she's the detective, and also it's. Immensely satisfying as a woman to see another woman doing the things you know. Growing up, I would pretend to be all the male characters. I would never play as the female character. It didn't even occur to me.
 
-[00:23:42] Adam:  
+[00:25:07] Adam:  
 As the damsel.
 
-[00:23:42] Rebecca:  
+[00:25:08] Rebecca:  
 Yeah, it didn't even occur to me. I was Han Solo. And so to see a woman inhabiting that role so completely as a damaged but ultimately victorious hero, it's just so immensely satisfying.
 
 [00:25:23] Adam:  
@@ -754,16 +754,16 @@ Yeah, go watch Jessica Jones. What are your hopes? We'll ask and with us. What a
 [00:32:11] Adam:  
 It ends definitively. It ends definitively because Jessica, both literally and figuratively, finds her self-esteem, finds what it is about her power that she can utilize. the fact that at the end, the way she convinces Tennant that he has control over her is by telling him the truth, and I found that so moving.
 
-[00:32:11] Rebecca:  
+[00:32:36] Rebecca:  
 Yeah.
 
-[00:32:11] Adam:  
+[00:32:36] Adam:  
 That he's like, well, you wouldn't have said it that like her poker face is to reveal all, and that's what undoes him at the end. I think the second season is going to be about her genuinely exploring her power and pushing outward to help. Others and the complications involved in that.
 
-[00:32:11] Rebecca:  
+[00:32:53] Rebecca:  
 Yeah,
 
-[00:32:11] Adam:  
+[00:32:53] Adam:  
 it's not as simple as you can reach out and pluck someone up and they'll be okay. I think that I feel like they're going to continue the theme of damaged relationships. Have damaged relationships that harm us have long tails, and they have tails that can affect others. And when you reach out to save someone, you form a relationship with them, and you can become affected by those relationships. And I feel like that's what the second season is going to explore.
 
 [00:33:19] Rebecca:  

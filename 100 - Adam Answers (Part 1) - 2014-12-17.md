@@ -55,7 +55,7 @@ So last night was the night that we were cooking, and I was supposed to get a po
 [00:00:28] Adam:  
 No, was Gene a little pissed about that?
 
-[00:00:28] Will:  
+[00:01:03] Will:  
 No, I was pissed because I was the one who was up until 12:30 with it. But yeah, so then
 
 [00:01:08] Norm:  
@@ -871,19 +871,19 @@ And there I basically had a set of tasks that ate up, let's say, three or four h
 [00:30:43] Adam:  
 right?
 
-[00:30:43] Will:  
+[00:31:21] Will:  
 And then I had basically a pool of other things I could do with the rest of that time. I could give, if there were constituents in the office, I could give tours. I could go sit in committee meetings and take notes for the congressman, which was always kind of fascinating because you got to see actual government happening in the backroom committee meetings. And so we would do the same thing. So at the magazine you have to do the letters. You have to collect answers for this column or that column or whatever. You have to help carry stuff up and down to photography, and then. The rest of the time, you can do what you want. There, here's a stack of products that we have here that we don't have anybody assigned to review.
 
-[00:30:43] Adam:  
+[00:31:55] Adam:  
 Right.
 
-[00:30:43] Will:  
+[00:31:56] Will:  
 You can pick one of those and talk to us about how to review it. You can go out and you know work on something for the website.
 
-[00:30:43] Adam:  
+[00:32:03] Adam:  
 Yeah.
 
-[00:30:43] Will:  
+[00:32:03] Will:  
 You know.
 
 [00:32:04] Adam:  

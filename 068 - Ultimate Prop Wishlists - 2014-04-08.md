@@ -346,7 +346,7 @@ it's clear that it wasn't their point. Yeah, no, I understand. I understand that
 [00:07:48] Will:  
 yep.
 
-[00:07:48] Adam:  
+[00:08:13] Adam:  
 And as someone we were watching this for the first time in years, and each character and they touch the other characters and they see the visions, and they were watching the two time streams come together. And again, there's so much is unexplained, but what is clear is that the show is incredibly cast. Really, the cast is astonishing, and the work that all those actors did is really impressive. The breadth of what they all went through narrative on their, in the arcs of their characters, and they all brought incredible stuff to the show. Evangeline Lilly is an amazing actress. By the end, not to say she wasn't great at the beginning, but I also know that it was like her second acting job.
 
 [00:08:52] Will:  
@@ -643,7 +643,7 @@ Interesting.
 [00:13:23] Norm:  
 set props and miniatures.
 
-[00:13:23] Adam:  
+[00:14:00] Adam:  
 yeah, yeah, or models.
 
 [00:14:01] Will:  

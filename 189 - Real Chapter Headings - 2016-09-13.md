@@ -832,19 +832,19 @@ They're just waiting for him to. Is he dead yet? Okay, push down on his chest.
 [00:17:49] Adam:  
 Then we had a funny hiccup, which was that I had a corporate gig in Vegas, so I had to leave Detroit, fly to Vegas, while my son flew to Boston and met up with my mom for a couple of days.
 
-[00:17:49] Will:  
+[00:18:00] Will:  
 Okay,
 
-[00:17:49] Adam:  
+[00:18:01] Adam:  
 I went to Vegas, did my gig, which was fantastic and wonderful audience, and then it turned out that Sarah Parcak, my friend who is the space archaeologist, she's the right. She happened to be doing a gig there too, so we had a lovely dinner.
 
-[00:17:49] Will:  
+[00:18:16] Will:  
 Oh, cool!
 
-[00:17:49] Adam:  
+[00:18:17] Adam:  
 And then I went to the airport, got in a plane, flew a red eye to. Boston met up with thing one. We hung out in Boston for a couple days. I saw my friend Adam Foss, and we had a lovely dinner. And then we drove him up to his his boarding school.
 
-[00:17:49] Will:  
+[00:18:31] Will:  
 Wow.
 
 [00:18:32] Adam:  
@@ -982,10 +982,10 @@ right?
 [00:23:41] Will:  
 Which led to some funny things, like me waking up in the him waking up in the back seat with me hanging my head out the window and my knee on the steering wheel, doing irresponsible things, taking wide angle shots of like multiple rows of cloud banks. But there is, I guess, my point is on that on a trip of that length, you are going to see amazing things.
 
-[00:23:41] Norm:  
+[00:24:11] Norm:  
 Yeah.
 
-[00:23:41] Will:  
+[00:24:12] Will:  
 It's guaranteed.
 
 [00:24:13] Norm:  

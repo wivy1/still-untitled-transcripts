@@ -718,16 +718,16 @@ Because Boyhood, the kid is acting like a boy. He's growing up, but we're tellin
 [00:15:59] Adam:  
 right?
 
-[00:15:59] Norm:  
+[00:16:11] Norm:  
 Wow,
 
-[00:15:59] Adam:  
+[00:16:11] Adam:  
 that would be intense.
 
-[00:15:59] Norm:  
+[00:16:12] Norm:  
 Oh, that would be.
 
-[00:15:59] Adam:  
+[00:16:13] Adam:  
 But when you think about the actual. How you? Sorry, how do I put this? The remarkable aspect of shooting a film over 12 years is, in and of itself, so surprising that how do you grid a plot into that without actually lessening it? Right? If you put some sort of mystery on this, then it just feels like a gimmick. Well, and Linklater rides this beautiful line of making an almost plotless movie that is really it feels in the end like you've just grown up with the family.
 
 [00:16:47] Will:  

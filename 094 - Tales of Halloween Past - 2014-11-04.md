@@ -664,13 +664,13 @@ And you're like, this is the like these are these. It's like an artifice of a th
 [00:15:12] Adam:  
 Right.
 
-[00:15:12] Will:  
+[00:15:53] Will:  
 And then the thing that ruins the whole effect is when you need to go to the bathroom, you go back in the dingy dark corner in the back of the bar. But instead of there being like one toilet and one sink and a line with 65 people, you go in and there's like 70 urinals, and it's all brightly lit, and there's paper towels and there's toilet paper, and it doesn't look like anybody's exploded anywhere, and it's really nice.
 
-[00:15:12] Adam:  
+[00:16:14] Adam:  
 Wow.
 
-[00:15:12] Will:  
+[00:16:15] Will:  
 Yeah, it's but it kind of makes you -
 
 [00:16:17] Adam:  

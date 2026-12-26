@@ -106,19 +106,19 @@ Of some of his process.
 [00:01:50] Will:  
 Okay.
 
-[00:01:50] Norm:  
+[00:01:54] Norm:  
 And then I went over to Pasadena for. the Monsterpalooza the spring Monsterpalooza there's two of them there's a fall one called son of Monsterpalooza
 
-[00:01:50] Unknown (Will or Jeremy):  
+[00:02:02] Unknown (Will or Jeremy):  
 Whoa.
 
-[00:01:50] Norm:  
+[00:02:02] Norm:  
 which is more in time for halloween it's a little smaller this is a if you haven't heard of it it's a massive creature effects and makeup conference for fans which you have a lot of luminaries in that in the special effects world who attend who do panels and talk about their past work
 
-[00:01:50] Unknown (Will or Jeremy):  
+[00:02:20] Unknown (Will or Jeremy):  
 yep
 
-[00:01:50] Norm:  
+[00:02:20] Norm:  
 you have makeup companies do demos transforming actors into creatures and you have a lot of artists who in their day jobs might be art directors on video games or work in the special effects houses that fabricate costumes and creatures and they bring their personal projects the things they've sculpted whether digitally or practically and then their own garage kits
 
 [00:02:44] Jeremy:  

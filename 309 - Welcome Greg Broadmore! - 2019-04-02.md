@@ -790,7 +790,7 @@ occasionally? Apparently, a book called " Every Tool's a Hammer." Simon and Schu
 [00:34:27] Greg:  
 question
 
-[00:34:27] Adam:  
+[00:35:13] Adam:  
 just conversational. AdamSavageBook dot com is where you can go enter the sweepstakes. And again, my book " Every Tool's a Hammer" comes out. You can pre-order it now on Amazon. And if you have an inkling that you might get it, please go pre-order it. I can't wait to hear the feedback when people start to actually read it.
 
 [00:35:30] Will:  

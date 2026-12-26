@@ -505,16 +505,16 @@ Well, and just like it's an accessible costume if people want to make it. It's n
 [00:12:18] Adam:  
 Well, so what we're going to do is there's a place that I now know about that I can send my patterns to, and the patterns are pretty straightforward. I'm going to send my patterns to this place and they'll turn them into a PDF, which we'll put up on tested in the next couple of weeks. The head is so the body, the two arms, two legs, and the body is 10 pieces of fabric.
 
-[00:12:18] Will:  
+[00:12:39] Will:  
 Wow,
 
-[00:12:18] Adam:  
+[00:12:39] Adam:  
 that's it. It's six yards of fur, 10 pieces. Really, really straightforward. the claws can be made in a bunch of different ways. It's all really accessible. The head is more complex, of course. I think there's like 11 pieces of fabric in the head alone, but we'll publish all those pieces. And then yeah, and the body, the form is all corset boning, but I'm experimenting with rattan for a next one. Because it's really, really lightweight. It's really simple. The whole costume weighed 10 pounds.
 
-[00:12:18] Will:  
+[00:13:07] Will:  
 That's amazing.
 
-[00:12:18] Adam:  
+[00:13:07] Adam:  
 And like you said, I was sweaty, but it wasn't as heat strokey as it's been in the past because I had circulation around me.
 
 [00:13:13] Will:  
@@ -1033,16 +1033,16 @@ Please direct your comments to at. Don't try this on Twitter.
 [00:24:40] Adam:  
 Also, we talked about this on the podcast, but Wednesday night of the con was the world premiere of Star Trek Beyond outdoors with the San Diego Philharmonic playing the score live on a giant outdoor IMAX screen. The first time any of those things has happened, let alone all of them together.
 
-[00:24:40] Will:  
+[00:24:59] Will:  
 Outdoor IMAX.
 
-[00:24:40] Adam:  
+[00:25:00] Adam:  
 Outdoor IMAX with the entire cast came out to be interviewed. Conan O'Brien hosted it.
 
-[00:24:40] Will:  
+[00:25:06] Will:  
 Oh my God.
 
-[00:24:40] Adam:  
+[00:25:07] Adam:  
 Michael Giacchino's unbelievably beautiful score. It was. It was a wonderful, wonderful evening out. We actually sat. It was it was very bittersweet. We sat behind Anton Yelchin's parents, his family. They were really solid unit. And J. J. Abrams gave a very, very beautiful and loving tribute to Anton. We took a moment of silence that was intense, right? I mean, because it was important to remember that, like as J. J. said, someone's missing, and let's take a moment to think about that.
 
 [00:25:38] Norm:  

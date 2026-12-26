@@ -109,16 +109,16 @@ No.
 [00:05:49] Adam:  
 Oh, Bob Parks was a writer for Wired for years. He's a tech writer. He lives in, I believe, New Hampshire now with his wife, and he's a good friend of mine. He had a baby just after I had babies, and we babysat for each other's kids. He used to live near me in the Mission, and Bob was. For a couple of years, Wired's tech guy. He wrote the fetish column
 
-[00:05:49] Will:  
+[00:06:12] Will:  
 Okay.
 
-[00:05:49] Adam:  
+[00:06:12] Adam:  
 for a few years, and this is in the late '90s during the previous tech boom. And they sent him to the good one of the Good Morning America, the Regis and Kathie Lee, and he was on their show, and he was visibly nervous. And it was lovely watching. He said they are Regis and Kathie Lee, and all those guys. We were on Kelly Ripa. They're so good at relaxing you, like they're asking him about stuff, and they really know their marks. And if at one point he got just a little flustered and like wasn't sure where he was, and Kathie Lee put her hand on his shoulder, and she he said he felt a hand at the small of his back, sort of calming him down. Like they really know how to slow things down for you. And when Damien and I were on David Letterman, I'm sitting there across from him at his desk. It's one of the most
 
-[00:05:49] Will:  
+[00:07:03] Will:  
 Good God.
 
-[00:05:49] Adam:  
+[00:07:04] Adam:  
 Oh, one of the most iconic things I can think of because I've been watching Letterman since he debuted when I was a teenager.
 
 [00:07:11] Will:  

@@ -178,31 +178,31 @@ Well, I am amazed that I am amazed at the output you bring out of that space, an
 [00:04:30] Melissa:  
 I work seven days a week.
 
-[00:04:30] Adam:  
+[00:04:32] Adam:  
 Wow!
 
-[00:04:30] Melissa:  
+[00:04:33] Melissa:  
 So it might have explained a little bit to some people. I don't know. A lot of people aren't aware, but there is the music center company that my sisters and I run. So that's kind of like my daytime life. From we, I wake up start at seven. The company, the music school, in Queens, that's family business. The family, my sisters and I, we are there from. From morning until maybe eight PM, but in between then, I also try to find time to work on Lumecluster, and so then I might work. Oops, sorry. I might work on that maybe till midnight or three.
 
-[00:04:30] Adam:  
+[00:05:05] Adam:  
 Wow. You're obsessed.
 
-[00:04:30] Kayte:  
+[00:05:08] Kayte:  
 Commitment.
 
-[00:04:30] Melissa:  
+[00:05:10] Melissa:  
 Because, I mean, I'm fortunate that I love
 
-[00:04:30] Kayte:  
+[00:05:13] Kayte:  
 Yeah.
 
-[00:04:30] Melissa:  
+[00:05:14] Melissa:  
 designing these things, but I'm also fortunate that I found what I loved along the way.
 
-[00:04:30] Adam:  
+[00:05:19] Adam:  
 Yeah.
 
-[00:04:30] Melissa:  
+[00:05:20] Melissa:  
 Even though I started this like a couple years ago, I don't feel like a lot of people get that that chance, and I feel like I'm grateful for that. But also the people who have you know showed me these great things out there for me to you know find my way into art again.
 
 [00:05:34] Adam:  
@@ -481,22 +481,22 @@ How dare you? And I think that's like, I guess that's what I learned from you. I
 [00:26:30] Adam:  
 Yeah.
 
-[00:26:30] Melissa:  
+[00:27:23] Melissa:  
 And that also comes down to the things that you make. I don't want people to say I don't want them to look at my stuff and say you can only wear that with another like fantasy armor piece. I feel like that's where it can start.
 
 [00:27:34] Adam:  
 Oh, I love that you think of it as also as high fashion.
 
-[00:27:34] Melissa:  
+[00:27:36] Melissa:  
 Yeah, yeah.
 
-[00:27:34] Adam:  
+[00:27:38] Adam:  
 There's one other aspect that I really appreciate that we're talking about here, and I realized I came to the understanding that is one of the most important parts of what we do on Tested is we share the difficulties.
 
-[00:27:34] Melissa:  
+[00:27:49] Melissa:  
 Yeah.
 
-[00:27:34] Adam:  
+[00:27:50] Adam:  
 We share the uncertainty, and it's more than just sharing it within the build, but also sharing the way in which it makes you feel, can make you feel shitty about yourself, make you feel like you have no idea what you're doing. Those are really important stories to share, and so much like YouTube is amazing. Want to figure out how to replace the toner in this printer or fix this car? Someone has taken the time to show you, but so little shows you how grueling a simple project can get when you're just like you've stripped out your fourth IKEA screw and you have no idea how to get this thing together. And those are really important ways in which I think we help encourage others is being honest about that.
 
 [00:28:30] Kayte:  

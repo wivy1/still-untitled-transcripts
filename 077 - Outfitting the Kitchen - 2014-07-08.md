@@ -727,34 +727,34 @@ Yeah.
 [00:21:05] Will:  
 Well, so I was going to say, if you're going to do, if you're going to get serious about cooking, the first real there's two pieces of tool instruments you need. One is a good digital scale,
 
-[00:21:05] Adam:  
+[00:21:15] Adam:  
 a digital scale,
 
-[00:21:05] Will:  
+[00:21:16] Will:  
 and one is a great digital thermometer. An instant read digital thermometer will change your life.
 
-[00:21:05] Adam:  
+[00:21:21] Adam:  
 And that one that folds out, what is that?
 
-[00:21:05] Will:  
+[00:21:22] Will:  
 The thermapen.
 
-[00:21:05] Adam:  
+[00:21:23] Adam:  
 The thermapen,
 
-[00:21:05] Will:  
+[00:21:23] Will:  
 fabulous. Do you have one of those?
 
-[00:21:05] Adam:  
+[00:21:25] Adam:  
 I have three of them.
 
-[00:21:05] Will:  
+[00:21:26] Will:  
 Yeah, they're they're you you literally stick it into whatever you're trying to measure. It registers before you can look.
 
-[00:21:05] Adam:  
+[00:21:32] Adam:  
 Yep.
 
-[00:21:05] Will:  
+[00:21:33] Will:  
 And it's I think it's three tenths of a second or something.
 
 [00:21:35] Adam:  
@@ -949,16 +949,16 @@ That's like okay.
 [00:25:34] Will:  
 They're like $300. If you -
 
-[00:25:34] Adam:  
+[00:25:45] Adam:  
 Costco has a cheaper one,
 
-[00:25:34] Will:  
+[00:25:47] Will:  
 so get the good one. If you're going to buy one of those, don't buy the one with the flip top, the tilt top, because it has a lower lower torque motor, and eventually you'll separate the grease and burn the whole thing up. If you make like pizza dough in it, for example,
 
-[00:25:34] Adam:  
+[00:26:00] Adam:  
 I see.
 
-[00:25:34] Will:  
+[00:26:01] Will:  
 If you or ice cream, if you are get the one with the handle that cranks up and lifts the whole motor up. The food processor is great for making like soups. It's amazing for soups.
 
 [00:26:14] Adam:  
@@ -1030,10 +1030,10 @@ And they do lots of modernist cooking, and they release these videos that have n
 [00:27:45] Will:  
 Wow.
 
-[00:27:45] Adam:  
+[00:28:26] Adam:  
 and then serving them. And it's just like your mouth starts to water watching these videos. And they've used screens a bunch recently for things like making soups and getting really fine textures. And I've now reached the limit of what the Vitamix can do in terms of getting a, you know, a restaurant quality soup texture. And I want that because I we make a ton of soups, hot and cold soups, in the house. It's like one of my favorite things.
 
-[00:27:45] Will:  
+[00:28:50] Will:  
 Soups are wonderful.
 
 [00:28:51] Adam:  

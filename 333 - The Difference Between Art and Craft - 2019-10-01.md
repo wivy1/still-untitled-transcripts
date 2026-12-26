@@ -487,10 +487,10 @@ Oh.
 [00:19:26] Adam:  
 They've closed it off probably because it's all like five and a half foot ceilings,
 
-[00:19:26] Will:  
+[00:19:30] Will:  
 Yeah.
 
-[00:19:26] Adam:  
+[00:19:30] Adam:  
 and everyone bumps their heads. But, huh? Hopefully, when I go back, maybe we can set up like I can take some photos all over that and -
 
 [00:19:36] Norm:  
@@ -943,10 +943,10 @@ Wow.
 [00:31:25] Will:  
 About it, like it's a third person shooter where you're just this woman who goes into this place, and the building is a mystery that you have to unravel, and it's been taken over by these this entity thing. I'm doing a terrible job explaining this [unclear: game / shit] It's it is basically you journey through to find out what happened to your brother is the goal, and it's. The explorer - exploring this world has been one of the more fascinating video game experiences I've ever had because as you go through the world, you find all the like internal memorandum memoranda from the universe,
 
-[00:31:25] Norm:  
+[00:31:59] Norm:  
 Yeah.
 
-[00:31:25] Will:  
+[00:32:00] Will:  
 and they describe some of the objects in the world that that like the bureau that you're exploring are the people in charge of collecting all the weird X file stuff from the world and keeping it keeping the populace under control. So they touch on all of the bananas conspiracy theories Korean fan death and chemtrails, and wow, and all the way down the road. And it's the writing on the memoranda is just the best video game writing I think I've ever been exposed to.
 
 [00:32:29] Adam:  

@@ -649,13 +649,13 @@ Right.
 [00:17:07] Adam:  
 Yeah.
 
-[00:17:07] John Scalzi:  
+[00:17:26] John Scalzi:  
 The moral heart of that book, and it started off, I just needed him for the first chapter because I wanted to have that James Bond opening, right?
 
-[00:17:07] Adam:  
+[00:17:34] Adam:  
 Amazing.
 
-[00:17:07] John Scalzi:  
+[00:17:35] John Scalzi:  
 But then later on, I was like, I need a character to explain things. I'm going to bring him back, and then as the more he talks, the more I realize that he was actually literally the heart of that story.
 
 [00:17:45] Adam:  

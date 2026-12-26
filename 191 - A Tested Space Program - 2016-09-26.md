@@ -601,7 +601,7 @@ because during the performance, so the screen is obviously rigged and to a to a 
 [00:22:18] Unknown speaker:  
 Yeah, yeah.
 
-[00:22:18] Adam:  
+[00:23:30] Adam:  
 So the union guys there with the ropes were actually letting it out so that it could actually take some of the wind and so the screen is literally like blowing up in the middle of this orchestra playing the music from Lost. I have a clip of them playing Smoke Monster music while this screen is moving around.
 
 [00:23:48] Will:  

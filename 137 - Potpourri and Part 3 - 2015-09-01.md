@@ -1015,13 +1015,13 @@ The monoliths form. They add mass to the planet. It collapses into a star. The s
 [00:29:27] Adam:  
 Yeah.
 
-[00:29:27] Will:  
+[00:29:58] Will:  
 So you have the start and the end of that star, and that's that. Then the book ends, and it's I like it. It is profoundly unsatisfying,
 
-[00:29:27] Adam:  
+[00:30:08] Adam:  
 right?
 
-[00:29:27] Will:  
+[00:30:08] Will:  
 In a way that I thought this wasn't. Like I thought this was a very satisfying way to end this book, and
 
 [00:30:13] Adam:  

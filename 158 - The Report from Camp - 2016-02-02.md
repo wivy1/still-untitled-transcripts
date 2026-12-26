@@ -454,28 +454,28 @@ Of course.
 [00:13:23] Will:  
 You're you can literally only concentrate on these two incredibly difficult things while you're doing this exercise. So that was good. A friend of mine who raises bees in Chicago and is she has a company called Bike a Bee. So she harvests honey. Did a really great session. Two great sessions. One about tasting different Chicago honeys, which taste completely different from Northern California honeys because they have a lot of linden there. So it's
 
-[00:13:23] Adam:  
+[00:13:50] Adam:  
 a lot of what?
 
-[00:13:23] Will:  
+[00:13:50] Will:  
 It's a tree called linden, which is something that the pollinators get on, and it has a almost like medicinal. Like a fennelly kind of.
 
-[00:13:23] Adam:  
+[00:14:00] Adam:  
 Oh, that's so cool!
 
-[00:13:23] Will:  
+[00:14:01] Will:  
 That's a completely different taste.
 
-[00:13:23] Adam:  
+[00:14:02] Adam:  
 I didn't realize That.
 
-[00:13:23] Will:  
+[00:14:03] Will:  
 The honey's very light, and they come in different. And we talked about like why some honeys are thicker and crystallize at a different temperature. One honey, some honeys have different. Obviously, different flavors come from different nectars.
 
-[00:13:23] Adam:  
+[00:14:14] Adam:  
 Yeah,
 
-[00:13:23] Will:  
+[00:14:14] Will:  
 but the different crystal. Like she had three honeys from the same hive
 
 [00:14:18] Unknown speaker:  

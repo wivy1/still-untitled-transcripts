@@ -619,19 +619,19 @@ No.
 [00:23:12] Will:  
 You go spend as little money and time as you feel is right.
 
-[00:23:12] Adam:  
+[00:23:24] Adam:  
 Yeah.
 
-[00:23:12] Will:  
+[00:23:25] Will:  
 And then go walk see if it sticks. And maybe you get out there, you don't like it at all.
 
-[00:23:12] Adam:  
+[00:23:29] Adam:  
 And out there on eBay and on Etsy and a lot of other places, there are great costumes you can get made. You can take stuff that's cheaply made, buy some slightly better fabric, and pay your pay a seamstress to make it. It's not that expensive. My V shirt, my V for Vendetta costume, right? Everyone has a very difficult time with that costume finding the fabric. I found a fabric that was very close. It was expensive. The fabric was expensive, like something like $75 a yard.
 
-[00:23:12] Will:  
+[00:24:00] Will:  
 Wow.
 
-[00:23:12] Adam:  
+[00:24:01] Adam:  
 But I bought a doublet for a V costume online for like $30 that fit me really nicely, especially when I pinned it to fit me exactly. I took that to the person that does my alterations, and they rebuilt the doublet I had with the fabric I had for like $100.
 
 [00:24:18] Will:  

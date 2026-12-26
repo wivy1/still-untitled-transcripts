@@ -151,28 +151,28 @@ he does an Imperial droid?
 [00:03:25] Norm:  
 [unclear: exactly, yeah / Yeah, exactly / exactly]. But for the land speeder, what he did was he took the radio flyer. The radio flyer has a kid's land speeder
 
-[00:03:25] Adam:  
+[00:03:33] Adam:  
 Yeah.
 
-[00:03:25] Norm:  
+[00:03:33] Norm:  
 that you can get for like $200. Toys R Us going out of business has it for like $150, and he took the shell of that and it fit perfectly over a Razor. Remember, Razor had those little scooters.
 
-[00:03:25] Adam:  
+[00:03:44] Adam:  
 Yeah,
 
-[00:03:25] Norm:  
+[00:03:45] Norm:  
 Razor makes a go kart called the Crazy Cart
 
-[00:03:25] Adam:  
+[00:03:49] Adam:  
 Oh, right.
 
-[00:03:25] Norm:  
+[00:03:50] Norm:  
 that is a three wheeled vehicle and fits like an adult, and the land speeder almost fits perfectly around that. And he what it has is has accelerator, no brakes, but has
 
-[00:03:25] Will:  
+[00:04:03] Will:  
 Reverse?
 
-[00:03:25] Norm:  
+[00:04:04] Norm:  
 a drift, a drifter.
 
 [00:04:06] Will:  
@@ -394,16 +394,16 @@ Cool. Also signed autographs for a couple of hours. Such great stories. People b
 [00:13:08] Will:  
 But that's great. I mean, that like that that stuff like that's the thing that I love. I've said this before, I know, but the thing that I love about Maker Faire is walking around and looking at five year olds who are tired of looking at robots because I'm like, oh right, if there's a five year old that's They've seen more robots in the first five minutes walking around Maker Faire than I saw until I was 20, probably.
 
-[00:13:08] Adam:  
+[00:13:27] Adam:  
 Yeah.
 
-[00:13:08] Will:  
+[00:13:28] Will:  
 And like the things that these kids, we're already starting to see it. The kids, you know, a few years ago when we saw the kids that made the Battlestar Galactica simulator, they were like high school kids. They've been coming to Maker Faire since they were eight, and when they were 15, they decided they wanted to build a three-axis space sim. Like a flight trainer, cockpit flight trainer. We see stuff like it's like open ROV. Those guys have been coming to Maker Faire since I've been coming to Maker Faire.
 
-[00:13:08] Adam:  
+[00:13:53] Adam:  
 Yeah, yeah.
 
-[00:13:08] Will:  
+[00:13:54] Will:  
 And they started out with a thing that was glued together plexiglass, and now they have like they have a they have an underwater robot that goes fast enough that the pool that they've been bringing for 10 years isn't big enough to accelerate to full speed, and they can actually fight currents and rivers and stuff like that and take that thing to places they've never been able to go before.
 
 [00:14:11] Adam:  
@@ -556,7 +556,7 @@ and it was it's like it's just somebody was like I want to make this thing I thi
 [00:17:21] Norm:  
 Yeah.
 
-[00:17:21] Will:  
+[00:18:37] Will:  
 The entirety of it is that it's neat, and that stuff is incredible.
 
 [00:18:40] Adam:  

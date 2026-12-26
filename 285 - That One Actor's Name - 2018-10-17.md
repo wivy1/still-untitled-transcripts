@@ -1330,7 +1330,7 @@ And it's a fascinating, kind of look that that actually Tom Wolfe hints at in th
 [00:32:56] Norm:  
 Hmm.
 
-[00:32:56] Will:  
+[00:33:35] Will:  
 But it doesn't come come across so much in the movies. Like you see the funerals of the test pilots in the right stuff, but you don't see kind of the aftermath of that so much. It was just the cost of doing business.
 
 [00:33:45] Adam:  

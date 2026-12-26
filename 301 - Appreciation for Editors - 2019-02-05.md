@@ -301,16 +301,16 @@ Is it the kind of thing where everyone has to present?
 [00:09:27] Will:  
 No, you don't. So they have the way they do the actual scheduling is at the they have an opening session where they kind of say hey here's why you're here to the new people and then they let usually different groups go. This year I think they picked even number birthdays first, so you get like half the people out there at once. And they have these big boards that have all the rooms that are available, all the spaces that are available, and hour long time slots in each one. So people take a big three by five post it card, post it note, write their pitch idea on it, smack it up on the board, and then over the next like two or three hours, people will come by and stick little little those little dots, those little paper dots on the ones so you can kind of move the ones to indicate that they're interested in this session. And what that does is lets the organizers kind of move the ones that have more interest into the bigger rooms and the ones that have less.
 
-[00:09:27] Adam:  
+[00:10:12] Adam:  
 Oh wow!
 
-[00:09:27] Will:  
+[00:10:13] Will:  
 The smaller rooms,
 
-[00:09:27] Adam:  
+[00:10:14] Adam:  
 yeah,
 
-[00:09:27] Will:  
+[00:10:14] Will:  
 but it kind of self organizes. It's really a neat process. And as opposed to a normal conference, it goes from like nine o'clock in the morning until five o'clock, and then you go home and go to a bar or something, Yeah, hang out with people that you met that day. This one starts at like 10 and goes until six o'clock in the morning. Sometimes,
 
 [00:10:31] Adam:  
@@ -805,16 +805,16 @@ I'll tell you a Vertigo story. uh, okay.
 [00:29:49] Adam:  
 Just before, but one point we went there three times in a month, and that month they were playing Wong Kar Wai's " In the Mood for Love," which I don't know if you've seen it. You've seen it.
 
-[00:29:49] Norm:  
+[00:30:01] Norm:  
 No.
 
-[00:29:49] Adam:  
+[00:30:02] Adam:  
 Wong Kar Wai's " In the Mood for Love." You know when you bite into something, and it's so good but different that you're like, I clearly know nothing about food.
 
-[00:29:49] Norm:  
+[00:30:13] Norm:  
 Yeah,
 
-[00:29:49] Adam:  
+[00:30:13] Adam:  
 right. You take in something that's so other; it changes your whole perspective on that landscape. In the mood for love made it clear to me that I know nothing about color in film. It is a mind blowing. Dive into the power of color as a as an emotional driver of the plot, like a Stanley Donen film. It's so incredible. And he, Wong Kar Wai, used the same DP for a lot of films. An Australian man whose name escapes me right off the top of my head. But in the mood for love,
 
 [00:30:47] Norm:  
@@ -1213,28 +1213,28 @@ while you're driving. I'm just gonna go out there and say that.
 [00:39:43] Will:  
 Good advice.
 
-[00:39:43] Adam:  
+[00:39:44] Adam:  
 Sure.
 
-[00:39:43] Will:  
+[00:39:45] Will:  
 Maybe if you're someplace it's really cold, you don't have to go out of the house. Don't go out. Tape up your windows and turn on the heater extra high. And look, I got into a car, and the person who's driving was like, " Hey, can you rub your mitten on the inside of the window so I can see out of the rearview mirror on the side?" And I was like, " Wait, this that I'm the frost that's on the inside of the window that I'm rubbing off is the water from your breath
 
-[00:39:43] Adam:  
+[00:40:10] Adam:  
 right
 
-[00:39:43] Will:  
+[00:40:11] Will:  
 when you rode in the car last time?
 
-[00:39:43] Adam:  
+[00:40:12] Adam:  
 Yep, yep.
 
-[00:39:43] Will:  
+[00:40:13] Will:  
 This is people shouldn't live here. This is not a good place. Of course, everybody as soon as you say that to somebody in Chicago and [unclear: in winter / where], they're like,
 
-[00:39:43] Adam:  
+[00:40:19] Adam:  
 Right.
 
-[00:39:43] Will:  
+[00:40:19] Will:  
 " Ah, it's not that bad. It's you know, it's a little colder than normal right now, but it's not that. " And like you sneak up on them when they're talking to each other, like, " Jeez, it's so effing cold. I can't. Why? Why does anybody live here? This is terrible. " Anyway, stay safe.
 
 [00:40:33] Adam:  
