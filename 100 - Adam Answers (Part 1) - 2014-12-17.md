@@ -472,7 +472,7 @@ And cardboard box, cardboard, really, I it's there's no I. So my son ended up pr
 [00:12:54] Will:  
 Yeah,
 
-[00:12:54] Adam:  
+[00:13:50] Adam:  
 they are everything you want to know about Ghostbusters props is out there, and not only out there, but put into beautifully illustrated infographics with layout plans that you can print out on A4 or 8.5 by 11 sheets of paper. And I would recommend a ghost trap.
 
 [00:14:09] Will:  

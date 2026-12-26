@@ -265,10 +265,10 @@ Entertainment.
 [00:09:11] Adam:  
 And so, a bunch of their Karamazovs and other friends do a Chautauqua in the summers on the west north in the northwest, and they do it every summer for a month. And so there was a whole group of them there, and all of them are jugglers. And they kept on coming up saying all of us as jugglers realize that the skills learning to juggle are the same. They're analogous. And they said we've all actually talked about writing a piece like that. So it was really lovely to see how you weaved that into being a serial skill collector and how that informed how that helped create you. And we made all sorts of plans to meet up at other points in the future to actually juggle together.
 
-[00:09:11] Norm:  
+[00:09:53] Norm:  
 So cool!
 
-[00:09:11] Adam:  
+[00:09:53] Adam:  
 It was stunning. I had the most wonderful time. I saw some great old friends. My. Eric Mead and Michael Weber and Danny Hillis, Bran Ferren, wonderful, wonderful people who I only get to see once a year at these things.
 
 [00:10:09] Norm:  
@@ -901,10 +901,10 @@ Oh, that's wonderful.
 [00:24:42] Will:  
 It's I mean the thing that I love about it is. So we've been to both New York Maker Faire and San Francisco Maker Faire. And New York Maker Faire has a kind of it's kind of it has a little bit of a different flavor, just because it's all around all the New York Northeast engineering colleges, right? So like, there's a lot of robotic stuff. There's a lot more 3D printing stuff typically. A lot more kind of general CNC stuff, small CNC mills and stuff like that. And then this, the San Francisco one, a lot of the burners come in, a lot of the Burning Man folks come in, and they bring their big art projects. And it's a second venue to show their work. So they both have a completely different tone. Like I like both of them a lot.
 
-[00:24:42] Adam:  
+[00:25:20] Adam:  
 Yeah.
 
-[00:24:42] Will:  
+[00:25:21] Will:  
 I think that they've done a good job in the last few years, at least, of actively at make of actively seeking out people who are who we haven't seen at this one before. Because it's hard to do something like this for 10 years with this massive number of exhibitors and keep all of those exhibits fresh from year to year. And they do a really good job of that.
 
 [00:25:40] Adam:  

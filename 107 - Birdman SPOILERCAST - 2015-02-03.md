@@ -610,10 +610,10 @@ Had I not known going in, I probably would have gotten halfway through the movie
 [00:13:31] Adam:  
 But let's also talk about the key thing to me is, I was saying, actors love working with Iñárritu. That's they all talk about what a wonderful actor’s director is. There's lots of rehearsing and there's lots of workshopping and really refining the directing process. And it's totally clear because everyone in Birdman is phenomenal. Zach Galifianakis is like a revelation. He's not playing the standard Zach Galifianakis character, and there's a ton of subtlety and real intensity to his work. I watched the whole movie not realizing that I was seeing Emma Stone.
 
-[00:13:31] Norm:  
+[00:14:08] Norm:  
 Really?
 
-[00:13:31] Adam:  
+[00:14:09] Adam:  
 Yeah, because she's blonde and she's really, really dark and negative in this film, and she doesn't usually play that. She usually plays more, a little more goofy,
 
 [00:14:18] Norm:  

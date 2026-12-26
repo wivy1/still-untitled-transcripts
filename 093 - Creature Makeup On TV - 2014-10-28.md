@@ -439,10 +439,10 @@ So, what's the market like now in terms of TV shows using and hiring makeup arti
 [00:11:53] Frank:  
 and I don't know that there is any like real big creature shows going on now. I know that there is like American Horror Story. There is a lot of stuff, and Falling Skies is doing a great job. A guy named Todd Masters has a shop down here in LA and up in Vancouver, and they are actually doing a lot of the CG stuff along with it, like the blinking eyes and stuff like that, to augment their makeups. And I think that that's kind of a forward thinking approach to well, a lot of our makeups get CG augmented anyway, so why don't we provide that service so that way we at least have control over the final look of it?
 
-[00:11:53] Adam:  
+[00:12:21] Adam:  
 Yeah, got it.
 
-[00:11:53] Frank:  
+[00:12:22] Frank:  
 Which is great. I love the work that comes out of Todd Masters' shop. It's like it's really, really top notch stuff. He did like Slither, which is one of my favorite underrated movies ever.
 
 [00:12:34] Norm:  

@@ -1096,10 +1096,10 @@ They shoot it contiguously. I mean, I know obviously they shot the years.
 [00:28:16] Adam:  
 I guess these last two they did because when they were done shooting that last scene, they drove eight hours back, and Linklater said that was like the cast party. And as they, I mean, in a very emotional, as they got out of the bus back in, I think Austin, the crew was going manhood, manhood, manhood. They want to get back and shoot more of this. They want and I'm. I saw Linklater answer questions at the Embarcadero Cinema here in San Francisco when the film opened here. Which, by the way, I should point out that when the film was only in 21 theaters, it was selling out so regularly that within the first three weeks of its release, it was the highest grossing per screen film this year. 
 
-[00:28:16] Will:  
+[00:28:55] Will:  
 Yeah.
 
-[00:28:16] Adam:  
+[00:28:56] Adam:  
 Per screen, per showing.
 
 [00:28:58] Norm:  
