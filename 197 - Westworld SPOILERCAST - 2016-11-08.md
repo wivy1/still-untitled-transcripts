@@ -773,10 +773,10 @@ everything that goes on for a long time and isn’t of a fixed length to begin w
 have they said how many episodes they're planning to make?
 
 [00:23:40] Norm:  
-I believe this season is 10 or 12 episodes, but the season two has not been greenlit yet
+I believe this season is 10 or 12 episodes, but the season two has not been
 
 [00:23:45] Adam:  
-and so they don't know whether so.
+announced, and so they don't know whether so.
 
 [00:23:47] Norm:  
 So, they wrote it for one season for it to be a
