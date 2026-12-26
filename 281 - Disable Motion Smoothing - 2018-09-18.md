@@ -695,7 +695,7 @@ right? 2001?
 Actually, I don’t remember.
 
 [00:25:12] Will:  
-70 mil. It's super. Anyway, but yeah. So this is like the interesting thing is now we're at a point with televisions: a turn off motion smoothing. B don't don't be the person that goes to people's houses and turns off motion smoothing for them. Have a conversation, but don't be a shitbag about it.
+70 mil. It's super. Anyway, but yeah. So this is like the interesting thing is now we're at a point with televisions: a turn off motion smoothing. B don't be the person that goes to people's houses and turns off motion smoothing for them. Have a conversation, but don't be a shitbag about it.
 
 [00:25:34] Adam:  
 Look, also, let's just be. I think there is a complacency right now because most people aren't buying the disc. I think there is a complacency right now to imagine. Oh well, it's all online anyway. And the thing that I think has been becoming much more clear, and it is for me as a researcher, as for you guys, understand this: the internet is not the repository of all knowledge. It's the index of the repository of all knowledge. It's not all out there.

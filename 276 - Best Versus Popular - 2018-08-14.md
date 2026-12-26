@@ -188,7 +188,7 @@ Amazing.
 I mean, the most magical thing is like books, right? The fact that I could search a phrase I distinctly remember in a book, but I don't remember the book title, and Google Books will have that, even if it's not 100% correct. I'm like, wow, it I I would never have been able to find this.
 
 [00:05:56] Will:  
-My favorite is is that I want that movie with that guy who drives a truck with a groundhog in it, and you type that into Google, and it'll pop up, and it's like Bill Murray was in Groundhog Day in 1988.
+My favorite is that I want that movie with that guy who drives a truck with a groundhog in it, and you type that into Google, and it'll pop up, and it's like Bill Murray was in Groundhog Day in 1988.
 
 [00:06:10] Adam:  
 And that used to be what Ask MetaFilter was so good for.
@@ -197,10 +197,10 @@ And that used to be what Ask MetaFilter was so good for.
 Yeah,
 
 [00:06:13] Norm:  
-and that's the wisdom of, or the quote unquote wisdom, but the power of the crowd because there is no, there are very few unique ideas and unique questions. If you had, if there's something that stuck with you enough that you couldn't remember that thing, someone probably has asked it in a forum.
+and that's the wisdom of, or the quote unquote wisdom, but the power of the crowd because there is no, there are very few unique ideas and unique questions. If there's something that stuck with you enough that you couldn't remember that thing, someone probably has asked it in a forum.
 
 [00:06:27] Will:  
-Were you at Maximum PC yet when we were playing when we would play the Google game where you would try to come up with a two-word phrase that had no or only one page of search results?
+Were you at Maximum PC yet when we would play the Google game where you would try to come up with a two-word phrase that had no or only one page of search results?
 
 [00:06:36] Adam:  
 That's so. That's actually a. There's one of Jonathan Lethem's book, Chronic City, includes a character whose goal is to find YouTube searches for which there's only one. Sorry, not YouTube. Google. Google searches for which there's only one return.
