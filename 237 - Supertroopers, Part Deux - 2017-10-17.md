@@ -185,7 +185,7 @@ Oh yeah, had to go. Yeah, had to go. But I never realized that there was two act
 Yeah,
 
 [00:06:22] Ryan:  
-that that makes a lot of sense now.
+that makes a lot of sense now.
 
 [00:06:23] Norm:  
 There's a if you search on it might be on YouTube, but one of the cast members who worked there for many many years did like a VHS style documentary series about his time there. It's called Star Trek: My Experience, and it has a lot of footage of behind the scenes dressing rooms,
