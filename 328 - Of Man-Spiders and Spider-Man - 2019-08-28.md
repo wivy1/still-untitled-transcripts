@@ -1151,7 +1151,7 @@ Well, I think that's why. I think that's why Iron Man landed the way it did. I t
 Yeah,
 
 [00:29:09] Will:  
-and I think I mean I think because he came at from a place of a fan it colors the whole thing and it set the right tone for everything that came after that.
+and I mean I think because he came at from a place of a fan it colors the whole thing and it set the right tone for everything that came after that.
 
 [00:29:29] Adam:  
 Yeah, he hit this perfect tonal balance for a superhero film. Yeah, just stunning. My hat is off to Favreau,

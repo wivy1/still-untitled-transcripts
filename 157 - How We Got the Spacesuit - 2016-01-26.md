@@ -599,7 +599,7 @@ A big meerschaum, for instance.
 Exactly, something
 
 [00:22:22] Norm:  
-it's incredible because those companies, those the people who run those companies, they spend their entire lives shopping basically for things that they feel like, based on their experience, could could work for these directors or for these studios for these films.
+it's incredible because those companies, those the people who run those companies, they spend their entire lives shopping basically for things that they feel like, based on their experience, could work for these directors or for these studios for these films.
 
 [00:22:34] Adam:  
 When you're an actor and you're playing someone who's married, someone comes over to you with a box of like 40 wedding rings in it and says, " Which one feels like your character would wear it?"

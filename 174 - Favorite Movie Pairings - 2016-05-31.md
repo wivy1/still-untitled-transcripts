@@ -338,7 +338,7 @@ It's terrifying, and you watch it, you realize Julia was like, my wife was like,
 Oh yeah,
 
 [00:06:35] Adam:  
-it's literally we're in the living room going, whoa, hey, and then also there’s like women, and I think there’s like seven women that that you see on screen in 48 hours, and at least five of them show up topless.
+it's literally we're in the living room going, whoa, hey, and then also there’s like women, and I think there’s like seven women that you see on screen in 48 hours, and at least five of them show up topless.
 
 [00:06:50] Will:  
 And how many of them have names?
@@ -635,7 +635,7 @@ Yeah.
 And you get one page of the notebook. I want to know what's on the other pages.
 
 [00:11:53] Adam:  
-Well, so do you know about that that notebook? What was on the pages of that notebook changed depending on the market they showed.
+Well, so do you know about that notebook? What was on the pages of that notebook changed depending on the market they showed.
 
 [00:12:00] Unknown speaker:  
 Really?

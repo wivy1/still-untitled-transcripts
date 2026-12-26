@@ -182,7 +182,7 @@ Is Is there anything you know? 14 years is a really long time for a cable TV sho
 260 hours of television.
 
 [00:09:18] Will:  
-Yeah, that that is a lot of television. How is there stuff you regret that you didn't get to go do, or do you feel like you got? I mean, you flew on a jet at the edge of the atmosphere. You've gone faster than the speed of sound.
+Yeah, that is a lot of television. How is there stuff you regret that you didn't get to go do, or do you feel like you got? I mean, you flew on a jet at the edge of the atmosphere. You've gone faster than the speed of sound.
 
 [00:09:31] Adam:  
 There's just a there's a couple of stories that I would have loved to have done. A couple of small stories. In fact, I'm rebuilding a list.

@@ -281,7 +281,7 @@ It, but in no means it's perfect. But I think one of the great successes it is i
 Right.
 
 [00:09:40] Norm:  
-But the idea that it is kind of augment that that hyper realism of it being a superhero show actually helps make the serious stuff a little more palatable.
+But the idea that it is kind of augment that hyper realism of it being a superhero show actually helps make the serious stuff a little more palatable.
 
 [00:09:53] Adam:  
 Yeah.
