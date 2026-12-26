@@ -923,7 +923,7 @@ We should talk about a little bit.
 Yeah.
 
 [00:25:14] Will:  
-But I watched Bull Durham for the first time, in - I, I, it's funny. It used to be like a springtime ritual. I'd watch at the beginning of spring.
+But I watched Bull Durham for the first time, in - I, I, it's funny. It used to be like a springtime ritual where I'd watch it at the beginning of spring.
 
 [00:25:21] Adam:  
 Yeah.
