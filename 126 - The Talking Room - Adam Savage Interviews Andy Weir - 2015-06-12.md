@@ -284,7 +284,7 @@ one one, and it's just one glove,
 one glove
 
 [00:10:42] Adam:  
-right up here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
+right up to here, and you kind of get this thing up and put it on there. It's crazy. So you posit here that they've mostly fixed the difficulty of moving around and of putting it on by yourself.
 
 [00:10:54] Andy Weir:  
 Right, and that I even I mentioned in the book, and that's another case where I'm a little hand wavy about it. It's like, oh, he can bend down, he can kneel down without too much trouble. If you ever watch the Apollo astronauts, I mean, they're I mean they they're trying to reach down with these little like. Grabber stick things, and then they stumble and fall over, and so I'm assuming that, like close to 100 years of technological advancements since the Apollo days should be sufficient.
@@ -293,7 +293,7 @@ Right, and that I even I mentioned in the book, and that's another case where I'
 Okay. Oh, so is that what you're thinking that this might be about 40 or 50 years in the future?
 
 [00:11:26] Andy Weir:  
-Actually, no. I so I'll tell you. I'll show to you. I'll show to you later. I can show you a video that I posted online. But I actually calculated the orbital trajectories that they take to get from Earth to Mars and from Mars back to Earth and all the stuff that happens in the book.
+Actually, no. So I'll tell you. I'll show it to you later. I can show you a video that I posted online. But I actually calculated the orbital trajectories that they take to get from Earth to Mars and from Mars back to Earth and all the stuff that happens in the book.
 
 [00:11:42] Adam:  
 Wait, you built a you wrote a program?

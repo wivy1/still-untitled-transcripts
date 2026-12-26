@@ -302,7 +302,7 @@ and that that's from the per that's from the perspective the direction was a fan
 well in a dramatically different ending
 
 [00:09:54] Adam:  
-also it is dramatically different ending
+also it is a dramatically different ending
 
 [00:09:56] Will:  
 I think better
