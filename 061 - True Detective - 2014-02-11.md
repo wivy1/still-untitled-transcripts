@@ -599,7 +599,7 @@ So we're going to talk about,
 for example, on the American Horror Story is an anthology series.
 
 [00:10:23] Will:  
-What does it? What does anthology series mean?
+What does anthology series mean?
 
 [00:10:25] Norm:  
 And so it means that the first season is its self-contained unit, tells one story, beginning and end. And the second season, while they may bring an actor or an actress back, like Jessica Lange, it is a completely separate story with the same theme.
@@ -614,7 +614,7 @@ And so you kind of know what to kind of expect, but then the writers have free r
 Right.
 
 [00:10:45] Norm:  
-existing characters, and maybe there's it's in one universe or something.
+existing characters, and maybe it's in one universe or something.
 
 [00:10:48] Will:  
 So it's like an anthology of short stories.

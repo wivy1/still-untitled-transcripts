@@ -257,7 +257,7 @@ Speaking of,
 yes,
 
 [00:04:25] Will:  
-I think we should talk about scre-speech writing.
+I think we should talk about speech writing.
 
 [00:04:25] Adam:  
 Okay.

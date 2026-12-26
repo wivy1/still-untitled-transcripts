@@ -107,7 +107,7 @@ The prints cost the extra.
 I'm not a film producer, so I can't. Funny.
 
 [00:02:12] Norm:  
-Didn't Kevin Smith do a thing with Clerks 2? Like, like you get your name in it, and then he listed just like 1,000.
+Didn't Kevin Smith do a thing with Clerks 2? Like, you can get your name in it, and then he listed just like 1,000.
 
 [00:02:18] Adam:  
 Really?
