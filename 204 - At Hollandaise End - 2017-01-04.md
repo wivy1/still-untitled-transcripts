@@ -218,7 +218,7 @@ all like there's a local anyway.
 But the market has changed.
 
 [00:03:59] Norm:  
-[unclear: So did you take a class?]
+So did you take a class?
 
 [00:03:59] Adam:  
 No, we didn't take a class. We actually we live nearby Ritual Coffee here on Valencia, and we actually hired a Ritual barista to come to the house and sort of walk us through the whole machine.
