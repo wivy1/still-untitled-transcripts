@@ -488,13 +488,7 @@ So I saw the I didn't see the roadshow version
 right
 
 [00:08:22] Will:  
-because it was gone
-
-[00:08:22] Unknown speaker:  
-[unclear: I didn’t see the roadshow version. I didn’t see the roadshow -]
-
-[00:08:22] Will:  
-by the time I got around to leaving the house. And the thing that struck me well, a there's amazing character performances right.
+because it was gone by the time I got around to leaving the house. And the thing that struck me well, a there's amazing character performances right.
 
 [00:08:36] Adam:  
 So everyone in it's wonderful.

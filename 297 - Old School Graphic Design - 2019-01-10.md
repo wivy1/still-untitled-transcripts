@@ -545,7 +545,7 @@ Yes, yes.
 Yeah.
 
 [00:16:27] Norm:  
-[unclear: Wave helped / we’ve helped] connect him with the Pixar folks for WALL-E.
+We’ve helped connect him with the Pixar folks for WALL-E.
 
 [00:16:32] Adam:  
 Love it.

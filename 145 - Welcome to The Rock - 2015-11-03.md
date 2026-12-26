@@ -680,13 +680,7 @@ Well, that whole thing when that goes bad, it goes bad in such explosive flurry 
 It's so sad.
 
 [00:18:52] Adam:  
-I know, and when and what's her name? Ashley Judd
-
-[00:18:52] Unknown speaker:  
-Ashley Judd.
-
-[00:18:52] Adam:  
-is there on the balcony and she does the motion for I fold.
+I know, and when and what's her name? Ashley Judd is there on the balcony and she does the motion for I fold.
 
 [00:19:00] Will:  
 No go.
