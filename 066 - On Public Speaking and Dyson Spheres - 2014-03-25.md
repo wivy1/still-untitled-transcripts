@@ -299,7 +299,7 @@ yeah,
 and then fear of public speaking are usually tied for one and two.
 
 [00:04:55] Adam:  
-Yeah, and I I don't suffer from a fear of public speaking.
+Yeah, and I don't suffer from a fear of public speaking.
 
 [00:04:59] Will:  
 Well, You do a lot of it at this point.
@@ -350,7 +350,7 @@ Yeah,
 and effects houses.
 
 [00:07:22] Adam:  
-Oh, right. So, so, so I I wasn't nervous doing that.
+Oh, right. So I wasn't nervous doing that.
 
 [00:07:22] Will:  
 Well, because you know the material really well.
@@ -458,7 +458,7 @@ Or then they keep going, and you lose that opportunity to segue. And
 totally, totally.
 
 [00:09:37] Will:  
-So it's just I'm going to stop after this, but it's why when you see a talk show and it's a live talk show, and you have you know that they have the earpiece and producers in their ear, I I a lot of respect for those people because it's a hard job, but they also have the power of multiple minds behind them, and somebody who has the ability to write stuff down,
+So it's just I'm going to stop after this, but it's why when you see a talk show and it's a live talk show, and you have you know that they have the earpiece and producers in their ear, I a lot of respect for those people because it's a hard job, but they also have the power of multiple minds behind them, and somebody who has the ability to write stuff down,
 
 [00:09:37] Adam:  
 right?
@@ -497,7 +497,7 @@ I'm overly, I have too much brevity is my problem when I edit myself. I'm like, 
 Well, the tendency is to write for what you know, not write for what your audience knows.
 
 [00:10:53] Adam:  
-And so, frankly, I think that my keynote address at XOXO conference a couple of years ago is an example of a talk where I had a great point, and I I just didn't establish it or develop it enough to drive it home. And I. I plan to work on that.
+And so, frankly, I think that my keynote address at XOXO conference a couple of years ago is an example of a talk where I had a great point, and I just didn't establish it or develop it enough to drive it home. And I. I plan to work on that.
 
 [00:10:53] Will:  
 it's on the site, by the way. If you want to check it out,
@@ -509,7 +509,7 @@ yeah, no, I, I've watched it a couple of times. I think the South by One, while 
 You don't get feedback.
 
 [00:11:29] Adam:  
-I get no feedback, which is really difficult. I thrive on that feedback from the audience, and when the room isn't giving it to me, I I don't know which lines of attack I should develop and which I should not.
+I get no feedback, which is really difficult. I thrive on that feedback from the audience, and when the room isn't giving it to me, I don't know which lines of attack I should develop and which I should not.
 
 [00:11:29] Will:  
 You got to hear what they're laughing at, so you know.
@@ -548,7 +548,7 @@ it's a good topic.
 I'm Very pleased with the topic. Yeah. I’m very pleased with the message. There was a there was there's so much material I developed that I didn't put in there. So many pieces of ideas that didn't need to make it in, but now I see there are places where some other stuff could go, some development. You know. More of a deep talking about like what it's like to stand in front of a public stuff like
 
 [00:14:16] Norm:  
-we we talk about like performance before and in comedy but it's amazing what the the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.
+we talk about like performance before and in comedy but it's amazing what the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.
 
 [00:14:16] Adam:  
 Well, we also don't know what's going to resonate I mean I'm so I'm I've been amazed reading all the tweets since South by of sound bites of things I said either during the talk or during the interview with you or in the blogging room or in interviews after the things that stuck are not things I expected like I'm there on stage with you and we're talking about feeling like a fraud and I said getting notoriety for what you do only increases your feeling like a fraud and I got no response from the audience right I could see I'm like not getting a response and I thought okay let me develop this a second oh only you know how truly lazy you are and that got the response I was looking for and I was like. This is great. I love talking about this in public because everybody who gets notoriety for what they do feels it.
@@ -560,7 +560,7 @@ Yeah,
 it is a universal human emotion, and it's almost never ever talked about.
 
 [00:14:16] Will:  
-Well, the thing I told one of my business managers years ago, the guy who ran the business side of something I was doing at the time, was that everybody who creates stuff is is maybe not cripplingly insecure, but insecure about what they do. And because he would come in and treat people not intentionally poorly, but as if he was working in a like sales room or something like that. It's like, dude, you can't do this. You are going to break these people. They'll be crippled and unable to continue working for the most part if you come in and swing swing the way you were swinging. So so, but that knowing the room is important. That South by crowd is a crowd of people who make stuff. Yeah. And they're going and XO is the same way.
+Well, the thing I told one of my business managers years ago, the guy who ran the business side of something I was doing at the time, was that everybody who creates stuff is maybe not cripplingly insecure, but insecure about what they do. And because he would come in and treat people not intentionally poorly, but as if he was working in a like sales room or something like that. It's like, dude, you can't do this. You are going to break these people. They'll be crippled and unable to continue working for the most part if you come in and swing swing the way you were swinging. So, but that knowing the room is important. That South by crowd is a crowd of people who make stuff. Yeah. And they're going and XO is the same way.
 
 [00:16:02] Adam:  
 It's a smart crowd, and I really I also prefer those audiences. And not to say that there are dumb audiences, but there are audiences that get a specific genre of my jokes.
@@ -668,16 +668,16 @@ but it's also really personal because what it's you saying, hey, this is what's 
 right?
 
 [00:19:22] Will:  
-So it gives us a glimpse into into what you're thinking at that time.
+So it gives us a glimpse into what you're thinking at that time.
 
 [00:19:47] Adam:  
-Well I also say something that I also want to say something that most people might not realize is I'm I'm very late at doing the final versions of my talks. I think about them for weeks, but that gestation, and I've really grown to understand that this is my mo. I am a bit of a procrastinator, but at the same time I'll start thinking of the major themes, and then once I have like a major theme locked that I know I want to attack, then I start to use that to look at the other themes, and then I start to sometimes I outline a bit with the South by Talk. I wrote a bunch of placeholder slides about the beats, and I would literally write just picture of this, picture of that, picture, picture, picture, and I just you know started adding those, and then I started throwing in pictures. And actually, once I start throwing in pictures, the talk takes on a very different shape because the pictures really inform the way I'm thinking. They really help me. They really help me understand the thrust of what I'm thinking. This picture is saying this, and I'm saying this. Actually, I need a different picture, or I need four more in order to get this point across, so I can move on to the next thing.
+Well I also say something that I also want to say something that most people might not realize is I'm very late at doing the final versions of my talks. I think about them for weeks, but that gestation, and I've really grown to understand that this is my mo. I am a bit of a procrastinator, but at the same time I'll start thinking of the major themes, and then once I have like a major theme locked that I know I want to attack, then I start to use that to look at the other themes, and then I start to sometimes I outline a bit with the South by Talk. I wrote a bunch of placeholder slides about the beats, and I would literally write just picture of this, picture of that, picture, picture, picture, and I just you know started adding those, and then I started throwing in pictures. And actually, once I start throwing in pictures, the talk takes on a very different shape because the pictures really inform the way I'm thinking. They really help me. They really help me understand the thrust of what I'm thinking. This picture is saying this, and I'm saying this. Actually, I need a different picture, or I need four more in order to get this point across, so I can move on to the next thing.
 
 [00:19:47] Will:  
 Yeah.
 
 [00:19:47] Adam:  
-And I I love that form. I really like also the where the words come and join, so you get these picture jumps for a long periods of time, and then the text shows up, and it's matching what I'm saying, and gives you know. It gives us a sort of follow the bouncing ball sort of effect,
+And I love that form. I really like also the where the words come and join, so you get these picture jumps for a long periods of time, and then the text shows up, and it's matching what I'm saying, and gives you know. It gives us a sort of follow the bouncing ball sort of effect,
 
 [00:21:08] Will:  
 but it's all about content. I mean, the important thing to note is this isn't PowerPoint tricks. This is all about content, right?
@@ -773,7 +773,7 @@ that's one thing I learned on TV. Don't ever touch your face on camera. It looks
 Um, well, or you could blow by a joke, or whatever. You don't if you don't give the audience the time to laugh. I mean, Steve Martin does that. Is famous for doing that, right? Yeah. Never giving the audience time for release until they just explode.
 
 [00:23:43] Adam:  
-And and it's it's a
+And it's a
 
 [00:23:45] Will:  
 yeah,

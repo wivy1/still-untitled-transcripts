@@ -86,7 +86,7 @@ and the Whale.
 Okay. Okay it's I had never been there until we were in New York last fall for Maker Faire, and the guy I grew up going to the Smithsonian's in D.C., which are fantastic museums, but the American History Museum in New York on Central, it's in Central Park, basically is unbelievable.
 
 [00:03:13] Adam:  
-It is built by Teddy Roosevelt. It is a I I finally brought my wife here about five years ago, and I just insisted like on this morning we're going to head to the museum, and she really was like, really, Natural History Museum? I don't think so, but she went along with it, and she walked in, and she was absolute like picked her jaw up off the floor. It was wonderful to turn around because it is a mind blowing museum.
+It is built by Teddy Roosevelt. It is a I finally brought my wife here about five years ago, and I just insisted like on this morning we're going to head to the museum, and she really was like, really, Natural History Museum? I don't think so, but she went along with it, and she walked in, and she was absolute like picked her jaw up off the floor. It was wonderful to turn around because it is a mind blowing museum.
 
 [00:03:39] Will:  
 It's a museum ass museum, like it is the museum that all other museums aspire to be.
@@ -158,7 +158,7 @@ I started. I started with an appetizer of fried chicken, served with a duck live
 So the fanciest chicken and waffles you've ever had?
 
 [00:05:12] Adam:  
-It wasn't even the fanciest. It this was, it was just the best. I mean, it's kind of it. It really feels almost like eating in one of David Chang's places because it feels like comfort food, but it's like the best version you've ever had. My friend Angel had had the macaroni and cheese, which was fantastic. We had a crab cake, which was mind blowing. I asked the waiter what I should have for an entree if this was my first time here and he suggested the yard bird, which is all dark meat fried chicken served with okra and mashed potatoes. Wow. I have to say, I I was not a big fan of okra. I am now a giant fan of okra. Well, I I just I didn't know enough about okra. I didn't know how good it could be, but boy, Marcus cooks it with. It's got a little spice and a little bite to it, and it's super. I mean, it was like, it's a brand new comfort food, which is a rare thing.
+It wasn't even the fanciest. It this was, it was just the best. I mean, it's kind of it. It really feels almost like eating in one of David Chang's places because it feels like comfort food, but it's like the best version you've ever had. My friend Angel had had the macaroni and cheese, which was fantastic. We had a crab cake, which was mind blowing. I asked the waiter what I should have for an entree if this was my first time here and he suggested the yard bird, which is all dark meat fried chicken served with okra and mashed potatoes. Wow. I have to say, I was not a big fan of okra. I am now a giant fan of okra. Well, I just I didn't know enough about okra. I didn't know how good it could be, but boy, Marcus cooks it with. It's got a little spice and a little bite to it, and it's super. I mean, it was like, it's a brand new comfort food, which is a rare thing.
 
 [00:06:13] Will:  
 It's true. Okra bad. Okra cooked badly is slimy, and the fried stuff falls off the sides, and it's limp and not good. But it cooked well. It's amazing.
@@ -224,7 +224,7 @@ do you? I guess I figured I should give context for the folks at home.
 Yes.
 
 [00:08:44] Will:  
-Do you make your buns from scratch, or do you go out and just buy them at at a good Asian market or something?
+Do you make your buns from scratch, or do you go out and just buy them at a good Asian market or something?
 
 [00:08:49] Adam:  
 No, we make our buns from scratch, but I will tell you that. And are you thinking about doing the David Chang recipe for the buns?
@@ -242,7 +242,7 @@ So, and it requires a fair amount of freezer because you freeze like 50 buns.
 Yeah.
 
 [00:09:06] Will:  
-But yeah, so that's the that's that's the question.
+But yeah, so that's the question.
 
 [00:09:11] Adam:  
 Actually, after this podcast, I'll hook you up by email with Julia. Julia found a recipe whose buns are as good as Chang's, but less work.
@@ -305,7 +305,7 @@ That's a really specific and yet diverse selection of options. I don't know if m
 I had one waxed cotton one for years that had a zip out liner that was perfect.
 
 [00:12:21] Adam:  
-Yeah. I don't find. Let's see. I mean, I do drag out different jackets for different things. I've got a light raincoat for most days in San Francisco. It's not really a rain raincoat, but it's it's like three quarter length and it's nice and light and it's black and I really like the hang of it. I've got some heavier coats for when it gets cold, which is really pretty rare. I got a go to suede that I really like that I bought in Vegas. A couple of years ago maybe Will, what you should do is you should come over, and I'll pull out my jackets.
+Yeah. I don't find. Let's see. I mean, I do drag out different jackets for different things. I've got a light raincoat for most days in San Francisco. It's not really a rain raincoat, but it's like three quarter length and it's nice and light and it's black and I really like the hang of it. I've got some heavier coats for when it gets cold, which is really pretty rare. I got a go to suede that I really like that I bought in Vegas. A couple of years ago maybe Will, what you should do is you should come over, and I'll pull out my jackets.
 
 [00:12:58] Norm:  
 Adam, have you seen that?
@@ -323,13 +323,13 @@ This is a weird place we're going with this show. I think we should just launch 
 I think people are curious about fashion tastes and utility.
 
 [00:13:25] Adam:  
-I have a lot of jackets. When I said I have 30 jackets, I'm not covering my suit jackets. I'm not covering my blazers. That's that's a whole separate issue.
+I have a lot of jackets. When I said I have 30 jackets, I'm not covering my suit jackets. I'm not covering my blazers. That's a whole separate issue.
 
 [00:13:33] Will:  
 It's possible you have a jacket problem. We may may need to have a jacket intervention.
 
 [00:13:36] Adam:  
-No, like I said, I I don't think I need an intervention. You know,
+No, like I said, I don't think I need an intervention. You know,
 
 [00:13:39] Will:  
 no one ever thinks they need an intervention.
@@ -443,7 +443,7 @@ Yeah.
 unless it's today.
 
 [00:16:47] Will:  
-Yeah, it, it is. Just to be clear, it was so cold my battery didn't didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but but these things are beside the point. It started fine yesterday.
+Yeah, it, it is. Just to be clear, it was so cold my battery didn't didn't turn over this morning. I had to jumpstart the car. Of course, it's also probably time for a new battery in the car, but these things are beside the point. It started fine yesterday.
 
 [00:17:00] Adam:  
 Amazing.
@@ -494,7 +494,7 @@ I also tend to do this thing like.
 I mean, my jeans have a life cycle that starts as nice pairs of jeans that I wear out into social events, and maybe even to work. Then they kind of gradually devolve into the jeans that I wear to work every day. Oh, go ahead.
 
 [00:19:23] Adam:  
-Oh, I was going to say I I do this thing where if I find a pair that I really like of something, I'll buy two or three of it. This shirt I'm wearing is a Barney's interior brand called Basco and I bought first a shirt one of these shirts in gabardine, and I liked it so much I bought two more because I knew I love this shirt. It will works in almost every occasion, and I having three, I never have to worry about not having one available.
+Oh, I was going to say I do this thing where if I find a pair that I really like of something, I'll buy two or three of it. This shirt I'm wearing is a Barney's interior brand called Basco and I bought first a shirt one of these shirts in gabardine, and I liked it so much I bought two more because I knew I love this shirt. It will works in almost every occasion, and I having three, I never have to worry about not having one available.
 
 [00:19:55] Will:  
 Well, and by, by the time you wear out those shirts, something else will be in fashion anyway. So you’ll
@@ -575,7 +575,7 @@ Yeah.
 New York , and I'm really curious what Detroit was like. And we hear so many stories about you know the state of Detroit and a lot of just underground culture and maker movement in Detroit. Did you get to see any of that?
 
 [00:22:55] Adam:  
-Mostly from the audience. We rolled into Detroit a little bit late because of the winter and the long drive. And it was very cold. There snow was. There was some snow flurries. We were performing at the unbelievable Fox Theater in Detroit, which is one of the most beautiful theaters in the country. And I know that Detroit is in trouble. I know that there's a really vibrant maker and art movement in Detroit. And when you're up on stage, I think this is the third time we've performed there. When you're up on stage, you really, really feel this wonderful community in that town. So unfortunately, we didn't get a time to get out and about in Detroit. I was still so spent from New York. I really needed some sleep. But the audiences there are just it's hard to describe how much you feel that sort of simpatico. Need to make and need to modify, and and I think that's the right thing. I think a city like Detroit, people flocking to it and bringing some real culture to it, is exactly a fantastic salve for the difficulties that that city is undergoing right now.
+Mostly from the audience. We rolled into Detroit a little bit late because of the winter and the long drive. And it was very cold. There snow was. There was some snow flurries. We were performing at the unbelievable Fox Theater in Detroit, which is one of the most beautiful theaters in the country. And I know that Detroit is in trouble. I know that there's a really vibrant maker and art movement in Detroit. And when you're up on stage, I think this is the third time we've performed there. When you're up on stage, you really, really feel this wonderful community in that town. So unfortunately, we didn't get a time to get out and about in Detroit. I was still so spent from New York. I really needed some sleep. But the audiences there are just it's hard to describe how much you feel that sort of simpatico. Need to make and need to modify, and I think that's the right thing. I think a city like Detroit, people flocking to it and bringing some real culture to it, is exactly a fantastic salve for the difficulties that that city is undergoing right now.
 
 [00:24:16] Will:  
 Have you? I know we've talked about it before in person, but I can't remember if we talked about it in the podcast. Have you been to the Henry Ford Museum and in Dearborn?
@@ -728,7 +728,7 @@ No, the original angels were Cheryl
 Teague.
 
 [00:32:30] Adam:  
-She's Cheryl Teagues, Jaclyn Smith, and Farrah Fawcett. Ah. Then you had Cheryl Ladd as the replacement for Farrah Fawcett, and I think yeah, Tanya Roberts was late in that game. But yeah, Beastmaster is is abysmally bad. It was made for about $100.
+She's Cheryl Teagues, Jaclyn Smith, and Farrah Fawcett. Ah. Then you had Cheryl Ladd as the replacement for Farrah Fawcett, and I think yeah, Tanya Roberts was late in that game. But yeah, Beastmaster is abysmally bad. It was made for about $100.
 
 [00:32:49] Will:  
 Wow.
@@ -773,7 +773,7 @@ Yeah, like we're talking about doing some sort of auction or raffle or something
 I've got some plans for that that I'm pretty excited about.
 
 [00:34:05] Will:  
-We the monthly newsletter, like I I always want to make sure we make this clear. I don't like email newsletters for the most part because they're kind of spammy and not good. This is just a letter. It's a thing that we write about what we're interested in that may be off topic for the site. What's going on in our heads right now. I wrote the first one about how I made my Thanksgiving turkey, so it's no longer that topical. Although I guess it works for next month. And by the way, that Julia Child's the takeaway on that. The if you read the letter and you want to know how it turned out, it was amazing. It was the best.
+We the monthly newsletter, like I always want to make sure we make this clear. I don't like email newsletters for the most part because they're kind of spammy and not good. This is just a letter. It's a thing that we write about what we're interested in that may be off topic for the site. What's going on in our heads right now. I wrote the first one about how I made my Thanksgiving turkey, so it's no longer that topical. Although I guess it works for next month. And by the way, that Julia Child's the takeaway on that. The if you read the letter and you want to know how it turned out, it was amazing. It was the best.
 
 [00:34:37] Adam:  
 Oh really?

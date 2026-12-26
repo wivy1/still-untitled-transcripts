@@ -467,7 +467,7 @@ We are. I'm leaving Monday for Texas, and I won't come back to my house or this 
 Wow.
 
 [00:09:58] Adam:  
-That is a long, long time. I'm rapidly trying to get all these things in line to ship out to different people. I've got projects on the burner. I've got commissions going out. I've got trades happening, and I'm I'm doing all this packing and.
+That is a long, long time. I'm rapidly trying to get all these things in line to ship out to different people. I've got projects on the burner. I've got commissions going out. I've got trades happening, and I'm doing all this packing and.
 
 [00:10:12] Will:  
 Does that have Fallon written on it?
@@ -494,7 +494,7 @@ Well, there's still time.
 There is still time.
 
 [00:10:27] Will:  
-Okay, so so you guys get a so when you're on the tour, and just so we're talking about Behind the Myths tour, which is the thing that you and Jamie do.
+Okay, so you guys get a so when you're on the tour, and just so we're talking about Behind the Myths tour, which is the thing that you and Jamie do.
 
 [00:10:36] Adam:  
 Yeah, this is the Behind the Myths tour. Jamie and I are doing 29 cities in 33 days.
@@ -503,13 +503,13 @@ Yeah, this is the Behind the Myths tour. Jamie and I are doing 29 cities in 33 d
 And you do it kind of off and on throughout the rest of the year, as it as allows.
 
 [00:10:42] Adam:  
-Yeah, we do weekend shows here and there. So just a few weeks ago, we did two shows in San Francisco and one in San Diego. Before that, we were in the Midwest. Atlanta. And and we did one at DragonCon in Atlanta. But it's much easier to sell tickets when you can build momentum. And for us, the multi-week tours are are they're just much better for us in terms of return and in terms of getting into a rhythm with the show.
+Yeah, we do weekend shows here and there. So just a few weeks ago, we did two shows in San Francisco and one in San Diego. Before that, we were in the Midwest. Atlanta. And we did one at DragonCon in Atlanta. But it's much easier to sell tickets when you can build momentum. And for us, the multi-week tours are they're just much better for us in terms of return and in terms of getting into a rhythm with the show.
 
 [00:11:07] Will:  
 Okay, so
 
 [00:11:08] Adam:  
-so I'm I'm very excited about
+so I'm very excited about
 
 [00:11:10] Norm:  
 real rock star experience.
@@ -575,7 +575,7 @@ Oh yeah.
 We are not them.
 
 [00:12:07] Will:  
-So so when you when people are driving along the interstate over the next few months, and they will they be able to see a Pair of buses running in tandem, one with Jamie's face painted 12 feet tall on the side, one with your face. No, because that would be kind of rad.
+So when you when people are driving along the interstate over the next few months, and they will they be able to see a Pair of buses running in tandem, one with Jamie's face painted 12 feet tall on the side, one with your face. No, because that would be kind of rad.
 
 [00:12:20] Adam:  
 It's not. Yeah, it would be rad, but it's not. That's
@@ -746,7 +746,7 @@ Yes, you're working on it. You tweeted a photo of the so it's like. It's a thing
 Yeah, Jamie and I designed Jamie and I wrote the show with the director Jim Millan, who's wonderful director. He worked with my friend Todd Robbins and directing the show Play Dead, which is I think in L. A. Right now. It was co directed by Teller, and Jim brought great structure and intelligence to the bunch of random things that Jamie and I threw at him that we thought we could do, and really helped shape something that I have fun doing every single night. And the audiences are fantastic. It's a lot of kids, it's a lot of families, a lot of grizzled old engineers. I mean, it's 7 to 70. It's just like the Mythbusters viewing audience.
 
 [00:18:49] Will:  
-Okay, so so when you guys were when you sat sat down to do this, like you just came in said, hey, we want to have these three gags, we want to have these three things, and then they kind of helped you work out what they ended up doing.
+Okay, so when you guys were when you sat down to do this, like you just came in said, hey, we want to have these three gags, we want to have these three things, and then they kind of helped you work out what they ended up doing.
 
 [00:19:00] Adam:  
 Yeah, we had a different conception of how we wanted to do it at the beginning, and Jim and our tour promoter Lee Marshall really helped guide us as to you know what would be a successful show that people would want to come back to that people that would spread word of mouth, et cetera? And it mostly grew out of the fact that we've done 70 or 80 college appearances and corporate appearances, and people always want us to do some big stage set piece, and we were always at a loss about what to do.

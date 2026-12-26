@@ -170,7 +170,7 @@ Sorry, guys. I might. I might have a sudden, unpredictable change of heart.
 All right.
 
 [00:03:48] Norm:  
-The food truck burrito, so is is a wonderful thing.
+The food truck burrito, so is a wonderful thing.
 
 [00:03:51] Adam:  
 I totally agree. I totally agree. I also particularly love the salsa. At Papalote,
@@ -185,7 +185,7 @@ their burritos are fine. Their super grilled chicken quesadillas are great.
 A good salsa goes a long way.
 
 [00:04:04] Adam:  
-Their salsa is. I think. I think they must make it by by roasting everything because everything has this little smoky back taste that's just phenomenal.
+Their salsa is. I think. I think they must make it by roasting everything because everything has this little smoky back taste that's just phenomenal.
 
 [00:04:14] Will:  
 Is it like a real ground like a puree almost?
@@ -230,7 +230,7 @@ oh man, that was excellent.
 Do you like that?
 
 [00:04:57] Norm:  
-That, I I saw it coming,
+That, I saw it coming,
 
 [00:04:59] Will:  
 and yeah, yeah. Well, the first comment is probably that I'm a jerk,
@@ -653,7 +653,7 @@ Comments per article.
 Yes,
 
 [00:15:46] Will:  
-but they're also so I I spoke to some people on the web after this PopSci, I think because I kind of took a stand on Twitter and said, hey, look, this is they're throwing out something that can be incredibly valuable and have had interesting conversations with people at at similar publications, and there is a concerted effort by specifically by the climate change deniers, yes, and anti-abortion people and intelligent design, yeah, teachers to go out and seek out publications like PopSci. No, no, it's actually even publication by publication basis. There's like there are mailing lists to say, hey, there's an article here that we need to go get. Right, it's on AOL, on PopSci, on, MSN, on CNN, on TED, TED talks. Yeah, like they go and attack TED talk comments, and it's a concerted thing, but it's very similar to the kind of human driven spam that you see on other message boards on other sites. So you see things like. Man United football, yeah. It's
+but they're also so I spoke to some people on the web after this PopSci, I think because I kind of took a stand on Twitter and said, hey, look, this is they're throwing out something that can be incredibly valuable and have had interesting conversations with people at similar publications, and there is a concerted effort by specifically by the climate change deniers, yes, and anti-abortion people and intelligent design, yeah, teachers to go out and seek out publications like PopSci. No, no, it's actually even publication by publication basis. There's like there are mailing lists to say, hey, there's an article here that we need to go get. Right, it's on AOL, on PopSci, on, MSN, on CNN, on TED, TED talks. Yeah, like they go and attack TED talk comments, and it's a concerted thing, but it's very similar to the kind of human driven spam that you see on other message boards on other sites. So you see things like. Man United football, yeah. It's
 
 [00:16:46] Norm:  
 or on the other side people spamming Fox News, yeah, and skewing polls on cable news channels.
@@ -764,7 +764,7 @@ I just I think one of the things that Reddit has done really well is given. Peop
 right?
 
 [00:19:47] Will:  
-The tools that they need to moderate that community. So there is the popularity vote, popularity contest aspect of Reddit that's great - the upvotes and downvotes - and then there is also another layer of people on top of of each subreddit that say, " Hey, we're the ones who are keeping this conversation, the directing this conversation, so it goes the way we want to go." And I think that's really important.
+The tools that they need to moderate that community. So there is the popularity vote, popularity contest aspect of Reddit that's great - the upvotes and downvotes - and then there is also another layer of people on top of each subreddit that say, " Hey, we're the ones who are keeping this conversation, the directing this conversation, so it goes the way we want to go." And I think that's really important.
 
 [00:20:07] Norm:  
 And there have been studies that say that you reach a snowball where you know people see an upvote and they click an upvote because
@@ -872,7 +872,7 @@ Well, because the thing is, it's the thing we've talked about this before. It's 
 Yes.
 
 [00:23:41] Will:  
-Is is a powerful thing, and by discarding that,
+Is a powerful thing, and by discarding that,
 
 [00:23:45] Adam:  
 I agree with that. I agree with that in theory.
@@ -1010,7 +1010,7 @@ monstrous behavior,
 monstrous behavior, and it's something that's rampant on the web. And when we're talking about people being protected and anonymous, it's it is one of the things that's upsetting me the most these days.
 
 [00:28:35] Will:  
-Well, it's it's the it's the thing when I when Google came out and said, " Hey, if you want to participate in YouTube comments, we would encourage you to attach your real name to it with your Google Plus profile." I don't like Google Plus very much. I don't use it very often. I think that that is a wonderful thing because I feel like when people have their actual name attached to something, then they behave a little bit differently.
+Well, it's the thing when I when Google came out and said, " Hey, if you want to participate in YouTube comments, we would encourage you to attach your real name to it with your Google Plus profile." I don't like Google Plus very much. I don't use it very often. I think that that is a wonderful thing because I feel like when people have their actual name attached to something, then they behave a little bit differently.
 
 [00:28:54] Adam:  
 Absolutely. Well, this is one of the things I really liked about Twitter at the very beginning, and still do, is that because when I get very few super negative comments or even abusive comments on Twitter,
@@ -1040,7 +1040,7 @@ You're going to see it,
 yeah. There is a level of civility on Twitter in general, at least in my experience. That I find really refreshing on the web,
 
 [00:29:35] Will:  
-and because it's because each person's experience on Twitter and Facebook too, for that matter, is is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
+and because it's because each person's experience on Twitter and Facebook too, for that matter, is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
 
 [00:29:46] Norm:  
 and they face the repercussion of the block.

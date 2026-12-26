@@ -398,7 +398,7 @@ For you to say that,
 right? So yeah, no, no, no. I mean, we you're
 
 [00:10:37] Will:  
-right. Just to be clear, I thought I was busy, and then we met you and and Jamie, and and that's a level of busy that I didn't think existed. So like we're talking orders of magnitude.
+right. Just to be clear, I thought I was busy, and then we met you and Jamie, and that's a level of busy that I didn't think existed. So like we're talking orders of magnitude.
 
 [00:10:49] Adam:  
 We are talking orders of magnitude. I mean, when we contacted them, their best day was actually tomorrow this week to get together, and I'm having surgery tomorrow, a minor surgery, but I'm having surgery, so I absolutely couldn't reschedule that. And they said, well, they could get together for 30 minutes on Tuesday, like. That's how busy they are.
@@ -608,7 +608,7 @@ So I have one last question,
 yeah,
 
 [00:18:49] Will:  
-and then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you when you're introduced to Bill,
+and then we'll roll on to some other stuff. But when you usually when you shake someone's hand and when I shake someone's hand whose work I admire I kind of you kind of want to say, man, I really love X. What is X? What like? What's the? What's? Is it just? Oh, it's so nice to meet you. When you when you're introduced to Bill,
 
 [00:19:07] Adam:  
 what did I say? I said I shook his hand and I said it's really a pleasure to meet you. I'm a really big fan of your work. I'm that's
@@ -656,7 +656,7 @@ When I walk up to somebody who I really admire and I want to introduce myself an
 yeah,
 
 [00:21:41] Will:  
-because you you want to make the other person feel at ease, and sometimes it's you know it's it's a tough transaction
+because you want to make the other person feel at ease, and sometimes it's you know it's a tough transaction
 
 [00:21:47] Adam:  
 that turns out to be the way.

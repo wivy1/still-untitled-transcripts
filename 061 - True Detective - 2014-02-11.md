@@ -266,7 +266,7 @@ Where we just kind of talk about everything that's happened in the technology wo
 Mm-hmm.
 
 [00:04:23] Will:  
-So it could have been that there was some confusion there, but yeah, I mean, I I think we generally let the conversation go here as long as it feels natural to go.
+So it could have been that there was some confusion there, but yeah, I mean, I think we generally let the conversation go here as long as it feels natural to go.
 
 [00:04:52] Adam:  
 Yeah. Also, I got an email from Sean, our Inventern winner this week, and we're, we, we've decided upon a project to embark on. So we should talk about what that's going to be and how we're going to cover it.
@@ -512,7 +512,7 @@ I like HBO also because their the HBO title card is that static.
 Yeah.
 
 [00:08:47] Norm:  
-And which doesn't translate at all to digital when they did digital because the the rates and and all you see is artifacting.
+And which doesn't translate at all to digital when they did digital because the rates and all you see is artifacting.
 
 [00:08:54] Adam:  
 Right.
@@ -560,7 +560,7 @@ I'm not seeing anything. I know Adam can be a dick. I don't want to keep watchin
 It’s the Kevin Smith problem. Like now that now they're wildly successful beyond their all imagining. So how do they write about the schlubs in New Jersey?
 
 [00:09:43] Adam:  
-Yeah, I know. So I I'm not sure that. Well, yeah, that's an interesting and open question. I just I I think that the dramatic arc of Girls might have been more fitting to the BBC than to American cable, where it's an endless series of seasons.
+Yeah, I know. So I I'm not sure that. Well, yeah, that's an interesting and open question. I just I think that the dramatic arc of Girls might have been more fitting to the BBC than to American cable, where it's an endless series of seasons.
 
 [00:09:57] Norm:  
 Now that's Great, because there is a trend now for series in America, where the writer can write just one season. Yes, television is a writer's medium, as Vince Gilligan.
@@ -1241,7 +1241,7 @@ did you see Mud?
 No,
 
 [00:24:00] Will:  
-so I haven't watched Mud yet either. But everybody said Mud was was phenomenal, and that was the start of this McConaughey Renaissance.
+so I haven't watched Mud yet either. But everybody said Mud was phenomenal, and that was the start of this McConaughey Renaissance.
 
 [00:24:08] Norm:  
 He and the character, his character in the show, is the most cynical, nihilistic bastard ever, and it is. I can't imagine someone being more fun to write and create.
@@ -1280,7 +1280,7 @@ And I just looked over to Gina. I was like, I don't know how you come home, like
 And the point of the show is that he doesn't.
 
 [00:25:19] Will:  
-I well, I haven't gotten that far yet. We'll see. Might be an ARRI Cineflex. It's it's shot with something that has a distinctly digital view. They're using a lot of
+I well, I haven't gotten that far yet. We'll see. Might be an ARRI Cineflex. It's shot with something that has a distinctly digital view. They're using a lot of
 
 [00:25:29] Adam:  
 I can't find the format that’s shot on.

@@ -62,7 +62,7 @@ So I can't help but notice that there is a really well. We can see the guys on t
 It's precisely what that is. And I will tell you that, given the standard fare of dressing rooms I've seen, I really appreciate any attempt at decoration because most of them feel a lot like a locker room.
 
 [00:02:04] Will:  
-So so, Norm and I came down, I guess about a week ago to see you guys in Bakersfield, which was a really, it was actually a really fun Sunday. We we just drove down Saturday night, got up Sunday morning, came out, met you guys at the bus. You and Jamie at the buses, and and you kind of gave us like the here's what it's like to be on the tour for a day.
+So, Norm and I came down, I guess about a week ago to see you guys in Bakersfield, which was a really, it was actually a really fun Sunday. We just drove down Saturday night, got up Sunday morning, came out, met you guys at the bus. You and Jamie at the buses, and you kind of gave us like the here's what it's like to be on the tour for a day.
 
 [00:02:25] Adam:  
 Yeah.
@@ -71,13 +71,13 @@ Yeah.
 Norm, what did you think about it? Like, are you ready for a tour gig? Are you ready to get on the bus?
 
 [00:02:30] Norm:  
-A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. It I I love the idea that you're seeing you're waking up in a new place every day.
+A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. It I love the idea that you're seeing you're waking up in a new place every day.
 
 [00:02:47] Adam:  
 I'm waking up in a new place every day, and in contrast to the last time we did this tour, I am really, really trying to get out every single day. It's quite easy to calcify into the bus and never leave the bus. And then after like five or six cities, you're like, " What have I been doing?" So actually, I went to a bookstore today. When I'm done with you guys, I might actually go out and buy a scarf. And it's lovely to actually see each town that I'm in and actually get you know some pictures and some memories of each place. It actually makes it feel much more. Strangely, it makes me feel more relaxed having that activity.
 
 [00:03:26] Will:  
-Well, like I I can understand why people who are after seeing what it's like on the bus on the tour bus because you're on like a rock star tour bus now. I can totally understand why people who are
+Well, like I can understand why people who are after seeing what it's like on the bus on the tour bus because you're on like a rock star tour bus now. I can totally understand why people who are
 
 [00:03:37] Adam:  
 like totally broke
@@ -92,7 +92,7 @@ Will oh, could you start that again?
 Yeah, I just so after seeing what it's like on the tour bus, I can kind of imagine. I understand why people who spend a lot of time on the road like buy playstations and xboxes and all that stuff loaded on there and just play video games for hours and hours a day. Because like if you're not if you don't have other stuff to do and you're driving that whole time instead of parked in a city, it's a little different situation.
 
 [00:04:02] Adam:  
-That is, and actually, I've got a a lot to do. We are working on some new shows for Discovery. I've, as obviously, you guys know, I've been blogging every day, so it's like I've got a a task list of things to take care of every day that actually makes the days feel quite full. And in real stark contrast to the last time we went on tour.
+That is, and actually, I've got a lot to do. We are working on some new shows for Discovery. I've, as obviously, you guys know, I've been blogging every day, so it's like I've got a task list of things to take care of every day that actually makes the days feel quite full. And in real stark contrast to the last time we went on tour.
 
 [00:04:23] Will:  
 So the blog post is a good good you mentioned that they're up pretty much every day on tested and they're just little glimpses of the road. Like you talked about, we went to an Army Navy store when we were in Bakersfield with you.
@@ -146,13 +146,13 @@ And we had some poutine, which is just one of the most delicious things. It's th
 It sounds gross, but it's a wonderful meal. Oh no, highly recommended.
 
 [00:07:10] Adam:  
-I actually even have some. I think a comment on Tested today about some poutine here in Minneapolis that I'm I'm hoping to try.
+I actually even have some. I think a comment on Tested today about some poutine here in Minneapolis that I'm hoping to try.
 
 [00:07:19] Will:  
 Okay, and I know that there were some there was some talk on. I can't remember where, but maybe it was a Bourdain or a Dave Chang show about Quebec poutine. So you guys are heading there soon, right?
 
 [00:07:29] Adam:  
-And I I know that Bourdain covered specifically the poutine at Pied de Cochon in Montreal, which is a foie gras poutine.
+And I know that Bourdain covered specifically the poutine at Pied de Cochon in Montreal, which is a foie gras poutine.
 
 [00:07:37] Norm:  
 That's the Montreal city.
@@ -167,10 +167,10 @@ There, there's a bar down in the financial district that has a very traditional 
 I like that Skype cut out just as when Adam when you mentioned the address, you said Namu on 18th, and then Skype cut the connection as if to protect Namu.
 
 [00:08:37] Adam:  
-No, I want I I want them to have the business. They're not as busy as they should be.
+No, I want I want them to have the business. They're not as busy as they should be.
 
 [00:08:41] Will:  
-Excellent. So a couple of things we learned when we were in Bakersfield. One is that there are bus rules. Yes, I did not realize, but pooping on the bus is is strictly forbidden.
+Excellent. So a couple of things we learned when we were in Bakersfield. One is that there are bus rules. Yes, I did not realize, but pooping on the bus is strictly forbidden.
 
 [00:08:56] Adam:  
 It's forbidden. Yeah, you don't poop on the bus. The thing is, from what I understand, it's because the buses don't have a masticator, and that's the thing that turns the poop into some sort of slurry that makes it less smelly. I don't know the exact mechanics, but basically, no one on the bus wants to smell your poop, so nobody poops on the bus.
@@ -206,10 +206,10 @@ Well, this in Tennessee, you just I think you treat it and then [unclear: outflu
 It's like a, it's like living with a porta potty in your house.
 
 [00:10:16] Will:  
-Yeah, pretty much. When you go to the, when you go into somebody else's boat and they have a broom handle next to the toilet, just in case you know the narrow throat of the toilet wasn't able to handle what you'd done to it, I I realized I didn't want anything to do with that. Should we start a podcast? Should we talk about stuff?
+Yeah, pretty much. When you go to the, when you go into somebody else's boat and they have a broom handle next to the toilet, just in case you know the narrow throat of the toilet wasn't able to handle what you'd done to it, I realized I didn't want anything to do with that. Should we start a podcast? Should we talk about stuff?
 
 [00:10:31] Adam:  
-Yeah, why not? Why not? I'm I I just watched a very cool movie last night called Europa Report, which is a super low budget mockumentary. I can't say it's a mockumentary because they're not mocking
+Yeah, why not? Why not? I'm I just watched a very cool movie last night called Europa Report, which is a super low budget mockumentary. I can't say it's a mockumentary because they're not mocking
 
 [00:10:44] Will:  
 It's found footage.
@@ -233,7 +233,7 @@ Yes, it's set in the future. A manned mission of, I think, eight astronauts to o
 oh, go ahead.
 
 [00:11:35] Adam:  
-It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it it is really well constructed. It's a sophisticated and and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if there’s even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
+It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if there’s even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
 
 [00:12:14] Norm:  
 That's really funny that when you talk about it being low budget it's not about the actors; it's about the special effects and the model making and the things that catch your eye.
@@ -266,7 +266,7 @@ but that's not to say that you know. I guess when we think low budget, often we 
 I think Capricorn One. You know.
 
 [00:13:39] Adam:  
-Yeah, or I guess Apollo 18. I haven't either, but this is what I've heard. So we think of low budget as meaning like you know someone bangs into the set and it moves like cardboard. This film doesn't suffer from any of that. It is very well constructed. There's there's a lot of action on the set, and when they're - there's action, the whole set moves. They really built a set, and they can you know jiggle it and move it. The weightless stuff that they do and the simulated gravity stuff that they do is is really well thought out. They use their money incredibly wisely. So I got to give them huge props for a film that looks fantastic and not. I don't think. It would be obvious to a ton of people how low the budget probably was, and the acting like I said was great.
+Yeah, or I guess Apollo 18. I haven't either, but this is what I've heard. So we think of low budget as meaning like you know someone bangs into the set and it moves like cardboard. This film doesn't suffer from any of that. It is very well constructed. There's there's a lot of action on the set, and when they're - there's action, the whole set moves. They really built a set, and they can you know jiggle it and move it. The weightless stuff that they do and the simulated gravity stuff that they do is really well thought out. They use their money incredibly wisely. So I got to give them huge props for a film that looks fantastic and not. I don't think. It would be obvious to a ton of people how low the budget probably was, and the acting like I said was great.
 
 [00:14:24] Norm:  
 They wrote the movie so they could work around the low budget. Like you said, there is simulated gravity, and they designed it in a way their ship,
@@ -368,7 +368,7 @@ I don't see that.
 Oh, the thing we learned when we were in Houston, and we were talking to the guys in the who run the underwater you know the swimming pool where they train for spacewalks. Yeah. And I said, " Well, you know, what happens if something breaks that you that you don't that you don't know about?" And like that contingency is planned. They know that there are 13 things that require an immediate spacewalk to repair as soon as possible. That like that's all the stuff that can break, and they planned all that stuff out. So there should never be a situation that they have to vote. Not only is the vote ridiculous, the fact that they have to vote also is ridiculous.
 
 [00:18:29] Adam:  
-Yeah, no, it's the idea that they hadn't thought through all this stuff. Like, what about a landing? Well, we talked about a little bit. It's I I will say I'm gonna put a spoiler out here if it's okay with you. Will
+Yeah, no, it's the idea that they hadn't thought through all this stuff. Like, what about a landing? Well, we talked about a little bit. It's I will say I'm gonna put a spoiler out here if it's okay with you. Will
 
 [00:18:41] Will:  
 I can't hear you.
@@ -377,7 +377,7 @@ I can't hear you.
 Okay, cool. I really like the bit Norm at the end when you think because you see the girl talking throughout the film that she survives, and you don't realize that what you're watching is her last minutes.
 
 [00:18:53] Norm:  
-And it's great because they they zoom out kind of, and the backdrop is is the the yeah is how they fool you.
+And it's great because they zoom out kind of, and the backdrop is the yeah is how they fool you.
 
 [00:19:01] Adam:  
 Yeah, it's great. I thought that was a lovely kind of surprise I hadn't seen before.
@@ -440,7 +440,7 @@ Yeah, I, I'm pretty sure I'm under. I'm clear that that he totally wrote that.
 It's pretty good as a piece of writing.
 
 [00:20:01] Adam:  
-Yeah, I guess I I found it kind of I found it kind of weird.
+Yeah, I guess I found it kind of weird.
 
 [00:20:06] Norm:  
 That's what he's going for.
@@ -476,7 +476,7 @@ No, no, no! That's not the. That's not.
 That's not the point.
 
 [00:20:28] Norm:  
-The point is no. There's that's not like supposed to be a reveal. It's more about how do you, it it's, you you have to watch it and we we should talk about it. You should watch it again and we should talk about it.
+The point is no. There's that's not like supposed to be a reveal. It's more about how do you, it it's, you have to watch it and we should talk about it. You should watch it again and we should talk about it.
 
 [00:20:39] Will:  
 Is clone slavery okay?
@@ -614,7 +614,7 @@ That's just that's funny. Brad Pitt's in that too, right?
 Yeah.
 
 [00:22:44] Adam:  
-I mean, I I've been really glad with the ascent of Joaquin Phoenix. You know the sibling of the super famous is is sort of an ignominious position. See Jim Belushi's appearances on Lifetime Network. But you know Joaquin is, I think, one of the best actors going right now. And at this, I also think that wait, who are we just talking about?
+I mean, I I've been really glad with the ascent of Joaquin Phoenix. You know the sibling of the super famous is sort of an ignominious position. See Jim Belushi's appearances on Lifetime Network. But you know Joaquin is, I think, one of the best actors going right now. And at this, I also think that wait, who are we just talking about?
 
 [00:23:12] Norm:  
 Casey Affleck.

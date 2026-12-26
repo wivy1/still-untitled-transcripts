@@ -65,7 +65,7 @@ But most of it, most of what we talked about was just as an appreciation of the 
 And I worked on it for more than a year. And I had a you know a it was a really wonderful project to work on. So it was great to see it again. I have a higher opinion of the movie now than I did when it first came out.
 
 [00:01:02] Will:  
-It's it's interesting to me. To hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
+It's interesting to me. To hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."
 
 [00:01:11] Adam:  
 Yeah,
@@ -104,7 +104,7 @@ I don't know why there is a limitation. I have no understanding of why there is 
 The prints cost the extra.
 
 [00:02:09] Adam:  
-I'm not a film producer, so I I can't. Funny.
+I'm not a film producer, so I can't. Funny.
 
 [00:02:12] Norm:  
 Didn't Kevin Smith do a thing with Clerks 2? Like, like you get your name in it, and then he listed just like 1,000.
@@ -428,7 +428,7 @@ It is very efficient.
 Their roles and their how much experience they have.
 
 [00:10:07] Will:  
-So so this is where it's important to note because for something that is so meticulously rendered as real. There was a fair amount of criticism from storied people about the science of the movie.
+So this is where it's important to note because for something that is so meticulously rendered as real. There was a fair amount of criticism from storied people about the science of the movie.
 
 [00:10:20] Adam:  
 Okay, well,
@@ -440,7 +440,7 @@ I don't. We'll go.
 We'll go into.
 
 [00:10:22] Adam:  
-Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I I grant that there are some problems with the film. I think the script is at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk. about those.
+Yeah, we should go into that a little bit because there are places in which, to me, it is picking nits off of the most lovely framework. I mean, I grant that there are some problems with the film. I think the script is at times gets a little obvious, but I absolutely will give it up for it. But yeah, well, we should talk. about those.
 
 [00:10:42] Will:  
 So the jetpack was the first is the first thing because Clooney was flying around like he was the rocketeer,
@@ -494,7 +494,7 @@ All I was going to say is that if you're going to pick nits at that level, you j
 Yeah, it’s totally true.
 
 [00:11:44] Will:  
-It's it's a, it's a science fiction movie. If that's the kind of thing that
+It's a science fiction movie. If that's the kind of thing that
 
 [00:11:45] Adam:  
 ruins your enjoyment because I think that even that Phil and Neil deGrasse Tyson, who also had some specific problems, they both gave it up for like no, don't get us wrong. This is a terrific movie, and I'm so glad that somebody made it.
@@ -863,7 +863,7 @@ Yeah yeah it, it's totally astonishing. I’ll also say something else I really 
 like she wasn't wearing a diaper man
 
 [00:24:36] Adam:  
-she wasn't wearing a diaper. Hadfield said you know I don't look nearly that good when I get out of a spacesuit and I I totally get that he didn't say that it bothered him very much but you know even though she gets out and she's in shorts and a tank top I won't say that she's not a beautiful woman because she totally is but they didn't make it a T and A shot
+she wasn't wearing a diaper. Hadfield said you know I don't look nearly that good when I get out of a spacesuit and I totally get that he didn't say that it bothered him very much but you know even though she gets out and she's in shorts and a tank top I won't say that she's not a beautiful woman because she totally is but they didn't make it a T and A shot
 
 [00:24:56] Will:  
 oh it was a T and A it was an IMAX 80-foot-tall
@@ -932,7 +932,7 @@ and you're like, oh Jesus, really? I just felt like at some point somebody had t
 Right, and I will actually. That's a great example of the difference. I mean, the whole thing of Sigourney Weaver in her underpants at the end of Alien is - that's absolutely titillating and terrifying, and exemplifies her vulnerability.
 
 [00:26:30] Norm:  
-Okay, you're right. It's it's not necessary because it's vulnerability,
+Okay, you're right. It's not necessary because it's vulnerability,
 
 [00:26:33] Adam:  
 right? There's vulnerability, but it's also - I mean, she's a gorgeous woman, and she's in her tighty whities, and the contrast between that and Sandra Bullock in her athletic gear - it's a real contrast. It was much less of that kind of.
@@ -1055,7 +1055,7 @@ So badly.
 Yeah, yeah. But you know they're feeding oxygen in there,
 
 [00:30:07] Will:  
-but it's low pressure and there's all sorts of yeah. It's it's anyway.
+but it's low pressure and there's all sorts of yeah. It's anyway.
 
 [00:30:10] Adam:  
 It was totally totally intense, and the fire was beautiful. And I think that was all CG.
@@ -1205,7 +1205,7 @@ Yes,
 never let go.
 
 [00:33:14] Adam:  
-His his knowledge that it's time to let go and his delivery of that really there’s a thing that about movie stars at at that caliber, and I guess he is, you know, the top one. They just know when to not do, you know, just to it's too much, and not to overact, not to oversell, but just to let the moment take it.
+His his knowledge that it's time to let go and his delivery of that really there’s a thing that about movie stars at that caliber, and I guess he is, you know, the top one. They just know when to not do, you know, just to it's too much, and not to overact, not to oversell, but just to let the moment take it.
 
 [00:33:37] Will:  
 The difference between that and Cliffhanger. No!
@@ -1292,7 +1292,7 @@ Yeah,
 and I mean, they spent weeks troubleshooting what had happened on this.
 
 [00:35:36] Will:  
-And it's it's a yeah, it's a thing you don't ever consider, and and I mean, I don't know how you would sell it in the movie. So I'm not. It's not a criticism, but it is. I feel like space was much safer feeling. I felt like safe was much safer, safer feeling after watching Gravity than I did after talking to the spacesuit people.
+And it's a yeah, it's a thing you don't ever consider, and I mean, I don't know how you would sell it in the movie. So I'm not. It's not a criticism, but it is. I feel like space was much safer feeling. I felt like safe was much safer, safer feeling after watching Gravity than I did after talking to the spacesuit people.
 
 [00:35:52] Norm:  
 Space exploration.
@@ -1307,7 +1307,7 @@ You can see the shape of the thing that went through.  his face.
 It is the exact shape, like a Bugs Bunny right through the fence outline, and it is that shot is. It's terrifying when you think about how scary that stuff can be,
 
 [00:36:38] Will:  
-and it sets the yeah, it's danger at at beyond a human scale,
+and it sets the yeah, it's danger at beyond a human scale,
 
 [00:36:42] Adam:  
 beyond any scale. Right. So these these objects are flying 10 times faster
@@ -1529,7 +1529,7 @@ You shouldn't have been listening to everything. that I'm saying.
 Yeah, you made a horrible mistake already.
 
 [00:42:01] Adam:  
-It is. It's a stunning achievement. That that Cuarón is is a groundbreaking filmmaker, both from a story standpoint and a technological standpoint, all in the service of making going to the movies more immersive in a really in what feels like a new way.
+It is. It's a stunning achievement. That that Cuarón is a groundbreaking filmmaker, both from a story standpoint and a technological standpoint, all in the service of making going to the movies more immersive in a really in what feels like a new way.
 
 [00:42:21] Will:  
 The amazing thing to me about the movie was that I stopped noticing effects. I mean, I was noticing effects because I knew we were going to talk about it. I was paying attention.
@@ -1565,7 +1565,7 @@ no way. In your opinion,
 I'm going to ride this all the way down.
 
 [00:42:53] Adam:  
-Okay, cool. Yeah, I I knew that this was like I was like if they get to the end of the movie and they haven't addressed this, I'll be pissed. Right.
+Okay, cool. Yeah, I knew that this was like I was like if they get to the end of the movie and they haven't addressed this, I'll be pissed. Right.
 
 [00:43:02] Norm:  
 They give away, and there are lots of little clues, like when he pulls out the vodka. Yeah. It's like yes, conveniently right there in the sippy cup. Like
@@ -1706,7 +1706,7 @@ But Pacific Rim especially was the robots look like cartoons on the on my 58 inc
 Right, right, right.
 
 [00:46:04] Will:  
-The scale of this movie is is astounding on IMAX, and I also have to say, props to IMAX people, at least in our local theater, they have switched from those crappy tan glasses that were the big ridiculous ones that came out with Superman Returns. And the new ones are infinitely better for people who wear glasses.
+The scale of this movie is astounding on IMAX, and I also have to say, props to IMAX people, at least in our local theater, they have switched from those crappy tan glasses that were the big ridiculous ones that came out with Superman Returns. And the new ones are infinitely better for people who wear glasses.
 
 [00:46:22] Adam:  
 Infinitely better for people who wear glasses. Nice wide field of view, super light. Don't you don't spend your whole time kind of

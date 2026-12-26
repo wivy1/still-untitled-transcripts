@@ -758,7 +758,7 @@ Yeah. So my dad used to bring his clients to the Ginger Man in New York. He reme
 That's amazing.
 
 [00:16:47] Adam:  
-Also, that was same South by Weekend was crazy because the Saturday night before I I left for South by Sunday morning, Saturday night I was actually the auctioneer. At the fundraiser for my kid's school, Synergy here in the Mission.
+Also, that was same South by Weekend was crazy because the Saturday night before I left for South by Sunday morning, Saturday night I was actually the auctioneer. At the fundraiser for my kid's school, Synergy here in the Mission.
 
 [00:17:01] Will:  
 Hold on, do you can you do auctioneer patter? A ball right now, and what do you get for it?
@@ -866,7 +866,7 @@ At the Alamo Drafthouse, yeah, which is the movie chain, the movie theater chain
 It's going to be out on DVD soon. I'm sure.
 
 [00:19:07] Norm:  
-It's different to watch it in in the theater, and and the Alamo Drafthouse. If you've been to like a Drafthouse theater where you can order,
+It's different to watch it in the theater, and the Alamo Drafthouse. If you've been to like a Drafthouse theater where you can order,
 
 [00:19:13] Adam:  
 I have absolutely

@@ -113,7 +113,7 @@ And all of us at the exact same time.
 That was only eight or nine hours in. That was early.
 
 [00:03:43] Adam:  
-Great. I have gone through this. Like I've I've filmed MythBusters either in a terrible mood or without enough sleep, or sometimes I've been sick. You know,
+Great. I have gone through this. Like I've filmed MythBusters either in a terrible mood or without enough sleep, or sometimes I've been sick. You know,
 
 [00:03:55] Will:  
 the show must go on.
@@ -188,7 +188,7 @@ Hey guys, cardboard. So
 that's good.
 
 [00:06:16] Will:  
-The the Inventern is a thing that's happening right now. The the we picked out of the 300 or 250 some submissions, we got 280 something submissions. We got we picked 10 semifinals, which was really really difficult.
+The Inventern is a thing that's happening right now. The we picked out of the 300 or 250 some submissions, we got 280 something submissions. We got we picked 10 semifinals, which was really really difficult.
 
 [00:06:29] Adam:  
 It was very tough.
@@ -728,7 +728,7 @@ So, so cardboard, I would totally buy that shit back from my old principal if he
 And cardboard is was a was the great equalizer. That's why we chose cardboard.
 
 [00:21:04] Adam:  
-It really was. It really was. It was one of the first times I felt like I was like peeking above the clouds and realizing, oh, I could. I actually have a skill here, and I I can utilize it to do some really impressive stuff, and it's very exciting. It's an exciting sort of, um. Well, Jung always talked about the Parsifal Grail legend as a great analogy for male upbringing.
+It really was. It really was. It was one of the first times I felt like I was like peeking above the clouds and realizing, oh, I could. I actually have a skill here, and I can utilize it to do some really impressive stuff, and it's very exciting. It's an exciting sort of, um. Well, Jung always talked about the Parsifal Grail legend as a great analogy for male upbringing.
 
 [00:21:27] Will:  
 Was this the like the Indiana Jones and the Last Crusade?

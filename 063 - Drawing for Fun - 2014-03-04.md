@@ -59,7 +59,7 @@ So I watched the baby, which was fun too.
 That is mighty, mighty dad like.
 
 [00:00:32] Will:  
-Oh, I am gonna cash that one in real soon. Like that's that's the kind of that's like yeah that's that's the business that you seriously put that in
+Oh, I am gonna cash that one in real soon. Like that's the kind of that's like yeah that's the business that you seriously put that in
 
 [00:00:51] Norm:  
 your wallet for that golden ticket.
@@ -152,7 +152,7 @@ she's a great interviewer.
 To a degree, that's almost hard to parse how good her timing actually is.
 
 [00:02:31] Will:  
-So, yeah, it's like I I record her show. It's on our TiVo, partly because my wife likes it, but partly because when she has an interview with somebody interesting, on she asks softball questions 90 90% of the time. But she's a really really good interviewer.
+So, yeah, it's like I record her show. It's on our TiVo, partly because my wife likes it, but partly because when she has an interview with somebody interesting, on she asks softball questions 90 90% of the time. But she's a really really good interviewer.
 
 [00:02:31] Adam:  
 She's
@@ -182,7 +182,7 @@ She went dark.
 She went really dark.
 
 [00:03:21] Adam:  
-I enjoyed the Oscars, and I actually thought that the spread of awards was was pretty good. I'm really glad to see Spike Jonze.
+I enjoyed the Oscars, and I actually thought that the spread of awards was pretty good. I'm really glad to see Spike Jonze.
 
 [00:03:21] Norm:  
 Oh yeah. Oh, for Her, yes,
@@ -230,13 +230,13 @@ whether that's an IMAX thing, I think it's actually that it's story beats that I
 That's also true, but there's also the fact that that it's hard to ignore how much innovation that film just instantly in one swath brought to filmmaking, and I think that's one of the reasons that it was such a standout last night.
 
 [00:04:27] Will:  
-Yeah, I I I mean, they Gravity won a lot of awards.
+Yeah, I mean, they Gravity won a lot of awards.
 
 [00:04:27] Adam:  
 Yeah,
 
 [00:04:27] Will:  
-it also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for for what it was kind of a, a risky commercial endeavor.
+it also made us swept. I mean, it was a not to put the Grammys argument here, but it also made a lot of money for what it was kind of a, a risky commercial endeavor.
 
 [00:04:40] Adam:  
 And on the other front, though, you have Dallas Buyers Club, in which Jared Leto and Matthew McConaughey both won for Best Actor, Best Supporting Actor, and this is my favorite: the makeup department won for makeup.
@@ -551,7 +551,7 @@ and so I've I started. Well, I was again. I was inspired by Tom Sachs. I was loo
 And that was the second space program thing, right? Yeah.
 
 [00:09:56] Adam:  
-And he has these beautiful. Beautiful drawings he does, and I I was looking at these drawings, and they were really kind of getting to me in the right way. I was thinking, Ah, right, I totally get. I get him drawing this. I get the need to illustrate the thing that you've been building and obsessing and looking at pictures of.
+And he has these beautiful. Beautiful drawings he does, and I was looking at these drawings, and they were really kind of getting to me in the right way. I was thinking, Ah, right, I totally get. I get him drawing this. I get the need to illustrate the thing that you've been building and obsessing and looking at pictures of.
 
 [00:10:14] Norm:  
 Isn't it the same need when you replicate something to drawing it is just another layer on top of that in terms of replicating it? but in a 2D form?
@@ -596,7 +596,7 @@ I'm not a I'm not. What's an orthographic view? I apologize.
 Just like looking at it from a perspective standpoint, like a three quarter view.
 
 [00:11:50] Will:  
-So stuff closer to you is is bigger, and stuff further away is smaller. Yeah,
+So stuff closer to you is bigger, and stuff further away is smaller. Yeah,
 
 [00:11:50] Adam:  
 okay. And I drew this one drawing, and I was like, oh, I'm really happy with that. So I drew a second one. I'm like, I'm even happier with that one. And then I just I sat at the Kitchen, a dining room table for six hours and drew like seven or eight drawings. And I've been doing one about every two or three days since then. And it's going to end up. I'm not sure how I'm going to end up with the reveal and the packaging and all of the stuff. But I think we'll try and take a picture of a teaser of one of these sketches to post.
@@ -683,7 +683,7 @@ Yeah, so I'll do something like okay, let's take R2's front. R2's front is compr
 Mm-hmm.
 
 [00:14:39] Adam:  
-and those each go in a folder by the name of that item. Okay. And so then I'll make compendium drawings where I call out each of those. That's what these are all called. So when I go back in, so my Often when I'm done with a project, what started out as a single folder for pictures becomes like 75 subfolders of all the subcategories. And there will be drawings because I do like to do drawings. And I do this project I'm working on involves a lot of cloth and patterns, and those patterns all need to be drawn full scale, and those get put into a book. So I I have kept a long book of this of the process of building this, basically a Moleskine graph book, a full 8.5 by 11 Moleskine graph paper book, and I I have about a dozen of those for different projects because they're really good for working in. But as far as bridging this gap between making drawings that are illustrations of what I'm doing as well as sort of feeding the beast, the obsession, this is new and it's kind of feels like an awesome. Like as soon as we leave the studio, we're like, oh, this is awesome. I'm going to leave here, I'm going to go home, order some dinner, and sit down.
+and those each go in a folder by the name of that item. Okay. And so then I'll make compendium drawings where I call out each of those. That's what these are all called. So when I go back in, so my Often when I'm done with a project, what started out as a single folder for pictures becomes like 75 subfolders of all the subcategories. And there will be drawings because I do like to do drawings. And I do this project I'm working on involves a lot of cloth and patterns, and those patterns all need to be drawn full scale, and those get put into a book. So I have kept a long book of this of the process of building this, basically a Moleskine graph book, a full 8.5 by 11 Moleskine graph paper book, and I have about a dozen of those for different projects because they're really good for working in. But as far as bridging this gap between making drawings that are illustrations of what I'm doing as well as sort of feeding the beast, the obsession, this is new and it's kind of feels like an awesome. Like as soon as we leave the studio, we're like, oh, this is awesome. I'm going to leave here, I'm going to go home, order some dinner, and sit down.
 
 [00:15:58] Norm:  
 Are you using graph paper?
@@ -695,7 +695,7 @@ What's that?
 Are you using graph paper or using other tools to help you with your guiding?
 
 [00:16:03] Adam:  
-No, I'm actually not, and that's sort of on purpose. I kind of want the It's not going to ever be a perfect illustration because I am not that kind of drawer. So I I want the kind of the hand of the maker on it, the sort of wrong line.
+No, I'm actually not, and that's sort of on purpose. I kind of want the It's not going to ever be a perfect illustration because I am not that kind of drawer. So I want the kind of the hand of the maker on it, the sort of wrong line.
 
 [00:16:03] Will:  
 It's the intent,
@@ -716,7 +716,7 @@ it makes it accessible to me.
 Yeah,
 
 [00:16:03] Adam:  
-you know, if it's if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
+you know, if it's if it's perfect, I mean, I could draw one, take it into Photoshop, skew it, and make five and make them beautiful and do you know, forced perspective and get this, draw guidelines and everything. But that's not exactly what I want out of this. I want a drawing that's like, yeah, I drew that. It's a thing, and it's not perfect, but it's.
 
 [00:16:47] Norm:  
 And also, it's something where if you look at a blueprint, where you just it's very purposeful. On one end of the spectrum, it's beautiful, can be beautiful, and it has very specific purpose. And the other side, if you look at someone who's drawing a blowout diagram for the art's sake, you know, a lot of people like doing those cross sections,
@@ -728,7 +728,7 @@ yeah,
 and look gorgeous. You're somewhere in the middle where you have this purpose, where, like you said, you want to draw something where someone could follow along and recreate the prop that you're working on. But in that, you come out with something that's beautiful.
 
 [00:17:15] Adam:  
-Well, and it's a difficult problem because you've got all these things going on. You've got information. You've got graphics. My time spent as a graphic designer is is really key in this to get a balance of elements. To where do the titles go? Where does how does this communicate what's going on here? Where is the measurement for that?
+Well, and it's a difficult problem because you've got all these things going on. You've got information. You've got graphics. My time spent as a graphic designer is really key in this to get a balance of elements. To where do the titles go? Where does how does this communicate what's going on here? Where is the measurement for that?
 
 [00:17:33] Will:  
 Where should the white space be?
@@ -752,7 +752,7 @@ Yes.
 Or the idea is that it doesn't need need to be fixed.
 
 [00:17:43] Adam:  
-Right. Right. It's it's very exciting. So we'll tease a pic.
+Right. Right. It's very exciting. So we'll tease a pic.
 
 [00:17:43] Will:  
 Yes.

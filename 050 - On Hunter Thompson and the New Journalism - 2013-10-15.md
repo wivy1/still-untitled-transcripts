@@ -188,7 +188,7 @@ I so I bet we. My guess is that we've all come at Hunter Thompson from different
 yeah,
 
 [00:03:03] Will:  
-because of slight differences in age and things like that. But I had a high school teacher hand me a copy of my high school English teacher my senior year after really loving On the Road and I I want to say Electric Kool-Aid Acid Test, but it must have been the Right Stuff, is probably what they gave us, because I can't imagine she would have given us Electric Kool-Aid Acid Test in a small high school in the South.
+because of slight differences in age and things like that. But I had a high school teacher hand me a copy of my high school English teacher my senior year after really loving On the Road and I want to say Electric Kool-Aid Acid Test, but it must have been the Right Stuff, is probably what they gave us, because I can't imagine she would have given us Electric Kool-Aid Acid Test in a small high school in the South.
 
 [00:03:22] Adam:  
 Bauhaus to Our House.
