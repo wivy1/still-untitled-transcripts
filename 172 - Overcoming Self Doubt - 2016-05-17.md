@@ -406,7 +406,7 @@ I think that's a lot of the Yeah, yeah. like when I look when you look at noveli
 [00:15:04] Adam:  
 Yeah.
 
-[00:15:04] Will:  
+[00:15:33] Will:  
 So you have to find your own kind of pace and rhythm.
 
 [00:15:38] Norm:  

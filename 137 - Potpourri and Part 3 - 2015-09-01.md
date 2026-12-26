@@ -82,7 +82,7 @@ Yeah, no, no, no. It's [unclear: a,/-] it is exact in almost every single detail
 [00:01:52] Will:  
 Yes,
 
-[00:01:52] Adam:  
+[00:02:37] Adam:  
 the scandalous.
 
 [00:02:38] Will:  

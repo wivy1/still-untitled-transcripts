@@ -1084,7 +1084,7 @@ Oh, nice, nice. One thing that I did, I wrote the outline at the time I was teac
 [00:28:19] Unknown speaker:  
 It’s the gold standard.
 
-[00:28:19] Adam:  
+[00:29:17] Adam:  
 for how you show people how to make
 
 [00:29:19] Norm:  

@@ -763,7 +763,7 @@ Actually, no. The thing was, was it turned out to be an amazing way to watch it?
 [00:16:53] Norm:  
 Right.
 
-[00:16:53] Adam:  
+[00:17:14] Adam:  
 We watched. So we watched like hours six and seven, but not eight.
 
 [00:17:19] Will:  

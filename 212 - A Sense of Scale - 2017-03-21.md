@@ -661,7 +661,7 @@ And on the flip side, like you're talking about big scale, but same with small s
 [00:27:57] Adam:  
 Wow!
 
-[00:27:57] Norm:  
+[00:28:20] Norm:  
 Because you see a lot of the photos.
 
 [00:28:22] Will:  

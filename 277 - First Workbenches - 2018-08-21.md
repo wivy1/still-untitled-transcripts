@@ -397,7 +397,7 @@ And it's whole band. I mean, everyone's I I wrote this morning and said my crew 
 [00:15:46] Kayte Sabicer:  
 Totally.
 
-[00:15:47] Norm:  
+[00:16:54] Norm:  
 That's something you're in the process of doing right now in the research.
 
 [00:16:57] Adam:  

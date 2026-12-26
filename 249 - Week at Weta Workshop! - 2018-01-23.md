@@ -106,7 +106,7 @@ Well, you seem so fearless about the. There are some shops I know in Los Angeles
 [00:12:11] Richard:  
 Correct.
 
-[00:12:11] Adam:  
+[00:12:44] Adam:  
 It's really great how fearless you guys are.
 
 [00:12:45] Richard:  

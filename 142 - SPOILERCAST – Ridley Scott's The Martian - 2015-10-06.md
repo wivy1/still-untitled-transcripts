@@ -691,7 +691,7 @@ One of the things about Janty Yates, the costume designer that I know, is that s
 [00:22:02] Will:  
 Yeah,
 
-[00:22:02] Adam:  
+[00:22:25] Adam:  
 And so suffice to say, I think Ridley's crew researches incredibly rigorously.
 
 [00:22:31] Norm:  

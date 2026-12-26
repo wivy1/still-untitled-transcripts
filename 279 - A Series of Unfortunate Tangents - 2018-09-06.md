@@ -367,7 +367,7 @@ I don't want to talk about it because it's too freaking depressing. I'd like to 
 [00:08:23] Unknown speaker:  
 Ooh.
 
-[00:08:23] Adam:  
+[00:08:36] Adam:  
 Early Steven Soderbergh, George Clooney, Jennifer Lopez, Don Cheadle, Steve Zahn.
 
 [00:08:42] Will:  

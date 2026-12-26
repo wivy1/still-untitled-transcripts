@@ -1024,7 +1024,7 @@ So I flew in on Sunday. I rehearsed over at Sullivan Theater on Monday. They had
 [00:30:38] Unknown speaker:  
 Oh yeah,
 
-[00:30:38] Adam:  
+[00:31:26] Adam:  
 loves working on that show. Stephen couldn't be nicer.
 
 [00:31:28] Will:  
