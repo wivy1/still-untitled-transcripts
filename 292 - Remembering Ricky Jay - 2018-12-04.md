@@ -362,7 +362,7 @@ What?
 I actually I think I knew that.
 
 [00:09:44] Unknown speaker (Norm or Adam then Norm then Adam or Norm then Adam):  
-[unclear: Yeah. Yeah. Yeah / Yeah. Yeah. Um, yeah / Yeah. Yeah].
+Yeah. Yeah. Um, yeah.
 
 [00:09:46] Adam:  
 No, so Jack Reacher is like six foot six, six foot seven, something like that. He's giant.

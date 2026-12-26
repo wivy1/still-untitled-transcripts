@@ -821,7 +821,7 @@ And they felt the need to say that twice within the first three minutes.
 Wow. And were you? Did you feel yourself like needing to like somehow becoming closer to this person, respecting them more because they've put you down a little bit?
 
 [00:21:41] Adam:  
-Well, sure, in in my Zelig like way, it's like, [unclear: you know / I was like, ha, ha, ha. You know], and yet I when they said it again, I tend to. I tend to love to unpack the the motivation. Like, oh, you said it twice. That means you really thought about saying this to me.
+Well, sure, in my Zelig like way, it's like, you know, and yet when they said it again, I tend to love to unpack the motivation. Like, oh, you said it twice. That means you really thought about saying this to me.
 
 [00:21:58] Unknown speaker:  
 Mm-hmm.

@@ -1232,7 +1232,7 @@ maybe.
 But I don't know.
 
 [00:34:52] Norm:  
-It's not what [unclear: helps poops off / help poops up / helps poops up] the side of your pants.
+It's not what helps poops up the side of your pants.
 
 [00:34:54] Unknown:  
 [speaker unclear: Will / Adam / Norm] Yeah,
