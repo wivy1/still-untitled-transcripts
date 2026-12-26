@@ -403,7 +403,7 @@ Yes, yeah, I show up in the second film, which is with Dave Bautista, and it's s
 [00:17:41] Norm:  
 Yes,
 
-[00:17:41] Adam:  
+[00:17:55] Adam:  
 it was directed by Luke Scott, Ridley Scott's son, a filmmaker in his own right, and Luke Scott is famous to me because
 
 [00:18:04] Norm:  
