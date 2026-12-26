@@ -275,7 +275,7 @@ Yeah,
 yes. Let's set up the premise. Let's set up the context of what this show is. Why people are excited about it.
 
 [00:06:24] Adam:  
-It is based on a legendary film direct, written, and directed by author Michael Crichton, one of two films he ever directed.
+It is based on a legendary film, written, and directed by author Michael Crichton, one of two films he ever directed.
 
 [00:06:31] Will:  
 Right, of the Andromeda Strain

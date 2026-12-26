@@ -920,7 +920,7 @@ I keep seeing that. That keeps coming back around.
 Yeah, people keep making it in lots of materials too, which is fantastic.
 
 [00:28:29] Norm:  
-And same with the bag, the EDC two designs. People are tweeting those, and I'm like, and many of those people first time sewing.
+And same with the bag, the EDC two designs. People are tweaking those, and I'm like, and many of those people first time sewing.
 
 [00:28:35] Bill:  
 Yeah.

@@ -332,7 +332,7 @@ They are
 cutting down and punching up those talks.
 
 [00:11:42] Adam:  
-They're tight as a drum, and I mean, I a friend of mine, Drew Curtis. I spent some time with Drew there. Drew told me that in the past, there's been people whose talks did not go well, and when the video went up, you couldn't tell.
+They're tight as a drum, and I mean, a friend of mine, Drew Curtis. I spent some time with Drew there. Drew told me that in the past, there's been people whose talks did not go well, and when the video went up, you couldn't tell.
 
 [00:11:55] Will:  
 I remember watching.

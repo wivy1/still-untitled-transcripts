@@ -659,7 +659,7 @@ Is it too real, or can you distance yourself from the reality of the events?
 You so I was afraid going into it. I so when I saw the trailer, I turned to my wife and I was like, " I'm not ready to feel any sympathy for this monster." Cheney is. I. Cheney's always been the blackest villain in my mind of that whole period, and the movie does not soften Cheney one bit. It it's an incredible portrait. Christian Bale is mind blowing in it. Did you see it?
 
 [00:23:03] Will:  
-Yeah. So I saw everything I know about Vices contained in what I saw in the Golden Globes earlier this week.
+Yeah. So I saw everything I know about Vice is contained in what I saw in the Golden Globes earlier this week.
 
 [00:23:08] Adam:  
 Oh.

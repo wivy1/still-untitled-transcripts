@@ -788,7 +788,7 @@ It's really good. It's really good.
 In preparation for the interview with Ty and Daniel, I rewatched all three seasons of The Expanse, which is even better the second time. Honestly, I love that show. I mean, I also am, I think, a sort of honorary part of the extended family. So, full disclosure, I've been on the show. I was killed at the end of season two, and I know those guys really, all those folks, really well. But it's a terrific. It's a terrific. It's terrific. It's like my favorite kind of sci fi.
 
 [00:23:09] Will:  
-It's one of those things they've they took the source material in the books and they made a really honest imagine reimagining of that that also is very true to the original from what I've seen.
+It's one of those things they took the source material in the books and they made a really honest reimagining of that that also is very true to the original from what I've seen.
 
 [00:23:21] Adam:  
 Yeah, it really is. It's terrific.

@@ -1940,7 +1940,7 @@ We talked about the directors of the film. One of whom is Jimmy Chin, and then t
 Messed up.
 
 [00:44:17] Norm:  
-She is also accomplished director, producer, and writer, and so want to give her credit for that.
+She is also accomplished director, producer in her own right, and so I want to give her credit for that.
 
 [00:44:22] Adam:  
 Absolutely.

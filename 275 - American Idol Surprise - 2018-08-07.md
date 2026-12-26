@@ -1712,7 +1712,7 @@ or top 10
 pilots.
 
 [00:38:35] Norm:  
-Oh yeah, yeah, yeah. I gotta and we find that list. It's on The Ringer. The great thing is they have like audio clips and video clips of the episodes to trigger your memory.
+Oh yeah, yeah, yeah. Let me find that list. It's on The Ringer. The great thing is they have like audio clips and video clips of the episodes to trigger your memory.
 
 [00:38:43] Adam:  
 Oh nice
