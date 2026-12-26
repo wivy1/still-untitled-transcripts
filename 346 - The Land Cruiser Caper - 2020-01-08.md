@@ -590,7 +590,7 @@ Oh, you know that it's an unsolvable problem. Still,
 what do you mean unsolvable?
 
 [00:12:59] Adam:  
-Well, so math, mathematically, if you want to reduce the couch problem, which is an irregular object moving around a corner in a confined space. There is still not yet, and I think Matt Parker from Numberphile visiting San Francisco again soon. So I'll have to double check with him. But I think there is still not yet a definitive proof for N shape to get around X corner, Y corner. To that, yes, it's possible or not possible. It is a way thornier problem than you think it is. The couch down the hall, couch up the stairs.
+Well, so mathematically, if you want to reduce the couch problem, which is an irregular object moving around a corner in a confined space. There is still not yet, and I think Matt Parker from Numberphile visiting San Francisco again soon. So I'll have to double check with him. But I think there is still not yet a definitive proof for N shape to get around X corner, Y corner. To that, yes, it's possible or not possible. It is a way thornier problem than you think it is. The couch down the hall, couch up the stairs.
 
 [00:13:37] Will:  
 Yeah, up the 90 degree turn.

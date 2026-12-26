@@ -179,7 +179,7 @@ And that is crazy. You know, the amount of work it takes to craft a story with t
 Well, you so you describe to me the most important aspect of this, which is the videos I find the stuff in VR I find most compelling is the stuff that allows me to look around, not the stuff that is attempting to tell me where to go and where to look. That's interesting, and that's exactly what that is. Is it feels so much more autonomous to be the one I'm guiding my focus. The camera isn't dragging me there, and so there was a way in which when you so you got you eventually came up with a the close up on a fly in flag at a to a certain extent.
 
 [00:14:30] Joey Fameli:  
-Yeah, essentially we did a picture you know picture in picture and just put this object into I guess the 3D space and then
+Yeah, essentially we did a, you know, picture in picture and just put this object into I guess the 3D space and then
 
 [00:14:39] Norm:  
 which is not trivial.
@@ -206,7 +206,7 @@ right? Yes, yes, yeah. The problem of macro because that's one of the first thin
 In fact, at the release party, a short person came up to me and said, " I really appreciate your choice of where the height was placed." In general, in VR, they found the height was often disconcerting to them, and they felt like we hit this perfect sweet spot. I really appreciated that.
 
 [00:15:47] Eric Cheng:  
-Yeah, and that that height sweet spot is not obvious.
+Yeah, and that height sweet spot is not obvious.
 
 [00:15:50] Adam:  
 Right,

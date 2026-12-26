@@ -647,10 +647,10 @@ Well, yeah, and how prop making departments are a hotbed of learning how to do a
 Absolutely,
 
 [00:17:27] Will:  
-and like, but the mere act of like a few months ago, I reshot a scene from Toy Story just using the animation stuff that we build just as an exercise internally, so we could see like where we were doing stuff right and where we were doing stuff wrong. And as a result of reshooting the, you're just a toy scene from Toy Story. You are a toy when Woody yells at Buzz at outside the gas station. Like it made me appreciate every single aspect of that scene so much more because we'd taken the effort of going through and doing this thing.
+and like, but the mere act of like a few months ago, I reshot a scene from Toy Story just using the animation stuff that we build just as an exercise internally, so we could see like where we were doing stuff right and where we were doing stuff wrong. And as a result of reshooting the, you're just a toy scene from Toy Story. You are a toy when Woody yells at Buzz outside the gas station. Like it made me appreciate every single aspect of that scene so much more because we'd taken the effort of going through and doing this thing.
 
 [00:17:59] Adam:  
-Absolutely, there's there are few greater exercises than copying as a way of educating the interstices of a work. And Mary Karr, who wrote Liar's Club and Lit and a bunch of other wonderful things, talked about. Talked about what she does when she has writer's block. She was asked about that, and she said, " Well, I don't really like the term writer's block, but I'll tell you when when the my work isn't flowing. I sit at my desk and I copy the work of writers I love in longhand."
+Absolutely, there are few greater exercises than copying as a way of educating the interstices of a work. And Mary Karr, who wrote Liar's Club and Lit and a bunch of other wonderful things, talked about what she does when she has writer's block. She was asked about that, and she said, " Well, I don't really like the term writer's block, but I'll tell you when my work isn't flowing. I sit at my desk and I copy the work of writers I love in longhand."
 
 [00:18:29] Will:  
 Hmm.

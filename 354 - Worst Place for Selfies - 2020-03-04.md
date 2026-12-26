@@ -323,7 +323,7 @@ And also, there's a million people behind you trying to get off the plane.
 Yes, yes, yes. Just seven or eight people behind me.
 
 [00:09:14] Will:  
-Let's, let's. Can we go over a few places that it's not okay to ask for a selfie? Because I think this is like number three on the list. Probably.
+Let's. Can we go over a few places that it's not okay to ask for a selfie? Because I think this is like number three on the list. Probably.
 
 [00:09:19] Adam:  
 I don't want to go into that today because I did a bunch of complaining this weekend. I don't want fans to think that I'm not interested. I'm always happy to take selfies. Really, really, really. I'm gracious about it, and I'm not going to give you crap for it. And if you're debating whether or not to ask, I'm going to tell you: go ahead and ask, but just be situationally aware. That's all. Situationally aware.

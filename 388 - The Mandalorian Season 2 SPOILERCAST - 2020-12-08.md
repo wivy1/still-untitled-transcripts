@@ -269,7 +269,7 @@ I totally appreciate what you're saying. I would tell you actually that as that 
 My, my wife was like, " I, I was like just oh." She's like, " I thought you liked him." I'm like, " I do like, but it's complicated. I don't want to get into it."
 
 [00:17:40] Adam:  
-Here's the thing: I love what Favreau and Filoni have been doing with marginalized character groups from the original movies and from the. I mean, the idea of making an Ugnaught one of the most spiritually advanced creatures we've yet met. Met or the IG-88.
+Here's the thing: I love what Favreau and Filoni have been doing with marginalized character groups from the original movies and from the. I mean, the idea of making an Ugnaught one of the most spiritually advanced creatures we've yet met, or the IG-88.
 
 [00:17:59] Norm:  
 Yeah.

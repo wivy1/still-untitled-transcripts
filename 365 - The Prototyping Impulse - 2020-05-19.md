@@ -503,10 +503,10 @@ Yeah, me too.
 I mean, and then I take when the thing looks right there, then I take it out and I scale it in the Glowforge app to get it to be the right size that I want the thing to end up, and then I usually do a little bit of sanding. And it's not an ideal workflow. It won't work for this because I need like I'm I'm putting servos and motors and stuff on that I precise mounting holes. And I I'm trying what I'm doing. I'll show you. I have the piece right here. So I'm building a robot to play this board game that we played at ORD Camp called Wave-Wavelength. And the robot needs to spin this wheel, and it needs to actuate that, and it needs to turn this dial, and like I have the design on paper. I have that. I have well, now I messed up focus. But I have the design on paper. But getting to the point that my that I'm confident enough to do the cuts on the amount of materials that I have here isn't very much right now. is is I'm not feeling great about it. So I'm gonna redo the design tomorrow. I think, and I'm gonna try either Inkscape or maybe like I did some stuff in SketchUp, and I feel like SketchUp is not maybe used to be for that, but now it's for like 3D modeling for 3D printing stuff.
 
 [00:27:12] Adam:  
-So in 2D, even in 2D, SketchUp allows you to move your to draw your line to a precise number, and you can enter it in, and it makes me endlessly crazy that Illustrator doesn't do that, and it's one of the reasons I can't ever use Illustrator because I wanted I just I want to use numbers to do that stuff.
+So in 2D, even in 2D, SketchUp allows you to move your to draw your line to a precise number, and you can enter it in, and it makes me endlessly crazy that Illustrator doesn't do that, and it's one of the reasons I can't ever use Illustrator because I just want to use numbers to do that stuff.
 
 [00:27:37] Will:  
-Well, and then Inkscape will let you do the length that you specify, but it it's a open it's it has all the problems that like GIMP and Blender have, where wherein it's designed. It's an open source program with all the good and bad that comes with that.
+Well, and then Inkscape will let you do the length that you specify, but it's a open it has all the problems that like GIMP and Blender have, wherein it's designed. It's an open source program with all the good and bad that comes with that.
 
 [00:27:53] Adam:  
 Yeah,
@@ -515,13 +515,13 @@ Yeah,
 but like you can't do things like skew a polygon to make a rectangle to a trapezoid or whatever weird thing. So, yeah, I think SketchUp is going to end up being it. But if people have suggestions for
 
 [00:28:06] Adam:  
-SketchUp’s got a lot more robust in that department over the years. I my favorite is still AutoCAD 2D, but that's just because that's what I learned on at ILM.
+SketchUp’s got a lot more robust in that department over the years. my favorite is still AutoCAD 2D, but that's just because that's what I learned on at ILM.
 
 [00:28:16] Will:  
 Yeah,
 
 [00:28:17] Adam:  
-and I mean, I all those I have all those commands in my head from snap, circle, radius, etc., hole distribution. It's you know all that stuff.
+and I mean, I have all those commands in my head from snap, circle, radius, etc., hole distribution. It's you know all that stuff.
 
 [00:28:26] Will:  
 Yeah,
