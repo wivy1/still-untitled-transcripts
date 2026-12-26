@@ -578,7 +578,7 @@ Yeah,
 that's awesome.
 
 [00:32:35] Norm:  
-Speaking of Totoro and No Face, did you guys hear that Miyazaki has is out of retirement?
+Speaking of Totoro and No Face, did you guys hear that Miyazaki is out of retirement?
 
 [00:32:42] Adam:  
 Yes, for the sixth time.

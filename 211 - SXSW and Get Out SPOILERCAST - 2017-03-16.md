@@ -353,7 +353,7 @@ Oh my god, that's horrible.
 I don't know why I'm finding this so hilarious today, but the darkness is kind of entertaining.
 
 [00:19:58] Will:  
-Yeah, where are you now? Are you in Are you on the East Coast? Are you socked in someplace?
+Yeah, where are you now? Are you on the East Coast? Are you socked in someplace?
 
 [00:20:03] Adam:  
 I am not socked in. We left Norfolk, Virginia, on Sunday to head to South by, and I am now in Saint Petersburg, Florida.

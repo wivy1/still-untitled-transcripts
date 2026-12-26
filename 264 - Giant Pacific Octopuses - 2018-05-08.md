@@ -326,7 +326,7 @@ So what you're saying is,
 the rock is going to star in the movie about this.
 
 [00:08:20] Will:  
-It's a mount. It's an amount that either one of us could dig in two shovel scoops, or maybe a really hard work, maybe maybe two hard work days.
+It's an amount that either one of us could dig in two shovel scoops, or maybe a really hard work, maybe two hard work days.
 
 [00:08:29] Norm:  
 Yeah.
