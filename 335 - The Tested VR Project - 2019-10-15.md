@@ -77,7 +77,7 @@ Well, and we were playing around with some of the cameras and doing small things
 Yes, this was I think the Lenovo had a small like their Daydream you know 3D 180 camera, and I was reviewing it, and I was like okay, and I'd gone through a couple experiments of filming, of course, like the dog, right, and things of the house, and trying to get sports, and some things were cool, and some things were like, and from our video production perspective. This is not like how we would shoot any other video,
 
 [00:04:58] Adam:  
-right? And you can't tell until you shoot it and look at it. There's like literally no way to kind of even think through it because it's so different in terms of how you interface and your mental emotional interface with the material that you've shot.
+right? And you can't tell until you shoot it and look at it. There's like really no way to kind of even think through it because it's so different in terms of how you interface and your mental emotional interface with the material that you've shot.
 
 [00:05:11] Norm:  
 And so I went to the cave, and you were working on a project, and I brought the camera over. I said, " Okay, this is kind of cool. I want to see if I can just run it while you were futzing with something." And we put on a tripod and ran it, and put the headset on and watched it. And it was really compelling.

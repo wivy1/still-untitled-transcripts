@@ -665,7 +665,7 @@ Rodriguez.
 I mean, just a rock solid and amazing action director. Apparently, was a late replacement. They had some issue. Maybe somebody's schedule got wronged, but he got brought in late and described it like all the other directors describe it as absolute fantasy camp to get to play with the sandbox that Favreau and Filoni have built.
 
 [00:40:54] Norm:  
-We've mentioned the Chef Show on the podcast before, and there was an episode, I think, in the most recent or two seasons ago, of Jon Favreau going and making pizza with veggie - vegan pizza with Robert Rodriguez at his kitchen, and he talks about some of his filmmaking philosophy, and a lot of that is borne out in this episode. If you watch how this episode was filmed, yeah,
+We've mentioned the Chef Show on the podcast before, and there is an episode, I think, in the most recent or two seasons ago, of Jon Favreau going and making pizza with veggie - vegan pizza with Robert Rodriguez at his kitchen, and he talks about some of his filmmaking philosophy, and a lot of that is borne out in this episode. If you watch how this episode was filmed, yeah,
 
 [00:41:18] Adam:  
 oh, that's awesome! I totally

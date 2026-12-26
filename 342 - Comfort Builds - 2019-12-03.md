@@ -740,7 +740,7 @@ right? And you know, if you've seen the helmet and you know what Boba Fett's hel
 Yep.
 
 [00:22:15] Norm:  
-It, the neck is revealed, and so has the risk of it bobbling, which would ruin the entire persona of the character.
+It, the neck is revealed, and so it has the risk of it bobbling, which would ruin the entire persona of the character.
 
 [00:22:22] Adam:  
 From what I understand from the research I've been doing online, the helmet for the Mandalorian is slightly smaller than Boba Fett's helmet. It is made to fit very closely on the actor's head, and that's again, it would be great to know about how these decisions all got made because I'm sure the size of the helmet was something they experimented with. They did lots of camera tests with the whole show is going to rest on the performance and how this guy looks. You got to try all these different things out. There's some wonderful early lighting tests of the Hellboy makeup you can find of Ron Perlman just like holding a light bulb around his makeup face. You know,
