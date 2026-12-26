@@ -436,7 +436,7 @@ Might have to be a commission.
 [00:09:42] Will:  
 Yeah. Why do people do that? Why do you? Why that? Like when I, even when I was a little kid, it made me crazy when I would go buy the Kenner Han Solo blaster, and it had fucking Han Solo written on the side of it. Why do they do that?
 
-[00:09:42] Norm:  
+[00:09:57] Norm:  
 It’s for the kids. Oh. Two tips for posters. There's a great website. Internet Movie Poster Awards. It's a. I don't know if it looks like a 1998 era site, but it has all the movie posters plus the alt international versions that you can get high res downloads of. And also, if you buy prints, invest in an art portfolio, not just like your Alvin zip portfolio, but the ones with the sleeves. They're kind of pricey. You get a 24 by 36 one for about $170.
 
 [00:10:28] Adam:  

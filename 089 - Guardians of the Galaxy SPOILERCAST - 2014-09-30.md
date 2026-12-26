@@ -1465,7 +1465,7 @@ Yeah, the good one might be up in the air, but that's yeah, coming out of that, 
 [00:36:09] Adam:  
 That’s funny. That was the one. The Star Lord costume is the one thing I found less interesting. I his costume was like. Of course, there's a lot of people in the RPF making Star Lord costumes. That long leather jacket, the short leather jacket, the rocket boots, the mask, his man purse thing.
 
-[00:36:09] Will:  
+[00:36:28] Will:  
 Murse, I think is a technical word.
 
 [00:36:30] Adam:  

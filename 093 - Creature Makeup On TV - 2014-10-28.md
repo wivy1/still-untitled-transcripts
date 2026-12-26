@@ -130,7 +130,7 @@ But I'm assuming right off the bat that the budgets for television are lower.
 [00:02:32] Frank:  
 Yeah, yeah, pretty much. Like a lot of times, you have to be more frugal. Like I'm sure that I know that on Star Trek, they had to reuse pieces a lot of times. Like reuse a big cowl, and then they would just put a new face piece on.
 
-[00:02:32] Adam:  
+[00:02:43] Adam:  
 Ah. Whereas in the movies, they -
 
 [00:02:44] Frank:  

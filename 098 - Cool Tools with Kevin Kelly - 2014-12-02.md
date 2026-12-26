@@ -127,7 +127,7 @@ They don't even tell you how to use it. They're just like, " Good luck." See you
 [00:06:59] Kevin:  
 but I'm really big into renting tools. So you can rent, you know, a wet saw. You can rent a ditch witch. You can rent a hole auger. Just knowing that suddenly opens up all kinds of things that you didn't even think were possible before. And just seeing a tool that oh yeah here's a tool that makes a small hole bigger. That's almost metaphorical. That's almost like profound.
 
-[00:06:59] Adam:  
+[00:07:22] Adam:  
 Well, right. I like the ones that make the big hole smaller.
 
 [00:07:25] Will:  
