@@ -539,7 +539,7 @@ This will be a great video. Everybody will love this. It's what they've been wan
 Fuck feminine robots.
 
 [00:25:48] Will:  
-I think that's as good a place as any to. To wrap it up today, we should we should explain why Adam's not here. I realize,
+I think that's as good a place as any to. To wrap it up today, we should explain why Adam's not here. I realize,
 
 [00:26:09] Simone:  
 and why you're wearing headphones and we're not wearing headphones.

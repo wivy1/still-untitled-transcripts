@@ -167,7 +167,7 @@ You know that's a really interesting point. How do you describe something withou
 Yeah.
 
 [00:05:35] Norm:  
-Now, now we all not all of us have the same time availability to watch all the same things. We try to. We try to do books, but we want to have a good conversation about about it. So what I want to do this week is I want to talk about James Bond and Spectre,
+Now, now we all not all of us have the same time availability to watch all the same things. We try to do books, but we want to have a good conversation about about it. So what I want to do this week is I want to talk about James Bond and Spectre,
 
 [00:05:50] Will:  
 Oh, which you've seen,
@@ -926,7 +926,7 @@ And they said they went through that two or three times in the time that they wo
 The psychology, psychology of. I mean, it's why they have to be loners in popular media. That's why they're always loners. Like in Casino Royale, Vesper Lynd says MI MI six takes the those orphans, troubled orphans, turn them into killers.
 
 [00:23:35] Will:  
-Well, that was the. I mean, that was the situation. What is it? It's one of the. It's one of the Mission Impossible movies. I think it's three, maybe, where he meets the girl, and then the next movie he basically ends the marriage because he knows that it's going to like. He can't be married and do that job. Ethan Hunt can't be Ethan Hunt and be married and have a family.
+Well, that was the. I mean, that was the situation. What is it? It's one of the Mission Impossible movies. I think it's three, maybe, where he meets the girl, and then the next movie he basically ends the marriage because he knows that it's going to like. He can't be married and do that job. Ethan Hunt can't be Ethan Hunt and be married and have a family.
 
 [00:23:52] Adam:  
 I know it's heartbreaking, isn't it?

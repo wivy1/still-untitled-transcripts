@@ -629,7 +629,7 @@ or executives, high executives with the company, will get key pieces. That's you
 That's a story that's told over and over again across all mediums, right? For a long time, early NES cartridges were really really expensive, and then as people who grew up with the NES got old, nostalgia kicked in, and all of a sudden they get the
 
 [00:24:12] Adam:  
-right. But this isn't just straight nostalgia to me. It's also it's also about the history. You know, when Debbie Reynolds built her incredible collection of costumes, she bought all that stuff for a song because no one gave a crap about it, and that's to me really sad. And now they are the Academy is building a museum next to LACMA. We were actually at LACMA last weekend, and we watched some of the destruction happening. It was very fun.
+right. But this isn't just straight nostalgia to me. It's also about the history. You know, when Debbie Reynolds built her incredible collection of costumes, she bought all that stuff for a song because no one gave a crap about it, and that's to me really sad. And now they are the Academy is building a museum next to LACMA. We were actually at LACMA last weekend, and we watched some of the destruction happening. It was very fun.
 
 [00:24:12] Will:  
 Cool.

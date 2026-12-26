@@ -608,7 +608,7 @@ I see.
 in seven episodes.
 
 [00:14:15] Will:  
-I assume it starts with the with the early days of
+I assume it starts with the early days of
 
 [00:14:19] Norm:  
 of revolution.

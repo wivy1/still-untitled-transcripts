@@ -356,7 +356,7 @@ Look, there are ways in which you approach your practice. There are I would imag
 Change the state.
 
 [00:12:26] Adam:  
-That's what the thing that that was that was killing me was. I was doing hard-edged, high-precision. Hold on.
+That's what the thing that that was killing me was. I was doing hard-edged, high-precision. Hold on.
 
 [00:12:34] Will:  
 Bless him.
