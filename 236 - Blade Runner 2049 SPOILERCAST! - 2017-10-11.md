@@ -1382,10 +1382,10 @@ He’s absolutely not a replicant. Also,
 he's totally replicant.
 
 [00:39:18] Norm:  
-Let's talk about this now. okay.
+Let's talk about this now.
 
 [00:39:19] Will:  
-So look, if he's a replicant. What's going to happen next? Should they make another one of these movies, which may not happen since it hasn't done great?
+Okay, so look, if he's a replicant. What's going to happen next? Should they make another one of these movies, which may not happen since it hasn't done great?
 
 [00:39:27] Norm:  
 And they also wrote this knowing, not with no intention to seed another film.

@@ -173,13 +173,13 @@ He thought he was making a commentary on wearing masks, and everyone in the resp
 Yeah. Well, I - so I saw another one that was like, " Look, if I," it was somebody who was a you know, a white guy went to the bank with the mask on. I was like, " Wow, I don't think I would like this." Was weird, but fine. And I think that there are a lot of people that this would be weird and dangerous for. Totally. Yeah. So I don't know. It's a weird, strange times.
 
 [00:10:04] Adam:  
-I just finished a thing just before the podcast. This is the epic one-day build, Norm. That's been going on for weeks. I’m just going to flash it here. It is a fully machined base plate for my mini chop saw and we are going to. I actually think, Norm, this is the one that I - I don’t want to try and take the beauty shots of. I want to leave it over at Tested. You can swab it down, and I think you should take the beauty shots.
+I just finished a thing just before the podcast. This is the epic one-day build, Norm. That's been going on for weeks. I’m just going to flash it here. It is a fully machined base plate for my mini chop saw and we are going to. I actually think, Norm, this is the one that I don’t want to try and take the beauty shots of. I want to leave it over at Tested. You can swab it down, and I think you should take the beauty shots.
 
 [00:10:29] Norm:  
 Yeah, yeah, that'd be really fun. It's gorgeous. I can even look at it just through the Zoom window.
 
 [00:10:34] Adam:  
-Oh, it is! It's been such an epic. I've never made a useful machine for myself like this. I mean, I just finished that that die filer, but like that was a kit, and this was just from whole cloth. And I’m really excited about it.
+Oh, it is! It's been such an epic. I've never made a useful machine for myself like this. I mean, I just finished that die filer, but like that was a kit, and this was just from whole cloth. And I’m really excited about it.
 
 [00:10:49] Will:  
 Well, and you've done stuff like add-ons for your lathe and stuff like that before, but not like a whole big component like this, right?

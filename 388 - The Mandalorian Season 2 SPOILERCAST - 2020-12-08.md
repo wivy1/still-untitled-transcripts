@@ -674,7 +674,7 @@ oh, that's awesome! I totally
 so worth watching. This going to Netflix, watching that episode of Chef Show, and then going back to watching the tragedy.
 
 [00:41:29] Adam:  
-Here's the thing that I get really excited about about watching this show is that I feel like I'm watching characters come to fruition rather than plots coming to fruition. Obviously, there is a plot, and we are participating in it, and there are some bottle episodes and some one offs, etc. But every single episode, I feel like I understand the characters better, and the new characters that I meet are constantly interesting, and even the villains are. I often really like the villains, even if I'm scared of them. You know.
+Here's the thing that I get really excited about watching this show is that I feel like I'm watching characters come to fruition rather than plots coming to fruition. Obviously, there is a plot, and we are participating in it, and there are some bottle episodes and some one offs, etc. But every single episode, I feel like I understand the characters better, and the new characters that I meet are constantly interesting, and even the villains are. I often really like the villains, even if I'm scared of them. You know.
 
 [00:41:58] Norm:  
 He makes friends with everyone. There were ongoing jokes on Twitter. You know, this is a show about a single dad freelancer who just goes around the galaxy making best friends. Right? I'm gonna fight you. Now you're my best friend, the Marshal.

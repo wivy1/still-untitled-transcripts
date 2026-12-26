@@ -734,7 +734,7 @@ Yeah.
 because it feels totally like a metallic,
 
 [00:22:09] Norm:  
-right? And you know, if you've seen the helmet and you know what Boba Fett's helmet is like, that's it's a big helmet, right?
+right? And you know, if you've seen the helmet and you know what Boba Fett's helmet is like, it's a big helmet, right?
 
 [00:22:15] Adam:  
 Yep.
