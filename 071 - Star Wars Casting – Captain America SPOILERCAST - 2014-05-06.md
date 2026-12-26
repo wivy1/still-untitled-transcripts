@@ -734,12 +734,12 @@ in a role yet to be determined.
 I, you know, the thing that a lot of people fail to understand because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with. Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
 
 [00:17:08] Norm:  
-Caesar in Planet
+Caesar in Planet of the Apes.
 
-[00:17:08] Adam:  
-of the Apes. Caesar in Planet of the Apes, both the previous one and the one that's just coming out. He's a brilliant actor. So whether or not he is a virtual character or Andy Serkis himself, he's a phenomenal, amazing actor who I would see in a movie. I’d see him on stage. I’d see him -
+[00:17:10] Adam:  
+Caesar in Planet of the Apes, both the previous one and the one that's just coming out. He's a brilliant actor. So whether or not he is a virtual character or Andy Serkis himself, he's a phenomenal, amazing actor who I would see in a movie. I’d see him on stage. I’d see him -
 
-[00:17:08] Norm:  
+[00:17:24] Norm:  
 in anything. Oh, on stage for sure. He was in the Prestige. He played -
 
 [00:17:28] Adam:  
