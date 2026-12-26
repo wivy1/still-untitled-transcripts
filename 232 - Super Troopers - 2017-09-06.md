@@ -632,7 +632,7 @@ and so he actually did this Screen Junkies video series with Honest Trailers and
 I love Honest Trailers
 
 [00:19:29] Norm:  
-it’s great and he actually Honest Trailers wasn't the one he had any problem with he actually he did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
+it’s great and he actually Honest Trailers wasn't the one he had any problem with he actually did a video with them to critique his own film and poke fun of it yes like and he said out front the director is always going to be the harshest critic themselves
 
 [00:19:29] Adam:  
 right

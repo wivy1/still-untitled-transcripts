@@ -386,7 +386,7 @@ I also would like to say, I've said this on the podcast before. To me, Harrison 
 It doesn't matter. It's fine.
 
 [00:16:39] Adam:  
-Is is the character that taught me in a movie universe as absurd as Star Wars, and it is absurd. Like it's indefensibly absurd. Of course, it is. It's fantasy in a movie universe as absurd as a place like Star Wars. You need a character who makes fun of exactly what's going on in that universe, and that's what Han Solo did, and that's what Poe Dameron does in this movie. And I liked Poe Dameron for the kind of it's not quite the full on meta making fun of the film, but Poe Dameron fulfills what's the actor's name, Oscar Isaac.
+Is the character that taught me in a movie universe as absurd as Star Wars, and it is absurd. Like it's indefensibly absurd. Of course, it is. It's fantasy in a movie universe as absurd as a place like Star Wars. You need a character who makes fun of exactly what's going on in that universe, and that's what Han Solo did, and that's what Poe Dameron does in this movie. And I liked Poe Dameron for the kind of it's not quite the full on meta making fun of the film, but Poe Dameron fulfills what's the actor's name, Oscar Isaac.
 
 [00:17:13] Will:  
 Oscar Isaac. yeah.
@@ -395,7 +395,7 @@ Oscar Isaac. yeah.
 Oscar Isaac fulfills that kind of Han Solo slot within this film.  I think.
 
 [00:17:18] Will:  
-So it's interesting you say that because after I watched it the first time, I came out and I took some notes, and one of the things. I said, " Was look, the thing that's becoming clear in this trilogy is that what we thought were the were the were the Luke Leia and Han archetypes
+So it's interesting you say that because after I watched it the first time, I came out and I took some notes, and one of the things. I said, " Was look, the thing that's becoming clear in this trilogy is that what we thought were the Luke Leia and Han archetypes
 
 [00:17:29] Adam:  
 Yep.

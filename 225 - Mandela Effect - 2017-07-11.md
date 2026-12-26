@@ -344,7 +344,7 @@ Yeah, those are awesome.
 They're incredible.
 
 [00:08:53] Norm:  
-It's a you can go on a deep dive into fake UI for film, even modern-day films, relatively modern-day, like near future films. At the exhibit we went to in the UK, the science fiction exhibit, they had. I don't know if you saw this one station that had just the on-screen graphics for the Martian.
+You can go on a deep dive into fake UI for film, even modern-day films, relatively modern-day, like near future films. At the exhibit we went to in the UK, the science fiction exhibit, they had. I don't know if you saw this one station that had just the on-screen graphics for the Martian.
 
 [00:09:11] Adam:  
 Oh no! I missed that.

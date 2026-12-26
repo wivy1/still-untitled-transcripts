@@ -794,7 +794,7 @@ I heard them say it's like a black hole, and I thought, huh, was black hole in c
 Well, you had the movie The Black Hole.
 
 [00:23:46] Adam:  
-been using black hole as a in that way since the '60s.
+been using black hole in that way since the '60s.
 
 [00:23:49] Tom Spina:  
 Wow. Okay.

@@ -695,7 +695,7 @@ Yeah, exactly. Let's see. I a few weeks ago, I haven't talked about this yet, bu
 oh, right, right, we hadn't talked about that.
 
 [00:35:35] Will:  
-No, so we did 2D animation, and we animated Carl from Aqua Teen Hunger Force, which he's a he's from New Jersey. He's a fascinating character study, but we got the voice actor Dave. Dave oh God, Willis, I think I'm completely blanking, but Dave, Dave, the voice of Carl came in. And put on the Vive and animated Carl by moving his hands around and being crazy and like did like took calls. We they hooked him up Skype and he took Skype calls as an animated character, which I'm sure somebody's done before, but never for the kind of the low budget that we were able to do it using Foo. And did an hour long show.
+No, so we did 2D animation, and we animated Carl from Aqua Teen Hunger Force, which he's from New Jersey. He's a fascinating character study, but we got the voice actor Dave. Dave oh God, Willis, I think I'm completely blanking, but Dave, Dave, the voice of Carl came in. And put on the Vive and animated Carl by moving his hands around and being crazy and like did like took calls. We they hooked him up Skype and he took Skype calls as an animated character, which I'm sure somebody's done before, but never for the kind of the low budget that we were able to do it using Foo. And did an hour long show.
 
 [00:36:19] Adam:  
 That's awesome.

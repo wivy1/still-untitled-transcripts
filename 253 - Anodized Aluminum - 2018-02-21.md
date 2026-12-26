@@ -1277,7 +1277,7 @@ Please check those out, and I guess that's it.
 Now we got to wait like three or so years before we go back to Aardman and see the same cool stuff for the next movie.
 
 [00:32:47] Will:  
-I, I. I just can't imagine working on anything over that kind of a timeline, like spending three years. I mean, it's the same thing at all the stop motion houses. Like,
+I just can't imagine working on anything over that kind of a timeline, like spending three years. I mean, it's the same thing at all the stop motion houses. Like,
 
 [00:32:57] Adam:  
 I was asking Lee Unkrich after Coco what are you going to do next? And he's like, I have no idea.
