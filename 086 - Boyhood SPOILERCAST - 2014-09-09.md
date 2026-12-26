@@ -850,10 +850,10 @@ and then with makeup for the family. But this meta awareness of as you watch it,
 [00:21:32] Adam:  
 well, I mean, and Patricia Arquette said that was the easy part. She said they understood these characters so deeply, just getting right into them. Plus, watching their bodies and faces change over a you know over a decade, Ethan Hawke does so well at playing cool dad at the beginning and sort of not cool dad anymore at the end.
 
-[00:21:32] Will:  
+[00:21:52] Will:  
 Like Dirtbag being a dad.
 
-[00:21:32] Norm:  
+[00:21:53] Norm:  
 no, no, no, no, no. The movie isn't cynical. You're waiting.
 
 [00:21:57] Adam:  
@@ -973,10 +973,10 @@ and you know it's so powerful, and yet his character is still a little bit full 
 [00:25:07] Norm:  
 There are two things in the filmmaking I thought that was really smart. One is the music; we had to call that out, and that was probably, I mean, the music was done at the end,
 
-[00:25:07] Adam:  
+[00:25:15] Adam:  
 probably the last two weeks.
 
-[00:25:07] Norm:  
+[00:25:16] Norm:  
 But it's a very zeitgeisty.
 
 [00:25:17] Adam:  

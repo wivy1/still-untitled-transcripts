@@ -1279,10 +1279,10 @@ And that's what we do as a species. It's just it's innate and it's genetic. It's
 [00:35:18] Will:  
 I can't imagine like I can't imagine some of the stuff that's described as here's what I do every day, like every day on the road when he's driving from where he landed to the site of the next Mars mission, which is where he's going, 1,600 kilometers, 1,800 kilometers away,
 
-[00:35:18] Adam:  
+[00:35:35] Adam:  
 No, 3,200 kilometers.
 
-[00:35:18] Will:  
+[00:35:36] Will:  
 1,600 miles. He has to get up in the morning, pack up 27 presumably large solar panels,
 
 [00:35:44] Adam:  

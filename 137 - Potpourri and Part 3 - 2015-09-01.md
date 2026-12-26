@@ -859,10 +859,10 @@ The clock of the first two is exhausting.
 [00:24:52] Norm:  
 Yeah, but it takes also this form of a very traditional adventure story of the gathering of your parties, the introduction of who these members are.
 
-[00:24:52] Adam:  
+[00:25:01] Adam:  
 Fellowship of the Ring.
 
-[00:24:52] Norm:  
+[00:25:02] Norm:  
 Exactly, it's very fellowship like, and you use that as a way to tell the world. But my favorite parts were then recollecting and filling in the gaps of the 5,000 years using the videotapes of like, oh, it is your Dinah Day, you know, your Eve Day, and so we'll watch the videos, and this is a big lesson, and that fills up that first 200 years after the end of the first two books that we don't get.
 
 [00:25:27] Adam:  
