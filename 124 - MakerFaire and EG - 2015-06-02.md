@@ -1039,10 +1039,10 @@ That's very cool.
 [00:29:44] Will:  
 We've done the hypno cube that's in the background of Adam's shop. We've done quads and 3D printers and all sorts of stuff. And then we also do Lego with friends or something with Lego, where we bring somebody who's interesting, friend of the site. We bring them in for five days and we kind of just sit around and shoot the shit while we build Lego.
 
-[00:29:44] Adam:  
+[00:30:30] Adam:  
 Yeah.
 
-[00:29:44] Will:  
+[00:30:31] Will:  
 And then there's all sorts of other stuff like the movie commentaries that we do where we ruin the movie and talk over it the entire time.
 
 [00:30:36] Adam:  

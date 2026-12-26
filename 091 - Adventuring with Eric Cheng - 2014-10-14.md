@@ -490,10 +490,10 @@ So you just got to wait and see if it flies back to you.
 [00:14:13] Eric Cheng:  
 Yeah, you. Well, you actually, I initiated fail fail safe return to home because I could have still had radio control, and I think about four minutes later we saw the lights and it was coming back.
 
-[00:14:13] Norm:  
+[00:14:23] Norm:  
 Wow.
 
-[00:14:13] Eric Cheng:  
+[00:14:24] Eric Cheng:  
 Yes. And I was just hoping the video footage would be good.
 
 [00:14:26] Adam:  

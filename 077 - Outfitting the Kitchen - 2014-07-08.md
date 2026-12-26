@@ -265,10 +265,10 @@ A colander is a colander. They're all going to work pretty much the same.
 [00:06:51] Will:  
 Well, and a lot of times on the kitchen stuff, you'll see. Like, I know, for example, America's Test Kitchen, who does great kitchen product reviews. People they have a wonderful testing lab. Highly recommend. Like, if you need a resource beyond this podcast, which you do if you want to learn how to cook,
 
-[00:06:51] Adam:  
+[00:07:25] Adam:  
 yeah,
 
-[00:06:51] Will:  
+[00:07:26] Will:  
 then you should subscribe to Cook's Illustrated, which is the magazine,
 
 [00:07:29] Adam:  

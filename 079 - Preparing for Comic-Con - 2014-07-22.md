@@ -289,10 +289,10 @@ I didn't know this.
 [00:05:28] Norm:  
 Hmm. They did this with a collaboration with the University of San Diego, so students kind of try to they tasked them with creating an exhibit that would define their city, the culture of their city. They chose Comic Con as the theme.
 
-[00:05:28] Adam:  
+[00:05:40] Adam:  
 Yeah. Sure.
 
-[00:05:28] Norm:  
+[00:05:41] Norm:  
 And the Museum of California has the whole history of California, so it's very appropriate because it's a big part of culture. I went anticipating like, oh, this is great. Like, it's going to be an exhibit about all the things I love about Comic Con.
 
 [00:05:51] Frank:  
@@ -427,10 +427,10 @@ Yeah, no, I know, and is and also I will point out that like if you are if you w
 [00:09:36] Norm:  
 There are entire conventions, not Comic Con, but ballrooms that are rented out in L.A. where it is the ballroom is is not adorned at all; it's just benches,
 
-[00:09:36] Adam:  
+[00:09:45] Adam:  
 Yeah.
 
-[00:09:36] Norm:  
+[00:09:46] Norm:  
 And you have people who are guest stars who were in that show, and they bring so much joy to like you know the 20, 30 people who are still there who hang out and they are friends, and people go every year,
 
 [00:09:55] Adam:  
@@ -613,10 +613,10 @@ And it was a great night, epic night, and I've been on the list ever since.
 [00:16:28] Frank:  
 So I was on a Syfy show. I was on Face Off. Yeah. And I still can't get into those parties. I've been on their show twice now.
 
-[00:16:28] Adam:  
+[00:16:36] Adam:  
 Yeah.
 
-[00:16:28] Frank:  
+[00:16:36] Frank:  
 And I can’t get in.
 
 [00:16:37] Adam:  

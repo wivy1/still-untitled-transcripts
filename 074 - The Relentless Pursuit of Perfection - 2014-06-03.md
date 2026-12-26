@@ -52,10 +52,10 @@ Comic timing with cuts, right.
 [00:00:46] Will:  
 and stuff like that to and it brought out all of the examples of. I mean, basically, it was like a hey, Judd Apatow kind of has ruined American comedy because he's like it's just all about dialogue. Like American comedy is just about dialogue and improv,
 
-[00:00:46] Adam:  
+[00:01:02] Adam:  
 right?
 
-[00:00:46] Will:  
+[00:01:02] Will:  
 And he and then he went through and showed.
 
 [00:01:05] Adam:  
@@ -445,7 +445,7 @@ have to. You really have to. You also learn before you, so you can consider each
 [00:14:08] Unknown speaker:  
 Mm-hmm.
 
-[00:14:00] Adam:  
+[00:14:09] Adam:  
 Now there are some doors you can come back through, and some doors you can't. Right,
 
 [00:14:13] Unknown speaker:  
@@ -541,7 +541,7 @@ So, so when you learned, when you were learning how to do - Yeah. how to do this
 [00:17:27] Unknown speaker:  
 Yeah.
 
-[00:17:07] Will:  
+[00:17:28] Will:  
 I knew kind of what I was going to learn going into it, but I wasn't really sure.
 
 [00:17:32] Adam:  
@@ -754,7 +754,7 @@ When I realized that my orbital sander was sized to take a quarter of a sheet of
 [00:28:38] Unknown speaker:  
 Yes.
 
-[00:28:32] Will:  
+[00:28:38] Will:  
 it's like, oh, this changes everything. I've sanded four times as much. Yes. Yeah. Anyway. Exactly. So I think that's a good. I think that's a good place to end. Anything else?
 
 [00:28:47] Adam:  

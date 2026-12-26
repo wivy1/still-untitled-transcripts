@@ -310,10 +310,10 @@ I think better
 [00:09:57] Adam:  
 look I. One of the things that I think often gets lost is that it's really the amount of material that happens in a full-length novel is a ton more than happens in your full-length movie.
 
-[00:09:57] Will:  
+[00:10:11] Will:  
 Yeah,
 
-[00:09:57] Adam:  
+[00:10:12] Adam:  
 and so the short story is almost the perfect form to adapt to a feature-length film. I mean, there's a reason the Harry Potter movies are all running close to three hours
 
 [00:10:21] Norm:  
@@ -412,10 +412,10 @@ Modernized, but the BBC version of that film is so great. I can't recommend it e
 [00:13:24] Will:  
 What do you think makes a good adaptation? Like you look at things like * Hitchhiker's Guide to the Galaxy*, which should be a slam dunk adaptation,
 
-[00:13:24] Adam:  
+[00:13:33] Adam:  
 right?
 
-[00:13:24] Will:  
+[00:13:33] Will:  
 But then when you actually look at it, a lot of the stuff that's that makes * Hitchhiker's Guide* clever and smart are kind of written gags that may not translate to film.
 
 [00:13:42] Adam:  

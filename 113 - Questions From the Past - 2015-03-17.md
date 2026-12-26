@@ -94,10 +94,10 @@ Well, in addition to an out of body experience, sometimes.
 [00:04:53] Will:  
 But the other thing I've noticed is that when you're watching someone speak in public, and there is a long pause, like you had a very long pause when you were talking to Astro on the stage on Saturday, where I could tell you had like six questions you wanted to ask, and you were kind of working down the flow chart of potential answers to figure out which one was going to get the most interesting answer, right?
 
-[00:04:53] Adam:  
+[00:05:10] Adam:  
 Yeah.
 
-[00:04:53] Will:  
+[00:05:11] Will:  
 And I knew what was happening. Cause I mean, we've we've talked about this stuff a lot, but the audience was kind of leaning forward, waiting for it. Like they were ready to go. They were. It was building the tension that they had.
 
 [00:05:23] Adam:  

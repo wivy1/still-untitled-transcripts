@@ -199,10 +199,10 @@ But the thing about the AL7 is, if you hadn't had it next to the Mercury suit, i
 [00:05:42] Adam:  
 No, no, no, it's true. And frankly, I loved having it there as a demonstration. It's not like so the ethos of Comic Con is that you do what you can.
 
-[00:05:42] Will:  
+[00:05:52] Will:  
 Yeah.
 
-[00:05:42] Adam:  
+[00:05:53] Adam:  
 So there are people that show up and that just have a splash of one color of makeup on their face, and others that spent months and tens of thousands of dollars, and they're all just having the same amount of fun.
 
 [00:06:02] Will:  

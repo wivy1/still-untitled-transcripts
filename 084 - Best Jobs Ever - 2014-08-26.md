@@ -301,10 +301,10 @@ Wow.
 [00:08:49] Adam:  
 And the thing was, was that Blechman liked the studio to look. It was two floors. There was offices up top and the animation studio below. He wanted it to be. well, look at it this way. We got a Xerox machine at one point, a really advanced one that could print on acetate, so we could actually print our pencil tests on acetate to shoot them for animating. And he hid the copy machine behind a shelf so that when you walked into the office, you couldn't. If you took a photo from the front door of the animation studio, you wouldn't be able to date it.
 
-[00:07:43] Norm:  
+[00:09:20] Norm:  
 Oh,
 
-[00:07:43] Adam:  
+[00:09:20] Adam:  
 he wanted
 
 [00:09:22] Norm:  
@@ -559,10 +559,10 @@ Oh, you break my heart.
 [00:16:36] Will:  
 And then the mechanical guys, electronic shop guys, and then I worked in the IT side. But Rod basically was like, " Look, here's the list of stuff that you have to get done every day. We had we had we had IT calls, we had maintenance stuff, and then we had like helping just random walk-ins. And once you did all that stuff, if you wanted to go noodle around and learn something new, it was totally fair game,
 
-[00:16:36] Adam:  
+[00:16:57] Adam:  
 right?
 
-[00:16:36] Will:  
+[00:16:57] Will:  
 So you know, when I wanted to learn how you know the first kind of computer microscopes worked, he was totally into that, and he sat down, we walked through it, and gave me a lot of opportunity for growth on stuff that I never use, but is endlessly fascinating.
 
 [00:17:12] Adam:  

@@ -649,10 +649,10 @@ He was famous as the actor Michael Keaton. Yes. Okay.
 [00:15:21] Norm:  
 A version of himself, Reagan Thompson, and he was in you know a series of very successful superhero films. He stopped doing them just like Michael Keaton didn't do Batman three in real life and turned down a lot of money. This actor didn't, and then it acknowledges that superhero films are very popular now. Robert Downey Junior. has made millions, and he's trying to revitalize his career by going to theater and he directs and stars and wrote writes wrote a theatrical production of Raymond Carver's " What We Talk About When We Talk About Love."
 
-[00:15:21] Will:  
+[00:15:51] Will:  
 Okay.
 
-[00:15:21] Norm:  
+[00:15:52] Norm:  
 And so it is about the previews for that Broadway show on Broadway and leading up to the opening night.
 
 [00:15:59] Adam:  
@@ -883,10 +883,10 @@ I mean, it's the same thing. It is the difference between good action movies and
 [00:24:08] Adam:  
 well. I mean, and I, I, I'm, I blather on about this all the time, and I've probably said it on this podcast before. But my favorite directors are the ones that don't ever abandon you in physical space.
 
-[00:24:08] Will:  
+[00:24:18] Will:  
 Yeah.
 
-[00:24:08] Adam:  
+[00:24:18] Adam:  
 Now, Michael, Michael, Michael Bay was not one of those.
 
 [00:24:22] Will:  
@@ -1111,10 +1111,10 @@ We got to write this down.
 [00:28:13] Will:  
 I'll send you an Evernote. Okay. And that'll do it for us this week. If you like us on iTunes. Like us on review us on iTunes. Like us on YouTube. Leave comments. I want to know when you realize it was all one shot. If you did it all, and if you did not realize it, that's interesting data too.
 
-[00:28:13] Norm:  
+[00:28:27] Norm:  
 Yes.
 
-[00:28:13] Will:  
+[00:28:28] Will:  
 And we'll see you guys next week with either another podcast or another spoiler cast. Do you think this needs to be a spoiler cast? This might be a spoiler cast.
 
 [00:28:34] Adam:  

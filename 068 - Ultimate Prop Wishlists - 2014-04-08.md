@@ -1129,13 +1129,13 @@ Ah I have a really well. There's always stuff that I'm going to replace because 
 [00:25:04] Unknown speaker:  
 No.
 
-[00:24:38] Will:  
+[00:25:04] Will:  
 We didn’t do the Curta, but we did your microscope.
 
-[00:24:38] Adam:  
+[00:25:06] Adam:  
 Right. So we should talk about the Curta at some point on the video.
 
-[00:24:38] Unknown speaker:  
+[00:25:06] Unknown speaker:  
 We did the IBM tubes. We should definitely do the Curta.
 
 [00:25:10] Adam:  
@@ -1165,13 +1165,13 @@ and not many survived, right?
 [00:25:48] Adam:  
 I -
 
-[00:25:46] Will:  
+[00:25:48] Will:  
 I mean, I assume
 
-[00:25:46] Adam:  
+[00:25:49] Adam:  
 there are enough about where, but 10 years ago you could have picked up an Enigma for about $20,000.
 
-[00:25:46] Will:  
+[00:25:55] Will:  
 That that actually seems like a it’s expensive
 
 [00:25:58] Adam:  

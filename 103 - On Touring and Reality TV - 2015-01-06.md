@@ -580,10 +580,10 @@ Did we do the casting one?
 [00:13:32] Adam:  
 Yeah, we did. That casting comes from the Royal Ontario Museum's dodo, and so their curator reached out to me and said, " Do you want to come on by?" And I was thinking, " Wow, yes." I was planning on coming by, so I DM'd him back via Twitter and said, " I do plan on coming by." And then because my schedule was crazy, we never ended up connecting about a time, so I just went when they opened, and lo, he was waiting for me at the door and said, " We've pulled the dodo out of the display area and put it in the back so that you could have." Access.
 
-[00:13:32] Will:  
+[00:14:04] Will:  
 Wow.
 
-[00:13:32] Adam:  
+[00:14:05] Adam:  
 We're treating you like a visiting researcher.
 
 [00:14:07] Frank Ippolito:  

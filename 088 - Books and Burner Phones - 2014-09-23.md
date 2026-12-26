@@ -166,10 +166,10 @@ Oh, so you had to get up early.
 [00:03:00] Adam:  
 We had to go out and do stuff. We couldn't watch cartoons. We couldn't watch TV until after six p.m. on weekdays. So we couldn't just come home from school and get on the teat, as it were.
 
-[00:03:00] Will:  
+[00:03:12] Will:  
 Yeah.
 
-[00:03:00] Adam:  
+[00:03:13] Adam:  
 We had to go out and do something. And that, those are I I agree with those restrictions. And we've always had those television restrictions for the boys. And now the digital stuff is it's been very fascinating.
 
 [00:03:23] Will:  
@@ -1225,10 +1225,10 @@ We’re going to do more on that.
 [00:32:17] Will:  
 So if you want, this is probably a good time to tell people we're going to read. We're all going to reread the book. You're going to listen to it on audio. Norm's going to read it for the first time. I'm probably going to read the physical version again, and then
 
-[00:32:17] Adam:  
+[00:32:26] Adam:  
 Of The Martian.
 
-[00:32:17] Will:  
+[00:32:27] Will:  
 Of The Martian by Andy Weir. In a few weeks, we will have a spoiler cast for books.
 
 [00:32:33] Adam:  

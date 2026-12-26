@@ -7,13 +7,13 @@ Episode URL: https://www.youtube.com/watch?v=1s_YY_MYkfI
 [00:00:00] Will:  
 People love it when you eat on podcasts.
 
-[00:00:00] Unknown:  
+[00:00:02] Unknown:  
 When you're in your car,
 
-[00:00:00] Will:  
+[00:00:03] Will:  
 I don't. I'm not hearing you, Adam. Hold on. Oh yeah, that's. Welcome to Still Untitled, the Adam Savage Project. I am Will.
 
-[00:00:00] Adam:  
+[00:00:14] Adam:  
 I'm Adam.
 
 [00:00:15] Norm:  
@@ -529,10 +529,10 @@ Yeah. But interesting. So I think that what Look, all we can do is we can look a
 [00:10:16] Will:  
 He has a amazing history of taking existing, coming into existing franchises and making them his own while not losing the essence. Like if you look what he did with Mission Impossible three, which we haven't talked about,
 
-[00:10:16] Adam:  
+[00:10:26] Adam:  
 Right?
 
-[00:10:16] Will:  
+[00:10:27] Will:  
 I mean, it is a phenomenal film. And while I like the fourth one better,
 
 [00:10:31] Adam:  
@@ -784,10 +784,10 @@ Yeah. Like it's been rolling, and it's been heating, and.
 [00:18:34] Adam:  
 Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran the model shop for Episode Two. And he's Brian is the whole package. Hi, Brian. Brian is not only like a phenomenal job supervisor who does not like ever trickle his stress down. Or up, but maintains it where he is and keeps things running smoothly. But he's also as good or better model maker than anybody he's working with. So when it came time to figure out that paint job, Brian is the one that went into a booth for two days and figured out the like nine step process of the clear coats over metallics to get that burnt look. And I agree with you.
 
-[00:18:34] Frank:  
+[00:19:19] Frank:  
 It’s beautiful.
 
-[00:18:34] Adam:  
+[00:19:20] Adam:  
 I was on site when they like wheeled that out of the booth, and it was like, dude, that is magnificent. It's one of my favorite paint jobs I've ever seen.
 
 [00:19:27] Frank:  
@@ -871,10 +871,10 @@ To make that
 [00:22:28] Norm:  
 makes sense. We talk about aesthetics a lot, and thematically, what I'm hoping for from the movie that is that does return to some of its roots of it being like a space drama, space opera, and maybe like space samurai because Star Wars a lot of that Japanese influence, Darth Vader's helmet swords, honor, Jedi, and you lose that in the prequels.
 
-[00:22:28] Adam:  
+[00:22:48] Adam:  
 You do,
 
-[00:22:28] Norm:  
+[00:22:48] Norm:  
 and I I hope that that some of that’s brought back.
 
 [00:22:50] Adam:  

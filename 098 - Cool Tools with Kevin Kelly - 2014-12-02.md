@@ -229,10 +229,10 @@ Wow.
 [00:10:38] Kevin:  
 And that's the power. It's not so much that it's cheaper because it is cheaper. But it's faster. It's speed that you often get by going out to these sites like Elance or Odesk,
 
-[00:10:38] Will:  
+[00:11:09] Will:  
 Right? Right, right.
 
-[00:10:38] Kevin:  
+[00:11:10] Kevin:  
 And they will do anything. I mean, it's not just like programming; we do that too. But like, okay, every one of these images in the book of a product has had the background removed.
 
 [00:11:19] Adam:  
