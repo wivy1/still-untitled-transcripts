@@ -707,7 +707,7 @@ Yes, exactly.
 Okay,
 
 [00:35:36] Norm:  
-and watched six seasons essentially. But what was really fun is that now I have this entire season one that I have not seen, and I get to go back and watch what's essentially a flashback, the way I'm experiencing it, and everyone's a baby, and I get to see where characters
+and watched six seasons essentially. But what was really fun is that now I have this entire season one that I have not seen, and I get to go back and watch what's essentially a flashback, the way I'm experiencing it, and everyone's a baby, and I get to see where the characters were formulated
 
 [00:35:57] Unknown speaker (Adam or Norm):  
 they're all so yeah,
