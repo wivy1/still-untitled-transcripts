@@ -781,10 +781,10 @@ and then yeah, the whole movie, yeah,
 [00:15:53] Norm:  
 and the big twist in Homecoming, which we were, it's too late. We can spoil it with Michael Keaton being the father. That's what the best idea ever. The feeling that the you know projecting the feeling that a young boy has to ask to meet the father of his date, that feeling also meant. Combining with being the arch villain,
 
-[00:15:53] Adam:  
+[00:16:12] Adam:  
 right, right,
 
-[00:15:53] Norm:  
+[00:16:13] Norm:  
 the greatest conceit.
 
 [00:16:14] Will:  
@@ -856,7 +856,7 @@ And I think that's the success of the film because it's hard to go into this fil
 [00:19:07] Adam:  
 Well, and
 
-[00:19:07] Norm:  
+[00:19:19] Norm:  
 and so. They do a good job of trying to subvert at least that expectation initially.
 
 [00:19:24] Adam:  
@@ -1096,10 +1096,10 @@ just a summer fling.
 [00:27:35] Will:  
 But like the surprise. Oh, Happy is the new is the father figure. Is the like the sequence in the plane above Holland when Happy is like, look, dude, you're in charge, but I'm here to help you.
 
-[00:27:35] Adam:  
+[00:27:45] Adam:  
 Yeah,
 
-[00:27:35] Will:  
+[00:27:46] Will:  
 was so sweet. At the same time, is Happy balancing out his like I work with Spider Man, not for Spider Man.
 
 [00:27:52] Adam:  
@@ -1213,10 +1213,10 @@ he's still doing it. I mean, he's going to be Spider Man. He's come out and said
 [00:31:15] Will:  
 I mean, the thing that Tom Holland brings is in a is like Tom Holland seems like he's okay not being cool, which is a thing that's important for Spider Man.
 
-[00:31:15] Adam:  
+[00:31:24] Adam:  
 Yeah,
 
-[00:31:15] Will:  
+[00:31:24] Will:  
 and like even Tobey Maguire was pretty cool in most of those movies.
 
 [00:31:29] Norm:  
