@@ -430,9 +430,6 @@ All right.
 [00:10:18] Rebecca:  
 So yeah,
 
-[00:10:20] Unknown speaker:  
-[unclear: A little bit of an anecdote].
-
 [00:10:20] Adam:  
 it can be a little itchy.
 

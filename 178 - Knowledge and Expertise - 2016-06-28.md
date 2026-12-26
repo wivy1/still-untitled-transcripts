@@ -896,7 +896,7 @@ I feel like I could need that for American culture.
 That's exactly
 
 [00:29:49] Adam:  
-[unclear: thing / yeah / I think we can help you]
+Yeah.
 
 [00:29:51] Simone:  
 because moving here from Sweden, it's a lot. Because I mean, also it's I have a fairly American accent, and sometimes people mistake me for being American. And then I just lack some like very obvious piece of knowledge. I mean, just somebody being like, " Oh, I'm from Oregon," and I'm like, " Yeah, really? Where's that?" And they're like, " Who is this girl?" Or beginning like when I moved to San Francisco the first time, and I was paying for something in a store, and she was like, " Yeah, it's $1.50 or whatever," and I was just like going through the coins, and I was like, " What's this little guy?"
