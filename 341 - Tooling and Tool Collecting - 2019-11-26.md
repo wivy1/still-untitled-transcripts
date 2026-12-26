@@ -1118,10 +1118,10 @@ That that and Burning Man
 yes, two my two favorite weekends in San Francisco. Out. So I'm planning to drive all over San Francisco this week just to kind of get it out of my system.
 
 [00:35:23] Zach:  
-Traffic this morning was quite light, so wasn't it nice?
+Traffic this morning was quite light, so it was very nice.
 
 [00:35:27] Adam:  
-Oh, so nice! Yeah,
+Oh, nice! Yeah,
 
 [00:35:28] Norm:  
 absolutely. And we promise when Will gets back, we'll do our podcast episode picking our favorite things for people to do in San Francisco because we know people are coming to San Francisco for the holidays. Hamilton's playing. There's a Harry Potter play that's playing.
