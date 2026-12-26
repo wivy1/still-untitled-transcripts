@@ -1486,7 +1486,7 @@ I think he's too manly to play Watney.
 [00:39:58] Norm:  
 It's more. I think more of a Mark Ruffalo.
 
-[00:40:00] SPEAKER_03:  
+[00:40:00] Adam:  
 Uh.
 
 [00:40:00] Will:  

@@ -410,10 +410,10 @@ Oh no! I'm totally going to go
 In Santa Monica.
 
 [00:15:19] Adam:  
-Oh, that's awesome! That's awesome! I love these little galleries. They need your support, and
+Oh, that's awesome! That's awesome! I love these little galleries. They need your support.
 
 [00:15:25] Will:  
-like it's okay to just go and look.
+And like it's okay to just go and look.
 
 [00:15:25] Adam:  
 Absolutely.
@@ -485,10 +485,10 @@ From a studio, for sure.
 From a studio. I've gotten it from Mike Elizalde at Spectral Motion when I was making my Mecha Hand, Guillermo del Toro, and Mike hooked me up with everything I needed to know about that.
 
 [00:17:40] Norm:  
-You've gotten access through collectors and resellers of products, and
+You've gotten access through collectors and resellers of products.
 
 [00:17:45] Adam:  
-I've gotten access from my own collection to be sure. But having a studio officially allow Frank and Norm and I to go to the studio, pick up a full screen used costume. Take it away!
+And I've gotten access from my own collection to be sure. But having a studio officially allow Frank and Norm and I to go to the studio, pick up a full screen used costume. Take it away!
 
 [00:17:59] Norm:  
 It felt like a heist. It really that whole day.
@@ -533,10 +533,10 @@ Yes, yeah, send that text that to me so I can post that. So we were reached out,
 It was the same. Was it the same folks that got us into the preview screening?
 
 [00:18:47] Norm:  
-No, no, no. Fox, the studio, hires a bunch of different marketing agencies, and they wanted us to do a video with them. And our social media manager, Kristen Lomasney, had the great idea to reach out and say, " Hey, let's ask for something we." Never could have asked for, and it's been in the works for a while. And it was up till the very last minute; the timing had to be perfect. You were down in LA that day. We did like early morning flight. The suit had just come back from CES, from a
+No, no, no. Fox, the studio, hires a bunch of different marketing agencies, and they wanted us to do a video with them. And our social media manager, Kristen Lomasney, had the great idea to reach out and say, " Hey, let's ask for something we." Never could have asked for, and it's been in the works for a while. And it was up till the very last minute; the timing had to be perfect. You were down in LA that day. We did like early morning flight. The suit had just come back from CES.
 
 [00:19:13] Adam:  
-display for Fox at CES
+From a display for Fox at CES
 
 [00:19:14] Norm:  
 at the GoPro booth, and so like the timing was perfect. Got in four PM the day before. We had basically one day with it. Drove in as early as possible, beat LA traffic in Frank's big white van. Signed, you know, the most, signed my life away in a waiver.

@@ -524,7 +524,7 @@ I think look, I'm in a position professionally now where I don't feel an urge to
 Yeah.
 
 [00:12:23] Will:  
-Joey for a long [unclear: Joey Frommelli / Joey Famili / Joey Famiglietti] long time producer on Tested, has for a long time not watched any trailers for anything, and he's gone out of his way for it. I'm not going to do that. But if I can avoid seeing trailers, I'm not going to close my eyes in the theater.
+Joey for a long Joey Fameli long time producer on Tested, has for a long time not watched any trailers for anything, and he's gone out of his way for it. I'm not going to do that. But if I can avoid seeing trailers, I'm not going to close my eyes in the theater.
 
 [00:12:36] Norm:  
 Right. Or like. Not get to that early. I mean, it’s one of the reasons you reserve seats so you don't have to watch the trailers.

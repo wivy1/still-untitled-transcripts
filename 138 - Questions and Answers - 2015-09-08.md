@@ -320,22 +320,22 @@ Request to have audio is happening.
 Yes,
 
 [00:11:34] Adam:  
-the wheels are in motion. We
+the wheels are in motion.
 
 [00:11:35] Will:  
-did it for Andy Weir, and it was a massive success. And then that Andy Weir talking room ended up being the biggest one we've had to date. Like 150,000 people watched it. So my hope is that. The pod. If we do the podcast, the deal is that you guys have to tell your friends to go watch the YouTube. That's all I ask.
+We did it for Andy Weir, and it was a massive success. And then that Andy Weir talking room ended up being the biggest one we've had to date. Like 150,000 people watched it. So my hope is that. The pod. If we do the podcast, the deal is that you guys have to tell your friends to go watch the YouTube. That's all I ask.
 
 [00:11:53] Adam:  
 See one, do one. And one of the lead questions was from a bibliophile, a book lover, who wanted to who wanted a tested video of a tour through my library, which is I think a great idea.
 
 [00:12:09] Will:  
-We can totally do that, and
+We can totally do that.
 
 [00:12:10] Adam:  
-I totally think we should do that. But the questioner also asked, " Why am I looking at some of the spine, some of the pages of the books? The spines. Why are the books turned the way they are? You
+And I totally think we should do that. But the questioner also asked, " Why am I looking at some of the spine, some of the pages of the books? The spines. Why are the books turned the way they are?
 
 [00:12:21] Will:  
-put the spine down or spine up sometimes.
+You put the spine down or spine up sometimes.
 
 [00:12:23] Adam:  
 I put the spine. I put the spine up instead of spine out.
@@ -629,10 +629,10 @@ melamine ones.
 Yeah, I've used enamel medical trays, which you can find at flea markets and stuff like that. And those are great.
 
 [00:22:01] Will:  
-I wouldn't encourage you to do this, but the kind of tray that they have at McDonald's, like the kind that they hand your food out when you eat in the restaurant, that those are great. You can find those at flea markets all the time because people must steal them or something. I
+I wouldn't encourage you to do this, but the kind of tray that they have at McDonald's, like the kind that they hand your food out when you eat in the restaurant, that those are great. You can find those at flea markets all the time because people must steal them or something.
 
 [00:22:11] Adam:  
-guess. I guess they might. So yeah, those. That's that's a that's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
+I guess. I guess they might. So yeah, those. That's that's a that's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
 
 [00:22:45] Will:  
 Wow!
@@ -758,10 +758,10 @@ Yeah. Yeah,
 and there's this wonderful video series which you can go search for called " Every Frame a Picture," that is an amazing education in film. And he'll center in on things like camera angle to show which character is winning a scene, or here is 30 great. Ah, he did one about long takes. So there are some famous long takes in motion picture history. The one at the beginning of Touch of Evil, or the one at the beginning of The Player, which refers to Touch of Evil.
 
 [00:26:45] Will:  
-The one at the end of The Weather Girl. The
+The one at the end of The Weather Girl.
 
 [00:26:47] Adam:  
-one of the Weather Girl,
+The one of the Weather Girl,
 
 [00:26:48] Will:  
 the Nicole Kidman movie.

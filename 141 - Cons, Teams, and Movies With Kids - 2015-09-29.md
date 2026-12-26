@@ -713,10 +713,10 @@ oh that's a great choice Charlie Day I love Charlie but not so much
 I mean he could be a certain type of King Arthur I pulled the sword out Green Man
 
 [00:23:07] Adam:  
-Charlie sorry. Oh, also, I know I'm now tangenting. That's
+Charlie sorry. Oh, also, I know I'm now tangenting.
 
 [00:23:13] Will:  
-fine. That's what we do here.
+That's fine. That's what we do here.
 
 [00:23:14] Adam:  
 Is that a verb?

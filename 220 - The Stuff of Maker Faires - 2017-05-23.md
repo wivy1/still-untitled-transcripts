@@ -341,7 +341,7 @@ Did you see the giant Tesla coils that were there?
 Did they fire? They fired them. They were.
 
 [00:12:53] Adam:  
-Was that? Yeah. Was that [unclear: Frank Leyh / Greg Leyh] doing those?
+Was that? Yeah. Was that Greg Leyh doing those?
 
 [00:12:55] Ian:  
 I don't remember the name, but they're they were built for Burning Man, and what he explained is that normally Tesla coils are designed to be grounded, and this design is. Specifically made so he can roll in, set it up anywhere, and not have to have that deep driven earth ground.
