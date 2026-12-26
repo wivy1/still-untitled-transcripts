@@ -437,7 +437,7 @@ Yeah, it's all in the exploration of the
 performative conversation.
 
 [00:22:52] Adam:  
-Performative conversation, exactly. And I I one of the things that I love doing is both bringing all of the like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
+Performative conversation, exactly. And I I one of the things that I love doing is both bringing all of like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
 
 [00:23:25] Will:  
 That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the thing that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.

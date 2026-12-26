@@ -233,7 +233,7 @@ All I know is how it compares to a Studebaker. So it's. like.
 Um, yeah, it will. It is amazing how long he was able to perform that character. It is truly astounding.
 
 [00:04:56] Will:  
-Well, and the process for training his understudy, his replacement, was a like a 10-year process, 10, 12-year.
+Well, and the process for training his understudy, his replacement, was like a 10-year process, 10, 12-year.
 
 [00:05:02] Adam:  
 Was it really?

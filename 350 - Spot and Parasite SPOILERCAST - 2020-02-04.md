@@ -101,7 +101,7 @@ I haven't watched that in probably 15 years. I should go back and watch it.
 I watched it last year, and it really holds up.
 
 [00:02:40] Will:  
-I can. The book is one of my like in the like the new journalism. Tom Wolfe, Ken Kesey, Hunter S. Thompson.
+I can. The book is one of my like in like the new journalism. Tom Wolfe, Ken Kesey, Hunter S. Thompson.
 
 [00:02:49] Adam:  
 You know, I.

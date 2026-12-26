@@ -779,7 +779,7 @@ Star Trek is the original, the OG. Battlestar Galactica's reboot is some of the 
 There's a lot in there
 
 [00:26:55] Adam:  
-To be honest, in terms of class warfare and what it is to be a person othering. What Watchmen is doing feels on a like a new level,
+To be honest, in terms of class warfare and what it is to be a person othering. What Watchmen is doing feels on like a new level,
 
 [00:27:07] Zach:  
 Yeah.
