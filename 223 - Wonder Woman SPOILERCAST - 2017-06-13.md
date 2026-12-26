@@ -1076,7 +1076,7 @@ it's this big surprise. Whoa!
 It's only surprised for so long when
 
 [00:38:51] Norm:  
-[unclear: you watch this scene / Tom Hardy?] but yeah, like let him be like his true form.
+Tom Hardy? But yeah, like let him be like his true form.
 
 [00:38:54] Adam:  
 And actually, yeah, that would be cool because Viggo, one of Viggo's early films, is in a film called Prophecy, where Christopher Walken plays the archangel Gabriel. Do you know this film?

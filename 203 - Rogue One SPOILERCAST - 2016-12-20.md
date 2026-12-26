@@ -296,7 +296,7 @@ it is
 or a vision of Hollywood.
 
 [00:06:53] Adam:  
-A vision of Hollywood. [unclear: Just like the culture / Just like the artists] the emotion is not stilted. It feels real. The two actors, which is Ryan Gosling and Emma Stone, are magnificent. It's like there's a reason you hire movie stars to do stuff.
+A vision of Hollywood culture. The emotion is not stilted. It feels real. The two actors, which is Ryan Gosling and Emma Stone, are magnificent. It's like there's a reason you hire movie stars to do stuff.
 
 [00:07:06] Will:  
 Yeah, they look like movie stars.

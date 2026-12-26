@@ -278,7 +278,7 @@ Oh yeah, absolutely. Oh yeah. My wife laughs at me because my sort of vacation l
 Well, and they made a baby elephant costume that is a single person operates it, and weirdly, I didn't know about that, but I've been working on a baby elephant costume for
 
 [00:09:11] Ian:  
-[unclear: of course you have / brain candy].
+Of course you have.
 
 [00:09:11] Adam:  
 because I love it.
