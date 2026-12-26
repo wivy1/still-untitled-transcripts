@@ -252,7 +252,7 @@ Episode URL: https://www.youtube.com/watch?v=tOPacgIAOuE
 
 [00:15:28] Adam: Yeah,
 
-[00:15:37] Unknown speaker: [unclear: and he's an amazing patch designer / I didn't know that / I just got].
+[00:15:36] Unknown speaker: I didn't know that. I just got.
 
 [00:15:37] Simone: No, it's a great patch. I wear it with pride.
 

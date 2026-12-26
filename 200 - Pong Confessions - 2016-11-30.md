@@ -424,7 +424,7 @@ Episode URL: https://www.youtube.com/watch?v=KdM5ipIUFI0
 
 [00:20:50] Adam: and she was like, " Mr. Family is already here," and I'm like, " Family?"
 
-[00:21:02] Simone: [unclear: I even thought / I didn’t even thought / I haven’t thought] about that.
+[00:21:02] Simone: I didn't even thought about that.
 
 [00:21:04] Norm: What?
 

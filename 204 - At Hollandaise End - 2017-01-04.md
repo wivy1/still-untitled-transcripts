@@ -238,7 +238,7 @@ Episode URL: https://www.youtube.com/watch?v=Y0114XPjgQ4
 
 [00:07:18] Will: The last one. I so I don't think you.
 
-[00:07:20] Adam: [unclear: I don't think / I think] the last one was two years.
+[00:07:20] Adam: I think the last one was two years ago.
 
 [00:07:21] Will: Two years ago was the last big one,
 

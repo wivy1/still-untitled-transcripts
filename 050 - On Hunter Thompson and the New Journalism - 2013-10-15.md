@@ -540,7 +540,7 @@ Episode URL: https://www.youtube.com/watch?v=ZvOyzC6PFh4
 
 [00:20:14] Will: Right, right.
 
-[00:20:14] Adam: So they're in a bathroom and they're taking a leak next to each other, and he says something, and Nixon in this brief statement reveals a deep, abiding love and knowledge of college football.
+[00:20:14] Adam: So they're in a bathroom and they're taking a leak next to each other, and he says something, and Nixon says something, and Nixon in this brief statement reveals a deep, abiding love and knowledge of college football.
 
 [00:20:29] Will: Oh yeah,
 
