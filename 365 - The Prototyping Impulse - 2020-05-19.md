@@ -491,7 +491,7 @@ Yeah, and again, it's one of those I just wanted to make it, and yeah, I didn't 
 Yeah, yeah,
 
 [00:25:46] Norm:  
-I went from beginning to end real quick. Yeah, Will, are you laser cutting as well?
+I just went from beginning to end real quick. Yeah, Will, are you laser cutting as well?
 
 [00:25:50] Will:  
 Uh, yeah, I am. I'm working on a robot, and it's requiring a level of precision that I don't normally have to deal with. So normally, my workflow for laser cutting stuff is to dump it into Illustrator, which I'm like not proficient at all, and I'm proficient enough to be dangerous.

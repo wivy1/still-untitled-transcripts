@@ -611,7 +611,7 @@ my fear is that it becomes someone telling you their dream. It's so personal tha
 I was chatting with a friend the other day, and he told me this dream that he had, and then I was talking about some comedian, and I said, " Oh, well, do you mind if I tell you this joke that he told?" And my friend goes, " Hey, I just told you my dream, so all bets are off."
 
 [00:39:53] Norm:  
-Awesome. Well, that was a lot of things covered. I think, gosh, I wish I knew you watched the West Wing live special. I would have wanted to talk more about that. But yeah,
+Awesome. Well, that was a lot of things covered. I think, gosh, I wish I knew you watched the West Wing live special. And I would have wanted to talk more about that. But yeah,
 
 [00:40:04] Adam:  
 talk about that in more detail, perhaps. But I think that the next spoiler cast has to be the Mandalorian. Yeah. We'll be a month in, yes, in four weeks. So let's plan for our next spoiler cast to be talking about the Mandalorian.
@@ -623,7 +623,7 @@ Absolutely.
 I hear there are some changes in the tech. I don't know exactly what they are, but I'm really curious to see the maturation of their process and their execution between the first season and the second season.
 
 [00:40:33] Joey:  
-Totally. Is it a weekly show?
+Totally. And is it a weekly show?
 
 [00:40:35] Adam:  
 Yeah.
