@@ -1877,7 +1877,7 @@ I
 okay.
 
 [00:42:24] Will:  
-I like that movie a lot. I think it's a. I think it's very true. I think the ending for that is way better than the bad ending of the graphic novel.
+I like that movie a lot. I think it's very true. I think the ending for that is way better than the bad ending of the graphic novel.
 
 [00:42:32] Adam:  
 Ah, interesting. Okay,

@@ -422,7 +422,7 @@ Right? Like it's those kinds of interactions are lovely, and getting to play lik
 Well, like every game, it's about the shared experience and that story you've built together. Yeah. The fact that you can have then an artifact at the end of 12 games, whatever it is, that is a tangible, physical, marked up you know thing of that journey, and then someone gets to keep it.
 
 [00:13:37] Will:  
-Did you ever? Did you ever finish one of those campaigns?
+Did you ever finish one of those campaigns?
 
 [00:13:39] Norm:  
 Never finished it.

@@ -932,7 +932,7 @@ Oh, thanks.
 Oh, yeah.
 
 [00:31:04] Jen Schachter:  
-It was weird because normally I do a lot of like I sketch everything out before I go to a build, but this one I was like, " I'm just gonna I'm just gonna hold the pieces up and see." And I was like, built the outer structure and then figured out where the shelves should fit in based on putting stuff on there. But yeah, there's like there's a little home for everything. Every tool that you need, there's a little
+It was weird because normally I do a lot of like I sketch everything out before I go to a build, but this one I was like, " I'm just gonna hold the pieces up and see." And I was like, built the outer structure and then figured out where the shelves should fit in based on putting stuff on there. But yeah, like there's a little home for everything. Every tool that you need, there's a little
 
 [00:31:23] Norm:  
 so satisfying
@@ -941,7 +941,7 @@ so satisfying
 place for it, and drawers and the mats hang on the side. But yeah, I'll draw something up now that it's been made with measurements and all that.
 
 [00:31:31] Adam:  
-That's it's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
+It's just a fabulous addition to the shop, and I think we it's a trick. The question is, do you put a plex cover on it? Because if you do, well, if you put a cover on it. Then you're gonna put stuff on the cover,
 
 [00:31:46] Jen Schachter:  
 right?
