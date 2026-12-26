@@ -26,7 +26,7 @@ Probably said by someone who mispronounces words a lot.
 Most certainly.
 
 [00:01:17] Adam:  
-Look, I mispronounce words all the time because forever I have read them and not heard them pronounced. So I made the classic mistake of thinking [unclear: "minuša" was "minute" / minutia was minutae / minutiae. Oh, minutiae was minutiae?]
+Look, I mispronounce words all the time because forever I have read them and not heard them pronounced. So I made the classic mistake of thinking minutiae was minutae.
 
 [00:01:27] Will:  
 Oh yeah, I mean, in a sane language, that is how you would pronounce that word.

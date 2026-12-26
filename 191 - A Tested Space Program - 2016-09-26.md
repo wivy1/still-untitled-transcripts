@@ -140,7 +140,7 @@ Well, and we will do separate coverage today, which will go up on tested of the 
 And be and there's a trailer out in the outside even. There's
 
 [00:04:36] Adam:  
-a quarantine trailer [unclear: with the spacesuits / with a spacesuit in it]. It's a quarantine trailer. Yeah. So to be clear, in case you don't know about this, Tom Sachs is an American sculptor who, in over the last 10 years, has implemented two other. This is the third large-scale space program. It's not a performance; it's a mission. And space program opened at YBC here, YBCA here last weekend with a Europa landing. So two female astronauts got in the quarantine trailer, got suited up, and the suits are spacesuits made out of Tyvek with full cooling suits and Like reciprocating diastolic pumps and bubble helmets.
+a quarantine trailer with spacesuits in it. It's a quarantine trailer. Yeah. So to be clear, in case you don't know about this, Tom Sachs is an American sculptor who, in over the last 10 years, has implemented two other. This is the third large-scale space program. It's not a performance; it's a mission. And space program opened at YBC here, YBCA here last weekend with a Europa landing. So two female astronauts got in the quarantine trailer, got suited up, and the suits are spacesuits made out of Tyvek with full cooling suits and Like reciprocating diastolic pumps and bubble helmets.
 
 [00:05:13] Norm:  
 So when you're saying a replica spacesuit, is it like the replicas you have, or made in the aesthetic and the materials of this project?
