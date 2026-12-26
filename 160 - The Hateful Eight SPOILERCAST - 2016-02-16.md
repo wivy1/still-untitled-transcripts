@@ -157,9 +157,6 @@ naked. I'd be naked. Did I mention that?
 [00:02:54] Norm:  
 And at that long exposure, you couldn't see anything.
 
-[00:02:54] Unknown speaker:  
-[unclear: You couldn’t see anything. You couldn’t see anything].
-
 [00:02:56] Will:  
 Really enjoying this retirement.
 

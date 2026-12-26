@@ -980,7 +980,7 @@ And it's a fascinating glimpse at this it's a different it's a new kind of chara
 Comedians are almost they're the most honest.
 
 [00:26:52] Adam:  
-[unclear: I - / cutoff absent in Q/W] [speaker unclear: Norm / Adam] I think exactly the same thing, Norm. I think you're totally right.
+You know, I think exactly the same thing, Norm. I think you're totally right.
 
 [00:26:55] Norm:  
 And it's Master of None and Louie, like this show I want to watch.

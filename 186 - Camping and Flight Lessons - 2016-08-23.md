@@ -179,7 +179,7 @@ Tiny little salt shaker.
 It's a film canister full of kosher salt.
 
 [00:02:38] Norm:  
-[unclear: I stole some from the sources / Stolen some from the horses / You’ve stolen some from the horses].
+You've stolen some from the horses.
 
 [00:02:39] Rebecca:  
 I can't. You know, a film canister. When I was a kid, I would always ask my mom if I could keep them because you can put little tiny things in there, and it's fun.
