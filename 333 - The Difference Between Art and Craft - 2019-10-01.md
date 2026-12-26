@@ -866,7 +866,7 @@ they had to go to press,
 yeah,
 
 [00:29:44] Norm:  
-right. But they're also then making of books that are done released after. The film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you worked with him at all.
+right. But they're also then making of books that are done released after. The film and for Solo, the visual effects supervisor guy, ILM Rob Bredow, B-R-E-D-O-W, I don't know how to pronounce it. I don't know if you work with him at all.
 
 [00:29:56] Adam:  
 I don't think so.

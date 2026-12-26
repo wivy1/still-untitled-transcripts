@@ -881,7 +881,7 @@ It's a it is like I so I got to play with a bunch of journalists and pedants and
 Best People play games with
 
 [00:25:43] Will:  
-well to play the to play this like this game is all about precision and language. We had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
+well to play the to play this like this game is all about precision and language. And we had some fascinating conversations based on the things people chose because sometimes you're like people start talking like you give the clue and people start talking like fuck yeah I got this one.
 
 [00:25:55] Norm:  
 Well, the same way that Codenames works.
