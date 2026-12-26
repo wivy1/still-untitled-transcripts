@@ -592,9 +592,6 @@ No, no, no. That's. I think we should dive right into it. We gave them 15 minute
 [00:14:02] Will:  
 Well, but I think we should.
 
-[00:14:03] Unknown speaker:  
-[unclear: I think we should / …].
-
 [00:14:03] Adam:  
 I think we should spend three minutes talking about it. In five minutes, talking about it in general.
 
@@ -932,13 +929,7 @@ You're absolutely right.
 It was because okay, we've done this with Tron, we've done this other films, and let's feel like can we do it? Yeah, let's do it.
 
 [00:22:52] Adam:  
-And I don't want to denigrate them for trying it. I like I said, it pulled me out of the plot
-
-[00:22:52] Unknown speaker:  
-[unclear: I’ve done it / …]
-
-[00:22:52] Adam:  
-several times, but I.
+And I don't want to denigrate them for trying it. I like I said, it pulled me out of the plot several times, but I.
 
 [00:22:59] Norm:  
 So how did you

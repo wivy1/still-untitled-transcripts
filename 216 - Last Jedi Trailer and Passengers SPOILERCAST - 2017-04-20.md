@@ -680,7 +680,7 @@ Right,
 I think the film shows no
 
 [00:17:14] Adam:  
-[unclear: … / they not?] right. And so I tried. I tried to watch this recently.
+[unclear: … / they not?] right. And so I tried to watch this recently.
 
 [00:17:17] Norm:  
 Yeah,

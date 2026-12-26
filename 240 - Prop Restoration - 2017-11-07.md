@@ -326,7 +326,7 @@ Right.
 So it's this weird latex shirt, and so I'm we're trying to figure out what it is, and then at some point somebody goes, " Why don't you ask Rick?" Like, " Oh yeah, why don't I ask?" Like, we should totally do that. So I email Rick, and I and he writes back almost immediately, and he's like, " I know exactly what that is." So they were shooting. I think he said it was like Entertainment Tonight or something at his studio, and this is mid '80s, and they had Muftak around the studio, and they put him up on top of the paint booth or something like that, just to be in the background. Have fun stuff. They finished the shoot, and he goes to get him down. Well, somebody put him on top of a five-gallon bucket of latex, and the lid wasn't on all the way. So when Rick pulled the thing down, the whole bucket of latex poured. Into Muftak and onto Rick's legs, and he said he was wearing shorts.
 
 [00:13:23] Unknown speaker:  
-[unclear: So that's / Oh. So it's]
+Oh. So that's
 
 [00:13:25] Norm:  
 why he remembers that
