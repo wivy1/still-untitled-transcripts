@@ -839,7 +839,7 @@ It didn't seem like it at the time. At the time, I thought if I had eight more h
 Always good to get
 
 [00:26:17] Unknown speaker (Adam or Bill):  
-[unclear: very very good couple / by him as a couple].
+Very, very good couple.
 
 [00:26:17] Bill:  
 Yep, and she was like, " Yeah, it seems fine. We don't have kids, like we could afford to risk it.
