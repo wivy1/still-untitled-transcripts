@@ -1051,11 +1051,14 @@ Yeah. Okay.
 [00:26:39] Will:  
 And Troy, I don't know that I ever saw that. He's great in that.
 
+[00:26:41] Adam:  
+Oh, there's some. He is great in it.
+
 [00:26:43] Unknown speaker:  
 He's so great.
 
-[00:26:41] Adam:  
-Oh, there's some. He is great in it. You know, those actors like him big movie stars, can often play immortal type heroes perfectly, right?
+[00:26:43] Adam:  
+You know, those actors like him big movie stars, can often play immortal type heroes perfectly, right?
 
 [00:26:53] Norm:  
 Gladiator.
