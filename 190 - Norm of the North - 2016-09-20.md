@@ -275,7 +275,7 @@ Nice hat too.
 Ah, thank you.
 
 [00:07:11] Will:  
-Are you wearing your [unclear: bowler / boater]?
+Are you wearing your boater?
 
 [00:07:12] Adam:  
 That's a genuine Borsalino that I picked up in Santa Monica a couple of weeks ago. Did you just roll your eyes?

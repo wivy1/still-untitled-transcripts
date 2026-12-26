@@ -509,7 +509,7 @@ I met him at DragonCon. Sorry, I just. No, no, no, no. I met him at DragonCon.
 The whole point of this podcast is that Norm doesn't get to know.
 
 [00:12:00] Norm:  
-[unclear: Oh, they percolate / I get to percolate].
+I get to percolate.
 
 [00:12:03] Rebecca:  
 I'll make this brief. I swear.

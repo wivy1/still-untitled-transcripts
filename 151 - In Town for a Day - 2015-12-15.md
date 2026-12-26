@@ -1184,7 +1184,7 @@ It’s cool. Looks really when you see the trailer, you’re like, “Ah!” go 
 And then for the people in this room, I think you should both go watch Creed.
 
 [00:33:28] Adam:  
-Okay, I heard that [unclear: Rocky / from]. Yeah,
+Okay, I heard that from... Yeah.
 
 [00:33:30] Will:  
 what if you've never seen a Rocky movie before?

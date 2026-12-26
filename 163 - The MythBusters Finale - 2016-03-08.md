@@ -1088,7 +1088,7 @@ they didn't have to work me. I didn't need to be eased into it.
 I mean, just clear.
 
 [00:34:45] Adam:  
-I'll just do it. Yeah, I'm ready. I've already been. [unclear: making it on national television].
+I'll just do it. Yeah, I'm ready. I've already been making it on national television.
 
 [00:34:48] Will:  
 I've never been any more game. Yeah,
