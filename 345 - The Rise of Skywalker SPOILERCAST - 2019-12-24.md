@@ -1498,7 +1498,7 @@ This might... I was just going to say I think this is our final one of the year.
 [00:33:47] Unknown speaker:  
 Best of.
 
-[00:33:37] Norm:  
+[00:33:47] Norm:  
 yeah, exactly.
 
 [00:33:49] Will:  
