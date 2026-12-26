@@ -878,7 +878,7 @@ In those where you actually get to see the stuff, I love fight scenes in which t
 I mean, it's the same thing. It is the difference between good action movies and bad action movies. Why I didn't like Iron Man three, but actually I thought the fight scenes in Lucy were pretty good because you could tell what was going on. I had a sense of space through the entire film of what was going on. It's something Luc Besson has always been kind of
 
 [00:24:08] Adam:  
-well. I mean, and I, I, I'm, I blather on about this all the time, and I've probably said it on this podcast before. But my favorite directors are the ones that don't ever abandon you in physical space.
+well. I mean, and I blather on about this all the time, and I've probably said it on this podcast before. But my favorite directors are the ones that don't ever abandon you in physical space.
 
 [00:24:18] Will:  
 Yeah.

@@ -1202,7 +1202,7 @@ Yeah.
 and then problem solving.
 
 [00:32:18] Adam:  
-And so, right there's entire. I mean, a good 20% of the book is him just talking about how he might do something and his potential scenarios. All that's kind of get, I'm sure,
+And so, right there's entire. I mean, a good 20% of the book is him just talking about how he might do something and his potential scenarios. All that's kind of gets, I'm sure,
 
 [00:32:18] Norm:  
 Yeah.
@@ -1223,7 +1223,7 @@ It's going to be a long movie.
 I hope it's like Gravity, but you know, a year and a half.
 
 [00:32:37] Adam:  
-And I loved Gravity, but realistic,
+And I love Gravity, but realistic,
 
 [00:32:37] Norm:  
 Yeah.
@@ -1337,7 +1337,7 @@ Well, the potato skin tea, the brief experimentation with potato skin.
 Nothing tea. That's when you heat water and you put nothing in it. I tried potato skin tea, but the less said about that, the better.
 
 [00:36:39] Will:  
-That was good. Yeah. It's a absolutely lovely book. It's a it has language. I think it's appropriate for anyone. It's appropriate. I feel like I have different standards of language to
+That was good. Yeah. It's a absolutely lovely book. It has language. I think it's appropriate for anyone. It's appropriate. I feel like I have different standards of language to
 
 [00:36:50] Adam:  
 It's not gratuitous.

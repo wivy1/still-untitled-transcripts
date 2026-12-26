@@ -581,7 +581,7 @@ And I don’t think that - I'm really glad because Benicio del Toro made that ro
 I assume the Collector will show up in the future installments of Guardians of the Galaxy,
 
 [00:15:19] Adam:  
-especially given the should we say the big spoiler at the end of it.
+especially given the should we say the big spoiler at the end of the -
 
 [00:15:21] Will:  
 Hey, by the way, is this a spoiler cast?

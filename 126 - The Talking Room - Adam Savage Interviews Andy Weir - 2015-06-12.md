@@ -989,7 +989,7 @@ Right.
 So it has to actually be something they think is good.
 
 [00:40:28] Adam:  
-I just I worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like. He shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, " You've got to take that section out of all that math." It’s too much.
+I just worry about that because one of the other things I love about the book is that you repeatedly show the math. And I tell this to people, like. He shows the math, and it's still narratively exciting. I don't know how that works because any editor I would imagine would be like, " You've got to take that section out of all that math." It’s too much.
 
 [00:40:46] Andy Weir:  
 Oh, they loved that. They didn't have a problem with that.

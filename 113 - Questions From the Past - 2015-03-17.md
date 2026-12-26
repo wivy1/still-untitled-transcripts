@@ -179,10 +179,10 @@ And then they're like, and then Norm or I ask a question. They're like, " Oh,
 oh, it's a great moment. It's a beautiful moment to see.
 
 [00:09:39] Will:  
-My favorite thing."
+It's my favorite thing."
 
 [00:09:40] Adam:  
-And really, so the trick is taking some of that mental energy and giving yourself the space to realize time moves much faster for you than it is for your listener, and you can take even what a five second pause before speaking. Your audience won't feel like it's that much, and they'll forget it almost as soon as it happened. Whereas for you start sweating, and you know you’re clenching.
+And really, so the trick is taking some of that mental energy and giving yourself the space to realize time moves much faster for you than it is for your listener, and you can take even what a five second pause before speaking. Your audience won't feel like it's that much, and they'll forget it almost as soon as it happened. Whereas for you, you start sweating, and you know you’re clenching.
 
 [00:10:02] Will:  
 What if I don't have another question? What if the questions are gone? What if they're all gone? I still have at least 10 minutes left.
@@ -194,7 +194,7 @@ Wait, where are my pants?
 I can't stop this now. Am I awake?
 
 [00:10:10] Norm:  
-What do I do with my hands? What do I do with my hands? What do I do with my hands?
+What do I do with my hands? What do I do with my hands? What am I doing with my hands?
 
 [00:10:14] Adam:  
 Paul F. Tompkins has this whole thing about being in a movie. How do arms go again? Trying to cross his arms on screen.
