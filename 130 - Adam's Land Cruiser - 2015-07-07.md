@@ -287,7 +287,7 @@ It's heavy.
 I would have thought our headphones wouldn't have worked either. I wonder if I have a bad cable.
 
 [00:06:16] Norm:  
-[unclear: Well / No], it's powered on now.
+It's powered on now.
 
 [00:06:17] Will:  
 Is it?

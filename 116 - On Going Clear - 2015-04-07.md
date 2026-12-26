@@ -293,7 +293,7 @@ a Scientologist would go crazy when you say that because they hate psycho they h
 Yes.
 
 [00:06:11] Adam:  
-[unclear: Hedman/Hedgeman] from Mordor comes out to speak to Aragorn
+Hedgeman from Mordor comes out to speak to Aragorn
 
 [00:06:14] Norm:  
 at the Black Gates.

@@ -305,7 +305,7 @@ So it's a like '70s era, early '80s,
 '79, I believe.
 
 [00:08:58] Will:  
-Okay, so it's in the land boat category of cars. [unclear: Land boat.] And like
+Okay, so it's in the land boat category of cars. And like
 
 [00:09:03] Adam:  
 you look at it, and it says cop car.

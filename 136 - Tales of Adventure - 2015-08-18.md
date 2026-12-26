@@ -1063,11 +1063,11 @@ yeah,
 [00:31:48] Will:  
 the only food concession that they have is McDonald's.
 
-[00:31:48] Adam:  
+[00:31:51] Adam:  
 Dude.
 
-[00:31:48] Will:  
-[unclear: Dude / Week].
+[00:31:52] Will:  
+Dude.
 
 [00:31:53] Norm:  
 Pack your own lunch.
