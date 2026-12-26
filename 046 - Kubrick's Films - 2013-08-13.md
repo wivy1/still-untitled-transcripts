@@ -272,7 +272,7 @@ Yeah.
 Cool Hand Luke is an unbelievable shadow play. Every shot frame tells every story that you need to know about what's going on between the characters.
 
 [00:04:44] Will:  
-You'd already seen it, right.
+You'd already seen it, right?
 
 [00:04:45] Adam:  
 Oh yeah.

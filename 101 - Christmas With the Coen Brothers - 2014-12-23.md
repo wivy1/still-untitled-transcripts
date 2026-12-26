@@ -182,7 +182,7 @@ Do you recall? And you must have in your records when you bought these on eBay. 
 I could look at my browsing history and see what -
 
 [00:03:27] Will:  
-Are you trying to recapture your mental state.
+Are you trying to recapture your mental state?
 
 [00:03:29] Adam:  
 I hadn't thought about doing that. Yeah, I could go back through my history.

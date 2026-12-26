@@ -659,7 +659,7 @@ This is a spoiler cast. We're going to talk about the pieces of it. Yeah,
 people never really. I mean, they didn't promote it at all. IFC paid for it. They paid. It cost them $200,000 a year. Ethan Hawke had kind of. He was probably the highest profile. You saw his career go up and down throughout the making of this movie.
 
 [00:14:52] Will:  
-When he started this, he was coming off of Gattaca, probably right.
+When he started this, he was coming off of Gattaca, probably, right?
 
 [00:14:55] Adam:  
 Yeah, yeah, oh yeah. I think it's earlier. I think later.

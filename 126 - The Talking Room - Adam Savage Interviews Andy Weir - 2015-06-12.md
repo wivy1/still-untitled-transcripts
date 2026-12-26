@@ -770,7 +770,7 @@ Why not? Yeah.
 I I that's that's again. I wanted to know is like as you're writing this, you're just you're putting yourself into Watney's head, and you're just thinking, yeah, that's what I do.
 
 [00:31:48] Andy Weir:  
-what would I do.
+what would I do?
 
 [00:31:49] Adam:  
 Right.
