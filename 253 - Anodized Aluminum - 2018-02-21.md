@@ -1169,7 +1169,7 @@ no
 no it's
 
 [00:30:59] Norm:  
-[unclear speaker: Norm or Will carry] It’s Michelle Michelle Monaghan
+Michelle Monaghan
 
 [00:31:02] Adam:  
 Michelle Monaghan right right
