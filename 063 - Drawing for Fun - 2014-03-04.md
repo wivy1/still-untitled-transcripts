@@ -484,22 +484,22 @@ that's it. Show's over. We're not doing this podcast anymore.
 [00:08:01] Unknown speaker:  
 We will say -
 
-[00:08:01] Norm:  
+[00:08:04] Norm:  
 Animated films.
 
-[00:08:01] Adam:  
+[00:08:05] Adam:  
 Animated films.
 
-[00:08:01] Norm:  
+[00:08:06] Norm:  
 Wind Rises, which I
 
-[00:08:01] Will:  
+[00:08:07] Will:  
 can't work under these conditions anymore.
 
-[00:08:01] Norm:  
+[00:08:10] Norm:  
 FYI,
 
-[00:08:01] Adam:  
+[00:08:10] Adam:  
 This has deteriorated rapidly.
 
 [00:08:11] Norm:  
@@ -511,13 +511,13 @@ Basically, this is part and parcel of by way of. I've been doing a lot of drawin
 [00:08:22] Will:  
 So, and you've been doing both functional and kind of you’re not just drawing drawing sketches and diagrams and plans and things like that.
 
-[00:08:22] Adam:  
+[00:08:31] Adam:  
 Well, I draw sketches and diagrams and plans all day long.
 
-[00:08:22] Will:  
+[00:08:34] Will:  
 Yeah,
 
-[00:08:22] Adam:  
+[00:08:35] Adam:  
 And I'm pretty good at it. I understand one, single point and two point perspective, orthographic views, and that kind of stuff. I've always understood that, but as you know, I like to get obsessed about the projects, and I like to really foment the obsession.
 
 [00:08:50] Will:  

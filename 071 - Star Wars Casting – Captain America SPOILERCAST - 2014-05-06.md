@@ -751,28 +751,28 @@ David Bowie’s assistant, Tesla’s assistant. Huh. And so there’s been some 
 [00:17:35] Adam:  
 he's in Inkheart with Brendan Fraser as the villain, and he's terrific in that. It’s not that awesome a movie, but -
 
-[00:17:35] Norm:  
+[00:17:41] Norm:  
 But the performance. So these actors are there, and there was a bunch of a young, a new cast of young actors.
 
-[00:17:35] Adam:  
+[00:17:47] Adam:  
 Yes,
 
-[00:17:35] Norm:  
+[00:17:48] Norm:  
 you mentioned -
 
-[00:17:35] Adam:  
+[00:17:49] Adam:  
 Adam Driver,
 
-[00:17:35] Norm:  
+[00:17:50] Norm:  
 Adam Driver, and Oscar, also the guy from Drive,
 
-[00:17:35] Adam:  
+[00:17:53] Adam:  
 Oscar Isaac,
 
-[00:17:35] Norm:  
+[00:17:54] Norm:  
 Oscar Isaac, and Inside Llewyn Davis.
 
-[00:17:35] Adam:  
+[00:17:56] Adam:  
 Yes, yes, yes, yes.
 
 [00:17:57] Norm:  
@@ -1210,19 +1210,19 @@ credit.
 [00:30:36] Unknown speaker:  
 Oh no!
 
-[00:30:36] Adam:  
+[00:30:38] Adam:  
 The second unit director was also the fight coordinator, which is I can't remember his name, but I saw that and I was like, " That's why those fight scenes were so good."
 
-[00:30:36] Will:  
+[00:30:47] Will:  
 Yeah,
 
-[00:30:36] Adam:  
+[00:30:48] Adam:  
 he was both directing them and choreographing them. They really had. I mean, I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
 
-[00:30:36] Will:  
+[00:31:01] Will:  
 It’s like MTV.
 
-[00:30:36] Adam:  
+[00:31:02] Adam:  
 Action’s happening, and here we go.
 
 [00:31:03] Norm:  

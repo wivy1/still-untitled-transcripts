@@ -1144,16 +1144,16 @@ Oh. I also read I read a. Hold on, let me see what that who I I have to see what
 [00:29:00] Will:  
 Yeah, yeah. We're looking things up on the internet. The mark of great podcasting. It's so, I think so, so when I went when I did, but when I did my long hike, I met people along the way. But basically, you'd stay together for a few hours or maybe an afternoon or something like that, and then you would roll. You either roll on, or they'd stop someplace before you wanted to stop, or whatever. I feel like doing that as a pair. Like you don't want to go with a big group of people because you - the quiet is really good,
 
-[00:29:00] Adam:  
+[00:29:25] Adam:  
 Yeah.
 
-[00:29:00] Will:  
+[00:29:26] Will:  
 And you want to kind of get some space on the trail.
 
-[00:29:00] Adam:  
+[00:29:30] Adam:  
 Yeah.
 
-[00:29:00] Will:  
+[00:29:30] Will:  
 But with a pair, you can say you can get up early. Say I'm going to take off. I'll meet you. So and so. At the end of the day, and you also would lose that. Hey, if I twisted my ankle right now, I would be really super fucked.
 
 [00:29:42] Adam:  

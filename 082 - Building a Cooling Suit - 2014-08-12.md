@@ -682,13 +682,13 @@ it's. I mean, it's still there's still a huge amount of saturation marketing, bu
 [00:25:44] Will:  
 Well, and this year, I mean, I know Superman versus Batman's coming, but it seemed like when you walked around the big studio booths, it was less. Hey, here is what this year's movie is going to be amazing, and here is some stuff that we think you guys think will think is awesome that we pulled from the vaults.
 
-[00:25:44] Adam:  
+[00:25:59] Adam:  
 It was crazy.
 
-[00:25:44] Will:  
+[00:26:00] Will:  
 Oh my god, it was -
 
-[00:25:44] Adam:  
+[00:26:01] Adam:  
 amazing! The amount of reference material there for cosplayers with all the bat suits and all the beautiful custom done art bat suits and the Joker masks was that was insane. I took a couple hundred photos of all that stuff.
 
 [00:26:15] Will:  

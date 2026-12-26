@@ -1081,16 +1081,16 @@ We can experiment.
 [00:32:38] Adam:  
 Yes. Oh, one thing I'll say is that you might be familiar with Mike Scott's work if you've seen 2001 spacesuit replicas of the colored suits. He's made several of those
 
-[00:32:38] Will:  
+[00:32:48] Will:  
 Okay.
 
-[00:32:38] Adam:  
+[00:32:49] Adam:  
 over the years. He's had them signed by Keir Dullea and other people from 2001. Again, they're gorgeous work. It was me that convinced him to try the silver suit. So we went back and forth on the different vinyls. That stretchy silver vinyl is so hard to sew.
 
-[00:32:38] Will:  
+[00:33:06] Will:  
 I can only imagine.
 
-[00:32:38] Adam:  
+[00:33:07] Adam:  
 I don't know how he did it. He had the parts made, but then he did all the final assembly. He's a triple threat. He does the sewing, he does the mold making, does the actual fabrication. And they're just. I couldn't be happier with these suits. They're wonderful.
 
 [00:33:21] Will:  

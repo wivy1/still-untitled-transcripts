@@ -97,7 +97,7 @@ in theory, yes,
 [00:02:04] Adam:  
 That's the promise, yeah.
 
-[00:02:04] Will:  
+[00:02:08] Will:  
 I mean, here's the thing: if you watch like live sports events, those automatic captions are pretty good.
 
 [00:02:14] Adam:  
@@ -670,13 +670,13 @@ And the Driskill is on
 [00:14:10] Adam:  
 yeah. And I was right there. Like I walked out onto my balcony at four p.m. and all the pedicab drivers were like, " Hey, Adam!" and lifting their shirts.
 
-[00:14:10] Will:  
+[00:14:19] Will:  
 That's awesome.
 
-[00:14:10] Adam:  
+[00:14:20] Adam:  
 Because I guess that's how pedicab drivers say hello. And...
 
-[00:14:10] Will:  
+[00:14:24] Will:  
 Pedicab's an uncomfortable word.
 
 [00:14:26] Norm:  
@@ -814,16 +814,16 @@ Is this like these stripper stores and stuff like that.
 [00:17:52] Adam:  
 It was an Amazon thing, so I was like, " Great, $40, I'll buy it."
 
-[00:17:52] Will:  
+[00:17:55] Will:  
 Done,
 
-[00:17:52] Adam:  
+[00:17:56] Adam:  
 and I'll figure it's going to come and it's going to look like a David Byrne sort of like. Wait, it was cut. Beautifully,
 
-[00:17:52] Will:  
+[00:18:01] Will:  
 really,
 
-[00:17:52] Adam:  
+[00:18:02] Adam:  
 Actually, really well cut suit. Who knew? It's just exactly for my form. Got two buttons. Really nice.
 
 [00:18:09] Will:  
@@ -1228,13 +1228,13 @@ I can't believe how big that is, and it looks so realistic hanging up there. We'
 [00:25:29] Adam:  
 Should do it.
 
-[00:25:29] Will:  
+[00:25:39] Will:  
 We'll talk about what we're going to talk about maybe next week or even the week after.
 
-[00:25:29] Adam:  
+[00:25:42] Adam:  
 How about that?
 
-[00:25:29] Will:  
+[00:25:42] Will:  
 But next week we'll probably talk about something else. And you know,
 
 [00:25:46] Adam:  
