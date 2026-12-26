@@ -455,7 +455,7 @@ Yeah.
 Well, and a bunch of fonts.
 
 [00:08:50] Norm:  
-Having and the type the typesetting, but. Having the actual indentation and the texture, the original letterpress did not want that. Was considered -
+Having and the typesetting, but. Having the actual indentation and the texture, the original letterpress did not want that. Was considered -
 
 [00:08:59] Will:  
 That was frowned upon.
@@ -473,7 +473,7 @@ Yeah.
 But because that's such a hallmark of the letterpress format now, it's what everyone wants.
 
 [00:09:06] Adam:  
-Well, and you know the what's funny is that also funny is that there's a type of ink that is on business cards that's itself dimensional. They put the ink on and then they bake it. It's puffy.
+Well, and you know what's funny is that also funny is that there's a type of ink that is on business cards that's itself dimensional. They put the ink on and then they bake it. It's puffy.
 
 [00:09:19] Unknown speaker:  
 Yeah.

@@ -227,7 +227,7 @@ whether that's on IMAX, Or not on IMAX.
 whether that's an IMAX thing, I think it's actually that it's story beats that I wasn't expecting going in.
 
 [00:04:13] Adam:  
-That's also true, but there's also the fact that that it's hard to ignore how much innovation that film just instantly in one swath brought to filmmaking, and I think that's one of the reasons that it was such a standout last night.
+That's also true, but there's also the fact that it's hard to ignore how much innovation that film just instantly in one swath brought to filmmaking, and I think that's one of the reasons that it was such a standout last night.
 
 [00:04:27] Will:  
 Yeah, I mean, they Gravity won a lot of awards.
