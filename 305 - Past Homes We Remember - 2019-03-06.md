@@ -119,7 +119,7 @@ Yeah,
 a little too real.
 
 [00:02:30] Unknown speaker (Adam then Norm or Norm):  
-[unclear: For some / There’s some].
+There’s some.
 
 [00:02:30] Adam:  
 Well, good morning, everybody.

@@ -1673,7 +1673,7 @@ I think that’s useful.
 everyone knows it takes place after. Well, no one knows how long after. No one
 
 [00:32:46] Will:  
-does. Well, it has to take a while after because they have nothing after the end of the last movie.
+knows. Well, it has to take a while after because they have nothing after the end of the last movie.
 
 [00:32:48] Jeremy:  
 What is a while? A while is not a year. The time.

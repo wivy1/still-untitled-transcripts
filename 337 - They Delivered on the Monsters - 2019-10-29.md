@@ -818,7 +818,7 @@ Yeah.
 Because they clearly weren't given enough. I love David Harbour. I love Ian McShane. The casting is in general terrific. It just the whole the totality of it doesn't hold doesn't feel like it holds together as much as I wanted it to. And I could see how much they were leaning into. The Mignola comic book, where Guillermo was doing something wholly different. I mean, obviously taking from Mignola, but he had such a specific vision that was adjacent to Mignola's vision. That if you love the comic books, the first two Hellboy movies, they're a little bit different than you expect.
 
 [00:27:36] Norm:  
-[unclear: No more fantasy / More fantasy],
+More fantasy,
 
 [00:27:37] Adam:  
 and this one's moving way more into the comic book style of the filmmaking. But still, they took time to do all this origin story stuff, repeating literally entire scenes from the first Hellboy film.

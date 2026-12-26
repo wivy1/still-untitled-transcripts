@@ -131,10 +131,10 @@ Oh, that's awesome!
 And it was really gorgeous.
 
 [00:02:15] Will:  
-Because that would have eaten a lot of the $70,000,
+Because that would have eaten a lot of the $70,000, probably.
 
 [00:02:17] Adam:  
-probably. And the lead plaintiff Kelsey is an incredible speaker. She's 22, and like it's almost annoying how brilliant she is at speaking, like public speaking, just super inspirational. So it was a fantastic weekend all around.
+And the lead plaintiff Kelsey is an incredible speaker. She's 22, and like it's almost annoying how brilliant she is at speaking, like public speaking, just super inspirational. So it was a fantastic weekend all around.
 
 [00:02:33] Will:  
 Are they suing the entirety of the federal government? Are they like targeting specific places?

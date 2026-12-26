@@ -458,7 +458,13 @@ something like 20% of their actual annual income is that
 $10 a month,
 
 [00:09:04] Norm:  
-and it's all kids. Like they make it so easy because it was advertised in comic books and Boys Life magazine for kids to sign up for these things and not. It's just the in-app purchases today. That's what it was. Magazine ads and mail order stuff was the in app purchase of 20 years ago.
+and it's all kids. Like they make it so easy because it was advertised in comic books and Boys Life magazine for kids to sign up for these things and not. It's just the in-app purchases today.
+
+[00:09:13] Adam:  
+The thing.
+
+[00:09:14] Norm:  
+That's what it was. Magazine ads and mail order stuff was the in app purchase of 20 years ago.
 
 [00:09:18] Will:  
 I think in app, I think the in app purchases are worse though.

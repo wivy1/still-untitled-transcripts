@@ -1806,6 +1806,3 @@ Bye.
 
 [00:44:28] Norm:  
 Bye.
-
-[00:44:28] SPEAKER_03:  
-Bye. Bye. Bye. Bye. Bye. Bye. Bye.

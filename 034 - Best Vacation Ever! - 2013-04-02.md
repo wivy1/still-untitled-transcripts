@@ -482,10 +482,10 @@ And when you take Chloe, when we took Chloe out, then they're like, oh, if you k
 Then they they put treats and a dog bowl and a dog bed in the room. It's so that was a fantastic trip. We wanted to get in a good road trip. I guess we did this last summer. No.
 
 [00:13:59] Will:  
-I think it was summer. It was a summer before
+I think it was summer. It was a summer before last.
 
 [00:14:00] Adam:  
-last, yeah. Because we really wanted to do it before. We were thinking we had a limited amount of time before our kids turned into teenagers. Luckily, they're teenagers now and they're great. But we were thinking until they were like, oh,
+Yeah. Because we really wanted to do it before. We were thinking we had a limited amount of time before our kids turned into teenagers. Luckily, they're teenagers now and they're great. But we were thinking until they were like, oh,
 
 [00:14:12] Norm:  
 just leave me alone.

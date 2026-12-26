@@ -446,7 +446,7 @@ I was going to say you should have gone in and been like, " Hey, can I go take s
 They, it turns, we talked to the Maritime Museum people, and the guy with the keys to the Surprise had just left for the day. So I got to go back.
 
 [00:18:32] Will:  
-Well, [unclear: I got to go back to take some more photos sometime / it’s not like you’re gonna be in San Diego sometime].
+Well, I gotta go back and take some more photos sometime.
 
 [00:18:34] Norm:  
 We'll find a reason to be in San Diego. I'm sure at least once a year.

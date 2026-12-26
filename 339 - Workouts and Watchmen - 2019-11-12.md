@@ -1106,7 +1106,7 @@ So so it's like this, like the notes are this is this narration is terrible. The
 I'm super psyched for the fourth episode of Watchmen. Like I said, I'm going to watch it in just a couple of hours when I get home.
 
 [00:31:03] Norm:  
-And then [unclear: let's not podcast / listen to our podcast] Highly recommended. Damon Lindelof, Craig Mazin from
+And then listen to that podcast. Highly recommended. Damon Lindelof, Craig Mazin from
 
 [00:31:08] Will:  
 Chernobyl,
