@@ -440,7 +440,7 @@ So yeah, those are my primary recommendations. You know, the trick is not to get
 Well, and so then.
 
 [00:11:55] Norm:  
-That's space, and you're going to end up with some junk too.
+You've got a space, and you're going to end up with some junk too.
 
 [00:11:58] Adam:  
 Yeah.
