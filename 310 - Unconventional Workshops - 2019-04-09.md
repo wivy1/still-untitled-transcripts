@@ -173,7 +173,7 @@ and I think it's a really great object lesson for listeners of Tested and anyone
 that's uncomfortable.
 
 [00:04:18] Adam:  
-Well, I am amazed that I am amazed at the output you bring out of that space, and I am curious. Like you've been clearly working ever since you were last here. How many hours a week do you put into that space? Do you work out of there?
+Well, I am amazed at the output you bring out of that space, and I am curious. Like you've been clearly working ever since you were last here. How many hours a week do you put into that space? Do you work out of there?
 
 [00:04:30] Melissa:  
 I work seven days a week.
