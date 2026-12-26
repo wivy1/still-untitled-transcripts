@@ -433,8 +433,11 @@ Come on, it's perfect.
 [00:20:04] Norm:  
 And I actually, I think I saw on Instagram that like Colin, Colin Hanks, also played Mr. Rogers in some type of drunk history.
 
-[00:20:11] Will and Adam:  
-Oh, that makes sense. [unclear: Battle thing], so.
+[00:20:11] Will:  
+Oh, that makes sense.
+
+[00:20:12] Unknown speaker:  
+[unclear: Battle thing], so.
 
 [00:20:13] Adam:  
 do you know that? I know Mr. Rogers' weight because it was important to him. He weighed 143 pounds for his whole life.
