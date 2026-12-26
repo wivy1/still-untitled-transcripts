@@ -407,7 +407,7 @@ Okay. Yeah. There's no compositing. There's no matting. So there's no scanning t
 Well, let's talk about what that is, right? Yeah. So the other way to do it is to film people against blue screen, or green screen, or even against black, but filming against something you can key them out against, right? Which means you can basically use a process to matte in a background behind them that you shoot separately.
 
 [00:11:35] Will:  
-Right? And that's - that is a technology that has gotten cheap to the point that iMovie includes it at this point.
+Right? And that is a technology that has gotten cheap to the point that iMovie includes it at this point.
 
 [00:11:40] Adam:  
 Right? And it's called compositing. Now the problem with compositing is that because you've exposed the film once and then you're either projecting it or reburning it onto the already exposed blue screen, you end up with a generational loss. You often end up with a generational loss that the audience can kind of see. And for a good example of a composite that is very exciting but still doesn't quite perfectly work, think about Bishop running from the exploding landing craft in Aliens.

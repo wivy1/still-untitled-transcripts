@@ -926,7 +926,7 @@ Right, you lighten your load as you go. Right, and that is a key part of backpac
 you just take a Kindle.
 
 [00:22:35] Adam:  
-That’s it. You bring a Paperwhite, and you have one way of one weight that carries all the books you want.
+That’s it. You bring a Paperwhite, and you have one weight that carries all the books you want.
 
 [00:22:41] Will:  
 Yeah, two weeks in it, or

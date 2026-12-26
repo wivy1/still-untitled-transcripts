@@ -794,7 +794,7 @@ out of that universe, so that all builds up to their every once every four years
 So I obviously the thing I'm always most interested in talking about on the talking room is how do you run a giant creative endeavor with integrity?
 
 [00:19:54] Norm:  
-So that's Kevin Feige who does who I mean when you look about you talk about superhero movies and Marvel before Marvel Studios existed the first big superhero movie that brought in the early thousands Spider-Man
+So that's Kevin Feige who does who I mean when you look about you talk about superhero movies in Marvel before Marvel Studios existed the first big superhero movie that brought in the early thousands Spider-Man
 
 [00:20:06] Will:  
 Right.

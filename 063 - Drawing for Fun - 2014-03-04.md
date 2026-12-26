@@ -617,7 +617,7 @@ Talking about the visual element,
 we'll show the page after the page with the drawing, one of the last drawing on it, the most recent one. So when we'll give you just enough light that you can maybe see the shadow of the indentation of the pencil through the paper.
 
 [00:12:42] Adam:  
-But it's been it's it has been so to a certain degree. Part of the meditation is the tedium of crawling over every detail.
+But it has been so to a certain degree. Part of the meditation is the tedium of crawling over every detail.
 
 [00:12:51] Will:  
 What makes you more familiar with it?

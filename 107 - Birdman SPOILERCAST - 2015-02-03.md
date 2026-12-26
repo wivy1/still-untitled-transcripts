@@ -950,7 +950,7 @@ So he moves through the entire history of film,
 right,
 
 [00:25:37] Will:  
-and shows each new technique, both the creation of it in the filmmaking in the inside the story, but then also starts using it,
+and shows each new technique, both the creation of it in the filmmaking inside the story, but then also starts using it,
 
 [00:25:43] Adam:  
 right, right.

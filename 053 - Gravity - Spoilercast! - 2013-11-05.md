@@ -1673,7 +1673,7 @@ which never got made.
 Yeah,
 
 [00:45:05] Adam:  
-but it's the tentative title was Spaceballs Three: The Search for Spaceballs Two.
+but the tentative title was Spaceballs Three: The Search for Spaceballs Two.
 
 [00:45:12] Will:  
 That's perfect. That's exactly right.
