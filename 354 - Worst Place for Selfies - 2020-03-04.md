@@ -218,7 +218,7 @@ Well, you went to Chicago, right?
 presumably, yeah, twice. You listened while traveling, and you were.
 
 [00:05:37] Adam:  
-This has been a slam bang four days, five days, because I, I, I, at the end of last year, on for my favorite things, one of the things was the Center for Policing Equity, a wonderful organization that has now put me on their board of directors. Oh, which is super exciting, and we held a friendraiser here at the cave on Wednesday night, and then a dinner at my house, which was really, really. Invigorating and inspiring, and an amazing group of people. And then I got on a plane in the middle of the night and flew to Sundance, Utah, to do a corporate appearance.
+This has been a slam bang four days, five days, because I, at the end of last year, on for my favorite things, one of the things was the Center for Policing Equity, a wonderful organization that has now put me on their board of directors. Oh, which is super exciting, and we held a friendraiser here at the cave on Wednesday night, and then a dinner at my house, which was really, really. Invigorating and inspiring, and an amazing group of people. And then I got on a plane in the middle of the night and flew to Sundance, Utah, to do a corporate appearance.
 
 [00:06:13] Will:  
 Wow!

@@ -443,7 +443,7 @@ when I get up to go to the bathroom in her house. I have to shake out my shoes.
 I require you to do the black light thing next time you are at her house, so we can have a picture on Tested.
 
 [00:10:14] Will:  
-Okay, okay, okay, okay, okay. Well, I'll do the black light thing next time I go to her house. It's, it's no, it's not the eyes. The whole scorpions glow.
+Okay, okay, okay, okay, okay. Well, I'll do the black light thing next time I go to her house. It's, no, it's not the eyes. The whole scorpions glow.
 
 [00:10:21] Adam:  
 Oh, really?

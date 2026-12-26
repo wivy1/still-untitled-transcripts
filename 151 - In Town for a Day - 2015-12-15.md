@@ -272,7 +272,7 @@ that's the only thing they have, and then imagine they had a terribly abusive re
 yeah, it's both his power, but also just every scene gets you paranoid about who to trust and anything could happen.
 
 [00:09:10] Adam:  
-And you end up, I, I ended up being sort of long term stressed about like how is she going to defeat this guy? Like they keep the show is so great because it keeps you interested and involved episode to episode. But you're also like you know where this is leading. How is that going to? When is the who and you get really? I mean, you super involved in the whole arc.
+And you end up, I ended up being sort of long term stressed about like how is she going to defeat this guy? Like they keep the show is so great because it keeps you interested and involved episode to episode. But you're also like you know where this is leading. How is that going to? When is the who and you get really? I mean, you super involved in the whole arc.
 
 [00:09:34] Norm:  
 It, but in no means it's perfect. But I think one of the great successes it is is that it didn't need to be a superhero show.

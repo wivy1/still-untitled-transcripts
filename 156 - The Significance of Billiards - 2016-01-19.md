@@ -446,7 +446,7 @@ I love telling that story. But so it had all original 1910 Brunswick-Balke-Colle
 wonderful artist. The story's better if he's Irish.
 
 [00:12:20] Adam:  
-Randy, friend of my dad's, we're playing pool, and I am playing terribly. And he turns to me and says, " It's not really a game, is it?" And I thought, " Fuck you!" And so I - I don't know for some reason I started practicing,
+Randy, friend of my dad's, we're playing pool, and I am playing terribly. And he turns to me and says, " It's not really a game, is it?" And I thought, " Fuck you!" And so I don't know for some reason I started practicing,
 
 [00:12:33] Norm:  
 nice

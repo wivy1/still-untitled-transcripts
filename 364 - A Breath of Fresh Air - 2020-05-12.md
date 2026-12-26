@@ -92,7 +92,7 @@ Well, that's and I I get it. Like we're going to have to ease back into this at 
 Well, also these local businesses, they have a fifth or a tenth of their workforce, right? So at Ritual Coffee, they've got two people. Doing everything, whereas normally they'd have four to six, and it just means that everything takes longer. And San Francisco is much more on island time. If you've ever gone down to the Bahamas or to Hawaii, and you know everyone's kind of doing their own thing that’s what it feels like. It feels like that in the length of time. But yeah, that tension is is real.
 
 [00:05:15] Will:  
-The hustle of the city is, I - I have to imagine is is is the first casualty of this whole thing, right?
+The hustle of the city is, I have to imagine is is is the first casualty of this whole thing, right?
 
 [00:05:24] Adam:  
 One could only hope? Well, I just wish that everyone would wear masks. This is the thing, is and this is I don't want to like I have an opinion about the specific types of people I think aren't wearing masks, and I won't voice it because it's just my own dumb like bias. But I want to say if you're listening to this and you're not wearing a mask, you're being kind of a jerk. Like,
