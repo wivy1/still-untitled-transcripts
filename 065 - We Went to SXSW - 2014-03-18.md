@@ -1225,8 +1225,8 @@ How about that? That thing is so awesome.
 [00:25:29] Will:  
 I can't believe how big that is, and it looks so realistic hanging up there. We're bad people. I think that should probably do it for us this week.
 
-[00:25:29] Adam:  
-Should do it.
+[00:25:38] Adam:  
+I think I should do it.
 
 [00:25:39] Will:  
 We'll talk about what we're going to talk about maybe next week or even the week after.
