@@ -973,7 +973,7 @@ Yeah, and since Adam's been gone, we've been doing a lot of build projects in th
 [00:33:59] Adam:  
 Awesome.
 
-[00:33:59] Norm:  
+[00:34:30] Norm:  
 into his pieces that all perfectly fit together. And Jeremy did the software, and we have all those files online so people can can follow along and build their own.
 
 [00:34:40] Adam:  

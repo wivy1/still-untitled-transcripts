@@ -466,10 +466,10 @@ and featured like representations of key props and stuff like that, too.
 [00:12:56] Adam:  
 So. I have gotten better at mounting my costumes. I have learned more about what are the deal breakers in terms of the mounting points and how rigid they need to be, and how the costume gets filled out. And I'm really proud with the five pieces I brought. I brought Ryan Nagata's a seven L suit. I brought my Mercury suit built by Elizabeth Galleria. I built. I brought my Mike Scott built 2001 spacesuit. I brought the EMU suit, right? I brought the yes. Yes. I brought the NASA EMU suit from the education department that's got real Teflon in it. And then I brought the suit of armor that we built in England with Terry English.
 
-[00:12:56] Will:  
+[00:13:36] Will:  
 Nice.
 
-[00:12:56] Adam:  
+[00:13:37] Adam:  
 Because I think these things all have a lineage to each other. Humans desire to build ourselves a protective shell. And on stage at the Exploratorium, I brought my friend Nicholas de Monchaux, who literally wrote the book on spacesuits. He wrote the book called " Spacesuits" about the history and the development of NASA's.
 
 [00:13:54] Will:  

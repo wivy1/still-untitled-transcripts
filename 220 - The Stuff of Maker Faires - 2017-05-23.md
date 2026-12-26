@@ -625,7 +625,7 @@ And over the last few years, especially, they've evolved that the Bay Area one a
 [00:24:04] Adam:  
 Yeah,
 
-[00:24:04] Will:  
+[00:24:47] Will:  
 it's really good. It's a phenomenal event, and it's really well run, and those guys do awesome work.
 
 [00:24:52] Ian:  

@@ -193,10 +193,10 @@ She's 90 plus and absolutely beautiful and amazing.
 [00:04:25] Norm:  
 And she sits down, finds a corner. She and her her handler and her family, and it's one of those things like, do you say hi? And Bobak, Bobak Bobak, right? We were talking to Bobak. Bobak's like, yeah, I said I I did an event with her before, and I don't think she remembers me, but I I told her how much she meant to me, and I got my moment, and like that's the awesome. That's the that's kind of what I wanted to do, but I also don't want to bug her. Danica said she needed to have some meaningful interaction, and she worked it, and we watched almost like from like 30 feet away at a distance. We watched over the span of half an hour as she and Rebecca,
 
-[00:04:25] Adam:  
+[00:05:07] Adam:  
 Rebecca Watson,
 
-[00:04:25] Norm:  
+[00:05:08] Norm:  
 Rebecca Watson, went up to Nichelle Nichols. Entered casually into a conversation, and then went from kneeling in front of her, in terms of like being in conversation group, to slowly one person closer and one person closer.
 
 [00:05:24] Adam:  

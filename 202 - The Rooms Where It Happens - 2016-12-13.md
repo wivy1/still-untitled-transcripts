@@ -643,7 +643,7 @@ That is a really, really excellent question. Wow, it was. They all fell into thi
 [00:20:25] Will:  
 Yeah,
 
-[00:20:25] Adam:  
+[00:21:16] Adam:  
 you know, it was lovely to hear one an encomium of you know one of the greatest filmmakers from another one.
 
 [00:21:23] Norm:  

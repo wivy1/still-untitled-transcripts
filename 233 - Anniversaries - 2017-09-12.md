@@ -268,10 +268,10 @@ What like what's your like I go through and listen to podcasts that they do with
 [00:08:28] Adam:  
 It's multifold. On one level, yes, I usually listen to like three mainstream interviews with that person to hear the five questions they always get, and those look. I want to service the fans, and I want to make sure we cover territory that's necessary in order to get to the deeper stuff. And if it's a question they constantly get, and they got a great story, I'll ask that question, or I'll ask it in a slightly different way to try and get a different answer. But I don't mind getting the same question as a person being interviewed. So yeah, that's the beginning.
 
-[00:08:28] Will:  
+[00:09:04] Will:  
 Okay.
 
-[00:08:28] Adam:  
+[00:09:05] Adam:  
 Sci Fi had its own set of questions that it wanted, but I also brought in a ringer to help me compile questions, and his name was Norman Chan.
 
 [00:09:14] Will:  

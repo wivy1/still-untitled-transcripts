@@ -124,10 +124,10 @@ It's closer to when Steven Soderbergh shoots his scenes for Ocean's films, right
 [00:03:34] Adam:  
 Right. So it's 9:30 in the morning. I jump out of bed. I get on my clothes. I run downstairs. I catch a cab to this address, and Vegas. I like I drive for half an hour to some warehouse district in the middle of absolute nowhere. This looks like a rejected. A rejected scene from Breaking Bad is where I've been taking the cab,
 
-[00:03:34] Norm:  
+[00:03:56] Norm:  
 So sad.
 
-[00:03:34] Adam:  
+[00:03:56] Adam:  
 and the cab pulls up out front, and I look, and there's like 500 people on line, and I remember at that moment that I'm famous, and everyone turns and is like, " Oh, cool." So I get on line, and people are really awesome, and we start talking about Star Trek, and then the organizers come out. They've heard that I'm in line, so they come out and it's Mr. Savage. Will you join us? And so they bring me in before it opens.
 
 [00:04:25] Norm:  

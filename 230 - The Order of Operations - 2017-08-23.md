@@ -331,10 +331,10 @@ Yeah. I mean, I almost don't believe you. That looks so store bought. It's unbel
 [00:09:07] Adam:  
 I. A couple weeks ago, I tweeted some photos of a handmade compass I made because I've been sort of obsessed with these NASA parts. These are for my A7L suit that Ryan Nagata built. I wanted to make all aluminum hardware for it, and I decided to dive in. And I used that compass and did a bunch of drawings at home. And this is all part of sort of getting rid of my fear of the mill because a few about a year and a half ago, I did some machining on there for some spacesuit parts that I kept on screwing up.
 
-[00:09:07] Norm:  
+[00:09:37] Norm:  
 Yep.
 
-[00:09:07] Adam:  
+[00:09:37] Adam:  
 And I look, machining is like any other skill that you have. It you have to keep it up, right? And I hadn't picked up the instrument of a milling machine in a long time, and this was my return to form of really carefully pre-planning the order of operations, how I was going, because with something like this, I had to actually machine two different fixtures for holding it after the primary machining processes in order to be able to add the multiple grooves and slots and Pieces and then be able to realign them.
 
 [00:10:09] Jeremy Williams:  

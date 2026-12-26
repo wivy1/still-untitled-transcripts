@@ -214,7 +214,7 @@ yeah. So we had a lovely New Year's. We sent 2017 packing. There was it was a ve
 [00:03:43] Will:  
 Ooh.
 
-[00:03:43] Adam:  
+[00:04:29] Adam:  
 The bartenders that we hire have some really awesome random radical non alcoholic drink recipes, and they made up a whole bunch. And then there were also some really great absinthe and rum based cocktails at the party. It was great.
 
 [00:04:45] Will:  
