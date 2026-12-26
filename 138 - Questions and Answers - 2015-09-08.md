@@ -506,7 +506,7 @@ No, and
 oh no!
 
 [00:16:20] Adam:  
-Yeah, yeah, and their whole point was to go. [unclear: Does they / just to / this thing] repeatedly do this? All right, we gotta get going. Let's go. It's time to fly. And then the best is people kept going. What airline are you flying?
+Yeah, yeah, and their whole point was to go, just to repeatedly do this. All right, we gotta get going. Let's go. It's time to fly. And then the best is people kept going. What airline are you flying?
 
 [00:16:39] Will:  
 Oh, I miss the Man Show. The Man Show was. Real up and down, but the highs were so good. Oh, good God!
