@@ -427,7 +427,7 @@ Constrict,
 [00:15:06] Adam:  
 yeah. So apparently, the method that works, if I remember correctly, is the hands under the slightest vacuum, a slight amount of negative pressure, really, with cool water running through them, and it's like it has real implications for hypothermia patients and for people who are overheating. That you can adjust the body temperature very rapidly using this method
 
-[00:15:06] Will:  
+[00:15:27] Will:  
 And in a controlled manner. Maybe we need to put the thermocouple on you, not in the water loop.
 
 [00:15:31] Adam:  

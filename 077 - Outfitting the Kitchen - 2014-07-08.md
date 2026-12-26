@@ -1249,7 +1249,7 @@ Well, but it's. I mean, that's that that whole thing, like the using the chopsti
 [00:34:43] Adam:  
 So this is true.
 
-[00:34:43] Will:  
+[00:35:18] Will:  
 Yeah, cooking is a lot of fun. It's good.
 
 [00:35:21] Adam:  
