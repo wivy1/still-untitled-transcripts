@@ -236,7 +236,7 @@ When, over Christmas, when I was doing my favorite things, I included the goggle
 yeah.
 
 [00:11:42] Adam:  
-And I, I just, I kept on challenging him, and it kept on working that he was standing behind my couch.
+And I just kept on challenging him, and it kept on working that he was standing behind my couch.
 
 [00:12:08] Greg:  
 The important part there, though, right, is it’s, your couch,
