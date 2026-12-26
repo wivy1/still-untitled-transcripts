@@ -614,7 +614,10 @@ He's just by him, by himself?
 Just Val by himself, and it's kind of a surrealist masterpiece. At one point, he starts to assert that Mamet doesn't actually do any of the directing; that his 13-year-old daughter does all the directing. And the reason these night shots are stupid and shitty is because she had to go to bed and so couldn't direct them.
 
 [00:13:29] Will:  
-Oh my God! It's a look in his psyche at that point of his career.
+Oh my God!
+
+[00:13:31] Norm:  
+It's a look in his psyche at that point of his career.
 
 [00:13:33] Adam:  
 And he's, and he calls him, he ribs Mamet endlessly. Calls him Mister Mamet and talks about how pretentious he is. Clearly loves Mamet.
