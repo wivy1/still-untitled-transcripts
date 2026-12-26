@@ -1025,7 +1025,7 @@ Yeah.
 as the most popular things. To
 
 [00:32:37] Will:  
-we used to do that the magazine.
+we used to do that in the magazine.
 
 [00:32:38] Norm:  
 Oh, really?

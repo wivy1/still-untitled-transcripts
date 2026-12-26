@@ -2006,7 +2006,7 @@ Oh, Okay, yep, yep. He's also in that. And what's her name from Haywire? And she
 from a Fast and Furious film.
 
 [00:37:50] Norm:  
-Yes, she was the Fast Six. I forget. I apologize. Forget her name, but she plays another bounty hunter, I believe. And then Carl Weathers is in it, also
+Yes, she was the Fast Six. I forget. I apologize. I forget her name, but she plays another bounty hunter, I believe. And then Carl Weathers is in it, also
 
 [00:38:02] Jeremy:  
 from Predator and Rocky.

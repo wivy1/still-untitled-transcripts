@@ -719,7 +719,7 @@ And they've been over the what 80 years that they've been doing this. Sometimes 
 Yeah, movies that didn't even get considered.
 
 [00:20:14] Will:  
-Yeah, yeah, movies that we look at now are like what
+Yeah, yeah, movies that we look at now, we're like, what
 
 [00:20:17] Adam:  
 super important
