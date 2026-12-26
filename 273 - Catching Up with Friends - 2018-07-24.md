@@ -257,13 +257,13 @@ Aquaman, you have great responsibilities.
 Get on that sea dragon and get to the store.
 
 [00:07:22] Norm:  
-We were talking about other cosplays we've seen. It's only Friday as we're recording this, but the things that jumped out at me so far: Glow cosplay. Yes, have saw Liberty Belle.
+We were talking about other cosplays we've seen. It's only Friday as we're recording this, but the things that have jumped out at me so far: Glow cosplay. Yes, have saw Liberty Belle.
 
 [00:07:32] Adam:  
 There's been a lot of wrestling going on.
 
 [00:07:33] Norm:  
-Yes, and a Zoya, the Destroyer from Glow. Okay. And those are the one thing.
+Yes, and a Zoya, the Destroyer from Glow. Okay. And those are the ones.
 
 [00:07:40] Adam:  
 Last year was it? What was the big costume? Last year was Wonder Woman was the big costume. The previous year was Rey.

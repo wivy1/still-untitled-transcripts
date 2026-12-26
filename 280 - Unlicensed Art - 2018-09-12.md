@@ -923,7 +923,7 @@ Yeah,
 but it's I mean, there's an argument for engaging with the community on this if you're one of the big IP holders.
 
 [00:31:10] Norm:  
-Total missed opportunity. Once Disney owns all the brands, all the characters,
+What a missed opportunity. Once Disney owns all the brands, all the characters,
 
 [00:31:14] Will:  
 I mean, two years from now,

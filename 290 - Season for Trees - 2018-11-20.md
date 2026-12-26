@@ -929,7 +929,7 @@ Right.
 And I have to imagine when you see people that are in like the heat of this competition, they're going to leave nothing on the table, and it's either going to be amazing or terrible,
 
 [00:31:12] Adam:  
-right? But it's going to all all yeah,
+right? But it's going to be all, yeah,
 
 [00:31:14] Will:  
 memorable for sure.

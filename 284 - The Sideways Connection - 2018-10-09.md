@@ -590,7 +590,7 @@ I think I was a little bit self-reflective for this con because both San Diego a
 Mm-hmm.
 
 [00:30:06] Norm:  
-They are they
+They are the
 
 [00:30:07] Adam:  
 a little bit of everything.

@@ -653,7 +653,7 @@ while it grows back than it is to try to cover what you have right now and make 
 Joey. What have you been cooking lately?
 
 [00:24:58] Joey:  
-Cooking. Oh man, just before I came, right? I got back from New York. I did a whole bunch of a seafood pasta. I've been implementing stuff into my pasta doughs. So I got a bunch of squid ink and cuttlefish ink from Amazon. So I've been rolling that out.
+Cooking. Oh man, just before I came, right when I got back from New York. I did a whole bunch of a seafood pasta. I've been implementing stuff into my pasta doughs. So I got a bunch of squid ink and cuttlefish ink from Amazon. So I've been rolling that out.
 
 [00:24:58] Unknown speaker:  
 Wow.
@@ -665,7 +665,7 @@ I tried to bring back
 You like doing hand cut pasta?
 
 [00:25:16] Joey:  
-Yeah. Yeah. Yeah. So I got a bunch of fish. We have some fish people in L. A. That I just got a bunch of stuff. I'm like, I'm making pasta and popped open the cuttlefish ink and went nuts with the dough. I tried to bring back a bunch of tap water from New York to make pizza dough with the New York tap water to do it side by side and California tap water as opposed to
+Yeah. Yeah. Yeah. So I got a bunch of fish. We have some fish people in L. A. That I just got a bunch of stuff. I'm like, I'm going to make some pasta and popped open the cuttlefish ink and went nuts with the dough. I tried to bring back a bunch of tap water from New York to make pizza dough with the New York tap water to do it side by side and California tap water as opposed to
 
 [00:25:35] Adam:  
 did it work?
@@ -680,7 +680,7 @@ Either the water was confiscated by the TSA because or yeah
 You checked it, but it just it wasn't in your
 
 [00:25:44] Joey:  
-it wasn't in it. I forgot it somewhere or I think I might have like
+it wasn't in it. Either I forgot it somewhere or I think I might have like
 
 [00:25:47] Norm:  
 like literally no no we were in New York for a whole week and there was a bottle of you know of water that traveled with us that was the
