@@ -401,7 +401,7 @@ I wonder.
 Like, I wonder what his contract says about how much time other people can spend in the armor, right? Like,
 
 [00:19:19] Norm:  
-I think it's total. I mean, I think there's no ego about it, right? It’s his voice. Yeah,
+I think it's totally. I mean, I think there's no ego about it, right? It’s his voice. Yeah,
 
 [00:19:23] Adam:  
 you wouldn't. You wouldn't. You wouldn't worry too much about that. You just want to get paid.
