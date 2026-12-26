@@ -197,7 +197,7 @@ and all those museums like the Air and Space Museum is incredible.
 Yes,
 
 [00:05:39] Will:  
-but the American History Museum, the Natural History Museum, the Art Museum, yes, they're all
+but the American History Museum, the Natural History Museum, the art museums, they're all
 
 [00:05:46] Adam:  
 we got some we got a little bit of a night tour of the Museum of Natural History.
