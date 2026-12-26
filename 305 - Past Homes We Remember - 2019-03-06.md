@@ -893,7 +893,7 @@ Okay, all right. Then you're going to be happy with it.
 I just thought, what’s the douchiest thing I can say at this moment?
 
 [00:25:48] Adam then Norm then Will:  
-Oh, that was it. Wait, I’m I’m the person. Don’t offend the talent. Don’t offend the talent, Norman.
+Oh, that was it. Wait, don’t. I’m I’m the person. Don’t offend the talent. Don’t offend the talent, Norman.
 
 [00:25:57] Norm:  
 It's like the I'm looking around.

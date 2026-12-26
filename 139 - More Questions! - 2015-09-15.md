@@ -740,10 +740,10 @@ If you could be placed into any fictional universe, what would it be and why?
 Ooh, that's a good one. This is from MGO 58.
 
 [00:22:20] Adam:  
-I like this question. I am interested. So, effectively what, where would you go with a holodeck? Well,
+I like this question. I am interested. So, effectively what, where would you go with a holodeck?
 
 [00:22:26] Will:  
-first we should ask the rules, right? Are the rules? Are you a notable person in that universe, or are you just a normal chud? Like, are you just a schmo? Like, are you a moisture farmer, or are you Luke Skywalker? Right.
+Well, first we should ask the rules, right? Are the rules? Are you a notable person in that universe, or are you just a normal chud? Like, are you just a schmo? Like, are you a moisture farmer, or are you Luke Skywalker? Right.
 
 [00:22:39] Adam:  
 Yeah.

@@ -266,10 +266,10 @@ It is deeply satisfyingly long. So, you so the one of the very first things that
 Right.
 
 [00:09:18] Adam:  
-That's just that's not going to be. Well,
+That's just that's not going to be.
 
 [00:09:22] Will:  
-that's what they say.
+Well, that's what they say.
 
 [00:09:23] Adam:  
 That's what they say. Yeah. They put their resources in orbit, so the Chinese and the Russians and the Americans, they all the nations of the world gather together to start putting people up onto the International Space Station, who is nicknamed Izzy.

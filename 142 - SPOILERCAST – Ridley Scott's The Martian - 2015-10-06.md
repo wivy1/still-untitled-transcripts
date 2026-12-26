@@ -56,10 +56,10 @@ right. Every inching toward rage and serenity is where I go. Anyway, we saw The 
 Holy cow!
 
 [00:02:24] Will:  
-Our long national nightmare is over. We
+Our long national nightmare is over.
 
 [00:02:26] Adam:  
-got to see. We got to see a preview screening here in San Francisco of the 20th Century Fox film.
+We got to see. We got to see a preview screening here in San Francisco of the 20th Century Fox film.
 
 [00:02:26] Will:  
 Yes,
@@ -440,10 +440,10 @@ I think you're totally fine in fact actually I think the Mars is a character in 
 Mars is the villain Mars is the antagonist
 
 [00:13:41] Adam:  
-and yet I don't think of it as totally antagonistic it's unfriendly but it doesn't mean ill and
+and yet I don't think of it as totally antagonistic it's unfriendly but it doesn't mean ill
 
 [00:13:47] Norm:  
-he and he finds a bond with it
+and he and he finds a bond with it
 
 [00:13:49] Adam:  
 and I think it might be one of the most fully realized planets done in a science fiction film you really get to see lots of Mars in this movie and you really start to feel like you're part of the landscape
@@ -1118,10 +1118,10 @@ Oh my god,
 so good.
 
 [00:36:35] Norm:  
-Benedict Wong, which is he was also he's in like two other space movies. He was in Prometheus and he was in Sunshine. Was
+Benedict Wong, which is he was also he's in like two other space movies. He was in Prometheus and he was in Sunshine.
 
 [00:36:41] Will:  
-he one of the botanists or something in Prometheus?
+Was he one of the botanists or something in Prometheus?
 
 [00:36:42] Norm:  
 In Prometheus, he was the pilot that with along with a Stringer Bell makes the bet, and or not maybe not Stringer Bell, but

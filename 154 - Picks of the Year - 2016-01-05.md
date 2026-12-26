@@ -44,10 +44,10 @@ No, I can't remember what it's called. And then also from Mama Ji’s up on 18th
 Wow!
 
 [00:00:51] Will:  
-Wow! Really? You shut them down? They
+Wow! Really? You shut them down?
 
 [00:00:52] Adam:  
-were like, " That's it for us. We're done."
+They were like, " That's it for us. We're done."
 
 [00:00:55] Will:  
 Wow!
@@ -824,10 +824,10 @@ It's good. It's contractual. Sorry, but I didn't. I watched it when it came out 
 Django's intense upon a second viewing. Although I have watched Inglourious Basterds [unclear: many, many / three or four] times.
 
 [00:23:19] Will:  
-I watched it. Like I watched it. Like I said, each one is a little bit less movie. Is this gonna continue that trend, or I gotta watch, watch this three or four times? You
+I watched it. Like I watched it. Like I said, each one is a little bit less movie. Is this gonna continue that trend, or I gotta watch, watch this three or four times?
 
 [00:23:26] Adam:  
-might not be able to take its gore on repeated viewing. I
+You might not be able to take its gore on repeated viewing. I
 
 [00:23:30] Norm:  
 think if you look at the oeuvre of a of Tarantino, Inglourious Basterds and Django work. They're similar movies. They're timepieces. They're revenge movies.

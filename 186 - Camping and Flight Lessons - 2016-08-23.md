@@ -142,8 +142,8 @@ We nearly died.
 [00:02:19] Norm:  
 Wait, there was salt at the campsite.
 
-[00:02:20] Unknown:  
-You used all the salt. All the salt.
+[00:02:20] Rebecca:  
+You used all the salt.
 
 [00:02:21] Norm:  
 No way.
@@ -151,8 +151,8 @@ No way.
 [00:02:22] Rebecca:  
 Yes, you did.
 
-[00:02:22] Adam:  
-You did. All the salt was gone.
+[00:02:23] Adam:  
+All the salt was gone.
 
 [00:02:24] Rebecca:  
 Yeah, we had bland eggs.

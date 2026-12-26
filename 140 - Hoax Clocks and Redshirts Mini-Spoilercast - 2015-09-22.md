@@ -752,10 +752,10 @@ And what I love is that Scalzi goes all in. He pushes all his chips in. He doesn
 It's a deconstruction of the trope, and I'm not exactly. I mean, partly why why stories are written that way back, referring to 1960s, early '70s science fiction, and then, I mean, there is a point where we have to spoil.
 
 [00:19:35] Adam:  
-I think we're right there. We're
+I think we're right there.
 
 [00:19:36] Norm:  
-right there. So I mean, it is also to recommend the book a great gateway book too because it's not too long. It's if you're a fan of any type of.
+We're right there. So I mean, it is also to recommend the book a great gateway book too because it's not too long. It's if you're a fan of any type of.
 
 [00:19:43] Adam:  
 You can polish it off in three hours.
@@ -779,10 +779,10 @@ he worked on Stargate Universe, right?
 He actually says it in the He says, This is not about Stargate Universe.
 
 [00:20:06] Will:  
-This is I'm not, and we'll explain why in a minute. Well,
+This is I'm not, and we'll explain why in a minute.
 
 [00:20:08] Adam:  
-so here's the spoiler. Do you want to?
+Well, so here's the spoiler. Do you want to?
 
 [00:20:10] Norm:  
 Yeah, so
@@ -956,10 +956,10 @@ So they figure out a way to use the time travel idiocy of one of the plot points
 and yes, that's right, and confront their creators.
 
 [00:24:45] Adam:  
-Good, they go to Earth. They literally go to Hollywood and they go and find the showrunner. They
+Good, they go to Earth. They literally go to Hollywood and they go and find the showrunner.
 
 [00:24:51] Will:  
-find the actor, the showrunner,
+They find the actor, the showrunner,
 
 [00:24:54] Norm:  
 the writer,
