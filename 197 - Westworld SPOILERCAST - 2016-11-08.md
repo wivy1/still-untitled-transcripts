@@ -203,7 +203,7 @@ Sue sees sushi chefs sea shoes.
 Sue, like a sous chef.
 
 [00:05:05] Will:  
-We're [unclear: enjoying the / not trying to / not drawing the] territory here, people.
+We're in uncharted territory here, people.
 
 [00:05:06] Norm:  
 Sushi chef, sea shoes.
