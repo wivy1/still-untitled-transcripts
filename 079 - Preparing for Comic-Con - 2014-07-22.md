@@ -418,10 +418,10 @@ You are talking about the Hall of Forgotten Stars.
 [00:09:02] Adam:  
 Well, it was sort of like that, and he was signing memorabilia of his thing. And when you bought it, you gave him the money, and then he opened up this fanny pack and made change for you, and it felt so sad. I mean, and the guy is really sweet, like an amazing guy.
 
-[00:09:02] Will:  
+[00:09:20] Will:  
 There is a lot of that.
 
-[00:09:02] Adam:  
+[00:09:21] Adam:  
 Yeah, no, I know, and is and also I will point out that like if you are if you were on a '70s television show and that's the main acting job you had, you've got syndication, and then you've got the weekends of signing autographs, which are incredibly lucrative and make a very reasonable living doing this.
 
 [00:09:36] Norm:  

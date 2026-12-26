@@ -403,10 +403,10 @@ The only thing you get by spending more money is a handle that you can put in th
 [00:13:03] Adam:  
 Well, yes, and you can get. Honestly, when you start to move up in frying pans, a really good seasoned cast iron pan allows you to do to get some much crispier corn breads, and cooking. Thomas Keller has a chicken recipe, or you cook it in the frying pan in the oven, and it's fantastic. And you get a result with that thicker frying pan that you just can't get with.
 
-[00:13:03] Norm:  
+[00:13:22] Norm:  
 Buy that used, and buy that at a swapper,
 
-[00:13:03] Will:  
+[00:13:25] Will:  
 Yeah, antique store, something like that.
 
 [00:13:26] Adam:  
