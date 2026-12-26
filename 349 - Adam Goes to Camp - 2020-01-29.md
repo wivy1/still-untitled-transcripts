@@ -383,7 +383,7 @@ Yeah.
 Will I have a pair of clubs upstairs? I will loan them to you.
 
 [00:12:38] Will:  
-Oh, I would. That would be wonderful. I was gonna. I was gonna go order some cheap Chinese ones.
+Oh, I would. That would be wonderful. I was gonna go order some cheap Chinese ones.
 
 [00:12:41] Adam:  
 No no no no no. I've got some beautiful ones.
@@ -470,7 +470,7 @@ We will. It's not. It's not liquid.
 There you go.
 
 [00:14:10] Norm:  
-Oh my god, that's incredible! Describe that. That looks. That looks like it could be in Paxton Gate.
+Oh my god, that's incredible! Describe that. That looks like it could be in Paxton Gate.
 
 [00:14:16] Adam:  
 That was one hour taxidermy class.

@@ -551,7 +551,7 @@ Yes.
 Look, when you go back and so taking over Batman from Tim Burton after Tim Burton like got a bazillion dollars to make Edward Scissorhands or whatever, and moved on to make so he would do Batman Returns, taking over a dark, gritty version of Batman. I think Batman Forever is okay. I like Batman Forever. It's like a flashback to the '60s Batman. It's all campy and bright and colorful and fun and silly and goofy and all the things that the Tim Burton one wasn't.
 
 [00:17:01] Adam:  
-I get that. I just can't watch it, but I also like. I also like. Schumacher's two Batman films are famous. There are a lot of what gets talked about when he gets brought up, and he's so much deeper and more important of a filmmaker than those two films.
+I get that. I just can't watch it, but I also like. Schumacher's two Batman films are famous. There are a lot of what gets talked about when he gets brought up, and he's so much deeper and more important of a filmmaker than those two films.
 
 [00:17:16] Will:  
 Yeah. And I love the movie.

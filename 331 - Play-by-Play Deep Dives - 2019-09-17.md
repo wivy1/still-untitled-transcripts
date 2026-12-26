@@ -674,7 +674,7 @@ Yeah, well, I mean, one of the things that one of the things I've realized as I'
 Yeah.
 
 [00:21:23] Will:  
-And a lot of the things that we do now are talking about things that are challenging or that that are that are you know delicate topics in a very open and forthcoming way. But that is not the same as actually being vulnerable to another human being.
+And a lot of the things that we do now are talking about things that are challenging or that that are you know delicate topics in a very open and forthcoming way. But that is not the same as actually being vulnerable to another human being.
 
 [00:21:42] Adam:  
 No.

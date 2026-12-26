@@ -101,7 +101,7 @@ It's the ultimate hot take, right? And you couple that with the fact that everyo
 And the platforms that give everyone a platform, a voice to post on an account, also makes these makes everything feel more personal too. You know, where if someone, if we take a stand against racism people feel like if even if they don't want to take a stand, they're being called a racist, and it makes the ability to take criticism, it brings that to light, like the inability for people to take criticism and take things very personally, which happens in you know it amplifies basically you know all the kind of conflict avoidance, the ways that conflict rises up in day to day interactions and in workplace, right? All of that just gets multiplied.
 
 [00:07:47] Adam:  
-Yeah. Well, I mean, and also find me the person who can take criticism easily under all circumstances. I mean, it's something that we all it's something that we all have to. Have to kind of come to terms with over the course of our lives, and it takes time and space.
+Yeah. Well, I mean, and also find me the person who can take criticism easily under all circumstances. I mean, it's something that we all it's something that we all have to kind of come to terms with over the course of our lives, and it takes time and space.
 
 [00:08:00] Will:  
 it's especially intense. And especially intense, yeah. There's there's, hey, you could have done a better job on this report at work, and then there's, hey, maybe you're a racist this whole time when you thought you were doing good things. And those are two wildly different types of criticism. And it's really, really hard to take serious criticism and listen when somebody challenges deeply held beliefs.
