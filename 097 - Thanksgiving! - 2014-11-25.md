@@ -158,7 +158,7 @@ How do you?
 It was also multiple times, and I'm sure you've had this. They just forget to pre-board young children.
 
 [00:03:09] Will:  
-No, now, [unclear: Really?] now sometimes they've removed that as a perk.
+No, now sometimes they've removed that as a perk.
 
 [00:03:12] Adam:  
 I know that some of them have removed it as a perk, but some. I remember at one point Thanksgiving at SFO. Here's what they did: they were like, " Here is the reason to be nice to everyone." The overworked girl at the counter, who looks like she's about 17, and strangely reminds me of my first girlfriend, Noelle from high school.

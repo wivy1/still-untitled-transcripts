@@ -1382,7 +1382,7 @@ Oh, you have a lot of good stuff to read.
 I do because I read Redshirts, which I freaking loved, and I want to talk about it next week.
 
 [00:38:31] Norm:  
-[unclear: Yeah, let’s let’s/Hey, let’s] just announce it now. It's homework assignment.
+Hey, let’s just announce it now. It's homework assignment.
 
 [00:38:33] Adam:  
 Homework assignment. Read Redshirts

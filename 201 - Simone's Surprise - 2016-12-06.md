@@ -1157,7 +1157,7 @@ Park City, Utah. I've never been there.
 That's very. Are you going to ski? Are you going for work?
 
 [00:28:40] Adam:  
-I'm going for an appearance. [unclear: I’m going to appear / I’m going to, I’m going to appear] on stage on Saturday in Park City doing a Q and A.
+I'm going for an appearance. I’m going to appear on stage on Saturday in Park City doing a Q and A.
 
 [00:28:48] Will:  
 That was the first place I ever went skiing on the West Coast.

@@ -1094,7 +1094,7 @@ Yeah, yeah, I agree. I totally agree. So very enjoyable film in many ways, hugel
 You also mentioned Man from Uncle. 
 
 [00:32:30] Will:  
-I’ve never seen that [unclear: coming out/actually].
+I’ve never seen that coming out.
 
 [00:32:31] Norm:  
 The guy Ritchie, who is
