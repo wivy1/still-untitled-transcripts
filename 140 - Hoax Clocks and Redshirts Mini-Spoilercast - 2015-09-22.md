@@ -1142,7 +1142,7 @@ Pine's the rich kid.
 The rich kid.
 
 [00:29:57] Norm:  
-Who actually that character has no point. They lead it off, and that's the only loose thread where he's like, " What is your story?" And then he's like, " Everything's going to be all right."
+Who actually that character has no point. They lead it off, and then that's the only loose thread where he's like, " What is your story?" And then he's like, " Everything's going to be all right."
 
 [00:30:04] Adam:  
 Now the wife Jenkins' wife. I in my head I saw her as the actress who plays the Bajoran on Deep Space Nine.
