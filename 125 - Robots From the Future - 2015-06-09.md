@@ -596,7 +596,7 @@ right $2 million right on its side so. It was absolutely fascinating. There were
 Oh, okay.
 
 [00:20:15] Will:  
-And they had it's a racetrack among other things, and they had the four four identical courses set up in front of the grandstands for the racetrack, so you could kind of move back and forth. They would be running four robots through at any given time. Then they also kind of in the intermissions because each run took an hour. There was usually 20 or 30 minutes in between runs to move the old robot on and move the next robot, move the old robot off and move the next robot on. And they would bring things like Boston Dynamics Spot out to kind of just walk,
+And they had it's a racetrack among other things, and they had the four identical courses set up in front of the grandstands for the racetrack, so you could kind of move back and forth. They would be running four robots through at any given time. Then they also kind of in the intermissions because each run took an hour. There was usually 20 or 30 minutes in between runs to move the old robot on and move the next robot, move the old robot off and move the next robot on. And they would bring things like Boston Dynamics Spot out to kind of just walk,
 
 [00:20:45] Adam:  
 right?

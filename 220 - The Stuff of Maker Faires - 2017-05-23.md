@@ -371,7 +371,7 @@ Norm. You and I talked to some folks years ago who run a bicycle company. They m
 yeah I think when you can leave a skill and you know that I think that's a lot of what happens in the maker community is we're giving people these little intro experiences that let them you know whether it's learn to solder or you know teaching how to make a t shirt or whatnot you know you just kind of get them started you give them enough you teach them that they can. And then they go from there.
 
 [00:15:07] Norm:  
-Yeah, some of the more spectacular things. They're in the big expo hall. There's a guy Eric Harrell who who replicates engines.
+Yeah, some of the more spectacular things. They're in the big expo hall. There's a guy Eric Harrell who replicates engines.
 
 [00:15:07] Ian:  
 Oh, that’s.
@@ -449,7 +449,7 @@ James Bond looking thing.
 God, it's like they were letting kids fly it, so my or pilot it. So we sat and took a try.
 
 [00:16:20] Adam:  
-How how is it for driving?
+How is it for driving?
 
 [00:16:21] Will:  
 Um, well, you'd have to ask my daughter. She did most of the driving, but she was she picked it up like she drives RC cars around the house, and she picked it up really quickly which is but it's way faster than the last one, so they can take it places where there's current that would have precluded the earlier ones from going in. I think it's like a couple of meters a second or something.
@@ -572,7 +572,7 @@ Oh, no, no.
 for booth space and all that?
 
 [00:22:24] Ian:  
-No, absolutely not. So the general rule for maker faires is if you're just exhibiting, it is free. You know, the event itself pays for the space, and you pay for your exhibit and what you're doing. If you're selling, if you're a commercial maker, then usually there's some low fee, and that's very dependent on the specific fair. And some some fairs are free fairs, some are paid. So it just really depends on the market. But generally, no, your person just exhibiting that thing that. They made is there for free,
+No, absolutely not. So the general rule for maker faires is if you're just exhibiting, it is free. You know, the event itself pays for the space, and you pay for your exhibit and what you're doing. If you're selling, if you're a commercial maker, then usually there's some low fee, and that's very dependent on the specific fair. And some fairs are free fairs, some are paid. So it just really depends on the market. But generally, no, your person just exhibiting that thing that. They made is there for free,
 
 [00:22:53] Will:  
 and that's the way it works for this maker for Bay Area and every like you if you apply to be a maker and you get in then it's you have to get there and you have to bring your stuff and you have to make the stuff that you bring but otherwise you just get a space to show off what cool thing you've built
@@ -773,7 +773,7 @@ we have this we have an artist that that comes to our event every year. His name
 That's pretty good, yeah.
 
 [00:31:00] Ian:  
-He caught me one day after after one of the fairs, and he said, " I have to tell you, he says I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and that's a you know that that's what it's about.
+He caught me one day after one of the fairs, and he said, " I have to tell you, he says I do a lot of events. This crowd is different." I'm like, " Okay, different how? Like what they do?" Yeah. He says, " No, no." He says, " Most most crowds." He says, " I go and they go. Oh, that's cool. I get the I get the reference. I get the joke." And he said, " This crowd asks me, you know, what paint I used, what paper I used, what's my digital process. Would I show them this?" And he's like, " I have this great time explaining it to them." And I say, " Well, the reason we invite you back every year is because you have that conversation, and you will, you know, you've inspired others to do what you do, and that's a you know that that's what it's about.
 
 [00:31:40] Will:  
 It's awesome. Well, thank you so much for coming by.

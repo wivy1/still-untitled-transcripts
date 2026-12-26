@@ -65,7 +65,7 @@ Boromir’s sword does the same finish at the end.
 It's gorgeous.
 
 [00:00:49] Adam:  
-It is, and one of the things that's beautiful about watching Peter go is he makes measurements and he works to keep to those measurements, but not as assiduously as he works to make them work with each other. So it's like when you watch him, it's like you look at the Hobbit sword, you look at the sting, right, and you think there's this. I think, oh, there's this canon perfect sting, and there is. But at the same time, with each one he makes, it's like he's adjusting a curve here to fit this curve, like these these tiny subtleties that you probably would have a hard time even calling out with a ruler, but create this balance within all the pieces.
+It is, and one of the things that's beautiful about watching Peter go is he makes measurements and he works to keep to those measurements, but not as assiduously as he works to make them work with each other. So it's like when you watch him, it's like you look at the Hobbit sword, you look at the sting, right, and you think there's this. I think, oh, there's this canon perfect sting, and there is. But at the same time, with each one he makes, it's like he's adjusting a curve here to fit this curve, like these tiny subtleties that you probably would have a hard time even calling out with a ruler, but create this balance within all the pieces.
 
 [00:01:30] Norm:  
 In that way, it's not mass produced. Every pommel and hilt are made for each other.
@@ -206,7 +206,7 @@ You always hear the other one. Why do you and Jamie not like each other?
 Right, right, right. They looked for a different way to ask that.
 
 [00:05:43] Norm:  
-You are a professional interviewer. You've done it on stage. You've done it for all all sorts of things. We've all all three of us have done it in some professional capacity. I think of it as a dance every time. It is a dance with a new partner. Sometimes it's a dance with the same partner, and where when we've gone when Will and I have gone to shows and we've interviewed maybe the same person.
+You are a professional interviewer. You've done it on stage. You've done it for all sorts of things. We've all all three of us have done it in some professional capacity. I think of it as a dance every time. It is a dance with a new partner. Sometimes it's a dance with the same partner, and where when we've gone when Will and I have gone to shows and we've interviewed maybe the same person.
 
 [00:06:05] Will:  
 You've interviewed Nate Mitchell a dozen times at this point,

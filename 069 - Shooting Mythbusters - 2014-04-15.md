@@ -68,7 +68,7 @@ What Entourage says, you need the big head.
 Yes,
 
 [00:00:55] Norm:  
-All right, Vince Vince had the head,
+All right, Vince had the head,
 
 [00:00:57] Adam:  
 but
@@ -1217,7 +1217,7 @@ Oh, it's amazing, and as with any new technology, is a great potential for evil 
 Yeah, yeah, yeah.
 
 [00:29:40] Will:  
-But like, if we take if we go to a park and launch it from a park and fly around for a little bit, usually a couple people come over and ask ask questions or like, what is what you know, what is this, what does it do, how much does it cost, where can I get it, but then some people are super suspicious immediately,
+But like, if we take if we go to a park and launch it from a park and fly around for a little bit, usually a couple people come over and ask questions or like, what is what you know, what is this, what does it do, how much does it cost, where can I get it, but then some people are super suspicious immediately,
 
 [00:29:40] Adam:  
 Really?

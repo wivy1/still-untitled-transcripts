@@ -368,7 +368,7 @@ His -
 He wants a character. He loves. He thinks Django. I want a badass. I want to place him in the worst position possible. I want to watch him triumph.
 
 [00:11:47] Norm:  
-And once he creates those, those initial parameters in his own head, the gears just start winding, and the dialogue comes out.
+And once he creates those initial parameters in his own head, the gears just start winding, and the dialogue comes out.
 
 [00:11:53] Adam:  
 They start winding, and I don't even think he's thinking, "I'm going to engender a deep conversation about race," but I think he thinks about it in a way that's novel and interesting and different than most people do, and on a deeper level. I think he has said in the past that the post-analysis of his scripts where he sees the meta-analysis often happens long after he's shot the movie.

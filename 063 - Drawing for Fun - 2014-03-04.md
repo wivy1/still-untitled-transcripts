@@ -335,7 +335,7 @@ Pixar wasn't nominated.
 There’s no Pixar movie this year, is there?
 
 [00:06:07] Norm:  
-and there is no new Pixar movie this year. So it'll be two two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
+and there is no new Pixar movie this year. So it'll be two years in a row. I was a little disappointed that * Wind Rises* didn't win, but I know people love * Frozen*. It's I haven't seen it yet.
 
 [00:06:07] Adam:  
 Was the Wind Rises actually nominated?
@@ -533,7 +533,7 @@ No.
 Yeah. So I like to foment the obsessions, and I do this in lots of different ways. I gather every piece of information I can around the project. I will also gather every piece of Ancillary information. I will come up with alternative publications, like manuals and stuff, for the thing that I'm building. I have done that in the past. But I had never tried up until this point. And this project that I'm working on, we've covered a little bit of it on Tested in the past, but it's got many, many different parts. It's incredibly complex. It's probably the most complicated prop I have ever attempted to replicate, and there are several in the running for that award.
 
 [00:09:31] Will:  
-It's breathtaking. I mean, both both the diagrams and sketches and the plans, as well as the actual
+It's breathtaking. I mean, both the diagrams and sketches and the plans, as well as the actual
 
 [00:09:31] Norm:  
 Not quite. So as you accumulate,
@@ -635,7 +635,7 @@ The process is yeah. So I’m using these. These mechanical pencils I buy, Paper
 the ones that are yellow and they look like
 
 [00:13:01] Adam:  
-Yep. they look like pencils. Papermate, go get them. They buy buy them by the dozen. I have hundreds at any given point because I use them constantly.
+Yep. they look like pencils. Papermate, go get them. They buy them by the dozen. I have hundreds at any given point because I use them constantly.
 
 [00:13:22] Will:  
 There is always one in hand.
@@ -749,7 +749,7 @@ Well, you have an eraser.
 Yes.
 
 [00:17:41] Norm:  
-Or the idea is that it doesn't need need to be fixed.
+Or the idea is that it doesn't need to be fixed.
 
 [00:17:43] Adam:  
 Right. Right. It's very exciting. So we'll tease a pic.

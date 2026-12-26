@@ -119,7 +119,7 @@ Uh, well, I'm a computer programmer by training.
 Okay,
 
 [00:05:37] Andy Weir:  
-but I've always been deeply interested in space space travel, and I especially like orbital dynamics.
+but I've always been deeply interested in space travel, and I especially like orbital dynamics.
 
 [00:05:42] Adam:  
 Since when? Since
@@ -419,7 +419,7 @@ Yep,
 for free.
 
 [00:16:07] Andy Weir:  
-Yep. So I tried for a long time to give this thing away. So just going back in time a little bit further, when I was in my, so I've always wanted to be a writer. That's always been my dream since I was a kid. Everything. My dad had well, see this collection of books you have. My dad had a probably about like two of these shelves high bookshelf, two two wide. Sorry, bookshelf packed with 1950s sci fi paperbacks. Well, '50s, '60s, '70s, and '80s. It was the '80s, so nothing beyond that. And I would just you know pull one out. I'd read it. When I was done with it, I'd pull another one out. And so I grew up loving classic like sci fi. My favorite authors are Clarke, Asimov, Heinlein, and then I don't know why I keep looking back at your books. I’m expecting to find Dad’s collection here.
+Yep. So I tried for a long time to give this thing away. So just going back in time a little bit further, when I was in my, so I've always wanted to be a writer. That's always been my dream since I was a kid. Everything. My dad had well, see this collection of books you have. My dad had a probably about like two of these shelves high bookshelf, two wide. Sorry, bookshelf packed with 1950s sci fi paperbacks. Well, '50s, '60s, '70s, and '80s. It was the '80s, so nothing beyond that. And I would just you know pull one out. I'd read it. When I was done with it, I'd pull another one out. And so I grew up loving classic like sci fi. My favorite authors are Clarke, Asimov, Heinlein, and then I don't know why I keep looking back at your books. I’m expecting to find Dad’s collection here.
 
 [00:16:57] Adam:  
 poetry on the left and plays and movie screenplays on the right.
@@ -770,13 +770,13 @@ what would I do.
 Right.
 
 [00:31:49] Andy Weir:  
-Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
+Yeah. Well funny story about that. When I so I went down to JPL earlier this month and gave a talk there, and they that was awesome. It was like one of the most awesome days of my life. It's just like getting to take a tour of the place, look at the you know spacecraft assembly rooms, and like look at their mission control room. They let me sit at the seats and take pictures, and it was awesome. But after my talk people came up and talked to me a bit, and one of them was a guy who works in the kind of the graphics department, and JPL has like a graphics department and stuff like that, and they'll you know if they're going to have a meeting about something like, oh, we're going to have a meeting and we're going to talk about what we're going to do with Curiosity tomorrow,
 
 [00:32:28] Adam:  
 right?
 
 [00:32:28] Andy Weir:  
-And it's like a high level meeting. It's not for the engineers. It's for the managers saying like, okay, here's the map of the area and here's where Curiosity's going to go, and they have some Software that they use to like show a map of like a region of Mars or whatever, and a motion trace and stuff like that. And so he made a map of Mark Watney's movements using using that software, and he gave it to me. And also, like he, you know, the map points things out of like what they're called and what they're used. And he denoted like the Watney triangle,
+And it's like a high level meeting. It's not for the engineers. It's for the managers saying like, okay, here's the map of the area and here's where Curiosity's going to go, and they have some Software that they use to like show a map of like a region of Mars or whatever, and a motion trace and stuff like that. And so he made a map of Mark Watney's movements using that software, and he gave it to me. And also, like he, you know, the map points things out of like what they're called and what they're used. And he denoted like the Watney triangle,
 
 [00:32:58] Adam:  
 yes,
@@ -788,7 +788,7 @@ so like that. And that that I thought was awesome. Another thing was the in the 
 which is my son and I bonded over how much we loved pirate ninjas as a shorthand for kilowatts per use
 
 [00:33:18] Andy Weir:  
-kilowatt kilowatt hours per sol
+kilowatt hours per sol
 
 [00:33:20] Adam:  
 kilowatt hours per
@@ -1175,7 +1175,7 @@ Ah.
 As for other NASA missions, there were a lot of them. There were not not just NASA but also the Soviet space agency. They had a lot of missions where wow, they almost all died.
 
 [00:46:15] Adam:  
-Do you have an example of someone that stands stands out?
+Do you have an example of someone that stands out?
 
 [00:46:18] Andy Weir:  
 Yeah, Gemini. I want to say eight. I might be wrong, but there is a Gemini where it was Neil Armstrong. Was the pilot,

@@ -497,7 +497,7 @@ it's.
 I'll brace myself.
 
 [00:24:04] Adam:  
-It's great. No, I'm here to say it's. I don't want to oversell it. I'm nervous about overselling it. But as after I wipe the tears from my eyes at the end, I am sufficiently blown away that I cannot wait to see it again. It has all the sensitivity and poetic, metaphorical depth that the original does, if not more. I mean, there are times in which the imagery and the execution of the narrative is so metaphorical. It feels like I'm watching the film equivalent of a novel, of a real piece of literature, not not just something for my visual entertainment. There are aspects of it that I'm still unpacking in my head in terms of what they mean and how they fit together. The performances are phenomenal. It is like I mean, I was saying to people, I'm provisionally excited because it's the best director I could imagine, the best DP I could imagine. And Harrison Ford's in it, and Ryan Gosling is the best guy I could imagine playing another another Blade Runner.
+It's great. No, I'm here to say it's. I don't want to oversell it. I'm nervous about overselling it. But as after I wipe the tears from my eyes at the end, I am sufficiently blown away that I cannot wait to see it again. It has all the sensitivity and poetic, metaphorical depth that the original does, if not more. I mean, there are times in which the imagery and the execution of the narrative is so metaphorical. It feels like I'm watching the film equivalent of a novel, of a real piece of literature, not not just something for my visual entertainment. There are aspects of it that I'm still unpacking in my head in terms of what they mean and how they fit together. The performances are phenomenal. It is like I mean, I was saying to people, I'm provisionally excited because it's the best director I could imagine, the best DP I could imagine. And Harrison Ford's in it, and Ryan Gosling is the best guy I could imagine playing another Blade Runner.
 
 [00:24:35] Mark:  
 Yeah.
@@ -575,7 +575,7 @@ okay,
 and I I I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.
 
 [00:29:35] Mark:  
-And she and she's very cloaked in mystery for a lot of us at this point because we see her in the trailers, and there's and in you know in terms of like she's very visually like she really stands out. Even her weaponry that's been shown off at Comic Con and whatnot has been very distinctive and and whatnot. So a lot of people are wondering what what is up with her. You know.
+And she and she's very cloaked in mystery for a lot of us at this point because we see her in the trailers, and there's and in you know in terms of like she's very visually like she really stands out. Even her weaponry that's been shown off at Comic Con and whatnot has been very distinctive and and whatnot. So a lot of people are wondering what is up with her. You know.
 
 [00:29:57] Adam:  
 So the other thing, and we were just watching Blade Runner for us

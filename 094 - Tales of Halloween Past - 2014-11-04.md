@@ -818,7 +818,7 @@ It's amazing. Sorry, I didn’t mean to.
 We broke Adam.
 
 [00:19:35] Adam:  
-to recover. That is the very essence of the whole thing. All right, so I said, " Oh my god, I love you guys!" By you guys, I mean the Simpsons writing room, writing writing room,
+to recover. That is the very essence of the whole thing. All right, so I said, " Oh my god, I love you guys!" By you guys, I mean the Simpsons writing room, writing room,
 
 [00:19:55] Will:  
 except for Conan O'Brien.

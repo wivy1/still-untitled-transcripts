@@ -98,7 +98,7 @@ Right, so Last Jedi, second film, Episode eight. Rian Johnson came in and wrote 
 That was it.
 
 [00:02:39] Norm:  
-Those those are the ones. He might have had
+Those are the ones. He might have had
 
 [00:02:40] Will:  
 A smaller student thing, but those are the three that people know about.
@@ -176,7 +176,7 @@ And yeah, absolutely. And so to follow that act,
 yes,
 
 [00:06:00] Adam:  
-is again another pressure, a really difficult thing. So how do you take these these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
+is again another pressure, a really difficult thing. So how do you take these Characters, these stories, and do something interesting with them. And again, when you're representing a giant tentpole for one of the biggest franchises in history,
 
 [00:06:16] Norm:  
 and also we would be remiss not to mention that we had a Star Wars movie last year in Rogue One, which exceeded many people's expectations in being,
@@ -254,7 +254,7 @@ I also thought that the way in which it sheds the past Star Wars movies is reall
 The planting of the flag is the feeling I left with this movie, in that it makes a statement not only about Star Wars but itself as a film. And I felt like that Rian Johnson had a lot of confidence. In what he wrote, not only the big themes of the Star Wars themes with the Force and the characters, but also the individual character arcs. Upon the second viewing, and maybe even the third, it may become more apparent. The major leads of this film, for me, like Finn, Rey, Luke, Poe, all have really resonant character development.
 
 [00:10:41] Will:  
-Luke is a supporting character in this film. I mean, pretty clearly, which is I think part of the reason people people are upset with it. But the film is about Kylo Poe, Finn, and Ren Rey.
+Luke is a supporting character in this film. I mean, pretty clearly, which is I think part of the reason people are upset with it. But the film is about Kylo Poe, Finn, and Ren Rey.
 
 [00:10:50] Adam:  
 Also, can I a shout out? Like, there is not there's not a single performance in the film that isn't stellar. Carrie Fisher, John Boyega.
@@ -308,7 +308,7 @@ So without going into spoilers, we can acknowledge that there is that this movie
 I haven't been paying any attention to the divisiveness. So should we get to spoilers to talk about that divisiveness?
 
 [00:13:25] Norm:  
-I'd say because there are some people who may not have seen it yet. How do you? I would ask, how would we recommend people align their expectations so that, uh, maybe some of the divisiveness divisiveness comes from the fact that the movie wasn't what they expected? So, what can we say to say go in without any expectations?
+I'd say because there are some people who may not have seen it yet. How do you? I would ask, how would we recommend people align their expectations so that, uh, maybe some of the divisiveness comes from the fact that the movie wasn't what they expected? So, what can we say to say go in without any expectations?
 
 [00:13:43] Will:  
 Just go in, expect to have fun,
@@ -320,7 +320,7 @@ have fun.
 Go, go and have fun. It's a fun movie.
 
 [00:13:47] Adam:  
-It is a really fun movie. The action sequences are incredibly well directed. You always know where you are in physical space. This is a thing I found actually really surprising. Both Brick and Looper are really they're interesting movies. They have a surprising vantage point from which the director jumps off from. In Brick, it's you know teenagers talking like hardened Dashiell Hammett and Raymond Chandler characters. In Looper, he takes a movie star and makes them look not like themselves for the entire movie. And neither of those pre-sages. How shockingly! I don't, This sounds weird, and like I'm not a film director, so this is not my business. But looking at those two movies, I'm so impressed by how completely, perfectly Star Wars this movie is. How how like how it slots right into the canon. That performances are great, and again, those action sequences. You just you never are lost in terms of I don't know what's going on. There's too much. There's no Bayhem in this editing.
+It is a really fun movie. The action sequences are incredibly well directed. You always know where you are in physical space. This is a thing I found actually really surprising. Both Brick and Looper are really they're interesting movies. They have a surprising vantage point from which the director jumps off from. In Brick, it's you know teenagers talking like hardened Dashiell Hammett and Raymond Chandler characters. In Looper, he takes a movie star and makes them look not like themselves for the entire movie. And neither of those pre-sages. How shockingly! I don't, This sounds weird, and like I'm not a film director, so this is not my business. But looking at those two movies, I'm so impressed by how completely, perfectly Star Wars this movie is. How like how it slots right into the canon. That performances are great, and again, those action sequences. You just you never are lost in terms of I don't know what's going on. There's too much. There's no Bayhem in this editing.
 
 [00:14:59] Norm:  
 Both space battle and on ship. Yeah, person versus person. combat.
@@ -518,7 +518,7 @@ Let's talk spoilers.
 Spoiler time. Can you tell me? Can we get from the spoilers? I feel like I want to start with what the hell is the internet's problem with this movie? I haven't been paying any attention at all.
 
 [00:19:41] Will:  
-Okay. The gist, and I just started reading yesterday because I was like, wait, people don't like this movie. What the fuck is wrong with people? People don't like this movie because it throws out a lot of what people feel like was the core part of the force and Luke's inherent Luke was the good guy. Luke is a disillusioned, bitter old man who's turned away from the force, which they feel is against against his character.
+Okay. The gist, and I just started reading yesterday because I was like, wait, people don't like this movie. What the fuck is wrong with people? People don't like this movie because it throws out a lot of what people feel like was the core part of the force and Luke's inherent Luke was the good guy. Luke is a disillusioned, bitter old man who's turned away from the force, which they feel is against his character.
 
 [00:20:09] Adam:  
 But that's the central conflict of the film.
@@ -740,7 +740,7 @@ I'm going to smack you.
 Actually, actually, okay, go ahead, Will.
 
 [00:25:49] Will:  
-Uh, no, I was just going to say usurping expectations, having this movie having having Luke come in and pull his Yoda impersonation when he's training Rey, when he says " reach out" and she sticks her hand out first off, Luke tells you exactly what's going to happen in the entire movie from his very first line. He says, " This isn't going to end the way you expect it to end.
+Uh, no, I was just going to say usurping expectations, having this movie having Luke come in and pull his Yoda impersonation when he's training Rey, when he says " reach out" and she sticks her hand out first off, Luke tells you exactly what's going to happen in the entire movie from his very first line. He says, " This isn't going to end the way you expect it to end.
 
 [00:26:11] Adam:  
 Right.
@@ -1178,7 +1178,7 @@ The one he made at the start of Jedi. Oh, at the end of, after he lost the Grafl
 So he made that one again.
 
 [00:38:19] Will:  
-Yeah. So so he has that. He comes out with the Graflex. He has the trimmed trimmed darker beard. He looks about 10 years younger.
+Yeah. So so he has that. He comes out with the Graflex. He has the trimmed darker beard. He looks about 10 years younger.
 
 [00:38:25] Adam:  
 Right. I totally missed the beard bit.
@@ -1202,7 +1202,7 @@ You go get a stop at the barber on the way.
 I also loved when they fire all the guns and he comes out and just does that.
 
 [00:38:35] Will:  
-That's right. That's like oh one one motion. That's a that's from a Kurosawa movie.
+That's right. That's like oh one motion. That's a that's from a Kurosawa movie.
 
 [00:38:39] Adam:  
 It is. And so much of the sword fights are from Kurosawa movies. The cuts to the feet. I don't think there's another Star Wars movie that does that. But if you are an aficionado like I am of Good samurai cinema, sword fights are all about the position of the feet. I think Sword of Doom is one of the best ever done, but that that position of the feet and the scraping away of the salt to see the red earth below really super super looking at the history of Japanese cinema.

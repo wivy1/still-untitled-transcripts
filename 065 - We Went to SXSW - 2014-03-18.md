@@ -170,7 +170,7 @@ Cyborgs? I love like that's the kind of job.
 Samantha Morton sitting there
 
 [00:03:16] Will:  
-like. That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
+like. That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
 
 [00:03:16] Adam:  
 Right,
@@ -686,7 +686,7 @@ And then you were throwing beads down there.
 My yes,
 
 [00:14:29] Norm:  
-Better pedicab than, than the other alternative,
+Better pedicab than the other alternative,
 
 [00:14:31] Will:  
 pedibear.
@@ -1115,7 +1115,7 @@ He's the painter who paints the movie posters that you know from all the
 For example, classic Star Wars Raiders. There's a famous the first Raiders poster you saw,
 
 [00:23:40] Will:  
-like the one that looks looks like a watercolor almost or chalk or whatever.
+like the one that looks like a watercolor almost or chalk or whatever.
 
 [00:23:43] Adam:  
 Harrison Ford's turning, and he's - look, I mean, it's just his his pictures are almost weirdly.

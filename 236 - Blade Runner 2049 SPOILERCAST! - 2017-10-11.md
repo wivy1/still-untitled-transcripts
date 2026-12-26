@@ -809,7 +809,7 @@ Like, yeah, it's no, it's noir.
 I mean, it's the story of this detective doing his job, and then some stuff happens along the way.
 
 [00:23:56] Adam:  
-Okay, so how how do you want to talk about this? I'm like, there's so much to go over.
+Okay, so how do you want to talk about this? I'm like, there's so much to go over.
 
 [00:24:03] Norm:  
 Can we talk about
@@ -1142,7 +1142,7 @@ Yeah.
 the emanator. I
 
 [00:33:59] Norm:  
-think you clearly, it's very clear from the film's intent that she has no real agency, but illusion illusion of agency,
+think you clearly, it's very clear from the film's intent that she has no real agency, but illusion of agency,
 
 [00:33:59] Adam:  
 yeah.
@@ -2492,7 +2492,7 @@ and like it is the first 15 minutes are one of the most intense opening scenes I
 lucky we are to be alive right now.
 
 [01:12:09] Adam:  
-Speaking of such a thing, here is an exercise I'd love to kick kick around. I watched on the plane home last night two nights ago. I watched the first 11 minutes of Close Encounters of the Third Kind,
+Speaking of such a thing, here is an exercise I'd love to kick around. I watched on the plane home last night two nights ago. I watched the first 11 minutes of Close Encounters of the Third Kind,
 
 [01:12:09] Will:  
 Ooh.

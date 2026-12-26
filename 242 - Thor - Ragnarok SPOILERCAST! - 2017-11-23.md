@@ -182,7 +182,7 @@ Loki and Odin. Sorry, that’s correct.
 fucking Matt Damon. Wow. Okay.
 
 [00:09:42] Norm:  
-And who who played Thor was the third Hemsworth.
+And who played Thor was the third Hemsworth.
 
 [00:09:45] Adam:  
 Is that the
@@ -239,7 +239,7 @@ cutting. There is a time and place. For long hair on men, and it is not right no
 Did you see someone tweeted recently that the man bun is the mullet of today?
 
 [00:12:15] Will:  
-I walked out of the movie theater behind a guy with a man bun last night It was a man bun. It was - at midnight, and I was like, oh yeah, this is going to be a thing in a few years that we're going to make fun of. Okay, so back to Thor. We had some technical difficulties there. Look, the bit with Loki in the beginning replacing Odin. Like, I wondered how they were going to write themselves out of that hole. When I saw I rewatched Dark World the other day, which isn't a it's not definitely not my favorite Marvel movie, but it's entertaining enough, I guess. This takes the threads left by that and makes a thing of joy. The interactions between Thor and the Hulk and Thor and Banner are everything I wanted out of a Planet Hulk storyline, without any of the other bullshit that I didn't need, like Hulk getting married and all that stuff that would have messed up the relationships with the Black Widow and Tasha. Like it's fabulous. It explains where Banner's been during the events of Civil War and all those things. Like it I don't know. And watching watching Thor just have a conversation, like playing both sides off of the middle with Banner and the Hulk, where he's like, " Look, I'm your friend, Hulk. You're the you're the strong one." they go through the whole thing, and then he does the exact same thing with Banner as the smart one in the Quinjet. It's fabulous. It's really good. So
+I walked out of the movie theater behind a guy with a man bun last night It was a man bun. It was - at midnight, and I was like, oh yeah, this is going to be a thing in a few years that we're going to make fun of. Okay, so back to Thor. We had some technical difficulties there. Look, the bit with Loki in the beginning replacing Odin. Like, I wondered how they were going to write themselves out of that hole. When I saw I rewatched Dark World the other day, which isn't a it's not definitely not my favorite Marvel movie, but it's entertaining enough, I guess. This takes the threads left by that and makes a thing of joy. The interactions between Thor and the Hulk and Thor and Banner are everything I wanted out of a Planet Hulk storyline, without any of the other bullshit that I didn't need, like Hulk getting married and all that stuff that would have messed up the relationships with the Black Widow and Tasha. Like it's fabulous. It explains where Banner's been during the events of Civil War and all those things. Like it I don't know. And watching Thor just have a conversation, like playing both sides off of the middle with Banner and the Hulk, where he's like, " Look, I'm your friend, Hulk. You're the you're the strong one." they go through the whole thing, and then he does the exact same thing with Banner as the smart one in the Quinjet. It's fabulous. It's really good. So
 
 [00:13:35] Adam:  
 good.
@@ -338,7 +338,7 @@ Well, so
 Thor, Thor fits in the film festival.
 
 [00:19:21] Will:  
-Another another entry for the Karl Urban film festival. That's all I was thinking the entire time.
+Another entry for the Karl Urban film festival. That's all I was thinking the entire time.
 
 [00:19:28] Adam:  
 So, go ahead.

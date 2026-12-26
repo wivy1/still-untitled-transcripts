@@ -758,7 +758,7 @@ Right.
 You still grow old.
 
 [00:18:10] Will:  
-" Yeah. Well, no, not necessarily. No, no, he's hyper, hyper-slept or whatever they called it here. I thought so. My thought was, had they cut from Anne Hathaway flipping out about love through all of the all of the all of the Matt Damon business,
+" Yeah. Well, no, not necessarily. No, no, he's hyper-slept or whatever they called it here. I thought so. My thought was, had they cut from Anne Hathaway flipping out about love through all of the all of the all of the Matt Damon business,
 
 [00:18:10] Norm:  
 Right.
@@ -815,13 +815,13 @@ I like I prefer the Contact ending.
 Oh. God, the Contact endings.
 
 [00:19:40] Norm:  
-When they said they, the first moment they said ghosts in the you know the first movie, I'm like okay, it's going to be a time loop thing. And then I'm like, okay, but time time travel doesn't work that way. And then they kind of explain themselves out of it.
+When they said they, the first moment they said ghosts in the you know the first movie, I'm like okay, it's going to be a time loop thing. And then I'm like, okay, but time travel doesn't work that way. And then they kind of explain themselves out of it.
 
 [00:19:56] Will:  
 Norm Chan, time travel expert.
 
 [00:19:57] Norm:  
-Time time travel. Whatever.
+Time travel. Whatever.
 
 [00:20:00] Will:  
 They did not follow Star Trek Four rules.
@@ -947,7 +947,7 @@ it was all '60s. It was in the '60s, and
 Oh my god, this is a great idea.
 
 [00:22:32] Norm:  
-And then, of course, because it's of that those politics and the mentality of the people living back in the '60s, the kids they raise, it's still that kind of mindset, and you have all the conflicts of that. But people in the comments like it would make the most sense to send just all all women. All
+And then, of course, because it's of that those politics and the mentality of the people living back in the '60s, the kids they raise, it's still that kind of mindset, and you have all the conflicts of that. But people in the comments like it would make the most sense to send just all women. All
 
 [00:22:46] Will:  
 Yeah. all women,
@@ -1121,7 +1121,7 @@ It was for him to lose. This movie doesn't even deserve to be nominated.
 Oh.
 
 [00:25:23] Norm:  
-Wow. Last last year, Gravity was nominated for Best Picture, and Gravity. I mean, a lot of people were pushing for it to be recognized in some way, and it was no way it was going to win against, you know, the big heartstring pulling dramas like Twelve Years a Slave.
+Wow. Last year, Gravity was nominated for Best Picture, and Gravity. I mean, a lot of people were pushing for it to be recognized in some way, and it was no way it was going to win against, you know, the big heartstring pulling dramas like Twelve Years a Slave.
 
 [00:25:23] Adam:  
 No.

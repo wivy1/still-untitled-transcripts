@@ -47,7 +47,7 @@ Oh no, I don't know about
 Is that right?
 
 [00:00:21] Norm:  
-TNG. There was definitely you’re talking about transporters. Two big transport episodes in Star Trek: The Next Generation. One where they brought Scotty back. He kept kept himself alive indefinitely.
+TNG. There was definitely you’re talking about transporters. Two big transport episodes in Star Trek: The Next Generation. One where they brought Scotty back. He kept himself alive indefinitely.
 
 [00:00:21] Will:  
 In a transporter buffer.
@@ -659,7 +659,7 @@ Duck, chicken, monkey.
 Yeah, and it's a really powerful thing, and it's neat to see it done when it gets when it works well. And I wondered if you if you've been like actively exploring that, or if that's something
 
 [00:19:22] Adam:  
-I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these these pieces. And
+I haven't actively been exploring other people's doing of that. But I particularly like that's sort of how I think, and I think I just want to support this with these ideas and these pieces. And
 
 [00:19:22] Will:  
 but it's also really personal because what it's you saying, hey, this is what's in my head when I'm saying this, as opposed to me filling in that that information with your words,

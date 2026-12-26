@@ -182,7 +182,7 @@ Yeah, the Musée d'Orsay in Paris has Degas dancers as well as his sculptures of
 Yeah, so
 
 [00:06:43] Norm:  
-in London there is a film film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
+in London there is a film museum, and we did go to there. I, it was okay. Yeah. They currently have an exhibit on James Bond cars. Oh. Which is like a whole the whole collection and
 
 [00:07:29] Danica:  
 yeah,
@@ -647,7 +647,7 @@ the like 10 years old and then 14 years old.
 No, it was great. It was spot on. It was lovely. But I want to talk about that Robin Wright performance because, besides the fact that she's just cut and handling business, her actual just her performance of her dialogue is with that accent that is so like could be awful in its little not peculiarities, but its idiosyncrasies. She delivers a very Interesting performance with that accent, and you feel it, and it's so good. Like she is an actress.
 
 [00:25:56] Adam:  
-Yeah, so it's what happens when you cast someone with that amount of power into into a role.
+Yeah, so it's what happens when you cast someone with that amount of power into a role.
 
 [00:25:56] Danica:  
 It’s wonderful.
@@ -749,7 +749,7 @@ right? What she brings them and sets out that shock wave, right? And she starts 
 Which in my head, as I rewrite it, I think of as she is her power is awakening, and I love that, like the scene where she jumps and retrieves the armor, like that discovery of power when she's breaking, yes, slamming her hands into the side of the wall and feeling the delight, the joy on her face, right? Like I feel like as she her power awakened, it's like it was a mythological thing where then. Then that was Ares bringing the war.
 
 [00:28:47] Adam:  
-You're right. You're right. You're right. I just realized that they actually telegraphed throughout the film that the more Diana realizes her power, the easier she will be for Ares to find. That didn't occur to me, but of course that makes sense. That's the moment at which the world will enter enter their world. The worlds will crash together.
+You're right. You're right. You're right. I just realized that they actually telegraphed throughout the film that the more Diana realizes her power, the easier she will be for Ares to find. That didn't occur to me, but of course that makes sense. That's the moment at which the world will enter their world. The worlds will crash together.
 
 [00:29:03] Danica:  
 I didn't have the same problem you did with her being alone and that because there had to be some pretext for her to be separated from all the other Amazons because she had to discover him alone and there had to be that conflict.

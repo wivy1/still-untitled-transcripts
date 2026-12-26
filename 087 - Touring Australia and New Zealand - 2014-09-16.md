@@ -206,7 +206,7 @@ every city,
 Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
 
 [00:05:13] Will:  
-But how how did they let the other people know that they were driving poorly? It
+But how did they let the other people know that they were driving poorly? It
 
 [00:05:19] Adam:  
 was it was a really really a great grand tour of Australia.
@@ -239,7 +239,7 @@ At any rate. We flew into Sydney a few days early, my wife and I, to get over je
 Okay.
 
 [00:05:54] Adam:  
-And there's a beautiful Camperdown Cemetery. I wrote about that in a blog post. And then we did a bunch of press, a full day of press, and then that night we went off to Melbourne, I believe. And in Melbourne, we did our first performance of the show. And interestingly enough, the Australian crowds are a little quieter, I think, than than American crowds.
+And there's a beautiful Camperdown Cemetery. I wrote about that in a blog post. And then we did a bunch of press, a full day of press, and then that night we went off to Melbourne, I believe. And in Melbourne, we did our first performance of the show. And interestingly enough, the Australian crowds are a little quieter, I think, than American crowds.
 
 [00:06:46] Norm:  
 Like more respectful. They don't know when to cheer or how loud to cheer.
@@ -581,7 +581,7 @@ Yeah, it was just just under 10 miles, and we were beat at the end of the day. W
 now that grammar joke's gone.
 
 [00:15:54] Adam:  
-Spent spent a nice night there, and then drove. Back to Perth the next morning, and it was a lovely way to kind of. We love road trips. We love driving, even if it's on the other side of the road.
+Spent a nice night there, and then drove. Back to Perth the next morning, and it was a lovely way to kind of. We love road trips. We love driving, even if it's on the other side of the road.
 
 [00:16:07] Will:  
 That's a fun adjustment if you're not used to it.
@@ -752,10 +752,10 @@ it's just. I mean, of course, you get in the cab. You say I'm going to Weta work
 Yeah.
 
 [00:21:06] Adam:  
-But it is just building after building, and it was so satisfying because I'm I lament the loss of Industrial Light and Magic's model shop. Those those folks, the men and women that I worked with there, just they formed me in a significant way, and it felt like going home. The people at Weta were could not have been nicer. There are a lot of fans among them, and a lot who just know my skill base and know where I come from. So it was every conversation was as someone once said to me started in the middle.
+But it is just building after building, and it was so satisfying because I'm I lament the loss of Industrial Light and Magic's model shop. Those folks, the men and women that I worked with there, just they formed me in a significant way, and it felt like going home. The people at Weta were could not have been nicer. There are a lot of fans among them, and a lot who just know my skill base and know where I come from. So it was every conversation was as someone once said to me started in the middle.
 
 [00:21:42] Will:  
-I yeah I assume you have a little bit different experience than than a civilian coming through on a tour like that or on a visit like that.
+I yeah I assume you have a little bit different experience than a civilian coming through on a tour like that or on a visit like that.
 
 [00:21:42] Adam:  
 Yeah.
@@ -1403,7 +1403,7 @@ Guardians of the Galaxy.
 Guardians of the Galaxy spoiler cast. Spoiler cast. We should totally do that.
 
 [00:42:46] Will:  
-It could be Australia. I kind of want to go see it again before we talk talk about it. So,
+It could be Australia. I kind of want to go see it again before we talk about it. So,
 
 [00:42:49] Adam:  
 you want to do that tonight? I'm sure my kids would be willing.

@@ -47,7 +47,7 @@ Honestly, never thought about this year specifically.
 Okay, wait, wait, okay.
 
 [00:00:25] Adam:  
-until until until just a few years before 2000,
+until just a few years before 2000,
 
 [00:00:25] Will:  
 Mm-hmm.
@@ -215,7 +215,7 @@ yeah. So we had a lovely New Year's. We sent 2017 packing. There was it was a ve
 Ooh.
 
 [00:03:43] Adam:  
-The bartenders that we hire have some really awesome random radical non alcoholic drink recipes, and they made made up a whole bunch. And then there were also some really great absinthe and rum based cocktails at the party. It was great.
+The bartenders that we hire have some really awesome random radical non alcoholic drink recipes, and they made up a whole bunch. And then there were also some really great absinthe and rum based cocktails at the party. It was great.
 
 [00:04:45] Will:  
 It's a lovely every year. It's a lovely party. I was like, I had multiple people sent me texts and Twitter messages like, " Hey, we're sorry we didn't see you this year. You're still on the good list, right?" I was like, " Yeah, we were good. We're cool." But sick.
@@ -413,7 +413,7 @@ Great,
 the night of Christmas or the day before Christmas. So going home Christmas Eve was the second scariest driving experience I've ever had.
 
 [00:10:21] Will:  
-Over over the hills south of Crescent City, a
+Over the hills south of Crescent City, a
 
 [00:10:23] Norm:  
 Prius.
@@ -494,7 +494,7 @@ no.
 Norm, what'd you do?
 
 [00:12:15] Norm:  
-Stayed in, stayed, stayed in San Francisco basically the entire week. We did one day trip to Tahoe, just
+Stayed in, stayed in San Francisco basically the entire week. We did one day trip to Tahoe, just
 
 [00:12:22] Adam:  
 A day trip to Tahoe.
@@ -938,7 +938,7 @@ miscast, I think, a little bit in the leads, but I thought story wise was fantas
 I still haven't finished it. I got about 45 minutes in and I couldn't take the dialogue.
 
 [00:23:07] Norm:  
-I'll tell you this: getting I got new TV over over this past month,
+I'll tell you this: getting I got new TV over this past month,
 
 [00:23:07] Adam:  
 4K,

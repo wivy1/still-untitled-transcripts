@@ -311,7 +311,7 @@ But it doesn't. It doesn't happen.
 No, I know. But I never. Nonetheless, it is like it is my. I have a test that I don't. I'm not wearing pants. Moment.
 
 [00:10:20] Will:  
-Well, but and sometimes sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
+Well, but and sometimes having the giving the room that moment like gives the person you're talking to, you know, it's uncomfortable for people on both sides, right? So you have that that gives them an opportunity to kind of jump in if they've had something they wanted to hit that you haven't given them an opportunity to get to, and sometimes that's the best stuff, right? Like
 
 [00:10:38] Adam:  
 this is true. This is totally true. And it's different if they're on the phone and I'm sitting there and I'm like doodling, which is kind of one of the ways I listen. I'll sit there and doodle and I'll like mark off which questions I've asked to kind of give myself a sense of the landscape. And I can see questions coming because I can look down. But if I'm in person with someone, I don't want to take that pause and go. That's great. Hey, so what about that thing that time? So I'm very sensitive to the actual conversational dynamic of two people in a room together. And I like you know it's
@@ -896,7 +896,7 @@ yes, Will made that ad.
 Yeah, you could tell from the animation, right? It's very Foo esque.
 
 [00:22:27] Adam:  
-How How was it working on an actual commercial production?
+How was it working on an actual commercial production?
 
 [00:22:29] Will:  
 So I'd never worked on an actual commercial before, and that was one of the hardest days I've ever like. When we work on tested, it's a small crew, and it's like three or four people, and. Shit goes wrong, and it's just kind of the way things go when you work with a small crew. And everybody's pretty chill about it, and you like roll on. On this commercial shoot, there are like 25 people there, and
@@ -947,7 +947,7 @@ Football season started last week. Right, it was on, and people can like call or
 Yeah.
 
 [00:24:19] Will:  
-Starting with Space Ghost. Way back when I was probably in college, still, like what they do with animation is kind of it's kind of like what Mike Judge did with Beavis and Butt Head and the Liquid Television people were doing on MTV and the in the '90s. Like it's really fascinating. It was amazing to go in there and watch those those folks work and get to be the tiniest little. I mean, I guess we do animate all do all the animation, so we're not the tiniest little.
+Starting with Space Ghost. Way back when I was probably in college, still, like what they do with animation is kind of it's kind of like what Mike Judge did with Beavis and Butt Head and the Liquid Television people were doing on MTV and the in the '90s. Like it's really fascinating. It was amazing to go in there and watch those folks work and get to be the tiniest little. I mean, I guess we do animate all do all the animation, so we're not the tiniest little.
 
 [00:25:09] Adam:  
 You're getting a really awesome ringside seat to play with these guys.
@@ -1058,7 +1058,7 @@ I bought a refurbed Dyson fan.
 Oh my god!
 
 [00:26:57] Adam:  
-On Amazon a few few years ago.
+On Amazon a few years ago.
 
 [00:27:02] Will:  
 The invisible blower.

@@ -485,7 +485,7 @@ The production, I mean, like it's -
 They have rights.
 
 [00:10:35] Norm:  
-Yeah, with distribution and who produce that DVD for that market? I mean, they do their own art, art for the DVD.
+Yeah, with distribution and who produce that DVD for that market? I mean, they do their own art for the DVD.
 
 [00:10:40] Adam:  
 I'll tell you. I'll tell you another DVD extra materials weirdness, and this one's directed right at my employer, Discovery. Discovery, so MythBusters has shot - we shoot and edit a 48-minute cut for international television, but in the US it's 42.5 minutes.
@@ -917,7 +917,7 @@ While Norm's looking that up, I got a shout out to the Simpsons commentaries.
 Oh, really?
 
 [00:19:54] Will:  
-When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But, but especially like season three when they hit the hard stride and like Conan was writing, writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
+When you get into - because it's usually like Al Jean and then whoever the writer was or lead writer was on that episode, and showrunners and whatever. They're awesome. Especially, I mean, I've listened through probably season five or six, and then I kind of ran out of steam because it turns out it's a lot of listening. But, but especially like season three when they hit the hard stride and like Conan was writing great episodes. They brought in people from the old days to do the commentaries. They're almost all worth watching. Especially like go, go pick the ones for your favorite episodes.
 
 [00:20:24] Adam:  
 So it's Ed Zwick.
@@ -1007,7 +1007,7 @@ And then Jack Black and Robert Downey Jr. are just basically there to derail him
 I think I must take a look at that.
 
 [00:23:24] Will:  
-I guess that'll do it. Anything else we want to hit? Other, other extended versions that were better? I love the extended Lord of the Rings movies. I know that they're plodding.
+I guess that'll do it. Anything else we want to hit? Other extended versions that were better? I love the extended Lord of the Rings movies. I know that they're plodding.
 
 [00:23:33] Adam:  
 I watched all of them, and I watched all of the Lord of the Rings commentary and extra materials.
@@ -1019,7 +1019,7 @@ Who's on the comment? Is it -
 I can't remember. There's so many.
 
 [00:23:42] Will:  
-Oh, really? The one I listened to, the one with I kind of can't even remember his name. Who, who directed Lord of the Rings?
+Oh, really? The one I listened to, the one with I kind of can't even remember his name. Who directed Lord of the Rings?
 
 [00:23:48] Norm:  
 Peter Jackson.

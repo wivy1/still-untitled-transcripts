@@ -164,7 +164,7 @@ it was built at Weta.
 Yep,
 
 [00:04:58] Adam:  
-it was good and sturdy. looked looked really real.
+it was good and sturdy. looked really real.
 
 [00:05:00] Norm:  
 Yeah, the trigger did not work, but when you're in there, we were encouraged to see if we could stand up and point at you know at the Pilot chasing us.
@@ -203,7 +203,7 @@ and then we see him go up in the clouds, and then just come drop down on you, wh
 So it also really brings home. And I just finished Hugh Seg, Hugh Sebag Montefiore's book on the Somme battle of World War One, called Into the Breach, which is riveting and like every other book about World War One, horrifying. But it really brings it home how primitive the airplane was. Less than like 12 years old when World War One is happening, and this is a brand new technology. And you're in these things made of wood and paper. It feels like, and when you see how close the German plane can get, you're like, " How did anybody survive this?"
 
 [00:06:52] Joey:  
-What was Peter saying? Like five five hours you get to spend with the plane,
+What was Peter saying? Like five hours you get to spend with the plane,
 
 [00:06:55] Adam:  
 right?
@@ -311,7 +311,7 @@ Yeah, it's well over 100 people here, spread across the departments that we typi
 with large amounts of output required at high degrees of perfection. You know, if they're they're working on some a whole bunch of weapons downstairs, there are stunt weapons, background weapons, foreground weapons, hero weapons, all being finished in different degrees of perfection. Yeah, it's a humming machine,
 
 [00:11:46] Norm:  
-and it's not one giant warehouse. Some some shops are we've seen in LA are just very big empty spaces. Here it's
+and it's not one giant warehouse. Some shops are we've seen in LA are just very big empty spaces. Here it's
 
 [00:11:53] Adam:  
 [unclear: kind of a rabbit warren / kind of. It’s a rabbit warren / kind of, it’s a rabbit warren].
@@ -332,7 +332,7 @@ when I first got there in 1998, the model shop was larger than it ever would be 
 And you guys were just cranking out the prequels, right? Those were
 
 [00:12:11] Adam:  
-yeah. I came in the last few weeks of episode one, and it was actually even less sequestered and specialized than than Weta is. There was a mold room, there was a machine shop, and there was the main model making room. So that was it. Here, Weta has spent so much time specializing in different departments. They have a sword master, they have armorers. They you know each of these places requires its own support.
+yeah. I came in the last few weeks of episode one, and it was actually even less sequestered and specialized than Weta is. There was a mold room, there was a machine shop, and there was the main model making room. So that was it. Here, Weta has spent so much time specializing in different departments. They have a sword master, they have armorers. They you know each of these places requires its own support.
 
 [00:12:38] Norm:  
 And what's clear is that they always look toward the future of how to make this kind of shop sustainable and how they can work with new technologies. Because there's a lot of hand sculpting here, but that works alongside the digital sculpting. It's not like now that we have digital sculptors.
@@ -356,7 +356,7 @@ right?
 And they work hand in glove lots of the time, but they're two separate entities. So we're talking about the physical production plant at Weta, and yeah, Richard Taylor we talked to him a lot this weekend about the philosophy of running a large shop and keeping people employed, and what are the important aspects of that? And it's clear that from the top on down, this is a family.
 
 [00:13:33] Norm:  
-Yeah, totally, totally. And what was it that they've been running this shop for over over 20 years now? It's how many families have come out of this shop?
+Yeah, totally, totally. And what was it that they've been running this shop for over 20 years now? It's how many families have come out of this shop?
 
 [00:13:43] Adam:  
 That was great. Richard said, yeah, he's like he views it not how much profit or many movies they've run through, but how many babies have been born. It's over 80. Wow. How many mortgages people have been able to buy from the work that they're doing? I mean, that's those are the right things to be concentrating on.
@@ -446,7 +446,7 @@ Yeah, Those are kind of nodes, like if you think of it as this pathway of like t
 and it's well, and that's what I mean. That's sort of the subject of what we're doing here this week. This entire place, Weta, Weta Digital, Peter, Richard. This is an engine for storytelling, an engine for making movies, making television shows, making props and pieces and costumes, making exhibits. They take, they make exhibits that they take all over the world. They work with our friend Greg Broadmore on the Dr. Grordbort’s, Dr. Grordbort’s exhibits. And it's just, it's so lovely to be in a place that pays such deep attention to that.
 
 [00:17:37] Norm:  
-Yeah. What else are you hoping to do in the next next while you're here in Australia?
+Yeah. What else are you hoping to do in the next while you're here in Australia?
 
 [00:17:42] Adam:  
 I have a, there's a few places that. There's a few people who I don't often get to see that I'm going to see when I'm in Australia. There's a few people who I follow on YouTube actually that I'm going to get to meet for the first time while I'm traveling through Australia, and I'm really looking forward to that. I'm not going to give anything away right now, but hopefully I'll post some pictures later. I'm super psyched. It's great to come down to this part of the world. I love Australia and Australians and New Zealand and New Zealanders, and I still haven't even been to the South Island, which Given the way everyone says, “You’ve been to the South Island”it sounds like it's totally different.
@@ -536,7 +536,7 @@ There's some Easter eggs, beautiful nods to New Zealand in Easter eggs throughou
 That's great.
 
 [00:20:50] Norm:  
-And I was curious how in the states why how how that resonated and it totally resonated like the humor in Thor.
+And I was curious how in the states why how that resonated and it totally resonated like the humor in Thor.
 
 [00:20:57] Adam:  
 Yeah.
@@ -626,13 +626,13 @@ labyrinth
 From Labyrinth, yes. I was like, what name is this from a labyrinth?
 
 [00:23:38] Norm:  
-If you watch that video, he's a sculptor here who who built out a model for a tabletop game of a labyrinth based on the movie, and he has now finished it a year and a half later. So we're going to be seeing that and very soon.
+If you watch that video, he's a sculptor here who built out a model for a tabletop game of a labyrinth based on the movie, and he has now finished it a year and a half later. So we're going to be seeing that and very soon.
 
 [00:23:52] Adam:  
 And look, obviously, we're covering some of the amazing artisanship and craftsmanship that that that Weta brings to everything that they do. We are doing it in a different way than we did it last time, and the way that we're doing it differently is really exciting for all of us to participate in.
 
 [00:24:10] Joey:  
-We were given a good opportunity of being familiar here, have been friendly with the people here, and having some some great ideas.
+We were given a good opportunity of being familiar here, have been friendly with the people here, and having some great ideas.
 
 [00:24:15] Adam:  
 We couldn't have done this last time on our first tour.
@@ -692,7 +692,7 @@ And as someone who appreciates props, like there are props along the walls from 
 This place is overwhelming in terms of props.
 
 [00:26:24] Norm:  
-Yeah, Peter Lyon has some some hero props. That we saw last time, and it was great to see them again.
+Yeah, Peter Lyon has some hero props. That we saw last time, and it was great to see them again.
 
 [00:26:30] Adam:  
 A Boromir sword!

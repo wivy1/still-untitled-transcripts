@@ -209,7 +209,7 @@ You like having a couch in your office.
 Mine's made by a Scandinavian company. IKEA. Oh, interesting.
 
 [00:07:18] Will:  
-Very good. Well, I mean, the new couch will be coming into our life soon. So maybe when the new couch enters enters our world, we'll I'll reevaluate.
+Very good. Well, I mean, the new couch will be coming into our life soon. So maybe when the new couch enters our world, we'll I'll reevaluate.
 
 [00:07:27] Adam:  
 But couches are good.
@@ -590,7 +590,7 @@ well,
 did you?
 
 [00:15:04] Norm:  
-There were two people who may may have done a race
+There were two people who may have done a race
 
 [00:15:04] Adam:  
 Oh.
@@ -629,7 +629,7 @@ I mean, I have to imagine,
 Joey and Gunther, yeah.
 
 [00:15:29] Will:  
-like having some some sort of wheeled transport, whether it's a bicycle or a scooter or an electric thing or whatever, has to be incredibly useful when you're like out in the salt flats doing, yeah,
+like having some sort of wheeled transport, whether it's a bicycle or a scooter or an electric thing or whatever, has to be incredibly useful when you're like out in the salt flats doing, yeah,
 
 [00:15:40] Adam:  
 and it's also look being out doing production is both exciting and boring, right? There's a lot of downtime while you're waiting on cameras to be set up or cars to cool down and things like that, and having something like that to kind of move around. I got I I gave myself some new skills of turning in very very tight radii, like less than a few inches.
@@ -890,7 +890,7 @@ on the computer screen, like in high con,
 sure,
 
 [00:22:34] Adam:  
-high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear rear projection screen. That wireframe is a model of the antenna built in wire. Oh my
+high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire. Oh my
 
 [00:23:03] Will:  
 god, you've got to be kidding me! It’s an actual wire?
@@ -959,7 +959,7 @@ you're like, oh right, the computer knows what they're saying and they're comple
 I also really love. I also really love the sound of Bowman's breathing and while Hal is singing,
 
 [00:25:15] Will:  
-where’s like when you put your helmet on me and you’re like, just let me. I want to show you something. And you put put your 2001 helmet on me. He’s like. They recorded the sound from inside the helmet. This is the best thing.
+where’s like when you put your helmet on me and you’re like, just let me. I want to show you something. And you put your 2001 helmet on me. He’s like. They recorded the sound from inside the helmet. This is the best thing.
 
 [00:25:25] Adam:  
 So this is one of the artifacts of prop replication that is the most esoteric and the most rewarding. Is when I got when Mike Scott sent me his make construction of the 2001 helmet, and I put it on. The sound of my breathing reminded me of something, and it took me a minute to realize. Oh my god! The whole section of the film where all you hear is Bowman's breathing for

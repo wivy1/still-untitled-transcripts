@@ -911,7 +911,7 @@ Look, the core is always right in the front of my head.
 Lost in Space, back in space.
 
 [00:21:39] Will:  
-it has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took took care to learn about the super cooling of water, and then they just just missed it by that much, right?
+it has unobtainium. So the robot is great. The science is really dumb. I haven't watched enough of it to know if it's intentionally dumb or just bad. I usually don't care about the science in science fiction, but like they go just far enough that you're like, man, somebody took care to learn about the super cooling of water, and then they just just missed it by that much, right?
 
 [00:22:04] Adam:  
 yeah, that'll get me.
@@ -1133,7 +1133,7 @@ Hmm.
 Right, the sentience of the alleged sentience. So it's a fascinating thing to interact with these beings. They're just so alien.
 
 [00:28:11] Will:  
-Well, I mean, years ago I read a document or watched a documentary. read a article in one after the other. can't remember which way it was about octopus problem solving and like how how fiendish how fiendishly difficult it is to keep octopuses in captivity because they are escape artists.
+Well, I mean, years ago I read a document or watched a documentary. read a article in one after the other. can't remember which way it was about octopus problem solving and like how fiendish how fiendishly difficult it is to keep octopuses in captivity because they are escape artists.
 
 [00:28:11] Unknown speaker (Will, Adam second reply possible):  
 [Will] Yeah. [Adam] Yeah.

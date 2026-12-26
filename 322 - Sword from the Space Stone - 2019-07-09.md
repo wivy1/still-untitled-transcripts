@@ -1031,7 +1031,7 @@ Oh yeah! No, someday.
 Jen said that people are posting stuff on that project egress hashtag. So if you want to find it, you can go search on Instagram, on YouTube, presumably wherever people post kind of maker videos and find the different builds as people are posting them this week and probably into next. Would be my guess.
 
 [00:27:40] Adam:  
-And by the way, I just want a shout out to Jen Schachter for the wonderful first first project management of Project Egress, which was no trivial thing.
+And by the way, I just want a shout out to Jen Schachter for the wonderful first project management of Project Egress, which was no trivial thing.
 
 [00:27:48] Will:  
 Oh my gosh!

@@ -551,7 +551,7 @@ Right. Because MSG became a sign of like no MSG became a sign of hey like you wa
 it's in all of your foods. Yeah. It's in your potato chips. It's in when you all your snacks.
 
 [00:23:44] Will:  
-When you dry age beef, you're paying more for meat that has you know naturally created MSG in the outer outer edges.
+When you dry age beef, you're paying more for meat that has you know naturally created MSG in the outer edges.
 
 [00:23:44] Norm:  
 Yeah.

@@ -59,7 +59,7 @@ I'm still not quite back from the jet lag.
 Boy, are your arms tired?
 
 [00:00:31] Norm:  
-When When we left you last, when when Will left you last, you had not even been to New Zealand yet.
+When we left you last, when Will left you last, you had not even been to New Zealand yet.
 
 [00:00:36] Will:  
 You guys were still American,
@@ -233,7 +233,7 @@ Oh, wow.
 and see some of the aerobatics that a Fokker can do, which is intense.
 
 [00:06:16] Will:  
-How how fast do these planes go?
+How fast do these planes go?
 
 [00:06:16] Adam:  
 Not very. No.
@@ -434,7 +434,7 @@ Larger than life.
 Larger than life. It is a completely other, nearly cinematic kind of experience. It's incredible,
 
 [00:12:04] Norm:  
-fascinating. And we got to meet some some great artists. I don't think we mentioned, but we met a new artist friend of ours, Gino Gino Acevedo, who works at Weta Digital. And worked on many projects here in the states in L.A.
+fascinating. And we got to meet some great artists. I don't think we mentioned, but we met a new artist friend of ours, Gino Gino Acevedo, who works at Weta Digital. And worked on many projects here in the states in L.A.
 
 [00:12:15] Adam:  
 Gino has an enviable. Man cave,
@@ -767,7 +767,7 @@ Well, one of the things so there was a Q and A along with the along with the ses
 Yeah.
 
 [00:25:06] Will:  
-And then we one of the most interesting questions we had out of that session because I know people here like puppeteers was how how you do two puppets that are puppeted by the same person in the same scene.
+And then we one of the most interesting questions we had out of that session because I know people here like puppeteers was how you do two puppets that are puppeted by the same person in the same scene.
 
 [00:25:06] Unknown speaker:  
 Wow.

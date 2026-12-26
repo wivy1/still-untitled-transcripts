@@ -557,7 +557,7 @@ Yeah,
 but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
 
 [00:28:07] Adam:  
-So how how many weeks a year are you guys in production, pre-production, and production?
+So how many weeks a year are you guys in production, pre-production, and production?
 
 [00:28:12] Sam Farrell:  
 It's hard to tell because it sort of blends from one into the other, right?
@@ -584,7 +584,7 @@ And that's a lot of fun to watch. And we play that game.
 Yeah.
 
 [00:28:40] Sam Farrell:  
-And as Marsha will tell tell people when she's giving presentations, we all try and guess when we're in the screenings. Has it gone up or down? And we are not much better than 50%.
+And as Marsha will tell people when she's giving presentations, we all try and guess when we're in the screenings. Has it gone up or down? And we are not much better than 50%.
 
 [00:28:54] Adam:  
 Wow!
@@ -641,7 +641,7 @@ yeah, yeah, cloth cape, the vinyl cape. I mean, you know, the difference, and we
 The shiny threads, the cloth or whatever.
 
 [00:31:24] Sam Farrell:  
-Yes, exactly, and so an expert can do that, and somebody on eBay usually can't. And where we are able to help people out is the eye, the human eye, this eye that is bred through hours and hours, countless hours. Sort of Malcolm Gladwell's you know 10,000 hours doesn't do it justice. Of seeing this stuff day in day out, and you know what's right until until somebody picks up a piece of supposedly Tiffany favrile glass and says no, it's wrong because it doesn't feel heavy enough.
+Yes, exactly, and so an expert can do that, and somebody on eBay usually can't. And where we are able to help people out is the eye, the human eye, this eye that is bred through hours and hours, countless hours. Sort of Malcolm Gladwell's you know 10,000 hours doesn't do it justice. Of seeing this stuff day in day out, and you know what's right until somebody picks up a piece of supposedly Tiffany favrile glass and says no, it's wrong because it doesn't feel heavy enough.
 
 [00:31:57] Norm:  
 Do experts reach out to you and try to be part of the show? And if what do you look for when adding to that group?
@@ -848,7 +848,7 @@ But so what he talked about was you build something. His particular expertise wa
 Sold them on the experience,
 
 [00:42:20] Sam Farrell:  
-which is why one one of the criteria that we value perhaps most value in our appraisers is integrity. And it’s. It's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
+which is why one of the criteria that we value perhaps most value in our appraisers is integrity. And it’s. It's a great business, and there's some fabulous stuff, and you learn a lot about culture and so on and so forth. But there's also not maybe an un a disproportionate number of people are out there who might want to make more money than they were properly allowed out of whatever it is they're selling
 
 [00:42:48] Adam:  
 within the ethos of the system itself.

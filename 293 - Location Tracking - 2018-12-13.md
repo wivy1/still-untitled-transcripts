@@ -464,7 +464,7 @@ Not all of them.
 Many of them.
 
 [00:16:22] Will:  
-Like so, for example, there are companies that are really good about privacy, like LittleBits. Seems seems super dope.
+Like so, for example, there are companies that are really good about privacy, like LittleBits. Seems super dope.
 
 [00:16:28] Adam:  
 Of course, they would be.
@@ -554,7 +554,7 @@ It looks like the most exciting animation I've seen in a long time. Like the stu
 Oh, right.
 
 [00:20:07] Will:  
-And how they wanted to be very realistic and very and it seems like the Spider Verse is doing doing the thing that they didn't want to do to incredible effect where like Miles Morales his limbs seem to be a little bit more fluid than they should be, but it makes him look like he's running at like 120 frames a second and not a soap opera way, but just in an awesome way.
+And how they wanted to be very realistic and very and it seems like the Spider Verse is doing the thing that they didn't want to do to incredible effect where like Miles Morales his limbs seem to be a little bit more fluid than they should be, but it makes him look like he's running at like 120 frames a second and not a soap opera way, but just in an awesome way.
 
 [00:20:54] Adam:  
 Oh. This also happened. I went and saw * Mortal Engines* in Los Angeles.

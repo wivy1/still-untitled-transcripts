@@ -122,7 +122,7 @@ Okay. But the visualization of what it sees in terms of on the stage, because th
 Yeah.
 
 [00:03:10] Norm:  
-Someone posting, it was pretty detailed, and it was more more importantly the decision making it was making in terms of how to navigate the environment. Not just the mapping.
+Someone posting, it was pretty detailed, and it was more importantly the decision making it was making in terms of how to navigate the environment. Not just the mapping.
 
 [00:03:24] Adam:  
 And it's cool the way it breaks it down. So it looks if there's like posts and stuff like this, it first makes a path for its torso, and then it looks at the ground and separates the ground into steppable space, which is green, and unsteppable space, which is red. So if it's like stones, it's looking for the ones in which they the you know it's flat,
@@ -131,7 +131,7 @@ And it's cool the way it breaks it down. So it looks if there's like posts and s
 looking at flat, and whether it's like an uneven surface like gravel or roots or something like that.
 
 [00:03:48] Adam:  
-And then in a plan view, what they showed us was it looks at its its Its torso path and the red and green step spaces, and it estimates a cadence.
+And then in a plan view, what they showed us was it looks at its torso path and the red and green step spaces, and it estimates a cadence.
 
 [00:03:48] Unknown speaker:  
 Huh.
@@ -374,7 +374,7 @@ In like a day, he can 3D print one in a day,
 and he can get small things to orbit. That's bonkers.
 
 [00:10:40] Adam:  
-Yeah. Yeah. No, it's totally amazing. And again, like this was the kind of conversations you were having every every 30 minutes.
+Yeah. Yeah. No, it's totally amazing. And again, like this was the kind of conversations you were having every 30 minutes.
 
 [00:10:48] Norm:  
 That's invigorating.
@@ -407,7 +407,7 @@ And I think you were able to film some pieces for Tested.
 We were.
 
 [00:11:19] Norm:  
-You guys out there will be able to see some some of the event. You also did a talk. I saw in the New York Times. You had some spacesuits down there.
+You guys out there will be able to see some of the event. You also did a talk. I saw in the New York Times. You had some spacesuits down there.
 
 [00:11:29] Adam:  
 I did. I brought down a sextet of costumes along a similar theme: a 2001 spacesuit, alien spacesuit, Mercury spacesuit, Apollo spacesuit, King Arthur's armor, and my fireman's turnout gear with the helmet and oxygen mask.
@@ -491,7 +491,7 @@ Speaking of astrophysicists, we would be remiss if we did not acknowledge the pa
 such a great, such a not just a great mind in the field of astrophysics and his incredible Nobel Prize winning work, but also in the way he was with the world. You know the way he impacted the world, the way he purposefully impacted the world.
 
 [00:14:57] Will:  
-There were two books that I read when I was in middle school that made a massive impact and shaped shaped the person I became. One of them was Hitchhiker's Guide to the Galaxy, which we've talked about here in the past. The other was A Brief History of Time, and the fact that Stephen Hawking, who was the great mind of our time. Took time to write a book for normals to understand to explain the basics of his work,
+There were two books that I read when I was in middle school that made a massive impact and shaped the person I became. One of them was Hitchhiker's Guide to the Galaxy, which we've talked about here in the past. The other was A Brief History of Time, and the fact that Stephen Hawking, who was the great mind of our time. Took time to write a book for normals to understand to explain the basics of his work,
 
 [00:14:57] Adam:  
 yeah.
@@ -509,7 +509,7 @@ And I mean, yeah, we've we've lost one of the great ones.
 And if you want, yeah, seriously, if you haven't read A Brief History of Time, it's totally ready for you.
 
 [00:15:33] Will:  
-Both both of those both that book and the follow up, which I can't I can never
+Both of those both that book and the follow up, which I can't I can never
 
 [00:15:36] Norm:  
 universe in a nutshell.
@@ -1001,7 +1001,7 @@ Fly out 6 a.m. Fly back at 8 p.m.
 Oh, that's a fun day.
 
 [00:29:10] Norm:  
-I like those days. First big convention for me this year, so hopefully I'll see some some people at WonderCon.
+I like those days. First big convention for me this year, so hopefully I'll see some people at WonderCon.
 
 [00:29:14] Adam:  
 Oh yeah, I have to talk to you after this about looking for some things for me there.

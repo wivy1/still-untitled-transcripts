@@ -368,7 +368,7 @@ Frank Oz, new to Twitter, is slaying at Twitter.
 I love like new celebs, like famous people new to Twitter is almost always entertaining or terrible, one or the other.
 
 [00:09:33] Norm:  
-What do you think? Do you think they find that they're surprising engagements, like that they don't they aren't as connected because a lot of times people like Frank Oz or even someone like Phil Tippett, they don't necessarily work. They're in their studios or doing their work. They're in L. A. Or whatever. But when they go to a convention and get one one on one time with fans, you know it changes their perception of how their own work is perceived.
+What do you think? Do you think they find that they're surprising engagements, like that they don't they aren't as connected because a lot of times people like Frank Oz or even someone like Phil Tippett, they don't necessarily work. They're in their studios or doing their work. They're in L. A. Or whatever. But when they go to a convention and get one on one time with fans, you know it changes their perception of how their own work is perceived.
 
 [00:09:55] Adam:  
 Sure, absolutely, and people like you know people like us who have been on Twitter for a long time, we play within the ethos of Twitter.
@@ -395,7 +395,7 @@ But so what they do so what I mean by not getting it is that like what Frank's b
 Thank God for 280 characters.
 
 [00:10:46] Will:  
-So, what? A couple nights ago, he started tweeting. It's the second or third time I've seen him do this since he came on Twitter. Which I assume was for the Dark Crystal re release. Maybe I don't know why he's suddenly on Twitter. Like I don't know why you in 2018 look up and are like, man, I should really get get a Twitter account finally. It's time.
+So, what? A couple nights ago, he started tweeting. It's the second or third time I've seen him do this since he came on Twitter. Which I assume was for the Dark Crystal re release. Maybe I don't know why he's suddenly on Twitter. Like I don't know why you in 2018 look up and are like, man, I should really get a Twitter account finally. It's time.
 
 [00:11:02] Adam:  
 I haven't asked him, but I will. Maybe I will.
@@ -461,7 +461,7 @@ It's like a three Michelin star.
 [unclear: Nor do you / Nor where you / we] want to go
 
 [00:12:46] Adam:  
-sitting sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within the within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
+sitting in a theater and watching this show unfold. Plus, having watched the show, I saw it within the within its first week of opening at the Geffen, and then I saw it a few months later at the Geffen, and then I saw it off Broadway. And a show like this, Derek and Frank Oz directed it.
 
 [00:13:03] Will:  
 Oh, okay.
@@ -551,7 +551,7 @@ some young intern who really didn't know better. I am really giving them the ben
 actually. But Yeah,
 
 [00:15:11] Adam:  
-at Sundance, and they basically copied this whole framework of the entry into into Derek's show in for this opening at Sundance, and it was shitty. And they were it was a dumb move on that part, and it was sad.
+at Sundance, and they basically copied this whole framework of the entry into Derek's show in for this opening at Sundance, and it was shitty. And they were it was a dumb move on that part, and it was sad.
 
 [00:15:29] Norm:  
 But when you say six magic tricks in 70 minutes, it means that the seven the construction of the 70 minutes is is the like the performance. It's not just the six tricks.

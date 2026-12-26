@@ -323,7 +323,7 @@ Yeah.
 There's no way to pivot to talk about another topic, but Will, before podcast started, you told me you did something fun this past weekend. I want to hear about. You went to a concert.
 
 [00:18:01] Will:  
-Oh yeah, so some mutual friends of ours, Palette Swap Ninja, which is Dan Amrich and Judd. I don't remember what what Jude's last name is, but they do a Weird Al style parody band that does a lot of Different parodies of video game stuff, mostly is where they started. But see, last year for the 40th anniversary of Star Wars and the 50th anniversary of Sgt. Pepper, they released an album that kind of went big on the internet called " Princess Leia's Stolen Death Star Plans."
+Oh yeah, so some mutual friends of ours, Palette Swap Ninja, which is Dan Amrich and Judd. I don't remember what Jude's last name is, but they do a Weird Al style parody band that does a lot of Different parodies of video game stuff, mostly is where they started. But see, last year for the 40th anniversary of Star Wars and the 50th anniversary of Sgt. Pepper, they released an album that kind of went big on the internet called " Princess Leia's Stolen Death Star Plans."
 
 [00:18:32] Norm:  
 It was a song by song riff on the Beatles remake of the Beatles album with original lyrics by them telling the story of Star Wars.
@@ -350,7 +350,7 @@ Oh my god, that's amazing!
 And it pops right up, and it is like it's very good. It's a very good piece of work.
 
 [00:20:14] Norm:  
-What what part of your brain did satisfy the most? Was it the Sergeant Pepper's? Beatles fan because that's where the music is, or is it the Star Wars fan of like? I mean, obviously, if you're a fan of both, right? The the but it's not John Williams' score, so like you don't get that emotional connection. So
+What part of your brain did satisfy the most? Was it the Sergeant Pepper's? Beatles fan because that's where the music is, or is it the Star Wars fan of like? I mean, obviously, if you're a fan of both, right? The the but it's not John Williams' score, so like you don't get that emotional connection. So
 
 [00:20:30] Will:  
 the orchestra warmed everybody up. The opening act was a 90-piece orchestra playing a bunch of John Williams' scores. So we got a little bit of that in there, like we got the Imperial March in a hall, which I don't think I'd ever actually heard live before, which is a kind of different experience. I you know look, the lyrics are clever. It's I always enjoy watching an orchestra. Like it's always fun to watch an orchestra, just because there's so many times when there's people that are kind of idle waiting for their part, and it's fun. If nothing else, it's fun to watch them do their thing. It's fun to watch people play the violin and string instruments.

@@ -743,7 +743,7 @@ He oh oh yeah.
 I've watched them eight times already.
 
 [00:13:09] Norm:  
-You fly over to New York to watch them and you get get dropped earlier. I don't know.
+You fly over to New York to watch them and you get dropped earlier. I don't know.
 
 [00:13:09] Will:  
 But let me ask you.
@@ -1292,7 +1292,7 @@ rack focus and stuff like that.
 Yeah, I can't find it.
 
 [00:25:29] Norm:  
-Regardless, it's only been three episodes so far as of when we're recording this, and with eight episodes, five five more episodes. I mean, it doesn't feel rushed, but it's also not moving at like a 24 episode glaciers pace.
+Regardless, it's only been three episodes so far as of when we're recording this, and with eight episodes, five more episodes. I mean, it doesn't feel rushed, but it's also not moving at like a 24 episode glaciers pace.
 
 [00:25:29] Adam:  
 Right, right, right.

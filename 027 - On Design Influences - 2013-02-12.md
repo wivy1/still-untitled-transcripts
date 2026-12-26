@@ -473,7 +473,7 @@ Gruyère, absolutely. And then I put avocado in. Now I used to slice my avocado 
 I like the sound of this.
 
 [00:11:31] Adam:  
-And then I put some more avocados on top of it. And I served it for a friend of mine who's a sommelier one, one morning, and he goes, "I gotta tell you, it's two things I don't like. One is eggs, and one is hot avocados. But you freaking nailed it."
+And then I put some more avocados on top of it. And I served it for a friend of mine who's a sommelier one morning, and he goes, "I gotta tell you, it's two things I don't like. One is eggs, and one is hot avocados. But you freaking nailed it."
 
 [00:11:46] Will:  
 Norm, breakfast?
@@ -683,7 +683,7 @@ And so the people that I was paying attention to when I was getting into graphic
 Don't encourage him to design fonts. That is a path towards ruin and destruction.
 
 [00:18:31] Adam:  
-The thing is, is that when he lays out a lot of the signs for our experiments in tape, his sense of line weight is impeccable. And I was telling him that like when I was first learning about doing design, someone sat, sat me down and showed me how to draw out some fonts and line weights of like serif and sans serif and just play around with it. And there's a great education in understanding how brilliant people like Herb Lubalin were with their logotypes.
+The thing is, is that when he lays out a lot of the signs for our experiments in tape, his sense of line weight is impeccable. And I was telling him that like when I was first learning about doing design, someone sat me down and showed me how to draw out some fonts and line weights of like serif and sans serif and just play around with it. And there's a great education in understanding how brilliant people like Herb Lubalin were with their logotypes.
 
 [00:18:57] Unknown speaker:  
 Oh yeah.
@@ -698,7 +698,7 @@ Well, when you look at a logo and you see that they did the thing, and the only 
 Right, right.
 
 [00:19:12] Will:  
-It looks like, oh, anybody could do that, but it turns out that getting that and getting the circle right and all that, it's really hard to do and make it cohesive and look good and smart and clean. And actually the trick is how, how well stuff ages with a lot of that.
+It looks like, oh, anybody could do that, but it turns out that getting that and getting the circle right and all that, it's really hard to do and make it cohesive and look good and smart and clean. And actually the trick is how well stuff ages with a lot of that.
 
 [00:19:26] Adam:  
 Yeah.
@@ -836,7 +836,7 @@ But I love Duchamp because he was not only commenting on art, he was not only co
 He was a troll.
 
 [00:24:55] Adam:  
-He was a troll, and so when you talk about Andy Warhol or someone like Jeff Koons or someone like Damien Hirst commenting on the state of art at the same time as contributing to it, Duchamp is the proto; he's the prototype for that, and I just, I revere him. Calder, Calder is also a huge early influence for me. So for me, when I think about design, it falls under all of these guys' rubric, from the graphic guys of Herb Lubalin and the New York School all the way to, you know, mid-20th century and early 20th-century art.
+He was a troll, and so when you talk about Andy Warhol or someone like Jeff Koons or someone like Damien Hirst commenting on the state of art at the same time as contributing to it, Duchamp is the proto; he's the prototype for that, and I just, I revere him. Calder is also a huge early influence for me. So for me, when I think about design, it falls under all of these guys' rubric, from the graphic guys of Herb Lubalin and the New York School all the way to, you know, mid-20th century and early 20th-century art.
 
 [00:25:29] Will:  
 Fantastic!

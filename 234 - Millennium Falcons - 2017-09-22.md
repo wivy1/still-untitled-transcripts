@@ -137,7 +137,7 @@ right. Yeah.
 And there is there are fewer there are few phrases that I could sink my teeth into deeper than that one because I it's my whole life is based upon that on that principle and that understanding.
 
 [00:04:00] Norm:  
-Yeah, and you know they so eloquently said that it's what what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
+Yeah, and you know they so eloquently said that it's what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.
 
 [00:04:12] Adam:  
 And it also subverts this dominant idea that a creator comes up with an idea, and that's the hard part, and then they implement it, and that's somehow just the fait accompli. And it's famously exemplified by the idea that we have in the Western culture of Michelangelo going, well, I just took away all the parts of marble that didn't look like David, and then I created. And it's like, no, no, no, no, no, no. We actually have a sculpture of Michelangelo's mid-process, and we can see him changing the move the position of the head and the position of one of the arms. It is a organic process, and the reason we as creators and makers go Towards it is because we never end up where we think we're going to end up.
@@ -155,7 +155,7 @@ Right, and like we're in the business of documenting process. That's what we do 
 Yeah,
 
 [00:05:55] Norm:  
-I mean, when you have conversations with the pieces that you're researching, when when you know for Renaissance paintings, when they X-ray into behind the paintings, that is the most interesting part. Yeah, there's the painting on top. There's the surface layer. There's the finished work, but what goes into it is so much more interesting.
+I mean, when you have conversations with the pieces that you're researching, when you know for Renaissance paintings, when they X-ray into behind the paintings, that is the most interesting part. Yeah, there's the painting on top. There's the surface layer. There's the finished work, but what goes into it is so much more interesting.
 
 [00:06:29] Adam:  
 Absolutely, and we'd be well served. It falls into the same category to me of thinking of science as an uncreative endeavor, and as we know, scientists, every scientist I know loves their job because of how deeply creative it is.
@@ -215,7 +215,7 @@ yeah, and even the original trilogy, they were all directed by three different p
 Yes,
 
 [00:09:15] Norm:  
-right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
+right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
 
 [00:09:38] Adam:  
 So don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million year contract with Paramount
@@ -233,7 +233,7 @@ Yeah,
 I am just as interested as you in the actual facts, but I don't expect I'll ever know them.
 
 [00:10:17] Norm:  
-We had some other Star Wars related activities in the office around around our shop this past week. One, we'll talk about the Lego Millennium Falcon
+We had some other Star Wars related activities in the office around our shop this past week. One, we'll talk about the Lego Millennium Falcon
 
 [00:10:17] Adam:  
 Yeah.
@@ -500,7 +500,7 @@ And this is always a really important question to answer when you're into replic
 Right. I imagine
 
 [00:21:40] Adam:  
-part like I look at the paint job that exists on, and I'm like, wow, I feel like I could knock that out in like a couple couple of long days.
+part like I look at the paint job that exists on, and I'm like, wow, I feel like I could knock that out in like a couple of long days.
 
 [00:21:47] Norm:  
 Yeah.

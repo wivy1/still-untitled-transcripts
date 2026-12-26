@@ -44,7 +44,7 @@ Like all of our endeavors did.
 yeah, yeah, totally. And it grew out of me making masks and monsters and things like that, and morphed into this amazing journey of restoring original movie props and wardrobe and making awesome custom mannequins and. displays and things like that.
 
 [00:02:08] Adam:  
-This is how I first became acquainted with you: is that I had visited Bob Burns' place and seen the American Werewolf in London head of the werewolf and its its decaying state as foam latex
+This is how I first became acquainted with you: is that I had visited Bob Burns' place and seen the American Werewolf in London head of the werewolf and its decaying state as foam latex
 
 [00:02:23] Tom Spina:  
 often does.
@@ -293,7 +293,7 @@ and the temperature, humidity, elevation, everything matters.
 So you have to reproduce that, or somehow?
 
 [00:09:57] Tom Spina:  
-No, so I mean, what we're doing is we're using archival materials to fill in the gaps that are missing or to cauterize those wounds and to try and you know build up those those spaces that have gone away.
+No, so I mean, what we're doing is we're using archival materials to fill in the gaps that are missing or to cauterize those wounds and to try and you know build up those spaces that have gone away.
 
 [00:10:09] Adam:  
 So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
@@ -704,7 +704,7 @@ I do feel like
 to me the other day,
 
 [00:22:14] Norm:  
-without without going into, I feel like they do her a little bit of a disservice by the end of the series, though.
+without going into, I feel like they do her a little bit of a disservice by the end of the series, though.
 
 [00:22:14] Tom Spina:  
 Um,

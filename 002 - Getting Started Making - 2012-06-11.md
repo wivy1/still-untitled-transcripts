@@ -440,7 +440,7 @@ Yeah, especially if you're just doing rough, like if you're doing rough solders,
 I've been to - I've - my friends at Apple don't use soldering irons that look any more advanced than, you know, the ones that I've got in my drawers over here.
 
 [00:20:52] Will:  
-That's one of my favorite things. Like being in the tech industry, we go and see the kind of back, back room labs all the time, and it's always, it literally looks, it's rooms that look like my garage.
+That's one of my favorite things. Like being in the tech industry, we go and see the kind of back room labs all the time, and it's always, it literally looks, it's rooms that look like my garage.
 
 [00:21:01] Adam:  
 Yeah.

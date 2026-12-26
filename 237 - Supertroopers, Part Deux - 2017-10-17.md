@@ -527,7 +527,7 @@ I am right. This will air tomorrow.
 Yes. Yes.
 
 [00:20:28] Adam:  
-So when you're listening to this, it is Tuesday. On this very day, I am getting on a plane and flying to London, where this coming Friday, I will be the MC at Michael Giacchino's 50th birthday party concert at the Royal Albert Hall, featuring a full symphony playing excerpts from Michael's entire canon, from video games through Lost, through Paramount, through Marvel, through every basically every franchise you can think of: Star Trek, Star Wars, Marvel, DC. Michael Giacchino has written the score within that franchise, and I will be helping helping celebrate this as the MC at his birthday party.
+So when you're listening to this, it is Tuesday. On this very day, I am getting on a plane and flying to London, where this coming Friday, I will be the MC at Michael Giacchino's 50th birthday party concert at the Royal Albert Hall, featuring a full symphony playing excerpts from Michael's entire canon, from video games through Lost, through Paramount, through Marvel, through every basically every franchise you can think of: Star Trek, Star Wars, Marvel, DC. Michael Giacchino has written the score within that franchise, and I will be helping celebrate this as the MC at his birthday party.
 
 [00:21:08] Norm:  
 Is he conducting?

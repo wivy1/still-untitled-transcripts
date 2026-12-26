@@ -659,7 +659,7 @@ No green bean casserole. Oh.
 What about the yams with the marshmallow top?
 
 [00:13:34] Will:  
-Never, never. We always had sliced sweet sweet potatoes when I was a kid.
+Never, never. We always had sliced sweet potatoes when I was a kid.
 
 [00:13:37] Adam:  
 I would have thought you would have had that and candle salad to boot.
@@ -1181,7 +1181,7 @@ Okay. And on that.
 After acknowledging all of that.
 
 [00:26:32] Will:  
-Yeah. What are we thankful for? Do we want to run run through everything?
+Yeah. What are we thankful for? Do we want to run through everything?
 
 [00:26:36] Norm:  
 Yeah. There's nothing not to be thankful for.

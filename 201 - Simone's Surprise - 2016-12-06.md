@@ -179,7 +179,7 @@ Well, it's about giving like figuring out what the surprise and delight moment i
 Yeah.
 
 [00:04:41] Will:  
-How does it all wrap back around and come come in on people?
+How does it all wrap back around and come in on people?
 
 [00:04:48] Adam:  
 Well, so on weirdly, I think it was like Business Insider or something like that

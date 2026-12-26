@@ -173,7 +173,7 @@ It's bad.
 So yeah,
 
 [00:03:13] Adam:  
-nights in San Francisco have been bumming bumming us out.
+nights in San Francisco have been bumming us out.
 
 [00:03:16] Will:  
 Are you guys? If it's yellow, letting it mellow.

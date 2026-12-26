@@ -497,7 +497,7 @@ right? And experimenting in film.
 Yeah.
 
 [00:12:00] Norm:  
-all all types of weird film experimentation and performing right like and so yeah, it's a permanent exhibition, museum moving image and we have we just finished our cut of a video piece we shot there, so
+all types of weird film experimentation and performing right like and so yeah, it's a permanent exhibition, museum moving image and we have we just finished our cut of a video piece we shot there, so
 
 [00:12:14] Will:  
 oh, in the exhibition,
@@ -590,7 +590,7 @@ B Y L. [unclear: I’m not even pronouncing / I’m pronouncing] it wrong.
 Really, really, really enjoyable. And if you like, if there's like, there's a bunch of filmmakers in his series that he's made series about, and if you're like a Fincher addict like me, it's just a, just like eating candy. It’s delicious.
 
 [00:13:45] Will:  
-I had no idea that was Fincher. I'm really, but infinitely more because like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than than we all saw in theaters.
+I had no idea that was Fincher. I'm really, but infinitely more because like you look at that run and you look at like even when you go back and watch Alien Three, if you go back and watch the director's cut of Alien Three, it is a dramatically better movie than we all saw in theaters.
 
 [00:13:58] Adam:  
 We all remember, yeah,
@@ -812,7 +812,7 @@ Look, everybody has a story like that. I have a rejection letter from the. Explo
 Science museum.
 
 [00:21:08] Will:  
-Just keep an eye on the website. Keep an eye on the newspaper. We'll post our job job postings again very soon.
+Just keep an eye on the website. Keep an eye on the newspaper. We'll post our job postings again very soon.
 
 [00:21:14] Norm:  
 Yes. Speaking of true crime, I forget if I recommended this on the podcast, but I'm Danica and I are addicted to American Vandal, which is also Netflix series.
@@ -1166,7 +1166,7 @@ Well, ours is [unclear: an / in] orange.
 [unclear: Wow. Wow / Wow].
 
 [00:28:46] Will:  
-Seven seven o'clock on Wednesday night.
+Seven o'clock on Wednesday night.
 
 [00:28:50] Norm:  
 Why do I feel like standards and practices of this show?

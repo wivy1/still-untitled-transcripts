@@ -710,7 +710,7 @@ Depends on the person. Yeah. Okay.
 So, but this year.
 
 [00:18:53] Eric Cheng:  
-Yeah, this year, [unclear: this year] there were there was a organized registration. So 200. They capped it at 200 registration registered drone drone pilots, and I, there was a big waiting list of 80 or 90. So it was very popular. So you'd show up. Actually, this is my sticker from Burning Man. This is little number 237, and you have a matching one on your radio and. And there were strict rules. Basically, you can't fly. You couldn't fly within, what was it like, 20 feet of any person, 100 feet from any structure or art car. And at Burning Man, that's very hard.
+Yeah, this year, [unclear: this year] there were there was a organized registration. So 200. They capped it at 200 registration registered drone pilots, and I, there was a big waiting list of 80 or 90. So it was very popular. So you'd show up. Actually, this is my sticker from Burning Man. This is little number 237, and you have a matching one on your radio and. And there were strict rules. Basically, you can't fly. You couldn't fly within, what was it like, 20 feet of any person, 100 feet from any structure or art car. And at Burning Man, that's very hard.
 
 [00:19:24] Will:  
 How would you land? Yeah.

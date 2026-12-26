@@ -236,7 +236,7 @@ Wow, those films.
 I built that set.
 
 [00:04:57] Norm:  
-The films never caught. They reuse the same idea of what what was unnerving about the first one was the machine looked like a human, right? And you could not tell who was the assassin. But the idea does not. It didn't carry over. Like they just use the same idea over and over again. Yeah, it needs a big crazy chase. Yes but what the metalhead episode of Black Mirror does is it takes that same unnerving feel and takes it to actually what makes sense today. Something we can relate to, which is the anthropomorphizing of robots.
+The films never caught. They reuse the same idea of what was unnerving about the first one was the machine looked like a human, right? And you could not tell who was the assassin. But the idea does not. It didn't carry over. Like they just use the same idea over and over again. Yeah, it needs a big crazy chase. Yes but what the metalhead episode of Black Mirror does is it takes that same unnerving feel and takes it to actually what makes sense today. Something we can relate to, which is the anthropomorphizing of robots.
 
 [00:05:28] Adam:  
 But also that specific weird uncanny valley of watching them. Like you get to see this dog run towards you from a distance, and it's.
@@ -1334,7 +1334,7 @@ and it's in the film. This is a scene in the film.
 It's right before the monster says, and that's the shape of water.
 
 [00:33:40] Norm:  
-But they are embracing in water, and her her her shoes are falling off, and it. I think it's even the poster. You see her first shoe. It's a beautiful, just like visually beautiful scene. Apparently, that is Guillermo intentionally putting there as a reverse Cinderella moment.
+But they are embracing in water, and her shoes are falling off, and it. I think it's even the poster. You see her first shoe. It's a beautiful, just like visually beautiful scene. Apparently, that is Guillermo intentionally putting there as a reverse Cinderella moment.
 
 [00:33:58] Adam:  
 Oh, that's lovely.

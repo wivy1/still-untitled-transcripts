@@ -719,7 +719,7 @@ wait, what is that? That's against the law.
 People have been prosecuted for changing URLs and prosecuted and. Convicted of hacking because of zealous prosecutors.
 
 [00:26:10] Will:  
-We need to buy an island and move to our own country. And on that note, I think we'll wrap it up today. If you guys have research suggestions, other other favorite books,
+We need to buy an island and move to our own country. And on that note, I think we'll wrap it up today. If you guys have research suggestions, other favorite books,
 
 [00:26:19] Norm:  
 Like things to research.

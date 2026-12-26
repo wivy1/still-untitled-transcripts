@@ -641,7 +641,7 @@ We did some ad shoots a few years ago that my the tech that my company builds wa
 Yeah,
 
 [00:19:10] Will:  
-and then once we got there, it just became about getting each shot and getting getting the work done and doing what we could do to make it easier for everyone, figuring out solutions on the fly. But it wasn't I wasn't worried about the fact that it was costing $30,000 an hour or a minute or whatever whatever our spend was.
+and then once we got there, it just became about getting each shot and getting the work done and doing what we could do to make it easier for everyone, figuring out solutions on the fly. But it wasn't I wasn't worried about the fact that it was costing $30,000 an hour or a minute or whatever whatever our spend was.
 
 [00:19:25] Adam:  
 Right. So right, what you're bringing up that I realize is is It's basically about where you can achieve total focus. So Honnold can achieve total focus in the most extreme circumstances that many people can picture.
@@ -953,7 +953,7 @@ Yeah, and Albert and Agatha Christie said the only criticism she had of that ada
 Pretty amazing! It's an amazing mustache.
 
 [00:29:29] Adam:  
-How how how did they compare?
+How did they compare?
 
 [00:29:30] Norm:  
 It was fun to see the adaptation, the remake tighten up things a lot and reconfigure.

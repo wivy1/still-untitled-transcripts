@@ -278,7 +278,7 @@ No, that's like '80s
 or the. I mean, if you grew up in the '70s, you would have it in the '80s potentially.
 
 [00:09:20] Adam:  
-You would have you'd have the Adam West Batman logo logo, Yeah, yeah. and then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
+You would have you'd have the Adam West Batman logo, Yeah, yeah. and then if you had it in the set in the '80s, you do Tim Burton in the '90s. Well, I mean, there must be some people who love all the Joel Schumacher Batman films,
 
 [00:09:33] Norm:  
 right? You could get the nipples tattooed on.
@@ -740,7 +740,7 @@ Yes, Liev Schreiber.
 Liev Schreiber. I'm glad we teamwork that.
 
 [00:25:37] Adam:  
-Liev Schreiber, who who is a real Vincent D'Onofrio analog as a terrific character actor who has also been a leading man in many many projects and is just a phenomenal crafts person as an actor. He's the star of Ray Donovan. He was Sabretooth in the Wolverine film. But if you're independent movie fan, Liev Schreiber's been in great things for 20 years. He's married to Naomi Watts.
+Liev Schreiber, who is a real Vincent D'Onofrio analog as a terrific character actor who has also been a leading man in many many projects and is just a phenomenal crafts person as an actor. He's the star of Ray Donovan. He was Sabretooth in the Wolverine film. But if you're independent movie fan, Liev Schreiber's been in great things for 20 years. He's married to Naomi Watts.
 
 [00:26:04] Norm:  
 Yes.

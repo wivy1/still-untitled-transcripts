@@ -107,7 +107,7 @@ The whole point of the scavenger hunt was to one not only celebrate the culture 
 Oh, nice! So people can build their own. Oh, that’s rad.
 
 [00:04:42] Adam:  
-So each each of the people who found a puzzle piece can make the rest of the puzzle for themselves.
+So each of the people who found a puzzle piece can make the rest of the puzzle for themselves.
 
 [00:04:42] Norm:  
 Yes.
@@ -221,7 +221,7 @@ Well, it's particle physics too, which is you know
 intangible.
 
 [00:09:54] Will:  
-Well, it is. It is. They like a lot of the things that we use every like these. Every lot of stuff in our phones happen because of things that we learned doing particle physics 40 years ago. But the results from those those experiments take a really long time to become apparent and to develop applications of. So the fact that we've Europe in large part has spent billions of dollars building this incredible experiment or series of experiments right is is incredible. So what last time you were there you went and looked at the
+Well, it is. It is. They like a lot of the things that we use every like these. Every lot of stuff in our phones happen because of things that we learned doing particle physics 40 years ago. But the results from those experiments take a really long time to become apparent and to develop applications of. So the fact that we've Europe in large part has spent billions of dollars building this incredible experiment or series of experiments right is is incredible. So what last time you were there you went and looked at the
 
 [00:10:29] Norm:  
 Atlas
@@ -230,7 +230,7 @@ Atlas
 Atlas experiment
 
 [00:10:30] Norm:  
-right yes so our primary contact the physicists who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per per hour that's being sent away to be analyzed. And it's all
+right yes so our primary contact the physicists who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per hour that's being sent away to be analyzed. And it's all
 
 [00:11:03] Will:  
 petabyte is 1,000 terabytes.
@@ -554,7 +554,7 @@ Wow.
 When you travel, like you're in a new town, you have something like the Onewheel. When you look at Google Maps, you look at the pedestrian walking time and divide that by three, like for time estimation, because there is no.
 
 [00:20:49] Adam:  
-Actually, no. It's fairly close to a bicycle in terms of time. With an average speed of 12 miles. Per hour, it's not far off of what a bike journey would be, and I do. I have been getting out in most cities. It's been lovely since we left the Northeast, where it's actually warm down here. In well, it was in Florida for the last week. And speaking of Florida, when I was in Melbourne, Florida, my friend Dave Lavery from NASA came and picked up Thing Two and I, and we got a kind of mind-bending tour. Well, first we went to the Kennedy Space Center, which is I don't know if you've been since since the shuttles there.
+Actually, no. It's fairly close to a bicycle in terms of time. With an average speed of 12 miles. Per hour, it's not far off of what a bike journey would be, and I do. I have been getting out in most cities. It's been lovely since we left the Northeast, where it's actually warm down here. In well, it was in Florida for the last week. And speaking of Florida, when I was in Melbourne, Florida, my friend Dave Lavery from NASA came and picked up Thing Two and I, and we got a kind of mind-bending tour. Well, first we went to the Kennedy Space Center, which is I don't know if you've been since the shuttles there.
 
 [00:21:28] Will:  
 No,
@@ -623,7 +623,7 @@ They have four separate bays for assembling shuttles with like fold-down platfor
 Wow. So like I have to imagine, like in scale from fiction, you're talking about a room like as big as the Jaeger room in Pacific Rim, right? It's an enormous, enormous room.
 
 [00:24:33] Adam:  
-It's very difficult. I took tons of photos, and yet none of them quite communicate what I would refer to. Well, I first experienced this feeling when I went to Hangar Two, one of the large wooden blimp hangars at NASA Ames, and you can see the big steel one up close to the highway, but farther back. Behind it are the two hangars, one and two, made of redwood. They are 1,200 feet long, and it's 230 feet from the middle of the hangar to the trusswork. And if you, we filmed in there on MythBusters several times. And if you are walking down the hangar and looking up, you actually get what I call reverse vertigo. Your body can't quite comprehend the scale of what you are inside, and the VAB is completely the same experience. It is so big; it has structure just because it has. It actually ends up not with weather inside, like you don't get actual clouds, but you do. They said if you open one of these doors, and again, these doors are 500 feet tall. If they open one of the doors, fog can roll through the building, and clouds clouds have entered at the top of the building.
+It's very difficult. I took tons of photos, and yet none of them quite communicate what I would refer to. Well, I first experienced this feeling when I went to Hangar Two, one of the large wooden blimp hangars at NASA Ames, and you can see the big steel one up close to the highway, but farther back. Behind it are the two hangars, one and two, made of redwood. They are 1,200 feet long, and it's 230 feet from the middle of the hangar to the trusswork. And if you, we filmed in there on MythBusters several times. And if you are walking down the hangar and looking up, you actually get what I call reverse vertigo. Your body can't quite comprehend the scale of what you are inside, and the VAB is completely the same experience. It is so big; it has structure just because it has. It actually ends up not with weather inside, like you don't get actual clouds, but you do. They said if you open one of these doors, and again, these doors are 500 feet tall. If they open one of the doors, fog can roll through the building, and clouds have entered at the top of the building.
 
 [00:25:45] Will:  
 I so I got to go there when I was in college, I guess, and when I when the Guy, the person who was giving us the tour was like, " Hey, I want you to tilt your head back as far as it goes and look straight up at the ceiling." And then he stood behind us, so when we started to fall over because we you kind of lost your sense of scale, he like he was there to put a hand on your shoulder so you didn't tip. And like it was, I don't get vertigo, but I kind you kind of have this reverse vertigo. At least I did. It was unbelievable.
@@ -680,13 +680,13 @@ because you see photos that like Chris Hadfield, other astronauts take. You know
 the little sleeping nooks.
 
 [00:28:37] Norm:  
-Right, all of that is actually much much closer than than I had comprehended in my head. It's very very claustrophobic up there.
+Right, all of that is actually much much closer than I had comprehended in my head. It's very very claustrophobic up there.
 
 [00:28:46] Will:  
 Well, so I when we were in the scale model, I didn't feel like it was claustrophobic. Part of that is because they're not all of the modules have like actual or actually connected to the other modules. Some of that sometimes you have go outside into the big room. I felt like that that VR thing felt a lot smaller than what we saw even. It's really neat. It's totally worth checking out. I think it's free on the Oculus Store.
 
 [00:29:08] Norm:  
-I'll share it with you when you get back back to the shop, Adam.
+I'll share it with you when you get back to the shop, Adam.
 
 [00:29:11] Adam:  
 I can't. I just wrote it down. I was. It's on my list. I'm dying to try that. That sounds amazing.
