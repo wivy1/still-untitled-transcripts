@@ -533,7 +533,7 @@ He owns a bunch of that stuff and it's you feel like you're standing next to Edg
 Right.
 
 [00:15:33] Will:  
-He did a show of his collection. Did you go to it or anything?
+He did a show of his collection. Did you go to it or did you see it online?
 
 [00:15:33] Adam:  
 I did. I went to the last day at LACMA.

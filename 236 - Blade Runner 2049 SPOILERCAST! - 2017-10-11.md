@@ -1622,7 +1622,7 @@ the deliberateness and the painterly aspects of it.
 Yeah, and Deakins has no single look because it's masterful in service of a director's vision and a collaboration with both the director and the production designer, who also worked on Skyfall. So a lot of things in Skyfall, like the fight in the Yes, the Macau bits and very evocative of the Vegas was evocative of Macau in Skyfall. The casino scene that you and Joey were there was very much like the skyscraper fight in Skyfall
 
 [00:47:42] Will:  
-as well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, and deteriorated,
+as well. I loved that Vegas looked this. The set design looked a lot like the pleasure area from AI. Like it had those large statues and right, like it's very evocative.
 
 [00:47:54] Adam:  
 right. Like it's a great thing to drag out, and apparently Deakins was super inspired by shots from an Australian dust storm that had happened a few years back. And when you see, I'm still kind of mystified by how they filmed some of that. I can only imagine it was on an absolutely gargantuan soundstage with some digital replacement of some distant objects. But I also know that Gosling said he had to learn while shooting this film to go to the set a couple of hours before he was needed to get used to the sets because he would step onto a set, it would be so overwhelming. It would throw off his ability to get into character.
