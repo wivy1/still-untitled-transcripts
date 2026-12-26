@@ -722,7 +722,7 @@ Going bonkers for it. Yeah,
 Twitter is loving the spit out of the new series. I have not yet dived in.
 
 [00:21:40] Norm:  
-So it's 10 episodes. It is as practical as any as it could be, and I find myself watching every 15 minutes, like pinching myself. How does this show exist? How could right you know? How could
+So it's 10 episodes. It is as practical as it could be, and I find myself watching every 15 minutes, like pinching myself. How does this show exist? How could right you know? How could
 
 [00:21:57] Will:  
 $4 billion a year, Norm?

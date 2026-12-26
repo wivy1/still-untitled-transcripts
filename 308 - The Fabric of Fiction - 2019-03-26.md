@@ -746,13 +746,13 @@ Okay. I'm gonna. I'm telling you, I have good. I just want to assert that I have
 Here’s a hot take.
 
 [00:21:50] Max:  
-I'm just saying. I'm saying I just caught up with it because all the I was hearing a lot of buzz about the Orville.
+I'm just saying. I'm saying I just caught up with it because I was hearing a lot of buzz about the Orville.
 
 [00:21:55] Adam:  
 And what I've been hearing is that.
 
 [00:21:56] Max:  
-And I caught up about it, and it's. I'm telling you, it's. It the Orville is good now.
+And I caught up about it, and it's. I'm telling you, it's... The Orville is good now.
 
 [00:21:59] Adam:  
 And what you mean so what I've been... Like, their heart's in the right place, and they're making something genuine instead of making something that's in the response to something.
@@ -764,13 +764,13 @@ Like I can't wait to see the next episode.
 Does it seem like Galaxy Quest? Does it feel like Galaxy Quest? But like [unclear: to me?]
 
 [00:22:14] Max:  
-it is the. It's the heir to the classic Star Trek that I'm nostalgic for.
+It's the heir to the classic Star Trek that I'm nostalgic for.
 
 [00:22:19] Will:  
 Okay.
 
 [00:22:19] Max:  
-Yeah. They somehow they nailed it. I think they had to figure out. I think they had some balancing of like how much of a Seth MacFarlane comedy and how much of an earnest sci-fi are we doing. And I am telling you, the Orville it's so good,
+Yeah. They somehow nailed it. I think they had to figure out. I think they had some balancing of like how much of a Seth MacFarlane comedy and how much of an earnest sci-fi are we doing. And I am telling you, the Orville it's so good,
 
 [00:22:32] Adam:  
 fascinating.

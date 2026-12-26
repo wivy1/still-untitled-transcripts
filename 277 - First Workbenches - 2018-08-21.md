@@ -494,7 +494,7 @@ Exactly.
 The work has a mind of its own.
 
 [00:22:34] Adam:  
-The and and and and taking that time to like, when people say, " What do you do when you can't think of what to make?" and I'm like, " I make a new sorter."
+And taking that time to like, when people say, " What do you do when you can't think of what to make?" and I'm like, " I make a new sorter."
 
 [00:22:42] Kayte Sabicer:  
 Yeah.
@@ -512,7 +512,7 @@ There is, you know, the hardest part about categorizing stuff in a shop are the 
 Right. Right.
 
 [00:23:01] Adam:  
-Like a friend of mine was telling me, I, I introduced him to the idea of a strip heater for acrylic, and he didn't know about it, so he bought one. Now it's in his shop, and he's like, " I don't know where it goes. I don't have any other acrylic working tools in my shop, so this I have no idea where it should go. Maybe we need some more acrylic tools. Clearly, we need a shelf, but you can't because if it's a one-off and you get clever, you could put it somewhere and not see it for 20 years because you can't remember where you put it.
+Like a friend of mine was telling me, I introduced him to the idea of a strip heater for acrylic, and he didn't know about it, so he bought one. Now it's in his shop, and he's like, " I don't know where it goes. I don't have any other acrylic working tools in my shop, so this I have no idea where it should go. Maybe we need some more acrylic tools. Clearly, we need a shelf, but you can't because if it's a one-off and you get clever, you could put it somewhere and not see it for 20 years because you can't remember where you put it.
 
 [00:23:27] Kayte Sabicer:  
 You are going to forget all about it. And that's the other thing that I like is, and I am sure you've done this a lot, is you find one tool or one new material that gets you excited, and then that inspires you to build your collection of tools, and then all of a sudden you have a storage issue or an organization issue that you didn't need to think about before. You are like, well, I didn't have any acrylic stuff, so now I have to reimagine the whole shop.
