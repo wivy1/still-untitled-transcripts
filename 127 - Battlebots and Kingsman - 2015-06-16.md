@@ -950,7 +950,7 @@ That got the laugh.
 Yeah, see, 
 
 [00:29:13] Norm:  
-what? [unclear: Me out.]
+what? That pulled me out.
 
 [00:29:13] Will:  
 Yeah, well, it got the laugh because it's so unexpected. You get the wait what laugh? Not the ha ha ha laugh.
