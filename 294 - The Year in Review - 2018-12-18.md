@@ -362,7 +362,7 @@ I'm staying at home raising a child.
 Yes, right. You've got a new poop producer in the house.
 
 [00:19:05] Norm:  
-Yeah, yeah, yeah. So trees up. It's going to be low key. I'm happy to take the break and watch the Netflix and take it easy. But because it's been a long year, and because this is, I think our last podcast with you this year, Adam. One of the things I want to do is kind of look back at 2018 and see if there’s anything that’s changed in 2018 because you had a busy year too.
+Yeah, yeah, yeah. So trees up. It's going to be low key. I'm happy to take the break and watch the Netflix and take it easy. But because it's been a long year, and because this is, I think our last podcast with you this year, Adam. One of the things I want to do is kind of look back at 2018 because you had a busy year too.
 
 [00:19:23] Adam:  
 Yes.

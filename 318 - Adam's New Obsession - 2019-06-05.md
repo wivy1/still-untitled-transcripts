@@ -767,7 +767,7 @@ If you buy the right one, I have a lot of history with the Anker ones. I've had 
 Yeah.
 
 [00:18:58] Will:  
-And they are set up to do both of the phone standards: so the Apple standard, the Android standard, the Samsung standard, and then also whatever the USB-C fast charge up to like five amps or something is. So yeah, yeah. So you can charge your like if you have a MacBook that charges up to like five amps and charges with USB-C, you can plug that thing into it too.
+And they are set up to do both of the phone standards: so the Apple standard, the Android standard, the Samsung standard, and then also whatever the USB-C fast charge up to like five amps or something is. So yeah, yeah. So you can charge your like if you have a MacBook that charges with USB-C, you can plug that thing into it too.
 
 [00:19:17] Adam:  
 Awesome. Yeah. Oh, nice. Because I've actually had to use I once went on a business trip with my laptop without its charger. Oh. And I think I was in New Zealand, so getting another one was non-trivial. And I ended up using one of my USB C charger bricks,

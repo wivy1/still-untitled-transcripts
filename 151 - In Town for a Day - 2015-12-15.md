@@ -176,7 +176,7 @@ So hilariously, I had this whole cognitive disconnect. I didn't realize I didn't
 You never go in through the front. Always through the side door.
 
 [00:05:51] Will:  
-It's funny to go someplace that because you guys have done what seven or eight years? Seven or eight shows at that
+It's funny to go someplace that because you guys have done, what, seven or eight shows at that
 
 [00:05:55] Adam:  
 something like that yeah.
