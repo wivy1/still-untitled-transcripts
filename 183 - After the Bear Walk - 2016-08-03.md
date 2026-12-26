@@ -1256,7 +1256,7 @@ I read, it's terrific. It's
 Make that homework.
 
 [00:31:50] Adam:  
-It's got some great reveals. The it spans hundreds of years.
+It's got some great reveals. It spans hundreds of years.
 
 [00:31:56] Norm:  
 Okay, you've said too much already. I believe the - Is the audiobook for that one out as well.

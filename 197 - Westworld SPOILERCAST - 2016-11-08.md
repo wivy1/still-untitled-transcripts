@@ -791,7 +791,7 @@ encapsulated thing,
 yeah.
 
 [00:23:51] Norm:  
-And HBO did come in and stop production a year and a half ago at around episode six, so they did reshoots, but everything after. After episode six. Has their renewed focus in their story.
+And HBO did come in and stop production a year and a half ago at around episode six, so they did reshoots, but everything after episode six has their renewed focus in their story.
 
 [00:24:04] Adam:  
 So this is it. I'm fascinated because I remember when the first press came out, I thought, uh oh sounds like it could be a nightmare.

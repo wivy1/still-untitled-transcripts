@@ -479,13 +479,13 @@ it was. Yeah, we got to go to the screening in San Francisco.
 Yeah, was it better? The second time, or
 
 [00:18:59] Adam:  
-no, it's about the same. I'm not a. I don't usually watch movies more than once.
+no, it was about the same. I'm not a. I don't usually watch movies more than once.
 
 [00:19:05] Simone:  
 And especially not within, yeah, like two days.
 
 [00:19:08] Adam:  
-But it's it is it's great to sit and start to get to really see the layers of storytelling again within the frame that they're layering in. It's got a few great guffaws in it. It's a terrific script by Simon Pegg. It's just it's a really fun movie. I like this better than Into Darkness.
+But it's great to sit and start to get to really see the layers of storytelling again within the frame that they're layering in. It's got a few great guffaws in it. It's a terrific script by Simon Pegg. It's just a really fun movie. I like this better than Into Darkness.
 
 [00:19:27] Norm:  
 Yeah, yeah, I think it's a better movie also.

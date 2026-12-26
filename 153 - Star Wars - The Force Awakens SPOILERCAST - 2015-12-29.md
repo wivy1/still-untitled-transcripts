@@ -104,7 +104,7 @@ I enjoyed this. I saw it in both 3D. I saw it in 3D IMAX in Fresno. I took my wh
 Nice.
 
 [00:02:11] Adam:  
-Uh, oh, yeah. Last Friday. Last Friday. Yes. And then I saw it in 2D here at the 2D here at the Alamo Drafthouse on Sunday,
+Uh, oh, yeah. Last Friday. Last Friday. Yes. And then I saw it in 2D here at the Alamo Drafthouse on Sunday,
 
 [00:02:28] Norm:  
 which is a great way to watch it.

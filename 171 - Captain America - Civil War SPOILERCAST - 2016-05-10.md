@@ -155,7 +155,7 @@ Every theater in every multiplex I went to, except for the one that had Zootopia
 I see,
 
 [00:03:24] Norm:  
-and I think you reach meet peak theater saturation in a movie like Star Wars: Force Awakens, and even that, the Sunday seats there's a drop on Sundays.
+and I think you reach a peak theater saturation in a movie like Star Wars: Force Awakens, and even that, the Sunday seats there's a drop on Sundays.
 
 [00:03:31] Adam:  
 There is okay. So, but before we get to that, I consumed a bunch of media this week.
@@ -173,7 +173,7 @@ Okay.
 Yes.
 
 [00:03:47] Adam:  
-Which is remains one of the most beautiful, slow-burning shows ever made.
+Which remains one of the most beautiful, slow-burning shows ever made.
 
 [00:03:53] Will:  
 Like on your list of follow-on shows, like shows that followed another successful show. It's top of the pile, you think, or is it like Laverne and Shirley?
