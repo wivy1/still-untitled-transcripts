@@ -413,7 +413,7 @@ sounds like a romantic comedy. The Mars Opportunity.
 Once every 26 months, it's like a
 
 [00:09:56] Adam:  
-Kate Hudson. [unclear: The lake has / has] only
+Kate Hudson has only
 
 [00:09:59] Will:  
 Kate Hudson and Donald Glover as.
