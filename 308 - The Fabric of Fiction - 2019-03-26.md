@@ -50,10 +50,10 @@ You guys know Scalzi and Pat, and a bunch of wonderful human beings.
 I love Pat. Did you see his tweet this weekend? he was on a plane and he said he was getting a pat down, and he went, " Oh yeah,
 
 [00:01:16] Will:  
-just work the
+just work the hair."
 
 [00:01:16] Adam:  
-hair." And that voice,
+And that voice,
 
 [00:01:18] Will:  
 work the beard. He did. He did the first w00tstock. I went. He read from his children's book, the one that's like it seems like a normal, wholesome children's book, and then you get to the part where it's like, if you're reading with your child, you might not want to go past this point. And then I had what I would describe as the single most embarrassing celebrity interaction I've ever had with Pat at backstage at w00tstock, and he was very generous and kind, and I continued to be horrified by my behavior.

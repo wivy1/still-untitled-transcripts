@@ -1106,10 +1106,10 @@ Sif, yep,
 Sif, yeah.
 
 [00:30:57] Norm:  
-Kiff is the
+Kif is the green alien from Futurama.
 
-[00:30:57] Will:  
- green alien from Futurama. Like I met her for five minutes. Who knows?
+[00:30:59] Will:  
+Like I met her for five minutes. Who knows?
 
 [00:31:01] Norm:  
 Thor two has the fish out of water story, except it's Natalie Portman's time being in Asgard, and I don't think it's played. She even though there's more of her, she's not really utilized at all.

@@ -158,10 +158,10 @@ We're constantly in a state of falling and just putting the foot out to catch us
 And there's this whole thing I can't remember the specifics of it that came out of Cal a long time ago about how all bipedal beings walk in this sort of reverse pendulum mode where you're falling and then you're it's that balance between potential and kinetic energy as you move.
 
 [00:04:44] Will:  
-Yeah, there's a it's all in the hips.
+Yeah, there's a it's all in the hips, it turns out.
 
 [00:04:47] Adam:  
-It turns out it's all in the hips.
+It's all in the hips.
 
 [00:04:48] Norm:  
 It's a fine line between looking like you're drunk and looking like You're walking with intention,
