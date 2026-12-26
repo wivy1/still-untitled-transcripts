@@ -365,13 +365,13 @@ Can I see this map?
 And like. And there are pictures like, hey, that's
 
 [00:08:05] Will:  
-[unclear: if / That’s Tony, that’s Discworld]
+if
 
 [00:08:05] Norm:  
-[unclear: you flatten / -]
+you flatten
 
 [00:08:06] Will:  
-[unclear: the Earth / -]
+the Earth
 
 [00:08:07] Norm:  
 and you have just a disc, there. That's not a real. There’s no belief system.
