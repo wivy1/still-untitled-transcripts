@@ -770,7 +770,7 @@ I don't mean the. From the movie poster or even the first 10 seconds of the trai
 Okay.
 
 [00:22:49] Norm:  
-Yeah, and that's all you need to know. [unclear: [Norm/Will carry] That's all I know / no further words].
+Yeah, and that's all you need to know.
 
 [00:22:52] Will:  
 On the other front of things that sound amazing, the first thing I saw out of Comic Con this year was some friends of mine who went to the Laika exhibition.

@@ -1928,7 +1928,7 @@ Top five projects.
 Number five is the Karl Urban Film Festival.
 
 [00:43:08] Will:  
-Yeah. Look, Kishore has been doing those movies, those science movies at the Drafthouse. [unclear: We have an end now / we have it in now].
+Yeah. Look, Kishore has been doing those movies, those science movies at the Drafthouse. We have an in now.
 
 [00:43:08] Adam:  
 Did?

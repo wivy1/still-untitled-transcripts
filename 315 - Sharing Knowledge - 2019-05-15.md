@@ -29,7 +29,7 @@ I'm here.
 Welcome back to the podcast.
 
 [00:00:46] Kevin:  
-Well, it's [unclear: really delight / really a delight / a really delight] to be here. Everyone's talking so slow. Oh, that's because I listen to you guys at two X. [unclear: ∅ / Oh].
+Well, it's really a delight to be here. Everyone's talking so slow. Oh, that's because I listen to you guys at two X. [unclear: ∅ / Oh].
 
 [00:00:51] Norm:  
 Is that what you do?
@@ -146,7 +146,7 @@ right. And on the flip side, frankly, I wish YouTube was a little more assiduous
 Right. So you want something new?
 
 [00:05:41] Adam:  
-[unclear: I would like / I want. I would like] to be taken to new places when I'm starting to go down a rabbit hole.
+I would like to be taken to new places when I'm starting to go down a rabbit hole.
 
 [00:05:46] Norm:  
 I'm surprised that they don't track that and they don't surface.
@@ -524,7 +524,7 @@ the tools are extensions of our ability to act.
 Right, and if you know that it exists, that gives you new power.
 
 [00:22:15] Norm:  
-[unclear: Well / With] that whole category. I mean, that's what I love about cool tools and Recomendo. It's like I love you know sites like the Wire Cutter, and they do they exhaustive research, but that's about the best.
+Well that whole category. I mean, that's what I love about cool tools and Recomendo. It's like I love you know sites like the Wire Cutter, and they do they exhaustive research, but that's about the best.
 
 [00:22:15] Kevin:  
 Right,

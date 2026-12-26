@@ -329,7 +329,7 @@ Tom Cruise was absurd from a height standpoint, but I think the first Jack Reach
 I believe it was a Chris McQuarrie's first directorial debut.
 
 [00:08:38] Adam:  
-Well, it's terrific. [unclear: It’s got my one / It’s got my]. It's got maybe one of my top three fight scenes in movies.
+Well, it's terrific. It's got maybe one of my top three fight scenes in movies.
 
 [00:08:43] Norm:  
 I'm stupid. Not his directorial debut. His first movie in a long time since he did * Way of the Gun*, but *
@@ -422,7 +422,7 @@ Yeah,
 but I never knew that until watching that.
 
 [00:12:16] Unknown speaker (Jeremy or Adam):  
-[unclear: When / Well]
+When
 
 [00:12:16] Adam:  
 he’s in all the David Mamet films, he’s
