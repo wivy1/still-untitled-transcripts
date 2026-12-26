@@ -518,7 +518,7 @@ Podcast. Okay, so my first comic -
 You should set the stage for what EW party is.
 
 [00:11:26] Adam:  
-Okay, so every every year at Comic Con there is the party to go to, and it's on a Saturday night and
+Okay, so every year at Comic Con there is the party to go to, and it's on a Saturday night and
 
 [00:11:32] Frank:  
 Entertainment Weekly.

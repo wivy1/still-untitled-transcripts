@@ -614,7 +614,7 @@ People, yes,
 yeah.
 
 [00:18:46] Will:  
-This year was much better. Getting like last year, getting in at eight o'clock in the morning, I sat in traffic for an hour, which is two hours before the show opens. Yeah,
+This year was much better. Like last year, getting in at eight o'clock in the morning, I sat in traffic for an hour, which is two hours before the show opens. Yeah,
 
 [00:18:54] Adam:  
 yeah.

@@ -1028,7 +1028,7 @@ It did. Yeah, it did. It was still keeping me pretty cool. That was still one of
 Oh yeah, totally doable.
 
 [00:31:48] Adam:  
-So not that difficult to do. I just I ran out of time getting ready for Comic Con.
+So not that difficult to do. I just ran out of time getting ready for Comic Con.
 
 [00:31:52] Norm:  
 That's real playing.

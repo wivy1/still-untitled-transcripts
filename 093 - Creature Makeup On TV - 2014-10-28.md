@@ -590,7 +590,7 @@ So is is Scarlett Johansson's hair in the Avengers movies? Is it a wig or is it 
 I do not.
 
 [00:15:33] Will:  
-I watched this last night, and I was it distracted me through the entire movie.
+I watched this last night, and it distracted me through the entire movie.
 
 [00:15:37] Adam:  
 I’ll ask her next time I see her.

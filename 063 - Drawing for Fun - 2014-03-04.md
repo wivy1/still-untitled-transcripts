@@ -503,7 +503,7 @@ FYI,
 This has deteriorated rapidly.
 
 [00:08:11] Norm:  
-There's a lot of. There are a lot of ways to go from animated films. We've talked about the Lego movie.
+There are a lot of ways to go from animated films. We've talked about the Lego movie.
 
 [00:08:17] Adam:  
 Basically, this is part and parcel of by way of. I've been doing a lot of drawing over the past few days.
