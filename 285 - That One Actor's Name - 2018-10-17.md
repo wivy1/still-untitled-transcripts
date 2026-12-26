@@ -404,7 +404,7 @@ as she bounces between the rooms.
 Oh, interesting.
 
 [00:09:29] Will:  
-And I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again. Just because the set design and the world is exceptional.
+And I was thoroughly charmed by it. Oh, I couldn't sleep the other night. Like it's not a great movie, but it's a movie that I will definitely go back and watch again. Just because the set design in the world is exceptional.
 
 [00:09:40] Norm:  
 You know what you said about everything you said about that movie, including. That it's ensemble cast, bouncing between rooms, set design could apply also to Bad Times at El Royale.
