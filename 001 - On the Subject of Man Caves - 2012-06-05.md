@@ -158,7 +158,7 @@ Okay.
 If I -
 
 [00:04:57] Norm:  
-I mean, just knowing the number, is that - does that mean that you you hold certain memories with each place that you've worked in?
+I mean, just knowing the number, is that - does that mean that you hold certain memories with each place that you've worked in?
 
 [00:05:03] Adam:  
 Every place has, yeah, absolutely. And I remember the putting in of things and things that happen in those spaces, and they're all really important to me. They all taught me different things. But one thing is, I need to have literally things hanging everywhere. And that was another thing with my wife was very specific about. Like, “Look, you know, I, I love your office space in our old house, but I don't want it in the new house. Like, I don't want a cave with no light in it.” And I, you know what, I agree. I agree with that because our house is much lighter and has a lot more windows, and it's got a very specific design aesthetic, and we love that aesthetic. So I actually, I do keep some of my most precious props. We'll do a podcast from my office at home.

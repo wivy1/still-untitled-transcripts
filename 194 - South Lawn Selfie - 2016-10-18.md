@@ -395,7 +395,7 @@ Yes.
 So that people can see the talks.
 
 [00:12:21] Adam:  
-and we were there recording. We were filming. We interviewed a bunch of different folks. And but most importantly I had been talking to Andrew Coy, the director of making for the Obama administration about the sign. Right. There was going to be a SXSL South by South Lawn sign and with this wonderful maker out of Baltimore, Jen Schachter and the Digital Harbor Foundation I I kind of did some of the first drawings and then Jen designed the mechanical sign and then we went to Digital Harbor in Baltimore on the Sunday before South by South Lawn. And built the sign out of plywood, seven and a half feet tall, with 50 kids.
+and we were there recording. We were filming. We interviewed a bunch of different folks. And but most importantly I had been talking to Andrew Coy, the director of making for the Obama administration about the sign. Right. There was going to be a SXSL South by South Lawn sign and with this wonderful maker out of Baltimore, Jen Schachter and the Digital Harbor Foundation I kind of did some of the first drawings and then Jen designed the mechanical sign and then we went to Digital Harbor in Baltimore on the Sunday before South by South Lawn. And built the sign out of plywood, seven and a half feet tall, with 50 kids.
 
 [00:13:05] Will:  
 Oh, that's awesome!
@@ -479,7 +479,7 @@ Oh, that's funny.
 Where's that sign gonna live now?
 
 [00:17:21] Adam:  
-That's a really good question, and I I heard some special some speculation, but I really don't know. It is you know the thing is is because this was part of an official White House event the emails and the documentation and the designs of the sign are part of the Obama legacy,
+That's a really good question, and I heard some special some speculation, but I really don't know. It is you know the thing is is because this was part of an official White House event the emails and the documentation and the designs of the sign are part of the Obama legacy,
 
 [00:17:42] Will:  
 right?
@@ -494,7 +494,7 @@ The Obama Library in Chicago, yeah.
 Maybe maybe they just want an S or an X. Yeah, who knows? Um, yeah, it absolutely unparalleled and wonderful. And then of course tested. And I went to Pittsburgh and covered a bunch of different makerspaces there, and took a look at how Pittsburgh is looking to equalize opportunities for kids to have the ability to go to makerspaces and learn learn the magic of being able to make something.
 
 [00:18:15] Will:  
-Well, one of when I was at Maker Faire, I I hung out at the Glowforge booth for a little bit and met some people, and I talked to like three, I think three librarians who were in different kinds of libraries. Like one was a small town rural, one was a big city
+Well, one of when I was at Maker Faire, I hung out at the Glowforge booth for a little bit and met some people, and I talked to like three, I think three librarians who were in different kinds of libraries. Like one was a small town rural, one was a big city
 
 [00:18:30] Adam:  
 Yeah.
@@ -590,7 +590,7 @@ but I would totally check out a sewing machine twice a year,
 right?
 
 [00:20:32] Will:  
-Because I I could definitely use a sewing machine twice a year,
+Because I could definitely use a sewing machine twice a year,
 
 [00:20:36] Adam:  
 absolutely. And to me, that kind of giving the citizenry the ability to expand a little bit without having to use up their own space - it's that public space where they can go expand their minds and expand their abilities - is just brilliant.
@@ -662,7 +662,7 @@ Um,
 yeah, good times in New York.
 
 [00:21:49] Will:  
-When I was in New York, I I I went. I haven't had time to like sightsee in New York for like five years,
+When I was in New York, I went. I haven't had time to like sightsee in New York for like five years,
 
 [00:21:56] Adam:  
 right?
@@ -785,13 +785,13 @@ So I stayed in the Hyatt in Grand Central this time.
 Oh yeah, yeah.
 
 [00:25:15] Will:  
-I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I I mean, what an amazing thing to walk like to walk through the main concourse of Grand Central is it's just I I I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
+I usually don't stay. I usually stay in little hotels when I'm in New York, but this time it worked and it was on the right train lines. And I I mean, what an amazing thing to walk like to walk through the main concourse of Grand Central is it's just I listened to that episode of 99 Pi on the plane on the way back where they talked about Penn Station and Grand Central and the battle between the two.
 
 [00:25:36] Adam:  
 Yeah, yeah, yeah.
 
 [00:25:36] Will:  
-And I I really wish I knew more of what old Penn Station looked like before they destroyed the gorgeous one.
+And I really wish I knew more of what old Penn Station looked like before they destroyed the gorgeous one.
 
 [00:25:41] Adam:  
 My dad just said it was the most beautiful building. It's such a shame that it was torn down.

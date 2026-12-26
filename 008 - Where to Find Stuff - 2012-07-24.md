@@ -158,7 +158,7 @@ Yeah.
 Especially you don't have a too esoteric a model. Like I had a Volvo station wagon. There was always a couple of those on the lot. It's a great place to go look. Like I said, thrift stores, junkyards, swap meets. But the real difficulty can be when you're looking for something really specific, like from a mechanical or electronic standpoint. That's when it becomes really hard for that beginning level of knowledge to shop on the Small Parts catalog online site because there's like I need chain, I need small chain. Well, there's 85 kinds of small chain. Which one do you want? You're like I don't know.
 
 [00:05:34] Will:  
-Do you want figure eight links? Do you want round links? Do you want oval links? Do you want square links? What exactly are you looking for? And that's the point at which I find getting human help is is the good thing. So that's when I go hit message boards and stuff like that.
+Do you want figure eight links? Do you want round links? Do you want oval links? Do you want square links? What exactly are you looking for? And that's the point at which I find getting human help is the good thing. So that's when I go hit message boards and stuff like that.
 
 [00:05:46] Adam:  
 That's exactly right. And I actually I just taught one of my kids to whenever you can't figure out like he was trying to make a multi track recorder that he has worked. And I was like, if you can't figure it out, type in the question you have and then type forum.
@@ -179,7 +179,7 @@ I will also say that there are a couple of great places to look for electronics 
 Oh, okay. That’s - I’ve never I've never seen that before. I'll have to go check it out.
 
 [00:06:23] Adam:  
-This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You you decide what you want to do with it. It's $3.
+This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You decide what you want to do with it. It's $3.
 
 [00:06:59] Will:  
 I love this. I love that stuff because then somebody and and then then there’s a puzzle there too, right? Because you get to figure out what it was for. And that's fantastic.
@@ -230,7 +230,7 @@ Well, we'll do that. Let's do a video. That'll be fun.
 I will totally do that.
 
 [00:08:19] Will:  
-And then, if you want to do stuff that maybe requires a little more chemistry, like vacuum forming and and molding and making resins and stuff like that, like where where do you go for that kind of stuff?
+And then, if you want to do stuff that maybe requires a little more chemistry, like vacuum forming and molding and making resins and stuff like that, like where where do you go for that kind of stuff?
 
 [00:08:28] Adam:  
 Well, so vacuum forming is a really tricky thing because it is the soul of the special effects industry. Everyone in special effects uses vacuum formers. I'm sorry, I'm a little hoarse.
@@ -317,7 +317,7 @@ And they pull them out and form with them, and that works just fine.
 It could make your oven smell a little funky.
 
 [00:10:48] Adam:  
-It - no, actually, the the plastic doesn't off gas that badly. Thermoplastics are a pretty innocuous thing to work with. They’re, they’re wonderful, and there's tons of tutorials online for people who've made their own vacuum formers. But this one method was beautiful because most vacuum formers. Involve a heating element that's up high, a frame that can go up to the heating element, and then a vacuum platen where you put your buck. So it's all a one-stop operation. And my, I have two. They both work the same way. I heat the plastic up, it droops down. I can see it drooping. I can feel it getting soft. I put it, pull it down over the form. Turn off the heater. Turn on the vacuum. It sucks to the form, and I've made spaceships. I've made armor. I've made all sorts of things.
+It - no, actually, the plastic doesn't off gas that badly. Thermoplastics are a pretty innocuous thing to work with. They’re, they’re wonderful, and there's tons of tutorials online for people who've made their own vacuum formers. But this one method was beautiful because most vacuum formers. Involve a heating element that's up high, a frame that can go up to the heating element, and then a vacuum platen where you put your buck. So it's all a one-stop operation. And my, I have two. They both work the same way. I heat the plastic up, it droops down. I can see it drooping. I can feel it getting soft. I put it, pull it down over the form. Turn off the heater. Turn on the vacuum. It sucks to the form, and I've made spaceships. I've made armor. I've made all sorts of things.
 
 [00:11:23] Norm:  
 The strength of the vacuum determines the fidelity of the form.
@@ -437,7 +437,7 @@ So, so on that front you know flea markets and places like Harbor Freight are gr
 Right.
 
 [00:17:16] Adam:  
-If you're not sure if you need a pneumatic powered riveter, buy one at Harbor Freight. They're like $20. If it turns out to be key to you, go to Grainger and spend 150. Because I tell you, I own both, and the one at Grainger is phenomenal. But you, if you're not going to use it, there's no need to invest in it. And the stuff you can get at flea markets is is so much less expensive. I mean, it's pennies on the dollar comparatively that it really is worth to try it out.
+If you're not sure if you need a pneumatic powered riveter, buy one at Harbor Freight. They're like $20. If it turns out to be key to you, go to Grainger and spend 150. Because I tell you, I own both, and the one at Grainger is phenomenal. But you, if you're not going to use it, there's no need to invest in it. And the stuff you can get at flea markets is so much less expensive. I mean, it's pennies on the dollar comparatively that it really is worth to try it out.
 
 [00:17:41] Will:  
 Well, and the other thing is that sorry, Norm.
@@ -521,7 +521,7 @@ Absolutely.
 And you find such a weird variety of stuff here from like art that you would hang on the wall that you'll pay $3 for. All the way down to like metalworking tools. And random weird stuff.
 
 [00:20:12] Adam:  
-Absolutely, absolutely. I've picked up a whole portions of my shop back when I was starting out at at garage sales. Some somebody's dad passed away, and I got their compressor and table saw and chop saw.
+Absolutely, absolutely. I've picked up a whole portions of my shop back when I was starting out at garage sales. Some somebody's dad passed away, and I got their compressor and table saw and chop saw.
 
 [00:20:24] Will:  
 Never buy a compressor full price. There's millions of them floating around, and nobody uses them.

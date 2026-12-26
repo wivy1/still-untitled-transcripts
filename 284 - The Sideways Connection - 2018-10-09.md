@@ -191,7 +191,7 @@ and so there was a little bit of sort of that sort of push and pull, which I hav
 You mean being carried along by the tide of the crowd?
 
 [00:09:25] Kishore:  
-Exactly. And this one, things are like squished together in a way that other cons it's not. Like the the floor, especially in certain parts, you're you're really in it. And Saturday especially was really packed.
+Exactly. And this one, things are like squished together in a way that other cons it's not. Like the floor, especially in certain parts, you're you're really in it. And Saturday especially was really packed.
 
 [00:09:38] Norm:  
 I think it's less actual floor space than San Diego Convention Center, but same amount of people.

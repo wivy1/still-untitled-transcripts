@@ -458,7 +458,7 @@ I didn't. I didn't cop to that. So when I showed up and I was like, Jen, Jen, wh
 Oh, that’s awesome.
 
 [00:10:48] Adam:  
-They they basically, Jen also looked at this. Spectrum online did a bunch of color spectrum research and gave people, I think, a a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
+They they basically, Jen also looked at this. Spectrum online did a bunch of color spectrum research and gave people, I think, a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
 
 [00:11:13] Will:  
 Stuff you can, okay,
@@ -1430,7 +1430,7 @@ Rich is exceptional.
 Harry's Harry. Later, the way Harry treats Don's ex is is horrifying.
 
 [00:35:59] Will:  
-Well, and and the the kind of casual desperation that that he leads on his day to day in that show.
+Well, and the kind of casual desperation that that he leads on his day to day in that show.
 
 [00:36:05] Adam:  
 Harry Crane. Yeah. Right.

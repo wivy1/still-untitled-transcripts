@@ -569,7 +569,7 @@ Mine did when I bought my TV years ago.
 Wow,
 
 [00:19:47] Will:  
-you so and that and right now that affects the the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But but
+you so and that and right now that affects the color saturation. I think part of what Christopher Nolan is saying is that hey, maybe we should put motion smoothing in that category too, or maybe we should be smarter about it. But but
 
 [00:20:02] Adam:  
 we should be smarter about it. It makes movies look like crap.
@@ -707,7 +707,7 @@ It holds everything popular.
 It holds everything popular, and then it holds arrows to a lot of other stuff. But it's really important if there are movies that aren't that you love. Make your voice heard to the film services that you pay for that you want to see these and how you want to watch them.
 
 [00:26:16] Will:  
-I I have to imagine that big services like Netflix and Hulu and Amazon and Filmstruck and stuff like that are using search the the search results of hey I searched for Bridge over the River Kwai and it's not on the service
+I I have to imagine that big services like Netflix and Hulu and Amazon and Filmstruck and stuff like that are using search the search results of hey I searched for Bridge over the River Kwai and it's not on the service
 
 [00:26:16] Adam:  
 right
@@ -890,7 +890,7 @@ You got to Google this on YouTube. It's maybe a 15 or 20 year old ad, and it's a
 yeah,
 
 [00:30:13] Norm:  
-and says, " Oh, what movies you have on? You know, what one things can I can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and and well, legal problems. We have the the nightmare version of that.
+and says, " Oh, what movies you have on? You know, what one things can I can I rent? You know, because you used to go to the front desk to get behind the counter, the VHSs or the DVDs. Yeah, and the guy, this lethargic guy behind, I go with every single movie ever made. Anytime you want to watch it, how is that possible? Qwest. And 20 years ago, I was like, whoa, this is this is the dream. And four or five years ago, we got we we reached there. We have we reached that dream of every single movie we'd ever want, except because of licensing and and well, legal problems. We have the nightmare version of that.
 
 [00:31:02] Will:  
 I mean, look,

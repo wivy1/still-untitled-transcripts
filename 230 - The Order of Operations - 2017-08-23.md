@@ -590,7 +590,7 @@ Yeah,
 so he's invested in this.
 
 [00:19:31] Adam:  
-Well, it's wonderfully directed. The script is a little all over the place. The like I I ended the first episode not being sure who to care about, but we're going to give it another few episodes because I tend to stop on the first episode if I'm not immediately drawn in, and I'm missing apparently some good stuff.
+Well, it's wonderfully directed. The script is a little all over the place. The like I ended the first episode not being sure who to care about, but we're going to give it another few episodes because I tend to stop on the first episode if I'm not immediately drawn in, and I'm missing apparently some good stuff.
 
 [00:19:49] Norm:  
 I hear it's very good. It’s, yeah, there's so much on Netflix right now that it's just on the list.

@@ -377,7 +377,7 @@ and it's 3D printed, and now he's upgrading it with laser cut parts, so the pane
 yeah,
 
 [00:09:17] Norm:  
-one other fundamental question. one other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
+one other fundamental question I have is: Do you want to, do you use the function keys in a numpad?
 
 [00:09:31] Adam:  
 No,
@@ -569,7 +569,7 @@ Wow.
 It was pretty amazing.
 
 [00:12:46] Adam:  
-I I'm all of a sudden I'm seeing the thumbnail for this podcast of Adam and Norm and Will talk for too long about keyboards.
+I'm all of a sudden I'm seeing the thumbnail for this podcast of Adam and Norm and Will talk for too long about keyboards.
 
 [00:12:54] Will:  
 Yeah, guys keyboards. It's like what's the numbers TV show where the numbers fly by the woman and then all of a sudden it's just a keyboard. I don't know.
@@ -1457,7 +1457,7 @@ Yeah, yeah.
 Man, I want to go home and watch the okay.
 
 [00:35:17] Adam:  
-Yeah, I, I still have one episode left of the second season. I was watching them as they came out because I was so eager this spring, or this year. So I have one, I have the last season finale of season two.
+Yeah, I still have one episode left of the second season. I was watching them as they came out because I was so eager this spring, or this year. So I have one, I have the last season finale of season two.
 
 [00:35:32] Will:  
 Fascinating.

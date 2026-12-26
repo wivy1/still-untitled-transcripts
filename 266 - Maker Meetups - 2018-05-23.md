@@ -449,7 +449,7 @@ It's, it's. I mean, they call it the world's greatest show and tell, but I think
 [unclear: Share in person / To share and tell / It’s a shame],
 
 [00:15:53] Will:  
-yeah. Well, and and it's on all scales, so it's like the the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
+yeah. Well, and and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal
 
 [00:16:01] Norm:  
 prosthesis.

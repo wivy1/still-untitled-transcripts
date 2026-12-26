@@ -281,7 +281,7 @@ Case in point, I'd say Harry Potter books are incredibly
 Lord of the Rings and Harry Potter's, and this is where the fan base and the people who they want to get to go on the first day, and are have a special connection to the material. It happens with Twilight and all that stuff. It's. I'm not a screenwriter, and I knew I wasn't a screenwriter because I can read a book and I can, and everyone has read a book and imagine how it would be on screen, and you think you're a director. I know exactly how this seemed to play out. But when you watch a movie, and you see how they twist the words around, and how they shorten scenes, or how does the craft,
 
 [00:08:47] Will:  
-the cuts are the heart. Like if you look at what came out of those Harry Potter books to make a movie that feels exactly like those Harry Potter books made made me feel. I the Harry Potter books were probably the first adaptation I read because I don't I wasn't I love the Lord of the Rings movies as movies I don't think they're particularly good adaptations of the things that I liked about the Lord of the Rings books when I was 15 I also watched them when I was 30
+the cuts are the heart. Like if you look at what came out of those Harry Potter books to make a movie that feels exactly like those Harry Potter books made me feel. I the Harry Potter books were probably the first adaptation I read because I don't I wasn't I love the Lord of the Rings movies as movies I don't think they're particularly good adaptations of the things that I liked about the Lord of the Rings books when I was 15 I also watched them when I was 30
 
 [00:08:47] Norm:  
 you wanted more songs

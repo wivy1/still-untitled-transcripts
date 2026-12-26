@@ -881,13 +881,13 @@ Yeah,
 they ran out of storage.
 
 [00:25:48] Will:  
-Well, and then the hard drives start failing, and you know the nothing that we build. This is occasionally we get talked to folks who work at Long Now on the 10,000 year clock, and like when people build something to last for a long time, now it lasts for 20 years or 100 years. Thinking about stuff on the scale of you know five millennia is is is terrifying. Frankly, it's beyond our ability to comprehend. So I I I really like I I found the book wonderful. I hope that there's a TV series or something that continues..
+Well, and then the hard drives start failing, and you know the nothing that we build. This is occasionally we get talked to folks who work at Long Now on the 10,000 year clock, and like when people build something to last for a long time, now it lasts for 20 years or 100 years. Thinking about stuff on the scale of you know five millennia is terrifying. Frankly, it's beyond our ability to comprehend. So I really like I found the book wonderful. I hope that there's a TV series or something that continues..
 
 [00:26:19] Norm:  
 I think it would be like a movie, you know, a three movie. But even as a movie, the tone and what the first two books you know is this combination of Interstellar and Gravity and The Martian. It's so tonally different than the third book. It's the third part of the book that to make that into some type of popular media would be very difficult.
 
 [00:26:40] Will:  
-Well, they even changed the. I mean, you have to, but that third book wouldn't have worked if he hadn't earned it with the first two parts. That's the thing. So like I I. I don't know. I I would love to see more of of the world of Seveneves. I
+Well, they even changed the. I mean, you have to, but that third book wouldn't have worked if he hadn't earned it with the first two parts. That's the thing. So like I I. I don't know. I would love to see more of the world of Seveneves. I
 
 [00:26:51] Adam:  
 I would love to see. I'd love to see it as a TV series. I'd love to see it as a game. I recognize that it was stylistically radically different. I was I I wanted to know more about the art, like I've often said, that theater is the first art form that will survive an apocalypse. That will will come back after an apocalypse.
@@ -1016,7 +1016,7 @@ The monoliths form. They add mass to the planet. It collapses into a star. The s
 Yeah.
 
 [00:29:27] Will:  
-So you have the start and the end of that star, and that's that. Then the book ends, and it's I I I like it. It is profoundly unsatisfying,
+So you have the start and the end of that star, and that's that. Then the book ends, and it's I like it. It is profoundly unsatisfying,
 
 [00:29:27] Adam:  
 right?
@@ -1181,7 +1181,7 @@ For survival.
 Well, that was the thing that I think the distilling down to seven people and then coming back from was the was necessary because I think in his idea you like to think that in a real world situation like this the people that remain would be able to be decent and civil and work well enough together that humanity in some form would survive.
 
 [00:34:11] Adam:  
-Yeah I I don't know if you guys had this experience, but I knew the two spoilers I knew before going into the book was that the moon blows up, which is in the first sentence.
+Yeah I don't know if you guys had this experience, but I knew the two spoilers I knew before going into the book was that the moon blows up, which is in the first sentence.
 
 [00:34:11] Will:  
 First sentence,

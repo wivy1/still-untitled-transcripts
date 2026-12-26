@@ -464,7 +464,7 @@ Yeah, so we got. To see some some friends there.
 How was WonderCon?
 
 [00:09:44] Norm:  
-WonderCon was good. It's run by the same people who do San Diego Comic Con, and for me, it's the first big like West Coast. I know Emerald City Comic Con was was a couple weeks earlier, and that's in Seattle. But for me, it's the first one I go to every year.
+WonderCon was good. It's run by the same people who do San Diego Comic Con, and for me, it's the first big like West Coast. I know Emerald City Comic Con was a couple weeks earlier, and that's in Seattle. But for me, it's the first one I go to every year.
 
 [00:09:55] Will:  
 Your kickoff of con season,
@@ -701,7 +701,7 @@ Is it really?
 For me, it's like when I think animatronics, I think eye mechs. You show me a picture of eye mechs, I know animatronics or I guess robot hand, maybe like a armature.
 
 [00:17:16] Will:  
-Yeah, but but you know when you're you're right when we when I when we're thinking about like the Fifth Element masks that had the blinking eyes and the whole thing, yeah, I think about that and I like that was that is very much a relic of the '90s '90s film design to me.
+Yeah, but you know when you're you're right when we when I when we're thinking about like the Fifth Element masks that had the blinking eyes and the whole thing, yeah, I think about that and I like that was that is very much a relic of the '90s '90s film design to me.
 
 [00:17:29] Norm:  
 Yeah.
@@ -743,7 +743,7 @@ Jupiter Ascending.
 Jupiter Ascending was also like that. Like I was like, ah, wow. There's a lot about this movie that missed for me, and yet I'm really glad original, weird, awesome, high budget, high concept movies.
 
 [00:18:20] Norm:  
-That's the thing. It's more props on the the investors and the the sales team of whatever studio were able to get the funding.
+That's the thing. It's more props on the investors and the sales team of whatever studio were able to get the funding.
 
 [00:18:27] Adam:  
 Well, apparently that's one of the things where Valerian is quite brilliant at how Besson assembled the funding, and I the details are not. At the top of my brain right now, but I remember reading an article back when it came out that he had done it in a particularly clever clever way that limited the exposure of all the parties.

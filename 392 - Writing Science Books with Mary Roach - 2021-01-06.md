@@ -122,7 +122,7 @@ We I, I asked my publicist. She's like, please, please hold off till February.
 Okay,
 
 [00:05:58] Mary Roach:  
-she doesn't want me to to, and this kills me because Adam, there is a footnote. It is the longest footnote. It is three quarters of a page. It's well beyond the the allowable boundaries of a footnote. It is sort of a whole chapter unto itself, and it is for you, inspired by you, and entirely addressed to you. You can guess what it's about, but anyway,
+she doesn't want me to to, and this kills me because Adam, there is a footnote. It is the longest footnote. It is three quarters of a page. It's well beyond the allowable boundaries of a footnote. It is sort of a whole chapter unto itself, and it is for you, inspired by you, and entirely addressed to you. You can guess what it's about, but anyway,
 
 [00:06:24] Adam:  
 oh my god, I can't wait!
@@ -131,7 +131,7 @@ oh my god, I can't wait!
 It was sort of an assignment that you gave me years ago.
 
 [00:06:29] Adam:  
-Oh, I I was just reading the longest footnote I've ever read last night.
+Oh, I was just reading the longest footnote I've ever read last night.
 
 [00:06:36] Mary Roach:  
 How long was it?
@@ -293,7 +293,7 @@ Yeah, I read the novel way back in the '80s because I was collecting books on po
 I did too, because the thing about the book that was extraordinary to me is I don't play chess. I know how, but only in that I know what the pieces do. You know, I would be beat by any a child could beat me in 60 seconds. And, but there's a lot of chess in the book. A lot of discussion of different tactics and openings and maneuvers, but it never lost me. It was that was done so well, and it was hard enough to do that. Kind of like the way the Martian was able to talk about the technology that he was going to use to survive, and even if you didn't quite understand it, he just he did it in a way that you didn't get bored, you didn't lose the thread. So Tevis did that so well, and then I thought the added dimension of visual presentation. How is that going to work? Because the chess is an internal procedure. It's an it's anyway. They I thought they did a really good job of that with the ceiling. the thing on the ceiling, yeah.
 
 [00:19:32] Norm:  
-Yes, I listened to a podcast of one of the the editor who did the entire series, and she said the way she edited the the chess scenes was it was a conversation as if it was dialogue. So every move was a line of dialogue, and then just like they could condense a conversation as long as you get the salient points.
+Yes, I listened to a podcast of one of the editor who did the entire series, and she said the way she edited the chess scenes was it was a conversation as if it was dialogue. So every move was a line of dialogue, and then just like they could condense a conversation as long as you get the salient points.
 
 [00:19:53] Adam:  
 Oh wow!
@@ -392,7 +392,7 @@ That's right. Exactly.
 I remember a former movie critic telling me that he realized he had to stop writing movie reviews because he got off on actually like dissing terrible movies. And he's like, I saw this part of my personality, and it was so clear. It was just awful. I didn't want to. I didn't want to exercise that bone.
 
 [00:26:27] Mary Roach:  
-No, I don't. I talked to a there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I I was assigned a book review and for the New York Times, and they they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
+No, I don't. I talked to a there's a woman who I'm not. I won't name any names, but a woman who reviewed one of my books and who did it. It was a nice review, and I was thanking her. But in the conversation, she said, " No, I, I, but I really enjoy writing a nasty review." I was like, " Ooh, you do? I can't." One time, I was assigned a book review and for the New York Times, and they they do need to run a mix of good and bad. Otherwise, what's the point of a book review section?
 
 [00:26:54] Adam:  
 Yeah.
@@ -413,10 +413,10 @@ I was a little shocked. I'm going to just mention another writer. I was a little
 Does she?
 
 [00:28:07] Adam:  
-I yeah. Which I I super admire. That life would be a lot easier if I could do that. But then I also think life would be easier if I like Magritte just painted and I had a little canvas in the corner of my apartment and that's all I needed. But do you need the physical book or are you fine with e readers as well?
+I yeah. Which I super admire. That life would be a lot easier if I could do that. But then I also think life would be easier if I like Magritte just painted and I had a little canvas in the corner of my apartment and that's all I needed. But do you need the physical book or are you fine with e readers as well?
 
 [00:28:23] Mary Roach:  
-I've got to have the physical book. I can't like I just accepted a I'm doing a book review for the Times and what they've started doing now I mean I was going to say it's because the book review sections are shorter but if they're online there there's no limit but I guess you know they are still putting out a paper book review section so they tend to give you do two books in one 1200 word review which is a lot of reading for one little anyway so and they're trying they're all going like oh well it's COVID so I'm not in the office so how about a PDF I'm like I like to write, especially if I'm reviewing it. I want to write all over it. I want to underline stuff. I'm like, I'm really sorry. I'm going to be a pain in the ass. Can you send me? Can you? Can we FedEx? Here's my number, please. I can't. I don't. I want. Well, and as a reader, I just want the book. I just I I know it's part of it is because I'm I'm a little bit of a luddite, but I also just the odd the physical object. I like a hardback book. Even I love.
+I've got to have the physical book. I can't like I just accepted a I'm doing a book review for the Times and what they've started doing now I mean I was going to say it's because the book review sections are shorter but if they're online there there's no limit but I guess you know they are still putting out a paper book review section so they tend to give you do two books in one 1200 word review which is a lot of reading for one little anyway so and they're trying they're all going like oh well it's COVID so I'm not in the office so how about a PDF I'm like I like to write, especially if I'm reviewing it. I want to write all over it. I want to underline stuff. I'm like, I'm really sorry. I'm going to be a pain in the ass. Can you send me? Can you? Can we FedEx? Here's my number, please. I can't. I don't. I want. Well, and as a reader, I just want the book. I just I know it's part of it is because I'm I'm a little bit of a luddite, but I also just the odd the physical object. I like a hardback book. Even I love.
 
 [00:29:29] Adam:  
 Yeah, me too.
@@ -530,10 +530,10 @@ word cloud, right?
 Yeah. Yeah, or should I tell you some words that should be in the index? I think I did suggest a few.
 
 [00:35:18] Mary Roach:  
-Yeah, I don't have indexes and indices. Sorry, it's indices, isn't it? I don't have indices. I feel like it has to be said in a British accent. I have I have no indices. I I lack the index index. I don't have an index index in my book, and I I feel like I mean each book I get a couple of emails from people saying, " I really wanted to go. Fuck you! You don't have an index. I hate you. You waste my time. You waste my time. I don't. I guess because my books aren't thought of as. If they're not, that's not a definitive treatment of a topic. And I mean, who's going to go to it and say, " Let's see if Mary Roach covered, I don't know, the Lashley gland or something, whatever."
+Yeah, I don't have indexes and indices. Sorry, it's indices, isn't it? I don't have indices. I feel like it has to be said in a British accent. I have I have no indices. I lack the index index. I don't have an index index in my book, and I feel like I mean each book I get a couple of emails from people saying, " I really wanted to go. Fuck you! You don't have an index. I hate you. You waste my time. You waste my time. I don't. I guess because my books aren't thought of as. If they're not, that's not a definitive treatment of a topic. And I mean, who's going to go to it and say, " Let's see if Mary Roach covered, I don't know, the Lashley gland or something, whatever."
 
 [00:36:00] Adam:  
-Actually, I I disagree. I think that would be a perfect. I mean, going to places like you who have compiled a whole bunch of different fields to talk about a central subject, I think that's a perfect place to start your research and figure out where to go looking for the right papers.
+Actually, I disagree. I think that would be a perfect. I mean, going to places like you who have compiled a whole bunch of different fields to talk about a central subject, I think that's a perfect place to start your research and figure out where to go looking for the right papers.
 
 [00:36:16] Mary Roach:  
 I should have an index. You're right.
@@ -665,7 +665,7 @@ Everywhere.
 Yeah, I think we could have done it. Yeah. That way, yeah, cool.
 
 [00:40:55] Adam:  
-And it was. I miss. I miss like you. I miss travel. I I flew 100,000 miles a year every year for the last 20 years, and.
+And it was. I miss. I miss like you. I miss travel. I flew 100,000 miles a year every year for the last 20 years, and.
 
 [00:41:04] Mary Roach:  
 yeah, no, I, I, there were years when I was on the road for like four months, w- reporting.
@@ -710,7 +710,7 @@ Oh well, they went ahead and did it. Some version of
 television,
 
 [00:42:37] Mary Roach:  
-television. Yeah, but um, uh, yeah, I just I I want to keep I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
+television. Yeah, but um, uh, yeah, I just I want to keep I want to go to those weird, obscure corners. I mean, there are a lot left out there to go to.
 
 [00:42:48] Adam:  
 And you've been to Antarctica like more than a few times, right?

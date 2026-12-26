@@ -680,7 +680,7 @@ So the thing, the big. Usually, I see a movie like I watched Blade Runner, which
 I agree.
 
 [00:20:05] Will:  
-That I I kind of feel like I need to go back and watch it at least once more, maybe more than that,
+That I kind of feel like I need to go back and watch it at least once more, maybe more than that,
 
 [00:20:10] Adam:  
 No, me too.
@@ -1310,7 +1310,7 @@ Well,
 yeah, exactly like that.
 
 [00:36:46] Norm:  
-I read on Twitter someone said, and I I really agree with this analogy, and it's not a judgment on the film, but it really is like wrestling. It's you're watching for the spectacle. There's going to be ups and downs. No one really goes away, but you're just waiting to see who comes out with the belt at the end.
+I read on Twitter someone said, and I really agree with this analogy, and it's not a judgment on the film, but it really is like wrestling. It's you're watching for the spectacle. There's going to be ups and downs. No one really goes away, but you're just waiting to see who comes out with the belt at the end.
 
 [00:37:01] Adam:  
 So, and part of that spectacle that Marvel has always gotten right is the emotional aspect of the spectacle. And you're right; the whole Gamora Thanos centerpiece of Thanos has to give up something he loves, and that's when his daughter finds out that he loves her is as he kills her.
@@ -1724,7 +1724,7 @@ Is that last year?
 Yeah, no, I know. I I'm not. Okay. I'm just saying, if Brolin wins and Andy Serkis isn't somewhere in the world already having gotten a big award for that, that would be sad to me. That would be an injustice. But the Academy needs to wake up to the idea that there are new ways that performance can be celebrated because these are brand. This is a brand new field.
 
 [00:50:07] Will:  
-I mean, I I have to imagine that this is an incredibly difficult thing to do to sit in a small room with a bunch of dots on your face, looking at a camera that's three feet away from you.
+I mean, I have to imagine that this is an incredibly difficult thing to do to sit in a small room with a bunch of dots on your face, looking at a camera that's three feet away from you.
 
 [00:50:16] Adam:  
 Your daughter just died. Go.

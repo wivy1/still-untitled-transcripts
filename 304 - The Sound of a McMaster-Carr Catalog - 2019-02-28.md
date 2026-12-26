@@ -113,7 +113,7 @@ Literally, I think that is what happened. That is Joey arrived. We in
 t-shirt and shorts.
 
 [00:04:50] Norm:  
-T-shirt and shorts in New York, as we went to to meet up for for dinner.
+T-shirt and shorts in New York, as we went to meet up for dinner.
 
 [00:04:55] Adam:  
 And I used some time in the hotel room over the last couple of days to finish up the third season of The Good Place, which I had not yet. Binged. I'm here to tell you. I think that have you are you guys?

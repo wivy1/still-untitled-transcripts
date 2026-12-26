@@ -221,7 +221,7 @@ I was cleaning out the office here at the cave. You guys saw that I dressed it u
 Backup CDs.
 
 [00:05:04] Adam:  
-Yeah. And so I pulled, I pulled a whole bunch of them, but in in 2000 when I started working on episode two, the arena was a miniature set built in the model shop, and it's a beautiful set. It was really
+Yeah. And so I pulled, I pulled a whole bunch of them, but in 2000 when I started working on episode two, the arena was a miniature set built in the model shop, and it's a beautiful set. It was really
 
 [00:05:23] Norm:  
 with the cotton swab heads,
@@ -317,7 +317,7 @@ Hey, mm hmm. Yeah. no, I didn't do that special folder, Norm. But yeah, it's ama
 right?
 
 [00:07:12] Will:  
-So it knows what's photos and knows what's not photos, and like it kind of breaks down with scans. But for the most part, I found a ton of stuff from like that era, the the time when digital photos were kind of like transitory. Like yeah, the the quality was bad enough that you kind of didn't keep them. Probably
+So it knows what's photos and knows what's not photos, and like it kind of breaks down with scans. But for the most part, I found a ton of stuff from like that era, the time when digital photos were kind of like transitory. Like yeah, the quality was bad enough that you kind of didn't keep them. Probably
 
 [00:07:39] Adam:  
 oh, I kept them all.
@@ -353,7 +353,7 @@ Yeah,
 you were there Thursday, Friday.
 
 [00:07:59] Adam:  
-I went down there to to participate in the TCA's Television Critics Association. So in April in New York is the upfronts. That's where networks trot out their their upcoming stuff to the advertisers. And in July, in the mid in mid year, in Los Angeles, and maybe it's in other places, but there's a TCA where we do it for the television critics. And so the young, the six young MythBusters, and I traveled down to L. A. And did the dog and pony show for MythBusters Junior. But this was the first unveiling of them to the world.
+I went down there to participate in the TCA's Television Critics Association. So in April in New York is the upfronts. That's where networks trot out their their upcoming stuff to the advertisers. And in July, in the mid in mid year, in Los Angeles, and maybe it's in other places, but there's a TCA where we do it for the television critics. And so the young, the six young MythBusters, and I traveled down to L. A. And did the dog and pony show for MythBusters Junior. But this was the first unveiling of them to the world.
 
 [00:08:35] Norm:  
 Is it similar to the upfronts where there's a stage and then you can sit in the stage?

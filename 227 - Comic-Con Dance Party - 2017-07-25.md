@@ -635,7 +635,7 @@ Mm-hmm. in the video. Yes, we'll we'll talk about it just yet. Cross me fingers.
 No.
 
 [00:20:51] Norm:  
-But it's it's been exciting, and and then we get to go home and actually read about Comic Con,
+But it's been exciting, and then we get to go home and actually read about Comic Con,
 
 [00:21:02] Adam:  
 right? And read about well, what got revealed? What happened? What happened at

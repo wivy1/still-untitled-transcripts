@@ -110,7 +110,7 @@ and filmed live
 in front of a live audience.
 
 [00:05:48] Adam:  
-Then when they won the Grammy, he rapped his his his acceptance speech. You can find him on Fallon. He actually Fallon challenges him to a freestyle rap battle against one of the Roots, and he. Freaking brings it! It's amazing. There's tons of stuff of Miranda online showing off his incredible verbal skills, including he performed the opening song Alexander Hamilton at the White House a few years ago when he was first working on this.
+Then when they won the Grammy, he rapped his acceptance speech. You can find him on Fallon. He actually Fallon challenges him to a freestyle rap battle against one of the Roots, and he. Freaking brings it! It's amazing. There's tons of stuff of Miranda online showing off his incredible verbal skills, including he performed the opening song Alexander Hamilton at the White House a few years ago when he was first working on this.
 
 [00:06:15] Will:  
 Oh wow!
@@ -698,7 +698,7 @@ Yeah.
 Oh my goodness, I can't wait.
 
 [00:23:41] Will:  
-So, so the thing for me about about this I I got to the end of this book and I was so satisfied by it. I literally was a little bit bummed when I found out that there was a sequel because I was like, I'm actually like, it sets up the end of the book sets up the sequel. Earth knows that this is happening, or at least a secret cabal of Earth nations knows that this is happening. They know about the Sophons, I think.
+So, so the thing for me about this I got to the end of this book and I was so satisfied by it. I literally was a little bit bummed when I found out that there was a sequel because I was like, I'm actually like, it sets up the end of the book sets up the sequel. Earth knows that this is happening, or at least a secret cabal of Earth nations knows that this is happening. They know about the Sophons, I think.
 
 [00:24:04] Adam:  
 Yeah,
@@ -824,7 +824,7 @@ The failures explained to you.
 Yeah,
 
 [00:27:15] Will:  
-the failures are way more interesting than the success, as is frequently the case. Yeah, so I I I thoroughly enjoyed. I'm going to read the next one, even though I I kind of I wish that it wasn't necessary.
+the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed. I'm going to read the next one, even though I I kind of I wish that it wasn't necessary.
 
 [00:27:29] Norm:  
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
@@ -860,7 +860,7 @@ Yeah, exactly. And it answers like that. That was set up, I think, by Stephen Ki
 And I love the convention that he's going back to buy cheap meat.
 
 [00:28:34] Will:  
-Exactly. Yeah, it's super good. This is the same kind of thing. Like the the initial setup that I thought this book was going for was, you know, what what if there are aliens around us all the time talking to us, and we just don't know,
+Exactly. Yeah, it's super good. This is the same kind of thing. Like the initial setup that I thought this book was going for was, you know, what what if there are aliens around us all the time talking to us, and we just don't know,
 
 [00:28:47] Adam:  
 right?
@@ -902,7 +902,7 @@ Yeah, I think so.
 I it's a thrilling book. I'm going to read the sequel. I have high hopes for it. More hopes than you do.
 
 [00:29:22] Will:  
-I I look. The prose is lovely. I I'm always everybody who listens to this. Let's just talk about books. I'm a sucker for for genre fiction that is well written.
+I I look. The prose is lovely. I I'm always everybody who listens to this. Let's just talk about books. I'm a sucker for genre fiction that is well written.
 
 [00:29:32] Adam:  
 Absolutely,

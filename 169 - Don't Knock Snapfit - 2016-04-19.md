@@ -596,7 +596,7 @@ The cockpits were
 yes. So
 
 [00:10:37] Will:  
-can can I? So I I spent an hour going through that Apollo 11 VR thing last night.
+can can I? So I spent an hour going through that Apollo 11 VR thing last night.
 
 [00:10:42] Adam:  
 Yeah,
@@ -1103,7 +1103,7 @@ Yeah.
 , where it can be as routine as launching a satellite in space.
 
 [00:23:06] Adam:  
-It was amazing. So I, I think that's a great
+It was amazing. So I think that's a great
 
 [00:23:08] Will:  
 mad props

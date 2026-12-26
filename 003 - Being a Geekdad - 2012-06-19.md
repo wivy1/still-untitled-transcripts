@@ -74,7 +74,7 @@ Yeah.
 And I'm like, "You had editing software. Why are you still holding this shot?"
 
 [00:01:50] Will:  
-Well, it's, but it's like when you show the slideshow of your trip to Egypt, right? You you don't want to take away the picture of the inside of the pyramid, even though you know you're really horribly underexposed, and all you can see is the light outside.
+Well, it's, but it's like when you show the slideshow of your trip to Egypt, right? You don't want to take away the picture of the inside of the pyramid, even though you know you're really horribly underexposed, and all you can see is the light outside.
 
 [00:02:03] Adam:  
 Yes.
@@ -200,7 +200,7 @@ Oh yeah.
 These being mine, and that I could do whatever I wanted with them. I could not believe this, and I, I still remember the feeling. I built 10 of everything for that assignment. I think I built the MTV logo. I built a full-size guitar. I built a turntable. I built a toaster. I built a something I could wear. I mean, all of this out of corrugated cardboard. And yeah, so my parents were very, very clear that my interests had were a priority to them.
 
 [00:07:55] Will:  
-Well, and when you're talking about kids, especially kids that, I mean, there's a- I remember how kind of, I don't want to say attention deficit because that's probably wrong, but I I was a very flighty kid. So I would be into something, and if I didn't either pick it up, or I, I would try it out. If I liked it, then I would stick with it, and if I didn't, then I would let it go two weeks later.
+Well, and when you're talking about kids, especially kids that, I mean, there's a- I remember how kind of, I don't want to say attention deficit because that's probably wrong, but I was a very flighty kid. So I would be into something, and if I didn't either pick it up, or I, I would try it out. If I liked it, then I would stick with it, and if I didn't, then I would let it go two weeks later.
 
 [00:08:15] Adam:  
 Yeah.

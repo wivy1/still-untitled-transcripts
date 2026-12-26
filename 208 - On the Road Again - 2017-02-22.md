@@ -62,7 +62,7 @@ Oh no, Julia and I, my wife and I, race to get the headphones in before we have 
 Oh, that's always the goal. If somebody's talking to me on the airplane, I'm like, look, I'm sorry, I can't have this conversation right now. They're about to play the bad song.
 
 [00:02:53] Adam:  
-Oh God! And also, I I I have a couple of I have a set of Bluetooth headphones that gives me four hours, and it enrages me. It enrages me. It annoys me because it's I can't get across the country on a flight.
+Oh God! And also, I have a couple of I have a set of Bluetooth headphones that gives me four hours, and it enrages me. It enrages me. It annoys me because it's I can't get across the country on a flight.
 
 [00:03:07] Will:  
 Yeah.
@@ -74,7 +74,7 @@ So the Bose is 10 hours of time,
 so you can go almost to Hong Kong and back. That's yeah, yeah, that's good. There you go.
 
 [00:03:16] Adam:  
-But I I buried the lead. I am in Richmond, Virginia, right now. I was in Fayetteville last night. We've just started the Brain Candy tour yesterday.
+But I buried the lead. I am in Richmond, Virginia, right now. I was in Fayetteville last night. We've just started the Brain Candy tour yesterday.
 
 [00:03:26] Will:  
 Oh wow! So okay, so you've been gone for about a week now, right?
@@ -293,7 +293,7 @@ So this is the first time you're coming onto this having not. Been working on th
 Yeah, that's a really good question. I was thinking about that. Yeah, MythBusters was such a constant constant brain suck of all of my faculties that I would find pockets of time to deal with upcoming tours while filming, but it was always sort of robbing from Peter to pay Paul in terms of my creative output, and you know it was trying to find the right spaces to be able to do those shifts.
 
 [00:17:37] Will:  
-Yeah, so so I mean I'm thinking like I think the first time you went on tour you kind of did some paper craft and like you rode a bicycle or like you kind of treated it almost like a vacation where you were on a cruise that just happened to be on land and you had to work right
+Yeah, so I mean I'm thinking like I think the first time you went on tour you kind of did some paper craft and like you rode a bicycle or like you kind of treated it almost like a vacation where you were on a cruise that just happened to be on land and you had to work right
 
 [00:17:50] Adam:  
 yeah exactly and this time yeah I have I've had a lot more mental space Michael Weber Michael Stevens and I started collaborating on this God 8 or 10 months ago and we've been meeting fairly regularly either in Los Angeles where they live or San Francisco to refine but there has been a lot more space to deal with the tour which means that once I'm out on tour it's not like I just want to veg on the bus all day long
@@ -647,7 +647,7 @@ That's right. That's right. He is. Yeah, and Ron Perlman, by the way.
 Yes.
 
 [00:35:45] Will:  
-So, so a few weeks ago, not to transition over to Donnie Yen, but I was watching, and Every Frame a Painting came up on YouTube. That was the one about why Hong Kong action movies are.
+So a few weeks ago, not to transition over to Donnie Yen, but I was watching, and Every Frame a Painting came up on YouTube. That was the one about why Hong Kong action movies are.
 
 [00:35:58] Adam:  
 Oh.

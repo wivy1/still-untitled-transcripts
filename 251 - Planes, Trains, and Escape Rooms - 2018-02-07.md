@@ -353,7 +353,7 @@ please, yeah, their jobs are awful.
 Yeah, it's a hard job.
 
 [00:07:41] Adam:  
-Yes, yes, there is a difficult job. I have found that that flight attendants get very, very confused when I don't ask for anything. Like if I don't, the water that was there when I got there was plenty for me for most flights. I don't eat on flights.
+Yes, yes, there is a difficult job. I have found that flight attendants get very, very confused when I don't ask for anything. Like if I don't, the water that was there when I got there was plenty for me for most flights. I don't eat on flights.
 
 [00:07:57] Will:  
 Yeah,
@@ -1232,7 +1232,7 @@ I mean, I can't believe they let you guys tromp around the set when if you bump 
 We had they had those concerns, and past they don't do it very frequently because of those problems. You know, when they do press tours like mid-production, not not really.
 
 [00:29:56] Will:  
-You were very lucky to get to go in there. I'm really like I I can't wait to go watch those.
+You were very lucky to get to go in there. I'm really like I can't wait to go watch those.
 
 [00:30:01] Norm:  
 And so when Adam says 40 stages, that's really it's a giant building where they have 40 rooms. Split up and of various sizes, where they have these at scale sets, sometimes as big as this room itself, or a giant set. The opening sequence of the film is like this: this camera movement that goes through animation. So, like the camera, motion control camera systems. It's not just static.

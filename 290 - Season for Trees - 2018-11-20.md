@@ -710,7 +710,7 @@ It's great. I mean, the original Ninja Warrior from Japan was awesome,
 so amazing.
 
 [00:25:39] Will:  
-The the new the American Ninja Warrior the adult version is very very good. This they take three age ranges starting at like 9 and going up to 15 or 16, I think, and they kind of bracket them out in in groups, and then they do head to head races against each other, and they each get like two passes through the course, so nobody's single eliminated. It's really really good. They do a good job telling the kids stories, but there's also a lot of like there's a lot of actual time on the obstacle course, which is kind of my one complaint about American Ninja Warrior
+The new the American Ninja Warrior the adult version is very very good. This they take three age ranges starting at like 9 and going up to 15 or 16, I think, and they kind of bracket them out in groups, and then they do head to head races against each other, and they each get like two passes through the course, so nobody's single eliminated. It's really really good. They do a good job telling the kids stories, but there's also a lot of like there's a lot of actual time on the obstacle course, which is kind of my one complaint about American Ninja Warrior
 
 [00:25:39] Adam:  
 Right.

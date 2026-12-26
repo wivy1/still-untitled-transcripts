@@ -923,7 +923,7 @@ And that she's Helping, I can't remember who was out in the suit in the book, bu
 And I thought that, to be honest, that rescue of him getting tangled up in her web from the ship, the 600 meter web webbing, and them spinning around each other was absolutely beautiful. I was really blown away by that.
 
 [00:30:51] Will:  
-Yeah, the whole Iron Man bit from Iron Man on was was the only place the movie lost me.
+Yeah, the whole Iron Man bit from Iron Man on was the only place the movie lost me.
 
 [00:30:55] Norm:  
 And I felt like because you had a whole movie of build up, and you get I, I get from a plot point that okay, after 500 days of intense survival, this is the last thing, and there's still problems. You got to solve things on the spot. It was also a great moment because you had the 12 minute delay to Earth to use that to cut in the Truman Show.
@@ -1160,7 +1160,7 @@ some of the biggest laughs in the. So it's a really funny movie. We didn't say t
 The book is hugely hilarious, and the movie retains that deep sense of humor, even gallows humor. That the book had, and that's the audience we saw it with was laughing uproariously through many, many, many parts of the movie.
 
 [00:37:22] Will:  
-Yeah, the his his overall performance was was really delightful.
+Yeah, the his overall performance was really delightful.
 
 [00:37:22] Adam:  
 Matt Damon.
@@ -1220,7 +1220,7 @@ right now, yeah.
 on the Talking Room, and they had just started principal photography in Budapest, and now this movie is out. That seems like a crazy amount of time. I can't believe that it can be done.
 
 [00:38:50] Will:  
-It's really good. I mean, it has the visual style of you know the Ridley Scott movies that we've all loved. That that may or may not have been great films on their own, but I I thought this was absolutely lovely
+It's really good. I mean, it has the visual style of you know the Ridley Scott movies that we've all loved. That that may or may not have been great films on their own, but I thought this was absolutely lovely
 
 [00:39:02] Adam:  
 and

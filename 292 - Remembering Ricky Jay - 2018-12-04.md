@@ -383,7 +383,7 @@ You get to see.
 Critical thinking.
 
 [00:10:38] Adam:  
-His internal monologue is fascinating because he'll say things like, " I could see the guy rearing up for a swing, so I adjusted my left foot so that when he did, I bent down, which put my elbow in the perfect place to give him a kidney hit. That would bring down a normal guy, but this guy wanted more. I mean, it’s all this. The the physics and the momentum and the the the the constellation of signals he is processing in a fight is really delightful.
+His internal monologue is fascinating because he'll say things like, " I could see the guy rearing up for a swing, so I adjusted my left foot so that when he did, I bent down, which put my elbow in the perfect place to give him a kidney hit. That would bring down a normal guy, but this guy wanted more. I mean, it’s all this. The physics and the momentum and the constellation of signals he is processing in a fight is really delightful.
 
 [00:11:02] Norm:  
 There's infallibility, I think, that works great in book form. Yeah, but it's tough to convey in movie form.
@@ -644,7 +644,7 @@ Super. I mean, it's super cool, and all these things People have been messing ar
 like you do,
 
 [00:21:55] Jeremy:  
-like one does, and you drive the tank over a pad, and you want it to respond to that, maybe it gets a charge or a weapon or power up. So that's what we're using NFC for. But super cool, and it reminded me, Adam, of the Star Trek chair and the the cards that you insert into the side. You you had this beautiful analog solution to that, where you had three
+like one does, and you drive the tank over a pad, and you want it to respond to that, maybe it gets a charge or a weapon or power up. So that's what we're using NFC for. But super cool, and it reminded me, Adam, of the Star Trek chair and the cards that you insert into the side. You you had this beautiful analog solution to that, where you had three
 
 [00:22:16] Adam:  
 reed switches

@@ -413,7 +413,7 @@ Where you watch it.
 to podcast the series.
 
 [00:10:24] Will:  
-So, I I watched Studio 60 on the Sunset Strip, which was it's one of my like for one season TV shows. It's really really high on my list.
+So, I watched Studio 60 on the Sunset Strip, which was it's one of my like for one season TV shows. It's really really high on my list.
 
 [00:10:33] Adam:  
 I’m a big fan of Studio 60
@@ -689,7 +689,7 @@ When he finished, it was just like
 some eight-year-old does a sarcastic slow clap in the back.
 
 [00:16:05] Adam:  
-Yeah, it was was just one of those like, don't just go and do your prepared material that works everywhere else when you're going. with kids.
+Yeah, it was just one of those like, don't just go and do your prepared material that works everywhere else when you're going. with kids.
 
 [00:16:11] Will:  
 What plays for the daughters of the American Revolution isn't gonna won't hunt here? Speaking of revolution,
@@ -782,7 +782,7 @@ you like the guy with the shield, or you like the guy with the repulsor guns?
 That's that's where I ended up. Like I walked out of that movie, was like, and Gina asked me when I got home, did you did you like this movie? Was it good? And I was like, it was really, it was good.
 
 [00:17:55] Adam:  
-Let me actually. So let me just say, I I thought it was fantastically made. All the action sequences were terrific. The grabbing of the motorcycle, spinning it.
+Let me actually. So let me just say, I thought it was fantastically made. All the action sequences were terrific. The grabbing of the motorcycle, spinning it.
 
 [00:18:04] Will:  
 Oh, that was so good!
@@ -1280,7 +1280,7 @@ They've done the de aging. If you saw Ant Man, right? They do digital de aging. 
 Paul Rudd. No, Michael Douglas. Michael Douglas.
 
 [00:30:50] Norm:  
-Michael Douglas. And they've done the the digital aging with Hayley Atwell in the Winter Soldier, and so it's it's amazing what they can do.
+Michael Douglas. And they've done the digital aging with Hayley Atwell in the Winter Soldier, and so it's it's amazing what they can do.
 
 [00:30:58] Will:  
 They so

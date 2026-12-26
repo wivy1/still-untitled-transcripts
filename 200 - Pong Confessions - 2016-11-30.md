@@ -1187,7 +1187,7 @@ Sometimes, like oh, could you know, where can we get a fake butt?
 Yeah,
 
 [00:33:57] Adam:  
-yeah. You should talk to me about that because I. You should talk to me because number one, I I'm actually, like Alamo Drafthouse reached out to me the other day and said, " Do you have a mannequin we could borrow?" And I said, " I've got a mannequin you can have." I hate mannequins.
+yeah. You should talk to me about that because I. You should talk to me because number one, I'm actually, like Alamo Drafthouse reached out to me the other day and said, " Do you have a mannequin we could borrow?" And I said, " I've got a mannequin you can have." I hate mannequins.
 
 [00:34:08] Simone:  
 Yeah, they're kind of terrifying.

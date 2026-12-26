@@ -638,7 +638,7 @@ Both about eight millimeter film. Different. Super eight. Totally different.
 Hey, Mom! He is bottle fed and vat grown on Spielberg and Lucas, and has retained, I think, their abilities of framing, and I mean framing in the wide scale and love of adventurous storytelling. And so I just I have the highest hopes for this.
 
 [00:21:41] Will:  
-It made me think. It made me think. So we won't get into specifics yet. We'll talk about it in a minute. It made me think about the original trilogy from a different perspective. Hmm. So I I thought, what would you know these events that we all have watched hundreds of times probably and are. Intimately familiar with, look like to some poor schmo on you know Coruscant or well Endor probably those guys the Endor genocide is yeah is well established in the literature.
+It made me think. It made me think. So we won't get into specifics yet. We'll talk about it in a minute. It made me think about the original trilogy from a different perspective. Hmm. So I thought, what would you know these events that we all have watched hundreds of times probably and are. Intimately familiar with, look like to some poor schmo on you know Coruscant or well Endor probably those guys the Endor genocide is yeah is well established in the literature.
 
 [00:22:10] Adam:  
 Yeah, that
@@ -794,7 +794,7 @@ I think the biggest thing, I mean, I think Luke being part Luke is like the Spoc
 I get the feeling that Luke might be the Yoda,
 
 [00:25:41] Norm:  
-or the Yoda or the Spock. Right, where in 2009 we knew Leonard Nimoy was part of the movie, but his his appearance in it was a surprise. It was in the middle of the movie, and he connects everything together. And what I love about and we're talking about Star Trek in this context is they didn't have to kill Spock
+or the Yoda or the Spock. Right, where in 2009 we knew Leonard Nimoy was part of the movie, but his appearance in it was a surprise. It was in the middle of the movie, and he connects everything together. And what I love about and we're talking about Star Trek in this context is they didn't have to kill Spock
 
 [00:25:58] Adam:  
 right
@@ -845,7 +845,7 @@ Right, right, right.
 For all intents and purposes, they are special appearances, guest appearances. We can't. The new trilogy is not going to be about Luke Han and Leia.
 
 [00:27:24] Adam:  
-Also, by the way, I I I have no special knowledge on this front. Neither
+Also, by the way, I have no special knowledge on this front. Neither
 
 [00:27:30] Norm:  
 none of us do.
@@ -1016,7 +1016,7 @@ yeah,
 Close Encounters is still amazing.
 
 [00:31:43] Will:  
-I I haven't watched that in about 20 years. I need to go back to it again.
+I haven't watched that in about 20 years. I need to go back to it again.
 
 [00:31:46] Adam:  
 It's fantastic.
@@ -1082,7 +1082,7 @@ One of the reasons Star Wars endures is that it's a classic hero's journey.
 Yeah
 
 [00:33:09] Norm:  
-, and I I think that if J J's gonna pay tribute to anything. It is gonna be the hero's journey,
+, and I think that if J J's gonna pay tribute to anything. It is gonna be the hero's journey,
 
 [00:33:15] Adam:  
 Mm-hmm.

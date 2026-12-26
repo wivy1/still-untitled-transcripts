@@ -245,7 +245,7 @@ Yes.
 You're in the room where it's happening.
 
 [00:11:58] Norm:  
-Yeah, yeah, and and that's just so difficult to to replicate at at home. What's interesting also is when you saw it without the first time you saw on the tour right in San Francisco.
+Yeah, yeah, and that's just so difficult to replicate at home. What's interesting also is when you saw it without the first time you saw on the tour right in San Francisco.
 
 [00:12:12] Adam:  
 Yeah,
@@ -275,13 +275,13 @@ and that's one thing I noticed mostly about this because. I was I started off wa
 Yes, you hear differences in the deliveries
 
 [00:13:13] Norm:  
-and and the ways they've gotten more comfortable or they've developed the the flourishes that they liked.
+and the ways they've gotten more comfortable or they've developed the flourishes that they liked.
 
 [00:13:19] Adam:  
 Yeah,
 
 [00:13:19] Norm:  
-and that was wonderful. And then in addition to that for people who got to see the touring shows, you then notice, oh wow, you know the Eliza that we saw in San Francisco, I I appreciated the deeper grief in this
+and that was wonderful. And then in addition to that for people who got to see the touring shows, you then notice, oh wow, you know the Eliza that we saw in San Francisco, I appreciated the deeper grief in this
 
 [00:13:34] Adam:  
 Yes.

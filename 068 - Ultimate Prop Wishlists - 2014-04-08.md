@@ -1157,7 +1157,7 @@ With the, in fact, at the highest level, you actually get the punch board with t
 Really?
 
 [00:25:10] Adam:  
-Yeah, yeah, yeah. For yeah, it’s absolutely. I I’m very excited about that. I also have the electronic kit that Bletchley Park put out. So I, Enigma machines. I always want one. I don’t think I’m ever going to own one because they’re crazy expensive,
+Yeah, yeah, yeah. For yeah, it’s absolutely. I’m very excited about that. I also have the electronic kit that Bletchley Park put out. So I, Enigma machines. I always want one. I don’t think I’m ever going to own one because they’re crazy expensive,
 
 [00:25:46] Will:  
 and not many survived, right?

@@ -140,7 +140,7 @@ His girl Friday. Holy cow! What a. Okay. Can we set the frame here?
 Let's do that.
 
 [00:06:33] Adam:  
-Yeah. This is a Howard Hawks film, a classic and important Hollywood director, the inventor of that quick style of rapid fire speech with all sorts of like characters talking over each other. It's very funny. The Coen brothers famously. Paid great homage to it in the Hudsucker Proxy. Jennifer Jason Leigh saying it took sometimes 20 or 30 takes to talk as fast as she was talking in that movie. His Girl Friday is Rosalind Russell and Cary Grant at at their absolute best. It's a when is It's a Wonderful Life? Is that '38?
+Yeah. This is a Howard Hawks film, a classic and important Hollywood director, the inventor of that quick style of rapid fire speech with all sorts of like characters talking over each other. It's very funny. The Coen brothers famously. Paid great homage to it in the Hudsucker Proxy. Jennifer Jason Leigh saying it took sometimes 20 or 30 takes to talk as fast as she was talking in that movie. His Girl Friday is Rosalind Russell and Cary Grant at their absolute best. It's a when is It's a Wonderful Life? Is that '38?
 
 [00:07:13] Norm:  
 Yeah, and this is '40.
@@ -476,7 +476,7 @@ Right.
 I think okay. So they were saying
 
 [00:19:44] Adam:  
-also. So let's talk about this darkness for a minute because the the movie goes from the newsroom to the Hall of Justice, where the story really is at. There's a man going to be hanged the following morning. Cary Grant's trying to get Rosalind Russell to cover the story because he knows that when she covers it. The the public will will swing to his side of the story, and in the middle of all the action, the whole of justice, the whole second half of the movie is in the Hall of Justice. A woman who's a character runs through the room and jumps out a window and kills herself in the middle of the film.
+also. So let's talk about this darkness for a minute because the movie goes from the newsroom to the Hall of Justice, where the story really is at. There's a man going to be hanged the following morning. Cary Grant's trying to get Rosalind Russell to cover the story because he knows that when she covers it. The the public will will swing to his side of the story, and in the middle of all the action, the whole of justice, the whole second half of the movie is in the Hall of Justice. A woman who's a character runs through the room and jumps out a window and kills herself in the middle of the film.
 
 [00:20:16] Will:  
 Well,
@@ -581,7 +581,7 @@ I what by the end of the film, I found myself wondering. Look, if I was friends 
 I was going to say, yeah,
 
 [00:23:26] Adam:  
-it fits his mold of of exploration. I think really well. His sort of central thesis about his films is that human beings are essentially perverted, and like that's a kind of central feature of us. Like we're all perverts to a certain extent, and there's a way in which that grids beautifully right into this film. Right, it feels a little like. Plus the fact that, by the way, we haven't even gotten to the cinematography is super beautiful, really, really gorgeous. When she, when, when Rosalind Russell goes in to meet the murderer in his Cage in the Hall of Justice. It's like a cage in a room with a stark shadow on it. It's all very gorgeously lit.
+it fits his mold of exploration. I think really well. His sort of central thesis about his films is that human beings are essentially perverted, and like that's a kind of central feature of us. Like we're all perverts to a certain extent, and there's a way in which that grids beautifully right into this film. Right, it feels a little like. Plus the fact that, by the way, we haven't even gotten to the cinematography is super beautiful, really, really gorgeous. When she, when, when Rosalind Russell goes in to meet the murderer in his Cage in the Hall of Justice. It's like a cage in a room with a stark shadow on it. It's all very gorgeously lit.
 
 [00:24:08] Will:  
 It's it the Hannibal Lecter intro in Silence of the Lambs, where Jodie Foster goes in to see him in the glass cage, is is 100% has to be had to be in the mind.
@@ -611,7 +611,7 @@ Oh no, no, the worst one is literally forgetting that her fiance is leaving her 
 She was in the zone, man. She was just she was pounding out the words.
 
 [00:25:01] Adam:  
-Listen, the degree to which. All those hardened reporters at the hall - that that group of of reporters at the Hall of Justice was a wonderful ensemble. Like you were warmed up for it by her walking through the press room of the Tribune, but when you get to the Hall of Justice, those guys playing poker and carrying on three conversations at once are amazing. And the degree to which they love her and respect her is again this like wonderful deepening of the character development of her. Like you, you are really on her side throughout the whole film because of how much the other characters are explicating to you. This is a really rare and amazing practitioner of this craft.
+Listen, the degree to which. All those hardened reporters at the hall - that that group of reporters at the Hall of Justice was a wonderful ensemble. Like you were warmed up for it by her walking through the press room of the Tribune, but when you get to the Hall of Justice, those guys playing poker and carrying on three conversations at once are amazing. And the degree to which they love her and respect her is again this like wonderful deepening of the character development of her. Like you, you are really on her side throughout the whole film because of how much the other characters are explicating to you. This is a really rare and amazing practitioner of this craft.
 
 [00:25:42] Norm:  
 It was so interesting to see their professional courtesies they would extend each other while at the same time also trying to backstab each other to get the lead, get the story. But they would have their natural boundaries. The fact that they would all share the same room, have the phone lines direct access to their newsrooms, and respect that as an operating procedure. But at the same time, trying to fish and again write their clickbait was - it's not something we see today.
@@ -704,7 +704,7 @@ Also, when the girl who eventually commits suicide is asking for their sympathy,
 Yeah,
 
 [00:30:29] Will:  
-I mean that that gives a really good contrast to the way they they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I I don't know what they respect, but
+I mean that that gives a really good contrast to the way they they treat Hildy, right? Like that that shows you, hey, these these are horrible sexist people who have let this woman into their world because they respect her work, apparent or something. I don't know what they respect, but
 
 [00:30:45] Unknown speaker (Adam or Karen):  
 she's pretty.
@@ -770,7 +770,7 @@ Cary Grant is, I, I submit, he is an ancillary character. He's not one of the pr
 And it's a classical romanticized story in that they are never meant to be for each other, and they don't end up together because they're of different worlds. But in this one weekend. Where their spheres intersect, being of different worlds and different classes, they reveal to each other things they didn't know about each other, and they want it, but they also then take a step back and say, " This is not how things are supposed to be."
 
 [00:35:20] Adam:  
-And I'm not even sure. I mean, I recognize that it's that there's a lot of classism going on there, but I don't feel like that's the emotional center of why they do and don't get together. I just there's a way in which there's depth to both of those characters revealed in the middle of the film that to me is the the sort of the the center of gravity of Philadelphia's story, and His Girl Friday has none.
+And I'm not even sure. I mean, I recognize that it's that there's a lot of classism going on there, but I don't feel like that's the emotional center of why they do and don't get together. I just there's a way in which there's depth to both of those characters revealed in the middle of the film that to me is the sort of the center of gravity of Philadelphia's story, and His Girl Friday has none.
 
 [00:35:45] Norm:  
 Doesn't have that. Right, right. It's just it's very surface level for the laughs. It's a really interesting pairing comparison because the more I think about it, it's absolutely right. It's the same, essentially, very similar plots: a woman about to get married and an ex-husband trying to get her back. But the way it all resolves and is very

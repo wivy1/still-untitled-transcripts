@@ -113,7 +113,7 @@ well, that's a dozen,
 [unclear: two dozen two people / dozen two people / two people], and that's when I think of like remote base.
 
 [00:06:41] Ariel:  
-And I was in locations where I was only with like eight people. So when I was in the the dry valleys, which is a helicopter ride away from McMurdo, these are locations that very few people who go to Antarctica can go. And yeah, the the campsites that I was at, and I was camping like in the valleys of mountains, like only had eight people. So for 10 days, I was sleeping in five degree Fahrenheit weather in a normal camping tent, which was intense. And yeah, and the camps were like eight people or so.
+And I was in locations where I was only with like eight people. So when I was in the dry valleys, which is a helicopter ride away from McMurdo, these are locations that very few people who go to Antarctica can go. And yeah, the campsites that I was at, and I was camping like in the valleys of mountains, like only had eight people. So for 10 days, I was sleeping in five degree Fahrenheit weather in a normal camping tent, which was intense. And yeah, and the camps were like eight people or so.
 
 [00:07:10] Will:  
 Wait, you didn't have like special like Arctic or Antarctic tents that are like double insulated or anything like that?

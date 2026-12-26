@@ -578,7 +578,7 @@ Oh, nice.
 And we had it was. So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who who like what kind of questions they get. Because I think,
 
 [00:16:17] Adam:  
-yeah. So I heard something recently that that that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-
+yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-
 
 [00:16:36] Will:  
 and it was probably incredibly expensive, right?

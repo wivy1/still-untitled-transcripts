@@ -248,7 +248,7 @@ Who's, who's, who's this production team? I mean, I know obviously it's a Marvel
 it's a Marvel property. I really that's why we should do a spoiler cast because I haven't done any research on the showrunner or anything like that or their philosophy.
 
 [00:08:12] Norm:  
-Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this this universe, but you can tell it's it's not like Daredevil at all. It doesn't need to
+Well, the showrunner had been working, had been trying to do this project long before Marvel had made the deal with Netflix to do this kind of four four series run with Daredevil, Jessica Jones, Luke Cage, and Iron Fist. So it was reworked to fit into this universe, but you can tell it's it's not like Daredevil at all. It doesn't need to
 
 [00:08:32] Adam:  
 no
@@ -347,7 +347,7 @@ Yeah.
 And they're really interesting because they mix. Well, I don't want. I don't want to talk. Let's talk about it in a generic. Let's do the thing we do with spoiler cast. We talk about it in a generic way, and then we'll spoil some stuff before the end of the show.
 
 [00:11:58] Adam:  
-They they posit a future with a a lot of how do I say this? They're very sophisticated in the way they plot forward the various natural consequences of various futures vectors
+They posit a future with a lot of how do I say this? They're very sophisticated in the way they plot forward the various natural consequences of various futures vectors
 
 [00:12:12] Will:  
 expansion into space
@@ -1127,7 +1127,7 @@ He directed Synecdoche, New York. This is a co-directing gig with him, and I for
 I'm sorry, I can't remember either.
 
 [00:32:25] Norm:  
-But it's through Dan Harmon's production company Starburns, who does. They also do Rick and Morty and I, I guess they funded it was partially on Kickstarter.
+But it's through Dan Harmon's production company Starburns, who does. They also do Rick and Morty and I guess they funded it was partially on Kickstarter.
 
 [00:32:35] Adam:  
 Yeah, three years started the funding on Kickstarter.

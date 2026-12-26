@@ -719,7 +719,7 @@ Yeah, that belongs in the popular lexicon.
 Yeah, absolutely.
 
 [00:18:58] Adam:  
-So you know the thing that I I loved Nancy the main older girl character.
+So you know the thing that I loved Nancy the main older girl character.
 
 [00:19:06] Rebecca:  
 Yeah.
@@ -761,7 +761,7 @@ Yeah. Yeah. What are you doing? But I think Nancy is another good example of. Sh
 not not at all
 
 [00:20:06] Rebecca:  
-how things go down. She has her her own arc that's happening, and it has nothing to do with them.
+how things go down. She has her own arc that's happening, and it has nothing to do with them.
 
 [00:20:12] Norm:  
 And also, they do the like she used to be cool, and so it's not out of nowhere.
@@ -1421,7 +1421,7 @@ And there's some wonderful. There are some wonderful YouTube videos of her singi
 Does she?
 
 [00:37:15] Adam:  
-She does. Oh. But her her her range of acting and the again the level of complexity that she has to carry is astounding. The ambivalence, the fear, the terror, the courage, the anger, all of that sometimes extant in a single scene.
+She does. Oh. But her range of acting and the again the level of complexity that she has to carry is astounding. The ambivalence, the fear, the terror, the courage, the anger, all of that sometimes extant in a single scene.
 
 [00:37:33] Rebecca:  
 Yeah.

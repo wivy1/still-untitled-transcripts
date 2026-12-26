@@ -290,7 +290,7 @@ And I really didn't like it on the plane. And the second time I watched it, beca
 Oh, I was partially entertained. I watched the first half of Deadpool, and then I felt too old for Deadpool.
 
 [00:07:10] Will:  
-That that that was exactly how I was sitting on the airplane. I was like, I kind of looked around. I was like, " Is anybody watching me watch this?"
+That was exactly how I was sitting on the airplane. I was like, I kind of looked around. I was like, " Is anybody watching me watch this?"
 
 [00:07:15] Norm:  
 When the teenager, when the sassy teenager ignores Deadpool to text message, was that too real?
@@ -773,7 +773,7 @@ which was kind of bad, but also okay.
 Yeah. I couldn't finish it. I watched the first 30 minutes, and I love nobody loves Tina Fey more than me. But I didn't like that. I didn't like her in that.
 
 [00:16:17] Will:  
-It's one of those movies that like I I can look at it. I'm like, I don't. This is not a good movie, but I'm enjoying myself.
+It's one of those movies that like I can look at it. I'm like, I don't. This is not a good movie, but I'm enjoying myself.
 
 [00:16:22] Adam:  
 Okay. The line that I loved is at the airport. She goes, " It's the morning," and she goes, " Can I have just a tiny little splash of tequila?" And the woman goes, " A shot." She goes, " Whatever you want to call it."
@@ -1229,7 +1229,7 @@ yes, gift. Yes,
 important stuff.
 
 [00:23:26] Norm:  
-Love would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that that aren't just widely available. You know,
+Love would love to know where people find unique gifts because it's a point of pride, and we talk about every year of not only of finding the gifts that are going to be perfect for your friends or the specific person, but also finding things that aren't just widely available. You know,
 
 [00:23:26] Adam:  
 right?

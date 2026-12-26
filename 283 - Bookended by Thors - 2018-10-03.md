@@ -443,7 +443,7 @@ unless you're making batches of 50.
 Yeah.
 
 [00:11:59] Adam:  
-I but I am seriously looking forward. To to New York Comic Con,
+I but I am seriously looking forward. To New York Comic Con,
 
 [00:12:03] Will:  
 yeah, you are going to be wearing the Martian suit. It's going to be really great. People are going to be really excited.
@@ -470,7 +470,7 @@ the coolest thing we didn't mention last week is as his shop grows and as he get
 yeah,
 
 [00:12:45] Norm:  
-he thinks of in terms of what can I use this to to do to to add to the suit?
+he thinks of in terms of what can I use this to do to add to the suit?
 
 [00:12:45] Adam:  
 Yeah,

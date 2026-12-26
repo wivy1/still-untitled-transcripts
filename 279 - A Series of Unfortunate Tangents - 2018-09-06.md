@@ -92,7 +92,7 @@ It's not the Mars show.
 Oh damn!
 
 [00:01:23] Norm:  
-Back to back is really interesting because the watching you in the past three months when we when we podcast when you pop in to the cave and we see you like your creative energies were in in mode right. You're getting into a groove of producing a TV show and working with other collaborators
+Back to back is really interesting because the watching you in the past three months when we when we podcast when you pop in to the cave and we see you like your creative energies were in mode right. You're getting into a groove of producing a TV show and working with other collaborators
 
 [00:01:23] Adam:  
 Yeah.
@@ -572,7 +572,7 @@ every heist film he's done since the flash forward of is a that's a essential pa
 Interesting.
 
 [00:13:42] Norm:  
-As you lay out the the plot of the the plan.
+As you lay out the plot of the plan.
 
 [00:13:53] Adam:  
 So, speaking of the flash forward, his famous flashback at the end of Ocean's Eleven was something that I was thinking about because recently. Last week I was in a hotel and I decided to watch Ocean's Eight.

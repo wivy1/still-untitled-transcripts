@@ -632,7 +632,7 @@ That's awesome. That's that that is exactly the kind of thing that we need to be
 And this is this case has been winding through the courts for years. The Obama administration fought it. For a long time, but clearly the Trump administration has been fighting it. But in January, they were found by the Ninth Circuit to officially have standing, which was the big hurdle, and they didn't know how that was going to go. And so the actual trial begins on October 29 this year.
 
 [00:18:21] Will:  
-Well, I mean, it's it's one of those things that I mean, we should have been thinking about for a long time, but having a kid brings it into sharp relief that we every generation has left the world a little worse than the one that came before, in in some ways, and in some ways better,
+Well, I mean, it's it's one of those things that I mean, we should have been thinking about for a long time, but having a kid brings it into sharp relief that we every generation has left the world a little worse than the one that came before, in some ways, and in some ways better,
 
 [00:18:35] Adam:  
 exactly, exactly.
@@ -1076,7 +1076,7 @@ Do you know how they did that invisibility effect?
 You told me the other day, and I was blown away.
 
 [00:29:09] Adam:  
-It was that that those effects, the the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
+It was that that those effects, the invisibility effect specifically, were done by a company called R. Greenberg Associates out of New York, a really high end special effects shop in the '80s. You can read all about them in all sorts of different issues of Cinefex. So if you remember, the effect had this kind of lensing from the outer steps, and and the so they had the actor wear a red predator suit for high contrast to the green forest behind him, and then they optically printed each layer and rotoscoped in each of those layers by hand. It was so painstakingly meticulous. This is the kind of thing you could build a filter for now and just do.
 
 [00:29:48] Will:  
 Yeah, It takes like 10 seconds.

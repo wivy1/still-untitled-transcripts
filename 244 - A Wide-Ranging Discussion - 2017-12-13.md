@@ -230,10 +230,10 @@ the Nikon what FT seven or whatever the manual with the light meter
 yeah
 
 [00:06:41] Will:  
-like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm I I a lot of people in chat in the comments thought that you when you said hey bring a camera you and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
+like film camera manual exposure manual focus this is a pinnacle that's a high watermark sorry Norm I a lot of people in chat in the comments thought that you when you said hey bring a camera you and no selfies I think they thought that that meant Don't bring your cell phone. Bring a real camera.
 
 [00:07:08] Adam:  
-Yeah, no, I I heard that too. But we went and checked the way it was worded, and it's been the same the whole time.
+Yeah, no, I heard that too. But we went and checked the way it was worded, and it's been the same the whole time.
 
 [00:07:14] Will:  
 Oh, that's funny.
@@ -1280,10 +1280,10 @@ Room with the worst.
 Tommy Wiseau. Yes,
 
 [00:32:56] Adam:  
-I heard that. I I've heard someone was just telling me maybe it was Ryan Kiser was saying that the Disaster Artist is not just a compendium of the shittiest movie ever made. That there's actually some real heart to it.
+I heard that. I've heard someone was just telling me maybe it was Ryan Kiser was saying that the Disaster Artist is not just a compendium of the shittiest movie ever made. That there's actually some real heart to it.
 
 [00:33:09] Norm:  
-I would say it's not even a good. It's not a compendium to to the room. Like people who are fans of how bad that film is as a cult film. Probably won't be satisfied by a disaster artist, but it's like it's like a Bowfinger light, like Bowfinger.
+I would say it's not even a good. It's not a compendium to the room. Like people who are fans of how bad that film is as a cult film. Probably won't be satisfied by a disaster artist, but it's like it's like a Bowfinger light, like Bowfinger.
 
 [00:33:22] Will:  
 Oh, Bowfinger is good at yeah.
@@ -1511,7 +1511,7 @@ And the first like three episodes of that are unbelievable.
 See, I thought the pilot was left me really uninvolved. It was, and then I thought I should watch the next two because I've judged a lot of shows on their pilot and have been wrong.
 
 [00:38:38] Will:  
-I I thought the pilot was hard to watch in a lot of important for for a lot of reasons.
+I thought the pilot was hard to watch in a lot of important for for a lot of reasons.
 
 [00:38:43] Adam:  
 And I'm a huge Keri Russell fan, and I don't mean that in any kind of creepy way. I just think she's a terrific actress,
@@ -1619,7 +1619,7 @@ no, you don't.
 But I mean, today you don't. It depends. A lot of these shows are written though. I think for and they don't know where they're going to end up when they write them. So if you're writing something for a network and it needs 13 episodes, but then it gets bought by Netflix and they only need eight, then who knows what happens?
 
 [00:41:08] Adam:  
-I you know it could be look there's could be a lot of reasons for it. I felt like the OA was magnificent. Storytelling and really interesting science fiction. And when I got to the end, I felt like I had lost a few hours. And I I probably would watch it again because I found the acting so compelling.
+I you know it could be look there's could be a lot of reasons for it. I felt like the OA was magnificent. Storytelling and really interesting science fiction. And when I got to the end, I felt like I had lost a few hours. And I probably would watch it again because I found the acting so compelling.
 
 [00:41:28] Norm:  
 And maybe it's I don't know. It's maybe it's a distribution model, or maybe it's a production deal. It happens a lot more with serialized shows on Netflix. I feel like than on an HBO, for example. HBO, I feel like because of the teams they work with.

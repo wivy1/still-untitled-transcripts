@@ -167,7 +167,7 @@ entirely digital. So I started
 [unclear: magazines / MS Paint / I messed paint / Nice Paint].
 
 [00:04:09] Will:  
-Yeah, I started. Oh God, I started magazines in in 2000, and it was right as we were shifting from a digital prepress and a and a still analog post where we would shoot photos of the pages and then make separations that would go to the press
+Yeah, I started. Oh God, I started magazines in 2000, and it was right as we were shifting from a digital prepress and a and a still analog post where we would shoot photos of the pages and then make separations that would go to the press
 
 [00:04:29] Unknown speaker (Adam or Norm):  
 Photos of pages.

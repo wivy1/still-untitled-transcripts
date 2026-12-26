@@ -119,7 +119,7 @@ I'm still way too far, way too deep into the middle of it right now. Jen, I'm cu
 That's a hard question. I’ve been coming here for a long time, so I have extended family in the Bay Area, and yeah, I sort of fell in love with the city probably about 15 years ago. I looked at schools out here, and I ended up in Baltimore, but I've always San Francisco has always had a special place in my heart. It's Different, knowing that I'm living here now, like the perspective of being someplace when you're on vacation is totally different. You're out in a project, but now it's like, oh, this is my town, this is my neighborhood now. So I'm I'm getting to see it through you know through new eyes and just discover places that I hadn't seen before. And even honestly, just coming into the cave, I was looking around this morning and I was like, wow, is any of this stuff new, or have I just not noticed it before? There's like so much stuff that to be discovered.
 
 [00:03:35] Adam:  
-I wonder if there are filters we put over our experience depending upon how lasting that experience is perceived to to be for us when we're when we're taking something in. I just I wonder like I remember walking out of a hotel in 1988 on Gough and Lombard.
+I wonder if there are filters we put over our experience depending upon how lasting that experience is perceived to be for us when we're when we're taking something in. I just I wonder like I remember walking out of a hotel in 1988 on Gough and Lombard.
 
 [00:03:35] Norm:  
 Okay.
@@ -356,7 +356,7 @@ I. It really felt like a small city
 Yeah.
 
 [00:11:06] Norm:  
-gets deployed because in San Francisco, where it plays, is in basically the the. We don't have a fairgrounds in in the city proper, so it's the parking lot of our local baseball stadium.
+gets deployed because in San Francisco, where it plays, is in basically the the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
 
 [00:11:20] Adam:  
 Oh yeah, yeah. That's where they always play.
@@ -461,7 +461,7 @@ Well, that's I think that's the thing that surprised me the most because I reall
 yeah,
 
 [00:15:04] Norm:  
-right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the the fancy, very French Canadian show thing, and and yeah, it is that. But it's also like the biggest production company in the world.
+right. And there's definitely an assumption of what Cirque du Soleil is. Oh, it's a thing you do in Vegas. It's the fancy, very French Canadian show thing, and and yeah, it is that. But it's also like the biggest production company in the world.
 
 [00:15:26] Adam:  
 I saw back in the '90s, my then wife and I went and saw them fairly frequently. I think we saw them four or five times at that same location down by the old ball, down by the new ballpark. And I always found the shows transformative. I mean, I was always in tears by the end of the first act. For some reason, I think I always thought the first acts were more moving than the second acts. Maybe it's just because the visual spectacle was so surprising. So many things you don't expect to like. How is that possible?
@@ -881,7 +881,7 @@ Oh, fabulous!
 I'm glad there's the costuming getting some recognition, at least, even though not on the Oscars. Yeah,
 
 [00:30:23] Jen:  
-yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a it's a movie about the human condition, and just happens to have this backdrop of of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
+yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
 
 [00:30:38] Adam:  
 Yeah, I agree. I it's actually I I have huge issues with Interstellar.

@@ -554,7 +554,7 @@ This pair of sorry channel locks that is like two and a half feet long. Wow. But
 like pipe wrench size.
 
 [00:14:54] Adam:  
-Yeah. So I I I used those and I couldn't do it. Finally. I took the lens and I took it over to my bandsaw.
+Yeah. So I used those and I couldn't do it. Finally. I took the lens and I took it over to my bandsaw.
 
 [00:15:03] Will:  
 I was gonna say, okay.

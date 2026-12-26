@@ -530,7 +530,7 @@ Joey for a long Joey Fameli long time producer on Tested, has for a long time no
 Right. Or like. Not get to that early. I mean, it’s one of the reasons you reserve seats so you don't have to watch the trailers.
 
 [00:12:40] Will:  
-Well, so like I'm not going to close my eyes during the trailers in the theater, but I I am. I'm totally fine not going out on the internet and finding trailers the day they come out and waiting until the movie comes out.
+Well, so like I'm not going to close my eyes during the trailers in the theater, but I am. I'm totally fine not going out on the internet and finding trailers the day they come out and waiting until the movie comes out.
 
 [00:12:50] Adam:  
 I don’t mind what…. So I actually now have a very specific policy. I don't mind watching the first trailer something
@@ -1103,7 +1103,7 @@ And this was the fundamental difference between the John Knoll pitch, which was 
 And her father, Mads Mikkelsen, was terrific
 
 [00:26:34] Will:  
-really really like I I was on the edge of bawling within the first four minutes of the movie
+really really like I was on the edge of bawling within the first four minutes of the movie
 
 [00:26:39] Norm:  
 both fathers right

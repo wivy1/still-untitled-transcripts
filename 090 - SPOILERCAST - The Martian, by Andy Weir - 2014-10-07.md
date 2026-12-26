@@ -1172,7 +1172,7 @@ Yes.
 The thing that I worry about is the touch is the never ending downer fest of bad things happen to Mark Watney.
 
 [00:31:26] Adam:  
-But again, they're going to have to. They're going to have to. They're going to have to. What am I saying? Have I directed a movie? No, I have not. But I would imagine -
+But again, they're going to have to. What am I saying? Have I directed a movie? No, I have not. But I would imagine -
 
 [00:31:34] Will:  
 You’ve watched a lot of movies, though.

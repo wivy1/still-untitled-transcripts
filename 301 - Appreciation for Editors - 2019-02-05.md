@@ -263,7 +263,7 @@ Yeah. So so this is the interesting thing. She said some people are way more sen
 [unclear: ∅ / Right], Because I mean, you're gone if you get nauseous. That's the next. Two hours,
 
 [00:08:05] Will:  
-well, and so we were talking because we were talking about VR stuff for obvious reasons. And I was like, " Look, I've noticed that there is a real spectrum on the VR world of people who feel no motion sickness, like me, to people who feel a lot of motion sickness, like my wife. And you are pretty sensitive too, Norm. Somewhere in the middle, a little further in. So, but the the thing I never, I felt both of those kinds of motion sickness before of spinning before. The third one was brand new. So you tilt it so your ear is perpendicular, is parallel to the floor,
+well, and so we were talking because we were talking about VR stuff for obvious reasons. And I was like, " Look, I've noticed that there is a real spectrum on the VR world of people who feel no motion sickness, like me, to people who feel a lot of motion sickness, like my wife. And you are pretty sensitive too, Norm. Somewhere in the middle, a little further in. So, but the thing I never, I felt both of those kinds of motion sickness before of spinning before. The third one was brand new. So you tilt it so your ear is perpendicular, is parallel to the floor,
 
 [00:08:05] Adam:  
 right,
@@ -446,7 +446,7 @@ it's like, well, I've really boned this up, haven't I?
 Post- event FOMO.
 
 [00:14:53] Will:  
-Yeah, but look, FOMO is a real FOMO is real. Imposter syndrome also real. But you roll in. The next time I went a couple years later, I made a point to go up and introduce myself to everybody who I thought was interesting, anybody I wanted to meet, and it was a. I mean, both of them were transformative experiences, but that second one, and it's hard to do. Like, yeah, no matter who you are or what you do. It's always like, oh God! I introduced myself to Scalzi again while we were there this weekend. It's like, hey, I met you at at Wootstock, and he's like, oh right, yeah, I remember being at Wootstock. But I'm sorry, I was like, that's okay.
+Yeah, but look, FOMO is a real FOMO is real. Imposter syndrome also real. But you roll in. The next time I went a couple years later, I made a point to go up and introduce myself to everybody who I thought was interesting, anybody I wanted to meet, and it was a. I mean, both of them were transformative experiences, but that second one, and it's hard to do. Like, yeah, no matter who you are or what you do. It's always like, oh God! I introduced myself to Scalzi again while we were there this weekend. It's like, hey, I met you at Wootstock, and he's like, oh right, yeah, I remember being at Wootstock. But I'm sorry, I was like, that's okay.
 
 [00:15:26] Adam:  
 [unclear: It’s a lot of he meets / It’s a lot of, it’s / I don’t expect you to. He meets] a lot of people. John does,
@@ -527,7 +527,7 @@ and that's Martin Scorsese is has been very vocal in his career that editing is 
 Well, it's like you have a found footage film. Like you find the editor walks into a room. There's a bunch of footage, and they have to figure out how to glue it all together. Right,
 
 [00:19:02] Norm:  
-but it's it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs. The tone,
+but it's it's not just about reviewing takes and picking out the best take from your perspective as an editor, but also what she says she reviews like the minutes before takes begin and the minutes after just to feel the energy on set and what's said between the actors, between the directors and the crew, just so that's how she absorbs. The tone,
 
 [00:19:22] Adam:  
 and if you're curious about this process at all, I strongly recommend you try filming something on your phone, a few shots that you lay out. Okay, I need this, and then try cutting them together in iMovie. Just incredibly simple, and it'll give you this gargantuan amount of respect for editors because the amount of finesse you can have in the pacing of a story just by choosing between one frame and the next frame for cutting, and the way a set of cuts pace together, and when you take a series of shots and you find a way to cut them together that you don't notice the cuts are happening, but you're just experiencing a story. Holy cow! That is it's [unclear: magic / magical]
@@ -1217,7 +1217,7 @@ Good advice.
 Sure.
 
 [00:39:43] Will:  
-Maybe if you're someplace it's really cold, you don't have to go out of the house. Don't go out. Tape up your windows and turn on the heater extra high. And look, I got into a car, and the person who's driving was like, " Hey, can you rub your mitten on the inside of the window so I can see out of the rearview mirror on the side?" And I was like, " Wait, this that I'm the frost that's on the inside of the window that I'm rubbing off is is the the water from your breath
+Maybe if you're someplace it's really cold, you don't have to go out of the house. Don't go out. Tape up your windows and turn on the heater extra high. And look, I got into a car, and the person who's driving was like, " Hey, can you rub your mitten on the inside of the window so I can see out of the rearview mirror on the side?" And I was like, " Wait, this that I'm the frost that's on the inside of the window that I'm rubbing off is the water from your breath
 
 [00:39:43] Adam:  
 right

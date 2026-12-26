@@ -875,7 +875,7 @@ makes sense. We talk about aesthetics a lot, and thematically, what I'm hoping f
 You do,
 
 [00:22:48] Norm:  
-and I I hope that that some of that’s brought back.
+and I hope that some of that’s brought back.
 
 [00:22:50] Adam:  
 I think you might be right. I think that I mean, remember that Lucas almost rotoscoped some original World War II dogfight footage. For the fights between the Falcon and X-Wings and the Tie Fighters, I would expect Abrams to take that as a jumping-off point to call back to give that old-school feeling. And the idea, I mean, he's also showing the Millennium Falcon. He's saying this is going to be deeply connected to the Star Wars that you love.

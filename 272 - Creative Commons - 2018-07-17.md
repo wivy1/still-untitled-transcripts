@@ -569,7 +569,7 @@ and so so I came like I saw
 So important for two so totally different reasons.
 
 [00:16:27] Will:  
-I but kind of the same reason because they like it was it was a when you go back and look at them now it shows you can make a serious film in in animation
+I but kind of the same reason because they like it was it was a when you go back and look at them now it shows you can make a serious film in animation
 
 [00:16:35] Adam:  
 absolutely
@@ -977,7 +977,7 @@ but what should I charge for the PDF?
 Well, so so you're what you're doing is you're charging for the plans. Does that money go to you, or is that like between because like there's a whole raft of people that are working on this project?
 
 [00:30:13] Adam:  
-It's it it basically is the profit that both Marcos Mafia and I make on on those plans.
+It's it it basically is the profit that both Marcos Mafia and I make on those plans.
 
 [00:30:18] Will:  
 Okay, so that means it's supporting the people that are yeah. Okay, I I mean I feel like that's that's a fair price. A $15 for plans. I I bought, well, like I just I'm about to spend way more money than that on plans for a playhouse for my kid.

@@ -467,7 +467,7 @@ The thing.
 That's what it was. Magazine ads and mail order stuff was the in app purchase of 20 years ago.
 
 [00:09:18] Will:  
-I think in app, I think the in app purchases are worse though.
+I think the in app purchases are worse though.
 
 [00:09:21] Adam:  
 Oh, I agree that they're worse.
@@ -1631,7 +1631,7 @@ I do a lot of that. I'm terrible. I'm terrible. Yeah.
 And the best gift is one that you know there's only one, and you decide to buy it for them. Yeah, and not for
 
 [00:34:09] Adam:  
-you. But the best gifts are always ones that you want. Yeah. Right. Those are. Those are. That's a. That's a. That's a lovely thing. I really enjoyed that. What about New Year's? Should we talk about New Year's?
+you. But the best gifts are always ones that you want. Yeah. Right. Those are. That's a lovely thing. I really enjoyed that. What about New Year's? Should we talk about New Year's?
 
 [00:34:19] Will:  
 New Year. I have a. Two year old, so I'll be watching Dick Clark and the ball drop and all that business, most likely. Well, I guess I'm not watching Dick Clark. Sorry, Dick. R.I.P.

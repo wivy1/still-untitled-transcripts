@@ -65,7 +65,7 @@ we got a long way to go to get there.
 Well, and honestly, the only place that it gets slow for me is in the final scene in the three three helicopter helicarrier fights. Like the whole tortured bit with Bucky is the weakest part of the whole movie.
 
 [00:01:21] Adam:  
-It drags just a tiny bit, yeah. But but I mean the the Denouement with Robert Redford. I love watching Jenny Agutter kick some ass.
+It drags just a tiny bit, yeah. But but I mean the Denouement with Robert Redford. I love watching Jenny Agutter kick some ass.
 
 [00:01:30] Will:  
 Yep.
@@ -545,7 +545,7 @@ Do you see a Star is Born yet?
 And then the Star is Born. No segue there. That one highly recommended if you have a chance to watch that in some type of Dolby Atmos. That song Shallow is incredible. I think Lady Gaga is going to. Get her egot at some point, real soon.
 
 [00:12:52] Adam:  
-I I think the the articles about how they mixed a Star is Born, how they did all the vocals on site at places like Glastonbury Music Festival and Coachella, and yet didn't let the audience hear the audio. So they got
+I think the articles about how they mixed a Star is Born, how they did all the vocals on site at places like Glastonbury Music Festival and Coachella, and yet didn't let the audience hear the audio. So they got
 
 [00:12:52] Norm:  
 what? Yeah, it made over four years. Bradley Cooper, huge, like he pushed this project forward. I think originally it was another Clint Eastwood was supposed to direct it.
@@ -566,7 +566,7 @@ no? Beyonce Beyonce was supposed to be
 That, that tracks.
 
 [00:13:23] Norm:  
-And and I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the the stages up for one extra day and then get all your shots in
+And and I think it's tough because Bradley Cooper is still too young, I think, to play that grizzled like older rock star role that like the Keith Urban role a little bit. And but he's clearly very passionate about this project, co-produced by Live Nation, which is how they just like on Coachella they just had let's keep the stages up for one extra day and then get all your shots in
 
 [00:13:46] Adam:  
 was what was I thought was really cool and incredibly efficient, right? So they have these incredible shots. From the trailer and in the movie, where you see them on stage in front of 80,000 people,
@@ -788,7 +788,7 @@ the these friends play have been playing this game of tag forever
 For decades.
 
 [00:18:54] Norm:  
-but of course in the real world that may be novel and fun but when you fictionalize it like There's so much more interesting fiction you can write. Now, the thing I will point out, completely unrelated to the plot, is at the very end of the movie, they to to emphasize this is a true story because they're like, this story isn't really that great, but if you believe it was a true story, if you know, then then that was a cool thing. They show the Wall Street Journal front page in which the story appeared, and it's a fake Wall Street Journal.
+but of course in the real world that may be novel and fun but when you fictionalize it like There's so much more interesting fiction you can write. Now, the thing I will point out, completely unrelated to the plot, is at the very end of the movie, they to emphasize this is a true story because they're like, this story isn't really that great, but if you believe it was a true story, if you know, then then that was a cool thing. They show the Wall Street Journal front page in which the story appeared, and it's a fake Wall Street Journal.
 
 [00:18:54] Adam:  
 What?
@@ -1517,7 +1517,7 @@ Normals. I was pan the camera off to the side.
 Exactly.
 
 [00:40:35] Will:  
-The the period costumes and and the set decoration, like they did a lovely job rebuilding. I guess mid century modern Houston. I think they did in Roswell, Georgia, is what I read.
+The period costumes and the set decoration, like they did a lovely job rebuilding. I guess mid century modern Houston. I think they did in Roswell, Georgia, is what I read.
 
 [00:40:47] Adam:  
 Oh, really? Yeah, really beautifully done and very subtle. Again, this is Chazelle's third film. He is in his 30s. We have a lot to look forward to from this smart young man.

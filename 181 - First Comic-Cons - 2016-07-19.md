@@ -425,7 +425,7 @@ Yeah,
 he's one of very few super people with notoriety writing deeply, honestly about that stuff, and I find it really powerful when he does.
 
 [00:10:10] Rebecca:  
-Yeah, I, I met him for the first time at the last w00tstock that we did, and he wore crocheted underpants.
+Yeah, I met him for the first time at the last w00tstock that we did, and he wore crocheted underpants.
 
 [00:10:18] Norm:  
 All right.

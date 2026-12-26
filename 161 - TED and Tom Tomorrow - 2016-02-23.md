@@ -44,7 +44,7 @@ it goes bad.
 Yeah. We're gonna pull that, and you're gone. Dan and I are. It's a mutual admiration society, and we have we started texting back and forth on Twitter, and then you come to San Francisco once a year. Is that correct?
 
 [00:00:42] Dan:  
-Yes. I lived here for a long time, and I still like to come back and spend time here. So I I pack up my laptop, and I come here, and I do my work for a while, and visit my old haunts and see my old friends, the ones that are still here,
+Yes. I lived here for a long time, and I still like to come back and spend time here. So I pack up my laptop, and I come here, and I do my work for a while, and visit my old haunts and see my old friends, the ones that are still here,
 
 [00:00:55] Adam:  
 the ones who are still here. Yeah.

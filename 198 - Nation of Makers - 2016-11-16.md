@@ -59,7 +59,7 @@ Yeah, so it's for the first season of the Foo Show.
 Yep.
 
 [00:01:52] Will:  
-Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. it seems, seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
+Which is five episodes at least of us talking to people who make interesting things that are three dimensional and you know ethereal inside their creations. Which is appealing. it seems, seems to be appealing from what people have told us. We think it's cool, but it seemed like the early reaction to the preview episode we released this year was well received. And there's a wide range of things that you can do to help us make this season. We're basically just doing a presale on the actual episodes, so they'll be out basically as soon as the Kickstarter closes and we collect money from people so that we can send them code so that the Kickstarter backers get access to the show first.
 
 [00:02:32] Norm:  
 And this experience in virtual reality and also outside of virtual reality.
@@ -731,7 +731,7 @@ Yeah, absolutely.
 it's not just for people in the United States. [speaker unclear: Adam / Norm] The lessons can be applied everywhere, and it is in a global movement.
 
 [00:22:12] Adam:  
-And I, I, I actually, yeah, I was in Toronto this weekend. Oh, great, I was in Toronto this weekend. We haven't talked about this.
+And I actually, yeah, I was in Toronto this weekend. Oh, great, I was in Toronto this weekend. We haven't talked about this.
 
 [00:22:19] Norm:  
 That was a point.
@@ -830,7 +830,7 @@ right.
 Like in terms of something that costs so little and takes so little effort to change people's lives in a really positive way.
 
 [00:24:51] Adam:  
-That's exactly. I get really excited about stuff like that. And Amanda Palmer was there. Neil Gaiman. They did some. They sang and did some spoken word. Leonard Cohen. Chris Hadfield, of course. He talked about the trip to the Arctic. Gave a beautiful, beautiful talk, and he loved your talk. By the way, he really gave it high praise. It was super inspiring night, and I I ended up hanging out at the end of the night with some wonderful makers from a place called. Steam Labs. Steam Labs. Will you hand me my coat right there? I got to get this right. I am terrible about remembering things. I am absolutely abysmal about it. But this was a makerspace in Toronto, and yes, I got it right. Steam Labs. Here we go. Andy Forrest and his wife and all of the people from Steam Labs. We ended up. This is just the way. This is like I found my people. So we're sharing pictures of sorted drawers and tool cabinets around the table.
+That's exactly. I get really excited about stuff like that. And Amanda Palmer was there. Neil Gaiman. They did some. They sang and did some spoken word. Leonard Cohen. Chris Hadfield, of course. He talked about the trip to the Arctic. Gave a beautiful, beautiful talk, and he loved your talk. By the way, he really gave it high praise. It was super inspiring night, and I ended up hanging out at the end of the night with some wonderful makers from a place called. Steam Labs. Steam Labs. Will you hand me my coat right there? I got to get this right. I am terrible about remembering things. I am absolutely abysmal about it. But this was a makerspace in Toronto, and yes, I got it right. Steam Labs. Here we go. Andy Forrest and his wife and all of the people from Steam Labs. We ended up. This is just the way. This is like I found my people. So we're sharing pictures of sorted drawers and tool cabinets around the table.
 
 [00:25:55] Norm:  
 Sounds about right.

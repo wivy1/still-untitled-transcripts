@@ -728,7 +728,7 @@ Yeah, yeah, no, I love post-apocalyptic.
 Okay,
 
 [00:23:10] Norm:  
-all right. Now you are here at Silicon Valley. You are doing panels, but you are also a fan. Like you were there at Comic Con, you were there going to panels and and checking things out. What are some of the things you are excited for for the rest of the year?
+all right. Now you are here at Silicon Valley. You are doing panels, but you are also a fan. Like you were there at Comic Con, you were there going to panels and checking things out. What are some of the things you are excited for for the rest of the year?
 
 [00:23:20] Andy:  
 For oh, you mean like upcoming movies?

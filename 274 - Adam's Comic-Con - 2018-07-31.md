@@ -833,7 +833,7 @@ yeah totally Weta is doing resin kits oh man when we visited them in January the
 yeah, yeah
 
 [00:21:59] Norm:  
-moose from Chappie and this was a a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
+moose from Chappie and this was a miniature that was in the film right so there was a full giant robot in Chappie there's also on the desktop the maquette so it's a prop replica of that but they want to turn into a product and they didn't want to do a full polystone thing and you guys discussed how could you turn into a kit. And they said they they ran with it. They were really inspired by that conversation, and now it's going to be the first of like a line of six
 
 [00:22:23] Adam:  
 Wow!
@@ -1112,7 +1112,7 @@ Well, so yeah.
 So I saw Ponyo when it came out, and it is absolutely incredible.
 
 [00:28:04] Will:  
-Like those final, she said those final scenes with all the the multicellular, like the the ocean blooming, was just some of the most amazing animations she'd ever seen.
+Like those final, she said those final scenes with all the multicellular, like the ocean blooming, was just some of the most amazing animations she'd ever seen.
 
 [00:28:12] Norm:  
 Yeah, Blindspotting.

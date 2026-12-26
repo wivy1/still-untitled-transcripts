@@ -434,7 +434,7 @@ and have it like perch up and sit, and that's some of the most fun we've had so 
 Indeed, indeed, and I mean we haven't even started to play with its kinematics of how it moves, and that's definitely going to be something we delve into.
 
 [00:12:46] Will:  
-I I can't wait to see more. It's it's been fascinating watching.
+I can't wait to see more. It's been fascinating watching.
 
 [00:12:49] Adam:  
 We're already cutting video number two right now.
@@ -548,7 +548,7 @@ don't know if it's justified or not.
 Yeah, don't know. I'd be interested to hear what people think. That's why I'm bringing it up because I don't know anything about it. I haven't done the research yet. We were working on an episode of Tech Pod about that, and I would love to get feedback from people who maybe know more. And you can hit me on Twitter or comments. I'll read comments.
 
 [00:16:28] Norm:  
-And Criterion had to spin up their own service because previously they were part of Filmstruck. We've championed that for it. Unfortunately, went away, and this was the the response for that to to take that collection, the licenses they have to allow you to watch, you know, the selection of film otherwise you would not be able to find anywhere.
+And Criterion had to spin up their own service because previously they were part of Filmstruck. We've championed that for it. Unfortunately, went away, and this was the response for that to take that collection, the licenses they have to allow you to watch, you know, the selection of film otherwise you would not be able to find anywhere.
 
 [00:16:46] Adam:  
 It's been spectacularly successful for them, and
@@ -728,7 +728,7 @@ And Snowpiercer. and he plays with all of your expectations all the time you mee
 there are two families in the film let's talk about the main protagonist family the
 
 [00:22:01] Adam:  
-the main protagonist family is a a husband and a wife and their son and their their adult son and adult daughter
+the main protagonist family is a husband and a wife and their son and their their adult son and adult daughter
 
 [00:22:06] Norm:  
 Yes.
@@ -785,7 +785,7 @@ Yeah.
 That is there.
 
 [00:22:48] Adam:  
-I I totally get that, and but there's a way in which the the conventions that get played out in the film feel so subverted that I go all the way to maybe that family ain't a family.
+I totally get that, and but there's a way in which the conventions that get played out in the film feel so subverted that I go all the way to maybe that family ain't a family.
 
 [00:23:02] Norm:  
 Hmm.
@@ -878,7 +878,7 @@ It was Michael Bay.
 Wow.
 
 [00:25:05] Will:  
-But but like the whole thing is shot golden hour. It's all glow, and the whole house feels like you are in in a higher plane. Which I mean, I guess.
+But like the whole thing is shot golden hour. It's all glow, and the whole house feels like you are in a higher plane. Which I mean, I guess.
 
 [00:25:14] Norm:  
 Well, there is a precision to it from the set design to the cinematography to even the acting that's not naturalist. Like they are very precise in their characterizations. Everything, I imagine. I don't. I don't know. It's remind me of a David Fincher

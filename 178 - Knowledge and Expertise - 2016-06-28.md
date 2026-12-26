@@ -107,7 +107,7 @@ Like how big is that? Like is it when you say market,
 Is it a city block?
 
 [00:02:48] Simone:  
-huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of of the place and being able to see a little bit of everything. But it's just it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
+huge? Yeah, multiple blocks, and it's like you have before you go there, you have some sort of image of actually being able to have an overview of the place and being able to see a little bit of everything. But it's just it's just too big. Like you can't get a grasp of how big it is, and there's just a lot of people. And as an electronics enthusiast, I mean, I just got stuck on like tiny stuff and was like, oh my god, this little transistor and heatsink that they have here, and I had no chance of seeing all of it.
 
 [00:03:15] Norm:  
 Bins full of buttons,
@@ -197,7 +197,7 @@ I think it. I think it really just depends. I'm a maximizer, but I'm a maximizer
 Yeah, that's that sounds like it.
 
 [00:05:53] Simone:  
-But I mean, I bought a bike yesterday, and I I bought like the first best one. I mean, I did find one. It was a beautiful trek bike, my size, 52 centimeters.
+But I mean, I bought a bike yesterday, and I bought like the first best one. I mean, I did find one. It was a beautiful trek bike, my size, 52 centimeters.
 
 [00:06:01] Adam:  
 Craigslist or
@@ -335,7 +335,7 @@ I am not. I'm not a hoarder in the traditional sense. That I'm afraid to get rid
 Oh wow!
 
 [00:10:42] Adam:  
-So, hoarders tend to not be able to let go of things. That's not me. I am a collector in that I love many. Like I, I, I have box full of IDs from when I worked in the movie theater, and they would retire wallets that had been in the lost and found for six months, and I would always take them and take all the IDs out because. For some reason, I loved having just tons of other people's licenses and stuff. Like, I find that compelling.
+So, hoarders tend to not be able to let go of things. That's not me. I am a collector in that I love many. Like I have box full of IDs from when I worked in the movie theater, and they would retire wallets that had been in the lost and found for six months, and I would always take them and take all the IDs out because. For some reason, I loved having just tons of other people's licenses and stuff. Like, I find that compelling.
 
 [00:11:08] Norm:  
 Collect your badges from conferences.
@@ -392,13 +392,13 @@ no. What? Well, one of so what? One of the ways I'm dealing with my collecting i
 they make up the story of that costume build,
 
 [00:12:28] Adam:  
-right? But I don't know. I don't need to keep those parts, and I don't want to throw them away because I'm not wasteful. But I I think I am going to either start an Etsy store or an eBay account in which I let go of this stuff.
+right? But I don't know. I don't need to keep those parts, and I don't want to throw them away because I'm not wasteful. But I think I am going to either start an Etsy store or an eBay account in which I let go of this stuff.
 
 [00:12:43] Simone:  
 As Adam Savage, are you going to have?
 
 [00:12:45] Adam:  
-That's a good question because I I think so because I think what I'd really like to do is I don't need to sell the stuff like I'm I'm doing okay.
+That's a good question because I think so because I think what I'd really like to do is I don't need to sell the stuff like I'm I'm doing okay.
 
 [00:12:54] Norm:  
 You can trade.
@@ -419,7 +419,7 @@ Yeah, I think that's one of the nice things. I mean, you were showing me around 
 Yeah, and when I have I hold fundraisers in this space occasionally, and one of the things I do in that fundraiser is just spend two hours answering questions about anything anyone's pointing at, and that's the thing is, as filled as this space is, I have a story about every object in here. It's why I have trouble remembering shit. So, so Shenzhen, is there something about it you anticipated that didn't come to fruition, or some aspect of it that really surprised you?
 
 [00:13:57] Simone:  
-I think overall, I mean, as I said before, I I kind of expected there to be a little bit more of a structure to it. That it's like, okay, this is the area where you can buy this type of stuff, and and there is like a little bit of it, but it's also just very. I mean, I don't. I'm not sure about this, but I don't think that there's an overall organization that like organizes the market that there is. It's just individual shops and people renting. It's very organic, and so there's not really an overall structure to it, and I think that really surprised me. Hmm. But but yeah,
+I think overall, I mean, as I said before, I kind of expected there to be a little bit more of a structure to it. That it's like, okay, this is the area where you can buy this type of stuff, and and there is like a little bit of it, but it's also just very. I mean, I don't. I'm not sure about this, but I don't think that there's an overall organization that like organizes the market that there is. It's just individual shops and people renting. It's very organic, and so there's not really an overall structure to it, and I think that really surprised me. Hmm. But but yeah,
 
 [00:14:29] Adam:  
 and it's way more anarchic than you thought.
@@ -437,7 +437,7 @@ Like
 yeah, it's hard to remember your beginner's mind.
 
 [00:14:39] Simone:  
-Yeah, and that's always. I mean, I I tend to actually write down whenever I meet a new person or go to a new space or start a new job. I tend to write down my expectations before I actually meet the person or go to the place. That's a new friend. But it's this really fun thing to go back to and be like. Oh right, I imagine it as being this because as soon, I mean, just like coming to your shop, I mean, you've had like some sort of mental image of what it looks like, and now it's completely gone. It's just replaced with like, okay, this is what it actually looks like.
+Yeah, and that's always. I mean, I tend to actually write down whenever I meet a new person or go to a new space or start a new job. I tend to write down my expectations before I actually meet the person or go to the place. That's a new friend. But it's this really fun thing to go back to and be like. Oh right, I imagine it as being this because as soon, I mean, just like coming to your shop, I mean, you've had like some sort of mental image of what it looks like, and now it's completely gone. It's just replaced with like, okay, this is what it actually looks like.
 
 [00:15:05] Adam:  
 This is something I told one of my sons. I said, " Okay, here's a mental exercise. You've been in your school now for five years. Think about when you first entered your school. Okay, he was doing that. Okay, now think about what your expectations were about how school would go. And he said, 'Okay.' And I said, 'Now, how close were you?'" And he was like, " Way off." And I was like, " Right, that process will continue for the rest of your life."
@@ -470,7 +470,7 @@ right?
 Names of things, knowing the names.
 
 [00:16:17] Adam:  
-Yeah, I I I do a stage tour. I'm doing the touring around the country for the last five years, and I'm writing one now for next year. But when you do a stage tour of of houses where you show up with trucks full of equipment that has to be put together, it turns out that theaters and managers and people who are in that industry, the only question they ever want to know about your tour is how many trucks. Like ours is a two-truck show, and that that phrase, " It's a two-truck show," carries with it most of what people need to know to know how long the load-in is likely to be, how complicated the breakdown is likely to be. The number of personnel they'll need to hire, all of that is exemplified in just the number of trucks. And I love that, like they know the question to ask, not what's your budget, what's the plot, what is how many people are in that?
+Yeah, I do a stage tour. I'm doing the touring around the country for the last five years, and I'm writing one now for next year. But when you do a stage tour of houses where you show up with trucks full of equipment that has to be put together, it turns out that theaters and managers and people who are in that industry, the only question they ever want to know about your tour is how many trucks. Like ours is a two-truck show, and that that phrase, " It's a two-truck show," carries with it most of what people need to know to know how long the load-in is likely to be, how complicated the breakdown is likely to be. The number of personnel they'll need to hire, all of that is exemplified in just the number of trucks. And I love that, like they know the question to ask, not what's your budget, what's the plot, what is how many people are in that?
 
 [00:17:08] Simone:  
 It's good, yeah.
@@ -500,7 +500,7 @@ yeah, yeah,
 the autocomplete or what people who are on that page have searched.
 
 [00:18:14] Adam:  
-Yeah, I I am in Chrome. That's exactly. I noticed that it's sort of very prescient. Yeah.
+Yeah, I am in Chrome. That's exactly. I noticed that it's sort of very prescient. Yeah.
 
 [00:18:20] Simone:  
 Do you Google yourselves a lot?
@@ -602,7 +602,7 @@ Because it is self harm.
 I think yeah. Because even if they're positive, my mom has this great saying of like, whatever feeds your ego kills the soul. And I think even if it's nice comments, then you're just like, I mean, it is feeding some bad part of you.
 
 [00:20:38] Adam:  
-It's true, and then I I learned this early on. Someone on a MythBusters forum said Adam says the word actually way too much, which is totally debatable. And
+It's true, and then I learned this early on. Someone on a MythBusters forum said Adam says the word actually way too much, which is totally debatable. And
 
 [00:20:49] Norm:  
 you've stopped saying it since you read that comment.
@@ -788,7 +788,7 @@ Yeah, Seveneves goes deep into all the different kinds of reactions one could ha
 Yeah,
 
 [00:25:15] Adam:  
-it's written by Neal Stephenson, who's famous for, along with William Gibson, establishing cyberpunk as a literary genre with Snow Crash, The Diamond Age, Cryptonomicon. He's one of my favorite writers. Neal's also a good friend. I actually saw him last week up in Seattle, and we were talking about the the Seveneves back then before it was announced. It was very exciting. It's a great team to put that movie to take that book and put it on screen. I I still wonder how they're going to do.
+it's written by Neal Stephenson, who's famous for, along with William Gibson, establishing cyberpunk as a literary genre with Snow Crash, The Diamond Age, Cryptonomicon. He's one of my favorite writers. Neal's also a good friend. I actually saw him last week up in Seattle, and we were talking about the Seveneves back then before it was announced. It was very exciting. It's a great team to put that movie to take that book and put it on screen. I still wonder how they're going to do.
 
 [00:25:46] Norm:  
 I know in two hours. That's you got to break it up. I feel like it's got to be a trilogy.
