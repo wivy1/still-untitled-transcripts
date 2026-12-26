@@ -203,7 +203,7 @@ City.
 every city,
 
 [00:04:41] Adam:  
-Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
+Water. Brisbane is beautiful. Melbourne is gorgeous. I mean, everyone knows Sydney, which is also magnificent and incredibly varied, like San Francisco. There's a million different places and microclimates and stuff. And the people were ridiculously friendly. Like I look. I don't know. Maybe it's just going to a country with like healthcare and reasonable minimum wage. But everyone's is so nice, and it's just I don't know. I didn't hear a car horn for the entire time I was there.
 
 [00:05:13] Will:  
 But how did they let the other people know that they were driving poorly? It

@@ -1184,7 +1184,7 @@ Right. And so it allows you. I mean, it does many things, but basically, you kin
 You can't go all the way through.
 
 [00:40:26] Kevin:  
-It can't go all the way through. It doesn't far. But for, it's just fantastic for, like milling, drilling plastic or sheet sheet.
+You can't go all the way through. It doesn't far. But for, it's just fantastic for, like milling, drilling plastic or sheet sheet.
 
 [00:40:35] Norm:  
 So once. Well,

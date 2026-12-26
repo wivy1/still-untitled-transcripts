@@ -311,10 +311,7 @@ Oh, you know,
 it's gorgeous.
 
 [00:06:49] Adam:  
-It is gorgeous, and I love Scarlett. She's great,
-
-[00:06:49] Unknown speaker:  
-She's great.
+It is gorgeous, and I love Scarlett. She's great.
 
 [00:06:54] Adam:  
 But it didn't make. Here is the problem.
