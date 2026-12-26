@@ -1048,10 +1048,10 @@ yeah what's wrong with my hand?
 [00:26:04] Adam:  
 yeah very very and so to tie up this coming of age discussion I forgot so this is a slightly tangential but it's germane yesterday I drove thing two to the airport to go to college.
 
-[00:26:04] Will:  
+[00:26:19] Will:  
 Oh wow!
 
-[00:26:04] Adam:  
+[00:26:20] Adam:  
 Yeah, wow. Speaking of coming of age,
 
 [00:26:22] Will:  
@@ -1147,10 +1147,10 @@ Right. There's there's it's just he's I I just everything he does is infused wit
 [00:29:09] Will:  
 Well, I think that's why. I think that's why Iron Man landed the way it did. I think that's why Iron Man two is is you know problems with script aside is still it's still entertaining.
 
-[00:29:09] Adam:  
+[00:29:20] Adam:  
 Yeah,
 
-[00:29:09] Will:  
+[00:29:20] Will:  
 and I mean I think because he came at from a place of a fan it colors the whole thing and it set the right tone for everything that came after that.
 
 [00:29:29] Adam:  
