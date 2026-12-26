@@ -1211,7 +1211,7 @@ I found it incredibly moving, really, really exciting, and I can't imagine the m
 Oh, I mean,
 
 [00:38:32] Adam:  
-I mean, one year. It was a almost a year ago that I interviewed him
+I mean, one year. It was almost a year ago that I interviewed him
 
 [00:38:37] Will:  
 right now, yeah.
@@ -1220,7 +1220,7 @@ right now, yeah.
 on the Talking Room, and they had just started principal photography in Budapest, and now this movie is out. That seems like a crazy amount of time. I can't believe that it can be done.
 
 [00:38:50] Will:  
-It's really good. I mean, it has the visual style of you know the Ridley Scott movies that we've all loved. That that may or may not have been great films on their own, but I thought this was absolutely lovely
+It's really good. I mean, it has the visual style of you know the Ridley Scott movies that we've all loved. That may or may not have been great films on their own, but I thought this was absolutely lovely
 
 [00:39:02] Adam:  
 and
