@@ -268,9 +268,6 @@ Show on Discovery. Danny's terrific, and Danny actually took - I never got one o
 [00:04:46] Norm:  
 Oh, cute!
 
-[00:04:46] Unknown speaker:  
-That's great.
-
 [00:04:46] Will:  
 Oh, that's fantastic!
 
