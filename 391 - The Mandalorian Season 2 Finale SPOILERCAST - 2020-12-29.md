@@ -785,7 +785,7 @@ Yep.
 You got the, what is it, Rangers of the New Republic, which was no super, not a ton of details. Presumably, it's the Dave Filoni character that he plays, the X-wing pilot.
 
 [00:37:39] Joey:  
-Wait, before we go into this, I just want to quickly jump back. I think this, I think what happened here is, and I was talking to Norm about this offline, but like trying to figure out my complicated feelings throughout Mandalorian season two about like some of these old characters or some of these new characters being brought in and not really getting it. I think my the thing that kind of shocked me the most during this season that I couldn't quite put my finger on was it seems like they were kind of setting up backdoor pilots. Right.
+Wait, before we go into this, I just want to quickly jump back. I think what happened here is, and I was talking to Norm about this offline, but like trying to figure out my complicated feelings throughout Mandalorian season two about like some of these old characters or some of these new characters being brought in and not really getting it. I think the thing that kind of shocked me the most during this season that I couldn't quite put my finger on was it seems like they were kind of setting up backdoor pilots. Right.
 
 [00:38:06] Norm:  
 Yeah.

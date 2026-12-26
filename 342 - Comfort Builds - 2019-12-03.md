@@ -530,7 +530,7 @@ Watchmen. The last episode has a huge cliffhanger of an ending. Is it only six e
 Are we so last most recent episode was episode seven for those of you.
 
 [00:16:26] Adam:  
-So I found myself wondering if it was if eight would be the last one.
+So I found myself wondering if eight would be the last one.
 
 [00:16:28] Norm:  
 two more episodes.

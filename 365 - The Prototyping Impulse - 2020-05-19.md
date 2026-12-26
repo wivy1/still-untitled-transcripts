@@ -695,7 +695,7 @@ I
 Asian action movie in the raid.
 
 [00:33:26] Adam:  
-I'll consider both. I'll, I'll - let me. I'll get. Will you send me an email with those?
+I'll consider both. I'll - let me. I'll get. Will you send me an email with those?
 
 [00:33:30] Norm:  
 I will send you an email and links to them as well.
@@ -713,7 +713,7 @@ Yeah, completely, it completely evaporated the moment I finished. Turned off the
 Oh, yeah.
 
 [00:33:44] Will:  
-No, it wasn't that. It was that we went back and watched we watched the extended cut of Almost Famous on Saturday night.
+No, it wasn't that. It was that we went back and watched the extended cut of Almost Famous on Saturday night.
 
 [00:33:51] Adam:  
 A perfect movie. There's a lot of discussion of it recently on Twitter.
