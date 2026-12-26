@@ -32,7 +32,7 @@ No, no, no, no, no, no.
 Okay, just put it the end.
 
 [00:00:48] Adam:  
-So, album of the year this year at the Grammys was a bit controversial because there was a lot of people who were like, there was a tremendous amount of amazing work that was up for. Up for the award, and it was won by a terrific country artist named Kacey Musgraves,
+So, album of the year this year at the Grammys was a bit controversial because there was a lot of people who were like, there was a tremendous amount of amazing work that was up for the award, and it was won by a terrific country artist named Kacey Musgraves,
 
 [00:00:48] Will:  
 Oh.

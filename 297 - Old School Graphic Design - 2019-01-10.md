@@ -347,7 +347,7 @@ Racetrack
 and they removed it. They removed it in post, obviously. But apparently, everyone on the crew was so sick of this music by the end of the day. I can't even remember what it was. Chamillionaire or something like that. Maybe not
 
 [00:10:10] Will:  
-a Jamiroquai. What it's it's funny that so that happened. The analog to digital transition happened with print, and then everything's been kind of like in 2004, 2005. We switched from the from the film prepress to PDF,
+a Jamiroquai. What it's it's funny that so that happened. The analog to digital transition happened with print, and then everything's been kind of like in 2004, 2005. We switched from the film prepress to PDF,
 
 [00:10:10] Adam:  
 yeah,
