@@ -1028,7 +1028,7 @@ I finished a book yesterday, Walter Isaacson's biography of the Wright brothers.
 Ooh!
 
 [00:27:01] Adam:  
-Which, if you like making stuff, when I am assuming you are listening to this podcast, because you do read about the Wright brothers, because holy hell, there's so many facts about the Wright brothers that are so much better than anything I've ever read. Than anything I had ever learned before. Like,
+Which, if you like making stuff, when I am assuming you are listening to this podcast, because you do read about the Wright brothers, because holy hell, there's so many facts about the Wright brothers that are so much better than anything I had ever learned before. Like,
 
 [00:27:25] Will:  
 for example,
