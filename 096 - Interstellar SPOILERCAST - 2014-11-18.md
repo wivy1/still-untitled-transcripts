@@ -938,7 +938,7 @@ This sounds good. Actually,
 just you know, the survivors, the smartest people, to repopulate and like a generation ship.
 
 [00:22:25] Will:  
-What if that really happened? What if we sent our best of the best? But Away 30 years ago?
+What if that really happened? What if we sent our best of the best of the best? But Away 30 years ago?
 
 [00:22:27] Norm:  
 it was all '60s. It was in the '60s, and
