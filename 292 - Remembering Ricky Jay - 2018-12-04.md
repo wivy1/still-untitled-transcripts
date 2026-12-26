@@ -137,7 +137,7 @@ so that wasn't that bad they were they didn't walk until they were 16 months tha
 have you guys decided who is going to hold the rules and lay down the law in your household yet
 
 [00:03:56] Adam:  
-or is is that an organic thing that's already known
+or is that an organic thing that's already known
 
 [00:03:58] Norm:  
 that's going to be a partnership

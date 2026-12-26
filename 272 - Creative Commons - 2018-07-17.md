@@ -1220,7 +1220,7 @@ but
 we think it's going to be like a dozen
 
 [00:37:07] Adam:  
-can can you imagine
+can you imagine
 
 [00:37:08] Norm:  
 yeah

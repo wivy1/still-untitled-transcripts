@@ -224,7 +224,7 @@ Heck yeah.
 and you know from the trailers they're going full full monsters.
 
 [00:04:45] Will:  
-Is is there a cosplay scene at Monsterpalooza, Norm?
+Is there a cosplay scene at Monsterpalooza, Norm?
 
 [00:04:47] Norm:  
 Yeah, well, there's a creature makeup scene, so

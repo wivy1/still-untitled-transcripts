@@ -776,7 +776,7 @@ yeah.
 And then, then like the hit that they get from kids and adults too, but mostly kids.
 
 [00:24:46] Adam:  
-What they want to give you is is the experience of engaging with the droid.
+What they want to give you is the experience of engaging with the droid.
 
 [00:24:46] Will:  
 Yeah,

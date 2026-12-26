@@ -908,7 +908,7 @@ No, I always wanted to go to the Top Chef meals when they did them here.
 Yeah, yeah.
 
 [00:30:31] Will:  
-But it always seems fast. Like, it always seems fascinating. I am sure that the food is is like by the time you get served or whatever, it's going to be you are going to look at cold, cold, cold meals,
+But it always seems fast. Like, it always seems fascinating. I am sure that the food is like by the time you get served or whatever, it's going to be you are going to look at cold, cold, cold meals,
 
 [00:30:42] Adam:  
 Yeah, that’s got to. be really intense too.

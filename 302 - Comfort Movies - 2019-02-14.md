@@ -428,7 +428,7 @@ She's wonderful, and again, lots of coincidences to get her out of trouble.
 Okay, the villain in that one, Sylvia Hoeks, is the is Luv in Blade Runner 2049.
 
 [00:13:11] Will:  
-Hold on is is she the robot?
+Hold on is she the robot?
 
 [00:13:11] Adam:  
 Luv
