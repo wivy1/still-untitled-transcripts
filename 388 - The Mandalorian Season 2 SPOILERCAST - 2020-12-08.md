@@ -251,7 +251,7 @@ Well, yeah. Well, I mean,
 I think they went down one path.
 
 [00:16:08] Joey:  
-yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give my give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus the uh, uh, the last movie was the last
+yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give my give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus uh, uh, the last movie was the last
 
 [00:16:27] Norm:  
 Rise of Skywalker.
@@ -443,7 +443,7 @@ Nevarro Nevarro. Right, where Carl Weathers is now, like the magistrate. And the
 Somewhat abandoned or undermanned.
 
 [00:27:04] Norm:  
-This one felt a little bit like a filler episode because there was so much promise in the episode right before of seeing Ahsoka Tano. Like Bo-Katan says, you got to find Ahsoka Tano. Go to Corvus. That's where we're going to find her, and we're all bracing for it. And it wasn't until the episode after this, and so I was like, it was. It felt like it. It felt like a you know like a roadblock a pullback.
+This one felt a little bit like a filler episode because there was so much promise in the episode right before of seeing Ahsoka Tano. Like Bo-Katan says, you got to find Ahsoka Tano. Go to Corvus. That's where we're going to find her, and we're all bracing for it. And it wasn't until the episode after this, and so I was like, it was. It felt like it. It felt like you know like a roadblock a pullback.
 
 [00:27:31] Adam:  
 I feel like it's a pulling back on the reins, and I think that makes sense. You when you have something as important as Ahsoka Tano showing up in the live action series. And played by Rosario Dawson, who's so amazing. I thought it was nice that they made us wait an extra. I mean, we heard about her. Was the first time we heard her name in the Bo-Katan episode?
@@ -650,7 +650,7 @@ And the cycle begins anew.
 Years from now, we'll see everybody back on Dagobah.
 
 [00:39:32] Norm:  
-Yeah, yeah. I mean, there's what I love is that even though after Revenge of the Sith and all the Jedi being killed, there are Jedi littered around the galaxy, right? Obi Wan wasn't the only hermit. You had Ahsoka Tano, right? You had right, and after Return of the Jedi, when you have Luke trying to build the New Order, right, and his failure to do so, like this is the fun. Mythology of like you know of what it means for this thing that connects all these Jedi, for them to be alone and to figure it out, and this is just another piece of that. Like and also, Mando doesn't live for 500 years old, right? Grogu is gonna even if things go well, Grogu is gonna grow up and grow old, right? I don't know. It's maybe the parent thinking about that.
+Yeah, yeah. I mean, there's what I love is that even though after Revenge of the Sith and all the Jedi being killed, there are Jedi littered around the galaxy, right? Obi Wan wasn't the only hermit. You had Ahsoka Tano, right? You had right, and after Return of the Jedi, when you have Luke trying to build the New Order, right, and his failure to do so, like this is the fun. Mythology like you know of what it means for this thing that connects all these Jedi, for them to be alone and to figure it out, and this is just another piece of that. Like and also, Mando doesn't live for 500 years old, right? Grogu is gonna even if things go well, Grogu is gonna grow up and grow old, right? I don't know. It's maybe the parent thinking about that.
 
 [00:40:17] Joey:  
 No, yeah, I feel it.
