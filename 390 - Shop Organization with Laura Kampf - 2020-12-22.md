@@ -200,7 +200,7 @@ Yeah, you go to the shop and play around and organize, and yeah.
 Yeah, I look at a shelf, and I did this last week. I pulled down all my wire. I had like 75 spools of wire, and I realized I only used a dozen of them. So I put most of them in deep storage, and I'm still working in my head how the size of container for the new wire.
 
 [00:11:53] Laura:  
-Yeah, yeah, yeah. That's meditation meditation work. I call it. Yeah.
+Yeah, yeah, yeah. That's meditation work. I call it. Yeah.
 
 [00:12:00] Adam:  
 So are you? Oh, go ahead.

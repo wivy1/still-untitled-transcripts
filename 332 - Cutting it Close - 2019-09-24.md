@@ -1805,7 +1805,7 @@ in the subway. Yeah, yeah. I can't wait for second season to hopefully learn mor
 Yes,
 
 [00:41:28] Will:  
-Black Noir,
+Black Noir just...
 
 [00:41:29] Adam:  
 which was weirdly comedic.

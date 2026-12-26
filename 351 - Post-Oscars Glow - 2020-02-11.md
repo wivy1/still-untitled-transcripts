@@ -1325,10 +1325,10 @@ London.
 That's pretty much it.
 
 [00:33:32] Will:  
-Yeah, so four things. I've
+Yeah, so four things.
 
 [00:33:33] Norm:  
-been to the Arctic with Joey.
+I've been to the Arctic with Joey.
 
 [00:33:34] Will:  
 Oh yeah, Joey went to the Arctic. That's five.
