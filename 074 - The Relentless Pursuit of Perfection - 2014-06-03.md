@@ -581,7 +581,7 @@ it wouldn't exist without model making.
 Right.
 
 [00:19:43] Adam:  
-Lorne Peterson, if you've ever seen a shot of a guy sanding the teeth of the puppet that try of the worm that tries to grab
+Lorne Peterson, if you've ever seen a shot of a guy sanding the teeth of the puppet of the worm that tries to grab
 
 [00:19:51] Unknown speaker:  
 Oh, The Empire Strikes Back worm, yeah, yeah,

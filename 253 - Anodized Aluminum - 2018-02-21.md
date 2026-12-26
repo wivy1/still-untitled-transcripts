@@ -238,8 +238,11 @@ just a set for me. Ryan can go to hell.
 [00:07:34] Norm:  
 So did you think about
 
+[00:07:35] Unknown speaker (Adam or Norm):  
+like
+
 [00:07:35] Adam:  
-[unclear speaker: Adam or Norm] like Ryan has already made himself a set, and neither of us is a professional machinist, so it's not like we could take the. It's like it's. I figured, like at some point, there might be machined runs of parts. Like he's making more suits, and I'd love to get in on that, and he knows that. But as far as making parts like this, um, yeah,
+Ryan has already made himself a set, and neither of us is a professional machinist, so it's not like we could take the. It's like it's. I figured, like at some point, there might be machined runs of parts. Like he's making more suits, and I'd love to get in on that, and he knows that. But as far as making parts like this, um, yeah,
 
 [00:07:35] Norm:  
 You weren’t in a position
