@@ -185,13 +185,13 @@ right. No, they're all gone now.
 So back when.
 
 [00:07:10] Will:  
-some of them were Sprint stores.
+some of them are Sprint stores.
 
 [00:07:11] Adam:  
-Back when they were, it's a shame, my because I really need a place I can spend $10 for a CD-ROM.
+Back when they were, it's a shame, you know, because I really need a place I can spend $10 for a CD-ROM.
 
 [00:07:19] Will:  
-I mean, I like to. I like when people ask me what my phone number is when I need batteries. That's my apologies. I don't remember who's bit that is.
+I mean, I like to. I like it when people ask me what my phone number is when I need batteries. That's my apologies. I don't remember who's bit that is.
 
 [00:07:26] Adam:  
 I've done what my dad did, which was you don't need to know that.

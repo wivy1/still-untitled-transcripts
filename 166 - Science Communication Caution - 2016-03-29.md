@@ -476,7 +476,7 @@ Norm has kicked what?
 Well, the Netflix algorithm is in one way an AI.
 
 [00:10:02] Will:  
-Yeah, it's a it's. We'll look at back at this as the beginning of. The AI era, right now,
+Yeah, it's a it's. We'll look back at this as the beginning of. The AI era, right now,
 
 [00:10:07] Norm:  
 right, and knowledge, and some of the things we've been talking on other podcasts is AI in the news right now. At least when we're recording this, is Google's DeepMind.
@@ -494,7 +494,7 @@ It's now three and one against one of the world's top Go players.
 Go players,
 
 [00:10:21] Adam:  
-and Go is a game which is keeps being described in the articles, and I haven't looked into if this is actually true as exponentially more complex than chess.
+and Go is a game which keeps being described in the articles, and I haven't looked into if this is actually true as exponentially more complex than chess.
 
 [00:10:29] Will:  
 The thing I saw is that the decision, the problem set, the list of possible board positions is like the number of atoms in the universe or something insane.
