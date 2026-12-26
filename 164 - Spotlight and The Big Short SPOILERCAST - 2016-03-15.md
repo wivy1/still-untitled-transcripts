@@ -380,7 +380,7 @@ If you've never seen All the President's Men, yeah, by the way, it's totally one
 and an important film and for U.S. history. Also, John Slattery, it's a little bit Roger Sterling, also.
 
 [00:09:59] Adam:  
-[unclear: Well, John has / John Slade / John has this]
+John has
 
 [00:10:00] Will:  
 his thing. He is Roger Sterling. He does his thing, or Roger Sterling.

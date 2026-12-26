@@ -782,7 +782,7 @@ No, diagonally. I managed to so my eight ball is wedged into one corner. I want 
 Wow.
 
 [00:29:24] Adam:  
-And I managed to get my eight ball kicked all the way around and nestled in the opposite corner. It didn't sink, but nestled in the opposite corner, and that guy then. [unclear: What happened? / had it happen / had happened]. I can't even remember if I won that game or not.
+And I managed to get my eight ball kicked all the way around and nestled in the opposite corner. It didn't sink, but nestled in the opposite corner, and that guy then had happened. I can't even remember if I won that game or not.
 
 [00:29:37] Will:  
 That's not the important part.

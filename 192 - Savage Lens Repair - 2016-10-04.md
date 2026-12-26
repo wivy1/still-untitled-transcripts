@@ -116,7 +116,7 @@ Never, ever, ever, ever. Basically, anytime you start a sentence with " actually
 Yeah,
 
 [00:03:33] Will:  
-[speaker unclear: Will / Norm] [unclear: that’s the that’s / that’s], the long the short version of the story.
+[speaker unclear: Will / Norm] That’s the long, the short version of the story.
 
 [00:03:36] Adam:  
 Ben Acker said Neil deGrasse Tyson is the physical embodiment of the word " actually." [unclear: Right / onset absent in Q/M].

@@ -269,10 +269,10 @@ It is.
 We one day to
 
 [00:05:54] Adam:  
-one day to Boise. So it was 80 out to Winnemucca and then north, oh, and then across to Boise. [unclear: Next / It’s like]
+one day to Boise. So it was 80 out to Winnemucca and then north, oh, and then across to Boise.
 
 [00:06:03] Will:  
-12 13 hours.
+That’s like 12, 13 hours?
 
 [00:06:04] Adam:  
 No, it was not that bad. It was about I think about nine solid hours of driving.

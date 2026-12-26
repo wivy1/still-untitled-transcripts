@@ -50,7 +50,7 @@ No,
 Oh, Norm.
 
 [00:01:52] Norm:  
-[unclear: been / It was] - it's much bigger.
+I haven’t been. It’s much bigger.
 
 [00:01:54] Adam:  
 Yeah,
