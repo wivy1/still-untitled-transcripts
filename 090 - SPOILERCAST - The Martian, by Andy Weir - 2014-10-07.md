@@ -1217,10 +1217,10 @@ I also think the ending.
 I really think it's going to be well over two hours.
 
 [00:32:33] Will:  
-It's going to be a long movie.
+It's going to be a long movie, I hope.
 
 [00:32:35] Norm:  
-I hope it's like Gravity, but you know, a year and a half.
+It's like Gravity, but you know, a year and a half.
 
 [00:32:37] Adam:  
 And I love Gravity, but realistic,
