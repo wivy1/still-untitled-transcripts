@@ -362,7 +362,7 @@ But it's also none of it works if you don't have a good performance. And I don't
 It adds intentionality to the whole thing, right?
 
 [00:17:43] Adam:  
-Oh, complete every. The more you can, it's like even though CG is amazing, the more you can put in camera, the better the result. And this is why Blade Runner is still a gold standard because there's almost not a composite shot in the whole film. I mean, there's a couple.
+Oh, complete every. The more you could, it's like even though CG is amazing, the more you could put in camera, the better the result. And this is why Blade Runner is still a gold standard because there's almost not a composite shot in the whole film. I mean, there's a couple.
 
 [00:17:57] Will:  
 So I read an article about how they did this months and months ago, and I can't find it now. And I wonder if either of you guys could. I thought it was a Cinefex article, and it wasn't there because I don't think they've done anything about Mandalorian yet that I've seen.
