@@ -791,7 +791,7 @@ what's a Dykstra Flex?
 That was John. I believe that's the first motion control camera that John Dykstra built for Lucasfilm
 
 [00:20:08] Unknown speaker (Adam then Will or Will or Adam then unknown speaker):  
-[unclear: for Star Wars / Oh, for Star Wars / for Star Wars. Oh, for Star Wars].
+for Star Wars.
 
 [00:20:08] Will:  
 Okay.

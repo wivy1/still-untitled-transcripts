@@ -716,7 +716,7 @@ I mean, that was like I used to have frost on the inside of my windows.
 Did it get frozen in?
 
 [00:17:43] Simone:  
-Yeah, it got yeah totally gets frozen in. And also, like I came to a point when I realized it was colder in my kitchen than in my [unclear: refrigerator / ref- refrigerator]. So I realized I could just turn 
+Yeah, it got yeah totally gets frozen in. And also, like I came to a point when I realized it was colder in my kitchen than in my refrigerator. So I realized I could just turn 
 
 [00:17:43] Adam:  
 it off. The refrigerator was a heater.
@@ -737,7 +737,7 @@ And
 here in California.
 
 [00:18:14] Will:  
-No, no, I was in Tennessee, so same thing. But we had to [unclear: winterize / winter. Winterize] Yeah. It's east in the mountains.
+No, no, I was in Tennessee, so same thing. But we had to winterize Yeah. It's east in the mountains.
 
 [00:18:14] Simone:  
 Yeah. Thanks.
