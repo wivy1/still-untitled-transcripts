@@ -266,10 +266,10 @@ What else happened? It, look tested viewers know this happened, but I was in Lon
 Well, you were traveling during. I mean, lots of lots has happened in the political world since we last podcasted.
 
 [00:08:02] Unknown speaker:  
-[unclear: What is not happening? / What has not happened of good stuff? / What is not good stuff?].
+What has not happened?
 
 [00:08:03] Simone:  
-Oh,
+Oh, good stuff.
 
 [00:08:04] Adam:  
 And look, I'm going to express my opinion about politics from a specific vantage point, and it may be different than yours, and I respect that. I was reminded that Dorothy Parker used to hate answering the phone, and she used to answer the phone by saying, " What fresh hell is this?" And that is what I felt like checking the newspaper every morning while I was traveling. It was a difficult trip, and I have specific problems with some of the stuff that's going on, and I tweeted about them, and I tried my best, and I think I succeeded largely to tweet from a place of mutual respect and an attempt to understand and explain without getting polemic, without name calling, without trivializing.

@@ -818,7 +818,7 @@ I also loved it when he stole the batteries from the planet of golden Tilda Swin
 yes
 
 [00:22:44] Adam:  
-I know Tilda isn't in this movie but she, that was a planet
+I know Tilda Swinton isn't in this movie but she, that was a planet
 
 [00:22:51] Will:  
 she's already in the Marvel universe
