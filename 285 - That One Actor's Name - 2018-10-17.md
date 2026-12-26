@@ -500,7 +500,7 @@ That's right. Not even Jeff Bridges, but he plays like the Kurt Russell characte
 10 years from now, you'll be some up up and coming director going, Kurt. This will be a great moment for the audience, and Kurt will stare at them and go, too soon. Sorry, I interrupted.
 
 [00:11:30] Norm:  
-No, it’s all right. And this is also something would would have better played as a play, I think.
+No, it’s all right. And this is also something that would have better played as a play, I think.
 
 [00:11:30] Adam:  
 Oh, another play
