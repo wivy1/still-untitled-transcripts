@@ -401,7 +401,7 @@ Down onto - yeah, that's crazy.
 But so understand that all of the elements of that special effects shot are being exposed on the same piece of film.
 
 [00:11:12] Will:  
-Okay. Yeah. There's no. There's no compositing. There's no matting. So there's no scanning the film in and putting a bunch of other stuff in.
+Okay. Yeah. There's no compositing. There's no matting. So there's no scanning the film in and putting a bunch of other stuff in.
 
 [00:11:17] Adam:  
 Well, let's talk about what that is, right? Yeah. So the other way to do it is to film people against blue screen, or green screen, or even against black, but filming against something you can key them out against, right? Which means you can basically use a process to matte in a background behind them that you shoot separately.

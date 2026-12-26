@@ -563,7 +563,7 @@ Yeah.
 Where you literally can post. Here's what I'm reading right now. Here's what I think about it. It's a little bit reductive for lack of a better word. Yeah, people usually say, oh it's there's a lot of I like this more than such and such, but -
 
 [00:20:29] Adam:  
-Well, this is so. Whenever I so whenever I read reviews on Amazon, like you can read reviews on Amazon of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's not a format for them.
+Well, this is so. Whenever I read reviews on Amazon, like you can read reviews on Amazon of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's not a format for them.
 
 [00:20:56] Will:  
 Well, Amazon reviews are for I mean. You should look at the reviews for Amazon on rechargeable batteries and rocket drills, and flashlights.

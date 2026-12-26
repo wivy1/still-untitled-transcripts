@@ -122,7 +122,7 @@ You can go find that at - who are the guys that do all the Maker Faire talks?
 Oh, Voda. Fora TV.
 
 [00:04:34] Adam:  
-Fora TV. That's it. Fora TV. Those guys have a fantastic archives of my talks from Maker Faires past, and that's genuinely - don't get me wrong; those are - those are tough stories to sit through. I learned to actually temper that story with a few jokes, so that at least there was a reward for sticking around. Because as - as I told them at Maker Faire, they're just sort of un-un-unrelentingly brutal.
+Fora TV. That's it. Fora TV. Those guys have a fantastic archives of my talks from Maker Faires past, and that's genuinely - don't get me wrong; those are tough stories to sit through. I learned to actually temper that story with a few jokes, so that at least there was a reward for sticking around. Because as - as I told them at Maker Faire, they're just sort of un-un-unrelentingly brutal.
 
 [00:04:59] Will:  
 I mean, one of the things I always hate is like doing something and messing up, and then you end up taking a bunch of people's time. I know you've talked about that happening in the show and other places. So any time you people are waiting on you is bad. I know.

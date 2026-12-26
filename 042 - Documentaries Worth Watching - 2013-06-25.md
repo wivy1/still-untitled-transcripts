@@ -1289,7 +1289,7 @@ They fired arrows from one to the other to get the rope.
 Oh my God. Yeah.
 
 [00:27:51] Will:  
-Yeah. It's such a good. It's such a good documentary. We're running. We're close on time here. Any other The Tom Hanks. The obvious. If you have HBO Go
+Yeah. It's such a good documentary. We're running. We're close on time here. Any other The Tom Hanks. The obvious. If you have HBO Go
 
 [00:28:01] Adam:  
 From the Earth to the Moon.
