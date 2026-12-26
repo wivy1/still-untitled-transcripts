@@ -1082,7 +1082,7 @@ I don't think so. Yeah.
 And then all the actors stood up and waved and took a bow and it was.
 
 [00:24:00] Adam:  
-I will say for the record, I, this is the second time I've been within three feet of Andy Serkis and still did not have the guts to go up and say hello. I just I really really I love that guy.
+I will say for the record, this is the second time I've been within three feet of Andy Serkis and still did not have the guts to go up and say hello. I just really really love that guy.
 
 [00:24:12] Will:  
 You just stand behind me quietly, going precious,

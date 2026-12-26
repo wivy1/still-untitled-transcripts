@@ -602,7 +602,7 @@ and you know what this answer.
 I would rather a lot of this film be ambiguous and it would have been a lot more powerful.
 
 [00:14:58] Norm:  
-And I was just about to say, he the way he directs because he
+And I was just about to say, the way he directs because he
 
 [00:15:02] Adam:  
 This is so ludicrous, right? Or do we direct large, no million dollar movies? where this is idiotic as an exercise. I agree with that, right? I can imagine these filmmakers watching this and being like, " You fucking same."

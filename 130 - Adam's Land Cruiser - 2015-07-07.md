@@ -368,7 +368,7 @@ I had a large problem with the central piece of this movie, which is how Channin
 you know the
 
 [00:07:45] Norm:  
-Floaty rollerblades. The floaty rollerblades.
+Floaty rollerblades.
 
 [00:07:46] Will:  
 You could have just stopped with Channing Tatum.

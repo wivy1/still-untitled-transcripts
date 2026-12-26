@@ -554,7 +554,7 @@ The illustrator of Hard Boiled. Hard Boiled's a fantastic three issue motherfuck
 Oh, that's fantastic.
 
 [00:14:36] Norm:  
-That's actually very characteristic of these highly anticipated comic books, the like the event books now these days that some get delayed months and months. And but I also like that some series, some comic, some of the best ones are the this books that are only going to last a year. They're only going to be 12 issues.
+That's actually very characteristic of these highly anticipated comic books, like the event books now these days that some get delayed months and months. But I also like that some series, some comic, some of the best ones are the this books that are only going to last a year. They're only going to be 12 issues.
 
 [00:14:52] Adam:  
 Right, right, right.
