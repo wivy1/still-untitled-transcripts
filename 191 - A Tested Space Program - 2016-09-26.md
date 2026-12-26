@@ -413,7 +413,7 @@ Yeah.
 And so it's a key part of shop ritual. I do this all the time. Every now and then, you just pull out that bucket and you sort it and you put it away. And at Logjam, the general public can participate in getting down a tray that sorts, let's say, self-tapping screws into pan heads, cap heads, etc. And then you sit there and do. And each level you move up, you matriculate through the training of Logjam.
 
 [00:16:04] Will:  
-This is. It's brilliant because it solves a real shop problem.
+It's brilliant because it solves a real shop problem.
 
 [00:16:04] Adam:  
 Yes.
@@ -422,7 +422,7 @@ Yes.
 At the same time, it makes interactive art.
 
 [00:16:10] Adam:  
-It does, and as someone who's had shops for 25 years, I can tell you that there's that that aspect of too valuable to throw away, not worth sorting. There's a lovely zen in coming into your shop in the morning and just you know you do it with your cables and with other stuff.
+It does, and as someone who's had shops for 25 years, I can tell you that there's that aspect of too valuable to throw away, not worth sorting. There's a lovely zen in coming into your shop in the morning and just you know you do it with your cables and with other stuff.
 
 [00:16:28] Will:  
 I have a six gallon tub of cables. I'm going to bring down here, put in Logjam Cafe, and let the people, yeah, let the art decide.

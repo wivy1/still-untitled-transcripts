@@ -653,7 +653,7 @@ The friendship. between the kids.
 Oh, the friendships between the kids was really lovely, and specifically, I thought the opening Dungeons and Dragons scenes - one of the most efficient bits of storytelling I have ever seen - was like, " Oh, your goal as a screenwriter is in two and a half minutes show me everything that's good about being 12 and playing D and D. Go!" Yeah, and they really did,
 
 [00:17:03] Norm:  
-and then still use those that those elements to then tell the story. It's the overture. It is. Yeah,
+and then still use those elements to then tell the story. It's the overture. It is. Yeah,
 
 [00:17:09] Adam:  
 the overture for the entire arc, and that's magnificent.

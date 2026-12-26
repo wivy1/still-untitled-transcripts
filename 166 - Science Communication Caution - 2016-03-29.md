@@ -401,7 +401,7 @@ been exposed.
 So can you tell me why the categories?
 
 [00:07:49] Will:  
-So so this was what they did was they found a way to access the list of categories. So
+So this was what they did was they found a way to access the list of categories. So
 
 [00:07:54] Norm:  
 this is Alexis Madrigal from the Atlantic.

@@ -392,13 +392,13 @@ Absolutely! Oh my gosh! So I didn't do my homework, and I don't have.
 Yeah, well, how about to make it easy? Come up as we talk. Yeah, let's go. Let's go in a circle.
 
 [00:11:03] Adam:  
-I will tell you. Okay. I just finished. I just finished * River of Dreams*, which is Rebecca Solnit, who's a wonderful writer. Her book about Eadweard Muybridge. Eadweard Muybridge, you would know if you've seen the running cycles of people running against a grid. He is. She makes a very powerful case that he is absolutely the father of motion picture cinema. In terms of letting people understand what was possible with the camera, but also how a camera like the train caused what was popularly referred to back then as the annihilation of time and space. And it is a beautifully written book. It is not quite a auto. It's not quite a biography. It's not quite a history. It's a little bit of both, but it's also a social commentary. I found it riveting all the way through, and it's an amazing story. He's also a local San Franciscan,
+I will tell you. Okay. I just finished * River of Dreams*, which is Rebecca Solnit, who's a wonderful writer. Her book about Eadweard Muybridge. Eadweard Muybridge, you would know if you've seen the running cycles of people running against a grid. He is. She makes a very powerful case that he is absolutely the father of motion picture cinema. In terms of letting people understand what was possible with the camera, but also how a camera like the train caused what was popularly referred to back then as the annihilation of time and space. And it is a beautifully written book. It is not quite a auto. It's not quite a biography. It's not quite a history. It's a little bit of both, but it's also a social commentary. I found it riveting all the way through, and it's an amazing story. He's also a local San Franciscan,
 
 [00:11:57] Norm:  
 and she writes about San Francisco history.
 
 [00:11:59] Adam:  
-She writes a lot about about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
+She writes a lot about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
 
 [00:12:13] Will:  
 I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's Cixin Liu C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's in the same way that Murakami books

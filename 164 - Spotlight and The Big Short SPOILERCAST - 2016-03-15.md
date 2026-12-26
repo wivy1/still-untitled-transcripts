@@ -725,7 +725,7 @@ You have to be really self aware to be a comic.
 I think so.
 
 [00:20:01] Will:  
-And you look at Michael Keaton, who was originally a comic. Right. Remember when when he was cast to play Batman? It was like, oh man, there's no way this this Joe this Joker can play Batman. Yeah, it's long history of that. Yeah,
+And you look at Michael Keaton, who was originally a comic. Right. Remember when he was cast to play Batman? It was like, oh man, there's no way this Joker can play Batman. Yeah, it's long history of that. Yeah,
 
 [00:20:11] Adam:  
 and I think that there's also it's very interesting to me that McKay uses some of his knowledge of comic timing to get great moments out of the big short, but he also uses those same skills to pull great drama out of this super complicated story.

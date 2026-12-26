@@ -398,7 +398,7 @@ that they've been working on for two years
 that they've been looking on a flat screen,
 
 [00:08:31] Will:  
-yeah. And it becomes like it becomes real for them in a really short order. And we're all in the room together, so there's three people in the VR room, which is kind of an unusual unusual situation. And the people who are watching this in their goggles get that same experience. So, like when I'm talking to Jake, Jake can pick up a prop from the room and say, " Hey, take a look at this." I Jane made this. Their modeler made this in an afternoon. She streamed the making of it on YouTube, so you can see how she turned this thing from a cylinder into a thing that looks like a Coleman lantern.
+yeah. And like it becomes real for them in a really short order. And we're all in the room together, so there's three people in the VR room, which is kind of an unusual unusual situation. And the people who are watching this in their goggles get that same experience. So, like when I'm talking to Jake, Jake can pick up a prop from the room and say, " Hey, take a look at this." I Jane made this. Their modeler made this in an afternoon. She streamed the making of it on YouTube, so you can see how she turned this thing from a cylinder into a thing that looks like a Coleman lantern.
 
 [00:09:03] Adam:  
 Right?
