@@ -374,13 +374,13 @@ on the plane here today. I was actually watching this. I got through episode. I 
 So you're halfway done.
 
 [00:14:08] Tom Spina:  
-I'm halfway 10.
+I'm halfway.
 
 [00:14:09] Adam:  
 A little over
 
 [00:14:09] Norm:  
-nine episodes. Yeah, yeah, you're more more than halfway there.
+I think it's nine episodes. Yeah, yeah, you're more more than halfway there.
 
 [00:14:12] Adam:  
 Okay, so good. Oh, I finished it.

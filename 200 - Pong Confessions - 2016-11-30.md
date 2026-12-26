@@ -907,7 +907,7 @@ making
 [00:28:56] Adam:  
 pasta. No, I know I after during one of our trips I did the math by the way I've flown almost 130,000 miles
 
-[00:29:05] Unknown speaker:  
+[00:29:05] Norm:  
 this year
 
 [00:29:05] Adam:  

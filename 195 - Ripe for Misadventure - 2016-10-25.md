@@ -1382,7 +1382,7 @@ Yeah, you probably want to.
 Okay,
 
 [00:34:09] Norm:  
-[unclear: Pixar didn’t happen / Picture didn’t happen].
+Picture didn't happen.
 
 [00:34:10] Will:  
 Frank and I have been talking about it for a while
