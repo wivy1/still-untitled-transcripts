@@ -434,7 +434,7 @@ Wow.
 Yes.
 
 [00:10:34] Norm:  
-In in our conspiracy theory. let it let it
+In our conspiracy theory. let it let it
 
 [00:10:34] Adam:  
 wash over you.

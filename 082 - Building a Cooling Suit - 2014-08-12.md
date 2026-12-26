@@ -338,7 +338,7 @@ Yeah, I think a Peltier with just normal like that small gauge refrigerator tubi
 yeah,
 
 [00:11:23] Will:  
-hooked up to one of your your cool shirts. And I think then what we can do is put a thermocouple inside the the loop to measure the temperature of the liquid.
+hooked up to one of your cool shirts. And I think then what we can do is put a thermocouple inside the loop to measure the temperature of the liquid.
 
 [00:11:23] Adam:  
 Okay.

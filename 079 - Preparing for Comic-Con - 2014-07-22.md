@@ -1163,7 +1163,7 @@ you could try the walk in the line and waving.
 Why don't you put make yourself a Tom Cruise mask and just walk the carpet?
 
 [00:29:06] Norm:  
-And underneath the Tom Cruise mask, say, " What's the guy from Mission Impossible Two? The the
+And underneath the Tom Cruise mask, say, " What's the guy from Mission Impossible Two? The
 
 [00:29:10] Will:  
 Philip Seymour Hoffman?
