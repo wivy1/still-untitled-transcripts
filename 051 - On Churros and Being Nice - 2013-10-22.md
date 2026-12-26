@@ -212,7 +212,7 @@ One of those souvlaki racks of lamb or pork that rides in a metal machine.
 There's a name for that.
 
 [00:04:49] Adam:  
-I can't. I know there's a name for it. It's probably the first comment.
+I know there's a name for it. It's probably the first comment.
 
 [00:04:52] Will:  
 Yeah, almost certainly. Look,

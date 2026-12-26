@@ -947,7 +947,7 @@ Liv Tyler, is it Matt Bomer from White Collar? He's that USA show. I'm not sure 
 Oh, okay, I know him. Hold on, is that the one where they're standing with their arms crossed and their backs to each other with a blue sky background?
 
 [00:20:40] Norm:  
-All I e all USA shows. This is great. Did you know the USA Network? If you look at all their shows, Psych, White Collar, Suits,
+I.e. all USA shows. This is great. Did you know the USA Network? If you look at all their shows, Psych, White Collar, Suits,
 
 [00:20:49] Will:  
 All the way back to Silk Stalkings.
@@ -959,7 +959,7 @@ Monk.
 Silk Stalkings.
 
 [00:20:53] Norm:  
-The one - I - visual element is blue skies. It is a thing that they wanted to project.
+The one visual element is blue skies. It is a thing that they wanted to project.
 
 [00:21:00] Adam:  
 Wow!
