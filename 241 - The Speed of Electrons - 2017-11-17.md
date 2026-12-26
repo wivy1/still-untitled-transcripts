@@ -461,7 +461,7 @@ Well, so at the museum, at the museum exhibition, do they show how the like do t
 Yeah, they're very simple.
 
 [00:26:07] Norm:  
-The puppets are [unclear: disassembled / not disassembled] but they are diagrams, and the apparatus that the puppeteers use, are often on display right next to the puppets. So, from the headbands to the monitors to the rigs, yeah,
+The puppets are disassembled but they are diagrams, and the apparatus that the puppeteers use, are often on display right next to the puppets. So, from the headbands to the monitors to the rigs, yeah,
 
 [00:26:22] Will:  
 cool,

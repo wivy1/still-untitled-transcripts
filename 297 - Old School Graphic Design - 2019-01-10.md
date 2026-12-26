@@ -257,7 +257,7 @@ Oh right, because they're probably not they're not monospace fonts, so you have 
 no yeah you have to average it out.
 
 [00:07:38] Will:  
-[unclear: Reverse lorem / You have to reverse lorem ipsum].
+Reverse lorem ipsum.
 
 [00:07:38] Norm:  
 10 lines is good enough for

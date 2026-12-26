@@ -527,7 +527,7 @@ Right, and if you know that it exists, that gives you new power.
 Right,
 
 [00:22:15] Norm:  
-right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that [unclear: you know existed / I didn’t know existed] and doesn't need to be the best. It's just this is a good, good enough, and it's great.
+right, and if you are looking, if you know that you need something in a category, I am going to go there and I am going to find the best. But these open my eyes up to possible things, whole categories that I didn’t know existed and doesn't need to be the best. It's just this is a good, good enough, and it's great.
 
 [00:22:38] Adam:  
 It also reminds me of the pleasure of being a kid and flipping through the sharper image catalog when it was a real catalog, not just all sharper image branded stuff. And then a couple years later, when I discovered American Science and Surplus.

@@ -1502,7 +1502,7 @@ people.
 The best picture winner goes to Boaty McBoatface.
 
 [00:34:18] Will:  
-Yeah, ask the world con people how well it works for them. [unclear: Ask who / The Hugos]. The world con people. Oh
+Yeah, ask the world con people how well it works for them. Ask who? The world con people. Oh
 
 [00:34:23] Adam:  
 God, yeah,

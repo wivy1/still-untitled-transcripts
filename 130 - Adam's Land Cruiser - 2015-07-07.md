@@ -338,7 +338,7 @@ Oh, cool. Okay, [unclear: Okay / well], we'll we'll wrap this up quickly.
 Okay.
 
 [00:07:18] Adam:  
-Okay. [unclear: There we go / Are we up?]
+Okay. Are we up?
 
 [00:07:23] Will:  
 Yeah, I think we're good.

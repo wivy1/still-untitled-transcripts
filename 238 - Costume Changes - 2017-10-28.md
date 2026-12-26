@@ -806,7 +806,7 @@ I would think Steven Soderbergh's the other director who does something differen
 Look, everybody has a story like that. I have a rejection letter from the. Exploratorium from a job I applied for there in 1996,
 
 [00:20:56] Will:  
-[unclear: sorry, '97 / Sorry, Adam].
+Sorry, ’97.
 
 [00:21:07] Norm:  
 Science museum.
