@@ -875,7 +875,7 @@ She is so amazing. I'm her Phoenix gauntlets have have they're sitting right ove
 [unclear: Oh well, these / They’re large things]. because they're so posable, yeah. Might want to. How do you find a? hand?
 
 [00:30:13] Adam:  
-Well, I have some posable hands over there. I bought some of those wooden artist posable hands, but then really, I want all the gauntlets to be posed and visible. So [unclear: that’s / that’s a / that’s it.] Melissa Ng is lightning in a bottle. It's delightful to know her, and she was so much fun to host here in the cave.
+Well, I have some posable hands over there. I bought some of those wooden artist posable hands, but then really, I want all the gauntlets to be posed and visible. So that’s it. Melissa Ng is lightning in a bottle. It's delightful to know her, and she was so much fun to host here in the cave.
 
 [00:30:29] Jeremy:  
 I would have thought there was no room left in your cave years ago, and yet you always find a way.

@@ -344,7 +344,7 @@ and they think less of me for this. That's fine. They totally, you know, that th
 programming, 3D art, programming, yeah, sewing the whole thing.
 
 [00:17:17] Adam:  
-So, so I don't care how someone gets interested in the need to make something. I think the act in and of itself is an affirm is a life affirming one, and a culture affirming one. And I think it makes you a critical thinker. I think [unclear: a / of] gateway drug. I think making is a gateway drug to critical thinking.
+So, so I don't care how someone gets interested in the need to make something. I think the act in and of itself is an affirm is a life affirming one, and a culture affirming one. And I think it makes you a critical thinker. I think of gateway drug. I think making is a gateway drug to critical thinking.
 
 [00:17:36] Will:  
 Well, what I mean, not to circle back, but to circle back to the Blade Runner blaster,
