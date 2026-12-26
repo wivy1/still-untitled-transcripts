@@ -551,7 +551,7 @@ how did that go?
 It's not a great idea.
 
 [00:16:07] Adam:  
-I like it when [unclear name: 'Marty Nussbaum'] on work on NPR has his wife join him on that.
+I like it when Marty Nussbaum on work on NPR has his wife join him on that.
 
 [00:16:12] Will:  
 We had a really good time. It became challenging when our daughter was born.

@@ -347,7 +347,7 @@ The thing that they don't have is I think cross platform leaderboards. So I've s
 It may end up being the thing that causes me to attach a battery pack to the back of my headset or
 
 [00:07:43] Will:  
-[unclear: one of those mods / one of those bots / 'cause you're playing Quest]
+Because you're playing one of those mods.
 
 [00:07:45] Adam:  
 Yeah. I've noticed people there's vests you can buy that'll slip a USB back behind your shoulder blades.
