@@ -461,7 +461,7 @@ It's kind of like a quilting bee, right?
 Right, right.
 
 [00:16:37] Will:  
-Everybody does a square, and then somebody sews them all together at the end.
+Where everybody does a square, and then somebody sews them all together at the end.
 
 [00:16:40] Adam:  
 The other funny thing about Jen is that she and I have almost both of us were shocked by the other's drawings because we thought that we'd done them.
