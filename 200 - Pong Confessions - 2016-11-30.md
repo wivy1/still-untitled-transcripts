@@ -521,7 +521,7 @@ So there's only so many they can have it there at once. This is an exhibit that 
 Yeah, yeah, yeah.
 
 [00:16:21] Adam:  
-because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I go to LA like once a week, [unclear: and then… / and then I go to the store, and then] for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
+because you see the drops and the lighting is such that the drops are really bright. It is absolutely gorgeous. I tweeted some photos from it, and the Guillermo exhibit. I managed to catch it on its last day. So I go to LA like once a week, and then for the last two months, not at all. So it was great. I caught it on the last day. It's a beautiful exhibit. It is. So I don't know if you know, Guillermo del Toro, the filmmaker, released a bunch of art from his collection. So only, I'd say maybe only 30% was pieces of stuff and ephemera from Guillermo's films. But there's a lot of super beautiful original artwork, original Moebius, original Edward Gorey, original Drew Struzan stuff, artwork that he found inspiring, books and volumes and automata that he had purchased.
 
 [00:17:23] Norm:  
 It's from his cave.

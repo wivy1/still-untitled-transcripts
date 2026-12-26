@@ -695,7 +695,7 @@ What? How big is it?
 It's enormous. So
 
 [00:22:36] Unknown speaker:  
-[unclear: I have no idea / I had no idea].
+I have no idea.
 
 [00:22:36] Will:  
 It's I mean it's probably two or three football fields long.

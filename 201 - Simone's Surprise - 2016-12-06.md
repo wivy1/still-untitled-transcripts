@@ -1106,7 +1106,7 @@ it's Friday morning.
 It's pretty early. We only have one coffee so far.
 
 [00:27:38] Simone:  
-But how are you feeling now? [unclear: Are you feeling / How Are you feeling] Because I feel like sometimes when you reach your goals, you are like, " Yeah, I did it," and then you are like, "
+But how are you feeling now? Because I feel like sometimes when you reach your goals, you are like, " Yeah, I did it," and then you are like, "
 
 [00:27:44] Will:  
 You just
