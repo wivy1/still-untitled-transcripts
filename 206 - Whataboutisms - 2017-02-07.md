@@ -527,7 +527,7 @@ It's not in the job description.
 No, no, not even a little bit.
 
 [00:20:15] Simone:  
-No, I mean, I did. I did appreciate ever since I didn't, I've joined Tested. I've started appreciating movie props more. I did appreciate a lot of the props that they had in there, and thought that they had a lot of really beautiful items in it.
+No, I mean, I did. I did appreciate ever since I've joined Tested. I've started appreciating movie props more. I did appreciate a lot of the props that they had in there, and thought that they had a lot of really beautiful items in it.
 
 [00:20:29] Adam:  
 I agree. I thought the yeah, I loved his coat.

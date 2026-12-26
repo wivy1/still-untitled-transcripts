@@ -428,7 +428,7 @@ he doesn't like the. He wants magic to be something. More essential and more pur
 Penn and Teller hate love magic, but hate magicians. I think
 
 [00:11:56] Adam:  
-so. There's there is a little in the same way that Penn and Teller were a left turn for magic, and they really pushed magic in a new direction. I think I Derek is the same kind of amazing A new direction. In and of itself, is a 70 minute show with six magic tricks in it.
+so. There's a little in the same way that Penn and Teller were a left turn for magic, and they really pushed magic in a new direction. I think Derek is the same kind of amazing new direction. In and of itself, is a 70 minute show with six magic tricks in it.
 
 [00:12:15] Will:  
 Wow!
@@ -443,7 +443,7 @@ You’re
 is it storytelling?
 
 [00:12:22] Will:  
-Breathless.
+You're breathless.
 
 [00:12:23] Adam:  
 I am. I actually got a little choked up when I started to talk about the framework of it. 70 minutes, six magic tricks. I've seen it three times now. It played for the longest time at the Geffen in L. A. , then it moved off Broadway where it's been repeatedly extended, and it's playing through August

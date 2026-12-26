@@ -608,7 +608,7 @@ Oh wow!
 And that really also is on the screen again. You see a lot of that in the trailers. Just know that all of those sets in the trailers are practical sets.
 
 [00:31:07] Mark:  
-Did they do a lot of like set dressing of like practical set dressing on? Like Budapest streets, or was a lot of it done in a
+Did they do a lot of like practical set dressing on? Like Budapest streets, or was a lot of it done in a
 
 [00:31:16] Adam:  
 that is not a question I know the answer to. I really don't know.

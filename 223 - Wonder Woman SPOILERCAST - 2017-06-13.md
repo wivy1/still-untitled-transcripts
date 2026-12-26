@@ -800,7 +800,7 @@ when we saw it. It was funny because we saw it with Czech subtitles,
 right?
 
 [00:30:27] Norm:  
-And they did not subtitle the language the languages in English.
+And they did not subtitle the languages in English.
 
 [00:30:32] Adam:  
 Oh,

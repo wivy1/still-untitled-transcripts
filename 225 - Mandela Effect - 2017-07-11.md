@@ -209,7 +209,7 @@ I have an idea for your Adventure Time chair build. Is we could try doing it wit
 yeah,
 
 [00:05:00] Adam:  
-such a relative. That's it's just relatively simple things. It was like 19 switches or something like that. 16 switches total.
+It's just relatively simple things. It was like 19 switches or something like that. 16 switches total.
 
 [00:05:07] Norm:  
 And then you have interchangeable parts. Maintenance is super easy.

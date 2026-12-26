@@ -827,7 +827,7 @@ Too stiff. His stiff upper lip.
 Too stiff.
 
 [00:28:36] Will:  
-Like Chewbacca, I'm. I hope. I hope that Chewbacca gets his due in the third movie.
+Like Chewbacca, I hope that Chewbacca gets his due in the third movie.
 
 [00:28:41] Adam:  
 Listen, Peter, when he passed on the mantle of Chewie I'm sure gave a tremendous amounts of advice because as George Lucas discovered when he tried to do reshoots without Peter Mayhew in the original trilogy what Peter Mayhew brought to that character is significant and amazing in terms of that body language. There's one animatronic in the whole costume, and it's just the upper lip.
