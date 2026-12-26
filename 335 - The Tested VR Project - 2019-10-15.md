@@ -674,13 +674,13 @@ right
 like that as much
 
 [00:42:43] Joey Fameli:  
-from a set design standpoint. You kind of want to throw some practicals up, but then once you get in headset, you realize that these are interacting with the lenses different in different ways because maybe one blocked.
+from a set design standpoint. You kind of want to throw some practicals up, but then once you get in headset, you realize that these are interacting with the lenses in different ways because maybe one blocked.
 
 [00:42:52] Adam:  
 Fascinating.
 
 [00:42:53] Joey Fameli:  
-Yeah. Now I can take this into Adobe Premiere and like I said, everything's there and I can edit with it pretty easily. Are there I guess are there other options if you were doing like a consumer version? Do they have their own little editing suites or is it pretty easy just to go straight from the camera to the headset?
+Yeah. Now I can take this into Adobe Premiere and like I said, everything's there and I can edit with it pretty easily. I guess, are there other options if you were doing like a consumer version? Do they have their own little editing suites or is it pretty easy just to go straight from the camera to the headset?
 
 [00:43:06] Eric Cheng:  
 Yeah, they're all basically the same in terms of workflow, which is great because you don't have to learn anything new once you've learned that. But they get stitched, and I use stitched in air quotes because it's not really stitching; it's taking a factory calibration from the camera because these lenses in traditional stereo, Adam, you've worked in traditional stereo, right? So the lenses. And the film plane or the sensors are aligned and calibrated meticulously because they have to be perfectly matched. That has all essentially gone away. Now we're doing digital calibration. So they're calibrating the lenses. They're taking pictures of the lenses and lining them up in a calibration profile, and then that is used to.

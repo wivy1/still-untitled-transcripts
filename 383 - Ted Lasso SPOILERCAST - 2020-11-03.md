@@ -419,7 +419,7 @@ yeah, Jamie Tartt.
 I mean, I thought talking about like subverting expectations. Like by the moment we actually see something happen with him and Ted. He's gone from the show, essentially. Yeah. I thought that was an interesting choice. That ultimately, by the end, after digesting everything, left me more fulfilled. I think, and seeing his effect on Jamie. Even though he beat the team that we were supposed to be rooting for.
 
 [00:33:39] Adam:  
-Yeah, and not only beat them, but beat them by enough points that they're relegated, right? Like it's a really it's a crushing defeat.
+Yeah, and not only beat them, but beat them by enough points that they're relegated, right? Like it's a really crushing defeat.
 
 [00:33:45] Joey:  
 Yeah.

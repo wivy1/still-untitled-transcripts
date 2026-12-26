@@ -263,7 +263,7 @@ was what they ate and
 they breathed.
 
 [00:10:48] Norm:  
-Exactly. They had to balance the carbon dioxide, oxygen balance load, and the birthdays were the big things because they didn't have flour, but they had you know special occasions where they could make these birthday cakes. And it just feels like we're in the macro version of that right now. Every every you know biosphere one is Earth.
+Exactly. They had to balance the carbon dioxide, oxygen balance load, and the birthdays were the big things because they didn't have flour, but they had you know special occasions where they could make these birthday cakes. And it just feels like we're in the macro version of that right now. Every you know biosphere one is Earth.
 
 [00:11:08] Adam:  
 Well, hey, as an aside, simply because I watched the documentary you recommended, I watched the Disney Plus gallery.

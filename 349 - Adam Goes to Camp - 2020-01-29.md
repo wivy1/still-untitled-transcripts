@@ -971,7 +971,7 @@ So even if you don't know anyone, I know I have a good friend who came last now 
 right?
 
 [00:28:40] Will:  
-I happened to be one of the people milling around the entrance that had been there before to like kind of give people the lay of the land and then get them in the photo line. And we had a lovely chat. And by the end of like walking through the line, I'd introduced her to a couple people, and then she was good. She was like off on her off running and had a delightful time.
+I happened to be one of the people milling around the entrance that had been there before to like kind of give people the lay of the land and then get them in the photo line. And we had a lovely chat. And by the end of like walking through the line, I'd introduced her to a couple people, and then she was good. She was like off running and had a delightful time.
 
 [00:28:58] Adam:  
 Yeah.
@@ -983,7 +983,7 @@ So
 where do people find more information about conferences like this?
 
 [00:29:01] Will:  
-So if you Google unconferences, there are several guides. I don't know if the one that That the ORD Camp folks have used is public, but I'll find out, and if it is, I'll give you a sharing link. There's Foo Camp is the first one of these that I was aware of, and it's a Bay Area kind of Silicon Valley thing. It's a little different tenor. I've never actually been, but people who I know have been to both. It's like it's a little more Valley and a little bit less general nerd interest.
+So if you Google unconferences, there are several guides. I don't know if the one that the ORD Camp folks have used is public, but I'll find out, and if it is, I'll give you a sharing link. There's Foo Camp is the first one of these that I was aware of, and it's a Bay Area kind of Silicon Valley thing. It's a little different tenor. I've never actually been, but people who I know have been to both. It's like it's a little more Valley and a little bit less general nerd interest.
 
 [00:29:26] Adam:  
 And I think that you know I've talked in the podcast about MARS Conference extensively, and I think that Mars is deeply informed by the unconference in having only two hours of talks in the morning, and the rest of the entire conference is hanging out and doing activities with each other because that's where the meat of all the interesting stuff happens.

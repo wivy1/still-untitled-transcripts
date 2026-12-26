@@ -353,7 +353,7 @@ face time at the ranch to get an interview. He was going to then go back, but he
 I
 
 [00:22:38] Norm:  
-and that that's was
+and that was
 
 [00:22:39] Will:  
 wow
