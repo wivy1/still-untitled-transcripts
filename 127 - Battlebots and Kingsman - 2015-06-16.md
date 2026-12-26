@@ -110,7 +110,7 @@ Yeah. So that's a cool thing to check out right now.
 Totally.
 
 [00:01:54] Will:  
-We, Norm and I, we're recording this in the past, but last weekend, Norm and I spent two or three days. On location at the new incarnation of BattleBots,
+Norm and I were recording this in the past, but last weekend, Norm and I spent two or three days. On location at the new incarnation of BattleBots,
 
 [00:02:04] Adam:  
 and I am incredibly jealous. You were with many of my friends. I have been part of BattleBots since pre-BattleBots, since it was Robot Wars, in I think 1994, run by Marc Thorpe back in the Fort Mason Building B.
