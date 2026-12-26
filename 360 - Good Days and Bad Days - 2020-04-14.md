@@ -242,7 +242,7 @@ It's a hell of a run.
 Yeah,
 
 [00:15:19] Will:  
-On that that thread. Are you talking about? Did Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
+On that that thread. Are you talking about? Did the Alex Navarro thread about Nick Cage movies spawn this? Yeah, that was it. Was a good thread.
 
 [00:15:27] Adam:  
 By the way, Men in Black is maybe the only franchise in which I think the third movie is better than the other two.

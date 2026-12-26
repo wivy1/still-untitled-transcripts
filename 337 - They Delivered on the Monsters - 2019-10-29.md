@@ -527,7 +527,7 @@ Same, yeah,
 Same smell. Right. Right. Yeah. Packed with wonderful actors.
 
 [00:19:22] Norm:  
-I mean, it's a globe-trotting movie, right? You had Vera Farmiga and
+I mean, it was a globe-trotting movie, right? You had Vera Farmiga and
 
 [00:19:26] Will:  
 Vera Farmiga

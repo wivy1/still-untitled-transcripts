@@ -530,7 +530,7 @@ like I don't know if you've ever played Austin City Limits indoors.
 which venue? It's called Austin City Limits?
 
 [00:43:32] Adam:  
-Called Austin City Limits.
+It's called Austin City Limits.
 
 [00:43:33] Mike Birbiglia:  
 No, but I'll try it. I've always played the Paramount in Austin.

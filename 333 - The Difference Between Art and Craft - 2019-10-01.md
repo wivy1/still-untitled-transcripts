@@ -746,7 +746,7 @@ So while signing autographs at Phoenix Fan Fusion Con, I did a long signing. It'
 Yeah,
 
 [00:25:35] Adam:  
-so you become adept at asking people how to spell their names, and I thought, oh, you know, it would be really funny. Trivial superpower is the guy who knows how your name is spelled, no matter what.
+so you become adept at asking people how to spell their names, and I thought, oh, you know what would be a really funny, trivial superpower? Is the guy who knows how your name is spelled, no matter what.
 
 [00:25:49] Norm:  
 Get a job at any coffee shop in the country.

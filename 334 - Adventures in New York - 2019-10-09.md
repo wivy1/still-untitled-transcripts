@@ -575,7 +575,7 @@ Okay. Oh, I am familiar with North Bergen High School.
 Yeah.
 
 [00:15:00] Will:  
-seen some of their work behind me. I think right now
+I've seen some of their work behind me. I think right now
 
 [00:15:01] Adam:  
 you are
