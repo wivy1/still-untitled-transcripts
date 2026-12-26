@@ -299,7 +299,7 @@ Well, so. Like he knows why people love Luke, and he's been invested in owning L
 and they did that gesturally with the very first moment of the film.
 
 [00:12:44] Will:  
-Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomfiting to people.
+Oh well, and it's a thing. It's a thing that happens. It's a thing that's been happening. Like the first time I really was paying attention to this was when Joss Whedon's first Avengers movie came out, and you're like, oh, this isn't the comic book movie I've grown accustomed to. Starting with you know Tim Burton's Batman in 1989 and going forward from there, this is a completely different thing, and it's the meta commentary on what superhero movies are is now being applied by Rian Johnson to Star Wars, and I think it's discomforting to people.
 
 [00:13:13] Norm:  
 So without going into spoilers, we can acknowledge that there is that this movie is divisive. Right, I mean, people out there.

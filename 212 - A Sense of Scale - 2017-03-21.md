@@ -74,7 +74,7 @@ Austin was, dude. It's hipster Disneyland.
 Only like with that one or two weeks a year, though.
 
 [00:02:00] Adam:  
-It was fantastic. Will and I talked about it. I had a lovely dinner with some Muppeteer friends. I saw a bunch of my maker friends: Sonya Pryor-Jones, Andrew Coy, and I had a really wonderful panel about the future of making. And like you have goals for a panel about what you'd like to cover, and I could not be happier with how our panel went. It really, it is like a document of a snapshot of how we're looking at making and how the different tree of possibilities about how it could move forward. So I'm really happy with that panel. I can't wait till it goes live.
+It was fantastic. Will and I talked about it. I had a lovely dinner with some Muppeteer friends. I saw a bunch of my maker friends: Sonya Pryor-Jones, Andrew Coy, and I had a really wonderful panel about the future of making. And like you have goals for a panel about what you'd like to cover, and I could not be happier with how our panel went. It really is like a document of a snapshot of how we're looking at making and how the different tree of possibilities about how it could move forward. So I'm really happy with that panel. I can't wait till it goes live.
 
 [00:02:39] Norm:  
 Yeah, and something I know also happened was the culmination of the scavenger hunt.

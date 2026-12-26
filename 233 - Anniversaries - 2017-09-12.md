@@ -257,7 +257,7 @@ Which was really well, good,
 and it was a bunch of those. Yeah, there was a bunch of interviews we weren't able to.
 
 [00:07:50] Will:  
-So when I do when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to Jason Reitman, then you know we talked about all sorts of stuff that I'd never heard in an interview before,
+So when I prep like an episode of the Foo Show, and I need to talk to a game developer whose work I'm familiar with, but I want to know more about that, and kind of like my goal, one of my goals is always, and this was one of our goals on the Talking Room too, is to kind of find the questions that people haven't asked them a million times, and kind of you know everybody knows like when you talk to Jason Reitman, then you know we talked about all sorts of stuff that I'd never heard in an interview before,
 
 [00:07:50] Adam:  
 right?

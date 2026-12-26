@@ -347,7 +347,7 @@ Do you still like when you first did this and you first went out on the tour and
 No, it's yeah, it's awesome. And I will also say, Michael Stevens and I have a very similar. We're quite similar in how we enjoy dealing with people, and so we used to do meet and greets for 50 people every night. But Michael Stevens and I on this tour did 100 people every night, and it honestly felt almost shorter.
 
 [00:10:32] Will:  
-Well, I love those. Like when we do the when we did the live show, I love the getting to sit around and talk to people and have people tell us what they were building and what they were excited,
+Well, I love those. Like when we did the live show, I love the getting to sit around and talk to people and have people tell us what they were building and what they were excited,
 
 [00:10:32] Unknown speaker:  
 Yes.
@@ -356,7 +356,7 @@ Yes.
 what they liked that we've done, what like share the things that they're interested in because I found out about so much cool stuff talking to those people.
 
 [00:10:45] Adam:  
-Indeed, and that is that is one of the most satisfying parts about the tour. And people are like you must be exhausted, and it's like, are you kidding? After playing for a sold out house. I'm so wired that I need something to do for an hour afterwards.
+Indeed, and that is one of the most satisfying parts about the tour. And people are like you must be exhausted, and it's like, are you kidding? After playing for a sold out house. I'm so wired that I need something to do for an hour afterwards.
 
 [00:10:58] Will:  
 Well, and you kind of recharges you like it's a fun like going to PAX or going to Comic Con or whatever and getting to talk to people is always good.
