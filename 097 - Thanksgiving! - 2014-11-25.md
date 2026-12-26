@@ -419,7 +419,7 @@ I'm going to be in Canada for Thanksgiving.
 So they have they celebrate Thanksgiving there, but in July or something, right?
 
 [00:08:19] Adam:  
-[unclear: But they celebrated] like a month or two ago. [unclear: Oh, boy.] Yeah. They don't care about American Thanksgiving. By the way, every Thanksgiving I tweet the same thing.
+But they celebrated it like a month or two ago. Oh, boy. Yeah. They don't care about American Thanksgiving. By the way, every Thanksgiving I tweet the same thing.
 
 [00:08:24] Will:  
 What is that?

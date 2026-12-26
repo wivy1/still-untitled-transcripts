@@ -779,7 +779,7 @@ I agree.
 But I thought this movie, like I liked the amount of camp. It appealed to me on a level that, like I like the Roger Moore movies. I've watched all of them. But I felt like the best part about this movie is are the rules. The rules of this world are awesome.
 
 [00:25:39] Unknown:  
-[unclear sequence: Norm: The rules./Adam: There were the rules.]
+The rules.
 
 [00:25:40] Will:  
 So this is where spoilers.
@@ -1169,10 +1169,10 @@ It is.
 This is exciting.
 
 [00:33:17] Norm:  
-So, if you want to see the Roger Moore throwback,
+So, if you want to see the Roger Moore throwback, this might be the one.
 
-[00:33:20] Unknown:  
-[unclear sequence: Adam: I think that we may be getting that./Norm: this might be the one.]
+[00:33:20] Adam:  
+I think that we may be getting that.
 
 [00:33:21] Will:  
 It's a deep impact Armageddon all over again.
@@ -1199,7 +1199,7 @@ Cry every time.
 I do too.
 
 [00:33:36] Norm:  
-At the end, when Gary [unclear: the/is it] Gary Sinise walks up and goes, " I want to shake the hand of the daughter of the bravest man I ever met."
+At the end, when Gary Sinise walks up and goes, " I want to shake the hand of the daughter of the bravest man I ever met."
 
 [00:33:45] Adam:  
 Oh yeah!

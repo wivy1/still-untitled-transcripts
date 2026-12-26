@@ -389,7 +389,7 @@ Other people's reaction.
 Other people's reaction.
 
 [00:10:54] Adam:  
-That's what I see. That's the thing. I can't ride it in public because it really is like it's [unclear: over/overly,] over the top. Look at me.
+That's what I see. That's the thing. I can't ride it in public because it really is like it's over the top. Look at me.
 
 [00:11:00] Will:  
 Well, so like riding around.
