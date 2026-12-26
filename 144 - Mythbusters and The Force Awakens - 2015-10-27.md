@@ -1142,7 +1142,7 @@ Exactly.
 over the new Death Star.
 
 [00:34:07] Will:  
-John Boyega is riding in the basket of Daisy Ridley Ridley's bicycle.
+John Boyega is riding in the basket of Daisy, what's her last name? Ridley's bicycle.
 
 [00:34:13] Norm:  
 The last thing I will say about speculation. Is if you look at the original cast announcement, there's one person that they announced in the cast that has not appeared in anything.
