@@ -704,7 +704,7 @@ Tape measure.
 Well, that's again why one of my favorite objects in the world is my Curta calculator.
 
 [00:14:47] Will:  
-This is something that that my grandfather knew how to use, and I would have have it in the foggiest.
+This is something that my grandfather knew how to use, and I haven't the foggiest.
 
 [00:14:51] Norm:  
 I have an abacus.
