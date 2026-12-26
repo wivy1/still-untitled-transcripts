@@ -677,7 +677,7 @@ Yes,
 I got to watch it last night.
 
 [00:19:26] Will:  
-So the before we, sorry, I said [unclear] spoilers.
+So the before we, sorry, I said we were going to do spoilers.
 
 [00:19:29] Adam:  
 Hold on.

@@ -1022,7 +1022,7 @@ So, but I mean, but the thing about that sequence, the Mysterio fight, is they c
 So you were trying to
 
 [00:25:18] Will:  
-[unclear: you were / Ungrounded].
+Ungrounded.
 
 [00:25:19] Norm:  
 You were trying to create a sense of what the real space was

@@ -935,7 +935,7 @@ I have not yet seen it, but I got a screener, so I want to see it soon.
 It is you. You should sit down and watch that. It is hilarious. It is a lovely, very funny, incredible. Like I loved it. I'm probably fine never watching it again.
 
 [00:22:13] Unknown (Adam or Will):  
-Yeah, there are moments. Oh, really?
+Yeah. Oh, really?
 
 [00:22:14] Norm:  
 Yeah, and it's probably Taika Waititi's most serious film, even though
