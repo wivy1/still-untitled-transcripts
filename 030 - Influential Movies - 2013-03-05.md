@@ -557,7 +557,7 @@ they try and create a whole world and they just don't quite and it doesn't feel 
 If that movie had had, if that movie had come out five years later when it wasn't when Arnold wasn't making those kinds of movies, when somebody who wasn't a gigantic muscle guy was making those movies, not that I don't love Arnold, but it was there was a for me there's a weird schism between Arnold Schwarzenegger and a kind of medium smart science fiction movie.
 
 [00:17:43] Norm:  
-It's the when you watch the movie, it's the context of when you watch.
+When you watch the movie, it's the context of when you watch.
 
 [00:17:47] Will:  
 Yeah, yeah.

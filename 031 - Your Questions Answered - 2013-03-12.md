@@ -695,7 +695,7 @@ Right.
 yeah.
 
 [00:23:24] Adam:  
-So if it was, if it's mixed media, where you learn your design skills, or again, I haven't looked at the syllabi of art schools lately. What SVA?
+So if it's mixed media, where you learn your design skills, or again, I haven't looked at the syllabi of art schools lately. What SVA?
 
 [00:23:32] Will:  
 Oh, that's coming soon. You have a few years.

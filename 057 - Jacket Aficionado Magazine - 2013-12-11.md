@@ -206,7 +206,7 @@ we are going to make pork buns this weekend, and I wondered if you had a hoisin 
 Actually, you're going to have to ask Julia for her hoisin sauce recommendation. I don't think we have a brand that we consider to be like better than any other. We just go to Duc Loi, which is around the corner from us, and usually has the great selection of Asian condiments, and we use their brand.
 
 [00:08:33] Will:  
-And when you make the buns, because you make you made a mean set of momofuku pork buns,
+And when you make the buns, because you made a mean set of momofuku pork buns,
 
 [00:08:38] Adam:  
 yeah,
