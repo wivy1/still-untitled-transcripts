@@ -721,6 +721,9 @@ Wow. Does anyone want to hear us keep talking about this?
 [00:20:07] Will:  
 You guys are incredible nerds.
 
+[00:20:09] Adam:  
+I think we should.
+
 [00:20:10] Norm:  
 Yes, the answer is yes. But with the upcoming film they had to make one for the film and have it be as issued probably, or in the books. You know, the idea is that he cobbled it and he modified it to have the fastest release.
 
