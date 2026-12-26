@@ -1051,22 +1051,22 @@ oh yeah, that's so sad. That's the mopey dog is the saddest dog of all.
 [00:33:06] Adam:  
 Oh, I'll tell you about food also in Australia, New Zealand. Here's a place that we went to in where was it in Auckland? Okay.
 
-[00:33:06] Will:  
+[00:33:17] Will:  
 Okay.
 
-[00:33:06] Adam:  
+[00:33:17] Adam:  
 This is Cafe Hanoi.
 
-[00:33:06] Will:  
+[00:33:19] Will:  
 Okay.
 
-[00:33:06] Adam:  
+[00:33:20] Adam:  
 phenomenal Vietnamese food, like. I think out of 31 days, we had five meals that weren't Asian food. The thing is, Asia is a three-hour flight,
 
-[00:33:06] Will:  
+[00:33:31] Will:  
 Right.
 
-[00:33:06] Adam:  
+[00:33:32] Adam:  
 Right? to Bali or Vietnam.
 
 [00:33:34] Will:  

@@ -1138,22 +1138,22 @@ right?
 [00:31:06] Will:  
 But if you're if you watch the movie after you read the book, then you know. But if you don't, then it's not there, and you completely have no idea.
 
-[00:31:06] Adam:  
+[00:31:12] Adam:  
 Yeah.
 
-[00:31:06] Will:  
+[00:31:14] Will:  
 I learned yesterday. This is a bit of a tangent, but talking about authorial intent film, I think it's relevant that the Last Jedi has a director's commentary from Rian Johnson on the disc.
 
-[00:31:06] Adam:  
+[00:31:23] Adam:  
 Oh,
 
-[00:31:06] Will:  
+[00:31:23] Will:  
 have either of you listened to it yet?
 
-[00:31:06] Adam:  
+[00:31:24] Adam:  
 No,
 
-[00:31:06] Will:  
+[00:31:25] Will:  
 I'm gonna go. I want to go listen to that because I'm his. He does. I don't know if you know, but like when he, I can’t remember if it was Brick or Looper, but when it was in theaters, he actually released a director's commentary as like an MP three podcast you could download
 
 [00:31:40] Norm:  

@@ -166,16 +166,16 @@ Yes, that’s what I was gonna ask, yeah.
 [00:06:36] Adam:  
 Yes, we would, and they've got a it's called Photo Antiques, a museum dedicated to norm 19th century photography.
 
-[00:06:36] Norm:  
+[00:06:47] Norm:  
 Wow!
 
-[00:06:36] Adam:  
+[00:06:48] Adam:  
 So everything they have, and it's thousands and thousands of stuff, is devoted to pre 1900 photography. They've got some of they've got stuff dating back to the 1840s,
 
-[00:06:36] Unknown speaker:  
+[00:07:00] Unknown speaker:  
 Whoa.
 
-[00:06:36] Adam:  
+[00:07:01] Adam:  
 on glass, on tin, on paper, on - I mean, it was. We only had 45 minutes, but I am seriously. Oh right, we only had 45 minutes. We had an amazing tour. There were three rooms we didn't see, and in May they opened a year-long exhibit about Abraham Lincoln and photography. And I swear, I am literally going to make a stop back through Pittsburgh to go to that exhibit because it was so amazing.
 
 [00:07:26] Norm:  

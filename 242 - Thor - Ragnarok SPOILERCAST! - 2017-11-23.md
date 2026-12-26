@@ -253,16 +253,16 @@ I didn't know that.
 [00:13:52] Norm:  
 So they have to do and like Mark Ruffalo has talked about how he wishes there was a standalone Hulk film. So they had to find a way to tie it in, and they the characters they don't make sense. Like you can't it doesn't make sense to have a Hulk movie and like a Hawkeye movie. They're just two different. Power characters,
 
-[00:13:52] Unknown speaker (Norm or Will):  
+[00:14:09] Unknown speaker (Norm or Will):  
 right?
 
-[00:13:52] Norm:  
+[00:14:10] Norm:  
 But to put Hulk and Thor together makes total sense. And one of the fan favorite comic book series featuring the Hulk is this Planet Hulk story that Greg Pak wrote. And it's a Hulk being the gladiator. Basically, he's on a planet where the tagline is the Hulk is no longer the strongest one there is. Like that's a selling point.
 
-[00:13:52] Will:  
+[00:14:30] Will:  
 Wow.
 
-[00:13:52] Norm:  
+[00:14:31] Norm:  
 So where Thor and Hulk are not the strongest ones when they're the heavy hitters, puts them in a place where they can be vulnerable, like not just physically but mentally.
 
 [00:14:41] Will:  

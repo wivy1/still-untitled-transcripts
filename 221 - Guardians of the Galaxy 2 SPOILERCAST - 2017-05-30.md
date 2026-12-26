@@ -673,16 +673,16 @@ Drax.
 [00:18:23] Norm:  
 So, I didn't have an issue with I love Drax, and I think turning Drax into this comedic character, which they did, they really leaned into the things I think a lot of people loved about Drax in the first film. But Drax in the first film served as a way. It was a very big surprise, right? He was away to dispel misconceptions because the first half of the film he's a tough guy, he's cut your throat,
 
-[00:18:23] Adam:  
+[00:18:45] Adam:  
 Yeah.
 
-[00:18:23] Norm:  
+[00:18:46] Norm:  
 and then there's a turn that oh, he takes everything literally, and he's really funny. And in this film, he didn't have that. He just started off with being the comic relief almost.
 
-[00:18:23] Adam:  
+[00:18:54] Adam:  
 Mm-hmm.
 
-[00:18:23] Norm:  
+[00:18:55] Norm:  
 So I was hoping that other characters or new characters would have to fill those spots, and I'm not sure what you guys thought if they succeeded because everyone played the role that they did at the end of the last film pretty well.
 
 [00:19:06] Adam:  
@@ -772,25 +772,25 @@ Yeah,
 [00:21:41] Norm:  
 yeah.
 
-[00:21:41] Will:  
+[00:21:43] Will:  
 The rocket, the whole like each character had a unique like the interesting thing. I bet if you, I want to kind of see the plot because they break, they split up for a while.
 
-[00:21:41] Norm:  
+[00:21:51] Norm:  
 Yep.
 
-[00:21:41] Will:  
+[00:21:52] Will:  
 Which puts you in an interesting situation where they're where like Groot and Rocket always stay together. They clearly have this deep bond that we'll find out about sometime in the some point in the future, future.
 
-[00:21:41] Adam:  
+[00:22:00] Adam:  
 Mm-hmm.
 
-[00:21:41] Will:  
+[00:22:00] Will:  
 It's unclear still, like why Rocket will literally do anything. Like at one point in the movie, he literally says, " Look, I'll do whatever it takes. Just don't hurt Groot, right?
 
-[00:21:41] Adam:  
+[00:22:10] Adam:  
 Right.
 
-[00:21:41] Will:  
+[00:22:10] Will:  
 Um.
 
 [00:22:11] Adam:  

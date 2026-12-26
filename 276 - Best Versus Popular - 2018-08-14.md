@@ -559,22 +559,22 @@ Really?
 [00:14:32] Norm:  
 That that him cocking his arms that they use in the trailer. Also, the sound is in the sound design that trailer because you hear the cocking of the arms.
 
-[00:14:32] Adam:  
+[00:14:39] Adam:  
 Yeah,
 
-[00:14:32] Norm:  
+[00:14:39] Norm:  
 it's not in the film. It was only done for the trailer.
 
-[00:14:32] Adam:  
+[00:14:41] Adam:  
 Interesting.
 
-[00:14:32] Norm:  
+[00:14:42] Norm:  
 And even though no one is directly addressed at the internet " quote unquote" conspiracy, and we assume this because they splice you versions, as he cocks his arms, he grows a pocket and he grows a beard.
 
-[00:14:32] Adam:  
+[00:14:54] Adam:  
 Wow,
 
-[00:14:32] Norm:  
+[00:14:54] Norm:  
 his beard gets a little fuller after the cock, and there's a pocket that appears on his shirt.
 
 [00:14:59] Unknown speaker:  

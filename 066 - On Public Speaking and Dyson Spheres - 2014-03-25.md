@@ -454,25 +454,25 @@ I will remember that. I'll remember that. Wait, what did you just say? Oh my god
 [00:09:37] Will:  
 Or then they keep going, and you lose that opportunity to segue. And
 
-[00:09:37] Adam:  
+[00:09:40] Adam:  
 totally, totally.
 
-[00:09:37] Will:  
+[00:09:42] Will:  
 So it's just I'm going to stop after this, but it's why when you see a talk show and it's a live talk show, and you have you know that they have the earpiece and producers in their ear, I a lot of respect for those people because it's a hard job, but they also have the power of multiple minds behind them, and somebody who has the ability to write stuff down,
 
-[00:09:37] Adam:  
+[00:10:01] Adam:  
 right?
 
-[00:09:37] Will:  
+[00:10:02] Will:  
 Which
 
-[00:09:37] Adam:  
+[00:10:02] Adam:  
 and give follow ups. Yeah,
 
-[00:09:37] Will:  
+[00:10:03] Will:  
 exactly. Um,
 
-[00:09:37] Adam:  
+[00:10:05] Adam:  
 but as far as South by so. That is also. I have given talks that I consider unsuccessful and talks that I consider really.
 
 [00:10:13] Will:  
@@ -541,10 +541,10 @@ Yeah.
 [00:13:08] Adam:  
 a little more robust because I think
 
-[00:13:08] Will:  
+[00:13:54] Will:  
 it's a good topic.
 
-[00:13:08] Adam:  
+[00:13:55] Adam:  
 I'm Very pleased with the topic. Yeah. I’m very pleased with the message. There was a there was there's so much material I developed that I didn't put in there. So many pieces of ideas that didn't need to make it in, but now I see there are places where some other stuff could go, some development. You know. More of a deep talking about like what it's like to stand in front of a public stuff like
 
 [00:14:16] Norm:  
@@ -826,16 +826,16 @@ We learned a lot on this last tour, and I want to put it all into the next.
 [00:25:30] Will:  
 Very good. Well, I think I mean I feel like we got a lot of ground here. Yeah.
 
-[00:25:30] Adam:  
+[00:25:33] Adam:  
 So I want to say something about public speaking that happened to me early on was that I came off. I was doing an art show with a poetry reading, and I was the introducer. I was the MC, and I came off stage, and this girl I used to know named Panda. Her name was Panda. Panda was awesome. Panda came up and said, " That was really great. Um, you were so relaxed. You made the audience relaxed." And that was one of those key little moments that I've never forgotten. That even if you're tense, if you literally relax your shoulders and think, " I'm breathing, I'm breathing," okay, cool, and like make sure you're behaving as a relaxed person, you will note your response from the audience being calmer. And time moves so much more quickly on stage than it does in real life that you think, oh right, blue. You think that pause is really long in your head because people are waiting for you on stage. It's like not at all.
 
-[00:25:30] Norm:  
+[00:26:31] Norm:  
 Yeah,
 
-[00:25:30] Adam:  
+[00:26:31] Adam:  
 you got more time than you think. And it takes you know that
 
-[00:25:30] Norm:  
+[00:26:34] Norm:  
 time distortions. It's that and also, oh, only five minutes.
 
 [00:26:39] Adam:  

@@ -223,16 +223,16 @@ Well, yeah, you wanted to talk about about good enough or tolerance.
 [00:05:11] Will:  
 Yeah, it's something I was thinking about yesterday because I was working here in the shop
 
-[00:05:11] Adam:  
+[00:05:15] Adam:  
 yeah
 
-[00:05:11] Will:  
+[00:05:15] Will:  
 Working on an upcoming video series we have coming in a few weeks now but you know when you get down the thing that I always have to fight against when I'm working on something is this feeling that you know if I spend a little bit more time I can make this perfect versus just getting it good enough to do what it's going to do for the purpose that I need and being done and moving on to the next part or moving on to the next thing or whatever
 
-[00:05:11] Adam:  
+[00:05:41] Adam:  
 right
 
-[00:05:11] Will:  
+[00:05:41] Will:  
 And we talked about it a little bit while we were in here and I think at some point you were like we should this we should talk about this on the podcast
 
 [00:05:48] Adam:  

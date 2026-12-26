@@ -718,7 +718,7 @@ and like they look at that stuff as a really good indicator about what people wa
 [00:26:16] Unknown speaker:  
 Yeah,
 
-[00:26:16] Will:  
+[00:26:54] Will:  
 and this is going to be more relevant next year when Disney turns on their streaming service and all of the Disney, all of the Marvel, all the Star Wars stuff drops off of Netflix and Amazon.
 
 [00:27:04] Adam:  

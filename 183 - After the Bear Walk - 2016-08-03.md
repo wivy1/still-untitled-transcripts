@@ -145,16 +145,16 @@ truck tires?
 [00:03:57] Adam:  
 Yeah, truck tires and stuff. It was really great. And I remember my friend and I. I worked for the local public access station at the time, and my friend Richard and I shot the fundraiser for it.
 
-[00:03:57] Will:  
+[00:04:08] Will:  
 Nice
 
-[00:03:57] Adam:  
+[00:04:08] Adam:  
 and. Because we're like two 15-year-olds, like editing this fun, excruciating fundraiser video. The woman that was in charge of the fundraiser had this; her top teeth were covered in lipstick, and I think we actually zoomed in on her teeth.
 
-[00:03:57] Will:  
+[00:04:25] Will:  
 Oh no,
 
-[00:03:57] Adam:  
+[00:04:26] Adam:  
 we were such dicks.
 
 [00:04:27] Norm:  

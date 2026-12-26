@@ -940,16 +940,16 @@ Oh, that's and one of my favorite parts. I mean, the suits are great. There's al
 [00:34:37] Adam:  
 He did a 30.
 
-[00:34:37] Norm:  
+[00:34:38] Norm:  
 Really?
 
-[00:34:37] Adam:  
+[00:34:38] Adam:  
 He did a 36 inch model of the space station in I think six weeks.
 
-[00:34:37] Norm:  
+[00:34:44] Norm:  
 Yeah,
 
-[00:34:37] Adam:  
+[00:34:45] Adam:  
 and it's mind blowing. And I'll tell you a little bit of behind the scenes action is that of course because a lot of the hard parts, the actual shells, are self similar. He made a section and cast it only to have his resin fail. So he then scratch built all that he needed out of styrene. So he built the entire thing effectively twice in six weeks. I don't know many other people that could have done it. It did tax him, as you know. We were corresponding during the whole thing, but the model itself is. Gorgeous! It's lit. You can actually see the Pan Am jet coming into the lit. You know the poster. You get to see it there.
 
 [00:35:22] Norm:  

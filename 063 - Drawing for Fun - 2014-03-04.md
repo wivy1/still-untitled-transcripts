@@ -127,19 +127,19 @@ absolutely, totally rad. So, yes, the Oscars, but Ellen did a lot of crowd work.
 [00:02:00] Will:  
 How much of that do you think is staged?
 
-[00:02:00] Norm:  
+[00:02:11] Norm:  
 I saw that.
 
-[00:02:00] Will:  
+[00:02:13] Will:  
 What's that?
 
-[00:02:00] Norm:  
+[00:02:13] Norm:  
 That was staged.
 
-[00:02:00] Adam:  
+[00:02:14] Adam:  
 I even staged, though there was a kind of a weird pacing to it. I was like, hey, how you doing? And sort of pauses where she messed with people.
 
-[00:02:00] Will:  
+[00:02:23] Will:  
 She has good. She has, I mean, the reason she is who she is is because she has amazing timing.
 
 [00:02:27] Adam:  
@@ -643,13 +643,13 @@ There is always one in hand.
 [00:13:24] Adam:  
 Yes. And they erase really well, so the line is really crisp and sharp, but they erase really well. So I do the drawing, I rough out the drawing in that. And then I go over it in a really fine 0.01 black pen. And I've got a couple of different ones, a Staedtler, Staedtler,
 
-[00:13:24] Will:  
+[00:13:46] Will:  
 Staedtler is a pen manufacturer.
 
-[00:13:24] Adam:  
+[00:13:46] Adam:  
 Staedtler is one. And I got another. I am still playing around with what brand I love the most.
 
-[00:13:24] Will:  
+[00:13:52] Will:  
 I'm partial to the Uniball, but they’re only they’re 0.3 - two eight or 0.38.
 
 [00:13:57] Adam:  

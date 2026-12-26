@@ -907,22 +907,22 @@ Yeah, no, you'll get nothing. So they're just sitting there, just looking out th
 [00:21:02] Will:  
 And Waze actually kind of sucks for a really long drive.
 
-[00:21:02] Adam:  
+[00:21:06] Adam:  
 Yeah.
 
-[00:21:02] Will:  
+[00:21:06] Will:  
 So if you, when I was in San Francisco, if you put my destination Portland in, it's completely choice paralyzes. It's working through the flow chart of different routes and trying to figure out which way is fastest. And then it has to pull down all like, there's
 
-[00:21:02] Adam:  
+[00:21:18] Adam:  
 yeah it's exhausting
 
-[00:21:02] Will:  
+[00:21:19] Will:  
 it's not good
 
-[00:21:02] Adam:  
+[00:21:19] Adam:  
 yeah
 
-[00:21:02] Will:  
+[00:21:20] Will:  
 It isn't a great experience it freezes for like five minutes
 
 [00:21:22] Norm:  

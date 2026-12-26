@@ -286,16 +286,16 @@ Yeah,
 [00:05:01] Adam:  
 people just like, oh, come on. I want to talk about this helmet here that's on the table.
 
-[00:05:01] Norm:  
+[00:05:06] Norm:  
 Oh, yeah.
 
-[00:05:01] Adam:  
+[00:05:06] Adam:  
 just for a second. Everyone knows that I like space hardware, and I make a lot of replicas of space hardware. I occasionally collect pieces of space hardware. I'm not really, I'm not into spending tons and tons of dough on it. But I recently acquired this piece, which is a real high pressure helmet from Britain in the '70s. It's a high altitude pressure helmet called a Taylor helmet. I am so psyched to get this in my collection. I believe this is part of the inspiration for the helmet that's in the opening shot of Alien. It's not here because I curated it back into my office at home.
 
-[00:05:01] Norm:  
+[00:05:41] Norm:  
 Oh,
 
-[00:05:01] Adam:  
+[00:05:42] Adam:  
 sorry.
 
 [00:05:43] Norm:  

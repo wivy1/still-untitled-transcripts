@@ -430,22 +430,22 @@ Hey, there's the part you click.
 [00:13:00] Adam:  
 And it's just you can't separate it out from the back. You can't make it blend into the background perfectly.
 
-[00:13:00] Will:  
+[00:13:04] Will:  
 Right.
 
-[00:13:00] Adam:  
+[00:13:05] Adam:  
 So I worked.
 
-[00:13:00] Will:  
+[00:13:06] Will:  
 Well, Disney did.
 
-[00:13:00] Adam:  
+[00:13:06] Adam:  
 I worked for Bob for a year. Bob's the head of the animators was a guy named Sedelmaier, Joe Settle, J.J. Sedelmaier. Excuse me. J.J. Sedelmaier's dad was Joe Sedelmaier, the famous commercial director who directed all the Wendy's " Where's the Beef" commercials. Oh, JJ is has now J.J. Sedelmaier Productions. They did the ambiguously gay duo and all the SNL animations.
 
-[00:13:00] Will:  
+[00:13:32] Will:  
 Right. Right. Right.
 
-[00:13:00] Adam:  
+[00:13:32] Adam:  
 And in fact,
 
 [00:13:33] Will:  
@@ -673,22 +673,22 @@ almost always is a positive. Even if you'd end up not agreeing with them, it mea
 [00:22:12] Adam:  
 Absolutely. When I first got so after I worked for Jamie, I worked for Zoob, the toy company, ball and socket jointed building toy, for about a year plus
 
-[00:22:12] Will:  
+[00:22:23] Will:  
 out here.
 
-[00:22:12] Adam:  
+[00:22:23] Adam:  
 Yeah.
 
-[00:22:12] Will:  
+[00:22:24] Will:  
 Okay.
 
-[00:22:12] Adam:  
+[00:22:25] Adam:  
 We were right across the street from ACT in the building above Pizza Kitchen.
 
-[00:22:12] Will:  
+[00:22:29] Will:  
 Oh wow.
 
-[00:22:12] Adam:  
+[00:22:30] Adam:  
 We had like three floors of that building. I worked for them as head of R and D for a while and merchandising, and that was really invaluable.
 
 [00:22:39] Will:  

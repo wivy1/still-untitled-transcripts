@@ -868,16 +868,16 @@ and at this point, when you are reading it, you are like, I am really not sure w
 [00:22:16] Will:  
 And so it's really like when you read it. So I just read it the second time because I read it when it came out in 2012 and read it again when we started talking about this. The thing that's interesting about it is he sets it all up really well in the beginning. So when he introduces the four main characters,
 
-[00:22:16] Adam:  
+[00:22:31] Adam:  
 yeah,
 
-[00:22:16] Will:  
+[00:22:31] Will:  
 you have one that's the son of a rich kid, or one of the son of an incredibly wealthy magnate. One who is
 
-[00:22:16] Adam:  
+[00:22:38] Adam:  
 the main character.
 
-[00:22:16] Will:  
+[00:22:39] Will:  
 One is the main character. One is has another kind of interesting backstory, and then one has absolutely no backstory whatsoever for no apparent reason. Like they he and he really he's like
 
 [00:22:49] Adam:  

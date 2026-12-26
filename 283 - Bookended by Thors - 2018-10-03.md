@@ -823,7 +823,7 @@ Like our friend Jason Freeny recently posted on his Instagram. He has a very ico
 [00:24:24] Will:  
 yeah,
 
-[00:24:24] Norm:  
+[00:24:54] Norm:  
 and he'll have to take an active stance. Say, you know, this, these four things that you saw just went on sale. I had nothing to do with it. I see no money from this, and the retailers he's worked with are now pulling those toys off of their lines and giving refunds to people who've bought them because you know
 
 [00:25:09] Will:  

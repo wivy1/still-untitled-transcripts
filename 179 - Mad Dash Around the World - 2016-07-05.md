@@ -244,16 +244,16 @@ That's amazing.
 [00:06:11] Norm:  
 Yeah. Like you know, a lot of you hear about a lot of these effects shops, whether it's for digital or practical, where there's not a lot of permanent people there. It's a lot of freelancing, contracted workers, where because they go from project to project. That's where the money is.
 
-[00:06:11] Adam:  
+[00:06:22] Adam:  
 Yes.
 
-[00:06:11] Norm:  
+[00:06:22] Norm:  
 And I think what's smart about what Richard's philosophy is that they're they have their fingers in every all sorts of projects from board games to public displays and museum exhibits, and they encourage because they have the space encourage the artists there because they're all most of them New Zealanders.
 
-[00:06:11] Adam:  
+[00:06:38] Adam:  
 Yes.
 
-[00:06:11] Norm:  
+[00:06:39] Norm:  
 To just develop their skills and work on personal projects.
 
 [00:06:42] Adam:  

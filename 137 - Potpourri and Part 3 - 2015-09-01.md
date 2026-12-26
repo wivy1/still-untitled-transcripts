@@ -100,13 +100,13 @@ It's funny. It's both. It's totally an equal amount of both. You take you in. Yo
 [00:04:04] Will:  
 I mean, the antique thing is an interesting case because I spent my parents collect you know post colonial [unclear: uh,/-] pre colonial and colonial era antiques and have for years. So I spent a lot of time going to antique stores and junk shops.
 
-[00:04:04] Adam:  
+[00:04:16] Adam:  
 Yep,
 
-[00:04:04] Will:  
+[00:04:17] Will:  
 like in the South and the Northeast as a kid, and just by osmosis, you get the feel, and it's stuff that you kind of don't notice as a whole all the time, but you'll notice that like oh this these joints are too good, so these dovetails are too good. This is probably made by a machine in the maybe even like the late 1800s as a knockoff of the thing that would have been 100 years older that you actually want.
 
-[00:04:04] Adam:  
+[00:04:41] Adam:  
 Yes,
 
 [00:04:42] Will:  

@@ -1606,10 +1606,10 @@ Oh, my God.
 [00:46:16] Adam:  
 In the screening, I got to see the very first one. I actually got to spend some time talking to Denis afterwards, and he said it is a it is the same world, but it's painted by a different painter. You will recognize the world.
 
-[00:46:16] Unknown speaker (Adam or Norm):  
+[00:46:46] Unknown speaker (Adam or Norm):  
 Yeah.
 
-[00:46:16] Adam:  
+[00:46:46] Adam:  
 And he also said that he's never [unclear: wielded / wheeled] his DP into a movie as deeply as he and Deakins collaborated on this film. He said they spent weeks in a room in Montreal storyboarding every frame of this movie,
 
 [00:47:07] Will:  

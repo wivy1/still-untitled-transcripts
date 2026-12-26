@@ -205,28 +205,28 @@ There was no space battle.
 [00:04:38] Norm:  
 Any space battles at all?
 
-[00:04:38] Adam:  
+[00:04:40] Adam:  
 Wow, interesting. Yeah, yeah, yeah.
 
-[00:04:38] Norm:  
+[00:04:42] Norm:  
 It’s all low - low
 
-[00:04:38] Adam:  
+[00:04:42] Adam:  
 terrestrial
 
-[00:04:38] Norm:  
+[00:04:43] Norm:  
 terrestrial battles, which is a very cool thing to do.
 
-[00:04:38] Adam:  
+[00:04:45] Adam:  
 Yeah,
 
-[00:04:38] Norm:  
+[00:04:45] Norm:  
 and it allows them to do really cool effects.
 
-[00:04:38] Adam:  
+[00:04:47] Adam:  
 Okay
 
-[00:04:38] Norm:  
+[00:04:48] Norm:  
 the experience of watching this particular Star Wars movie.
 
 [00:04:52] Adam:  
@@ -280,22 +280,22 @@ How did she do that?
 [00:05:44] Will:  
 She put a picture, and then the image was in the pop up on the. It doesn't matter.
 
-[00:05:44] Norm:  
+[00:05:48] Norm:  
 Yeah, but you can still -
 
-[00:05:44] Will:  
+[00:05:49] Will:  
 I don't. I don't care about. I'm the least spoilery caring person in the world
 
-[00:05:44] Norm:  
+[00:05:52] Norm:  
 Right.
 
-[00:05:44] Will:  
+[00:05:52] Will:  
 because I knew. With reasonable certainty that when they announced that Harrison Ford was coming back for another Star Wars movie,
 
-[00:05:44] Norm:  
+[00:05:57] Norm:  
 yeah,
 
-[00:05:44] Will:  
+[00:05:58] Will:  
 based on his previous comments that if he didn’t die, he was basically going to get all of Disney for appearing in the movie, so I assumed that they were killing him off in the film.
 
 [00:06:08] Adam:  
@@ -1459,16 +1459,16 @@ Your special lady friend have a mirrored stormtrooper armor?
 [00:38:42] Norm:  
 I think that they built. I mean, in the trailer, in the teaser, it's such a great character design.
 
-[00:38:42] Adam:  
+[00:38:49] Adam:  
 It is,
 
-[00:38:42] Norm:  
+[00:38:49] Norm:  
 and even the story. When you talk about clones and not clones, and she says, you know, her troopers are bred from birth and programmed.
 
-[00:38:42] Adam:  
+[00:38:56] Adam:  
 Yeah,
 
-[00:38:42] Norm:  
+[00:38:56] Norm:  
 like she could have been one a leader, a commando of stormtroopers. Make them make the stormtroopers badass by having her lead them, and two, she gets turned into a joke, like her. Bit her payoff is the trash compactor. Chewie tackles her. Make that a fight. Give her some some physical presence.
 
 [00:39:14] Adam:  

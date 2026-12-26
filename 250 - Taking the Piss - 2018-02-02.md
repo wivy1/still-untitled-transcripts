@@ -460,16 +460,16 @@ How was that?
 [00:12:48] Adam:  
 Brain candy tour of Sydney, Adelaide, Perth, Melbourne, and Brisbane. Here's a funny. Here's a funny thing about Australians. Australians love what they call taking the piss, which is to take you down a notch, give you a little bit of the business. It's very Anglo-Saxon thing to do, right? So the Australians love doing that. So when I take the piss out of the Australians, and they say, " Where are you going in Australia?" I go, " Oh, Sydney, Adelaide, Perth, Brisbane, Melbourne - all five cities."
 
-[00:12:48] Norm:  
+[00:13:18] Norm:  
 Right
 
-[00:12:48] Adam:  
+[00:13:18] Adam:  
 now, that's Australians don't like that joke.
 
-[00:12:48] Norm:  
+[00:13:22] Norm:  
 No,
 
-[00:12:48] Adam:  
+[00:13:23] Adam:  
 but they also don't like an American taking the piss out of them. So I noticed some Australians hiding the fact that they didn't like that joke because they didn't want to let me know that I'd gotten to them. Which I found endlessly having had the piss taken out of me by countless number of Aussies. I found it very enjoyable to return the favor.
 
 [00:13:39] Will:  

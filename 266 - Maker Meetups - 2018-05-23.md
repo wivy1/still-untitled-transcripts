@@ -733,7 +733,7 @@ Oh, man.
 [00:23:20] Norm:  
 but they're all modular. So their standard is as long as your grass has the same tone of color, and as everyone has the same profile for the end of their segment, where it's a little bit elevated in the back and dips down the front, they can have any arrangement.
 
-[00:23:20] Unknown speaker (Norm or Will):  
+[00:24:01] Unknown speaker (Norm or Will):  
 That's
 
 [00:24:01] Adam:  

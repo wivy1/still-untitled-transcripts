@@ -166,25 +166,25 @@ Yeah, so this idea that that tools are kind of handle at one end and opportunity
 [00:08:32] Will:  
 build a treehouse,
 
-[00:08:32] Kevin:  
+[00:08:33] Kevin:  
 build a treehouse. Yeah, here's how to build your own home,
 
-[00:08:32] Will:  
+[00:08:35] Will:  
 Right?
 
-[00:08:32] Kevin:  
+[00:08:35] Kevin:  
 Which is a very powerful idea. I mean, even if you build a little shack, I can't tell you how influential that would be in your life if you actually try and construct your own structure,
 
-[00:08:32] Will:  
+[00:08:44] Will:  
 Yeah.
 
-[00:08:32] Kevin:  
+[00:08:44] Kevin:  
 A shelter.
 
-[00:08:32] Will:  
+[00:08:45] Will:  
 Agreed.
 
-[00:08:32] Kevin:  
+[00:08:46] Kevin:  
 It's like it's liberating because you realize that you can make an alternative to having a big house and a mortgage if you needed to, and that that kind of confidence allows you to do all kinds of things that you would never attempt before.
 
 [00:09:03] Will:  
@@ -535,13 +535,13 @@ which is perfect for stripping a wire.
 [00:21:42] Adam:  
 Yeah.
 
-[00:21:42] Kevin:  
+[00:21:52] Kevin:  
 So another tool that I would put in this box is a metallic sharpie, a sharpie the silver color. It's fantastic because lots of things you want to write on are already dark or black.
 
-[00:21:42] Adam:  
+[00:22:04] Adam:  
 Yeah,
 
-[00:21:42] Kevin:  
+[00:22:05] Kevin:  
 and you can't see it. But this thing is like writing white,
 
 [00:22:08] Adam:  
@@ -1600,22 +1600,22 @@ the Princeton types or.
 [00:51:31] Will:  
 So the one that I'm using right now is one that Wire Cutter recommended. That's the Black Diamond.
 
-[00:51:31] Kevin:  
+[00:51:36] Kevin:  
 Okay.
 
-[00:51:31] Will:  
+[00:51:37] Will:  
 It's one. They have three. I can't remember which one that they recommended. But I think the one that they recommended was black, and it's basically water resistant.
 
-[00:51:31] Kevin:  
+[00:51:44] Kevin:  
 Okay.
 
-[00:51:31] Will:  
+[00:51:44] Will:  
 Has dimmable. The thing. The reason I bought that one, it was a little bit more expensive, is because the red light is actually bright enough to use when I'm camping.
 
-[00:51:31] Kevin:  
+[00:51:51] Kevin:  
 Okay.
 
-[00:51:31] Will:  
+[00:51:52] Will:  
 So like normally on the lower end models, the it's a four battery four AAA light, I think. And the red light was bright enough that I could see in the dark when I was walking. Not just when I was like sitting at camp looking at my hands.
 
 [00:52:06] Kevin:  

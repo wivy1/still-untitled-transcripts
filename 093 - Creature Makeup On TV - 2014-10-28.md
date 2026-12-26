@@ -658,22 +658,22 @@ There's a handful of people like Guillermo that are still like you know really c
 [00:16:57] Adam:  
 Well, so and I was. There's a shot from Pacific Rim when the fist punches all the way through the building and then tips over the cup of coffee.
 
-[00:16:57] Frank:  
+[00:17:03] Frank:  
 Yeah.
 
-[00:16:57] Adam:  
+[00:17:04] Adam:  
 Oh no, it tips the Newton's cradle.
 
-[00:16:57] Frank:  
+[00:17:06] Frank:  
 Yeah.
 
-[00:16:57] Adam:  
+[00:17:07] Adam:  
 Right. And that was a practical shot shot up at ILM.
 
-[00:16:57] Frank:  
+[00:17:11] Frank:  
 Really?
 
-[00:16:57] Adam:  
+[00:17:11] Adam:  
 So when they shot that, he called me up and said, " You want to come on up?" And it's all my friends who built it, and I spent the day on set. Was like a homecoming, and it was really fun. And he said specifically, " I'd love to put more practical effects into this movie, but I can't afford any more."
 
 [00:17:24] Will:  

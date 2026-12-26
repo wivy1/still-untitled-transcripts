@@ -490,13 +490,13 @@ Well, not [unclear: an opportunity / an oppor]. It’s, I think of it as less an
 [00:16:55] Will:  
 right?
 
-[00:16:55] Adam:  
+[00:16:56] Adam:  
 But also, we've just made decisions to film certain things in different ways, and to choose to cover different aspects of the narrative, and then once it's in the edit suite, then a show comes out of that, and we're not sure what that show is going to feel like, right? Like that's the coolest part to me, is that you do your best on set, and then. In post, this show comes out of it, and the fact is that the first rough cut of post I talked about this the last time with Junior. The first rough cut out of post always unhinges me because it's not a show yet;
 
-[00:16:55] Will:  
+[00:17:33] Will:  
 right?
 
-[00:16:55] Adam:  
+[00:17:34] Adam:  
 It's just an assembly of the story, but it doesn't have a point of view, and you kind of find that point of view in the first two or three episodes, and then you start to understand what you're working with. And it's that's been really fun.
 
 [00:17:48] Norm:  
@@ -853,22 +853,22 @@ Like well, it's Inception, right? They're Incept they're Incepting a feeling int
 [00:31:22] Norm:  
 I watched Vertigo recently. Was on TV with my housemates who had not seen it before,
 
-[00:31:22] Will:  
+[00:31:27] Will:  
 I haven’t seen it in years.
 
-[00:31:22] Norm:  
+[00:31:28] Norm:  
 and it was like near the end of the film. I was like I don’t get this film, and so I jumped up out of my couch, and I had the remote. And you know how on like DVR, you can on like YouTube TV or something, you can scroll back and forth, and you see like on Netflix, and you see the small thumbnail.
 
-[00:31:22] Adam:  
+[00:31:41] Adam:  
 Yeah.
 
-[00:31:22] Norm:  
+[00:31:42] Norm:  
 I used the thumbnail as the PowerPoint presentation as I jumped back and forth to point out points.
 
-[00:31:22] Adam:  
+[00:31:47] Adam:  
 Oh my god!
 
-[00:31:22] Norm:  
+[00:31:49] Norm:  
 And went on a 15-minute explanation about the restaurant scene, and then the glowing the green, and then the male gaze, and like and it was an easy way to go back and forth.
 
 [00:31:58] Will:  

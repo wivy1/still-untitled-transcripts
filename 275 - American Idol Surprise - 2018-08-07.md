@@ -37,28 +37,28 @@ This is all part of the cut. Let's try again.
 [00:00:17] Will:  
 Norm's the producer and the editor, so it's all on him. Welcome to Still Untitled, the Adam Savage -
 
-[00:00:17] Norm:  
+[00:00:24] Norm:  
 Now it has to go in.
 
-[00:00:17] Will:  
+[00:00:26] Will:  
 Yeah, this is gonna be like a 35-minute opening.
 
-[00:00:17] Adam:  
+[00:00:28] Adam:  
 Third time's the charm.
 
-[00:00:17] Norm:  
+[00:00:30] Norm:  
 We all good?
 
-[00:00:17] Will:  
+[00:00:31] Will:  
 Welcome to Still Untitled the Adam Savage Project. I'm Will.
 
-[00:00:17] Adam:  
+[00:00:33] Adam:  
 I'm Adam,
 
-[00:00:17] Norm:  
+[00:00:34] Norm:  
 and I'm Norm.
 
-[00:00:17] Will:  
+[00:00:35] Will:  
 Adam Savage Project. Oh, it turns out is hard.
 
 [00:00:39] Adam:  

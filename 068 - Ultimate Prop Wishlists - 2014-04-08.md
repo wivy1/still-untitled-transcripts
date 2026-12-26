@@ -514,34 +514,34 @@ You are on fire today, Will.
 [00:11:45] Will:  
 It's because I haven't eaten. It Makes you strong. We're going to talk. We have a topic today.
 
-[00:11:45] Adam:  
+[00:11:51] Adam:  
 Yes. What is it?
 
-[00:11:45] Will:  
+[00:11:51] Will:  
 We have a the topic is. The wish list, the prop list, the ultimate dream list of props that you because this was inspired last week,
 
-[00:11:45] Adam:  
+[00:12:01] Adam:  
 right?
 
-[00:11:45] Will:  
+[00:12:01] Will:  
 When Norm was gently fondling your Captain America shield,
 
-[00:11:45] Adam:  
+[00:12:04] Adam:  
 if you know what I mean,
 
-[00:11:45] Will:  
+[00:12:06] Will:  
 not that wasn't a euphemism. It's right there. There's a shield right there.
 
-[00:11:45] Adam:  
+[00:12:09] Adam:  
 Yes,
 
-[00:11:45] Will:  
+[00:12:10] Will:  
 and if it was socially acceptable and didn't block the microphone, he'd probably have it in his lap right now.
 
-[00:11:45] Adam:  
+[00:12:15] Adam:  
 All right, there we go.
 
-[00:11:45] Will:  
+[00:12:16] Will:  
 Um, yeah. So this
 
 [00:12:17] Adam:  
@@ -1081,7 +1081,7 @@ that has been figured out. Every nut, every bolt, every wheel rim, every everyth
 [00:23:03] Norm:  
 Well,
 
-[00:23:03] Adam:  
+[00:24:02] Adam:  
 I’m going to.
 
 [00:24:04] Will:  

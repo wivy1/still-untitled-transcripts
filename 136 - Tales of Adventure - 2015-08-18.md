@@ -997,13 +997,13 @@ Well, I've been so I've been getting back into this because we just ran the vide
 [00:28:48] Will:  
 Cool,
 
-[00:28:48] Adam:  
+[00:29:01] Adam:  
 yeah, and we've just been trading our everything's going?
 
-[00:28:48] Will:  
+[00:29:05] Will:  
 We're good.
 
-[00:28:48] Adam:  
+[00:29:06] Adam:  
 Yeah, we've been trading our information as both of us being serial obsessives and having large collections of stuff. We've been trading some information back and forth. So I've been re-inculcated with a lot of the NASA hardware.
 
 [00:29:19] Norm:  

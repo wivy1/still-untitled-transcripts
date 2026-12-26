@@ -235,10 +235,10 @@ Right.
 [00:06:15] Simone:  
 I'm not really. This is not my typical flavor of geek. I appreciate it so much when other people do it, but I'm not like, oh my god,
 
-[00:06:15] Adam:  
+[00:06:43] Adam:  
 yeah, yeah,
 
-[00:06:15] Simone:  
+[00:06:43] Simone:  
 in that way. I mean, it's a lot of cute kids. and you’re like, way to go.
 
 [00:06:48] Adam:  

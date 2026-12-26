@@ -97,22 +97,22 @@ No. But in your build of the bear costume, you had done many revisions, and you 
 [00:03:14] Adam:  
 And this - I read this in the comments, and I was like, Norm, you have to reach out to them and ask them if it's okay if I take that idea and run with it, right?
 
-[00:03:14] Norm:  
+[00:03:21] Norm:  
 Right.
 
-[00:03:14] Adam:  
+[00:03:21] Adam:  
 Because it's a great idea. I love Totoro. I love all of Miyazaki's films. The idea that I could be a big, huggable, furry forest sprite.
 
-[00:03:14] Norm:  
+[00:03:30] Norm:  
 Yeah.
 
-[00:03:14] Adam:  
+[00:03:31] Adam:  
 And I had lots of people hugging me today.
 
-[00:03:14] Norm:  
+[00:03:33] Norm:  
 Oh, my goodness.
 
-[00:03:14] Adam:  
+[00:03:33] Adam:  
 And we recorded my camera feed.
 
 [00:03:35] Unknown:  
@@ -232,16 +232,16 @@ Well, for me. As an author?
 [00:05:15] John Scalzi:  
 Oh wow! I mean, the thing for me is that it's slightly different as a than as a fan because you're part of the show.
 
-[00:05:15] Adam:  
+[00:05:25] Adam:  
 Right.
 
-[00:05:15] John Scalzi:  
+[00:05:26] John Scalzi:  
 I mean, you know how that is.
 
-[00:05:15] Adam:  
+[00:05:27] Adam:  
 Yeah.
 
-[00:05:15] John Scalzi:  
+[00:05:27] John Scalzi:  
 You show up. You go do a panel. People are there to see you perform. If you walk on the floor, there are always gonna be some people who are gonna recognize you. You will see people that and so that you will have that discussion. So for me, it's a combination of getting to be a nerd and nerding out and doing business.
 
 [00:05:48] Adam:  
@@ -292,16 +292,16 @@ but for a really concentrated amount of time. Like it's not just like we're in, 
 [00:07:14] John Scalzi:  
 right. Well, and that's the funny thing is, is that I tell people where I live because I live in rural Ohio in a town that has one hundredth of the population of the a number of people who are going to be here this weekend. Right. Right. I mean, it's literally, you know, a traffic jam is three cars behind an Amish buggy sort of town. [unclear reply: Yeah / Right] And people are like, " Don't you ever feel isolated?" Or and I'm like, " No, I go to conventions, and I will see I will see Wil Wheaton more often than I will see my literal next door neighbor."
 
-[00:07:32] Adam:  
+[00:08:02] Adam:  
 Yep.
 
-[00:07:32] John Scalzi:  
+[00:08:02] John Scalzi:  
 I'll be like, " Hi, Will. Are we going to do dinner?" It's like Can't do it. Okay, I'll see you. I'll see you in three weeks.
 
-[00:07:32] Adam:  
+[00:08:08] Adam:  
 Yeah. Right.
 
-[00:07:32] John Scalzi:  
+[00:08:09] John Scalzi:  
 Right. Exactly.
 
 [00:08:09] Norm:  
@@ -364,16 +364,16 @@ loved it. I feel like that book ties into this environment very well.
 [00:09:46] John Scalzi:  
 Yes, it does. Well, I mean, because you know, it does a couple things. It is the book is explicitly about you know the science fiction culture and how it permeates in ways that you don't expect.
 
-[00:09:46] Adam:  
+[00:10:00] Adam:  
 You really don't expect.
 
-[00:09:46] John Scalzi:  
+[00:10:01] John Scalzi:  
 You really don’t expect. I mean, it does have shoutouts to Comic Con. It does have shoutouts to you know Wikipedia. Nerd culture is all over it. But it is also the sort of thing that somebody who comes here, they're going to pick up that book, and they're immediately going to get it. Just knowing the title of the book. I wrote a book. What is, what did you write? Redshirts.
 
-[00:09:46] Adam:  
+[00:10:21] Adam:  
 Oh.
 
-[00:09:46] John Scalzi:  
+[00:10:22] John Scalzi:  
 Well, there's no they get it.
 
 [00:10:24] Adam:  
@@ -574,22 +574,22 @@ And you put it all together, and you're like, I would not have thought about tha
 [00:15:23] Adam:  
 And there's a deep celebration here of exactly that kind of esoterica. I'm gonna be the guy you never recognize, right? I mean, I, one of the first times I saw that was ice cream guy from Empire Strikes Back.
 
-[00:15:23] John Scalzi:  
+[00:15:35] John Scalzi:  
 Yeah.
 
-[00:15:23] Adam:  
+[00:15:36] Adam:  
 So there's a guy carrying when they're just for people don't know the Empire Strikes Back when they're evacuating Cloud City. Right. People running all over the place.
 
-[00:15:23] John Scalzi:  
+[00:15:44] John Scalzi:  
 With stuff.
 
-[00:15:23] Adam:  
+[00:15:44] Adam:  
 There’s an African-American guy running around with this thing under his arm.
 
-[00:15:23] John Scalzi:  
+[00:15:48] John Scalzi:  
 It's a computer core.
 
-[00:15:23] Adam:  
+[00:15:49] Adam:  
 What's that?
 
 [00:15:50] Norm:  

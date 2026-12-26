@@ -517,16 +517,16 @@ Cool.
 [00:30:14] Adam:  
 I also have some good friends up in Boston, and they came out to the show last night. Michael Hawley, who runs EG, came out with his brother and his nephew.
 
-[00:30:14] Will:  
+[00:30:23] Will:  
 Oh, cool.
 
-[00:30:14] Adam:  
+[00:30:23] Adam:  
 My friend Adam Foss, who gave an amazing TED talk last year that I tweeted earlier this year, former prosecutor in Suffolk County, he came out with his roommate, and we hung out after the show for a while. This is the best part. I love meeting seeing people that I know and love in all the cities that I'm going to. So tonight I'm in Newark. Rick Lyon's going to come out to the show tonight.
 
-[00:30:14] Will:  
+[00:30:51] Will:  
 Cool.
 
-[00:30:14] Adam:  
+[00:30:52] Adam:  
 Yeah, and in New York, my tons tons of my family and friends are coming to the show. It's that that's awesome.
 
 [00:31:02] Norm:  

@@ -40,10 +40,10 @@ I did see that.
 [00:01:29] Adam:  
 It is really thrilling and wonderful to watch. I learned one great word from it. He uses many, many terms I've never heard, but the one I remembered is he's describing Cate Blanchett's wonderful impression of Katharine Hepburn in The Aviator.
 
-[00:01:29] Norm:  
+[00:01:48] Norm:  
 Okay.
 
-[00:01:29] Adam:  
+[00:01:48] Adam:  
 And he's actually breaking down what's wrong with it because it definitely one of the things that's wrong with it, and this happens to a few actresses, is that they don't clench up their jaws enough to accurately represent an accent. For instance, when Kate Winslet is trying to do a slight Polish inflected accent in Jobs in Steve Jobs' movie. He goes and shows Meryl Streep doing Sophie's Choice and how the Polish tend to leave their jaw much less open. But if you've been trained in musical theater and in classic theater, you're trained to make the whole instrument wide open.
 
 [00:02:20] Will:  
@@ -703,16 +703,16 @@ Right.
 [00:23:15] Will:  
 The thing that I found because I find myself talking to people who are in the creative fields a lot more often these days and it is almost a universal that if you need to give somebody like the other day I was talking about a visual reference that is a way to show a person is a person without doing a ton of work we were talking about putting a picture of a physical picture on top of an avatar in what I do
 
-[00:23:15] Adam:  
+[00:23:38] Adam:  
 yeah
 
-[00:23:15] Will:  
+[00:23:39] Will:  
 like the face shields in Brazil
 
-[00:23:15] Adam:  
+[00:23:42] Adam:  
 right
 
-[00:23:15] Will:  
+[00:23:42] Will:  
 and like it was a concept I spent six minutes trying to describe and I was just like no it's like the things in Brazil with the lenticular and he was like oh yeah totally yeah I know exactly what you're talking about I'm like oh Jesus everybody yeah so it's a universal that's where I would
 
 [00:23:56] Adam:  

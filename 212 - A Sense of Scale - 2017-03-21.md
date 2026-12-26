@@ -430,16 +430,16 @@ Cool.
 [00:16:57] Norm:  
 They also they took us to their machine shop.
 
-[00:16:57] Will:  
+[00:16:59] Will:  
 What?
 
-[00:16:57] Norm:  
+[00:17:00] Norm:  
 They have a whole facility. It is thousands and thousands of square feet with, I believe, 15 CNCs, up to seven or nine axis CNCs.
 
-[00:16:57] Adam:  
+[00:17:11] Adam:  
 Wow,
 
-[00:16:57] Norm:  
+[00:17:12] Norm:  
 a whole giant and the guys there was I believe it was the Italian guys were working there. 7 a.m. just milling custom hardware. They had a titanium welding chamber. So it's this giant chamber that they fill with argon so they can weld titanium and it's a glove box essentially. And like you have, like it was eight pairs of gloves that you can go in there and weld titanium. They had a titanium 3D printing machine.
 
 [00:17:42] Will:  

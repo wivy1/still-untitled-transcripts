@@ -109,16 +109,16 @@ Yeah, yeah, yeah. Ah.
 [00:02:38] Greg:  
 So my first day was a surprise, literally. But it was that was good fun. And but actually, the next day I was in and I was drawing pictures of monsters. Actually, I was drawing pictures of giant robots and dinosaurs because I sent in my folio with I'm a dinosaur nut and I love robots and sci-fi and I think my folio had basically robots. Dinosaurs and ray guns, and it just so happened that King Kong was about to start up.
 
-[00:02:38] Adam:  
+[00:03:01] Adam:  
 Oh my god! Yeah.
 
-[00:02:38] Greg:  
+[00:03:01] Greg:  
 In conceptual design, and they were working on a live-action version of Evangelion that didn't end up making it anywhere. But they needed giant robots, and so my folio had just the right ingredients in it.
 
-[00:02:38] Adam:  
+[00:03:12] Adam:  
 Unbelievable!
 
-[00:02:38] Greg:  
+[00:03:12] Greg:  
 So I've been working there for about 17 years. I did concept design for a bunch of different things. District Nine is probably the most notable one that I most.
 
 [00:03:20] Adam:  

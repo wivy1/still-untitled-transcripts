@@ -301,28 +301,28 @@ Did they just make you wait in line for half a day?
 [00:05:54] Norm:  
 If I was - To - design an exhibit on Comic Con, it would be a six-hour line that led back into itself.
 
-[00:05:56] Adam:  
+[00:06:00] Adam:  
 Right.
 
-[00:05:56] Norm:  
+[00:06:01] Norm:  
 Or such shit, right?
 
-[00:05:56] Adam:  
+[00:06:01] Adam:  
 Right.
 
-[00:05:56] Norm:  
+[00:06:02] Norm:  
 The exhibit was terrible.
 
-[00:05:56] Adam:  
+[00:06:04] Adam:  
 Oh.
 
-[00:05:56] Norm:  
+[00:06:04] Norm:  
 It was. It was like the size of a closet. Had maybe two costumes. Had like a prop, like a little display with some Star Wars action figures and some signage. And in my mind, I was like, “This is what 500 years in the future.” What Comic Con when we are but dust?
 
-[00:05:56] Adam:  
+[00:06:21] Adam:  
 Right.
 
-[00:05:56] Norm:  
+[00:06:21] Norm:  
 What the Hitchhiker’s Guide Comic Con entry is like -
 
 [00:06:25] Will:  

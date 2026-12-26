@@ -397,16 +397,16 @@ He's sitting over there with the yeah.
 [00:11:29] Norm:  
 But I was down in the Los Angeles area in Pasadena, and the reason I couldn't make the show is because we were at Monsterpalooza, which we've been to before. It's convention for makeup and special effects artists, and we've been to a bunch of Comic Cons, Wonder Cons, pop culture conventions, and love those shows. But the shows that I love more now are these smaller underground, more industry-based shows, DesignerCon, Monsterpalooza. One of these days, we're gonna make it over to Wonderfest, but it's not not a lot of media coverage, but the artists and the creative people we meet there are just extremely talented.
 
-[00:11:29] Adam:  
+[00:12:09] Adam:  
 Wow!
 
-[00:11:29] Norm:  
+[00:12:10] Norm:  
 Rick Baker shows off new sculpts. Yeah. Mike Hill, like the things that we've seen in the collections of you know Peter Jackson.
 
-[00:11:29] Adam:  
+[00:12:17] Adam:  
 Right. Right.
 
-[00:11:29] Norm:  
+[00:12:18] Norm:  
 This is where all that stuff gets unveiled and debuted.
 
 [00:12:20] Adam:  

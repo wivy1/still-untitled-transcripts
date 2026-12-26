@@ -529,28 +529,28 @@ Oh yeah, yeah, right.
 [00:16:34] Will:  
 That thing is amazing. Like your vegetable peeler should be as sharp as every knife in your drawer. It should be a physical threat to your well-being. But yeah, like the pots and pans, get a set of like cheap Revere ware. What do you call it? Just just pots with the handles.
 
-[00:16:34] Adam:  
+[00:16:54] Adam:  
 Yeah.
 
-[00:16:34] Will:  
+[00:16:54] Will:  
 It's just it's all they are.
 
-[00:16:34] Adam:  
+[00:16:55] Adam:  
 Yeah.
 
-[00:16:34] Will:  
+[00:16:55] Will:  
 You don’t need to go out and spend $400 on All-Clad or Revere.
 
-[00:16:34] Adam:  
+[00:16:58] Adam:  
 You really don’t. You won’t notice the difference. Most people.
 
-[00:16:34] Norm:  
+[00:17:00] Norm:  
 Doesn't mean you can get a restaurant supply store, or do you want to get stuff?
 
-[00:16:34] Will:  
+[00:17:03] Will:  
 If you have a restaurant supply store.
 
-[00:16:34] Adam:  
+[00:17:04] Adam:  
 I love restaurant supplies.
 
 [00:17:05] Will:  
@@ -853,31 +853,31 @@ Yeah, I totally agree. It's also easy. It's a brilliant design and really really
 [00:23:45] Will:  
 You can also get if you if that's too much for you can get an instant read thermometer for about $10. It has a dial on it. You calibrate it by putting it in boiling water.
 
-[00:23:45] Adam:  
+[00:23:52] Adam:  
 I believe they make one that plugs into the iPhone.
 
-[00:23:45] Will:  
+[00:23:55] Will:  
 Oh, no! That was terrible.
 
-[00:23:45] Adam:  
+[00:23:56] Adam:  
 No iPhone stuff.
 
-[00:23:45] Will:  
+[00:23:58] Will:  
 The iPhone stuff. It's just It's first order retrievability, right?
 
-[00:23:45] Adam:  
+[00:24:01] Adam:  
 Right.
 
-[00:23:45] Will:  
+[00:24:01] Will:  
 It's that you have to have the thing, and then you also have to have your phone out.
 
-[00:23:45] Adam:  
+[00:24:05] Adam:  
 Oh, wait, I gotta check.
 
-[00:23:45] Will:  
+[00:24:05] Will:  
 And I am always short a hand anyway. Yeah, so I stay away from the iPhone connected stuff.
 
-[00:23:45] Adam:  
+[00:24:10] Adam:  
 That’s - that is a very reasonable plan.
 
 [00:24:12] Will:  
@@ -967,25 +967,25 @@ That’s what I love the blender for.
 [00:26:15] Will:  
 Blender is great for soups. You can do dough in the food processor. You can chop 15 cucumbers in about 35 seconds.
 
-[00:26:15] Adam:  
+[00:26:21] Adam:  
 Yeah.
 
-[00:26:15] Will:  
+[00:26:23] Will:  
 We use the food processor a lot, but it took a long time to get there.
 
-[00:26:15] Adam:  
+[00:26:26] Adam:  
 We don't use a food processor nearly as much. We use the
 
-[00:26:15] Will:  
+[00:26:30] Will:  
 I make pizza sauce and like I'll puree tomatoes in the food processor.
 
-[00:26:15] Adam:  
+[00:26:36] Adam:  
 One of the nice things that's happened in the past 10 years is because cooking has become much more of an American sport. Things like the Vitamix have gone down in price.
 
-[00:26:15] Will:  
+[00:26:44] Will:  
 That’s true.
 
-[00:26:15] Adam:  
+[00:26:44] Adam:  
 And that variable speed Vitamix blender is a masterpiece. I just we use that thing almost every other day.
 
 [00:26:51] Will:  
@@ -1039,22 +1039,22 @@ Soups are wonderful.
 [00:28:51] Adam:  
 Soups are so good, like a cucumber gazpacho and stuff like that. Oh yeah.
 
-[00:28:51] Will:  
+[00:28:57] Will:  
 Since it’s 80 degrees outside right now, that sounds really nice,
 
-[00:28:51] Adam:  
+[00:29:00] Adam:  
 doesn't it? There's this. Did we talk about plenty?
 
-[00:28:51] Will:  
+[00:29:03] Will:  
 No,
 
-[00:28:51] Adam:  
+[00:29:03] Adam:  
 the cookbook. It's a vegetarian cookbook, which honestly, I would give up meat if all my food could taste this good. But more than that, as I said, there are different cookbooks which. Are better and worse at giving you a high quality product. We've cooked about probably half of the Plenty Cookbook at this point, and not a single thing hasn't come out insanely good.
 
-[00:28:51] Will:  
+[00:29:25] Will:  
 Wow!
 
-[00:28:51] Adam:  
+[00:29:25] Adam:  
 Not just good, but the taste come the taste juxtapositions are like a restaurant quality where you are like there’s a little nut and then a little tang on the top of it instead of like what I make, which is all like it's purple and mushy
 
 [00:29:39] Will:  

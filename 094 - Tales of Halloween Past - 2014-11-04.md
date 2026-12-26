@@ -556,16 +556,16 @@ That's why I got to go get the juice back.
 [00:13:20] Will:  
 But we went. I mean. So we went. Well, we were poor when I was a kid, so we didn't go and like load up on food and stuff because we always we were the sandwich packers.
 
-[00:13:20] Adam:  
+[00:13:27] Adam:  
 Right, right, right.
 
-[00:13:20] Will:  
+[00:13:28] Will:  
 And we would go and kind of do Disney World stuff all day. But the thing that we learned the first day we were at Disney, this is in Orlando, not in Southern California, is that as soon as the fireworks starts, the lines for all the rides just evaporated.
 
-[00:13:20] Adam:  
+[00:13:44] Adam:  
 Oh.
 
-[00:13:20] Will:  
+[00:13:45] Will:  
 So like at parade time and at fireworks time, you go get and pretty much walk right onto stuff, which made the lines a lot better. And also now they have all these like line amortization issues where you like scan something and then it says come back in 25 minutes. You'll just walk right on.
 
 [00:13:58] Adam:  

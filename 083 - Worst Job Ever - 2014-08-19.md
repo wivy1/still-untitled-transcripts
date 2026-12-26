@@ -616,22 +616,22 @@ like the kind of stuff that people get at college. On your first day of school?
 [00:14:40] Adam:  
 Yeah, exactly. The Blade Runner poster on my wall - that you could buy that there.
 
-[00:14:40] Will:  
+[00:14:43] Will:  
 Got it.
 
-[00:14:40] Adam:  
+[00:14:43] Adam:  
 By Down by Law, right? These giant posters of that kind.
 
-[00:14:40] Will:  
+[00:14:47] Will:  
 Yes. Yes. Yes.
 
-[00:14:40] Adam:  
+[00:14:47] Adam:  
 So I needed a job, so I went down there. They were hiring. I went in. They hired me, and I lasted three hours. And it was just that everyone there hated everything about the job and the owners and the neighborhood and everything, and they were all really vocal about, " Oh, welcome to this sucky, shitty job." And there was nothing to do. You like, can I help you? And people would say no. And there wasn't. I mean, it was just it was dark. It was dark energy. So after three hours, I said, " Um, I am gonna go get a diet coke," and I never went back.
 
-[00:14:40] Will:  
+[00:15:29] Will:  
 Oh wow!
 
-[00:14:40] Adam:  
+[00:15:30] Adam:  
 Yeah.
 
 [00:15:30] Norm:  
@@ -763,25 +763,25 @@ The best bad job,
 [00:19:28] Will:  
 Like as an example,
 
-[00:19:28] Adam:  
+[00:19:30] Adam:  
 Yeah.
 
-[00:19:28] Will:  
+[00:19:31] Will:  
 When I was fresh out of college, or actually, sorry, when I was going to college, I knew how I had done all the IT work for my parents' small business in high school and you know first year of college, and I realized that it was at the dawn of the internet age, and everybody wanted to get their stuff on the internet. Everybody wanted to network their computers at their offices. So I was in a relatively small town, and I realized that for $40 an hour, I could go in and network people plus plus equipment costs and all that stuff.
 
-[00:19:28] Adam:  
+[00:19:58] Adam:  
 Yeah.
 
-[00:19:28] Will:  
+[00:19:58] Will:  
 I could go and put office networks in for people, and then support them on a long standing contract, and that paid for college.
 
-[00:19:28] Adam:  
+[00:20:05] Adam:  
 Like really?
 
-[00:19:28] Will:  
+[00:20:06] Will:  
 That I did that. I did that after school.
 
-[00:19:28] Adam:  
+[00:20:08] Adam:  
 I wouldn’t - Pay for college now.
 
 [00:20:09] Will:  
@@ -796,19 +796,19 @@ Yeah, but I worked -
 [00:20:13] Adam:  
 An order of magnitude cheaper.
 
-[00:20:13] Will:  
+[00:20:14] Will:  
 Order of magnitude cheaper. I worked like three nights a week usually, just installing networks, doing maintenance, upgrading servers, installing Windows 95 stuff like that.
 
-[00:20:13] Adam:  
+[00:20:22] Adam:  
 Wow.
 
-[00:20:13] Will:  
+[00:20:23] Will:  
 And it was it was I had a lot of time to myself. I had lots of books, and I was able to do like study stuff because there's a lot of downtime with that. But it was horrible, like like not sleeping on three nights a week, and then going out drinking two nights a week. That leaves -
 
-[00:20:13] Adam:  
+[00:20:40] Adam:  
 Trying to keep -
 
-[00:20:13] Will:  
+[00:20:41] Will:  
 And then trying to get stay in school was really hard on me over the period of time.
 
 [00:20:46] Adam:  

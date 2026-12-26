@@ -883,10 +883,10 @@ Oh my god!
 [00:20:35] Will:  
 Is is I expected from the trailer? I expected to be fart jokes and a nightmare, and it is an absolute delight. The music's really good. They use physicality based rendering, so the animation is all. It looks like everything's made out of cloth. It's like felted felted cloth and stuff like that, and it is A delightful story about eating sentient beings to make yourself happy. It's really good.
 
-[00:20:35] Norm:  
+[00:21:10] Norm:  
 Consumerism,
 
-[00:20:35] Will:  
+[00:21:10] Will:  
 highly recommended. Yeah.
 
 [00:21:12] Adam:  

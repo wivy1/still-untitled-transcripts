@@ -238,7 +238,7 @@ Yeah, she plays the sister Becca. No, and as I watched the podcast, I'm like. I 
 [00:06:35] Unknown speaker:  
 That's when you recognized her.
 
-[00:06:35] Norm:  
+[00:06:58] Norm:  
 Yeah, I know, and she's been a ton of stuff too, Stan Against Evil. But yeah,
 
 [00:07:01] Adam:  

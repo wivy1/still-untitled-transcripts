@@ -265,7 +265,7 @@ Where we just kind of talk about everything that's happened in the technology wo
 [00:04:23] Unknown speaker:  
 Mm-hmm.
 
-[00:04:23] Will:  
+[00:04:44] Will:  
 So it could have been that there was some confusion there, but yeah, I mean, I think we generally let the conversation go here as long as it feels natural to go.
 
 [00:04:52] Adam:  
@@ -346,25 +346,25 @@ What? No, she wasn't in Melrose Place.
 [00:06:17] Will:  
 She was on -
 
-[00:06:17] Norm:  
+[00:06:19] Norm:  
 100%. She was in Melrose. Oh,
 
-[00:06:17] Will:  
+[00:06:21] Will:  
 she yes. She was also.
 
-[00:06:17] Adam:  
+[00:06:22] Adam:  
 Really?
 
-[00:06:17] Will:  
+[00:06:23] Will:  
 She was also the NBC executive's daughter on Seinfeld.
 
-[00:06:17] Adam:  
+[00:06:26] Adam:  
 She what?
 
-[00:06:17] Will:  
+[00:06:27] Will:  
 The one that Costanza hit on. She was the NBC executive's daughter on Seinfeld. Enjoying
 
-[00:06:17] Norm:  
+[00:06:30] Norm:  
 the view, Costanza. I remember her from Starship Troopers.
 
 [00:06:33] Will:  
@@ -856,22 +856,22 @@ Yeah, and Tom Sizemore. I mean,
 [00:15:06] Will:  
 I forgot about Tom Sizemore.
 
-[00:15:06] Adam:  
+[00:15:12] Adam:  
 Rodney Dangerfield.
 
-[00:15:06] Norm:  
+[00:15:13] Norm:  
 Oh yeah.
 
-[00:15:06] Will:  
+[00:15:14] Will:  
 Yep.
 
-[00:15:06] Norm:  
+[00:15:14] Norm:  
 Oh yeah.
 
-[00:15:06] Adam:  
+[00:15:15] Adam:  
 Oh man, no, it's
 
-[00:15:06] Will:  
+[00:15:16] Will:  
 it's a really good movie.
 
 [00:15:17] Adam:  
@@ -1192,10 +1192,10 @@ I don't know.
 [00:22:23] Will:  
 That’s the question. SLRs or Reds?
 
-[00:22:23] Adam:  
+[00:22:37] Adam:  
 I'll look it up.
 
-[00:22:23] Will:  
+[00:22:38] Will:  
 Yeah,
 
 [00:22:38] Norm:  

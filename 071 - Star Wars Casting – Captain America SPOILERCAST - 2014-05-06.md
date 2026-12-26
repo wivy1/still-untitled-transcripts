@@ -649,10 +649,10 @@ J. J. Yeah, the post George Lucas Star Wars trilogy.
 [00:15:14] Adam:  
 Lawrence Kasdan, penning.
 
-[00:15:14] Will:  
+[00:15:35] Will:  
 I’m so excited.
 
-[00:15:14] Adam:  
+[00:15:38] Adam:  
 But - since we last spoke about it, the casting.
 
 [00:15:41] Will:  
@@ -871,10 +871,10 @@ he’s -
 [00:21:16] Adam:  
 30 years later.
 
-[00:21:16] Will:  
+[00:21:26] Will:  
 He should have matured.
 
-[00:21:16] Adam:  
+[00:21:27] Adam:  
 No, he's no longer going to necessarily be a charming rogue. But look, look at eight at Super Eight, right? It is such an homage to ET, and I'm one of the people who thinks it's actually a beautiful homage. I don't think it's just straight copying. I mean, granted, you have kids racing on bicycles towards the end, just like ET, but it's a beautiful homage.
 
 [00:21:49] Will:  
@@ -1297,13 +1297,13 @@ How did they get the actor to let him cut their cut his arm off? That's the ques
 [00:33:15] Adam:  
 and letting great people helm the stuff, like letting Joss Whedon run the Marvel universe, and putting great directors in charge of the individual films.
 
-[00:33:15] Will:  
+[00:33:24] Will:  
 Well, and but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but they. It seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
 
-[00:33:15] Adam:  
+[00:33:39] Adam:  
 Yes.
 
-[00:33:15] Will:  
+[00:33:39] Will:  
 is to keep the quality level very high and keep you know keep producing stuff that people are excited about and want to see rather than just shoveling out the latest dreck. So I'm really optimistic that we see a Star Wars universe that is fleshed out in the same way where we see the you know I don't think they'll do exactly the same thing where we. Where we see constant, you know, a three-year cycle between main movies with some side projects on the side. But I wouldn't be averse to seeing interesting characters in Star Wars get their own movies and have the opportunity to tell their own stories.
 
 [00:34:12] Adam:  

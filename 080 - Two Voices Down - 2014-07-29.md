@@ -235,13 +235,13 @@ she was the one with the freaky contacts. Yeah.
 [00:06:29] Unknown speaker:  
 Oh, my God,
 
-[00:06:29] Adam:  
+[00:06:39] Adam:  
 she was freaking me out. And the Harley Quinn.
 
-[00:06:29] Will:  
+[00:06:42] Will:  
 Oh, she was so good. Yeah,
 
-[00:06:29] Adam:  
+[00:06:43] Adam:  
 She had the full face and the it was incredible.
 
 [00:06:46] Norm:  

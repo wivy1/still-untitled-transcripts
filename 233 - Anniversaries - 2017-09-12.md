@@ -1168,22 +1168,22 @@ happy anniversary, Adam.
 [00:28:50] Adam:  
 Thank you. We have bedside tables like most people, yeah. And on the bedside table every night, put a glass of ice water.
 
-[00:28:50] Will:  
+[00:28:57] Will:  
 Yep,
 
-[00:28:50] Adam:  
+[00:28:57] Adam:  
 it's a standard part of our mo. And I've got a little coaster.
 
-[00:28:50] Unknown speaker:  
+[00:29:01] Unknown speaker:  
 Yep.
 
-[00:28:50] Adam:  
+[00:29:01] Adam:  
 and these coasters were handmade, and they're like silk embroidery or something like that that someone gave us for our wedding or something years ago.
 
-[00:28:50] Will:  
+[00:29:08] Will:  
 Yeah,
 
-[00:28:50] Adam:  
+[00:29:09] Adam:  
 and my wife is putting my water down this weekend, and she goes, " Oh, look at this! This coaster makes me realize and know that I'm married to a hardworking man." And she holds up the coaster, and it's dirty. It's actually got like dirt, and it's visibly like grease. Dirt.
 
 [00:29:25] Will:  

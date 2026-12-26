@@ -742,16 +742,16 @@ Okay.
 [00:28:27] Adam:  
 And some other armor that I'm playing around with. As far as an incognito with the Martian suit, that may just not be possible because it's going to be a very high profile build.
 
-[00:28:27] Will:  
+[00:28:37] Will:  
 There we go.
 
-[00:28:27] Adam:  
+[00:28:38] Adam:  
 This is actually a problem we've run into before. Is that I sometimes my builds are incredibly labor intensive and suck up a lot of time, and we can't be covering them and posting the stuff to Tested because we're hiding it for.
 
-[00:28:27] Will:  
+[00:28:50] Will:  
 Yeah.
 
-[00:28:27] Adam:  
+[00:28:51] Adam:  
 Yeah. But we got more cons this year.
 
 [00:28:52] Norm:  

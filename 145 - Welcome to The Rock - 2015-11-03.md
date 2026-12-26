@@ -700,22 +700,22 @@ The blackjack motion. Oh, heartbreaking.
 [00:19:03] Will:  
 Well, and the I think what was at the time the only scene ever between De Niro and Al Pacino.
 
-[00:19:03] Adam:  
+[00:19:08] Adam:  
 Yeah.
 
-[00:19:03] Will:  
+[00:19:09] Will:  
 And it's that whole movie. You kind of don't realize it. But they're it's bouncing back and forth between the two perspectives,
 
-[00:19:03] Adam:  
+[00:19:15] Adam:  
 Yeah.
 
-[00:19:03] Will:  
+[00:19:16] Will:  
 and then they come together at the airport and that air the airport scene when they're standing I think at the baffles at the end of what looks like LAX
 
-[00:19:03] Adam:  
+[00:19:22] Adam:  
 yeah
 
-[00:19:03] Will:  
+[00:19:23] Will:  
 is is just
 
 [00:19:24] Adam:  

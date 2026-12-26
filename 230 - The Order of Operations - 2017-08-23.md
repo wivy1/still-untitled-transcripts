@@ -682,16 +682,16 @@ Yeah, they just had artsy artsy scenes in that film. You know, when they did the
 [00:21:55] Adam:  
 The new master is we watched not the Redux but the color of what we were watching was incredible.
 
-[00:21:55] Norm:  
+[00:22:01] Norm:  
 Okay.
 
-[00:21:55] Adam:  
+[00:22:02] Adam:  
 And it's funny. I was thinking about Zack Snyder watching this because there was a terrific article. We talked about it on the podcast about how Zack Snyder. Seems to be moving as a director always towards building a moment like Superman with his cape flowing while the people are below with a dramatic sky behind him.
 
-[00:21:55] Norm:  
+[00:22:20] Norm:  
 Yeah
 
-[00:21:55] Adam:  
+[00:22:20] Adam:  
 he doesn't actually do a lot of the dramatic work to get you to those moments. He just builds them. Apocalypse now is this object lesson in both the drama being worthy of the imagery and the imagery being worthy of the genre of the drama, because every single shot in that movie is a painting.
 
 [00:22:41] Norm:  

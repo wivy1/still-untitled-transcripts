@@ -865,16 +865,16 @@ Only if I really hate a book, do I leave it behind. Because if I did, because I'
 [00:19:59] Will:  
 Fair enough. That's the thing I miss. So I went. I switched to digital books years ago.
 
-[00:19:59] Adam:  
+[00:20:03] Adam:  
 Yeah.
 
-[00:19:59] Will:  
+[00:20:03] Will:  
 And it was, I think, right before my honeymoon, the Kindle came out. So I, we were going for like 10 days or two weeks or something like that, and I'm a fast reader.
 
-[00:19:59] Adam:  
+[00:20:10] Adam:  
 Yeah.
 
-[00:19:59] Will:  
+[00:20:10] Will:  
 And we were going to lay on beaches and read books and drink boat drinks. So I took a suitcase full of books with me on that trip. Like, oh, like not not like a carry on a big ass book. It was for Gina, I mean, a huge book of suit. And I never wanted to do that at the get at the end by the end of that because it was an enormous pain in the ass. It was a huge waste of resources because I mean it's a whole other suitcase that somebody else could have put a dog in that space or something. I don't know. And like, I have stopped being attached. I've - I thought I was no longer attached to the physical books.
 
 [00:20:43] Adam:  
@@ -1003,28 +1003,28 @@ Right, right. That's a pretty reasonable two weeks of food is a lot of weight.
 [00:25:16] Will:  
 It's a lot of weight. Like by the end of that trip, I was really excited because the last two days were super easy because I'd eaten most of the weight.
 
-[00:25:16] Adam:  
+[00:25:22] Adam:  
 Right, right.
 
-[00:25:16] Will:  
+[00:25:23] Will:  
 And I and that was a summertime trip, so I basically would go with a hammock and a real light sleeping bag
 
-[00:25:16] Adam:  
+[00:25:30] Adam:  
 Oh, wow.
 
-[00:25:16] Will:  
+[00:25:30] Will:  
 And a fly.
 
-[00:25:16] Adam:  
+[00:25:32] Adam:  
 You did ultra light.
 
-[00:25:16] Will:  
+[00:25:32] Will:  
 So I did all. Well, no, not this was in the '90s, so we didn't have ultra light back then. It was just I was just a dumb kid.
 
-[00:25:16] Adam:  
+[00:25:39] Adam:  
 Yeah.
 
-[00:25:16] Will:  
+[00:25:40] Will:  
 And I like sleeping in hammocks because they're comfortable.
 
 [00:25:42] Adam:  
@@ -1051,22 +1051,22 @@ Oh right, so I've heard the Appalachian Trail is really crowded.
 [00:26:18] Will:  
 It can be. It wasn't so bad then. I think now it's much much worse.
 
-[00:26:18] Adam:  
+[00:26:22] Adam:  
 Yeah.
 
-[00:26:18] Will:  
+[00:26:22] Will:  
 If you go in the summer, you'll there are parts like around like through DC, through Shenandoah, and all that stuff. It gets, as I understand it, super dense.
 
-[00:26:18] Adam:  
+[00:26:31] Adam:  
 Yeah.
 
-[00:26:18] Will:  
+[00:26:31] Will:  
 But like down in Georgia and up in Maine, it's you know there's still very few people. It was really lovely. I don't think I'd want to do one straight through, through three. If you in order to do that in three months, you have to go really fast.
 
-[00:26:18] Adam:  
+[00:26:44] Adam:  
 Yeah.
 
-[00:26:18] Will:  
+[00:26:44] Will:  
 I think I'd like to do a month and then take some time off or you know rent an Airbnb someplace and then get back on the trail at the end of that two weeks or.
 
 [00:26:53] Adam:  
