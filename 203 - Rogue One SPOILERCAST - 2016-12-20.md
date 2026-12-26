@@ -191,7 +191,7 @@ Yes,
 Amalgam. Yeah, yeah.
 
 [00:04:35] Adam:  
-So that was it. Was really fun. I spent a full week in Toronto on the set,
+So it was really fun. I spent a full week in Toronto on the set,
 
 [00:04:39] Norm:  
 Oh, cool.

@@ -530,7 +530,7 @@ What I mean is, we Rothfuss is a friend of w00tstock, and he was at Comic Con th
 Kind of a deep, rumbly.
 
 [00:18:02] Adam:  
-Very yeah, it's very it's a movie voice, a movie announcer voice,
+Very yeah, it's a movie voice, a movie announcer voice,
 
 [00:18:06] Will:  
 kind of yeah. That's kind of underselling it, though.

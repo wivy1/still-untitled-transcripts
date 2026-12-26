@@ -779,7 +779,7 @@ Yeah, yes, and he knows what film he's making.
 Yep.
 
 [00:24:44] Norm:  
-Right, like. No film is going. No film can be perfect because no film can be the same thing for everyone.
+Right, like. No film can be perfect because no film can be the same thing for everyone.
 
 [00:24:51] Adam:  
 I'm also. I should explain. I have a little bias here in that I know and like Jordan and his movie, and I have not watched either the Cinemasins or the Honest Trailer about Kong. So I clearly have a little bit of a side in this, but I'm taking a side, but it's not an educated position.

@@ -1076,7 +1076,7 @@ Well, this kind of thing. This is one of the things that when we first started c
 I like to build that way. I build, yeah, I build very organically.
 
 [00:28:13] Norm:  
-Got a name for your book or a chapter? At least a chapter at the very obvious one day build.
+Got a name for your book or a chapter? At least a chapter? It's a very obvious one day build.
 
 [00:28:19] Adam:  
 Oh, nice, nice. One thing that I did, I wrote the outline at the time I was teaching advanced model making at the Academy of Art College in San Francisco in the late '90s and early 2000s, and teaching advanced model making taught me an amazing thing, which is that I needed to have an entire chapter devoted to sanding. Because I had no idea how hard most people found the concept of sanding, and you'd see people with a piece of sandpaper just jammed with material and almost smooth because it was so caked with stuff, and they're still sitting there and doing it. So I have a whole philosophy of sanding that I've written out into a chapter. In fact, a couple of different pieces that I wrote for that book have been articles that I ended up putting in Make Magazine, and that is a great harbinger of the way that book would look. And in fact, the design layout and methodical approach that Make takes to showing builds is to me the gold standard

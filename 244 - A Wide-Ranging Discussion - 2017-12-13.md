@@ -1022,7 +1022,7 @@ I
 let's just make that all really. Don't get me wrong. I enjoyed the spit out of Love Actually when I saw it, and I was like, " That is really sweet," and I cried. And then I read some post about it years later that was like, " You realize it's all about people fall in love with their servants," and I'm like, " I can't see anything but that."
 
 [00:28:19] Will:  
-Yeah, well, and. And thanks, Adam. Now I'm like replaying the movie. I'm like, shit, he's right.
+Yeah, well, and thanks, Adam. Now I'm like replaying the movie. I'm like, shit, he's right.
 
 [00:28:26] Norm:  
 You chose poorly.
