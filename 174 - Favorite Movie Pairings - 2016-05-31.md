@@ -497,7 +497,7 @@ I got to see the other guys because those movies just make me want to watch the 
 It’s great.
 
 [00:09:48] Norm:  
-He created those genres in the '80s.
+And he created those genres in the '80s.
 
 [00:09:51] Adam:  
 Yes,

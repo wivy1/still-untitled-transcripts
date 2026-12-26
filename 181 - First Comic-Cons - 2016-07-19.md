@@ -455,10 +455,10 @@ Yeah, yeah, yeah, over pants. I apologize.
 Captain overpants.
 
 [00:10:37] Unknown speaker:  
-[unclear: Got it / So].
+Got it.
 
 [00:10:37] Adam:  
-So, so they weren't underpants.
+So they weren't underpants.
 
 [00:10:38] Rebecca:  
 No, I lied. I'm sorry.

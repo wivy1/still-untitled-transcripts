@@ -455,7 +455,7 @@ Okay, cool. There you go.
 That's a lot. I tried to get an old employer to pay for that once because I was like, I want to go to TED. No, they don't do press passes. It was only four thousand then
 
 [00:14:29] Adam:  
-on the Thursday night of on the Thursday night, was it the Wednesday night?
+On the Thursday night, was it the Wednesday night?
 
 [00:14:33] Will:  
 It’s a full week, right?

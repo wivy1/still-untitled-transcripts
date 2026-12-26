@@ -62,7 +62,7 @@ Yatch.
 Yatch.
 
 [00:01:36] Simone:  
-It doesn't. Yeah. On when I was on a show, I saw the transcript that they had to pronounce my name was Y-E-T-C-H. Yeah. Yatch.
+It doesn't. Yeah. When I was on a show, I saw the transcript that they had to pronounce my name was Y-E-T-C-H. Yeah. Yatch.
 
 [00:01:43] Adam:  
 Yeah. Yatch.
@@ -71,10 +71,10 @@ Yeah. Yatch.
 Okay.
 
 [00:01:44] Adam:  
-Like Y-Schwa-T-C-H. Schwa is the verbal sound of like. The it's that kind of. It's not a long a, short a. It's like this kind of.
+Like Y-Schwa-T-C-H. Schwa is the verbal sound of, like, "the," "uh." It's that kind of. It's not a long a, short a. It's like this kind of "uh."
 
 [00:01:55] Norm:  
-Yes, that's a little bit linguistics. Yes,
+Yes, that's a little bit of linguistics. Yes,
 
 [00:01:57] Simone:  
 yes. My name is.
