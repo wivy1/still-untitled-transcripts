@@ -634,16 +634,16 @@ And Chris was a little bit pissed off, but he heard this and he realized, no, th
 [00:16:43] Will:  
 If you want to see a perfect example of this, play a game like Werewolf or The Resistance or Secret Hitler or one of the they're basically party games about figuring out the state of a room based on imperfect knowledge. And I think it's a so I played one of these games a few weeks ago. I made an assumption based on the fact that two people seemed to be working together, which indicated that they had knowledge the rest of the room wouldn't. Which then made me think, oh, they're the bad guys, and I wasn't able to let go of it.
 
-[00:16:43] Adam:  
+[00:17:10] Adam:  
 Yeah,
 
-[00:16:43] Will:  
+[00:17:10] Will:  
 and I completely fucked up the entire game for everybody playing in the most spectacular way possible.
 
-[00:16:43] Adam:  
+[00:17:15] Adam:  
 Oh wow!
 
-[00:16:43] Will:  
+[00:17:16] Will:  
 Because I had made this one early assumption in the first like two or three minutes of an hour long game, and it's still fun as a result of like that's the way the game works, right?
 
 [00:17:26] Adam:  

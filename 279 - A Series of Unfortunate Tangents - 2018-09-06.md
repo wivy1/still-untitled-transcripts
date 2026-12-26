@@ -109,16 +109,16 @@ it feels like this is the perfect time to not let that energy wane to roll into.
 [00:01:55] Adam:  
 And these aren't. It's not like this is seasonal. These are just new modes of working. So for the longest time, we did all the tested stuff while I was shooting full time.
 
-[00:01:55] Will:  
+[00:02:07] Will:  
 Yeah.
 
-[00:01:55] Adam:  
+[00:02:07] Adam:  
 MythBusters Junior. I was on set for three days out of five every week, and those days changed. the production wrapped. We only went, I think, three or four days over schedule, which is amazing because we really didn't have enough time to make that show. But John Tessier, the showrunner, made it work. And the wrapping was the wrapping it up was super bittersweet. I I'm going to miss these kids so much. I the kids I gave them all black EDC bags.
 
-[00:01:55] Will:  
+[00:02:37] Will:  
 Oh, nice.
 
-[00:01:55] Adam:  
+[00:02:38] Adam:  
 Yeah. The their faces were just beams of smile. It was really awesome. I gave the whole crew EDC bags.
 
 [00:02:46] Will:  
@@ -1582,16 +1582,16 @@ Oh, I don't know about these.
 [00:37:18] Will:  
 So Mary, I met Mary at Ord Camp earlier this year, and she's like in the Pat Rothfuss kind of like she's in that kind of Chicago, Wisconsin
 
-[00:37:18] Adam:  
+[00:37:31] Adam:  
 Yeah.
 
-[00:37:18] Will:  
+[00:37:31] Will:  
 authors circle. And at the risk of being doing the reductive, awful thing, " The Fated Skies" and " Calculating Stars" start with " Calculating Stars." It's kind of post apocalyptic historical fiction. So imagine imagine Seveneves and Hidden Figures, and like '50s Earth, something goes really bad, and people realize that hey, we've got to really accelerate the space program.
 
-[00:37:18] Adam:  
+[00:38:00] Adam:  
 Oh, okay.
 
-[00:37:18] Will:  
+[00:38:00] Will:  
 With '50s era technology, and it is I think it's very much your jam.
 
 [00:38:04] Adam:  

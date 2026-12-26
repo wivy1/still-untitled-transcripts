@@ -415,16 +415,16 @@ and that's I'm assuming they're spreading it out, but they might not. Maybe it's
 [00:12:35] Norm:  
 And all the trucks become the walls of the city.
 
-[00:12:35] Jen:  
+[00:12:38] Jen:  
 Oh,
 
-[00:12:35] Norm:  
+[00:12:38] Norm:  
 right. The containers don't leave because they all stay there, and they're all numbered and becomes reference. So one of the things we learned is they build out like there's the big tent, and they build out a technical tent, which is their workshop. It becomes like their makerspace, and that is all out of one truck, the number 54. And every tour, because they have like you know three or four of these touring shows that go around the world. The 54 truck is always the workshop in every single city.
 
-[00:12:35] Adam:  
+[00:13:08] Adam:  
 Is that superstition or just?
 
-[00:12:35] Norm:  
+[00:13:10] Norm:  
 It's just the way. I think it's the way they account for it. So when whatever logistics person they refer to, like where is our 54? Where's the 54 in Japan right now? Oh, it's you know on this boat or on this airplane coming in, and it's so that the institutional knowledge they have for deploying these things can be retained.
 
 [00:13:28] Adam:  
@@ -589,16 +589,16 @@ It could be.
 [00:20:40] Norm:  
 Yeah. One last anecdote about the Cirque du Soleil stuff because now I've having done it's fresh in my mind, and there's a fantasy camp that I it's going to be on our radar somewhere in the future, but in their home offices in Quebec, in Montreal. What they have is a library of every single piece of costuming that they've made for every show since they've been performing since the '80s.
 
-[00:20:40] Adam:  
+[00:21:08] Adam:  
 Wow!
 
-[00:20:40] Norm:  
+[00:21:09] Norm:  
 And because they make all their own fabric,
 
-[00:20:40] Adam:  
+[00:21:14] Adam:  
 What?
 
-[00:20:40] Norm:  
+[00:21:14] Norm:  
 they dye their own fabric and they screen print everything themselves because they can't trust that the suppliers for their textiles will have the same color match when they need to revive something or repair something, you know, a decade later. And so they have
 
 [00:21:30] Adam:  
@@ -658,22 +658,22 @@ I'll check that out. I did get dim sum last weekend off of. I'm trying to think.
 [00:24:08] Adam:  
 Ooh, ooh, Shizen vegan sushi on 14th and Valencia. S H I Z E N.
 
-[00:24:08] Jen:  
+[00:24:13] Jen:  
 I've heard about this.
 
-[00:24:08] Adam:  
+[00:24:15] Adam:  
 It will, I just, it will rock your world.
 
-[00:24:08] Jen:  
+[00:24:19] Jen:  
 Really?
 
-[00:24:08] Adam:  
+[00:24:20] Adam:  
 Yeah. Vegan sushi. The idea does not appeal to me.
 
-[00:24:08] Norm:  
+[00:24:23] Norm:  
 Yeah.
 
-[00:24:08] Adam:  
+[00:24:23] Adam:  
 However, however, if I served this to you and I did not tell you, after like 10 minutes, you go, " What is this?" Because it'd be like, " This is delicious sushi," and yet everything, it's just, it tells you that what sushi is about is not about the fish; it's about the texture in each bite and the flavor profile of the umami and the sweet and sour and the acid in each bite. And Shizen is world class sushi that just happens to not have fish.
 
 [00:24:52] Jen:  

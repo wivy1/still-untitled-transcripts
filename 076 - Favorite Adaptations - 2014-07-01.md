@@ -403,10 +403,10 @@ yeah. Okay.
 [00:12:40] Adam:  
 This is the role that defined him, and in fact, it's the reason he plays Mister Darcy in * Bridget Jones' Diary* because it's the same character, effectively.
 
-[00:12:40] Will:  
+[00:12:49] Will:  
 Yeah.
 
-[00:12:40] Adam:  
+[00:12:49] Adam:  
 Modernized, but the BBC version of that film is so great. I can't recommend it enough. I've actually sat through it twice. And it's worth it. It's Jennifer Ehle, who you might remember playing one of the scientists from * Contagion*, Steven Soderbergh's film. She plays the scientist in the lab wearing the biohazard suit. She's just, she's an incredible actress, and she's beautiful, and also clearly really, really brilliant. And that comes across in her portrayal of the lead in * Pride and Prejudice*.
 
 [00:13:24] Will:  
@@ -544,19 +544,19 @@ Nicolas Cage, and Meg Ryan.
 [00:18:10] Will:  
 Yes, we talked about this.
 
-[00:18:10] Adam:  
+[00:18:12] Adam:  
 And wait, this is the best part. This is this will sound like a Hollywood pitch meeting joke, but it's not. In the Wim Wenders's film Wings of Desire, which is by the way fully to be recommended and totally amazing, the it's about a ghost who wanders through Berlin and falls in love with this woman who's alive. She can't see him, and he just sort of follows her around.
 
-[00:18:10] Will:  
+[00:18:34] Will:  
 So he's a creeper
 
-[00:18:10] Adam:  
+[00:18:35] Adam:  
 and pines after her. It's very sweet and strange.
 
-[00:18:10] Will:  
+[00:18:38] Will:  
 Okay,
 
-[00:18:10] Adam:  
+[00:18:38] Adam:  
 but she's a circus performer. She's got long blonde curly hair, and she's a circus performer.
 
 [00:18:41] Will:  
@@ -910,19 +910,19 @@ Jackie Brown.
 [00:27:42] Will:  
 It's an Elmore Leonard novel, right?
 
-[00:27:42] Adam:  
+[00:27:43] Adam:  
 Jackie Brown is an interesting one because it doesn't follow the source material slavishly whatsoever.
 
-[00:27:42] Will:  
+[00:27:50] Will:  
 Right.
 
-[00:27:42] Adam:  
+[00:27:50] Adam:  
 In fact, it's more of an in spirit of Elmore Leonard adaptation than a direct copy of Rum Punch, which is the original novel. But if and if I said this before, if you haven't read Elmore Leonard, just grab an Elmore Leonard and read it because they're all amazing.
 
-[00:27:42] Will:  
+[00:28:06] Will:  
 Yeah,
 
-[00:27:42] Adam:  
+[00:28:06] Adam:  
 and Elmore Leonard has written a million books that got made into great movies. Starting, I mean 52 Pickup with Roy Scheider and Ann-Margret, and then Get Shorty and Be Cool, which is eh.
 
 [00:28:17] Will:  

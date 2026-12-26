@@ -550,25 +550,25 @@ Yes, yes,
 [00:13:44] Norm:  
 yes. And by the time people listen to this, if they're in the Bay Area, you'll also be at Maker Faire.
 
-[00:13:44] Adam:  
+[00:13:48] Adam:  
 I will also be at Maker Faire, speaking on Sunday in the middle of the day. I'm not sure exactly which time, but Sunday in the middle of the day.
 
-[00:13:44] Will:  
+[00:13:54] Will:  
 And will there'll be details at Maker Faire? If you're at Maker Faire, there'll be details. Where you can find out where you'll be and when,
 
-[00:13:44] Norm:  
+[00:14:01] Norm:  
 and we'll have
 
-[00:13:44] Will:  
+[00:14:02] Will:  
 and we'll have it on the site.
 
-[00:13:44] Norm:  
+[00:14:02] Norm:  
 Yes,
 
-[00:13:44] Will:  
+[00:14:03] Will:  
 barring technical failures or disaster.
 
-[00:13:44] Adam:  
+[00:14:05] Adam:  
 I have spoken at every Maker Faire since I think the second one.
 
 [00:14:08] Will:  

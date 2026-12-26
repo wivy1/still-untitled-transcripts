@@ -1996,7 +1996,7 @@ Okay,
 [00:47:32] Ben:  
 you can go and see. But I was like, it's a autobiographical web comic of a teen sidekick, and she went superheroes and feels, and it's like, yeah, it's that and the thing that like the broader whatever the like lofty ambition of it is the idea that a comic with a superhero story tells you these points in the thing. This is what's relevant in the emotional life of the character as manifests in the villain fight,
 
-[00:47:32] Adam:  
+[00:48:25] Adam:  
 right?
 
 [00:48:25] Ben:  

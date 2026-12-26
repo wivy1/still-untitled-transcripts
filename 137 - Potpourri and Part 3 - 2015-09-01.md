@@ -400,28 +400,28 @@ Last thing you need.
 [00:11:02] Will:  
 Where our offices are south of Market. Like I could ride it down to the grocery store down the street, no problem, because the sidewalks are relatively empty.
 
-[00:11:02] Adam:  
+[00:11:08] Adam:  
 Yeah.
 
-[00:11:02] Will:  
+[00:11:08] Will:  
 You, It doesn't go fast enough that you feel okay being in the bike lane ever.
 
-[00:11:02] Adam:  
+[00:11:12] Adam:  
 Right.
 
-[00:11:02] Will:  
+[00:11:13] Will:  
 But it was like I got high fives and stuff as I'm riding down the street, and then occasionally somebody would yell something obscene at you and be like, " Get the hell off the road, you, you know." And so
 
-[00:11:02] Adam:  
+[00:11:22] Adam:  
 hipster,
 
-[00:11:02] Will:  
+[00:11:23] Will:  
 right?
 
-[00:11:02] Adam:  
+[00:11:23] Adam:  
 Hipster.
 
-[00:11:02] Will:  
+[00:11:24] Will:  
 Look, look at that fucking hipster.
 
 [00:11:25] Norm:  

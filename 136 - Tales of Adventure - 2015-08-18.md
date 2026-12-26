@@ -799,16 +799,16 @@ Good morning, favorite parent.
 [00:22:45] Will:  
 Oh, just oh, right in the heart." Um, but we we uh we were in Northern Virginia, or actually kind of Northern Virginia east of or west of D.C. Um, in what's this really pastoral kind of farmland? It's horse and cow and pig country mostly. And my parents have a little farm there that they bought when they retired, and and it's the place we talked about the log cabin that they found inside the farmhouse. That's where that is, and we spent some time with them. But I got to go to the Air and Space Museum extension while I was in D.C.
 
-[00:22:45] Adam:  
+[00:23:16] Adam:  
 Oh,
 
-[00:22:45] Will:  
+[00:23:16] Will:  
 so this is I think of it as the new Air and Space Museum, but I think it's like 10 or 11 years old now.
 
-[00:22:45] Adam:  
+[00:23:20] Adam:  
 Right, right.
 
-[00:22:45] Will:  
+[00:23:21] Will:  
 It's at Dulles Airport, and like all the other Smithsonian's, it's free. We were going to go down and go down to the zoo and see the pandas, but the weather was not cooperative.
 
 [00:23:29] Adam:  

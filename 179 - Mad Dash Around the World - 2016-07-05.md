@@ -679,22 +679,22 @@ Yeah, we did some wonderful talking to Tim Heptner, the original curator and tou
 [00:19:41] Norm:  
 Yes. Why this build is complicated, and we can compare to? Do you remember for people who've watched Still Untitled watch our videos a long time, there have been builds that you've done, Adam. When we come into the cave, like I remember, Patton Oswalt's docked octopus.
 
-[00:19:41] Adam:  
+[00:19:56] Adam:  
 Yes.
 
-[00:19:41] Norm:  
+[00:19:56] Norm:  
 Right. You came to that where you read a tweet and you said the idea came fully formed in your head,
 
-[00:19:41] Adam:  
+[00:20:01] Adam:  
 Right.
 
-[00:19:41] Norm:  
+[00:20:02] Norm:  
 and for many builds , beginning to end, you know how you're going to build it.
 
-[00:19:41] Adam:  
+[00:20:06] Adam:  
 Yeah.
 
-[00:19:41] Norm:  
+[00:20:06] Norm:  
 Even with the maze, you had. I mean, you had iteration, but you had the idea. But this one, you don't have that.
 
 [00:20:13] Adam:  

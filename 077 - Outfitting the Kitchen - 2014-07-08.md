@@ -277,19 +277,19 @@ which is one of the great magazines ever written. Every time it shows up, I curl
 [00:07:37] Will:  
 It's so good. It makes you just. It's just nice to read about, and it's not a food porny magazine.
 
-[00:07:37] Adam:  
+[00:07:41] Adam:  
 No, no, no. I wish there was -
 
-[00:07:37] Will:  
+[00:07:42] Will:  
 Tons of glossy pictures.
 
-[00:07:37] Adam:  
+[00:07:43] Adam:  
 I wish there were other magazines that were written in this format. So, in every issue, there is what like 10 recipes.
 
-[00:07:37] Will:  
+[00:07:49] Will:  
 It's somewhere between 8 and like 16, depending on which episode, which issue it is.
 
-[00:07:37] Adam:  
+[00:07:52] Adam:  
 So for each recipe, there is two things going on. On one. There's just the recipe. Here's how to make this great brisket. But on the other is like, what, 2,000 words on how they came about understanding that this was the best brisket. They tried four different things along three different avenues and multiple tests. And I tried it with a sauce. I tried it without a sauce. And these are the things that how it tastes.
 
 [00:08:13] Will:  
@@ -490,25 +490,25 @@ Um,
 [00:15:41] Adam:  
 and it's that simple. Sorry, but that's a fry cutter, and because I love that food, I'm happy to have that thing. I store it in the basement.
 
-[00:15:41] Will:  
+[00:15:48] Will:  
 But that's the kind of thing that that if you once you start cooking, you'll quickly learn what you use frequently.
 
-[00:15:41] Adam:  
+[00:15:53] Adam:  
 Yes,
 
-[00:15:41] Will:  
+[00:15:53] Will:  
 my wife and I like to make pizza, so we bought a fancy pizza stone, right?
 
-[00:15:41] Adam:  
+[00:15:58] Adam:  
 Right, right,
 
-[00:15:41] Will:  
+[00:15:58] Will:  
 and a peel, and the whole all the stuff that goes with that. If you're not gonna make, if you make pizza once and you're not into it, you will know, and that's money and space wasted.
 
-[00:15:41] Adam:  
+[00:16:06] Adam:  
 Yeah,
 
-[00:15:41] Will:  
+[00:16:07] Will:  
 Like vegetable peelers, a good vegetable peeler. A ceramic blade - it's worth $20 for a vegetable peeler.
 
 [00:16:13] Adam:  
@@ -1351,31 +1351,31 @@ Hold on. Now, what kind of juicer are you talking about? Like, kind of you jam a
 [00:36:52] Adam:  
 Because what do you do? You drink your juice, and then you spend like half an hour cleaning your juicer for every glass of juice you make.
 
-[00:36:52] Will:  
+[00:36:58] Will:  
 So I have the old kind of like thing that you put half the orange on,
 
-[00:36:52] Adam:  
+[00:37:02] Adam:  
 yeah,
 
-[00:36:52] Will:  
+[00:37:02] Will:  
 and then just clamp it. Yeah, that thing's amazing.
 
-[00:36:52] Adam:  
+[00:37:04] Adam:  
 Oh yeah, yeah. No, and I've got one of the
 
-[00:36:52] Will:  
+[00:37:06] Will:  
 A reamer,
 
-[00:36:52] Adam:  
+[00:37:07] Adam:  
 the ones that the
 
-[00:36:52] Will:  
+[00:37:09] Will:  
 It spins.
 
-[00:36:52] Adam:  
+[00:37:09] Adam:  
 Michael Graves. Yeah. No, no, it's just it's a little. It's like a little. Bullet on three legs like a tripod.
 
-[00:36:52] Will:  
+[00:37:14] Will:  
 Oh, you got one of those?
 
 [00:37:15] Adam:  
@@ -1645,31 +1645,31 @@ I totally I have a bunch of recipes on Evernote, but I haven't put them together
 [00:41:42] Will:  
 Yeah, yeah. I’ll send some over.
 
-[00:41:42] Adam:  
+[00:41:44] Adam:  
 Okay.
 
-[00:41:42] Will:  
+[00:41:45] Will:  
 We'll be back next week with another episode of Still Untitled. I think next week we will have a Planet of the Apes spoiler cast.
 
-[00:41:42] Adam:  
+[00:41:50] Adam:  
 Yes.
 
-[00:41:42] Will:  
+[00:41:51] Will:  
 Everything goes well.
 
-[00:41:42] Adam:  
+[00:41:52] Adam:  
 Bum, bum, bum.
 
-[00:41:42] Will:  
+[00:41:52] Will:  
 So and then Comic Con the week after that, right? Yeah. Is that right?
 
-[00:41:42] Adam:  
+[00:41:56] Adam:  
 I think so.
 
-[00:41:42] Will:  
+[00:41:57] Will:  
 Yeah, we'll see you guys next week. And as always, if you like us, leave us a comment, post a review, up vote, down vote, whatever. We love you guys. Thank you all for watching.
 
-[00:41:42] Adam:  
+[00:42:06] Adam:  
 Thanks, guys.
 
 [00:42:08] Norm:  

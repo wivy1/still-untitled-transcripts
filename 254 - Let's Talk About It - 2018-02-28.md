@@ -601,16 +601,16 @@ it's just as I was saying that down in Australia, New Zealand, where the Asian f
 [00:25:13] Norm:  
 Oh, right! Like, you know, that country is - it's like a continent. Every province is as big as a country in Europe.
 
-[00:25:13] Adam:  
+[00:25:19] Adam:  
 Yeah.
 
-[00:25:13] Norm:  
+[00:25:20] Norm:  
 So, why is it lumped as one thing, Chinese food? I mean, when you talk about authenticity, the first episode, pizza. I'm not going to go into too many spoilers. Like, they go to Naples, where pizza was invented hundreds of years ago. And if you want Neapolitan pizza, there is an consortium, an organization that has the rules of what your cooking methods and what your ingredients have to be considered official Neapolitan pizza. Otherwise, it's like champagne.
 
-[00:25:13] Adam:  
+[00:25:45] Adam:  
 Right, right, right.
 
-[00:25:13] Norm:  
+[00:25:46] Norm:  
 Champagne style. You can't call it champagne unless it's from the area. But there are restaurants and pizzerias in the United States that have the certification, but the certification doesn't really make sense because if you have to use buffalo mozzarella, right, from a certain region in Italy. It's only makes sense if it's fresh because it's you're in Italy close to there, right? [unclear: So isn’t / So isn’t it easy]
 
 [00:26:09] Adam:  

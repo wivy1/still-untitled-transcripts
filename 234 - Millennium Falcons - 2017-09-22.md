@@ -664,16 +664,16 @@ tell me that they did film it though, because my concern is always now that it's
 [00:29:42] Adam:  
 Well, so understand that even when they're doing CG for car commercials, they're using when one of the main things they're now using is a. A chassis,
 
-[00:29:42] Norm:  
+[00:29:51] Norm:  
 a platform,
 
-[00:29:42] Adam:  
+[00:29:52] Adam:  
 a platform that doesn't look like the car you're selling, but you can adjust the wheelbase and the camber and all of these things about it, and then they CG a car on top of that. So it's effectively a tracking device for a CG car, but a real driver is doing all of those stunts. And the problem with modern cars is that you need a computer programmer to hack the computers of modern cars to allow them to do things like power slides and skids and stuff, because they are all geared to not do that. So the things you can do in a like a 1989 Mitsubishi, you can't do in a modern Porsche,
 
-[00:29:42] Unknown speaker (Adam or Jeremy):  
+[00:30:28] Unknown speaker (Adam or Jeremy):  
 right?
 
-[00:29:42] Adam:  
+[00:30:29] Adam:  
 Because it just won't allow you to do. I'm sorry, I could be wrong about the Porsche. I'm sorry if I got that wrong, but
 
 [00:30:36] Jeremy Williams:  

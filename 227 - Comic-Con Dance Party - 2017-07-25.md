@@ -364,16 +364,16 @@ No, it was a Doctor Who companion, and the cast of Arrow, and the Expanse, and I
 [00:09:44] Adam:  
 Yeah, worlds are colliding. A very sweet guy, a professional football player for the Atlanta Falcons, if I remember correctly, came up to me, and he was this giant professional athlete, man, mountain, and he was like, " I'm a professional athlete, but I am such a science fanboy, and I love your show, man." And he like grabbed my hand and his Giant hand, and we talked for a bit. He was super sweet, super awesome. He's been playing for the NFL for 11 seasons.
 
-[00:09:44] Norm:  
+[00:10:13] Norm:  
 Oh my god!
 
-[00:09:44] Adam:  
+[00:10:14] Adam:  
 Yeah, no, this was hardcore.
 
-[00:09:44] Norm:  
+[00:10:16] Norm:  
 Get out of there while you can.
 
-[00:09:44] Adam:  
+[00:10:18] Adam:  
 Tomo from the Expanse and a bunch of his friends, and it was like I was with the Ents. They're all like six four and handsome professionally. I was like, I'm gonna have to go, you guys.
 
 [00:10:28] Danica:  
@@ -1222,16 +1222,16 @@ Oh my goodness! But before I even went to see it, Danica, you had told me you we
 [00:35:37] Danica:  
 The score to this film is so special. It is there's it's this is a much quieter movie, like it breathes a lot the way that the pacing goes, the general feel of it, and it's really beautiful. But Michael Giacchino's score is so gorgeous,
 
-[00:35:37] Adam:  
+[00:35:57] Adam:  
 yeah,
 
-[00:35:37] Danica:  
+[00:35:57] Danica:  
 and you notice it in ways like it's not like this film needs that score, and the fact that it has this very special piece is something that just I don’t know, You start going through it, and you realize how subtle it is, and how beautiful, and like semi-militant, and like this gorgeous, like staccato stuff is happening, and then this muted marimba and these earworm, the da da da da da da, amazing.
 
-[00:35:37] Adam:  
+[00:36:23] Adam:  
 Yeah,
 
-[00:35:37] Danica:  
+[00:36:23] Danica:  
 but it's such an important. It is a good movie no matter what, but it would not be what it is without this beautiful score that Giacchino has done.
 
 [00:36:32] Adam:  

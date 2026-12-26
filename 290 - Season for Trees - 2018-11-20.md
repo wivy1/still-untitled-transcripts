@@ -955,19 +955,19 @@ it's when you watch Big Brother, Survivor, or something like that. And I love Su
 [00:32:14] Kayte:  
 [unclear: I’ll / Yeah. I’ll] help you do that sometimes.
 
-[00:32:14] Will:  
+[00:32:15] Will:  
 Let’s. I mean, look. Okay. But they like those puzzles are designed to break people down and make them as small and as hurt and as broken as they can.
 
-[00:32:14] Unknown speaker (Will or Adam):  
+[00:32:26] Unknown speaker (Will or Adam):  
 Yeah.
 
-[00:32:14] Will:  
+[00:32:27] Will:  
 And like when you watch the Bake Off, and somebody gets frustrated and chucks their cake in the trash, and Mary Berry and Paul Hollywood were like, " Oh, I'm so sorry you threw it in the trash. "
 
-[00:32:14] Kayte:  
+[00:32:38] Kayte:  
 Yeah.
 
-[00:32:14] Will:  
+[00:32:38] Will:  
 Because if you'd brought us like just the failed components, we could have at least judged the cake and the you know and the components, if not the full assembly and the you know and it they're there to lift people up. I mean, the anecdote that everybody always shares is the when the host when somebody was crying, the host would come by and stand and drop horrific obscenities so that the footage was unusable.
 
 [00:32:58] Unknown speaker (Will then Adam then Kayte or Adam then Kayte):  

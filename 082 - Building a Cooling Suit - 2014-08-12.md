@@ -115,25 +115,25 @@ Well, you know, when I grew up, Batman occasionally had a beard. That's when Alf
 [00:02:51] Norm:  
 Alfred would -
 
-[00:02:51] Will:  
+[00:02:52] Will:  
 wait. What?
 
-[00:02:51] Adam:  
+[00:02:53] Adam:  
 Alfred would have? Alfred had a mustache. And every now and then, in the original Batman series,
 
-[00:02:51] Norm:  
+[00:02:58] Norm:  
 1966, the
 
-[00:02:51] Adam:  
+[00:02:58] Adam:  
 66 series, Alfred would put on the bat suit to like,
 
-[00:02:51] Norm:  
+[00:03:03] Norm:  
 and it's how they would get away with the Bruce Wayne being in the same room as Batman. Like Bruce Wayne would get kidnapped,
 
-[00:02:51] Adam:  
+[00:03:07] Adam:  
 right? Right.
 
-[00:02:51] Norm:  
+[00:03:07] Norm:  
 And Alfred - oh, he’s Alfred all along. Interesting. Just like Cesar Romero. Oh my god. Joker with the mustache.
 
 [00:03:15] Will:  

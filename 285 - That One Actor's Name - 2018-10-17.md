@@ -1279,22 +1279,22 @@ Yeah.
 [00:31:52] Norm:  
 And you talk about the shaky camera. It's not just in the cockpit, but even everything is handheld. 95, 98% of the films looks handheld when they're on Earth. So the moments with Claire Foy, who is amazing in this, because of their relationship. Even the parts where they're not in conflict, it looks like home movies from the '60s, and intentionally so.
 
-[00:31:52] Adam:  
+[00:32:12] Adam:  
 Yeah,
 
-[00:31:52] Norm:  
+[00:32:13] Norm:  
 the camera floats around; it's loose. And the only time the camera is still is after they land.
 
-[00:31:52] Adam:  
+[00:32:21] Adam:  
 Oh.
 
-[00:31:52] Norm:  
+[00:32:21] Norm:  
 And the moment they land, he steps and he says the line, and he takes the breath in. The sound goes quiet,
 
-[00:31:52] Unknown speaker (Adam or Norm):  
+[00:32:27] Unknown speaker (Adam or Norm):  
 Long.
 
-[00:31:52] Norm:  
+[00:32:27] Norm:  
 and there's a long pan that goes all the way around, and that's the only time it's a steady.
 
 [00:32:31] Adam:  

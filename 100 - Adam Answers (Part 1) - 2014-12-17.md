@@ -346,22 +346,22 @@ what time it is?
 [00:07:47] Will:  
 children and what time it is? Oh,
 
-[00:07:47] Adam:  
+[00:07:49] Adam:  
 okay.
 
-[00:07:47] Will:  
+[00:07:49] Will:  
 We wanted to do Q and A today.
 
-[00:07:47] Adam:  
+[00:07:50] Adam:  
 Yes.
 
-[00:07:47] Will:  
+[00:07:51] Will:  
 And we might do two episodes of Q and A. We got a bunch of good questions.
 
-[00:07:47] Adam:  
+[00:07:53] Adam:  
 Awesome.
 
-[00:07:47] Will:  
+[00:07:54] Will:  
 Okay, but let's see how far we get down the list. I'm going to start. The first question is actually there's two questions that they kind of feed into each other, so I'm going to read them both, and then we can address them. And I'll make sure we circle back. Okay. And as always, if you have a question, the email address is podcast@tested.com. Put it the subject line " Questions for Adam," just so we can separate these from the other questions we get, and that'll make it a lot easier for us.
 
 [00:08:14] Adam:  

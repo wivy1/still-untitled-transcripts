@@ -235,13 +235,13 @@ I didn't realize the culture of eclipse chasing was so obsessive.
 [00:06:41] Adam:  
 Well, so when you read, I was telling my wife about this on the phone last night. There's a great book called Longitude about the attempt to solve the problem of longitude that finishes with the invention of one of the most accurate clocks up until that point ever designed, using bimetallic springs and all these ways to offset the movement of a ship. But longitude includes all these astronomical observational stories. As people were trying to figure out, is there a way to sight my longitude just from looking at the sky? And so, astronomers would venture out. From England was one of the primary exporters of astronomers to go take astronomical readings of occlusions of different planets at different times from different parts of the world to see what they could learn. And all of these stories are rife with people who spent their entire lives taking boats for years and decades to locations only to have a cloudy day.
 
-[00:06:41] Jeremy Williams:  
+[00:07:35] Jeremy Williams:  
 Right.
 
-[00:06:41] Norm:  
+[00:07:36] Norm:  
 Oh, that's like. Oh wow.
 
-[00:06:41] Adam:  
+[00:07:38] Adam:  
 Oh right. No, you'd have these
 
 [00:07:40] Norm:  

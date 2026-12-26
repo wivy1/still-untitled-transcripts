@@ -121,16 +121,16 @@ Yeah. It was a good moment.
 [00:04:07] Adam:  
 I really like. I said I watched hundreds of hours of build videos every year, and even the bad ones, especially the bad ones, I find they're not bad because I'm enjoying watching somebody get something done. It's almost like the it's like the costumes that I find at Comic Con that are really inspiring. Ah, certainly the ones that take months of effort and huge amounts of ingenuity and great craft. But I also love the ones that it's like someone just took duct tape and put it on a T-shirt that morning because they just wanted to play.
 
-[00:04:07] Laura Kampf:  
+[00:04:39] Laura Kampf:  
 Yeah, yeah.
 
-[00:04:07] Adam:  
+[00:04:40] Adam:  
 So to me, the idea that that YouTube and other platforms like that provide this forum for collaborations to occur for people to find each other.
 
-[00:04:07] Laura Kampf:  
+[00:04:50] Laura Kampf:  
 Yeah.
 
-[00:04:07] Adam:  
+[00:04:51] Adam:  
 Because you know when you see someone make something, you understand so much more about them. It's like weirdly to quote one of the other Matrix films besides the first one when the guy says to Neo, " The only way to understand someone is to fight them."
 
 [00:05:04] Norm:  

@@ -751,16 +751,16 @@ Norm, what's coming up on the site this week?
 [00:27:55] Norm:  
 We actually just before we were able to shoot this, we're back at our studio, and we had a visit. We're deep in the toys. Last week was New York Toy Fair. It was so funny. We were both in New York.
 
-[00:27:55] Adam:  
+[00:28:06] Adam:  
 Oh right,
 
-[00:27:55] Norm:  
+[00:28:06] Norm:  
 During New York Toy Fair, and we didn't get to go, and I didn't get to go, and so a lot of we had a lot of toy related content. Prop Store is running a really interesting vintage toy auction, so I was able to stop by.
 
-[00:27:55] Adam:  
+[00:28:20] Adam:  
 Really cool.
 
-[00:27:55] Norm:  
+[00:28:21] Norm:  
 Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the. Boxes of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
 
 [00:28:48] Adam:  

@@ -1000,13 +1000,13 @@ So that wasn't the most common one they used. To the and I actually have some sh
 [00:20:27] Will:  
 That’s okay. Yeah, that that’s
 
-[00:20:27] Adam:  
+[00:20:55] Adam:  
 hard to beat.
 
-[00:20:27] Will:  
+[00:20:55] Will:  
 Get rid of your coffee table for that.
 
-[00:20:27] Adam:  
+[00:20:57] Adam:  
 Oh, I mean, I, God, I just
 
 [00:20:59] Norm:  
@@ -1027,10 +1027,10 @@ Oh, that had to be 50 or 60 pounds.
 [00:21:01] Adam:  
 Oh, that made me so mad when I got it, and it’s the painting job was genuinely terrible.
 
-[00:21:01] Norm:  
+[00:21:33] Norm:  
 so you couldn’t pick it up and go. Rrrrr.
 
-[00:21:01] Adam:  
+[00:21:35] Adam:  
 Well, even it weighed, yeah, weighed like 20 pounds.
 
 [00:21:37] Will:  
@@ -1054,13 +1054,13 @@ Right.
 [00:22:05] Adam:  
 It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
 
-[00:22:05] Norm:  
+[00:22:52] Norm:  
 how are you painting it?
 
-[00:22:05] Adam:  
+[00:22:54] Adam:  
 How am I painting it?
 
-[00:22:05] Norm:  
+[00:22:55] Norm:  
 Yeah, are you going to paint it by hand?
 
 [00:22:56] Adam:  
@@ -1195,7 +1195,7 @@ And old -
 [00:25:46] Will:  
 ejection seats.
 
-[00:25:46] Adam:  
+[00:26:21] Adam:  
 old cray memory.
 
 [00:26:23] Norm:  

@@ -925,16 +925,16 @@ At least one charger.
 [00:32:36] Kevin:  
 I'm a big believer in having lots of batteries. I mean, one of the other things I don't know if I put it on here, but the Eneloop rechargeable battery you want in bulk. The whole thing about rechargeable batteries for it to work in your household is that you can't have any of the unrechargeable batteries. You have to go kind of all rechargeable,
 
-[00:32:36] Adam:  
+[00:32:54] Adam:  
 All or nothing.
 
-[00:32:36] Kevin:  
+[00:32:55] Kevin:  
 Well, because otherwise you always will grab this. So the whole idea is to always have rechargeables charged, and so to do that, you probably need to have like 50 or 60 of them in our household anyway.
 
-[00:32:36] Adam:  
+[00:33:05] Adam:  
 Yeah, yeah, yeah.
 
-[00:32:36] Kevin:  
+[00:33:06] Kevin:  
 And so I have a whole box of them. Ready to go, so you can always reach and get them.
 
 [00:33:10] Will:  

@@ -1270,16 +1270,16 @@ that's hilarious.
 [00:31:42] Will:  
 She said, " Oh, I want to be Ariel for Halloween." We're like, " Oh, Christ! Okay, I'll make a tail and all that." She's like, " No, I want to be human Ariel because I have legs." So my wife took her to the Disney store, and that that Probably was the biggest mistake to date of our parenting.
 
-[00:31:42] Adam:  
+[00:31:58] Adam:  
 How come? How come?
 
-[00:31:42] Will:  
+[00:31:59] Will:  
 Well, because the Disney Store Halloween costumes are - it is as if the merchandising people at the fine Walt Disney Corporation saw a bunch of 3 to 10-year-old girls and just started making like the money signs open in their eyes
 
-[00:31:42] Adam:  
+[00:32:13] Adam:  
 Right.
 
-[00:31:42] Will:  
+[00:32:13] Will:  
 Because they make these costumes. They look nothing like the character. Like the they made a mermaid princess dress. They call it the Ariel costume,
 
 [00:32:22] Adam:  

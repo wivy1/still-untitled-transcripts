@@ -538,10 +538,10 @@ Yeah.
 [00:25:21] Adam:  
 February, Brain Candy. I left the house two nights ago at 11 p.m. for a red eye to Chicago, to arrive at 5 a.m. Drive to Wisconsin. Wisconsin to this testing facility, shoot for all all day long, and then at five o'clock yesterday, got back in a car, went to Milwaukee, flew back through Texas, home 25 hours, portalled door to door.
 
-[00:25:21] Will:  
+[00:26:06] Will:  
 Wow!
 
-[00:25:21] Adam:  
+[00:26:07] Adam:  
 I never slept. I mean, I did sleep. I slept on every plane. I slept on every car.
 
 [00:26:10] Janet Varney:  

@@ -124,13 +124,13 @@ That’s Cain. He is the villain from RoboCop two.
 [00:01:54] Unknown speaker (Will or Adam):  
 The best RoboCop.
 
-[00:01:54] Adam:  
+[00:02:00] Adam:  
 That is a casting of one of the stop motion models that is was a gift to me from Phil Tippett. It is one of my favorite possessions in the world,
 
-[00:01:54] Will:  
+[00:02:09] Will:  
 It’s lovely.
 
-[00:01:54] Adam:  
+[00:02:10] Adam:  
 and when I got it's all resin, right? Or sorry when Phil gave it to me, it was almost all just resin, and it didn't stand on its own because the resin's just not strong enough. This is a puppet in which it's a stop motion puppet in which every joint is pretty much visible, but there is over 200 parts in this. So when I first got it, I actually paid one of the machinists from Tippett's studio to build parts of the legs so it could stand on its own, and that got it about 80% there. And then over the last couple of weeks, I brought in Brett Foxwell, a wonderful machinist who also works at Tippett.
 
 [00:02:48] Norm:  

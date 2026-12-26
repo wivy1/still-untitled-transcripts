@@ -262,7 +262,7 @@ Right, so that's in and of itself really cool.
 [00:09:05] Unknown speaker:  
 Wow!
 
-[00:09:05] Adam:  
+[00:09:09] Adam:  
 I met some people I didn't realize I would meet who I have mutual friends with, so that was also awesome. But then that's me wearing a full tux at the gala. But immediately following the gala, I went out onto the mall because every night this last week they've had this incredible projection show. 59 productions. These guys that do projection mapping on large landmarks, really the best in the world at it, out of England, they built this unbelievable performance of projecting the Saturn V rocket and the moon launch onto the Washington Monument, and using this giant spire as a canvas in the sky. And there were moments in the projection performance. So the first thing you see is the Saturn V rocket projected actual. Perfectly full scale,
 
 [00:09:55] Will:  
@@ -1045,7 +1045,7 @@ Yes, and it came from the about as close from the horse's mouth as it can come.
 [00:37:13] Unknown speaker:  
 Wow.
 
-[00:37:13] Adam:  
+[00:37:47] Adam:  
 Yeah. Again, like I said, the whole week was just bathed in warm enthusiasm for the brilliance of human collaboration and ingenuity. What could be better?
 
 [00:37:57] Will:  

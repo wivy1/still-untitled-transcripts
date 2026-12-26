@@ -1357,16 +1357,16 @@ no guardrails.
 [00:35:20] Norm:  
 I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed the an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head,
 
-[00:35:20] Adam:  
+[00:35:33] Adam:  
 right?
 
-[00:35:20] Norm:  
+[00:35:33] Norm:  
 But the puppetry of BB-8 is amazing, both in the animator on the CG side and also
 
-[00:35:20] Will:  
+[00:35:38] Will:  
 the practical.
 
-[00:35:20] Norm:  
+[00:35:39] Norm:  
 The practical. When you have when Rey hunts Finn down with a stick and says he's a thief, BB-8 is growling off the side. That is a real puppet being moved around. When BB-8 rolls down the staircase in Maz's castle, when Rey finds lightsaber, and he's in the background, or he or she, I don’t know - BB-8 - but he dips down, looks down, and then walks down the stairs.
 
 [00:35:59] Adam:  

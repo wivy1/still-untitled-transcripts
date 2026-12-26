@@ -436,22 +436,22 @@ Oh, he's like a small child.
 [00:12:06] Adam:  
 One of my costuming heroes, Deborah Nadoolman Landis, showed up. Also, she is married to John Landis, but she also is one of the most amazing costumers ever. She actually has a doctorate in costuming.
 
-[00:12:06] Norm:  
+[00:12:21] Norm:  
 Oh my god!
 
-[00:12:06] Adam:  
+[00:12:22] Adam:  
 Oh, and she did she designed Indiana Jones' outfit. She did the costumes for 1941. She designed Michael Jackson's Thriller.
 
-[00:12:06] Will:  
+[00:12:31] Will:  
 Are you kidding? I didn't know that.
 
-[00:12:06] Adam:  
+[00:12:32] Adam:  
 That’s her.
 
-[00:12:06] Will:  
+[00:12:33] Will:  
 Oh my god,
 
-[00:12:06] Adam:  
+[00:12:34] Adam:  
 she's amazing!
 
 [00:12:35] Will:  

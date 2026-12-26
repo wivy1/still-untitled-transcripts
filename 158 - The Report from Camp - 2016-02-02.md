@@ -613,16 +613,16 @@ It's almost driving me crazy.
 [00:16:35] Will:  
 I started to watch the X Files and fell asleep on the couch because I was up until five o'clock in the morning on Sunday. I read a really great book called Station Eleven on the plane. It's by Emily. Hold on, let me look. Emily St. John. It's a post-apocalyptic book. You know about your typical super flu type situation.
 
-[00:16:35] Adam:  
+[00:16:54] Adam:  
 Okay.
 
-[00:16:35] Will:  
+[00:16:55] Will:  
 Station Eleven by Emily St. John Mandel. It's a very, it's unusually well written. In the same way that Pat Rothfuss's books are unusually delightful prose in fantasy.
 
-[00:16:35] Adam:  
+[00:17:05] Adam:  
 Yeah.
 
-[00:16:35] Will:  
+[00:17:06] Will:  
 it was a really lovely construction, and it's told in a pretty unique way in that genre, and has some really interesting things to say. I think about about it's worth reading.
 
 [00:17:17] Norm:  

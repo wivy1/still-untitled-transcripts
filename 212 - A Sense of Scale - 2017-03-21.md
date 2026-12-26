@@ -37,22 +37,22 @@ It looks like you're in a hotel.
 [00:00:42] Adam:  
 I am in a Sheraton in Birmingham. It is a it is our day off.
 
-[00:00:42] Will:  
+[00:00:49] Will:  
 Oh, nice.
 
-[00:00:42] Adam:  
+[00:00:49] Adam:  
 So it was a long week. I noticed that I flubbed some of my lines last night on stage out of sheer tiredness.
 
-[00:00:42] Norm:  
+[00:00:58] Norm:  
 Wow.
 
-[00:00:42] Adam:  
+[00:00:58] Adam:  
 Yeah, it's not even that I feel specifically tired, but I notice that on tour that there are times when I'll just be like, " Hmm, That word that's supposed to be here isn't there," and it's going to take me another second to call it up. But again, we had a but we had a fantastic audience last night. Where were we exactly? We were in Jacksonville, Florida.
 
-[00:00:42] Will:  
+[00:01:19] Will:  
 Ah,
 
-[00:00:42] Adam:  
+[00:01:21] Adam:  
 so we drove here to Birmingham. I believe I am across the street from the jail in which Martin Luther King wrote his letter from a Birmingham jail.
 
 [00:01:30] Will:  

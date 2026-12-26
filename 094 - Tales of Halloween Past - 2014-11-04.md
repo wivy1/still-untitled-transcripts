@@ -1000,22 +1000,22 @@ I'm going to auction off the properties I can't sell.
 [00:23:38] Will:  
 Yeah, exactly.
 
-[00:23:38] Adam:  
+[00:23:39] Adam:  
 Okay.
 
-[00:23:38] Will:  
+[00:23:40] Will:  
 And then he bought a Model A reproduction in 1990, 1981, when they started when Ford released those on the 875th anniversary or something of the car, and that was like the motto for the auction company because if you're an auctioneer, you have to have a gimmick, and he had the Model A, and he would dress the kids up in clown costumes and we would ride around in the Model A in the back and throw candy at people at parades and stuff like that.
 
-[00:23:38] Adam:  
+[00:24:02] Adam:  
 Wow!
 
-[00:23:38] Will:  
+[00:24:02] Will:  
 All marketing, right? He was kind of a shyster, also. It turns out, I guess.
 
-[00:23:38] Adam:  
+[00:24:07] Adam:  
 Really?
 
-[00:23:38] Will:  
+[00:24:07] Will:  
 He was a little bit of a little little bit of a
 
 [00:24:10] Adam:  
@@ -1078,19 +1078,19 @@ Okay.
 [00:25:24] Adam:  
 We’ve gone pretty far afield here.
 
-[00:25:24] Will:  
+[00:25:26] Will:  
 So my best childhood costume.
 
-[00:25:24] Adam:  
+[00:25:28] Adam:  
 Yeah.
 
-[00:25:24] Will:  
+[00:25:29] Will:  
 I had a Luke Skywalker costume that was awesome. It was Return of the Jedi Luke Skywalker, which is basically black pajamas with a cape, and capes are always cool with a hood.
 
-[00:25:24] Adam:  
+[00:25:37] Adam:  
 Capes are always cool.
 
-[00:25:24] Will:  
+[00:25:39] Will:  
 And then my mom also dressed me up. Like I, I, I really liked Alice in Wonderland when I was a little kid, and she dressed me up as the Cheshire Cat. But it's hard to do a Cheshire Cat costume, so I was actually the tree that the Cheshire Cat was in, and she painted the Cheshire Cat with fabric paint on the torso in a hole. That was
 
 [00:25:55] Norm:  

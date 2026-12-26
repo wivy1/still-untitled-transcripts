@@ -310,28 +310,28 @@ I’m quite sure of that.
 [00:09:30] Will:  
 There was a game I played in the early days of Google at cocktail at parties and stuff, where I would ask people if their spouse or Google knew them better.
 
-[00:09:30] Adam:  
+[00:09:38] Adam:  
 Oh yeah.
 
-[00:09:30] Will:  
+[00:09:38] Will:  
 And in the smartphone era, it's really, really a bad game to play.
 
-[00:09:30] Adam:  
+[00:09:42] Adam:  
 Yeah.
 
-[00:09:30] Will:  
+[00:09:42] Will:  
 Because you like when it was when Google was just about searching and ad preferences, it was a fun game because you load up that page about what Google knows about you.
 
-[00:09:30] Adam:  
+[00:09:50] Adam:  
 Right.
 
-[00:09:30] Will:  
+[00:09:50] Will:  
 Be like, well, does your wife know that you were blah blah blah on September 23rd, 1987 or 1997? And they're like, wait, what?
 
-[00:09:30] Adam:  
+[00:09:58] Adam:  
 Yeah.
 
-[00:09:30] Will:  
+[00:09:59] Will:  
 Then the game gets bad, but it's like it's an interesting like now in the information age.
 
 [00:10:04] Adam:  

@@ -1048,28 +1048,28 @@ to have as a memento.
 [00:26:13] Will:  
 I was going to ask. This is your boys are about to finish high school.
 
-[00:26:13] Adam:  
+[00:26:16] Adam:  
 Yep.
 
-[00:26:13] Will:  
+[00:26:16] Will:  
 Or midway through high school.
 
-[00:26:13] Adam:  
+[00:26:18] Adam:  
 [unclear: Mm-hmm].
 
-[00:26:13] Will:  
+[00:26:19] Will:  
 This is. I remember the trips that I took with my parents. At that age, with great fondness. Now, because they were kind of they kind of represented the end of my childhood in a lot of ways and the beginning of adulthood. Because I was able to help drive,
 
-[00:26:13] Adam:  
+[00:26:33] Adam:  
 Yeah.
 
-[00:26:13] Will:  
+[00:26:33] Will:  
 I was able to help make decisions about what we were doing and all that stuff.
 
-[00:26:13] Adam:  
+[00:26:37] Adam:  
 Well,
 
-[00:26:13] Will:  
+[00:26:37] Will:  
 and I have to imagine that this was a little bittersweet.
 
 [00:26:39] Adam:  

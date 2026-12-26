@@ -1180,10 +1180,10 @@ Right.
 [00:32:32] Norm:  
 that's who I am, and they cry like culturally that would never happen. Right. Like they would bow their heads down. They would never make eye contact. There would be no hug.
 
-[00:32:32] Adam:  
+[00:33:16] Adam:  
 Wow.
 
-[00:32:32] Norm:  
+[00:33:16] Norm:  
 And they would and just none of that. They made it into
 
 [00:33:19] Adam:  

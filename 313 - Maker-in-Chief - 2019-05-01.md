@@ -859,16 +859,16 @@ And so, I mean, one of the other questions we get a lot is teachers, librarians,
 [00:35:14] Adam:  
 Well, and then there, I mean, and there's also there are as many different kinds of makerspaces as there are people who started them because each one is a philosophy, right? That's actually one of the things that I thought was surprising when I visited Think Box in Cleveland was that they don't have a table saw. In a seven-story, $50 million endowed makerspace, they don't have a table saw because their philosophy is: this isn't where you come and do the finish work. This is where you come and do the prototype. Oh. However, you can walk into Thinkbox off the street and be laser cutting in five minutes.
 
-[00:35:14] Will:  
+[00:35:47] Will:  
 Wow.
 
-[00:35:14] Adam:  
+[00:35:48] Adam:  
 Yeah,
 
-[00:35:14] Will:  
+[00:35:48] Will:  
 that's amazing.
 
-[00:35:14] Adam:  
+[00:35:49] Adam:  
 Really, really dedicated to the lowest possible threshold of entry and a very specific philosophy about what kind of processes should be available, not just every process, because that's where I would have gone. And I realized, oh no, there's some refinement you can do by adjusting what tools are actually at your disposal.
 
 [00:36:07] Will:  

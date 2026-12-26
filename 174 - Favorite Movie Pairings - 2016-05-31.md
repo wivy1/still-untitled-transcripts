@@ -1237,16 +1237,16 @@ Or Apocalypse Now.
 [00:26:16] Adam:  
 Right. But Apocalypse Now is a different set of difficulties. Yeah. Really. And self-created, and admittedly self-created. I mean, admitted by Coppola as self-created. Godfather. The studio didn't like him as the director. His first AD was ready to replace him any given day that they were filming.
 
-[00:26:16] Norm:  
+[00:26:35] Norm:  
 Wow.
 
-[00:26:16] Adam:  
+[00:26:36] Adam:  
 It was under the worst duress, and the product that you get. And you mentioning Jaws, one of my all-time favorites. Like Shark didn't work. New way of making monster movies gets invented by accident.
 
-[00:26:16] Norm:  
+[00:26:46] Norm:  
 Yeah,
 
-[00:26:16] Adam:  
+[00:26:46] Adam:  
 it's invented by necessity. There's a quote that came about at this year's TED, which has been around for years. But some, some the quote is something along the lines of, to make something truly great, you need an excellent plan and not quite enough time.
 
 [00:27:02] Will:  
