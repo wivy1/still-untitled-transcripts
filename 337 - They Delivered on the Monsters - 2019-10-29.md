@@ -704,7 +704,7 @@ He's a showrunner. Regina King, who was also in the leftovers, and Damon Lindelo
 Is the sheriff Don Johnson?
 
 [00:23:30] Norm:  
-He is a sheriff. Is Don Johnson?
+It is. [unclear: a / the] sheriff is Don Johnson.
 
 [00:23:32] Will:  
 Man, he's having kind of a renaissance right now,
