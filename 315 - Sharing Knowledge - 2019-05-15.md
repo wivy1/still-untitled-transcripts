@@ -665,7 +665,7 @@ And the very first time I read the last chapter out loud to my wife, I got reall
 Yeah, a lot of authors like to read their work out loud before they finally submit it.
 
 [00:28:32] Adam:  
-Well, so someone asked Jeff Tweedy about his wonderful new autobiography. Why does it feel so so extemporaneous? Like you're just telling stories, and he's like, " Cause I'm just telling stories." He's like, " The way I wrote this book was that I told the story. I told the stories, recorded them, and then transcribed what I was saying."
+Well, so someone asked Jeff Tweedy about his wonderful new autobiography. Why does it feel so so extemporaneous? Like you're just telling stories, and he's like, " Cause I'm just telling stories." He's like, " The way I wrote this book was that I told the stories, recorded them, and then transcribed what I was saying."
 
 [00:28:46] Kevin:  
 Yeah, that’s really good. So, will you be talking? You know what you're going to talk about? at Maker Faire.
