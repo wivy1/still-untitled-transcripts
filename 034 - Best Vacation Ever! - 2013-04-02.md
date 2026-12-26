@@ -440,7 +440,7 @@ My kids did a lot of that problem solving while we were driving. It was great to
 Oh, it's fantastic,
 
 [00:13:13] Adam:  
-Portland. Yeah,
+In Portland. Yeah,
 
 [00:13:13] Will:  
 and it's dog friendly too.
