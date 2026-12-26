@@ -719,7 +719,7 @@ Yeah.
 All constructed.
 
 [00:17:41] Will:  
-I assume that was file footage they got lifted from NASA or something. That's bananas.
+I assume that was file footage that they got lifted from NASA or something. That's bananas.
 
 [00:17:44] Adam:  
 Isn't that astonishing?

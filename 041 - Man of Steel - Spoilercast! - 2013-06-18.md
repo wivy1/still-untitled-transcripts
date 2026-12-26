@@ -1514,7 +1514,7 @@ And in Star Trek, J. J. Abrams does the same thing with Spock. At the end, when 
 Oh yes.
 
 [00:29:35] Norm:  
-Except he's running from right to left this time. He switched the angles. It's a great like J. J. Abrams' sense of like nonstop action.
+Except he's running from right to left this time. He switched the angle. It's a great like J. J. Abrams' sense of like nonstop action.
 
 [00:29:43] Adam:  
 Yes.
