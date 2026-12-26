@@ -640,7 +640,7 @@ I love doing that. That's how I wrote the Maltese Falcon talk was something like
 [00:18:18] Will:  
 Well, and you just it's interesting because you can be talking about one thing, and it's the thing I took a class in college called Pop Pop Culture and American Politics, which basically was a comparison of Ronald Reagan and John Wayne, because the guy's whole point was all the lessons. Ronald Reagan wanted American voters to think that he was John Wayne; that he was going to come in and save them from the communists. Anytime there was bad news, he would go to the ranch in California and ride a horse, so that the footage they would have of him from the day was him riding a Ron Reagan riding a horse, and the terrible economy news would hit. But you think, oh, Ronnie's riding a horse; everything's fine. Wow. And that that
 
-[00:18:18] Adam:  
+[00:18:57] Adam:  
 particular kind of genius.
 
 [00:18:58] Will:  
