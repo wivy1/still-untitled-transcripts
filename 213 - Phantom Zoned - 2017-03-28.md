@@ -326,7 +326,7 @@ Yeah. And that's great. It's like totally amazing. We had a girl last night come
 Oh, that's awesome.
 
 [00:18:16] Norm:  
-No way to transition this. Oh, sorry.
+There's no way to transition this. Oh, sorry.
 
 [00:18:18] Will:  
 Well, I was going to say, did we ever talk about Arrival?
