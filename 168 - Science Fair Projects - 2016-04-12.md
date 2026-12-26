@@ -613,10 +613,10 @@ I can't even remember where I heard this, but I did hear that Bill was like, Bil
 [00:17:54] Will:  
 So the interesting thing for me is that, like a lot of the stuff, you can piece it together now, right? It's not you. So you, when your house was built, when they redid your house before you bought it, they probably had to buy an integrated system. But now you have things like Plex and Sonos and all these different systems. The only problem with them is that they're not particularly well integrated with each other.
 
-[00:17:54] Adam:  
+[00:18:13] Adam:  
 Nope, they are not.
 
-[00:17:54] Will:  
+[00:18:15] Will:  
 So, for example, you can load up the Apple TV, go to the Plex remote, go go to you know start Plex and get straight into that. But it doesn't know how to talk to the Sonos, so you can't use the Sonos speakers or whatever the.
 
 [00:18:28] Adam:  

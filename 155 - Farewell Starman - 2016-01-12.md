@@ -157,10 +157,10 @@ A friend of mine just said she was hanging out in a bar once when they walked in
 [00:04:04] Adam:  
 So this week, the amazing and wonderful sketch fest is happening in San Francisco, and it's taking over San Francisco and taking over some of our lives for days here and there. We all have good friends who come into town, and we get to see them and spend time with them. And yesterday, there was a lot of time spent with Ben Acker and Ben Blacker from the Thrilling Adventure Hour, Mark Gagliardi, Hal Lublin,
 
-[00:04:04] Rebecca:  
+[00:04:28] Rebecca:  
 John Hodgman,
 
-[00:04:04] Adam:  
+[00:04:29] Adam:  
 Rhett Miller, John Hodgman, all of these wonderful people who like I just I love this week because Janet, Cole and David bring all these all my favorite people to San Francisco. And last night, a friend of mine was telling me they were at a party, a loud party, and another friend came over and he thought he heard David Bowie is here, which
 
 [00:04:51] Norm:  

@@ -394,10 +394,10 @@ It was just so so so pretty,
 [00:09:30] Adam:  
 and we took routes out of both Jackson Hole and out of Sun Valley that took us on like 20 mile dirt roads to get out of those.
 
-[00:09:30] Will:  
+[00:09:39] Will:  
 Oh wow!
 
-[00:09:30] Adam:  
+[00:09:39] Adam:  
 That was so much fun, and it was really like slow and lugubrious. Didn't see another car in Jackson in Sun Valley, which is a big ski town. We took the gondola and the chairlift to the top of one of the mountains that still operates in the summer, which is absolutely terrifying to sit in a chairlift over the there's no snow on the ground, so it doesn't look like anything will break your fall, and there's nothing but that rack in front of you. I'm not a big skier, so I'm not used to chairlifts.
 
 [00:10:12] Will:  

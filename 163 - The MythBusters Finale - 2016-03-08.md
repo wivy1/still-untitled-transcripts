@@ -511,10 +511,10 @@ you've really bulked up since you.
 [00:16:46] Adam:  
 I will tell you that I missed this great opportunity. So you know that I love punning on MythBusters, and I'll tell you easily half of my puns, and most of the good ones came from my sound man Matt Jepson. Matt, Matty's been with the show for forever. And Maddie's just got the worst punning brain ever, and by worst I mean best.
 
-[00:16:46] Will:  
+[00:17:08] Will:  
 Bad people.
 
-[00:16:46] Adam:  
+[00:17:09] Adam:  
 So Maddie's Maddie often has these jokes at the last minute that just freaking fantastic. And the one he gave me, which I totally forgot, which was to fist bump Buster. Ah. His fist is sticking out there, and I totally.
 
 [00:17:22] Will:  

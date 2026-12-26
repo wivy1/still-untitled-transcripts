@@ -934,10 +934,10 @@ Did you go when you were in New York?
 [00:24:27] Adam:  
 No, I did not go this weekend. I am in New York. I did buy some tickets to see it in a couple of weeks. That was not through any special deal or favor or anything. I just paid for them.
 
-[00:24:27] Will:  
+[00:24:38] Will:  
 Okay,
 
-[00:24:27] Adam:  
+[00:24:39] Adam:  
 which is silly, but I can't wait to see it. I am dying to see it with Lin Manuel Miranda. I met a Daily Show writer Travon Free, who's also obsessed. We had lovely talk in New York. Oh, and per my obsession, I am now halfway through the Chernow biography of Hamilton, which is called Hamilton. I don't know how they keep up with that.
 
 [00:25:00] Will:  

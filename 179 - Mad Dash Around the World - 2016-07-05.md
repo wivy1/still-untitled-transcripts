@@ -97,10 +97,10 @@ I love that. As soon as I quit, you guys pack up and go to Australia.
 [00:01:59] Adam:  
 And I got to see. You know what? I'm going to send this to you to post because it's a beautiful picture. I had dinner with my entire camera and directing department from MythBusters, circa 2004.
 
-[00:01:59] Will:  
+[00:02:13] Will:  
 Oh, awesome!
 
-[00:01:59] Adam:  
+[00:02:14] Adam:  
 My cameraman, Peter Heap, Tim Elwood, Peter Coleman, and Alice Dallow and I went out to dinner in Sydney, Australia. And this was; these were the guys. Like I was, you know, that's 2004. We're filming the season two of MythBusters.
 
 [00:02:28] Will:  

@@ -445,10 +445,10 @@ as like the new public library, but even in the old institutions like public lib
 [00:11:57] Adam:  
 Well, again, you there are in a library you don't necessarily need to have dust making tools, but you could have a variety of 3D printers where the access. The execution is much more reasonable for a low threshold of somebody who doesn't have a lot of technical. Still, can still actually get something done, and the library is perfect for this. I talked to the superintendent of a school in which they had placed sewing machines in the local libraries.
 
-[00:11:57] Will:  
+[00:12:22] Will:  
 I mean, look,
 
-[00:11:57] Adam:  
+[00:12:23] Adam:  
 I think that's brilliant. I think that's exactly the kind of relevance the library can bring.
 
 [00:12:27] Will:  
@@ -529,7 +529,7 @@ So anyway, just to wrap this up, I did the tour again. Lisa Camp and Sonya Pryor
 [00:15:25] Will:  
 okay,
 
-[00:15:25] Adam:  
+[00:15:42] Adam:  
 also a really amazing guy, and it was an eye opening journey. I'm going to I'm still gathering all the data about the visits, but we're going to do a post where I link to all these different organizations I visited on tested because it was just so transformative, and I'm going to go to other cities in the next few months.
 
 [00:16:04] Will:  

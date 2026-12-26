@@ -220,7 +220,7 @@ Absolutely, and the work is real. I don't mean to say that it's a it's real spac
 [00:07:09] Will:  
 Wow.
 
-[00:07:09] Adam:  
+[00:07:46] Adam:  
 on Saturday,
 
 [00:07:47] Norm:  
@@ -619,10 +619,10 @@ Giacchino’s score. But we also talked about before about how much music there 
 [00:24:16] Adam:  
 Oh, it's actually very specific. He and Carlton Cuse, the Carlton Cuse was the showrunner of Lost alongside Damon Lindelof. Damon was supposed to be there, but was stuck, unfortunately, in Australia. There were some floods, and he had trouble getting back.
 
-[00:24:16] Norm:  
+[00:24:31] Norm:  
 Oh boy!
 
-[00:24:16] Adam:  
+[00:24:32] Adam:  
 But they Carlton and Michael were very clear that this was for the fans. It was only the third time that the music had ever been produced live.
 
 [00:24:39] Norm:  
