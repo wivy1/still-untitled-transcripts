@@ -650,7 +650,7 @@ Well, I mean, I remember in Momofuku Chang writes about being trained in soba no
 The soba monk.
 
 [00:27:16] Norm:  
-[unclear: Did we tell you / Did. We tell you] about our David Chang story? Will and I,
+Did we tell you about our David Chang story? Will and I,
 
 [00:27:19] Will:  
 when I when

@@ -899,7 +899,7 @@ yeah,
 [unclear: and I got / Oh], You’re a good draw.
 
 [00:23:17] Simone:  
-I don't know. I try. [unclear: You should be / …]. I've done it once before. [unclear: It’s fun / It’s, It’s fun], but um, but I'm excited because I got like a woodworker slash space nerd.
+I don't know. I try. [unclear: You should be / …]. I've done it once before. It’s fun, but um, but I'm excited because I got like a woodworker slash space nerd.
 
 [00:23:17] Will:  
 Mm-hmm. [unclear: And / Mm-hmm / …]. That's pretty good.
