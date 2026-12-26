@@ -1672,7 +1672,7 @@ Something else isn't that, but it's a really cool tool: is a green laser. And it
 [00:53:22] Adam:  
 Yeah,
 
-[00:53:22] Kevin:  
+[00:53:35] Kevin:  
 because you can actually seemingly touch a particular star.
 
 [00:53:38] Will:  

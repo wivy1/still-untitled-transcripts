@@ -826,7 +826,7 @@ Color temp too. But so I saw the comments after I just saw when there was about 
 [00:24:59] Norm:  
 Yep.
 
-[00:24:59] Adam:  
+[00:25:13] Adam:  
 and it's not an expensive problem to solve.
 
 [00:25:15] Norm:  

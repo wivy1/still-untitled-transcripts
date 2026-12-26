@@ -856,7 +856,7 @@ yeah. As much as they get along, Kurt Russell and Sam Jackson do their relations
 [00:18:44] Adam:  
 right?
 
-[00:18:44] Norm:  
+[00:18:54] Norm:  
 Post Civil War, and
 
 [00:18:56] Will:  
