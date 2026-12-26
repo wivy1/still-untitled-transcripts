@@ -299,7 +299,7 @@ Oh, you know, it's
 There's a technical name. There is the common in this forum, people call it one thing.
 
 [00:10:08] Adam:  
-I'm writing a book right now. I guess you could call it a book because I'm 35,000, 40,000 words into it about the research of a specific prop. And in this prop, there's a small little article, of which there are gazillion in the world. So go ahead and try and search for this article. It's a bottle. It's a little glass bottle. Go ahead and search for little glass bottle, and then lose your mind. Try and find a specific shape of glass bottle. I searched for weeks, hundreds of searches on Google, hundreds of searches on eBay, searches on Amazon, searches on Flickr, searches on Pinterest, yielding nothing. So then I start doing. When I yield nothing after all of that, because the noise to signal ratio is so high, I started thinking, " Well, let me actually stop being so specific."
+I'm writing a book right now. I guess you could call it a book because I'm 35,000, 40,000 words into it about the research of a specific prop. And in this prop, there's a small little article, of which there are a gazillion in the world. So go ahead and try and search for this article. It's a bottle. It's a little glass bottle. Go ahead and search for little glass bottle, and then lose your mind. Try and find a specific shape of glass bottle. I searched for weeks, hundreds of searches on Google, hundreds of searches on eBay, searches on Amazon, searches on Flickr, searches on Pinterest, yielding nothing. So then I start doing. When I yield nothing after all of that, because the noise to signal ratio is so high, I started thinking, " Well, let me actually stop being so specific."
 
 [00:10:58] Norm:  
 Attack it from the side.

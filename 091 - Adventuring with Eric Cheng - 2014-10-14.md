@@ -299,7 +299,7 @@ Yeah, no, I know, I get that. I just, it’s, like there's, it's just you still,
 Absolutely.
 
 [00:09:17] Norm:  
-Were you worried about getting documented the whole thing, like the trip and the adventure?
+Were you worried about getting it documented, the whole thing, like the trip and the adventure?
 
 [00:09:21] Eric Cheng:  
 Yeah, we,
