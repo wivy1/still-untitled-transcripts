@@ -737,7 +737,7 @@ Okay,
 I haven't seen Let Me In.
 
 [00:25:13] Unknown speaker:  
-I'm [unclear: maybe / not] going to.
+I'm not going to.
 
 [00:25:14] Will:  
 Okay,
@@ -784,7 +784,7 @@ Right, and these tend to be very famous shots, but Every Frame a Picture took a 
 [00:27:32] Will:  
 and they're in the mirror, right, or something.
 
-[00:27:34] Unknown speaker:  
+[00:27:34] Adam:  
 I think they might.
 
 [00:27:34] Will:  

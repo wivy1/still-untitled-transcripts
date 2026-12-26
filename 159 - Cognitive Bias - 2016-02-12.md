@@ -91,7 +91,7 @@ And I think it says more. Maybe it says more about a way we do math than it does
 [00:01:43] Will:  
 This reminds me a lot of those conversations you have, is like when you take freshman physics.
 
-[00:01:43] [unclear: Will / Adam / Norm]:  
+[00:01:48] Adam:  
 Have you ever really looked at your hand?
 
 [00:01:49] Norm:  

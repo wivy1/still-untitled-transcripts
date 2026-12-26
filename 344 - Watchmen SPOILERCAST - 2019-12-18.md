@@ -851,7 +851,7 @@ Yes, yes, 100%. Use her, the confidence that she had, the wryness of her deliver
 Yes, I agree.
 
 [00:23:56] Will:  
-I love. I still love Jeremy Irons' portrayal as [unclear] Superman. Howard Hughes.
+I love. I still love Jeremy Irons' portrayal as descent into Superman. Howard Hughes.
 
 [00:24:01] Adam:  
 Oh, completely. No, no, no. It's amazing, and the slow reveal of his bizarro encapsulation encapsulation in the bubble on Europa, and the sending of all of his. Minions, his Adam and Eve's into the

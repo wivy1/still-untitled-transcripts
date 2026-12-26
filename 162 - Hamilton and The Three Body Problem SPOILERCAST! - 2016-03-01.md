@@ -470,7 +470,7 @@ All right. Anyway, so this is that was the worst segue ever. The. The unfolding 
 Yeah.
 
 [00:16:34] Will:  
-That starts out as like the [unclear: Aristotle’s / Aristophanes] problem. It's basically setting out a physics problem. How do you chart the motion of a three-body system?
+That starts out as like the Aristophanes problem. It's basically setting out a physics problem. How do you chart the motion of a three-body system?
 
 [00:16:44] Adam:  
 And a three-body system is three planetary objects moving around each other and having incredibly complicated math about unpredictable. Actually, potentially. Impossible to predict,

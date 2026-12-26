@@ -335,7 +335,7 @@ Yeah.
 Then the game gets bad, but it's like it's an interesting like now in the information age.
 
 [00:10:04] Adam:  
-I was like, oh, I want to look something up. Let me go. [unclear: Oh, it’s not my phone / It’s on my phone]. While we're
+I was like, oh, I want to look something up. Let me go. Oh, it's not my phone. While we're
 
 [00:10:09] Will:  
 talking about this. Profound sense of loss, Adam.

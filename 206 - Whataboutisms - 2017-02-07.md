@@ -440,7 +440,7 @@ I disagree. I look. I if it's for your personal use, I I I don't. I don't see a 
 I'm not selling it. No, no, no.
 
 [00:18:08] Adam:  
-Like the article that I read about entrepreneurs who look for kickstarters that have a lot of [unclear: baggage / backing] and then jump before,
+Like the article that I read about entrepreneurs who look for kickstarters that have a lot of backing and then jump before,
 
 [00:18:14] Norm:  
 yeah,

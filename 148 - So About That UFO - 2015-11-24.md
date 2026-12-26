@@ -283,7 +283,7 @@ Anyway, so Phil had.
 [00:06:36] Norm:  
 people made up plenty of crap
 
-[00:06:38] Unknown speaker:  
+[00:06:38] Will:  
 about this UFO.
 
 [00:06:40] Norm:  

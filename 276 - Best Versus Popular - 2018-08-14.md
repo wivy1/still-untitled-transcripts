@@ -650,7 +650,7 @@ And then and we still ran out of time.
 Yeah.
 
 [00:16:44] Norm:  
-At the end, like we need, we have five minutes left to get this shot before people need to go. He talks about in the podcast. They had 15 minutes to shoot certain scenes, and if it gone one minute over, that's another $300,000.
+At the end, like we need, we have five minutes left to get this shot before people need to go. He talks about in the podcast. They had 15 minutes to shoot certain scenes, and if it had gone one minute over, that's another $300,000.
 
 [00:16:44] Unknown speaker:  
 Yeah,

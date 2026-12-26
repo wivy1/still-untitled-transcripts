@@ -103,7 +103,7 @@ Yeah. That's the very last time I shaved my beard too.
 [00:02:23] Norm:  
 Oh my god!
 
-[00:02:23] Unknown speaker (Norm or Adam):  
+[00:02:24] Adam:  
 25 years ago.
 
 [00:02:24] Norm:  
@@ -169,7 +169,7 @@ Nice segue. Well done.
 [00:06:56] Norm:  
 We have a show in San Francisco, October 28. It's called Tested, Deconstructed, and it's going to be Adam, Simone, Tested Team, some of our friends in the maker community, talking about their processes. So it's going to be unearthing and peeling back the layers of their work. So.
 
-[00:07:13] Unknown speaker (Norm or Adam):  
+[00:07:12] Adam:  
 I can't wait.
 
 [00:07:13] Adam:  

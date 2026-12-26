@@ -797,7 +797,7 @@ It's all Lego sorting, man.
 Yeah. And if people have an opinion about whether strong opinion about whether we should watch the raid or Snake Eyes, post in the comments, and we'd love to see what they're building.
 
 [00:35:25] Unknown speaker (Norm or Adam):  
-[And both of you guys are building as well / It’s all soundless right now.]
+You guys are out there building as well.
 
 [00:35:27] Unknown speaker:  
 Yeah.

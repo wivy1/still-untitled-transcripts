@@ -85,8 +85,8 @@ Well, it's why we make right
 [00:01:52] Laura Kampf:  
 Yeah.
 
-[00:01:52] Adam:  
-because we can have total control over these three or four square feet in front of us [unclear: on the bench / and we can’t do anything about it on the bench].
+[00:01:54] Adam:  
+because we can have total control over these three or four square feet in front of us on the bench.
 
 [00:02:00] Laura Kampf:  
 Yeah. Exactly. I try to make the videos the way I see the materials and I see the tools. So that's what I think about when filming them is to find the thing that's right now interesting to me. Is it, you know, the wood that's really it has this nice figure, or just the tool that is new to me? So that's what I try to keep in mind when filming. And apparently, I'm I'm better at explaining and expressing myself via video than just talking about it. So I'm really happy that I found YouTube and that I found Simone.

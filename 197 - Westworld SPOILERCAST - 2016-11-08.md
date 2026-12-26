@@ -1348,7 +1348,7 @@ You think Bernard's Arnold?
 [00:36:43] Norm:  
 Bernard is Arnold.
 
-[00:36:44] Unknown speaker:  
+[00:36:44] Will:  
 Who’s Arnold?
 
 [00:36:45] Norm:  

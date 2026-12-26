@@ -460,7 +460,7 @@ Of course you have.
 [00:15:30] Adam:  
 Well,
 
-[00:15:30] Unknown speaker:  
+[00:15:30] Norm:  
 That's a good prop replica to do.
 
 [00:15:30] Adam:  

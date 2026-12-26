@@ -14,10 +14,10 @@ I'm Norm,
 and I'm Frank.
 
 [00:00:12] Norm:  
-[unclear: Frankybo / Frank and Belido],
+Frank Ippolito,
 
 [00:00:12] Adam:  
-[unclear: Frankybo / Frank and Belido] everybody. We have more than just Frank today. We are actually partially ensconced in Frank's cave in Frank's sanctum.
+Frank Ippolito everybody. We have more than just Frank today. We are actually partially ensconced in Frank's cave in Frank's sanctum.
 
 [00:00:24] Norm:  
 Oh my god! Yeah. So for people who don't listen to Frank's Creature Geek podcast, who records in this office, this is the office of Frank's workshop that I'm in,

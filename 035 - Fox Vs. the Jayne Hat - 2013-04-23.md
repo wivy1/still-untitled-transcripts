@@ -17,10 +17,10 @@ And I'm Norm.
 Adam, Will, Norm.
 
 [00:00:11] Adam:  
-Me, me, me,
+Me, me, me, me.
 
 [00:00:11] Will:  
-me. We're, we're someplace unusual. We're at yet another new location today.
+We're, we're someplace unusual. We're at yet another new location today.
 
 [00:00:15] Adam:  
 We are. We're in the Tested offices today.

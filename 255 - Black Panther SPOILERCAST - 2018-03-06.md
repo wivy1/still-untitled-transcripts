@@ -736,8 +736,11 @@ you didn't realize? I've seen dozens of movies with Andy Serkis actually present
 [00:21:27] Will:  
 So I realize that now, but also I didn't have any idea that that was Andy Serkis. He showed up first in what Civil War or something,
 
-[00:21:33] Will and Norm:  
-or Winter Soldier, Age of Ultron,
+[00:21:33] Will:  
+or Winter Soldier,
+
+[00:21:35] Norm:  
+Age of Ultron,
 
 [00:21:35] Will:  
 Age of Ultron. Okay, yeah, yeah, that's right.

@@ -382,7 +382,7 @@ Yes, yes.
 [00:08:28] Norm:  
 But you’re still smiling.
 
-[00:08:40] Unknown speaker (Adam or Norm):  
+[00:08:40] Adam:  
 Smiling in the mask every single time.
 
 [00:08:42] Unknown speaker (Adam or Norm):  

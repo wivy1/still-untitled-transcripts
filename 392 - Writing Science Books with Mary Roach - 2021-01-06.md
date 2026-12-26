@@ -155,7 +155,7 @@ And in that difference, she's like, " Wow, we may be able to actually compute th
 It's amazing.
 
 [00:07:41] Adam:  
-[unclear: sixty / one hundred sixty] years ago, yeah.
+sixty years ago, yeah.
 
 [00:07:43] Mary Roach:  
 Very cool.

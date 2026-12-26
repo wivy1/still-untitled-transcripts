@@ -518,7 +518,7 @@ What was that?
 The how he films the movie.
 
 [00:10:23] Adam:  
-Oh, [unclear: I think / I don't think.] I already knew about that.
+Oh, I think I already knew about that.
 
 [00:10:23] Norm:  
 Me too.

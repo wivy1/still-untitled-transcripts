@@ -118,7 +118,7 @@ they had their Thanksgiving a while ago.
 [00:02:08] Adam:  
 Yeah,
 
-[00:02:08] Unknown speaker:  
+[00:02:08] Will:  
 Yeah, it’s in July or something, right? Thanksgiving.
 
 [00:02:10] Adam:  

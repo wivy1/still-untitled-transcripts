@@ -629,7 +629,7 @@ You should make thing one and thing two wear berets that have thing one and thin
 They have made that joke.
 
 [00:13:08] Will:  
-Okay, that's good. I'm working on 15 year old level now. Norm, do you guys? Does your family do anything unusual food wise? Is it just the straight turkey [unclear: style? Yeah.] stuffing, mashed potatoes,
+Okay, that's good. I'm working on 15 year old level now. Norm, do you guys? Does your family do anything unusual food wise? Is it just the straight turkey stuffing, mashed potatoes?
 
 [00:13:18] Norm:  
 honey baked ham? But I think the honey baked ham company went out of business.

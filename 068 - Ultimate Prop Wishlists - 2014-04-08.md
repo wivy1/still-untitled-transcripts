@@ -1162,7 +1162,7 @@ Yeah, yeah, yeah. For yeah, it’s absolutely. I I’m very excited about that. 
 [00:25:46] Will:  
 and not many survived, right?
 
-[00:25:48] Unknown speaker:  
+[00:25:48] Adam:  
 I -
 
 [00:25:46] Will:  

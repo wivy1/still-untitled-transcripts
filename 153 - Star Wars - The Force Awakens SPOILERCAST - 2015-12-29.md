@@ -1712,7 +1712,7 @@ Speculation.
 You can edit that out.
 
 [00:44:58] Will:  
-Yeah, I [unclear: can’t / can]. Sorry, Norm.
+Yeah, I can't. Sorry, Norm.
 
 [00:45:01] Norm:  
 So speculation for next time. A lot of theories. What is Rey’s origin? Is she connected in somehow?
