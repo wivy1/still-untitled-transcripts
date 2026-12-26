@@ -56,7 +56,7 @@ Well, I want to dive into that a little bit because part of the thing that I fel
 Yeah, exactly. And without those deadlines what is motivating you? Where's the fire under your butt to get this thing done? Because I think that part of that urgency and that desperation, to, you know, and the late nights, and that - that's all part of the experience of the making that I love, and it's all part of cosplay unless you're very organized, and I just don't understand that.
 
 [00:03:19] Adam:  
-Even if you're organized, you're still freaking out. But the idea that you end up going to the con after all of that labor, and the labor gets hyper and more intense, and then you show up, and everybody else has been going through the same thing, so you get that communal experience of the suffering and the joy that you've all experienced.
+Even if you're organized, you're still freaking out. But the idea that you end up going to the con after all of that labor, and the labor gets hyper and more and more intense, and then you show up, and everybody else has been going through the same thing, so you get that communal experience of the suffering and the joy that you've all experienced.
 
 [00:03:38] Beverly:  
 Exactly, and then you get to you know interact with everyone and say, " Oh, I've been watching you build this for the whole time you've been making it, and I just really want to tell me about this process that you used, and I can I touch your your your costume, please," and you know all of that, all of those experiences we can't have right now, and I'm just I'm just dying to go to another convention to experience that again.

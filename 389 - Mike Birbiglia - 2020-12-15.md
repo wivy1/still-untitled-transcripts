@@ -314,7 +314,7 @@ So classic sort of magic trick move:triplicate of every item.
 Ah, there we go.
 
 [00:27:46] Mike Birbiglia:  
-So there's like three poetry books. There's three magic sleep suits. There's three rain sticks. There's three whatever baby Boppy whatever the heck thing and. You know what's so funny? That's the number one question people ask when they come backstage at the Broadway show. They go, " How do you know where the stuff is? I don't get it." And it's like, it's the, it is. You must find this in your profession all the time. Is like sometimes it is the simplest thing is the answer.
+So there's like three poetry books. There's three magic sleep suits. There's three rain sticks. There's three whatever baby Boppy whatever the heck thing and. You know what's so funny? That's the number one question people ask when they come backstage at the Broadway show. They go, " How do you know where this stuff is? I don't get it." And it's like, it's the, it is. You must find this in your profession all the time. Is like sometimes it is the simplest thing is the answer.
 
 [00:28:20] Adam:  
 Oh yeah, I have a lot of friends who are magicians, and I'm not a magician. I'm magic adjacent, I guess. But a friend of mine once explained that the best book ever written on magic is Mad Magazine's Book of Magic, because the writers at Mad Magazine came up with the most outlandish solutions they could imagine, and about 70% of the time they got it right.

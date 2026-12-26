@@ -614,7 +614,7 @@ Yeah, it's got the best solve for the couch problem ever.
 What was that?
 
 [00:13:49] Will:  
-Well, the magic door opens in the midway through the stairs as they're bringing the couch up, and then gets it irrevocably stuck in the couch and stairs.
+Well, the magic door opens in the midway through the stairs as they're bringing the couch up, and then gets it irrevocably stuck in the couch, in the stairs.
 
 [00:13:56] Adam:  
 Hey, I saw a couple of pieces of entertainment this

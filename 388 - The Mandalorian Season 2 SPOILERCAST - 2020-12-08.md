@@ -281,7 +281,7 @@ Right.
 So I feel like the way each of those characters got a little bit of love and got fleshed out and was given dramatic moments, I have hope that the Boba is so not just fan service. Nor is a Shokitano. I don't know how you pronounce her.
 
 [00:18:19] Norm:  
-Ahsoka Tano. Yeah. Yeah. Yeah. Okay. Episode two. It's called the Passenger. This one interesting, directed by Peyton Reed, so veteran Hollywood director, directed Ant Man two, of course, and this one I really love is felt very much like a bottle episode. They're getting from one place to another. They have taken on a new passenger, the Frog Lady. As she's known as, with her spawn allows for a lot of controversial yet funny moments.
+Ahsoka Tano. Yeah. Yeah. Yeah. Okay. Episode two. It's called the Passenger. This one interesting, directed by Peyton Reed, so veteran Hollywood director, directed Ant Man two, of course, and this one I really love is, it felt very much like a bottle episode. They're getting from one place to another. They have taken on a new passenger, the Frog Lady. As she's known as, with her spawn allows for a lot of controversial yet funny moments.
 
 [00:18:47] Adam:  
 Spawn or snacks?
