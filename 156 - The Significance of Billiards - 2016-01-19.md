@@ -713,7 +713,7 @@ Jack Klugman.
 Really?
 
 [00:24:49] Adam:  
-Yes. Oscar from The Odd Couple or Quincy from Quincy, MD. Jack Klugman was grew up as a pool hustler and actually beat Minnesota Fats in an exhibition game on television back in the early '60s. Yeah, he was the real thing. He was a genuine New York, terrifying pool player.
+Yes. Oscar from The Odd Couple or Quincy from Quincy, MD. Jack Klugman grew up as a pool hustler and actually beat Minnesota Fats in an exhibition game on television back in the early '60s. Yeah, he was the real thing. He was a genuine New York, terrifying pool player.
 
 [00:25:07] Norm:  
 Do you find yourself watching pool?

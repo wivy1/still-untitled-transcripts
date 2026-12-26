@@ -1010,7 +1010,7 @@ Yeah, it'll be fun. I really look forward to it.
 Yes,
 
 [00:31:47] Adam:  
-that's really cool. I'm actually, and again, this will help you guys place this in time. I'm interviewing Mary Roach on stage tonight. Yeah, I don't know if you're familiar with her writing, but she's a good friend, and she's amazing.
+that's really cool. I'm actually, and again, this will help you guys place this in time. I'm interviewing Mary Roach on stage tonight. Yeah. And I don't know if you're familiar with her writing, but she's a good friend, and she's amazing.
 
 [00:31:58] Simone:  
 Good stuff.

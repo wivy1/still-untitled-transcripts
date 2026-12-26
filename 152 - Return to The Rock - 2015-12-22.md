@@ -284,7 +284,7 @@ You're just the chief technologist.
 That's right.
 
 [00:13:48] Norm:  
-Can we talk about spinoffs? Will and I were talking about earlier, and when Will was a kid, you were reading magazine. NASA had a magazine called Spinoffs. It was
+Can we talk about spinoffs? Will and I were talking about earlier, and when Will was a kid, you were reading a magazine. NASA had a magazine called Spinoffs. It was
 
 [00:13:55] Will:  
 a little pamphlet we got.

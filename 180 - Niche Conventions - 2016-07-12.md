@@ -152,7 +152,7 @@ It was
 that's the most baller way to get to Fresno.
 
 [00:03:46] Adam:  
-It was. It's literally the only distance and maybe state at which that that distance and cost works out.
+It was. It's literally the only distance and maybe state at which that distance and cost works out.
 
 [00:03:46] Norm:  
 That must work. Right. Yeah.

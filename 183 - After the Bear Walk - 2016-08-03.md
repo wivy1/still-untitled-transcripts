@@ -473,7 +473,7 @@ because they got the joke.
 They got the joke at that moment.
 
 [00:11:24] Will:  
-And you didn't put that in the video.
+And you didn't put that in the video?
 
 [00:11:25] Norm:  
 It wasn't. It was very difficult to capture everything.
@@ -482,7 +482,7 @@ It wasn't. It was very difficult to capture everything.
 Okay,
 
 [00:11:28] Adam:  
-it was very. It was so much fun. I mean, people were just laughing their asses off, and I just kept on. I kept on taking pictures of the bear, like raising his arms and the Leo, and it was gangbusters. It was one of my favorite walks ever.
+it was very. It was so much fun. I mean, people were just laughing their asses off, and I just kept on taking pictures of the bear, like raising his arms and the Leo, and it was gangbusters. It was one of my favorite walks ever.
 
 [00:11:43] Will:  
 Did you get the hugs like you do? I didn't
