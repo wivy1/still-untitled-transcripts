@@ -857,7 +857,7 @@ and the crowd went, Nuts.
 the crowd was like, yeah, that's fine, ban them all,
 
 [00:32:00] Adam:  
-and Rubio had misread the crowd, and I watched that professional politician that he is realize that he had misjudged, and I, I actually loved that he just said, fair enough yeah,
+and Rubio had misread the crowd, and I watched that professional politician that he is realize that he had misjudged, and I actually loved that he just said, fair enough yeah,
 
 [00:32:11] Will:  
 what else can you do?

@@ -332,7 +332,7 @@ is this because people are particularly threatening or shitty?
 No, no, no, no. It has it hasn't been that bad, but just because it feels like it just gets under your skin. All the stuff that's happening, and it's really it is hard not to be engaged in it, and at the same time keep an emotional distance to it. I've I just feel that it really creeps in into into everything, and I'm also like, I mean, raging on Twitter in all its glory, but I'm also like, is what is that actually helping?
 
 [00:12:39] Adam:  
-Well, and that's like to that point, I, I read the comments on Tested, and I know that a bunch of our Tested listeners disagree with me politically, but appreciate that we've talked about it here in a balanced way. And I I exhort anybody who really understands that they disagree with us on a political level to still understand that the feeling that you've had is a common feeling that anybody has when they don't feel like they have a voice in their government or their culture.
+Well, and that's like to that point, I read the comments on Tested, and I know that a bunch of our Tested listeners disagree with me politically, but appreciate that we've talked about it here in a balanced way. And I I exhort anybody who really understands that they disagree with us on a political level to still understand that the feeling that you've had is a common feeling that anybody has when they don't feel like they have a voice in their government or their culture.
 
 [00:13:04] Simone:  
 It's I don't know. It's just difficult to know what actually makes a difference. Like I was at SFO and protesting, and it's also like it's not like people are going to be like, " Oh wow, that Swedish girl came there. Now we finally have to listen." Like

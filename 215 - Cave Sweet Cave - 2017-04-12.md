@@ -1004,7 +1004,7 @@ the way they wrote that movie
 and.
 
 [00:27:55] Adam:  
-Took away any look. Scarlett Johansson is different. She's not the one writing the movie, and I think she's a wonderful actress. And I think the world of her. So I'm, I'm not blaming her for taking this role. Like, how can you blame someone for taking $10 million and I'm not blaming - to go do something? That's, that's not the problem.
+Took away any look. Scarlett Johansson is different. She's not the one writing the movie, and I think she's a wonderful actress. And I think the world of her. So I'm not blaming her for taking this role. Like, how can you blame someone for taking $10 million and I'm not blaming - to go do something? That's, that's not the problem.
 
 [00:28:12] Will:  
 You're welcome to give me $10 million. You're welcome to blame me.

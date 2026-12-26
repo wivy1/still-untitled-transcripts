@@ -233,7 +233,7 @@ it was somber. It is the only week in my Twitter history I lost followers.
 Oh, Did you?
 
 [00:10:25] Adam:  
-I mean, net loss of. Um, well, look, fist bump to be sure. If, but I, I look, I, I, I read your comments. I know that like there's a lot of people who indulge my liberal, bleeding heart tendencies, and I, I get you. I feel you. I want people to know I don't think that you're stupid if you voted for someone I disagree with. I think we all want, you know, a stable life for our kids and our families, and I, I really get that. All that being said, holy cow! What a beautiful room to be in. 18,000 people, who most of whom had been working with Obama for, if not eight, then 12 or 13 years.
+I mean, net loss of. Um, well, look, fist bump to be sure. If, but I, I look, I, I, I read your comments. I know that like there's a lot of people who indulge my liberal, bleeding heart tendencies, and I get you. I feel you. I want people to know I don't think that you're stupid if you voted for someone I disagree with. I think we all want, you know, a stable life for our kids and our families, and I really get that. All that being said, holy cow! What a beautiful room to be in. 18,000 people, who most of whom had been working with Obama for, if not eight, then 12 or 13 years.
 
 [00:10:25] Janet Varney:  
 Yeah,

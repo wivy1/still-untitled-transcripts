@@ -632,7 +632,7 @@ So Tom Sachs was a friend of Simone's and I. says that when he can't think of wh
 Oh, cool.
 
 [00:32:31] Adam:  
-and it's like he's always made them. I, you saw my desk on my workbench. I've got a crow, a taxidermied raven. One of the things I do off camera, just for my own enjoyment, is I, I buy taxidermy crows and I remount them in different ways. And it's just like because I love taxidermy crows, it's like this side hobby.
+and it's like he's always made them. I, you saw my desk on my workbench. I've got a crow, a taxidermied raven. One of the things I do off camera, just for my own enjoyment, is I buy taxidermy crows and I remount them in different ways. And it's just like because I love taxidermy crows, it's like this side hobby.
 
 [00:33:01] Laura Kampf:  
 It's like a super special interest.
