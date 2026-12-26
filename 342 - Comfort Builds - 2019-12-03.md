@@ -212,7 +212,7 @@ Yeah, yeah, yeah. Oh
 yeah, yeah.
 
 [00:06:40] Norm:  
-It's fun to kind of like happen upon it sometimes too. Like you're just going to go get a [unclear: breeder/bird] on Mission, and suddenly there's a big parade. Oh, it's the Day of the Dead festival, and it's just wonderful just to stand around and watch. Adam, what are your big recommendations? I know we promised people some picks for people who may be traveling the Bay Area,
+It's fun to kind of like happen upon it sometimes too. Like you're just going to go get a burrito on Mission, and suddenly there's a big parade. Oh, it's the Day of the Dead festival, and it's just wonderful just to stand around and watch. Adam, what are your big recommendations? I know we promised people some picks for people who may be traveling the Bay Area,
 
 [00:06:54] Adam:  
 yeah,
