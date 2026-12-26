@@ -605,7 +605,7 @@ I also want to give a shout out to Dale Dougherty and Sherry Huss
 yeah absolutely
 
 [00:23:18] Adam:  
-And the whole crew that puts on the Bay Area Maker Faire I every I've known Sherry now for a decade or more than a decade and her level of calm given what I know is going through her brain
+And the whole crew that puts on the Bay Area Maker Faire. I've known Sherry now for a decade or more than a decade and her level of calm given what I know is going through her brain
 
 [00:23:33] Ian:  
 she's amazing

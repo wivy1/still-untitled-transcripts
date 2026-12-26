@@ -1070,7 +1070,7 @@ Absolutely, yeah, right. Yeah, like the starter projects are the interesting is 
 It's yeah, and it's like I just find something I'm obsessed with and start to try and use this new process to implement it.
 
 [00:25:20] Will:  
-I would love to see you spend like 45 minutes a day with Medium, the Oculus, the kind of Z Z JV ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four pane CAD interface, which to me makes it much more accessible.
+I would love to see you spend like 45 minutes a day with Medium, the Oculus, the kind of ZBrush thing, but you can use your hands and it's all 3D, so you don't have to fool with the four pane CAD interface, which to me makes it much more accessible.
 
 [00:25:37] Adam:  
 That sounds really cool.

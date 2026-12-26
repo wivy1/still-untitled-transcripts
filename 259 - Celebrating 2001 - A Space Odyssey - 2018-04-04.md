@@ -962,7 +962,7 @@ I also really love. I also really love the sound of Bowman's breathing and while
 where’s like when you put your helmet on me and you’re like, just let me. I want to show you something. And you put your 2001 helmet on me. He’s like. They recorded the sound from inside the helmet. This is the best thing.
 
 [00:25:25] Adam:  
-So this is one of the artifacts of prop replication that is the most esoteric and the most rewarding. Is when I got when Mike Scott sent me his make construction of the 2001 helmet, and I put it on. The sound of my breathing reminded me of something, and it took me a minute to realize. Oh my god! The whole section of the film where all you hear is Bowman's breathing for
+So this is one of the artifacts of prop replication that is the most esoteric and the most rewarding. Is when Mike Scott sent me his make construction of the 2001 helmet, and I put it on. The sound of my breathing reminded me of something, and it took me a minute to realize. Oh my god! The whole section of the film where all you hear is Bowman's breathing for
 
 [00:25:46] Will:  
 like 25 minutes or something. It's a long section.

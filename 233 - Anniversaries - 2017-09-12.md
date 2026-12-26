@@ -221,7 +221,7 @@ And I sorry, go ahead.
 No, and it just you can talk about the same topic. From so many different directions, so different ways.
 
 [00:06:51] Adam:  
-Absolutely, and there, of course, in a lot of the early tweets this weekend when this went live, people were like, " How did you not interview so and so? How did you how did you miss so and so?" And the answer is when you make a list of 15 people to try and cover the scope of science fiction, you're going to lose. There's nothing you can possibly do. I could host this podcast for 20 years and not not hit everybody.
+Absolutely, and there, of course, in a lot of the early tweets this weekend when this went live, people were like, " How did you not interview so and so? How did you how did you miss so and so?" And the answer is when you make a list of 15 people to try and cover the scope of science fiction, you're going to lose. There's nothing you can possibly do. I could host this podcast for 20 years and not hit everybody.
 
 [00:07:14] Will:  
 There's an infinity of people.
@@ -233,7 +233,7 @@ There really is.
 Yeah,
 
 [00:07:17] Norm:  
-and it would be. I think it would miss the point to just just get the 15 people that immediately come to mind,
+I think it would miss the point to just get the 15 people that immediately come to mind,
 
 [00:07:23] Adam:  
 Right?

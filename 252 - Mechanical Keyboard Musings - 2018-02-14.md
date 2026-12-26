@@ -323,7 +323,7 @@ Well, that's easy to change.
 Well, that's fine. I'll draw on the little command key. That's fine.
 
 [00:08:18] Will:  
-God, I would love to have that's that might be my next project. Just take all my keycaps off and get some blank ones that I can just draw the letters on by hand.
+God, I would love to have. That might be my next project. Just take all my keycaps off and get some blank ones that I can just draw the letters on by hand.
 
 [00:08:26] Adam:  
 Or you know, my Trotec laser will etch,
