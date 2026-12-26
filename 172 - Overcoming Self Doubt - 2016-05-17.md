@@ -100,7 +100,7 @@ they could have been a little more clever.
 [00:02:33] Adam:  
 I've been waiting my whole life to give that diatribe.
 
-[00:02:33] [unclear: Will / Adam]:  
+[00:02:33] Unknown speaker (Will or Adam):  
 Have -
 
 [00:02:36] Will:  
@@ -376,7 +376,7 @@ And what you take away from that path is the that's the benefit and the utility.
 [00:14:13] Adam:  
 Exactly. If you were if you always knew the outcome of what you were going to do, you might as you you'd just be rubber stamping something
 
-[00:14:13] [unclear: Will / Adam]:  
+[00:14:13] Unknown speaker (Will or Adam):  
 every single
 
 [00:14:13] Adam:  
@@ -568,7 +568,7 @@ You and me both.
 [00:19:44] Will:  
 Yeah. What would that do to traffic? Well, thank you guys for listening. We'll be back next week. See you at Maker Faire. Hopefully, if you see us, say hi.
 
-[00:19:44] [unclear: Adam / Norm]:  
+[00:19:44] Unknown speaker (Adam or Norm):  
 Absolutely.
 
 [00:19:44] Will:  

@@ -406,7 +406,7 @@ their sibling.
 [00:14:21] Rebecca:  
 It's the sort of show. I agree with you. I could do up to two episodes at a time, but only near the end when I was like in the mode. But it is the sort of show. I had this thought early on, by episode three or something, like, well, this should be wrapped up soon. You know, what are they going to do for the next six episodes or however many?
 
-[00:14:40] [unclear: Norm / Adam]:  
+[00:14:40] Unknown speaker (Norm or Adam):  
 [unclear: She / You] could just punch him,
 
 [00:14:41] Rebecca:  
@@ -520,7 +520,7 @@ And I like that it's left gray. You. There are times when you sympathize with hi
 [00:21:03] Adam:  
 So this whole thing, I really want to give. Props! Like it's a great time to love superhero movies because not only are the movies themselves great, but the people that they're casting from - Chris Evans, Robert Downey Jr., even the Hemsworths, especially the Hemsworths,
 
-[00:21:19] [unclear: Rebecca / Adam]:  
+[00:21:19] Unknown speaker (Rebecca or Adam):  
 not even the Hemsworths. Especially the
 
 [00:21:21] Adam:  

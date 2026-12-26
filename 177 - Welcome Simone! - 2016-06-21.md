@@ -568,7 +568,7 @@ Did you? Yeah, it is. But they do a lot to put you at ease and to help you feel 
 [00:14:52] Simone:  
 They were super nice. They fed me, made sure that I was warm. They like rescheduled all the rehearsals so that I could take a two-hour nap.
 
-[00:14:57] [unclear: Adam/Norm]:  
+[00:14:57] Unknown speaker (Adam or Norm):  
 Wow.
 
 [00:14:57] Simone:  
@@ -886,7 +886,7 @@ Få arslet ur vagnen.
 [00:28:11] Norm:  
 Ass Out of the wagon. I love that we're going to learn Swedish phrases.
 
-[00:28:15] [unclear: Adam/Norm]:  
+[00:28:15] Unknown speaker (Adam or Norm):  
 This is great.
 
 [00:28:15] Adam:  

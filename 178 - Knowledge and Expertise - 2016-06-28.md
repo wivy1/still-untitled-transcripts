@@ -238,7 +238,7 @@ That was a perfect segue. Oh,
 [00:06:48] Simone:  
 perfect segue, because Norman and Adam were mocking me for not having seen Blade Runner.
 
-[00:06:52] [unclear speaker: Adam / Norm]:  
+[00:06:52] Unknown speaker (Adam or Norm):  
 No.
 
 [00:06:52] Norm:  
@@ -292,7 +292,7 @@ And all the smartest people that I've ever met, the most common phrase that come
 [00:09:24] Simone:  
 Yeah, yeah. So good philosophy here.
 
-[00:09:27] [unclear speaker: Norm / Adam]:  
+[00:09:27] Unknown speaker (Norm or Adam):  
 Good philosophy.
 
 [00:09:27] Norm:  
@@ -364,7 +364,7 @@ Norm collects.
 [00:11:28] Norm:  
 I collect a lot of stuff.
 
-[00:11:32] [unclear speaker: Norm / Simone]:  
+[00:11:32] Unknown speaker (Norm or Simone):  
 Yes.
 
 [00:11:32] Adam:  
@@ -859,7 +859,7 @@ I haven’t seen it.
 [00:28:18] Adam:  
 Prime Suspect.
 
-[00:28:19] [unclear speaker: Norm / Simone]:  
+[00:28:19] Unknown speaker (Norm or Simone):  
 Okay.
 
 [00:28:19] Adam:  

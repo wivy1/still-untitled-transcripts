@@ -7,7 +7,7 @@ Episode URL: https://www.youtube.com/watch?v=psbNIyxgRQQ
 [00:00:00] Adam:  
 Did you hear something? I just heard like a farting sound.
 
-[00:00:00] [unclear: Adam / Unknown]:  
+[00:00:00] Unknown speaker (Adam or Unknown):  
 Okay.
 
 [00:00:03] Will:  
@@ -502,13 +502,13 @@ yeah,
 [00:12:18] Norm:  
 right. And the alternatives for that is that if you don't live in interesting times, quote unquote, is that you are insignificant. The reality
 
-[00:12:26] [unclear: Adam / Will]:  
+[00:12:26] Unknown speaker (Adam or Will):  
 you have to confront the fact that you are insignificant.
 
 [00:12:27] Norm:  
 Let’s be clear. That is scary.
 
-[00:12:28] [unclear: Will / Adam]:  
+[00:12:28] Unknown speaker (Will or Adam):  
 We are insignificant, right? All of us.
 
 [00:12:28] Adam:  
@@ -580,7 +580,7 @@ it's remarkable, but it's not necessarily a triumph.
 [00:14:27] Adam:  
 Right.
 
-[00:14:30] [unclear: Adam / Will]:  
+[00:14:30] Unknown speaker (Adam or Will):  
 I agree.
 
 [00:14:30] Will:  
@@ -616,7 +616,7 @@ Right.
 [00:15:26] Will:  
 And it's the techniques that you use to do that. In a lot of cases, it's interesting because when you know what they are, that along with a decent, healthy sense of empathy, lets you understand the world around you better than anything else you can do. I think.
 
-[00:15:48] [unclear: Adam / Norm]:  
+[00:15:48] Unknown speaker (Adam or Norm):  
 Right, right.
 
 [00:15:49] Norm:  
@@ -760,7 +760,7 @@ See you later.
 [00:20:20] Norm:  
 See you later.
 
-[00:20:21] [unclear: Will / Adam]:  
+[00:20:21] Unknown speaker (Will or Adam):  
 It's
 
 [00:20:21] Norm:  

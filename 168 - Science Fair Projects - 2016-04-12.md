@@ -214,7 +214,7 @@ The experiment.
 [00:05:22] Norm:  
 Experiment.
 
-[00:05:22] [unclear: Will / Norm]:  
+[00:05:22] Unknown speaker (Will or Norm):  
 Experiment.
 
 [00:05:27] Will:  

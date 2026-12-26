@@ -133,19 +133,19 @@ That's amazing.
 [00:02:26] Norm:  
 All you need are snips. It's all color.
 
-[00:02:29] [unclear speaker: Adam / Will]:  
+[00:02:29] Unknown speaker (Adam or Will):  
 Okay,
 
 [00:02:29] Norm:  
 it's all. You can paint it afterward. So what's impressive is the design of the model kits.
 
-[00:02:35] [unclear speaker: Adam / Will]:  
+[00:02:35] Unknown speaker (Adam or Will):  
 Yeah.
 
 [00:02:35] Norm:  
 Like if you think about hobby kits in the past, a lot of them snap together. You need glue, and yet need to finish it. These have a engineering in them where it's not just the shell, but you build up to the shell. So if you're building a robot, you build up the frame. There's articulation. There's
 
-[00:02:52] [unclear speaker: Adam / Will]:  
+[00:02:52] Unknown speaker (Adam or Will):  
 so there's internals
 
 [00:02:52] Norm:  
@@ -826,7 +826,7 @@ Yes, you have to have a car that has not only your radar sensors, your proximity
 [00:16:25] Adam:  
 Wow.
 
-[00:16:25] [unclear speaker: Adam / Will]:  
+[00:16:25] Unknown speaker (Adam or Will):  
 Wow.
 
 [00:16:25] Norm:  
@@ -892,7 +892,7 @@ Wow.
 [00:17:41] Norm:  
 If you tap the accelerator, gives you full control back. So we're all comfortable with the idea. Maybe in 10 years, in 15 years, of self-driving cars, fully autonomous cars.
 
-[00:17:51] [unclear speaker: Adam / Will]:  
+[00:17:51] Unknown speaker (Adam or Will):  
 I'm fine with it right now.
 
 [00:17:52] Norm:  
