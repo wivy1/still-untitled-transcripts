@@ -1253,13 +1253,13 @@ He goes. You have to remember these two careful words when the IRS says where yo
 Oh my gosh.
 
 [00:29:37] Adam:  
-and literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings. What do
+and literally said, " Oh, I forgot to pay taxes. " The production didn't tell me that I would have to pay taxes on the winnings.
 
 [00:29:42] Will:  
-It turns.
+It turns out.
 
-[00:29:42] Adam:  
-you think you are, Ireland?
+[00:29:43] Adam:  
+What do you think you are, Ireland?
 
 [00:29:43] Will:  
 It turns out that maybe Richard Hatch is an asshole.
