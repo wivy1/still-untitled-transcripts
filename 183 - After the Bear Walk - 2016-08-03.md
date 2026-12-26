@@ -239,7 +239,7 @@ yeah.
 And the neighbor has a big tree right between their house and the tower.
 
 [00:06:02] Norm:  
-Oh my god! So, literal shade.
+Act of aggression. Literal shade.
 
 [00:06:05] Will:  
 If I go up, if I went upstairs in my parents in the bed in our bedroom at my parents' house, and hold my phone to the window, I can just about get two bars of LTE, which was just enough to see tweets about the Republican National Convention and say I'm just going to turn off internet for this week. So I have a
