@@ -23,7 +23,7 @@ Hey, good good morning.
 Good morning.
 
 [00:00:13] Will:  
-Good morning. It's it's almost Thanksgiving.
+Good morning. It's almost Thanksgiving.
 
 [00:00:16] Adam:  
 It is almost Thanksgiving.

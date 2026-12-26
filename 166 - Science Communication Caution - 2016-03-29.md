@@ -197,7 +197,7 @@ That's what I want.
 Okay. Yeah.
 
 [00:03:08] Will:  
-Yeah. I would like the weirdest thing that you see. Like the you just pick something bizarre for if you go to electronic shop. You'll you'll you'll know when you see it.
+Yeah. I would like the weirdest thing that you see. Like the you just pick something bizarre for if you go to electronic shop. You'll know when you see it.
 
 [00:03:16] Norm:  
 USB key.

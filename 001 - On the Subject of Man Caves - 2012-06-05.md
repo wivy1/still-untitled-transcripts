@@ -20,7 +20,7 @@ Hello.
 Hi.
 
 [00:00:07] Will:  
-Norm Chan is joining us as well. And we don't have music or anything for this yet. We're just going to sit down and we're going to talk about topics of interest to Adam and us, and hopefully you guys as well. You'll, you'll reach out from at home, and -
+Norm Chan is joining us as well. And we don't have music or anything for this yet. We're just going to sit down and we're going to talk about topics of interest to Adam and us, and hopefully you guys as well. You'll reach out from at home, and -
 
 [00:00:19] Adam:  
 We will still take suggestions for the name.
@@ -119,7 +119,7 @@ And he said, he calls his - he has this beautiful gothic mansion for all of his 
 Yeah, right.
 
 [00:02:44] Adam:  
-But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is, is not gender specific at all, and nor do I believe that it should be. So I'm, I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
+But I'm not attached to calling it my man cave and I've never loved the name. I feel a little - I'm not big on that whole Tim Allen, Tool Time, “Men are like that.” I appreciate the comedy, but I, I doesn't - it's not inherent in the format. This shop is something that is, is not gender specific at all, and nor do I believe that it should be. So I'm happy to abandon man cave, should I come up with something better. But if there's anything more pretentious than calling it my possibility engine, I can't imagine what.
 
 [00:03:15] Will:  
 Yeah, I think possibility engine is probably worse. Adam, I don't want to judge, but -
@@ -347,7 +347,7 @@ Yeah.
 And those are all different categories of things with their import.
 
 [00:12:47] Will:  
-Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and be - that, that experience is done. I'm, I'm ready to move on.
+Well, that and that carries over to everything. There's books that I've read over and over and over again, and then there's books that I read once and be - that, that experience is done. I'm ready to move on.
 
 [00:12:55] Norm:  
 Yeah. And again, going back to the man cave thing, I mean, if books are what influenced things - those books, having those tangible objects in your cave, in where - in your space, in your office, are important for you to physically touch and see and remind you of who you are.
@@ -422,7 +422,7 @@ Look in the mirror.
 Maybe the - maybe you're the problem.
 
 [00:15:42] Will:  
-Oh boy. So I guess let's, let's, let's wrap this up here as the first or maybe the third. I don't know. We might post these out of order. Who knows? Episode of the as yet untitled Adam Savage Project. And thank you for listening. We'll be posting these every week for the foreseeable future. So thanks, Adam, and thanks, Norman, and we'll see you guys next week.
+Oh boy. So I guess let's wrap this up here as the first or maybe the third. I don't know. We might post these out of order. Who knows? Episode of the as yet untitled Adam Savage Project. And thank you for listening. We'll be posting these every week for the foreseeable future. So thanks, Adam, and thanks, Norman, and we'll see you guys next week.
 
 [00:16:01] Adam:  
 Thanks, guys.

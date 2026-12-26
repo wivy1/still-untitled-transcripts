@@ -116,7 +116,7 @@ Okay,
 I'm still way too far, way too deep into the middle of it right now. Jen, I'm curious if there's anything about moving to San Francisco that's that you've discovered about San Francisco that you hadn't in previous just visits.
 
 [00:02:52] Jen:  
-That's a hard question. I’ve been coming here for a long time, so I have extended family in the Bay Area, and yeah, I sort of fell in love with the city probably about 15 years ago. I looked at schools out here, and I ended up in Baltimore, but I've always San Francisco has always had a special place in my heart. It's Different, knowing that I'm living here now, like the perspective of being someplace when you're on vacation is totally different. You're out in a project, but now it's like, oh, this is my town, this is my neighborhood now. So I'm I'm getting to see it through you know through new eyes and just discover places that I hadn't seen before. And even honestly, just coming into the cave, I was looking around this morning and I was like, wow, is any of this stuff new, or have I just not noticed it before? There's like so much stuff that to be discovered.
+That's a hard question. I’ve been coming here for a long time, so I have extended family in the Bay Area, and yeah, I sort of fell in love with the city probably about 15 years ago. I looked at schools out here, and I ended up in Baltimore, but I've always San Francisco has always had a special place in my heart. It's Different, knowing that I'm living here now, like the perspective of being someplace when you're on vacation is totally different. You're out in a project, but now it's like, oh, this is my town, this is my neighborhood now. So I'm getting to see it through you know through new eyes and just discover places that I hadn't seen before. And even honestly, just coming into the cave, I was looking around this morning and I was like, wow, is any of this stuff new, or have I just not noticed it before? There's like so much stuff that to be discovered.
 
 [00:03:35] Adam:  
 I wonder if there are filters we put over our experience depending upon how lasting that experience is perceived to be for us when we're when we're taking something in. I just I wonder like I remember walking out of a hotel in 1988 on Gough and Lombard.
@@ -215,7 +215,7 @@ The stairs that he's - that's the Mission Dolores.
 Oh wow, that puts a totally new perspective on that movie. I'll have to go back and watch it again.
 
 [00:07:58] Adam:  
-And Midge's apartment is in a. Fictitious building over in North Beach. There's, there's also an entire history of fake apartments and fake buildings that aren't in San Francisco, like Sigourney Weaver's apartment in the movie Black Widow.
+And Midge's apartment is in a. Fictitious building over in North Beach. There's also an entire history of fake apartments and fake buildings that aren't in San Francisco, like Sigourney Weaver's apartment in the movie Black Widow.
 
 [00:08:13] Norm:  
 Okay,
@@ -881,7 +881,7 @@ Oh, fabulous!
 I'm glad there's the costuming getting some recognition, at least, even though not on the Oscars. Yeah,
 
 [00:30:23] Jen:  
-yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
+yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
 
 [00:30:38] Adam:  
 Yeah, I agree. I it's actually I have huge issues with Interstellar.
@@ -890,7 +890,7 @@ Yeah, I agree. I it's actually I have huge issues with Interstellar.
 Oh, really?
 
 [00:30:44] Adam:  
-Yeah, in execution, but it's the central plot idea, which is that love could somehow have a quantum dimension. I love that idea. That that's thrilling to me. I have no problem buying that.
+Yeah, in execution, but it's the central plot idea, which is that love could somehow have a quantum dimension. I love that idea. That's thrilling to me. I have no problem buying that.
 
 [00:30:57] Norm:  
 That's science fiction, right? Yeah, that's like that's it's good storytelling.
@@ -1022,7 +1022,7 @@ Netflix. Netflix. Yeah.
 It's there.
 
 [00:33:21] Norm:  
-There's there's a resolution. I guess.
+There's a resolution. I guess.
 
 [00:33:23] Adam:  
 Yeah. Yeah.
@@ -1040,7 +1040,7 @@ Yeah.
 I mean, it's kind of an amazing character. There's nothing to admire. I mean, sorry for me for my money. There's nothing to admire about his output. He is the inventor of the super PAC. He is the first person to use negative advertising in a campaign. I mean, even if he's lying about that, the fact that you'd consider that a lie worth telling.
 
 [00:33:53] Norm:  
-Isn't isn't that it? Would it be good pairing with the candidate?
+Isn't that it? Would it be good pairing with the candidate?
 
 [00:33:59] Adam:  
 The Robert Redford film?

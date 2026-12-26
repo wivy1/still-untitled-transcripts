@@ -122,7 +122,7 @@ Yeah, she's an old pro.
 Yeah, but she knows what's going on.
 
 [00:04:47] Adam:  
-No, at the same time, she'd be like, oh, oh. So the other thing that happened is when I I've been living in and around the Mission for most of my 25 years in San Francisco, and about five six years ago, we moved back here. And when we did, we moved. I'm just gonna say we're near Bi-Rite? That's that's a reasonable location.
+No, at the same time, she'd be like, oh, oh. So the other thing that happened is when I I've been living in and around the Mission for most of my 25 years in San Francisco, and about five six years ago, we moved back here. And when we did, we moved. I'm just gonna say we're near Bi-Rite? That's a reasonable location.
 
 [00:05:10] Will:  
 Big window.
@@ -311,7 +311,7 @@ Yes. Yes,
 up on the site,
 
 [00:11:25] Will:  
-you guys should all go watch that. I'll I'll do audio for that in the Mary Roach talking room soon, so they'll be on the feeds in the not too distant future.
+you guys should all go watch that. I'll do audio for that in the Mary Roach talking room soon, so they'll be on the feeds in the not too distant future.
 
 [00:11:31] Adam:  
 Request to have audio is happening.
@@ -632,7 +632,7 @@ Yeah, I've used enamel medical trays, which you can find at flea markets and stu
 I wouldn't encourage you to do this, but the kind of tray that they have at McDonald's, like the kind that they hand your food out when you eat in the restaurant, that those are great. You can find those at flea markets all the time because people must steal them or something.
 
 [00:22:11] Adam:  
-I guess they might. So yeah, those. That's that's a that's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
+I guess they might. So yeah, those. That's a terrific solution. And remember that when you are, so remember two things: if you make an efficient system for being able to open up your work and use it, and then put it back away again, you're building a protocol for working clean and efficiently that will serve you for the rest of your life. Two is remember, Rene Magritte, one of the surrealists, one of my favorite painters of all time, painted his whole life in a corner of a small Paris apartment.
 
 [00:22:45] Will:  
 Wow!

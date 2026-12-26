@@ -863,7 +863,7 @@ Oh, no! That was terrible.
 No iPhone stuff.
 
 [00:23:45] Will:  
-The iPhone stuff. It's just It's it's first order retrievability, right?
+The iPhone stuff. It's just It's first order retrievability, right?
 
 [00:23:45] Adam:  
 Right.
@@ -905,7 +905,7 @@ The only thing that annoys me about that is that they use it on all the cooking 
 Yes.
 
 [00:24:58] Will:  
-When you see one that's actually been used, oh, it's it's all brown and yeah, but that's okay.
+When you see one that's actually been used, oh, it's all brown and yeah, but that's okay.
 
 [00:25:10] Adam:  
 Absolutely. Yeah. Ours are beat to hell.
@@ -1064,7 +1064,7 @@ salt. Yeah, I can taste salt. Cookbooks are tough, like especially if you are st
 Yeah, yeah,
 
 [00:29:39] Will:  
-and don’t don’t get that now; it hasn’t aged well.
+and don’t get that now; it hasn’t aged well.
 
 [00:29:39] Adam:  
 No,
@@ -1088,7 +1088,7 @@ subscribe to their website. They have a website that you can pay like $10 a mont
 so good.
 
 [00:30:07] Will:  
-that that stuff. Like, if you want staples, if you want to know how to make meatloaf and spaghetti, and even like hamburgers and stuff like that. They'll they'll kind of walk you through that, and they do it with without a lot of lingo, which I think is really helpful.
+that that stuff. Like, if you want staples, if you want to know how to make meatloaf and spaghetti, and even like hamburgers and stuff like that. They'll kind of walk you through that, and they do it with without a lot of lingo, which I think is really helpful.
 
 [00:30:18] Adam:  
 Absolutely. Now, at the top end, you could go with Thomas Keller.

@@ -185,7 +185,7 @@ A shelter.
 Agreed.
 
 [00:08:32] Kevin:  
-It's it's like it's liberating because you realize that you can make an alternative to having a big house and a mortgage if you needed to, and that that kind of confidence allows you to do all kinds of things that you would never attempt before.
+It's like it's liberating because you realize that you can make an alternative to having a big house and a mortgage if you needed to, and that that kind of confidence allows you to do all kinds of things that you would never attempt before.
 
 [00:09:03] Will:  
 Well, and so, like the whole Earth Catalog was a fixture at one of my grandmother's houses. It was there with Campmor and Foxfire books and all that stuff. She was kind of a you know a 50 year old hippie in the late '60s, and she like it was one of the books on the back of the toilet in the downstairs bathroom, and you would just take it out and kind of flip through, and you'd learn about all sorts of novel things that you probably didn't know existed. I think that's what I think you captured that really well with this. It reminds me a lot of that.
@@ -203,7 +203,7 @@ that was
 that's a hell of a thing to extrapolate.
 
 [00:09:53] Kevin:  
-Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can I can hire people, I can hire freelancers to help me do anything I want on Elance. It's like it's amazing.
+Yes, well, but and that's that set me on my course. It's like no, you can invent your life. You don't need to go to college. You don't need to work for corporation. There is this other parallel universe where you can make it up and do your own stuff. And I'm hoping to some extent that that's part of this message of this book is that people will say, " Oh my gosh, I can I can hire people, I can hire freelancers to help me do anything I want on Elance. It's like it's amazing.
 
 [00:10:28] Adam:  
 Yeah, yeah.
@@ -263,7 +263,7 @@ Right, but for someone else in India or somebody, oh, this is a job.
 Well, and they do it fast.
 
 [00:11:39] Kevin:  
-They do it, fast, and they're so good, and they keep track of it, and they're so professional. And so it's like it's speed that you get distributed, and you get it fast, and you get professional work, and you're making people around the world happy because they've they've got a job, they've got work to do.
+They do it, fast, and they're so good, and they keep track of it, and they're so professional. And so it's like it's speed that you get distributed, and you get it fast, and you get professional work, and you're making people around the world happy because they've got a job, they've got work to do.
 
 [00:11:55] Norm:  
 They're not solutions in search of problems.
@@ -1046,7 +1046,7 @@ Sortimo.
 that that Adam is a big fan of. I have stacks and stacks of these, and the way that they're different from a normal well, it's a plastic organizing tray, but the way that they're different is that the interior divisions are themselves little trays that you can take out or move around, and they come in different sizes, and so you can kind of adapt or modify the layout of the compartments to what it is that you're storing, and then you can take them out to work on. Workshop, you can remove those, and they operate very similar to the sortimo, but they are like one tenth the cost.
 
 [00:35:18] Adam:  
-Yeah, well, and when you search for sortimo on Amazon, that's what comes up. They've they've bought that search term, I think.
+Yeah, well, and when you search for sortimo on Amazon, that's what comes up. They've bought that search term, I think.
 
 [00:35:24] Kevin:  
 And then if you have a lot of stuff, you can make you can stack these trays. You can they have handles. You can kind of and they won't if you overturn them and it's closed, nothing shifts around and they're just indispensable for organizing small parts and small stuff.
@@ -1757,7 +1757,7 @@ But you would like to have a kind of a precise, precise, a precision version.
 just a little more precise, yeah, yeah. But again, it comes out of that drawer more than almost any other square.
 
 [00:55:11] Kevin:  
-Yeah, yeah. So there's there's lots of things we could add. One of the things I didn't add, which I, will you reminded me, which is, security bit set. So security means that a lot of your electronic devices these days have screws that have a head that are not your standard slot or Phillips
+Yeah, yeah. So there's lots of things we could add. One of the things I didn't add, which I, will you reminded me, which is, security bit set. So security means that a lot of your electronic devices these days have screws that have a head that are not your standard slot or Phillips
 
 [00:55:32] Will:  
 or Allen.

@@ -185,7 +185,7 @@ oh man,
 It's been spun as a story about him trying to outs Netflix from contention for the Academy Awards. And I’d love to hear your thoughts on it.
 
 [00:03:30] Adam:  
-It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That that's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
+It's a poor, it is poor optics to do it after a film like Roma, which so celebrates a non-white perspective, a non-American, a non-United States, non-white perspective upon the world. That's the linchpin that starts the ball rolling. Against Netflix, I don't disagree that there are disparity. Obviously, there are disparities in what they can spend, but hell’s bells like it's nothing but good that Roma got made in the way that it did, and the you know the ethos behind it, and that the whole world gets to see it. I'm like, yeah, I mean, I've been following this debate on Twitter a lot,
 
 [00:04:16] Norm:  
 right? Like that Spielberg, whatever the end goal is, or whatever whatever the way he's going about it, but his end goal is to trying to preserve and celebrate the theatrical experience, which unfortunately has been diminishing over the years because
@@ -671,7 +671,7 @@ And we're not in that position. Like the writers and the directors, the showrunn
 Well, and it's so easy. Look, Ben Acker, the other week, writer Ben Acker was here on the podcast, and I love Ben, and I love how. Ben is very opinionated. He has really specific ideas about character and plot and how they should work, and he also has such a deep compassion for creators. And we were about to talk about something, and he was like, " It's so hard to make something," and he's totally right. So I always want to couch these opinion fests in the with the caveat that like all of these people busted their ass for the better part of a decade to make this great show,
 
 [00:19:07] Norm:  
-and I'm I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left [unclear: ∅ / us]
+and I'm not saying it wasn't a good ending. I'm just saying that the feeling they chose to intentionally leave us with was, you know, a different type of feeling than I got from watching Breaking Bad, and I think it was all intentional. I don't think they did it as a mistake. They left [unclear: ∅ / us]
 
 [00:19:07] Adam:  
 I think you’re probably right.
@@ -743,7 +743,7 @@ but Don, Don shouldn't have landed perfectly.
 I think that I think the whole the retreat storyline was meandering.
 
 [00:21:17] Will:  
-I mean, here's the thing: Don's Don's story climax with the Hershey bar episode, when he's doing the Hershey bar pitch and he starts talking about his actual childhood instead of made-up childhood.
+I mean, here's the thing: Don's story climax with the Hershey bar episode, when he's doing the Hershey bar pitch and he starts talking about his actual childhood instead of made-up childhood.
 
 [00:21:27] Adam:  
 That's when Roger says, " Hey, you really shit the bed in there," and Don goes, " Yeah, well."
@@ -785,7 +785,7 @@ being delightful human beings.
 I gotta rewatch Mad Men.
 
 [00:22:40] Will:  
-Yeah, look, look. If you're gonna do a Mad Men rewatch podcast, let's let's get on it because I'll go back.
+Yeah, look, look. If you're gonna do a Mad Men rewatch podcast, let's get on it because I'll go back.
 
 [00:22:46] Norm:  
 I’m sure there are a couple.
@@ -1241,7 +1241,7 @@ And it was I had my diva loft for about two years. It was delightful.
 Wow.
 
 [00:34:44] Adam:  
-Yeah. I'll I'll I think I might still have some pictures of that.
+Yeah. I'll I think I might still have some pictures of that.
 
 [00:34:48] Will:  
 I don't miss that bar. I'll tell you.

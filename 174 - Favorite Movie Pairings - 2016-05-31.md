@@ -161,7 +161,7 @@ No, I know. In terms of politically incorrect humor, it is off the charts.
 Yeah, he didn't like gay people much at all. No,
 
 [00:02:49] Adam:  
-no, no, it's awful. That that is awful. At the same time, his comedic constructions, his, it, It's almost like he arrives fully formed as a stand-up. I mean, just as an ability to tell a story. The stuff that's not crossing all those lines.
+no, no, it's awful. That that is awful. At the same time, his comedic constructions, his, It's almost like he arrives fully formed as a stand-up. I mean, just as an ability to tell a story. The stuff that's not crossing all those lines.
 
 [00:03:04] Will:  
 The ice cream truck bit from Delirious is one of the all-time funniest.

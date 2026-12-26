@@ -608,7 +608,7 @@ and is it going to be like a Michael Bay scene where? All of a sudden, there's t
 He does. He does. He gets to that point. So at the point at which the world is ending, he definitely moves the camera lens to the International Space Station just to deal with what's going on up there.
 
 [00:19:21] Will:  
-Well, there's there's this moment. There's a wonderful moment with one of the characters that's been on the space station since the beginning of the story, and her father.
+Well, there's this moment. There's a wonderful moment with one of the characters that's been on the space station since the beginning of the story, and her father.
 
 [00:19:31] Adam:  
 Yeah.
@@ -812,7 +812,7 @@ It's the nadir. It's diving toward the collapse, and
 and you realize that that it really is you are in danger of losing everybody. You're in danger of the politicking causing horrifying rift. And
 
 [00:24:46] Will:  
-this is so. This is where I thought it was a parable for politics in America, because you have this one side that that's seemingly trying to make the right decisions on both a short and a long term. And then another side that's completely willfully ignorant of your actual status and the where you are in the world that's making the decisions is right for them in the very short term.
+this is so. This is where I thought it was a parable for politics in America, because you have this one side that's seemingly trying to make the right decisions on both a short and a long term. And then another side that's completely willfully ignorant of your actual status and the where you are in the world that's making the decisions is right for them in the very short term.
 
 [00:25:07] Adam:  
 Right,
@@ -881,7 +881,7 @@ Who knows?
 Yeah, right.
 
 [00:26:43] Adam:  
-Could be insects. It's it's a snowpiercer,
+Could be insects. It's a snowpiercer,
 
 [00:26:45] Will:  
 right? It's I mean, it is incredibly incredibly grim to the point that you literally have the snowpiercer moment where somebody's like, " Well, I chopped off my leg because we needed some protein."
@@ -1082,7 +1082,7 @@ On each on each each subsequent child that we produce to tweak, right? So we're 
 right?
 
 [00:31:36] Will:  
-But if you want people to be smarter, if you want them to be more compassionate, if you want them to be whatever, we have this is this is a huge leap, obviously, but yeah, yeah. The upshot is it's it's an amazing setup for part three.
+But if you want people to be smarter, if you want them to be more compassionate, if you want them to be whatever, we have this is a huge leap, obviously, but yeah, yeah. The upshot is it's an amazing setup for part three.
 
 [00:31:46] Adam:  
 So riveting, and then part three. I'm not sure we have time here. I mean, I don't want to cover too much of part three here, but it like.

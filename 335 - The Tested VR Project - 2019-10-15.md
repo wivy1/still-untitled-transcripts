@@ -59,7 +59,7 @@ Of course,
 it's been it's always a pleasure. And I mean, I've enjoyed this because you are storytellers by nature, and the things that I'm interested in are new technologies that enable new forms of storytelling, and that's so it's always felt like a perfect match.
 
 [00:02:52] Adam:  
-And like. This progression from the small experiment that Norman and I did in the cave. Well, let's let's just let's talk this one through. Let's walk through this history because I think it's really interesting and instructive. Because we didn't figure anything out, we ended up solving some problems. There's a whole bunch of other problems to still solve, right, within this frame. But like we executed this project, and where it began was with the Oculus Go. All of us at Tested ended up grabbing them as soon as they came out, and we're playing with them and talking about the content and starting to play with our own.
+And like. This progression from the small experiment that Norman and I did in the cave. Well, let's just talk this one through. Let's walk through this history because I think it's really interesting and instructive. Because we didn't figure anything out, we ended up solving some problems. There's a whole bunch of other problems to still solve, right, within this frame. But like we executed this project, and where it began was with the Oculus Go. All of us at Tested ended up grabbing them as soon as they came out, and we're playing with them and talking about the content and starting to play with our own.
 
 [00:03:31] Norm:  
 And this was a year. This is like last spring.
@@ -233,7 +233,7 @@ Right.
 You know,
 
 [00:18:23] Adam:  
-right. Of like, nobody knows what's going on over here. Let's let's keep on playing around. I was to sing our to toot our horn, and we didn't do anything that we were like there was no consciousness behind it. But one of the things I loved most in VR was the MythBusters VR. On our last run on MythBusters, when I drove through a mile and a half of our props, we put the 360 camera on the hood of my car. And so you were just on the hood of a car racing down Alameda Runway at 40 miles an hour, and there was nothing else going on except you were getting that view, and it was so compelling to get that view. I was like, I just want to drive through Stuttgart, or Tokyo, or or Machu Picchu. I just want to be the fly on the wall, flying around.
+right. Of like, nobody knows what's going on over here. Let's keep on playing around. I was to sing our to toot our horn, and we didn't do anything that we were like there was no consciousness behind it. But one of the things I loved most in VR was the MythBusters VR. On our last run on MythBusters, when I drove through a mile and a half of our props, we put the 360 camera on the hood of my car. And so you were just on the hood of a car racing down Alameda Runway at 40 miles an hour, and there was nothing else going on except you were getting that view, and it was so compelling to get that view. I was like, I just want to drive through Stuttgart, or Tokyo, or or Machu Picchu. I just want to be the fly on the wall, flying around.
 
 [00:19:05] Norm:  
 It was like those series of videos where you're in the front of a train.
@@ -365,7 +365,7 @@ And I was going to ask, how has your experience been with? Because this is somet
 I think there's no replacement for showing to someone in headset. But I think maybe the closest thing would be a 3D Omnimax film dome theater that's 3D. Some people have been in those. It tends to be documentaries at you know science museums and stuff like that. But 3D films and IMAX are probably similar.
 
 [00:27:46] Adam:  
-At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm I'm guiding their focus. I'm telling a story, and there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
+At the same time, I think that that I I think that it's easy to think of it like that, but There's a way in which when people say, " Well, if I put on VR, how do I know where to look?" Right, and the answer is, " Well, when you walk around the world, how do you how do you know where to look? You look at the things that are important." So there are ways in which, like when you look at those beautiful videos on magic and neuroscience, and you look at magicians like Penn and Teller who've worked deeply with neuroscientists to help understand this, and pickpockets like Apollo Robbins, attention management specialists, and none of them think that it's a mystery about where we're going to look in VR. I don't think I haven't spoken to them directly, but like these are performers, and on a stage as a performer, I know where the audience is going to look most of the time. I'm guiding their focus. I'm telling a story, and there's a way in which I think a lot of VR content that I've seen does not trust the viewer to actually look where the action is. And there's always like blinking arrows telling me where to look. And like I play a puzzle game. I've played with a few puzzle games, and what I kept on experiencing with them was I'd be like looking around this room, and somebody would go. Look in the red drawer, and I'd be like, " Fuck everybody! I don't want to do. Don't tell me what to do."
 
 [00:29:02] Norm:  
 I mean, sorry, I made the yell.
@@ -506,7 +506,7 @@ Yeah. There's a whole there's like second generation of the camera that that we 
 amazing.
 
 [00:36:13] Joey Fameli:  
-Where's where's where's motion land now? Where are we at with there? Is people are people trying that?
+Where's motion land now? Where are we at with there? Is people are people trying that?
 
 [00:36:17] Adam:  
 What do you mean?
@@ -536,7 +536,7 @@ Yeah, I have seen some creators do that on the playback side. You know, where th
 But within a small frame, that might be enough? How, what's your experience of that?
 
 [00:37:22] Eric Cheng:  
-Yeah, it's it's interesting. I've I've seen it done pretty effectively. I think it also depends how close objects are. If objects are very close, and you would expect motion parallax, and you don't get it,
+Yeah, it's interesting. I've seen it done pretty effectively. I think it also depends how close objects are. If objects are very close, and you would expect motion parallax, and you don't get it,
 
 [00:37:32] Adam:  
 right,
@@ -758,7 +758,7 @@ Try.
 I think with any of these, I think you do one session, you record once, take it to editing, view it. Like you've already learned so much. Like you'll walk out of there learning so much.
 
 [00:47:15] Adam:  
-It's iterative. You just got to keep on trying things. And some of them are not going to work, and some of them are going to be make you sick, and some of them are going to be awesome and transformative. And I think your experience of describing. What it's like to see your family because you've been doing this for so much longer than than us and most people. That emotional experience. It's important to remember that the first time people were watching film, and they filmed a train coming towards the screen, people were running out of the theater watching footage of a train come towards the screen because that was such a new experience to them. The optical illusion felt real, and so there was an emotional connection to that, even in what looks super primitive to us now. And that emotional connection to using technology for storytelling is driving the innovation we've been talking about all podcast. It's really exciting. It's it's just a super exciting space to be in.
+It's iterative. You just got to keep on trying things. And some of them are not going to work, and some of them are going to be make you sick, and some of them are going to be awesome and transformative. And I think your experience of describing. What it's like to see your family because you've been doing this for so much longer than than us and most people. That emotional experience. It's important to remember that the first time people were watching film, and they filmed a train coming towards the screen, people were running out of the theater watching footage of a train come towards the screen because that was such a new experience to them. The optical illusion felt real, and so there was an emotional connection to that, even in what looks super primitive to us now. And that emotional connection to using technology for storytelling is driving the innovation we've been talking about all podcast. It's really exciting. It's just a super exciting space to be in.
 
 [00:48:09] Eric Cheng:  
 It is, and the pace at which it's evolving is also staggering. I mean, it's so amazing to look back. Before we might have had to look back years or decades to see fundamental change, and I feel like we are. We are now seeing it sort of on a you know one or two year cycle where the cameras evolve like formats are changing underneath. And one of the challenges in this space is that you know in normal media 4K is currently sort of the upper practical limit. You know a lot of consumer cams, our phones shoot 4K. Most people don't play back in 4K, but typically all of the devices that you would use in the ecosystem handle it. We are sort of starting at 4K in this space, and so one of the challenges has been figuring out how to you know play back 5K, 6K

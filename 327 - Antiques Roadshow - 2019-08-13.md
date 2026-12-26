@@ -389,7 +389,7 @@ When you do a different one, it's all different every year now. Then too.
 Each seat. So we went to five cities this year, and each Each location was very, very different.
 
 [00:15:17] Will:  
-What's the? I mean, so if I bring my thing to the show, what's the process? Do you do you have producers and kind of aiming people toward the appraisers that are going to be the right thing to the things they bring in?
+What's the? I mean, so if I bring my thing to the show, what's the process? Do you have producers and kind of aiming people toward the appraisers that are going to be the right thing to the things they bring in?
 
 [00:15:28] Sam Farrell:  
 So this goes back to the idea of reality now, and I wouldn't want to say anything bad about any other reality show, but we're the best. One of the things we proud proud ourselves, pride ourselves on is that what you see on camera is the first time reaction, the first time that guest ever hears that information.
@@ -470,7 +470,7 @@ With a producing staff.
 Yeah, with three, three people, three teams shooting?
 
 [00:20:12] Sam Farrell:  
-No, we have, well, we now have four teams shooting and we have a B roll set up and we have a digital team and So there's there's six, and then we have the feedback booth as well. Catch a bit of stuff.
+No, we have, well, we now have four teams shooting and we have a B roll set up and we have a digital team and So there's six, and then we have the feedback booth as well. Catch a bit of stuff.
 
 [00:21:57] Adam:  
 I'm really curious about the crazies. I am sure that you have had to deal with people who are desperate to get on the show and keep maybe gaming their arrival with objects they think will entice you.
@@ -536,7 +536,7 @@ Yeah, I have to imagine the Antiques Roadshow audience is less likely to require
 Do you find that the breadth of things that people bring, not even the stuff that you show, is representative of? Like manufacturing in America throughout the 20th century, and has that changed over?
 
 [00:26:24] Sam Farrell:  
-That's a thread, isn't it? I mean, so there are all these threads. There's, there's, you know, how people came here. So we see painted chests from Scandinavia. We see manufacturing. We see advertising, and that's a huge thing. Cultural things we see.
+That's a thread, isn't it? I mean, so there are all these threads. There's, you know, how people came here. So we see painted chests from Scandinavia. We see manufacturing. We see advertising, and that's a huge thing. Cultural things we see.
 
 [00:26:39] Norm:  
 But like, as you know, if it's typically of a certain age group who inherited from their parents, like 20 years from now, is it still going to be the swords and the cabinets and the chests, or is it going to be
@@ -554,7 +554,7 @@ Yes, people are changing, and one of the sad things I think is sad, and I don't 
 Yeah,
 
 [00:27:27] Sam Farrell:  
-but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
+but it's that sort of thing, or what we call brown furniture, is no longer you know sought after because kids, a lot of people into their late 20s and 30s are living with their parents. They don't have spare space to put furniture or even collect stuff. So there's a big shift in that. But that being said, people like interesting looking things. People like beauty. People like things that relate to their childhood and relate to the history and the culture. And there'll always be stuff that people want. The values may go up and down, but everything will always remain collectible.
 
 [00:28:07] Adam:  
 So how how many weeks a year are you guys in production, pre-production, and production?
@@ -920,7 +920,7 @@ Do I know what this is?
 You know, my grandfather. It was given to my grandfather by a grateful patient as a present. My grandfather was a surgeon, actually a fairly renowned surgeon in his time.
 
 [00:44:52] Sam Farrell:  
-Well, as a representative of Antiques Roadshow, I'm I'm probably going to demur. One of the things I know is that I frequently get these what is it things wrong.
+Well, as a representative of Antiques Roadshow, I'm probably going to demur. One of the things I know is that I frequently get these what is it things wrong.
 
 [00:45:05] Adam:  
 Oh, well, and I don't mean to put you on the spot.
@@ -959,7 +959,7 @@ Oh, okay.
 So I but I know exactly the person you need to talk to.
 
 [00:46:04] Adam:  
-Fabulous. That's awesome. I would love to if you give me the download, we'll we'll post it in the comments here.
+Fabulous. That's awesome. I would love to if you give me the download, we'll post it in the comments here.
 
 [00:46:12] Norm:  
 That's amazing.

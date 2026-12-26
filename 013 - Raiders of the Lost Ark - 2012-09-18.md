@@ -131,7 +131,7 @@ And I have a very specific definition for that. So, I am a big film buff. We're 
 And you also asked the question: is it - you are talking about your favorite movies or the best movies?
 
 [00:02:35] Adam:  
-Well, and so this actually, I have I think several categories. There's movies that are your favorites. Now, what is the definition of your favorite? So, there's movies you consider to be just like I am saying about Raiders, perfect movies. You can. There are perfect movies. There, there's not a flaw in them. You wouldn't change a thing.
+Well, and so this actually, I have I think several categories. There's movies that are your favorites. Now, what is the definition of your favorite? So, there's movies you consider to be just like I am saying about Raiders, perfect movies. You can. There are perfect movies. There's not a flaw in them. You wouldn't change a thing.
 
 [00:02:53] Will:  
 Something you can watch over and over again.

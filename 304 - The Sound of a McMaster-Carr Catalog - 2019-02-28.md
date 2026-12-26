@@ -575,7 +575,7 @@ to making. Or on the flip side, with Rick's space, you guys have both been there
 Oh, I feel so at home in Rick's shop. I feel so like I walk into a place like that. I'm like, yeah, let me just get some glue out.
 
 [00:23:20] Norm:  
-Right, yeah. There's there's barge. There's smell of barge, smell of foam. You know, [unclear: both / both treated].
+Right, yeah. There's barge. There's smell of barge, smell of foam. You know, [unclear: both / both treated].
 
 [00:23:25] Adam:  
 Did he make something?
@@ -746,7 +746,7 @@ Yeah, I'm sure you have lots to go over.
 Yeah, notes to compare.
 
 [00:27:53] Adam:  
-Norm, what's what's coming up on the site this week?
+Norm, what's coming up on the site this week?
 
 [00:27:55] Norm:  
 We actually just before we were able to shoot this, we're back at our studio, and we had a visit. We're deep in the toys. Last week was New York Toy Fair. It was so funny. We were both in New York.

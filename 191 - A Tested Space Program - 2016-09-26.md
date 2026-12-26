@@ -23,7 +23,7 @@ We are on a remote podcast. This rarely happens. We don't do this enough,
 but it's a special remote.
 
 [00:00:57] Adam:  
-We are we are in one of the coolest. We're in maybe the coolest thing that's happening in San Francisco right now. I'm I'm just I'm biased, and I'm going to just say that
+We are in one of the coolest. We're in maybe the coolest thing that's happening in San Francisco right now. I'm just I'm biased, and I'm going to just say that
 
 [00:01:05] Norm:  
 maybe even in the Bay Area or even the country.
@@ -422,7 +422,7 @@ Yes.
 At the same time, it makes interactive art.
 
 [00:16:10] Adam:  
-It does, and as someone who who who's had shops for 25 years, I can tell you that there's that that aspect of too valuable to throw away, not worth sorting. There's a lovely zen in coming into your shop in the morning and just you know you do it with your cables and with other stuff.
+It does, and as someone who's had shops for 25 years, I can tell you that there's that that aspect of too valuable to throw away, not worth sorting. There's a lovely zen in coming into your shop in the morning and just you know you do it with your cables and with other stuff.
 
 [00:16:28] Will:  
 I have a six gallon tub of cables. I'm going to bring down here, put in Logjam Cafe, and let let let the people, yeah, let the art decide.

@@ -446,7 +446,7 @@ So the three main groups are the creators of the park.
 Yep,
 
 [00:11:54] Will:  
-and there's there's interesting dynamics that happen there. There's the people who come and pay money to come to this park,
+and there's interesting dynamics that happen there. There's the people who come and pay money to come to this park,
 
 [00:11:54] Adam:  
 The guests.
@@ -1457,7 +1457,7 @@ Part one of Westworld spoiler cast.
 We’ll keep checking in, I hope.
 
 [00:39:24] Adam:  
-Let's let's let's keep checking in.
+Let's keep checking in.
 
 [00:39:25] Norm:  
 If you want more our friend Annalee Newitz does a weekly podcast, also discussing Westworld on Ars Technica.

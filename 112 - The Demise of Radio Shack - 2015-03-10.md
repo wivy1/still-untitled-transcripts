@@ -143,7 +143,7 @@ Right.
 I would give them grief about it, and then I talked to one of the guys who's like, " Look, they make us ask for the batteries. This is this is this was the moment that I realized the bad retail experience isn't usually because of the person working retail. Sometimes it is, but a lot of times it's institutional." And asking for your phone number when you buy batteries is a perfect example of that.
 
 [00:07:02] Adam:  
-Nobody needs your phone number. They're just gonna build their mailing list. No, of course not. And I always, I've been saying, actually, my dad said that I was 15 and I was buying something with him, and I said, " And what's your address?" And my dad said, " You don't need that." And they were like, " Okay." And they, I mean, it's it's not their fight; they're not going to die on that hill. So I've been saying that ever since. The thing about the institutionalization is that it's just it makes me so mad. Was it Circuit City that fired all their older salesmen?
+Nobody needs your phone number. They're just gonna build their mailing list. No, of course not. And I always, I've been saying, actually, my dad said that I was 15 and I was buying something with him, and I said, " And what's your address?" And my dad said, " You don't need that." And they were like, " Okay." And they, I mean, it's not their fight; they're not going to die on that hill. So I've been saying that ever since. The thing about the institutionalization is that it's just it makes me so mad. Was it Circuit City that fired all their older salesmen?
 
 [00:07:30] Will:  
 Yes.
@@ -236,7 +236,7 @@ which is ironic because they killed the actual showroom model of electronics, wh
 Circuit City, yeah.
 
 [00:11:59] Adam:  
-And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, they're they're the for the most part, I think they're they're knowledgeable and all and sweet.
+And frankly, I will tell you, I like Best Buy. The Best Buy we have here in San Francisco is staffed by a bunch of great people. They genuinely know where stuff is, and in general, they're the for the most part, I think they're knowledgeable and all and sweet.
 
 [00:12:15] Will:  
 When I was in Chicago a few weeks ago, I needed to get a DVI to HDMI adapter, and the people at Best Buy not only knew exactly where it was, they were happy to direct me to it. It was only $30. I'm serious. It was a $29.97 thing that usually comes with your video card for free,
@@ -344,7 +344,7 @@ Exactly. And I get that. And it's just I don't mean to say. I'm not lamenting th
 Well, you kind of are.
 
 [00:17:55] Adam:  
-I guess I am, but I'm, I'm lamenting good old days that for me never existed with Radio Shack.
+I guess I am, but I'm lamenting good old days that for me never existed with Radio Shack.
 
 [00:18:00] Norm:  
 But I think that going back to can could Radio Shack have sustained itself? Could it have survived as a nationwide chain? I don't think that's possible.
@@ -392,7 +392,7 @@ Well, and when you look at the threat, I mean, because at this point, Amazon is 
 right?
 
 [00:19:32] Will:  
-In a lot of ways, right? I mean, it's it's a massive massive place. You can buy everything. They cut undercut everyone else.
+In a lot of ways, right? I mean, it's a massive massive place. You can buy everything. They cut undercut everyone else.
 
 [00:19:39] Adam:  
 Yeah,

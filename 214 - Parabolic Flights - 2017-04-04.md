@@ -101,7 +101,7 @@ Yeah, I'm just gonna whisper Spotify.
 Spotify. Spotify.
 
 [00:05:20] Adam:  
-The problem again, the problem is, is I own all this great music. I own some really weird B sides of Peter Gabriel songs that you can't get anywhere else, and iTunes Match doesn't give them to me because you can't, they're not on their catalog. I've got some Bob Seger CDs that aren't and aren't digital because I digitized them. There's there's all sorts of ways in which streaming services don't work for a user like me. And I'm sorry, but I hate the cloud. I don't want all my information up there. I certainly don't feel like it's safe, so I keep it all on my local devices.
+The problem again, the problem is, is I own all this great music. I own some really weird B sides of Peter Gabriel songs that you can't get anywhere else, and iTunes Match doesn't give them to me because you can't, they're not on their catalog. I've got some Bob Seger CDs that aren't and aren't digital because I digitized them. There's all sorts of ways in which streaming services don't work for a user like me. And I'm sorry, but I hate the cloud. I don't want all my information up there. I certainly don't feel like it's safe, so I keep it all on my local devices.
 
 [00:05:52] Norm:  
 Not just the information, but you're listening. Like they know what you're listening to, and they have to track that to pay the royalties. But like I don't need someone to know that I. I'm listening to this album this many times, and if you look at your like paying history, I did this once exercise. Like I've been subscribing to Spotify since it basically started. I spent like $500 now on Spotify subscriptions, and that's a lot of money. I don't think I would have bought that many albums. I haven't definitely listened to $500 worth of albums.
@@ -140,7 +140,7 @@ If you can, I take pride in remembering an era that where I had to tell my paren
 Yeah, yeah. My sons are digital natives. There. That's the generation. Simone, I think you're pretty close to being a digital.
 
 [00:08:00] Simone:  
-I'm like borderline. I'm born 1990. I feel like it's like it's it's right up there. I mean, I remember a time before having a cell phone and where internet were like the web. Page was loading top bottom.
+I'm like borderline. I'm born 1990. I feel like it's like it's right up there. I mean, I remember a time before having a cell phone and where internet were like the web. Page was loading top bottom.
 
 [00:08:13] Adam:  
 I remember we used to have conversations like, " Dude, last weekend, did you download the new version of of Netscape?"
@@ -335,7 +335,7 @@ Wow!
 So that's fantastic that you didn't get nauseous, Simone. That that that speaks to a very positive idea that you are space ready and you would acclimatize pretty well.
 
 [00:16:25] Simone:  
-Thank you, Adam. I'll I'll put that on my LinkedIn. But no, it was actually it's nice because like doing this DIY astronaut series has really because I do have like I I I pretty often get motion sickness, and now it's totally changed my perspective because now when I get motion sickness, like if I'm in a car or working, I'm like, yeah, this is good. This is like practice. I need to just like power through it, and it's actually made it better in some way because I'm like, whenever I get it, I'm like, yeah, this is good. I need this.
+Thank you, Adam. I'll put that on my LinkedIn. But no, it was actually it's nice because like doing this DIY astronaut series has really because I do have like I I I pretty often get motion sickness, and now it's totally changed my perspective because now when I get motion sickness, like if I'm in a car or working, I'm like, yeah, this is good. This is like practice. I need to just like power through it, and it's actually made it better in some way because I'm like, whenever I get it, I'm like, yeah, this is good. I need this.
 
 [00:16:55] Norm:  
 Yeah. Wow. We got to put you, Simone, in that NASA VR experience as well. That Adam got to use the ISS one. It's. Different because you're not weightless, but it has the same kind of momentum. Like when you grab things, you have, you feel the momentum of weightlessness and fly around that space.
@@ -500,7 +500,7 @@ That's got to be exhausting in and of itself.
 Exactly. Right. Right. Well, can't wait to hear what your thoughts on that are. What have you? Where have you been? You're now on the West Coast. I think since we talked to you last, you were at least in the Midwest.
 
 [00:23:54] Adam:  
-I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell. Sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's it's an inspire. You guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
+I was in the Midwest. I was very excited to go through Tucson and Mesa, Arizona, home of two of the biggest airplane boneyards in the country. Unfortunately, I went through those cities on the weekends, and thus there were no places open that sell. Sell airplane ephemera. I was hoping to add a new airplane pilot seat to my collection there in the cave, but unfortunately, the weekend is not a good time to do that. We had an amazing, amazing show last night in Mesa, Arizona, sold-out show. Same thing in Tucson. The crowds have been really, really phenomenal. It's an inspire. You guys will see when you get to see it later on this week. The audience is super inspiring. It is. It's a really lovely crowd every night to perform for. Michael and I are having so much fun.
 
 [00:24:48] Norm:  
 I didn't realize when you visit an airplane boneyard, you can. They have like a like an outlet or a depot where you can buy stuff.
@@ -632,7 +632,7 @@ Most of that is going into storage. However. Some things are coming back, so I c
 Awesome. Well, if that's anything that we can help document and show. I think a lot of people out there would love to check that out.
 
 [00:30:28] Adam:  
-Yeah, there's, there's a bunch of stuff I'm going to make more more spectacular and a couple of brand new pieces that we want to put in. I mean, and we're keeping the show the same length. It's just we're packing more and more stuff in there.
+Yeah, there's a bunch of stuff I'm going to make more more spectacular and a couple of brand new pieces that we want to put in. I mean, and we're keeping the show the same length. It's just we're packing more and more stuff in there.
 
 [00:30:43] Norm:  
 Awesome. Well, we can't wait for you to get back, and I mean, you're we're all on the same coast now, so

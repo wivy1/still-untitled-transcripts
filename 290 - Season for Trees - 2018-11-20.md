@@ -386,7 +386,7 @@ it's amazing
 yeah
 
 [00:11:07] Will:  
-yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
+yeah these these guys one of the things that they have that I'd never seen before Is a giant belt that goes around the base of the tree. It's like a nylon webbing that was like a foot foot wide, and then it has maybe an 18 inch diameter. But looks like a tire, a wheel hub on a car that they wrap around, and they use that as the brake on the belay, so that one guy can lower 400 pounds of log without having to use like a block and tackle or something off just a single pulley. And it's amazing, like it's so much like. And they don't go to arborist school for this. Like these guys go on, and the guy who's the 80 year old was like, " Yeah, I apprenticed when I was 14 years old, and I worked for the city for a long time, and I've just been cutting down big trees in Northern California my entire life. It's what I do. Wow, very cool.
 
 [00:11:57] Adam:  
 Yeah, I love watching specialized crafts people like that
@@ -431,7 +431,7 @@ You got it.
 Perfect.
 
 [00:13:23] Will:  
-It's it's. I saved a couple of big chunks of like the heartwood of the of the tree. 
+It's it's. I saved a couple of big chunks of like the heartwood of the tree. 
 
 [00:13:23] Unknown speaker (Will or Kayte):  
 Yeah.
@@ -506,7 +506,7 @@ I worked really hard on set to not say kids as much as possible, just to say Myt
 Right, but it's funny to step back and be like. Oh right, they're 14. Yes, I can't even believe. Like, I'm not sure what I was doing at 14, but it definitely wasn't as advanced as what they’re doing.
 
 [00:15:31] Adam:  
-No, not at all. So that's been really fun. The show involves a lot of collaboration between me and some wonderful folks, and we're just reaching out on those collaborations, and we're receiving pretty much unalloyed cooperation and excitement from people I want to play with. So that's really exciting. More more details about this show will be coming very soon, but for right now, we've we've just started rolling up our sleeves.
+No, not at all. So that's been really fun. The show involves a lot of collaboration between me and some wonderful folks, and we're just reaching out on those collaborations, and we're receiving pretty much unalloyed cooperation and excitement from people I want to play with. So that's really exciting. More more details about this show will be coming very soon, but for right now, we've just started rolling up our sleeves.
 
 [00:15:56] Will:  
 You guys last week recorded podcast with Norm, so you talked about the new addition to the Tested family.
@@ -698,7 +698,7 @@ true crime is a good place to start the six year olds.
 [unclear: Yeah, yeah. Dead, dead. Dexter / Dexter].
 
 [00:25:17] Will:  
-Yeah. Just, just look. We went straight. To True Detective season one, and she's a little creeped out by all the wooden monster things, but it seems like it's going to be fine. No, we we've been watching American Ninja Warrior Junior, which is a new American Ninja Warrior,
+Yeah. Just, just look. We went straight. To True Detective season one, and she's a little creeped out by all the wooden monster things, but it seems like it's going to be fine. No, we've been watching American Ninja Warrior Junior, which is a new American Ninja Warrior,
 
 [00:25:33] Adam:  
 one of my favorite shows.
@@ -773,7 +773,7 @@ The Netflix just put the first few seasons up, the ones that you couldn't get in
 Yes, and I can't wait to do those.
 
 [00:27:49] Will:  
-They're they're very interesting. It's it's funny. It's really fun watching the kind of evolution of that.
+They're very interesting. It's funny. It's really fun watching the kind of evolution of that.
 
 [00:27:49] Kayte:  
 Right.
@@ -830,7 +830,7 @@ Peanut butter treats, especially.
 Yeah.
 
 [00:28:27] Will:  
-Of course. It's it's fun, like the thing that I like about that show is it's relentlessly, like it's it's so positive. They don't do the thing where they try to keep people up for 36 hours,
+Of course. It's fun, like the thing that I like about that show is it's relentlessly, like it's so positive. They don't do the thing where they try to keep people up for 36 hours,
 
 [00:28:27] Kayte:  
 right, right,

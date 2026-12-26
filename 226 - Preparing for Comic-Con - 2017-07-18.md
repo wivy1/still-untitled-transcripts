@@ -116,7 +116,7 @@ Yeah, birdshot.
 It wasn't a huge kick and but they also fired a .44 revolver.
 
 [00:02:30] Will:  
-That'll that'll that'll leave a mark.
+That'll leave a mark.
 
 [00:02:31] Adam:  
 It was heavy with less kick than I thought it was than I thought it would have. It was both a lighter pistol than I thought it would be, and it was anyway. You know, the boys fired guns, guns, guns,
@@ -716,7 +716,7 @@ You’re gonna put on your T Rex head, just walk around with that on your should
 No, last year I was casual Rocketeer, and I think [unclear: no, no, no / no, no / You’ve done that before. No], not last year. This was like five years ago. I was casual Rocketeer, so I just wore a suit jacket and a Rocketeer helmet. And I think Chris Hardwick tweeted about seeing. I just saw a casual Rocketeer, and I texted him back, " Dude, that was me."
 
 [00:17:26] Will:  
-Well, that that was that was the year that you that was, I think, the first year you and I went.
+Well, that was the year that you that was, I think, the first year you and I went.
 
 [00:17:26] Norm:  
 Yeah,
@@ -764,7 +764,7 @@ No, no, no, no. We made eye contact through the gauze of my mask. He was dressed
 That's pretty cool.
 
 [00:19:16] Adam:  
-Yeah I'm I'm totally so. To me, it's just like I wake up. It's like 7:30 every morning and going until two or three every night. I am on a sci-fi panel about science fiction in general that will be hosted by John Hodgman, Oh,
+Yeah I'm totally so. To me, it's just like I wake up. It's like 7:30 every morning and going until two or three every night. I am on a sci-fi panel about science fiction in general that will be hosted by John Hodgman, Oh,
 
 [00:19:16] Unknown speaker:  
 Wow.
@@ -980,7 +980,7 @@ We were talking about Comic Con. We're talking about Kubo. We're talking about p
 Documenting the behind the scenes, and so often the stuff that goes in the making of film that's all lost. It's not. I don't think in the studio's interest to archive that.
 
 [00:25:24] Will:  
-Like you don't want to see the drama of the day that the guy blew glitter on the on the set, right? Like that that's that's lost all time.
+Like you don't want to see the drama of the day that the guy blew glitter on the on the set, right? Like that's lost all time.
 
 [00:25:31] Adam:  
 Yeah, but I think you're right, Norm. The stuff from Lord of the Rings is so satisfyingly packed with information. All there's like there's the three original releases, the three extended releases. Each one, each each movie has attached to it between those two six or seven hours worth of ancillary footage of the rocks that they're making and the way they recorded Treebeard's voice and the actors horsing around on this delightful.
@@ -1022,7 +1022,7 @@ Right, right, right. Yeah, no,
 and I mean that's it's like a really fast day. That's
 
 [00:27:06] Adam:  
-bonkers. But suffice to say. Laika, for your next movie, I'll I'll watch all the behind the scenes footage you can throw at me.
+bonkers. But suffice to say. Laika, for your next movie, I'll watch all the behind the scenes footage you can throw at me.
 
 [00:27:15] Norm:  
 Yeah,

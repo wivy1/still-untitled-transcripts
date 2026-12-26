@@ -371,7 +371,7 @@ Really? So, so, so some, but some of the songs are diegetic, right? They're happ
 Yeah.
 
 [00:10:00] Will:  
-So that that's always interesting because that's like that's one of my favorite musical tropes is the you know the old Rodgers and Hammerstein style. All of a sudden, oh, it’s time for the musical number! Everybody just starts dancing,
+So that's always interesting because that's like that's one of my favorite musical tropes is the you know the old Rodgers and Hammerstein style. All of a sudden, oh, it’s time for the musical number! Everybody just starts dancing,
 
 [00:10:09] Adam:  
 and that that happens in this. It's just great. I mean, really, look, I'm a I'm one of the people that thinks that Singing in the Rain is one of the best movies ever made.
@@ -467,7 +467,7 @@ actually,
 I rescind my comment.
 
 [00:11:21] Adam:  
-He's a phenomenal dancer. There's there's a scene early on in the film where they meet and they're walking on the road and they just start dancing with each other and I'm getting choked up just thinking about how beautiful it is because of how well choreographed the dancing is, how well they do it, how personal and not Stilted it is. It's just great.
+He's a phenomenal dancer. There's a scene early on in the film where they meet and they're walking on the road and they just start dancing with each other and I'm getting choked up just thinking about how beautiful it is because of how well choreographed the dancing is, how well they do it, how personal and not Stilted it is. It's just great.
 
 [00:11:42] Will:  
 A few weeks ago, you asked where the romantic comedies went.
@@ -746,7 +746,7 @@ We’ve gone three minutes, guys.
 Okay, okay.
 
 [00:19:03] Adam:  
-So all right, let's let's go.
+So all right, let's go.
 
 [00:19:04] Will:  
 We're going. We're going.
@@ -803,7 +803,7 @@ Holy shit! Grand Moff Tarkin was. Terrible.
 Terrible. So,
 
 [00:19:48] Norm:  
-I mean, no, no, no, no. Let's let's take it back. I mean, in terms of CG characters, and we want to start with Tarkin, we can because that is a piece of not exactly fan service. It served the point of this being a direct prequel to the film.
+I mean, no, no, no, no. Let's take it back. I mean, in terms of CG characters, and we want to start with Tarkin, we can because that is a piece of not exactly fan service. It served the point of this being a direct prequel to the film.
 
 [00:20:00] Adam:  
 [unclear: It / They] totally did.
@@ -842,7 +842,7 @@ Oh, come on! It wasn't that bad. It wasn't Beowulf. Here's, I mean, we've gone a
 Paul Walker in Furious Seven last year was great.
 
 [00:20:51] Adam:  
-We still are in the uncanny…. We're still heavily in the uncanny valley when it comes to this stuff, and there were just little look. There were lots of shots of Grand Moff Tarkin that were absolutely spot on, but the performance there's there's a lot of performance.
+We still are in the uncanny…. We're still heavily in the uncanny valley when it comes to this stuff, and there were just little look. There were lots of shots of Grand Moff Tarkin that were absolutely spot on, but the performance there's a lot of performance.
 
 [00:21:03] Norm:  
 They required a performance.
@@ -1226,7 +1226,7 @@ this is not a common thought.
 No, apparently you're a little bit of a misanthrope. [unclear: Well / Will],
 
 [00:28:53] Will:  
-look, I've I've been to a few movies. Adam, I know how this works.
+look, I've been to a few movies. Adam, I know how this works.
 
 [00:28:55] Norm:  
 But also, it's a Disney film, so I think, yeah, I expected people to die. But even though my brain knew it was gonna happen, I still wanted okay, maybe, maybe it can happen. Maybe one will survive. Well, and it one by one to the very end when they're watching the explosion, I'm like, oh, it's really gonna happen. Yeah,
@@ -1238,7 +1238,7 @@ they don't have to make sequels.
 they kill everybody off.
 
 [00:29:16] Will:  
-They don't have to make a sequel for this because it's already you know it's already done. They're gonna re-release the original trilogy as they were originally intended to be seen and like it was it was it's amazing to watch a $100 million-plus movie, $150 million movie, whatever it is that there's no cliffhanger that there's no to be continued.
+They don't have to make a sequel for this because it's already you know it's already done. They're gonna re-release the original trilogy as they were originally intended to be seen and like it was it's amazing to watch a $100 million-plus movie, $150 million movie, whatever it is that there's no cliffhanger that there's no to be continued.
 
 [00:29:34] Adam:  
 And I found that really really lovely. I found that fantastic. The sacrifice for a greater good. The the
@@ -1688,7 +1688,7 @@ Well, and so they did. The screenwriters and Gareth Brown did the thing where th
 Right.
 
 [00:39:49] Will:  
-Right. Like it wasn't. Yeah. It was just it was it was very it was a deft touch to everything.
+Right. Like it wasn't. Yeah. It was just it was very it was a deft touch to everything.
 
 [00:39:55] Norm:  
 I and you had the kind of the core elements of a Star Wars film. You had the kind of confused hero's journey through a marketplace, right?

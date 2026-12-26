@@ -122,7 +122,7 @@ And what I see in the filmmaking is none of that. Like their master shots feel a
 I mean, I think last time we. Sorry, what did I [unclear]?
 
 [00:05:18] Norm:  
-Oh, I'm I'm saying I'm wondering if they if the volume is dynamic enough now, where it doesn't necessarily always have to be 360. If they're not doing a you know a mid shot with conversation where you need to have a camera going around like three people, right? If they're just doing, if can they have a wall further out,
+Oh, I'm saying I'm wondering if they if the volume is dynamic enough now, where it doesn't necessarily always have to be 360. If they're not doing a you know a mid shot with conversation where you need to have a camera going around like three people, right? If they're just doing, if can they have a wall further out,
 
 [00:05:35] Joey:  
 fly out a wall?
@@ -929,7 +929,7 @@ The acolyte.
 acolyte.
 
 [00:45:57] Norm:  
-Yeah, it's, uh, it's gonna be in the, in the High Republic.
+Yeah, it's, uh, it's gonna be in the High Republic.
 
 [00:45:59] Joey:  
 High Republic, right? That sounds like it could be interesting if they play that. Right, I want to see. I want to. I want to see like a good city, urban noirish Star Wars. That's not just like let's just put an alien as a cook at a diner. Like I want to see what the urban development is like with when you have that many different species and people. And

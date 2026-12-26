@@ -326,7 +326,7 @@ We've talked about this before.
 Have we?
 
 [00:12:27] Will:  
-Edison's Edison's last breath
+Edison's last breath
 
 [00:12:27] Unknown speaker:  
 Oh, right!

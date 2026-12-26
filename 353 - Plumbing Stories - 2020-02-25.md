@@ -722,7 +722,7 @@ Do you think they rebooted the router?
 Maybe.
 
 [00:15:09] Will:  
-Yeah. What's what's the plane Wi-Fi fix solution?
+Yeah. What's the plane Wi-Fi fix solution?
 
 [00:15:11] Norm:  
 Not all heroes wear capes.
@@ -968,7 +968,7 @@ So I'm like, okay, maybe I can get it from the garbage disposal side. I take the
 Yeah.
 
 [00:21:43] Will:  
-And it's the only thing. It's the thing that makes it seal. So I get the pipe in. I get the snake. No, no love. I pour the Drano at this point. I'm desperate, right? Whatever I can do. I go back and I start snaking further, and I'm like, literally, I'm I'm at the holding the end of the snake with a vice grip to turn it because the I've run out of line, and I feel it bite, and I'm like, oh, thank God. So I finally pull it out, but then I have to fix the leaky garbage disposal in the only kitchen sink we have, and the only way we can do dishes. It was a disaster. The upshot is,
+And it's the only thing. It's the thing that makes it seal. So I get the pipe in. I get the snake. No, no love. I pour the Drano at this point. I'm desperate, right? Whatever I can do. I go back and I start snaking further, and I'm like, literally, I'm at the holding the end of the snake with a vice grip to turn it because the I've run out of line, and I feel it bite, and I'm like, oh, thank God. So I finally pull it out, but then I have to fix the leaky garbage disposal in the only kitchen sink we have, and the only way we can do dishes. It was a disaster. The upshot is,
 
 [00:22:14] Adam:  
 at that point, you have to buy a new garbage disposal.

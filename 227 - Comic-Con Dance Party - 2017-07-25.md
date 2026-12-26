@@ -74,7 +74,7 @@ Spasmatics. Sorry, this Spasmatics did an amazing like. That was over an hour.
 They're a cover band, but it was like the best take on the Revenge of the Nerds band at the end. In terms of their, and they had so much energy.
 
 [00:02:32] Adam:  
-Their covers were fantastic. They were tight as a drum. Here's here's this is they saved the best for the second to last, which seemed to be their closing song. They did Prince. Hmm. When doves cry, right?
+Their covers were fantastic. They were tight as a drum. Here's this is they saved the best for the second to last, which seemed to be their closing song. They did Prince. Hmm. When doves cry, right?
 
 [00:02:46] Danica:  
 No, no. Oh, was it? Let's go crazy.
@@ -629,7 +629,7 @@ Yeah.
 Three complex. This one we'll reveal
 
 [00:20:51] Norm:  
-Mm-hmm. in the video. Yes, we'll we'll talk about it just yet. Cross me fingers. I don't want to jinx anything.
+Mm-hmm. in the video. Yes, we'll talk about it just yet. Cross me fingers. I don't want to jinx anything.
 
 [00:20:51] Adam:  
 No.
@@ -650,7 +650,7 @@ It's a constant melee.
 Yeah, we're kind of in our own bubble of doing the things, doing the panels you're doing, seeing the things we do. I did some see some [unclear: posters / cool stuff] Do you have a chance to walk the floor a little bit?
 
 [00:21:15] Adam:  
-No, no, I have not yet had a chance to walk the floor. That's that's where this may come in. My rocketeer helmet has in the past given me a casual walk around kind of ability.
+No, no, I have not yet had a chance to walk the floor. That's where this may come in. My rocketeer helmet has in the past given me a casual walk around kind of ability.
 
 [00:21:26] Norm:  
 Mm-hmm.
@@ -728,7 +728,7 @@ It was gorgeous.
 Yeah. What else was that on the floor? So yeah,
 
 [00:22:40] Danica:  
-let's let's not go away from Wonder Woman. Let's go back to Wonder Woman.
+let's not go away from Wonder Woman. Let's go back to Wonder Woman.
 
 [00:22:43] Adam:  
 Go.
@@ -1190,7 +1190,7 @@ and super intense character, and the actor. I was like looking. He came to a lit
 Yeah.
 
 [00:33:51] Adam:  
-Oh, oh, oh! And then he said, " It's not." He said, " He said performance-wise, it's all it's anchored by Andy, and it's a really a craftsman atmosphere. You know, they're really working to craft these excellent performances." And he said, " It's not like they're painting over my face. It's just a thin film of CG. It's like every nuance makes it onto the camera. Every nuance of performance. And you've seen the pictures of the actors with the black dots tracking their skin movement. This is the movie in which it's it's it's been. It feels like it's been perfected.
+Oh, oh, oh! And then he said, " It's not." He said, " He said performance-wise, it's all it's anchored by Andy, and it's a really a craftsman atmosphere. You know, they're really working to craft these excellent performances." And he said, " It's not like they're painting over my face. It's just a thin film of CG. It's like every nuance makes it onto the camera. Every nuance of performance. And you've seen the pictures of the actors with the black dots tracking their skin movement. This is the movie in which it's been. It feels like it's been perfected.
 
 [00:34:41] Danica:  
 Yeah, the subtlety in those performances that are so present are it really is something special.

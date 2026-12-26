@@ -221,7 +221,7 @@ And we have a bunch of sound files.
 It really is
 
 [00:05:10] Norm:  
-plug and play. Yeah, take something off the shelf, adapt it. It's all hidden behind the prop anyway. Doesn't matter what's what's behind there. Yeah,
+plug and play. Yeah, take something off the shelf, adapt it. It's all hidden behind the prop anyway. Doesn't matter what's behind there. Yeah,
 
 [00:05:17] Adam:  
 we could just put a laptop back there.
@@ -395,7 +395,7 @@ He did not. He ended up becoming the president of South Africa, and all the wond
 Yes.
 
 [00:10:37] Adam:  
-But there's there's many other
+But there's many other
 
 [00:10:40] Norm:  
 phenomena.
@@ -476,7 +476,7 @@ right, right, right, right
 So, but the reason it ties to this podcast is, did we talk about it last week? No, the video we released. So I broke my camera lens filter again. And Adam, we shot a video.
 
 [00:12:33] Adam:  
-Let's let's just be clear. Like most photographers, Norm has a frangible, has a clear glass covering on the front of his expensive lenses. Yes. As a what you call it a an ablative, a protective barrier, so that if he drops the lens, that's what shatters, not the front element of the actual lens.
+Let's just be clear. Like most photographers, Norm has a frangible, has a clear glass covering on the front of his expensive lenses. Yes. As a what you call it a an ablative, a protective barrier, so that if he drops the lens, that's what shatters, not the front element of the actual lens.
 
 [00:12:55] Norm:  
 Right. It's a UV filter. You can put multiple filters, and unlike most photographers, I don't use a camera strap.
@@ -746,13 +746,13 @@ Also, look, I wanted to. There's been a there has been a lot of important debate
 which is not an American film.
 
 [00:21:53] Adam:  
-It's not an American film. It's a Chinese film with American. So what what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
+It's not an American film. It's a Chinese film with American. So what's been going on over the past? I'm not exactly sure how long - 10, 15 years - is that China's film community of investors has started to really join up with Hollywood, and so there's a lot more. You'll see a lot more Chinese companies listed in the opening producer credits of big movies. There's a lot of money coming from China. There's a lot of cross pollination, and it struck me that the Great Wall was this sort of key moment of a huge Chinese production starring an A-list major American actor. I don't, I wasn't sure whether this was whitewashing or an attempt to join two cultures through a film.
 
 [00:22:34] Norm:  
 It's an interesting take on that exchange, that cultural exchange, because the way we typically think of it is that there's an American film made in the Hollywood studio system that maybe has some foreign investment, and for that movie to be successful overseas, then they put in a token character, and that's it happens so often. Token casting.
 
 [00:22:55] Adam:  
-There's there's a theory online that I've read that the length of the scenes in * The Martian* about the Chinese help with getting help to Matt Damon had to do with Chinese money for the Martian film. It
+There's a theory online that I've read that the length of the scenes in * The Martian* about the Chinese help with getting help to Matt Damon had to do with Chinese money for the Martian film. It
 
 [00:23:09] Norm:  
 portrayed the country in a very national good light.
@@ -1337,7 +1337,7 @@ Yeah,
 yeah. No, it really is. It really is. Where did we have one other topic we wanted to cover here?
 
 [00:40:13] Norm:  
-I don't know. We've we've covered.
+I don't know. We've covered.
 
 [00:40:14] Adam:  
 We've covered a fair swath. The Great Wall. Yeah. No, I think. So I also messed up a couple times. I showed my kids American Werewolf when I thought they could take it, and they couldn't.

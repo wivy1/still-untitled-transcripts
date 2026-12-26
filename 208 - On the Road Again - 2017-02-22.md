@@ -149,7 +149,7 @@ yes,
 they have it.
 
 [00:09:03] Adam:  
-Yeah, I think those would be the two components of mansplaining: that you're pretending that you knew about emoluments all along when you just read about it on on you know HuffPo, and also assuming that your audience is dumber than they actually are, and it's a combination of those two things. Michael's never doing any of that, so like it's just it's it's been really really wonderful. And honestly, sitting at lunch with him, if you had like if you're a fan of both of us and you have a fantasy of what it's like when we get together, it's exactly like that. Like we're sitting there, and he's like, you know, it turns out that particles when they're exposed to blah blah blah do the blah blah blah. And I'm like, right, right. There was that study with the fluid dynamics, yeah, yeah, yeah. And we start going, it's constant.
+Yeah, I think those would be the two components of mansplaining: that you're pretending that you knew about emoluments all along when you just read about it on on you know HuffPo, and also assuming that your audience is dumber than they actually are, and it's a combination of those two things. Michael's never doing any of that, so like it's just it's been really really wonderful. And honestly, sitting at lunch with him, if you had like if you're a fan of both of us and you have a fantasy of what it's like when we get together, it's exactly like that. Like we're sitting there, and he's like, you know, it turns out that particles when they're exposed to blah blah blah do the blah blah blah. And I'm like, right, right. There was that study with the fluid dynamics, yeah, yeah, yeah. And we start going, it's constant.
 
 [00:09:50] Will:  
 A little bit different. We're
@@ -533,7 +533,7 @@ No, no, no, no. The animated. We went home and watched the animated version.
 Right.
 
 [00:30:33] Will:  
-Because I don't want to see some live action thing before she sees the real movie. But like, what's what's your? Sorry, I've been rambling for a little while. But what's your like? How do you guys feel? It feels really weird to me to take these classic animated films and then live action eyes them, even though it's kind of a neat thing.
+Because I don't want to see some live action thing before she sees the real movie. But like, what's your? Sorry, I've been rambling for a little while. But what's your like? How do you guys feel? It feels really weird to me to take these classic animated films and then live action eyes them, even though it's kind of a neat thing.
 
 [00:30:52] Norm:  
 I think it's a good exercise. I think
@@ -740,7 +740,7 @@ Okay. Well, I'll see what I can do.
 Pants can still be optional, but you’d at least have to take a shower.
 
 [00:39:25] Will:  
-Okay, I suppose. I'll I'll do my local news guy. No pants and the jacket. So
+Okay, I suppose. I'll do my local news guy. No pants and the jacket. So
 
 [00:39:32] Adam:  
 brilliant!

@@ -491,7 +491,7 @@ and the Italians are all like they dress crazy, wonderful, like sun dresses with
 [unclear: as / make] the best of it." Yeah,
 
 [00:18:46] Adam:  
-let's let's all talk. Wow. So that was Spain and Italy.
+let's all talk. Wow. So that was Spain and Italy.
 
 [00:18:50] Will:  
 That sounds absolutely lovely, Adam.
@@ -1013,7 +1013,7 @@ there's a point at which, and this is not a spoiler for the book, even though it
 Murakami books feel like they were written by by someone who you described the platonic ideal of a book to? Of a story, and then they were just like, " Okay, I got this without ever having actually heard another story."
 
 [00:33:07] Adam:  
-It's they all feel as unique as that. So as I've read Killing Commendatore now one and a half times, we ended up shipping it back because we shipped a bunch of clothes back halfway through, so we didn't have to traipse around with stuff. And then I came home and picked up Wild Sheep Chase, which was my first Murakami book. I think it was his first big hit, and it's very much a Chandler book through and through. It's like he's deeply channeling Raymond Chandler and Marlowe, and so I'm I'm right in the middle of my Haruki Murakami love affair again.
+It's they all feel as unique as that. So as I've read Killing Commendatore now one and a half times, we ended up shipping it back because we shipped a bunch of clothes back halfway through, so we didn't have to traipse around with stuff. And then I came home and picked up Wild Sheep Chase, which was my first Murakami book. I think it was his first big hit, and it's very much a Chandler book through and through. It's like he's deeply channeling Raymond Chandler and Marlowe, and so I'm right in the middle of my Haruki Murakami love affair again.
 
 [00:33:41] Will:  
 It's funny because it's funny watching the evolution of a of an author and seeing which way they choose to go. Because like Michael Chabon started out writing books that he clearly loved about topics that he clearly loved, and then just went further and further into things like things that he loved, mashing them together in interesting, fun ways.

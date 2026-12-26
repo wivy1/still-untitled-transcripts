@@ -44,7 +44,7 @@ And first of all if your name isn’t Einstein or Euler, you're pretty much not 
 in terms of your contributions to elegant and beautiful formulas.
 
 [00:00:33] Adam:  
-Yes, and I'm I'm being I'm exaggerating, but Euler, holy cow, this guy, like everything, everything you can think of in geometry and mathematics, he seems to have already discovered.
+Yes, and I'm being I'm exaggerating, but Euler, holy cow, this guy, like everything, everything you can think of in geometry and mathematics, he seems to have already discovered.
 
 [00:00:47] Will:  
 He had thoughts.
@@ -410,7 +410,7 @@ Oh boy.
 Wow.
 
 [00:08:40] Will:  
-I mean, this is like the pre Copernican idea that the Earth was at the center of the world, and we had all these different concentric rings that things rotated on to explain astronomy. You can explain anything, but I mean, we have people that are literally able to see the roundness of the Earth. We've we've sent people -
+I mean, this is like the pre Copernican idea that the Earth was at the center of the world, and we had all these different concentric rings that things rotated on to explain astronomy. You can explain anything, but I mean, we have people that are literally able to see the roundness of the Earth. We've sent people -
 
 [00:09:00] Adam:  
 I have seen it.

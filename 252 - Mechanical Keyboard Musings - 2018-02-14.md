@@ -188,7 +188,7 @@ I want to know where it is. I want to know that you know where it is.
 That's true. That's it too. Yeah, you don't have to put your own GPS tracker on your things for shipping.
 
 [00:05:07] Adam:  
-Also, every now and then I go to. I just tried this on Amazon. You know how you order something ridiculous like a light bulb, and Amazon will go, " Would you like the three-year protection plan on this for another $1.75? " Could you do it? No, I'm always saying no, but of course because it comes up every single time, there's there's a certain error rate.
+Also, every now and then I go to. I just tried this on Amazon. You know how you order something ridiculous like a light bulb, and Amazon will go, " Would you like the three-year protection plan on this for another $1.75? " Could you do it? No, I'm always saying no, but of course because it comes up every single time, there's a certain error rate.
 
 [00:05:24] Will:  
 Yeah.
@@ -443,7 +443,7 @@ That is so awesome.
 I'm on a couple.
 
 [00:10:14] Will:  
-There's a hole. There's there's a hole that once you go down, It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
+There's a hole. There's a hole that once you go down, It started when Norm and I built. The I got him completely blanking on the name. The columnar. You want a normal QWERTY layout too? That's the thing
 
 [00:10:14] Adam:  
 yeah. I don’t need the Dvorak.

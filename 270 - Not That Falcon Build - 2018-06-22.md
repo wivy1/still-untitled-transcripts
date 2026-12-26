@@ -1472,7 +1472,7 @@ That's what occurred to me when I was about to say singular pleasure.
 Okay.
 
 [00:36:56] Adam:  
-No, probably not. But I'm just, I'm, I'm riffing off of the.
+No, probably not. But I'm just, I'm riffing off of the.
 
 [00:36:58] Will:  
 Sorry, I was just like,
@@ -1484,7 +1484,7 @@ I was the compliment singular pleasure rose up to me, and then I realized how co
 That's right. The encore.
 
 [00:37:08] Adam:  
-It's a, it's, it's a cultural singularity.
+It's a, it's a cultural singularity.
 
 [00:37:10] Will:  
 Redefining language here

@@ -44,7 +44,7 @@ Is it because I'm a foreigner? No, is that it?
 No, no, no, no.
 
 [00:00:59] Simone:  
-We can't get too attached to her. Let's let's keep her just guest.
+We can't get too attached to her. Let's keep her just guest.
 
 [00:01:02] Adam:  
 No, no. We pretty much feel like you're in the family now. Yeah.
@@ -416,7 +416,7 @@ Yeah.
 Oh yeah. On Saturday, that's what I spent the day doing. Holy cow! I've got a really amazing device, and it's pretty unique.
 
 [00:16:42] Simone:  
-Yeah. Fun stuff, Norm. What's what what's good in your life other than Ripley being amazing?
+Yeah. Fun stuff, Norm. What's good in your life other than Ripley being amazing?
 
 [00:16:50] Norm:  
 She pooped in the house twice.
@@ -839,7 +839,7 @@ Have you seen my workshop?
 I have not.
 
 [00:30:37] Simone:  
-No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one one thing that's been on my bucket list for a very long time. So I'm I'm getting all over that shit.
+No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
 
 [00:30:57] Norm:  
 So [unclear: you got really excited about organization / you gotta really consider the organization and storage].
@@ -962,7 +962,7 @@ Alexa.
 I am leaving in half an hour. Roger that, Simone. I'll power up the smoke machine.
 
 [00:33:50] Simone:  
-Yeah, no, that that'd be great. I feel that there needs to be more smoke machines in everyday life.
+Yeah, no, that'd be great. I feel that there needs to be more smoke machines in everyday life.
 
 [00:33:55] Adam:  
 Okay I can hook you up. I have a couple of extras here.

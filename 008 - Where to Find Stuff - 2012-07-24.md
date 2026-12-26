@@ -56,7 +56,7 @@ I believe I've got a little stash right over.
 I'm not surprised. I'm not surprised.
 
 [00:01:02] Adam:  
-It's and those things. It's funny because there's there's two things that happen. One is that some of those things, like nichrome wire, were never easy to find if you had to find one on the ground somewhere. But the internet has also made certain things much harder to find. Like it's drastically lowered the selection at RadioShack. And when what you need is a double pole, double throw, on-off, two-position toggle switch, that's going to be an esoteric electronics item. It’s going to be much harder to find.
+It's and those things. It's funny because there's two things that happen. One is that some of those things, like nichrome wire, were never easy to find if you had to find one on the ground somewhere. But the internet has also made certain things much harder to find. Like it's drastically lowered the selection at RadioShack. And when what you need is a double pole, double throw, on-off, two-position toggle switch, that's going to be an esoteric electronics item. It’s going to be much harder to find.
 
 [00:01:35] Will:  
 Yeah. Well, there are a few good RadioShacks left, in fairness.

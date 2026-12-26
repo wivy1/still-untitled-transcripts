@@ -44,7 +44,7 @@ are going to do. This is going to be a longer one.
 Yeah, yeah, I think it's been a long anticipated one too, because we promised that we would be talking about Blade Runner 2049.
 
 [00:00:29] Adam:  
-This is a spoiler cast, but first, let's let's just briefly cover some of the highlights of New York City Comic Con.
+This is a spoiler cast, but first, let's just briefly cover some of the highlights of New York City Comic Con.
 
 [00:00:37] Will:  
 Yeah, I've never been to New York Comic Con, so I'm excited to hear how it is.
@@ -62,7 +62,7 @@ doesn't engulf the city because New York is much bigger, and so if we're on the 
 It's subwayable. People travel from all over the five boroughs and pop out, and then at night they vanish, and you can walk literally three blocks and not know you were in a city with a comic con.
 
 [00:01:19] Adam:  
-The diversity of the New York City Comic Con blows everything I've I've attended away. I mean,
+The diversity of the New York City Comic Con blows everything I've attended away. I mean,
 
 [00:01:25] Will:  
 I mean, I was gonna say that is the thing about New York is like the subway can absorb 100,000 people in like six minutes. No big deal.
@@ -404,7 +404,7 @@ Yeah.
 No. Totally.
 
 [00:08:47] Will:  
-Did you like what's what's the what like what's the donning process for stormtrooper armor for first order armor?
+Did you like what's the what like what's the donning process for stormtrooper armor for first order armor?
 
 [00:08:53] Adam:  
 It's the limiting factor. Do
@@ -413,7 +413,7 @@ It's the limiting factor. Do
 you have a cod piece?
 
 [00:08:55] Norm:  
-Yes. There there's the cod armor piece.
+Yes. There's the cod armor piece.
 
 [00:08:55] Will:  
 Okay.
@@ -575,7 +575,7 @@ Yeah. So,
 are we going to enter spoiler territory?
 
 [00:16:55] Will:  
-No, no, no. Let's let's give it a sec. Because here’s the
+No, no, no. Let's give it a sec. Because here’s the
 
 [00:16:57] Adam:  
 thing
@@ -818,7 +818,7 @@ Can we talk about
 how the movie looks. Well,
 
 [00:24:04] Norm:  
-let's let's let's do this way.
+let's do this way.
 
 [00:24:04] Will:  
 Okay,
@@ -1022,7 +1022,7 @@ totally a replicant, and we can talk about this in a minute.
 We will.
 
 [00:31:08] Adam:  
-Deckard and K, both replicants, climb out of the water at the end of the movie. Where does life begin? It begins in the oceans, and it crawls up on the shore. They like they're they're not beating us over the head with it because it took me a time to think about it and really be like, oh yeah, that's a lovely kind of visual metaphor. Anyway, those were the those the end of crawling out of the ocean and the Joi arc were the two things I've been spending a lot of time thinking about.
+Deckard and K, both replicants, climb out of the water at the end of the movie. Where does life begin? It begins in the oceans, and it crawls up on the shore. They like they're not beating us over the head with it because it took me a time to think about it and really be like, oh yeah, that's a lovely kind of visual metaphor. Anyway, those were the those the end of crawling out of the ocean and the Joi arc were the two things I've been spending a lot of time thinking about.
 
 [00:31:35] Norm:  
 And I think intentionally, the Joi arc is something that they want people. I mean, it carries the plot through because his decision at the end, once he has his false savior narrative come to a close, and which is the gut punch in the film. All of Denny’s films have a big gut punch. Big gut punch for him, and they do a great job of being one step ahead of you. They start off with he's a replicant. No no question about it. Let's not have that be the thing of the movie.
@@ -1382,7 +1382,7 @@ He’s absolutely not a replicant. Also,
 he's totally replicant.
 
 [00:39:18] Norm:  
-Let's let's talk about this now. okay.
+Let's talk about this now. okay.
 
 [00:39:19] Will:  
 So look, if he's a replicant. What's going to happen next? Should they make another one of these movies, which may not happen since it hasn't done great?
@@ -2153,7 +2153,7 @@ Now.
 asking the questions.
 
 [01:03:30] Adam:  
-So in the in the making of Blade Runner 2049, the book, they go into some detail about this baseline test, which I found one of the more chilling and intense scenes in the film.
+So in the making of Blade Runner 2049, the book, they go into some detail about this baseline test, which I found one of the more chilling and intense scenes in the film.
 
 [01:03:39] Will:  
 I mean, the only time you see it is you see it, what?

@@ -239,7 +239,7 @@ definitely people in costume. Whether it's things like the It monster, right, th
 Pennywise,
 
 [00:04:56] Norm:  
-yeah, Pennywise, that's right. Also, a lot of like smaller horror movies. You'll you'll see some interesting takes on you know the Shining twins, some mashups. We brought the baby there, and he's wearing a red pinstripe
+yeah, Pennywise, that's right. Also, a lot of like smaller horror movies. You'll see some interesting takes on you know the Shining twins, some mashups. We brought the baby there, and he's wearing a red pinstripe
 
 [00:04:56] Jeremy:  
 Mm-hmm.
@@ -1703,7 +1703,7 @@ So it's
 It comes out this Christmas. And oh, and there's new characters. There's a new actress brought in, Jannah. I think the name of her character.
 
 [00:33:10] Jeremy:  
-There's there's the new droid everyone already seems to know about.
+There's the new droid everyone already seems to know about.
 
 [00:33:13] Norm:  
 Yes, is it D-O or D0? D hyphen zero.
@@ -2042,7 +2042,7 @@ Yeah. You have stormtroopers in this because it is you know in the wake of Retur
 Gina Carano is who you’re thinking about.
 
 [00:38:14] Norm:  
-Yes, Gina Carano. That's that's the actress.
+Yes, Gina Carano. That's the actress.
 
 [00:38:25] Jeremy:  
 I don't. Just give me a good story. This great bounty hunter stuff. It's like the hero of this movie. I'm sorry, of this TV series looks like it's going to be kind of like a. He's going to walk the line between the good and the bad.
@@ -2063,7 +2063,7 @@ Exactly. Like there's a scene with four stormtroopers, and the troopers are like
 That’s very Star Wars.
 
 [00:38:45] Jeremy:  
-couldn't be more cliche, but it's like I'm I'm on board.
+couldn't be more cliche, but it's like I'm on board.
 
 [00:38:55] Will:  
 Did you did they was Nick Nolte in the things that they leaked? I didn't see him.

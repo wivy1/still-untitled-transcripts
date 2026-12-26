@@ -161,7 +161,7 @@ So you mentioned Chabon and other writers. You said are influenced by Chandler a
 Well, I feel like when I watch any Tarantino film, that he's a big admirer of Chandler. I know that one of my all time favorite writers, Haruki Murakami, is a big Chandler fan. I think the great Sheep Chase is a an homage in its entirety to Chandler. And I like I did a talk a few years ago at DragonCon called "One Hundred Wishes," and one of them was I would love someday to sit down over some drinks and talk to Murakami about Chandler. In fact, if I could, I'd go in a time machine and drive through 1950s Los Angeles with him,
 
 [00:07:57] Will:  
-With Murakami. So, so let's let's give a reading list,
+With Murakami. So, so let's give a reading list,
 
 [00:08:02] Adam:  
 Okay.
@@ -203,7 +203,7 @@ I'm very jealous.
 And it's fantastic.
 
 [00:09:20] Will:  
-Well, I'll, I'll see that this fall when everyone else does.
+Well, I'll see that this fall when everyone else does.
 
 [00:09:22] Adam:  
 He has some descriptions of Oakland and Berkeley that are shocking, just wonderful.
@@ -545,7 +545,7 @@ Yes.
 Um. Well, very good. So that's a hell of a summer reading list.
 
 [00:20:06] Adam:  
-No, that's that's the last couple of years of my reading. But, but good luck.
+No, that's the last couple of years of my reading. But, but good luck.
 
 [00:20:10] Will:  
 Yeah. Do you do like Goodreads or anything like that, where you kind of keep track of stuff, or do you just - is it all?
@@ -563,7 +563,7 @@ Yeah.
 Where you literally can post. Here's what I'm reading right now. Here's what I think about it. It's a little bit reductive for lack of a better word. Yeah, people usually say, oh it's there's a lot of I like this more than such and such, but -
 
 [00:20:29] Adam:  
-Well, this is so. Whenever I so whenever I read reviews on Amazon, like you can read reviews on Amazon of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's it's not a format for them.
+Well, this is so. Whenever I so whenever I read reviews on Amazon, like you can read reviews on Amazon of Telegraph Avenue right now. There are people who've had advance copies and they're reading them and reading pithy little one paragraph reviews of books as important as Chabon's books is like even if you don't like the books, it's not a format for them.
 
 [00:20:56] Will:  
 Well, Amazon reviews are for I mean. You should look at the reviews for Amazon on rechargeable batteries and rocket drills, and flashlights.
@@ -575,7 +575,7 @@ Did you ever see the one on the one gallon of milk?
 No, no.
 
 [00:21:07] Adam:  
-Oh, there's there's a famous one that went viral a couple of years ago where you know just like 800 people wrote reviews of a single gallon of milk.
+Oh, there's a famous one that went viral a couple of years ago where you know just like 800 people wrote reviews of a single gallon of milk.
 
 [00:21:15] Will:  
 I love it when the silly reviews, the three wolf shirt review is, I think the first one of those that I saw that really blew up. But when you get the ridiculous review on the fantastic on the ridiculous product, it's a lovely thing.

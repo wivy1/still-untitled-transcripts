@@ -1169,7 +1169,7 @@ You get the email?
 but you have the fake what the local website. Just clicking refresh, get your daily updates. Yeah.
 
 [00:24:52] Will:  
-Did you feel like did this did it spawn some inner creativity that you didn't didn't anticipate or didn't know you had?
+Did you feel like did this did it spawn some inner creativity that you didn't anticipate or didn't know you had?
 
 [00:25:00] Norm:  
 It was

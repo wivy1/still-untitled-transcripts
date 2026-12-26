@@ -344,7 +344,7 @@ Yes,
 I, the I can't believe we're this is pivoting to Transformers talk, but that shot where you know you see Marky Mark do the slow motion and the amazing things tumbles, the CG thing tumbles and happens. That's got to be like film historians 50 years from now, 20 years from now, are going to look back and that's going to be a type of shot and a type of action sequence that is in all of Michael Bay's work. And so, from a history of filmmaking standpoint, like that's going to be like a chapter in a book on
 
 [00:09:21] Will:  
-well, that's that's the end of the hard-boiled jump. That's the end of the John. That's that's the other end of the John Woo jump with the two guns.
+well, that's the end of the hard-boiled jump. That's the end of the John. That's the other end of the John Woo jump with the two guns.
 
 [00:09:54] Adam:  
 And it's also Bollywood. You remember that famous Bollywood sequence in which the guy shoots at the SUV, which rolls, and as it's rolling over him, he. Pulls the bad guy out of the sunroof.
@@ -941,7 +941,7 @@ and he wrote it too. He was the writer and the director.
 Okay.
 
 [00:25:24] Norm:  
-Yes. He's he's coming in for a third. He said he might not. He's he was struggling with it because he really wanted to work with Michael Rooker, and then he also struggled with writing the death of Yondu. So, but he's coming back.
+Yes. He's coming in for a third. He said he might not. He's he was struggling with it because he really wanted to work with Michael Rooker, and then he also struggled with writing the death of Yondu. So, but he's coming back.
 
 [00:25:36] Adam:  
 Yondu is?

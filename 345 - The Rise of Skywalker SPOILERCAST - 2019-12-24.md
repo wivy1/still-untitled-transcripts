@@ -59,7 +59,7 @@ A reflection of the on the year and also the decade. Even though I am sure every
 No, that's not true.
 
 [00:00:48] Norm:  
-No, whatever. It's it's fine. It's it's and by any metric, you can still look back the past 10 years.
+No, whatever. It's fine. It's it's and by any metric, you can still look back the past 10 years.
 
 [00:00:53] Will:  
 Did we finish the millennium at the end of 2000 or 1999?
@@ -290,7 +290,7 @@ True.
 and how well that felt. All the performances were stunning. The music is actually some of the - it's like maybe my favorite Star Wars score ever.
 
 [00:05:30] Will:  
-It wraps up all of the best themes from all of the Star Wars movies. Like there's there's Duel of the Fates, there's Leia's theme, there's Luke's theme, there's the Imperial March. It's A plus. Like John if John Williams is
+It wraps up all of the best themes from all of the Star Wars movies. Like there's Duel of the Fates, there's Leia's theme, there's Luke's theme, there's the Imperial March. It's A plus. Like John if John Williams is
 
 [00:05:45] Adam:  
 that's the last one.
@@ -542,7 +542,7 @@ So I was less disappointed about the reveal than the execution of it, which soun
 That's the thing, yeah.
 
 [00:12:48] Norm:  
-Like him, his motivations are very clear. He. He's he's a toxic bitter person who hates Kylo Ren, right? And I have no trouble believing that he would.
+Like him, his motivations are very clear. He. He's a toxic bitter person who hates Kylo Ren, right? And I have no trouble believing that he would.
 
 [00:12:58] Adam:  
 He's the Moff Tarkin.
@@ -797,13 +797,13 @@ The kiss sucks.
 Honestly, the Scully Mulder kiss was way better.
 
 [00:18:24] Will:  
-Oh god, the Scully Mulder kiss was this in 1998. It's the same thing. It's yeah. It's it's just like these characters don't need to have a relationship at all.
+Oh god, the Scully Mulder kiss was this in 1998. It's the same thing. It's yeah. It's just like these characters don't need to have a relationship at all.
 
 [00:18:31] Adam:  
 If You remember in the Scully Mulder kiss, it was New Year's Eve. They're in a hospital. They saw the countdown on a television, and they were like, oh, it's midnight, and they just looked at each other and kissed. And when they separated, she said, I don't know what all the fuss was about, and then they never talked about it again in the whole series. Genius way to deal with that kiss.
 
 [00:18:52] Norm:  
-Good job, Chris Carter. But yeah, I agree. Completely unnecessary. They could have had a friendship or bond or whatever that was. That in Ben, like what she saw in Ben, her whole thing with like I want to take his hand, ah, didn't didn't really feel it there. I will say the Emperor was scary.
+Good job, Chris Carter. But yeah, I agree. Completely unnecessary. They could have had a friendship or bond or whatever that was. That in Ben, like what she saw in Ben, her whole thing with like I want to take his hand, ah, didn't really feel it there. I will say the Emperor was scary.
 
 [00:19:12] Will:  
 Yeah,

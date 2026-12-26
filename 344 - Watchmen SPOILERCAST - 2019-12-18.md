@@ -143,7 +143,7 @@ And I was just like, hey, that can't possibly be it. And then you go and look at
 right? Right,
 
 [00:02:17] Will:  
-and it's it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with with one the other hand.
+and it's incredible. Yeah, yeah, his hands up, his head's down. He's looking at a TV that's in Big Bird's stomach. He's moving one arm with with one the other hand.
 
 [00:02:25] Adam:  
 Yeah,
@@ -449,10 +449,10 @@ Yeah,
 that sounds good.
 
 [00:09:16] Adam:  
-Maybe. Yeah. Maybe the thing for me to maybe we record a well. We'll talk about that. We'll, we'll make the
+Maybe. Yeah. Maybe the thing for me to maybe we record a well. We'll talk about that. We'll make the
 
 [00:09:22] Norm:  
-let's let's pen in our calendars
+let's pen in our calendars
 
 [00:09:23] Adam:  
 sausage off mic
@@ -761,7 +761,7 @@ Oh, it could be. Yeah, right, right.
 It'll be a hoot.
 
 [00:20:26] Will:  
-Yeah, exactly. It is. It is. It's something. It's it's just lovely. It's it's lovely to see all that stuff done and writ large and made into a real place.
+Yeah, exactly. It is. It is. It's something. It's just lovely. It's lovely to see all that stuff done and writ large and made into a real place.
 
 [00:20:36] Adam:  
 Really agreed. I and I loved like at the top line. I loved the finale. I loved the wrap up of this series.
@@ -1184,10 +1184,10 @@ I love that bit where he turns to her and says, " This is the moment I'm falling
 And that that is his free will, like that. That is his ability to self actualize. You know, the thing that he knows what is going to happen.
 
 [00:34:36] Adam:  
-Well, I also think that while he, you know, that when they interview, there's that condition some people, very few people in the world have, where they can remember every day of their lives. Marilu Henner is one of them. There's only like nine documented, right? And one of the things all those people tell you is it doesn't help them do their jobs better. They're not like the best lawyer in the world because they can remember every case file. It's it's not what you expect. And so I think this is also the show did this wonderful thing of showing you that while Doctor Manhattan is omniscient, his emotions, like all of us, are still in some ways a mystery to him. His emotional drives, and so for him to realize at that moment and say to Angela, " This is the moment I fall in love with you." I believe that's genuinely happening to him in that moment, as he's actually taking stock of his emotional state.
+Well, I also think that while he, you know, that when they interview, there's that condition some people, very few people in the world have, where they can remember every day of their lives. Marilu Henner is one of them. There's only like nine documented, right? And one of the things all those people tell you is it doesn't help them do their jobs better. They're not like the best lawyer in the world because they can remember every case file. It's not what you expect. And so I think this is also the show did this wonderful thing of showing you that while Doctor Manhattan is omniscient, his emotions, like all of us, are still in some ways a mystery to him. His emotional drives, and so for him to realize at that moment and say to Angela, " This is the moment I fall in love with you." I believe that's genuinely happening to him in that moment, as he's actually taking stock of his emotional state.
 
 [00:35:22] Will:  
-Well, and he just feels it for the rest of his life because there's there's no before or no after.
+Well, and he just feels it for the rest of his life because there's no before or no after.
 
 [00:35:27] Adam:  
 Right, right, right. And I really liked that. I loved that wrinkle of him seemingly surprised by an emotion.
@@ -1223,7 +1223,7 @@ Yeah, he just listens.
 Wow, isn't that fascinating?
 
 [00:36:17] Will:  
-I, yeah, I'm, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. so I'm fascinated to see how.
+I, yeah, I'm just flummoxed. The whole thing. I'm gonna go back and rewatch the whole thing with Gina because she hasn't watched any of it yet. She's never read the graphic novels. so I'm fascinated to see how.
 
 [00:36:29] Norm:  
 That's what. That's the big question of, I think, can someone watch the show, read the graphic novels,
@@ -1247,7 +1247,7 @@ I would go back and watch the whole thing again. Yeah, right now I'd sit down an
 Yeah, I love the way Looking Glass keeps saying, " It's not Mirror Guy, it's Looking Glass."
 
 [00:36:57] Will:  
-But like, but like that's such a like her contempt for costumed Avengers. Is is so it's it's such a good character moment on both of their parts.
+But like, but like that's such a like her contempt for costumed Avengers. Is is so it's such a good character moment on both of their parts.
 
 [00:37:07] Adam:  
 And when she's delivering the joke monologue in the third episode, and she gets to the third act turn where God's speaking to the last hero, and she says, " God turns to the last hero and cracks his knuckles." I just her performance is so phenomenal in ah in witnessing what's going on. Right. It's like I'm trying to think of the show or movie we had recently where a character is brought in just to witness and show the audience what this looks like from the outside.
@@ -1382,7 +1382,7 @@ and full marks to the show for showing us some real male nudity, which is rare o
 You can't make Watchmen without blue dong. That's why I think Doctor Manhattan has to be alive.
 
 [00:41:30] Adam:  
-I'm just like, again, just wow. I felt like I'm I'm watching something, an important turning point in narrative history.
+I'm just like, again, just wow. I felt like I'm watching something, an important turning point in narrative history.
 
 [00:41:42] Will:  
 Can I? We were saying I was saying.
@@ -1520,7 +1520,7 @@ I'm I've watched a couple of episodes multiple times already.
 Really,
 
 [00:44:57] Will:  
-I'm interested in going back and watching the whole thing from start to finish, knowing knowing the entire sequence and seeing what what's different this go round.
+I'm interested in going back and watching the whole thing from start to finish, knowing knowing the entire sequence and seeing what's different this go round.
 
 [00:45:03] Adam:  
 It's uh, yeah, and you know there were times when I was watching Ron Moore's reboot of Battlestar Galactica, and I was thinking, wow. This is some of the most intense social commentary I've ever come across in narrative form. Watchmen was like that times three.
@@ -1547,7 +1547,7 @@ Yeah.
 Also, I feel like Watchmen leaves a lot of opinions unanswered. I think Watchmen has. I think. I think the show itself doesn't necessarily feel 100% one way or the other about mask wearing. I think they're talking about the ways in which it serves and doesn't serve, and while it tends to take a stance against the masks, I think that they're also Like they're not exactly sure how they feel about everything, and that's also extent in the narrative. And I really I appreciate that.
 
 [00:46:25] Will:  
-Well, I mean, I think individual characters feel strongly. Like Laurie clearly is a pretty anti the vigilante mask wearer. But most of the rest of the it's there's there's an appropriate amount of ambiguity at the ending of the show for a Watchman. I think.
+Well, I mean, I think individual characters feel strongly. Like Laurie clearly is a pretty anti the vigilante mask wearer. But most of the rest of the it's there's an appropriate amount of ambiguity at the ending of the show for a Watchman. I think.
 
 [00:46:40] Adam:  
 Yeah,
@@ -1577,7 +1577,7 @@ It was a beautiful exhibit, and Joseph Becker took us through it. It was. Stunni
 That's cool.
 
 [00:47:19] Adam:  
-Yeah. We we are we got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a ginormous year for Tested in all of the fronts that we play in, and I'm I'm really excited to start unveiling the different aspects.
+Yeah. We we are we got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a ginormous year for Tested in all of the fronts that we play in, and I'm really excited to start unveiling the different aspects.
 
 [00:47:42] Will:  
 How long are the spacesuits at MoMA at SF MoMA?

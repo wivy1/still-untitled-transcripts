@@ -713,7 +713,7 @@ I've never so I've only been on the South Road. I've only gone across 40 because
 Yeah,
 
 [00:15:01] Will:  
-and 40 is great, and you get to go to the Grand Canyon if you want to drive a couple hours extra, and there's like things like Meteor Crater, and but it's It's not like this this route that you went. I think if you are talking about kind of the top, the Big 10 national parks.
+and 40 is great, and you get to go to the Grand Canyon if you want to drive a couple hours extra, and there's like things like Meteor Crater, and but It's not like this route that you went. I think if you are talking about kind of the top, the Big 10 national parks.
 
 [00:15:22] Adam:  
 Oh yeah,

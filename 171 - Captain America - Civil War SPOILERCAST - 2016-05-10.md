@@ -1085,7 +1085,7 @@ um, or
 11.
 
 [00:25:41] Norm:  
-Wow, it's it's a lot. Yeah, and and it's not. It didn't feel like as much a war zone as you know Ultron did because that was in a city, or even First Avengers movie because that was in New York. And I think they had to, for the writing, just take civilians out of it, isolate these characters.
+Wow, it's a lot. Yeah, and and it's not. It didn't feel like as much a war zone as you know Ultron did because that was in a city, or even First Avengers movie because that was in New York. And I think they had to, for the writing, just take civilians out of it, isolate these characters.
 
 [00:25:57] Adam:  
 I'm glad that they dealt with the civilians because it's an interesting issue.
@@ -1280,7 +1280,7 @@ They've done the de aging. If you saw Ant Man, right? They do digital de aging. 
 Paul Rudd. No, Michael Douglas. Michael Douglas.
 
 [00:30:50] Norm:  
-Michael Douglas. And they've done the digital aging with Hayley Atwell in the Winter Soldier, and so it's it's amazing what they can do.
+Michael Douglas. And they've done the digital aging with Hayley Atwell in the Winter Soldier, and so it's amazing what they can do.
 
 [00:30:58] Will:  
 They so

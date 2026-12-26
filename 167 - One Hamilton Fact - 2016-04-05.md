@@ -830,7 +830,7 @@ So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had
 I'll say that you know I was also on the fence about whether to listen to it before eventually seeing it. Listening to it helps so much more because it's so dense.
 
 [00:22:38] Adam:  
-And so this is what Julia said: " Is I wish I'd listened to more of it. It is so dense that you really do. There is so much layer. There is so much layering to the lyricism and to what Lin Manuel weaves into the lyricism, even down to. Again, I've said this before. Each character has their own method of rhyming, has their own proclivities, and their own places they go. Washington. I've said this. I said this already on the podcast, but it's it's so clear when you listen to it, and when you are watching the way the actors imbue that physically. It's super thrilling. I also was unprepared for King George has several songs, but they're all effectively the same song.
+And so this is what Julia said: " Is I wish I'd listened to more of it. It is so dense that you really do. There is so much layer. There is so much layering to the lyricism and to what Lin Manuel weaves into the lyricism, even down to. Again, I've said this before. Each character has their own method of rhyming, has their own proclivities, and their own places they go. Washington. I've said this. I said this already on the podcast, but it's so clear when you listen to it, and when you are watching the way the actors imbue that physically. It's super thrilling. I also was unprepared for King George has several songs, but they're all effectively the same song.
 
 [00:23:19] Norm:  
 and his giggle,
@@ -914,7 +914,7 @@ Okay.
 That's amazing. It's also it also has incredible depth to it, and I've said this. Everyone has their own way of rapping. There's layering in the language, but it's just more than each repeated listening yields more depth and more clarity and more understanding. It's it just keeps on giving, and that's why I keep on saying that it's like Shakespeare. It's like Shakespeare was to the people of Shakespeare's time. It's a vernacular musical approach to history and to drama that involves that brings the audience in.
 
 [00:27:42] Will:  
-I mean, that that was that was a lot of it for me. Is that you know, it made me think about something that I hadn't thought about in a really long time, seriously, and maybe look at it from a different perspective, and gave me a little bit more of a human perspective on things that were three paragraphs in a history book in my junior year in high school.
+I mean, that was a lot of it for me. Is that you know, it made me think about something that I hadn't thought about in a really long time, seriously, and maybe look at it from a different perspective, and gave me a little bit more of a human perspective on things that were three paragraphs in a history book in my junior year in high school.
 
 [00:28:00] Adam:  
 And also, the staging is very mannerist. I mean, this one stage supplies for all the sets. Right, so the stage is at one time it's a city square, and then it's a drawing room, and then it's a duel, and then it's the war.

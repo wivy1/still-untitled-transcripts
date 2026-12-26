@@ -140,7 +140,7 @@ Yes, everyone who's gone in past years have had a wonderful time, and we promise
 including all of us on stage. It's a lovely, it's lovely. Again, doing this channel, this YouTube channel is, it's not very glamorous, like I've said about MythBusters too. We all work hard, we get dirty, so it's really fun to get up on a stage and hear direct response from the audience. There's just nothing quite like it.
 
 [00:03:35] Will:  
-There's, there's when you when you're used to working and talking to a camera, there's nothing like standing on stage and having people yell and be excited about the thing you just did.
+There's, when you're used to working and talking to a camera, there's nothing like standing on stage and having people yell and be excited about the thing you just did.
 
 [00:03:44] Adam:  
 Exactly.
@@ -272,7 +272,7 @@ pamphlets and other stuff. And so I started to think, I started to realize when 
 How big on the frame was that?
 
 [00:07:27] Adam:  
-It's it's tiny. I mean, you really could see. I mean, it's as if I'm holding it 30 feet away from you. Okay, but I could I could tell I'm looking at big roads and small roads.
+It's tiny. I mean, you really could see. I mean, it's as if I'm holding it 30 feet away from you. Okay, but I could I could tell I'm looking at big roads and small roads.
 
 [00:07:35] Norm:  
 You knew it was a map.
@@ -821,7 +821,7 @@ And I may do something this year, like pull out one of the Jack Aubrey costumes 
 Yeah, feels like a second skin.
 
 [00:21:45] Adam:  
-Yeah, and then go do something. But as far as putting on like Totoro again, that's not that that's not how I enjoy Halloween.
+Yeah, and then go do something. But as far as putting on like Totoro again, that's not how I enjoy Halloween.
 
 [00:21:51] Will:  
 You're not okay. That makes sense.
@@ -911,7 +911,7 @@ With chapstick,
 which is chapstick phase. You know how like you start to put it on, and then you become immediately addicted to having it on your lips, and then like if you don't have enough on your lips feel like they're burning because you've gotten addicted to the wax protection. I'm in that phase right now. It's not pretty.
 
 [00:23:51] Will:  
-What What's your? You want let's Let's do some shout outs.
+What's your? You want let's do some shout outs.
 
 [00:23:54] Adam:  
 I believe this is actually original, OG chapstick.
@@ -1412,7 +1412,7 @@ Oh wow! There's a few people. I've seen people who've done it. Yeah, no, there's
 But we've been. We have a. I think we have an interesting approach.
 
 [00:34:32] Adam:  
-So for the stage, I'm working on another stage tour, but that's just I'm not going to say any more about it than that. But one of the things we're looking at is some inflatable stuff, and I'm I'm I'm going to be looking for someone who can do custom inflatable,
+So for the stage, I'm working on another stage tour, but that's just I'm not going to say any more about it than that. But one of the things we're looking at is some inflatable stuff, and I'm going to be looking for someone who can do custom inflatable,
 
 [00:34:32] Will:  
 oh cool,

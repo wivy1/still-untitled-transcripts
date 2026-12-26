@@ -191,7 +191,7 @@ Wow. You're obsessed.
 Commitment.
 
 [00:04:30] Melissa:  
-Because, I mean, I'm I'm fortunate that I love
+Because, I mean, I'm fortunate that I love
 
 [00:04:30] Kayte:  
 Yeah.

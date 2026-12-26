@@ -587,7 +587,7 @@ Lorne Peterson, if you've ever seen a shot of a guy sanding the teeth of the pup
 Oh, The Empire Strikes Back worm, yeah, yeah,
 
 [00:19:52] Adam:  
-yeah, that's Lorne Peterson, and he's just one of the original model makers from Star Wars. He's a good friend of mine and an amazing model maker. So I am doing this slumping, and I've got to do like eight of them or something like that. Actually, I've got it here, and I've got one here in the shop. I'll pull ah I'll I'll pull it out. And You can take a picture and we can show people.
+yeah, that's Lorne Peterson, and he's just one of the original model makers from Star Wars. He's a good friend of mine and an amazing model maker. So I am doing this slumping, and I've got to do like eight of them or something like that. Actually, I've got it here, and I've got one here in the shop. I'll pull ah I'll pull it out. And You can take a picture and we can show people.
 
 [00:20:12] Will:  
 Yeah, Yeah, I'll use it as a show art.
@@ -629,7 +629,7 @@ It is.
 Or at least, till the next person figures it out.
 
 [00:22:08] Norm:  
-And it's like you're you're never. It's not like you're guy. It's it's not linear. You're not ahead of someone or behind someone.
+And it's like you're you're never. It's not like you're guy. It's not linear. You're not ahead of someone or behind someone.
 
 [00:22:08] Adam:  
 No.
@@ -662,7 +662,7 @@ right.
 You went through this whole process, and you started off with a pretty big box, and just kept cutting it down, until all of a sudden we had the right size box for Winston, and the TSA, and everybody was happy.
 
 [00:23:37] Adam:  
-And I'm I'm comfortable with that kind of process. I like sort of. I know that there's a lot of people, and they do really wonderful work by drawing everything out in advance. But I need the materials to speak to me while I'm working.
+And I'm comfortable with that kind of process. I like sort of. I know that there's a lot of people, and they do really wonderful work by drawing everything out in advance. But I need the materials to speak to me while I'm working.
 
 [00:23:48] Will:  
 Well, the downside of doing it that way is you tend to waste some materials.

@@ -80,7 +80,7 @@ When Steve Carell they drive down to the housing and people are just like buying
 I think you just don't have Middle America reference outside of film.
 
 [00:01:47] Norm:  
-This is this is exactly what why I'm out here to go around. And then I met a fan at a yeah
+This is exactly what why I'm out here to go around. And then I met a fan at a yeah
 
 [00:01:47] Adam:  
 to soak it in
@@ -182,7 +182,7 @@ Okay, perfect.
 Yeah, that was the elevator pitch.
 
 [00:07:10] Will:  
-That's that's really good. That's a good. I love to hear out people's elevator pitches. So that's that's a good one. What else is going on, Normie? Are you have you had time to do Florida stuff while you're there?
+That's really good. That's a good. I love to hear out people's elevator pitches. So that's a good one. What else is going on, Normie? Are you have you had time to do Florida stuff while you're there?
 
 [00:07:20] Norm:  
 No, we're. I flew in a red eye. I flew a JetBlue for the first time
@@ -224,7 +224,7 @@ You got to see the dogs, right? See the dogs. See the fam.
 Dogs. Yeah. No. No. No. It's just. It's like this as a run as a single run seven and a half weeks is a it's a long time and it's stressful. So I think if we do it again, which we will do it again, it'll probably be more like there'll be a week break somewhere in the middle there.
 
 [00:09:33] Will:  
-Hmm. Hey, so you've you've been to some of the great eating cities of North America on this tour. New Orleans, Austin. I was gonna say Jacksonville, but I don't know what you eat in Jacksonville. Have you had any good meals? Especially notably good meals while you've been out this time, Adam.
+Hmm. Hey, so you've been to some of the great eating cities of North America on this tour. New Orleans, Austin. I was gonna say Jacksonville, but I don't know what you eat in Jacksonville. Have you had any good meals? Especially notably good meals while you've been out this time, Adam.
 
 [00:09:50] Adam:  
 Actually, last night in Austin. Oh my gosh! I'll have to. My sister My assistant's bringing some coffee in a minute, and I will ask where the brisket and sausage came from last night. Because last night in Austin, I had some of the best ribs, brisket, and sausage I have ever had in my life as the crew meal at the end of the day.

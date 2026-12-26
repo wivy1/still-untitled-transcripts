@@ -203,7 +203,7 @@ I beg to differ about that. There's no story there. I mean, there is the myth of
 Twice in a life. Yeah. Once. A twice in a lifetime chance.
 
 [00:08:24] Adam:  
-Look, I have, and I have an interesting theory about why he said one and done. Because I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it, which makes all the sense in the world. And I, you know, I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
+Look, I have, and I have an interesting theory about why he said one and done. Because I think that as a franchise rebooter, which JJ is par excellence, I mean. You know that first Star Trek is amazing. I think the second Star Trek film that he directed has issues, and I think that when he looked at that, I have this feeling in my head. We haven't spoken about it, but I have this feeling in my head that he was like, " There's not a lot of percentage in directing the second one because if the first one's good, everyone's going to be holding that up against your second one, and it's just it's a shit sandwich. There's nothing you can't get anything out of that. Let someone else have it, which makes all the sense in the world. And I, you know, I know Rian Johnson a little bit, and he's really ecstatic about Episode Eight.
 
 [00:09:14] Jeremy Williams:  
 Yeah,
@@ -335,7 +335,7 @@ and that's not to say because viewers have to know that Will and I started our o
 yeah I actually built a large foam core drawer that sits up in my loft that houses it in whatever state it was in and so I would pull it down every probably five or six months four or five months and knock out 20 20 issues of instructions it's a beautiful kit it's got a metal superstructure on the inside so it's hollow I was able to actually machine a better mount for it so I could put it upright for painting I'm not sure how I'm going to display it but that mount will help me immensely
 
 [00:14:39] Norm:  
-your customizations are awesome and yeah we'll we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some
+your customizations are awesome and yeah we'll document this I know like we're on a streak of talking about projects we haven't shown on camera yet, but it's trust me, it's amazing. You found some
 
 [00:14:39] Adam:  
 Go ahead.
@@ -731,7 +731,7 @@ but they didn't get the rest of it. It was over their head or too long in betwee
 Home run. Oh, yeah! Oh, fabulous!
 
 [00:31:05] Jeremy Williams:  
-Because that's scary when it's not funny, and so there's there's something interesting all the time.
+Because that's scary when it's not funny, and so there's something interesting all the time.
 
 [00:31:37] Adam:  
 It's funny. My kids are big fans of Wes Anderson, so I showed them Rushmore, and they're like, " We don't get this movie at all."

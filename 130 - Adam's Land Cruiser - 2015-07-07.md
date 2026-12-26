@@ -98,7 +98,7 @@ This is not a spoiler cast.
 What a mess. We just wanted to talk about it briefly before we got to the real topic.
 
 [00:02:54] Will:  
-Here's, here's the thing. I love it.
+Here's the thing. I love it.
 
 [00:02:54] Adam:  
 You do.
@@ -125,7 +125,7 @@ And they're both Wachowski movies,
 yeah.
 
 [00:03:14] Will:  
-Yeah, there, there's a common thread here.
+Yeah, there's a common thread here.
 
 [00:03:14] Adam:  
 Yeah,
@@ -611,7 +611,7 @@ Yeah, but you can hear it splashing around. Like you turn to the right, it's lik
 The little elves are working real hard up there.
 
 [00:14:46] Adam:  
-It's very splashy steering. You're you're poised really high up. I have a tasteful two-inch lift on the on the car, so it rides kind of bouncy. It's an off-road vehicle.
+It's very splashy steering. You're poised really high up. I have a tasteful two-inch lift on the on the car, so it rides kind of bouncy. It's an off-road vehicle.
 
 [00:14:57] Will:  
 It's good given our pothole situation in San Francisco.

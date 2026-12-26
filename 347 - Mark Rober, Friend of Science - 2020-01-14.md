@@ -77,7 +77,7 @@ Yes.
 Absolutely.
 
 [00:01:14] Norm:  
-They've they've heard that part already, so they'll know. There'll be the jump cuts. Yeah. Yeah. They can fill in the blanks.
+They've heard that part already, so they'll know. There'll be the jump cuts. Yeah. Yeah. They can fill in the blanks.
 
 [00:01:20] Adam:  
 Well, welcome to the cave. It seems like that's crazy that this is your first visit. Yeah. Because clearly we swim in the same waters.
@@ -413,7 +413,7 @@ Yeah, in different stages,
 You are very, very forward thinking.
 
 [00:13:18] Mark Rober:  
-Tomorrow I'm I'm filming for my February 2021 video.
+Tomorrow I'm filming for my February 2021 video.
 
 [00:13:24] Adam:  
 Wow!
@@ -1298,7 +1298,7 @@ You're reminding me of the guy I met at TED who has like a 5,000 square foot sho
 But yeah, so anyways that's a long way of saying like I think what you've done is really cool. You'll never really know the true impact, but like it could go on for generations and like hundreds of years.
 
 [00:40:16] Adam:  
-It always moves the needle. Yeah, you never, when you're doing your thing at your best, you're not thinking about how it will land. You're thinking about the story you want to tell and the structure of that, but you're never trying to like get a - elicit a specific response out of people. So when you get a really good one, as you know yourself, every single time someone tells you that it moved the needle for them, it's powerful and it's it's humbling.
+It always moves the needle. Yeah, you never, when you're doing your thing at your best, you're not thinking about how it will land. You're thinking about the story you want to tell and the structure of that, but you're never trying to like get a - elicit a specific response out of people. So when you get a really good one, as you know yourself, every single time someone tells you that it moved the needle for them, it's powerful and it's humbling.
 
 [00:40:41] Mark Rober:  
 Yeah, yeah.

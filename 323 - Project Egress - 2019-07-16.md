@@ -278,7 +278,7 @@ That's crazy.
 Given how much like Tested has talked about the space program and how much we celebrate it here for the ingenuity, it's delightful to get to participate on the ground level with all those folks in D.C.
 
 [00:15:26] Jen Schachter:  
-Yeah, it's. I mean, the community builds that we've done in the past have kind of been that you sort of wrap your arms around an entire group of makers and like build something together, and that's that's the part that I just I'm like buzzing right now. I'm so excited.
+Yeah, it's. I mean, the community builds that we've done in the past have kind of been that you sort of wrap your arms around an entire group of makers and like build something together, and that's the part that I just I'm like buzzing right now. I'm so excited.
 
 [00:15:37] Adam:  
 Well, and that everyone gets to see it and go. I contributed to that.
@@ -287,7 +287,7 @@ Well, and that everyone gets to see it and go. I contributed to that.
 Yeah,
 
 [00:15:41] Adam:  
-that was I. I was one of the one of the people. That's that's awesome.
+that was I. I was one of the people. That's awesome.
 
 [00:15:44] Norm:  
 I'm blown away by just how many different programs they have going on next week or this week as you’re listening to this to celebrate the occasion. There’s the projection mapping they have announced for Washington Monument.
@@ -338,7 +338,7 @@ the night after. Sorry, yeah. So this goes up on the 16th.
 Yes, the Tuesday. Yep. That’s
 
 [00:18:53] Adam:  
-right. So the 17th is opening night for an exhibit at the San Francisco Museum of Modern Art, curated by Joseph Becker and his team, called " Far Out," about space habitats from the personal to the global, and it's it's an exhibit that seeks to explore the way in which we have posited extraterrestrial living, because a spacesuit is a spaceship. And I have contributed four of my suits: my ACES orange suit, my Mercury suit, my 2001 Clavius suit, and one that we haven't actually shown publicly or talked about that I've been noodling away at for a couple of years: an EMU suit with big EMU gloves made by like Linda. The actual suit itself was made by NASA back in the early '80s as part of their education department. So It actually has a Teflon coated cloth on the outside, and then I've gone to heavy lengths to accuratize it.
+right. So the 17th is opening night for an exhibit at the San Francisco Museum of Modern Art, curated by Joseph Becker and his team, called " Far Out," about space habitats from the personal to the global, and it's an exhibit that seeks to explore the way in which we have posited extraterrestrial living, because a spacesuit is a spaceship. And I have contributed four of my suits: my ACES orange suit, my Mercury suit, my 2001 Clavius suit, and one that we haven't actually shown publicly or talked about that I've been noodling away at for a couple of years: an EMU suit with big EMU gloves made by like Linda. The actual suit itself was made by NASA back in the early '80s as part of their education department. So It actually has a Teflon coated cloth on the outside, and then I've gone to heavy lengths to accuratize it.
 
 [00:19:50] Jen Schachter:  
 And how long will that be at SF MOMA?
@@ -440,7 +440,7 @@ Um. Yeah. Yeah. It's been fun. I have so many awesome pictures. There's a lot of
 Delightful. I we threw you in the deep end on that show.
 
 [00:23:13] Jen Schachter:  
-It was a new one for me. I mean, I've I've never worked on a TV show before, definitely. And there's a lot of the crew have been working together with you for years.
+It was a new one for me. I mean, I've never worked on a TV show before, definitely. And there's a lot of the crew have been working together with you for years.
 
 [00:23:23] Adam:  
 Yeah.
@@ -521,7 +521,7 @@ I'm really excited to see the episode.
 This was one where we did a whole day of beauty shots of just showing it off in that beautiful warehouse space down on Gerald was great.
 
 [00:26:05] Jen Schachter:  
-Yes, it's interesting to watch the episodes a few months later because it's a totally different perspective and all you know the magic of editing and all this stuff and we never get to really see it from that side of the camera. You just kind of deliver the baby and watch it grow up. And now now we're getting to see it. It's it's really awesome to come back around.
+Yes, it's interesting to watch the episodes a few months later because it's a totally different perspective and all you know the magic of editing and all this stuff and we never get to really see it from that side of the camera. You just kind of deliver the baby and watch it grow up. And now now we're getting to see it. It's really awesome to come back around.
 
 [00:26:25] Adam:  
 We also have a celebrity guest star on the ZF1 episode, Gary Oldman, who famously played Zorg in the Fifth Element. He couldn't come to set, so we engineered a Skype. Call, and he was generous enough to share how he invented the voice of Zorg, in conjunction with Luc Besson. Oh yeah, and he talked about what it was like to fire the flamethrower and fire the various things on set, and the ways. I mean, he had phenomenal stories. My whole crew, we shot our piece here in San Francisco, and then my son thing two went down to Gary's house and filmed with him there. And my crew, everyone had hearts coming out of their eyes by the end. Gary was so generous and so sweet. He and I have known each other for years because he's a maker. He's a maker and he builds things and paints things and he's always getting his hands dirty. He's an avid photographer. He's got a lot of wonderful hobbies and we do have an extended plan to build something together one day. We just have not gotten around to it. I love the secret makers that I have met over the years. Like, yeah, it's awesome.

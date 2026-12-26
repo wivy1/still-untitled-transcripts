@@ -74,7 +74,7 @@ Right. They put the belt in and snap the hinge over.
 You know what gets me in cars?
 
 [00:01:44] Will:  
-What what's the deal with cars?
+What's the deal with cars?
 
 [00:01:47] Adam:  
 I have a problem with cars. That's me doing Andy Rooney, which no one remembers. No, is when the window seatbelt. Won't connect into the middle seat belt female receiver.

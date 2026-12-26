@@ -128,7 +128,7 @@ Popstar is real dumb.
 Yeah,
 
 [00:03:24] Will:  
-it's it's. Yeah, I don't know. Like it's it's a little bit. It's pretty dumb, but all over the place in a not bad way.
+it's it's. Yeah, I don't know. Like it's a little bit. It's pretty dumb, but all over the place in a not bad way.
 
 [00:03:24] Adam:  
 Mm-hmm.
@@ -227,7 +227,7 @@ The red A visitor. Yeah, I think so. Yeah, and it was, you know, it was super in
 Yeah, it's a place of work, and. It's tiny, and the Eisenhower Office Building next door is also. I mean, it's a big building, but there's a ton of people in it, and there's not a lot of space for all of them.
 
 [00:07:19] Will:  
-It's it's very like it's. So I went the last time I was there was 20 years ago. It's been a little while, but but the Eisenhower especially feels like almost like a university, like an administrative building in a university because there's just all these endless linoleum or not linoleum but tile yeah floors.
+It's very like it's. So I went the last time I was there was 20 years ago. It's been a little while, but but the Eisenhower especially feels like almost like a university, like an administrative building in a university because there's just all these endless linoleum or not linoleum but tile yeah floors.
 
 [00:07:36] Adam:  
 In fact, those tiles are New York granite and basalt or something marble marble and granite, and they're gorgeous. There are fossils in them. You can look around and find like cut up shells from the masonry of. It's beautiful, but
@@ -932,7 +932,7 @@ Yeah,
 I've got some moon boots for him. Cool. We can talk about that right here on the podcast.
 
 [00:28:52] Will:  
-I know [unclear qualifier: “it’s not a secret” / “it’s good”]. Anything else? Does anyone else want to listen to our logistics? [unclear: Just I’m going to be gone from the 23rd to the now / Does someone want to be gone from the 23rd to the, no]. What What's your holiday? What are you staying here?
+I know [unclear qualifier: “it’s not a secret” / “it’s good”]. Anything else? Does anyone else want to listen to our logistics? [unclear: Just I’m going to be gone from the 23rd to the now / Does someone want to be gone from the 23rd to the, no]. What's your holiday? What are you staying here?
 
 [00:29:03] Adam:  
 I am going. My mom's coming into town. My 82 year old amazing mom, who's been on the show. She's coming to town. We are heading up to Portland to the in-laws. I'm really looking forward to it. Can't wait. Then we're coming back here and doing New Year's.
@@ -986,7 +986,7 @@ I think it was 125 last time we talked.
 Yeah, no, it's gotten bigger once I actually did the breakdown.
 
 [00:30:05] Will:  
-At least. At least you have the special seat, and the you'll you'll get to the boarding line front. Your status is secured for next year.
+At least. At least you have the special seat, and the you'll get to the boarding line front. Your status is secured for next year.
 
 [00:30:14] Adam:  
 For, yes, for a little while,

@@ -869,7 +869,7 @@ It's scripted.
 It’s scripted.
 
 [00:22:03] Will:  
-It's it's really, really delightfully written. It is incredibly intense and poignant and funny, all in the space of like 30 seconds. Sometimes, and the first, the first, I guess, the first episode ends. I don't want. I don't want to talk about plot at all.
+It's really, really delightfully written. It is incredibly intense and poignant and funny, all in the space of like 30 seconds. Sometimes, and the first, the first, I guess, the first episode ends. I don't want. I don't want to talk about plot at all.
 
 [00:22:19] Adam:  
 [unclear: Yeah / onset absent in Q/M]. Let’s not talk about [speaker unclear: Will / Adam] plot.
@@ -902,7 +902,7 @@ And he's unbelievable in this show. I've been hiding my hyperbole because this s
 and to a point where you don't want to give any of the plot away because it's something to be watched and enjoyed.
 
 [00:23:05] Will:  
-It's like the thing about it isn't plot though. It's not a plot. I mean, the plot is. I'm sure the plot's going to be great over time. The thing that I love about is the character interactions. There's this moment in the second episode where one of the main characters. There's actually two kind of they're kind of mirror images of the same moment. One is when he meets the rapper that the show is about, ostensibly not Donald Glover, meets a kid, a couple kids who are playing and emulating him, and he walks up to the mom as she's admonishing them for playing with guns, and says, " Hey, I'm sorry. This is kind of my fault." And she's like, " Who the hell are you?" And then they get into it, and you watch that that that interaction flip as she realizes that he's the guy she was listening to in the radio on the way over there, and that there's there's this place where like a it's a place where radio is still radio plays still really important in a way that like we you and I probably don't think of music as being about the radio anymore. And then the other side of that interaction. Is when he's interacting with an older man at a restaurant, who is just like saying, " Look, you're you're the thing. Our hopes are on you, right? Like, and it's it's you're seeing like the amount of pressure on this guy who's literally it's the second day his song's been played on the radio. [unclear: Right / acknowledgment absent in Q/M]
+It's like the thing about it isn't plot though. It's not a plot. I mean, the plot is. I'm sure the plot's going to be great over time. The thing that I love about is the character interactions. There's this moment in the second episode where one of the main characters. There's actually two kind of they're kind of mirror images of the same moment. One is when he meets the rapper that the show is about, ostensibly not Donald Glover, meets a kid, a couple kids who are playing and emulating him, and he walks up to the mom as she's admonishing them for playing with guns, and says, " Hey, I'm sorry. This is kind of my fault." And she's like, " Who the hell are you?" And then they get into it, and you watch that that that interaction flip as she realizes that he's the guy she was listening to in the radio on the way over there, and that there's this place where like a it's a place where radio is still radio plays still really important in a way that like we you and I probably don't think of music as being about the radio anymore. And then the other side of that interaction. Is when he's interacting with an older man at a restaurant, who is just like saying, " Look, you're you're the thing. Our hopes are on you, right? Like, and it's it's you're seeing like the amount of pressure on this guy who's literally it's the second day his song's been played on the radio. [unclear: Right / acknowledgment absent in Q/M]
 
 [00:24:17] Norm:  
 So it's a version of himself he's playing.
@@ -956,7 +956,7 @@ I mean, it feels. Honest, like his performance is really honest, right? You see 
 Right, yeah. totally. Well, because you got to get to the point in 20 minutes.
 
 [00:26:27] Will:  
-Yeah, but in this, it's just kind of here's here's the story of this guy
+Yeah, but in this, it's just kind of here's the story of this guy
 
 [00:26:33] Adam:  
 who's he can embrace multitudes.
@@ -1001,7 +1001,7 @@ Well, and you're for the most part success is going to come if you're honest abo
 Mm-hmm.
 
 [00:27:32] Adam:  
-Right, that's that's going to be that's what's going to be the universal truth, and that's what you have to have to bring.
+Right, that's going to be that's what's going to be the universal truth, and that's what you have to have to bring.
 
 [00:27:38] Unknown speaker:  
 Mm-hmm.
@@ -1034,7 +1034,7 @@ and the fact that he
 Would read again.
 
 [00:29:17] Will:  
-So I'm I'm like two thirds of the way through Dark Forest.
+So I'm like two thirds of the way through Dark Forest.
 
 [00:29:20] Adam:  
 Oh God, yeah.
@@ -1109,7 +1109,7 @@ Have you seen it?
 I have. We should talk about it next week.
 
 [00:30:14] Will:  
-Okay, I'll I'll go see it this week sometime.
+Okay, I'll go see it this week sometime.
 
 [00:30:16] Adam:  
 It's wonderful. It's beautiful. It's really lovely.
@@ -1124,7 +1124,7 @@ That’s a [speaker unclear: Will / Norm] really good question.
 I know people said there's a little violence at the beginning.
 
 [00:30:24] Norm:  
-There's there's action scenes, so it's there's a lot of stop motion action scenes.
+There's action scenes, so it's there's a lot of stop motion action scenes.
 
 [00:30:27] Adam:  
 No, I don't think that there's anything that's gonna that's scarring. I mean, it's certainly not as rough as Spirited Away for a young person.

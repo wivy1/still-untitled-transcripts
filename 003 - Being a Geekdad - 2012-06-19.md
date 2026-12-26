@@ -242,7 +242,7 @@ I do, absolutely. I mean, I, I, you're totally right. I, people who have seen me
 Right.
 
 [00:09:35] Adam:  
-It's not like they get carte blanche to do what they want but when they demonstrate an interest, so it's almost like sometimes I'll give them something entry level because I see that they're interested in something, and then I'll, I'll watch very carefully to see how they do with that. And if they give into it more, like my son picked up some juggling balls here a couple of weeks ago, Thing, Thing One, and he's become quite accomplished within two weeks at juggling. So he was here a few days later, and I was like, "You know, there's a second set of juggling balls upstairs. As long as you've got three, you might as well have six because you could play around and learn four," and then might as well- I would also still like to learn five, juggling five balls. I've never gotten it.
+It's not like they get carte blanche to do what they want but when they demonstrate an interest, so it's almost like sometimes I'll give them something entry level because I see that they're interested in something, and then I'll watch very carefully to see how they do with that. And if they give into it more, like my son picked up some juggling balls here a couple of weeks ago, Thing, Thing One, and he's become quite accomplished within two weeks at juggling. So he was here a few days later, and I was like, "You know, there's a second set of juggling balls upstairs. As long as you've got three, you might as well have six because you could play around and learn four," and then might as well- I would also still like to learn five, juggling five balls. I've never gotten it.
 
 [00:10:16] Will:  
 Yeah, I did it once for like two set, like one lap, and then-

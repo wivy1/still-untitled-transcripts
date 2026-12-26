@@ -806,7 +806,7 @@ yes,
 and where in the movie?
 
 [00:21:38] Adam:  
-I mean, in that famous shot in Children of Men, I didn't realize it until. So this is the scene in which they're driving in the car. The camera's panning around the car as Clive Owen and Julianne Moore are like popping a ping pong ball back and forth, and then there's these raiders with fire logs in a forest run and a chase and a shootout with cops and everything, and it's like 16 minutes, right? It's it's maybe it's nine minutes, whatever. It's many many many minutes, yeah, and it wasn't until probably the last 20 percent that I realized, holy crap, this is all one shot.
+I mean, in that famous shot in Children of Men, I didn't realize it until. So this is the scene in which they're driving in the car. The camera's panning around the car as Clive Owen and Julianne Moore are like popping a ping pong ball back and forth, and then there's these raiders with fire logs in a forest run and a chase and a shootout with cops and everything, and it's like 16 minutes, right? It's maybe it's nine minutes, whatever. It's many many many minutes, yeah, and it wasn't until probably the last 20 percent that I realized, holy crap, this is all one shot.
 
 [00:22:11] Norm:  
 Yeah.

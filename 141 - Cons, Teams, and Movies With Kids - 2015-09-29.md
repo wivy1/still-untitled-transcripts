@@ -26,7 +26,7 @@ Yeah.
 Um,
 
 [00:00:36] Adam:  
-it's a it's going to be a right. It's going to be a for me an intense couple of days because last night we we're not going to talk about this until next week.
+it's a it's going to be a right. It's going to be a for me an intense couple of days because last night we're not going to talk about this until next week.
 
 [00:00:45] Norm:  
 Yeah, next week.
@@ -662,7 +662,7 @@ She was. She was actually like, no, sharks aren't scary, Dad. They're just fish.
 Yeah, it can happen. You know, the Max Landis has a very funny story. John Landis' son about obviously Max grew up inculcated with movies because there are few people in the world that that know the history of movies better than John. And Max tells a story about having a birthday party. I can't even remember what age it was, like 11 or something like that, and deciding to watch some impossibly scary movie that left every other attendee of the sleepover completely petrified. And Max was like, " What's wrong with everybody?
 
 [00:22:05] Will:  
-It's just a movie. It's not real." I. I I I grew up watching tons of Disney movies. Like that was that was our you know I think Fox and the Hound in the theater and from that point on
+It's just a movie. It's not real." I. I I I grew up watching tons of Disney movies. Like that was our you know I think Fox and the Hound in the theater and from that point on
 
 [00:22:20] Adam:  
 the Rescuers the Borrowers
@@ -683,7 +683,7 @@ Sword in the Stone.
 that was kind of a dark time for Disney those movies aren't awesome Robin Hood is pretty good
 
 [00:22:35] Adam:  
-I would like to, you know I've never seen Sword in the Stone and I just read Once and Future King by T H White which Sword in the Stone is based upon and I'm I'm really curious to see it having just read the book
+I would like to, you know I've never seen Sword in the Stone and I just read Once and Future King by T H White which Sword in the Stone is based upon and I'm really curious to see it having just read the book
 
 [00:22:45] Norm:  
 and they're redoing it

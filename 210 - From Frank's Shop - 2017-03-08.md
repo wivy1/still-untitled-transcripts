@@ -551,7 +551,7 @@ Right, right, right, right, right. Okay, I'll buy that.
 Yeah, and it's also one of those categories. Like people say, how sci-fi films will never win Best Picture because that's not what people want to recognize. On makeup, it is. It feels like it's the opposite, where people like they want to see the flashy thing win, or they want to see the most the thing that the most transformative thing win.
 
 [00:27:41] Frank Ippolito:  
-Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive. To me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those those little subtle things.
+Yeah, but transformative isn't always what the Academy's looking and what you know what the peers are looking at. We talk about this on my podcast all the time. Like doing a big, bloody, gory makeup is not something that most of my peers are super impressed by. Like, yeah, there's really nice ones done, but you can do like really simple nose makeups, like just like super small prosthetics, like things that you'll never ever see, and that's way more impressive. To me and my peers, than big, crazy, over-the-top monsters, and that's I think that's what the academy looks for - is those those little subtle things.
 
 [00:28:14] Adam:  
 Well, and specifically, if the job is done right, you shouldn't notice it.
@@ -653,7 +653,7 @@ Oh yeah,
 that's so funny.
 
 [00:32:02] Norm:  
-Awesome. Well, thanks for checking in, Adam, and we can't wait to hear. Where you'll be next, I confess. While you're on tour, occasionally I will go on the Twitters and search hashtag Brain Candy Live to see what what's going on in the crowds and the audiences, and everyone looks like they're having a ton of fun.
+Awesome. Well, thanks for checking in, Adam, and we can't wait to hear. Where you'll be next, I confess. While you're on tour, occasionally I will go on the Twitters and search hashtag Brain Candy Live to see what's going on in the crowds and the audiences, and everyone looks like they're having a ton of fun.
 
 [00:32:19] Adam:  
 I will tell you, we have a demonstration. We have a demonstration in the show where we go from small to medium to large, and the response to the large portion of this demo got such a big response, we decided to go small, medium, gargantuan, and so I built this new execution of the effect on a loading dock in North Carolina or somewhere. And the first time the crowd saw this thing, I'm not giving anything away. The first time the crowd saw this thing, I've never heard this before. They were like, " Wow, that was beautiful!" Another one, and the whole crowd like screamed for a second execution of this effect, and so we're like, " All right, let's do it!" And it's happened a couple of times since then. It's super fun to do this show. Michael Stevens and I are just having a blast.

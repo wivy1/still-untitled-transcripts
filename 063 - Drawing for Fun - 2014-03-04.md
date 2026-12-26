@@ -650,7 +650,7 @@ Staedtler is a pen manufacturer.
 Staedtler is one. And I got another. I am still playing around with what brand I love the most.
 
 [00:13:24] Will:  
-I, I'm partial to the Uniball, but they’re only they’re 0.3 - two eight or 0.38.
+I'm partial to the Uniball, but they’re only they’re 0.3 - two eight or 0.38.
 
 [00:13:57] Adam:  
 Yeah, so I am going. I am going so crazy

@@ -665,7 +665,7 @@ Oh, okay, cool. That's that'll be for the next cast.
 Yeah.
 
 [00:20:02] Will:  
-and that'll that'll do it for us today. We're back next week with another edition of Still Untitled. As always, reviews, iTunes, comments, all that stuff we love, we read them all.
+and that'll do it for us today. We're back next week with another edition of Still Untitled. As always, reviews, iTunes, comments, all that stuff we love, we read them all.
 
 [00:20:12] Adam:  
 And questions that you have,

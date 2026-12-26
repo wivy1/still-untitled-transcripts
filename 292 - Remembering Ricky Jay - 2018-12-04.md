@@ -320,7 +320,7 @@ Jack Reacher has a television show now.
 Really?
 
 [00:08:20] Norm:  
-They've they've said I think Lee Child said he's they're done with Tom Cruise, and that he's shopping around.
+They've said I think Lee Child said he's they're done with Tom Cruise, and that he's shopping around.
 
 [00:08:26] Adam:  
 Tom Cruise was absurd from a height standpoint, but I think the first Jack Reacher movie is a terrific movie, and I defend it heartily. It's a super enjoyable action movie.

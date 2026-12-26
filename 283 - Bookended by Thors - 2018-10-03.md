@@ -944,7 +944,7 @@ How about this?
 The first one is directed by Kenneth Branagh.
 
 [00:28:44] Norm:  
-Whoa, whoa, whoa, whoa, whoa, whoa. Let's let's set our terms. We're not going to be able to rank the 21 films today.
+Whoa, whoa, whoa, whoa, whoa, whoa. Let's set our terms. We're not going to be able to rank the 21 films today.
 
 [00:28:50] Will:  
 No, we can go toe to toe on Thor.
@@ -1343,7 +1343,7 @@ Okay,
 you have like this big Infinity War thing going on. They feel like nice standalone.
 
 [00:35:26] Adam:  
-Well, I've got a couple. I've got a bunch of flights. I've got a bunch of long, long ass long haul flights coming up this month. Yeah, I'll I'll download them both and put them on my laptop.
+Well, I've got a couple. I've got a bunch of flights. I've got a bunch of long, long ass long haul flights coming up this month. Yeah, I'll download them both and put them on my laptop.
 
 [00:35:36] Norm:  
 And then, of course, Doctor Strange only has the one.

@@ -257,7 +257,7 @@ And I agree that like in a pinch, Wi-Fi Assist is a great idea. But let me expla
 Really?
 
 [00:05:50] Adam:  
-Yeah. There's there's now when you go to settings, you can pull down and there'll be a search bar at the top, and you can search where do I find the Force Touch increase sensitivity? Right, and it'll tell you if you search Wi-Fi Assist,
+Yeah. There's now when you go to settings, you can pull down and there'll be a search bar at the top, and you can search where do I find the Force Touch increase sensitivity? Right, and it'll tell you if you search Wi-Fi Assist,
 
 [00:06:04] Norm:  
 does not pop up.
@@ -380,7 +380,7 @@ and all the innovation, like right now, programmers, people making apps and serv
 Here, no, I agree, and this is why we're so low on the international scale of internet speeds and phone access speeds.
 
 [00:08:16] Will:  
-Here's here's the I'm gonna not to play devil's advocate, but I'm gonna play devil's advocate for a moment.
+Here's the I'm gonna not to play devil's advocate, but I'm gonna play devil's advocate for a moment.
 
 [00:08:20] Adam:  
 All right, go for it.
@@ -695,7 +695,7 @@ no but I'm dying to watch it
 I know you really like it
 
 [00:16:49] Will:  
-so the first the opening I've I've told a bunch of people this and I've gotten universal feedback that I'm right the cold open on the pilot for Mr Robot if that doesn't I think it's the best
+so the first the opening I've told a bunch of people this and I've gotten universal feedback that I'm right the cold open on the pilot for Mr Robot if that doesn't I think it's the best
 
 [00:16:59] Adam:  
 Oh,
@@ -833,7 +833,7 @@ Yeah, and again, I'm 100, only 150 pages in. I just got it the other day. It's f
 Could take a horrible turn where the dogs rise up and murder us all. I don't know.
 
 [00:22:21] Adam:  
-I will tell you that if you're going to read about intelligent animals, it is eventually going to be a story about how humans have screwed up everything. You're you're reading about the elephants, and you realize how they're still being slaughtered in by one every 15 minutes in Africa for their ivory, and that this is an absolute tragedy. That you can't really corral them in; they travel hundreds of miles in their travels, and so it gets dark because that's a dark situation to read about when you're reading about any of these. But one of the key things he seems to be saying is we're spending a lot of time looking at life in outer space. And I've been thinking about this because I've been reading all the John Scalzi, which is often you know alien cultures being translated. Well, we've got these cultures here: dolphins, wolves, orcas, elephants, and they are communicating with each other. Why, why can't we potentially increase our ability to communicate with them and understand what they're saying?
+I will tell you that if you're going to read about intelligent animals, it is eventually going to be a story about how humans have screwed up everything. You're reading about the elephants, and you realize how they're still being slaughtered in by one every 15 minutes in Africa for their ivory, and that this is an absolute tragedy. That you can't really corral them in; they travel hundreds of miles in their travels, and so it gets dark because that's a dark situation to read about when you're reading about any of these. But one of the key things he seems to be saying is we're spending a lot of time looking at life in outer space. And I've been thinking about this because I've been reading all the John Scalzi, which is often you know alien cultures being translated. Well, we've got these cultures here: dolphins, wolves, orcas, elephants, and they are communicating with each other. Why, why can't we potentially increase our ability to communicate with them and understand what they're saying?
 
 [00:23:18] Will:  
 It's really interesting to me if the idea that humans are the only thinking animals - if that is an anthropocentric view,
@@ -875,7 +875,7 @@ And these are things we don't necessarily ascribe to animals of the lower order,
 Well, and they're not simple survival mechanisms necessarily.
 
 [00:24:08] Adam:  
-No, that there's there's an argument to be made that that complexity is real, and that there is a genuine sentience, deep and real intelligence going on. Which I any dog owner will tell you. And as a dog owner, I totally feel that that's more than just instinct and more than just breeding. Although the argument could be made that our relations with each other is all just that.
+No, that there's an argument to be made that that complexity is real, and that there is a genuine sentience, deep and real intelligence going on. Which I any dog owner will tell you. And as a dog owner, I totally feel that that's more than just instinct and more than just breeding. Although the argument could be made that our relations with each other is all just that.
 
 [00:24:31] Will:  
 I mean, the everybody who's had a dog has done something that pissed off the dog and came home to find a couch cushion destroyed.

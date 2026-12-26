@@ -266,7 +266,7 @@ they are really all they absolutely we're talking about small increments here. B
 Like the Maya Rudolph, Kristen Wiig segment was brilliant, really, really funny, but went on like, you know, it went on a real long time.
 
 [00:04:59] Adam:  
-Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun. Of people not knowing how come on, let's let's have a joke about some meta analysis here.
+Also, I, some part of Twitter that I was intersecting with this morning was really upset about that whole bit about how they were somehow insulting people in film, and I'm like, no, they're making fun. Of people not knowing how come on, let's have a joke about some meta analysis here.
 
 [00:05:14] Will:  
 Well, I mean, they did the same thing later with the DP when Will Ferrell and I can't remember who he's out with did the DP nomination,
@@ -674,7 +674,7 @@ it's a war movie. I mean, it did win for best cinematography.
 Yeah,
 
 [00:14:57] Norm:  
-yeah, and I think it could have won for editing too because. That that's a film where editors like, oh, that's a nice hidden cut.
+yeah, and I think it could have won for editing too because. That's a film where editors like, oh, that's a nice hidden cut.
 
 [00:15:03] Unknown speaker:  
 What did the editor do?
@@ -887,7 +887,7 @@ So we're going to do some show and tells soon of these cases because I realize I
 It feels like maybe an Empire guy might display that.
 
 [00:22:14] Adam:  
-Oh, I know. I realize it's almost a trophy case, and that's again. I'm sorry, we're describing this in the abstract. We will do a show and tell video. We'll shoot it today of this case, so it goes up soon. But what I did over the weekend is I came in and made a case for a costume I'm wearing very soon, and this was a. So I'll I'll do it like this. I'll have this costume. This was a commission that came in, and we'll release a few videos about this very soon. But the costume is beautiful, and it's not just beautiful, and it doesn't just look like the one from the film, but it feels substantively great. And so I kept on thinking it's a superhero costume, and I kept on thinking, well, what would the superhero store
+Oh, I know. I realize it's almost a trophy case, and that's again. I'm sorry, we're describing this in the abstract. We will do a show and tell video. We'll shoot it today of this case, so it goes up soon. But what I did over the weekend is I came in and made a case for a costume I'm wearing very soon, and this was a. So I'll do it like this. I'll have this costume. This was a commission that came in, and we'll release a few videos about this very soon. But the costume is beautiful, and it's not just beautiful, and it doesn't just look like the one from the film, but it feels substantively great. And so I kept on thinking it's a superhero costume, and I kept on thinking, well, what would the superhero store
 
 [00:22:55] Norm:  
 their costume in. Their

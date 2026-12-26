@@ -260,10 +260,10 @@ you're nailing it,
 straight neo business.
 
 [00:05:46] Adam:  
-I'm, I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
+I'm finding the game to be really, really delightful. Um, yeah, I just I can't get enough of it.
 
 [00:05:52] Will:  
-I'm I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm I'm just like it's just muscle memory where the bullets go now.
+I'm I expected to kind of be worn, worn out by now, but I'm just I'm I've got the patterns so locked down on the levels that I played a lot that I'm just like it's just muscle memory where the bullets go now.
 
 [00:06:07] Adam:  
 I'm particularly fond of the ones where dudes show up in multiples way far away and you can you know.
@@ -800,7 +800,7 @@ I watched the second.
 Okay, you have.
 
 [00:24:19] Will:  
-Yeah, the second episode. Like, there's, there's more narrative struggle. There's, there's the stakes are real now. It's bringing more to it. It's giving me hope that it's going to continue building.
+Yeah, the second episode. Like, there's more narrative struggle. There's, there's the stakes are real now. It's bringing more to it. It's giving me hope that it's going to continue building.
 
 [00:24:30] Norm:  
 All right.

@@ -395,7 +395,7 @@ the 3D printing was donated by EOS, who makes these printers. I've actually inte
 Wow.
 
 [00:11:33] Adam:  
-It in every way. I came out realizing that if Tony Stark suddenly became non-fictional and wanted to make a suit of Iron Man armor, I was using almost all the technologies he would be looking into for doing it. Like, there's no suspension of disbelief with the technologies I was using. Just we were way out at the edge of what's what's possible.
+It in every way. I came out realizing that if Tony Stark suddenly became non-fictional and wanted to make a suit of Iron Man armor, I was using almost all the technologies he would be looking into for doing it. Like, there's no suspension of disbelief with the technologies I was using. Just we were way out at the edge of what's possible.
 
 [00:12:12] Will:  
 I thought it was a really bold choice to actually have the shrapnel embedded in your heart surgically before the episode.

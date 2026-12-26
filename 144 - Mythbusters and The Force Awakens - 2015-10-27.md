@@ -386,7 +386,7 @@ Yeah, I can't imagine.
 I had my son in the car
 
 [00:16:40] Will:  
-Exactly. Yeah, I mean that that I I don't I still drive a little bit differently when I'm driving my daughter. But but 280. We should paint a picture for people to know what 280 where you're talking about is. It's it's six lanes, probably five or six lanes at that point.
+Exactly. Yeah, I mean that that I I don't I still drive a little bit differently when I'm driving my daughter. But but 280. We should paint a picture for people to know what 280 where you're talking about is. It's six lanes, probably five or six lanes at that point.
 
 [00:16:55] Adam:  
 It's five lanes,
@@ -1112,7 +1112,7 @@ John Boyega.
 John Boyega.
 
 [00:33:40] Adam:  
-Oh, I'm I'm making the assumption that the girl's the hero.
+Oh, I'm making the assumption that the girl's the hero.
 
 [00:33:43] Will:  
 Maybe they're both.
@@ -1235,7 +1235,7 @@ Yep
 I don't think we have time now.
 
 [00:35:44] Will:  
-Okay, but we'll we'll do it soon.
+Okay, but we'll do it soon.
 
 [00:35:45] Adam:  
 Yeah,

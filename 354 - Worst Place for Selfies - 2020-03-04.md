@@ -467,7 +467,7 @@ At the film festival man
 [get on the sign on board?].
 
 [00:14:03] Adam:  
-I didn't tell him. I didn't. I gotta. I'll I'll email him and tell him.
+I didn't tell him. I didn't. I gotta. I'll email him and tell him.
 
 [00:14:07] Will:  
 I mean the bad thing is most of his movies are like Dredd is a Fox movie right, so it's off the table because of Disney probably at this point.

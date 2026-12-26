@@ -56,7 +56,7 @@ there is a Lego build that someone built a mechanical Lego machine that sorts M&
 Wow!
 
 [00:02:08] Norm:  
-Yeah, nice. Yeah, the optic CV, a little bit of computer vision. Yeah, I mean Nathan Sawaya, right? The Lego artists, and I've I've seen photos of his like he has. I think he has a studio in L A. and New York,
+Yeah, nice. Yeah, the optic CV, a little bit of computer vision. Yeah, I mean Nathan Sawaya, right? The Lego artists, and I've seen photos of his like he has. I think he has a studio in L A. and New York,
 
 [00:02:24] Unknown speaker:  
 Yeah.
@@ -167,7 +167,7 @@ Yeah.
 And then you bring your oil to fairly hot, like 400, I think. And if I remember correctly, it's like five minutes exactly in 400 degree oil makes the most perfect, soft inside, crispy outside sweet potato fries.
 
 [00:06:11] Will:  
-So let's see. These you parboiled just to cook the potato, right? Get them a little fluffy. Then you wanted to make sure you didn't do that so fast so far that they broke down. We got a little bit far on that because it's it's a little tricky.
+So let's see. These you parboiled just to cook the potato, right? Get them a little fluffy. Then you wanted to make sure you didn't do that so fast so far that they broke down. We got a little bit far on that because it's a little tricky.
 
 [00:06:22] Adam:  
 Yeah.
@@ -494,7 +494,7 @@ Yeah, yeah,
 I went from beginning to end real quick. Yeah, Will, are you laser cutting as well?
 
 [00:25:50] Will:  
-Uh, yeah, I am. I'm working on a robot, and it's requiring a level of precision that I don't normally have to deal with. So normally, my workflow for laser cutting stuff is to dump it into into Illustrator, which I'm like not proficient at all, and I'm I'm proficient enough to be dangerous.
+Uh, yeah, I am. I'm working on a robot, and it's requiring a level of precision that I don't normally have to deal with. So normally, my workflow for laser cutting stuff is to dump it into into Illustrator, which I'm like not proficient at all, and I'm proficient enough to be dangerous.
 
 [00:26:06] Adam:  
 Yeah, me too.
@@ -572,7 +572,7 @@ that it'll be fine. I think.
 All right.
 
 [00:30:13] Will:  
-And I think I'm going to put a little bit of a spring, put a little bit of a bounce on the wheel that turns the big the big dial, and that's that's the mission critical part. I think.
+And I think I'm going to put a little bit of a spring, put a little bit of a bounce on the wheel that turns the big the big dial, and that's the mission critical part. I think.
 
 [00:30:22] Adam:  
 Hey, before we wrap this up, I want to tell you I tried watching What's Up, Doc, which I saw like 30 years ago, and it turns out new me 30 years after I first watched it and loved it. Can't I can't take that kind of broad comedy? I don't find it funny. I find it mostly stressful. It's all very mannerist. It's like a Bugs Bunny cartoon. I couldn't bear it, and I lasted about 10 minutes, and I had to turn it off.
@@ -695,7 +695,7 @@ I
 Asian action movie in the raid.
 
 [00:33:26] Adam:  
-I'll, I'll consider both. I'll, I'll - let me. I'll get. Will you send me an email with those?
+I'll consider both. I'll, I'll - let me. I'll get. Will you send me an email with those?
 
 [00:33:30] Norm:  
 I will send you an email and links to them as well.

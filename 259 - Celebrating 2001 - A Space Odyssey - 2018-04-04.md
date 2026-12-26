@@ -491,7 +491,7 @@ Have you seen? I mean, did you see the somebody? Yes, yesterday was pointed out 
 Really.
 
 [00:13:40] Will:  
-And it's it's just like I mean they are they could not be going for it more. But yeah, it's
+And it's just like I mean they are they could not be going for it more. But yeah, it's
 
 [00:13:57] Norm:  
 good writing.

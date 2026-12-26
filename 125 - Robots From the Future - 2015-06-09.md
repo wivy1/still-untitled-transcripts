@@ -326,7 +326,7 @@ for me. Sorry, Diamond Age. I was thinking it's a Victorian.
 I know.
 
 [00:10:39] Will:  
-Yeah. Anyway, Diamond Age. It's it's right up there with the very best.
+Yeah. Anyway, Diamond Age. It's right up there with the very best.
 
 [00:10:47] Norm:  
 Excellent. 31 hours audio book.

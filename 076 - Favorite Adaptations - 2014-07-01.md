@@ -260,7 +260,7 @@ Chandler is on the other hand, his movies, his books also adapted.
 It has. Oh, I was going to bring up the other. So there is another movie where I consider. It's a Hammett adaptation where I think the movie is so much better than the source material, and it's one of my favorite Coen Brothers movie, Miller's Crossing.
 
 [00:07:09] Will:  
-Ooh, Miller's Miller's Crossing? I didn't know was based on a book, but it's wonderful.
+Ooh, Miller's Crossing? I didn't know was based on a book, but it's wonderful.
 
 [00:07:12] Adam:  
 Well, it's based on the Glass Key by Dashiell Hammett, and it's again, there are a lot of key there are a lot of differences, but whatever is interesting about the Glass Key is in Miller's Crossing, and a lot more. And it's beautiful. I mean, I just love Miller's Crossing. I love that dialogue. I think that's perfect movie.
@@ -407,7 +407,7 @@ This is the role that defined him, and in fact, it's the reason he plays Mister 
 Yeah.
 
 [00:12:40] Adam:  
-Modernized, but the BBC version of that film is so great. I can't recommend it enough. I've actually sat through it twice. And it's worth it. It's Jennifer Ehle, who you might remember playing one of the scientists from * Contagion*, Steven Soderbergh's film. She plays the scientist in the lab wearing the biohazard suit. She's just, she's an incredible actress, and she's, she's beautiful, and also clearly really, really brilliant. And that comes across in her portrayal of the lead in * Pride and Prejudice*.
+Modernized, but the BBC version of that film is so great. I can't recommend it enough. I've actually sat through it twice. And it's worth it. It's Jennifer Ehle, who you might remember playing one of the scientists from * Contagion*, Steven Soderbergh's film. She plays the scientist in the lab wearing the biohazard suit. She's just, she's an incredible actress, and she's beautiful, and also clearly really, really brilliant. And that comes across in her portrayal of the lead in * Pride and Prejudice*.
 
 [00:13:24] Will:  
 What do you think makes a good adaptation? Like you look at things like * Hitchhiker's Guide to the Galaxy*, which should be a slam dunk adaptation,
@@ -572,7 +572,7 @@ Well, it's Meg Ryan.
 It's like, are you kidding me? From circus performer. To famous brain surgeon.
 
 [00:18:55] Will:  
-Okay, so but let's let's break this down. What's wrong with circus performer? Because if the character is it that the changes the fundamental behavior of the character, it
+Okay, so but let's break this down. What's wrong with circus performer? Because if the character is it that the changes the fundamental behavior of the character, it
 
 [00:19:05] Adam:  
 it speaks to this level of the audience wouldn't care unless we make her a world class at something impossible.
@@ -641,7 +641,7 @@ And there's actually, I mean, there's actually a terrific, there's a terrific bi
 They did it here, so we got to do it here.
 
 [00:20:57] Norm:  
-Now you're talking about remakes, though. That's that's a little different when there's a cinematic source.
+Now you're talking about remakes, though. That's a little different when there's a cinematic source.
 
 [00:20:57] Adam:  
 You're right.
@@ -965,7 +965,7 @@ Nobody writes better dialogue. Nobody writes better dialogue, and even with miss
 Oh,
 
 [00:29:47] Adam:  
-and it is so bad. I mean, it's so bad. It's it's like it's oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
+and it is so bad. I mean, it's so bad. It's like it's oh, it's insultingly bad. It doesn't make any sense at all. And Elmore Leonard even said it's a terrible adaptation from my book.
 
 [00:29:59] Will:  
 Don't watch this one. I mean, I think that's.
@@ -989,7 +989,7 @@ Thank you guys for watching. And as always, if you have feedback, YouTube, iTune
 We love your feedback.
 
 [00:30:22] Will:  
-comments, reviews, likes, all that stuff. We're we're down with it. So
+comments, reviews, likes, all that stuff. We're down with it. So
 
 [00:30:22] Adam:  
 we are.

@@ -314,7 +314,7 @@ We did, and it was silly. So, so because in honor of the Oscars happening somewh
 maybe a week ago, yeah, something like that.
 
 [00:10:59] Adam:  
-Let's let's commit to doing it. Let's commit to doing it within the next like two weeks.
+Let's commit to doing it. Let's commit to doing it within the next like two weeks.
 
 [00:11:04] Will:  
 Maybe let's make it. Let's come up with a short list of stuff to watch.
@@ -395,7 +395,7 @@ As you get older, though, with few exceptions that are notable, like the, I don'
 Oh, I mean, I'm not so sure about that.
 
 [00:12:58] Will:  
-Not, not anything. The kids thing is take the kids thing off the table because that there's there's strong potential for emotion there that I am just discovering.
+Not, not anything. The kids thing is take the kids thing off the table because that there's strong potential for emotion there that I am just discovering.
 
 [00:13:06] Norm:  
 But
@@ -713,7 +713,7 @@ And not Philadelphia with Tom Hanks, which is terrific.
 Yeah, that's a good movie, Denzel and Tom Hanks. Yeah. And
 
 [00:21:47] Adam:  
-well, so there's there's movies like that. Then there's for me movies that were aesthetically super important. That and obviously as a maker, aesthetics.
+well, so there's movies like that. Then there's for me movies that were aesthetically super important. That and obviously as a maker, aesthetics.
 
 [00:21:56] Norm:  
 You know what that means? If you're breaking this down, it means Movie Club needs to be broken down. Also,
@@ -785,7 +785,7 @@ I was going to say you probably have a Guillermo category.
 I guess there might just be a generic Guillermo category where you know. Devil's Backbone, Pan's Labyrinth, and Cronos, and all those films just said.
 
 [00:24:11] Will:  
-Yeah, Pan's Pan's Labyrinth is high on my list, but it's another one of those ones that I. It's like every 10 years, maybe, because it's real grim.
+Yeah, Pan's Labyrinth is high on my list, but it's another one of those ones that I. It's like every 10 years, maybe, because it's real grim.
 
 [00:24:18] Adam:  
 And then Hellboy, which again I could watch any given every any given day of the week.

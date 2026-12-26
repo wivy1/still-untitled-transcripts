@@ -314,7 +314,7 @@ It was much more about him than any of the original Star Wars movies.
 And it was lovely. So wait, wait, wait. Should we start methodically through this?
 
 [00:06:27] Norm:  
-Right. Yeah. Exactly. Let's let's preface, and we haven't discussed this beforehand. So
+Right. Yeah. Exactly. Let's preface, and we haven't discussed this beforehand. So
 
 [00:06:27] Adam:  
 we haven't.
@@ -827,7 +827,7 @@ crumbling. That was beautiful. Yeah, and worked with that
 like the Finn Poe Tie fighter crash was amazing.
 
 [00:23:35] Norm:  
-Yeah, and then the long there's there's actually an Avengers long shot when we say like the end of Avengers that huge long sequence. You have the Poe shot where he’s flying, he’s sniping Tie fighters out of the sky.
+Yeah, and then the long there's actually an Avengers long shot when we say like the end of Avengers that huge long sequence. You have the Poe shot where he’s flying, he’s sniping Tie fighters out of the sky.
 
 [00:23:45] Will:  
 I cried at that,

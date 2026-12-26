@@ -326,7 +326,7 @@ But so there's natural cooling built in. It was inflatable.
 Oh, it's very comfortable.
 
 [00:09:13] Will:  
-It got a little bit warm, but nothing. Nothing like I was red and sweaty at the end. I'll I'll give you pictures.
+It got a little bit warm, but nothing. Nothing like I was red and sweaty at the end. I'll give you pictures.
 
 [00:09:18] Norm:  
 The air is, it’s circulating nonstop, though.

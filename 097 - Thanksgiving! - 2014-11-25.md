@@ -491,7 +491,7 @@ I'll be on my way to Montreal from. I can't remember if I go to London, Ontario 
 Oh, awesome!
 
 [00:09:09] Adam:  
-In Montreal, so when I wake up, they'll they'll have arrived. They'll fly on Thanksgiving. No problems.
+In Montreal, so when I wake up, they'll have arrived. They'll fly on Thanksgiving. No problems.
 
 [00:09:15] Will:  
 Thanksgiving is a good day to fly.
@@ -1004,7 +1004,7 @@ Yeah.
 not a.
 
 [00:21:43] Adam:  
-You know these guys. Yeah, it's it's that's the life, and it's it's pretty cool there, and it's a. In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
+You know these guys. Yeah, it's that's the life, and it's pretty cool there, and it's a. In the same way that the film industry attracts a certain level of problem-solving professionals, so does the touring industry, and so there's a lot of simpatico.
 
 [00:21:56] Will:  
 Cool. So you're on tour now. We recorded this before you left, obviously.

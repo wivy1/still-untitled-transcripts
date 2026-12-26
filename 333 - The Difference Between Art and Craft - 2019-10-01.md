@@ -221,7 +221,7 @@ It's a right-hand drive car, but also because I loved doing the projects of putt
 Yeah,
 
 [00:09:08] Adam:  
-which to me is just like that's just dumb. I mean, look, I'll I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
+which to me is just like that's just dumb. I mean, look, I'll do it again. I'll build that stuff again. We'll do a nice one day build about it. But that, that was, that was unpleasant, an unpleasant morning, and then the day became fantastic because my mom and I got on a plane, went to San Diego, and went to TwitchCon. Let's talk about TwitchCon.
 
 [00:09:28] Will:  
 So I went to TwitchCon last year, San Jose, and I wasn't prepared. Like I have been to some cons, right? Yeah, I have seen a con or two. I feel like I have a pretty good understanding what a con was. I did not. I was not. prepared.
@@ -302,7 +302,7 @@ Mm hmm.
 Like I think that would be a really fun project.
 
 [00:12:17] Adam:  
-Yeah, I'm I'm super interested in that. We are also working on developing with some technology this year that might also help us for that, which I will keep quiet for right now. But there's some fun stuff that may dovetail nicely with this.
+Yeah, I'm super interested in that. We are also working on developing with some technology this year that might also help us for that, which I will keep quiet for right now. But there's some fun stuff that may dovetail nicely with this.
 
 [00:12:29] Norm:  
 And I also think the subject matter. Like we go to a lot of conventions where there are cosplay contests, and most of that stuff is either genre based out of TV shows, movies, or novels or comic books, but The video game cosplay world is a whole different world,
@@ -719,7 +719,7 @@ Yeah,
 Skinner.
 
 [00:24:01] Will:  
-He, it's it's really, I was because it's it's on the DC network only, like their special thing. It's it's not at all what I was expecting, and it's really like there's some really interesting characterizations. There's like the suit, the powers are weird. Brendan Fraser plays a completely stoic robot man. He's like his he dies in a car crash,
+He, it's it's really, I was because it's on the DC network only, like their special thing. It's not at all what I was expecting, and it's really like there's some really interesting characterizations. There's like the suit, the powers are weird. Brendan Fraser plays a completely stoic robot man. He's like his he dies in a car crash,
 
 [00:24:23] Norm:  
 yeah,
@@ -776,7 +776,7 @@ Rather than doing the yeah, I was like you are such a thoughtful man. What a lov
 What else has gone on this week?
 
 [00:26:24] Norm:  
-Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's it's the New York. We're we're
+Oh my god! I mean, there's things that we just can't talk about. Unfortunately, it's the New York. We're we're
 
 [00:26:29] Adam:  
 yeah. It's all all hands getting ready for New York.

@@ -155,7 +155,7 @@ I don't know. I mean,
 as an institution, it is just - I don't think any more valid than you know the SAG Awards or Independent Spirit Awards. It's just the one that's the most well-known.
 
 [00:04:04] Will:  
-Well, it's they've been doing it for 90 years, and the Academy Motion Picture Arts and Sciences is like, I mean they're they're movies.
+Well, it's they've been doing it for 90 years, and the Academy Motion Picture Arts and Sciences is like, I mean they're movies.
 
 [00:04:13] Norm:  
 Ah, now I know you didn't see this because you didn't watch it, but Adam, did you see the commercial for the museum? That was the riff on the shining.
@@ -461,7 +461,7 @@ yeah, unbelievable? I love this shit out of it. What's that?
 You had gone into it relatively cold.
 
 [00:12:01] Adam:  
-I so we're we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
+I so we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
 
 [00:12:32] Will:  
 I mean, look,
@@ -719,7 +719,7 @@ There were a couple moments in one of the car chases where you kind of lost when
 I also want to point out how great a villain Andy Serkis is. He's terrifying.
 
 [00:21:14] Will:  
-He's he's the he's the one armed man, right?
+He's the he's the one armed man, right?
 
 [00:21:16] Adam:  
 Yeah.
@@ -947,7 +947,7 @@ yep,
 and rebuilding it.
 
 [00:27:04] Adam:  
-And so yeah, we'll we'll we'll show my results when we're all done. This is not one we're covering on camera because I'm it's probably going to take me dozens of hours of work over many days to do this. So it's just sitting on my bench with some files near it, and every time I have an extra 30 minutes, I kind of work on it for a bit.
+And so yeah, we'll show my results when we're all done. This is not one we're covering on camera because I'm it's probably going to take me dozens of hours of work over many days to do this. So it's just sitting on my bench with some files near it, and every time I have an extra 30 minutes, I kind of work on it for a bit.
 
 [00:27:20] Will:  
 Do you find that kind of work to be a little meditative?

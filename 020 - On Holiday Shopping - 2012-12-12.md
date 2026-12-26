@@ -26,7 +26,7 @@ Good evening.
 We also need really fancy names if we're going to be on NPR.
 
 [00:00:16] Will:  
-Oh, like a - I'm, I'm V. William Smith.
+Oh, like a - I'm V. William Smith.
 
 [00:00:19] Norm:  
 The third.
@@ -65,7 +65,7 @@ And it's much funnier if you can't see them.
 It's totally true.
 
 [00:00:42] Will:  
-Because it's it's it is it is a hysterical skit and it gets funnier every time.
+Because it's it is it is a hysterical skit and it gets funnier every time.
 
 [00:00:46] Adam:  
 But here's the thing about the Schweddy balls thing is that I thought it was funny, but I thought it was a little overdone when I first heard it. But here's the reason, because here in San Francisco, we have the largest listener base for NPR in the country.
@@ -638,7 +638,7 @@ Okay.
 And I will tell you the box that they ship stuff in in and of itself - the box itself is a work of art. Each object comes wrapped in paper with a stamp that says Best Made. The paper itself, the paper packages itself, are surrounded by like wood shavings. I'm not kidding. It came with wood shavings and like hemp spun.
 
 [00:13:38] Will:  
-Now this sounds a little precious, Adam. Let's let's see the compass. Come on.
+Now this sounds a little precious, Adam. Let's see the compass. Come on.
 
 [00:13:41] Adam:  
 The compass. The this compass is -
@@ -812,7 +812,7 @@ What do they really want?
 Well, that's the hard thing.
 
 [00:17:31] Adam:  
-Well, there's there's several ways of gift giving, right? Like there's the I really appreciate you gift, which you know I definitely I will give my producers gifts this year. I have some custom gifts for the MythBusters crew. I do those, um, not every Christmas necessarily, but at least once a year, I do do a custom run of something for the MythBusters crew. And then there's the gifts for your loved ones, where you really want to get them something that they wouldn't consider or they didn't know existed. And that's those can be the hardest ones to find.
+Well, there's several ways of gift giving, right? Like there's the I really appreciate you gift, which you know I definitely I will give my producers gifts this year. I have some custom gifts for the MythBusters crew. I do those, um, not every Christmas necessarily, but at least once a year, I do do a custom run of something for the MythBusters crew. And then there's the gifts for your loved ones, where you really want to get them something that they wouldn't consider or they didn't know existed. And that's those can be the hardest ones to find.
 
 [00:18:04] Will:  
 Well, sometimes sometimes something something sometimes you find something that's kind of life changing that's really easy. Like a few years ago, a friend of ours introduced us to this. It's a thermos, and it's just a thermos, but it's an amazing thermos.
@@ -1091,7 +1091,7 @@ Well, and if you're not in San Francisco, which I'm sure a fair number of you gu
 Yes.
 
 [00:23:21] Will:  
-Then you know there's there's a lot of opportunities around the holidays where people do crafts fairs and stuff like that.
+Then you know there's a lot of opportunities around the holidays where people do crafts fairs and stuff like that.
 
 [00:23:26] Adam:  
 Yes.

@@ -35,7 +35,7 @@ Okay, that's good. I mean, we have water issues throughout California, so
 we do.
 
 [00:01:07] Will:  
-It's a refreshing change. What's what's what's going on with everybody this week? Anything exciting happening today?
+It's a refreshing change. What's going on with everybody this week? Anything exciting happening today?
 
 [00:01:16] Adam:  
 Very. Thank you for asking. I'm getting on a plane tonight and taking a red eye to Washington D.C. Where in the morning I'm going to go meet my friend Dave Lavery I’m going to go meet him at NASA just to talk about some stuff. But after that,
@@ -446,7 +446,7 @@ As a way for really, really hyper wealthy white guys to go hang out with each ot
 and piss on trees. Out in the open,
 
 [00:11:55] Will:  
-do whatever they wanted. No talking about business. Still exists. It's it's very exclusive.
+do whatever they wanted. No talking about business. Still exists. It's very exclusive.
 
 [00:12:01] Norm:  
 It's like.

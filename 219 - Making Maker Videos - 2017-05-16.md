@@ -89,10 +89,10 @@ Yeah.
 because we can have total control over these three or four square feet in front of us on the bench.
 
 [00:02:00] Laura Kampf:  
-Yeah. Exactly. I try to make the videos the way I see the materials and I see the tools. So that's what I think about when filming them is to find the thing that's right now interesting to me. Is it, you know, the wood that's really it has this nice figure, or just the tool that is new to me? So that's what I try to keep in mind when filming. And apparently, I'm I'm better at explaining and expressing myself via video than just talking about it. So I'm really happy that I found YouTube and that I found Simone.
+Yeah. Exactly. I try to make the videos the way I see the materials and I see the tools. So that's what I think about when filming them is to find the thing that's right now interesting to me. Is it, you know, the wood that's really it has this nice figure, or just the tool that is new to me? So that's what I try to keep in mind when filming. And apparently, I'm better at explaining and expressing myself via video than just talking about it. So I'm really happy that I found YouTube and that I found Simone.
 
 [00:02:31] Simone:  
-That YouTube found you. Yeah, it's it's a kind of funny story how we met. Because I was doing a tour through Europe and Cologne was just like the stop where I was going to be on two TV shows, but I was there for four days and was just like, what the heck am I supposed to do with myself? And it was at the end of a long trip, and I was just like really like you get tired of just walking around alone in a city. And I think I posted on Instagram that I was there, and somebody was just like, oh, you should hang out with Laura. And I just sent you. I just wrote you on some platform, and you invited me to your workshop. And that was also when Donald Trump happened to win the U.S. presidency. So we were like both pretty fired up about it, and just like kind of really upset, and felt that we wanted to do something, and had the idea for the pussy grabs back machine, which we just whipped out in like an afternoon.
+That YouTube found you. Yeah, it's a kind of funny story how we met. Because I was doing a tour through Europe and Cologne was just like the stop where I was going to be on two TV shows, but I was there for four days and was just like, what the heck am I supposed to do with myself? And it was at the end of a long trip, and I was just like really like you get tired of just walking around alone in a city. And I think I posted on Instagram that I was there, and somebody was just like, oh, you should hang out with Laura. And I just sent you. I just wrote you on some platform, and you invited me to your workshop. And that was also when Donald Trump happened to win the U.S. presidency. So we were like both pretty fired up about it, and just like kind of really upset, and felt that we wanted to do something, and had the idea for the pussy grabs back machine, which we just whipped out in like an afternoon.
 
 [00:03:23] Laura Kampf:  
 Yeah, that was funny because we met in the morning and just to grab a coffee, and I wanted to show you Cologne and try to make I don't know something nice that day because we were pretty pretty sad about the whole Trump situation, and we were actually in the cathedral when we thought you know we could probably build this pussy grabs back machine with a mouse trap
@@ -176,7 +176,7 @@ I remember that when we filmed our Pussy Grabs Back video for your channel, Laur
 Is that true?
 
 [00:07:38] Norm:  
-And so it's about like what what's the story you want to tell? Like you're going to get different types of enjoyment from watching Simone's video versus one of your videos. It's all about the same like variants of a process. But I mean, a lot of people I think out there who want to start making videos for YouTube or different platforms and show the things they're making have to go through these the same steps.
+And so it's about like what's the story you want to tell? Like you're going to get different types of enjoyment from watching Simone's video versus one of your videos. It's all about the same like variants of a process. But I mean, a lot of people I think out there who want to start making videos for YouTube or different platforms and show the things they're making have to go through these the same steps.
 
 [00:07:59] Adam:  
 Well, and I love Simone's videos, and I love your videos, Laura. And it wouldn't occur to me to try and imitate them, right? Like, there's this, and it's not even like I'm trying to hit a certain style. I have a rhythm with the folks that I work with, and you guys do too. And I know that having traveled around the country with Michael Stevens from Vsauce, there's a lot of teenagers, and I'm sure you get this, who ask questions of him because it's clear in their mind they're thinking, " Oh man, making videos for YouTube has to be the easiest lifestyle there is." And the answer is, holy hell, it is a tremendous gargantuan volume of work. And when you want to do it right, and when you want to do it with quality, it's like it takes everything you have.
@@ -188,7 +188,7 @@ Absolutely, and I think it's very important. I’m sorry, Simone, you go,
 go for it. You go for it.
 
 [00:08:50] Laura Kampf:  
-I think it's very important to find your own style because it would be even more work if you wanted to copy somebody. If I wanted to copy Simone's videos or the one day builds, this would take me like. Probably 200% of the time that it takes me to make my own videos. So I'm very fluent in my own language, but to copy somebody else's language is even more work. So it's it's not even possible.
+I think it's very important to find your own style because it would be even more work if you wanted to copy somebody. If I wanted to copy Simone's videos or the one day builds, this would take me like. Probably 200% of the time that it takes me to make my own videos. So I'm very fluent in my own language, but to copy somebody else's language is even more work. So it's not even possible.
 
 [00:09:12] Simone:  
 I think that my biggest struggle with YouTube is like the constant. I feel like all social media platforms are like a tamagotchi, and they just die if you don't feed them. And now, when I'm shooting a TV show in Sweden, and I can't like I just don't have the time to make videos for YouTube. I feel so bad. It feels like constantly in the back of my head, I can hear it screaming, and it's just like.
@@ -200,7 +200,7 @@ So I feel when I come in here, like I came in on Monday, and we weren't filming 
 and I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all. Because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
 
 [00:10:12] Adam:  
-But at the same time it's like I'm I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
+But at the same time it's like I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
 
 [00:10:43] Laura Kampf:  
 Yeah,

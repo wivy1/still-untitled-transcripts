@@ -341,7 +341,7 @@ Yeah, and there's a point at which we're pulling a roll, and like now the camera
 Well, and I have to imagine after like even flying in like a small prop plane like a Cessna or something like that, the difference in flying with windows versus the difference when flying on a commercial jet with a little tiny window versus this where you just have 180 degrees of vision - and above you has got to be astounding.
 
 [00:11:40] Adam:  
-It's it's beautiful. I mean, it's really it's it's a gorgeous view and flying over Yuma, Arizona, where it's just you know he's showing me at one point we flew really low because one of the tests happened as close to the ground as we could get. And he's flying really low, and he really is like he's like, "Looks like Beggars Canyon, doesn’t it?" And I am like, it totally does.
+It's beautiful. I mean, it's really it's a gorgeous view and flying over Yuma, Arizona, where it's just you know he's showing me at one point we flew really low because one of the tests happened as close to the ground as we could get. And he's flying really low, and he really is like he's like, "Looks like Beggars Canyon, doesn’t it?" And I am like, it totally does.
 
 [00:11:57] Will:  
 There is a womp rat.

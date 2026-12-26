@@ -227,7 +227,7 @@ Okay.
 So, Justin and Michael are in the booth looking out the window. So that's where I started. I walked in and watched them doing that, and then Michael was like, " You should go stand in the room." So I got to stand in the room while they're playing, and then yeah.
 
 [00:07:54] Norm:  
-So give me the layout here because they're composed. They're they're performing a score that's supposed to be in sync with scenes in the movie,
+So give me the layout here because they're composed. They're performing a score that's supposed to be in sync with scenes in the movie,
 
 [00:08:02] Adam:  
 right? So they have the movie playing. And it's playing on a big screen, and it's also playing on a screen at the composer's desk. And I'm not exactly positive how all this works beforehand. I was asking a lot of questions, but it's still an incredibly complicated process. But there are very specific moments in the film where the music has to hit
@@ -779,7 +779,7 @@ We talked about Maskatron.
 we have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
 
 [00:19:50] Adam:  
-This is it's it's the tested comments where I realized I was I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon?
+This is it's the tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon?
 
 [00:20:04] Will:  
 Oh right,

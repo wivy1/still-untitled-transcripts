@@ -53,7 +53,7 @@ You can get careful there,
 sir. I challenge you to a duel.
 
 [00:00:48] Adam:  
-Yeah, there's there's whatever duel you feel like having is possible from this rack.
+Yeah, there's whatever duel you feel like having is possible from this rack.
 
 [00:00:53] Will:  
 Three fencing foils, épées, or.
@@ -428,7 +428,7 @@ Casino Royale with Daniel Craig.
 the original one was with Sean Connery. That was with Woody Allen.
 
 [00:07:18] Will:  
-Oh, right. What's what's the Woody?
+Oh, right. What's the Woody?
 
 [00:07:18] Adam:  
 And David Niven.
@@ -1229,7 +1229,7 @@ Oh gosh,
 Every scene has very specific purpose. Sometimes the scenes are not very subtle. It is a writer friendly show. There are monologues, long monologues.
 
 [00:23:46] Will:  
-Well, but that that's a part of the framework story mechanism. Usually, like
+Well, but that's a part of the framework story mechanism. Usually, like
 
 [00:23:50] Adam:  
 I. I'll just say, I mean, I've never seen McConaughey better, quieter, more contemplative, more riveting. I mean,
@@ -1340,7 +1340,7 @@ Exactly. Nope. Sorry, customer employees only.
 Can't help you.
 
 [00:26:17] Will:  
-I think that'll do it. We'll we'll we'll have to revisit after the season's over and talk about True Detective again.
+I think that'll do it. We'll have to revisit after the season's over and talk about True Detective again.
 
 [00:26:17] Adam:  
 We totally will. And I will watch the episodes in order this time.

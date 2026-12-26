@@ -92,7 +92,7 @@ Yeah, there's a cacophony,
 and then triggered like a box of awesome dynamite.
 
 [00:01:51] Will:  
-Well, it's funny because like when you first come in, you think, " Oh my god, this is a cacophony of things," and then when you start looking around and you spend some time. There's, there's, there is. It's, it's a mental palace. It's a mind palace of stuff. That’s what it is. And -
+Well, it's funny because like when you first come in, you think, " Oh my god, this is a cacophony of things," and then when you start looking around and you spend some time. There is. It's a mental palace. It's a mind palace of stuff. That’s what it is. And -
 
 [00:02:06] Frank:  
 Oh, I’ve been watching Sherlock the third season.
@@ -341,7 +341,7 @@ I mean, I should point out that - It's almost impossible to encapsulate, no matt
 What’s -
 
 [00:06:42] Will:  
-going on. There's there's like seven different Comic Cons. There's the floor. There's the panels. There's all the stuff that happens around outside that. There's yeah.
+going on. There's like seven different Comic Cons. There's the floor. There's the panels. There's all the stuff that happens around outside that. There's yeah.
 
 [00:06:48] Frank:  
 Like if you wanted to describe Dragon Con, you could point somebody to a YouTube video. I know there's a couple of them where they have like just that
@@ -530,7 +530,7 @@ Entertainment Weekly throws this party, and it is it's crazy what it's like insi
 I always kind of assume it's like a post Oscar party, but more casual.
 
 [00:11:47] Adam:  
-It's like that. It's it's actually more saturated than a post Oscar party because it's every medium.
+It's like that. It's actually more saturated than a post Oscar party because it's every medium.
 
 [00:11:47] Will:  
 Oh right.
@@ -1487,7 +1487,7 @@ Yeah. If back in the back dark recesses of your mind, there’s the slightest th
 exactly, but yeah, there's that that that it is a theater. It is absolutely a theater, and it's an a completely different kind of theater than you've ever experienced.
 
 [00:34:04] Will:  
-And something I learned from going to Comic Con with you, Norm, is that people who are in costume, if you want a picture, ask them for a picture, and they'll give you their pose. They'll they'll they'll give you an awesome picture. Don't just take a creeper shot from across the room.
+And something I learned from going to Comic Con with you, Norm, is that people who are in costume, if you want a picture, ask them for a picture, and they'll give you their pose. They'll give you an awesome picture. Don't just take a creeper shot from across the room.
 
 [00:34:04] Adam:  
 Yeah.
@@ -1502,7 +1502,7 @@ We all practice the poses in our costumes. We all looked in the mirror and get t
 The scuttle you did such a good scuttle.
 
 [00:34:32] Frank:  
-Yeah, I was just thrown into that. I'm I'm not a performer.
+Yeah, I was just thrown into that. I'm not a performer.
 
 [00:34:35] Adam:  
 Now you are.

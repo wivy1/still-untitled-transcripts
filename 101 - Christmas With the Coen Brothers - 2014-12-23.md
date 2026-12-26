@@ -353,7 +353,7 @@ Let me even say this: every single thing was a ripoff.
 Absolutely,
 
 [00:05:54] Will:  
-Hold on! Didn't didn't you do the vacuum cleaner hovercraft though?
+Hold on! Didn't you do the vacuum cleaner hovercraft though?
 
 [00:05:57] Adam:  
 No, I mean I built one with my kids years ago.
@@ -1061,7 +1061,7 @@ Ah, Lego. That's the thing. For years, that was just my only answer. What do the
 More pieces.
 
 [00:22:05] Adam:  
-Done. It's it's such an easy thing, and no one ever overlaps.
+Done. It's such an easy thing, and no one ever overlaps.
 
 [00:22:09] Will:  
 Well, we like Lego. I think Lincoln Logs are probably still a choking hazard for one more year, but I'm looking forward to those because those were always you know fun when I was a kid. Yeah. And that kind of stuff.
@@ -1652,7 +1652,7 @@ Okay. Please stay safe.
 Well, I think that about does it for Christmas.
 
 [00:34:45] Will:  
-Yeah, we'll be back next week. We'll we'll we'll tell stories of Christmas past or New Year's to come or something like that,
+Yeah, we'll be back next week. We'll tell stories of Christmas past or New Year's to come or something like that,
 
 [00:34:50] Adam:  
 and talk about the actual tour.
@@ -1664,7 +1664,7 @@ Yeah,
 and how it went.
 
 [00:34:53] Will:  
-That's a big promise, but we'll we'll see what we can do about that. See you guys next time.
+That's a big promise, but we'll see what we can do about that. See you guys next time.
 
 [00:34:57] Adam:  
 Bye, guys.

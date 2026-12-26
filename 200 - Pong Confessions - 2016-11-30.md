@@ -44,7 +44,7 @@ It's this bizarre phenomenon. I don't really know what it is. I've just seen the
 or relaxing. Like it's a phenomenon where some people their brains are very receptive to very comforting sounds, like the sounds of small whispers or popping. Bubble wrap, and there’s a whole. If you search YouTube there's a whole genre of people who make these videos.
 
 [00:02:55] Simone:  
-And It's really like when you watch it; it's like really, it's it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.
+And It's really like when you watch it; it's like really, it's comforting in some way. It's also really unsettling. But I think what it did, does is it gives this like false, or it gives this like feeling of intimacy because you're so you feel like you're so close to this person and that they're kind of whispering into your ear.
 
 [00:03:12] Adam:  
 That's, have you been having trouble falling asleep?
@@ -119,7 +119,7 @@ But yeah, yeah, it was a lot of fun. I got my ass whooped in ping pong. To the e
 Are you a good ping pong player?
 
 [00:05:05] Simone:  
-Uh, no, like I've I've lived in China. I have
+Uh, no, like I've lived in China. I have
 
 [00:05:10] Unknown speaker:  
 some moves.
@@ -158,7 +158,7 @@ Right. No, that's what he's talking about.
 [unclear: That's ego. That's a killer, killer, insta spirit man. / That's ego. That is ego. The killer in your spirit, man.]
 
 [00:06:23] Norm:  
-Wow. I mean, that's in that scenario, you're playing 49. You're you're gonna sink 49 of the balls, right? And so it's it's about the it's it's not about winning. It's about the duration.
+Wow. I mean, that's in that scenario, you're playing 49. You're gonna sink 49 of the balls, right? And so it's about the it's not about winning. It's about the duration.
 
 [00:06:34] Adam:  
 It's the duration. Yeah. No, it's waiting for. Yeah. No. it This is why. This is why. I was never ever going to be a truly great pool player. I just…

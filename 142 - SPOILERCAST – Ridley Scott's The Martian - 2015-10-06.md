@@ -95,7 +95,7 @@ Yes,
 a love letter to science, and directed by legendary filmmaker Ridley Scott.
 
 [00:03:13] Adam:  
-And it's it's Ridley has directed some of the most important special effects science fiction films in film history. And the first thing I'm going to say is, the Martian belongs in that pantheon.
+And it's Ridley has directed some of the most important special effects science fiction films in film history. And the first thing I'm going to say is, the Martian belongs in that pantheon.
 
 [00:03:28] Will:  
 I was, I mean, it's early to judge.
@@ -113,7 +113,7 @@ I really did.
 It was what I. It was what I. As somebody who was a fan of the book, it was exactly what I wanted. I don't know how well it stands for somebody who hasn't read the book.
 
 [00:03:44] Adam:  
-Well, so let's let's let's start. This is a spoiler cast. Yeah,
+Well, so let's start. This is a spoiler cast. Yeah,
 
 [00:03:47] Will:  
 yeah. We're just going to. I mean,
@@ -221,7 +221,7 @@ yeah, and you do something from a dramatic standpoint. You know, when you are re
 Yeah, but I hesitate. Like this isn't a science movie, right? I mean, it is a science movie, but it's a. It stands alone. The science is what makes it plausible and believable, and gives it weight that makes it feel like the greatest adventure story of mankind's ever had, rather than, you know, a science fiction like tale of survival, right? Like there's a difference between a movie like Wild, which is about a harrowing human story, and the pulpy kind of tales of survival from the '50s. You know what I mean. And this feels more like something that that is real that could happen to a real person.
 
 [00:07:46] Norm:  
-Yeah, it's it's then then straight up science fiction.
+Yeah, it's then straight up science fiction.
 
 [00:07:46] Will:  
 Yeah,
@@ -413,7 +413,7 @@ Yeah, maybe less so because the characterization.
 spoilers. This is spoilers now territory. If you haven't seen it, go see the movie. It's in theaters. It's worth your $15. Go.
 
 [00:12:46] Norm:  
-We should really enjoy it. Let's let's talk about characterization.
+We should really enjoy it. Let's talk about characterization.
 
 [00:12:49] Will:  
 Do you think people should see the 3D?
@@ -842,7 +842,7 @@ right? Or -
 the ketchup line was pretty good.
 
 [00:27:30] Norm:  
-Yeah, ketchup thing. The ketchup line was pretty good. But like, no, nothing like. Okay, what's what's Mars coffee? Well, it's just hot water and caffeine, and then it's weak weak coffee tea.
+Yeah, ketchup thing. The ketchup line was pretty good. But like, no, nothing like. Okay, what's Mars coffee? Well, it's just hot water and caffeine, and then it's weak weak coffee tea.
 
 [00:27:38] Will:  
 I mean, there were a lot. There was a lot of stuff. The space pirate, the pirate ninja bit. was all gone.

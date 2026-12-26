@@ -500,7 +500,7 @@ yeah,
 yeah. So this is like the time travel story. It went. It went great. It went great.
 
 [00:19:41] Adam:  
-Great. We don't know how it's going to go. We don't know how long it's going to take for someone to recognize me. It's I'm I'm fascinated by what's going to happen here.
+Great. We don't know how it's going to go. We don't know how long it's going to take for someone to recognize me. It's I'm fascinated by what's going to happen here.
 
 [00:19:50] Simone:  
 Are you worried about anything?
@@ -683,7 +683,7 @@ But we were so we were riding down the harbor and I was like stop because the ca
 well you did you got a photo
 
 [00:25:50] Simone:  
-I got a photo yeah I got a great photo and he was like. And I was like, " I know you kind of want it," and he was like, " Okay." And I got a photo, and I was like, " But it was fun because I had I got the, like I I'm not, I mean I got the full fan experience which I rarely get, and I was like, I mean like my heart was racing, and I was like, that just happened, oh my god, that just happened, so yeah, it was it was a good.
+I got a photo yeah I got a great photo and he was like. And I was like, " I know you kind of want it," and he was like, " Okay." And I got a photo, and I was like, " But it was fun because I had I got the, like I'm not, I mean I got the full fan experience which I rarely get, and I was like, I mean like my heart was racing, and I was like, that just happened, oh my god, that just happened, so yeah, it was a good.
 
 [00:26:16] Norm:  
 That sounds like a successful first Comic Con.
@@ -746,7 +746,7 @@ right. You earn it by waiting, yeah.
 And as big as Comic Con is, everyone's Comic Con is different. You have your Comic Con, your path through it.
 
 [00:29:12] Adam:  
-Well, and I mean, yeah, because it's a facet. It's it's millions of facets to it. There's the booths, the over a hundred and some thousand attendees. There's no way in which any one person is going to be able to get or experience Comic Con.
+Well, and I mean, yeah, because it's a facet. It's millions of facets to it. There's the booths, the over a hundred and some thousand attendees. There's no way in which any one person is going to be able to get or experience Comic Con.
 
 [00:29:26] Norm:  
 Yeah, choose your own con. I gotta give a shout out to Conan O'Brien.

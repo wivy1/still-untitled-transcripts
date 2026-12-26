@@ -563,7 +563,7 @@ Which is fine. But I'm so excited. The episode three.
 So let's set this up. We talked about it a little bit before. Regina King, of course, is the main star. It is a sequel to the book Watchmen by Alan Moore and Dave Gibbons, not necessarily the movie, although there are visual references to the Zack Snyder movie.
 
 [00:12:39] Adam:  
-No, they went to they. They talk about the squid, so they're they're holding to the to the book, not the film,
+No, they went to they. They talk about the squid, so they're holding to the book, not the film,
 
 [00:12:44] Norm:  
 and it's set in 2019 alternate reality where the world is different. It's What happened if Nixon was president for that long?
@@ -905,7 +905,7 @@ Wow,
 it's there's a delight. To the fact that he's so unabashedly shitty, he's totally admitting it up front. Like, there's no, I don't want to be that kind of person. No, he's exactly who he wants to be.
 
 [00:25:43] Will:  
-Wow. I, so I'm I'm always interested when they cast comedians for drama roles because it's usually there's usually it's usually to good purpose and it usually works really well.
+Wow. I, so I'm always interested when they cast comedians for drama roles because it's usually there's usually it's usually to good purpose and it usually works really well.
 
 [00:25:54] Adam:  
 In that vein, in the second episode, there's a scene in which so Carell is they're very slow to bring him to wheel him into the plot. He's you're just kind of dipping into him a couple times per episode, but then late in the second episode, he meets with a Hollywood director whose career was also derailed by sexual impropriety, played by Martin Short.
@@ -1100,7 +1100,7 @@ It has, yeah, and they're like
 that was released at the Castro in '93. Yeah, I saw it in the theater.
 
 [00:30:39] Will:  
-So it's like this, like the notes are this is this narration is terrible. The you know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll I'll I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
+So it's like this, like the notes are this is this narration is terrible. The you know the voiceover is terrible. Where's the Vangelis? The Vangelis was the only thing that made the first hour tolerable. There's two. There's not enough fighting, and then there's too much fighting. And it's I'll send you the Twitter. I'll send it. I'll send it to you so you can put it in the notes. It was good.
 
 [00:30:59] Adam:  
 I'm super psyched for the fourth episode of Watchmen. Like I said, I'm going to watch it in just a couple of hours when I get home.

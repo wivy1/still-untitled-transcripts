@@ -236,7 +236,7 @@ Okay. See, well, you there was the what? Yeah.
 No. What is Beforeigners?
 
 [00:14:51] Mary Roach:  
-Okay. It's it's Norwegian. Yeah. So you got your sub subtitles. So you know. Okay. It's Norwegian. And any way I describe the premise, it's going to sound really dumb, but it's not. It's really good. So here's the premise: you're it's set in contemporary Oslo, right? Okay, and it's a police department. There's people work in the police department. Okay, what what's going on is all of a sudden some kind of weird portal has opened up in the water, off the bay, whatever the hell the bay is outside Oslo. I've never been there, but people from the Viking era, people from the Edwardian era, they're popping up and they're they're just arriving, and the and it's just it's done so well. This sounds dumb, right? It sounds terrible.
+Okay. It's Norwegian. Yeah. So you got your sub subtitles. So you know. Okay. It's Norwegian. And any way I describe the premise, it's going to sound really dumb, but it's not. It's really good. So here's the premise: you're it's set in contemporary Oslo, right? Okay, and it's a police department. There's people work in the police department. Okay, what's going on is all of a sudden some kind of weird portal has opened up in the water, off the bay, whatever the hell the bay is outside Oslo. I've never been there, but people from the Viking era, people from the Edwardian era, they're popping up and they're just arriving, and the and it's just it's done so well. This sounds dumb, right? It sounds terrible.
 
 [00:15:35] Adam:  
 No, it sounds amazing.
@@ -362,7 +362,7 @@ created this lovely tension, not in a don't go down there way, but just a whoop,
 Well, there's a I and I thought that was the single best thing the show did with the book was really make that relationship feel real and substantive. I was because you finish the book and you're like wow the mom was an alcoholic and she taught her daughter how to be an alcoholic and a drug addict and that was kind of the way she loved her. Yeah, and we all have our crosses to bear, and the show got you right to that same point.
 
 [00:22:40] Mary Roach:  
-Yeah, yeah, it was a very it was well nuanced. Is that horrible word everybody uses about portrayals? But anyway, it was that that word. It was really well. Yeah, it's really it was interesting. It wasn't cliche. It wasn't predictable. And it's the other thing that's amazing to me about that show and about my brain is how much that I read the book two years ago and I kept turning to Ed and going because he read the book too, going, " Hey, that wasn't in the book. I don't think that was in the book." He's like, " You know what? I think it was. Like, I think it stuck fairly closely to the to the book. I just forgot.
+Yeah, yeah, it was a very it was well nuanced. Is that horrible word everybody uses about portrayals? But anyway, it was that that word. It was really well. Yeah, it's really it was interesting. It wasn't cliche. It wasn't predictable. And it's the other thing that's amazing to me about that show and about my brain is how much that I read the book two years ago and I kept turning to Ed and going because he read the book too, going, " Hey, that wasn't in the book. I don't think that was in the book." He's like, " You know what? I think it was. Like, I think it stuck fairly closely to the book. I just forgot.
 
 [00:23:15] Adam:  
 Oh no,
@@ -416,7 +416,7 @@ Does she?
 I yeah. Which I super admire. That life would be a lot easier if I could do that. But then I also think life would be easier if I like Magritte just painted and I had a little canvas in the corner of my apartment and that's all I needed. But do you need the physical book or are you fine with e readers as well?
 
 [00:28:23] Mary Roach:  
-I've got to have the physical book. I can't like I just accepted a I'm doing a book review for the Times and what they've started doing now I mean I was going to say it's because the book review sections are shorter but if they're online there there's no limit but I guess you know they are still putting out a paper book review section so they tend to give you do two books in one 1200 word review which is a lot of reading for one little anyway so and they're trying they're all going like oh well it's COVID so I'm not in the office so how about a PDF I'm like I like to write, especially if I'm reviewing it. I want to write all over it. I want to underline stuff. I'm like, I'm really sorry. I'm going to be a pain in the ass. Can you send me? Can you? Can we FedEx? Here's my number, please. I can't. I don't. I want. Well, and as a reader, I just want the book. I just I know it's part of it is because I'm I'm a little bit of a luddite, but I also just the odd the physical object. I like a hardback book. Even I love.
+I've got to have the physical book. I can't like I just accepted a I'm doing a book review for the Times and what they've started doing now I mean I was going to say it's because the book review sections are shorter but if they're online there's no limit but I guess you know they are still putting out a paper book review section so they tend to give you do two books in one 1200 word review which is a lot of reading for one little anyway so and they're trying they're all going like oh well it's COVID so I'm not in the office so how about a PDF I'm like I like to write, especially if I'm reviewing it. I want to write all over it. I want to underline stuff. I'm like, I'm really sorry. I'm going to be a pain in the ass. Can you send me? Can you? Can we FedEx? Here's my number, please. I can't. I don't. I want. Well, and as a reader, I just want the book. I just I know it's part of it is because I'm a little bit of a luddite, but I also just the odd the physical object. I like a hardback book. Even I love.
 
 [00:29:29] Adam:  
 Yeah, me too.
@@ -446,7 +446,7 @@ Totally, I would love that. No, I've tried. I've always. I want a boxed set. I w
 I want. I want to help design the case for the box set because I feel. Oh, that's awesome.
 
 [00:30:36] Mary Roach:  
-Yeah, I'll, I'll tell them that you're going to be on the hook.
+Yeah, I'll tell them that you're going to be on the hook.
 
 [00:30:39] Adam:  
 I'm in. I'm in.
@@ -530,7 +530,7 @@ word cloud, right?
 Yeah. Yeah, or should I tell you some words that should be in the index? I think I did suggest a few.
 
 [00:35:18] Mary Roach:  
-Yeah, I don't have indexes and indices. Sorry, it's indices, isn't it? I don't have indices. I feel like it has to be said in a British accent. I have I have no indices. I lack the index index. I don't have an index index in my book, and I feel like I mean each book I get a couple of emails from people saying, " I really wanted to go. Fuck you! You don't have an index. I hate you. You waste my time. You waste my time. I don't. I guess because my books aren't thought of as. If they're not, that's not a definitive treatment of a topic. And I mean, who's going to go to it and say, " Let's see if Mary Roach covered, I don't know, the Lashley gland or something, whatever."
+Yeah, I don't have indexes and indices. Sorry, it's indices, isn't it? I don't have indices. I feel like it has to be said in a British accent. I have no indices. I lack the index index. I don't have an index index in my book, and I feel like I mean each book I get a couple of emails from people saying, " I really wanted to go. Fuck you! You don't have an index. I hate you. You waste my time. You waste my time. I don't. I guess because my books aren't thought of as. If they're not, that's not a definitive treatment of a topic. And I mean, who's going to go to it and say, " Let's see if Mary Roach covered, I don't know, the Lashley gland or something, whatever."
 
 [00:36:00] Adam:  
 Actually, I disagree. I think that would be a perfect. I mean, going to places like you who have compiled a whole bunch of different fields to talk about a central subject, I think that's a perfect place to start your research and figure out where to go looking for the right papers.

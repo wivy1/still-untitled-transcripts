@@ -170,7 +170,7 @@ Oh boy! So we have a
 You can't talk about a lot of stuff you work on, can you?
 
 [00:06:28] Tom Spina:  
-Yeah, that's really it. So we're working on one of my favorite things. We're working on I can't talk about. But we actually have a very full shop. So you guys were there just three or four weeks ago at this point, and when you guys were there, I think we had like four tables we were able to clear and work with while we were shooting, and now we have no tables. No, no, nothing. Everything is just full. That's a lot of restoration. We've got we've we've still got a couple of Gremlins in the shop. There's always Gremlins in the shop,
+Yeah, that's really it. So we're working on one of my favorite things. We're working on I can't talk about. But we actually have a very full shop. So you guys were there just three or four weeks ago at this point, and when you guys were there, I think we had like four tables we were able to clear and work with while we were shooting, and now we have no tables. No, no, nothing. Everything is just full. That's a lot of restoration. We've got we've still got a couple of Gremlins in the shop. There's always Gremlins in the shop,
 
 [00:06:55] Norm:  
 and that's really started with the Rick Baker auction that prop store did.
@@ -194,7 +194,7 @@ Multiplying,
 yeah, right. Somebody got one of them wet, and now. But between the first movie ones, which we've restored a handful of, and certainly the Rick Baker stuff, which went through you know the big prop store auction, obviously, which we worked on with Rick and prop store to restore a bunch of stuff for it. But after that, when all of those gremlins got out there into the public, you know, a lot of them made their way to us to fix them up or display them or even just conserve them.
 
 [00:07:44] Adam:  
-You're building that institutional knowledge too of the color because these are parts that I'm I'm blown away by what I watched your folks do because
+You're building that institutional knowledge too of the color because these are parts that I'm blown away by what I watched your folks do because
 
 [00:07:44] Tom Spina:  
 thank you.
@@ -296,7 +296,7 @@ So you have to reproduce that, or somehow?
 No, so I mean, what we're doing is we're using archival materials to fill in the gaps that are missing or to cauterize those wounds and to try and you know build up those those spaces that have gone away.
 
 [00:10:09] Adam:  
-So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
+So you. I mean, I love putting my hands on original pieces. It's very exciting when you think about the every. You know, this came about because an art director and a production designer started making drawings, and then somebody got called and you know went to work, and they made this thing, and it's lasted for all this time, and it was part of this narrative. Have you gotten to? I'm assuming you've met some of the makers of the pieces. Yeah. Have you gotten to talk to them about like Have you gotten specific questions from repairing their work that you would have not gotten had you not put your hands inside of it?
 
 [00:10:45] Tom Spina:  
 That's an interesting question. I'm sure that I have. I'd be hard pressed to think of a, of an example.
@@ -527,7 +527,7 @@ And the polywog crawling around on his hand, like there were I didn't see any tr
 Yeah, absolutely. Like every aspect of the technical stuff was dead on the money. The animation was great.
 
 [00:17:21] Tom Spina:  
-And I'm I'm keep hitting my phone because I jotted things down because I was like oh, nice. But. Did you catch when the dart escapes the AV room?
+And I'm keep hitting my phone because I jotted things down because I was like oh, nice. But. Did you catch when the dart escapes the AV room?
 
 [00:17:26] Norm:  
 Yes.
@@ -680,7 +680,7 @@ Really cool.
 Plus, the way Mad Max enters their consciousness is exactly the kind of like, what magic is this that you would have in middle school that this would be like scandalous?
 
 [00:21:39] Tom Spina:  
-And it's not. They didn't just plug her into the group. There's friction. There's there's actually some some there's something interesting happening there. The brother, I'm having a hard time with the. I assume it's a wig. It feels wiggish.
+And it's not. They didn't just plug her into the group. There's friction. There's actually some some there's something interesting happening there. The brother, I'm having a hard time with the. I assume it's a wig. It feels wiggish.
 
 [00:21:54] Adam:  
 Oh, his hairband, his white snake hairband. Yeah, yeah,
@@ -773,7 +773,7 @@ Which was cool. I mean, and that was a great idea.
 We have things to say about that.
 
 [00:23:16] Tom Spina:  
-All right. So wait, I'll I'll throw another random one out there. Did Anyone call Kentucky Fried Chicken KFC in 1984?
+All right. So wait, I'll throw another random one out there. Did Anyone call Kentucky Fried Chicken KFC in 1984?
 
 [00:23:24] Adam:  
 Oh, so let me tell you, this is a very interesting question. I'm gonna bookmark this.

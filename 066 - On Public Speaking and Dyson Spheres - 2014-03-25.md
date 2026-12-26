@@ -359,7 +359,7 @@ Well, because you know the material really well.
 I knew the material really well. I definitely have moments on stage. Usually, when I'm interviewing somebody, that's when I actually get the version.
 
 [00:07:36] Will:  
-We've We've actually talked about that.
+We've actually talked about that.
 
 [00:07:36] Adam:  
 Yeah. We have talked about that. But when it comes to public speaking, I try and make sure I have material I really am comfortable with.
