@@ -247,9 +247,6 @@ where do they store that stuff? I
 [00:03:34] Will:  
 he said he has multiple storage units. There was a story in the Chronicle about him a few years ago.
 
-[00:03:36] Unknown speaker:  
-You got it. You got it.
-
 [00:03:37] Will:  
 How we found out about it, yeah. but it was it just looked like a nightmare to set up and take down. I was just looking. I was like, this is like a solid 10 days of work. It looks like
 
