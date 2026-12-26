@@ -302,7 +302,7 @@ And I have one I'm very happy with.
 Yeah.
 
 [00:07:50] Norm:  
-And it works over USB. And some of them you need PS2, which we're not going to have on your Mac.
+And it works over USB. And some of them you need PS2, which you're not going to have on your Mac.
 
 [00:07:57] Adam:  
 So for me, of course, it's USB C,

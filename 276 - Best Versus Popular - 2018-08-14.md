@@ -1334,7 +1334,7 @@ I met the directors of that film at one of Giacchino's recording sessions.
 Yeah, yeah.
 
 [00:31:52] Adam:  
-They were very they were awesome, and I was we talked a bit about how much you know about the story about how they changed the whole plot of that movie.
+They were awesome, and we talked a bit about how much you know about the story about how they changed the whole plot of that movie.
 
 [00:31:58] Will:  
 It was originally about Justin Bateman, right?

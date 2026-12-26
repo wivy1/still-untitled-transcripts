@@ -227,7 +227,7 @@ Absolutely, and there, of course, in a lot of the early tweets this weekend when
 There's an infinity of people.
 
 [00:07:16] Unknown speaker:  
-Really is.
+There really is.
 
 [00:07:16] Will:  
 Yeah,

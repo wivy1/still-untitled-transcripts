@@ -785,7 +785,7 @@ Oh, this I did
 there are many layers to this story.
 
 [00:28:18] Norm:  
-This the story is that someone was extremely frustrated with iTunes because they
+The story is that someone was extremely frustrated with iTunes because they
 
 [00:28:23] Adam:  
 don't get me wrong. There are a million and a half reasons to be frustrated with the scourge on humanity that is iTunes, but

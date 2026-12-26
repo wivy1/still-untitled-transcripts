@@ -305,7 +305,7 @@ right? And that that they sculpted the nipples in that. Yeah, so I completely ge
 I think Joel Schumacher just lost his mind a little bit,
 
 [00:10:08] Norm:  
-and Jose redeemed himself because he got to sculpt the Batman suit for the Zack Snyder Batman. So comes everything comes full circle.
+and Jose redeemed himself because he got to sculpt the Batman suit for the Zack Snyder Batman. So everything comes full circle.
 
 [00:10:16] Norm:  
 That's very cool.

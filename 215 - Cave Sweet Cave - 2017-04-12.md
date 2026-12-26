@@ -1361,7 +1361,7 @@ And yeah.
 Yeah.
 
 [00:38:22] Will:  
-probably an original property and something they spend a lot of money on that was a had to be a nightmare pitch.
+probably an original property and something they spent a lot of money on that was a had to be a nightmare pitch.
 
 [00:38:28] Adam:  
 Well, and here's hoping the

@@ -1121,7 +1121,7 @@ Here's the thing: is I've often said, and I said this on the podcast. I think on
 that's right.
 
 [00:27:22] Adam:  
-In the Star Wars films, you have Harrison Ford, whose Harrison Ford, and to a lesser extent, the C-3PO.
+In the Star Wars films, you have Harrison Ford, who's Harrison Ford, and to a lesser extent, the C-3PO.
 
 [00:27:24] Unknown speaker:  
 Humor,

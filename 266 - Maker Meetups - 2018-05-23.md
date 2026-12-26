@@ -902,7 +902,7 @@ Ah.
 which is a subtle reminder that we all have homework this week. Because I'm sure we'll be talking about the movie next week.
 
 [00:27:09] Adam:  
-Can I tell you what I'm nervous about about Solo? And I have not watched a single trailer.
+Can I tell you what I'm nervous about Solo? And I have not watched a single trailer.
 
 [00:27:09] Norm:  
 Yeah,
