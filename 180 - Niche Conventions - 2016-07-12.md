@@ -956,7 +956,7 @@ No, no.
 He’s not able to drive it yet?
 
 [00:25:36] Norm:  
-No, there was a an Ecto one, one of a great original Ecto one, not one A DeLorean.
+No, there was a an Ecto one, one of a great original Ecto one, not one A, a DeLorean.
 
 [00:25:44] Rebecca:  
 Okay, let's back up.

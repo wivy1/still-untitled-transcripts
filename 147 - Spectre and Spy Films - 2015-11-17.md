@@ -719,7 +719,7 @@ Rogue Nation is so good.
 it's great. Oh, it's you're in for a treat.
 
 [00:17:01] Norm:  
-Oh my goodness! And it's a movie that's fun.
+Oh my goodness! And it's a movie that has fun.
 
 [00:17:04] Adam:  
 Yeah,
