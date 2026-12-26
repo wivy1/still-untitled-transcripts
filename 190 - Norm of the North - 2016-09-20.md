@@ -446,7 +446,7 @@ right? Well, and that's circle of life.
 And if you read about the Shackleton expedition, you learn about the leopard seal, which is about one of the scariest things you could imagine. It's a seal with bunch of razor sharp teeth, and they're super aggressive.
 
 [00:11:52] Will:  
-[unclear: Great! Oh yeah, horrific / Great, terrific].
+Great! Oh yeah, terrific.
 
 [00:11:53] Adam:  
 Yeah, and apparently delicious.

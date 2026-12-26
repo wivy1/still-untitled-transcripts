@@ -728,7 +728,7 @@ Relationship.
 I think we have everything we need to potentially initiate a Karl Urban.
 
 [00:13:06] Norm:  
-[unclear: I think / I know / Well] we need our fans to go come and
+I know we need our fans to go come and
 
 [00:13:08] Adam:  
 well. So he was Eowyn.
