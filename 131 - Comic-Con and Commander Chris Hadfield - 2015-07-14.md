@@ -49,7 +49,7 @@ And what it does is it removes all the postnasal drip you have, which basically 
 [00:01:20] Adam:  
 Wow. Wow.
 
-[00:01:21] Norm:  
+[00:01:21] Adam:  
 Cetirizine sounds like a pill you take to get rid of laughter.
 
 [00:01:25] Will:  
