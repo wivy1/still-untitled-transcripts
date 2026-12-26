@@ -4,9 +4,6 @@
 **Duration:** 38m 3s  
 Episode URL: https://www.youtube.com/watch?v=QBfRwptYxAg
 
-[00:00:00] Unknown speaker, possibly Norm:  
-Still Untitled is made possible by you, our wonderful and fabulous listeners, as well as some great advertisers. And we need just a moment of your time this week in order to find those great advertisers. We need to learn a little bit more about you, so please go to PodSurvey.com/Untitled and take a quick anonymous survey that'll help us get to know you a little better, and that way we can show advertisers just how great you guys are. Plus, once you've completed the survey, you can choose to enter for a chance to win a $ 100 Amazon gift card. Terms and conditions do apply. Again, that's PodSurvey.com/Untitled. Thanks for your help and enjoy the show.
-
 [00:00:43] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 

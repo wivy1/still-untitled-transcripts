@@ -1381,5 +1381,3 @@ Cool. All right, we'll be back next week. Thanks for listening.
 [00:34:30] Will:  
 Thanks, everybody.
 
-[00:34:32] Norm:  
-Hey, everybody. Norm here. Thanks for listening to the podcast. And before I let you go, I need your help. Tested and Still Untitled needs your help in order to keep this show going. We need the help of great advertisers, and we want to make sure those advertisers are the ones you actually want to hear about. So please go to podsurvey dot com slash untitled and take a quick anonymous survey that will help us get to know you better. That way, we can make sure that we're bringing on advertisers who are relevant to you. And once you've completed this quick survey, you can enter for a chance to win a $100 Amazon gift card. Terms and conditions apply. Once again, that's podsurvey dot com slash untitled. Thank you so much for listening to the show. Thank you for your continued support. Really appreciate you filling out this survey, and we'll see you next time.

@@ -1090,5 +1090,3 @@ Thanks, guys.
 [00:39:08] Norm:  
 Bye.
 
-[00:39:08] Will:  
-Hello, still untitled listeners. I have a brief request for you guys. We are still collecting survey data from you, the listeners of Still Untitled, the Adam Savage Project. If you have five minutes and would love to help the podcast, would really help us a ton if you will go to podsurvey.com/untitled and fill out. Again, it's a short, less than five minute survey. It helps us connect advertisers that want to advertise to you with you guys. So we'll have ads on the podcast that make sense given who you are and what you're into. Again, it's just five minutes. It's podsurvey.com/untitled, and if you give them your email address, you'll be entered into a recurring drawing to win a $100 Amazon gift certificate. Which you could use to buy things like the complete run of Pee Wee's Playhouse. It's out on Blu-ray. It's restored from film. It looks really, really good, and it costs almost exactly $100. Thanks for listening and supporting. Still Untitled. We'll see you guys next week. Bye.

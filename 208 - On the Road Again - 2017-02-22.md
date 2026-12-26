@@ -775,5 +775,3 @@ All right, guys.
 [00:39:56] Will:  
 See you all next week.
 
-[00:39:58] Norm:  
-Thanks for listening to Still Untitled. We wouldn't be able to do what we do without your support and the support of our great advertisers. But in order to continue doing that, we need your help. So please go to podsurvey.com/untitled and take a quick anonymous survey that will help us get to know you a little better. That way, we can show advertisers just how great you, our listeners, are. Plus, once you complete the survey, you can enter to win a $100 Amazon gift card. Again, that's podsurvey.com/untitled. P o d s u r v e y dot com slash u n t i t l e d. Thanks for your help.

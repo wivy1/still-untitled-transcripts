@@ -863,4 +863,4 @@ Okay, okay, stop. Bye, everybody.
 Bye.
 
 [00:22:44] Norm:  
-Bye, bye. Thanks again for listening to this week's episode of Still Untitled. Now, if you have an extra minute, I would love a favor from you all. Please go to UntitledSurvey dot com to take a very short anonymous survey about today's episode. It would be a big help to the show, and I'd appreciate it. Also, it's my birthday today, so consider it a birthday present to Norm. Then again, that's UntitledSurvey dot com for a quick survey to help out this podcast. See you next week.
+Bye, bye.

@@ -4,30 +4,6 @@
 **Duration:** 1h 3m 8s  
 Episode URL: https://www.youtube.com/watch?v=RxII4cHg9pc
 
-[00:00:00] Will:  
-Hello, still Untitled listeners.
-
-[00:00:02] Norm:  
-The podcast is starting in just a moment. We talk about really exciting stuff. I'm very excited, and you should be as well. But we need your help.
-
-[00:00:10] Will:  
-There's nothing that excites you more than filling out a good survey, is there, Norm?
-
-[00:00:12] Norm:  
-A great survey.
-
-[00:00:13] Will:  
-This one will take less than five minutes. It's short. It helps Still Untitled a ton, and you can do it by going to podsurvey. dot com slash Untitled.
-
-[00:00:23] Norm:  
-It'll take less than five minutes, and you'll also be entered to enter a raffle to win a $100 gift card from Amazon.
-
-[00:00:30] Will:  
-It's an ongoing raffle. They'll need to collect your email address. They're only going to use it if you win the raffle, so you don't have to worry about it being sold to Russian spammers or Chinese militants or anything bad. Nothing bad's going to happen to your email address. It'll be perfectly safe, and you'll only see it used if you know you win the raffle. So the address again is podsurvey. dot com slash Untitled. I think that's it.
-
-[00:00:52] Norm:  
-Back to the cave.
-
 [00:00:53] Will:  
 Say something funny so we can start the show. Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 

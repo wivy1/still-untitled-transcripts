@@ -1723,5 +1723,3 @@ See you all next week. Thanks, guys.
 [00:43:31] Norm:  
 Bye. Bye.
 
-[00:43:33] Unknown speaker (possibly Norm):  
-Oh, hey, didn't see you there. Well, now that I have you here, I want to remind you that our newest Tested T-shirt is available for just a couple more days. It's our new logo shirt, an exploded diagram design in partnership with those nerdy design sketches, and it's available until Monday on Tested.com/shop. Picking up this shirt allows us to keep on working on model making projects, going to events, and supports us in general. Thank you so much for watching our videos, and hope you get this shirt. See ya.

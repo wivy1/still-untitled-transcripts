@@ -4,48 +4,6 @@
 **Duration:** 26m 48s  
 Episode URL: https://www.youtube.com/watch?v=JzQnMXry1n4
 
-[00:00:01] Will:  
-This isn't Adam's cave. Where are we?
-
-[00:00:03] Norm:  
-We're back in our office, but don't worry.
-
-[00:00:05] Will:  
-Where's Adam?
-
-[00:00:06] Norm:  
-Still Untitled. The Adam Savage project is coming up real soon. Oh, we need your help real quick.
-
-[00:00:11] Will:  
-Yeah, we need you to fill out a short anonymous survey. It'll take less than five minutes. It is completely anonymous, and it really helps the podcast. It will help us connect people who listen to the podcast and advertisers who want to advertise to people who listen to the podcast, so that the ads on the show make sense given the audience we have. And the best part is if you complete the survey and give them your email address, you'll be entered to win a $100 gift card from Amazon.
-
-[00:00:33] Norm:  
-That's pretty good, and this helps keep Still Untitled free to listen. So help us out. It'll take less than five minutes. Go to podsurvey. dot com slash Untitled. That's like the name of the show.
-
-[00:00:44] Will:  
-Podsurvey. dot com slash Untitled is Untitled a hard word to spell?
-
-[00:00:47] Norm:  
-It is. There are T's and I's and U's and L's.
-
-[00:00:49] Will:  
-U n t i t l e d.
-
-[00:00:51] Norm:  
-It's too many T's.
-
-[00:00:52] Will:  
-U n t i t l e d. It's only two T's.
-
-[00:00:55] Norm:  
-That's exactly how you spell it. Go to podsurvey. dot com slash untitled and fill out the survey.
-
-[00:00:59] Will:  
-They promise not to use your email address for anything nefarious. They won't loan it to anybody. Give it to anybody. All they're going to do is use it to email you if you win the $100 gift card.
-
-[00:01:07] Norm:  
-All right. So that's it. Now on with the show.
-
 [00:01:12] Will:  
 Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 

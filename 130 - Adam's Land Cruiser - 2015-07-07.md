@@ -835,11 +835,3 @@ Bye
 [00:21:38] Norm:  
 bye.
 
-[00:21:42] Will:  
-Hey Norm, do you like filling out surveys? Oh, you do. You know, it's great that we have great advertisers on Still Untitled, and they support the show and keep it free for everybody listening. But one of the reasons that they love Still Untitled is that they know the show has amazing listeners, right, Norm?
-
-[00:21:42] Norm:  
-Yeah.
-
-[00:21:42] Will:  
-Right now, we have a survey that I'd love for you to take to help us learn more about you guys, our audience. You can go to podsurvey.com/untitled. The survey will take about five minutes. We're going to ask you some questions about yourself, things you like to buy, things you like, things you're interested in. It's completely anonymous, unless you choose to give us your email address at the end, which we will only use to notify you if you win a $100 Amazon gift card that is drawn monthly. That's it. That's all there is. If you've taken the survey before, we'd love for you to take it again for us. It helps us support the show, and you get the chance to win the $100 gift card. That's podsurvey.com/untitled. P O D S U R V E Y. dot com slash u n t i t l e d. Thanks for helping us find the best advertisers for the show, so we can keep it free.
