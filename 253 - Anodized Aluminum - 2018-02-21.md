@@ -1348,10 +1348,10 @@ It is genuinely delicious. Wow, I'm totally look. I would love for some American
 [00:35:19] Will:  
 [unclear speaker: Will or Adam] wow, that is bonkers.
 
-[00:35:19] Adam:  
+[00:35:20] Adam:  
 No, it is.
 
-[00:35:19] Will:  
+[00:35:21] Will:  
 That is so many ginger beers.
 
 [00:35:22] Adam:  
