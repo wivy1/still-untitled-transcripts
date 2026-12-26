@@ -352,7 +352,7 @@ It turns out being useful is good.
 [00:08:47] Adam:  
 Hey, I watched a movie on the way back.
 
-[00:08:48] Unknown speaker (Will or Norm):  
+[00:08:48] Will:  
 What'd you watch?
 
 [00:08:48] Adam:  
