@@ -259,7 +259,7 @@ Mm-hmm.
 [00:08:22] Will:  
 So, hold on. Let's go back to this comfort movie thing before we get down to the list. You're looking for movies that you know you're not going to be disappointed by. Maybe that are familiar enough that you're going to like. You can look for deeper beats and find new things in.
 
-[00:08:22] Adam:  
+[00:08:36] Adam:  
 Yep.
 
 [00:08:36] Norm:  

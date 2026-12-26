@@ -730,7 +730,7 @@ That I mean, that's it's on the list. If we can't get a good imperial uniform, b
 [00:35:34] Norm:  
 So it's a shout out to anyone out there who may be part of the 501st, who may have an olive green imperial uniform. We'll pay for the shipping, but if we can loan it for a weekend, that would be amazing.
 
-[00:35:34] Frank Ippolito:  
+[00:35:45] Frank Ippolito:  
 Yeah.
 
 [00:35:47] Adam:  

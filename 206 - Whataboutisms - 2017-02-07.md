@@ -739,7 +739,7 @@ maybe it doesn't get around. Yeah, I was gonna put it out there.
 [00:28:20] Adam:  
 Someone asked me on Twitter, " Have you ever seen Phineas and Ferb?" And I was like, " I didn't say this, but seen it. I played, Jamie and I played all the stormtroopers in their Star Wars episode.
 
-[00:28:20] Simone:  
+[00:28:30] Simone:  
 Really? What's this?
 
 [00:28:32] Adam:  

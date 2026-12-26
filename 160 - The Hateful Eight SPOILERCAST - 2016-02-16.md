@@ -499,7 +499,7 @@ I know, I think that at this point we could start within a couple of minutes her
 [00:08:50] Will:  
 And we talked about the Alamo first, so there's like there's 10 minutes of podcast for people who haven't seen the movie yet. I like so I thought that the turn you know at the moment in the roadhouse in the haberdashery where you realize oh none of the people that were in the haberdashery at the beginning are what they seemed
 
-[00:08:50] Adam:  
+[00:09:11] Adam:  
 right.
 
 [00:09:11] Norm:  

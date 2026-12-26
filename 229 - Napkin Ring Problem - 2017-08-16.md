@@ -1246,10 +1246,10 @@ how many inches per foot, many inches per minute. I don't
 [00:27:40] Norm:  
 know, I don't know the exact number, but it was moving when it was cutting like a big sheet of MDF. It was just like chomping through.
 
-[00:27:40] Adam:  
+[00:27:47] Adam:  
 Awesome.
 
-[00:27:47] Will:  
+[00:27:48] Will:  
 How was this compared to the very first MakerBot we built, the cupcake back in 2010?
 
 [00:27:52] Unknown speaker:  

@@ -148,7 +148,7 @@ And he watches our videos and said, " What he would love us to do is to pull eve
 [00:04:20] Will:  
 It's one of those things we had talked about ages and ages ago. I think maybe because Kevin brought it up five years ago, as hey, every time, yeah we need a bucket. You need a, but not we. You need a bucket of tips.
 
-[00:04:20] Adam:  
+[00:04:34] Adam:  
 Yeah, yeah.
 
 [00:04:34] Norm:  
@@ -208,7 +208,7 @@ That's so. That's actually a. There's one of Jonathan Lethem's book, Chronic Cit
 [00:06:52] Will:  
 Yeah, like it for a while, probably prior to like 2003 or 2004, it was possible to find a two-word phrase that only had one page of results.
 
-[00:06:52] Adam:  
+[00:07:04] Adam:  
 Amazing.
 
 [00:07:05] Norm:  

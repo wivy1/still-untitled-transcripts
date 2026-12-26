@@ -466,7 +466,7 @@ like more so than this.
 [00:13:34] Adam:  
 Oh, it's like this except picture you know 80,000 square feet of shop space, room after room, where all the walls are lined with like oh you know there's Gimli's axe in three different scales depending on what they were filming.
 
-[00:13:34] Will:  
+[00:13:47] Will:  
 Wow!
 
 [00:13:48] Norm:  

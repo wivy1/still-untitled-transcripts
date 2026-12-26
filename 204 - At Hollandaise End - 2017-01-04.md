@@ -1495,7 +1495,7 @@ it's like the Inception thing, or like just a underlying massive amount of bass.
 [00:40:31] Adam:  
 It’s no, it's actually it's the main theme during a bunch of this stuff, and it feels like a heartbeat, and it feels like an earthquake, and it's this. You it, there’s not much to it. It's just this driving force that pushes the narrative.
 
-[00:40:31] Norm:  
+[00:40:46] Norm:  
 Yeah,
 
 [00:40:47] Will:  

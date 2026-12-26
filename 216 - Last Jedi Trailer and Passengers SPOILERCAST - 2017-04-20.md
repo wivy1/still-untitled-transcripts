@@ -385,7 +385,7 @@ so good. And featuring none of the shots from this trailer. And actually, when y
 [00:09:09] Will:  
 I hope that somebody will like release the deathbed. Here's the making of story, right? Like I just want to know
 
-[00:09:09] Adam:  
+[00:09:17] Adam:  
 who knows
 
 [00:09:18] Norm:  
