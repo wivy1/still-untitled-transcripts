@@ -650,7 +650,7 @@ You finished it.
 no, no, we got to talk about it with Norm. We got to do a spoiler cast about it because it's a phenomenally great show, and I love how much deeper you're about to see that it's going to go deeper than you. It's going to go deeper and different than you think. I
 
 [00:19:23] Kishore:  
-wonder. Part of the reason I think I enjoyed it so much is that it just showed up on Netflix, and I didn't get any of the like hype or any of the train. It was like, hey, maybe you'll like this, and I was like, okay, and I was like, hey, Natasha Lyonne, I her,
+wonder. Part of the reason I think I enjoyed it so much is that it just showed up on Netflix, and I didn't get any of the like hype or any of the train. It was like, hey, maybe you'll like this, and I was like, okay, and I was like, hey, Natasha Lyonne, I like her,
 
 [00:19:36] Adam:  
 right, right, right.

@@ -383,7 +383,7 @@ Yeah.
 There you go. It's a deep cut.
 
 [00:10:07] Adam:  
-It's a super deep cut,
+It's a real deep cut,
 
 [00:10:08] Norm:  
 and I really the thing I hope. That we get out of this is that more people now will be aware of that suit, and so when they go to the Smithsonian, they can see it and appreciate that being the very first.

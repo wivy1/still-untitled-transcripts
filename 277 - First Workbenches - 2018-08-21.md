@@ -665,7 +665,7 @@ This week. On the site, as the podcast is coming out, we are finally able to rel
 Ah, and I love Johnny so much.
 
 [00:29:17] Norm:  
-When we went to Weta now two years ago, he showed us he was just a guy in their sculpting department, and I think they were working on Ghost in the Shell at that point. We were doing interviews there, and goes, " Oh, I want to show you something, Adam." And he had this thing in their sculpting. It's a room like this is a physical sculpting department, and on the in the back of the room, he pulled out this maze, and right around that time is right after you had finished your hedge maze for The Shining, and this was a miniature maze that Johnny had made for the board game Labyrinth. It was a labyrinth maze.
+When we went to Weta now two years ago, he showed us he was just a guy in their sculpting department, and I think they were working on Ghost in the Shell at that point. We were doing interviews there. He goes, " Oh, I want to show you something, Adam." And he had this thing in their sculpting. It's a room like this is their physical sculpting department, and on the in the back of the room, he pulled out this maze, and right around that time is right after you had finished your hedge maze for The Shining, and this was a miniature maze that Johnny had made for the board game Labyrinth. It was a labyrinth maze.
 
 [00:29:53] Kayte Sabicer:  
 Whoa!
@@ -677,7 +677,7 @@ And he built this. It was a maybe like a like four feet by four feet maze with p
 Okay,
 
 [00:30:03] Norm:  
-very impressive. We did an interview. The people loved it, and then we went back this year. That maze had grown.
+very impressive. We did an interview. The people loved it, and then when we went back this year, that maze had grown.
 
 [00:30:10] Adam:  
 Yeah.

@@ -140,10 +140,10 @@ Man versus food.
 Bourdain was in your category, right?
 
 [00:02:56] Sam Farrell:  
-Right. No, no, he was an informational.
+Right. No, no, he was in informational.
 
 [00:02:57] Will:  
-Oh, he was an informational. Oh,
+Oh, he was in informational. Oh,
 
 [00:02:59] Norm:  
 that is a weird line.
