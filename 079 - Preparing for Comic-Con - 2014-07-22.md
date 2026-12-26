@@ -134,7 +134,7 @@ First episode, second season.
 Yeah. First two episodes.
 
 [00:02:24] Adam:  
-Oh, right. The okay, cool.
+Oh, right. Okay, cool.
 
 [00:02:26] Will:  
 I watched that Robert Downey Jr. Sherlock movie again the other day. The first one.
@@ -146,7 +146,7 @@ Those aren't bad. That one. That one. I really enjoyed that one.
 They'd be great if they didn't call him Sherlock.
 
 [00:02:35] Will:  
-Just, just like -
+Just like -
 
 [00:02:36] Frank:  
 Their Holmes or whatever they’re calling it.

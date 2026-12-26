@@ -200,7 +200,7 @@ Some. I mean, that's not. Of the fault of the designers or the makeup artists, a
 exactly, exactly, and that's totally understandable.
 
 [00:05:00] Will:  
-Well, but it gave the show a certain feel that that worked for it,
+Well, but it gave the show a certain feel that worked for it,
 
 [00:05:00] Adam:  
 Right?
