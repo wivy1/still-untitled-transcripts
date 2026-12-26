@@ -698,13 +698,13 @@ What's that
 filming the production?
 
 [00:18:16] Adam:  
-They were very close. Absolutely, they were very close. They were very they were good friends.
+They were very close. Absolutely, they were very close. They were good friends.
 
 [00:18:19] Norm:  
 Depp toured with him and shaved his head and
 
 [00:18:22] Will:  
-spent time learning how he behaved. The I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
+spent time learning how he behaved. I don't know what the impetus of where the Buffalo Roam is. I think it's just like a collection of essays that were turned into stories with a little bit of Fear and Loathing stuff in there.
 
 [00:18:36] Adam:  
 I think so. I think so.

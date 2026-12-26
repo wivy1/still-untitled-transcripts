@@ -761,7 +761,7 @@ no,
 yeah,
 
 [00:19:04] Will:  
-you the you by the end of that first shot, you’re kind of like okay, effects, whatever. This is an incredibly tense story about a woman.
+By the end of that first shot, you’re kind of like okay, effects, whatever. This is an incredibly tense story about a woman.
 
 [00:19:11] Adam:  
 It's a character piece,

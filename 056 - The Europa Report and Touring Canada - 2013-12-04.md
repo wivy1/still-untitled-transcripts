@@ -251,7 +251,7 @@ Oh, really?
 And he was supposed. He's a producer. He was not one of the actors. He just sent Peter Jackson a sample of like, " Oh, this is what a you know, you know, a regular you know Joe in South Africa would look like." It would talk like, and they were like, " You've got to do this. You've got to play this role."
 
 [00:13:19] Will:  
-So, so you said it's. I mean, is this like Moon had kind of a low budget look? Is it the same kind of thing as that?
+So you said it's. I mean, is this like Moon had kind of a low budget look? Is it the same kind of thing as that?
 
 [00:13:25] Adam:  
 No, no, no, no. Moon was a far higher budget look than this.
