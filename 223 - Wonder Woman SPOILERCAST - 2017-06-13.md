@@ -566,7 +566,7 @@ Yeah, let's okay.
 I mean, at this point, we're going to talk.
 
 [00:24:16] Adam:  
-Yes, turn off your stereo or
+At this point, it's time to turn off your stereo, or
 
 [00:24:18] Norm:  
 watch the movie.
