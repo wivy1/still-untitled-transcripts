@@ -713,7 +713,7 @@ Right, right, right.
 And what does that? That means so many things to so many different people.
 
 [00:19:59] Will:  
-And they've been over the what 80 years that they've been doing this. Sometimes they get it really right, but more often than not, when you look, if you look back at the movies from the '50s and '60s, they messed up more often than not. Back then, for sure,
+And they've been over the what 80 years that they've been doing this. Sometimes they get it really right, but more often than not, if you look back at the movies from the '50s and '60s, they messed up more often than not. Back then, for sure,
 
 [00:20:12] Adam:  
 Yeah, movies that didn't even get considered.

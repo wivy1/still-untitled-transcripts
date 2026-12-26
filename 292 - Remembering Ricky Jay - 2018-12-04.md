@@ -782,7 +782,7 @@ The documentary is, it’s wonderful.
 It's really, really interesting to watch.
 
 [00:25:51] Adam:  
-So, so rich people buy paintings like teenagers buy sneakers.
+So rich people buy paintings like teenagers buy sneakers.
 
 [00:25:55] Norm:  
 Yes,

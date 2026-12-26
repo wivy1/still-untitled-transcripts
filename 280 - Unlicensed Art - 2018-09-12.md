@@ -1013,7 +1013,7 @@ because I opened to a spacesuit.
 That thing makes a real clunk when it hits.
 
 [00:32:25] Adam:  
-No, it's. It's a heavy duty thing.
+No, it's a heavy duty thing.
 
 [00:32:28] Norm:  
 If they were smart, they would design this catalog so that certain pages, when you flip it, would open to certain pages
@@ -1031,7 +1031,7 @@ we used to do that in the magazine.
 Oh, really?
 
 [00:32:38] Will:  
-We would, we you know which folds are going to be the ones that that open easier because of the way the printing works.
+We would, you know which folds are going to be the ones that open easier because of the way the printing works.
 
 [00:32:44] Adam:  
 Ah,
