@@ -476,7 +476,7 @@ Yeah, yeah, crazy. Well, production's still happening, and we see especially in 
 Yeah.
 
 [00:32:57] Norm:  
-I didn't even watch that last trailer because I don't - [but you / I (unclear)] need to. Yeah, like I'm sold on the show. We're on board, Joey. Finally.
+I didn't even watch that last trailer because I don't need to. Yeah, like I'm sold on the show. We're on board, Joey. Finally.
 
 [00:33:05] Adam:  
 Have we talked about the West Wing special on HBO?

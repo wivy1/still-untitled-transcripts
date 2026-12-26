@@ -1231,13 +1231,13 @@ more fried ice cream.
 [00:33:46] Adam:  
 I made some tempura fried hot dogs the other night.
 
-[00:33:46] Norm:  
+[00:33:49] Norm:  
 Oh, good. That's
 
-[00:33:46] Adam:  
+[00:33:50] Adam:  
 And tempura, it turns out, no one quite tells you this clearly, but tempura is ludicrously simple. Just
 
-[00:33:46] Norm:  
+[00:33:59] Norm:  
 is it all on the batter?
 
 [00:34:00] Adam:  
