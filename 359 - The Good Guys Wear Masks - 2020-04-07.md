@@ -314,7 +314,7 @@ Yeah, and it colors this, it colors everything in a way that it's really impossi
 Well, I mean, it's funny because I have some friends who are single people who live alone in L.A. and I was talking to one of them last night. He's like, " Yeah, today I sang the Goldfinger theme to my ham sandwich before I ate it," and I was like, " Damn, Casey, um, you know, maybe get on some. Let's get some voice conferences going. Let's get you on the Zoom and hang out some. Like, but at the same time, at 11 o'clock on Saturday morning, when my when the house was full chaos, I was just like, Oh man, I'm very jealous. Like, we have we have these two completely different experiences that the that the country's having, and it's the people who live alone and the people who are living houses filled filled with family, and it's like it's like the family reunion you can't escape from, which is fine, but also it would be nice to have like 20 minutes of quiet in the house at some point during the daytime.
 
 [00:19:33] Norm:  
-And that's the thing. It's it's not what the circumstance is. It's the duration of that circumstance, and that you can't get a break from any of what would be the thing you're doing normally.
+And that's the thing. It's not what the circumstance is. It's the duration of that circumstance, and that you can't get a break from any of what would be the thing you're doing normally.
 
 [00:19:46] Unknown speaker (Adam or Will):  
 You know, we're
@@ -464,7 +464,7 @@ Yeah.
 Yeah, it's been. It's. I mean, just to say, I was about to go. Yeah, it's really strange, which is the literally the dumbest possible thing you could say about this moment. But it is so strange.
 
 [00:30:06] Will:  
-Well, but you know what? The thing I I it's funny. I was doing a pitch this morning for a thing, and as I was talking, I realized that this is the first time in 30 years that the entirety of American experience is the same. Right. I mean,
+Well, but you know what? The thing I it's funny. I was doing a pitch this morning for a thing, and as I was talking, I realized that this is the first time in 30 years that the entirety of American experience is the same. Right. I mean,
 
 [00:30:20] Adam:  
 the world experience.

@@ -1163,7 +1163,7 @@ it is. I know we love both Mandalorian and Watchmen, but I think when you watch 
 what Damon's doing with it is that some of the most. Amazing layered social commentary that I about about media about superhero movies, but also about race and America and capitalism. I mean, it is this wonderfully deep dive.
 
 [00:27:21] Will:  
-I find myself thinking about it for almost the entire week, and then I I you know then there's another episode for at least one more week.
+I find myself thinking about it for almost the entire week, and then I you know then there's another episode for at least one more week.
 
 [00:27:29] Adam:  
 It's really remarkable.

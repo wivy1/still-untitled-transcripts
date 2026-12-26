@@ -1472,7 +1472,7 @@ it wound wounds need air to heal.
 Wounds need air. It's a beautiful line.
 
 [00:43:55] Will:  
-I I you know we we you had said earlier that you thought Jean Smart got kind of sidelined on the last episode,
+I I you know we you had said earlier that you thought Jean Smart got kind of sidelined on the last episode,
 
 [00:44:02] Adam:  
 and I didn't think so.

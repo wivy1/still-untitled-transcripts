@@ -146,7 +146,7 @@ the smashed glass,
 and I'm very sad about that. I, look, I didn't. Everything I lost is incredibly replaceable. Everything. They took some tools. They took some handy things I had in there, and I, I was kind of a dummy. I kept some things in there. There's no longer anything in there. It is bare as a bone.
 
 [00:04:28] Will:  
-This is a lesson everybody learns when they live in San Francisco. You you learned in the past, and we we get lax. Like I have way more stuff in my car now than I should.
+This is a lesson everybody learns when they live in San Francisco. You learned in the past, and we we get lax. Like I have way more stuff in my car now than I should.
 
 [00:04:36] Adam:  
 I would say that I actually suffered the illusion that like the Land Cruiser elicited some goodwill. Like there was a shovel on the side that no one had taken in three years, and it hadn't been locked, and it was kind of my favorite social experiment that this shovel. Just clipped to the side that no one had taken, and now someone's taken, and it feels like a spell has been broken, and it's. I'm sad about it. KRON 4 was calling to interview me, and Peter Hartlaub also called me. It's basically no reporter you've ever done an interview with throws out your number. They,

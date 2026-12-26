@@ -83,7 +83,7 @@ and it's funny. That's why I stopped going out because I see the people not wear
 Right.
 
 [00:03:54] Will:  
-So. People are parking a really long way away and walking to the beach, and it's crowded up the whole thing. Like we, we just basically can't. We can only go away from the beach if we want to go on a walk now, because it's it's too. There's just too too many people, and people are a little bit rude.
+So. People are parking a really long way away and walking to the beach, and it's crowded up the whole thing. Like we, we just basically can't. We can only go away from the beach if we want to go on a walk now, because it's too. There's just too too many people, and people are a little bit rude.
 
 [00:04:11] Norm:  
 Well, that's and I I get it. Like we're going to have to ease back into this at some point, and we're feeling that easing into it now. Of course, some parts of the country more than others, but even going out and having to wait in you know a spaced out line for what would normally be like a five minute trip taking half an hour, I'm feeling that tension. Yeah, and you can feel it in the line as well because people now that they can go out or now that they feel like they're more comfortable going out and doing takeout and waiting in lines, there's less of a patience for wanting to get the thing they want.

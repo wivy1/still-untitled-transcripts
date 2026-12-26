@@ -428,7 +428,7 @@ It's a dark comedy. Yeah,
 more akin to like very bad things.
 
 [00:10:12] Will:  
-It it was there's a very very much a very bad things it's it's I think it's less dark than very bad things it's more cartoony
+It it was there's a very very much a very bad things it's I think it's less dark than very bad things it's more cartoony
 
 [00:10:18] Norm:  
 and she was also in a very similar movie called The Babysitter yeah where she - although she's one of the murderers but also very tongue in cheek horror comedy
