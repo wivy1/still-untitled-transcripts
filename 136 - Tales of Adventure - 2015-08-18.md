@@ -467,7 +467,7 @@ Do you find yourself like moving more slowly and stuff like that a little bit?
 Yeah, yeah, totally.
 
 [00:16:24] Will:  
-You don't wear tight jeans.
+You don't wear tight jeans?
 
 [00:16:25] Adam:  
 No, I always do. I'm an idiot that way. Okay. You drink lots and lots of water. Okay, but really, the main question I want to know is, Norm, how did you survive a road trip with your family?

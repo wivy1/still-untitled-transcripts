@@ -8,7 +8,7 @@ Episode URL: https://www.youtube.com/watch?v=GEbOGiPi48s
 I had nothing to say.
 
 [00:00:00] Will:  
-You have something to share with the class.
+You have something to share with the class?
 
 [00:00:00] Adam:  
 No, I don't. Go start.

@@ -317,7 +317,7 @@ Yeah.
 Dudes, it's Ari, man. I'm uptown at this insane party. It is all models. You have got to get up here. And we're like, " All right, let's gear up," because that's what you do when you're 19. Yeah. We take the subway uptown. We're on the Upper West Side. We walk into this apartment. There's like intense music happening. There's like a saxophonist in the middle of the living room riffing, and it's true.
 
 [00:07:40] Will:  
-This is what like 1982.
+This is what, like 1982?
 
 [00:07:42] Adam:  
 No, no, no. This is 1986.
