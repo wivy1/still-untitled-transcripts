@@ -833,7 +833,7 @@ they felt like studio notes to me.
 Oh.
 
 [00:17:19] Adam:  
-We need this, and this in the last three minutes of the movie.
+We need this, this, and this in the last three minutes of the movie.
 
 [00:17:22] Will:  
 Oh. It's important that we hint at the next villain

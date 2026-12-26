@@ -437,10 +437,10 @@ I mean, some of the Chandler adaptations basically just took the character and d
 Yeah, and actually, and very specifically speaking of Chandler. I don't feel like his hero Philip Marlowe has truly been represented on film. Like
 
 [00:15:04] Norm:  
-only Elliott Gould that captures.
+only Elliot Gould that captures.
 
 [00:15:06] Adam:  
-Actually, actually, I will tell you that Elliott Gould gets closer than almost anybody else.
+Actually, actually, I will tell you that Elliot Gould gets closer than almost anybody else.
 
 [00:15:11] Norm:  
 Yeah.

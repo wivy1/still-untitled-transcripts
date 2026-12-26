@@ -476,7 +476,7 @@ You stayed until he’s through the metal detector, picks up his bag, turns and 
 57B.
 
 [00:12:33] Will:  
-Well, and there's multiple stages of that too. Like a direct flight to Seattle, where you don't have to make a big change in a huge multi-terminal airport, is a completely different thing than like flying through Chicago or or Atlanta or. Even yeah, even Dallas,
+Well, and there's multiple stages of that too. Like a direct flight to Seattle, where you don't have to make a big change in a huge multi-terminal airport, is a completely different thing than like flying through Chicago or Atlanta or. Even yeah, even Dallas,
 
 [00:12:47] Adam:  
 Chicago, or LAX.

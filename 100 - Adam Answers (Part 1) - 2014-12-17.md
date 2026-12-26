@@ -239,7 +239,7 @@ Right,
 you know, where we're like, we need to stay on surface roads. We need to keep single lane.
 
 [00:06:01] Adam:  
-Could you believe it that they actually gave you the baby to take home? You're like, why, what? They're like, yeah, it's time to see you. Don't let the door hit you in the ass on the way out.
+Could you believe it that they actually gave you the baby to take home? You're like, what, what? They're like, yeah, it's time to see you. Don't let the door hit you in the ass on the way out.
 
 [00:06:08] Will:  
 At some point, the guy who pushes the wheelchair with my wife in it out is just like, well, okay, good luck, guys.
