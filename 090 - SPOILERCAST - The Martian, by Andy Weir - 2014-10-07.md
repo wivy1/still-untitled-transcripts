@@ -292,10 +292,10 @@ And the format, because it's in first person, is his journal. So he's typing the
 [00:07:38] Adam:  
 Well, and so it's yeah, it's a journal or it's recorded, but it's basically as he's trying to survive, he recognizes that this. The chronicle of his survival will be interesting to somebody else who comes to Mars. So, for posterity, he's recording it, and it all - it's a very honest voice.
 
-[00:07:38] Will:  
+[00:07:55] Will:  
 Well, but I think it starts out that way, and I think about let's say because he's on. We're going to spoil here.
 
-[00:07:56] Adam:  
+[00:08:03] Adam:  
 Yeah.
 
 [00:08:03] Will:  

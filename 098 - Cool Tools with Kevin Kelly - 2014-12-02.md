@@ -623,7 +623,7 @@ basically about every two months, every three months, you'd peel off the old one
 That's fantastic.
 
 [00:25:22] Kevin:  
-Yeah, yeah. So, so, so, so that that's something that again, it's a tool that will actually make if you're doing a lot of cutting of anything, it's a great thing to have. And I think even small versions of it, which can fit into this crate, would would be useful.
+Yeah, yeah. So that's something that again, it's a tool that will actually make if you're doing a lot of cutting of anything, it's a great thing to have. And I think even small versions of it, which can fit into this crate, would be useful.
 
 [00:25:36] Adam:  
 They make an 8.5 by 11 one, and I've got 20 of those.
