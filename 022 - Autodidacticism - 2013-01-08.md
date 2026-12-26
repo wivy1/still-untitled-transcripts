@@ -224,7 +224,7 @@ It is.
 Yeah.
 
 [00:07:38] Adam:  
-And I've even I've spoken in front of I spoke for 250,000 people on the Mall in Washington with Stephen Colbert and Jon Stewart, and that that stuff doesn't make me nervous.
+And I've even I've spoken in front of I spoke for 250,000 people on the Mall in Washington with Stephen Colbert and Jon Stewart, and that stuff doesn't make me nervous.
 
 [00:07:49] Will:  
 Yeah.

@@ -248,7 +248,7 @@ The floating police vehicle and Blade Runner ends up becoming like this touchsto
 Yeah.
 
 [00:04:49] Adam:  
-And I, I was - I worked on A.I. I was - I got to work on A.I., and I had actually been following A.I. since the early '90s. I had heard the first rumors that Kubrick was working on another science fiction film -
+And I worked on A.I. I was - I got to work on A.I., and I had actually been following A.I. since the early '90s. I had heard the first rumors that Kubrick was working on another science fiction film -
 
 [00:05:03] Will:  
 And it came out in what, like 96?
