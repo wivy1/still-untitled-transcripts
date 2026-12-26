@@ -107,7 +107,7 @@ Yeah.
 So
 
 [00:03:21] Adam:  
-[unclear: anyway / There’s no, there’s], it amazes me that there is a debate. There is no debate.
+It amazes me that there is a debate. There is no debate.
 
 [00:03:26] Will:  
 Look, there are a lot of things that amazes me that there is a debate about right now.

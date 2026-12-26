@@ -143,7 +143,7 @@ That's a different category.
 That's a different category.
 
 [00:02:57] Adam:  
-See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a, film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those - those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
+See, movies that you can watch over and over again aren't necessarily perfect movies. They're just really enjoyable, and they might not even be the best movies. So, there's movies you can watch repeatedly. There's movies that you consider perfect. There's movies that are really important to you, which is also could be very different. For instance, so one of the most important films for me is Brazil. It is a totally seminally vital film in my aesthetic and narrative makeup as a, film lover and a lover of stories. Brazil plays heavily into the aesthetic that I had while making art, and into what I love about doing certain kinds of special effects. It's why I love the Jeunet Brothers, City of Lost Children, and Delicatessen. And Brazil, I worked as a my first job as an adult was as a projectionist in the Eighth Street Playhouse Theater in New York City, which is where the Rocky Horror Picture Show fad began. I know those of you who grew up in New York. It actually began at the Waverly, but only after six months it moved to the Eighth Street Playhouse. So I'm right. So buzz off.
 
 [00:03:59] Will:  
 Dibs.
@@ -158,7 +158,7 @@ That's a lot of Brazil to watch.
 Which means I've sat through that movie in its entirety at least 100 times.
 
 [00:04:24] Norm:  
-And you've - you've seen new things every time.
+And you've seen new things every time.
 
 [00:04:25] Adam:  
 Absolutely. I even got to sit down with Terry Gilliam at DragonCon about three years ago and talk a lot about Brazil and about the making of and other movies that he liked. And -

@@ -170,7 +170,7 @@ How did you imagine?
 You did not mention that you were emceeing it.
 
 [00:03:00] Adam:  
-[unclear: It is / It isn’t / I doesn’t]. I was emceeing it with in front of a 90-piece orchestra, 40-person chorus.
+[unclear: It is / It isn’t / I doesn’t]. I was emceeing it in front of a 90-piece orchestra, 40-person chorus.
 
 [00:03:05] Will:  
 Did you get to do the baton?

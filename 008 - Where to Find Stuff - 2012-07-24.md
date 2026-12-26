@@ -176,7 +176,7 @@ Oh yeah.
 I will also say that there are a couple of great places to look for electronics parts where you can just learn about what they are, and that is the American Science and Surplus catalog.
 
 [00:06:20] Will:  
-Oh, okay. That’s - I’ve never I've never seen that before. I'll have to go check it out.
+Oh, okay. That’s - I've never seen that before. I'll have to go check it out.
 
 [00:06:23] Adam:  
 This is a great place. We should be linking to them right after this podcast. American Science and Surplus, their mothership is in Chicago. I have visited it many times, even long but as long ago as 18 years ago, and they get exactly what you'd imagine. They get surplus from military, engineering, and scientific industries, and they sell it for pennies on the dollar. And so sometimes there’s things in their catalog. Every time they have a catalog, something is in it. It's like we don't know what this is, but it's this big, this long, and it's got a button and a plug. You decide what you want to do with it. It's $3.
@@ -410,7 +410,7 @@ Cool. Let’s see. We talked about screws before when we talked about your Sorti
 Yes.
 
 [00:16:03] Will:  
-But I mean, where else do you go to? I mean, it seems like I - I walk around here and I look at stuff and I’m like, oh yeah, I can see why you’d use that. I can see why you’d use that. I can see - and it’s all like, there’s trays of batteries and screws and rivets, and is there, I mean, any place in particular that you go to find that kind of stuff that’s not maybe immediately obvious?
+But I mean, where else do you go to? I mean, it seems like I walk around here and I look at stuff and I’m like, oh yeah, I can see why you’d use that. I can see why you’d use that. I can see - and it’s all like, there’s trays of batteries and screws and rivets, and is there, I mean, any place in particular that you go to find that kind of stuff that’s not maybe immediately obvious?
 
 [00:16:21] Adam:  
 You got to figure out what you need, and you got to figure out how you work. That’s one of the key things. And that’s one of the tricky parts for a young maker, is that you don’t know how - you don’t know what you don’t know.
@@ -503,7 +503,7 @@ Right.
 Yeah.
 
 [00:19:00] Adam:  
-And so I bought books and I looked at techniques in books and I learned which ones worked and which ones didn't. I learned also by asking people. Who knew how to do it, and I, I, I’ve never been afraid to ask how to do something and that is a really great key skill to get when you're working at a new place. Like if and I'm always promoting that theater is where you get to learn how to build everything. And if you're in theater and you're working and you're on an entry level, but you want to try something, tell somebody. I’d really like to try to build something like that, and then if they need help on the weekend, they may call you in, and if you're pretty good, they're going to call you in again, and if you're pretty good at that, the next time you tell them you'd like to try something, you get to try that. I mean, that's I spent six years doing that in every effects shop I worked in.
+And so I bought books and I looked at techniques in books and I learned which ones worked and which ones didn't. I learned also by asking people. Who knew how to do it, and I’ve never been afraid to ask how to do something and that is a really great key skill to get when you're working at a new place. Like if and I'm always promoting that theater is where you get to learn how to build everything. And if you're in theater and you're working and you're on an entry level, but you want to try something, tell somebody. I’d really like to try to build something like that, and then if they need help on the weekend, they may call you in, and if you're pretty good, they're going to call you in again, and if you're pretty good at that, the next time you tell them you'd like to try something, you get to try that. I mean, that's I spent six years doing that in every effects shop I worked in.
 
 [00:19:45] Will:  
 A good set of extra hands is always good to have. Estate sales too. Check estate sales.

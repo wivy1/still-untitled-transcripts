@@ -116,7 +116,7 @@ But when you are just starting out, and you need to understand how do I hold the
 Yeah.
 
 [00:03:37] Adam:  
-Because you are never going to do everything perfectly. You never have all the right machinery at your disposal. You watch you watch Norm Abrams in his shop, and the joke is that he doesn't change router bits; he changes routers, and it makes it look really easy.
+Because you are never going to do everything perfectly. You never have all the right machinery at your disposal. You watch Norm Abrams in his shop, and the joke is that he doesn't change router bits; he changes routers, and it makes it look really easy.
 
 [00:03:49] Unknown speaker:  
 Yeah. Yeah. Yeah.

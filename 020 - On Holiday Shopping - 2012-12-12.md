@@ -65,7 +65,7 @@ And it's much funnier if you can't see them.
 It's totally true.
 
 [00:00:42] Will:  
-Because it's it is it is a hysterical skit and it gets funnier every time.
+Because it is a hysterical skit and it gets funnier every time.
 
 [00:00:46] Adam:  
 But here's the thing about the Schweddy balls thing is that I thought it was funny, but I thought it was a little overdone when I first heard it. But here's the reason, because here in San Francisco, we have the largest listener base for NPR in the country.
@@ -611,7 +611,7 @@ And it is such a hipster website, except for the fact that when they have stuff,
 So is it? So is it? I mean, are they finding heritage stuff? Are they getting stuff recreated in the in Asia?
 
 [00:12:48] Adam:  
-I think it's. I think it's a mix of several things. For instance -
+I think it's a mix of several things. For instance -
 
 [00:12:51] Unknown speaker:  
 Okay.
