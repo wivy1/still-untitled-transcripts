@@ -1835,7 +1835,7 @@ The thing is, is that as you solidified the list, the audience would get more an
 Yeah.
 
 [00:40:55] Adam:  
-and that would be part of the cool thing is both listening to them and shutting them out because you've got to. Anyone who's
+and that would be part of the cool thing is both listening to them and shutting them out because you've got to come up with a list by the end of it. Anyone who's
 
 [00:41:03] Norm:  
 done that kind of list before, at the end of it, even when you think you've placed everything, you take one step back and you realize, uh oh, it's just backwards. Something's wrong.
