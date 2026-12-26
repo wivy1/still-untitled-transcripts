@@ -1414,17 +1414,11 @@ Really?
 [00:27:58] Will:  
 that I could have taken a nap during. At some point, I was like, " Oh yeah, Iron Man, punch some guys."
 
-[00:28:03] Unknown speaker:  
-I still don't see it.
-
 [00:28:03] Adam:  
 I haven't seen Iron Man.
 
 [00:28:04] Will:  
 Star Trek has a long finale, right?
-
-[00:28:06] Unknown speaker:  
-There's two films.
 
 [00:28:06] Adam:  
 Star Trek does have a long finale, and it's a muddy.

@@ -623,7 +623,7 @@ Well, it's like
 at best.
 
 [00:22:07] Adam:  
-It's like in the beginning you hold stuff up. You're like, now this is a mechanic and the yeah you do like this. This is a mechanical thing, and the cameraman has to teach you in television. You have to go like this
+It's like in the beginning you hold stuff up. You're like, now this is a mechanic and the yeah you do like this. This is a mechanical thing, and the cameraman has to teach you in television. You have to go like this. This.
 
 [00:22:19] Will:  
 yeah,

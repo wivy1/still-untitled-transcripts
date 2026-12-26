@@ -470,7 +470,7 @@ in his youth, yeah, like he's had many, he's had a great many fascinating jobs. 
 That's like on the Syfy Wire podcast I did last year, Jonathan Frakes revealed that he played Captain America at malls, as a thing in his early 20s. Yeah,
 
 [00:13:32] Will:  
-pre-bear, I guess. Yeah, yeah,
+pre-beard, I guess. Yeah, yeah,
 
 [00:13:34] Adam:  
 yeah. So Comic Con was phenomenal.

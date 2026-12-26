@@ -713,7 +713,7 @@ As an acting challenge,
 right?
 
 [00:15:59] Norm:  
-Because Boyhood, the kid is acting like a boy. He's growing up, but we're telling a Haley Joel Osment to be the robot,
+Because Boyhood, the kid is acting like a boy. He's growing up, but we were telling a Haley Joel Osment to be the robot,
 
 [00:15:59] Adam:  
 right?
