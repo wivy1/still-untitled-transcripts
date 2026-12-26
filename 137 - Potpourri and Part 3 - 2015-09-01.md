@@ -767,7 +767,7 @@ in the depths of the trench. And they also left the he also left the Martian thr
 The Martian thread is still hanging out there,
 
 [00:21:23] Norm:  
-but they’re dead.
+I think they’re dead.
 
 [00:21:23] Adam:  
 But for the most part,

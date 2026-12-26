@@ -977,10 +977,10 @@ I my Kickstarter funded last week. Thank you. Yay. [unclear: Congratulations. So
 Congratulations! Congratulations! We've been stumping for it here on the podcast. I’m really glad. That’s [unclear: fantastic / fantastic. Fantastic].
 
 [00:24:45] Unknown speaker:  
-[unclear: It’s / …] how
+[unclear: It’s / …]
 
 [00:24:45] Simone:  
-how you reach your goal?
+How did you reach your goal?
 
 [00:24:47] Will:  
 We reached our goal.

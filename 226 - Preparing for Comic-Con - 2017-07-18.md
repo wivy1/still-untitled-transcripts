@@ -419,7 +419,13 @@ Yeah.
 You're not getting any younger. This is the way it is.
 
 [00:08:44] Adam:  
-Have I told the story about the graduation in the podcast [unclear: about no Julia / about Julia] getting the
+Have I told the story about the graduation in the podcast about
+
+[00:08:50] Unknown speaker:  
+No.
+
+[00:08:50] Adam:  
+Julia getting the
 
 [00:08:51] Norm:  
 oh yes
