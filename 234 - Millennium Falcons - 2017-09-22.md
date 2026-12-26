@@ -515,7 +515,7 @@ To change gears for just a little bit, I actually remember
 I didn't give you a natural segue, sorry.
 
 [00:22:07] Norm:  
-No, no, it's okay. And talk about crunchiness and lived in worlds. The thing that the thing, another thing that came on the past week that I think we missed not to talk about is we revealed you revealed that you had a a cameo in the short film promoting Blade Runner 2049.
+No, no, it's okay. And talk about crunchiness and lived in worlds. The thing that the thing, another thing that came on the past week that I think we missed not to talk about is we revealed you revealed that you had a cameo in the short film promoting Blade Runner 2049.
 
 [00:22:23] Adam:  
 I did. Yes i we I spent some I spent a week on set in Budapest.

@@ -380,7 +380,7 @@ Right.
 Like in the movies that she’s watched.
 
 [00:19:12] Adam:  
-I'm not against people smoking on screen. I just think. I I like the the reversion back to less smoking in movies that has happened over the last 20. Years.
+I'm not against people smoking on screen. I just think. I I like the reversion back to less smoking in movies that has happened over the last 20. Years.
 
 [00:19:20] Will:  
 It's good that we're not normalizing that behavior from a very young age.

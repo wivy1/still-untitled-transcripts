@@ -1094,7 +1094,7 @@ And that's a perfectly that's a rational like plot hole,
 right?
 
 [00:31:10] Norm:  
-But that's thematically that's not even the biggest problem. The biggest problem is, and I I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the the character be Japanese and then put in this this body that's not hers.
+But that's thematically that's not even the biggest problem. The biggest problem is, and I I don't disagree with their if they were trying to say something about like whitewashing and building this story and have it be a you know like the character be Japanese and then put in this this body that's not hers.
 
 [00:31:28] Adam:  
 Right.

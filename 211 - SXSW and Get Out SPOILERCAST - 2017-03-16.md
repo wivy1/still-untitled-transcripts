@@ -626,7 +626,7 @@ Right, right, right. Yes, I was told there would be staplers. Yes.
 Oh, yeah, yeah. I was told. I was told that. Yeah. So, I don't even know where to start with this.
 
 [00:35:35] Adam:  
-You well, so my my son felt that the the most terrifying moment in the film was the party is happening. Everyone's mingling around. There's like 30 some odd people, and a cup. And our main character goes upstairs to sort of chill out for a minute. And when he leaves the main floor, the entire party stops, and you realize that the entire party is a bit of theater just for his benefit.
+You well, so my my son felt that the most terrifying moment in the film was the party is happening. Everyone's mingling around. There's like 30 some odd people, and a cup. And our main character goes upstairs to sort of chill out for a minute. And when he leaves the main floor, the entire party stops, and you realize that the entire party is a bit of theater just for his benefit.
 
 [00:36:04] Will:  
 That was terrible. That was a like people gasped in the theater when I was there for that.

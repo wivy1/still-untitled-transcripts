@@ -1811,7 +1811,7 @@ Jyn Erso's dad, Galen Erso.
 yeah,
 
 [00:42:40] Will:  
-and and then the speech that he gives when they're when the rebellion looks like it's gonna break up and and run for cover, he's like, " Look, we've done horrible shit. If we walk away now, we're unredeemed."
+and and then the speech that he gives when they're when the rebellion looks like it's gonna break up and run for cover, he's like, " Look, we've done horrible shit. If we walk away now, we're unredeemed."
 
 [00:42:50] Adam:  
 Right, right, right,

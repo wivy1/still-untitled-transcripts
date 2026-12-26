@@ -719,7 +719,7 @@ The question is, would you have behaved behaved differently if it was if you kne
 Oh, it's an impossible question to answer.
 
 [00:20:19] Will:  
-No, I don't think. I mean, look, I don't think I'm going to go to Westworld. Right? If if we have the option to go to Westworld, I'm probably going to opt out.
+No, I don't think. I mean, look, I don't think I'm going to go to Westworld. Right? If we have the option to go to Westworld, I'm probably going to opt out.
 
 [00:20:26] Adam:  
 Ah,

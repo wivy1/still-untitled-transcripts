@@ -149,7 +149,7 @@ yes,
 they have it.
 
 [00:09:03] Adam:  
-Yeah, I think those would be the two components of mansplaining: that you're pretending that you knew about emoluments all along when you just read about it on on you know HuffPo, and also assuming that your audience is dumber than they actually are, and it's a combination of those two things. Michael's never doing any of that, so like it's just it's been really really wonderful. And honestly, sitting at lunch with him, if you had like if you're a fan of both of us and you have a fantasy of what it's like when we get together, it's exactly like that. Like we're sitting there, and he's like, you know, it turns out that particles when they're exposed to blah blah blah do the blah blah blah. And I'm like, right, right. There was that study with the fluid dynamics, yeah, yeah, yeah. And we start going, it's constant.
+Yeah, I think those would be the two components of mansplaining: that you're pretending that you knew about emoluments all along when you just read about it on you know HuffPo, and also assuming that your audience is dumber than they actually are, and it's a combination of those two things. Michael's never doing any of that, so like it's just it's been really really wonderful. And honestly, sitting at lunch with him, if you had like if you're a fan of both of us and you have a fantasy of what it's like when we get together, it's exactly like that. Like we're sitting there, and he's like, you know, it turns out that particles when they're exposed to blah blah blah do the blah blah blah. And I'm like, right, right. There was that study with the fluid dynamics, yeah, yeah, yeah. And we start going, it's constant.
 
 [00:09:50] Will:  
 A little bit different. We're
@@ -218,7 +218,7 @@ Must have been 2012.
 2012, they were 13.
 
 [00:11:23] Will:  
-It's amazing how much of a like even in just the four years that Norm and I've been around, how much they went from kind of you know boys and and now they're they're really young men.
+It's amazing how much of a like even in just the four years that Norm and I've been around, how much they went from kind of you know boys and now they're they're really young men.
 
 [00:11:36] Adam:  
 Two men.
@@ -362,7 +362,7 @@ Oh, see, i found there to be a weird relationship that you weren't sure was supp
 Oh, I was always really clear that she was a child. Like effectively to him.
 
 [00:23:37] Will:  
-I mean, that's that's why the the hints of the relationship were uncomfortable. I guess.
+I mean, that's that's why the hints of the relationship were uncomfortable. I guess.
 
 [00:23:41] Adam:  
 Yeah, yeah, yeah. And then, so I read this wonderful analysis of why Zack Snyder's films seem to miss a lot, and it was that they build moments, but they don't build drama. Like every shot is like the culmination of some huge thing, and Superman's there with his cape flowing, but they don't do the work to earn your emotional release at how beautiful this moment on screen is.
@@ -509,7 +509,7 @@ Can we talk about those live action Disney remakes for a minute?
 Yeah, for sure.
 
 [00:29:03] Will:  
-So I have been i i my my mental state on those has gone from well, this is weird. Why are they making shot for shot remakes of these classic animated movies? That doesn't seem very good. To watching, I took my daughter to see Lego Batman this weekend. Yeah, and they had a Sleeping Beauty, not Sleeping Beauty, Beauty and the Beast trailer before. And the trailer with Emma Watson is captivating. Like it is
+So I have been i i my mental state on those has gone from well, this is weird. Why are they making shot for shot remakes of these classic animated movies? That doesn't seem very good. To watching, I took my daughter to see Lego Batman this weekend. Yeah, and they had a Sleeping Beauty, not Sleeping Beauty, Beauty and the Beast trailer before. And the trailer with Emma Watson is captivating. Like it is
 
 [00:29:32] Adam:  
 really,
