@@ -761,7 +761,10 @@ Yeah.
 You know whether it's making something or writing something
 
 [00:24:10] Unknown speaker (Bill, Adam or Norm):  
-Or taking photographs or shooting video for someone or cutting something for them.
+Or taking photographs
+
+[00:24:11] Adam:  
+or shooting video for someone or cutting something for them.
 
 [00:24:14] Norm:  
 Yeah.
