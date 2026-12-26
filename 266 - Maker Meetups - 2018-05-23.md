@@ -446,7 +446,7 @@ that'll go up on the site on last Thursday because a lot of people come from all
 It's, it's. I mean, they call it the world's greatest show and tell, but I think that really undersells what you get out of coming to this event.
 
 [00:15:51] Adam:  
-[unclear: Share in person / To share and tell / It’s a shame],
+To share in person,
 
 [00:15:53] Will:  
 yeah. Well, and it's on all scales, so it's like the guys who made the Mondo Spider that we saw years ago brought their latest creation, which is like a quadrupedal

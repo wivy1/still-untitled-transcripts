@@ -467,10 +467,10 @@ It's just. It's you know. It's actually a lot like Fast and the Furious. It's ab
 It is. Yeah. And it's Fast and the Furious in space.
 
 [00:13:15] Norm:  
-[unclear: What does Michelle / It's broken people].
+It's broken people.
 
 [00:13:16] Adam:  
-Rodriguez please appear in one of these movies? I feel like all movies would be better if Michelle Rodriguez.
+[unclear: Could / What does] Michelle Rodriguez please appear in one of these movies? I feel like all movies would be better if Michelle Rodriguez.
 
 [00:13:21] Norm:  
 Well, Vin Diesel is in both of these franchises because he's Baby Groot. Right. And so he's got to be there off the sidelines, arms folded, making sure Marvel.
