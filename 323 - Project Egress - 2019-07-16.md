@@ -437,7 +437,7 @@ So it'll happen. I'm going through my Twitter feed. I'm like, oh, that looks fam
 Um. Yeah. Yeah. It's been fun. I have so many awesome pictures. There's a lot of time when you like you build the thing, and then once the cameras are rolling, there's a lot of kind of standing around waiting for things to be needed. So document the process and everything that's happening. But I haven't been able to share them with anyone. So as I see the episodes coming up, I'm like, oh, now I can tell show people this cool thing that we were working on. But
 
 [00:23:09] Adam:  
-Delightful. I we threw you in the deep end on that show.
+Delightful. We threw you in the deep end on that show.
 
 [00:23:13] Jen Schachter:  
 It was a new one for me. I mean, I've never worked on a TV show before, definitely. And there's a lot of the crew have been working together with you for years.

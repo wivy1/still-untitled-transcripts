@@ -980,7 +980,7 @@ I’m a huge Gene Hackman is like we've talked about this before, but there are 
 Yes,
 
 [00:34:48] Will:  
-what's is was Gene Hackman in Conspiracy Theory or Enemy of the State?
+Was Gene Hackman in Conspiracy Theory or Enemy of the State?
 
 [00:34:51] Adam:  
 Enemy of the State and in Enemy of the State, he actually played the same character, Harry Caul, that he played in Coppola's The Conversation.
