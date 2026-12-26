@@ -122,7 +122,7 @@ Wow! So -
 So we're delivering the footage on the last possible - we're finishing up one more sequence tomorrow, and we're delivering the footage on the last possible day that post-production can get it and still work with it.
 
 [00:02:32] Norm:  
-Typically, how long for like one episode? How can - how long can that be spread out across?
+Typically, how long for like one episode? How long can that be spread out across?
 
 [00:02:38] Adam:  
 Oh, you mean in terms of the filming?
