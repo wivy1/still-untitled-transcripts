@@ -176,7 +176,7 @@ sushi chef
 and you're
 
 [00:04:21] Adam:  
-that's an interesting one sushi [unclear: sushi / chef].
+that's an interesting one sushi chef.
 
 [00:04:23] Will:  
 sushi chef

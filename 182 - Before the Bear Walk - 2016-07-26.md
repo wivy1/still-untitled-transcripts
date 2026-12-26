@@ -827,7 +827,7 @@ which is the other thing that I've done with the Captain Jack Aubrey and the Adm
 Let us stay in touch.
 
 [00:32:05] Adam:  
-We're totally staying in touch. There's some stuff. There's some projects we're going to work on.
+They're totally staying in touch. There's some stuff. There's some projects we're going to work on.
 
 [00:32:10] Simone:  
 You're going to have a bear costume party?

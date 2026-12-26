@@ -902,7 +902,7 @@ Yeah, I think so.
 I it's a thrilling book. I'm going to read the sequel. I have high hopes for it. More hopes than you do.
 
 [00:29:22] Will:  
-I I look. The prose is lovely. I I'm always everybody who listens to this. Let's just talk about books. I'm a sucker for genre fiction that is well written.
+I I look. The prose is lovely. I I'm always everybody who listens to this and listens to us talk about books. I'm a sucker for genre fiction that is well written.
 
 [00:29:32] Adam:  
 Absolutely,

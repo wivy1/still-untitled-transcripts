@@ -344,7 +344,7 @@ Yeah, I met the Queen of the Netherlands. Your Dutch queen, Queen Beatrix.
 What kind of shoes were you wearing?
 
 [00:09:41] Norm:  
-[unclear: You should apply / He should apply / You should probably] to their space program. In the
+You should apply to their space program. In the
 
 [00:09:46] Adam:  
 back of this coffee house, you too can go to the moon.

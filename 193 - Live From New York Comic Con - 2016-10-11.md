@@ -773,7 +773,7 @@ Right, right, right.
 We'll have to do that again.
 
 [00:22:32] Norm:  
-[unclear: Maybe another sort of convention / Maybe at the start of convention] in San Diego.
+Maybe we'll start a convention in San Diego.
 
 [00:22:32] Adam:  
 Absolutely.
