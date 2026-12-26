@@ -529,9 +529,6 @@ Right.
 [00:13:05] Will:  
 Is that you have to always be aware of pedestrians in the crosswalk, and it's especially dangerous at dusk or toward the end of the day when it's starting to get dark and it's drizzling or something like that. They're all wearing black raincoats and they're essentially invisible.
 
-[00:13:18] Unknown speaker:  
-They're all wearing black raincoats.
-
 [00:13:18] Adam:  
 And half of them are jogging and will just run out into the street and expect you to stop, and you have to.
 
