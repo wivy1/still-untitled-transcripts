@@ -613,8 +613,11 @@ I wish it was mimes.
 [00:16:59] Adam:  
 That's what. Julie said the same thing. The Colorado School of Mimes.
 
-[00:17:04] Will and Adam:  
-[Will] The Colorado School of Mimes can't afford. [Adam] How will you know when they're applauding?
+[00:17:03] Will:  
+The Colorado School of Mimes can't afford.
+
+[00:17:04] Adam:  
+How will you know when they're applauding?
 
 [00:17:12] Norm:  
 Tuesday morning, everyone.
@@ -835,8 +838,11 @@ Uh huh.
 [00:24:44] Will:  
 How was it?
 
-[00:24:45] Norm and Adam:  
-[Norm] It's not good. [Adam] No, it's fine.
+[00:24:45] Norm:  
+It's not good.
+
+[00:24:46] Adam:  
+No, it's fine.
 
 [00:24:46] Adam:  
 Here's what it is. It's cotton candy. If you tried to wash it in a river, it would disappear. It survives. No, it survives. The plot is ludicrous. It doesn't make a lot of sense. It's shot just like a video game. It's shot like a set of video game cutscenes. Right, it's
