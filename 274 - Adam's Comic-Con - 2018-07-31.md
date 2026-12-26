@@ -620,7 +620,7 @@ That thing was so much fun.
 Unbelievable.
 
 [00:17:36] Adam:  
-Just just fantastic. So Comic Con was great. I came back Sunday afternoon and had a really nice chill chill evening.
+It's just fantastic. So Comic Con was great. I came back Sunday afternoon and had a really nice chill chill evening.
 
 [00:17:42] Will:  
 Good, good,
@@ -866,7 +866,7 @@ Treebeard was a CG character purely, yeah, presumably right.
 And this sculpture was like four and a half to five feet tall.
 
 [00:23:09] Norm:  
-Went you know from here to that light
+It went you know from here to that light
 
 [00:23:12] Adam:  
 with two hobbits
