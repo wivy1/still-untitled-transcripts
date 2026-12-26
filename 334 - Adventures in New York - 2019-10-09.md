@@ -299,7 +299,7 @@ I was also brought right back to my original days in New York. So that's the fir
 Yeah,
 
 [00:07:02] Adam:  
-and there's a way in which riding the Onewheel put me slotted me right back into that that. That bicycle trap, riding among traffic, kind of mindset, and it was intoxicating for me. It was lovely. It was like going 30 years, taking a time machine back.
+and there's a way in which riding the Onewheel put me slotted me right back into that bicycle trap, riding among traffic, kind of mindset, and it was intoxicating for me. It was lovely. It was like going 30 years, taking a time machine back.
 
 [00:07:19] Will:  
 When you go to New York, do you ever want to move back? Does it? Do you get those feels?

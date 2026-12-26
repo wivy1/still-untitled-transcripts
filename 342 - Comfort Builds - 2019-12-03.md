@@ -191,7 +191,7 @@ Things have been good. I feel like I live here now. I feel adjusted because I go
 we threw you into the deep end between Savage Builds and Egress. Yeah,
 
 [00:05:07] Jen Schachter:  
-I didn't get out much. Let's say that. But yeah, no, I feel like I live here now. We got a spot over in Oakland, so I've gotten, I get to be here in the city for work every day, and I get to explore some of East Bay too. And we did a little bit of a northern on the way up to Northern California, like Napa and Marin, and all that stuff recently. And it's gorgeous out there. It's amazing.
+I didn't get out much. Let's say that. But yeah, no, I feel like I live here now. We got a spot over in Oakland, so I get to be here in the city for work every day, and I get to explore some of East Bay too. And we did a little bit of a northern on the way up to Northern California, like Napa and Marin, and all that stuff recently. And it's gorgeous out there. It's amazing.
 
 [00:05:27] Norm:  
 I mean, as a transplant to San Francisco are there things on your bucket list of things to do, or do you feel like you can wait because now you live here? Like Alcatraz is the famous example, right?
@@ -200,7 +200,7 @@ I mean, as a transplant to San Francisco are there things on your bucket list of
 Alcatraz is totally worth doing.
 
 [00:05:39] Norm:  
-highly recommended. Book early because you, if you're going to be here for the weekend and you haven't booked tickets, you probably won't be able to get tickets. But now that you live here, what are the things that you like or that you found that you want to do in San Francisco?
+highly recommended. Book early because if you're going to be here for the weekend and you haven't booked tickets, you probably won't be able to get tickets. But now that you live here, what are the things that you like or that you found that you want to do in San Francisco?
 
 [00:05:51] Jen Schachter:  
 It's interesting because I've been coming here for a long time. Like I visited family out here like 15 years ago, and I've been coming. So I've done things like. Coit Tower, and we never did Alcatraz actually, but we did like Muir Woods, and oh gosh, City Lights Books is still one of my favorite places in the whole city. So I've got a little bit of the tourist stuff under my belt already. I'm trying to think if there's anything that I really wanted to do that I have not done yet. Let's see, we did like fireworks up on Twin Peaks for Fourth of July, and you can see out over the whole city, it was foggy up there. It was really dramatic, and of course, there's a ton of stuff going on around the Mission around that time. Yeah, I missed the Day of the Dead festival that goes on right after Halloween. That's here in the Mission. That's just like really phenomenal. Have you guys been to that?

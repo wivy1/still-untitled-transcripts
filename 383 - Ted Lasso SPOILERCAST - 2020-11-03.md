@@ -188,7 +188,7 @@ Yeah,
 grew as a person.
 
 [00:13:51] Adam:  
-And there's an there's also a psycho-educated aspect to the show, in which characters talk openly, in a psychologically sophisticated way that I think is pretty remarkable.
+And there's also a psycho-educated aspect to the show, in which characters talk openly, in a psychologically sophisticated way that I think is pretty remarkable.
 
 [00:14:04] Norm:  
 Yeah.

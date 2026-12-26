@@ -350,13 +350,13 @@ Field of view.
 Yeah,
 
 [00:26:33] Eric Cheng:  
-field of view, and finally a way to display things that breaks borders. You know, that's the rectilinear framing that that we've been working with for so long. I mean, I think storytelling has almost visual storytelling has almost always been framed. In theater, it's framed by
+field of view, and finally a way to display things that breaks borders. You know, that's the rectilinear framing that that we've been working with for so long. I mean, I think visual storytelling has almost always been framed. In theater, it's framed by
 
 [00:26:48] Adam:  
 the proscenium.
 
 [00:26:48] Eric Cheng:  
-Yeah, proscenium. So that concept is really well understood, and I think. Part of this, the you know, this development of storytelling in a new medium is about understanding what happens when you break through that frame framing.
+Yeah, proscenium. So that concept is really well understood, and I think. Part of, you know, this development of storytelling in a new medium is about understanding what happens when you break through that frame framing.
 
 [00:27:01] Joey Fameli:  
 And I was going to ask, how has your experience been with? Because this is something that I find I cannot explain to people. I have to put this headset on them. Whereas oh media throughout the years, you can kind of show people pretty easily. This you and explain it, but this you really have to put this headset onto people. How's your experience been with this? Have you had luck kind of, I don't know, wrapping people's minds around it in an easier way than just showing it to them?

@@ -263,7 +263,7 @@ And
 Westworld, which, by the way, has the first computer generated imagery of any film.
 
 [00:07:09] Norm:  
-Which is a pixelation of what the gunslinger sees. It's a. It's the blurring his view. The Terminator view is the first digitalization on screen, and so Futureworld had to one up that by having a polygonal representation, a digitalization of a human in Peter Fonda's visage, and so and then of course Star Trek Two had the first digital, all digital environment in
+Which is a pixelation of what the gunslinger sees. It's the blurring his view. The Terminator view is the first digitalization on screen, and so Futureworld had to one up that by having a polygonal representation, a digitalization of a human in Peter Fonda's visage, and so and then of course Star Trek Two had the first digital, all digital environment in
 
 [00:07:37] Will:  
 that. That was the Genesis Planet thing, right?

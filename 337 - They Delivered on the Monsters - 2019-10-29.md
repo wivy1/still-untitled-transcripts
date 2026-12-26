@@ -110,7 +110,7 @@ it's worth seeing. Like I said, the characters are great. We stayed right in the
 Ooh,
 
 [00:03:12] Adam:  
-it is. I am going to start posting some of the photos on Instagram because you can't take a bad picture. Barcelona is an amazing city. It is. I felt super at home. I felt the saturation of English speakers is wonderful, but also everyone's really great about you trying Spanish, and they're really supportive, and they'll talk slower. I just I love that city.
+it is. I am going to start posting some of the photos on Instagram because you can't take a bad picture. Barcelona is an amazing city. It is. I felt super at home. I felt the saturation of English speakers is wonderful, but also everyone's really great about you trying Spanish, and they're really supportive, and they'll talk slower. I just love that city.
 
 [00:03:38] Will:  
 Yeah, that's wonderful.
