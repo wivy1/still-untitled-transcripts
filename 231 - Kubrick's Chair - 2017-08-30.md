@@ -952,7 +952,7 @@ No, and then as I'm looking at photos close up, I see that they use dowels to at
 [00:24:54] Will:  
 you're doing. You're doing like archaeology in place, right? Yeah. It's like the NASA folks who've gone through and recreated the Saturn V, so they could build the SLS to figure out how we did stuff on the Saturn V, so they can apply that to the SLS.
 
-[00:24:54] Norm:  
+[00:25:09] Norm:  
 Yes. Very Sherlock Holmes.
 
 [00:25:10] Will:  

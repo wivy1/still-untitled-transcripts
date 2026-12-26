@@ -571,7 +571,7 @@ It's good wrap around. Any final Comic Con thoughts before we close this? The la
 [00:21:22] Will:  
 There are people, just to be clear, who go out in costume and go to the con. Yeah, you hit the floor for half an hour.
 
-[00:21:22] Adam:  
+[00:21:29] Adam:  
 For half an hour, these guys do it. These guys and girls do it for hours every day. It is a deep commitment, and they spend like you know. I'm lucky that I can afford to do some of these really cool things. Some of these people spend absolutely hard-earned cash and hundreds of thousands of hours to do this, and I learn more about that culture every time I go. And that's my goal: is to feel, is to connect with the culture, not impose my marketing on it or try to, you know, figure it out. It is to be a part of it. And this year, more than any other. I felt a deepening of my connection, of our connection with that culture at the incognito party. What people kept saying when they came up was, they love the builds on Tested. They love the stuff that we're doing that we're talking about, both from a construction and practical standpoint, but also a cultural and personal inspiration standpoint.
 
 [00:22:24] Will:  

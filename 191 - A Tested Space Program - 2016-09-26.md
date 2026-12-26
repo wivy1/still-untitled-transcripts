@@ -349,7 +349,7 @@ Right,
 [00:13:27] Norm:  
 I know. Yeah, we entered in this capsule through a ladder up the side where the camera is right now. Climbed in through
 
-[00:13:27] Adam:  
+[00:13:34] Adam:  
 right, right behind me. Yeah,
 
 [00:13:36] Norm:  
