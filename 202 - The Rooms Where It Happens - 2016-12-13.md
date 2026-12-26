@@ -95,7 +95,7 @@ Except for Snatch, he's he loves his Irish accent in Snatch, but hates it in Dev
 Wow. Does Devil's Own was first, right?
 
 [00:03:06] Unknown speaker:  
-[unclear wording/speaker: Adam “Yeah, I I couldn’t tell you that” / Will “I I couldn’t tell you. That I couldn’t tell you”].
+Yeah, I couldn’t tell you that.
 
 [00:03:09] Will:  
 I couldn't tell you. I watched Keanu this week.

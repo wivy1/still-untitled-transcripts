@@ -368,7 +368,7 @@ Jonathan Nolan is Christopher Nolan's brother.
 That's right,
 
 [00:09:36] Adam:  
-[unclear wording/repetition: “and he’s the co writer of most of Christopher Nolan’s movie projects” / “and he’s the co writer of most of Christopher Nolan’s books. And he’s the co writer of most of Christopher Nolan’s books”; “Christopher Nolan’s projects”; “Christopher Nolan’s projects”],
+and he’s the co-writer of most of Christopher Nolan’s projects,
 
 [00:09:42] Norm:  
 the good ones,

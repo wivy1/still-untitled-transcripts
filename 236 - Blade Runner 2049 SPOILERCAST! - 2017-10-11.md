@@ -1610,7 +1610,7 @@ In the screening, I got to see the very first one. I actually got to spend some 
 Yeah.
 
 [00:46:46] Adam:  
-And he also said that he's never [unclear: wielded / wheeled] his DP into a movie as deeply as he and Deakins collaborated on this film. He said they spent weeks in a room in Montreal storyboarding every frame of this movie,
+And he also said that he's never wheeled his DP into a movie as deeply as he and Deakins collaborated on this film. He said they spent weeks in a room in Montreal storyboarding every frame of this movie,
 
 [00:47:07] Will:  
 and you can feel yeah

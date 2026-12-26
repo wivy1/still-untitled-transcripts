@@ -569,7 +569,7 @@ but you know the if you have a Hamilton Beach mixer, you can get a pasta attachm
 I've flirted with the idea quite a bit, but I really like
 
 [00:19:19] Unknown speaker:  
-[unclear: You really like, you’ve got your / I really like just a hand crank / I really like this] thing.
+You really like, you’ve got your thing.
 
 [00:19:24] Adam:  
 I'm not going to interrupt your thing.
