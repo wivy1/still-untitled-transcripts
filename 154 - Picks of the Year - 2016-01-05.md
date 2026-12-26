@@ -401,7 +401,7 @@ and she writes about San Francisco history.
 She writes a lot about about San Francisco history, and Stanford was his benefactor for the longest time. It's an incredible story, and if you think you know about Muybridge, you really don't because it's a much deeper story than I had any idea.
 
 [00:12:13] Will:  
-I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's [unclear: Shi Shen Lu / Shixian Lu / Shishen Liu] C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's in the same way that Murakami books
+I can't wait to read that. That sounds fabulous. I read a book called I'm actually almost done with it. It's called The Three Body Problem by I think it's Cixin Liu C I X I N. It's a science fiction book. It's originally a Chinese language book. It's set in the Cultural Revolution. It's about alien contact. I don't want to talk about it in any more depth than that, but it's in the same way that Murakami books
 
 [00:12:41] Adam:  
 Oh, nice.
