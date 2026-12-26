@@ -715,7 +715,7 @@ And I didn't like the running from the natives in the forest in the second one.
 [00:21:31] Will:  
 I think it’s great.
 
-[00:21:30] Max:  
+[00:21:31] Max:  
 It felt very Star Trek-y to me.
 
 [00:21:32] Adam:  
