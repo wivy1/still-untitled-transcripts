@@ -662,13 +662,13 @@ She was. She was actually like, no, sharks aren't scary, Dad. They're just fish.
 Yeah, it can happen. You know, the Max Landis has a very funny story. John Landis' son about obviously Max grew up inculcated with movies because there are few people in the world that that know the history of movies better than John. And Max tells a story about having a birthday party. I can't even remember what age it was, like 11 or something like that, and deciding to watch some impossibly scary movie that left every other attendee of the sleepover completely petrified. And Max was like, " What's wrong with everybody?
 
 [00:22:05] Will:  
-It's just a movie. It's not real." I. I I I grew up watching tons of Disney movies. Like that was our you know I think Fox and the Hound in the theater and from that point on
+It's just a movie. It's not real." I grew up watching tons of Disney movies. Like that was our you know I think Fox and the Hound in the theater and from that point on
 
 [00:22:20] Adam:  
 the Rescuers the Borrowers
 
 [00:22:23] Will:  
-I never I've never seen the Borrowers I've seen the Rescuers and the Rescuers Down Under
+I've never seen the Borrowers I've seen the Rescuers and the Rescuers Down Under
 
 [00:22:27] Adam:  
 the Rescuers
@@ -704,7 +704,7 @@ Charlie from Pacific Rim
 Charlie Day no, no, Charlie Hunnam
 
 [00:22:54] Norm:  
-Hunnam he is is I believe King Arthur
+Hunnam he is I believe King Arthur
 
 [00:22:57] Adam:  
 oh that's a great choice Charlie Day I love Charlie but not so much

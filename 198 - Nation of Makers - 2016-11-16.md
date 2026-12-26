@@ -1004,7 +1004,7 @@ I guess pattern recognition, maybe the first of the new
 William Gibson Yeah.
 
 [00:30:09] Will:  
-the Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is. This is literally the best way I've ever spent an airplane ride.
+the Gibson books, and I read that on a flight from Atlanta to Hawaii one time, and was just like this is literally the best way I've ever spent an airplane ride.
 
 [00:30:17] Adam:  
 It feels so much better than just blearily like waiting for the Wi-Fi to get faster.

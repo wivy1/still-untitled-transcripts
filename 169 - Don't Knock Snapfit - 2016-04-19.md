@@ -596,7 +596,7 @@ The cockpits were
 yes. So
 
 [00:10:37] Will:  
-can can I? So I spent an hour going through that Apollo 11 VR thing last night.
+can I? So I spent an hour going through that Apollo 11 VR thing last night.
 
 [00:10:42] Adam:  
 Yeah,

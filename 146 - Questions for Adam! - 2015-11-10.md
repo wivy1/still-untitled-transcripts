@@ -416,7 +416,7 @@ Yeah, I have never touched a real.
 We got to put our hands in one.
 
 [00:10:46] Adam:  
-Yeah, it's I, I, I. There weren't any gloves when I was in Huntsville.
+Yeah, it's I. There weren't any gloves when I was in Huntsville.
 
 [00:10:52] Will:  
 Right. Just to be clear, it wasn't a flown space glove
@@ -425,7 +425,7 @@ Right. Just to be clear, it wasn't a flown space glove
 Oh, that's fine
 
 [00:10:55] Will:  
-No, it was one that they use in the pool at the at in Houston.
+No, it was one that they use in the pool in Houston.
 
 [00:10:58] Adam:  
 Yeah.
