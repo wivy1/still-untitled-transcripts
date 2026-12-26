@@ -1040,7 +1040,7 @@ He somehow knew who Rey's parents were.
 No thank you. No thank you.
 
 [00:25:12] Adam:  
-No thank you. No thank you. I thought that was hilarious.
+I thought that was hilarious.
 
 [00:25:14] Will:  
 Did he?

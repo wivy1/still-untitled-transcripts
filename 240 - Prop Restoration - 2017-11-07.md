@@ -1262,7 +1262,7 @@ It is a it's a lovely lifestyle living on the back of a bus. It's very. It's I c
 And Tom, thank you so much.
 
 [00:33:29] Adam:  
-Tom, thank you so much.
+[unclear brief interjection: Oh, no].
 
 [00:33:30] Tom Spina:  
 Oh, it's my pleasure. Thanks for having me.
