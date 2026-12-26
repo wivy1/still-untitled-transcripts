@@ -53,7 +53,7 @@ Yeah, it's not even that I feel specifically tired, but I notice that on tour th
 Ah,
 
 [00:00:42] Adam:  
-so so we we drove here to to Birmingham. I believe I am across the street from the jail in which Martin Luther King wrote his letter from a Birmingham jail.
+so we drove here to Birmingham. I believe I am across the street from the jail in which Martin Luther King wrote his letter from a Birmingham jail.
 
 [00:01:30] Will:  
 Ah, so is this down? Like I used to go to football games in Birmingham.
@@ -158,7 +158,7 @@ Well, that was
 find like-minded makers.
 
 [00:07:24] Will:  
-That was one of the things we talked about really early on when you came on to Tested, basically, is is like a lot of that information is out there, and if you don't know, like I would never know to go to Urban Ore to find tubing and pipes, except for you said, " Hey, Urban Ore is a great what? What is it you're looking for? Oh, go to Urban Ore, go to these other three places, and and like there's a lot of that information is tied up in oral history, and getting it out in a way that people can find it is will make it a lot more accessible for a lot of people.
+That was one of the things we talked about really early on when you came on to Tested, basically, is is like a lot of that information is out there, and if you don't know, like I would never know to go to Urban Ore to find tubing and pipes, except for you said, " Hey, Urban Ore is a great what? What is it you're looking for? Oh, go to Urban Ore, go to these other three places, and like there's a lot of that information is tied up in oral history, and getting it out in a way that people can find it is will make it a lot more accessible for a lot of people.
 
 [00:07:54] Adam:  
 And when I was in Orlando, there's a wonderful surplus shop in Orlando that I've been to before because it's fairly famous. It got all sorts of stuff, military switches hacked out of old pieces of equipment and stuff like that. And I also, my friend Andrew Coy set up a meeting with me and some of my nation of makers people, and some local makerspaces in Orlando. And we sat down for almost two hours to really talk about the state of making and what we can do to raise the volume on it within a city and within the country. And like every single person in the room laughed when I said I had just come from that surplus shop because it was such a key part of Orlando's maker culture.
@@ -191,7 +191,7 @@ Oh wow, dude!
 Large Hadron Collider. And for Joey and I, it was actually our second visit, so I feel a little guilty about that.
 
 [00:09:07] Will:  
-Yeah, yeah, you should. So, so, like the at this point, it's safe to say that the Large Hadron Collider is the most complex machine built by man.
+Yeah, yeah, you should. So, like the at this point, it's safe to say that the Large Hadron Collider is the most complex machine built by man.
 
 [00:09:17] Norm:  
 Yeah, it's one of those things. I'm obviously popularized by what we I like to call that book.
@@ -212,7 +212,7 @@ The Dan Brown movie and
 the yeah
 
 [00:09:29] Norm:  
-the book, but yeah, it's it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort for to do a to what boils down to science experiments.
+the book, but yeah, it's it's a multi billion dollar venture that took years, and its culmination, CERN itself as organization is over 50 years old, and it started with linear colliders, the smaller circular colliders, and the Large Hadron Collider, which opened in 2007, I believe, is a multi year, multi billion dollar effort, which you can't fathom today, an international effort for to do a to what boils down to science experiments.
 
 [00:09:54] Will:  
 Well, it's particle physics too, which is you know
@@ -230,7 +230,7 @@ Atlas
 Atlas experiment
 
 [00:10:30] Norm:  
-right yes so our our primary contact the physicists who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per per hour that's being sent away to be analyzed. And it's all
+right yes so our primary contact the physicists who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per per hour that's being sent away to be analyzed. And it's all
 
 [00:11:03] Will:  
 petabyte is 1,000 terabytes.
@@ -275,7 +275,7 @@ So Kishore, who works for the Bay Area, he runs the Bay Area Science Festival, w
 The A in STEAM,
 
 [00:12:18] Norm:  
-exactly, and and surprisingly, it surprised me to hear from a lot of physicists and people who work there who don't understand why it's important to. They think the work is enough. The the work speaks for itself when oftentimes it doesn't.
+exactly, and surprisingly, it surprised me to hear from a lot of physicists and people who work there who don't understand why it's important to. They think the work is enough. The work speaks for itself when oftentimes it doesn't.
 
 [00:12:18] Adam:  
 Yeah,
@@ -290,13 +290,13 @@ the black hole is going to destroy. They're going to destroy the earth. There, m
 And even popular media, they're controlling the conversation about this work, and it's important that it's an exchange, and it's not just a one-sided conversation.
 
 [00:13:04] Will:  
-Well, and it's especially tough for particle physicists because the the a lot of what they're talking about is intangible and and incredibly difficult to comprehend if you don't have like at least a bachelor in science, bachelor's degree in science.
+Well, and it's especially tough for particle physicists because the a lot of what they're talking about is intangible and incredibly difficult to comprehend if you don't have like at least a bachelor in science, bachelor's degree in science.
 
 [00:13:04] Adam:  
 Right, right, right.
 
 [00:13:18] Norm:  
-Yeah. So we we ran a workshop where we actually brought some of the the physicists there up to the front of the class, and I did mock interviews with them at one or two minutes a piece, and we recorded the interviews.
+Yeah. So we ran a workshop where we actually brought some of the physicists there up to the front of the class, and I did mock interviews with them at one or two minutes a piece, and we recorded the interviews.
 
 [00:13:31] Will:  
 Oh, that's awesome!
@@ -440,10 +440,10 @@ They have a whole facility. It is thousands and thousands of square feet with, I
 Wow,
 
 [00:16:57] Norm:  
-a whole giant and the guys there was I I believe it was the Italian guys were working there. 7 a.m. just milling custom hardware. They had a titanium welding chamber. So it's this giant chamber that they fill with argon so they can weld titanium and it's a glove box essentially. And like you have, like it was eight pairs of gloves that you can go in there and weld titanium. They had a titanium 3D printing machine.
+a whole giant and the guys there was I believe it was the Italian guys were working there. 7 a.m. just milling custom hardware. They had a titanium welding chamber. So it's this giant chamber that they fill with argon so they can weld titanium and it's a glove box essentially. And like you have, like it was eight pairs of gloves that you can go in there and weld titanium. They had a titanium 3D printing machine.
 
 [00:17:42] Will:  
-Did did they make the stuff for the collider on site or did they like bring in Atlas? Like were Atlas and those things assembled there or were they assembled elsewhere and then trucked in?
+Did they make the stuff for the collider on site or did they like bring in Atlas? Like were Atlas and those things assembled there or were they assembled elsewhere and then trucked in?
 
 [00:17:50] Norm:  
 It's hugely a collaborative. Okay, a lot of it's subcontracted out, but a lot of the machining that It has to be custom.
@@ -500,7 +500,7 @@ Oh, the train is. I mean, I've said this many, many times. It's my completely my
 Yeah.
 
 [00:19:00] Adam:  
-One notch down from that, though, is the Onewheel, and I got the Onewheel plus at at South by Southwest.
+One notch down from that, though, is the Onewheel, and I got the Onewheel plus at South by Southwest.
 
 [00:19:09] Norm:  
 Are you traveling with that now?
@@ -572,7 +572,7 @@ So
 it's, yeah,
 
 [00:22:07] Will:  
-yeah. I was gonna say we saw the Enterprise on the Intrepid on the deck back when it was in the old place, but now it's across the street, and I haven't been back since, so I need to go see that. But I I saw where they have the Discovery or Discovery, I guess, at the Air and Space Museum is just unbelievable. It's in a whole separate hangar all by itself, and you kind of come through this tunnel, and it's just where you walk through your nose on at ground level, and it's just the biggest thing. It's not unimaginably big in the way that like a Saturn V is, but it is it's a unique perspective on it you've never seen before, and you know exactly where you stand in relation to the spaceship, right?
+yeah. I was gonna say we saw the Enterprise on the Intrepid on the deck back when it was in the old place, but now it's across the street, and I haven't been back since, so I need to go see that. But I saw where they have the Discovery or Discovery, I guess, at the Air and Space Museum is just unbelievable. It's in a whole separate hangar all by itself, and you kind of come through this tunnel, and it's just where you walk through your nose on at ground level, and it's just the biggest thing. It's not unimaginably big in the way that like a Saturn V is, but it is it's a unique perspective on it you've never seen before, and you know exactly where you stand in relation to the spaceship, right?
 
 [00:22:46] Adam:  
 Well, and so the Atlantis, which is what they've got at the Kennedy. Space Center, they've opted for a completely different viewing experience that is much more human scale and much more. You experience looking at. I'm getting chills as I'm telling you this. You experience looking at it that people built this. That this was a. Yeah, I know they built a bunch of them, but this each one of them was a custom one-off because there's so many little differences between them, and you can see the workmanship and the craftsmanship and the wear and the tear, and it's really inspiring. But that's not the best thing I did that day.
@@ -620,7 +620,7 @@ Wow.
 They have four separate bays for assembling shuttles with like fold-down platforms that have cutouts that match whatever ship they're working on. I stood over a tiny hole over the tippy top of which would have poked the top of a Saturn rocket.
 
 [00:24:22] Will:  
-Wow. So, so like I have to imagine, like in scale from fiction, you're talking about a room like as big as the Jaeger room in Pacific Rim, right? It's an enormous, enormous room.
+Wow. So like I have to imagine, like in scale from fiction, you're talking about a room like as big as the Jaeger room in Pacific Rim, right? It's an enormous, enormous room.
 
 [00:24:33] Adam:  
 It's very difficult. I took tons of photos, and yet none of them quite communicate what I would refer to. Well, I first experienced this feeling when I went to Hangar Two, one of the large wooden blimp hangars at NASA Ames, and you can see the big steel one up close to the highway, but farther back. Behind it are the two hangars, one and two, made of redwood. They are 1,200 feet long, and it's 230 feet from the middle of the hangar to the trusswork. And if you, we filmed in there on MythBusters several times. And if you are walking down the hangar and looking up, you actually get what I call reverse vertigo. Your body can't quite comprehend the scale of what you are inside, and the VAB is completely the same experience. It is so big; it has structure just because it has. It actually ends up not with weather inside, like you don't get actual clouds, but you do. They said if you open one of these doors, and again, these doors are 500 feet tall. If they open one of the doors, fog can roll through the building, and clouds clouds have entered at the top of the building.
@@ -656,7 +656,7 @@ wow! Scale is absolutely one of those things where it's so tough to experience t
 yeah, nothing captures it.
 
 [00:27:57] Norm:  
-And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I I tried it and it convinced me how small that that those rooms are.
+And on the flip side, like you're talking about big scale, but same with small scale. When I got back, there's a new VR experience that NASA worked with to create called Mission ISS. It's a recreation of the International Space Station that you can actually fly through in VR, and I tried it and it convinced me how small that that those rooms are.
 
 [00:27:57] Adam:  
 Wow!

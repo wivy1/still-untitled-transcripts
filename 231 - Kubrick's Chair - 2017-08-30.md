@@ -182,7 +182,7 @@ have that perspective. It's a great new adventure for them.
 Yeah,
 
 [00:04:48] Will:  
-yeah, I mean, it's it's a moment that they've been working toward. Like I, I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
+yeah, I mean, it's it's a moment that they've been working toward. Like I am in a weird place because I am 42 years old. I can remember the day that I left to go to go to school.
 
 [00:04:58] Adam:  
 You and me both.
@@ -320,19 +320,19 @@ But it's one of those things that when you're 18, you're in the least probably s
 God, It was helpful to hear that
 
 [00:07:48] Will:  
-most tied up in my own stuff. Yeah, well, most definitely the most modest I ever was too. But but like like you know. I you were I was so fixated on what was happening to me that I didn't even consider the impact it was having on my mom and dad. And like I had the biggest fight I'd ever had with my mom two days before I moved out to go to college.
+most tied up in my own stuff. Yeah, well, most definitely the most modest I ever was too. But like you know. I you were I was so fixated on what was happening to me that I didn't even consider the impact it was having on my mom and dad. And like I had the biggest fight I'd ever had with my mom two days before I moved out to go to college.
 
 [00:08:10] Adam:  
 Yeah, totally.
 
 [00:08:10] Will:  
-Because she was she was like you said she was really upset that I was leaving. She thought that our lives were going to change, and that and in in reality I was never like it was never exactly the you come back and it's never exactly the same. You're there for three months. Not it's not your house.
+Because she was she was like you said she was really upset that I was leaving. She thought that our lives were going to change, and that and in reality I was never like it was never exactly the you come back and it's never exactly the same. You're there for three months. Not it's not your house.
 
 [00:08:23] Norm:  
 Right. The degree of empathy that kids have at that stage is still very self centered.
 
 [00:08:28] Adam:  
-And look, it's it's you know a huge it's the biggest thing that's ever happened to them after being born at that point. It is, and it's so exciting. It's so exciting. It I am I I'm so proud of them. I could burst. It is. It's funny that makes me feel older than turning 50, three weeks ago or a month a month ago.
+And look, it's it's you know a huge it's the biggest thing that's ever happened to them after being born at that point. It is, and it's so exciting. It's so exciting. It I am I'm so proud of them. I could burst. It is. It's funny that makes me feel older than turning 50, three weeks ago or a month a month ago.
 
 [00:08:49] Will:  
 Yeah, I can't even imagine.
@@ -725,7 +725,7 @@ Oh, you did Spirited Away?
 We did. Yes.
 
 [00:17:21] Adam:  
-And I I had just because it had been too long, I had watched * Spirited Away* by myself about three months ago, and there's just no. That is seriously one of my top five. I joke that there is 30 films in my top five films, but this one is in the actual top five, and it's never left. It is a masterpiece.
+And I had just because it had been too long, I had watched * Spirited Away* by myself about three months ago, and there's just no. That is seriously one of my top five. I joke that there is 30 films in my top five films, but this one is in the actual top five, and it's never left. It is a masterpiece.
 
 [00:17:42] Will:  
 I um, yeah. I we're getting to the point that we're gonna start. Like we're talking about introducing it to my daughter.
@@ -1073,7 +1073,7 @@ Oh yeah, yeah, yeah. We totally will. I'm making one for another fellow Kubrick 
 That'd be awesome.
 
 [00:28:17] Will:  
-Do you that feeling of feeling bad when you don't make the video for the thing that you're making? Like like, do you feel like that's a new thing for you? I assume. I mean, it's four or five years old at this point. It's
+Do you that feeling of feeling bad when you don't make the video for the thing that you're making? Like, do you feel like that's a new thing for you? I assume. I mean, it's four or five years old at this point. It's
 
 [00:28:27] Adam:  
 as old as tested.

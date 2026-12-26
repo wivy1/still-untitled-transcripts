@@ -362,7 +362,7 @@ Right.
 And something like Blade Runner. It really deserves to be experienced in theaters.
 
 [00:14:05] Adam:  
-It truly does, and in honestly, Dolby. I swear. So I I tweeted yesterday that I thought that the sound of the Dolby version of Blade Runner is intrinsically part of the emotional journey of the film, and I said I haven't had a film do that in recent memory, and someone pointed out Inception, and they were right. Inception's the sound for Inception is truly amazing.
+It truly does, and in honestly, Dolby. I swear. So I tweeted yesterday that I thought that the sound of the Dolby version of Blade Runner is intrinsically part of the emotional journey of the film, and I said I haven't had a film do that in recent memory, and someone pointed out Inception, and they were right. Inception's the sound for Inception is truly amazing.
 
 [00:14:27] Norm:  
 Yeah, and both Hans Zimmer.
@@ -410,7 +410,7 @@ For three.
 All right. I'm going to make this happen this week, just to clarify, because I'm really tired of not knowing what's going on with this movie.
 
 [00:14:43] Adam:  
-Now, speaking of great movies, I was lucky enough, and I'm allowed to talk about it. Luckily, I was lucky enough to go to the wrap party for Coco, the new Pixar film directed by Lee Unkrich, and it is. I'm here to tell you. Coco is amazing. Like it is an incredible film. I don't, I, I don't want to spoil anything about it. It has to do deeply with Mexican culture and Dia de Muertos and how Mexican culture thinks about their dead and remembers them. It's also deeply about family, and like any good Pixar film, family plays this super important role. And it was hard to see the last half hour through my tears of joy. I'm not kidding. It's one of these like, so the films, like again, no spoilers. I promise, no spoilers at all. I will say that the film sets up things at the beginning where you think, oh, I bet that's gonna happen, and it subverts most of the things that you think.
+Now, speaking of great movies, I was lucky enough, and I'm allowed to talk about it. Luckily, I was lucky enough to go to the wrap party for Coco, the new Pixar film directed by Lee Unkrich, and it is. I'm here to tell you. Coco is amazing. Like it is an incredible film. I don't, I don't want to spoil anything about it. It has to do deeply with Mexican culture and Dia de Muertos and how Mexican culture thinks about their dead and remembers them. It's also deeply about family, and like any good Pixar film, family plays this super important role. And it was hard to see the last half hour through my tears of joy. I'm not kidding. It's one of these like, so the films, like again, no spoilers. I promise, no spoilers at all. I will say that the film sets up things at the beginning where you think, oh, I bet that's gonna happen, and it subverts most of the things that you think.
 
 [00:14:43] Norm:  
 That's good,
@@ -422,7 +422,7 @@ and then subverts those again.
 Yes,
 
 [00:15:53] Adam:  
-and so you basically about halfway through, you're like, I'm just along for the ride. I hope, I, I hope this all works out.
+and so you basically about halfway through, you're like, I'm just along for the ride. I hope, I hope this all works out.
 
 [00:15:59] Norm:  
 And one step ahead,

@@ -59,7 +59,7 @@ It's usually about 50 events over 10 days. This year we're two weeks long
 Fuck.
 
 [00:01:15] Kishore:  
-because basically, I I guess I decided I wanted more gray in my beard. No, it's an awesome experience. I mean, most of my the stuff that gets me up in the morning is this idea of bringing people together and having science be part of that, but not the sole reason they're getting together. The getting together part, yeah, is the most important part. And I guess we live in a time when everyone's siloed from each other, and it seems the antithesis of that is physically getting together in the same space.
+because basically, I guess I decided I wanted more gray in my beard. No, it's an awesome experience. I mean, most of my the stuff that gets me up in the morning is this idea of bringing people together and having science be part of that, but not the sole reason they're getting together. The getting together part, yeah, is the most important part. And I guess we live in a time when everyone's siloed from each other, and it seems the antithesis of that is physically getting together in the same space.
 
 [00:01:50] Adam:  
 Yeah,
@@ -140,7 +140,7 @@ That's this weird disconnect because we hang out, and sometimes you tell stories
 I was talking to people afterwards, and this is an unrelenting talk. This is basically like, here is how obsessed I get with stuff, and people came up to me. It's like I didn't know Adam was like that. I'm like, no, that's the real Adam.
 
 [00:04:38] Adam:  
-So so this is the this is you never know. I want to go back to the like an origin story for me, which was I didn't think of that as a deeply obsessive talk. I understand that it is intellectually, but in the same way that as I approached the Maltese Falcon talk, lo, now like 12 years ago, and Kevin Kelly told me, oh, you should really workshop that. It could be a fine talk, and it became my first TED talk, EG talk on the TED site. And that stems from I'm in fifth grade art. My art teacher is the amazing Vinny Albano, who taught at Morse School. His brother was Captain Lou Albano, the manager.
+So this is the this is you never know. I want to go back to the like an origin story for me, which was I didn't think of that as a deeply obsessive talk. I understand that it is intellectually, but in the same way that as I approached the Maltese Falcon talk, lo, now like 12 years ago, and Kevin Kelly told me, oh, you should really workshop that. It could be a fine talk, and it became my first TED talk, EG talk on the TED site. And that stems from I'm in fifth grade art. My art teacher is the amazing Vinny Albano, who taught at Morse School. His brother was Captain Lou Albano, the manager.
 
 [00:05:18] Kishore:  
 I was wondering if there's a wrestling connection.
@@ -500,7 +500,7 @@ that's where my morning started. I think many people know about the North Bay fi
 Yeah,
 
 [00:18:20] Kishore:  
-and I went to cancel that event, and firefighters and community members said, " No, you gotta, you just gotta do this." And I met a mom and her kids like walking in, and she started crying. She like needed a place just to go with her kids. So I went from that to like shooting sausage at a Captain America shields, and then the next night, this is the I I don't think I should be working in the field event that I ran. I ran a mashup with this event called Hood Slam, which is an underground wrestling event,
+and I went to cancel that event, and firefighters and community members said, " No, you gotta, you just gotta do this." And I met a mom and her kids like walking in, and she started crying. She like needed a place just to go with her kids. So I went from that to like shooting sausage at a Captain America shields, and then the next night, this is the I don't think I should be working in the field event that I ran. I ran a mashup with this event called Hood Slam, which is an underground wrestling event,
 
 [00:19:05] Adam:  
 amazing,
@@ -611,7 +611,7 @@ right.
 This is the most in-science crowd you are going to get,
 
 [00:22:35] Adam:  
-and his his ability to cough up wonderful, deeply relevant phraseology to defend his thesis was amazing.
+and his ability to cough up wonderful, deeply relevant phraseology to defend his thesis was amazing.
 
 [00:22:45] Kishore:  
 It was tough. Adam is the first keynote for that event, and it's happened all around the world. He's the first keynote that asked the judges to judge him.
@@ -638,7 +638,7 @@ Earn your keep.
 He did great. He did really great. He's like spelling out my terms really quickly.
 
 [00:23:41] Kishore:  
-He had done the event before, and a few years ago, Matt Inman, who's the oatmeal, he does the webcomic oatmeal, gave a keynote, and his his talk was so bizarre about these like beetles that would shoot juice into your mouth. That's what Darwin found on the Galapagos, and so like the sign language interpreters trying to like keep up with him, and it just Turns out the sign language interpreter is funnier than Matt is in his presentation, so the laughs are coming at the wrong time. And at one point, he looks at the audience. He's like, " Wait, why are you laughing, then?"
+He had done the event before, and a few years ago, Matt Inman, who's the oatmeal, he does the webcomic oatmeal, gave a keynote, and his talk was so bizarre about these like beetles that would shoot juice into your mouth. That's what Darwin found on the Galapagos, and so like the sign language interpreters trying to like keep up with him, and it just Turns out the sign language interpreter is funnier than Matt is in his presentation, so the laughs are coming at the wrong time. And at one point, he looks at the audience. He's like, " Wait, why are you laughing, then?"
 
 [00:24:21] Adam:  
 Which could be the title of Jamie Hyneman's autobiography.
@@ -665,7 +665,7 @@ Well, I have a six year old, so we're going trick or treating. I usually get for
 Do you want to borrow Jedi robe? I got one. That's a nice easy.
 
 [00:25:02] Kishore:  
-No, I'm. We're just going as a science fiction family tonight. So I I have a. I'm trying out for the first time one of my DS9 outfits that I've been in my closet for a while. I really love the uniform with the gray pads.
+No, I'm. We're just going as a science fiction family tonight. So I have a. I'm trying out for the first time one of my DS9 outfits that I've been in my closet for a while. I really love the uniform with the gray pads.
 
 [00:25:02] Norm:  
 Very bad.
@@ -737,7 +737,7 @@ I skip the intro on a lot.
 Most shows, I do.
 
 [00:26:36] Adam:  
-So the other we've talked about this before, but the the my mom was in town this weekend, and so she was at BAHFest and it tested live, and we've been watching lots of television with her that she hasn't seen. So we showed her over the past few days three episodes of of Master of None, and the episodes we chose were the dinner party
+So the other we've talked about this before, but the the my mom was in town this weekend, and so she was at BAHFest and it tested live, and we've been watching lots of television with her that she hasn't seen. So we showed her over the past few days three episodes of Master of None, and the episodes we chose were the dinner party
 
 [00:27:04] Kishore:  
 Okay, great, great.
@@ -806,7 +806,7 @@ You could watch that with your parents, with and that would be your communicatio
 A little close to home,
 
 [00:28:18] Kishore:  
-Very close to home. And my dad is like Aziz's dad. I think a lot of like first generation immigrants like can relate to that, and that's why that episode works so well. Is there is universality in just how your parents talk to you? Just everyone gets, and then there is some special tweaks that that you see, and so they were clearly, I mean, beyond the fact that his actual parents there, they clearly wrote from experience into that, and in such a deep way. And I I got a call the other night during the tested live show from my dad. I didn't take it, but I listened to the voicemail when I got home. It was literally a question about fixing his computer, and like he knows I am doing a show.
+Very close to home. And my dad is like Aziz's dad. I think a lot of like first generation immigrants like can relate to that, and that's why that episode works so well. Is there is universality in just how your parents talk to you? Just everyone gets, and then there is some special tweaks that that you see, and so they were clearly, I mean, beyond the fact that his actual parents there, they clearly wrote from experience into that, and in such a deep way. And I got a call the other night during the tested live show from my dad. I didn't take it, but I listened to the voicemail when I got home. It was literally a question about fixing his computer, and like he knows I am doing a show.
 
 [00:29:01] Norm:  
 Wow.

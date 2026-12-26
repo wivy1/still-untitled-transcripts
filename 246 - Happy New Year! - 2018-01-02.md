@@ -125,7 +125,7 @@ No, that guy went. One of those guys popped up on the on my feed the other day.
 The situation?
 
 [00:01:54] Will:  
-No, one of the other ones. He's like a medieval scholar. He went to he went and got a doctorate in maybe maybe just a master's. I can't remember, but in like medieval studies and his his work showed up in a context that was not Snooki related on my Twitter feed.
+No, one of the other ones. He's like a medieval scholar. He went to he went and got a doctorate in maybe maybe just a master's. I can't remember, but in like medieval studies and his work showed up in a context that was not Snooki related on my Twitter feed.
 
 [00:01:54] Unknown speaker (Adam or Will):  
 Wow!
@@ -167,7 +167,7 @@ my daughter popped a five-year-old fever at three o'clock in the afternoon.
 I hate it when they suddenly decide to be radiators.
 
 [00:02:52] Will:  
-I mean, I, I look.
+I mean, I look.
 
 [00:02:52] Unknown speaker:  
 I don't know.
@@ -584,7 +584,7 @@ And that thing's amazing. It's really good.
 Really?
 
 [00:13:43] Will:  
-Yeah. Shockingly, Kenji Kenji did a whole thing about it before the holidays, but I I did the whole slow play. I was like, no, we're never going to have one of those things in our house. We have a rice cooker. We have a slow cooker. We're not doing it. No, no, no, no, no. And then
+Yeah. Shockingly, Kenji Kenji did a whole thing about it before the holidays, but I did the whole slow play. I was like, no, we're never going to have one of those things in our house. We have a rice cooker. We have a slow cooker. We're not doing it. No, no, no, no, no. And then
 
 [00:13:57] Norm:  
 That's I like the theatricality. [unclear: I get gift giving / I get. Tree gift giving] Christmas morning must be like an Apple keynote.
@@ -689,7 +689,7 @@ Yes, sorry, Sideways. So it's a lot of coming of age and coming to slow realizat
 and Hawaii, right?
 
 [00:16:56] Adam:  
-Hawaii, yeah. So Payne is a. I kept watching downsizing, thinking, " Is this a Steven Soderbergh film? Because it felt just as as deeply competent and like. I also I was going back and forth thinking, is is it that or is it a Spike Jonze film? Right, it could have been either one in terms of how. Yeah,
+Hawaii, yeah. So Payne is a. I kept watching downsizing, thinking, " Is this a Steven Soderbergh film? Because it felt just as deeply competent and like. I also I was going back and forth thinking, is is it that or is it a Spike Jonze film? Right, it could have been either one in terms of how. Yeah,
 
 [00:17:18] Norm:  
 I like both of those.
@@ -746,7 +746,7 @@ Mm-hmm.
 Niander Wallace,
 
 [00:18:08] Will:  
-yeah, Niander Wallace's office from Blade Runner, like some gorgeous, gorgeous lighting on on those places. The The thing that struck me the second time on Star Wars was that Luke basically tells you the entirety of what's going to happen in every line of dialogue, like he narrates the movie in dialogue to Rey.
+yeah, Niander Wallace's office from Blade Runner, like some gorgeous, gorgeous lighting on those places. The thing that struck me the second time on Star Wars was that Luke basically tells you the entirety of what's going to happen in every line of dialogue, like he narrates the movie in dialogue to Rey.
 
 [00:18:08] Adam:  
 Yeah,
@@ -932,10 +932,10 @@ Yeah, saw Valerian.
 We never talked about it. I thought I was. I like Valerian a lot. Like I, I, I.
 
 [00:22:54] Norm:  
-miscast, I think, a little bit in in the the leads, but I thought story wise was fantastic. Visually, of course,
+miscast, I think, a little bit in the leads, but I thought story wise was fantastic. Visually, of course,
 
 [00:23:01] Adam:  
-I I still haven't finished it. I I got about 45 minutes in and I couldn't take the dialogue.
+I still haven't finished it. I got about 45 minutes in and I couldn't take the dialogue.
 
 [00:23:07] Norm:  
 I'll tell you this: getting I got new TV over over this past month,
@@ -953,7 +953,7 @@ Wow, do you have to down crank its resolution to watch older movies? Because I f
 they oh the upscaling's been okay. I mean, because the graininess I you sometimes see, but it's fine.
 
 [00:23:33] Adam:  
-A friend of mine was teaching a film class at SF State, and he he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like. No, we can't show my movie on this. He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it. there's no reason to watch an old movie on this this terrible upscaling projector.
+A friend of mine was teaching a film class at SF State, and he knows Walter Murch and brought Walter Murch in to give a lecture to the students. If you don't know who Walter Murch is, look him up. He's an absolute legend and a genius. And Walter Murch came in, and they the college's video projector. Walter Murch looked at it and was like. No, we can't show my movie on this. He's like, it's upscaled and it's making my movie look like a soap opera. It's over sharpening it, and unless we can down crank it. there's no reason to watch an old movie on this this terrible upscaling projector.
 
 [00:24:07] Norm:  
 Yeah, you don't. You only need to tweak and tune, and that's part of the joy of like buying. It's part of the frustration and joy. Like people are spending money on these TVs these days. I'm sure a significant portion of those people don't even have the HDR enabled or something, right?
@@ -1070,7 +1070,7 @@ Oh yeah.
 Mike has had a singular mission for the past few months to get Jack to quit Twitter. I believe his Twitter handle, Mike's Twitter handle, is " I want Jack to quit" or some version of that.
 
 [00:27:10] Will:  
-So, but prior to his his old man crankiness, he designed a lot of the early web. Like he does, he was at Mule Designs and prior, he designed like I think Flickr was one of the ones that he. I can’t remember if he.
+So, but prior to his old man crankiness, he designed a lot of the early web. Like he does, he was at Mule Designs and prior, he designed like I think Flickr was one of the ones that he. I can’t remember if he.
 
 [00:27:23] Adam:  
 Mike is a master, and he's wonderful, and he's been a good friend for a long time, and we love getting together to complain about politics. And so I wrote to him, and I was like, Mike, what should I pay a young designer? And he was like, I'm really glad you asked. He goes, What is it? You know, what's it for? What is it? How does it work? Okay. And he came back with a thing and said, By the way, if that kid wants to reach out to me, let me know. Please pass on my details. This is a. I remember being a young maker of things and having no idea what to charge, and I got to introduce the two of them to each other. And Mike was like, " Whatever you do, charge double what you thought you should charge. And by the way, double zero is still zero, so don't be an asshole and do anything for free." He says this to the kid.
@@ -1187,7 +1187,7 @@ Yeah.
 Wow.
 
 [00:29:57] Will:  
-Yeah. It's it's one of those things. Like, there's a large movement in the tech space right now to to actually start talking about what people are paid. You know, something that that we've always been told not to do.
+Yeah. It's it's one of those things. Like, there's a large movement in the tech space right now to actually start talking about what people are paid. You know, something that that we've always been told not to do.
 
 [00:30:09] Adam:  
 Yeah.
@@ -1208,7 +1208,7 @@ Yep. Yep.
 Okay. Oh, that's fun. This is our politics minute.
 
 [00:30:24] Norm:  
-Yeah. Happy 2018. Yeah. Let us know how you spent your your Christmas holiday, your your New Year's, and hey, looking forward to this year.
+Yeah. Happy 2018. Yeah. Let us know how you spent your Christmas holiday, your New Year's, and hey, looking forward to this year.
 
 [00:30:33] Will:  
 I got to thank Kenji real quick because I cooked about 50 Kenji recipes over the holidays.
