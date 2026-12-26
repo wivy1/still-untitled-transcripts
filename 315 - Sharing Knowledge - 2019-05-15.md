@@ -725,7 +725,7 @@ Oh yeah, I love that model trains. Seven and a half inch scale or HO or small
 It's HO. HO, yeah. Yeah.
 
 [00:31:38] Norm:  
-And something always there delights me. So there's like a [unclear: Primber track / primer truck] I do, you know, with like Shawn Thorsson and his cosplay, his costumes. There's a lot of like the new CNC stuff and the new 3D printers. Always checking that out, but that expo hall is always my favorite.
+And something always there delights me. So there's like a primer track I do, you know, with like Shawn Thorsson and his cosplay, his costumes. There's a lot of like the new CNC stuff and the new 3D printers. Always checking that out, but that expo hall is always my favorite.
 
 [00:31:53] Kevin:  
 I like to go into the craft where the sewing.

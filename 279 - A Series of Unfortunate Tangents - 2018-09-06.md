@@ -731,7 +731,7 @@ That's what it gets me.
 What is stake in Ocean's
 
 [00:16:28] Adam:  
-is like [unclear: Eleven? It’s not the money / Oh really]? So now Terry knows that Ocean's Twelve. The plot is now Terry knows, and it's like really after all that he just knows, and now he's going to ask for the money
+is like Eleven? It’s not the money. So now Terry knows that Ocean's Twelve. The plot is now Terry knows, and it's like really after all that he just knows, and now he's going to ask for the money
 
 [00:16:36] Will:  
 And he's going to kill them.

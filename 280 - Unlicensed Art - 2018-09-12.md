@@ -755,7 +755,7 @@ Really?
 May or may not.
 
 [00:24:57] Unknown, possibly Will:  
-[unclear: To put it on your head? / You may or may not.]
+You put it on your head?
 
 [00:24:58] Adam:  
 May or may not.
