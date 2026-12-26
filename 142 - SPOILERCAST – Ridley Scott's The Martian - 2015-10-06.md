@@ -605,7 +605,7 @@ yeah. And Will points out that the point of that chap that that that sequence,
 sorry,
 
 [00:20:36] Norm:  
-yeah in the book and essentially in the film is not for Sean Bean and for Jeff Daniels and Venkat before poor and those characters, but it's for the benefit of Kristen Wiig to show that how she is so. It's more - of a
+yeah in the book and essentially in the film is not for Sean Bean and for Jeff Daniels and Venkat Kapoor and those characters, but it's for the benefit of Kristen Wiig to show that how she is so. It's more - of a
 
 [00:20:49] Will:  
 reflection

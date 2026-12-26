@@ -887,7 +887,7 @@ That's
 why I think it's absolutely. And I somehow, I suspect that's on the planet Arrakis or something like that.
 
 [00:28:45] Will:  
-Yeah, yeah. You got to get. You can't. You got to walk off step or else it’s [unclear: spice / antlers come]. [unclear: It’s the]
+Yeah, yeah. You got to get. You can't. You got to walk off step or else the sandworms come. [unclear: It’s the]
 
 [00:28:49] Adam:  
 spice. That's what they're fighting over.

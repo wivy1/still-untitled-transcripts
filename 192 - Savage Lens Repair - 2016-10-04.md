@@ -1166,7 +1166,7 @@ Yeah.
 It's the worst that happens.
 
 [00:30:45] Norm:  
-Lots of recommendations. So this past weekend, your Maker Faire, World Maker.
+Lots of recommendations. So this past weekend, you're at Maker Faire, World Maker Faire.
 
 [00:30:51] Will:  
 Oh yeah, the last week now. Yeah, I was at World Maker Faire. It was amazing. It's always great.
