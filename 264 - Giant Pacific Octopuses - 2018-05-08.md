@@ -67,13 +67,13 @@ Yeah, I'm going to be cognizant of that.
 [00:00:43] Will:  
 I realized last week that I said something that was dumb.
 
-[00:00:43] Adam:  
+[00:00:48] Adam:  
 What was that?
 
-[00:00:43] Will:  
+[00:00:48] Will:  
 I said that Marvel villains have traditionally been very bad, and I was correct up until like Thor Ragnarok. I think Thor Ragnarok, Hela, is a fantastic villain. Killmonger and Black Panther is an incredible villain.
 
-[00:00:43] Adam:  
+[00:01:00] Adam:  
 Killmonger is insane.
 
 [00:01:01] Will:  
@@ -670,19 +670,19 @@ Oh, there's some people there who like it's a if you live in that area, whether 
 [00:15:57] Will:  
 Even like they have a program where people who have like social media accounts that are act like they're not looking for people with 100,000 followers, they're looking for people who are active. An interesting tweet about space a lot,
 
-[00:15:57] Norm:  
+[00:16:06] Norm:  
 yeah,
 
-[00:15:57] Will:  
+[00:16:06] Will:  
 and like they'll give you VIP passes to the launches in Florida or Vandenberg or wherever it happens to be,
 
-[00:15:57] Norm:  
+[00:16:11] Norm:  
 yeah.
 
-[00:15:57] Will:  
+[00:16:12] Will:  
 It's very cool, highly recommended.
 
-[00:15:57] Adam:  
+[00:16:16] Adam:  
 That's fantastic.
 
 [00:16:17] Will:  
@@ -886,13 +886,13 @@ That's an alien.
 [00:20:48] Will:  
 It's. I don't want to. It's from the first episode. It's kind of not a spoiler, but I like. Here's the thing: the science is just blisteringly dumb. Like they do they get it. Like it's the kind of blisteringly dumb that's really frustrating. It's not like smart, blisteringly dumb like the core, which like that movie is intentional in its
 
-[00:20:48] Adam:  
+[00:21:11] Adam:  
 Hillary swank,
 
-[00:20:48] Will:  
+[00:21:12] Will:  
 Hillary swank, and um uh uh yeah, I mean I like the just to be clear, I really like the core, maybe Crispin Glover,
 
-[00:20:48] Will / Norm:  
+[00:21:21] Will / Norm:  
 [Will] It's, um. [Norm] no, no, no.
 
 [00:21:21] Norm:  

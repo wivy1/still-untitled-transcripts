@@ -136,7 +136,7 @@ and they kept not working. So it wasn't like all at once. I was like, " Doink!" 
 [00:03:15] Unknown speaker (Andy or Adam):  
 Sure.
 
-[00:03:15] Andy:  
+[00:03:33] Andy:  
 It was just slowly going like, " Okay, I've got problems on this. Okay, I've got serious problems on this. Okay, I've tried a bunch of things to solve these problems, and none of them worked, and I don't know how to deal with this, and I think the premise is just not working."
 
 [00:03:47] Norm:  
@@ -160,7 +160,7 @@ And that led me to go like, okay, well, this all this means is that I came up wi
 [00:03:57] Unknown speaker (Adam or Andy):  
 Right.
 
-[00:03:57] Andy:  
+[00:04:17] Andy:  
 And so, this what I did was I put it on a back burner. Is what I told myself. But then later I turned that burner off.
 
 [00:04:28] Adam:  
@@ -283,16 +283,16 @@ And you actually had asked me at one point about simulating moon's gravity.
 [00:09:25] Andy:  
 Yes, because of the MythBusters episode where you did that very thing.
 
-[00:09:25] Adam:  
+[00:09:29] Adam:  
 Yeah.
 
-[00:09:25] Andy:  
+[00:09:29] Andy:  
 And like I'm, you will never get me on one of those parabolic flights. I mean, that's out of the question for me.
 
-[00:09:25] Adam:  
+[00:09:35] Adam:  
 Yeah,
 
-[00:09:25] Andy:  
+[00:09:35] Andy:  
 but I was,
 
 [00:09:36] Adam:  

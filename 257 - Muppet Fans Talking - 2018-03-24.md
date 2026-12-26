@@ -793,16 +793,16 @@ because it's super involved. But the light, those lights have been completely cr
 [00:24:23] Will:  
 One of the things I did a few years ago that was incredibly good was I got a bus USB bus powered LED light strip that's exactly the length that I could cut to be the length of underneath my monitor.
 
-[00:24:23] Adam:  
+[00:24:34] Adam:  
 Right,
 
-[00:24:23] Will:  
+[00:24:34] Will:  
 my monitor is on an arm.
 
-[00:24:23] Adam:  
+[00:24:35] Adam:  
 Oh, nice!
 
-[00:24:23] Will:  
+[00:24:36] Will:  
 So when my computer's on, the monitor flips on, the USB power comes on, and I have like backlighting on the monitor, which both lights up my desk and helps reduce eye strain. Super duper! Like I love lighting. I love lighting hacks.
 
 [00:24:49] Adam:  
