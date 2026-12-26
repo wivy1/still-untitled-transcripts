@@ -128,7 +128,7 @@ For trading. For
 trading, I want if you are a person that has a complete spacesuit from a movie or a replica of a spacesuit or a spacesuit, and you want to trade me for one of my complete, crazy accurate spacesuits, I want to make that trade.
 
 [00:05:55] Kishore:  
-You approach cosplay like people approach Pokemon. They try to trade them, accumulate and trade. [unclear: Well, collect / and collect].
+You approach cosplay like people approach Pokemon. They try to trade them, accumulate and trade and collect.
 
 [00:06:03] Norm:  
 But this is what in Contact. Why make it's America the most American thing you can do? Why make one? Why make you make two?
