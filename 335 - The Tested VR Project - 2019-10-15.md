@@ -236,7 +236,7 @@ You know,
 right. Of like, nobody knows what's going on over here. Let's keep on playing around. I was to sing our to toot our horn, and we didn't do anything that we were like there was no consciousness behind it. But one of the things I loved most in VR was the MythBusters VR. On our last run on MythBusters, when I drove through a mile and a half of our props, we put the 360 camera on the hood of my car. And so you were just on the hood of a car racing down Alameda Runway at 40 miles an hour, and there was nothing else going on except you were getting that view, and it was so compelling to get that view. I was like, I just want to drive through Stuttgart, or Tokyo, or or Machu Picchu. I just want to be the fly on the wall, flying around.
 
 [00:19:05] Norm:  
-It was like those series of videos where you're in the front of a train.
+It's like those series of videos where you're in the front of a train.
 
 [00:19:08] Adam:  
 Oh, are there?
