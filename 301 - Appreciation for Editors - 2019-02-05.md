@@ -1229,7 +1229,7 @@ when you rode in the car last time?
 Yep, yep.
 
 [00:40:13] Will:  
-This is people shouldn't live here. This is not a good place. Of course, everybody as soon as you say that to somebody in Chicago and [unclear: in winter / where], they're like,
+This is people shouldn't live here. This is not a good place. Of course, everybody as soon as you say that to somebody in Chicago and in winter, they're like,
 
 [00:40:19] Adam:  
 Right.

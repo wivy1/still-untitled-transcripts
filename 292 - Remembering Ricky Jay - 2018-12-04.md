@@ -263,7 +263,7 @@ Mm-hmm.
 It is not; it does not last as long as that. Technology is very, very new and just being rolled into hearing aids. I think once we see some economies of scale, that'll get better and better.
 
 [00:07:35] Norm:  
-Probably trade-offs too, right? Like if you know, because of the type of batteries you have, you might get yet inductively charged, but [unclear: yet they’re charge / yet they’re charged / you have to charge] them more frequently.
+Probably trade-offs too, right? Like if you know, because of the type of batteries you have, you might get yet inductively charged, but you have to charge them more frequently.
 
 [00:07:42] Unknown, possibly Adam or Jeremy or Norm:  
 Mm-hmm. Yeah.

@@ -686,7 +686,7 @@ They make connected bubble levels for pool tables.
 Oh, like on a bar
 
 [00:22:46] Adam:  
-that it's like [unclear: it’s water filled / it’s water filled. Pool tables]. I, I, it's been a long time since I've seen an ad for one, but they're water filled with Tygon tubing in between the pucks that you could probably extend,
+that it's like it’s water filled. I, I, it's been a long time since I've seen an ad for one, but they're water filled with Tygon tubing in between the pucks that you could probably extend,
 
 [00:22:46] Will:  
 huh?

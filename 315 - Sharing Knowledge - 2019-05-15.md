@@ -161,7 +161,7 @@ Well, yeah, I would like to have a little bit more choice in. Choosing the algor
 yes.
 
 [00:05:56] Kevin:  
-[unclear: In other words / There was], like okay, I'm today. Let me give you some more options. Where today I want a little bit more randomness, or I want to be incognito, or I want to pretend I'm someone else today.
+There was, like okay, I'm today. Let me give you some more options. Where today I want a little bit more randomness, or I want to be incognito, or I want to pretend I'm someone else today.
 
 [00:05:56] Adam:  
 Right.
