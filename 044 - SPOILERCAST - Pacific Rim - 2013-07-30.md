@@ -653,10 +653,10 @@ Yeah. And the Russian one was like very like heavy and built. and that one was s
 Yeah.
 
 [00:17:09] Norm:  
-And they're just creative, like emblematic of their the cultures they came from. They had the U.S. one in the montage in the beginning was like a boxer.
+And they're just creative, like emblematic of the cultures they came from. They had the U.S. one in the montage in the beginning was like a boxer.
 
 [00:17:17] Will:  
-Yeah. So when so was Gipsy Danger the Canadian one or was it another American one?
+Yeah. So was Gipsy Danger the Canadian one or was it another American one?
 
 [00:17:21] Norm:  
 It was another American one.

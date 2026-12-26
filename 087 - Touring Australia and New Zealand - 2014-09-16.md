@@ -728,7 +728,7 @@ Can you describe that for us?
 Yeah, yeah. What's the entrance? Yeah, well, you're driving down the road. Is it grand
 
 [00:20:13] Adam:  
-building? It's actually it's a host of buildings over in this part of Wellington, and I can't remember the name of the area of Wellington that it's in. And I know there's a bunch of Kiwis yelling at the podcast right now.
+building? It's actually a host of buildings over in this part of Wellington, and I can't remember the name of the area of Wellington that it's in. And I know there's a bunch of Kiwis yelling at the podcast right now.
 
 [00:20:25] Will:  
 That’s what podcasts are for, is getting the radio in your car.

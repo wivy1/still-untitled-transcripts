@@ -626,7 +626,7 @@ Show time 7:30 or eight o'clock, and sometimes Jamie and I only see each other b
 Awesome. That life for a month, for just one month.
 
 [00:14:29] Will:  
-Yeah. Like one one. So this is the second year you've done this now, right?
+Yeah. Like one. So this is the second year you've done this now, right?
 
 [00:14:32] Adam:  
 This is the Second time I've done this. The first time we did it in two three week legs. This is the longest thing we've ever done. We're doing it in one five week leg.
