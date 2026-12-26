@@ -766,19 +766,19 @@ Yeah, we can actually if see this will go up, and it may not be the next one, bu
 [00:29:12] Unknown speaker:  
 Yeah.
 
-[00:29:05] Will:  
+[00:29:12] Will:  
 We'll do a follow up
 
-[00:29:05] Adam:  
+[00:29:13] Adam:  
 That'd be great.
 
-[00:29:05] Will:  
+[00:29:13] Will:  
 where we just answer questions you guys post.
 
 [00:29:15] Unknown speaker:  
 That'd be awesome.
 
-[00:29:05] Will:  
+[00:29:15] Will:  
 So on YouTube and on the site. So that'll do it for us today.
 
 [00:29:18] Adam:  

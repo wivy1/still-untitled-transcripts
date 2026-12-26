@@ -565,17 +565,17 @@ It's a philosophy of the secure connection where you know where people aren't th
 [00:15:38] Will:  
 And if they aren't updating the software, if they aren't committed to updating that device, then you shouldn't plug it into your network. Is the short version?
 
-[00:15:38] Unknown speaker:  
+[00:15:46] Unknown speaker:  
 Right.
 
-[00:15:38] Will:  
-We but we use that to talk about encryption and Apple and the Department of Justice and why it's important that we don't build backdoors into things.
+[00:15:47] Will:  
+But we use that to talk about encryption and Apple and the Department of Justice and why it's important that we don't build backdoors into things.
 
-[00:15:55] Unknown speaker:  
+[00:15:54] Unknown speaker:  
 Oh, nice.
 
-[00:15:38] Will:  
-And we had it was. So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who like what kind of questions they get. Because I think,
+[00:15:55] Will:  
+So what I was going to say, the reason I wanted to talk about this is because I wanted to encourage people, you guys, who probably are nerds, to go out and engage the people in your lives that are not, and see what questions they have about things that are going on and things that are happening. Because I think the results will be really fascinating, and I'd like to hear back from people who like what kind of questions they get. Because I think,
 
 [00:16:17] Adam:  
 yeah. So I heard something recently that I appreciated. We've talked before about technology in your house and multimedia technology and how it's difficult to make it work correctly. And I have a whole system in my house that's never quite worked correctly, and it's awful. And this is because-

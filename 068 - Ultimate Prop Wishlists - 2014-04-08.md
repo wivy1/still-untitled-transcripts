@@ -1504,7 +1504,7 @@ And even if you don't make something that would that could fly in space, which y
 [00:34:05] Unknown speaker:  
 Exactly.
 
-[00:33:54] Will:  
+[00:34:06] Will:  
 or an Apollo suit looked like or whatever.
 
 [00:34:09] Adam:  

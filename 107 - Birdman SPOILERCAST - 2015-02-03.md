@@ -478,22 +478,22 @@ I haven't seen Primer either. So we gotta write this down.
 [00:09:55] Adam:  
 I got to see Primer, and I got to see Infinite Man. I might watch Infinite Man with my kids tonight.
 
-[00:09:53] Norm:  
+[00:10:00] Norm:  
 Yes,
 
-[00:09:53] Adam:  
+[00:10:00] Adam:  
 they would totally. We all loved John Wick, but back to Birdman.
 
-[00:09:53] Norm:  
+[00:10:04] Norm:  
 Birdman.
 
-[00:09:53] Adam:  
+[00:10:05] Adam:  
 The subject of this
 
-[00:09:53] Will:  
+[00:10:06] Will:  
 Okay.
 
-[00:09:53] Adam:  
+[00:10:06] Adam:  
 Conversation.
 
 [00:10:06] Will:  

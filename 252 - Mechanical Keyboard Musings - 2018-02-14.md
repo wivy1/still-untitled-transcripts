@@ -1519,13 +1519,13 @@ Fantastic show.
 [00:36:25] Will:  
 Really,
 
-[00:36:21] Adam:  
+[00:36:26] Adam:  
 really, really great. The guy who created the show again, his name escapes me. Jonathan. God, he's a genius storyteller. I participated in a storytelling night in which he was the closer, and I will aspire the rest of my life to tell a story as funny and engaging as what he held the audience captivated with. And then a year later, he came out with Bored to Death, and Bored to Death is endlessly hilarious,
 
-[00:36:21] Unknown speaker:  
+[00:36:51] Unknown speaker:  
 fascinating.
 
-[00:36:21] Adam:  
+[00:36:51] Adam:  
 Yeah. Okay. All right.
 
 [00:36:53] Will:  

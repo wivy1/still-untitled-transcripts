@@ -520,10 +520,10 @@ It was the learning process. Anyone who's watched the video of you with Peter Ly
 [00:15:58] Adam:  
 Yeah.
 
-[00:15:44] Norm:  
+[00:15:58] Norm:  
 And the last time, actually, Danica, the most recent time Danica was on the podcast, when we couldn't say where we were.
 
-[00:15:44] Adam:  
+[00:16:03] Adam:  
 Oh, right, that's where we were.
 
 [00:16:03] Danica:  

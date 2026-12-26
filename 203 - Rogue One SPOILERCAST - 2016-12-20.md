@@ -1885,7 +1885,7 @@ yeah, awesome. I somebody, somebody said, I don't know why you need to have a wh
 [00:44:42] Adam:  
 It answers the question and asked in Thumb Wars, which was fortunately they included a button that blows the whole thing up. Why would they do that? I don't know. Beats me. I would have left that part out.
 
-[00:44:21] Unknown speaker:  
+[00:44:51] Unknown speaker:  
 Yeah,
 
 [00:44:52] Norm:  

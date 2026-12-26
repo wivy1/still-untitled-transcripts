@@ -490,10 +490,10 @@ I think this is a spoiler cast.
 [00:12:20] Adam:  
 We promised a spoiler cast on Stranger Things. Will is not here today. Rebecca is also a fan. Separately, like we were just we compared notes. Have you watched? Yes. Yes. Okay, let's not talk about it. Right. Come on the podcast. Let's talk about it.
 
-[00:12:50] Rebecca:  
+[00:12:35] Rebecca:  
 Yeah.
 
-[00:12:42] Adam:  
+[00:12:36] Adam:  
 So this is. I think we should say because we already talked about in general how much we loved this show. Yeah. So right now, if you don't want to hear spoilers, just stop watching because we're going to talk about Nancy crawling into the tree vagina and everything else.
 
 [00:12:49] Norm:  
