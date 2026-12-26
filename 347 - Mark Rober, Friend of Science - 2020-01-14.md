@@ -1013,7 +1013,7 @@ Now I care.
 Yeah, exactly. Now you care.
 
 [00:31:55] Adam:  
-Exactly. Yeah, that's exactly. So I'm assume you were on Kimmel recently.
+Exactly. Yeah, that's exactly. So I'm assuming you were on Kimmel recently.
 
 [00:32:00] Mark Rober:  
 Mm-hmm. Yep, like two or three weeks ago. Yeah.

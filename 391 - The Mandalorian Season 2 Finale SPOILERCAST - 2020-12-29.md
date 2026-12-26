@@ -50,7 +50,7 @@ with Mando and Fennec on there, and they go and capture the Doctor.
 Wait did we miss did we have episode chapter 15 on our last?
 
 [00:01:54] Norm:  
-We didn't talk about it ourselves. I think we haven't talked about it now. Was the one before that
+We didn't talk about it ourselves. I think the last time we talked was the one before that.
 
 [00:02:00] Joey:  
 the Robert Rodriguez directed
@@ -59,7 +59,7 @@ the Robert Rodriguez directed
 Yes.
 
 [00:02:01] Joey:  
-episode was the one we last landed on? Okay.
+That was the one we last landed on? Okay.
 
 [00:02:03] Norm:  
 Yes. Yeah. Yeah, where Boba Fett was brought into the fore

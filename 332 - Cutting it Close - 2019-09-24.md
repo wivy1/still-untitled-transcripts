@@ -842,7 +842,7 @@ Everyone was googling at that time. Just Google text search.
 Wow.
 
 [00:22:48] Norm:  
-J Lo green dress, and then the engineers at Google realize we don't have a solution for this. People just want to see the pictures.
+J Lo green dress, and then the engineers at Google realized we don't have a solution for this. People just want to see the pictures.
 
 [00:22:55] Adam:  
 I remember when image search first came up, and I was blowing people's minds with it.
