@@ -527,10 +527,10 @@ because you see the drops and the lighting is such that the drops are really bri
 It's from his cave.
 
 [00:17:24] Adam:  
-Beautiful sculptures from Mike Hill. Yeah, these are all from his man cave, which is down in L.A. and it's a giant mansion filled with his collection, which he calls Bleak House. And I've been to Bleak House a few times, and this was a lovely look at it. And LACMA also pulled out pieces like Goyas from their permanent collection to intersperse them among his collection, and it really it layered in this extra depth of the kind of things that Guillermo finds and. Finds inspiring and puts into the iconography of his film.
+Beautiful sculptures from Mike Hill. Yeah, these are all from his man cave, which is down in L.A. and it's a giant mansion filled with his collection, which he calls Bleak House. And I've been to Bleak House a few times, and this was a lovely look at it. And LACMA also pulled out pieces like Goyas from their permanent collection to intersperse them among his collection, and it really layered in this extra depth of the kind of things that Guillermo finds and. Finds inspiring and puts into the iconography of his film.
 
 [00:17:55] Simone:  
-I just think it's such a different level when you have you exhibit your own art collection at a museum. That’s just like you've made it. You haven't only made it. You've made it. Like you're way ahead of all of us. Yeah,
+I just think it's such a different level when you exhibit your own art collection at a museum. That’s just like you've made it. You haven't only made it. You've made it. Like you're way ahead of all of us. Yeah,
 
 [00:18:11] Norm:  
 it's like you're a guest curator, but it's all your stuff.

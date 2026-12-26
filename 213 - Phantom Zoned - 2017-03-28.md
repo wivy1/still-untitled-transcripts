@@ -347,7 +347,7 @@ No, but I, I, no, because I really enjoyed it. But what I found was, among seven
 Yeah, I was astounded that they had a movie with that kind of budget, that that kind that spent that kind of time and energy on like the nuts and bolts of you know video linguistics, movie linguistics. I thought was really neat.
 
 [00:19:13] Adam:  
-If anything, I thought that several people in my party thought that that they did not explicate that section enough that they did not earn the leap from holding up cards to now we're conversing.
+If anything, I thought that several people in my party thought that they did not explicate that section enough that they did not earn the leap from holding up cards to now we're conversing.
 
 [00:19:28] Norm:  
 It really was. They montaged that, and then it went to exposition and telling you a lot of what you were supposed to understand about that language. But it's difficult. I don't know how they would have written that in that the revelation of understanding that language.

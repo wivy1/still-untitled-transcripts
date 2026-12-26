@@ -434,7 +434,7 @@ The first time we did the Comic Con party, and for that matter, the second time 
 all those mannequins sucked.
 
 [00:12:16] Will:  
-We spent the first time we spent a very reasonable amount, what I thought was a reasonable amount of money on mannequins, and they were terrible.
+The first time we spent a very reasonable amount, what I thought was a reasonable amount of money on mannequins, and they were terrible.
 
 [00:12:22] Adam:  
 All of them terrible.
