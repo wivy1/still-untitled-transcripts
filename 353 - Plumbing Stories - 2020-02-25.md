@@ -502,10 +502,10 @@ brother, the kind of the bearded brother.
 [00:11:39] Will:  
 No, the other one, the younger, the attractive, dark haired, dark curly hair.
 
-[00:11:47] Adam:  
+[00:11:45] Adam:  
 Yeah, yeah,
 
-[00:11:45] Will:  
+[00:11:46] Will:  
 he has a beard.
 
 [00:11:47] Adam:  

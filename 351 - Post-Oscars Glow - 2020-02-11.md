@@ -235,10 +235,10 @@ Animated.
 [00:03:55] Norm:  
 It's photons going,
 
-[00:03:54] Will:  
+[00:03:56] Will:  
 electrons going
 
-[00:03:55] Norm:  
+[00:03:57] Norm:  
 through the systems.
 
 [00:03:58] Adam:  

@@ -952,7 +952,7 @@ Oh, that was for explosions - the big ones.
 [00:19:54] Unknown speaker:  
 Really?
 
-[00:19:51] Adam:  
+[00:19:54] Adam:  
 Yeah, yeah. The studio scale for the animations were much more like, I, from my understanding, about this big. Yeah, they were about this big.
 
 [00:20:01] Will:  
