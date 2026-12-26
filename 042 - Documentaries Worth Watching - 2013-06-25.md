@@ -200,7 +200,7 @@ What did Lorne tell about the waterfall?
 He did talk about the waterfall, the city of Theed. But the thing I specifically wanted to ask you about was the pod racing palace. Did you work on that at all? Or the stadium?
 
 [00:03:21] Adam:  
-The stadium. I did not. That, that happened about, about 8 or 10 months before I showed up.
+The stadium. I did not. That happened about 8 or 10 months before I showed up.
 
 [00:03:26] Norm:  
 Ah, so the fun story he told was that when they were building that stadium, and this is the big Jabba stadium -

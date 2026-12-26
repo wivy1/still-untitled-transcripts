@@ -1034,7 +1034,7 @@ Fish food. This is - we ate it freeze-dried. We didn't infuse it with water.
 We did not. We did not.
 
 [00:23:18] Norm:  
-Astronauts, actually one of their favorite foods - they've told the as feedback - is cocktail, a shrimp cocktail, and that is the freeze-dried shrimp with some with some cocktail sauce.
+Astronauts, actually one of their favorite foods - they've told the as feedback - is cocktail, a shrimp cocktail, and that is the freeze-dried shrimp with some cocktail sauce.
 
 [00:23:27] Adam:  
 And when they infuse it with water, do they put water in and then let it sit for an hour or something?
@@ -1064,7 +1064,7 @@ So a lot of the pasta and stuff, because this had a little bit of like noodley, 
 Right.
 
 [00:23:52] Will:  
-The thing about the shrimp was it hit your mouth and it kind of exploded into a bunch of little tiny pieces. So you had this really strong like fish food flavor. It starts at the front of your mouth and kind of slowly encompasses your entire head. And then what happened is, like a spoonful of cinnamon, it just started absorbing all the moisture in your mouth. Oh, no! So it kept getting bigger and the taste at the same time was getting somehow a little more stagnant and worse. So like it was like a five-minute experience, and it was the kind of thing that, that, that you really wanted the most pungent-tasting thing you could imagine to just kind of flush out of your head.
+The thing about the shrimp was it hit your mouth and it kind of exploded into a bunch of little tiny pieces. So you had this really strong like fish food flavor. It starts at the front of your mouth and kind of slowly encompasses your entire head. And then what happened is, like a spoonful of cinnamon, it just started absorbing all the moisture in your mouth. Oh, no! So it kept getting bigger and the taste at the same time was getting somehow a little more stagnant and worse. So like it was like a five-minute experience, and it was the kind of thing that you really wanted the most pungent-tasting thing you could imagine to just kind of flush out of your head.
 
 [00:24:31] Adam:  
 Traci was telling me about watching all of you guys like,

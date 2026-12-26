@@ -350,7 +350,7 @@ Right?
 And there's hundreds of people working on it.
 
 [00:08:46] Adam:  
-But there's a way in which Blade Runner was made that, that, that shockingly very few other movies were made in this way. So in order to define, in order to start this discussion, I wanted to define a few terms. When we see movies and we see an effect like somebody running against a field of giant futuristic buildings. Or you look at a cityscape, right? That can be generated in one of a whole number of ways. In the old days, they could build a scale model.
+But there's a way in which Blade Runner was made that shockingly very few other movies were made in this way. So in order to define, in order to start this discussion, I wanted to define a few terms. When we see movies and we see an effect like somebody running against a field of giant futuristic buildings. Or you look at a cityscape, right? That can be generated in one of a whole number of ways. In the old days, they could build a scale model.
 
 [00:09:18] Unknown speaker:  
 Mm-hmm.
@@ -437,7 +437,7 @@ Right.
 Stanley Kubrick actually solved that with front projection on 2001, but that's a whole other story about how brilliant that process is, and really we should spend some time talking about it because it's amazing. Suffice to say. All of the shots of the ape men in 2001 were shot on a soundstage.
 
 [00:13:23] Will:  
-Is it - but didn't he just build the - the frames of the rocks up around the ape men so you couldn't see the - the walls of the soundstage?
+Is it - but didn't he just build the frames of the rocks up around the ape men so you couldn't see the walls of the soundstage?
 
 [00:13:29] Adam:  
 Yeah, but and he front projected the African veldt. He front projected instead of rear projected against 3M Scotchlite material, so the bounce-back light is 300 times brighter.
@@ -761,7 +761,7 @@ Was this something that they - clearly people had been doing in-camera effects w
 Absolutely.
 
 [00:23:01] Will:  
-But I assume that the motion control camera was the thing that, that came along that made the multiple - doing more than one or two layers possible.
+But I assume that the motion control camera was the thing that came along that made the multiple - doing more than one or two layers possible.
 
 [00:23:09] Adam:  
 Indeed, indeed. Before that, sometimes they would do multiple exposures where they would have half of the frame matted out black, and they'd shoot on sticks, and then they would. They would carefully take the camera and move it to another location using a guide piece of film as reference to their matte, and then re-expose on that film.
@@ -770,7 +770,7 @@ Indeed, indeed. Before that, sometimes they would do multiple exposures where th
 Wow.
 
 [00:23:32] Adam:  
-Oh yeah. In fact, actually, you know who else did a bunch of in-camera matting is, is Ray Harryhausen.
+Oh yeah. In fact, actually, you know who else did a bunch of in-camera matting is Ray Harryhausen.
 
 [00:23:38] Will:  
 Oh yeah, that makes sense.

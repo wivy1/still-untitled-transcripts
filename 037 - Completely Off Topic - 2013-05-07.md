@@ -515,7 +515,7 @@ It's like six minutes of jokes. Because what do they cut? They cut me falling on
 Yeah.
 
 [00:11:14] Adam:  
-They cut all the, the funny jokes, and then the, the, you know, the - I don't know. That seems ripe material for putting right back into the DVD.
+They cut all the funny jokes, and then the, the, you know, the - I don't know. That seems ripe material for putting right back into the DVD.
 
 [00:11:21] Norm:  
 It seems a simple decision too.
@@ -623,7 +623,7 @@ And he's, and he calls him, he ribs Mamet endlessly. Calls him Mister Mamet and 
 Yeah.
 
 [00:13:42] Adam:  
-And also gives you some lovely insight into his character about how difficult certain things - about the moral journey of his character. And again, it's a terrific, it's a terrific enhancement on an already great movie. So much so that I've introduced two other people to the commentary by sitting down and watching it.
+And also gives you some lovely insight into his character about how difficult certain things - about the moral journey of his character. And again, it's a terrific enhancement on an already great movie. So much so that I've introduced two other people to the commentary by sitting down and watching it.
 
 [00:14:02] Will:  
 I would, I'm gonna go load that up.

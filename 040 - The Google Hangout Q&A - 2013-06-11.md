@@ -125,7 +125,7 @@ Oh, Voda. Fora TV.
 Fora TV. That's it. Fora TV. Those guys have a fantastic archives of my talks from Maker Faires past, and that's genuinely - don't get me wrong; those are - those are tough stories to sit through. I learned to actually temper that story with a few jokes, so that at least there was a reward for sticking around. Because as - as I told them at Maker Faire, they're just sort of un-un-unrelentingly brutal.
 
 [00:04:59] Will:  
-I mean, one of the things I always hate is like doing something and messing up, and then you end up taking a bunch of people's time. I know you've talked about that happening in the show and other places. So any - any time you people are waiting on you is - is - is bad. I know.
+I mean, one of the things I always hate is like doing something and messing up, and then you end up taking a bunch of people's time. I know you've talked about that happening in the show and other places. So any time you people are waiting on you is bad. I know.
 
 [00:05:13] Adam:  
 It's rough. It's ter- it's terribly rough. And in film special effects, in Los Angeles, I know that there's a term, because often when you're a special effects guy they're shooting this big movie and they got a star out and everything, but then there's a time for an effect to work, like a - who knows, like an axe has got a pshink, or some handcuffs have to have a light go on, and that always requires an effects technician to make that thing work. And when you're that technician, man, the clock is ticking and everyone is staring and no one cares what your problems are. No one gives a crap what kind of day you've been having. You just got to make it work because this crew costs like $10,000 a minute. And in effects, we've referred to that as being in the barrel. You are in the barrel. As for the etymology of what in the barrel means, you're going to have to Google that yourself. But I warn you, it's a pretty dirty joke.
@@ -146,7 +146,7 @@ Yeah, that would be bad. Whoops.
 The next question comes from Nelson. Oh wait Drobert. I'm not going to ask you about LARPing. Harry Shiwan wants to know, "When will we be seeing your R2-D2 on Tested?"
 
 [00:06:21] Adam:  
-Oh it's funny. I've been I've been neglecting to show him on Tested because he needs new motors in his feet, and I didn't want to show him off until he was ready to go. But, um, maybe I've got a little time this summer. I will spend some time getting R2-D2 back up and running and fully remote control, and then we can do a nice introduction because he deserves to be seen. He's beautiful.
+Oh it's funny. I've been neglecting to show him on Tested because he needs new motors in his feet, and I didn't want to show him off until he was ready to go. But, um, maybe I've got a little time this summer. I will spend some time getting R2-D2 back up and running and fully remote control, and then we can do a nice introduction because he deserves to be seen. He's beautiful.
 
 [00:06:44] Will:  
 And, well, he - and he was one of your - he, you built him yourself, right? I mean, you, from scratch.
@@ -224,7 +224,7 @@ Totally.
 Let's see. Kevin Ho wants to know, "Have you ever thought about making your own full-sized Dalek? Dalek?" I'm not a Doctor Who guy.
 
 [00:11:33] Adam:  
-I am. I must admit I have not thought about making a full-sized Dalek. It is not part of the - it's not part of the sci-fi universe that totally blows my dress up. It's - and it's only just out of ignorance. I - this - I - I haven't watched much Doctor Who. And that is a big giant prop. I mean, it's actually kind of shocking when you build your own R2-D2 to discover what a large footprint R2 actually requires. Yeah. I think the Dalek would be that times two.
+I am. I must admit I have not thought about making a full-sized Dalek. It is not part of the - it's not part of the sci-fi universe that totally blows my dress up. It's - and it's only just out of ignorance. I - this - I haven't watched much Doctor Who. And that is a big giant prop. I mean, it's actually kind of shocking when you build your own R2-D2 to discover what a large footprint R2 actually requires. Yeah. I think the Dalek would be that times two.
 
 [00:12:05] Will:  
 But it's just a trash can, right? I mean, isn't that what they started out as, a trash can with a plunger on the front? I mean, ugh.
@@ -422,7 +422,7 @@ The main problem is that I think in the English standard system, as ridiculous a
 I think so. Yeah.
 
 [00:32:10] Adam:  
-Yeah. I - I try and do those conversions on the fly. You know, how many kilometers per mile, how many centimeters per inch, and stuff like that. And we do sometimes try and weave the metric system in - in conjunction with the English measuring system, but it's just not enough. And I apologize for that.
+Yeah. I try and do those conversions on the fly. You know, how many kilometers per mile, how many centimeters per inch, and stuff like that. And we do sometimes try and weave the metric system in - in conjunction with the English measuring system, but it's just not enough. And I apologize for that.
 
 [00:32:31] Will:  
 Fantastic. Well, thank you so much, Adam. I don't have another one of these scheduled right now, but if you came in late or something, you'll be able to pick this up tomorrow. We'll have it on YouTube and on the iTunes feed for Still Untitled. Anything else you want to talk about while we're here? You have the whole internet.

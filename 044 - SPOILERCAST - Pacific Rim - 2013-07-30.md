@@ -692,7 +692,7 @@ Excuse me.
 They did.
 
 [00:18:42] Adam:  
-He told me that that that that gimbal that they were riding on was an absolutely terrifying ride and super fun for an actor.
+He told me that that gimbal that they were riding on was an absolutely terrifying ride and super fun for an actor.
 
 [00:18:49] Will:  
 I have to imagine you were in there just flailing around like. Well, like a
@@ -947,7 +947,7 @@ Well, an hour later, let's trash it.
 What's his name? And
 
 [00:26:44] Norm:  
-like in The Walking Dead, only one side of the. Of the highway is packed, and the other side is completely clear.
+like in The Walking Dead, only one side of the highway is packed, and the other side is completely clear.
 
 [00:26:50] Adam:  
 Right, right, right.
