@@ -629,10 +629,10 @@ Mm-hmm. Spoiler. We're now in spoilers. We're in spoilers now.
 I'll be tiny spoiler here. We're watching that ship take off. All the aspects of that ship, and I'm thinking every one of these shots is like a comic book shot.
 
 [00:17:54] Norm:  
-And even the delivery of dialogue, I would visualize as a frame at in the center of a nine panel frame.
+And even the delivery of dialogue, I would visualize as a frame in the center of a nine panel frame.
 
 [00:18:02] Will:  
-Yeah, exactly. The payoff at the bottom, at the end of that that whole sequence, is the shot. The denouement of his relationship with another character we won't talk about yet. Yeah, and that is totally. It was so good.
+Yeah, exactly. The payoff at the bottom, at the end of that whole sequence, is the shot. The denouement of his relationship with another character we won't talk about yet. Yeah, and that is totally. It was so good.
 
 [00:18:16] Norm:  
 It was a real cool lens to watch the show.

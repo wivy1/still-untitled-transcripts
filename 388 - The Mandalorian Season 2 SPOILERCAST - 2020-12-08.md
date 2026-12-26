@@ -305,7 +305,7 @@ And Mando's response of just like hey hey stop that don't do that stop that.
 And even later when he's like, you're gonna stay on best behavior and you know what I mean.
 
 [00:19:53] Norm:  
-It was an episode for parents. It was one that new parents 100% could relate to. The it's a credit to the puppeteers and the puppet makers over at Legacy for Baby Yoda to be able to give you the look that he gives Mando the defiance and then that just the mischief. It's all in there, even though it's a puppeted character, and so full credit to them for that.
+It was an episode for parents. It was one that new parents 100% could relate to. It's a credit to the puppeteers and the puppet makers over at Legacy for Baby Yoda to be able to give you the look that he gives Mando the defiance and then that just the mischief. It's all in there, even though it's a puppeted character, and so full credit to them for that.
 
 [00:20:16] Adam:  
 I specifically within that puppeting, I want to give a shout out to the Legacy, the work on Baby Yoda's neck, the way in which that puppet. I feel like normally when you see a puppet like that, you know that in some reality there's like a tranche of cables coming out of its bottom, but I think there really is a carry around RC version that can actually look around. And the neck movement feels way more realistic and way more like a creature this season than it did last season. I'm not sure if there's a huge difference, but I'm noticing more.

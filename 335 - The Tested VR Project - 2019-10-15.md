@@ -701,7 +701,7 @@ Yeah, you drag the microphone in the middle and it plays.
 I put feedback loops in my speakers, and I get whatever I want out of them. And this sounds like digitally, the same thing is happening.
 
 [00:44:46] Eric Cheng:  
-Yeah, I mean, so what I said was a simplification, but the important thing is that it happens automatically for most of these. So they're all of these cameras ship with some free tool that just converts what comes out of camera to a half-equirectangular format, which is the standard for this in this space, and that gets pulled into Premiere, and Premiere can it connects to a headset, and you can view it in you know Oculus Rift, any connected headset in real time. So you can actually edit from headset.
+Yeah, I mean, so what I said was a simplification, but the important thing is that it happens automatically for most of these. So all of these cameras ship with some free tool that just converts what comes out of camera to a half-equirectangular format, which is the standard for this in this space, and that gets pulled into Premiere, and Premiere, it connects to a headset, and you can view it in you know Oculus Rift, any connected headset in real time. So you can actually edit from headset.
 
 [00:45:12] Adam:  
 Wow! Wow! From headset.
