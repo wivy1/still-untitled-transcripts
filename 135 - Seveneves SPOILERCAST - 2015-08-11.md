@@ -29,10 +29,10 @@ Or there, shortly,
 Very, very short period of time.
 
 [00:01:54] Will:  
-I took about a week, and I was so engaged that I literally. Bought the audio book so that I could switch from the ebook at home, and when I get in the car, it just picks up where the ebook left off, which is the most magical kind of future.
+I took about a week, and I was so engaged that I literally. Bought the audio book so that I could switch from the ebook at home, and when I get in the car, it just picks up where the ebook left off, which is the most magical kind of future I can imagine.
 
 [00:02:09] Adam:  
-That's pretty magical. That is pretty amazing. I, yeah, I want to listen to the audio book now just because I want to experience it again. The book we're talking about is Seveneves. So, Norm, we're apologizing publicly.
+That is pretty amazing. I, yeah, I want to listen to the audio book now just because I want to experience it again. The book we're talking about is Seveneves. So, Norm, we're apologizing publicly.
 
 [00:02:21] Will:  
 Yeah, sorry.

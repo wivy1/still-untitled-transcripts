@@ -833,7 +833,7 @@ That week that we went down to the Paramount lot was a pretty big week, also for
 Oh, is this your transition?
 
 [00:15:16] Norm:  
-Yes. Well, yes.
+Yes. Excellent. Yes.
 
 [00:15:17] Will:  
 It's an okay segue, Norman.
