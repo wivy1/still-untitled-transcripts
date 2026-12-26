@@ -529,7 +529,7 @@ California coastal fog,
 [00:12:24] Norm:  
 that we heard it.
 
-[00:12:25] Unknown speaker (Adam or Will):  
+[00:12:25] Adam:  
 Yeah, that is some pea soup.
 
 [00:12:28] Norm:  
