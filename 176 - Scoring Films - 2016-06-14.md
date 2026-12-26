@@ -584,10 +584,10 @@ Could be.
 It seems.
 
 [00:16:41] Adam:  
-Anyway, James Remar is also in that. But his first big role was playing Gans, the villain in 48 Hours, and it's terrifying. What
+Anyway, James Remar is also in that. But his first big role was playing Gans, the villain in 48 Hours, and it's terrifying.
 
 [00:16:49] Will:  
-is this? Why is it terrifying?
+What is this? Why is it terrifying?
 
 [00:16:50] Adam:  
 He's at one point, a hooker that he has just been with said, " Yeah, I got the feeling he'd rather shoot cops than get laid. Like that's his game.
@@ -704,10 +704,10 @@ Yes,
 spend an hour and a half building it, and then four or five hours painting it.
 
 [00:18:38] Norm:  
-Yeah, the problem with some of those kits is they don't sell in the U.S. Like they have their release schedule in Japan. I
+Yeah, the problem with some of those kits is they don't sell in the U.S. Like they have their release schedule in Japan.
 
 [00:18:43] Adam:  
-got these on Amazon.
+I got these on Amazon.
 
 [00:18:44] Norm:  
 Okay,

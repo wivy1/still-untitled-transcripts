@@ -323,10 +323,10 @@ I do believe that the first digital character ever in a film is young Sherlock H
 Ah, yes,
 
 [00:07:34] Adam:  
-The full - is the stained glass knight from Young Sherlock Holmes. But
+The full - is the stained glass knight from Young Sherlock Holmes.
 
 [00:07:37] Norm:  
-the first digital representation of a real person is Peter Fonda in Future World.
+But the first digital representation of a real person is Peter Fonda in Future World.
 
 [00:07:43] Adam:  
 Well,
@@ -977,10 +977,10 @@ there's a fan theory. Well,
 before we spoil, Will, you get the choice here. You get to make a choice. Neo, get like Neo. You get to.
 
 [00:29:25] Will:  
-I'm not taking the red pill. I know how this works. I know what happens when you take the red pill. Want to
+I'm not taking the red pill. I know how this works. I know what happens when you take the red pill.
 
 [00:29:29] Norm:  
-know the big prevailing fan theory? Because on the meta discussion level, there are now articles talking about our fan theories, and is this level of like Netflix releases all their shows at once? There are no theories. There's no week to week. HBO, you have to do week to week. Even Game of Thrones, you have the books to go to. Like, not since Lost did you have these this kind of seven days between an episode, internet discussion, this deconstruction,
+Want to know the big prevailing fan theory? Because on the meta discussion level, there are now articles talking about our fan theories, and is this level of like Netflix releases all their shows at once? There are no theories. There's no week to week. HBO, you have to do week to week. Even Game of Thrones, you have the books to go to. Like, not since Lost did you have these this kind of seven days between an episode, internet discussion, this deconstruction,
 
 [00:29:29] Adam:  
 Yeah.

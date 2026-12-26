@@ -185,10 +185,10 @@ Um, yeah. No, a coffee nap. It's a lovely thing. So on the weekends, Mrs. Don't 
 It helps if you're really tired. Also.
 
 [00:03:43] Rebecca:  
-Okay. I find that in general for sleeping, but
+Okay. I find that in general for sleeping.
 
 [00:03:46] Norm:  
-having the coffee and then the coffee having almost no effect.
+But having the coffee and then the coffee having almost no effect.
 
 [00:03:49] Rebecca:  
 Right. I don't
@@ -980,10 +980,10 @@ time-space continuum.. Just like Nancy couldn't hear me when I screamed, " Don't
 Oh my god, I can't believe. So the upside down. Wait, let's talk about one of my favorite special effects, which is Matthew Modine's hair.
 
 [00:26:12] Rebecca:  
-Oh god, yeah, he was like a Lego man. He
+Oh god, yeah, he was like a Lego man.
 
 [00:26:15] Adam:  
-has a painting in the attic because he looks fantastic,
+He has a painting in the attic because he looks fantastic,
 
 [00:26:18] Rebecca:  
 amazing. Yeah,
@@ -1496,10 +1496,10 @@ Leave it to the costume designer to spot the tell.
 Yeah. Nice.
 
 [00:39:29] Norm:  
-All right. Well, I think that's a good place to end. I think
+All right. Well, I think that's a good place to end.
 
 [00:39:32] Adam:  
-that is a good place. We are. I'm super excited about season two of Stranger Things. Yeah. I have high hopes. It really did feel, even down to the typography of those amazing titles, which I watched in full. Every time.
+I think that is a good place. We are. I'm super excited about season two of Stranger Things. Yeah. I have high hopes. It really did feel, even down to the typography of those amazing titles, which I watched in full. Every time.
 
 [00:39:44] Norm:  
 oh yeah, every time. Yes, it's the same

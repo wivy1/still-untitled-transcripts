@@ -827,10 +827,10 @@ Yeah, and then go do something. But as far as putting on like Totoro again, that
 You're not okay. That makes sense.
 
 [00:21:53] Adam:  
-It's more of the con. It's a Halloween. Is not necessarily cosplay, although definitely there is a lot of crossover. It's
+It's more of the con. It's a Halloween. Is not necessarily cosplay, although definitely there is a lot of crossover.
 
 [00:22:01] Will:  
-where people get started a lot of times.
+It's where people get started a lot of times.
 
 [00:22:03] Adam:  
 It is absolutely true

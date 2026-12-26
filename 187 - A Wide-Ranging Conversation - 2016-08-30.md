@@ -332,10 +332,10 @@ And the, which one's the Mentat prayer?
 It's by,
 
 [00:15:47] Will:  
-it's Frank Herbert, right? It's
+it's Frank Herbert, right?
 
 [00:15:48] Tom:  
-well, it's actually David David Lynch wrote it. It's not actually in the book, but they you know they stuck it in. It's by Will Alone. I set my mind in motion. Is by the juice of Sapho that lips acquire. Stains that thoughts acquire speed. It is by will alone I set my mind in motion.
+It's well, it's actually David David Lynch wrote it. It's not actually in the book, but they you know they stuck it in. It's by Will Alone. I set my mind in motion. Is by the juice of Sapho that lips acquire. Stains that thoughts acquire speed. It is by will alone I set my mind in motion.
 
 [00:16:03] Will:  
 So, you are saying Adderall is is our closest equivalent to Sapho?

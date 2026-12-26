@@ -467,10 +467,10 @@ HBO show.
 Oh, is that interesting at all? Because John, I just got past the Adams presidency in the Chernow biography and. He sounds like the biggest dick that ever ran this country.
 
 [00:11:42] Norm:  
-That was the show. This is the show. He's not likable. Well,
+That was the show. This is the show. He's not likable.
 
 [00:11:47] Will:  
-for a few hundred years at least,
+Well, for a few hundred years at least,
 
 [00:11:48] Adam:  
 he was right until Chancellor Trump.
@@ -809,10 +809,10 @@ I totally agree. The thing that I just felt was that the stakes weren't quite as
 I can't imagine crying at a Marvel movie.
 
 [00:18:38] Adam:  
-It was totally, I thought it was completely competently done, and that sounds like damning by faint praise, but it's not. I think the Russo brothers are making some of the best action movies. It's just that the stakes felt lower than even Winter Soldier. Well,
+It was totally, I thought it was completely competently done, and that sounds like damning by faint praise, but it's not. I think the Russo brothers are making some of the best action movies. It's just that the stakes felt lower than even Winter Soldier.
 
 [00:18:52] Norm:  
-okay, so and that's in the context like we're all at this table like we don't need the big stake. The world doesn't need to be at stake for a movie to be interesting.
+Well, okay, so and that's in the context like we're all at this table like we don't need the big stake. The world doesn't need to be at stake for a movie to be interesting.
 
 [00:19:01] Adam:  
 No, I totally agree, but I still felt like it was a little minor. It's August Diehl, right? Is the villain in this one?

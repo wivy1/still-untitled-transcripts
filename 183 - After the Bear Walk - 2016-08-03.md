@@ -227,10 +227,10 @@ I love corgis running on anything.
 They're pretty good. So yeah, so
 
 [00:05:39] Norm:  
-you're on a trip. A
+you're on a trip.
 
 [00:05:40] Will:  
-lot of time on the East Coast. The week of Comic Con, I was at my parents' house in Northern Virginia, and they live in again rural Northern Virginia. No, no DSL, no cable. You can get satellite internet. You can get microwave internet, which is blasted from a like it's like down here. But you have that line of sight,
+A lot of time on the East Coast. The week of Comic Con, I was at my parents' house in Northern Virginia, and they live in again rural Northern Virginia. No, no DSL, no cable. You can get satellite internet. You can get microwave internet, which is blasted from a like it's like down here. But you have that line of sight,
 
 [00:05:40] Adam:  
 yeah.
@@ -419,10 +419,10 @@ Of Hall A lobby.
 Pick up.
 
 [00:10:38] Will:  
-I'm surprised that no one said, " Oh, leaving a strange package in the middle of the floor of one of the largest consumer trade shows in the world is a bad idea." The
+I'm surprised that no one said, " Oh, leaving a strange package in the middle of the floor of one of the largest consumer trade shows in the world is a bad idea."
 
 [00:10:46] Norm:  
-plan was to leave it there.
+The plan was to leave it there.
 
 [00:10:46] Will:  
 This is my job.
@@ -650,10 +650,10 @@ Yeah, yeah.
 And that's why podcasting is so natural to him. Other things at Comic Con. I mean, we obviously didn't see everything. Did you come back and get to watch any of the trailers and videos and do any of the follow up for things you didn't get to see while you were there?
 
 [00:15:26] Adam:  
-I did. Remind me of some of the things. Did
+I did. Remind me of some of the things.
 
 [00:15:29] Norm:  
-you see the Justice League?
+Did you see the Justice League?
 
 [00:15:31] Will:  
 The Wonder Woman. The Wonder Woman trailer was good enough I watched.

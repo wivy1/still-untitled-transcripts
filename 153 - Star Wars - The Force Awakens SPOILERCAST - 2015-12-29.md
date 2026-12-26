@@ -305,10 +305,10 @@ I was thinking they could probably make another 20 minutes of the next film just
 Yeah.
 
 [00:06:17] Norm:  
-and the movie ended up being a lot about him, so it
+and the movie ended up being a lot about him, so
 
 [00:06:20] Will:  
-was much more about him than any of the original Star Wars movies.
+It was much more about him than any of the original Star Wars movies.
 
 [00:06:24] Adam:  
 And it was lovely. So wait, wait, wait. Should we start methodically through this?
@@ -689,10 +689,10 @@ only dreams.
 I want to go. I want to. So I was talking about all the places in which I got weepy.
 
 [00:19:12] Norm:  
-Yeah, I heard that. You know, the introductions of the characters. One of the really funny things about watching this because there's Star Trek 2009, which I still think it's maybe controversial. I think is J.J. Abrams' best work still. I
+Yeah, I heard that. You know, the introductions of the characters. One of the really funny things about watching this because there's Star Trek 2009, which I still think it's maybe controversial. I think is J.J. Abrams' best work still.
 
 [00:19:24] Adam:  
-think it's a masterpiece.
+I think it's a masterpiece.
 
 [00:19:25] Norm:  
 Star Trek 2009,
@@ -893,10 +893,10 @@ Who’s Greg Grunberg?
 Greg Grunberg is one of Abrams' best friends.
 
 [00:25:46] Norm:  
-He’s his good luck charm. He's
+He’s his good luck charm.
 
 [00:25:46] Adam:  
-been in every Abrams thing since Felicity.
+He's been in every Abrams thing since Felicity.
 
 [00:25:50] Norm:  
 He's the new Porkins.
@@ -1256,10 +1256,10 @@ It was the kind of up and down. It was a really nice sine wave that that built g
 In relation to the geography, I'm really glad he didn't go back to the names of the planets we knew. He didn't do Tatooine, Tatooine, Hoth, Coruscant. Even the Republic planet that gets blown up is not Coruscant.
 
 [00:33:41] Will:  
-It's not Coruscant. It's not
+It's not Coruscant.
 
 [00:33:42] Norm:  
-Coruscant. It's the Hothian, Hothian system. It's the planet
+It's not Coruscant. It's the Hothian, Hothian system. It's the planet
 
 [00:33:45] Adam:  
 Coruscant. It’s Coruscant, not with a hard C on the C.

@@ -512,10 +512,10 @@ And there's, I do know, I did see a Winona Ryder around here with a phone. Right
 You know, that's so good.
 
 [00:13:55] John Scalzi:  
-And that's and that's one of the really cool things is that. Just the fact that people, whether it is they're wearing just a simple red shirt or they're building a Jaeger in their house and bringing it to the Javits Center in the middle of New York, which is not a simple thing to do. But
+And that's and that's one of the really cool things is that. Just the fact that people, whether it is they're wearing just a simple red shirt or they're building a Jaeger in their house and bringing it to the Javits Center in the middle of New York, which is not a simple thing to do.
 
 [00:14:19] Adam:  
-look, even look over here,
+But look, even look over here,
 
 [00:14:19] John Scalzi:  
 right.

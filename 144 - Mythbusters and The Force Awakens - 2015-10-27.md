@@ -26,10 +26,10 @@ It's always a good morning these days.
 Ah there is yes, it is always a good morning. We are well. We are in the last few weeks of production on MythBusters. This is the big announcement. I guess we're starting right off with it. And my schedule is ludicrous. This moment,
 
 [00:01:00] Will:  
-yeah, it's pretty busy, and
+yeah, it's pretty busy.
 
 [00:01:00] Adam:  
-I know it's usually ludicrous, but right now it's even more than normal.
+And I know it's usually ludicrous, but right now it's even more than normal.
 
 [00:01:04] Will:  
 We said this a long time ago, and people who came to the podcast late have never heard it. When Norm and I started working on Tested with you guys in 2012, we thought we were pretty busy up until that point, and then we got a good grasp of what your schedule is like on an annual basis. And I, I don't, I honestly like now I understand why people have to have people that help them know where to be.
@@ -104,10 +104,10 @@ Yeah, it really. We didn't even expect that that would. I know, it's awful. I'm 
 I'm so sorry.
 
 [00:04:02] Adam:  
-But we didn't even expect that that would actually be a shot. We were just putting that camera there for sound, and the shot that it got was insane. So,
+But we didn't even expect that that would actually be a shot. We were just putting that camera there for sound, and the shot that it got was insane.
 
 [00:04:09] Will:  
-so you guys have done 13 or 14 years.
+So, so you guys have done 13 or 14 years.
 
 [00:04:12] Adam:  
 14 years. 14. 2002 is when we started filming
