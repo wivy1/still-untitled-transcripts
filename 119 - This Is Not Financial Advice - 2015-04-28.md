@@ -107,10 +107,10 @@ Right, and we have a drought, and there's
 you're driving down the five, and you see like golf course there and there,
 
 [00:01:41] Adam:  
-and you know they're opening more
+and you know they're opening more all the time.
 
 [00:01:42] Unknown speaker:  
-all the time. The country club's got a country club.
+The country club's got a country club.
 
 [00:01:43] Adam:  
 Millions of gallons, a million gallon, the million. I don't know how many.

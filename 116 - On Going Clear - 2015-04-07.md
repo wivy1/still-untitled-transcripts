@@ -584,7 +584,7 @@ Why is it so fascinating? Why is Scientology so fascinating? Is it because it's 
 I think it's a success that a lot of people don't. I mean, especially in today, you hear about celebrity. I mean, because they use celebrity. As a way for recruitment, and we give power to celebrity, and there’s a lot unknowns and power structures, and you know it is while it's technically a religion, there’s a lot of semantics that we don't understand. Like why is it a religion?
 
 [00:16:01] Will:  
-Well, it develops its own language so that it keeps people in and [unclear: does it in-group out / doesn’t in-group out].
+Well, it develops its own language so that it keeps people in and doesn’t in-group out.
 
 [00:16:05] Adam:  
 What has its own jargon like any religion or cult? But I I think one of the reasons we, and one of the primary reasons we find it fascinating is again the cognitive dissonance the idea of like oh my god these terrible things are going on and they believe this crazy stuff I mean it's, it seems like so far out of left field it's like you are reading about people who wear pom poms on their noses and like are naked except for maple syrup 23 hours a day
@@ -863,7 +863,7 @@ Right,
 and also. Paying their laborers $0.40 an hour, $50 a week,
 
 [00:23:59] Will:  
-[unclear: totally legal / illegal]. Well, who's going to complain? Because if you complain, you're out, right?
+Totally legal. Well, who's going to complain? Because if you complain, you're out, right?
 
 [00:23:59] Adam:  
 Right.
