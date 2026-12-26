@@ -548,7 +548,7 @@ I can't wait for the day that they have the AI talk that Weyland does in the fak
 Oh yeah.
 
 [00:18:46] Norm:  
-[unclear: They go up to Prometheus. They TED work with them / They did after Prometheus, TED worked with them / After Prometheus, did TED work with them]. Yeah, that's one day.
+After Prometheus, did TED work with them? Yeah, that's one day.
 
 [00:18:50] Adam:  
 One of the great TED fake TED talks when we did it at Sketchfest. I can't remember the comedian's name. I'm really sorry, but it was a TED talk as if from 2065. And the title of the talk was " Food." What was it? Because now we all eat Google flavor packs.

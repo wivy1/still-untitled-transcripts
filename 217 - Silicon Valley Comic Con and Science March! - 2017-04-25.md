@@ -476,7 +476,7 @@ There is also a booth here of some incredible cars, Blade Runner spinners, and s
 NASA booth is the best. They have the SOFIA mission, which I'll just go on forever about it. Can we the K two S O? I love K two S O
 
 [00:25:40] Adam:  
-[unclear: is the paper one / The K2SO is amazing. The paper one]?
+The K2SO is amazing. The paper one?
 
 [00:25:42] Kishore:  
 Yeah, I just started seeing K two S Os recently going to cons. I it is so phenomenal because it just is the least humanoid shape possible with how it like cuts in at the thorax. So seeing those people out there together in that way,

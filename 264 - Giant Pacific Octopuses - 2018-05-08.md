@@ -599,7 +599,7 @@ That's the next 26 month window.
 Did you?
 
 [00:13:50] Norm:  
-I don't know. [unclear: Is that / It’s out of Edinburgh]
+I don't know. Is that
 
 [00:13:51] Will:  
 they're going to do more launch? Yeah, they'll probably do that.

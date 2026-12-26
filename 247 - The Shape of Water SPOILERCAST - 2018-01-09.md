@@ -524,7 +524,7 @@ I always feel like when I get picked up at the airport,
 you got stuff to hide, Norm.
 
 [00:11:45] Norm:  
-No, I'm [unclear: picked up at the airport / picking up some dark secrets]. Well,
+No, I'm picked up at the airport. Well,
 
 [00:11:47] Will:  
 what's your Black Mirror episode?

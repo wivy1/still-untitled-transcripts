@@ -518,7 +518,7 @@ That is three. It takes three people to puppet and one of those.
 A full-size T-Rex is like 20 feet tall, 25 feet tall,
 
 [00:15:01] Adam:  
-[unclear: 18 / 20, 18],
+18,
 
 [00:15:02] Will:  
 16, 18 feet. And are they like stick puppets where they're walking?

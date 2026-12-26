@@ -1106,7 +1106,7 @@ Well, and John Landis is John Landis says the Incredibles is the best James Bond
 Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia score, it's just outstanding.
 
 [00:28:10] Norm:  
-[unclear: Also / Did you use Zootopia also]?
+Also.
 
 [00:28:10] Will:  
 he did Zootopia. Also,
