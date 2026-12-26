@@ -134,7 +134,7 @@ Which how do you reconcile that with the most popular franchise, possibly movie 
 Yeah.
 
 [00:03:58] Norm:  
-[unclear: JJ Abrams / Off the heels],
+J.J. Abrams,
 
 [00:03:58] Adam:  
 right? And You know, a lot of there's a lot of press about what it's like to make these movies. There's a lot more sort of inside baseball discussion within the like the standard pop culture about what it's like for Joss Whedon to have to direct a Marvel film and put an action sequence every 20 minutes, 14 characters, eight films to tease, et cetera. All these difficulties that directors have to do, and none of us, I think, what nobody can possibly imagine the pressures on a director. So I went into this thinking, I wonder how this is going to go.

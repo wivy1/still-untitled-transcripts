@@ -842,7 +842,7 @@ I have not.
 No, you see my workshop. Yeah, it's actually a pretty solid one. I think you might like it. I feel that I can relate to your workshop organization frenzy in a different way now that I have my own workshop. It's actually the first time that I have one, and that's one thing that's been on my bucket list for a very long time. So I'm getting all over that shit.
 
 [00:30:57] Norm:  
-So [unclear: you got really excited about organization / you gotta really consider the organization and storage].
+So you got really excited about organization.
 
 [00:30:58] Adam:  
 Do you clean at the end of every day?

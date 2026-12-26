@@ -2066,13 +2066,13 @@ When does he realize he's going to fight K? Have you noticed? I think he
 knows the moment he walks in and sees and then. I think he
 
 [01:02:22] Adam:  
-[unclear: hears / sees] that car.
+sees that car.
 
 [01:02:23] Norm:  
 Yeah.
 
 [01:02:23] Unknown speaker (Norm or Adam):  
-[unclear: He hears the car / He sees the spinner in the yard / He sees the spinner].
+He sees the spinner in the yard.
 
 [01:02:24] Will:  
 When he sees the spinner?

@@ -320,7 +320,7 @@ almost there.
 I'm so excited.
 
 [00:07:09] Adam:  
-[unclear: Do you guys get your packing in the car today? / Did you guys give me a room this year? You’re packing the car today.] Oh
+Did you guys give me a room this year? You’re packing the car today. Oh
 
 [00:07:11] Norm:  
 yes, the car. I'm literally as you guys are listening to this. Wow. I'm probably packing a big van to drive things in this room down to Comic Con.
