@@ -881,7 +881,7 @@ Dude, The wedding planner is good.
 I agree with you. I agree with you.
 
 [00:23:24] Will:  
-The San Francisco movie,
+It's a good San Francisco movie.
 
 [00:23:25] Adam:  
 yeah.

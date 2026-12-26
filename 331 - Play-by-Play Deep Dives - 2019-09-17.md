@@ -866,7 +866,7 @@ I said, wow. I thought y'all were supposed to be. Real short, and Chris Pine was
 I've seen all of it. Yep.
 
 [00:26:03] Adam:  
-Okay, you haven't.
+Okay, you haven't seen it.
 
 [00:26:05] Will:  
 I haven't seen anything,

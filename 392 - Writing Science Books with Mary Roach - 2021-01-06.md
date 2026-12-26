@@ -647,7 +647,7 @@ Maybe not.
 Maybe not. Yeah. So we didn't do it, but we were thinking about it. Did you? Did you have a camper, or did you stay in hotel motels?
 
 [00:40:35] Adam:  
-We stayed in hotels. I stayed in. We yeah, and it felt really pretty safe. Every hotel I was at like 10% capacity.
+We stayed in hotels. I stayed in. We yeah, and it felt really pretty safe. Every hotel I was at was at like 10% capacity.
 
 [00:40:41] Mary Roach:  
 Yeah.
