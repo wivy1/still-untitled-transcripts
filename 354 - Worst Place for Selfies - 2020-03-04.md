@@ -314,10 +314,10 @@ So anyway, I'm trying to get the Captain America shield out from the overhead bi
 What's the upside?
 
 [00:09:06] Adam:  
-Then he went on his way. And
+Then he went on his way.
 
 [00:09:09] Will:  
-also, there's a million people behind you trying to get off the plane.
+And also, there's a million people behind you trying to get off the plane.
 
 [00:09:12] Adam:  
 Yes, yes, yes. Just seven or eight people behind me.
