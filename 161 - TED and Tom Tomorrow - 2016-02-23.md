@@ -569,7 +569,7 @@ Yeah, absolutely.
 truly amazing. Alan actually played recordings. Yeah, recordings of his friends who had discovered them about like getting almost weepy and laughing uncontrollably about the fulfillment of a life of trying to gather this data and capturing it. And I don't know. Did you follow the gravitational waves thing?
 
 [00:19:49] Dan:  
-Yes, but not not closely.
+Yes, but not closely.
 
 [00:19:51] Adam:  
 So basically, what they're looking for is a fluctuation in space time, and so what they're doing is they're trying to measure something incredibly precisely, and then seeing if that measurement changes ever so slightly

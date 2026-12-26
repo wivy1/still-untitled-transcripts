@@ -287,13 +287,13 @@ oh yeah!
 It would be so important, and that's when I mean that's where some of the real emotion of the book happens, and the trailer feels like it accurately communicates that as well.
 
 [00:10:58] Will:  
-Well, the thing that's amazing about that cut we've talked about this at length, so I am not going to go into it. But the you get the feeling that you are part of one of the 7 billion people on Earth who want him to live,
+Well, the thing that's amazing about that cut we've talked about this at length, so I am not going to go into it. But you get the feeling that you are part of one of the 7 billion people on Earth who want him to live,
 
 [00:11:07] Adam:  
 right?
 
 [00:11:07] Will:  
-Right. That's the book does that really well.
+Right. The book does that really well.
 
 [00:11:10] Adam:  
 Identify

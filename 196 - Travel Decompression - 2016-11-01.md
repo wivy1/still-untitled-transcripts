@@ -863,7 +863,7 @@ There's Rogue One that's coming out next month. Those are the big movies coming 
 Wow.
 
 [00:27:55] Norm:  
-Wow. December in San Francisco. It's been raining a lot. That's perfect reason to stay home and binge Netflix or go go visit a museum.
+Wow. December in San Francisco. It's been raining a lot. That's perfect reason to stay home and binge Netflix or go visit a museum.
 
 [00:28:10] Adam:  
 It's been so great with the rain. I love the rain so much. I we didn't have a lot for years here, so every time we get it, it's a real special occasion.

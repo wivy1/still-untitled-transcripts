@@ -479,7 +479,7 @@ Well, here is the thing:
 everything
 
 [00:12:23] Adam:  
-it's vegan, but they have they've cured and pickled and baked and fried all the different vegetables to feel texturally like fish.
+it's vegan, but they've cured and pickled and baked and fried all the different vegetables to feel texturally like fish.
 
 [00:12:32] Simone:  
 Yeah,

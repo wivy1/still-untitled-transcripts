@@ -194,7 +194,7 @@ And I'm very happy being a satisfier.
 I think it. I think it really just depends. I'm a maximizer, but I'm a maximizer in the sense that I'm like, I'm just not going to buy anything because I can't find the one that I want.
 
 [00:05:51] Adam:  
-Yeah, that's that sounds like it.
+Yeah, that sounds like it.
 
 [00:05:53] Simone:  
 But I mean, I bought a bike yesterday, and I bought like the first best one. I mean, I did find one. It was a beautiful trek bike, my size, 52 centimeters.
