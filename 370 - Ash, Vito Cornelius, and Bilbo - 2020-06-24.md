@@ -722,7 +722,7 @@ I look, I might. [One of the two?] this might have been fake.
 One of those names was wrong.
 
 [00:22:39] Norm:  
-I've been, I, I, over the weekend. Started what just came out, which is Perry Mason.
+I've been, I, over the weekend. Started what just came out, which is Perry Mason.
 
 [00:22:44] Adam:  
 Hmm. Oh, the new one.
