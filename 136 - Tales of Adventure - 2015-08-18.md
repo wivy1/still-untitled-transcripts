@@ -1019,7 +1019,7 @@ it doesn't really fit over your other headphones, it turns out. You look a littl
 Derpy.
 
 [00:29:28] Will:  
-But yeah, spacesuits. I highly recommend it. Yeah, $15 to park. I think if you don't want to pay for parking, you can ride the bus from Dulles or something.
+But yeah, spacesuits. I highly recommend it. It’s $15 to park. I think if you don't want to pay for parking, you can ride the bus from Dulles or something.
 
 [00:29:38] Adam:  
 I am totally going there. The Smithsonian is one of my favorite museums in the world. There was a congressman for years in the '70s who had a yearly Golden Fleece Awards of the most expensive and overpriced government projects, and he had a. Special award for the Smithsonian for coming in ahead of schedule and under budget.

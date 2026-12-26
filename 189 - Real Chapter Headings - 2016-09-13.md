@@ -1013,7 +1013,7 @@ and the most beautiful thing about taking the train across the country, and we m
 Did you do Empire Builder from Seattle to Minnesota?
 
 [00:25:15] Adam:  
-No, no, no, no. We did the California Zephyr from San Francisco to Chicago, through Colorado. Yeah. Is it the view out the window of a train? Is most of the time hasn't changed since they laid those tracks in the mid 19th century.
+No, no, no, no. We did the California Zephyr from San Francisco to Chicago, stop in Aspen. Yeah. Is that the view out the window of a train, most of the time, hasn't changed since they laid those tracks in the mid 19th century.
 
 [00:25:29] Will:  
 Well, and it's usually you're often going through such desolate parts of the country. It's not like you're paralleling the freeway the entire way.

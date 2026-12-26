@@ -593,7 +593,7 @@ it's fine to skip. You're good.
 Okay.
 
 [00:20:09] Will:  
-But it's a, it's, I they did a really good job. The thing that I love is that they kept a lot of the small details that really help set the world. For example, the thing Norman pointed out: the asteroid miners are all taller and skinnier. They have a very they have a patois, right? They have a different dialect. It's a little hard to follow at first. And then they do a lot of hand gestures and they do a lot of speaking with hands. And they're actually seems like they're actually carrying those hand gestures through because you know if you live in spacesuits,
+But it's a, it's, I they did a really good job. The thing that I love is that they kept a lot of the small details that really help set the world. For example, the thing Norm pointed out: the asteroid miners are all taller and skinnier. They have a patois, right? They have a different dialect. It's a little hard to follow at first. And then they do a lot of hand gestures and they do a lot of speaking with hands. And it seems like they're actually carrying those hand gestures through because you know if you live in spacesuits,
 
 [00:20:37] Adam:  
 Right.

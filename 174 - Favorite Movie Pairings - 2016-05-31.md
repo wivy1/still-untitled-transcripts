@@ -1196,13 +1196,13 @@ We, at some point, we should do an episode about pieces of art that exist becaus
 yeah.
 
 [00:25:28] Will:  
-People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways. Which I is is something that I had always understood, like conceptually,
+People, the question, the most common question that I get is, " What are the limitations of the thing that I'm doing for them?" Because they get excited about that. It gives them a different set of constraints than they're accustomed to, and it forces them to approach things in different ways. Which is something that I had always understood, like conceptually,
 
 [00:25:47] Adam:  
 yeah,
 
 [00:25:48] Will:  
-but didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is is like, yeah, it's interesting.
+but didn't really appreciate upfront. And thinking about how the PVC works with the Strandbeest is like, yeah, it's interesting.
 
 [00:25:57] Norm:  
 Got a sneeze.

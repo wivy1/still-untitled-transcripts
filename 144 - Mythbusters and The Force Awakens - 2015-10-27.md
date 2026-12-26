@@ -806,7 +806,7 @@ at the end of that movie. He got to live on,
 for that matter,
 
 [00:26:00] Norm:  
-or Kirk and in Spock, Leonard Nimoy rest in peace. He got. His character got to live on in that universe, just in the background. I love that he got to walk off into the sunset for some.
+or Kirk and in Spock, Leonard Nimoy rest in peace. He got. His character got to live on in that universe, just in the background. I love that he got to walk off into the sunset for some reason.
 
 [00:26:12] Adam:  
 Yeah.
@@ -827,7 +827,7 @@ and my question is, who do they meet? Who is it they're meeting there? As they o
 Is it Billy Dee?
 
 [00:26:39] Adam:  
-Seven. Oh no, no, no! I, my fantasy is that it's Carrie Fisher. Like the film's going to take great. So you imagine from a screenwriting standpoint, Larry Kasdan, and I love you. You imagine from a screenwriting standpoint that you've got to expend a certain amount of energy getting to Han, and then Leia, Han, Leia, and Luke are all reveals. I don't think you just start out knowing about.
+Seven. Oh no, no, no! My fantasy is that it's Carrie Fisher. Like the film's going to take great. So you imagine from a screenwriting standpoint, Larry Kasdan, and I love you. You imagine from a screenwriting standpoint that you've got to expend a certain amount of energy getting to Han, and then Leia, Han, Leia, and Luke are all reveals. I don't think you just start out knowing about this.
 
 [00:27:05] Will:  
 I mean, that's the thing. It's Act One is all. What's happened in the 20 years since?
