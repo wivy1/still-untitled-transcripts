@@ -449,7 +449,7 @@ Post- event FOMO.
 Yeah, but look, FOMO is a real FOMO is real. Imposter syndrome also real. But you roll in. The next time I went a couple years later, I made a point to go up and introduce myself to everybody who I thought was interesting, anybody I wanted to meet, and it was a. I mean, both of them were transformative experiences, but that second one, and it's hard to do. Like, yeah, no matter who you are or what you do. It's always like, oh God! I introduced myself to Scalzi again while we were there this weekend. It's like, hey, I met you at Wootstock, and he's like, oh right, yeah, I remember being at Wootstock. But I'm sorry, I was like, that's okay.
 
 [00:15:26] Adam:  
-[unclear: It’s a lot of he meets / It’s a lot of, it’s / I don’t expect you to. He meets] a lot of people. John does,
+I don’t expect you to. He meets a lot of people. John does,
 
 [00:15:28] Will:  
 yeah, yes, he's a busy man. So what do you guys do while I was freezing my ass off in Chicago?

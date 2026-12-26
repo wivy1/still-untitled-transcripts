@@ -665,7 +665,7 @@ You can buy the original.
 I'm good.
 
 [00:23:39] Adam:  
-Oh, it's for sale in here. [unclear: This this auction / Hold on, did you use Segway S?]
+Oh, it's for sale in here. This auction.
 
 [00:23:42] Norm:  
 segue.

@@ -329,7 +329,7 @@ And Matt Damon's wings from Dogma.
 Yeah. Not quite as thrilling to me.
 
 [00:09:34] Will:  
-[unclear: Not not quite up there. It seems / Not quite up there. But they seem / Not quite up there. But close. They seem] like they might have just been stuck on.
+Not quite up there. But they seem like they might have just been stuck on.
 
 [00:09:39] Norm:  
 Hey, they had to activate.
