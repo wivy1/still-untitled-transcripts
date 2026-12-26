@@ -422,19 +422,19 @@ Oh, I don't know. Hmm, maybe I don't know. And then I met - I was looking for ki
 okay. Like sixteenth scale or something, sixty fourth
 
 [00:08:58] Norm:  
-scale. Yeah, real small, and they're all wax sculpted and then hand cast. I bought a few of those. Like
+scale. Yeah, real small, and they're all wax sculpted and then hand cast. I bought a few of those.
 
 [00:09:04] Will:  
-lost wax sculpting?
+Like lost wax sculpting?
 
 [00:09:05] Adam:  
 That's awesome. That's rad. I love Silicon Valley Con. It's a. It is a delightful. It's lovely that it's homegrown, but I also the fan interactions just feel more and more. Like a long term friendship.
 
 [00:09:18] Will:  
-I was I had intended to come this year and was sad that I had to cancel, but next year I'll be there. It sounds like it's a really good time. It
+I was I had intended to come this year and was sad that I had to cancel, but next year I'll be there. It sounds like it's a really good time.
 
 [00:09:24] Adam:  
-was fabulous.
+It was fabulous.
 
 [00:09:25] Norm:  
 And we ran into last year, Mike and Shelly, this couple who cosplay together. They did a Totoro that you repaired last year, and she was Darkseid, and this year they unveiled a man spider, so not Spider Man, but a man spider.
