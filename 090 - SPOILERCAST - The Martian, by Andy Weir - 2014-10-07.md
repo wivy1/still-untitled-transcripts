@@ -914,7 +914,7 @@ And the way they just and they describe in great detail exactly why it blows.
 Yeah.
 
 [00:24:03] Norm:  
-so brilliant. Like to explain in a way where you can imagine NASA engineers not thinking about this because they were rushing.
+so brilliant. Like to explain in a way where you can imagine NASA engineers not thinking about this because they were rushing that particular -
 
 [00:24:11] Adam:  
 Right, and it's a very small thing, and
