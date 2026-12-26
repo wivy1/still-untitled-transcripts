@@ -1024,7 +1024,7 @@ You can buy a three-foot Millennium Falcon. Master replicas made one, and they'r
 [00:21:01] Norm:  
 Oh, that had to be 50 or 60 pounds.
 
-[00:21:01] Adam:  
+[00:21:26] Adam:  
 Oh, that made me so mad when I got it, and it’s the painting job was genuinely terrible.
 
 [00:21:33] Norm:  

@@ -808,7 +808,7 @@ In college, and that's why I got really bad grades. So,
 [00:25:43] Adam:  
 But you had a good bank account.
 
-[00:25:43] Norm:  
+[00:25:57] Norm:  
 but it was a great great learning experience. But yeah,
 
 [00:26:00] Will:  

@@ -1534,10 +1534,10 @@ in a bucket of water -
 [00:39:22] Will:  
 He said it was a new toilet brush first.
 
-[00:39:22] Adam:  
+[00:39:43] Adam:  
 Your results may vary.
 
-[00:39:22] Will:  
+[00:39:44] Will:  
 yeah
 
 [00:39:45] Adam:  
