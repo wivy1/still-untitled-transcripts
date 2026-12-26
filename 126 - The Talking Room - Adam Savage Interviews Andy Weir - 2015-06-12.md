@@ -227,7 +227,13 @@ So to make those of you watching this jealous, I'm going to get to see his toys.
 Oh yeah.
 
 [00:09:26] Andy Weir:  
-After this, and you don't. And I know you have a reproduction Apollo spacesuit, or at least you did.
+After this, and you don't. And I know you have a reproduction Apollo spacesuit.
+
+[00:09:32] Adam:  
+I do.
+
+[00:09:32] Andy Weir:  
+Or at least you did.
 
 [00:09:33] Adam:  
 I do. I do. I do.
