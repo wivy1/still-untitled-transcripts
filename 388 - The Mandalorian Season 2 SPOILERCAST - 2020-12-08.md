@@ -122,13 +122,13 @@ There's an interesting conversation between Roger Deakins and Greig Fraser, who 
 And as you're looking at some of the behind-the-scenes pictures from the first version of the volume they built, it's yes, you get reflections, and yes, you get bokeh and shifting perspective in the backgrounds. But lighting, they still have practical lights. You still have spots coming in because you can't get all those hard shadows without practicals somewhere. So it's a real film set still.
 
 [00:07:23] Adam:  
-And tell me what you guys think of this. I feel like there's a new technique or a more a maturation of a technique towards hiding your hiding the crimes of any given effects shot is deeply embedded in the aesthetics. Like there are these big, wide master shots that are just so damn pretty. I'm not even looking for where the potential composite lines might be or where, which is I'm normally. That my brain sort of defaults to that of like, ooh, how do they do that? Where is it? But so many of the shots are so arrestingly gorgeous. I feel like
+And tell me what you guys think of this. I feel like there's a new technique or a more a maturation of a technique towards hiding the crimes of any given effects shot is deeply embedded in the aesthetics. Like there are these big, wide master shots that are just so damn pretty. I'm not even looking for where the potential composite lines might be or where, which is I'm normally. That my brain sort of defaults to that of like, ooh, how do they do that? Where is it? But so many of the shots are so arrestingly gorgeous. I feel like
 
 [00:08:01] Norm:  
 it's a psychological thing, right? It's so much of it. I also think is in the editing, where they're choosing judiciously to hit you with a gorgeous effect shot. That's why with the set extension, and then quickly mix it with a medium that is purely volume, or could have been a pickup. Like your brain just connects the two, and you believe it's a real space. But it's like it's all in the editing because they know how your brain is going to react to absorbing the visual information.
 
 [00:08:27] Adam:  
-Yeah. Oh man, I really I want to ask them. I want to sit down with Filoni for a day and just be like I mean, Doug Chiang talked about that sort of like that transition of learning how to paint, like not paint like Ralph McQuarrie, but make Doug Chiang paintings that fit within the Star Wars universe.
+Yeah. Oh man, I really want to ask them. I want to sit down with Filoni for a day and just be like I mean, Doug Chiang talked about that sort of like that transition of learning how to paint, like not paint like Ralph McQuarrie, but make Doug Chiang paintings that fit within the Star Wars universe.
 
 [00:08:48] Norm:  
 Huh.

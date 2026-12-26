@@ -89,7 +89,7 @@ yeah I think I felt like instead of trying to mimic hair and like individual str
 yeah, you need to go way farther for camera than you need to go in person. It's fascinating, isn't it?
 
 [00:07:11] Jen:  
-Yeah, yeah, and I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it's it sort of flattens out all the texture that I put in there. So yeah,
+Yeah, yeah, and I'm learning that every time. Like I've watched you do that with builds, where I'll see you painting something, and I'm like, oh, really? But then on camera, it looks you know what it's going to look like on camera, and it reads perfectly. This I was like, I don't want to take it too far, and now that I'm seeing it on camera, it sort of flattens out all the texture that I put in there. So yeah,
 
 [00:07:31] Adam:  
 was there a point in the build or more than one at which you felt like you were losing hope?
@@ -98,7 +98,7 @@ was there a point in the build or more than one at which you felt like you were 
 Ah, several, several points.
 
 [00:07:41] Adam:  
-I'd love to hear about one of those. I mean, to me, that's always it's always about the three quarter mark for me in a build is the point at which I'm like making progress, but it's not fast enough, and I'm pretty sure it's not going to be what I want, and I think this is a total disaster. Every single build. So where did that occur for you?
+I'd love to hear about one of those. I mean, to me, it's always about the three quarter mark for me in a build is the point at which I'm like making progress, but it's not fast enough, and I'm pretty sure it's not going to be what I want, and I think this is a total disaster. Every single build. So where did that occur for you?
 
 [00:07:56] Jen:  
 Ah, the two, the one, the main one that sticks out is there was a point when I had to start gluing. So I had all these pieces cut, and I was pinning it all. I was pinning it into the foam into the head. And I, it just wasn't. It didn't read to me, and it - I think it's because the layering and the seams were not. They weren't reading as a total thing. It just looked like a bunch of mishmash. But I was like, I have to start gluing it. It has to be attached somehow. So that point where I was like, I don't trust that this is going to look like what I'm imagining in the end. And then I struggled with the paint. Like I used Plasti Dip on this for the first time, and that's totally different than any other spray paint I've used. It's - it goes on. You have to put on really thick, and it was bubbling. Like it was getting all these little air bubbles from the foam pores. Yeah, there was a point at like 9 or 10 o'clock at night one time. I was painting in my alleyway, and it was bubbling up. And I'm painting practically in the dark. And I brought it inside, and I was like, Oh, I've ruined it. I've totally ruined this. I actually messaged Bill. I was like, How do I get myself out of this? I painted this whole thing. The paint looks like crap. I can't sand. I mean, I - it's hair. I can't sand it off. He was like, Just add more. Add more layers, heat heat gun. So, a lot of doctoring up, a lot of detail fudged stuff that you can't see on camera where you are. But yeah, there was a lot of like, oh, what have I done?

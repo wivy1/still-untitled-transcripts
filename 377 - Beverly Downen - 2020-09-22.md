@@ -377,10 +377,10 @@ Because I'm about to put something in the ground that says, " Here's how to tap,
 Right.
 
 [00:32:15] Adam:  
-But there is a way in which that that you can tell someone, " Oh, I did this brocade using a Cricut and these type of foils," but then watching the five or eight steps that they develop to do that, even if they're crude and you know they could be improved, it still gives you that jumping-off point to go try it yourself, and that's what's so generous about it, isn't it?
+But there is a way in which that you can tell someone, " Oh, I did this brocade using a Cricut and these type of foils," but then watching the five or eight steps that they develop to do that, even if they're crude and you know they could be improved, it still gives you that jumping-off point to go try it yourself, and that's what's so generous about it, isn't it?
 
 [00:32:40] Beverly:  
-Yeah, absolutely, and that's what's exciting about it too. I have people that contact me about tutorials that I don't. I think I would rewrite at this point because I've learned new things, but they've contacted me and say to say, " Hey, I used your tutorial for this thing, and I just want to let you know, um." That this is what I did, and they'll show, send me a picture. Like, oh my gosh, that is the best! And that is, if I never make another tutorial again, like that right there is what I was trying to do.
+Yeah, absolutely, and that's what's exciting about it too. I have people that contact me about tutorials that I don't. I think I would rewrite at this point because I've learned new things, but they've contacted me to say, " Hey, I used your tutorial for this thing, and I just want to let you know, um." That this is what I did, and they'll show, send me a picture. Like, oh my gosh, that is the best! And that is, if I never make another tutorial again, like that right there is what I was trying to do.
 
 [00:33:07] Adam:  
 I totally have that experience where they use a tutorial and then they show me something that I don't know how to build, and I'm like,
