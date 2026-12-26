@@ -467,7 +467,7 @@ you ask.
 It’s that boring.
 
 [00:15:08] Adam:  
-You get no. That was the most fun part is that we would get into these weeds, and the people we were working with would just like sit there and be like, " We just have to let him go. We just have to let him go." This,
+You get no. That was the most fun part is that we would get into these weeds, and the people we were working with would just like sit there and be like, " We just have to let them go. We just have to let them go." This,
 
 [00:15:20] Norm:  
 having gone through the process of having one of your books adapted into a film, and we're all very happy with the film. It's

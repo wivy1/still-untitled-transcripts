@@ -866,10 +866,10 @@ Netflix.
 Netflix.
 
 [00:20:35] Adam:  
-How is that? It's
+How is that?
 
 [00:20:36] Will:  
-really, really gorgeous.
+It's really, really gorgeous.
 
 [00:20:38] Adam:  
 I love the spacesuits.

@@ -449,19 +449,19 @@ Is it the 10? Is it the 10 that's that really old freeway that goes between the 
 Oh, I don't know.
 
 [00:13:07] Will:  
-So with the Museum of Tolerance, you have to drive by the Museum of Tolerance sign to go from Pasadena to LA.
+This is with the Museum of Tolerance, you have to drive by the Museum of Tolerance sign to go from Pasadena to LA.
 
 [00:13:11] Adam:  
 Yeah, the freeway, the it's like the oldest freeway in LA, the one between LA and Pasadena, and I love it.
 
 [00:13:17] Will:  
-I, but every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
+I, but every time I think I should, like, I could probably move to LA. It's okay, and then I go down and have meetings that are, like, I need to be somewhere at two o'clock in the afternoon, and it's an hour to drive four miles, and I am just like, no, this isn't. I should just this isn't for me.
 
 [00:13:32] Adam:  
 But so so
 
 [00:13:32] Norm:  
-yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it I am gonna call it some highlights we met up with a sculptor named Andrew Freeman who runs Immortal Masks
+yes yes so very well attended super well attended we're gonna have videos all throughout this week on the site about it but I'm gonna call it some highlights we met up with a sculptor named Andrew Freeman who runs Immortal Masks
 
 [00:13:34] Unknown speaker:  
 oh yeah

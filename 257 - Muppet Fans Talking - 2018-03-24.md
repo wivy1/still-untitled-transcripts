@@ -719,7 +719,7 @@ We have enough.
 I mean,
 
 [00:23:05] Norm:  
-enough here.
+enough buckets here.
 
 [00:23:06] Will:  
 Look, it's. It's. I think it would be an instructive process.
