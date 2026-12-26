@@ -671,7 +671,7 @@ No, I have done. I haven't done serious sketching of projects of self-generated 
 Like I have to imagine, like R2D2 is a project that is of similar or greater complexity than this.
 
 [00:14:32] Adam:  
-Yeah, I didn't do very, very many sketches of R2. It was more like pictures with callouts. It was more like so. Yeah, [unclear: it might] -
+Yeah, I didn't do very, very many sketches of R2. It was more like pictures with callouts. It was more like so. Yeah.
 
 [00:14:32] Will:  
 So you took frame grabs and pictures.

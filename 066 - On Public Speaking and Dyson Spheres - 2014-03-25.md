@@ -311,7 +311,7 @@ I do a lot of it.
 Did you ever?
 
 [00:05:01] Adam:  
-Uh, not that I so no, not that I can remember. I started doing public speaking. I mean, first I was an actor. I spent time as an actor as a kid and as a, in my late teens. When I was working at Industrial Light and Magic in '98 '99, I realized that sometimes they sent employees out to do public speaking events, and I threw my hat into that ring and actually got several gigs from them, including going to the [unclear: Broadway] - I went to the Breckenridge Film Festival in Colorado and representing ILM for a two hour talk.
+Uh, not that I so no, not that I can remember. I started doing public speaking. I mean, first I was an actor. I spent time as an actor as a kid and as a, in my late teens. When I was working at Industrial Light and Magic in '98 '99, I realized that sometimes they sent employees out to do public speaking events, and I threw my hat into that ring and actually got several gigs from them, including going to the Breckenridge Film Festival in Colorado and representing ILM for a two hour talk.
 
 [00:05:32] Will:  
 So, what are those? Are those talks like? Are those like sharing expertise and techniques and stuff like that, or is it?
@@ -332,7 +332,7 @@ And more than that, though, it turned out that having read every issue of Cinefe
 That special that they ran on CBS after Star Wars, like after the first airing of Star Wars on network TV, it was magical.
 
 [00:06:41] Adam:  
-Oh no, I know, and there's so much of that stuff. So at one point, I remember on the Industrial Light Magic internal web server, they have a list serve. So I posted, " Wow, I just saw Meet Joe Black. The car accident where Brad Pitt gets hit is insane." And then [unclear: Neha Wickramasekaran] who was a friend of mine at ILM, she was like, " Actually, she ran the archives for the video. And she said, 'Actually, we have that.'"
+Oh no, I know, and there's so much of that stuff. So at one point, I remember on the Industrial Light Magic internal web server, they have a list serve. So I posted, " Wow, I just saw Meet Joe Black. The car accident where Brad Pitt gets hit is insane." And then Neha Wickramasekaran who was a friend of mine at ILM, she was like, " Actually, she ran the archives for the video. And she said, 'Actually, we have that.'"
 
 [00:07:04] Will:  
 Oh, so you could see the.

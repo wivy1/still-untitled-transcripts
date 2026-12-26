@@ -574,8 +574,11 @@ I was okay.
 [00:20:18] Will:  
 He felt like Poochie the talking dog to me a little bit.
 
-[00:20:20] Unknown:  
-[unclear sequence: Norm: Ah, and that’s and that was grew; Adam: on me./Norm: Ah, and that’s and that was my big; Adam: On me.]
+[00:20:20] Norm:  
+And that was my big [unclear: one].
+
+[00:20:22] Adam:  
+He grew on me.
 
 [00:20:22] Norm:  
 I wanted to see
@@ -1037,7 +1040,7 @@ Yeah.
 Yeah. Nor you're right. I hate this movie. [unclear: We should put it down./We should burn it down.] Fuck those guys.
 
 [00:31:15] Adam:  
-Uh, yeah. It's a shame. It's a shame that [unclear: such an intelligent. There’s/such an intel, that there’s] so many ways in which the script is highly intelligent. The film is incredibly competently made. Like we said, the action sequences are among the best I've seen in a long time. In terms of great fight scenes, really innovatively.
+Uh, yeah. It's a shame. It's a shame that there's so many ways in which the script is highly intelligent. The film is incredibly competently made. Like we said, the action sequences are among the best I've seen in a long time. In terms of great fight scenes, really innovatively.
 
 [00:31:31] Will:  
 Something new, like the scene in the church where Colin Firth basically kills a million cultists. 
