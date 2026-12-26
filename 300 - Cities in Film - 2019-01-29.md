@@ -484,7 +484,7 @@ right? And you think there's a when they construct the show because they constru
 [00:16:49] Adam:  
 So, speaking of this, I would like to. So, Jen is working on this new production in a specific capacity, and part of our cohort is Jon Marcu, who's one of the lead builders on MythBusters Junior. Jon Marcu has worked on all of the American Beastmaster and American Ninja Warrior.
 
-[00:16:49] Jen:  
+[00:17:08] Jen:  
 Oh really? I didn't know that about him.
 
 [00:17:10] Adam:  

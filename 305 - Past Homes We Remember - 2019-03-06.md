@@ -475,7 +475,7 @@ Yeah.
 [00:13:18] Will:  
 So, but it's not happening with film, and part of it is that that. Distribution is hard once you get out. Although that's changing with Amazon and Hulu and Netflix and the AMC. The sorry, the
 
-[00:13:18] Adam:  
+[00:13:53] Adam:  
 and I think that's only good. I think that's only good when the distribution can get wider for smaller projects.
 
 [00:13:58] Will:  
