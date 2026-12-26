@@ -811,7 +811,7 @@ I am. I'm having dinner tonight with a an online friend. Somebody I have not met
 [00:25:28] Will:  
 I have some advice for you.
 
-[00:25:31] Unknown speaker (Will or Kishore):  
+[00:25:31] Will:  
 So make sure you tell someone where you're going.
 
 [00:25:34] Kishore:  
