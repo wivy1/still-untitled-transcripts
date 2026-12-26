@@ -731,7 +731,7 @@ People,
 as a pizza maker,
 
 [00:27:07] Joey:  
-I think tell either. I think I could be able to tell. I don't know if other I don't know if any just anybody can just eat it and tell. Like I can tell the nuances of like different dough, like oh, I you know I handled this a little bit differently, or my [unclear: my yeast improved enough / my yeast isn’t proof enough] That's also because I've been spending so much time making pizzas over the last 20 years.
+I think tell either. I think I could be able to tell. I don't know if other I don't know if any just anybody can just eat it and tell. Like I can tell the nuances of like different dough, like oh, I you know I handled this a little bit differently, or my yeast didn’t prove enough. That's also because I've been spending so much time making pizzas over the last 20 years.
 
 [00:27:26] Adam:  
 We got to get you and Dave Goelz together because Dave, the Muppet performer who performs Gonzo, and it's a Friend of the friend of tested and friend of mine is a very, very avid home pizza maker. Has been making some pizza for decades, and I've gone to his house and had it. It's stunning pizza. Yeah, we got to work. We got to get the two of you together,
