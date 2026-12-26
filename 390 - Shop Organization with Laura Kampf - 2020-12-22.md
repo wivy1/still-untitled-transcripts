@@ -503,7 +503,7 @@ What's desiccant?
 Desiccant is a silica, like a.
 
 [00:35:10] Laura:  
-Oh, it's at the do not eat packages.
+Oh, is that the do not eat packages?
 
 [00:35:12] Adam:  
 Yeah, yeah. I had a gallon bucket of that because I've got a little bit of desiccant in every one of my costume bags to keep the moisture low.
