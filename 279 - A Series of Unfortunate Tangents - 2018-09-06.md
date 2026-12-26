@@ -485,7 +485,7 @@ And Out of Sight was the next one after that.
 Huh. And then
 
 [00:11:33] Will:  
-Out of Sight is Limey, Brockovich, Traffic, Ocean's Eleven, Full Frontal Solaris. K Street.
+Out of Sight is. The Limey, Brockovich, Traffic, Ocean's Eleven, Full Frontal Solaris. K Street.
 
 [00:11:37] Adam:  
 Have you guys seen the Limey?
