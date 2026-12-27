@@ -611,7 +611,7 @@ the GoPros are 1080p, but they're not quite broadcast quality. So you have to. W
 And I assume you guys probably have an exception. Like you probably have an unusual contract because I bet most people aren't allowed to use GoPros. It's just because of the stuff that you do.
 
 [00:12:07] Adam:  
-I don't. I have no idea what is. And frankly, I might be getting the actual terms wrong. I just know that Discovery requires our production company to deliver a certain percentage of footage being in the fullest broadcast HD.
+I have no idea what is. And frankly, I might be getting the actual terms wrong. I just know that Discovery requires our production company to deliver a certain percentage of footage being in the fullest broadcast HD.
 
 [00:12:19] Norm:  
 That's really funny because movies have no such requirement. If a director wants to film a movie, I saw this movie, The Raid Two, over the weekend.

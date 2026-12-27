@@ -941,7 +941,7 @@ and I think they're used to reading like hand wavy, silly sci fi. So just someth
 Hadfield was totally. I mean, that was the thing he found the most exciting. He said to me, " I ran into him in Sydney, Australia, a few months ago, and he said, 'I want to find out who his source was at NASA because he knows things that are really hard to learn.'"
 
 [00:38:15] Andy Weir:  
-I guess I that would just be a combination of luck and watching a million documentaries. I guess, but yeah. So,
+I guess that would just be a combination of luck and watching a million documentaries. I guess, but yeah. So,
 
 [00:38:25] Adam:  
 tell me about the first interaction with an astronaut. That must have been exciting.
