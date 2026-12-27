@@ -434,7 +434,7 @@ It is fun if you. There we go. If you hang out with Mike Rowe, he will tell you 
 Nun. I know the nun story.
 
 [00:08:59] Adam:  
-Oh wow. He did one where they were selling a necklace made of ice, and they were talking about how it's they're going fast, and it was like a midnight joke, like two in the morning. And the problem was, was within something like 20 minutes, they'd sold 150 of them.
+Oh wow. He did one where they were selling a necklace made of ice, and they were talking about how they're going fast, and it was like a midnight joke, like two in the morning. And the problem was, was within something like 20 minutes, they'd sold 150 of them.
 
 [00:09:15] Will:  
 Okay, hold on. Is 150 not very many?

@@ -1280,7 +1280,13 @@ It's funny because I don't know if did Legacy Effects do it?
 It was. Yes.
 
 [00:32:07] Adam:  
-Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in for the pilots. And I got a tour of the armor trailer. So this full trailer of like you know 75 suits of armor that Legacy had built, and I walked in and I went, " Who? How did you chrome flexible rubber?" And Shane went, " Ah, someone who asks the right questions. They have built some amazing techniques in that shop.
+Okay. Because when I visited the set of Pacific Rim, the incomparable and my hero Shane Mahan, who's one of the key Stan Winston people for decades, and is not only an incredible draftsman and designer, but also maker extraordinaire, he did all the exo suits for the characters in -
+
+[00:32:29] Will:  
+For the pilots.
+
+[00:32:30] Adam:  
+And I got a tour of the armor trailer. So this full trailer of like you know 75 suits of armor that Legacy had built, and I walked in and I went, " Who? How did you chrome flexible rubber?" And Shane went, " Ah, someone who asks the right questions. They have built some amazing techniques in that shop.
 
 [00:32:53] Norm:  
 It looks so

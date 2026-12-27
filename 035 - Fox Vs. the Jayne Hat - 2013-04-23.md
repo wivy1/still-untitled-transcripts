@@ -101,13 +101,7 @@ No, I actually brought the NEX-7.
 Oh, okay.
 
 [00:02:12] Adam:  
-And I have some, I did some panoramas with that, which I have not yet stitched. And I've actually been finding the Creative Suite Photomerge to be fantastic for that. It does really well. I've I'm quite good at stitching.
-
-[00:02:27] Unknown speaker:  
-But
-
-[00:02:27] Adam:  
-keeping my head on a pivot point.
+And I have some, I did some panoramas with that, which I have not yet stitched. And I've actually been finding the Creative Suite Photomerge to be fantastic for that. It does really well. I'm quite good at keeping my head on a pivot point.
 
 [00:02:28] Will:  
 I use a piece of software called PanoEdit on occasion. So one day I walked out of our office here, walked across the street, and there was this most amazing double and then triple rainbow.
