@@ -848,7 +848,7 @@ I'm okay with that. I did once have the worst possible case scenario in which I'
 Yeah, that's not what you are looking for.
 
 [00:26:47] Adam:  
-And the four gentlemen that got out of the car were the look. They were just they were very impressed with the idea that I was leaning on my horn and my hands are up the windows, going, " My horn is stuck on. My horn is stuck on," which they then thought was hilarious
+And the four gentlemen that got out of the car were the look. They were just they were very impressed with the idea that I was leaning on my horn and my hands are out the windows, going, " My horn is stuck on. My horn is stuck on," which they then thought was hilarious
 
 [00:27:06] Norm:  
 because you want to do everything possible to indicate not my fault.

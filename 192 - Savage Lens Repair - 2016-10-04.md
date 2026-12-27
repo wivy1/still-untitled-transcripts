@@ -1034,7 +1034,7 @@ and the fact that he
 [unclear: Adam: “didn’t let us” / Will: “didn’t” - unnamed speaker: “And he didn’t let us” - Adam: “Yeah”] - that’s the thing. And look, I'm not going to go on and on and on. I mean the hagiography of Washington is a national pastime. And Chernow wrote this book to humanize him and really look through his letters. And there's been great scholarship over the last couple of hundred years, chronicling all of his letters and people's letters to him to really unpack a very complex and amazing man. The book is astounding when you realize what he achieved, what he did, handing over the army to the Continental Congress, reluctantly coming and taking the presidency twice, leaving the office of president, even though he was terrified of the Republicans. An amazing page turning, thrilling book. [speaker unclear: Will / Adam] [unclear: I highly / So highly] recommend.
 
 [00:29:16] Will:  
-[speaker unclear: Adam / Will] I’m gonna add [speaker unclear: Adam / Will] it.
+I’m gonna add it.
 
 [00:29:16] Adam:  
 Would read again.
@@ -1046,7 +1046,7 @@ So I'm like two thirds of the way through Dark Forest.
 Oh God, yeah.
 
 [00:29:20] Will:  
-I the new one just came out. The third one just came out.
+The new one just came out. The third one just came out.
 
 [00:29:24] Norm:  
 Translate, English translation.
@@ -1055,7 +1055,7 @@ Translate, English translation.
 The English translation.
 
 [00:29:26] Adam:  
-Yeah. Dying to read [speaker unclear: Will / Adam] it.
+Yeah. Dying to read it.
 
 [00:29:28] Will:  
 I think we need to give it a little bit of time between, maybe. But we were still gonna talk about Dark Forest.

@@ -830,7 +830,7 @@ It's useful to be. oh, sorry.
 I was going to say, do you come across other political cartoonists like Trudeau or various people where they have a take that you're like. Oh, I wish I'd thought.
 
 [00:31:05] Dan:  
-Oh God! Every week, all the time, and I'm not mentioning any names, but yes, all the time.
+Oh God! Every week, all the time, and I'm not mentioning any names, but yes, all the time, all the time.
 
 [00:31:11] Adam:  
 You must. I mean, it goes both ways too. I'm sure some of them reach out to you and be like, " oh, nice one."

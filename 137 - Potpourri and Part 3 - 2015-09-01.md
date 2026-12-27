@@ -104,7 +104,7 @@ I mean, the antique thing is an interesting case because I spent my parents coll
 Yep,
 
 [00:04:17] Will:  
-like in the South and the Northeast as a kid, and just by osmosis, you get the feel, and it's stuff that you kind of don't notice as a whole all the time, but you'll notice that like oh this these joints are too good, so these dovetails are too good. This is probably made by a machine in the maybe even like the late 1800s as a knockoff of the thing that would have been 100 years older that you actually want.
+like in the South and the Northeast as a kid, and just by osmosis, you get the feel, and it's stuff that you kind of don't notice as a whole all the time, but you'll notice that like oh these joints are too good, so these dovetails are too good. This is probably made by a machine in the maybe even like the late 1800s as a knockoff of the thing that would have been 100 years older that you actually want.
 
 [00:04:41] Adam:  
 Yes,

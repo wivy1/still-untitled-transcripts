@@ -587,7 +587,7 @@ please don't think I'm trashing Canadians.
 Oh no,
 
 [00:18:16] Adam:  
-they're most enthusiastic audiences for the for our stage show. I love Canada
+they're the most enthusiastic audiences for our stage show. I love Canada
 
 [00:18:23] Will:  
 as a site. We are. We have even employed Canadians before. We love Canadians. You guys are okay.

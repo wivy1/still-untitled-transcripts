@@ -452,7 +452,7 @@ exactly.
 You have two main protagonists. You have Holden on one side, you have Miller the detective on Ceres on the other, and then you have a bunch of supporting and B tier characters who are all pretty interesting.
 
 [00:15:33] Adam:  
-Yeah, and I, Thomas Jane as Miller the detective.
+Yeah, and Thomas Jane as Miller the detective.
 
 [00:15:36] Will:  
 Oh, he's so good.
