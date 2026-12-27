@@ -152,7 +152,7 @@ Yeah, exactly. And a lot of them now are starting to not actually be rooms that 
 That sounds so difficult to design for.
 
 [00:08:01] Will:  
-Yeah I have a couple of friends. We're working with some people on Foo that that do this stuff. And if you would love if you would like to talk to them, I'd love to introduce you because it is a fascinating design challenge. And I think that that like not enough people are talking about that stuff yet because I don't think most people realize it.
+Yeah I have a couple of friends. We're working with some people on Foo that do this stuff. And if you would love if you would like to talk to them, I'd love to introduce you because it is a fascinating design challenge. And I think that that like not enough people are talking about that stuff yet because I don't think most people realize it.
 
 [00:08:18] Adam:  
 Yeah, no, we often ran into trouble on MythBusters about designing challenges for Jamie or I to solve because in some ways the only people qualified to design a challenge for us to solve is each other.

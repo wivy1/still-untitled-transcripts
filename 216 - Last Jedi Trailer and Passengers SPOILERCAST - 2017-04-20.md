@@ -161,10 +161,10 @@ Yeah,
 yeah.
 
 [00:03:04] Will:  
-I think probably you growing up with a with somebody who was a an illustrator.
+I think probably you growing up with somebody who was an illustrator.
 
 [00:03:08] Adam:  
-No, yeah, Magritte was my Magritte was the first painter I knew by name. Yeah, so I was deeply inculcated with the surrealists.
+No, yeah, Magritte was the first painter I knew by name. Yeah, so I was deeply inculcated with the surrealists.
 
 [00:03:14] Will:  
 We listened to a lot of the who sang Kingston Trio.

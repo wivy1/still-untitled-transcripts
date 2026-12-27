@@ -755,13 +755,13 @@ That's what I assumed. Yeah.
 Okay.
 
 [00:44:48] Will:  
-Well, because so so Rod serves as the anchor, right? He he's anchoring the whole thing in reality in a really good way, and also addresses the cell phone problem that plagues modern. Like how do you make well any movie that came before like 1980 in a world where everybody carries a internet connected communication device with them?
+Well, because so Rod serves as the anchor, right? He's anchoring the whole thing in reality in a really good way, and also addresses the cell phone problem that plagues modern. Like how do you make well any movie that came before like 1980 in a world where everybody carries a internet connected communication device with them?
 
 [00:45:10] Adam:  
 He does, and he's also the fastest one to discern precisely what's going on.
 
 [00:45:15] Will:  
-Well, yeah, he. And like those those scenes with him provided levity that balanced out the dread and like the incredible discomfort of the movie, really really well I thought
+Well, yeah, he. And like those scenes with him provided levity that balanced out the dread and like the incredible discomfort of the movie, really really well I thought
 
 [00:45:31] Adam:  
 Horror horror is even more intense when humor is used and I've I I I love talking about and unpacking the way Quentin Tarantino uses the one two punch of something really absurd and funny and something horrifying and he gets both more horror and more humor in the juxtaposition and Jordan Peele here you know there's there's harbingers of the sophistication in this film all over Key and Peele

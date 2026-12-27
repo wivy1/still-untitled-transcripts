@@ -641,7 +641,7 @@ I have photos of all of this. Norm, I'm going to send you this so we can post it
 there was a Delta and there was a SpaceX last week both Delta
 
 [00:27:17] Adam:  
-it was a Delta and it was unfortunately like 30 minutes late than later than it should have been which meant that we when it was supposed to go was 15 minutes before Brain Candy went on stage and so 15 minutes before my entire crew was on the roof of our theater because we would have been able to see it from Melbourne Florida
+it was a Delta and it was unfortunately like 30 minutes later than it should have been which meant that when it was supposed to go was 15 minutes before Brain Candy went on stage and so 15 minutes before my entire crew was on the roof of our theater because we would have been able to see it from Melbourne Florida
 
 [00:27:38] Norm:  
 yeah yeah is that a public tour or did you guys get special access

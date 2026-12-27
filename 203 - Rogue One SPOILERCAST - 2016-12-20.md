@@ -1621,11 +1621,11 @@ And then, finally, oh, I mean Yavin, I guess Yavin, also Yavin Four, which and t
 [00:37:42] Will:  
 Yeah, so Yavin Four was ripped straight from my childhood memories of what I assume are like bases on the back lot of
 
-[00:37:50] Unknown speaker:  
+[00:37:50] Norm:  
 Pinewood.
 
 [00:37:50] Will:  
-Pinewood. The so, the Jedha is the highlight I think for me
+Pinewood. So, the Jedha is the highlight I think for me
 
 [00:37:58] Adam:  
 because the Masada Masada is I believe what Jedha is based upon because it's effectively looks almost identical.

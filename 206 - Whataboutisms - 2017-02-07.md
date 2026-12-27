@@ -899,7 +899,7 @@ You just need to go get a different one.
 Yeah, but I buy so much stuff off of Amazon. I feel so bad. I need to, yeah, put a stop. I'm settling on the label maker.
 
 [00:32:06] Adam:  
-So if you have an extra label maker with chooseable fonts that you'd like to bequeath Simone, you can send it to Tested. Oh, the other thing that I,
+So if you have an extra label maker with chooseable fonts that you'd like to bequeath to Simone, you can send it to Tested. Oh, the other thing that I,
 
 [00:32:15] Simone:  
 Yes, thank you, Adam,

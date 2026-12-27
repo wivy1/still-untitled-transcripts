@@ -575,7 +575,7 @@ I mean, I am yeah, I am not, I. My house is full. I don't need any more stuff. B
 and that's significant. Yeah, for me too. There is a the backstage at w00tstock on the Thursday of Comic Con is one of the key social events of my year.
 
 [00:14:27] Will:  
-I mean, it's almost worth going to San Diego just to go hang out at the backstage of w00tstock, see those 20, 40, 50 people, however many are back there now, and then just leaving.
+I mean, it's almost worth going to San Diego just to go hang out at the backstage of w00tstock, see those 20, 40, 50 people, however many are back there now, and then just leave.
 
 [00:14:34] Norm:  
 Plenty of people do that go to San Diego and not enter the main convention hall because they can't get passes, and maybe they want to crash in the front, but there are plenty of peripheral events as well.
