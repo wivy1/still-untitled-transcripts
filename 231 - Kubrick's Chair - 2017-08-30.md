@@ -1055,7 +1055,7 @@ makes sense. It looks like
 It looks like the portcullis of my knowledge.
 
 [00:27:53] Will:  
-Yeah. Well, there we go. Portcullises. That's what. That's what. That's what we have. I think.
+Yeah. Well, there we go. Portcullises. That's what we have. I think.
 
 [00:28:00] Norm:  
 Yeah.

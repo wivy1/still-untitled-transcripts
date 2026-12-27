@@ -518,7 +518,7 @@ maybe.
 Do we have a 4K TV in our?
 
 [00:16:54] Norm:  
-I do have a. Yeah, my friend just got us the LG the C7 4K HDR, so I'll go check it out there. Yeah, maybe we'll. But that was way more interactive, right? Dart the polywog crawling on the hands. Yeah, that's so much more.
+I do have a. Yeah, my friend just got us the LG the C7 4K HDR, so I'll go check it out there. Yeah, maybe we'll. But that was a lot, way more interactive, right? Dart the polywog crawling on the hands. Yeah, that's so much more.
 
 [00:17:08] Tom Spina:  
 And the polywog crawling around on his hand, like there were I didn't see any tracking issues. Like everything looked really good.

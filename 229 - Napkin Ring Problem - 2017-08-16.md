@@ -1220,7 +1220,7 @@ So we plasma cut some sheet metal.
 Nice.
 
 [00:26:37] Norm:  
-Wow. And those these things, the most interesting to me thing to me though, and I kept asking about this was the drive system they use for the CNCs, because like you know we have some desktop CNCs at our office, and they're perfectly fine. They're a little smaller, you know, a little more self-contained,
+Wow. And those these things, the most interesting thing to me though, and I kept asking about this was the drive system they use for the CNCs, because like you know we have some desktop CNCs at our office, and they're perfectly fine. They're a little smaller, you know, a little more self-contained,
 
 [00:27:10] Will:  
 like the Carvey and stuff like that, Right?
