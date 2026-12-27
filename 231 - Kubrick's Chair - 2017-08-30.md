@@ -905,13 +905,13 @@ Let's talk about it.
 Stuff that I'm making. I among the things I became obsessed with from the Stanley Kubrick exhibit, one of them was his director's chair.
 
 [00:21:35] Will:  
-It's a unique. It's a unique setup, right? It has the he had boxes on the side.
+It's a unique setup, right? He had boxes on the side.
 
 [00:21:40] Norm:  
 This is so funny at LACMA where I first saw the exhibit. You see the multiple times now. It is. It's in the entrance way, but
 
 [00:21:46] Adam:  
-it's front piece of the exhibit,
+it's the front piece of the exhibit,
 
 [00:21:48] Norm:  
 and I don't think they give it enough. Like they don't signify enough to tell you that this is a one of a kind. There is something special about the construction of this chair. It's just okay. It belonged to him.

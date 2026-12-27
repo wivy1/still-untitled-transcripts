@@ -1544,7 +1544,7 @@ That's the Western. It's about a town that's massacred and the women. Take over,
 that sounds really cool. I didn't realize that was about. I've seen it on the Netflix originals.
 
 [00:39:26] Norm:  
-I listened to an interview with the director writer of all the episodes, and that sold me on the interview. Sold me on the show.
+I listened to an interview with the director writer of all the episodes, and that sold me on, the interview sold me on the show.
 
 [00:39:35] Adam:  
 There's a trend I'm seeing happening, and it's concerning me. And it happened with both Mindhunter, and I watched all of the OA.

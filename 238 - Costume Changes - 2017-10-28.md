@@ -272,7 +272,7 @@ Oh, yeah, yeah. I didn't know it was licensed.
 Before Adam left, it was a mad rush because we'll hear about what he did in New York, but we would see coming into the cave and you trying on costumes. It was like a mad, like incognito rush.
 
 [00:06:24] Adam:  
-Mr. Incredible, which I should send you a picture of so we can post it under this.
+My Mr. Incredible, which I should send you a picture of so we can post it under this.
 
 [00:06:29] Will:  
 Did you see the muscle suit?
@@ -878,7 +878,7 @@ Yeah.
 So she spends like 12 hours, 12 separate episodes, talking about the Blacklist. Another seven hours talking about Boris Karloff and Bela Lugosi. So she does seasons that are based nominally on different categories or portions of the film of film history, and then just does the deepest, deepest dives into it. And you can drop in anywhere.
 
 [00:22:58] Will:  
-And it's very loving. It's very accessible. It's she's before she did this. She was a writer, like she was a film reviewer, film critic, and writer. And
+And it's very loving. It's very accessible. Before she did this. She was a writer, like she was a film reviewer, film critic, and writer. And
 
 [00:23:10] Adam:  
 her and her background is in film history.

@@ -272,7 +272,7 @@ The entry level.
 Yeah, yeah, exactly.
 
 [00:05:35] Adam:  
-So I got the Barista Express. I totally lost my train of the Barista Express. I am this is I'm gonna mark this, but I want to build a rolling stand for the espresso machine in the shop. Of course.
+So I got the... I totally lost my train of the Barista Express. I am this is I'm gonna mark this, but I want to build a rolling stand for the espresso machine in the shop. Of course.
 
 [00:05:50] Will:  
 Upgrade. Why would you not?
