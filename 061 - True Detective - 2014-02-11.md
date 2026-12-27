@@ -1298,7 +1298,7 @@ Regardless, it's only been three episodes so far as of when we're recording this
 Right, right, right.
 
 [00:25:50] Norm:  
-It's you're eight hours.
+And eight hours.
 
 [00:25:51] Will:  
 Well, that was always the problem with 24 is that they had a good 10 hours of content and had 24 hours to fill.

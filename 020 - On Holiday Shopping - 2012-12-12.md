@@ -310,7 +310,7 @@ Pretty grim.
 [00:05:51] Adam:  
 Yeah, but I it's I also purchased a couple of -
 
-[00:05:53] Unknown speaker:  
+[00:05:53] Adam:  
 It's very -
 
 [00:05:54] Will:  

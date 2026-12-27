@@ -1265,10 +1265,7 @@ Yeah.
 He had vigorously put antifog. By the way, as an aside, there's a trailer out for Hadfield's book that is really, really
 
 [00:35:15] Norm:  
-funny and sweet.
-
-[00:35:16] Will:  
-What? The bookstore one?
+funny and sweet. Is it the one in the bookstore? What? The bookstore one?
 
 [00:35:17] Adam:  
 Yeah.

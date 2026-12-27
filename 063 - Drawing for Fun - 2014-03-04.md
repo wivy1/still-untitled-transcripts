@@ -407,7 +407,7 @@ Yeah.
 Neither of them included.
 
 [00:07:05] Will:  
-I saw the Bill Murray Harold Ramis thing. That was awesome. I thought that was very sweet.
+I saw the Bill Murray Harold Ramis thing. I thought that was very sweet.
 
 [00:07:09] Adam:  
 That was awesome. And as soon as I saw, and I don't know what's going on between Steve McQueen and his writer, but Steve McQueen did this sort of this
@@ -572,7 +572,7 @@ I mean that's the, that's a key,
 right? Yeah, that is totally [unclear: your] -
 
 [00:11:08] Will:  
-because you don't you're not as intimately familiar with that as you are with the thing that we're not talking about.
+because you're not as intimately familiar with that as you are with the thing that we're not talking about.
 
 [00:11:11] Adam:  
 I hadn't thought about that, but you're totally right.

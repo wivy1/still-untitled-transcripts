@@ -101,10 +101,10 @@ I got a ride in this self-driving car a couple of years ago when I did a talk at
 Oh, yeah.
 
 [00:01:59] Adam:  
-But how it - you can all - also watch it predict their trajectory based on their movement.
+But how you can also watch it predict their trajectory based on their movement.
 
 [00:02:03] Will:  
-Well, so this, the feedback from the, yeah, the feedback from the sensor, it looks like a something from a science fiction movie, basically.
+Well, so yeah, the feedback from the sensor, it looks like a something from a science fiction movie, basically.
 
 [00:02:10] Norm:  
 Yeah, point graph.

@@ -206,7 +206,7 @@ It's mostly just showing his character.
 Yeah.
 
 [00:03:24] Norm:  
-And then, then the real evil plot falls in.
+And then the real evil plot falls in.
 
 [00:03:27] Will:  
 Because the character of James Bond needs such, such a deep setup at this point.

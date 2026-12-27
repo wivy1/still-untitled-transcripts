@@ -1010,7 +1010,7 @@ We can make driving cars via remote control like a video game that's 3D and the 
 Okay.
 
 [00:19:51] Adam:  
-So what were the, I stumbled upon one guy from Sweden with his booth, and he's did something amazing. Stories.
+So what were the, I stumbled upon one guy from Sweden with his booth, and he did something amazing. Stories.
 
 [00:19:58] Will:  
 Well, the, so the Liquipel guys were still there.

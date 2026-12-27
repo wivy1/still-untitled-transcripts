@@ -62,7 +62,7 @@ Because you want to wear it.
 Across the palm of the hand.
 
 [00:01:16] Adam:  
-Yeah, and I'll tell it's and even then they get upset because I'm not, they don't have me.
+Yeah, and I'll tell you, you know, it's - and even then they get upset because I'm not, they don't have me.
 
 [00:01:23] Will:  
 Yeah.
