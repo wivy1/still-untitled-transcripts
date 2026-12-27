@@ -449,7 +449,7 @@ In the granite caverns, in which they shot the Troll Market from Hellboy,
 ah, you must have been in heaven.
 
 [00:19:13] Adam:  
-I was in heaven, and many of the seasoned film crew there in Budapest worked on Guillermo's films, and so we had lots to talk about. But they took all of these set elements that they'd been using in other sets for Blade Runner to build this completely new city set, which is the where that Sapper film is takes place. And just walking through it was thrilling. I mean, they have smoke everywhere, they have water dripping and rain, and the wet granite, and it smells funky, and everyone's dressed in the rainy clothes. Like it was fantasy camp day. There's a picture of me standing on the set in my costume, and like you could just see the joy on my face.
+I was in heaven, and many of the seasoned film crew there in Budapest worked on Guillermo's films, and so we had lots to talk about. But they took all of these set elements that they'd been using in other sets for Blade Runner to build this completely new city set, which is where that Sapper film takes place. And just walking through it was thrilling. I mean, they have smoke everywhere, they have water dripping and rain, and the wet granite, and it smells funky, and everyone's dressed in the rainy clothes. Like it was fantasy camp day. There's a picture of me standing on the set in my costume, and like you could just see the joy on my face.
 
 [00:19:55] Mark:  
 Did they let you keep any of it?

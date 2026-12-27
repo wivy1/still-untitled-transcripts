@@ -80,7 +80,7 @@ But I buried the lead. I am in Richmond, Virginia, right now. I was in Fayettevi
 Oh wow! So okay, so you've been gone for about a week now, right?
 
 [00:03:30] Adam:  
-Uh, yeah, I yeah, actually, just about a week. I left last Tuesday to head to Reno to do a corporate job for BRP Ski-Doo, a snowmobile company. Jamie and I appeared together for them.
+Uh, yeah, yeah, actually, just about a week. I left last Tuesday to head to Reno to do a corporate job for BRP Ski-Doo, a snowmobile company. Jamie and I appeared together for them.
 
 [00:03:45] Will:  
 Wow.
