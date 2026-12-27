@@ -542,7 +542,7 @@ It is.
 Yeah, it's very multi. Yeah, he's a he's the kind of I imagine that he tells wonderful stories to his children.
 
 [00:18:14] Adam:  
-And speaking of w00tstock-friendly authors, I just finished the Androids Androids Dream by by by Scalzi. Is it
+And speaking of w00tstock-friendly authors, I just finished The Android's Dream by Scalzi. Is it
 
 [00:18:21] Will:  
 not the best?
@@ -551,7 +551,7 @@ not the best?
 It's very very enjoyable.
 
 [00:18:23] Will:  
-Yeah, and it's it is.
+Yeah, and it is.
 
 [00:18:25] Adam:  
 I really loved it.

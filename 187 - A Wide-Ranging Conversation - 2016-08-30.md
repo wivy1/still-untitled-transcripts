@@ -32,7 +32,7 @@ I think you need to I think
 No, I'm leaving out some details
 
 [00:01:54] Will:  
-I think we need to take a step back yeah because it's kind of it's what you do is it's kind of cargo cultish right
+I think we need to take a step back, yeah, because what you do is kind of cargo cultish, right?
 
 [00:02:03] Tom:  
 sure a cargo cult is is sort of a Anthropological term used to describe a culture that's adapted and morphed by another one. The most famous is is the John Frum cult, or maybe there's a movie called The Gods Must Be Crazy, where the local or the Aboriginal people find a Coke bottle that falls from the sky and worship it because it can be used for as a rolling pin and screws up their entire economy. It comes from a text about the Yamo Yamo Mamo Indians who called iron axes for Stone Age Indians. Where anthropologists introduced iron axes into a Stone Age society and totally fucked up the economy.

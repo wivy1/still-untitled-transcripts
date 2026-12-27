@@ -899,7 +899,7 @@ if I remember correctly. That's his editor going. Here's what we should do. Ever
 It builds an incredible amount of tension early in the film that you don't even realize is there until the credits pop.
 
 [00:25:57] Adam:  
-And also, Vera Farmiga, it's like he's grabbed a. A new Faye Dunaway out of the ether and put her in this movie. She's so amazing.
+And also, Vera Farmiga, it's like he's grabbed a new Faye Dunaway out of the ether and put her in this movie. She's so amazing.
 
 [00:26:07] Norm:  
 Have you ever seen Boardwalk Empire?
@@ -914,7 +914,7 @@ I watched all of it over the break.
 Oh,
 
 [00:26:11] Norm:  
-and it's fantastic. If you, I mean, if you like Scorsese and his love for America and mob stories, it's one of them.
+and it's fantastic. I mean, if you like Scorsese and his love for America and mob stories, it's one of them.
 
 [00:26:18] Adam:  
 I okay all right.

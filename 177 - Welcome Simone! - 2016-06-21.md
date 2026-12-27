@@ -527,13 +527,13 @@ Yes, and then someone tries to rein it in. Okay, rein it back in. Okay, rein it 
 Back on track.
 
 [00:13:38] Norm:  
-Since you know the past couple of months, your YouTube channel exploded. You've been doing a lot of traveling.
+Since you know the past couple of months when your YouTube channel exploded, You've been doing a lot of traveling.
 
 [00:13:43] Simone:  
 I have, yeah.
 
 [00:13:43] Norm:  
-I'd love to hear us about some of your travels. You're this week, I think, on Colbert Report
+I'd love to hear about some of your travels. You're this week, I think, on Colbert Report
 
 [00:13:49] Adam:  
 The Late Show.

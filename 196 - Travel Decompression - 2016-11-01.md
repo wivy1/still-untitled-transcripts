@@ -548,7 +548,7 @@ Yeah, we do. Yeah, I do a like a mixer for the dough itself, and then I usually 
 It's the best.
 
 [00:18:59] Joey Fameli:  
-It’s a great way to like normalize myself
+It’s a great way to like normalize
 
 [00:19:01] Adam:  
 yeah

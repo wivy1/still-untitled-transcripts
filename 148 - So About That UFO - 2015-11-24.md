@@ -92,13 +92,13 @@ Longer, longer, flatter, fewer, less barrel distortion.
 Yeah, yeah,
 
 [00:02:39] Will:  
-yeah. Should we talk about the this weekend for us?
+yeah. Should we talk about this weekend for us?
 
 [00:02:44] Adam:  
 Yes.
 
 [00:02:44] Will:  
-In the distant past, for you guys, there was a phenomena.
+In the distant past, for you guys, there was a phenomenon.
 
 [00:02:49] Adam:  
 Oh yes.

@@ -476,13 +476,7 @@ Ah,
 because the studio always releases the sound, the score, soundtrack listing, and it always gives away plot points in the names of the songs.
 
 [00:14:30] Adam:  
-So this fairly esoteric problem. I mean, the other thing is that
-
-[00:14:30] Unknown speaker:  
-Not really, though.
-
-[00:14:30] Adam:  
-Every special effects article about a special effects movie gives away the entire plot too.
+It's a fairly esoteric problem. I mean, the other thing is that every special effects article about a special effects movie gives away the entire plot too.
 
 [00:14:37] Norm:  
 But those usually come out after the movie.
