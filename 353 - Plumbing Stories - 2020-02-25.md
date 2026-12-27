@@ -701,7 +701,7 @@ And the Wi-Fi was off for the first two hours.
 Ah. Okay.
 
 [00:14:14] Norm:  
-And they have a system where they can not only do a PA announcement for everyone, but they can also do pop-ups. And so there was a pop-up that came on that says, " Sorry, the Wi-Fi is down." And I was like, " Oh my god, I I prepared for this flight with the assumption that Wi-Fi is going to be up. I need my Wikipedia while I'm watching these movies. I need to go to my deep dives. How am I going to pass 11 hours of time? But turns out they can. The pop-ups are they can whoever is running them can type into a keyboard. And so two hours into the flight, when everyone was asleep after the supper service, pop-up. I fix all caps. I fixed the Wi-Fi exclamation exclamation mark. Please be gentle exclamation mark. I was like, I need to grab my phone and take a picture of this because I could tweet it.
+And they have a system where they can not only do a PA announcement for everyone, but they can also do pop-ups. And so there was a pop-up that came on that says, " Sorry, the Wi-Fi is down." And I was like, " Oh my god, I prepared for this flight with the assumption that Wi-Fi is going to be up. I need my Wikipedia while I'm watching these movies. I need to go to my deep dives. How am I going to pass 11 hours of time? But turns out they can. The pop-ups are they can whoever is running them can type into a keyboard. And so two hours into the flight, when everyone was asleep after the supper service, pop-up. I fix all caps. I fixed the Wi-Fi exclamation exclamation mark. Please be gentle exclamation mark. I was like, I need to grab my phone and take a picture of this because I could tweet it.
 
 [00:14:58] Will:  
 Oh yeah, that's so good. Did it go away?

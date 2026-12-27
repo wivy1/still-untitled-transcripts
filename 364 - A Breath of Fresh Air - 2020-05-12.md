@@ -428,13 +428,13 @@ So remember a couple weeks ago when you were still in season two, right, Adam? I
 yeah,
 
 [00:31:49] Norm:  
-and the in being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will? But season three takes place not in Westworld,
+and being in the park, how important was that to you for the Westworld experience? And it's not a big spoiler. We won't spoil the whole plot for you, Will? But season three takes place not in Westworld,
 
 [00:32:01] Adam:  
 yeah.
 
 [00:32:01] Norm:  
-And did you felt feel that that was That took away from the parts of what you enjoyed of the show the first two seasons.
+And did you feel that took away from the parts of what you enjoyed of the show the first two seasons.
 
 [00:32:09] Adam:  
 No, no, it didn't. I, look. I think the show is it's a little inconsistent, but I mean, you know, that that's par for the course. Weirdly, I think I'm in a smaller camp than most people. I think season two is my favorite season.
