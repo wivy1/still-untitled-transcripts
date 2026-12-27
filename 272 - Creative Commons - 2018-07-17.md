@@ -200,7 +200,7 @@ Interior or exterior?
 Actually, actually, I can't remember.
 
 [00:06:23] Norm:  
-I believe it's the I want to say it's the exterior. The one that's close to Bend.
+I believe, I want to say it's the exterior. The one that's close to Bend.
 
 [00:06:27] Will:  
 Okay,

@@ -698,7 +698,7 @@ Yeah.
 Cool.
 
 [00:37:08] Adam:  
-oh gotta see that I'm super super excited about that there's so much to go over but I can't tell you about any of it because I've just had a couple of mind blowing weeks of filming the new show and again an announcement about what it's named and when it's going to air is going to happen very soon but I still can't reveal any details. Yeah, that's most of what. That's most of the non-information I have.
+oh gotta see that I'm super super excited about that there's so much to go over but I can't tell you about any of it because I've just had a couple of mind blowing weeks of filming the new show and again an announcement about what it's named and when it's going to air is going to happen very soon but I still can't reveal any details. Yeah, that's most of the non-information I have.
 
 [00:37:29] Will:  
 Cool story, yeah. Nice work. Really nailed that one.
@@ -713,7 +713,7 @@ Keep the tease alive. I watched all of Umbrella Academy on Netflix last week.
 I watched the first episode and I had no desire to watch the second one
 
 [00:37:43] Will:  
-It, the second episode is where it gets where it picks up.
+But the second episode is where it picks up.
 
 [00:37:47] Unknown speaker:  
 All right.

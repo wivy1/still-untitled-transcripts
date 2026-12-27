@@ -731,7 +731,7 @@ That was all planned.
 You think so?
 
 [00:24:09] Adam:  
-It's Total conspiracy. I'm sorry, I don't buy any of that for one bit. The yeah no that was I mean it's a clever plan, sure, but still a plan nonetheless.
+It's Total conspiracy. I'm sorry, I don't buy any of that for one bit. Yeah, no, I mean it's a clever plan, sure, but still a plan nonetheless.
 
 [00:24:20] Norm:  
 Related to that, I have two recommendations for things for people to watch. The Banksy, whatever that that stunt was, was perfectly timed for this new HBO documentary that just came out called " The Price of Everything," and it's about the world of high end art collecting in modern art.

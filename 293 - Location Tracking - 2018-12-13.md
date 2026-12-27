@@ -776,13 +776,13 @@ Yeah, he's the roast guy.
 Oh my gosh, I love Jeffrey Ross.
 
 [00:25:26] Norm:  
-For all the Comedy Central roasts. Yeah. Dave Attell, legendary comedian.
+You know, for all the Comedy Central roasts. Yeah. Dave Attell, legendary comedian.
 
 [00:25:30] Will:  
 Yeah, yeah.
 
 [00:25:30] Norm:  
-But they're best friends, and they've been touring, and this is a three-episode mini-series in which they end their tour in New York City, go to the Comedy Cellar, and play Friday night, Saturday night, and Sunday, and every episode is different one of their nights, and you have it's a little bit like comedians to comedy documentary style the relationship, how they approach comedy, and then their 30-minute set filled with a lot of guest stars in the audience.
+But they're best friends, and they've been touring, and this is a three-episode mini-series in which they end their tour in New York City, go to the Comedy Cellar, and play Friday night, Saturday night, and Sunday, and every episode is different one of their nights, and you have it's a little bit like Comedians of Comedy documentary style the relationship, how they approach comedy, and then their 30-minute set filled with a lot of guest stars in the audience.
 
 [00:25:30] Unknown speaker:  
 Fascinating.
@@ -794,7 +794,7 @@ Like I'll just say, for example, Bruce Willis is in the audience, and they bring
 well, that's weird,
 
 [00:26:00] Norm:  
-and. Riff with him.
+and, you know, riff with him.
 
 [00:26:00] Adam:  
 Wow.

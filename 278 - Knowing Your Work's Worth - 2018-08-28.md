@@ -323,7 +323,7 @@ I just did a bulk purchase of some leather workers who sold off almost all their
 We were looking for a hole punch, but we wanted the circle.
 
 [00:08:41] Adam:  
-Yeah. This so what this is is a set of leather hole punches of varying sizes.
+Yeah, so what this is is a set of leather hole punches of varying sizes.
 
 [00:08:45] Norm:  
 We don't want the hole. We want the circle that comes out of it as a masking tool.
@@ -662,7 +662,7 @@ That was a project where you taught yourself that process.
 Absolutely, and it didn't. It was like $1,000 worth of silicone, and we worked with Smooth On, and they supplied the silicone. So I made that mold, and probably a dozen more. And I think I still it's probably not good anymore, but I think I still have some of that silicone kicking around.
 
 [00:20:37] Adam:  
-But I mean, you know that that labor. I don't think it's that you undervalue your labor in the beginning. I think that because you are young and it is a very renewable resource, that it makes sense to bury your labor into your projects.
+But I mean, you know, that labor, I don't think it's that you undervalue your labor in the beginning. I think that because you are young and it is a very renewable resource, that it makes sense to bury your labor into your projects.
 
 [00:20:51] Norm:  
 Well, I would say the contrary, maybe the complement of that is
