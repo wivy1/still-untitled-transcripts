@@ -401,13 +401,13 @@ Can we? Can we take? I thought that was a lovely unfolding.
 I agree too.
 
 [00:15:32] Will:  
-The they were these interludes that happened as kind of a just a almost a sidebar story.
+They were these interludes that happened as kind of a just a almost a sidebar story.
 
 [00:15:38] Adam:  
 Before you continue, I just would like to call out that your segue there was, I think, Norm's greatest. segue.
 
 [00:15:43] Will:  
-It was the best segue ever.
+It was the best segue he's ever done.
 
 [00:15:44] Adam:  
 Best segue ever. We should just award that.
@@ -425,7 +425,7 @@ star
 for that. Yeah. Okay. So go ahead. Continue.
 
 [00:15:50] Will:  
-The we should get. You should get is an enormous gold YouTube. play button.
+You know what you should get is an enormous gold YouTube play button.
 
 [00:15:55] Norm:  
 Yeah.
@@ -458,7 +458,7 @@ I want to turn into a belt.
 Oh, nice.
 
 [00:16:03] Norm:  
-Like a. Like a. And have someone walk around behind us at conventions holding it up.
+And have someone walk around behind us at conventions holding it up.
 
 [00:16:09] Adam:  
 Excellent.

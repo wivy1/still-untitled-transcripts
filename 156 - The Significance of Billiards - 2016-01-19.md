@@ -101,7 +101,7 @@ Yeah,
 Mr. Nagata.
 
 [00:01:54] Will:  
-So what do you do on the like last year? We were in Canada, I think. Yeah, on the road for Thanksgiving.
+So what do you do on the road? Like last year, we were in Canada, I think. Yeah, on the road for Thanksgiving.
 
 [00:01:58] Adam:  
 last two years, we've been in Canada during Thanksgiving, and this year I believe on Thanksgiving proper we might. Be in Ontario. I can't quite remember.

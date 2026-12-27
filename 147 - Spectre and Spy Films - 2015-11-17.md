@@ -380,7 +380,7 @@ and I think I wanted, I
 That was not something I realized.
 
 [00:09:49] Norm:  
-and I wanted that maybe a little more explicitly stated. Yeah, yeah, he was the Double O.
+and I wanted that maybe a little more explicitly stated. Like maybe he was the Double O.
 
 [00:09:53] Will:  
 It's a sibling rivalry thing,
@@ -395,10 +395,10 @@ how does this apply to Spectre?
 So in Spectre, they. Try to tie everything together,
 
 [00:10:03] Adam:  
-in Spectre. You said in Spectre,
+Inspector. You said Inspector.
 
 [00:10:04] Norm:  
-in Spectre.
+Inspector.
 
 [00:10:07] Adam:  
 That's like this is called the iPhone 6, the iPhone success,

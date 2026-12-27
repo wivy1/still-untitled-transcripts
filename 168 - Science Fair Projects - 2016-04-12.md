@@ -104,7 +104,7 @@ Are they live streaming it? Like
 I believe they might be, but I'm not positive about that.
 
 [00:03:35] Will:  
-Did you what did you guys do at science fair projects when you were kids? Do you remember?
+What did you guys do with science fair projects when you were kids? Do you remember?
 
 [00:03:38] Adam:  
 We never had a science fair.
@@ -128,13 +128,13 @@ So you know we had science fairs as a kid.
 I was one of those people,
 
 [00:03:51] Norm:  
-but. It was a time when there was a nebulous there was a difference between science fairs and science demonstrations and science experiments.
+but. It was a time when there was a nebulous there was a difference between science demonstrations and science experiments.
 
 [00:04:01] Will:  
 That was the first time I went to a science fair. I got caught in that and did a demonstration
 
 [00:04:05] Norm:  
-And it should have been
+And it just got
 
 [00:04:07] Will:  
 shut down.
