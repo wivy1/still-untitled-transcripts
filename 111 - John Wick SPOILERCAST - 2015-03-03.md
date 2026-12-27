@@ -419,7 +419,7 @@ That's Exactly right.
 Every bit about how it ends. It's like knowing. It's like reading the Raiders script and someone telling you the whole plot. Raiders is no less fun for knowing exactly.
 
 [00:07:52] Will:  
-The plot is the least important part of the movie. He. He so there's a thing that happened, and I kind of blame J.J. Abrams and Joss Whedon for this.
+The plot is the least important part of the movie. So there's a thing that happened, and I kind of blame J.J. Abrams and Joss Whedon for this.
 
 [00:08:03] Adam:  
 Okay.

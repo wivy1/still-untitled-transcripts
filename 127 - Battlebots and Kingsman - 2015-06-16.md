@@ -380,7 +380,7 @@ Yeah.
 Spinning the and holding up, it's itself a robot hand.
 
 [00:13:13] Adam:  
-I will give you an idea. If you've seen Hellboy battle Samael. Hmm. Samael in I think 95% of the shots in Hellboy is not CG. Samael is a practical costume and model, and all of those tentacles are that entire thing was built by Mark and his team at Spectral Motion under the direction of Mike Elizalde. And those guys we've covered them on the, on Tested they built the Hellboy mecha hand the original for Hellboy. And Mark is I seriously think Mark might be an alien or someone from the future sent to teach us about you know the humanity of robots.
+I will give you an idea. If you've seen Hellboy, you've seen Hellboy battle Samael. Hmm. Samael in I think 95% of the shots in Hellboy is not CG. Samael is a practical costume and model, and all of those tentacles are that entire thing was built by Mark and his team at Spectral Motion under the direction of Mike Elizalde. And those guys we've covered them on the, on Tested they built the Hellboy mecha hand the original for Hellboy. And Mark is I seriously think Mark might be an alien or someone from the future sent to teach us about you know the humanity of robots.
 
 [00:13:53] Will:  
 The thing that amazes me about his work is how organic. Like we've all put servos stuff together with servos, and when I put something together with a servo, it looks like a servo. [unclear: Chunk, chunk, chunk,/Chunk, chunk, chunk, chunk, right?] 

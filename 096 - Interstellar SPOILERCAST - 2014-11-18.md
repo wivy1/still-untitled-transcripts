@@ -923,7 +923,7 @@ you would send all women.
 Will’s fantasies notwithstanding. No, no,
 
 [00:21:55] Norm:  
-no, no, no. It's totally true. There's a theory. Syfy actually has a new show coming out called Ascension, which is a it's like their Mad Men Battlestar Galactica show. It's what if, and you know that sounds crazy.
+no, no, no. It's totally true. There's a theory. Syfy actually has a new show coming out called Ascension. It's like their Mad Men Battlestar Galactica show. It's what if, and you know that sounds crazy.
 
 [00:22:07] Will:  
 I was just thinking. I want to know what Don Draper and Adama would do in a room together.

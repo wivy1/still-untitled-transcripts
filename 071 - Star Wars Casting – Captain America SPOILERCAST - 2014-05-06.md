@@ -1151,7 +1151,7 @@ Yeah,
 yeah.
 
 [00:28:40] Adam:  
-No, he didn't. Yeah. What about that nurse and the thing? I don't know about that. You know, the dialogue between him and Scarlett Johansson, Black Widow. All of it. Pithy, sweet, funny.
+No, he didn't. What about that nurse and the thing? I don't know about that. You know, the dialogue between him and Scarlett Johansson, Black Widow. All of it. Pithy, sweet, funny.
 
 [00:28:51] Will:  
 Sets up,
