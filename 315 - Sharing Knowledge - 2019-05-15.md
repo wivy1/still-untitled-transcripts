@@ -233,7 +233,7 @@ So you search for something and add journal club on YouTube.
 Oh man!
 
 [00:08:25] Kevin:  
-And then this is the way you learn. Like if you want to know millimeter wave beamforming in G five five G, this is where you go to look for a journal club report on YouTube. So it's not just the making, which is certainly accelerating, but even in the scientific and technical world, if you want to learn about a new paper, you see the person giving the presentation, reading the paper, and then discussing it. So it's a huge underappreciated. Catalyst
+And then this is the way you learn. Like if you want to know millimeter wave beamforming in 5G, this is where you go to look for a journal club report on YouTube. So it's not just the making, which is certainly accelerating, but even in the scientific and technical world, if you want to learn about a new paper, you see the person giving the presentation, reading the paper, and then discussing it. So it's a huge underappreciated catalyst
 
 [00:09:01] Adam:  
 totally

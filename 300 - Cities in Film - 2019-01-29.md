@@ -434,13 +434,13 @@ I mean, on our measly little two truck tour that Jamie and I did, and then later
 Yeah, yeah.
 
 [00:13:56] Adam:  
-I mean, the I remember being surprised once that FedEx, in its logistics planning, is effectively one of the world's most advanced weather stations.
+I mean, I remember being surprised once that FedEx, in its logistics planning, is effectively one of the world's most advanced weather stations.
 
 [00:14:07] Norm:  
 Yes, right.
 
 [00:14:08] Adam:  
-That that all of their energy in logistics is based on knowing precisely what the weather is and what it's likely to be. Huh. And I hadn't considered that, but I'll bet that Cirque du Soleil. I bet that with 74 trucks, you got to have a very granular understanding of the roads everywhere you go and the potential conditions.
+That that all of their energy in logistics is based on knowing precisely what the weather is and what it's likely to be. Huh. And I hadn't considered that, but I'll bet that Cirque du Soleil. I bet that with 74 trucks, you got to have a very granular understanding of the roads everywhere you go and the potential conditions you're going to encounter.
 
 [00:14:26] Norm:  
 Well, and when you're erecting a giant tent for 2,000 people, the four masts that's on one is for weather. Like they can detect they know

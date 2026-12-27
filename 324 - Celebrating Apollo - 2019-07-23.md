@@ -239,13 +239,13 @@ I got. I wore Tom's regular Mars Yard shoes the whole week, and the two times pe
 One of the things from the build was I heard somebody on like in the crowd on mic going, " Hey, those are Tom Sachs' Mars Yards." It's it's it was it seemed like an incredible like just just how like how do you celebrate one of humanity's greatest achievements? Well, or if not humanity's greatest achievement,
 
 [00:08:23] Adam:  
-and this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I host helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
+and this was the Smithsonian was the one doing it right. This in conjunction with NASA, but it was the Smithsonian's party. They took over the whole mall. They had space themes exhibits across the mall all week. On Friday, I helped host a NASA TV one hour program, which aired on the Science Channel as well about about all aspects of the 50th anniversary.
 
 [00:08:50] Norm:  
 In which you wore a tux and. The A7L is that right?
 
 [00:08:54] Adam:  
-No, no, not quite. At the end of that day, I went to a gala celebration at the Smithsonian, where we sat in. At we had dinner in that front hall.
+No, no, not quite. At the end of that day, I went to a gala celebration at the Smithsonian, where we had dinner in that front hall.
 
 [00:09:03] Norm:  
 Wow!

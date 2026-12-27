@@ -218,7 +218,7 @@ So there is a myth. I'm going to give one tiny spoiler for the coming season. Th
 Oh, okay.
 
 [00:04:32] Adam:  
-That I'm not going to go into more detail than that. It got tested in at least five different ways, and the artifacts of those tests are amazing. So yeah, I kept a couple of those
+I'm not going to go into more detail than that. It got tested in at least five different ways, and the artifacts of those tests are amazing. So yeah, I kept a couple of those
 
 [00:04:57] Will:  
 There’s a spoiler.

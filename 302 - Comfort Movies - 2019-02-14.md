@@ -656,7 +656,7 @@ very funny. I think she's great. She's the best. Yeah.
 I also have been watching Russian Doll.
 
 [00:19:30] Will:  
-Oh God, the next it's the next thing. Have you not seen it, Norm?
+Oh God, it's the next thing. Have you not seen it, Norm?
 
 [00:19:32] Norm:  
 No.
@@ -668,10 +668,10 @@ Okay, we got to do it. We got to do a spoiler cast on this because
 yeah,
 
 [00:19:37] Adam:  
-I'm only on episode five. There's
+I'm only on episode five.
 
 [00:19:39] Will:  
-only like eight, right?
+It's only like eight, right?
 
 [00:19:40] Adam:  
 Yeah, I'm on episode five. They're 22 minutes.
@@ -944,13 +944,13 @@ And but so going back to the first film, I remember a friend of mine saying, " O
 I don't dislike the first movie,
 
 [00:27:57] Adam:  
-so I don't. I find it. I find it okay, but not incredible. Like I don't. I didn't care as much about the characters as I wanted to.
+so I don't. I find it okay, but not incredible. Like I don't. I didn't care as much about the characters as I wanted to.
 
 [00:28:05] Will:  
 The second one was the one that I like. It's been a really long time since I've seen anything.
 
 [00:28:09] Norm:  
-Second one's one you like?
+Second one's the one you like?
 
 [00:28:09] Will:  
 I,
@@ -1181,7 +1181,7 @@ Daniel Craig, which is directed by Martin Campbell, who directed Goldeneye, so h
 Terrific Casino Royale is. It's my favorite Bond film. It's my favorite. I'm saying it. It's my favorite Bond film, and I've loved everything after Quantum of Solace.
 
 [00:31:52] Norm:  
-Even, even you're talking about all the Bond films.
+Even if you're talking about all the Bond films.
 
 [00:31:52] Adam:  
 Yes, yeah.

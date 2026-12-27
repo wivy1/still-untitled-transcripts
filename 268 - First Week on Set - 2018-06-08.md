@@ -515,7 +515,7 @@ It's unlike any other form of travel, it is the actual traveling that's the fun 
 Yeah.
 
 [00:15:15] Adam:  
-There's the fact that we're I you know even on this trip we'll be the youngest people on the train by 10 or 15 years. Yeah, a lot of older folks. The dining car is all four tops, and if you're a couple, there you have to sit with other people because they got to cycle the whole train through. So you're always meeting new people, which is kind of which is amazing. But then, really, for most train trips, the view out the window hasn't changed in 120 years.
+There's the fact that, you know, even on this trip we'll be the youngest people on the train by 10 or 15 years. Yeah, a lot of older folks. The dining car is all four tops, and if you're a couple, there you have to sit with other people because they got to cycle the whole train through. So you're always meeting new people, which is kind of which is amazing. But then, really, for most train trips, the view out the window hasn't changed in 120 years.
 
 [00:15:43] Kayte:  
 Totally.

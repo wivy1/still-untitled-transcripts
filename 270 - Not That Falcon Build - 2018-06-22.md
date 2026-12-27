@@ -452,13 +452,13 @@ Oh, that's super smart. That's so good.
 And maybe so. And skin tone.
 
 [00:10:48] Adam:  
-I didn't. I didn't cop to that. So when I showed up and I was like, Jen, Jen, what? What was the color guidance you gave? And she was like, skin tone. And I wanted to cry. Such a beautiful idea.
+I didn't. I didn't cop to that. So when I showed up and I was like, Jen, Jen, what? What was the color guidance you gave? And she was like, skin tone. And I wanted to cry. It was such a beautiful idea.
 
 [00:10:48] Unknown speaker:  
 Oh, that’s awesome.
 
 [00:10:48] Adam:  
-They basically, Jen also looked at this. Spectrum online did a bunch of color spectrum research and gave people, I think, a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
+They basically, Jen also looked at this spectrum online, did a bunch of color spectrum research and gave people, I think, a grid of 16 colors to choose from that went from light to dark, based on filaments that are available.
 
 [00:11:13] Will:  
 Stuff you can, okay,
@@ -1460,7 +1460,7 @@ Yeah.
 So, Mad Men. It's just, it's not a singular pleasure. You can enjoy it again and again and again.
 
 [00:36:48] Norm:  
-In that tangentially, but in that
+In that tangentially, but in that world.
 
 [00:36:50] Will:  
 Is that what singular pleasure means? You can only enjoy it once?.
