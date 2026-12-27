@@ -836,7 +836,7 @@ No, I've never. I have literally. I've always been the person who's like, no, I 
 Oh God, sorry about that.
 
 [00:23:51] Will:  
-Yeah. Well, there go.
+Yeah.
 
 [00:23:52] Adam:  
 This is one that if you see it, you've seen it.

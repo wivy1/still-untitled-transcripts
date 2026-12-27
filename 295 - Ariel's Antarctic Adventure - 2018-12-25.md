@@ -254,13 +254,19 @@ Elvis used to do that too.
 No. When he was on tour. What, I mean, so you pack your clothes, you pack your science gear. How much? Like, do you have a weight? I assume you have a weight allowance because you have to come in by plane, right? Yeah. What is it? How much? How much can you carry?
 
 [00:18:50] Ariel:  
-Yeah, so if you don't have an excess baggage allowance, I think it's like only like 85 pounds, which and a lot of people are there for months, and no, it's not.
+Yeah, so if you don't have an excess baggage allowance, I think it's like only like 85 pounds, which and a lot of people are there for months, and it's
+
+[00:19:00] Norm:  
+It's not a lot.
+
+[00:19:01] Ariel:  
+No, it's not.
 
 [00:19:02] Will:  
-Like a backpacking
+It's like a backpacking trip.
 
 [00:19:02] Ariel:  
-Trip. So I had an excess baggage allowance because I was bringing down microscopes, so I had a hundred hundred dollars, 100 pounds extra of baggage that I was able to bring down, but I had to pay some excess baggage fees and things like that, and so yeah, to make the trip down to Antarctica because you had asked about that before, you take a plane to New Zealand.
+So I had an excess baggage allowance because I was bringing down microscopes, so I had a hundred hundred dollars, 100 pounds extra of baggage that I was able to bring down, but I had to pay some excess baggage fees and things like that, and so yeah, to make the trip down to Antarctica because you had asked about that before, you take a plane to New Zealand.
 
 [00:19:24] Will:  
 Just a normal commercial,

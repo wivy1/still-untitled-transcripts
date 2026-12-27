@@ -317,7 +317,7 @@ Ah. Spoiler.
 But no one's gotten it right yet.
 
 [00:22:40] Adam:  
-Wow. Wow. Not not even not even National Treasure. I couldn't say with a straight face
+Wow. Wow. Not not even not even National Treasure. I couldn't say it with a straight face
 
 [00:22:47] Will:  
 I was going to ask about the mummy, Adam. So you know

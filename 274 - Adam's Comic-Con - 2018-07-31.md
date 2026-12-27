@@ -674,7 +674,7 @@ She's very funny,
 and I got to defend Mal Reynolds as the best captain, and I beat out Kirk in the Great Debate.
 
 [00:18:51] Norm:  
-Did you choose that, or was that assigned?
+Did you choose that, or is that assigned to you?
 
 [00:18:53] Adam:  
 No, randomly assigned to me. However, it is the one I would have chosen. And here is what I said: Why is Mal Reynolds the best captain? He is great, and you can love Mal. And I even say above Captain Jack Harkness that that John Barrowman got to represent his own character is that every member of Serenity you would. You want to hang out with them. You'd want to have. You want to have beers with them. It's a great crew, and the measure of a captain is their crew. And I submit that being a handpicked crew, Mal is the best captain.
