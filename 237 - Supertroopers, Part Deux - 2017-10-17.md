@@ -311,7 +311,7 @@ that's
 totally. And I mean that is about as dark as you can get in terms of being disconnected from your reality and the like. You get to see their eyes are sort of glazed over, like their pupils turn gray when they're doing this. So you first you see them doing it, and you realize, oh, I'm looking at their POV of doing it. Then you cut to these two in bed, and both their eyes are gray, and they're like not actually present with each other, and it's really dark and intense.
 
 [00:10:12] Norm:  
-I mean, We're not going to spoil Blade Runner and talk too much about it because we did an hour of that last week. But a lot of Blade Runner had that kind of feeling of that projecting a future, a fantasy alternate reality, and a lot of that's intentional. And I do want to say one thing we didn't talk about last week is there's an upcoming book.
+I mean, it's intense. We're not going to spoil Blade Runner and talk too much about it because we did an hour of that last week. But a lot of Blade Runner had that kind of feeling of that projecting a future, a fantasy alternate reality, and a lot of that's intentional. And I do want to say one thing we didn't talk about last week is there's an upcoming book.
 
 [00:10:31] Adam:  
 Yes. Oh, yes, yes.

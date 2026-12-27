@@ -278,7 +278,7 @@ This is so. This is really germane that you bring this up, Will, about that inst
 It looks really good when you're wearing it. Like it looks like a spacesuit.
 
 [00:13:51] Adam:  
-And it's the orange safety vest of the space program, right? I mean, it is the workhorse, the basic. It's the it is the most ubiquitous of all of the spacesuits.
+And it's the orange safety vest of the space program, right? I mean, it is the workhorse, the basic. It is the most ubiquitous of all of the spacesuits.
 
 [00:14:00] Will:  
 Probably more hours spent in those than any other spacesuit in except for maybe the Soviet stuff.

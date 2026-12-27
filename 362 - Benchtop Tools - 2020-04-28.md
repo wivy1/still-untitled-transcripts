@@ -293,7 +293,7 @@ Every one of those I've ever played with has taken a lot of work just to get it 
 Is it like benchtop or small? It's a mini.
 
 [00:15:29] Adam:  
-So Sherline is probably about like this long, like 18 inches. This one is more like probably 26 inches, and with the mill combo, it's you know good two feet high, but still it's very desk friendly.
+So the Sherline is probably about like this long, like 18 inches. This one is more like probably 26 inches, and with the mill combo, it's you know good two feet high, but still it's very desk friendly.
 
 [00:15:42] Norm:  
 Yeah, does that fall into the whole category of like these tabletop, benchtop, desktop,

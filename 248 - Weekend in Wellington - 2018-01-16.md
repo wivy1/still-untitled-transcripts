@@ -422,7 +422,7 @@ yeah, it's great.
 I'm in.
 
 [00:16:18] Norm:  
-I think something that they get across is the how they tell a story through exhibit space, right? They guide you along. They're all storytellers here, and so it's not just the centerpieces, which if you haven't heard of it, you can Google it. It's these large, literally larger than life. I want to say four times bigger than human size.
+I think something that they get across is how they tell a story through exhibit space, right? They guide you along. They're all storytellers here, and so it's not just the centerpieces, which if you haven't heard of it, you can Google it. It's these large, literally larger than life. I want to say four times bigger than human size.
 
 [00:16:37] Joey:  
 No, no, Bigger than that, right?

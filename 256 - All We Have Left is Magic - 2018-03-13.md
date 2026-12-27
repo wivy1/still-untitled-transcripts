@@ -347,7 +347,7 @@ Yeah. What else did you guys want to talk?
 Oh well, yes. Will
 
 [00:09:09] Adam:  
-I had a question for you? Well, I mentioned Frank Oz this morning, and then you said, " Have you seen that show?" He tweets about
+I had a question for you. Well, I mentioned Frank Oz this morning, and then you said, " Have you seen that show?" He tweets about
 
 [00:09:17] Will:  
 at like 11 o'clock on many nights. Frank Oz will just blast out a retweet.

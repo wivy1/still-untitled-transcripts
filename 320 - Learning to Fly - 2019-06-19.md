@@ -329,7 +329,7 @@ Nice.
 It was great. On the second day, it was like 80, and finally Sunday when I left, it was getting balls hot again. But we had the weather, and it was glorious. Chattanooga, which I have been to before on one of my tours, is such a beautiful little city.
 
 [00:08:49] Will:  
-There's a there's something magical happening in those small city. We talked about this before the show, but as a person who came from a small city in the South, there's something really neat happening where. Those downtown urban areas in like these 200,000, 150,000, 250,000, 300,000 person cities are kind of indistinguishable from your Austins and your Portlands and your San Franciscos.
+There's something magical happening in those small city. We were talking about this before the show, but as a person who came from a small city in the South, there's something really neat happening where. Those downtown urban areas in like these 200,000, 150,000, 250,000, 300,000 person cities are kind of indistinguishable from your Austins and your Portlands and your San Franciscos.
 
 [00:09:09] Adam:  
 Well, and with a Chattanooga lobbied to bring NomCon there, they were very they're super wired, 10 gigabit internet for everybody.

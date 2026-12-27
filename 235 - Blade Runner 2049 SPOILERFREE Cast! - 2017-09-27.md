@@ -551,7 +551,7 @@ You really don't. They really crafted it so that you don't. But if you know the 
 Woven into the tapestry.
 
 [00:28:33] Adam:  
-Woven into the tapestry. It's like let's say the original one was made out of gold thread, and this one's made out of like a totally different kind of thread, but there's gold thread all the way through it. The original DNA of Blade Runner is is part of this film and deeply. But again, as Villeneuve said to us, it's you'll recognize it's from the same world, but painted by a different painter.
+Woven into the tapestry. It's like let's say the original one was made out of gold thread, and this one's made out of like a totally different kind of thread, but there's gold thread all the way through it. The original DNA of Blade Runner is part of this film and deeply. But again, as Villeneuve said to us, you'll recognize it's from the same world, but painted by a different painter.
 
 [00:28:53] Norm:  
 Oh, interesting.

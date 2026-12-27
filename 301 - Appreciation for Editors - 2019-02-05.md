@@ -590,7 +590,7 @@ And that's a again, that's a really good director because, you don't want to say
 Is that when they were doing like the dotted lines [unclear: ∅ / and stuff]? Uh huh. It was so good to
 
 [00:23:13] Adam:  
-layer in all that super graphics, and it was it. Added so much dimensionality. That stuff is expensive. Yeah, it's hard to do. It's hard to find people that can do it well. There's animation. There's graphics. All this stuff around it. But when you really get to spend time layering that in, you just you make better stories.
+layer in all that super graphics, and it added so much dimensionality. That stuff is expensive. Yeah, it's hard to do. It's hard to find people that can do it well. There's animation. There's graphics. All this stuff around it. But when you really get to spend time layering that in, you just make better stories.
 
 [00:23:31] Norm:  
 It's one of the reasons that like shows like No Reservations when Bourdain was doing was so good because they took that very seriously and every episode was like edited and shot differently and they experimented with the formats.

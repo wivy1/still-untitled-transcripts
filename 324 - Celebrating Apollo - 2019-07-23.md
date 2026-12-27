@@ -1064,7 +1064,7 @@ No, Apollo 11.
 Apollo 11. Oh yeah, yeah. We got met with him.
 
 [00:38:09] Adam:  
-Yeah, we spent about half an hour talking to each other, and I met the guy at the archives. Who found all that original footage?
+Yeah, we spent about half an hour talking to each other, and I met the guy at the archives who found all that original footage.
 
 [00:38:17] Norm:  
 The 65 mil. Wow!

@@ -386,7 +386,7 @@ A little bit of Verona.
 And my friend Jessica gave us a sourdough starter that she's been working with, so we got that going for us. We're going to try that soon.
 
 [00:25:28] Will:  
-Well, one of our neighbors made cookies last week and dropped them off at the front door, and it was like the nicest thing. We um yeah we got to figure out how to reciprocate.
+Well, one of our neighbors made cookies last week and dropped them off at the front door, and it was like the nicest thing. Yeah, we got to figure out how to reciprocate.
 
 [00:25:36] Adam:  
 Well, what Julia's been doing is making the cookie. The she does the Martha Stewart chocolate chip cookies, right? So you use the mid sized ice cream scoop to parcel out three tablespoon cookies in balls, and then you freeze them before cooking them.

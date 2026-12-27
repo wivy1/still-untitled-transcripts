@@ -68,7 +68,7 @@ Yeah.
 and it blew my mind. It was freaking unbelievable. I was such a geek for that. I know that you love coming down to Weta and seeing the stuff.
 
 [00:01:26] Adam:  
-I was totally geek for your being there. I was like, Greg Broadmore’s in the house.
+I was totally geeked for you being there. I was like, Greg Broadmore’s in the house.
 
 [00:01:29] Will:  
 I have never been more jealous than when Adam and Norm and Joey came back from New Zealand and were like, " Listen, we went there and we saw all these things, and we went and did this and this and this and this and this and this and this. " It's like, oh my god, it's got to be like it's like the place where they make Disneyland.

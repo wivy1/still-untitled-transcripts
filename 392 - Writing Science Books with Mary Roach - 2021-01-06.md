@@ -380,7 +380,7 @@ No, I know. I go and yeah, I go back because I've started putting it on Goodread
 You're doing a writer's version of what everyone in LA does because no one in LA will say a movie is a piece of shit because they all know how hard it is to make a movie and they forgive everybody because it's hard to make a movie
 
 [00:25:43] Mary Roach:  
-exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent you, but you whatever however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
+exactly. And you spend two years on a book. Well, some people spend two years on a book or more or less, whatever you spent, however it came out. He was just a big chunk of you there, and then somebody comes and shits on it. You're like, oh, really? Did you need to do that? That wasn't nice.
 
 [00:26:03] Norm:  
 Then you're asked to take out to condense it into one fourth the length. Right?

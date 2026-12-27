@@ -248,10 +248,10 @@ And getting to do deep prep, like they do on a show like Fresh Air, is super dup
 Yeah, totally, totally. So, what's going on this week? I will tell you. I've been watching lots of comfort movies.
 
 [00:08:10] Will:  
-Okay.
+Okay. Okay.
 
 [00:08:11] Adam:  
-Okay. And by comfort movies, I'm saying we've been watching movies that are familiar and excellent. And so we've watched Casino Royale.
+And by comfort movies, I'm saying we've been watching movies that are familiar and excellent. And so we've watched Casino Royale.
 
 [00:08:11] Unknown speaker:  
 Mm-hmm.
