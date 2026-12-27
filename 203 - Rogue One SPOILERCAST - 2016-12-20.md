@@ -113,13 +113,7 @@ go ahead. Well, I was going to say, Io9 did their year-end list, which are alway
 Yes,
 
 [00:03:09] Will:  
-and they had both TV and movies, and they're they came out in with big love for Supergirl, the CW,
-
-[00:03:16] Unknown speaker:  
-[unclear: the / Fast].
-
-[00:03:16] Will:  
-CW reboot of not reboot, but update of Supergirl,
+and they had both TV and movies, and they're they came out in with big love for Supergirl, the CW, the CW reboot of not reboot, but update of Supergirl,
 
 [00:03:20] Norm:  
 and what CW is doing with those DC characters, how it's not dark, how it's very joyful and interesting.

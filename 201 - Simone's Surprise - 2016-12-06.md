@@ -209,7 +209,7 @@ yes, and
 what's that? Well, but even more than that, I said, 'How do you both know where the joke was going?'" And he said, " Any comedy writer worth his salt understands the punchline right off the premises instantly. The goal is take as long as you can to get there without wasting anybody's time.
 
 [00:06:46] Simone:  
-That would be a fun like game to play where you watch comedy and you all had to pause at different increments and you have to guess what the punchline is. [unclear: Where / Yes. Where] are they going with this joke? It's like Jeopardy, but with comedy.
+That would be a fun like game to play where you watch comedy and you all had to pause at different increments and you have to guess what the punchline is. Where are they going with this joke? It's like Jeopardy, but with comedy.
 
 [00:06:59] Will:  
 There's a board game. I want to say it's called the Meta Game, but I think that's not it. That's basically that. You have they present you with a punchline and you have to work your way up through it.
@@ -943,7 +943,7 @@ I was like, I You should totally.
 [00:24:05] Simone:  
 want to do it as a build.
 
-[00:24:06] Unknown speaker:  
+[00:24:06] Simone:  
 [unclear: Totally / Yeah].
 
 [00:24:06] Adam:  

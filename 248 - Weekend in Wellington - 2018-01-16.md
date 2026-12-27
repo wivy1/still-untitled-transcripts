@@ -374,7 +374,7 @@ Mm hmm.
 and the costumes they did most recently, Thor Ragnarok. There was a piece on that, but like they have a photo studio and video team here that are constantly archiving work.
 
 [00:14:28] Joey:  
-[unclear: Full time, yeah / Full time, yeah. Yeah, they do].
+Full time, yeah.
 
 [00:14:30] Adam:  
 in addition to the documenting is also part of the fact that Richard, like many of our favorite people, is a high functioning hoarder. They don't throw anything out. So we're working on this thing for our project here this week, and like we needed a horn, like a devil horn, but not quite a devil horn. And they have bins full of them from movies going back decades. You know of all different kinds. So they don't throw everything anything out. So they have this tremendous library to draw from in order to work on these projects.

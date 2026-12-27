@@ -97,8 +97,8 @@ yeah.
 [00:02:27] Adam:  
 Well, speaking of taking it apart and enjoying a little piece of movie history,
 
-[00:02:31] Unknown speaker (Norm or Mark):  
-yes.
+[00:02:31] Norm:  
+Yes.
 
 [00:02:31] Adam:  
 Let's talk about something that happened to me recently.
