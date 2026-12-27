@@ -245,7 +245,7 @@ There are parts of it that are amazing, and maybe that deserves a spoiler cast.
 All right,
 
 [00:06:08] Will:  
-that's that is the kind of thing we would traditionally spoiler.
+That is the kind of thing we would traditionally spoiler cast.
 
 [00:06:11] Adam:  
 Okay, so anyway, to go back to the Oscars, I will say we are a giant household of Neil Patrick Harris fans. Like he's just he's amazing.

@@ -662,7 +662,7 @@ Don’t take the coins. Don’t take the coins.
 Give it back. Give it back.
 
 [00:25:06] Adam:  
-So that's my last thoughts on Comic Con. Just the that the culture. I tell you, two years ago, maybe even three, but definitely two years ago, the culture at Comic Con clearly felt over marketed to, and there's been a pullback from the studios of that fervent, feverish hyper marketing that was going on.
+So that's my last thoughts on Comic Con. Just that the culture—I tell you, two years ago, maybe even three, but definitely two years ago, the culture at Comic Con clearly felt over marketed to, and there's been a pullback from the studios of that fervent, feverish hyper marketing that was going on.
 
 [00:25:06] Will:  
 Hashtag this hashtag that.

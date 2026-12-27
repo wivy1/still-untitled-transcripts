@@ -830,7 +830,7 @@ I mean, but
 but and it wasn't obviously not planned ahead of time. Like they didn't make Man of Steel and say, " Oh, this would be a great way to bring Batman into it." No, they said, " Oh, people didn't like that at the end. Maybe let's turn that into a plot point, and this is how we can have Batman in the movie.
 
 [00:23:51] Will:  
-" But I mean, this is this illustrates what that what Warner Brothers and DC are trying to do with their films. Versus what Marvel's doing with their films, Marvel is making light, kind of fluffy for the most part, light kind of popcorn fare.
+" But I mean, this illustrates what Warner Brothers and DC are trying to do with their films. Versus what Marvel's doing with their films, Marvel is making light, kind of fluffy for the most part, light kind of popcorn fare.
 
 [00:23:51] Adam:  
 Yeah.

@@ -575,7 +575,7 @@ Yeah.
 it's mostly the actor.
 
 [00:11:27] Adam:  
-Cameron, when James Cameron visited MythBusters, we talked a bunch about that, and he said, frankly, it's true. Actors have trouble acting in empty sets with no props around them. At the same time, there are also a lot of actors that really love the freedom of. It's only the performance.
+When James Cameron visited MythBusters, we talked a bunch about that, and he said, frankly, it's true. Actors have trouble acting in empty sets with no props around them. At the same time, there are also a lot of actors that really love the freedom of. It's only the performance.
 
 [00:11:47] Norm:  
 It's like acting in front of a mirror.

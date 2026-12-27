@@ -833,7 +833,7 @@ Yeah, and I think I mean I did that on purpose, and the reason why. Your my inte
 Right.
 
 [00:34:53] Andy Weir:  
-But now you when you're reading the parts that take place on Earth, you feel like oh well these I'm one of these people.
+But now when you're reading the parts that take place on Earth, you feel like oh well I'm one of these people.
 
 [00:34:59] Adam:  
 Yeah.

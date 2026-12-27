@@ -929,10 +929,10 @@ Episode three Vader's helmet, which splits off into three parts, and tying back 
 It's gorgeous,
 
 [00:19:44] Norm:  
-and that X-wing, the full, the big
+and that X-wing, the full, the big X-wing.
 
 [00:19:47] Adam:  
-X-wing, the studio scale X-wing.
+The studio scale X-wing.
 
 [00:19:49] Will:  
 How big is studio scale?

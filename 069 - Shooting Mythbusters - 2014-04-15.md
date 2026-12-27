@@ -899,7 +899,7 @@ This is the Phantom high speed camera.
 That was the Phantom high speed camera. The Phantom Flex. I can't remember.
 
 [00:20:12] Will:  
-It was the. It was probably the first one that you could do review on the camera and stuff like that, right?
+It was probably the first one that you could do review on the camera and stuff like that, right?
 
 [00:20:16] Adam:  
 Yeah, with the eye
