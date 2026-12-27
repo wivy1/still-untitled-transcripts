@@ -1198,7 +1198,7 @@ How come I can't come back?
 [00:32:56] Norm:  
 We were going to talk about so many other things.
 
-[00:32:57] Unknown speaker (Adam or Will):  
+[00:32:57] Adam:  
 What else were we going to talk about?
 
 [00:32:59] Norm:  
