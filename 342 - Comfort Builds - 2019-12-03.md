@@ -151,9 +151,6 @@ is putting that first strand of lights and then wiring it around. But most fun p
 [00:03:33] Jen Schachter:  
 Yeah, but it's so hard to evenly space the lights.
 
-[00:03:35] Unknown speaker:  
-That's the hard part.
-
 [00:03:35] Jen Schachter:  
 Yeah. Like you start wrapping them, and you think that you have enough, and then you get to the top, and it's right, or it's like way too dense at the top.
 
