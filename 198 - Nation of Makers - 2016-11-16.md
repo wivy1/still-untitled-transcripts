@@ -713,7 +713,7 @@ There's a wonderful nonprofit I've done a lot of fundraising for here in San Fra
 food code,
 
 [00:20:15] Adam:  
-all of that stuff. They've started something like 70 brick and mortar businesses over the last few years. This is exactly the kind of thing we're talking about for nation of makers and for sharing these opportunities. I love the Onewheel, and we talked about the Onewheel. I love them; they're friends of mine. But I also love that they're hand built in San Jose. I love Shinola. I love that Shinola's watches are hand assembled and in Detroit Detroit by people from Detroit.
+all of that stuff. They've started something like 70 brick and mortar businesses over the last few years. This is exactly the kind of thing we're talking about for nation of makers and for sharing these opportunities. I love the Onewheel, and we talked about the Onewheel. I love them; they're friends of mine. But I also love that they're hand built in San Jose. I love Shinola. I love that Shinola's watches are hand assembled and in Detroit by people from Detroit.
 
 [00:20:44] Norm:  
 And the point of pride of that community.

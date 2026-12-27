@@ -338,7 +338,7 @@ Yeah, that's when you release the. Oh, we accidentally killed a few thousand peo
 Well, it turns out for a lot of people, we're on the computer all the time. The weekend's a great time to start downloading and trying new things.
 
 [00:06:25] Will:  
-And I sat there and I thought about it. I was like, look, the people who are going to be trying this, the people who have Oculus Rifts right now, are going to come home from work. They're going to load it up. They're going to look at the stuff that they've done all week, and they're going to see something new, and they're going to try it out. And we had by far, even including when Norm and I launched, tested the best reaction I've ever had to anything that we've made.
+And I sat there and I thought about it. I was like, look, the people who are going to be trying this, the people who have Oculus Rifts right now, are going to come home from work. They're going to load it up. They're going to look at the stuff that they've done all week, and they're going to see something new, and they're going to try it out. And we had by far, even including when Norm and I launched Tested, the best reaction I've ever had to anything that we've made.
 
 [00:06:47] Adam:  
 That's fantastic,
