@@ -53,7 +53,7 @@ but it feels like. You get that feeling that even though DragonCon, as an exampl
 It feels at least a month, in terms of what's happened in between,
 
 [00:01:14] Norm:  
-At least. right? But then, and things like ComicCon feel like a year ago.
+Right? But then, and things like ComicCon feel like a year ago.
 
 [00:01:18] Adam:  
 Yeah,

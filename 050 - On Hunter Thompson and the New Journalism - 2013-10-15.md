@@ -947,7 +947,7 @@ I do. I do. But yeah, Hunter Thompson was saturated in our culture at the time t
 So this is something you may know. Is the character Gonzo on Muppets?
 
 [00:24:40] Adam:  
-I do not know. That's a great question, and I have no idea. Even though I know Dave Goelz, who does has. Is Gonzo? Yeah, is the voice of Gonzo and the puppeteer. I've never asked him. I don't know why.
+I do not know. That's a great question, and I have no idea. Even though I know Dave Goelz, who is Gonzo, is the voice of Gonzo and the puppeteer. I've never asked him. I don't know why.
 
 [00:24:54] Will:  
 We got to get to the bottom of this.
