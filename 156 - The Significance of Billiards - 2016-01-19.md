@@ -823,5 +823,5 @@ Norm and you will be there. It's going to be great. I think we're going to have 
 [00:30:21] Will:  
 Cool. See you guys next time.
 
-[00:30:23] Unknown speaker:  
+[00:30:23] Adam:  
 Thanks, guys

@@ -1247,10 +1247,7 @@ We'll see.
 So we'll see you guys next week.
 
 [00:36:24] Adam:  
-Bye.
-
-[00:36:24] Unknown speaker:  
-Bye, guys.
+Bye. Bye, guys.
 
 [00:36:25] Norm:  
 and thanks for you guys for listening. Until then, we'll see you next time. Bye.

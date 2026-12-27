@@ -1315,9 +1315,6 @@ keep clocks. Keep making stuff.
 [00:32:28] Adam:  
 Keep making stuff. Don't stop.
 
-[00:32:28] Unknown speaker:  
-Don't stop.
-
 [00:32:30] Will:  
 A little bit of housekeeping.
 

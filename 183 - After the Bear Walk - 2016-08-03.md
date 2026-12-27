@@ -1394,13 +1394,10 @@ Yeah, that’s the next stuff.
 Cool. We'll see you next week.
 
 [00:33:52] Norm:  
-All right,
+All right, bye.
 
-[00:33:52] Unknown speaker:  
-bye guys.
-
-[00:33:52] Unknown speaker:  
-Bye guys.
+[00:33:52] Will:  
+Bye, guys.
 
 [00:33:53] Norm:  
 And we'll see you next week.

@@ -943,7 +943,7 @@ I guess that'll do it for us this week. If you have more questions, podcast@test
 [00:34:15] Adam:  
 We will.
 
-[00:34:16] Unknown speaker:  
+[00:34:16] Adam:  
 Bye, guys.
 
 [00:34:21] Unknown speaker:  
