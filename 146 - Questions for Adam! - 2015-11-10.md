@@ -851,13 +851,13 @@ That was a big question.
 It was a big question. The typical MythBusters day is a great. It's a great question because I will say this. A good friend of mine's worked in television for well over two decades and says there is no other show he's ever been on the set of that works like we do. That we're a tiny crew, relatively not much more than 8 to 12 people on a busy day. And we really show up with such a loose plan and make it so up as we go that it that's why the show feels like it does. That's why it feels genuine. And I love that process so much. It is going to be a process that I am going to try and impose on every other show I work on because I think it works.
 
 [00:32:50] Will:  
-This the there is so I we Norm and I both started out on magazines, working on small niche publications with very small teams by magazine standards. We'd have five people that produced 50 pages of magazine a month,
+So Norm and I both started out on magazines, working on small niche publications with very small teams by magazine standards. We'd have five people that produced 50 pages of magazine a month,
 
 [00:33:01] Adam:  
 right?
 
 [00:33:01] Will:  
-And not not sending out assignments and taking articles back and the people actually writing 50 pages of magazine. When you tell somebody at Wired or a big publication, yeah, we wrote I wrote 14 pages of magazine last month. They're like, you are out of your mind. How did you do that? And the thing that I learned is that when you take a small team of people that are all highly invested in the end product, then you can do things that are truly amazing.
+And not sending out assignments and taking articles back and then people actually writing 50 pages of magazine. When you tell somebody at Wired or a big publication, yeah, we wrote I wrote 14 pages of magazine last month. They're like, you are out of your mind. How did you do that? And the thing that I learned is that when you take a small team of people that are all highly invested in the end product, then you can do things that are truly amazing.
 
 [00:33:25] Adam:  
 Yeah.

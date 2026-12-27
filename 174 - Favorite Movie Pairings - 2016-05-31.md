@@ -1213,11 +1213,8 @@ No, it's not happening.
 [00:25:59] Norm:  
 Oh, it went.
 
-[00:25:59] Will:  
-Where do they go?
-
 [00:25:59] Norm:  
-Where do these sneeze go? I know.
+Where do they go? Where do these sneeze go? I know.
 
 [00:26:04] Adam:  
 Right.

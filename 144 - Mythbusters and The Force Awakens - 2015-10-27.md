@@ -1163,7 +1163,7 @@ John Boyega. I'll tell you guys after the recording.
 Oh yeah, no, I know you will.
 
 [00:34:37] Norm:  
-Yeah, John Boyega, Daisy Ridley, the newcomers, and then there's like a cast photo. Remember that classic black and white photo where they're all at the round table and stuff like that. And people forgotten that they announced a cast member that has not, and it's not Donald Gleeson.
+Yeah, John Boyega, Daisy Ridley, the newcomers, and then there's like a cast photo. Remember that classic black and white photo where they're all at the round table and stuff like that. And people have forgotten that they announced a cast member that has not, and it's not Domhnall Gleeson.
 
 [00:34:52] Adam:  
 all right.

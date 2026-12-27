@@ -284,7 +284,7 @@ We stopped doing it for a while because people complained. I think it's charming
 People on the internet complain.
 
 [00:06:33] Will:  
-I know it's shocking, isn't it? So I was at in Chicago for a unconference called ORD Camp, and an unconference sounds like the most horrible, douchy San Francisco Silicon Valley thing that you can imagine. Kind of is, but it's the it's good. It's a it's an interesting experience. Yeah, it's always guy. This is the second year I've gone, and it's based on what started as Foo Camp here in San Francisco, or I think in Sebastopol. It's a thing that O'Reilly does, and basically is an idea. The idea is that you, if you bring a bunch of interesting people together, and then let them set The agenda you're going to have you something it will be a good event
+I know it's shocking, isn't it? So I was at in Chicago for a unconference called ORD Camp, and an unconference sounds like the most horrible, douchy San Francisco Silicon Valley thing that you can imagine. Kind of is, but it's good. It's an interesting experience. Yeah, it's always guy. This is the second year I've gone, and it's based on what started as Foo Camp here in San Francisco, or I think in Sebastopol. It's a thing that O'Reilly does, and basically is an idea. The idea is that you, if you bring a bunch of interesting people together, and then let them set The agenda you're going to have you something it will be a good event
 
 [00:07:11] Adam:  
 right

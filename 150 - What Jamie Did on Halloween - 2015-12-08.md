@@ -503,10 +503,7 @@ the brown note. Wow, do you think it can be induced without interesting material
 I think I, I bet somebody in the audience cuts trailers for a living and can tell us how they do it. That's my request.
 
 [00:10:33] Norm:  
-Could you think it's frequency?
-
-[00:10:34] Unknown speaker:  
-I think it's a harmony.
+You think it's a frequency and it's a harmony?
 
 [00:10:34] Will:  
 I think it's a. I think you hit a certain combination of low frequency subsonics that triggers it in a lot of people. It's like nails on a chalkboard. Does the same thing to some people too.
@@ -526,7 +523,7 @@ I know it's unfortunate. If only I had thought to ask this question last year.
 [00:10:51] Adam:  
 Oh well.
 
-[00:10:52] Unknown speaker:  
+[00:10:52] Will:  
 Yeah.
 
 [00:10:53] Norm:  
