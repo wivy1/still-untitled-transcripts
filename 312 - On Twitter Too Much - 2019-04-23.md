@@ -368,7 +368,7 @@ And I thought it would be an unfortunate mistake to declare is Deckard or not, a
 Yeah.
 
 [00:12:51] Michael Green:  
-And I think we have a few of those that people can be wondering like, oh, was this or is it that? But yet the idea of just planting the flag of let's start by saying, wait, you thought this was going to be another Rick Deckard and like no, he is a replicant. Boom. Now what happens?
+And I think we have a few of those that people can be wondering like, oh, was this this or is it that? But yeah, the idea of just planting the flag of let's start by saying, wait, you thought this was going to be another Rick Deckard and like no, he is a replicant. Boom. Now what happens?
 
 [00:13:09] Adam:  
 Right.

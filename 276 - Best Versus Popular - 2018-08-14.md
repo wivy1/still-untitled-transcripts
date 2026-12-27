@@ -1844,7 +1844,7 @@ Yes, Mouse.
 The thing I will say is that I don't know what the Academy ballots look like, but I vote on several game award things, and the balloting for that stuff like is so incredibly specific about the constraints of the categories, and like depending on especially on the more on the technical stuff, but even on the broad stuff like best VR game or whatever, you have such specific criteria that they're going to know whether the like what's the judge of popular. Here's the list of movies that can be considered popular for this year, and it's not going to be. I don't think it will be a hey you know I people really love The Rock versus Chris Pratt was super funny in that dance scene at the beginning of Guardians of the Galaxy.
 
 [00:40:59] Norm:  
-And fundamentally, I think the awards in general are too focused on the people who watch awards and care about awards are too focused on crowning a winner than celebrating the field. And I know the Oscars wants to celebrate the field. I think as people who enjoy movies enjoy, like thinking about movies and watching movies, we want to celebrate achievements in filmmaking, not necessarily crown a winner.
+And fundamentally, I think the awards in general are too focused, and the people who watch awards and care about awards are too focused on crowning a winner than celebrating the field. And I know the Oscars wants to celebrate the field. I think as people who enjoy movies enjoy, like thinking about movies and watching movies, we want to celebrate achievements in filmmaking, not necessarily crown a winner.
 
 [00:41:23] Will:  
 But as the great sage Ricky Bobby said, " If you're not first, you're last." Norm. So.

@@ -115,7 +115,7 @@ Whoa.
 [00:02:02] Norm:  
 which is more in time for halloween it's a little smaller this is a if you haven't heard of it it's a massive creature effects and makeup conference for fans which you have a lot of luminaries in that in the special effects world who attend who do panels and talk about their past work
 
-[00:02:20] Unknown (Will or Jeremy):  
+[00:02:20] Jeremy:  
 yep
 
 [00:02:20] Norm:  
