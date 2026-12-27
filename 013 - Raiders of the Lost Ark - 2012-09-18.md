@@ -317,7 +317,7 @@ Oh, that was an ad lib?
 Or a late addition to the script.
 
 [00:09:16] Will:  
-Well, in the whole in the cold open, I mean that I could be wrong, but I think that was the first movie I ever saw that had that kind of an intense cold open pre-action movie action scene.
+Well, in the cold open, I mean that I could be wrong, but I think that was the first movie I ever saw that had that kind of an intense cold open pre-action movie action scene.
 
 [00:09:27] Adam:  
 Right.

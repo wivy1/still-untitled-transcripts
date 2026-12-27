@@ -1700,7 +1700,7 @@ yeah,
 70 millimeter, whatever, and IMAX 3D, it suffers mightily from watching it on a smaller screen.
 
 [00:45:58] Will:  
-But Pacific Rim especially was the robots look like cartoons on the on my 58 inch TV at home.
+But Pacific Rim especially, the robots look like cartoons on my 58 inch TV at home.
 
 [00:46:04] Adam:  
 Right, right, right.

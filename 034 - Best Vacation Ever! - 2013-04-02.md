@@ -641,7 +641,7 @@ What one of my dreams is actually to travel the Spice Road or the Silk Road. I'v
 have you ever been tempted to go recreate like the Raiders of the Lost Ark trip, or
 
 [00:20:02] Adam:  
-you know the traveling? It's I know some guys that do a lot of film location travel, and I, I, it's very. I understand the drive, but it's not something that's that interesting to me.
+you know the traveling? I know some guys that do a lot of film location travel, and I, I, it's very. I understand the drive, but it's not something that's that interesting to me.
 
 [00:20:14] Norm:  
 I think you can do a lot of that in the Bay Area, also.

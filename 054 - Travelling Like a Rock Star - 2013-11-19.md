@@ -683,7 +683,7 @@ The Fox theaters are all gorgeous. Some beautiful halls. The Beacon in New York 
 Coming home. Yeah,
 
 [00:15:47] Adam:  
-it's like a look at that fly rail and the pig weights hanging there, and it's I just love it.
+it's like a look at that fly rail and the pig weights hanging there, and I just love it.
 
 [00:15:51] Will:  
 So okay, so then for people who haven't been on tour, been to a tour show,

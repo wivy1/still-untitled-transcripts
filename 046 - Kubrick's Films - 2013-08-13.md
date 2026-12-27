@@ -1226,7 +1226,7 @@ cut
 through. So I'm very interested to see what they'll do at other places to lay it out because each one engenders a different way of looking at the material.
 
 [00:30:30] Will:  
-So what kind of stuff like they I didn't get to go unfortunately, but what kind of stuff did they what were you able to see there?
+I didn't get to go unfortunately, but what were you able to see there?
 
 [00:30:35] Adam:  
 So they had things like obviously they had original movie posters, they had costumes and props from the films, but they also had things like Kubrick's handwriting on script pages and re edits and all of this laid out in front of you.

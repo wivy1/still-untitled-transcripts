@@ -509,7 +509,7 @@ Exactly.
 Because like I found, well, I mean, I ask you a lot of times, which I know probably gets annoying, but
 
 [00:14:24] Adam:  
-no, no, no, I love. I love dispensing information. It's one of my favorite things.
+no, no, no, I love dispensing information. It's one of my favorite things.
 
 [00:14:28] Will:  
 Well, so, but you can also go into like a carpentry shop, and a lot of times a cabinet maker will say, "Oh yeah, there's three good wood shops here. Here's where you need to go."
