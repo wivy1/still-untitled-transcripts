@@ -731,7 +731,7 @@ Charlton Heston shows up.
 The main human characters, Jason Clarke and Keri Russell, and they just you. There is no epilogue for them. They fade away into the darkness.
 
 [00:15:53] Adam:  
-They do. They literally they leave a legacy with Caesar,
+They do. They literally leave a legacy with Caesar,
 
 [00:15:57] Norm:  
 and they teach him. It's more about informing him, right? And then about the apes learning about themselves,

@@ -518,7 +518,7 @@ Adventure films.
 I mean, like -
 
 [00:15:14] Will:  
-Or just adventure other adventure films that you know are -
+Or just other adventure films that you know are -
 
 [00:15:18] Adam:  
 God, that's a good question. I mean.

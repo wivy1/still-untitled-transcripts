@@ -992,7 +992,7 @@ And it was a massive time saver because it was -
 Oh, yeah.
 
 [00:21:22] Will:  
-I'm sure it was all mechanical, like a it was all an electrical, some weird. I'd be thrilled to know how that works.
+I'm sure it was all mechanical, like it was all an electrical, some weird. I'd be thrilled to know how that works.
 
 [00:21:26] Adam:  
 I wonder how it even stored memory.

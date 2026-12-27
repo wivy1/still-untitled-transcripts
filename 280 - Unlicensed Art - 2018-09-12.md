@@ -101,7 +101,7 @@ This clearly never lasts.
 five months, and we started looking... we started looking for places to get married, and we went to the Marin Headlands Art Center, which is an amazing venue out here to get married. As as my wife pointed out, it is magnificently beautiful, whether it's sunny or absolutely stormy,
 
 [00:02:43] Will:  
-like sucked in fog. It's all good.
+like the dust in fog. It's all good.
 
 [00:02:45] Adam:  
 Yeah, and it's a beautiful building, having been restored by a bunch of architects, chief primarily, I believe, David Ireland, who did things like peeled some of the 90 years of paint off the walls, but not consistently, so that there's this whole calico color scheme across. Yeah, and it's a big open kitchen in the reception area, so. So we asked them, " Can we get married this year?" This is like April of 2004, and we're like, " Can we get married this year?" And they were like, " No." We're like, " Really? You don't have any Saturdays?" Because we didn't want to get married on a Sunday. We want to get married on a Saturday because you know all the reasons.

@@ -146,7 +146,7 @@ So, Will's analogy for McMurdo Base it wasn't 1,000 people; they were up to 1,00
 up to
 
 [00:08:36] Norm:  
-like a small town, or as I would think of it, that's high school, the crew contingent of the Enterprise, right? Right, or was did it have a small town feel?
+like a small town, or as I would think of it, that's high school, the crew contingent of the Enterprise, right? Right, or did it have a small town feel?
 
 [00:08:51] Ariel:  
 It definitely did, but in I would say a positive way. So a lot of people equate McMurdo to being like a mining town, and certainly in appearance it has that because yeah, there's a lot of tractors, there's a lot of like industrial machines around and everything. But life at McMurdo is actually kind of comfortable. Like if you're not doing field work a lot, so you know they've got two bars, they've got a coffee shop, they've got a huge laboratory which I worked in, and they've got the galley, which is the big cafeteria where everyone has the same meal times and everything. And so it's I don't know. It was really it was comfy. And the thing that really struck me about McMurdo the most that I wasn't expecting was just how friendly everyone is. Just everyone is extremely friendly, and I wasn't really expecting that. Not that I thought they were going to be unfriendly, but in a lot of science communities, there's a lot of you know prove yourself sort of behavior and things like that. And I just didn't get that at all in McMurdo. Like everyone was here in Antarctica, and everyone respected everyone else, and it was just really fantastic.
