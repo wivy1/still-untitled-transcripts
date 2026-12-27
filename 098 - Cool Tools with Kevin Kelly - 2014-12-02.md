@@ -1538,7 +1538,7 @@ Yeah.
 Okay.
 
 [00:50:38] Kevin:  
-So that that fits in your coin pocket. So so so
+So that fits in your coin pocket. So so so
 
 [00:50:38] Adam:  
 That’s lovely.
@@ -1550,7 +1550,7 @@ You don't need to have one this small. I like the ones that use one double A.
 Yeah, that's my favorite size.
 
 [00:50:49] Kevin:  
-That that that because batteries are easy to find and you can have multiple ones of them, but LED technology keeps changing and improving really, really fast, and they're so handy. I mean, I have them everywhere.
+Because batteries are easy to find and you can have multiple ones of them, but LED technology keeps changing and improving really, really fast, and they're so handy. I mean, I have them everywhere.
 
 [00:51:02] Will:  
 I have to say I love a good headlamp. Like a headlamp is a.

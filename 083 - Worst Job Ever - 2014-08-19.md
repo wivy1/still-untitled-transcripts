@@ -371,7 +371,7 @@ Really?
 Yeah. Well, I grew up in rural America, so I needed a car, or else I wouldn't be able to get to school.
 
 [00:07:58] Adam:  
-Yeah. So I was I didn't need a car living in New York City.
+Yeah. So I didn't need a car living in New York City.
 
 [00:07:58] Will:  
 Yeah, of course.

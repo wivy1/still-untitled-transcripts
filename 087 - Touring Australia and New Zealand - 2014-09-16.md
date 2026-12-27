@@ -290,7 +290,7 @@ Wow. How about that?
 Fair enough.
 
 [00:08:01] Norm:  
-Mythbusters is originated the idea originated from Australia. So it is.
+Mythbusters, the idea originated from Australia. So it is.
 
 [00:08:04] Adam:  
 It's produced out of Beyond Productions in Sydney.

@@ -110,7 +110,7 @@ I believe it might be.
 Yeah,
 
 [00:03:02] Adam:  
-and she really she her work in Boyhood is amazing. I also thought Emma actually that category Best Supporting Actress super crowded with amazing performances.
+and her work in Boyhood is amazing. I also thought Emma actually that category Best Supporting Actress super crowded with amazing performances.
 
 [00:03:12] Will:  
 Yeah, the Emma Stone she was nominated for Birdman, right?

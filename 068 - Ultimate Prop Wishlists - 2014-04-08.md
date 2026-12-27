@@ -296,7 +296,7 @@ yes,
 is to go watch Cosmos.
 
 [00:06:57] Adam:  
-I. What did we do? We haven't watched any television lately. We haven't watched any. I've been doing a lot of writing because We have a bunch of stuff to work on and we've been meaning to get to True Detectives, but we haven't.
+What did we do? We haven't watched any television lately. We haven't watched any. I've been doing a lot of writing because We have a bunch of stuff to work on and we've been meaning to get to True Detectives, but we haven't.
 
 [00:07:09] Will:  
 You haven't watched it yet.
