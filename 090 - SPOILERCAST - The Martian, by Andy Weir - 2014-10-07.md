@@ -944,13 +944,13 @@ So, so when after that fails, presumably, presumably brilliant, but maybe a litt
 Oh yes, Richard
 
 [00:24:54] Norm:  
-Parnell.
+Purnell.
 
 [00:24:55] Will:  
-Richard Parnell.
+Richard Purnell.
 
 [00:24:56] Adam:  
-Yeah, that's the bit right. Richard Parnell comes up with the Parnell maneuver.
+Yeah, that's the bit right. Rich Purnell comes up with the Purnell maneuver.
 
 [00:24:59] Will:  
 Yeah,

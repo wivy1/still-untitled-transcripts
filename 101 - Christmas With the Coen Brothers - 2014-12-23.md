@@ -1538,10 +1538,10 @@ He just made it up.
 Dun, dun.
 
 [00:31:15] Adam:  
-I don't know how we got to this
+I don't know how we got to this.
 
 [00:31:18] Will:  
-from Christmas. Yeah, no. It's Merry Christmas.
+Yeah, no. It's Merry Christmas.
 
 [00:31:19] Norm:  
 Last minute gifts.

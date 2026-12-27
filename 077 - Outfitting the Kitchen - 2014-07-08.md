@@ -563,7 +563,7 @@ Sure.
 And the Revere ware stuff is made to be used once a day and last 20 years.
 
 [00:17:12] Adam:  
-I'll tell you something else. If uh, if you're if you're trying to buy a gift for someone who likes to cook, there is a never fail gift for someone who likes to cook. Cutting board.
+I'll tell you something else. If you're trying to buy a gift for someone who likes to cook, there is a never fail gift for someone who likes to cook. Cutting board.
 
 [00:17:23] Will:  
 Cutting boards are great.

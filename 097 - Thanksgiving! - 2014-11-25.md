@@ -17,7 +17,7 @@ and I'm Norm.
 Oh, season's greetings to you both.
 
 [00:01:19] Will:  
-It's this is literally. I'm not even here this week. This is my favorite week of the year.
+This is literally. I'm not even here this week. This is my favorite week of the year.
 
 [00:01:23] Adam:  
 You're not even here. You're not here.
