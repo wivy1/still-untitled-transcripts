@@ -1369,9 +1369,6 @@ Yeah.
 [00:25:33] Norm:  
 So yeah, the Emperor is back. This is confirmed. J J Abrams in interviews at Celebration said that he's glad to have him back. Ian McDiarmid was on set, so it's not just going to be the voice.
 
-[00:25:44] Unknown (Jeremy or Norm):  
-He will be in his body.
-
 [00:25:44] Jeremy:  
 He was on stage at Celebration.
 
@@ -1925,7 +1922,7 @@ It is. It's five years after Jedi. I mean, it is the right time period for me, a
 So is does this rise from the footage? Is this like were they making this as a movie and then they're deciding to adapt into a series?
 
 [00:36:43] Norm:  
-They 100% launch this as a series for Disney Plus.
+They 100% launched this as a series for Disney Plus.
 
 [00:36:45] Will:  
 Really?

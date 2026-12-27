@@ -632,7 +632,7 @@ probably it'll be a couple of weeks. Before we revisit with a spoiler cast, I wa
 You and me both.
 
 [00:35:25] Norm:  
-I also want to give recommendation to the Apollo 11 documentary. I was able to see that in IMAX, and it is like this is what I wish I got to see when I was in middle school or high school. I would spend hours like watching just this kind of footage. There is no narration; it is just audio from
+I also want to give a recommendation to the Apollo 11 documentary. I was able to see that in IMAX, and it is like this is what I wish I got to see when I was in middle school or high school. I would spend hours like watching just this kind of footage. There is no narration; it is just audio from
 
 [00:35:43] Adam:  
 Audio and film?

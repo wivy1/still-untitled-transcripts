@@ -338,7 +338,7 @@ Yeah, I think.
 First and foremost, just like what a terrific film with great characters. I was su-super moved by it.
 
 [00:10:42] Norm:  
-So you went in probably? Did you know about the hero, the protagonist? Miles Morales?
+So you went in probably? Did you know about the hero, the protagonist?
 
 [00:10:47] Adam:  
 I knew about Miles Morales. I knew the film centered on Miles. I knew. I mean, I've been aware that Miles was a Spider-Man thread on one of you know one of the comic book Spider-Men, Spider people, I guess.

@@ -382,7 +382,7 @@ Right?
 [00:10:37] Adam:  
 Yeah, no. I've been a Flickr user for well over a decade.
 
-[00:10:37] Unknown speaker (Norm or Adam):  
+[00:10:37] Norm:  
 Yeah.
 
 [00:10:37] Adam:  
@@ -395,7 +395,7 @@ Oh.
 Called Nanette.
 
 [00:10:48] Will:  
-Oh, I've heard about this What is it?
+Oh, I've heard about this.
 
 [00:10:49] Adam:  
 by an Australian comedian named Hannah Gadsby.
