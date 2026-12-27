@@ -818,7 +818,7 @@ So it's all like that. All of this stuff is connected, right?
 Right? Right? Right.
 
 [00:28:36] Will:  
-Yeah. It all comes out of the phones. It all started with the phones after you know 40 years of you know computing.
+Yeah. It all comes out of the phones. It all started with the phones after you know 40 years of you know computing, basically.
 
 [00:28:45] Adam:  
 So when you went to at the end of the was it both days? Did you go Friday?
@@ -836,7 +836,7 @@ I think that the term robotics is so broad,
 right?
 
 [00:29:01] Norm:  
-That in terms of like Autonomous or human humanoid robots performing human tasks - they're one-year-olds. They're equivalent of one-year-olds,
+That in terms of like Autonomous or humanoid robots performing human tasks - they're one-year-olds. They're equivalent of one-year-olds,
 
 [00:29:09] Will:  
 less than that. The first-hand experience of a one-year-old. There, these would be some really amazing.

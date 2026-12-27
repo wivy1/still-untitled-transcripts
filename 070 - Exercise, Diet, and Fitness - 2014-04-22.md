@@ -98,7 +98,7 @@ for a friend
 for a friend named John.
 
 [00:01:26] Will:  
-Okay, Just make this one out. Just make this one out to eBay, please. That show was like for cheesy science fiction. I haven't watched it as an adult.
+Okay, Just make this one out to eBay, please. That show was like for cheesy science fiction. I haven't watched it as an adult.
 
 [00:01:37] Adam:  
 I have not either.

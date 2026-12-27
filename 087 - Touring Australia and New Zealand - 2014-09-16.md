@@ -656,7 +656,7 @@ That of the reality shows, yes, that would be the one I would want to do.
 Yes, no, seems like a good, fantastic show, and he's a wonderful, wonderful host and producer.
 
 [00:18:16] Will:  
-Seems like a charming man.
+Seems like a charming man all around.
 
 [00:18:17] Adam:  
 He is. I've spent an afternoon with him once.
@@ -683,7 +683,7 @@ really funny.
 That’s right.
 
 [00:18:29] Adam:  
-Very strange
+Very strange group.
 
 [00:18:30] Norm:  
 reality show.

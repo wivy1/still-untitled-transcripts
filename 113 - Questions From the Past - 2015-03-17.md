@@ -302,7 +302,7 @@ That's amazing.
 Poor Aaron Paul.
 
 [00:11:53] Will:  
-Oh, I hope he. I hope he. He needs another role soon. He's so good.
+Oh, I hope he - he needs another role soon. He's so good.
 
 [00:12:00] Adam:  
 He's so good.
@@ -332,7 +332,7 @@ First, Ted asks, " What do you think are some of the best college degrees for ma
 Wow.
 
 [00:12:16] Will:  
-I'm curious to hear your responses, specifically to the fact that you're a makers maker who has taught college courses but never actually pursued or never completed a college.
+I'm curious to hear your responses, specifically to the fact that you're a makers maker who has taught college courses but never actually pursued or never completed a college degree.
 
 [00:12:23] Adam:  
 Well, I'm glad we've gotten all the way to that, so I don't have to go back over.
