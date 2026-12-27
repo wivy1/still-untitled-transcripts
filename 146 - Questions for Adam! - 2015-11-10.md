@@ -794,7 +794,7 @@ and be fresh. But at the same time, I recognize that I get that luxury because m
 Fascinating.
 
 [00:30:03] Adam:  
-I, it's yeah, like it's so much fun to make the stuff up on the. It's really I'm going to miss the crap out.
+Yeah, like it's so much fun to make the stuff up on the. It's really I'm going to miss the crap out.
 
 [00:30:09] Will:  
 It's like improv.

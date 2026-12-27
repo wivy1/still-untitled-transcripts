@@ -344,7 +344,7 @@ it's Mei, is it Mei that falls in? I can't remember.
 I can't quite remember.
 
 [00:10:15] Will:  
-Yeah, but yeah, I I expected some really horrible stuff to go down with this kid,
+Yeah, but yeah, I expected some really horrible stuff to go down with this kid,
 
 [00:10:20] Adam:  
 and it never.
@@ -353,10 +353,13 @@ and it never.
 And then it never does because it's Japan, and the
 
 [00:10:22] Adam:  
-it's just a big beautiful heart, delightful.
+it's just a big beautiful heart.
 
-[00:10:23] Unknown speaker:  
-Yeah. So that was amazing.
+[00:10:23] Will:  
+They're delightful.
+
+[00:10:23] Adam:  
+So that was amazing.
 
 [00:10:26] Adam:  
 Yeah. Also I was at South by South Lawn.

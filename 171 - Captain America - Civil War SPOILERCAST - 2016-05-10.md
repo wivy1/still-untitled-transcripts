@@ -554,7 +554,7 @@ Yes,
 he's between Jefferson and Washington.
 
 [00:13:17] Adam:  
-Correct, and he turned it turned Hamilton in. It turned both the. It was so awful. It turned both Hamilton and Adams into pariahs. Wow, and it made Adams the very first one term president.
+Correct, and he turned it turned Hamilton in. It was so awful. It turned both Hamilton and Adams into pariahs. Wow, and it made Adams the very first one term president.
 
 [00:13:30] Will:  
 Yeah,

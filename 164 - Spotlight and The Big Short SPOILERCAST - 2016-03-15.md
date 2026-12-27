@@ -791,7 +791,7 @@ Okay.
 Doesn't flare out. It just comes up like.
 
 [00:21:37] Will:  
-Yeah. Okay. So they don't have those. It's all leisure suits then. And it's it was some of the best cinematography I've seen on TV ever.
+Yeah. Okay. So they don't have those. It's all leisure suits then. And it was some of the best cinematography I've seen on TV ever.
 
 [00:21:47] Adam:  
 Absolutely gorgeous. I'll totally give you that. I found dramatically. I wasn’t that into it.

@@ -1091,7 +1091,7 @@ that was amazing.
 Yeah. That's a gas moment when yeah when Rey puts a blaster to him and then. He swings her arm down, and it's shaking.
 
 [00:30:13] Adam:  
-And in fact, her being held by by his force was violent and intense in a way that the other movies have.
+And in fact, her being held by his force was violent and intense in a way that the other movies have.
 
 [00:30:20] Norm:  
 I totally agree. And so that I think he made it his own and was like a wonderful interpretation.
