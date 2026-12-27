@@ -673,7 +673,7 @@ No,
 [00:20:26] Adam:  
 it's worth seeing.
 
-[00:20:29] Kishore, possibly Will:  
+[00:20:29] Kishore:  
 Does it have Stephen Tobolowsky in it? Because I am in.
 
 [00:20:31] Adam:  

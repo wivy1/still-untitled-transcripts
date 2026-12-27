@@ -703,7 +703,7 @@ I can see that.
 [00:27:06] Adam:  
 That's how he wants. That's how he is. No, he knows he's going to be able to get the movie he wants if he's holding on to the camera.
 
-[00:27:13] Unknown speaker:  
+[00:27:13] Norm:  
 Yeah,
 
 [00:27:13] Will:  

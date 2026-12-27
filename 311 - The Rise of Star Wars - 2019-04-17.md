@@ -619,9 +619,6 @@ All right. Let's let's do
 [00:11:44] Will:  
 that. I watched it. Yeah. I usually don't watch teasers. I watched this one.
 
-[00:11:44] Unknown (Norm or Jeremy):  
-Really?
-
 [00:11:48] Norm:  
 Yeah, Will Will's on board the no no trailer.
 

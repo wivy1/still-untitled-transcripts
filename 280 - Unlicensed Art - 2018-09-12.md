@@ -391,7 +391,7 @@ Do they have a juice bar down there or something?
 [00:11:23] Adam:  
 It just never. The old heyday was great.
 
-[00:11:26] Unknown speaker (Will or Norm):  
+[00:11:26] Will:  
 Yeah, that
 
 [00:11:26] Norm:  

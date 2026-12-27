@@ -877,7 +877,7 @@ There was an ad on TV for Qwest, Q W E S T. It was like a fiber network. It was 
 [00:30:07] Adam:  
 another company teaching people how to. Spell wrong,
 
-[00:30:07] Unknown speaker:  
+[00:30:07] Norm:  
 right?
 
 [00:30:10] Will:  

@@ -106,7 +106,7 @@ It when you look at one, the tree looks like it's applauding you. It looks like 
 [00:04:20] Norm:  
 That's I know exactly the sound you're talking about when you talk about those sequins.
 
-[00:04:25] Unknown speaker (Adam or Will):  
+[00:04:25] Will:  
 Yeah.
 
 [00:04:25] Adam:  
