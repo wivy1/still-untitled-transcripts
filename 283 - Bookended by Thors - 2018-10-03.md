@@ -742,8 +742,14 @@ yes at Industria Mechanika,
 [00:19:34] Adam:  
 they famously did the dystopic astronaut that Norm and I built about three years ago.
 
-[00:19:37] Unknown speaker (Will or Adam):  
-Oh, the Cosmonaut. Yes. Yeah, that one’s.
+[00:19:37] Will:  
+Oh, the Cosmonaut.
+
+[00:19:38] Unknown speaker:  
+Yes.
+
+[00:19:38] Will:  
+Yeah, that one’s.
 
 [00:19:40] Norm:  
 And there's a whole series of that. Yeah, there's like three new ones of smaller scale. But the whole idea behind this company is that they find artists, concept artists, 3D artists, and pair them with modelers who can design and turn their concept art into something that's a garage kit, and then they sell limited quantities.
@@ -1258,8 +1264,8 @@ Get shorty. And Guardians too, absolutely. If it's on, I'm just watching it all 
 [00:33:51] Norm:  
 Interesting.
 
-[00:33:52] Unknown speaker (Will or Norm or Adam):  
-What do you think?.
+[00:33:52] Will:  
+What do you think?
 
 [00:33:53] Norm:  
 I like one over two for Guardians.

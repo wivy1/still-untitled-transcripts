@@ -787,8 +787,8 @@ right?
 [00:21:56] Norm:  
 Well received.
 
-[00:21:56] Unknown speaker:  
-It's a Simpsons joke.
+[00:21:56] Will:  
+Simpsons joke.
 
 [00:21:59] Norm:  
 Then you're saying well received film, right? Like what is that?

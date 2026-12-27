@@ -524,7 +524,7 @@ It's one of the big challenges in the new suit design. It's the thing I learned 
 I saw something you posted. Yeah, a mold you put in
 
 [00:15:55] Will:  
-mold to put the sushi rice in, and you jam it down there. But the trick I learned is that you use if you use the bacon Spam instead of the Spam Spam, and you cut 12 slices per can. That gives you the right ratio of rice to Spam to nori, and then you can put whatever kind of sauces you want in between. Glaze the Spam if you want to put some pineapple or something on. I didn't know I liked Spam musubi until earlier this year. I helped a guy. I help I helped the archaeologist put on the full set of steel armor. It's fascinating how different that is than putting on your costume armor.
+mold to put the sushi rice in, and you jam it down there. But the trick I learned is that if you use the bacon Spam instead of the Spam Spam, and you cut 12 slices per can. That gives you the right ratio of rice to Spam to nori, and then you can put whatever kind of sauces you want in between. Glaze the Spam if you want to put some pineapple or something on. I didn't know I liked Spam musubi until earlier this year. I helped a guy. I help I helped the archaeologist put on the full set of steel armor. It's fascinating how different that is than putting on your costume armor.
 
 [00:16:28] Adam:  
 Yeah,

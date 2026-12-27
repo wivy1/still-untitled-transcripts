@@ -355,8 +355,8 @@ And they repeat it. Okay.
 [00:13:16] Adam:  
 Not a dry eye in the house every single time.
 
-[00:13:16] Unknown speaker:  
-Oh, I can’t even imagine.
+[00:13:16] Will:  
+Oh, I can’t imagine.
 
 [00:13:16] Adam:  
 I mean, so like I'm watching it and I look over just as it finishes and it's bubba, and I'm like, " Oh, hey, man, how's it going?" And we had been corresponding about whether or not we were going to connect while we were in DC, and there he is like sitting right next to me, and I'm trying to talk to him, and I realize, " Oh, he's been crying because it's so moving." Yeah. It was like that was every single one of the performances kind of hit you in the gut like that.

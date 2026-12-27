@@ -1250,7 +1250,7 @@ Yeah, I love the way Looking Glass keeps saying, " It's not Mirror Guy, it's Loo
 But like, but like that's such a like her contempt for costumed Avengers. Is is so it's such a good character moment on both of their parts.
 
 [00:37:07] Adam:  
-And when she's delivering the joke monologue in the third episode, and she gets to the third act turn where God's speaking to the last hero, and she says, " God turns to the last hero and cracks his knuckles." I just her performance is so phenomenal in ah in witnessing what's going on. Right. It's like I'm trying to think of the show or movie we had recently where a character is brought in just to witness and show the audience what this looks like from the outside.
+And when she's delivering the joke monologue in the third episode, and she gets to the third act turn where God's speaking to the last hero, and she says, " God turns to the last hero and cracks his knuckles." Her performance is so phenomenal in ah in witnessing what's going on. Right. It's like I'm trying to think of the show or movie we had recently where a character is brought in just to witness and show the audience what this looks like from the outside.
 
 [00:37:43] Norm:  
 Oh yeah,
