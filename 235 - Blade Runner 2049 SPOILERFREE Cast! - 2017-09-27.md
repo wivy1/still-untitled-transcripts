@@ -325,8 +325,14 @@ Oh my god! Well, you're lucky. You actually saw the Blade Runner equivalent of s
 [00:13:46] Adam:  
 I thought it was part of the master DVD set. I didn’t
 
-[00:13:48] Unknown speaker:  
-Until then. Until then. Until then.
+[00:13:48] Mark:  
+Until then.
+
+[00:13:48] Adam:  
+Until then.
+
+[00:13:49] Mark:  
+Until then.
 
 [00:13:50] Unknown speaker (Mark or Adam):  
 No,
@@ -771,9 +777,6 @@ Can't wait.
 
 [00:39:10] Norm:  
 Awesome. All right.
-
-[00:39:10] Unknown speaker:  
-Looking forward to it.
 
 [00:39:10] Norm:  
 Thank you so much, Mark, for joining us.

@@ -1921,8 +1921,8 @@ the airing of grievances and the feats of strength
 [00:45:40] Will:  
 maybe we should do that next week.
 
-[00:45:40] Unknown speaker:  
-comes next week, yeah
+[00:45:40] Norm:  
+That comes next week, yeah
 
 [00:45:41] Adam:  
 I think so

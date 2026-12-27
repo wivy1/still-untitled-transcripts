@@ -940,7 +940,7 @@ God, that's awesome. That sounds like so much fun.
 [00:23:49] Will:  
 And then last week I was in Atlanta, that's why I wasn't here last week. But we were shooting the second episode, and we shot a pilot last last winter with Adult Swim of a sports show that they're doing that's live, a live call-in sports show with two cartoon hosts. Ah, and it features Carl, Carl from New Jersey, from Aqua Teen Hunger Force, and it's called a pregame prognostifications from the Pigskin Wyzzard.
 
-[00:24:18] Unknown speaker:  
+[00:24:18] Norm:  
 That's right, football season.
 
 [00:24:19] Will:  
