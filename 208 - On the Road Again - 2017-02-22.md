@@ -382,7 +382,7 @@ Margot Robbie and Sam Jackson and other guy.
 [00:24:32] Norm:  
 Yes.
 
-[00:24:34] Unknown speaker:  
+[00:24:34] Will:  
 Oh yes, the other guy,
 
 [00:24:36] Norm:  

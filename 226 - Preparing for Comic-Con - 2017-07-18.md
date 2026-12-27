@@ -358,7 +358,7 @@ So yeah, we're getting ready for Comic Con. It's shaping up nicely.
 [00:07:45] Norm:  
 Yeah, and obviously we'll be shooting a bunch of videos down there. We're hoping to see a lot of friends down there. And like, this is your like seventh Comic Con, seventh or eighth Comic Con.
 
-[00:07:57] Unknown speaker:  
+[00:07:57] Will:  
 It’s got to be close to 10.
 
 [00:07:57] Adam:  
