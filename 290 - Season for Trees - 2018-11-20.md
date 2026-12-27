@@ -884,19 +884,16 @@ my gosh! I had a friend who did casting for one of the Gordon Ramsay shows, wher
 Master Chef.
 
 [00:29:30] Kayte:  
-Or no, no, it's the it's like Kitchen Hell's Kitchen.
+Or no, no, it's like Kitchen Hell's Kitchen.
 
-[00:29:41] Unknown speaker (Will then Kayte or Will):  
-[unclear: Oh, yeah. Yeah / Oh, yeah, yeah / Oh, yeah, yeah, yeah].
+[00:29:41] Will:  
+Oh, yeah.
 
-[00:29:42] Kayte:  
-And so it was their job to bring in the diners that would have to eat the food they're making,
-
-[00:29:42] Unknown speaker:  
-Oh yeah.
+[00:29:41] Unknown speaker:  
+[unclear: ∅ / Yeah / Yeah, yeah]
 
 [00:29:42] Kayte:  
-and so a bunch of my friends used to go all the time. They're like, " Yeah, we're going to go eat this meal." But one of the things about it is that on camera, it doesn't look good to see the difference in like wine glasses and like how much you've drank, and so for like for what do you call it continuity, they're constantly refilling. So by the end of the night, and it takes hours. By the end of the night, the diners are just trash, and so actually, for to make sure they don't get in trouble, the production always pays for people to take cabs home because people leave there just trash. But it sounds like a fun night, I guess. You have to eat some food.
+And so it was their job to bring in the diners that would have to eat the food they're making, and so a bunch of my friends used to go all the time. They're like, " Yeah, we're going to go eat this meal." But one of the things about it is that on camera, it doesn't look good to see the difference in like wine glasses and like how much you've drank, and so for like for what do you call it continuity, they're constantly refilling. So by the end of the night, and it takes hours. By the end of the night, the diners are just trash, and so actually, for to make sure they don't get in trouble, the production always pays for people to take cabs home because people leave there just trash. But it sounds like a fun night, I guess. You have to eat some food.
 
 [00:30:25] Adam:  
 It's a fun night. It's not a fun next day.

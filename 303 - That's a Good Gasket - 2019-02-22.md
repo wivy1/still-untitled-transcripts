@@ -896,7 +896,7 @@ and you can send it to a specific player, or you can send it to people in genera
 Oh,
 
 [00:28:22] Will:  
-it ends up being like it's it is fiendishly complicated.
+it ends up being like it is fiendishly complicated.
 
 [00:28:28] Adam:  
 It's like a mental frame that's really hard to hold.

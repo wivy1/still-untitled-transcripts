@@ -380,7 +380,7 @@ wow.
 The storytelling goes all the way down.
 
 [00:10:23] Norm:  
-Oh, I wonder because you know online, as people sometimes sell like digital assets, right? They'll model Greblies, and you can buy from a 3D modeler
+Oh, I wonder because you know online, as people sometimes sell like digital assets, right? They'll model greeblies, and you can buy from a 3D modeler
 
 [00:10:33] Adam:  
 Mm-hmm.
@@ -395,7 +395,7 @@ Yeah.
 But do they do it for like signage? I would love just like decal sheets.
 
 [00:10:45] Adam:  
-Decal sheets. So it's a good question. I haven't gone and looked at for decal sheets specifically on Etsy, but that would be really you know
+Decal sheets. So it's a good question. I haven't gone and looked for decal sheets specifically on Etsy, but that would be really you know
 
 [00:10:52] Norm:  
 yeah just like warning signs of all scales
