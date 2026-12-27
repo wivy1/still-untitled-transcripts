@@ -482,7 +482,7 @@ No, no, they don't. And there's, yeah, look, there's a fair number of those folk
 I can't even imagine.
 
 [00:15:04] Adam:  
-Weeks. And this was it really lent this very interesting cast on the week because I actually I flew there on Monday, three days of meetings, then the party. Then I immediately flew to Toronto on Thursday to interview Guillermo del Toro for Project.
+Weeks. And this was it really lent this very interesting cast on the week because I actually I flew there on Monday, three days of meetings, then the party. Then I immediately flew to Toronto on Thursday to interview Guillermo del Toro for a project.
 
 [00:15:18] Norm:  
 Yes.

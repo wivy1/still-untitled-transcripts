@@ -1223,7 +1223,7 @@ and Dalton much later because they won't. You need the context. You need to have
 You could do a whole experiment. You could start them on Lazenby.
 
 [00:36:35] Norm:  
-That's the best one about era. It's one of my favorites
+That's the best one of that era. It's one of my favorites
 
 [00:36:38] Adam:  
 on Her Majesty's Secret Service.

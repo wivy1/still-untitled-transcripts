@@ -212,13 +212,13 @@ A single moment, but so what they had was I think it was a dozen,
 yes,
 
 [00:05:49] Adam:  
-dozen DSLR cameras set up in a line that was about five feet wide, and you'd get in a pose, and they'd take a shot with all of them and make a gif out of it, in which the cameras seemed to be panning back
+dozen DSLR cameras set up in a line that was about five feet wide, and you'd get in a pose, and they'd take a shot with all of them and make a gif out of it, in which the cameras seemed to be panning
 
 [00:06:02] Norm:  
 Mm-hmm.
 
 [00:06:02] Adam:  
-and panning, yeah,
+panning, yeah,
 
 [00:06:03] Adam:  
 like this in front of you,

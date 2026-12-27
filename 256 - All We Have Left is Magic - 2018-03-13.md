@@ -584,7 +584,7 @@ This is one guy on a small stage telling some autobiographical stories within a 
 I'm very curious about this.
 
 [00:16:29] Adam:  
-Oh God, it's so good. It’s, I want everyone in the world to see this show.
+Oh God, it's so good. I want everyone in the world to see this show.
 
 [00:16:34] Norm:  
 What else has he done? Has he have other like? If you go on YouTube, can you find examples of his presentation?

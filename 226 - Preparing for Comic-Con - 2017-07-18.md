@@ -908,7 +908,7 @@ yes, yeah. And this time lapse of the animator moving all around it, animating a
 I
 
 [00:23:31] Adam:  
-I sat and watched a craftsman who in the Curta computers those little yeah yeah that I have in the fa- the 600 separate parts to put one of those together.
+I sat and watched a craftsman who in the Curta computers those little yeah yeah that I have. In the fact that 600 separate parts to put one of those together.
 
 [00:23:45] Will:  
 Wow,

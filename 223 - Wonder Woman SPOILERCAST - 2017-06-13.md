@@ -1196,7 +1196,7 @@ At all.
 So what would you want?
 
 [00:41:35] Adam:  
-So that, so that's that, like full, full reveal. Like I don't have a, I didn't have a problem with the fact that that didn't quite work. I still loved everything all the way through. I still.
+So that, so that's that, like full, full reveal. Like I didn't have a problem with the fact that that didn't quite work. I still loved everything all the way through. I still.
 
 [00:41:47] Danica:  
 I'm actually completely okay with muddling, or in this version, this cycle, changing Wonder Woman's origin story.

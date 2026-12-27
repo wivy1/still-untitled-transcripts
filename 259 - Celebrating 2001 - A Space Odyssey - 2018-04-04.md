@@ -364,8 +364,14 @@ Now it's wallet and phone.
 [00:10:30] Will:  
 Wallet and phone. The other game I like is if you're on the BART station and you're on the platform waiting for the train, and like nobody has their phone out, and you walk up to like a group of people and just pull your phone out and watch everybody else pull their phone out at the same time.
 
-[00:10:30] Unknown speaker (Will then Norm or Adam then Norm or Norm):  
-Oh, reception. Oh, really? There’s reception here.
+[00:10:30] Norm:  
+Oh, reception.
+
+[00:10:41] Adam:  
+Oh, really?
+
+[00:10:41] Norm:  
+There’s reception here?
 
 [00:10:42] Will:  
 Works every time.
