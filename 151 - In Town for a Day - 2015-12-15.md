@@ -443,7 +443,7 @@ The end of the fourth episode is the same place that the end of that pilot, that
 Yeah,
 
 [00:15:17] Will:  
-like they've just everything happened to this point has been setting up the world
+like they've just everything up to this point has been setting up the world
 
 [00:15:21] Adam:  
 exactly.

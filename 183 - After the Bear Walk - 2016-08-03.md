@@ -916,8 +916,11 @@ I mean, that's got to be a hard one, right?
 [00:22:46] Adam:  
 It's exhausting because it's. I think even if the if the ball is this wide, yeah, it's like 10 feet long.
 
-[00:22:46] Will:  
-Yeah, it's ridiculous.
+[00:22:52] Will:  
+Yeah.
+
+[00:22:53] Adam:  
+It's ridiculous.
 
 [00:22:54] Norm:  
 And they have a new Enterprise, and they have. You mentioned Batman v Superman. They have the Batwing, which not many people do.

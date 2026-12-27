@@ -926,7 +926,7 @@ I think we can.
 he's pretty busy but yeah
 
 [00:29:19] Norm:  
-I don't know he likes telling stories he's not for the conversational podcast
+I don't know he likes telling stories he's not for the conversational part
 
 [00:29:24] Adam:  
 well we'll make it yeah we could make that happen
