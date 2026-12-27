@@ -80,7 +80,7 @@ purposeful. And even more importantly, like they're paying attention to what's g
 And then once you have that thing, you have to make sure that you've covered around it so that when you put that episode into your video, it is surrounded by narrative that helps it make sense. Like that that's non trivial.
 
 [00:03:33] Norm:  
-I always think of it as a building a puzzle, like except you're also making the pieces, and right. This is analogy. You're like you can make a 1,000 piece puzzle, or you can make a 100 piece puzzle, and if you're ambitious, you can make a 1,000 piece puzzle and have that much more detail or a bigger canvas. But as you're making it, do you make just the border,
+I always think of it as a building a puzzle, like except you're also making the pieces, and right. This is an analogy I use. You can make a 1,000 piece puzzle, or you can make a 100 piece puzzle, and if you're ambitious, you can make a 1,000 piece puzzle and have that much more detail or a bigger canvas. But as you're making it, do you make just the border,
 
 [00:03:33] Adam:  
 right,

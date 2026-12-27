@@ -92,7 +92,7 @@ But as I was researching, as I was writing the story in, I thought, you know wha
 Small world. I think it's a problem that Google and search in general doesn't do well because they your results are so much you know just feedback based on the clicks that you lose the sense of chronology of information of what has happened since and the call response and what happens when people engage with information.
 
 [00:03:59] Adam:  
-Well, I think that each of us has also. I mean, I've definitely developed interesting techniques for filtering the information that I look at. For instance, if I want to understand, if I if there's a new object in the world and I'm thinking about obtaining it, I'll often go to eBay and search from the highest price, because that will help me understand the scope of the landscape of this object that I'm dealing with. What people consider it's worth. What are the various versions of it that exist? I have found sometimes by using Google with in incognito mode.
+Well, I think that each of us has also. I mean, I've definitely developed interesting techniques for filtering the information that I look at. For instance, if I want to understand, if I if there's a new object in the world and I'm thinking about obtaining it, I'll often go to eBay and search from the highest price, because that will help me understand the scope of the landscape of this object that I'm dealing with. What people consider it's worth. What are the various versions of it that exist? I have found sometimes by using Google in incognito mode.
 
 [00:04:33] Unknown speaker (Norm or Kevin or Kevin then Norm):  
 Mm hmm. Yep.
