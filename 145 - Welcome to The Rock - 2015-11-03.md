@@ -683,13 +683,13 @@ No go.
 The blackjack motion. Oh, heartbreaking.
 
 [00:19:03] Will:  
-Well, and the I think what was at the time the only scene ever between De Niro and Al Pacino.
+Well, and I think what was at the time the only scene ever between De Niro and Al Pacino.
 
 [00:19:08] Adam:  
 Yeah.
 
 [00:19:09] Will:  
-And it's that whole movie. You kind of don't realize it. But they're it's bouncing back and forth between the two perspectives,
+And it's that whole movie. You kind of don't realize it. But it's bouncing back and forth between the two perspectives,
 
 [00:19:15] Adam:  
 Yeah.

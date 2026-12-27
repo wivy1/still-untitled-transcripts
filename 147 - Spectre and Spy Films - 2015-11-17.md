@@ -755,7 +755,7 @@ you can cast a James Bond could be a woman. James is a woman's name now.
 I also love the idea of Idris Elba as Bond. That's been pitched by the internet a lot.
 
 [00:18:01] Will:  
-I think that window is that's like the that window’s closed.
+I think that window’s closed.
 
 [00:18:04] Norm:  
 I think it's okay for Bond as a character to be outdated, and to have him be him.

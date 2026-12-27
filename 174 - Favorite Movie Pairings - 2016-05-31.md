@@ -203,7 +203,7 @@ Well,
 some of those movies blend.
 
 [00:03:42] Will:  
-Beverly Hills Cop, though, man. Beverly Hills Cop is is like you have Judge Reinhold on one side playing perfect straight man,
+Beverly Hills Cop, though, man. Beverly Hills Cop is like you have Judge Reinhold on one side playing perfect straight man,
 
 [00:03:48] Adam:  
 He looks like a baby, like his giant eyes and his. I mean,

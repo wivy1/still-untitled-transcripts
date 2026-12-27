@@ -806,7 +806,7 @@ excellent.
 Yeah, And look at you, yeah, I’ll keep my distance.
 
 [00:31:09] Norm:  
-that is a essential part of the tested Comic Con experience. How to find follow Adam without being conspicuous.
+that is a essential part of the tested Comic Con experience. How to follow Adam without being conspicuous.
 
 [00:31:18] Adam:  
 I will be seven feet tall, so that's gonna be

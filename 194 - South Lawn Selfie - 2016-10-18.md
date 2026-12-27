@@ -224,7 +224,7 @@ so he will come and visit us in the cave.
 Oh, that's so good!
 
 [00:06:07] Adam:  
-I'm showing Will the picture of Totoro, which we could.
+I'm showing Will the picture of Totoro, which we could post.
 
 [00:06:10] Will:  
 Did you hide the camera?
@@ -236,7 +236,7 @@ The camera was underneath the leaf.
 Okay.
 
 [00:06:12] Adam:  
-We have the footage. We recorded the footage of my view, and the there's fur at the bottom of the frame.
+We have the footage. We recorded the footage of my view, and there's fur at the bottom of the frame.
 
 [00:06:19] Will:  
 Oh yeah.

@@ -296,7 +296,7 @@ by the counter. It was so disturbing. They're just sitting there looking at you,
 To describe for people just listening to the audio, Need tuna.
 
 [00:05:09] Adam:  
-Yes, this cat sat like a man relaxing on the street. I mean, look, the cat looked like a homeless person. Right, very disturbing and weird. The anthropomorphic. The anthropomorphization of a cat looking sitting there like it was a homeless person asking for change was disturbing, hilarious, upsetting. It was all of these things. It was the worst. It was like the it's the upside down world of Disney animal personification. That's this is what you didn't see in Zootopia.
+Yes, this cat sat like a man relaxing on the street. I mean, look, the cat looked like a homeless person. Right, very disturbing and weird. The anthropomorphization of a cat looking sitting there like it was a homeless person asking for change was disturbing, hilarious, upsetting. It was all of these things. It was the worst. It was like the it's the upside down world of Disney animal personification. This is what you didn't see in Zootopia.
 
 [00:05:36] Rebecca:  
 Yep.
