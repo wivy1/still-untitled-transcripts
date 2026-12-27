@@ -1298,7 +1298,7 @@ I'm fine. Choose the pill. I don't feel spoiled.
 Choose your pill.
 
 [00:31:40] Will:  
-Look, I'll take the Morpheus. I would have, Five years ago, I would have unhesitatingly said I will take the red pill, but now there's some connotations to that that I'm not really comfortable with. So I would just like to be spoiled, please, gentlemen.
+Look, I'll take the Morpheus. Okay. Five years ago, I would have unhesitatingly said I will take the red pill, but now there's some connotations to that that I'm not really comfortable with. So I would just like to be spoiled, please, gentlemen.
 
 [00:31:50] Norm:  
 Okay. All right, and for people out there, same deal with you.

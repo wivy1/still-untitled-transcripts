@@ -1274,7 +1274,7 @@ Yeah, I mean that's absolutely true.
 Yeah,
 
 [00:36:53] Norm:  
-and then Robin Wright, Madam's relationship with K, also
+and then Robin Wright's, Madam's relationship with K, also
 
 [00:36:58] Will:  
 oh

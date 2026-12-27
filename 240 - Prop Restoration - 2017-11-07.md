@@ -608,7 +608,7 @@ Oh right,
 that that was the experience. Yeah,
 
 [00:20:16] Tom Spina:  
-yeah, I remember playing that laser disk so many times. I don't think I ever played Dragon's Lair for more than about 12 seconds.
+yeah, I remember playing that on a laserdisc so many times. I don't think I ever played Dragon's Lair for more than about 12 seconds.
 
 [00:20:16] Unknown speaker:  
 Right,

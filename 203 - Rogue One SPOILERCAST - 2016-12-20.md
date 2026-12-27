@@ -1061,7 +1061,7 @@ I feel like we're getting ahead of ourselves.
 Yes, yes.
 
 [00:26:01] Adam:  
-I'd like to go back. Go back. Talk about main performances
+I'd like to go back and talk about main performances
 
 [00:26:04] Norm:  
 and the story
@@ -1750,11 +1750,8 @@ And Cassian when he hears K two S O die you feel it too he is K two S O is his C
 [00:41:53] Adam:  
 yeah.
 
-[00:41:54] Unknown speaker:  
-Right,
-
 [00:41:54] Norm:  
-and you get that in one film.
+Right, and you get that in one film.
 
 [00:41:56] Will:  
 Yep. So

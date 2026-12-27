@@ -1252,11 +1252,8 @@ Yes.
 [00:32:39] Adam:  
 To do it's mystery science theater in situ.
 
-[00:32:42] Unknown speaker (Will or Adam then Will):  
-They sit, yeah, yeah.
-
 [00:32:42] Will:  
-They sit over. They sit in front of the. They watch the movie. There's little silhouettes in the front.
+They sit, yeah, yeah. They sit over. They sit in front of the. They watch the movie. There's little silhouettes in the front.
 
 [00:32:48] Adam:  
 Oh my god! I'm calling Kevin Murphy and Bill Corbett right after this. They have to implement this.
