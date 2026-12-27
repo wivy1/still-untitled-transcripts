@@ -1541,7 +1541,7 @@ Seen it. And love to hear your comments.
 Yeah.
 
 [00:42:23] Adam:  
-I. I. I'm so excited that. There are still so many places to find thrills and weirdness and awesomeness in filmmaking, especially from corners that you don't necessarily expect. Bong Joon Ho has always made films that subvert expectations, and this is an - I just can't wait to see what he does next.
+I'm so excited that. There are still so many places to find thrills and weirdness and awesomeness in filmmaking, especially from corners that you don't necessarily expect. Bong Joon Ho has always made films that subvert expectations, and this is an - I just can't wait to see what he does next.
 
 [00:42:45] Will:  
 That sounds like as good a place as any to
