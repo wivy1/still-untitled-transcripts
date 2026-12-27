@@ -871,7 +871,7 @@ It'd be every. Why isn't the shark working today? Why isn't the shark working to
 [00:20:43] Adam:  
 Did you see that lovely video that got posted on the internet last week called " The Power of Props"
 
-[00:20:48] Unknown speaker:  
+[00:20:48] Norm:  
 Yes.
 
 [00:20:48] Will:  

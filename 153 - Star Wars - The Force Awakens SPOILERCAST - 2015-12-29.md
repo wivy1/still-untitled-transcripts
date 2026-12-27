@@ -542,7 +542,7 @@ I mean, and. The thing that this didn't have to do that Star Wars did, the first
 Right.
 
 [00:13:44] Will:  
-on the on Princess Leia's spaceship. Basically, he sets up the entire world. You know who the good guys are. You know who the bad guys are. You know that the bad guy is incredibly evil. You know that you know well space fascist and the whole thing. This the cold open I thought was kind of weak. I was like, it looked small
+on Princess Leia's spaceship. Basically, he sets up the entire world. You know who the good guys are. You know who the bad guys are. You know that the bad guy is incredibly evil. You know that you know well space fascist and the whole thing. This the cold open I thought was kind of weak. I was like, it looked small
 
 [00:14:16] Norm:  
 than the Tantive IV, but I think it was. I mean, it echoed the Tantive IV, introducing the force, introducing a powerful villain. I think Adam's mention of Indiana Jones is extremely apt. The Star Wars here succeeds in the way the fourth Indiana Jones movie, which doesn't exist, didn't. In that that was a sequel, but didn't do anything to itself. It didn't. It was pure fan service and did it poorly. Here, its fan service served the fans of the original as a sequel, but then it holds in itself. The fact that you like the new characters so much and you're happy to watch their journey. I think speaks to its success.
