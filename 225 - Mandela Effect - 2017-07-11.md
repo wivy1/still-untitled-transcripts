@@ -1388,7 +1388,7 @@ Oh, wow.
 and every time I bring it up, they're like, " You asshole! You showed it to us when we were too young."
 
 [00:41:34] Norm:  
-But then they get satisfaction now of watching it when they're older and overcoming their fears.
+But then they get the satisfaction now of watching it when they're older and overcoming their fears.
 
 [00:41:34] Jeremy:  
 Yeah, yeah.

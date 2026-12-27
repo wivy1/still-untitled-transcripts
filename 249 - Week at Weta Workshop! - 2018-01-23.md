@@ -149,7 +149,7 @@ Not just replicated, but scaled up. It's not just cutting a larger slice of fabr
 No, no, no, it's not scaling up. Is we learned so clearly on Lord of the Rings when we did the Hobbits, because of course Gandalf, the large scale Gandalf, could not just be put in the same fabric. He couldn't be dressed. His hair couldn't be the same thickness as human hair. It had to be at 1.48 times larger. The same with these guys because it's 2.5 times larger. That's why we use yak hair because yak hair has a larger denier, the thickness of the hair than normal hair. So all those things are going to be thought about.
 
 [00:16:30] Adam:  
-When one of the things I do when I see things that I'm encountering for the first time is I often walk through in my head its manufacturing process. I've been doing this for decades.
+One of the things I do when I see things that I'm encountering for the first time is I often walk through in my head its manufacturing process. I've been doing this for decades.
 
 [00:16:30] Richard:  
 Yeah.

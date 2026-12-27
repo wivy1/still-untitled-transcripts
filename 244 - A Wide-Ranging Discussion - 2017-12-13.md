@@ -752,7 +752,7 @@ where they have the gun shows.
 Used to be underground parking. I went to computer shows there back in the day.
 
 [00:21:49] Norm:  
-Yeah, and they turn this. I don't know how many square feet, but thousands of square feet get turned into Dickensian London, and it's full on. You can view it through the however whatever lens you want.
+Yeah, and they turn this. I don't know how many square feet, but thousands of square feet get turned into Dickensian London, and it's full on. You can view it through whatever lens you want.
 
 [00:21:58] Adam:  
 Legless orphans begging,

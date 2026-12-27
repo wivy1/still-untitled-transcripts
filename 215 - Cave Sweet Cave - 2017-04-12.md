@@ -1259,7 +1259,7 @@ Emile Hirsch
 Emile Hirsch yeah
 
 [00:34:42] Norm:  
-I mean it felt like Paramount and the writers more more than the studio could have went two directions with this they could have not made that story about the identity and cultural identity right an ethnic identity
+I mean it felt like Paramount and the writers more than the studio could have went two directions with this they could have not made that story about the identity and cultural identity right an ethnic identity
 
 [00:34:42] Will:  
 sure
@@ -1304,7 +1304,7 @@ It's look, it's Blade Runner meets.
 I know, but so these cityscape shots were very very labor intensive. I can tell they probably spent millions of dollars in totem for all of them because it's tremendous amounts of work, and almost none of the cityscapes gave me a sense of place about where I was, and like look at the opening like five shots of Blade Runner. I have a sense of where I am, and in it all just felt like oh fancy stuff you're driving through.
 
 [00:37:01] Norm:  
-And it all says something. Blade Runner says that is the world that has L. A. Has become. It's unfamiliar, but there are parts that are familiar.
+And it all says something. Blade Runner says that is the world that L. A. has become. It's unfamiliar, but there are parts that are familiar.
 
 [00:37:09] Adam:  
 And so what I felt with Ghost in the Shell was I'm looking at cityscapes in which they've just they've decided on a set of visual markers and they just keep on showing you, but no one's actually asking how is this long extended shot going to push your sense of the plot forward.

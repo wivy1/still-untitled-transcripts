@@ -1340,7 +1340,7 @@ cool. And Burning Man was this weekend, and none of us went to Burning Man, but 
 I mean, Burning Man weekend is traditionally one of my favorite weekends of the year in San Francisco because it's you can go to brunch anywhere you want, you don't have to wait in line.
 
 [00:33:47] Norm:  
-Wash your just wash your car beforehand. Absolutely, do your car wash before they get back.
+Just wash your car beforehand. Absolutely, do your car wash before they get back.
 
 [00:33:51] Adam:  
 Oh yeah, right. All the car washes are just nothing but

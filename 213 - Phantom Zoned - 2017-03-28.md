@@ -371,7 +371,7 @@ I loved like the visual design of the language. I thought was really really neat
 Plus, I think that their depiction of her as a scientist is one of the most. It felt so genuine. I actually know a scientist. She's known as the space archaeologist Sarah Parcak. I had dinner with her recently in Birmingham, and she. Being around Sarah, who's like a completely dedicated, passionate, nerdy, erudite, wonderful scientist, felt exactly like the character Amy Adams plays. Like that depiction is totally spot on, in my opinion.
 
 [00:21:19] Norm:  
-Yeah, and that the there are a couple stories out there, Will, about the visual design of that language, but definitely probably not going to be a conlang that you can pick up yourself.
+Yeah, and there are a couple stories out there, Will, about the visual design of that language, but definitely probably not going to be a conlang that you can pick up yourself.
 
 [00:21:32] Will:  
 I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how they depicted that whole like sequence of events with the language, and then like it had a twist that I didn't see coming. Like, I thought it was a really well put together film.

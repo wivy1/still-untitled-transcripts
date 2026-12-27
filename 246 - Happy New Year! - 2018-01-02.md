@@ -368,7 +368,7 @@ Yeah,
 but you get to see how the cheese is made and all the machinery and the conveyor belts and all that stuff. If it's running, it's highly recommended.
 
 [00:09:00] Adam:  
-Lots of curds.
+That's great.
 
 [00:09:01] Will:  
 Yeah, you can eat all the curds you want. They just hand them out like popcorn.
