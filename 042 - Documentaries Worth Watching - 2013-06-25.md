@@ -1376,7 +1376,7 @@ He had issues. We all have issues. I think he got to indulge his a little more. 
 Franny and Zooey.
 
 [00:29:57] Adam:  
-Raise high the Roofbeams and Seymour. Story and
+Raise high the Roofbeams and Seymour, a love story, and
 
 [00:30:01] Norm:  
 All the short stories.

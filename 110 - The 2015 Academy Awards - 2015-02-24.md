@@ -950,7 +950,7 @@ I mean, if you look at the work that they did with makeup and effect, and the pr
 oh yeah,
 
 [00:22:53] Will:  
-that's astounding. Yeah, really, really good.
+that's astounding. It was really, really good.
 
 [00:23:03] Adam:  
 That’s that's legacy, man. Those guys are brilliant.

@@ -1085,7 +1085,7 @@ Yeah,
 Yeah,
 
 [00:32:09] Norm:  
- it was going on, and then explains you that was the villain's plot, and that's what made Sam Jackson so diabolical.
+ it was going on, and then explains to you that was the villain's plot, and that's what made Sam Jackson so diabolical.
 
 [00:32:14] Adam:  
 Yeah, yeah, I agree. I totally agree. So very enjoyable film in many ways, hugely problematic in many other ways. It's polarizing. I and I don't disagree with any of your problems with it.
