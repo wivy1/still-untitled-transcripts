@@ -404,7 +404,7 @@ Yeah, it's.
 Is there a tool that you're especially gravitating toward, and that you will have the prime position in your new shop?
 
 [00:30:26] Simone:  
-I've I mean I've just been laser cutting so much stuff. That's really my go to prototyping tool, and I want to yeah I definitely want to make a better metal fabrication station, and like have welding and also get a proper like cabinet maker. I want to get one of those SawStop really nice table saws because I that's like my next tool that I really want to conquer. I'm still terrified of table saws. I think there's footage somewhere of I was cutting a sheet of plywood in the cave like years and years ago. And it flew off the saw and like boomeranged. I don't know if I ever told you that.
+I've I mean I've just been laser cutting so much stuff. That's really my go to prototyping tool, and I want to yeah I definitely want to make a better metal fabrication station, and like have welding and also get a proper like cabinet maker. I want to get one of those SawStop really nice table saws because that's like my next tool that I really want to conquer. I'm still terrified of table saws. I think there's footage somewhere of I was cutting a sheet of plywood in the cave like years and years ago. And it flew off the saw and like boomeranged. I don't know if I ever told you that.
 
 [00:31:05] Adam:  
 I don't know if you ever told me that, but I believe I just used that piece of wood.
