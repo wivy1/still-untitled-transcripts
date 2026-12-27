@@ -1007,7 +1007,7 @@ Oh my God.
 It’s so good.
 
 [00:24:53] Adam:  
-I was like wow that's like it's like four three levels to that it's so fucking brilliant oh my god I wanted to pause the movie just to enjoy that moment for an extra like 40 seconds
+I was like wow that's like it's like four or three levels to that it's so fucking brilliant oh my god I wanted to pause the movie just to enjoy that moment for an extra like 40 seconds
 
 [00:25:06] Norm:  
 and the fact they got it you know they could have got the Rock they could have got any well known big dude. They got an unknown.
