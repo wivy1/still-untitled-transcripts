@@ -1151,7 +1151,7 @@ Yeah, like how often do you add two new characters? It's almost three, really, i
 Chadwick Boseman is so good. So he's so good and so crazy handsome and charismatic. I mean, he's almost like he shows up and schools everyone. I'm like, this is what
 
 [00:27:43] Norm:  
-a superhero. he's regal, which is what the character is supposed to be.
+He's regal, which is what the character is supposed to be.
 
 [00:27:46] Unknown speaker:  
 Yes, totally.

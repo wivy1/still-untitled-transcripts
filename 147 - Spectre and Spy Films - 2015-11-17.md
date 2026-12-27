@@ -239,7 +239,7 @@ as a way to review the movie,
 so you're giving us the negative space review of Spectre.
 
 [00:06:33] Adam:  
-So we're thinking that we're, so hazard a guess.
+So we're thinking that we're... May I hazard a guess?
 
 [00:06:37] Norm:  
 So instead of talking about what the movie is,

@@ -125,7 +125,7 @@ Ben Acker said Neil deGrasse Tyson is the physical embodiment of the word " actu
 And what you were referencing to Adam earlier was one of the first comments you read that now stuck in your head is that people said you kept on using the word " actually," and not intending to be a dick. It's just
 
 [00:03:53] Adam:  
-I am not intending to be a dick. [unclear: I - / cutoff absent in Q/M]. It was a complaint that I said it too much on MythBusters, and it's true I did,
+I am not intending to be a dick. It was a complaint that I said it too much on MythBusters, and it's true I did,
 
 [00:04:00] Norm:  
 or you were cut to say it too much.

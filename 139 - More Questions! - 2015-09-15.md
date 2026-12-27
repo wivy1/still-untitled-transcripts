@@ -374,7 +374,7 @@ You know,
 He's very -
 
 [00:12:51] Adam:  
-so he says this in the in during the interview. He goes, " It's very ridiculous that you're interviewing me and not the other way around." He says, " I'm a much bigger fan of you than you are of me," which I don't think is true, Jason.
+so he says this in the interview. He goes, " It's very ridiculous that you're interviewing me and not the other way around." He says, " I'm a much bigger fan of you than you are of me," which I don't think is true, Jason.
 
 [00:13:01] Will:  
 Yeah,

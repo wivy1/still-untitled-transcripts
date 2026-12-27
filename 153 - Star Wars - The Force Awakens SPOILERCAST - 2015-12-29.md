@@ -1391,7 +1391,7 @@ Well, a lot of BB-8 is Ben Burtt too. I mean, Ben Burtt did the sound for BB-8, 
 Bill Hader.
 
 [00:36:39] Will:  
-Bill Bill Hader.
+Bill Hader.
 
 [00:36:40] Norm:  
 Bill Hader did the voice. Basically, J J Abrams had an iPad app hitting buttons, and Bill Hader like made noises into a voice box. Yeah, Bill Hader did.
