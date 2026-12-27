@@ -620,7 +620,7 @@ And by the way, if you go to Amazon and you look at The Martian, it suggests tha
 I mean, hard science fiction is hard science fiction. It's funny because last year three amazing hard sci-fi books came out. The Martian, Seveneves, and then Aurora by Kim Stanley Robinson.
 
 [00:21:13] Adam:  
-I never saw. I never, I haven’t read that.
+I never saw. I haven’t read that.
 
 [00:21:15] Will:  
 Aurora is a little more like Aurora. Any other year would have been one of the best science fiction books of the year.
@@ -629,7 +629,7 @@ Aurora is a little more like Aurora. Any other year would have been one of the b
 Okay, that's the next one I'll read.
 
 [00:21:22] Will:  
-It's frustrating. I, Cory Doctorow really loved it, so.
+It's frustrating. Cory Doctorow really loved it, so.
 
 [00:21:26] Adam:  
 Okay. Yeah. All right. I'm actually going to see Neal in Seattle.

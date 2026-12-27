@@ -629,7 +629,7 @@ But they Carlton and Michael were very clear that this was for the fans. It was 
 Wow!
 
 [00:24:40] Adam:  
-There were so many interesting things that they talked about. They did took questions from the audience, so Lost, like my one of my all time favorite movies, Once Upon a Time in the West. Every character in Lost had their own theme,
+There were so many interesting things that they talked about. They took questions from the audience, so Lost, like my one of my all time favorite movies, Once Upon a Time in the West. Every character in Lost had their own theme,
 
 [00:24:54] Norm:  
 Mm-hmm.

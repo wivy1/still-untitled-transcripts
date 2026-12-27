@@ -575,7 +575,7 @@ right?
 And you put it all together, and you're like, I would not have thought about that, but damn if that does not work.
 
 [00:15:23] Adam:  
-And there's a deep celebration here of exactly that kind of esoterica. I'm gonna be the guy you never recognize, right? I mean, I, one of the first times I saw that was ice cream guy from Empire Strikes Back.
+And there's a deep celebration here of exactly that kind of esoterica. I'm gonna be the guy you never recognize, right? I mean, one of the first times I saw that was ice cream guy from Empire Strikes Back.
 
 [00:15:35] John Scalzi:  
 Yeah.
