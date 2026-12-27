@@ -611,7 +611,7 @@ No, you definitely have that. I mean, I've written television scripts. I'm like,
 Right.
 
 [00:26:06] Michael Green:  
-Um. Yeah. Wait, something occurred to me that was almost witty. I almost had a witticism. It’s gone. It’s gone. It’s gone,
+Um. Yeah. Wait, something occurred to me that was almost witty. I almost had a witticism. It’s gone,
 
 [00:26:18] Adam:  
 I'm sorry.
