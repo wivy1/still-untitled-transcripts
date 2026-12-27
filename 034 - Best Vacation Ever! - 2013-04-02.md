@@ -629,7 +629,7 @@ No, nothing wrong with that at all.
 Any place you've ever, uh, not, you've not been that you wanted to go? I'm sure there's a big list.
 
 [00:18:46] Adam:  
-So many. I'll tell you my exposure to international places is still somewhat limited. I've been to a lot of, London and Paris a bunch of times each. I've been to the Netherlands a couple of times. I got to go to South Africa for MythBusters. I spent a couple of weeks in Tokyo a million years ago.
+So many. I'll tell you my exposure to international places is still somewhat limited. I've been to London and Paris a bunch of times each. I've been to the Netherlands a couple of times. I got to go to South Africa for MythBusters. I spent a couple of weeks in Tokyo a million years ago.
 
 [00:19:03] Will:  
 I'd love to go to Tokyo.

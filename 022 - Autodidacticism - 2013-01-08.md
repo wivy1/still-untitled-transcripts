@@ -101,7 +101,7 @@ And this for me, I reached a point where I had read because I was looking at buy
 Yeah. Yeah.
 
 [00:02:52] Will:  
-Because I was full. And I needed to get the like. I needed to make room for new information and figure out what was going to work and what wasn't and what I was doing.
+Because I was full. And I needed to get the like. I needed to make room for new information and figure out what was going to work and what wasn't.
 
 [00:03:00] Adam:  
 Well, your brain also needs to understand what it can prioritize from the information. I mean, a real craftsman is going to start to tell you all the stuff that you don't need to know because you'll never be concerned with that level of precision. Just because the older you get, the more you try something, the more you do a craft that is yours, the more you know beautiful and wonderfully intricate minutia about it.
