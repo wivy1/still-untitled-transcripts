@@ -683,7 +683,7 @@ So I think this is an interesting plot to an interesting point to discuss becaus
 That’s what Kevin Smith said.
 
 [00:22:16] Adam:  
-And I, I had dinner with some of my closest friends last night, and they watched John Wick, and they could not believe how much they hated it. They needed more time to describe the degree to which they despised sitting through John Wick.
+And I had dinner with some of my closest friends last night, and they watched John Wick, and they could not believe how much they hated it. They needed more time to describe the degree to which they despised sitting through John Wick.
 
 [00:22:31] Will:  
 Our friend Jeremy had the same reaction,

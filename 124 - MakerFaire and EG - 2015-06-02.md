@@ -779,7 +779,7 @@ is the science fiction ship joystick of choice for Hollywood prop designers. The
 Have you guys noticed over the years? You've been going to Maker Faire for six or seven years.
 
 [00:22:07] Will:  
-Yeah, seven years, probably from here at this point.
+Yeah, seven years, probably for me at this point.
 
 [00:22:09] Adam:  
 Have you noticed an arc of change over those years in terms of either the projects or the people?

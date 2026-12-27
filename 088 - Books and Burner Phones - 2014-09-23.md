@@ -824,7 +824,7 @@ fastest Wi Fi I've ever gotten in a hotel was in the one in Mojave Desert. Was t
 Oh, really?
 
 [00:18:58] Adam:  
-It's blazing! Wow,
+It's blazing!
 
 [00:19:00] Norm:  
 it's like that Qwest commercial. That all the Qwest where it's like the middle of nowhere, and the guy walks in and goes, " What movies you have? Every movie ever made?

@@ -788,7 +788,7 @@ Um. Yeah, not quite. Not not very far off of that. Where like the standard rules
 So. I'm interested for people out there who watched the movie. How many of them got this, and if they got it during the film, they didn't know going in. Oh, like what, what, where that where it became obvious?
 
 [00:21:23] Adam:  
-I'd be interested if anyone didn't know before and then went in and found that because I knew about it a long time ago, and then once I knew about it was happening all over the place.
+I'd be interested if anyone didn't know before and then went in and found that because I knew about it a long time ago, and then once I knew about it, it was happening all over the place.
 
 [00:21:31] Norm:  
 We should ask Joey. He went in without knowing.

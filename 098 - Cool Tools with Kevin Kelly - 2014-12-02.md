@@ -1208,7 +1208,7 @@ No, zip ties are wonderful
 Of every size.
 
 [00:42:08] Kevin:  
-One of the cool tool recommenders recommended a particular brand as infallible because it has a little kind of stainless steel grip on it instead of the plastic one. So if you really wanna, so if you're really professionally using it, like you're doing a lot of wiring and you don't want these things to fail, you can buy a higher quality one.
+One of the cool tool recommenders recommends a particular brand as infallible because it has a little kind of stainless steel grip on it instead of the plastic one. So if you really wanna, so if you're really professionally using it, like you're doing a lot of wiring and you don't want these things to fail, you can buy a higher quality one.
 
 [00:42:31] Will:  
 But zip ties are just. Zip ties are

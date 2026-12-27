@@ -452,7 +452,7 @@ That's really good,
 and that way you can carry them to the framers and stuff?
 
 [00:10:36] Norm:  
-And then you can carry them to the framers, keep them, keep under your bed, but keep all your unframed stuff in that, and don't roll them up. When you buy a poster, it's in a tube. Unroll it. The first thing you do is unroll it. Never, never re-roll back up.
+And then you can carry them to the framers, keep them under your bed, but keep all your unframed stuff in that, and don't roll them up. When you buy a poster, it's in a tube. Unroll it. The first thing you do is unroll it. Never, never re-roll back up.
 
 [00:10:47] Adam:  
 Oh no! Oh shit!
