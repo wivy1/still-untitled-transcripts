@@ -281,7 +281,7 @@ Jonah Hill,
 Jonah Hill, Thanks, Norm. Yeah,
 
 [00:16:48] Adam:  
-yeah. This is all feels like the preamble. I don't feel like we've gotten to the meat of the podcast.
+yeah. This all feels like the preamble. I don't feel like we've gotten to the meat of the podcast.
 
 [00:16:57] Will:  
 Yeah, what are we talking about today, guys?
@@ -344,7 +344,7 @@ I'm exactly halfway through.
 Okay, okay. There are some actors and actors that we love that, when you rewatch, or by the time you get to the end, we'll have to talk about their performance throughout this season because it's very conscious decisions they made. Yeah, and it's also yeah.
 
 [00:19:19] Adam:  
-A cosplay that I think is really interesting, and I've actually have an idea about how to do it. Are the blank figures walking around season two?
+A cosplay that I think is really interesting, and I actually have an idea about how to do it. Are the blank figures walking around season two?
 
 [00:19:32] Norm:  
 Which are they're very like full body suits, right? They're like silicone layers over.
