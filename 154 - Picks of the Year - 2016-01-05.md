@@ -785,10 +785,10 @@ Oh, yes, they will.
 So there's a whole there's a roadshow version right now. It's three hours long with an intermission and overture. You get you walk away with a program. It is a fun way to watch the movie, and if you're going to treat yourself to an evening at the cinema.
 
 [00:21:45] Adam:  
-And there's some. I'll say this about it: there's some genuine, outright belly laughs, and there are few characters in film I have ever seen that are more wicked than Jennifer Jason Leigh's character in this film. He
+And there's some. I'll say this about it: there's some genuine, outright belly laughs, and there are few characters in film I have ever seen that are more wicked than Jennifer Jason Leigh's character in this film.
 
 [00:22:00] Will:  
-loves Jennifer Jason Leigh.
+He loves Jennifer Jason Leigh.
 
 [00:22:01] Adam:  
 She's amazing. So she's amazing, and this is an incredible cast. You only have to look at the poster to see how incredible the cast is. She's incredible.

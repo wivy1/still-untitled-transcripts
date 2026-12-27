@@ -341,7 +341,7 @@ The most asked question by far was a surprise. Many people wanted to know how Ad
 That's great. I want to start from the beginning and say Etsy's practice of, and I don't know whether they do this daily or hourly or what the protocol is, of grouping things together on the homepage of like 9 or 12 things that you can see when you go to Etsy first, and they're generally of a similar color or a similar attitude or shape.
 
 [00:09:32] Will:  
-It's like a - I think of it as a game, is like how, why are these things connected? And usually it's color, but usually it's -
+I think of it as a game, is like how, why are these things connected? And usually it's color, but usually it's -
 
 [00:09:38] Adam:  
 color. But it's a very broad approach to color, and I think that it's - I think it's one of my favorite homepages because of like, oh wow, it's blue things, but one's a boat and the other is a piece of jewelry and another is like a croissant. I mean they're super different.

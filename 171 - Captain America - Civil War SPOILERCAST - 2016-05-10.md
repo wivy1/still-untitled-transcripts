@@ -1361,7 +1361,7 @@ right? Because they hadn't introduced him before. If there was a whole Spider-Ma
 If only we knew how he got his powers and what his relationship with his aunt May was like.
 
 [00:32:52] Norm:  
-Well, they didn't give a chance for him to build relationships with any of the characters. Right.
+Well, they just didn't give a chance for him to build relationships with any of the characters. Right.
 
 [00:32:56] Will:  
 Right. Well, I mean, Paul Rudd was in the same boat.

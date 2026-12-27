@@ -977,7 +977,7 @@ Bill Prady.
 Bill Prady is one of the is created Big Bang Theory with Chuck Lorre and was got his start as a writer on The Muppets. Got a write got yeah so Bill started out as a writer for the Muppets.
 
 [00:27:42] Will:  
-So I when I saw him we were at a at his party at Comic Con
+So I when I saw him we were at his party at Comic Con
 
 [00:27:45] Adam:  
 yeah

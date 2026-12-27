@@ -383,7 +383,7 @@ well, and that's exactly what I was going to say is product design. Is a fantast
 Essentially, a badass state-supported maker space.
 
 [00:14:17] Adam:  
-Yeah, and that's the kind of degree you want. You might not be interested in product design per se, but that degree will be insanely useful to you as a maker. You'll have the more you understand about manufacturing. If you want to be a maker, you're going to need to understand manufacturing because, I mean, I would assume that for most people, the goal might be to eventually make a living doing it. Makes sense. If you want to make a living, you want to make a product. You better be able to drive that product rather than pass on the whole project to somebody else,
+Yeah, and that's the kind of degree you want. You might not be interested in product design per se, but that degree will be insanely useful to you as a maker. The more you understand about manufacturing. If you want to be a maker, you're going to need to understand manufacturing because, I mean, I would assume that for most people, the goal might be to eventually make a living doing it. Makes sense. If you want to make a living, you want to make a product. You better be able to drive that product rather than pass on the whole project to somebody else,
 
 [00:14:45] Will:  
 or at least understand enough about the other stuff down the line from the part that you do, so you don't get fleeced or make bad choices or whatever.

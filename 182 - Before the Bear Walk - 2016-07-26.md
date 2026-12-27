@@ -56,10 +56,10 @@ Oh, right.
 there's no holding back. Adam, this has been your - you've been going to Comic Con since 2008, I believe.
 
 [00:01:39] Adam:  
-Yeah, I think this is my eighth or ninth
+Yeah, I think this is my eighth Comic Con.
 
 [00:01:40] Norm:  
-Comic Con in
+Eighth or ninth Comic Con in
 
 [00:01:41] Simone:  
 a row.
