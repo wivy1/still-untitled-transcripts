@@ -752,7 +752,7 @@ Who cares? Yeah, that person didn't matter.
 That's awesome.
 
 [00:21:18] Norm:  
-I mean, that kind of. I mean, we saw a glimpse of it when we went to the Stanley Kubrick exhibit, and you saw the Spartacus script and all his handwritten notes and all those things.
+I mean, we saw a glimpse of it when we went to the Stanley Kubrick exhibit, and you saw the Spartacus script and all his handwritten notes and all those things.
 
 [00:21:27] Will:  
 Oh, wow.

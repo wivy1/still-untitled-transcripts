@@ -347,7 +347,7 @@ So I looked at my folder and I had some photos, and then yeah, I just start doin
 That's great.
 
 [00:09:46] Adam:  
-And if sometimes for a thing, if I exhaust Google, I'll go to Bing. What?
+And sometimes for a thing, if I exhaust Google, I'll go to Bing. What?
 
 [00:09:52] Will:  
 Wow!

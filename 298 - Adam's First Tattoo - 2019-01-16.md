@@ -62,7 +62,7 @@ A TV show which we still can't announce just yet, but yeah, we were we did a fir
 Holy smokes! I can't imagine how stressful that is for not only you but also your showrunner and because
 
 [00:01:21] Adam:  
-we don't have a lot of margin here. Yeah, this is a tight budget show. So yeah, look, we're finding our feet. The crew is amazing. Again, we'll announce it soon, and you'll hear about it all here really first. But it's a fascinating it's fascinating jumping into this. It's really really fun
+we don't have a lot of margin here. Yeah, this is a tight budget show. So yeah, look, we're finding our feet. The crew is amazing. Again, we'll announce it soon, and you'll hear about it all here really first. But it's fascinating jumping into this. It's really really fun
 
 [00:01:39] Norm:  
 and a lot going on because since we all met together last, you had an event here. We talked about it was very clean in the cave.
@@ -554,7 +554,7 @@ But you can see these animated gifs online of frame by frame analysis of what ma
 Oh, wow.
 
 [00:22:09] Norm:  
-things, subconscious effects when Spider-Man. It's why it doesn't look like any animated Spider-Man you've seen or any Spider-Man you've seen, because they have they went into each frame and added a little bit to it.
+things, subconscious effects when Spider-Man. It's why it doesn't look like any animated Spider-Man you've seen or any Spider-Man you've seen, because they went into each frame and added a little bit to it.
 
 [00:22:22] Adam:  
 Now speaking of frame by frame breakdowns, that made me think about the director of the last Mission Impossible film.

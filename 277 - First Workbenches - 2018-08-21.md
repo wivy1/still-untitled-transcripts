@@ -86,7 +86,7 @@ It gives you a sense of also the scale of miniatures and how the things that you
 When you're holding on to Mr. Big, and he looks pretty complete. But are you doing the model shop reach in that photo?
 
 [00:03:03] Kayte Sabicer:  
-I was just about to say. I am very proud to say that I 100% was working on him at that moment. I was, I think, I was tightening his knee joint because he actually has a gorgeous, gorgeous armature ball and socket, fully machined by Brett Foxwell, who's just a super talented.
+I was just about to say. I am very proud to say that I 100% was working on him at that moment. I think I was tightening his knee joint because he actually has a gorgeous, gorgeous armature ball and socket, fully machined by Brett Foxwell, who's just a super talented.
 
 [00:03:21] Adam:  
 machinist. He's done work with me here in the shop.
