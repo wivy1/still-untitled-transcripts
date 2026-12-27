@@ -464,7 +464,7 @@ It’s the Everest.
 But it is a character, absolutely, in that the bond he forms with the planet, and not just Mars, but then all the technology around it - the rover, the Hab, his last day at the Hab - which you get in the book, long paragraphs about. I spent so many days here, it kept me alive. I have this bond with this thing, and now I'm finally leaving it. It's wistful. You get that not said out loud, but again shown.
 
 [00:14:50] Will:  
-The thing that I thought that that the screenplay did, and probably Ridley and the screenplay, everyone involved most likely, was condensed incredible amounts of information into very brief scenes, like the scene with Donald Glover, where he and where he sets up Kristen Wiig on one side and Jeff Daniels on the other side, and Illustrates
+The thing that I thought that that the screenplay did, and probably Ridley and the screenplay, everyone involved most likely, was condensed incredible amounts of information into very brief scenes, like the scene with Donald Glover, where he sets up Kristen Wiig on one side and Jeff Daniels on the other side, and Illustrates
 
 [00:14:50] Adam:  
 the gravity assist slingshot,

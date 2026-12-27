@@ -668,7 +668,7 @@ Nine hours behind means.
 Means that my midnight's your nine a.m.
 
 [00:14:36] Will:  
-Oh, that's terrible. So, it means that nine a.m. it's like 4:30 or something. Yeah, that's that shouldn't be.
+Oh, that's terrible. So, it means that nine a.m. it's like 4:30 or something. Yeah, that's on you. That shouldn't be.
 
 [00:14:42] Adam:  
 No, so it's basically by the time I wake up, you're on your way home. By the time I go to sleep, you're arriving at work.

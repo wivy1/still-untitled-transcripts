@@ -710,7 +710,7 @@ yeah, I mean that was amazing. It's a wonderful film.
 Keaton is. I think Keaton, and I really appreciate that he's getting a lot of love for this movie because it turns out that what a lot of people didn't realize is Michael Keaton's always been a world class actor, and you really get to see it here.
 
 [00:17:44] Norm:  
-Yeah. So the movie is also commentary on Broadway, theater culture, egos in Broadway versus you know egos in Hollywood, and has a lot of you know common themes that you see of like you know actors trying to bring back their careers, performances. It's all about performances.
+So the movie is also commentary on Broadway, theater culture, egos in Broadway versus you know egos in Hollywood, and has a lot of you know common themes that you see of like you know actors trying to bring back their careers, performances. It's all about performances.
 
 [00:17:59] Adam:  
 So did you feel like you were able to get past the technical aspects to enjoy the movie in and of itself?

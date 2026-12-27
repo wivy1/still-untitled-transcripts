@@ -275,7 +275,7 @@ and the teleprompter didn’t work.
 Fuck.
 
 [00:08:28] Adam:  
-But again, I'd written the piece. Jamie and I had rehearsed it, but I'd written it, so I knew it. And Jamie is he's despite his best efforts as not liking performance, he's a veteran, so he was able to like realize, oh, this is happening. And every time I threw him a thing, he knew what to do with it, and it went great.
+But again, I'd written the piece. Jamie and I had rehearsed it, but I'd written it, so I knew it. And Jamie, despite his best efforts as not liking performance, he's a veteran, so he was able to like realize, oh, this is happening. And every time I threw him a thing, he knew what to do with it, and it went great.
 
 [00:08:48] Norm:  
 Oh, Reminds me of the great Michael Bay fiasco at CES. a couple of years ago.

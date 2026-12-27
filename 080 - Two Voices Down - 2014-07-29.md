@@ -599,7 +599,7 @@ Well, and I mean, if you're Brad and Angelina, you can't like you get in the nor
 but I Jamie and I did Jamie and I was were surprise guests on Zach Levi's Nerd HQ mystery panel yesterday, along with some amazing people like Breckin Meyer and Colin Ferguson and Nathan Fillion, and we had so much fun. It was just like a solid hour of just laughing hysterically. And these guys are all guys that love the con, that love the community.
 
 [00:18:26] Norm:  
-So let's talk about the actual convention because you did some walking incognito, and we have videos of that. But what were things that you saw that you got to see?
+So let's talk about the actual convention because you did some walking incognito, and we'll have videos of that. But what were things that you saw that you got to see?
 
 [00:18:33] Will:  
 One of them is on the site right now.

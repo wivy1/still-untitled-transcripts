@@ -656,7 +656,7 @@ a something that would fit in the TSA size wise thing more or less, and b someth
 right.
 
 [00:22:56] Will:  
-You went through this whole process, and you started off with a pretty big box, and just kept cutting it down, until all of a sudden we had the right size box for Winston, and the TSA, and everybody was happy.
+You went through this whole process, and you started off with a pretty big box, and just kept cutting it down, cutting it down, cutting it down, until all of a sudden we had the right size box for Winston, and the TSA, and everybody was happy.
 
 [00:23:37] Adam:  
 And I'm comfortable with that kind of process. I like sort of. I know that there's a lot of people, and they do really wonderful work by drawing everything out in advance. But I need the materials to speak to me while I'm working.
@@ -713,7 +713,7 @@ Yeah, or can you sand the whole thing down and hit it with a coat of spray paint
 Yeah. Can you get the disc sander out and just feed that two by four into it?
 
 [00:26:38] Adam:  
-Exactly. Sanding is it's funny when I taught at the Academy of Art College, which I did in like '99, 2000, around there. I didn't realize that sanding was something that could fill an entire chapter of a book to get people to understand. It's a really key thing to understand the minute taking off of material with the sander. And what a lot of people don't realize is is that they're either not using their sander robust enough, like just plow your material into it, cut loose, sand close, or they're not sanding subtly enough. Like when I'm working on a model, like a museum quality model, I'm taking a sanding stick of like a you know 220 grit sanding fingernail.
+Sanding is it's funny when I taught at the Academy of Art College, which I did in like '99, 2000, around there. I didn't realize that sanding was something that could fill an entire chapter of a book to get people to understand. It's a really key thing to understand the minute taking off of material with the sander. And what a lot of people don't realize is is that they're either not using their sander robust enough, like just plow your material into it, cut loose, sand close, or they're not sanding subtly enough. Like when I'm working on a model, like a museum quality model, I'm taking a sanding stick of like a you know 220 grit sanding fingernail.
 
 [00:27:24] Will:  
 Like a nail file. Yeah,
