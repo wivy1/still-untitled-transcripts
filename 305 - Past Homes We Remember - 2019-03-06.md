@@ -233,7 +233,7 @@ take a step back.
 Look, sir. No, I mean, look,
 
 [00:05:44] Norm:  
-especially in exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for. Being archaic as an institution,
+Exactly to your point, Adam, in a in an age in the past couple years where the Oscars have been criticized for. Being archaic as an institution,
 
 [00:05:54] Adam:  
 the criticism is warranted and completely correct.

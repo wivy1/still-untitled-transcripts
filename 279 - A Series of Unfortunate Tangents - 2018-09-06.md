@@ -641,7 +641,7 @@ okay he did that in Logan Lucky too which I think we talked about last year
 Logan Lucky is wonderful I really enjoyed it
 
 [00:14:54] Will:  
-spectacular
+It's spectacular.
 
 [00:14:55] Adam:  
 absolutely great Katherine Waterston. I love her. I love her.

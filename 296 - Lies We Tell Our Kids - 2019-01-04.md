@@ -731,7 +731,7 @@ yeah,
 and doing the driving and doing really impressive things. So that was really cool that it tapped into both those.
 
 [00:23:30] Will:  
-Just, just you know, when you ask people. If they've ever taken a helicopter ride before, even if they're not 15, most of them probably are going to say no. Adam,
+Just, you know, when you ask people. If they've ever taken a helicopter ride before, even if they're not 15, most of them probably are going to say no. Adam,
 
 [00:23:40] Adam:  
 that's true.
@@ -1076,10 +1076,10 @@ Marie Kondo.
 Yeah, I watched the trailer for that the other day,
 
 [00:32:09] Norm:  
-and it's really interesting. I
+and it's really interesting.
 
 [00:32:12] Will:  
-feel like you should get her in here,
+I feel like you should get her in here,
 
 [00:32:14] Adam:  
 Marie Kondo.

@@ -836,7 +836,7 @@ You're doing the model makers' read for programmers.
 Yeah, I totally am.
 
 [00:24:55] Will:  
-It's like is, is the, is the writer one a typewriter with Stephen Cannell throwing the piece of paper over his shoulder?
+It's like, is the writer one a typewriter with Stephen Cannell throwing the piece of paper over his shoulder?
 
 [00:24:59] Adam:  
 The writer is a typewriter, an old timey typewriter.
