@@ -905,13 +905,13 @@ I did want to say one thing. I my wife and I are big fans of this romantic comed
 really
 
 [00:27:37] Adam:  
-blowing my mind. Huh? The idea is that humanity has at this point in the future spread out to you know dozens of not like something like 80 planets. It's been going for thousands of years, tens of thousands of years, and there's kind of a benevolent group of planets that sort of manage manage themselves. It's not a government. There are no rules. There's no enforcement. What's that?
+blowing my mind. Huh? The idea is that humanity has at this point in the future spread out to you know dozens of not like something like 80 planets. It's been going for thousands of years, tens of thousands of years, and there's kind of a benevolent group of planets that sort of manage themselves. It's not a government. There are no rules. There's no enforcement. What's that?
 
 [00:28:03] Will:  
 An anarcho-syndicalist commune?
 
 [00:28:05] Adam:  
-It's more like they commerce is their common goal, and it's not like avaricious commerce. It's just like to the benefit of all, right? But the book takes place with an envoy visiting a planet that has not yet been brought into the fold, so they don't know other planets exist. Full of sentient beings, they're all effectively humanoid because of seeding done long time ago. I guess or some plot thing.
+It's more like commerce is their common goal, and it's not like avaricious commerce. It's just like to the benefit of all, right? But the book takes place with an envoy visiting a planet that has not yet been brought into the fold, so they don't know other planets exist. Full of sentient beings, they're all effectively humanoid because of seeding done long time ago. I guess or some plot thing.
 
 [00:28:31] Will:  
 Yeah, it doesn't matter.

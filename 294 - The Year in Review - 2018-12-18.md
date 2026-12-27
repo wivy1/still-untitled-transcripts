@@ -548,7 +548,7 @@ Please share what you've made. Yeah, we love seeing that. We love putting togeth
 Well, and hearing from, I know that we've done a few garage kit builds this year, and hearing about the plight of some of them, the guys who make them, who a lot of people are making copies and recasting, and this is their livelihood. So it's been really nice to be able to buy the kits straight from these guys, put them together. Showcase it and help them get some more business as well.
 
 [00:27:15] Adam:  
-Absolutely, some of these there's some beautiful things being made out there by people who are only making 20 or 30 of something.
+Absolutely, there's some beautiful things being made out there by people who are only making 20 or 30 of something.
 
 [00:27:22] Kayte:  
 Yes,

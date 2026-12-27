@@ -557,10 +557,10 @@ Logistics.
 costumes, pieces, logistics, materials to take with us to make sure this build goes smoothly. I'm sorry for the clicking. I can't stop playing with this magnet. I apologize. It's all my fault. There we go. Magnet gone.
 
 [00:28:27] Norm:  
-And we have camera crews going to DC. We have camera crews going to San Diego with me, so we're gonna have a ton of this content rolling out on the site. Like I am, I'm envious of all of us. Everything we're doing next week.
+And we have camera crews going to DC. We have camera crews going to San Diego with me, so we're gonna have a ton of this content rolling out on the site. Like I'm envious of all of us. Everything we're doing next week.
 
 [00:28:40] Adam:  
-You're going. Are you going to get some time in San Diego to do a photo?
+Are you going to get some time in San Diego to do a photo?
 
 [00:28:44] Norm:  
 I hope so. Yeah,

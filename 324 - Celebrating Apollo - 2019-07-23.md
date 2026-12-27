@@ -689,7 +689,7 @@ So my room was 80 degrees. I look, it
 It felt nice after being outside all day.
 
 [00:27:02] Adam:  
-It's here is my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and that was my only issue. I didn't tweet their name when I was complaining about the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
+Here's my tip: if you really want to get cool, don't be angry. That turned out to be the linchpin, right? I am sitting there like it's colder, and then I thought, I, I. I should really meditate a little bit and get rid of some of this anger, and then cooled right down. Took a nap. When I woke up, it had already lowered by three degrees. Obviously, they were scrambling to fix it, and that was my only issue. I didn't tweet their name when I was complaining about the heat in the room because I don't want to trash the business itself. Everyone I dealt with there was phenomenally awesome. It was a great hotel.
 
 [00:27:35] Will:  
 Yeah, it's one of those situations where you yelling at people isn't going to make anything any better. It's just going to make everything worse.

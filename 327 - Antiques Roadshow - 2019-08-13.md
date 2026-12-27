@@ -617,7 +617,7 @@ Yeah. And. And that's one of the collectibles now. You who'd have thought it - t
 Yeah, go ahead.
 
 [00:29:36] Sam Farrell:  
-We saw one in Fargo. We were in Fargo. Talk about different locations. We were in Fargo, this reconstructed old West town with buildings from different eras and 1840s print shop and a telegraph shop and all those. Anyway, we were in Fargo, and this guy came in, and you're going to want to watch the Fargo episodes. They're our first episodes. It tells you how exciting they are. I think they're our first. I may have made a mistake there, but anyway, this guy brings in a Rolex. It is phenomenal, and his reaction - I mean, he's completely floored. And when I say that, you will see when you watch it. It's a this thing is worth over $500,000. And it's just phenomenal.
+We saw one in Fargo. We were in Fargo. Talk about different locations. We were in Fargo, this reconstructed old West town with buildings from different eras and 1840s print shop and a telegraph shop and all those. Anyway, we were in Fargo, and this guy came in, and you're going to want to watch the Fargo episodes. They're our first episodes. It tells you how exciting they are. I think they're our first. I may have made a mistake there, but anyway, this guy brings in a Rolex. It is phenomenal, and his reaction - I mean, he's completely floored. And when I say that, you will see when you watch it. This thing is worth over $500,000. And it's just phenomenal.
 
 [00:30:22] Adam:  
 Wow! Are there cases in which you and your crew have become experts at things that are chronically under or overvalued on eBay?

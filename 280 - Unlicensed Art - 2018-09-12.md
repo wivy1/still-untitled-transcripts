@@ -581,7 +581,7 @@ I mean, it's one of those things. It's in startup world, people say you know ide
 How unique is it?
 
 [00:20:19] Will:  
-Yeah. is it something? Is it something that once you establish a market, then nobody else will be able to come in and take from you? Or if Facebook comes and does the same thing, are they going to immediately decimate you and just because of their sense of scale?
+Yeah. Is it something that once you establish a market, then nobody else will be able to come in and take from you? Or if Facebook comes and does the same thing, are they going to immediately decimate you and just because of their sense of scale?
 
 [00:20:29] Adam:  
 Right.

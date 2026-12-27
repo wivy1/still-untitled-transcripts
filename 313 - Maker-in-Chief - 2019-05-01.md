@@ -545,7 +545,7 @@ which is amazing
 the city investment
 
 [00:15:55] Will:  
-like up to 10 gigabit if you want it and it's very inexp very reasonably priced and then they also offer really good incentives for people bringing startups in and bringing bringing yeah bringing tech and making jobs to the like they give you space and internet and utilities and the whole thing it was amazing it was really cool and the people were super super friendly and very nice
+like up to 10 gigabit if you want it and it's very inexp very reasonably priced and then they also offer really good incentives for people bringing startups in and yeah bringing tech and making jobs to the like they give you space and internet and utilities and the whole thing it was amazing it was really cool and the people were super super friendly and very nice
 
 [00:16:15] Steph:  
 yeah I was talking to there's something called the enterprise center there which is the basically it's like a center dedicated to helping entrepreneurs start up their businesses and it's really focused on bringing you know bringing entrepreneurs to Chattanooga to set up you know set up their companies and really foster that kind of innovation so
