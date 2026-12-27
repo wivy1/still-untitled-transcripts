@@ -67,8 +67,11 @@ Well, when I came in yesterday, you were holding it like up, like a "Ah!" Like y
 [00:01:30] Kayte Sabicer:  
 Actually, it is not. No, I had another surprise one while I was working on the Tumbler for Dark Knight Rises. There is a photo of my friend Jonathan and I both hard at work on it, but I like this picture better.
 
-[00:01:43] Unknown speaker (Norm or Adam then Kayte Sabicer):  
-[unclear: Yeah. Yes. / Yeah.].
+[00:01:43] Adam:  
+Yeah.
+
+[00:01:44] Unknown speaker:  
+[unclear: Yes / ∅].
 
 [00:01:44] Norm:  
 I mean, thinking from an editorial perspective, the magazine lots of text. If you’ve never picked up a Cinefex, it's a interesting form factor. I think these days they cover maybe four or five films per issue. They go deep dives, and yeah, you have your before after VFX shots. They love the green screen and what it looks like before and after celebrating the people in that department, but they also love. Photos of people working on the practical effects, right? Because
