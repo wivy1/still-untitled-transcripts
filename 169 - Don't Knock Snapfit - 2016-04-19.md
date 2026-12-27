@@ -359,7 +359,7 @@ What's that?
 Yeah, voice acting credits.
 
 [00:06:42] Will:  
-He does a lot of like Batman stuff, didn't he?
+He did a lot of like Batman stuff, didn't he?
 
 [00:06:44] Norm:  
 A lot of he has a great voice.

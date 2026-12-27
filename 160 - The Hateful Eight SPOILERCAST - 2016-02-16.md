@@ -674,7 +674,7 @@ and then Kurt Russell just backhands the shit out of her, and about half the aud
 No, no,
 
 [00:12:30] Norm:  
-the movie was very blunt in the dialogue, and also I mean it felt cold. Also.
+the movie was very brunt in the dialogue, and also I mean it felt cold. Also.
 
 [00:12:30] Unknown speaker:  
 It did feel cold,

@@ -73,9 +73,6 @@ It's really hard to do that not on felt.
 [00:02:43] Norm:  
 I know. Yeah, digital IMAX projectors, which is the vast majority of them, and while they will be taking over IMAX for a month, you're not going to be able to see it in actual film IMAX, 70 millimeter IMAX, unless you're in the handful places.
 
-[00:02:58] Unknown speaker:  
-I see.
-
 [00:02:58] Norm:  
 One of which is fortunately for us.
 

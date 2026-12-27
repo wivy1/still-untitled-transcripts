@@ -218,7 +218,7 @@ He has goats.
 I forgot that he has goats, but he does.
 
 [00:05:27] Will:  
-I mean, right? Nobody Nobody who has goats could possibly be bad.
+I mean, right? Nobody who has goats could possibly be bad.
 
 [00:05:30] Adam:  
 No,

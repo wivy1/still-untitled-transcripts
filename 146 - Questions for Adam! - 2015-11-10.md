@@ -242,7 +242,7 @@ I saw Tomorrowland. I know what happens when you have jetpack futures.
 Tomorrowland.
 
 [00:06:03] Norm:  
-I also saw. I also saw Tomorrowland. You like Tomorrowland?
+I also saw Tomorrowland. Did you like Tomorrowland?
 
 [00:06:05] Will:  
 Look, I like the idea behind Tomorrowland.

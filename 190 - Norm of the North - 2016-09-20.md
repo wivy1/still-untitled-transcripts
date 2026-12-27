@@ -539,7 +539,7 @@ Yeah. Was the flavor is
 no flavor?
 
 [00:12:48] Will:  
-No flavor. Just [unclear: something’s / something like].
+No flavor. Just something's—
 
 [00:12:49] Norm:  
 It’s very cold.

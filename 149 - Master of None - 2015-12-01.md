@@ -335,7 +335,7 @@ No one is likable in this movie. The most likable person I think is actually Dav
 The Dave Bautista's great.
 
 [00:09:49] Norm:  
-He's the he is maybe the best actor in this movie.
+He is maybe the best actor in this movie.
 
 [00:09:52] Adam:  
 Does he never say? He never says a word.
