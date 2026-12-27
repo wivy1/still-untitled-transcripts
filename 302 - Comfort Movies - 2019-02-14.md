@@ -875,10 +875,10 @@ Someone asked us this question on Twitter, and I'll propose. I don't know if we'
 Ah, so funnily enough, I retweeted Boots Riley recently about this because he was saying, " Oh, if I was going to remake a movie, I'd remake a terrible movie."
 
 [00:25:43] Will:  
-It's that's the right call. Why go back and make something good again?
+That's the right call. Why go back and make something good again?
 
 [00:25:46] Adam:  
-The trick is, is that for a studio, it doesn't make sense to do a movie that was reviled. Like no one's going to try and reboot the Remo Williams franchise or the Hudson Hawk franchise.
+The trick is that for a studio, it doesn't make sense to do a movie that was reviled. Like no one's going to try and reboot the Remo Williams franchise or the Hudson Hawk franchise.
 
 [00:25:56] Norm:  
 I don't care about the business aspect of this. Right.

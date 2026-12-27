@@ -1874,22 +1874,22 @@ They'll hate watch it. They'll get all tired. You'll have to buy pizza for every
 I've done that before. Yeah, buy 100 pepperoni pizzas from Costco.
 
 [00:41:58] Will:  
-You sent somebody to
+You sent somebody to Costco.
 
 [00:41:58] Norm:  
-Costco. We had to. You all? Did you really? Yeah. Oh,
+We had to. You all? Did you really? Yeah. Oh,
 
 [00:42:01] Will:  
-it was more than 100. It was six
+it was more than 100. It was six hundred.
 
 [00:42:03] Norm:  
-hundred. It was 250 pizzas from Costco. Wow.
+It was 250 pizzas from Costco. Wow.
 
 [00:42:06] Will:  
-Yeah, we had a LAN party one time. We promised
+Yeah, we had a LAN party one time.
 
 [00:42:09] Norm:  
-people unlimited pizza, and we figured, hmm, 500 people, I think probably half a pizza. Nope. And so we bought 250 pizzas, and we still ended up with at least like 60 pizzas. Oh
+We promised people unlimited pizza, and we figured, hmm, 500 people, I think probably half a pizza. Nope. And so we bought 250 pizzas, and we still ended up with at least like 60 pizzas. Oh
 
 [00:42:19] Adam:  
 my god!

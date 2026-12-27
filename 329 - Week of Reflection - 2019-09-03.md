@@ -554,10 +554,10 @@ So like if you get to the last few songs on hard, those are probably comparable 
 Oh, you think they're like the New York Times, where the first ones?
 
 [00:15:01] Will:  
-Yeah, Mondays. Mondays easy and Sundays hard. Okay. Saturdays hard.
+Yeah, Mondays easy and Sundays hard, or Saturdays hard.
 
 [00:15:04] Adam:  
-Yeah. That's I. I haven't yet logged enough granularity to ascertain that, but that sounds right.
+Yeah. I haven't yet logged enough granularity to ascertain that, but that sounds right.
 
 [00:15:12] Norm:  
 You don't play

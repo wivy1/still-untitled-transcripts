@@ -1076,7 +1076,7 @@ Yeah,
 I want more people to make a bag and make it different and make something cool with it. And I wanna I want to see what they do because the process of going through it myself with Marcos has been so rewarding and so amazing.
 
 [00:34:33] Will:  
-Well, and so the cool thing is the plans the physical plans are Creative Commons Share Alike, so if you people can modify them, use them for whatever they want, right? Presumably, same thing for the digital.
+Well, and so the cool thing is the plans the physical plans are Creative Commons Share Alike, so people can modify them, use them for whatever they want, right? Presumably, same thing for the digital.
 
 [00:34:44] Adam:  
 Absolutely. Yeah, the same exact thing.
