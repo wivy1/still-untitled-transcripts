@@ -773,7 +773,7 @@ Venn diagram.
 You're High Fidelity-ing this top 10.
 
 [00:23:45] Adam:  
-I totally am. I totally am. So all those ways in which the films influenced me they each of them has their own categories, and there's other films in those categories. Guillermo is practically Guillermo del Toro is practically a whole genre.
+I totally am. I totally am. So all those ways in which the films influenced me they each of them has their own categories, and there's other films in those categories. Guillermo del Toro is practically a whole genre.
 
 [00:24:01] Will:  
 I was going to say you probably have a Guillermo category.
@@ -785,7 +785,7 @@ I guess there might just be a generic Guillermo category where you know. Devil's
 Yeah, Pan's Labyrinth is high on my list, but it's another one of those ones that I. It's like every 10 years, maybe, because it's real grim.
 
 [00:24:18] Adam:  
-And then Hellboy, which again I could watch any given every any given day of the week.
+And then Hellboy, which again I could watch any given day of the week.
 
 [00:24:22] Will:  
 Yeah.
