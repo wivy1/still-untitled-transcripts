@@ -709,10 +709,10 @@ right. They're not doing physics simulations.
 [00:20:50] Norm:  
 They're hand animating everything. Like they're not. They're not putting markers on people to animate the faces.
 
-[00:20:55] Unknown speaker (Norm or Adam):  
+[00:20:55] Adam:  
 Right.
 
-[00:20:55] Unknown speaker (Will or Adam):  
+[00:20:55] Will:  
 No, no, no.
 
 [00:20:55] Adam:  

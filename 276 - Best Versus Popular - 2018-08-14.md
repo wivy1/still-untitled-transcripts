@@ -227,7 +227,7 @@ I also had another visit a couple days before Kevin, our friend of Tested and sp
 Oh, I love Ryan.
 
 [00:07:12] Adam:  
-He was here for Space Fest, space convention up in Santa Rosa, and brought by some toys to show me. Yeah, some stuff I that we'll maybe cover on Tested soon. I don't want to necessarily talk about it, but basically it was like two and a half hours of him and I pulling stuff off the shelves and geeking out and talking about things we'd learned recently. And
+He was here for Space Fest, space convention up in Santa Rosa, and brought by some toys to show me. Yeah, some stuff that we'll maybe cover on Tested soon. I don't want to necessarily talk about it, but basically it was like two and a half hours of him and I pulling stuff off the shelves and geeking out and talking about things we'd learned recently. And
 
 [00:07:44] Norm:  
 was he on his way up from? I guess if he was here over that weekend, he was not in Las Vegas for Star Trek Las Vegas because
@@ -1451,13 +1451,13 @@ Okay. Oh,
 The Martian.
 
 [00:33:11] Will:  
-I am going to make a case for Furious Seven here. I'm
+I am going to make a case for Furious Seven here.
 
 [00:33:15] Adam:  
-gonna go to the bathroom. Wow,
+I'm gonna go to the bathroom.
 
 [00:33:16] Norm:  
-you guys completely bypass both Force Awakens and Jurassic World.
+Wow, you guys completely bypass both Force Awakens and Jurassic World.
 
 [00:33:22] Will:  
 Force Awakens is fine, but it's not. It's not better. Jurassic World is not a great movie.

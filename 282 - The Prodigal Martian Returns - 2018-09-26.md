@@ -467,7 +467,7 @@ Yeah, it's actually pretty cool and pretty amazing. The setup that that she has,
 we'll have a chance to go back to New York to check it out. Maybe in like a week and a half.
 
 [00:10:57] Will:  
-I was going to say one of the one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and and you know we
+I was going to say one of my favorite places that we visited when I was at Tested was NYC Resistor, which was one of the first maker spaces. And I think that that was one of the ones that some some friends were like, " Man, I really want a laser cutter, but it's $25,000. What if we all put in like $3,000 and and you know we
 
 [00:11:15] Adam:  
 yeah

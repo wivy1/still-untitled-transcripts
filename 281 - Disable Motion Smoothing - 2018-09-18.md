@@ -437,7 +437,7 @@ As with anything, there's a Simpsons joke for this, which is that you know the S
 it's also a thing that I. Like as we've talked about before, the public we want a number one. We want one thing. Like we would not be happy as a public if the Emmys or the Oscars said, " Here is the best five of the year."
 
 [00:14:17] Adam:  
-What's and what's funny about that wanting wanting the number one? I was at a small cocktail party on Saturday night where someone asked me, " What's your favorite movie?" And I said, " There is at least 30 movies in my top 10." My standard line, and I said, " What?" And we talked about some of my favorite movies, and I said, " What's your favorite movie?" And like no, he didn't have a ready answer. None of us do. There is no way you can. I just don't think there is any way you can reasonably. Most people can reasonably say this one thing is the best for of all for me.
+And what's funny about that wanting wanting the number one? I was at a small cocktail party on Saturday night where someone asked me, " What's your favorite movie?" And I said, " There is at least 30 movies in my top 10." My standard line, and I said, " What?" And we talked about some of my favorite movies, and I said, " What's your favorite movie?" And like no, he didn't have a ready answer. None of us do. There is no way you can. I just don't think there is any way you can reasonably. Most people can reasonably say this one thing is the best for of all for me.
 
 [00:14:50] Will:  
 Right now, my favorite movie is Thor: Ragnarok.
@@ -626,7 +626,7 @@ It's appalling.
 Yeah, that's you're not watching the movie.
 
 [00:22:17] Norm:  
-But I would also say because I want to, I do want to take it to the logical extreme. At some point, you know, this the home experience isn't what the filmmaker intended either. And they Christopher Nolan makes films to be watched with large audiences in a cinema.
+But I would also say because I want to, I do want to take it to the logical extreme. At some point, you know, this the home experience isn't what the filmmaker intended either. And Christopher Nolan makes films to be watched with large audiences in a cinema.
 
 [00:22:31] Adam:  
 So what are you advocating for?

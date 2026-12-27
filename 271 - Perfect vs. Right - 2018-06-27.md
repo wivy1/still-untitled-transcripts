@@ -713,7 +713,7 @@ he's a
 British magician,
 
 [00:21:22] Norm:  
-mentalist. Yes, exactly, and he does a show called Miracle. I guess he did in London 2015 2016. That's now on Netflix. And watching it, I am like, do I want to watch a magic show on the television? Because yeah, when you are an audience, and he does it for audience of 2,000 people, like you have a buy in. Already, you have a suspicion that you are the energy of the room. The reality distortion field is there.
+Yes, exactly, and he does a show called Miracle. I guess he did in London 2015 2016. That's now on Netflix. And watching it, I am like, do I want to watch a magic show on the television? Because yeah, when you are in an audience, and he does it for audience of 2,000 people, like you have a buy in. Already, you have a suspicion that you are the energy of the room. The reality distortion field is there.
 
 [00:21:45] Adam:  
 Yeah.

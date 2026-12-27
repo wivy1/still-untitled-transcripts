@@ -1031,10 +1031,10 @@ I would anyway. We'll do that, please. Okay. Because I need. I'm open minded abo
 Oof, Wow. Anyway, I like the trailer. I thought was pretty good. So like Lando. Oh, yeah, Lando's there.
 
 [00:19:40] Norm:  
-It jumps through a bunch of quick cuts. Sorry, we have the first appearance of Billy Dee Williams as Lando. He's actually wearing a more Donald Glover solo Lando outfit. Yeah, with the yellow cape. He
+It jumps through a bunch of quick cuts. Sorry, we have the first appearance of Billy Dee Williams as Lando. He's actually wearing a more Donald Glover solo Lando outfit. Yeah, with the yellow cape.
 
 [00:19:51] Will:  
-still has a cape. I mean, he's a cape guy.
+He still has a cape. I mean, he's a cape guy.
 
 [00:19:52] Norm:  
 Yeah, of course. But I think they're really embracing the Lando as a character. I think is just as informed now by Billy Dee Williams as Donald Glover. And I'm, I hope
