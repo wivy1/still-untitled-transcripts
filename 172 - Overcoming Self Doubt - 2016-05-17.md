@@ -422,7 +422,7 @@ Yeah.
 At the end of the week of pitching, I was like, Ah, wow, it's done, and I felt a little sad about it. It's look, any kind of significant creative push involves, on the other side, a little bit of sadness that it's over.
 
 [00:16:21] Will:  
-One of our former editors, Norm, told me when I was new that everything you write should be the best thing you've ever written. Right. You should literally, and this was it was a little bit ludicrous because I was writing 18 pages of magazine a month, so you know it's a high bar, but you should try to make everything that you do the best thing that you've ever done, and if you can do that, then you're always going to be improving, and it and it's you're always pushing yourself a little bit harder.
+One of our former editors, Norm, told me when I was new that everything you write should be the best thing you've ever written. Right. You should literally, and this was it was a little bit ludicrous because I was writing 18 pages of magazine a month, so you know it's a high bar, but you should try to make everything that you do the best thing that you've ever done, and if you can do that, then you're always going to be improving, and it's, you're always pushing yourself a little bit harder.
 
 [00:16:49] Adam:  
 Yeah, yeah.

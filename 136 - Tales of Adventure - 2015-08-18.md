@@ -140,7 +140,7 @@ Well, so the United Arab Emirates is a also fairly recently minted country, as i
 Right.
 
 [00:03:32] Adam:  
-And they discovered oil. They not quite in rapid order, but they attained British independence, and a tremendous amount of wealth is there. I mean, we it's heard a lot in the press that Dubai is this incredibly rich city. Abu Dhabi is right there, very similar type of city.
+And they discovered oil. Not quite in rapid order, but they attained British independence, and a tremendous amount of wealth is there. I mean, it's heard a lot in the press that Dubai is this incredibly rich city. Abu Dhabi is right there, very similar type of city.
 
 [00:04:19] Norm:  
 Nonstop construction.

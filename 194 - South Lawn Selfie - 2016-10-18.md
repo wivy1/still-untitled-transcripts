@@ -806,7 +806,7 @@ that's awesome.
 Yeah.
 
 [00:25:53] Adam:  
-We had a visitor here at the cave yesterday. My new friend, I Mike Massimino, astronaut Mike Massimino, who repaired the Hubble Space Telescope.
+We had a visitor here at the cave yesterday. My new friend, Mike Massimino, astronaut Mike Massimino, who repaired the Hubble Space Telescope.
 
 [00:26:02] Will:  
 Is he Astro Mike on Twitter?

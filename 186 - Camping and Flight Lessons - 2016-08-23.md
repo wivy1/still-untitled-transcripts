@@ -284,7 +284,7 @@ Yeah, it is. When Mount St. Helens went on, went off in the '80s, and like it co
 Right?
 
 [00:04:46] Adam:  
-And there was this cat. There was this cat. There was this white cat that used to literally sit on its ass like this.
+And there was this cat, this white cat that used to literally sit on its ass like this.
 
 [00:04:51] Rebecca:  
 Yep, that's a bodega cat

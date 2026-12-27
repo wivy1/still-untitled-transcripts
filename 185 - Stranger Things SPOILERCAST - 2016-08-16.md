@@ -806,7 +806,7 @@ I think they kind of had their cake and ate it too, in that. You know, it is sca
 Slightly annoyed, yes.
 
 [00:21:42] Rebecca:  
-Yeah. So, and it's you're gonna be annoyed one way or the other. Either the monster is not gonna live up to your what you've built in your imagination, or you're gonna feel cheated. And I would prefer we got it both ways. We got several episodes where it was creepy and on the edges of our vision, and then we did get those payoff shots later on,
+Yeah. So, and it's you're gonna be annoyed one way or the other. Either the monster is not gonna live up to your what you've built in your imagination, or you're gonna feel cheated. And I would prefer, like, we got it both ways. We got several episodes where it was creepy and on the edges of our vision, and then we did get those payoff shots later on,
 
 [00:22:03] Adam:  
 which made it kind of lame. Apparently, it was all practical, which I thought was great.
@@ -815,10 +815,7 @@ which made it kind of lame. Apparently, it was all practical, which I thought wa
 Awesome. Yeah. I mean, the way the concept of the way they described it with no face, right, and no head, that was amazing. Because then once they unveiled that it was like this flower petal face, I love that part. But then once they put it in real bad, like stark lighting out in the open, then
 
 [00:22:26] Adam:  
-it lost its terror. I thought the sound design of the sounds that it made was.
-
-[00:22:30] Norm:  
-Awesome,
+it lost its terror. I thought the sound design of the sounds that it made was awesome.
 
 [00:22:30] Rebecca:  
 yeah, and also I thought it was great when she when Eleven is reaching out to touch it, and you know that sort of stark black world. I thought that looked amazing, like

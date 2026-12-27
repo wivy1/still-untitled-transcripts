@@ -275,7 +275,7 @@ Oh, you turned around on this because when you talked about it last time, you we
 Well, he's got some. His, I think.
 
 [00:11:36] Norm:  
-I have definitely criticisms. Yeah, of it. Okay, we'll get to that. But at this point, we want to talk about plot and we want to talk about detail. Here we go.
+I have definitely criticisms. Yeah, of it. Okay, we'll get to that. But at this point, we're going to talk about plot and we're going to talk about detail. So here we go.
 
 [00:11:45] Adam:  
 The Sophons,
@@ -293,10 +293,10 @@ So the setup. Can we, hold on, the Sophons are the aliens right? Isn’t that wh
 Sophons are the multi-dimensional protons.
 
 [00:11:55] Will:  
-Oh, right,
+Oh, right, right, right.
 
 [00:11:56] Norm:  
-right. And this is the thing that you are latching on, which is a big idea.
+And this is the thing that you are latching on, which is a big idea.
 
 [00:11:59] Adam:  
 It is a huge idea, and it's so thrillingly large and so radically different than anything I've seen in a science fiction novel before. And look, I am not a like a saturating reader. Excuse me. And look, I don't. It's not like I read a crap ton of science fiction, but this idea just really blew my mind.

@@ -488,7 +488,13 @@ So how did how are you? Does Cassini have spectroscopy and stuff? Is that how yo
 That's a good one for the chief scientist. Okay, yes, something like that. So we can measure those kind of particles, but we those kind of molecules, but we don't have the and I don't know what they are.
 
 [00:22:44] Will:  
-It wasn't designed to measure life. Cassini 12 years ago when we launched it wasn't designed, or 20 years ago when we launched it wasn't designed to. fly through the geyser.
+It wasn't designed
+
+[00:22:45] Dave Miller:  
+to measure life.
+
+[00:22:46] Will:  
+Cassini 12 years ago when we launched it wasn't designed, or 20 years ago when we launched it wasn't designed to fly through the geyser.
 
 [00:22:51] Dave Miller:  
 Yeah,

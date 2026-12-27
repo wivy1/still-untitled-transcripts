@@ -857,7 +857,7 @@ isn't it?
 Yeah, it is a movie. But also,
 
 [00:23:13] Norm:  
-I know they have new show.
+I know they have a new show.
 
 [00:23:14] Adam:  
 They have a show.

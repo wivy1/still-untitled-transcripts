@@ -989,7 +989,13 @@ We talked about BoJack Horseman. We talked about
 all had TV recommendations.
 
 [00:26:17] Adam:  
-We all had TV recommendations. The other hasn't seen and Doll & Em. Doll & Em on HBO.
+We all had TV recommendations. The other hasn't seen and Doll & Em.
+
+[00:26:20] Will:  
+Doll & Em.
+
+[00:26:21] Adam:  
+On HBO.
 
 [00:26:21] Norm:  
 We talked about animals and
@@ -1022,7 +1028,7 @@ Really?
 Yeah,
 
 [00:26:34] Will:  
-that's interesting. Is it based on the Crichton? Yeah,
+that's interesting. Is it based on the Crichton stuff? Yeah,
 
 [00:26:36] Norm:  
 it's based on Jonathan Nolan from the perspective of the robots mostly.

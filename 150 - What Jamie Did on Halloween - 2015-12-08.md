@@ -548,7 +548,7 @@ Did we ever cover these chips on the podcast or anything?
 No, they're different chips.
 
 [00:11:19] Adam:  
-The chips that I'm that Will and I are playing with here are my replica Rounders chips. Yes, I have a full massive. I think
+The chips that Will and I are playing with here are my replica Rounders chips. Yes, I have a full massive. I think
 
 [00:11:29] Will:  
 It’s a full rack.

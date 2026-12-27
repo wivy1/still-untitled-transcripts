@@ -539,7 +539,7 @@ I so if you have read the book, you should be aware that only about half of the 
 frustration,
 
 [00:18:24] Adam:  
-frustration, and frustration from Matt Damon's character.
+frustration, and frustration for Matt Damon's character.
 
 [00:18:26] Will:  
 That was the thing to me that they captured really, really well with the film was the kind of the hard swings that were from the book because the book was written one chapter at a time, cliffhanger endings on more or less every chapter,
@@ -557,7 +557,7 @@ it's supposed to be over years.
 Yeah,
 
 [00:18:57] Norm:  
-he's there over well over a year, and so to condense that to two and a half hours, it's just scenes to a dozen, a couple dozen scenes of him on Mars. You need to have a good cadence of his emotions,
+he's there over well over a year, and so to condense that to two and a half hours, to just scenes to a dozen, a couple dozen scenes of him on Mars. You need to have a good cadence of his emotions,
 
 [00:19:11] Adam:  
 and so they get rid of a couple of the big complications in the book as he's heading towards

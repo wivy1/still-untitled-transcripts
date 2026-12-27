@@ -782,7 +782,7 @@ Yeah. Vancouver’s really nice, I hear.
 I don't, I can't afford to live in Vancouver. Vancouver is, by the way, as expensive as San Francisco.
 
 [00:28:16] Will:  
-The thing I always joke about going up the West Coast is get each city is cleaner than the one further south.
+The thing I always joke about going up the West Coast is each city is cleaner than the one further south.
 
 [00:28:20] Adam:  
 Oh, by all means,
