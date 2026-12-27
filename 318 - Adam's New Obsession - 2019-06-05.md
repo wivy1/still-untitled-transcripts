@@ -1001,7 +1001,7 @@ Not the robot. With lots of asides to the camera, lots of breaking the fourth wa
 It's like okay, but time's not freezing. It's not a Saved by the Bell situation.
 
 [00:25:18] Adam:  
-It's not a Saved by the Bell situation. However, without giving any spoilers, I will say that what they do in the second season with that breaking of the fourth wall. Is some of the more exciting storytelling of the form I have not yet encountered. I'm not kidding; it feels like an entirely new approach. I’m not kidding. It’s overstating it, but it is. Each episode is like 25 minutes long. There's six in the first season, six in the second season.
+It's not a Saved by the Bell situation. However, without giving any spoilers, I will say that what they do in the second season with that breaking of the fourth wall. Is some of the more exciting storytelling of the form I have not yet encountered. I'm not kidding; it feels like an entirely new approach. It’s overstating it, but it is. Each episode is like 25 minutes long. There's six in the first season, six in the second season.
 
 [00:25:51] Will:  
 Easily bingeable. That is a thing. I can find time to watch that very quickly.

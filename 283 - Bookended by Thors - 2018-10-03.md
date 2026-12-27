@@ -1466,16 +1466,16 @@ characters. Angela Bassett is amazing. Oh, it's minor note, but the wonderful gu
 don't know.
 
 [00:38:01] Adam:  
-Oh, hold on a second. I gotta. Maybe you'll make this happen faster when you cut it, but probably
+Oh, hold on a second. I gotta. Maybe you'll make this happen faster when you cut it, but
 
 [00:38:08] Will:  
-not.
+Probably not.
 
 [00:38:09] Adam:  
 Dialect.
 
 [00:38:11] Will:  
-Or you need, Adam, you need to weather up that case a little bit. That thing looks brand new.
+Adam, you need to weather up that case a little bit. That thing looks brand new.
 
 [00:38:14] Adam:  
 I just got it because the Apple Store just released iPhone XS, but they have no cases for them in their store. Apple, ugh, stop. Apple's the best salesman for Android I've ever met. YouTube. Sorry about this.

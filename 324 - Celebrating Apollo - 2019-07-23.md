@@ -1025,12 +1025,12 @@ yeah,
 and had it replicated, but I've never been able to discern what was in this left thigh pocket.
 
 [00:37:11] Will:  
-left thigh, left front thigh.
+Left front thigh.
 
 [00:37:13] Adam:  
 It is the extra lunar sample return bag.
 
-[00:37:13] Will:  
+[00:37:13] Norm:  
 Wow.
 
 [00:37:13] Adam:  

@@ -824,7 +824,7 @@ yeah, okay. I mean, I would say a bash prompt isn't that. Like, you can get it o
 No, I know.
 
 [00:24:34] Norm:  
-I the iconographic visual of a keyboard.
+I like the iconographic visual of a keyboard.
 
 [00:24:39] Adam:  
 I don't think that well. So I think that a keyboard and a cup of coffee tells the story in a way that I don't know, that maybe that's maybe I'm overgeneralizing.

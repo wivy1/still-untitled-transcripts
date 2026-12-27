@@ -965,7 +965,7 @@ So they could spend the winter in the first subbasement because everything below
 Fantastic, Mister Fox.
 
 [00:29:05] Adam:  
-Oh yeah, no, it was a West. This house is totally a Wes Anderson film.
+Oh yeah, no, this house is totally a Wes Anderson film.
 
 [00:29:05] Norm:  
 Nice,
