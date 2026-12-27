@@ -1487,7 +1487,7 @@ I have driven many vehicles with vise grips over the years.
 I think it's a perfectly valid use of the tool.
 
 [00:48:41] Adam:  
-Oh, there and neat. They make big ones. They make little tiny, beautiful vise grips, needle nose vise grips. One of my favorite things.
+They're neat. They make big ones. They make little tiny, beautiful vise grips, needle nose vise grips. One of my favorite things.
 
 [00:48:51] Will:  
 You can round out anything with a pair needle nose vise grips.

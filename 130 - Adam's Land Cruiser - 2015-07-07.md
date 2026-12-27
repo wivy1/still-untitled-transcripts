@@ -698,7 +698,7 @@ Okay.
 So, just like a jeep, you can actually take off the. Doors and the rear window panels and the roof, and you can put soft top on it. It has a roll bar, so it's very configurable. I, in order to make this thing a daily driver, added a ton of sound dampening. I did my own carpeting in the interior, and it's very quiet and very a reasonably comfortable ride for one that you can still take in the extreme conditions that it's built for.
 
 [00:18:31] Will:  
-It's a those. It's super fun cars. Is it four speed or five speed?
+It's super fun cars. Is it four speed or five speed?
 
 [00:18:34] Adam:  
 A five speed.

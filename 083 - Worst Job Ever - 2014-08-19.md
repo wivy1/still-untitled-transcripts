@@ -536,7 +536,7 @@ Oh. That’s interesting.
 Do you know Horsefeathers?
 
 [00:12:15] Will:  
-No, no, no. But I let me guess. It is a small town. There's like 20 seat, 20 tables. There's a bar. They have a big lunch crowd from like the local hospital or maybe attorneys' offices, and they have a pretty good fry cook. Yeah, short order line with hamburgers, French dip, your club sandwich.
+No, no, no. But let me guess. It is a small town. There's like 20 seat, 20 tables. There's a bar. They have a big lunch crowd from like the local hospital or maybe attorneys' offices, and they have a pretty good fry cook. Yeah, short order line with hamburgers, French dip, your club sandwich.
 
 [00:12:36] Adam:  
 French dip. You got it.
