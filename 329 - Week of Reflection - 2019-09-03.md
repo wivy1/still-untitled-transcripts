@@ -776,7 +776,7 @@ So I have a as a great fan of the Muppets, I have never actually watched The Dar
 you should. Oh, what an exciting treat you have in store!
 
 [00:23:31] Will:  
-Okay, I was going to say, is it you? It's worth going back to at this point.
+Okay, I was going to say, it's worth going back to at this point?
 
 [00:23:34] Adam:  
 Completely holds up.

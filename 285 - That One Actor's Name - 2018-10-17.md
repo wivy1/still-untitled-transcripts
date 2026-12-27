@@ -926,7 +926,7 @@ For real life stuff?
 yes, real real life space films.
 
 [00:21:19] Will:  
-I think I'd probably put right stuff up there.
+I think I'd probably put right stuff up there above.
 
 [00:21:21] Norm:  
 Well, and I think that's that the other ones to mention. Right, there are two flavors. Apollo 13, I think, is more. It's

@@ -617,7 +617,13 @@ and I'm gone all weekend. Right? I'm actually doing an appearance at the Colorad
 Oh man, that's a fun school.
 
 [00:16:54] Adam:  
-On Thursday, and then Friday. What's that?
+On Thursday, and then Friday.
+
+[00:16:56] Norm:  
+I wish it was mimes.
+
+[00:16:57] Adam:  
+What's that?
 
 [00:16:58] Norm:  
 I wish it was mimes.

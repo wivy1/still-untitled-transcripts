@@ -218,7 +218,7 @@ It's the Star Trek communicator.
 Yeah,
 
 [00:15:43] Norm:  
-it's how you're. It's how you get pinged.
+It's how you get pinged.
 
 [00:15:46] Will:  
 But do people just send you an extension number and you go pick up a phone and dial it?

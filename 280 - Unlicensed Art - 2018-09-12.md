@@ -533,7 +533,7 @@ But I mean, it's absolutely the problem with the infrastructure.
 It is, but I mean, people, people, shitty people are going to be shitty,
 
 [00:17:05] Will:  
-right? I mean, you're all you're never going to beat the assholes.
+right? I mean, you're never going to beat the assholes.
 
 [00:17:07] Adam:  
 Yeah,
@@ -947,7 +947,7 @@ Well, Princess Leia is a Disney princess.
 At Dragon Con, why can't? Yeah,
 
 [00:31:29] Will:  
-I it was the Lego Dimensions stuff which was like their Toys to Life game their Skylanders type thing.
+It was the Lego Dimensions stuff which was like their Toys to Life game their Skylanders type thing.
 
 [00:31:34] Adam:  
 Mm-hmm.

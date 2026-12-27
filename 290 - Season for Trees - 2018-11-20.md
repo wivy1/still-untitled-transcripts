@@ -947,7 +947,7 @@ Oh, I know.
 " And you're just like, " Oh, humanity!"
 
 [00:31:42] Adam:  
-No, I so I said this back when I first saw. I watched the whole season a couple years ago, a whole season on a flight back from England, and somewhere around the third episode, I burst into tears, and it really was because I was confronted with what I was the most loving television I had ever watched.
+No, so I said this back when I first saw. I watched the whole season a couple years ago, a whole season on a flight back from England, and somewhere around the third episode, I burst into tears, and it really was because I was confronted with what I was the most loving television I had ever watched.
 
 [00:32:00] Will:  
 I mean, that's it. [unclear: Yeah / Yeah, yeah],

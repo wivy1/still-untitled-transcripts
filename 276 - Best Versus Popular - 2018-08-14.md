@@ -818,16 +818,16 @@ Hugh Jackman.
 Ellen. Oh, Hugh Jackman was good.
 
 [00:22:31] Adam:  
-Tina Fey and Amy Poehler, didn't they? No,
+Tina Fey and Amy Poehler, didn't they?
 
 [00:22:33] Will:  
-they did the Golden Globes.
+No, they did the Golden Globes.
 
 [00:22:34] Adam:  
-They did the Golden Globes. They did better. That was amazing. Did he do
+They did the Golden Globes. They did better. That was amazing. Did he do it more than once?
 
 [00:22:37] Will:  
-it more than once? He done. He did. He did something. He does the Tonys.
+He done. He did something. He does the Tonys.
 
 [00:22:37] Unknown speaker:  
 NPH is always good.
