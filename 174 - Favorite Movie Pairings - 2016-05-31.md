@@ -932,7 +932,7 @@ You’d never seen a big one in person before.
 I’d never seen. Yeah, I’d never seen any of them in person. I've got a little tiny strut of one up there in my collection that someone sent me from Theo’s crew. But seeing it move is genuinely altering. It's really lovely.
 
 [00:17:52] Will:  
-They had at Maker Faire like a two leg wider four leg wide segment in the Exploratorium booth. They were just pushing back and forth.
+They had at Maker Faire like a two-leg-wide or four-leg-wide segment in the Exploratorium booth. They were just pushing back and forth.
 
 [00:17:59] Norm:  
 Yeah,

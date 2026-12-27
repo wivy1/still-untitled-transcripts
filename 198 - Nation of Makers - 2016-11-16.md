@@ -884,10 +884,10 @@ Do you sleep on planes?
 I sleep on planes. Yeah,
 
 [00:27:16] Will:  
-that must be [speaker unclear: Adam / Will] nice.
+that must be nice.
 
 [00:27:17] Adam:  
-I do, and oh hey, by the way. Adam's book club. I dis I decided to read one of the Jack Reacher novels.
+I do, and oh hey, by the way. Adam's book club. I decided to read one of the Jack Reacher novels.
 
 [00:27:26] Will:  
 Really?

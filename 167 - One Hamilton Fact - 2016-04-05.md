@@ -677,10 +677,10 @@ well, could you imagine that?? You'd seen the stage.
 I had seen the stage from the Grammys. I'd watched the White House clips. I'd watched.
 
 [00:16:01] Norm:  
-So you did your research beforehand, yeah. Not to
+So you did your research beforehand. Not to
 
 [00:16:03] Adam:  
-iPhone videos
+Yeah, I'd watched iPhone videos
 
 [00:16:04] Norm:  
 blow your expectations, or to you want to have them somewhat aligned, which I think is important.

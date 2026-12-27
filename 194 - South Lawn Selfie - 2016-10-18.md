@@ -536,7 +536,7 @@ Um. Well, and what you could put in there.
 And the FabLab Foundation has many different models for how to fit very facile and wide ranging makerspaces in tiny spaces. And yeah, you know the public libraries are an amazing opportunity for makerspaces because it's always been this. I feel like if someone, if public libraries didn't exist and someone proposed it today, it would never fly.
 
 [00:19:29] Will:  
-No, no, there's no. What's the public good in letting people giving people free access to books?
+No, no, there's no. What's the public good in giving people free access to books?
 
 [00:19:33] Adam:  
 Right,

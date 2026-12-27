@@ -725,7 +725,7 @@ It is.
 and a pool player who only gets good after one beer.
 
 [00:18:26] Adam:  
-This is my mom says she speaks fluent French after two glasses of wine.
+My mom says she speaks fluent French after two glasses of wine.
 
 [00:18:26] Rebecca:  
 Mm-hmm.
@@ -734,10 +734,10 @@ Mm-hmm.
 Same kind of same type of skill curve.
 
 [00:18:33] Rebecca:  
-Yeah,
+Yeah, exactly.
 
 [00:18:34] Norm:  
-exactly. How big was that SkepchickCon at Minneapolis?
+How big was that SkepchickCon at Minneapolis?
 
 [00:18:36] Rebecca:  
 Well, the overall con is called Convergence, and that's like I think they're up to maybe 8,000 people.

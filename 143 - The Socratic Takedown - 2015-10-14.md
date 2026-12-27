@@ -650,7 +650,7 @@ I've been watching BoJack Horseman.
 My kids have been watching that, but they're like, it's okay.
 
 [00:15:16] Will:  
-It's it starts off really really strong. I've gotten to the end of the first season. Started the second season. The second season's not anywhere. The first season was amazing and kind of so so. The setup for BoJack Horseman is that BoJack Horseman is a half man, a man with a horse head,
+It starts off really really strong. I've gotten to the end of the first season. Started the second season. The second season's not anywhere. The first season was amazing and kind of so so. The setup for BoJack Horseman is that BoJack Horseman is a half man, a man with a horse head,
 
 [00:15:31] Adam:  
 Right.
