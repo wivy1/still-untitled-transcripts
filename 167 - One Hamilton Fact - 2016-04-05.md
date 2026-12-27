@@ -185,7 +185,7 @@ Right. Well, I think of it as, yeah, I know what you mean.
 I mean, we've done what a couple hundred hours of this now, and we, I mean, and Norm and I have done another 300 episodes of the other podcast.
 
 [00:03:44] Norm:  
-But when someone says, " Oh, I just I just finished the backlog,"
+But when someone says, " Oh, I just finished the backlog,"
 
 [00:03:47] Adam:  
 right?
@@ -218,7 +218,7 @@ Oh, many,
 many, so many.
 
 [00:03:55] Will:  
-We're all hypocrites. Just just to wrap up, I went and saw 10 Cloverfield.
+We're all hypocrites. Just to wrap up, I went and saw 10 Cloverfield.
 
 [00:03:59] Adam:  
 Yeah, is it good?

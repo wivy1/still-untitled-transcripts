@@ -332,7 +332,13 @@ It got a little bit warm, but nothing. Nothing like I was red and sweaty at the 
 The air is, it’s circulating nonstop, though.
 
 [00:09:20] Will:  
-The air is circulating, but it's still you're still breathing, and there's not a whole lot of exhaust. So, right, okay. Like it got warm, and more than anything, the hardest part of the whole thing is the arms are inflatable, and his shoulders are about three times wider than I am.
+The air is circulating, but it's still you're still breathing, and there's not a whole lot of exhaust. So—
+
+[00:09:24] Norm:  
+Right, okay.
+
+[00:09:24] Will:  
+Like it got warm, and more than anything, the hardest part of the whole thing is the arms are inflatable, and his shoulders are about three times wider than I am.
 
 [00:09:33] Adam:  
 They're way out of yeah.

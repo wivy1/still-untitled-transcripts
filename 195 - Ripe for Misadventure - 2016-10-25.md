@@ -1112,7 +1112,7 @@ there's a lot to talk about there.
 I know, there's a lot of important stuff to talk about. I'm excited about it.
 
 [00:27:19] Will:  
-I have a I don't like I don't even like doing I don't do scary VR games. I don't like that level of violence. I react poorly.
+I don't like—I don't even like doing—I don't do scary VR games. I don't like that level of violence. I react poorly.
 
 [00:27:28] Norm:  
 I found that in this one, it was more in my head the scary stuff than what actually happened. But I love the idea of like these are very popular all over the country. Sometimes they run

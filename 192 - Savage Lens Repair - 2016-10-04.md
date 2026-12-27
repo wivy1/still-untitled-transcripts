@@ -965,7 +965,7 @@ Right, yeah. totally. Well, because you got to get to the point in 20 minutes.
 Yeah, but in this, it's just kind of here's the story of this guy
 
 [00:26:33] Adam:  
-who's he can embrace multitudes.
+who can embrace multitudes.
 
 [00:26:35] Will:  
 Yeah, yeah. He says at some point I feel like I'm the guy that's always in other people's lives just to lose, right?

@@ -245,7 +245,7 @@ Good.
 And by the way, if your life requires you to like change your username for something to a spoiler, that's just like yeah.
 
 [00:05:29] Will:  
-I got spoiled by BuzzFeed - BuzzFeed.
+I got spoiled by BuzzFeed.
 
 [00:05:29] Norm:  
 Really?
@@ -257,7 +257,7 @@ Yeah.
 By the comments?
 
 [00:05:32] Will:  
-No, by Katie Notop-Notopoulos.
+No, by Katie Notopoulos.
 
 [00:05:36] Norm:  
 How so? What did she write?

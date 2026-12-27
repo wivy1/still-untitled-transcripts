@@ -920,7 +920,7 @@ spoilercast starts now.
 If this, if yeah, I think you're right. Superhero movies are great. This is one of the great superhero movies. It's just not as great as
 
 [00:21:21] Norm:  
-would you guys agree that the movie is the individual. Individual moments are better than the sum of the parts.
+would you guys agree that the individual moments are better than the sum of the parts.
 
 [00:21:28] Will:  
 Yes, absolutely.

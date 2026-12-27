@@ -683,7 +683,7 @@ But we were so we were riding down the harbor and I was like stop because the ca
 well you did you got a photo
 
 [00:25:50] Simone:  
-I got a photo yeah I got a great photo and he was like. And I was like, " I know you kind of want it," and he was like, " Okay." And I got a photo, and I was like, " But it was fun because I had I got the, like I'm not, I mean I got the full fan experience which I rarely get, and I was like, I mean like my heart was racing, and I was like, that just happened, oh my god, that just happened, so yeah, it was a good.
+I got a photo yeah I got a great photo and he was like. And I was like, " I know you kind of want it," and he was like, " Okay." And I got a photo, and I was like, " But it was fun because I got the, like I'm not, I mean I got the full fan experience which I rarely get, and I was like, I mean like my heart was racing, and I was like, that just happened, oh my god, that just happened, so yeah, it was a good.
 
 [00:26:16] Norm:  
 That sounds like a successful first Comic Con.

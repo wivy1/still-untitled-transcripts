@@ -128,7 +128,7 @@ How long was the flight?
 from here to Fresno.
 
 [00:03:28] Rebecca:  
-That's a that's so cool.
+That's so cool.
 
 [00:03:29] Adam:  
 Boom. Yeah, and there was an extra seat, so three people.

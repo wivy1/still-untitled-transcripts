@@ -542,16 +542,13 @@ the torture scene is going to affect you in the third act of the movie. It's goi
 Well, and. Frankly, you know the central message of the movie, which has to do with surveillance and the bad side of surveillance. They never showed you the bad side of surveillance. They only talked about it. It's the movie equivalent of Star Trek's budget problem. Ah, there's an alien ship attacking. They just describe what's on the screen that they can't afford to film.
 
 [00:15:25] Will:  
-It's the yeah it's the capsule episode.
+Yeah, it's the capsule episode.
 
 [00:15:28] Adam:  
 Now, I did watch a movie that blew me away. In fact, loved it so much. We watched about the first half again last a day later.
 
-[00:15:36] Unknown speaker:  
-What did you watch?
-
 [00:15:36] Adam:  
-The obvious child with Jenny Slate. It is about it is a small movie about a young woman, a young comedian played by Jenny Slate.
+The obvious child with Jenny Slate. It is a small movie about a young woman, a young comedian played by Jenny Slate.
 
 [00:15:46] Will:  
 She's the Marcel

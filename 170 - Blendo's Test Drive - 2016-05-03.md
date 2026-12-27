@@ -266,7 +266,7 @@ Which is at the hotel where Martin Luther King was shot. Now I want to make a ca
 I've been. It's really good.
 
 [00:06:37] Adam:  
-The surprise that happens in it is I don't I'm not going to spoil any more than that.
+The surprise that happens in it is—I don't—I'm not going to spoil it any more than that.
 
 [00:06:44] Will:  
 It's a theatrical kind of museum.
