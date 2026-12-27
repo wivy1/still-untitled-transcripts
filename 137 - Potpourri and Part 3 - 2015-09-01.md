@@ -230,7 +230,7 @@ It also means that this giant wheel also means that it. Takes obstacles beautifu
 I assume those handicap ramps with like the texturing stuff, the [unclear: bum bum bum bum bum/bum bum bum bum/bump bump bump bump], that if you hit on a skateboard would be unpleasant. But okay with this,
 
 [00:07:55] Adam:  
-totally fine. And so I rode it around the mission here, and I it's my new favorite auto transportation.
+totally fine. And so I rode it around the mission here, and it's my new favorite auto transportation.
 
 [00:07:55] Will:  
 So
@@ -239,7 +239,7 @@ So
 automatic transportation
 
 [00:08:04] Will:  
-on that on the Norm tested the boosted board earlier this year or last year.
+On that, Norm tested the boosted board earlier this year or last year.
 
 [00:08:08] Norm:  
 Last year.
@@ -269,7 +269,7 @@ right?
 That you have to use, which both seems safer and less safe at the same time.
 
 [00:08:26] Adam:  
-To be honest, it is the that is the biggest learning curve on the Onewheel is learning how to stop without any kind of. Control just balance, and they have a method. It has a switch, a dead man switch, so it goes off the moment your foot is off the front pad.
+To be honest, that is the biggest learning curve on the Onewheel is learning how to stop without any kind of. Control just balance, and they have a method. It has a switch, a dead man switch, so it goes off the moment your foot is off the front pad.
 
 [00:08:43] Will:  
 Does it stop, stop, or coast?

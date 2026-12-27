@@ -329,7 +329,7 @@ I think this is the time
 they have a tremendous amount of storytelling to do. And when you hire really great actors, they do a huge amount of your storytelling for you by imbuing their character with traits that make the script move much faster.
 
 [00:11:28] Will:  
-So Don Donald Glover is the yeah the one I was going to say.
+So Donald Glover is the yeah the one I was going to say.
 
 [00:11:31] Adam:  
 Don Glover's characterization of Rick Purcell,
@@ -341,7 +341,7 @@ Purcell, Rich, Rich Purcell,
 Rich Purcell
 
 [00:11:36] Adam:  
-is is you know really really he creates a very very distinct character instantly,
+is, you know, really really he creates a very very distinct character instantly,
 
 [00:11:46] Will:  
 and

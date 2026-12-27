@@ -824,7 +824,7 @@ I think the Shark.
 I have the head of the shark mounted over next to the other hammerhead shark in the main shop.
 
 [00:25:01] Norm:  
-Now, what people also will notice when they watch the episode is we have two cars. One from either on either side of you, and one of the cars is a really interesting car because it's a camera car, chase car.
+Now, what people also will notice when they watch the episode is we have two cars. One on either side of you, and one of the cars is a really interesting car because it's a camera car, chase car.
 
 [00:25:01] Adam:  
 Oh yeah,
@@ -836,7 +836,7 @@ that Scott that Saws built,
 and we should do it.
 
 [00:25:01] Norm:  
-And we have we already have one that's I think will be up tomorrow.
+And we already have one that's I think will be up tomorrow.
 
 [00:25:01] Adam:  
 Oh excellent.

@@ -863,7 +863,7 @@ That's
 that really is what it comes down to me. I like. I kept on watching all these action sequences and thinking, " There's nothing wrong with any of this. I love all of it. "
 
 [00:19:52] Will:  
-Yeah, the the big fight at the airport is incredible, dude. The little fight, the the one.
+Yeah, the big fight at the airport is incredible, dude. The little fight, the the one.
 
 [00:19:57] Adam:  
 I don't have any spectacular, astonishing powers. They're holding back.

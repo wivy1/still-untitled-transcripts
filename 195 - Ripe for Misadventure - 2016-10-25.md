@@ -518,7 +518,7 @@ and you know what? Like when we say, " Oh, like we we often lament," okay, like.
 I would have loved to see that Superman movie.
 
 [00:15:54] Norm:  
-I would have, I would gladly trade Superman Returns for the Nick Cage Superman movie.
+I would gladly trade Superman Returns for the Nick Cage Superman movie.
 
 [00:15:59] Adam:  
 Oh, Superman Returns! I loved that.

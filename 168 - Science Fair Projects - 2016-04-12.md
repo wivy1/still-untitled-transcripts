@@ -647,10 +647,10 @@ And and the tools for making like I hit a problem where both the tools were too 
 Right.
 
 [00:20:32] Will:  
-And then a smart, really complex GUI that they designed that works on my phone, and like there's no. There's no kind of in between.
+And then a smart, really complex GUI that they designed that works on my phone, and like there's no kind of in between.
 
 [00:20:43] Adam:  
-No, and this is actually also a pet peeve about the way you're communicating. You're the way your computer talks to you. Like when my computer says, " I can't do that," error code -50, and I'm like, " You're spelling stuff out. Why are you giving me a number code that I have to go look up?"
+No, and this is actually also a pet peeve about the way you're communicating. The way your computer talks to you. Like when my computer says, " I can't do that," error code -50, and I'm like, " You're spelling stuff out. Why are you giving me a number code that I have to go look up?"
 
 [00:21:00] Will:  
 But then you can go look up because Windows does the opposite.

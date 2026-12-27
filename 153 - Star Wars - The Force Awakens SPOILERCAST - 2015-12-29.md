@@ -1841,10 +1841,10 @@ I think by the end of the second film, Kylo is going to become good. I think
 by the end of the second film?
 
 [00:47:30] Norm:  
-I think he gets the redemption that that
+I think he gets the redemption that
 
 [00:47:32] Will:  
-Anakin never
+That Anakin never
 
 [00:47:34] Norm:  
 got, and I think he is of the right age that they fight a greater evil where he becomes the antihero, the badass that all kids want to be because he's on the good side by the end.

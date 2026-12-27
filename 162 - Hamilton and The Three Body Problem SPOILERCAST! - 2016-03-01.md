@@ -143,7 +143,7 @@ That's something we mentioned last week. Another thing we mentioned last week wh
 Yes.
 
 [00:06:54] Norm:  
-And in reading about the gravitational waves, it was very strange. You both read New Yorker New York Times articles about that while also reading what we're talking about this week, the three body problem.
+And in reading about the gravitational waves, it was very strange. You both read New York or New York Times articles about that while also reading what we're talking about this week, the three body problem.
 
 [00:07:04] Adam:  
 I, so, you finally read it.

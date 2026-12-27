@@ -626,7 +626,7 @@ Yeah.
 Oh wow.
 
 [00:21:10] Adam:  
-Or it's to 50, or it's to 100, or it's to 150. And what that means is when you sink 14 balls, the last ball on the table stays where it is. You rack the other 14, and if you've done it correctly, you've placed your cue ball. You’ve placed your cue ball and that last object ball in a position so that in sinking the last object ball, you can re-break the rack.
+Or it's to 50, or it's to 100, or it's to 150. And what that means is when you sink 14 balls, the last ball on the table stays where it is. You rack the other 14, and if you've done it correctly, you've placed your cue ball and that last object ball in a position so that in sinking the last object ball, you can re-break the rack.
 
 [00:21:32] Will:  
 Wow.

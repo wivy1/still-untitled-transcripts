@@ -881,13 +881,13 @@ show. So, so this is it's light and it's like 30 minute episodes. It's shot like
 All right.
 
 [00:23:19] Will:  
-It's pretty funny, and it's also it also makes you kind of think about how you treat people.
+It's pretty funny, and it also makes you kind of think about how you treat people.
 
 [00:23:19] Adam:  
 Oh,
 
 [00:23:19] Will:  
-so like I said, I don't know if I really like it or not, but I watched all of the episodes, which is more than I do for most.
+so like I said, I don't know if I really like it or not, but I watched all of the episodes, which is more than I do for most TV.
 
 [00:23:36] Norm:  
 Because he produced girls, and he's still producing girls. Is this his like? Okay, I'm going to do my thing in this kind in this world.

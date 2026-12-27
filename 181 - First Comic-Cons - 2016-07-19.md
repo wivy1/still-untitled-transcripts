@@ -182,7 +182,7 @@ like race,
 like race, exactly. This is what I love. That's actually one of the things I love. You haven't read Between the World and Me.
 
 [00:04:00] Rebecca:  
-I'm just. I'm reading it right now.
+I'm reading it right now.
 
 [00:04:02] Adam:  
 It's totally mind blowing.

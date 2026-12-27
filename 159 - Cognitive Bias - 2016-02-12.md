@@ -179,7 +179,7 @@ it's a
 that's right. 23rd or twenty, yeah, 23rd. Yeah,
 
 [00:03:41] Will:  
-Liu Cixin, I think is is right. I don't know people. I nobody correct my pronunciation last time, so I assume that was
+Liu Cixin, I think is right. I don't know people. Nobody corrected my pronunciation last time, so I assume that was
 
 [00:03:48] Norm:  
 three body problem
