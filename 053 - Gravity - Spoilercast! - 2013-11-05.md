@@ -641,7 +641,7 @@ Really.
 But B, the tension of having a shot that goes on that long in the viewer's head, you don't even notice it. But you just you're just like it's got something. This is it's. I can't. I want this to change. Yeah. This is a movie. It should change right now. I should see something. We. I mean, we watched MTV for 30 years, and the quick cuts. We're just used to them. It's the way things go.
 
 [00:16:07] Norm:  
-What cuts do is what a cut can do is to change perspective, jump forward in time,
+What a cut can do is to change perspective, jump forward in time,
 
 [00:16:13] Will:  
 right?
