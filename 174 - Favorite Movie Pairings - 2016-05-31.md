@@ -559,8 +559,8 @@ glasses.
 [00:10:38] Will:  
 Oh yeah.
 
-[00:10:38] Adam:  
-I like I've I have watched so much Archer at this point. That I can't tell if Cobra is good,
+[00:10:38] Will:  
+I have watched so much Archer at this point that I can't tell if Cobra is good,
 
 [00:10:46] Will:  
 right?

@@ -836,7 +836,7 @@ oh
 where would you want to go back and then the B part question maybe which I think is what he was asking is for actual film
 
 [00:18:59] Adam:  
-So we have we get a lot of production value out of MythBusters without ever really having to travel for the most part we do we've done 95% of what we needed to do here in San Francisco or within a day's drive we did get to travel to Africa in the mid 2000s
+So we get a lot of production value out of MythBusters without ever really having to travel for the most part, we've done 95% of what we needed to do here in San Francisco or within a day's drive we did get to travel to Africa in the mid 2000s
 
 [00:19:14] Will:  
 oh wow

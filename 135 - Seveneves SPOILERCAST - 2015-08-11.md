@@ -1013,7 +1013,7 @@ Seven women of childbearing age, and they - that's what seven eves is.
 So literally, I just got chills.
 
 [00:29:51] Adam:  
-I know I'm getting a little choked up. So I came to this part of the book. It was about 2:30 in the morning of the weekend. I was polishing it off, and I just - I literally dropped the book and openly wept. I just - I couldn't believe how lovely that that that construction was. Of course.
+I know I'm getting a little choked up. So I came to this part of the book. It was about 2:30 in the morning of the weekend. I was polishing it off, and I just - I literally dropped the book and openly wept. I just - I couldn't believe how lovely that construction was. Of course, of course, of course.
 
 [00:30:09] Will:  
 But I mean, it's it highlights the fragility of our existence as a whole.

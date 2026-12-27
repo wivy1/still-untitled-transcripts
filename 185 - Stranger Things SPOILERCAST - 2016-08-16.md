@@ -1250,7 +1250,7 @@ Is there a scene?
 I felt like there was more to the arrangement than we knew.
 
 [00:32:34] Rebecca:  
-I think you're giving him too much of the benefit of the doubt. I think that he's a. He's a complicated character.
+I think you're giving him too much of the benefit of the doubt. I think that he's a complicated character.
 
 [00:32:40] Adam:  
 He's just going to protect the people he knows.

@@ -596,7 +596,7 @@ Well one of the things they figured out when they first mapped the U.S. with GPS
 Hmm.
 
 [00:15:29] Will:  
-That I mean, yeah, and 25 miles is a it's a long day, but you can walk 25 miles in a day.
+That I mean, yeah, and 25 miles is a long day, but you can walk 25 miles in a day.
 
 [00:15:35] Adam:  
 Yeah, right. But you're talking about places where you can walk for weeks.

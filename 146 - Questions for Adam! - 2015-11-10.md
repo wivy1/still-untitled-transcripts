@@ -344,7 +344,7 @@ people got to watch the video for this.
 Yes. Yeah.
 
 [00:07:58] Adam:  
-This is. We're going to do a video of this. I recently collected a new spacesuit by my new friend. And master spacesuit replicator Ryan Nagata. Is it Nagata or Nagata?
+We're going to do a video of this. I recently collected a new spacesuit by my new friend. And master spacesuit replicator Ryan Nagata. Is it Nagata or Nagata?
 
 [00:08:12] Norm:  
 Nagata, I think. Okay. Now we met Ryan. I met Ryan at the RPF prop party this year, which was at Frank's shop. And there was actually a video on tested where I chat with Ryan about his spacesuits. He had a Mercury suit, so he has one he built. While you were building yours, completely independent.

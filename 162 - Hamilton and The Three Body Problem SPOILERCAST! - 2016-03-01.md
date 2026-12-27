@@ -122,7 +122,7 @@ And so you get to see the song in progress with a different close, a different e
 It's like, well, never mind.
 
 [00:06:21] Adam:  
-There's a lot of material out there. I'm just I'm basically obsessively combing through the web and for it, and I'm hoping to get to New York soon to get to see it.
+There's a lot of material out there. I'm just I'm basically obsessively combing through the web for it, and I'm hoping to get to New York soon to get to see it.
 
 [00:06:30] Norm:  
 It's coming to San Francisco next year.
