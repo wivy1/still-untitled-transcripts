@@ -760,11 +760,11 @@ See you later.
 [00:20:20] Norm:  
 See you later.
 
-[00:20:21] Unknown speaker (Will or Adam):  
+[00:20:21] Will:  
 It's
 
 [00:20:21] Norm:  
-you're a lost.
+You're lost.
 
 [00:20:22] Will:  
 It's a coda on the.
@@ -779,7 +779,7 @@ Okay.
 So look, I think this is. I think all three of us are agreed that this is a. We are asking for a perhaps. What do you call it? An olive branch to civil discussion.
 
 [00:20:39] Will:  
-I. Empathy is better than not having empathy.
+Empathy is better than not having empathy.
 
 [00:20:44] Adam:  
 Totally

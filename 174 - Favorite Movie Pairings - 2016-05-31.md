@@ -1241,7 +1241,7 @@ It was under the worst duress, and the product that you get. And you mentioning 
 Yeah,
 
 [00:26:46] Adam:  
-it's invented by necessity. There's a quote that came about at this year's TED, which has been around for years. But some, some the quote is something along the lines of, to make something truly great, you need an excellent plan and not quite enough time.
+it's invented by necessity. There's a quote that came about at this year's TED, which has been around for years. But the quote is something along the lines of, to make something truly great, you need an excellent plan and not quite enough time.
 
 [00:27:02] Will:  
 Yeah, that seems exactly right.
