@@ -599,7 +599,7 @@ Oh, that's why I was laughing so hysterically.
 I just kept waiting for Sean Bean to get his head lopped off. Frankly,
 
 [00:20:31] Norm:  
-yeah. And Will points out that the point of that chap that that that sequence,
+yeah. And Will points out that the point of that sequence,
 
 [00:20:36] Adam:  
 sorry,

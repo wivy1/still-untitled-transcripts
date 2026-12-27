@@ -1001,7 +1001,7 @@ Well, and you're for the most part success is going to come if you're honest abo
 Mm-hmm.
 
 [00:27:32] Adam:  
-Right, that's going to be that's what's going to be the universal truth, and that's what you have to have to bring.
+Right, that's what's going to be the universal truth, and that's what you have to bring.
 
 [00:27:38] Unknown speaker:  
 Mm-hmm.

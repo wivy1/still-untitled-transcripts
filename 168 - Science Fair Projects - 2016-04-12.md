@@ -188,7 +188,7 @@ and I had yeah a half dozen control plants a half dozen experimental plants of d
 Nice.
 
 [00:04:50] Will:  
-So yeah, it was interesting because I, I, It's funny that you had the same thing.
+So yeah, it was interesting because it's funny that you had the same thing.
 
 [00:04:55] Norm:  
 Yeah, I built a race track with I think eight different materials for the road for friction.
