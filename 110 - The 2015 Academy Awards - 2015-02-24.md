@@ -728,7 +728,7 @@ Oh, I mean, it is it again. Iñárritu.
 There’s momentum.
 
 [00:17:04] Adam:  
-There's momentum, and it's from a technical standpoint, is so beautiful. The set is incredible. That that theater set. I don't know. I'm assuming it was a set that they shot some of in the real. They had to some of it in a set because it's just. It's. I'm really looking forward to the Cinefex about that.
+There's momentum, and from a technical standpoint, it's so beautiful. The set is incredible. That that theater set. I don't know. I'm assuming it was a set that they shot some of it in the real theater and some of it in a set because it's just. It's. I'm really looking forward to the Cinefex about that.
 
 [00:17:07] Will:  
 Yeah.

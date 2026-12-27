@@ -350,7 +350,7 @@ So it keeps you around, let's say, 65 or 70 Fahrenheit.
 And where does it dump its heat?
 
 [00:11:44] Will:  
-The Peltier goes out the back, so you put a radiator on the hot. Peltier is hot end cold. Right. It's two different materials. The cold end will get really really cool if you apply enough power to it. The hot, all the heat goes out that hot end.
+The Peltier goes out the back, so you put a radiator on the hot. Peltier is hot and cold. Right. It's two different materials. The cold end will get really really cool if you apply enough power to it. The hot, all the heat goes out that hot end.
 
 [00:11:44] Adam:  
 Okay.

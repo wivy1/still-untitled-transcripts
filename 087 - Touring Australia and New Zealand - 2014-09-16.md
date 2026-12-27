@@ -803,7 +803,7 @@ Make the face, or
 um, yeah, and then I'm trying to have a conversation with someone while I'm just staring.
 
 [00:22:56] Will:  
-I mean, that but that we literally. I mean, I watch that happen a dozen. I'm sure you've seen that happen hundreds of times at this point.
+I mean, I've watched that happen a dozen. I'm sure you've seen that happen hundreds of times at this point.
 
 [00:23:02] Adam:  
 Absolutely.

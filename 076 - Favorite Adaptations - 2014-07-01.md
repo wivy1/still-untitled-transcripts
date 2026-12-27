@@ -374,7 +374,7 @@ Oh, that's great.
 which is the perfect place to explore really this sprawling story of a young man who's coming of age.
 
 [00:12:03] Norm:  
-And you mentioned Game of Thrones, that is a perfect example of an adaptation now being fleshed out into many seasons and books. And that is there are stories dedicated to what's different from the books and the TV show, and it is a the craft of adaptation.
+And you mentioned Game of Thrones, that is a perfect example of an adaptation now being fleshed out into many seasons and books. And that is there are stories dedicated to what's different from the books and the TV show, and it is the craft of adaptation.
 
 [00:12:17] Adam:  
 And I will tell you, I do have a favorite adaptation.

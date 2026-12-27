@@ -629,7 +629,7 @@ We're recording this after game two.
 Yeah. Game two aired last night, so it wasn't the best moment for it.
 
 [00:21:30] Norm:  
-Same thing applies to the robot companies when you're watching a video and the robot's doing performing incredibly, like this incredible feat of balance and speed. They did that a lot of times.
+Same thing applies to the robot companies when you're watching a video and the robot's performing incredibly, like this incredible feat of balance and speed. They did that a lot of times.
 
 [00:21:42] Will:  
 Yeah. Well, and it's all stuff that the machine again, it's impossible to overestimate the importance of stuff that the human brain does subconsciously.
