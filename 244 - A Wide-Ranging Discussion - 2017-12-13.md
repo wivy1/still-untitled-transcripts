@@ -986,7 +986,7 @@ That's a yeah, abrasive lube is not what you want. Two is that the all time grea
 and things people did,
 
 [00:27:22] Will:  
-and things people did to it that was bad. It was fabulous, really, really good. Night glitter nightmares along the lines of things that that I've heard you and Bonnie talk about.
+and things people did to it that was bad. It was fabulous, really, really good. Night glitter nightmares along the lines of things that I've heard you and Bonnie talk about.
 
 [00:27:33] Adam:  
 Glitter nightmares should be I miss Cake Wrecks.
@@ -1595,7 +1595,7 @@ So the first adaptation.
 Oh yeah, the first. I've heard that's terrific.
 
 [00:40:25] Will:  
-The first. I again, we watched the first three episodes of that, and I haven't gotten. I think there's only four or five more. The first three episodes are astounding. Like it's riveting, and like there's so much character development in such a short period of time, and they handle it really gracefully. And you really it's the same setup as Stranger Things. Something bad happened, and then a year later here you are.
+The first. I again, we watched the first three episodes of that, and I haven't gotten. I think there's only four or five more. The first three episodes are astounding. Like it's riveting, and like there's so much character development in such a short period of time, and they handle it really gracefully. And it's the same setup as Stranger Things. Something bad happened, and then a year later here you are.
 
 [00:40:25] Adam:  
 Yeah.

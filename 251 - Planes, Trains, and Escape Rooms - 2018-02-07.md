@@ -1064,7 +1064,7 @@ stuff like that. I now finally feel the pull of some things that I want to build
 Well, we have a lot of listeners out there who are professional 3D modelers, and maybe they could put some advice in the comments as to what programs they use or what would be a good process to start.
 
 [00:25:00] Will:  
-Absolutely, yeah, right. Yeah, like the starter projects are the interesting is the interesting thing for me. Like, where what was what's a good Well, it's the thing we've talked about for years, right? Where do you? What's your first project when you try to learn something new, right?
+Absolutely, yeah, right. Yeah, like the starter projects are the interesting thing for me. Like, what's a good... Well, it's the thing we've talked about for years, right? Where do you? What's your first project when you try to learn something new, right?
 
 [00:25:12] Adam:  
 It's yeah, and it's like I just find something I'm obsessed with and start to try and use this new process to implement it.
