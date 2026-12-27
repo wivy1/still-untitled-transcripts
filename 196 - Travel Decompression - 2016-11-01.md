@@ -485,13 +485,7 @@ like you know the Renegade Craft Fair and the what's the other one in San Franci
 The Bazaar Bizarre is so awesome. It's like a live Etsy.
 
 [00:17:00] Norm:  
-Right, right, live Etsy, but I feel like every time I go to one of those, there are four tables I really like. where [unclear: we / I] have like these either big nice posters, like in creative arts things, and like crafts and custom sculpts and garage kits. But the rest are, it's a lot of soaps these days.
-
-[00:17:00] Unknown speaker:  
-Yeah.
-
-[00:17:00] Norm:  
-A lot of people making pillows and soaps. Is how I would describe it.
+Right, right, live Etsy, but I feel like every time I go to one of those, there are four tables I really like. where [unclear: we / I] have like these either big nice posters, like in creative arts things, and like crafts and custom sculpts and garage kits. But the rest are, it's a lot of soaps these days. A lot of people making pillows and soaps. Is how I would describe it.
 
 [00:17:21] Joey Fameli:  
 Wooden ties I've seen.

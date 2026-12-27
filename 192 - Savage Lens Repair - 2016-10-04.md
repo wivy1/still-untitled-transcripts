@@ -437,7 +437,7 @@ It looks just like this, actually.
 It gets very gentle. I notice.
 
 [00:12:28] Norm:  
-I know. I'm going through the. I go through the 12 stages real quickly. Yeah, I just go right to the end. So [unclear: it's got to zoom].
+I know. I'm going through the. I go through the 12 stages real quickly. Yeah, I just go right to the end. So [unclear].
 
 [00:12:36] Adam:  
 I was thinking about this. We'll continue talking about this, but it is all on Joey's time lapse, and we should do a separate intro and then show the time lapse.
