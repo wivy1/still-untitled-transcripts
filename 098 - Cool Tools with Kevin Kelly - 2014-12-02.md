@@ -1457,7 +1457,7 @@ Okay,
 those are so amazing.
 
 [00:47:32] Kevin:  
-They're it's like having two plates and a vise grip, so you can actually lock this thing in. It becomes like a real vise at that point.
+It's like having two plates and a vise grip, so you can actually lock this thing in. It becomes like a real vise at that point.
 
 [00:47:39] Adam:  
 Yeah, so it's yeah they come down.

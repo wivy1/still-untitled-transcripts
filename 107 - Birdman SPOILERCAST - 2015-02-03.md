@@ -415,7 +415,7 @@ Oh, right, you were telling me.
 [00:08:42] Will:  
 I told I think I told you about it off when we were just talking
 
-[00:08:46] Norm:  
+[00:08:46] Adam:  
 in real life.
 
 [00:08:47] Will:  
