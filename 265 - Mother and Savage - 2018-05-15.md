@@ -65,7 +65,7 @@ Awesome, awesome, and I hear that you're a listener of the podcast too.
 I am very much a watcher of the podcast. I absolutely am.
 
 [00:01:42] Adam:  
-We have I mentioned on the podcast recently because Mom doesn't like it when I hide my face behind the microphone in order to talk. She says, " Could you make your beautiful face visible." And I'm like, maybe
+I mentioned on the podcast recently because Mom doesn't like it when I hide my face behind the microphone in order to talk. She says, " Could you make your beautiful face visible." And I'm like, maybe
 
 [00:01:54] Norm:  
 it's the best way to get the right audio.
@@ -236,7 +236,7 @@ It was quite beautiful. It was always surprising to me because Adam, from his fi
 The cardboard man that sat on the front steps.
 
 [00:09:59] Karen Savage:  
-Cardboard man sat on our front. Porch for years and used to scare absolutely everybody. George looked extremely real.
+Cardboard man sat on our front. Porch for years and years and years and used to scare absolutely everybody. George looked extremely real.
 
 [00:10:06] Adam:  
 I wrote an article for Wired a few years ago about George, but I don't know if you remember. There's this moment building George. I think I was about 15. No, I was younger than that.

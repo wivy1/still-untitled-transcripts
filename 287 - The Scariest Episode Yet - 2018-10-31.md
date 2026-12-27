@@ -2492,7 +2492,7 @@ Exactly. Go nuts.
 So, actually, that brings me to the next idea, right? So, the bigger idea here is okay. Instead of just doing it in our UCSF and major institutions like this, what if we could do something bigger? So, that's what I'm doing at the Chan Zuckerberg Biohub, which is where I'm co-president, and I also have my lab at UCSF. We, together with the Chan Zuckerberg Initiative, which is a separate organization, have built a new software platform called IDseq. And so, here's the deal: the sequencing is getting cheap. I mentioned that a few times. You can do sequencing almost anywhere. You can these sequencers are pretty affordable, and you can get it done. But the compute Really hard, really expensive, and getting more expensive as time goes on.
 
 [01:06:09] Will:  
-Cool. I mean, as a technologist I've learned that things get more technology gets less expensive as time goes on, right? So
+Cool. I mean, as a technologist I've learned that technology gets less expensive as time goes on, right? So
 
 [01:06:17] Joe:  
 yeah, that's certainly true for sequencing, where the cheaper you know the cheap sequence is accelerating at a rate much faster than Moore's law,

@@ -140,7 +140,7 @@ yeah.
 Every iteration, they learn so much more.
 
 [00:06:12] Adam:  
-When you are at JPL and you realize, it's like they said, they're as full up with people as they've been in a long time. It's like 6,500 some odd engineers there. And you think that's it? Like, given what these guys have done, how many amazing things that they've done, and sent things to other worlds and to the outer solar system, it's totally amazing.
+When you are at JPL and you realize, it's just like they said, they're as full up with people as they've been in a long time. It's like 6,500 some odd engineers there. And you think that's it? Like, given what these guys have done, how many amazing things that they've done, and sent things to other worlds and to the outer solar system, it's totally amazing.
 
 [00:06:35] Zach:  
 And their success rate is just amazing.
