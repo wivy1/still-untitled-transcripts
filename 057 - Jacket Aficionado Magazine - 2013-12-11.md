@@ -245,7 +245,13 @@ Yeah.
 But yeah, so that's the question.
 
 [00:09:11] Adam:  
-Actually, after this podcast, I'll hook you up by email with Julia. Julia found a recipe whose buns are as good as Chang's, but less work.
+Actually, after this podcast -
+
+[00:09:12] Will:  
+That's why I asked.
+
+[00:09:13] Adam:  
+after this podcast, I'll hook you up by email with Julia. Julia found a recipe whose buns are as good as Chang's, but less work.
 
 [00:09:24] Will:  
 Ooh, that sounds compelling.

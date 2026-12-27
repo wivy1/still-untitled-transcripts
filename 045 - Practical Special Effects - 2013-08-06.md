@@ -421,13 +421,13 @@ Oh, really?
 [00:14:26] Adam:  
 That's a practical effect.
 
-[00:14:28] Unknown speaker:  
+[00:14:28] Will:  
 Really?
 
 [00:14:28] Adam:  
 Yeah. They rigged it up on the old Kerner stages at ILM. It's like a reunion. I got to see all these old friends of mine rigging up the shot, and those effects. I love the old practicals, and I go back and I've said this before, but you watch the first Batman film with Michael Keaton and Jack Nicholson, and you watch Brazil. Both of them came out the same year. I submit that Brazil looks five times as good. There's no matte paintings. Almost all the effects are in camera. It is all the old school effects, the Harryhausen type effects,
 
-[00:15:02] Unknown speaker:  
+[00:15:02] Will:  
 right?
 
 [00:15:02] Adam:  

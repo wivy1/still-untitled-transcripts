@@ -233,7 +233,7 @@ Yes, it's set in the future. A manned mission of, I think, eight astronauts to o
 oh, go ahead.
 
 [00:11:35] Adam:  
-It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if there’s even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
+It's like an 18 month 18 month trip, so you bounce back and forth in time a bit. Testimonials from the astronauts, right to a camera, footage from all over the space station from fixed cameras, each one labeled every time you cut to it, and it is really well constructed. It's a sophisticated and well constructed film. Like I said, some of its budget shows up in some of the CG shots of the exterior of the capsule. I think they're CG, even if they're model shots, they're still pretty low res. Like the model making isn't. Isn't as tight as I would have expected.
 
 [00:12:14] Norm:  
 That's really funny that when you talk about it being low budget it's not about the actors; it's about the special effects and the model making and the things that catch your eye.

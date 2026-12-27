@@ -194,7 +194,7 @@ Right.
 So, so how do you determine when you know you want to learn a certain skill versus you know it's better to get that project done?
 
 [00:04:21] Adam:  
-It's based it's often based on enthusiasm and how I do with my first steps gingerly made into learning that skill. It's true; I'm more time constrained than money constrained, so outsourcing on that front isn't as much an issue for me now as it was. But they both have their constraints. I think if there's anything I notice about young filmmakers is they often because they quote unquote want to learn, they're not necessarily the best judges. I certainly wasn't when I started making little movies of what where your skills lie, like. I love editing,
+It's often based on enthusiasm and how I do with my first steps gingerly made into learning that skill. It's true; I'm more time constrained than money constrained, so outsourcing on that front isn't as much an issue for me now as it was. But they both have their constraints. I think if there's anything I notice about young filmmakers is they often because they quote unquote want to learn, they're not necessarily the best judges. I certainly wasn't when I started making little movies of where your skills lie, like. I love editing,
 
 [00:05:02] Norm:  
 Mm-hmm.
