@@ -1166,7 +1166,13 @@ thing is called.
 That's a beautiful piece of machinery. And I loved the whole sequence, especially Peter Dinklage as a giant.
 
 [00:32:53] Norm:  
-So, I have my one complaint. Norm has my one complaint is that it's you can't separate Peter Dinklage from his role in Game of Thrones. And when he does the same fantasy,
+So, I have my one complaint.
+
+[00:32:57] Adam:  
+Norm has...
+
+[00:32:58] Norm:  
+My one complaint is that it's you can't separate Peter Dinklage from his role in Game of Thrones. And when he does the same fantasy,
 
 [00:33:04] Adam:  
 yes, you can.
