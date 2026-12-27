@@ -938,7 +938,7 @@ The freeze-dried stuff was surprisingly good for the most part, and we were ther
 So on the ISS, the director of their food program, they've concocted up about 200 different items that they send up, including different types of beverages and a mixture of the shelf stable, the MRE stuff and the freeze dried stuff. And we requested with the chefs sampling. So there was a whole part of that morning where Traci, David, Will, and I stood around having packages heated up and filled with water and opening them and just tasting them. Sometimes not heating them up, right? Sometimes not infusing them with water, and that was like the fun part of the day. Yeah. And it was really fun. These chefs who had the best food in the world and make some of the best food in the world, just give their honest opinion off camera about, oh man, that that's not bad. Yeah. Oh, that's so gross.
 
 [00:20:38] Will:  
-Well, the thing that Dave said was that a lot of times the freeze-dried stuff really concentrates the flavor. Yeah. So like he uses freeze-dried strawberries, like the astronaut strawberries you get at the gift shop at every space center in the country. Yeah. And he uses freeze-dried strawberries in ice cream to make them - to make it super strawberry flavored.
+Well, the thing that Dave said was that a lot of times the freeze-dried stuff really concentrates the flavor. Yeah. So like he uses freeze-dried strawberries, like the astronaut strawberries you get at the gift shop at every space center in the country, yeah, in ice cream to make them - to make it super strawberry flavored.
 
 [00:20:54] Adam:  
 Nice. And that makes sense.

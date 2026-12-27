@@ -509,7 +509,7 @@ Yeah.
 The best this kind of food. What's the best restaurant? It's all there, and it's awesome.
 
 [00:14:54] Adam:  
-And Chowhound has much less of the Yelp disease, which is I don't like Chinese food normally, and I really didn't like this Chinese place. You know that kind of useless.
+And Chowhound has much less of the Yelp disease, which is I don't like Chinese food normally, and I really didn't like this Chinese place. You know that kind of useless review.
 
 [00:15:02] Will:  
 Or the bathroom door didn't lock all the way. One star.

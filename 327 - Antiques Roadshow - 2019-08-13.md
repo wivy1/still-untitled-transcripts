@@ -389,7 +389,7 @@ When you do a different one, it's all different every year now. Then too.
 Each seat. So we went to five cities this year, and each location was very, very different.
 
 [00:15:17] Will:  
-What's the? I mean, so if I bring my thing to the show, what's the process? Do you have producers and kind of aiming people toward the appraisers that are going to be the right thing to the things they bring in?
+What's the? I mean, so if I bring my thing to the show, what's the process? Do you have producers and kind of aiming people toward the appraisers that are going to be the right thing for the things they bring in?
 
 [00:15:28] Sam Farrell:  
 So this goes back to the idea of reality now, and I wouldn't want to say anything bad about any other reality show, but we're the best. One of the things we proud proud ourselves, pride ourselves on is that what you see on camera is the first time reaction, the first time that guest ever hears that information.

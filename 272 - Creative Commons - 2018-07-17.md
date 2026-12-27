@@ -263,7 +263,7 @@ Ah, yes, I made an automaton.
 Yeah.
 
 [00:07:23] Adam:  
-Well, so I am in this shop. I have three days with nothing to do while I wait for the air to cool down and the molds to cure, so that we can pour these birds. And I'm next door to one of the most luxuriously beautiful wood shops I'll ever see. I mean, really, it is a fantasy of a wood shop. These and the place is staffed by an incredible staff of dedicated people and a staff of interns who are really amazing. Like so, the whole crew at Anderson Ranch. My shout out to all y'all! Everyone was in inveterate professionals and also, so, really easy to work with and really fun. So I was like I've always wanted to do a hand crank automata automaton, the singular, and so I did. I made a bird whose wings flap, and I didn't. I got everything done except for the hand crank, so that's on its way back here now.
+Well, so I am in this shop. I have three days with nothing to do while I wait for the air to cool down and the molds to cure, so that we can pour these birds. And I'm next door to one of the most luxuriously beautiful wood shops I'll ever see. I mean, really, it is a fantasy of a wood shop. These and the place is staffed by an incredible staff of dedicated people and a staff of interns who are really amazing. Like so, the whole crew at Anderson Ranch. My shout out to all y'all! Everyone was inveterate professionals and also, so, really easy to work with and really fun. So I was like I've always wanted to do a hand crank automata automaton, the singular, and so I did. I made a bird whose wings flap, and I didn't. I got everything done except for the hand crank, so that's on its way back here now.
 
 [00:08:17] Norm:  
 Oh my gosh!

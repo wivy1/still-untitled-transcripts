@@ -521,7 +521,7 @@ There's the fact that, you know, even on this trip we'll be the youngest people 
 Totally.
 
 [00:15:44] Adam:  
-So you go to Colorado. We went from we did Oakland to Chicago a few years back with a several day layover in Aspen, and the view through the Rockies that that hasn't changed since they put that track down. And that's kind of feels this sort of impressive way in the same way that driving across country gives you a really cool perspective.
+So you go to Colorado. We went from we did Oakland to Chicago a few years back with a several day layover in Aspen, and the view through the Rockies that hasn't changed since they put that track down. And that's kind of feels this sort of impressive way in the same way that driving across country gives you a really cool perspective.
 
 [00:16:04] Will:  
 Well, but for me, like the one long train ride I've taken, which isn't that long, was from Vancouver to Whistler, and it's kind of a tourist thing where you ride up in the morning and then you like we just rode up in the morning and stayed. But it's like in

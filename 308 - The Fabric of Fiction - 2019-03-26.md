@@ -548,7 +548,7 @@ utopic vision,
 yeah, and we imagined another way that we could be in the universe and we could relate to each other. And I really think like every all sci-fi is dystopian now. It's easy for it's easier for us to imagine the end of the world than the end of capitalism.
 
 [00:18:14] Adam:  
-Counterpoint. Counterpoint. Seveneves is super optimistic about human beings. and their potential.
+Counterpoint. Seveneves is super optimistic about human beings. and their potential.
 
 [00:18:20] Max:  
 I don't really.

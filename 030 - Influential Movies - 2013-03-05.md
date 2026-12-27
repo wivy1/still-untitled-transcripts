@@ -634,9 +634,6 @@ Like the scene where David's in the forerunner's the founder spaceship, and the 
 [00:19:36] Adam:  
 All the way around.
 
-[00:19:37] Unknown speaker:  
-Yeah.
-
 [00:19:37] Adam:  
 all the way around. It's a stunningly beautiful film. Now the Cell is a lovely film, but none of that shit is theirs. And now let me explain.
 

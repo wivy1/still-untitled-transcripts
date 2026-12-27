@@ -1145,7 +1145,7 @@ Oh, it's great,
 and just like the Lost finale.
 
 [00:27:00] Will:  
-So, like the idea of the capsule episode being the one that they pick is really interesting. Because I think my favorite like TNG episode is the Lower Decks one, where they didn't have production budget for an episode. They just took four they took four relatively unknown actors and put them in second.
+So, like the idea of the capsule episode being the one that they pick is really interesting. Because I think my favorite like TNG episode is the Lower Decks one, where they didn't have production budget for an episode. They just took four relatively unknown actors and put them in second.
 
 [00:27:14] Adam:  
 Oh, I don't remember this one.

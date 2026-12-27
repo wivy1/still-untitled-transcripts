@@ -320,7 +320,7 @@ I did not realize that.
 Yeah, we should do that.
 
 [00:17:00] Adam:  
-We should totally do that. That sounds amazing. We have packed up a bunch of tools over here on the pool table for the trip, including my spacesuit. It just feels like it should be there. It should be with me.
+We should totally do that. That sounds amazing. We have packed up a bunch of tools over here on the pool table for the trip, including my spacesuit. It just feels like it should be with me.
 
 [00:17:09] Jen Schachter:  
 Well, if you are not going to be a Comic Con, you sort of have to do an Adam Incognito somewhere else, right?

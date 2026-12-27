@@ -704,7 +704,7 @@ right?
 Or so that what that ends up happening is the people with the loudest voices end up seeing more and more, or being seen more.
 
 [00:17:56] Norm:  
-Well, on the other hand, on sites like Reddit, the thread is or can be sorted linearly from time, or could be the one with the most votes or the most controversial.
+Well, on sites like Reddit, the thread is or can be sorted linearly in time, or could be the one with the most votes or the most controversial.
 
 [00:18:04] Adam:  
 Because I'm a Redditor and I frequent both Reddit and Metafilter, I find that their way of ordering comments, which is completely different, Reddit's all upvotes.
