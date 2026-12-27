@@ -533,7 +533,7 @@ It was effective.
 I was really impressed.
 
 [00:14:19] Will:  
-thought it was really loved. Where did you watch it in a hotel or something, or were you?
+thought it was really loved. Did you watch it in a hotel or something, or were you?
 
 [00:14:21] Adam:  
 Yeah, I watched it in a hotel on a big screen.

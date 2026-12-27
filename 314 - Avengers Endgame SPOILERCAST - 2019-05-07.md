@@ -2300,10 +2300,10 @@ we're all going to see it again between now and the next time we sit down with a
 I,
 
 [00:52:20] Adam:  
-we'd love to know your comments also about some of your favorite.
+we'd love to know your comments also about some of your favorites.
 
 [00:52:24] Will:  
-I want to know what the moment was like after. Is it like the theater, art theater had big signs said " Get the fuck out after the movie."
+I want to know what the moment was like after. Is it like the theater, art theater had big signs that said " Get the fuck out after the movie."
 
 [00:52:30] Adam:  
 Right.

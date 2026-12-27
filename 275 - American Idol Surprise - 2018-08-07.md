@@ -662,10 +662,10 @@ I can't remember.
 Multiple nights, wasn't it? Thursday.
 
 [00:17:54] Will:  
-No, it was multiple nights
+No, it was multiple nights a week.
 
 [00:17:54] Adam:  
-a week. You're right. You're right.
+You're right. You're right.
 
 [00:17:56] Will:  
 Yeah, because why would you not put on the show six times a week if you can?

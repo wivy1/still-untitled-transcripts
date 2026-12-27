@@ -1235,7 +1235,7 @@ Was that the one where he's like, no, he's doing that thing?
 Yeah,
 
 [00:31:35] Will:  
-yeah, yeah. That's I like as a Spider Man bit that works.
+yeah, yeah. I like as a Spider Man bit that works.
 
 [00:31:38] Adam:  
 Yeah, it totally does.

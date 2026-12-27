@@ -710,7 +710,7 @@ Okay,
 so that's a good question.
 
 [00:15:53] Will:  
-But like that opening shot with Sandra Sandra Bullock. Like the chair and the table are in frame, then she just slides into it, and you're just like, " Wow, that is a Soderbergh ass Soderbergh shot right there."
+But like that opening shot with Sandra Bullock. Like the chair and the table are in frame, then she just slides into it, and you're just like, " Wow, that is a Soderbergh ass Soderbergh shot right there."
 
 [00:16:02] Adam:  
 I really, really liked it. It is light.
