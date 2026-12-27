@@ -106,8 +106,8 @@ shocking.
 [00:01:51] Adam:  
 I also watched at your recommendation. I watched Ant Man and Wasp, which I hadn't gotten around to, and. Shockingly, everyone's right. Those are both delightful,
 
-[00:02:02] Unknown speaker:  
-[speaker unclear: Adam / Will] Wonderful movies.
+[00:02:02] Will:  
+Wonderful movies.
 
 [00:02:02] Will:  
 Paul Rudd’s great, It turns out, who knew?

@@ -979,7 +979,7 @@ You know what I'm saying? And you go
 [00:18:43] Unknown (Will or Jeremy):  
 [unclear: Worst teaser ever].
 
-[00:18:43] Unknown (speaker not established):  
+[00:18:43] Will:  
 In episode 471.
 
 [00:18:47] Jeremy:  

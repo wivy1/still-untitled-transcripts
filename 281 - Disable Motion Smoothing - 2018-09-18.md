@@ -328,9 +328,6 @@ It looks painful.
 [00:10:13] Adam:  
 It does.
 
-[00:10:13] Unknown speaker:  
-[unclear: Do you feel it]?
-
 [00:10:13] Adam:  
 I want to do this show.
 
