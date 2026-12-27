@@ -209,7 +209,7 @@ And they said, " Wow." Full disclosure: we're just not used to people of your st
 You’re making a good name for yourself. This is good for a branding purpose.
 
 [00:03:40] Adam:  
-Look, as I said at the as I said at a what was it the reason rally? I want my tombstone to say he was nice to work with.
+Look, as I said at a what was it the reason rally? I want my tombstone to say he was nice to work with.
 
 [00:03:40] Will:  
 Yeah,

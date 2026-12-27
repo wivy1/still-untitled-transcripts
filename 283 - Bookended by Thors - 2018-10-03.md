@@ -557,7 +557,7 @@ I also notice like two classes of two different types of approaches designing su
 Right.
 
 [00:16:02] Norm:  
-Right. And then I think on the Marvel side, you saw this in the Captain Marvel trailer. You saw this in Ant Man the Wasp. A lot of that stuff looks very more a lot of piping,
+Right. And then I think on the Marvel side, you saw this in the Captain Marvel trailer. You saw this in Ant Man and the Wasp. A lot of that stuff looks very more a lot of piping,
 
 [00:16:10] Adam:  
 Right.
@@ -1304,7 +1304,7 @@ so whatever, whoever it is that has to sign that check, I hope they sign it. And
 When you sign the guy who made Tromeo and Juliet to make your big budget Marvel movie, you should know what you are going to get. Anyway,
 
 [00:35:06] Norm:  
-Ant Man the Wasp.
+Ant Man and the Wasp.
 
 [00:35:08] Will:  
 I haven't seen Ant Man and the Wasp yet.

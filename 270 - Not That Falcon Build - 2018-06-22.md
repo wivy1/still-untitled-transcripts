@@ -536,7 +536,7 @@ they built
 that train. Yeah, and it's super gorgeous everywhere they stop. You feel a little bit different of that desert weather. It was great. It was a terrific way to get into the zone.
 
 [00:13:21] Will:  
-It reminded me of the train jam, which is a thing that happens in the springtime before GDC. So, a bunch of game developers get on a. They basically buy out the entire train. It runs from Chicago to Emeryville, and they get on in Chicago. And by the end of the thing, then there've like been 20 teams. The teams form spontaneously out of people on the jam. I mean, some people bring their own teams, I guess. And then they present the games at GDC when they get here, and it's like a four-day long. Jason did that. Jason Imms, one of our former staff writers from before your time went on the ride two two or three years ago and covered it and said
+It reminded me of the train jam, which is a thing that happens in the springtime before GDC. So, a bunch of game developers get on a. They basically buy out the entire train. It runs from Chicago to Emeryville, and they get on in Chicago. And by the end of the thing, then there've like been 20 teams. The teams form spontaneously out of people on the jam. I mean, some people bring their own teams, I guess. And then they present the games at GDC when they get here, and it's like a four-day long. Jason did that. Jason Imms, one of our former staff writers from before your time went on the ride two or three years ago and covered it and said
 
 [00:13:59] Adam:  
 It’s a great train ride.
@@ -776,13 +776,13 @@ The you sculpting equivalent of writing 1,000 words a day or whatever.
 I'm trying. I'm trying, Ringo.
 
 [00:21:33] Norm:  
-It's so funny because when you say, " Oh, you you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's they that's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
+It's so funny because when you say, " Oh, you you missed it by 10% too short or something," anyone working digital sculpting today would think that's no problem. That's press a prompt and type a number, and the problem is solved. But when I look over the shelf behind us of the iterations of you have and the other Maltese Falcons that you've seen and collected, like these are all physically sculpted.
 
 [00:21:33] Adam:  
 Yeah,
 
 [00:21:33] Norm:  
-the every iteration is a labor.
+Every iteration is a labor.
 
 [00:21:59] Adam:  
 Well, and not only that, it's funny as I'm going deeply into the research material again and looking at. The first generation casting I have pictures of is, it's different, and the same in many ways. But if you look at the one in the movie, it's different than either of the two lead birds that were sold at auction. Like there are aspects to this thing that has changed over time. Each sculpt was slightly different. Each lost wax casting was probably working with a slightly different sculpt. There are the exactitude is a moving target.
@@ -914,7 +914,7 @@ I have no idea.
 [unclear: You’re staying both done?].
 
 [00:25:50] Adam:  
-Well, I mean, we have a schedule, but this is not my the foundry work is not my area of expertise, and I'm hoping to get more than one bird out of this equation.
+Well, I mean, we have a schedule, but the foundry work is not my area of expertise, and I'm hoping to get more than one bird out of this equation.
 
 [00:25:50] Unknown speaker:  
 Cool.

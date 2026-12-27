@@ -323,7 +323,7 @@ Oh, cool!
 Like they're like, oh, we didn't know you. He was interested in that and this and that, and it just came naturally in that conversation.
 
 [00:13:15] Kayte Sabicer:  
-I was pleasantly surprised. He mentioned he is sort of a connoisseur of old photo booths, and I have a deep interest, but I my knowledge is seriously lacking. But he talked about a booth he has that just sounds perfectly amazing to me and it like prints out the actual old photo in the frame with the old process like from the 1930s. I want to say.
+I was pleasantly surprised. He mentioned he is sort of a connoisseur of old photo booths, and I have a deep interest, but my knowledge is seriously lacking. But he talked about a booth he has that just sounds perfectly amazing to me and it like prints out the actual old photo in the frame with the old process like from the 1930s. I want to say.
 
 [00:13:40] Adam:  
 yeah. Well, I mean, so there's a famous photo of Robert Johnson with a cigarette hanging out of his mouth, and what Jack told us was that was taken in this very specific type of photo booth that he's got the one of the earliest examples of it, has it up and running.

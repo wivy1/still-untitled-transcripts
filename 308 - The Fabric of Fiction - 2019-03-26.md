@@ -407,7 +407,7 @@ I did. I just I got back this morning. I left Palm Springs this morning. I just 
 Was it in Mars?
 
 [00:13:37] Adam:  
-It was not in Mars. I that would be nice. 30 years from now, that may be.
+It was not in Mars. That would be nice. 30 years from now, that may be.
 
 [00:13:41] Will:  
 I mean, look, I thought you were gone for a while, but
@@ -428,7 +428,7 @@ Okay,
 and it is 200 of the top researchers around the world in all of those disciplines and a bunch of others, including some TV people.
 
 [00:14:06] Will:  
-And you, yeah.
+Yeah.
 
 [00:14:06] Adam:  
 In the Parker Hotel in Palm Springs for three days, and everyone is so.

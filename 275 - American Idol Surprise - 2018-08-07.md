@@ -206,7 +206,7 @@ I mean, but
 just rent a trench plate.
 
 [00:04:36] Will:  
-But now I'm back out. Now I'm I don't think I can do it. I don't think I can get rid of the hard drive. I don't need them. The stuff on there is irrelevant at this point.
+But now I'm back out. Now I don't think I can do it. I don't think I can get rid of the hard drive. I don't need them. The stuff on there is irrelevant at this point.
 
 [00:04:36] Adam:  
 Yeah.
