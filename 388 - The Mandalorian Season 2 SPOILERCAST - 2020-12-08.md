@@ -347,7 +347,7 @@ It's one of these things. Like with every episode of The Mandalorian that passes
 And I don't know if I like that about the show, or I do not like that about the show. But we yeah, we can go back to that later.
 
 [00:22:34] Adam:  
-You know what? We might need some fans who are listening to help us curate what to watch of the Clone Wars, rather than moving our way through however many seasons it was. Because it's beautiful looking. I literally haven't watched I think a single episode. And Dave Filoni was a key part of it. Am I right about that?
+You know what we might need? We might need some fans who are listening to help us curate what to watch of the Clone Wars, rather than moving our way through however many seasons it was. Because it's beautiful looking. I literally haven't watched I think a single episode. And Dave Filoni was a key part of it. Am I right about that?
 
 [00:22:53] Norm:  
 Yeah, yeah. He was basically the writer for all of it and the creator and the yeah. This episode, a lot of tender moments between Frog Lady and the Frog Man and Baby Yoda being housed with them. Love that. I love Katee Sackhoff as Bo-Katan. Yes, they, the crew of those three Mandalorian, they fought with a and walked on that Imperial shuttle with confidence that I really appreciated. That was in nice contrast to the Mandalorian being solo and being you know kind of a little more in you know dodging and sniping.
