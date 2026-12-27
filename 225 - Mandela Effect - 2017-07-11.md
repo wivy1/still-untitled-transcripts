@@ -191,7 +191,7 @@ Yeah, yeah
 right. I mean, if someone wanted to make a you know a very bootstrap low end type of electronic prop or something where you put a card in a door opens or some animatronic thing happens, they could use this without having to program.
 
 [00:04:22] Jeremy:  
-No, the beauty is it looks like a regular switch. I mean, that was I'd never used those switches before. That was Adam's idea.
+No, the beauty is it looks like a regular switch. I mean, I'd never used those switches before. That was Adam's idea.
 
 [00:04:27] Adam:  
 And it's me from because I was born in the '70s, and I was like, oh yeah, reed switch. I had literally, it's a Will Smith was like, why didn't you use a blankety blank switch? And I know you guys are going to write about it in the comments because I can't remember because I'm old. But

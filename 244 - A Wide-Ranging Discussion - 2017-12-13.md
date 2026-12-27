@@ -1625,7 +1625,7 @@ I you know it could be look there's could be a lot of reasons for it. I felt lik
 And maybe it's I don't know. It's maybe it's a distribution model, or maybe it's a production deal. It happens a lot more with serialized shows on Netflix. I feel like than on an HBO, for example. HBO, I feel like because of the teams they work with.
 
 [00:41:43] Adam:  
-But I felt the same way at the end of Westworld.
+I'm sorry, but I felt the same way at the end of Westworld.
 
 [00:41:43] Norm:  
 Ah,

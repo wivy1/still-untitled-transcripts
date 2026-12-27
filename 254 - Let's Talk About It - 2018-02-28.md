@@ -791,7 +791,7 @@ Never forget.
 who will try anything, and you gave him one of the shittiest food experiences he's had. I would consider that a badge of honor.
 
 [00:29:43] Will:  
-I look, it's a if nothing else, we got a lovely story out of it. Exactly.
+Look, if nothing else, we got a lovely story out of it. Exactly.
 
 [00:29:43] Norm:  
 Yeah.

@@ -788,7 +788,7 @@ Understandable,
 yeah, and we'll help.
 
 [00:24:47] Adam:  
-We will help with some unauthorized commentaries.
+We will help with some unauthorized commentary.
 
 [00:24:52] Simone:  
 Yeah, it was fun.

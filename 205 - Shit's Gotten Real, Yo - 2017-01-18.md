@@ -710,7 +710,7 @@ Julia comes back. I had a hospitality suite at the hotel because Discovery. And 
 Oh wow.
 
 [00:31:09] Adam:  
-And he's like totally in a not an in robe, but like I guess sort of in his gesture. He's in a robe and he's got some chips and he's eating them. And he's like, hey. And she goes, I think I'm in the wrong room. And he's like, I guess you are. She's like, have a good day. And she realizes she's one floor down.
+And he's like totally in a, not in a robe, but like I guess sort of in his gesture. He's in a robe and he's got some chips and he's eating them. And he's like, hey. And she goes, I think I'm in the wrong room. And he's like, I guess you are. She's like, have a good day. And she realizes she's one floor down.
 
 [00:31:24] Janet Varney:  
 Oh no.

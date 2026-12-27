@@ -596,7 +596,7 @@ No, you don't. You don't. And I mean, even so, I'm two and a half weeks behind. 
 Yeah.
 
 [00:17:07] Adam:  
-It's a joyful. A joyful movie to watch, and I'm. It's like you said. I'm going to watch it many times. I'm really looking forward to sinking my teeth into all of that.
+It's a joyful. A joyful movie to watch, and it's like you said. I'm going to watch it many times. I'm really looking forward to sinking my teeth into all of that.
 
 [00:17:20] Norm:  
 I mean, the film also has a juggle between this very entertaining popcorn film and a comic book film, and also being aware of its importance to its viewers and the people, the characters, and the people that the film represents. And it doesn't pull that gut punch. It lets you. It has intentionally has the gut punch at the both the end of the film.

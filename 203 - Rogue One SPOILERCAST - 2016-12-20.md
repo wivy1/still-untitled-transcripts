@@ -575,7 +575,7 @@ No, we've gone for a whole 15 minutes.
 This is a spoiler cast.
 
 [00:13:52] Norm:  
-It’s like tantric podcasting, let’s do it.
+It’s like tantric podcasting. All right, let’s do it.
 
 [00:13:54] Will:  
 This is a spoiler cast.
