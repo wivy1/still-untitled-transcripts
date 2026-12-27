@@ -422,7 +422,7 @@ Chabon. Kavalier and Clay is unbelievable. Everybody should read that if you lik
 And sorry, as we're going to so, we should. And Chabon's homage to Chandler is, I think Yiddish Policemen's Union.
 
 [00:15:03] Will:  
-See, I didn't appreciate that when I read that because I had no no Chandler context. So I'm going to go back and reread that at some point.
+See, I didn't appreciate that when I read that because I had no Chandler context. So I'm going to go back and reread that at some point.
 
 [00:15:08] Adam:  
 So do that, and then I also read earlier this summer the new Murakami book, 1Q84.

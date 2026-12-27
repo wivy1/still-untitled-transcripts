@@ -737,7 +737,7 @@ Wow.
 But it stars Marc Singer of If You Could See What I Hear fame.
 
 [00:32:54] Will:  
-At some point, we need to talk about TV's TV shows replacing. Stars because they got too big or too expensive, and then replacing them with the person with the same first name because that happened a lot. Like the bewitched thing was Dick York, Dick Sargent. Like,
+At some point, we need to talk about TV shows replacing stars because they got too big or too expensive, and then replacing them with the person with the same first name because that happened a lot. Like the bewitched thing was Dick York, Dick Sargent. Like,
 
 [00:33:09] Adam:  
 Yeah, that was weird.
