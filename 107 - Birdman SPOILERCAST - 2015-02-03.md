@@ -598,7 +598,7 @@ Right. Yeah, I can’t not do that.
 [00:13:24] Norm:  
 I know.
 
-[00:13:25] Unknown speaker:  
+[00:13:25] Will:  
 Yeah, doing it every single time.
 
 [00:13:25] Will:  
@@ -1066,7 +1066,7 @@ Yeah.
 [00:27:45] Will:  
 Huh.
 
-[00:27:46] Unknown speaker:  
+[00:27:46] Will:  
 So okay. So
 
 [00:27:47] Adam:  

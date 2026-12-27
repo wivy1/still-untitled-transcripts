@@ -791,10 +791,10 @@ just whoa, why not? Well, we gotta go.
 A little too true to life, because I think that 11-year-olds do yell too much.
 
 [00:20:57] Adam:  
-They, it's very plausible that yeah, you are totally right.
+It's very plausible that yeah, you are totally right.
 
 [00:21:01] Norm:  
-Did, what did you guys think of the monster? The design of the monster and how the moment at the end of season two, where it's coming through the walls and that poltergeist moment, that was amazing. I thought it got a little less effective once they showed the full monster.
+What did you guys think of the monster? The design of the monster and how the moment at the end of season two, where it's coming through the walls and that poltergeist moment, that was amazing. I thought it got a little less effective once they showed the full monster.
 
 [00:21:13] Adam:  
 Well, and then a friend of mine pointed out that they think that they were trying to be true to '80s movies in like the monster is scary as long as we're implying it, but we're going to show it to you, and it's going to be a little lame. Petal head.

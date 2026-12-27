@@ -725,7 +725,7 @@ yeah,
 all the places.
 
 [00:19:43] Adam:  
-This is one of those pamphlets when you check in as a hotel and there's that big pamphlet rack. This is one of those from the '80s.
+This is one of those pamphlets when you check into the hotel and there's that big pamphlet rack. This is one of those from the '80s.
 
 [00:19:47] Will:  
 Hey, if you're here at our hotel and don't know what you're doing tomorrow, we have some ideas,

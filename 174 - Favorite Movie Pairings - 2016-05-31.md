@@ -911,7 +911,7 @@ Yes, that has this shape. Yeah, yeah, a cardboard flat flat cardboard.
 Oh wow,
 
 [00:17:20] Adam:  
-it's really beautiful, and it's it feels like an elephant watching it move.
+it's really beautiful, and it feels like an elephant watching it move.
 
 [00:17:24] Norm:  
 But you got to see one walking on the beach in person.

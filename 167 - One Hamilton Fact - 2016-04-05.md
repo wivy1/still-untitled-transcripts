@@ -893,7 +893,7 @@ Wow.
 Yeah. You get like there's an underdog status there, and it comes through, and then the end because it's a long musical.
 
 [00:26:35] Adam:  
-Yeah, two and a half hours.
+Yeah, it's two and a half hours.
 
 [00:26:36] Norm:  
 And when you get to the end,
