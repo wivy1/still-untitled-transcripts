@@ -748,8 +748,11 @@ right?
 [00:27:25] Will:  
 Like I've learned so much from listening to director's commentaries over the years,
 
-[00:27:34] Norm:  
-totally. And a lot of times, the streaming, the iTunes, if even if you buy it on iTunes, you won't get the commentary.
+[00:27:34] Adam:  
+Totally.
+
+[00:27:35] Norm:  
+And a lot of times, the streaming, the iTunes, if even if you buy it on iTunes, you won't get the commentary.
 
 [00:27:40] Will:  
 You won't get. You get a subset.

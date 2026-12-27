@@ -428,7 +428,7 @@ Inside baseball. This is the last time we're using these headphones.
 Okay.
 
 [00:11:06] Adam:  
-This the problem with the left ear is this, and it's
+The problem with the left ear is this, and it's
 
 [00:11:09] Will:  
 oh, that'll make you crazy.

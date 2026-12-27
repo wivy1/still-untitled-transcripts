@@ -83,7 +83,7 @@ I had lunch in the Richmond yesterday, and it was just we walked right in like t
 Yeah. Julia went to Tartine yesterday and got some pastries.
 
 [00:02:14] Will:  
-Yeah. Yeah. You can't do that on a week on a holiday weekend. That's madness.
+Yeah. Yeah. You can't do that on a holiday weekend. That's madness.
 
 [00:02:17] Adam:  
 That's almost any day of the week.

@@ -482,7 +482,7 @@ Well, yeah, and we have
 repeat appearances.
 
 [00:22:14] Sam Farrell:  
-So, so I wouldn't want to suggest that anybody who comes to Roadshow is anything other than. Charming and wonderful.
+So I wouldn't want to suggest that anybody who comes to Roadshow is anything other than. Charming and wonderful.
 
 [00:22:19] Adam:  
 I'm just saying, from a producing standpoint, there might be headaches caused by certain fans,

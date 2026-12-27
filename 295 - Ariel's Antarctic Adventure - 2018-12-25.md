@@ -194,7 +194,7 @@ Is there like a message board or a subreddit or something that like people who l
 Yeah, so they do have a store where they've got you know some clothing there, and they've got you know various you know toiletries and things like that. But you know, if you need something special or any of your gear that you don't bring, yeah, you are kind of boned. Like it's so for me, like on my favorite things video, I was talking about a driver kit that had different like screwdriver heads and things like that, and that thing just saved me because I was able to like take apart all of my different devices and I didn't have to go hunting around for the right screwdriver. But stuff like that, yeah, if you don't bring it, you have to get really creative. And that's one of the things that actually I really liked about McMurdo is it's definitely very maker hacker community. People get creative about how to make do with very little.
 
 [00:14:47] Norm:  
-Well, speaking of like message boards, is there an intranet? Do do people on the base communicate with each other and build little communities and to share resources?
+Well, speaking of like message boards, is there an intranet? Do people on the base communicate with each other and build little communities and to share resources?
 
 [00:14:56] Ariel:  
 Yeah, so let's talk about communication. So there is an intranet in McMurdo, and that's useful. But there's no, you're not allowed to have any internet on your phone unless you're an extremely important person. And I was not extremely important enough. To have internet on my phone, and so you are using a lot of 1990s era technology. So you're using a lot of Ethernet to plug your computer in to get internet access, and then everyone has pagers.

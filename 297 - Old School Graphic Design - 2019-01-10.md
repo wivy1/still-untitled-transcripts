@@ -272,7 +272,7 @@ Reverse lorem ipsum.
 With larger, where did the designers like designing them? Like, what was the most visually interesting part? Was it the cover page? Was it graphs?
 
 [00:07:51] Adam:  
-Was it there was always some really cool stuff going on? Like the Duffy Group released an annual report, I think, somewhere around 1987, where the cover was like a faux leather with like a tie and a feather in it.
+There was always some really cool stuff going on. Like the Duffy Group released an annual report, I think, somewhere around 1987, where the cover was like a faux leather with like a tie and a feather in it.
 
 [00:08:03] Norm:  
 Wow!

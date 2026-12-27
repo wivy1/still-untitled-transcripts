@@ -503,7 +503,7 @@ right?
 And it's like, oh yeah, no, it doesn't. It doesn't. It doesn't come down to this moment
 
 [00:12:39] Norm:  
-in every anything you do.
+in anything you do.
 
 [00:12:41] Adam:  
 It's just a moment. It's just another moment.
@@ -953,7 +953,7 @@ Oh, you start with 100.
 Well, you want to anticipation.
 
 [00:23:54] Will:  
-Well, we don't start with 250 if we were doing a list of 100, and then we would just cut the bottom 150. Right, because like you need to like yeah.
+Well, we start with 250 if we were doing a list of 100, and then we would just cut the bottom 150. Right, because like you need to like yeah.
 
 [00:24:01] Norm:  
 Number 10 is from Breaking Bad. It's Ozymandias.

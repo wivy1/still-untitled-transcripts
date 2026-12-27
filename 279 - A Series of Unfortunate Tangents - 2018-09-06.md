@@ -689,7 +689,7 @@ There's a bunch of gaps.
 Yeah, turns out they're working. They're working. There's gonna be some prequels,
 
 [00:15:26] Adam:  
-like Star Wars.
+It's like Star Wars.
 
 [00:15:26] Will:  
 Like I saw it, and I watched the first maybe 15 minutes, and I had to pause it and look, and I was like, " Is this directed by Steven Soderbergh?"

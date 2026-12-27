@@ -155,7 +155,7 @@ Fits into what I'm building in a very specific way at three separate locations. 
 You're talking about along the arch,
 
 [00:06:56] Adam:  
-along everything, everything about it sucked.
+Everything, everything about it sucked.
 
 [00:06:58] Norm:  
 And this is a realization that you came to. Not in the day, and you actually - I think - you answered a question about this at New York Comic Con in the Q and A. It was an aha moment you had, like middle of the night, very similar to when you did the Exploratorium project for your Strandbeest.
