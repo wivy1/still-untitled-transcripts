@@ -377,13 +377,13 @@ Right, so there's a we have a bunch of videos coming out in the next two weeks o
 The workshops and stuff like that are always the most. It seemed like they'd be really interesting to me. Like if you want to learn how to get into resin casting or something like that, but are nervous about it for fear you'll you know do something dangerous or burn your house down or something. There are a lot of good sessions at something like Monster. Well,
 
 [00:07:26] Norm:  
-you've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and worked with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big Booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually
+you've talked directly to the manufacturers of these products, so like a lot of the artists have put their names on and worked with companies putting out different paints. So if you are looking for a paint for a project and you want something that will work with the material you're working with, whether that's a urethane silicone, whatever rubber, you can talk to the company and they have people there, reps. They give out samples. You can watch the demos, see how the paint works, or even casting materials like Smooth On has a big Booth there, you could talk with the reps and figure out what's right for you. A lot of people experimenting with different molding, mold making materials. I think Joey told me, chatted with a rep for a company that makes a what was it, a gelatin base, a mold making material. So you it will harden, but then when you're done with the mold, if you want to reuse material, you can actually heat it up.
 
 [00:08:15] Will:  
-heat it up. Wow, and it
+Wow.
 
 [00:08:15] Norm:  
-will just turn back, and you can you have more material left.
+And it will just turn back, and you have more material left.
 
 [00:08:18] Will:  
 That's bonkers.

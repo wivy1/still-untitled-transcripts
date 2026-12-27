@@ -470,7 +470,7 @@ I was pleasantly surprised. Like
 How harmless, it is.
 
 [00:13:17] Will:  
-Kind of like I thought it was really. It was very pretty.
+Kind of like I thought it was very pretty.
 
 [00:13:20] Norm:  
 Yeah.

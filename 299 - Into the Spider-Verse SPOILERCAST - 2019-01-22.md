@@ -1198,7 +1198,7 @@ If you could watch a movie that would work without glasses and with glasses, tha
 [00:27:16] Ben:  
 True.
 
-[00:27:16] Unknown speaker (Adam or Norm):  
+[00:27:16] Adam:  
 It would.
 
 [00:27:17] Will:  

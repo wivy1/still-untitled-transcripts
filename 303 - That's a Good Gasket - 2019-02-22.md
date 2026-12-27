@@ -68,10 +68,10 @@ Yeah.
 So that the coffee doesn't immediately get cold when it. You want that. You want the coffee. You want that to leak heat from the coffee.
 
 [00:01:35] Adam:  
-You want a little bit of thermal transfer at the
+You want a little bit of thermal transfer at the beginning.
 
 [00:01:36] Will:  
-beginning to transfer to happen.
+To transfer to happen.
 
 [00:01:37] Adam:  
 To Take the edge off.

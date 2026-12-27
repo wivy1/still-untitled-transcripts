@@ -986,10 +986,10 @@ right?
 And the Dutch angles are because they had to clip out the parts of the set that aren't that don't like yeah. Meanwhile, what blew
 
 [00:25:47] Adam:  
-me away about and I think I mentioned this when we were talking about it when it happened at the time, but the season one of Jessica Jones, what blew me away was that they would be like, oh, I'm on the corner of 18th and 6th Avenue, and I, being a New Yorker, knew that they were actually on the corner of 18th and 6th. Every location they mention that they're in that show seems to be the actual location. Do you think
+me away about and I think I mentioned this when we were talking about it when it happened at the time, but the season one of Jessica Jones, what blew me away was that they would be like, oh, I'm on the corner of 18th and 6th Avenue, and I, being a New Yorker, knew that they were actually on the corner of 18th and 6th. Every location they mention that they're in that show seems to be the actual location.
 
 [00:26:08] Will:  
-they shut it all down? You think they just cheated, like went out with small handhelds?
+Do you think they shut it all down? You think they just cheated, like went out with small handhelds?
 
 [00:26:12] Adam:  
 I think they. I don't know.

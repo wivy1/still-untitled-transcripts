@@ -1130,7 +1130,13 @@ Yeah, very interesting how like they ended up on that one as a representative on
 I love that series finale.
 
 [00:26:54] Norm:  
-Well, and it’s divisive, right? Just like the Sopranos one is divisive.
+Well, and it’s divisive, right?
+
+[00:26:55] Will:  
+Watching, by the way.
+
+[00:26:56] Norm:  
+Just like the Sopranos one is divisive.
 
 [00:26:56] Adam:  
 Oh, it's great,

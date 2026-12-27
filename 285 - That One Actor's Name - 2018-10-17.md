@@ -1370,7 +1370,7 @@ like you know is it for people who are really into space or is it for a little w
 It feels like it was for people who are really into space.
 
 [00:35:22] Adam:  
-I but I'm not so sure. I find myself very curious about the next about the rest of Chazelle's career. This is a really interesting place to go after the success of La La Land, and I feel like I really appreciate the fact that it's not in the same line at all. It feels like these feel like
+But I'm not so sure. I find myself very curious about the next about the rest of Chazelle's career. This is a really interesting place to go after the success of La La Land, and I feel like I really appreciate the fact that it's not in the same line at all. It feels like these feel like
 
 [00:35:44] Norm:  
 well, there's a thread. There's one thread thematically from Whiplash to La La Land to First Man, and it's that these professions and these accomplishments that are glamorized in public. He pulls the curtain back. A little bit on that, whether it's from musicians to acting Hollywood to the heroes in our space history, he does he definitely pulls that curtain a little back.
