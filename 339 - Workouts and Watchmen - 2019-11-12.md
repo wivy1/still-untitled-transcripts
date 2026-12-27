@@ -1210,7 +1210,7 @@ Okay,
 [00:33:02] Norm:  
 but once we'll save those topics. We did have a great suggestion online, though, and we'd love to keep them.
 
-[00:33:07] Unknown speaker (Adam or Will):  
+[00:33:07] Adam:  
 Oh yeah, San Francisco recommendations.
 
 [00:33:09] Norm:  

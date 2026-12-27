@@ -268,9 +268,6 @@ because he sees the return in five.
 [00:07:03] Adam:  
 Because what he sees is. The opponent's queen is in such an inconvenient position that they will never have time to mobilize it before Fischer wins. But it's like so far in advance that the queen sacrifice looks to you like the worst move ever, and it's the best. It's an unbelievable move
 
-[00:07:24] Unknown speaker:  
-Oh, that's really cool.
-
 [00:07:24] Adam:  
 what he's able to do by doing it. And each of these deep dives is really really thrilling. And having someone who is a high level chess player walk you through these choices and stratagems and alternate ways that it could have been done, and ways in which it's considered within the chess, is really enjoyable. And they're not too long. They're, none of these games are hugely like extensive games either. So it's a nice bulleted sort of an intellectual deep dive into something that's only 15 minutes long. So it's kind of a great like
 
