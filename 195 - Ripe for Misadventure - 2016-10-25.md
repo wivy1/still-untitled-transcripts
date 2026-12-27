@@ -1364,7 +1364,7 @@ absolutely
 I was gonna buy one and then she didn't want to do she wanted to be one of the other she wanted to be the girl with the roller skates
 
 [00:33:44] Adam:  
-yeah I want an inflatable Baymax costume and I know I just said I had one but I want one that's better than the one I bought one on eBay it's great it's you're huge
+yeah I want an inflatable Baymax costume and I know I just said I had one but I want one that's better than the one I bought. I bought one on eBay; it's great it's you're huge
 
 [00:33:53] Will:  
 yeah
