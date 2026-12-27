@@ -674,7 +674,7 @@ I was thrilled. There's a second book that's already out.
 Yeah,
 
 [00:23:34] Adam:  
-I'm really looking forward.
+I'm really looking forward to it.
 
 [00:23:35] Will:  
 Third one's this August. I think.
@@ -710,13 +710,13 @@ and they have to figure out how to counter them.
 They feel like bugs.
 
 [00:24:07] Will:  
-I assume is the dark second chapter of the book. Yeah.
+Which I assume is the dark second chapter of the book. Yeah.
 
 [00:24:09] Norm:  
 How does humanity fight against an alien invasion that's going to happen several hundred years?
 
 [00:24:15] Adam:  
-Spoiler about the second book that helps illuminate that
+A little bit of a spoiler about the second book that helps illuminate that
 
 [00:24:18] Norm:  
 and where the agents of the aliens are super computers that they cannot see the size of two protons

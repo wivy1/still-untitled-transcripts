@@ -200,7 +200,7 @@ Ah,
 it's a long trail.
 
 [00:03:13] Will:  
-I know it was a long. It's been a long road. I first off, I've seen two things lately that are worth talking about. We're not going to talk about Anomalisa today because I don't think either of you've seen it.
+I know it was a long. It's been a long road. First off, I've seen two things lately that are worth talking about. We're not going to talk about Anomalisa today because I don't think either of you've seen it yet.
 
 [00:03:23] Adam:  
 No, I got to see it. I got to see it.

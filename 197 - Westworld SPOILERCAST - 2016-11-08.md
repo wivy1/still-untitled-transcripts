@@ -875,7 +875,7 @@ That’s like Chappie.
 Go ahead,
 
 [00:26:36] Norm:  
-sorry. But then you would think that okay, wow, she's finally breaking through. She's gonna remember who these people who are who repair her, and then she hides.
+sorry. But then you would think that okay, wow, she's finally breaking through. She's gonna remember who these people are who repair her, and then she hides.
 
 [00:26:46] Adam:  
 She goes to hide it under her floorboard.
