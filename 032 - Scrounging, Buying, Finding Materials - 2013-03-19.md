@@ -173,13 +173,13 @@ and they're never locked because they're usually those open top ones.
 Have you ever gone to a business where you're like, okay, this dumpster is really rich of stuff, but I don't want to, you know, why are they throwing a dumpster when I get it from them when they're done with it? I mean, will they wise up and then not throw that stuff away?
 
 [00:04:16] Adam:  
-Well, uh,
+Well, uh, not that I know of.
 
 [00:04:18] Norm:  
 Or try to sell to?
 
 [00:04:18] Adam:  
-I used to live across the street from a rubber company called Darcoid Rubber. They moved out to the East Bay like everybody else did but back when they were across the street from a rubber company, they moved across the street from me I actually first I would grab stuff out of their dumpster, and then I would just go over and be like, can I buy some more sheets of that stuff you guys punch all the circles out of? And they're like, yeah, and they were just, and then you know, if you get a friendly person over there, they'll just hand you
+I used to live across the street from a rubber company called Darcoid Rubber. They moved out to the East Bay like everybody else did. But back when they were across the street from me, I actually first I would grab stuff out of their dumpster, and then I would just go over and be like, can I buy some more sheets of that stuff you guys punch all the circles out of? And they're like, yeah, and they were just, and then you know, if you get a friendly person over there, they'll just hand you
 
 [00:04:44] Will:  
 if they're going to throw it out,
