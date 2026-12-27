@@ -1045,7 +1045,7 @@ They felt a little bit different last year.
 [00:21:08] Norm:  
 The 2.0 does not feel.
 
-[00:21:09] Unknown speaker:  
+[00:21:09] Will:  
 Oh, really?
 
 [00:21:09] Adam:  

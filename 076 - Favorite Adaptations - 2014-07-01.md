@@ -781,7 +781,7 @@ That is a pretty, pretty, pretty shitty.
 [00:24:32] Will:  
 It works on a couple of different levels if you think about it for a minute.
 
-[00:24:35] Unknown speaker:  
+[00:24:35] Will:  
 I, but
 
 [00:24:38] Will:  

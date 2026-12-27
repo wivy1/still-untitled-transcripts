@@ -994,7 +994,7 @@ We had a wonderful visit last week. A bunch of visits to the cave.
 [00:32:38] Adam:  
 Yeah,
 
-[00:32:43] Unknown speaker:  
+[00:32:43] Will:  
 I [unclear: am scaring up]
 
 [00:32:44] Norm:  

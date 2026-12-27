@@ -712,7 +712,7 @@ I mean, it's light as a feather. Blow on it, and it disappears. You know, the pl
 [00:24:25] Norm:  
 Yeah, yeah it's a fun pop book.
 
-[00:24:27] Unknown speaker (Will or Adam):  
+[00:24:27] Will:  
 There was yeah,
 
 [00:24:28] Norm:  
@@ -1144,7 +1144,7 @@ because it worked.
 [00:35:40] Will:  
 Yeah, because it actually. I think they left it. It was the end of the story, right?
 
-[00:35:43] Unknown speaker (Norm or Adam):  
+[00:35:43] Norm:  
 They did the
 
 [00:35:45] Adam:  

@@ -931,7 +931,7 @@ All right, and have a lovely night.
 [00:28:36] Will:  
 Yeah, thank you. See you guys next time. Well, I guess this is it till next year, right?
 
-[00:28:36] Unknown speaker:  
+[00:28:36] Will:  
 Or are you guys going to be back?.
 
 [00:28:39] Norm:  

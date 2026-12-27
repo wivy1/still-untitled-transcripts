@@ -814,7 +814,7 @@ All right, I'll fact check.
 [00:23:05] Adam:  
 Hold on, fact check me while we're talking here. And sorry, Marcel Duchamp, perhaps my favorite artist of the 20th century. Marcel Duchamp is the -
 
-[00:23:19] Unknown speaker:  
+[00:23:19] Norm:  
 So -
 
 [00:23:20] Adam:  
