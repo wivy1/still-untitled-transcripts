@@ -830,7 +830,7 @@ How about her standing, watching the Russians speaking? I thought that was as be
 No, I didn't.
 
 [00:22:52] Adam:  
-It's have you not seen it?
+Have you not seen it?
 
 [00:22:54] Norm:  
 I've seen it.

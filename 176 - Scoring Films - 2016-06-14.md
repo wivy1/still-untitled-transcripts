@@ -257,7 +257,7 @@ And then they're still mixing after the fact.
 Yeah, exactly.
 
 [00:09:12] Will:  
-So when you record a rock and roll band, you go into a little studio, and there is a box that they put the drummer in, and then there is everybody's kind of in their own room performing, even though they can all hear each other. They get isolated audio. Do they? They don't have 97 small rooms for the orchestra. Everybody in the orchestra, right?
+So when you record a rock and roll band, you go into a little studio, and there is a box that they put the drummer in, and then there is everybody's kind of in their own room performing, even though they can all hear each other, so they can get isolated audio. Do they? They don't have 97 small rooms for the orchestra. Everybody in the orchestra, right?
 
 [00:09:30] Adam:  
 Yeah, no, they don't. They don't. They have a single large room, but people are in groups. And for instance, there are two horn sections at either side of the room, and that must be for audio spill.

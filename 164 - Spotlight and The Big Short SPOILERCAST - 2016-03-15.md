@@ -128,7 +128,7 @@ Went to Spotlight,
 and I think a lot of people thought it would go between Spotlight and The Big Short, and so I hadn't seen either of those. I saw both of those this weekend.
 
 [00:02:05] Adam:  
-Yeah, I've seen both. So let's let's talk about them.
+Yeah, I've seen both. So let's talk about them.
 
 [00:02:06] Norm:  
 Let's talk about them.

@@ -677,7 +677,7 @@ No doubt. And maybe loosely based on, or just an institutionalized communicator.
 [unclear: Yeah,/It’s,] I mean, Neil deGrasse Tyson is the archetype that is that started with Carl Sagan, right? The science communicator.
 
 [00:16:56] Norm:  
-Yes, and then maybe the Tav is supposed to be Stephenson's view of like what blogging [unclear: and and/and, and, and] popular science has become on in the blogosphere.
+Yes, and then maybe the Tav is supposed to be Stephenson's view of like what blogging and popular science has become on in the blogosphere.
 
 [00:17:06] Will:  
 I felt like that entire arc. We didn't talk about this when we talked about this a couple of weeks ago, but I felt like the Tavist arc and the rise of the social network in the capsules in the cloud was a very strong indictment of modern social media and the kind of Gawker style blog that has developed over the last 20 years.

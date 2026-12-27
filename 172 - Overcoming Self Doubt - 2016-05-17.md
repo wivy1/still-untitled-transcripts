@@ -374,7 +374,7 @@ Absolutely, and that's why I'm so glad for that question. And our making, I want
 And what you take away from that path is the that's the benefit and the utility.
 
 [00:14:13] Adam:  
-Exactly. If you were if you always knew the outcome of what you were going to do, you might as you you'd just be rubber stamping something
+Exactly. If you always knew the outcome of what you were going to do, you'd just be rubber stamping something
 
 [00:14:13] Unknown speaker (Will or Adam):  
 every single

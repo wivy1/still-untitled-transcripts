@@ -608,7 +608,7 @@ Everyone who plays every host.
 Okay, I'd like to move into spoiler territory. Let's do it. Okay, so we're now. If you want to watch it fresh, go right ahead and turn off the podcast right now. I think we'll try and move somewhat linearly through episodes.
 
 [00:17:31] Will:  
-Yeah, let’s do it. I don't think you're going to lose a whole lot. Like I don't. I feel like this is more about characters and setting than plot.
+Let's try. I don't think you're going to lose a whole lot. Like I don't. I feel like this is more about characters and setting than plot.
 
 [00:17:38] Adam:  
 So one of the things that I find really invigorating about this show on the broad general level is you're right. The characters are in three buckets: people who run the park, the visitors, and the hosts, who are the robots. And you spend a lot of time in only two of those worlds. You spend a lot of time in the background of the park, on the underside of it, in the mechanics, and then you spend a lot of time in the park. But you know nothing of what the actual "Quote unquote, real world looks like as far as episode five goes, and probably episode six.
