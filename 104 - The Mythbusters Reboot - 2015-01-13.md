@@ -653,7 +653,7 @@ So with Paul Henry, we would put a monitor sometimes on top of his camera so the
 Yeah.
 
 [00:22:34] Adam:  
-There's no like every shots every shot tells a story. That's the key when you're filming stuff. It's not just oh, there's R2-D2’s head. It's R2-D2’s head within the cave. I'm just looking at the shot that I'm seeing here, and the cameraman has to choose a point of view, and that point of view will make the shot interesting or not.
+There's no like every shot tells a story. That's the key when you're filming stuff. It's not just oh, there's R2-D2’s head. It's R2-D2’s head within the cave. I'm just looking at the shot that I'm seeing here, and the cameraman has to choose a point of view, and that point of view will make the shot interesting or not.
 
 [00:23:13] Will:  
 So the other thing that changed in the 10, 12 years since you guys started MythBusters is everybody went from having standard def TVs to high def TVs. Yeah. And I know you guys went to high def what probably six, seven years ago. Seems like now

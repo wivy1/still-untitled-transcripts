@@ -722,7 +722,7 @@ And there was a huge deal. And I sat down with my dad, and we watched. We were l
 Uh huh.
 
 [00:23:37] Will:  
-We recorded all of TBS ran all of the previous Bonds back to back over like three days or four days or whatever, and we recorded them all and watched them over a couple of weeks. Because it was something he wanted to share with me.
+TBS ran all of the previous Bonds back to back over like three days or four days or whatever, and we recorded them all and watched them over a couple of weeks. Because it was something he wanted to share with me.
 
 [00:23:56] Adam:  
 Someone pointed out right now that it's 24 weeks until the new Bond film comes out, and that you could actually now watch one Bond film a week to catch yourself up.

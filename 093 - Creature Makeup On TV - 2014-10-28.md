@@ -284,7 +284,7 @@ I must have dropped that. Sorry.
 So wait a second. So you said these guys were really encouraging to you. So I mean, when I talk to makeup people, they often have a story about reaching out to someone they admired. And getting a response that it seems that within the makeup and prosthetic community there is a real ethic of reaching down and giving a helping hand to young designers. Is that your experience?
 
 [00:07:05] Frank:  
-I think a lot of I think a lot of that started like back with Dick Smith.
+I think a lot of that started like back with Dick Smith.
 
 [00:07:10] Adam:  
 He was legendarily generous.

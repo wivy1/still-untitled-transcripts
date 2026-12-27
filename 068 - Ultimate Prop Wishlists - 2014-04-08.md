@@ -386,7 +386,7 @@ Gaeta. Yeah.
 It's it. This is you were getting ready to say something.
 
 [00:09:40] Adam:  
-No, I was getting to say something. I was just, but go ahead. You had a genuine segue.
+No, I was going to say something. I was just, but go ahead. You had a genuine segue.
 
 [00:09:40] Will:  
 I was just going to say this is like our friend friends telling me the other day that Aladdin is actually set in a post-apocalypse. The Disney movie Aladdin,

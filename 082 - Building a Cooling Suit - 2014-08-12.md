@@ -556,14 +556,11 @@ Oh.
 [00:20:35] Adam:  
 Oh. There we go.
 
-[00:20:35] Unknown speaker:  
-There you go.
-
 [00:20:52] Adam:  
 I brought it all back around.
 
 [00:20:53] Will:  
-It's good wrap around. Any final Comic Con thoughts before we close this? The last time we'll talk about Comic Con for at least another like 10 months.
+It's a good wrap around. Any final Comic Con thoughts before we close this? The last time we'll talk about Comic Con for at least another like 10 months.
 
 [00:21:01] Adam:  
 10 months. I will say that the. I love the culture of Comic Con. I learn, I get credit in the press for being sort of like. There's a lot of articles that are like, Adam Savage is the ultimate Comic Con cosplayer. It's so not the case. I am still a dilettante when it comes to a lot of this stuff.
