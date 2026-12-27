@@ -605,7 +605,7 @@ Yeah, doing it every single time.
 Had I not known going in, I probably would have gotten halfway through the movie before I was like, " Wait, something's weird here."
 
 [00:13:31] Adam:  
-But let's also talk about the key thing to me is, I was saying, actors love working with Iñárritu. That's they all talk about what a wonderful actor’s director is. There's lots of rehearsing and there's lots of workshopping and really refining the directing process. And it's totally clear because everyone in Birdman is phenomenal. Zach Galifianakis is like a revelation. He's not playing the standard Zach Galifianakis character, and there's a ton of subtlety and real intensity to his work. I watched the whole movie not realizing that I was seeing Emma Stone.
+But let's also talk about the key thing to me is, I was saying, actors love working with Iñárritu. They all talk about what a wonderful actor’s director is. There's lots of rehearsing and there's lots of workshopping and really refining the directing process. And it's totally clear because everyone in Birdman is phenomenal. Zach Galifianakis is like a revelation. He's not playing the standard Zach Galifianakis character, and there's a ton of subtlety and real intensity to his work. I watched the whole movie not realizing that I was seeing Emma Stone.
 
 [00:14:08] Norm:  
 Really?

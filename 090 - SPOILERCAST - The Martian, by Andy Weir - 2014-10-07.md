@@ -542,7 +542,7 @@ And originally, you think it's going to be much longer, actually.
 And then you have the thing like from Moon, where it's the isolation and what that does to you, and how do you pass time? Doing your errands, becoming a space trucker, a space farmer.
 
 [00:14:31] Adam:  
-And every bit of it is is riveting. I was so I read it the first time, like I said, I've been listening to it. I just finished listening to it the second time, and I found in both cases, it's repeatedly hilarious and also moving in almost oscillating what do you call it, moments, right? So there's there's a point in which you realize how much 1 billion people will be watching the attempt to rescue him from Mars.
+And every bit of it is riveting. So I read it the first time, like I said, I've been listening to it. I just finished listening to it the second time, and I found in both cases, it's repeatedly hilarious and also moving in almost oscillating what do you call it, moments, right? So there's there's a point in which you realize how much 1 billion people will be watching the attempt to rescue him from Mars.
 
 [00:15:00] Norm:  
 Things that unite humanity,

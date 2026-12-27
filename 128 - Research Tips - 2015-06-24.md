@@ -305,7 +305,7 @@ I'm writing a book right now. I guess you could call it a book because I'm 35,00
 Attack it from the side.
 
 [00:10:59] Adam:  
-Let me, yeah. Let me go from the outside in, so I start searching glass bottles, and then I start searching glass antique glass bottles. Let's do that glass bottle taxonomy. Then, after searching some random glass bottle link that I was literally based on exhaustion, I see a bottle that doesn't look exactly like the one I want, but the lip looks the same, and moreover, it's called specific a specific thing. So I add that word, and I realize it took me that long to learn that glass bottles are classified by the lip by the by
+Let me, yeah. Let me go from the outside in, so I start searching glass bottles, and then I start searching glass antique glass bottles. Let's do that glass bottle taxonomy. Then, after searching some random glass bottle link that I was literally based on exhaustion, I see a bottle that doesn't look exactly like the one I want, but the lip looks the same, and moreover, it's called a specific thing. So I add that word, and I realize it took me that long to learn that glass bottles are classified by the lip by the by
 
 [00:11:35] Norm:  
 really

@@ -782,7 +782,7 @@ I'll tell you about that paint job with all the burnt metal look.
 Yeah. Like it's been rolling, and it's been heating, and.
 
 [00:18:34] Adam:  
-Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran the model shop for Episode Two. And he's Brian is the whole package. Hi, Brian. Brian is not only like a phenomenal job supervisor who does not like ever trickle his stress down. Or up, but maintains it where he is and keeps things running smoothly. But he's also as good or better model maker than anybody he's working with. So when it came time to figure out that paint job, Brian is the one that went into a booth for two days and figured out the like nine step process of the clear coats over metallics to get that burnt look. And I agree with you.
+Yeah. So that paint job was designed by my friend Brian Gernand, and Brian ran the model shop for Episode Two. And Brian is the whole package. Hi, Brian. Brian is not only like a phenomenal job supervisor who does not like ever trickle his stress down. Or up, but maintains it where he is and keeps things running smoothly. But he's also as good or better model maker than anybody he's working with. So when it came time to figure out that paint job, Brian is the one that went into a booth for two days and figured out the like nine step process of the clear coats over metallics to get that burnt look. And I agree with you.
 
 [00:19:19] Frank:  
 It’s beautiful.
