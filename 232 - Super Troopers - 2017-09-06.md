@@ -86,7 +86,7 @@ Yeah,
 this is totally true. And in film, a screw up is just a temporary setback. Definitely. And if you don't take it on the chin and you keep your nose to the grindstone, most people will forget that you head out headed out to the location with keys to another car in your pocket. I did that on my second job as a PA.
 
 [00:02:00] Ryan Kiser:  
-For second, I thought I was like, " Wait, did I do that?"
+For a second, I thought I was like, " Wait, did I do that?"
 
 [00:02:01] Norm:  
 That's why everyone should start at that job. Start if you've never done the entry level, the most menial task, you're never going to relate.

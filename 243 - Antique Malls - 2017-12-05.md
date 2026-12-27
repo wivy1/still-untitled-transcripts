@@ -149,7 +149,7 @@ That depends. Every meet and greet is we're always at the mercy of the venue and
 Or low light, or looking for a DSLR with low light capabilities, huh? I wonder if it's a venue type policy. Yeah, that is because it's not an easy thing to bring a big camera.
 
 [00:10:45] Will:  
-Oh well, Adam's team probably decides what cameras they can bring in.
+Oh well, Adam's team probably decides what cameras they can bring in, right?
 
 [00:10:49] Adam:  
 Yeah, we actually tell people to bring cameras to the meet and greet, but we've our announcement about the meet and greet requirements has not changed.

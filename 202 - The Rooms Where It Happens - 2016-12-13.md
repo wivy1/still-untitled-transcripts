@@ -659,7 +659,7 @@ and why isn't it Miyazaki?
 Oh, I feel like I want to learn Japanese to interview Miyazaki. I would love to interview him. I'd love I'd love to sit down and talk practical effects with Jon Favreau. It was awesome to talk movies with Peter Jackson. I mean we filmed there, but still, tons of conversation above and on top of everything.
 
 [00:21:59] Will:  
-Gilliam,
+Dan Boyle.
 
 [00:22:00] Adam:  
 you know,
@@ -668,7 +668,7 @@ you know,
 Gilliam would be good.
 
 [00:22:01] Adam:  
-Gilliam is good. Gill Gill Gilliam is good. Gilliam's,
+Gilliam is good. Gilliam is good. Gilliam's,
 
 [00:22:05] Will:  
 yeah.

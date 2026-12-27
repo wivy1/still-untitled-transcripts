@@ -572,10 +572,7 @@ Ryan Gosling,
 Jared Leto.
 
 [00:29:19] Norm:  
-Okay,
-
-[00:29:19] Unknown speaker (Adam or Norm):  
-okay,
+Okay, okay,
 
 [00:29:20] Adam:  
 and I'm sorry, I'm blanking on her name right now. I'm an asshole for not having it at the top of my head, but her performance is magnificent, and she is really, really terrific. But again, that's of a piece of an entire ensemble that is all just knocking it out of the park.

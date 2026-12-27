@@ -883,7 +883,7 @@ did you find that?
 [00:21:23] Norm:  
 So, it's tough to say because I watched the second time in 2D, so I knew what to expect. It wasn't as jarring, and in 3D,
 
-[00:21:31] Unknown speaker:  
+[00:21:31] Adam:  
 Right.
 
 [00:21:31] Norm:  
