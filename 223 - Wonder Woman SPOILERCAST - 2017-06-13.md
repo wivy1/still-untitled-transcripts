@@ -215,7 +215,7 @@ That should listen. I think that's. I totally think we should post that.
 I tweeted out just a small selection. It is a giant collection. It was amazing. It was the look in his eyes, and every time we walked into a new section to see what was there, it was pure joy. Oh,
 
 [00:08:51] Norm:  
-well, I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew having read about it online. I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
+But I think to answer your question, that was at the Barbican Center for this special exhibit, which I knew having read about it online. I would want to bring a DSLR. For the first half of the trip, I didn't bring the DSLR around and walking around because it's a little heavy. It's five pounds, and we want to do a lot of walking. And I just had the iPhone, and I wasn't happy with those photos. Yeah,
 
 [00:09:09] Adam:  
 really,

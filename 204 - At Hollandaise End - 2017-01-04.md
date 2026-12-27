@@ -1250,10 +1250,10 @@ Yeah, I did. I thought it was a problem with the theater too.
 That's probably the center channel. Busted in the theater.
 
 [00:35:00] Adam:  
-Well, so most of the people I've oh really you heard them just fine.
+Well, so most of the people I've seen... Oh, really? You heard them just fine?
 
 [00:35:04] Will:  
-I so I had the worst seat in the in one of the small upstairs theaters. I was on the first row, all the way on the far side from the entrance. But it was it so yeah. I wasn't in the sweet spot, but it sounded okay to me.
+So I had the worst seat in one of the small upstairs theaters. I was on the first row, all the way on the far side from the entrance. But it was it so yeah. I wasn't in the sweet spot, but it sounded okay to me.
 
 [00:35:16] Adam:  
 All right.

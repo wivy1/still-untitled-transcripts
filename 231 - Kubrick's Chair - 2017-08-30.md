@@ -515,10 +515,10 @@ Yeah,
 absolutely perfect.
 
 [00:11:47] Will:  
-I had a film studies class where it was about media portray media as portrayed in media and. We watch broadcast news, all the presidents men, and network as like a three.
+I had a film studies class where it was about media as portrayed in media, and we watched Broadcast News, All the President's Men, and Network as like a threefer.
 
 [00:11:47] Adam:  
-What a three.
+What a threefer!
 
 [00:11:47] Will:  
 Holy hell! I like.
@@ -530,7 +530,7 @@ Yeah.
 Yeah.
 
 [00:12:01] Norm:  
-That's Ingrid Goes West will probably fit into that in the future.
+Apparently, Ingrid Goes West will probably fit into that in the future.
 
 [00:12:01] Adam:  
 Really,

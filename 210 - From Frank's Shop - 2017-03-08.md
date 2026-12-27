@@ -407,7 +407,7 @@ No, I mean, there's some uncomfortable jokes, but it's not a comedy at all.
 Like it's not a comedy, but there are a couple of absolute belly laughs. Right, I mean, he definitely plays with a little Tarantino, where in the midst of really horrifying stuff, he gives you a couple of belly laughs, especially with a couple of his phone calls to his mate.
 
 [00:19:42] Frank Ippolito:  
-Oh, yeah, that's right. His buddy was yeah, his buddy was the comic relief.
+Oh, yeah, that's right. Yeah, his buddy was the comic relief.
 
 [00:19:46] Norm:  
 Okay, interesting. Yeah,
