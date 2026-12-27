@@ -533,7 +533,7 @@ yes, yes, exactly. So, part we should do a tested piece on this one toolbox beca
 And I love it. I love it. It changed my life. I never thought about it.
 
 [00:24:32] Adam:  
-And if you and where do you get clear drawers? Freezer drawers, which are made of high impact, very thermally stable plastic, or makeup storage, which you can get on Amazon for pennies out of acrylic. They're sold all over. I mean, even in the dollar store, you can go find makeup sorters that are clear plastic. For some reason, within makeup, everything's clear plastic.
+And where do you get clear drawers? Freezer drawers, which are made of high impact, very thermally stable plastic, or makeup storage, which you can get on Amazon for pennies out of acrylic. They're sold all over. I mean, even in the dollar store, you can go find makeup sorters that are clear plastic. For some reason, within makeup, everything's clear plastic.
 
 [00:24:56] Kayte Sabicer:  
 I'm not quite sure I understand why that is, because then it just looks like a mess. But whatever.

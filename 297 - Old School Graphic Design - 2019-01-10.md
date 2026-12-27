@@ -1046,7 +1046,7 @@ Totally.
 And this is a top tier, Robert Duvall role,
 
 [00:32:03] Adam:  
-and yeah, Duvall is an is a national treasure who is sort of like seems to be drifting a little out of public consciousness, but he's super important.
+and yeah, Duvall is a national treasure who is sort of like seems to be drifting a little out of public consciousness, but he's super important.
 
 [00:32:13] Will:  
 Saving my night vision.
@@ -1067,7 +1067,7 @@ Any other recommendations? I think
 that's it for me.
 
 [00:33:12] Adam:  
-My no no, I think that's about it.
+No, no, I think that's about it.
 
 [00:33:15] Norm:  
 I would love to hear from people if they have favorite documentaries or books about type graphic design because that's something I totally collect and love love reading.

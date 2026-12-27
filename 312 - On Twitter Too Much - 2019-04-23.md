@@ -293,7 +293,7 @@ no interest in it.
 I'll even say one of the many lovely things about Ridley is like when you sit and you meet with him in his beautiful offices and the coffee comes, he'll pour you a cup of coffee. He's like, I want a cup. He will pour it for you. And I think it's nothing he does on purpose, but the effect of it is like I am going to now. Can we be done? Like get it over with. It's like we're now going to have a conversation where I need someone to write for me. Are you someone who who I can talk with? And hey, we got on very well and hashed out a story for Blade Runner.
 
 [00:10:11] Adam:  
-I have a question. I'm curious if in the process of working with Ridley on the script for 2049, if there were aspects of Blade Runner that became illuminate the original that became illuminated for you in ways you didn't expect.
+I have a question. I'm curious if in the process of working with Ridley on the script for 2049, if there were aspects of Blade Runner, the original, that became illuminated for you in ways you didn't expect.
 
 [00:10:23] Michael Green:  
 Illuminated ruined all those things. Well, one thing you get to ask a lot about a process, and obviously, I'm hearing his version of things. Now it's a legendary movie for a lot of reasons, and I think we all love it for many of those reasons. But you're hearing one indelible opinion,
