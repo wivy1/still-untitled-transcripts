@@ -95,7 +95,7 @@ Hey, Adam, I noticed you're recording from a new location today, and
 yes,
 
 [00:07:30] Norm:  
-ah, before I, I don't know if people know where it is, and I'll want you to talk about that. But if you're watching the video, you'll notice Adam has bookcases. You have bookcases behind you, and did you know there's a Twitter account now that reviews like the correspondents and who you see on cable television and all their sets because all of everyone's standing with bookcases behind them. They're, it's a wide range of. Of bookcase styles, which books are prominently displayed, which spines are displayed,
+ah, before I, I don't know if people know where it is, and I'll want you to talk about that. But if you're watching the video, you'll notice Adam has bookcases. You have bookcases behind you, and did you know there's a Twitter account now that reviews like the correspondents and who you see on cable television and all their sets because all of everyone's standing with bookcases behind them. They're, it's a wide range of bookcase styles, which books are prominently displayed, which spines are displayed,
 
 [00:08:01] Adam:  
 Oh.
