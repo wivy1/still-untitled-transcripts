@@ -464,7 +464,7 @@ Yeah.
 So the trick is you have to wonder: is this operation a is this the Roach Motel? Is this a one way door, or is it a two way door? If it's a one way door, I better be. I better think through all of the rest of the operations before I complete this one.
 
 [00:14:39] Norm:  
-And it's not necessarily that all you save all the work. It's not necessarily the one way doors for the end.
+And it's not necessarily that you save all the one way doors for the end.
 
 [00:14:39] Adam:  
 No,

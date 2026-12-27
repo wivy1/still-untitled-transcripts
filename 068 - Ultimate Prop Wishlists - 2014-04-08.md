@@ -596,13 +596,10 @@ We'll do a. We should do it. At some point, we should do a video with like that 
 But the idea was that yeah, as I was holding it, we were talking about what are the things that are on your all time wish list for props from movies or TV shows to own.
 
 [00:13:22] Will:  
-Because this was immediately added to your list when you do exist,
+Because this was immediately added to your list when you knew it existed.
 
 [00:13:23] Adam:  
 right?
-
-[00:13:23] Unknown speaker:  
-It's important.
 
 [00:13:23] Norm:  
 Sure. There’s a long list. It’s like asking you know what your favorite movies of all time, and the way I was thinking about it I had to split the dream list into three categories.

@@ -863,7 +863,7 @@ Yeah, it was brutal. Waiting on high speed was like the joke. Waiting on high sp
 Your eyebrows grew back faster than the high speed came in.
 
 [00:18:44] Adam:  
-So much faster. So, over the years, you know, the Sony's cameras are just. They're so robust. We've burnt them. We've dipped them in water. They still work. It's really been one of our main go-to brands. I we still use HC3s because their audio is so excellent.
+So much faster. So, over the years, you know, the Sony's cameras are just. They're so robust. We've burnt them. We've dipped them in water. They still work. It's really been one of our main go-to brands. We still use HC3s because their audio is so excellent.
 
 [00:19:07] Will:  
 Okay.

@@ -392,7 +392,7 @@ Well, and when you look at the threat, I mean, because at this point, Amazon is 
 right?
 
 [00:19:32] Will:  
-In a lot of ways, right? I mean, it's a massive massive place. You can buy everything. They cut undercut everyone else.
+In a lot of ways, right? I mean, it's a massive massive place. You can buy everything. They undercut everyone else.
 
 [00:19:39] Adam:  
 Yeah,

@@ -875,7 +875,7 @@ All right, that's great. Oh. And then I cover over that with like a canvas bag a
 Like big sand, yeah.
 
 [00:21:41] Adam:  
-So that it moves and feels like an animal. It’s an actual thing. And then hot glue the feathers on because hot glue and feathers love each other like few things in the world. Yeah, that was one of my favorite days on the tour. The next day I didn't leave the bus all day because I was just spent.
+So that it moves and feels like an actual thing. And then hot glue the feathers on because hot glue and feathers love each other like few things in the world. Yeah, that was one of my favorite days on the tour. The next day I didn't leave the bus all day because I was just spent.
 
 [00:21:55] Will:  
 Any other high points? I mean, you're 26.

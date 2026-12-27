@@ -1088,7 +1088,7 @@ He said the script said the kid’s going down. The kid’s going down.
 Right. At the end of the day, it's a movie.
 
 [00:25:01] Norm:  
-They wrote the script. It’s true. They could have written a better script.
+They wrote the script. They could have written a better script.
 
 [00:25:05] Adam:  
 And it's a lot better than the movie I haven't made.
