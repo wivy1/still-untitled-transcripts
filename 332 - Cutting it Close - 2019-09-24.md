@@ -1562,7 +1562,7 @@ amazingly. I have only a Few hours of work left on this costume.
 It's gonna be good.
 
 [00:37:11] Will:  
-Be careful. Don't fly too close. We were gonna talk about Icarus moments.
+Be careful. We were gonna talk about Icarus moments.
 
 [00:37:15] Adam:  
 We were

@@ -62,10 +62,10 @@ I will tell you that in the early '90s, I worked at a San Francisco institution 
 That's crazy, and they would disguise that underneath of the hair and stuff.
 
 [00:04:09] Adam:  
-Absolutely. In fact, the builder of many of those wigs is a Project Runway finalist, Chris March. Huh. He was a finalist a few years ago on Project Runway. And he was the wig designer. And he was the wig master at Beach Blanket Babylon for many years, including the years that I was there.
+Absolutely. In fact, the builder of many of those wigs is a Project Runway finalist, Chris March. Huh. He was a finalist a few years ago on Project Runway. And he was the wig master at Beach Blanket Babylon for many years, including the years that I was there.
 
 [00:04:28] Jen:  
-Cool. I will. I'll have to write these names down and add that to my research. That sounds awesome. I’ve, I found so many amazing. Like there's obviously there's a really awesome cosplay community, but wigs specifically, like foam wigs and just big theatrical wigs. There's so much good stuff out there to sink your teeth into. So I had a blast with this. I love this.
+Cool. I'll have to write these names down and add that to my research. That sounds awesome. I’ve, I found so many amazing. Like there's obviously there's a really awesome cosplay community, but wigs specifically, like foam wigs and just big theatrical wigs. There's so much good stuff out there to sink your teeth into. So I had a blast with this. I love this.
 
 [00:04:48] Adam:  
 Okay, so when you were doing your research and you found all the pieces, there was a certain point in which you decided, oh, I'm going to do this. So you decided upon the size.

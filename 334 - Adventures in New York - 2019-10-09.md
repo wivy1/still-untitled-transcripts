@@ -940,9 +940,6 @@ they got right down to it.
 [00:24:22] Adam:  
 It was really, I was almost annoyed,
 
-[00:24:25] Unknown speaker:  
-That's amazing.
-
 [00:24:25] Adam:  
 but really more than that , I'm thrilled and astounded.
 

@@ -1355,7 +1355,7 @@ Which is a massive flash forward.
 Well, this is also like I would love to if we're suggesting because
 
 [00:32:37] Will:  
-I wouldn't dare.
+I wouldn't. I wouldn't.
 
 [00:32:38] Adam:  
 no no no no. But like here's an era I would love to do a deep dive in is like 1978 to 1984.

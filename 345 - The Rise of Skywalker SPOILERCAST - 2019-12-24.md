@@ -572,7 +572,7 @@ like the peril they were in was very well established. It's an easy peril. So an
 Not in Breaking Bad though.
 
 [00:13:31] Will:  
-No, no, no, no. I'm talking about in this movie.
+No, no, no, no.
 
 [00:13:32] Adam:  
 Right, right, right. So that's the that that is that is the most amazing thing to watch a great screenwriter do is put their character in the corner of a painted room and figure out how they get themselves out. And Breaking Bad every single time does it with. Cleverness and ingenuity, and you're always surprised by.

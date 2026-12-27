@@ -1214,7 +1214,7 @@ Yeah. Well, no, we have friends who went in close enough to Star Wars costume th
 Wow.
 
 [00:31:58] Will:  
-And get they were like this belt buckle is a little too close. If you take the belt off, you're good.
+And they were like this belt buckle is a little too close. If you take the belt off, you're good.
 
 [00:32:03] Adam:  
 Wow!

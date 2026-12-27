@@ -472,9 +472,6 @@ Okay,
 [00:10:42] Adam:  
 yeah, and like 22 days of filming or something.
 
-[00:10:42] Will:  
-Wow.
-
 [00:10:42] Adam:  
 It was like a five, $4.5 million movie.
 
@@ -938,7 +935,7 @@ This awe-inspiring being.
 That's right. That's right.
 
 [00:21:55] Adam:  
-Is that that one? That's the name of that one?
+Is that that one?
 
 [00:21:56] Norm:  
 I believe that is the episode.

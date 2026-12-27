@@ -1760,7 +1760,7 @@ Showgirls is also a masterpiece, but for totally different. reasons.
 Not intentionally, though. I don't think. Can we talk about Mandalorian for just a moment?
 
 [00:43:41] Adam:  
-By all means, because the my favorite Western samurai film.
+By all means, because my favorite Western samurai film.
 
 [00:43:44] Will:  
 Well, I mean the opening. So I was cold on the Mandalorian at the beginning.
