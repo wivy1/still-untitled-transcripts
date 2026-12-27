@@ -1130,7 +1130,7 @@ I'm sorry, I can't remember either.
 But it's through Dan Harmon's production company Starburns, who does. They also do Rick and Morty and I guess they funded it was partially on Kickstarter.
 
 [00:32:35] Adam:  
-Yeah, three years started the funding on Kickstarter.
+Yes, they started the funding on Kickstarter.
 
 [00:32:36] Norm:  
 It was going to be a short film.

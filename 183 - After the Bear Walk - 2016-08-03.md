@@ -665,7 +665,7 @@ Did you see the Justice League?
 The Wonder Woman. The Wonder Woman trailer was good enough I watched.
 
 [00:15:33] Adam:  
-Wonder Woman trailer was really good. I really enjoyed it. I must say,
+Wonder Woman trailer was really... I really enjoyed it. I must say,
 
 [00:15:36] Will:  
 I watched Batman versus Superman because of that Wonder Woman trailer.
