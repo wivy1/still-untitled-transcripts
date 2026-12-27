@@ -557,7 +557,7 @@ He worked. yeah exactly.
 Oh, you break my heart.
 
 [00:16:36] Will:  
-And then the mechanical guys, electronic shop guys, and then I worked in the IT side. But Rod basically was like, " Look, here's the list of stuff that you have to get done every day. We had we had we had IT calls, we had maintenance stuff, and then we had like helping just random walk-ins. And once you did all that stuff, if you wanted to go noodle around and learn something new, it was totally fair game,
+And then the mechanical guys, electronic shop guys, and then I worked in the IT side. But Rod basically was like, " Look, here's the list of stuff that you have to get done every day. We had IT calls, we had maintenance stuff, and then we had like helping just random walk-ins. And once you did all that stuff, if you wanted to go noodle around and learn something new, it was totally fair game,
 
 [00:16:57] Adam:  
 right?
