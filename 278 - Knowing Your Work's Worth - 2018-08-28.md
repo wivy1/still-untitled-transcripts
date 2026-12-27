@@ -890,7 +890,7 @@ That's a whole thing with you and Harrison, like the design work that you put in
 Oh yeah, yeah,
 
 [00:27:15] Norm:  
-yeah. You can only make so many commissions for and for individuals to meet at DragonCon to hand off a prop. But if you're going to make a blueprint or a pattern, that's you know $5 or $10 for a blueprint can go a long way.
+yeah. You can only make so many commissions for individuals to meet at DragonCon to hand off a prop. But if you're going to make a blueprint or a pattern, that's you know $5 or $10 for a blueprint can go a long way.
 
 [00:27:27] Bill:  
 You can help a lot more people. Our goal is to help people have that experience for themselves to get them along the road to start their journey into prop and costume making. I do very much enjoy seeing someone with a prop that I made and seeing them just elated with it in their costume, walking around at DragonCon. There's people I see every year at DragonCon who have props that I made, and they still bring them out. They're seven years ago, they still bring them out. That does bring me an incredible amount of joy. I

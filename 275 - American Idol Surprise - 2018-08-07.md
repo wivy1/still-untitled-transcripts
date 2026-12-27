@@ -1853,16 +1853,16 @@ I still stand by USB is the number one most important technology of all time. Oh
 Stay until it's done.
 
 [00:41:27] Will:  
-Get a giant whiteboard. Put it up behind you. Put your panel of 10 people out there. If you could, no
+Get a giant whiteboard. Put it up behind you. Put your panel of 10 people out there. If you could...
 
 [00:41:32] Adam:  
-one's going to want to sit through that. No, you've got a time limit. Two hours. It's
+No one's going to want to sit through that. No, you've got a time limit. Two hours.
 
 [00:41:36] Norm:  
-like a city council meeting. It's like. Parks and Rec. That would
+It's like a city council meeting. It's like Parks and Rec.
 
 [00:41:38] Adam:  
-be horrifying.
+That would be horrifying.
 
 [00:41:39] Will:  
 People, trust me. If you do it, people will come.

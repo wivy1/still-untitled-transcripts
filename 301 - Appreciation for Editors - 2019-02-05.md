@@ -860,7 +860,7 @@ Having your nohito and yeah, yeah, yeah.
 Like well, it's Inception, right? They're Incept they're Incepting a feeling into you with food, and then they're also glomming onto a movie that's spectacular. Often,
 
 [00:31:22] Norm:  
-I watched Vertigo recently. Was on TV with my housemates who had not seen it before,
+I watched Vertigo recently. It was on TV with my housemates who had not seen it before,
 
 [00:31:27] Will:  
 I haven’t seen it in years.

@@ -572,10 +572,10 @@ And that I realized, oh, I've got to build my Comic Con costume now.
 Oh, right.
 
 [00:18:51] Adam:  
-Because I'm gonna time is gonna get short very quickly, so I made great strides on my Comic Con build yesterday.
+Because time is gonna get short very quickly, so I made great strides on my Comic Con build yesterday.
 
 [00:18:58] Norm:  
-I'm like, Adam, it's May. This we've never seen you work on a Comic Con costume in May before.
+I'm like, Adam, it's May. We've never seen you work on a Comic Con costume in May before.
 
 [00:19:05] Will:  
 Comic Con’s July,

@@ -68,7 +68,7 @@ Absolutely.
 You could also just call your friends.
 
 [00:02:24] Will:  
-Well, but I mean, I think that there's this is something we talked about with the Idle Thumbs guys years ago. Like the mere act of them talking about making video games, they think has changed. Like it's made them better. Better, they make video games for a living.
+Well, but I mean, I think this is something we talked about with the Idle Thumbs guys years ago. Like the mere act of them talking about making video games, they think has changed. Like it's made them better. Better, they make video games for a living.
 
 [00:02:38] Adam:  
 Right.

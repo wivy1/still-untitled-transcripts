@@ -677,10 +677,10 @@ Yep. Yep. Side Show Collectibles has like over 200 new statues. It's one of thos
 You brought one of my favorite pop culture sculptors to the party last night, Jason Freeny.
 
 [00:19:32] Norm:  
-Jason Freeny. Yes. Yes. He's here from New York, working with Fye, doing his anatomical sculptures, and he does the
+Jason Freeny. Yes. Yes. He's here from New York, working with Fye, doing his anatomical sculpts, and he does the
 
 [00:19:38] Adam:  
-toys were half the toy where you can see the skeleton of the toy. That's his stuff. And I've been a huge fan for years, so it was great to sit and gush over his work.
+toys where half the toy, where you can see the skeleton of the toy. That's his stuff. And I've been a huge fan for years, so it was great to sit and gush over his work.
 
 [00:19:46] Simone:  
 Yeah.

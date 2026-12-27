@@ -425,10 +425,10 @@ I do. No, I'm traveling all over the country for the next seven weeks, and then 
 Oh nice. And since you've been back, we've shot like two one day builds already.
 
 [00:12:40] Adam:  
-Yes. Well, because I hadn't recorded a single one this year, and people were like tweeting to me, like, " Dude, it feels like Tested's getting neglected" in all the.
+Yes. Well, because I hadn't recorded a single one this year, and people were like tweeting to me, like, "Dude, it feels like Tested's getting neglected" in all this.
 
 [00:12:48] Will:  
-You gotta gotta pay the bills.
+You gotta pay the bills.
 
 [00:12:50] Adam:  
 Well, look, if Being Savage gets picked up for a second season, we will adjust. I think the production schedule a little bit to make sure that I can still take care of Tested while I'm doing that.
@@ -797,7 +797,7 @@ whose pickup line is " Have you considered public service?" It's such an inspiri
 Yeah, and I think what I am really happy about is that of course, when you're in a role like that, you know, the calendar is really driving a sense of urgency, right? Like you are either going to be there for four years or you are going to be there for eight years, but you know you are not going to be there forever, right? So you are really there. There is this, and you probably felt too like a certain sense of electricity and energy because people are just working their butts off because they know that
 
 [00:31:03] Adam:  
-In a building where you couldn't tell what time of day it was because everyone was at their desk whether it was 10 a 10 a m. or 10 p m.
+In a building where you couldn't tell what time of day it was because everyone was at their desk whether it was 10 a m. or 10 p m.
 
 [00:31:09] Steph:  
 Yeah, yeah, yeah. There were sometimes we camped out, and there may have been some overnight.
