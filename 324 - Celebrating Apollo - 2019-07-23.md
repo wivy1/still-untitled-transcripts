@@ -167,10 +167,10 @@ Yeah. Like you can see them hanging. You just walk in and it's right there.
 And in addition, there's an X15, and there's, I mean, there's the propeller from the NASA wind tunnel from Ames.
 
 [00:03:56] Will:  
-There's the right the Wright Flyer.
+There's the Wright Flyer.
 
 [00:03:57] Adam:  
-The Wright Flyer is has its own room, which is actually. The Wright Flyer moved me way more than I thought it would or could, and at the end of one of the days, one of the employees said, " Come on upstairs, I got to show you this. They have the Wright brothers' original workbench.
+The Wright Flyer has its own room, which is actually. The Wright Flyer moved me way more than I thought it would or could, and at the end of one of the days, one of the employees said, " Come on upstairs, I got to show you this. They have the Wright brothers' original workbench.
 
 [00:04:15] Will:  
 What? Oh, I didn't know that.

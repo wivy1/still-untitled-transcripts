@@ -493,7 +493,7 @@ exactly.
 [00:15:18] Jeremy:  
 Wow.
 
-[00:15:18] Unknown speaker (Norm or Jeremy):  
+[00:15:18] Norm:  
 Yeah,
 
 [00:15:19] Norm:  

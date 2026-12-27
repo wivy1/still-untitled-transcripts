@@ -797,10 +797,10 @@ God, that must have been huge.
 What's studio scale for those?
 
 [00:21:11] Norm:  
-There's no real studio scale because they're CG, but They're calling them studio scale because it's what if he was to make them today a studio scale so
+There's no real studio scale because they're CG, but They're calling them studio scale because it's what if he was to make them today as studio scale.
 
 [00:21:19] Will:  
-five feet long
+So they're like five feet long?
 
 [00:21:19] Norm:  
 yeah four or five feet long wow they're beautiful and

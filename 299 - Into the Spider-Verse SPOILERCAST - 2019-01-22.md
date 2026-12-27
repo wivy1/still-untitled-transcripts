@@ -1637,7 +1637,7 @@ Um.
 Okay.
 
 [00:38:15] Adam:  
-Now. Yep. I. I. I'd like to move on to just talk about something else I watched this week. Okay. That I hated.
+No, yep. I'd like to move on to just talk about something else I watched this week. Okay. That I hated.
 
 [00:38:15] Will:  
 Oh, great.

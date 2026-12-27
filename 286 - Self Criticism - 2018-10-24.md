@@ -449,7 +449,7 @@ Yeah, yeah. You mentioned costumes. Halloween is next week.
 Yeah.
 
 [00:23:42] Norm:  
-I have a recommendation. If you have AMC Network, there is a six-part series airing right now that Eli Roth produced. AMC is doing this cool thing where they have they're producing these six-part documentary series on different topics. The one that's airing right now is a horror theme. It's called Eli Roth's History of Horror. I want to believe. And earlier this year, there was James Cameron was did one, a story of science fiction, which a lot of people that we know were guests on there. Annalee Newitz was on, which was really cool to see, like James Cameron talking with like George Lucas about their movies, talking to each other about their movies.
+I have a recommendation. If you have AMC Network, there is a six-part series airing right now that Eli Roth produced. AMC is doing this cool thing where they have they're producing these six-part documentary series on different topics. The one that's airing right now is a horror theme. It's called Eli Roth's History of Horror. I want to believe. And earlier this year, James Cameron did one, a story of science fiction, which a lot of people that we know were guests on there. Annalee Newitz was on, which was really cool to see, like James Cameron talking with like George Lucas about their movies, talking to each other about their movies.
 
 [00:24:07] Will:  
 Oh man, really?
