@@ -818,7 +818,7 @@ what's that?
 A giant, giant dude-in-a-robot-suit movie,
 
 [00:22:16] Adam:  
-right? Right, right. The but I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
+right? Right, right. But I also think that I mean, given how little ability to stretch out the actors had, it is a testament to the fact that both Clooney and Bullock are the highest caliber actors. That it doesn't feel like they're pushed into a tight boundary.
 
 [00:22:34] Will:  
 I never would have known that they weren't making eye contact when they were making eye contact. in that movie.
