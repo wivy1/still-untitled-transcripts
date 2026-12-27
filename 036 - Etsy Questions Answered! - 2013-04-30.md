@@ -548,7 +548,7 @@ You're asking why?
 So, and you're asking right? It's clear that you understand why. So, when we started doing MythBusters, which we were hired to do because of our special effects background, because building stuff was our living, and building stuff out of new materials every day was our living, made us uniquely suited to do MythBusters. But the why. Is always something that I've been interested in, and I have always been interested in science. But doing MythBusters made increase that by a couple of orders of magnitude. Knowing the why, knowing how what I'm doing fits into the bigger picture in terms of physics, and in terms of getting people interested in physics, and in terms of getting people to understand complicated things in a simple way, that why, because that was a part of yeah. So that was part of the reason that I kept getting hired as a model maker, and it's part of what makes me a good scientist on MythBusters.
 
 [00:20:21] Will:  
-Well, on whether you're making or doing science stuff on MythBusters, you have that you have to understand how the underlying how everything else works in relation. You don't have to, but it's easier. And I think a lot of those skills overlap pretty strongly.
+Well, on whether you're making or doing science stuff on MythBusters, you have to understand how everything else works in relation. You don't have to, but it's easier. And I think a lot of those skills overlap pretty strongly.
 
 [00:20:35] Adam:  
 Absolutely. Yeah. Absolutely.
