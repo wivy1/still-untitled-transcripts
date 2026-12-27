@@ -1055,7 +1055,7 @@ Yeah, because they turned on a metered internet system sometime in the last year
 Not worth the hot cookie.
 
 [00:31:35] Will:  
-It's it is literally. Not worth it. It is definitely not worth the fuck the hot cookie, man. It is slower than my phone in every single place that I've used it.
+It is literally, it is definitely not worth the fuck the hot cookie, man. It is slower than my phone in every single place that I've used it.
 
 [00:31:46] Adam:  
 Wow.

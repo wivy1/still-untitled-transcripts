@@ -332,7 +332,7 @@ Yes.
 While I was on that road trip, Norm and Joey went to the Arctic.
 
 [00:07:51] Norm:  
-Yeah, the high Arctic. This has been a trip that we had been we known about for about six months, and we only announced it about a couple weeks before the actual trip itself. There's a company called Quark Expeditions, and they're Effectively, like a high end cruise company, but instead of these 500 person, 1,000 person massive cruise ships, they take working ships and convert them with a little nicer amenities. And so, in this case, it was a retired Russian icebreaker.
+Yeah, the high Arctic. This has been a trip that we'd known about for about six months, and we only announced it about a couple weeks before the actual trip itself. There's a company called Quark Expeditions, and they're Effectively, like a high end cruise company, but instead of these 500 person, 1,000 person massive cruise ships, they take working ships and convert them with a little nicer amenities. And so, in this case, it was a retired Russian icebreaker.
 
 [00:08:21] Adam:  
 Wow.

@@ -383,7 +383,7 @@ Yeah, of course, but they cut the video and it gets the kind of appropriate. Lik
 Al Gore showed up and schooled every goddamn one of us on what speaking really was about. He gave a barn burner of a speech about global warming. So I met him. Yeah, I met Al Gore.
 
 [00:13:20] Norm:  
-Right. You had the Tuesday eight AM talk, so got it out of the way. It's like having the first the finals done.
+Right. You had the Tuesday eight AM talk, so got it out of the way. It's like having the finals done.
 
 [00:13:26] Adam:  
 Totally true.
@@ -398,7 +398,7 @@ My friends who hadn't gotten their talk done were just like, I can't come out to
 And I'm sure as you're watching talks throughout the week, you're just thinking, oh shit, this is harder, and like the bar is higher and higher.
 
 [00:13:39] Adam:  
-The bar gets - yeah. So we were standing in the lunch line. This a this is something I didn't know. A great camaraderie arises among the speakers at TED.
+The bar gets - yeah. So we were standing in the lunch line. This is something I didn't know. A great camaraderie arises among the speakers at TED.
 
 [00:13:50] Will:  
 You're the rock stars of the conference,

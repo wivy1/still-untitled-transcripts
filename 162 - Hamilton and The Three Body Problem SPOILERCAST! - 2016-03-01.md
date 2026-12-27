@@ -323,13 +323,7 @@ There's a great video that explains higher dimensional space and the idea that y
 So so they build these multi-dimensional protons, which they encode as computers and can send
 
 [00:13:47] Norm:  
-as intelligence as artificial intelligence, and they send them at the speed of light to Earth.
-
-[00:13:47] Unknown speaker:  
-Or close to it.
-
-[00:13:47] Norm:  
-And two of these protons, these sophons, these computational protons, wreak havoc and destabilize our understanding of science. Which is this is where
+as intelligence as artificial intelligence, and they send them at the speed of light toward Earth. And two of these protons, these sophons, these computational protons, wreak havoc and destabilize our understanding of science. Which is this is where
 
 [00:14:01] Adam:  
 they start to break basic physics on Earth

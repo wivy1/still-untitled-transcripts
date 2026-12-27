@@ -857,7 +857,7 @@ nobody knows it's like the culture of the sharks is such that that's how they ki
 got it.
 
 [00:19:36] Adam:  
-That was amazing. Being in Africa was the only time I've been was astounding and really sort of life changing. Afterwards we went to an amazing reserve called the Shamwari Nature Preserve. We did a safari, and it was incredible. I would totally go back there in a heartbeat. In if I could visit any films,
+That was amazing. Being in Africa was the only time I've been was astounding and really sort of life changing. Afterwards we went to an amazing reserve called the Shamwari Nature Preserve. We did a safari, and it was incredible. I would totally go back there in a heartbeat. If I could visit any film set,
 
 [00:19:57] Norm:  
 yeah, film set or production,

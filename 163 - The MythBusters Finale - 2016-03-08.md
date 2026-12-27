@@ -206,7 +206,7 @@ Yeah. So the digital camera, high speed digital cameras have come of age alongsi
 That's like even three years ago, that would have been insane.
 
 [00:07:41] Norm:  
-And that's an important point because there are cameras. There's also an older cameras could do lower resolution at very high frames per second. Scientific equipment.
+And that's an important point because there were cameras. There's also an older cameras could do lower resolution at very high frames per second. Scientific equipment.
 
 [00:07:49] Adam:  
 Oh yeah.

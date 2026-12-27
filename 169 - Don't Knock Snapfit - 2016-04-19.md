@@ -842,10 +842,10 @@ Changing lanes. No! You sit in the driver's seat and the cruise control button, 
 that's how you wake up Skynet.
 
 [00:16:44] Norm:  
-Yeah. If you activate 100 of them, and it's a
+Yeah. If you activate 100 of them, then it's a fleet.
 
 [00:16:47] Adam:  
-fleet. Dun dun dun. You do it three times. And it goes and finds Sarah Connor.
+Dun dun dun. You do it three times. And it goes and finds Sarah Connor.
 
 [00:16:50] Will:  
 It would be amazing. It would be amazing if you do it twice and it just starts going. Dun dun dun dun dun dun dun dun.
