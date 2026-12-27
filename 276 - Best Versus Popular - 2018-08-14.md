@@ -317,7 +317,7 @@ Oh, who texted you, Kishore?
 No, Gary.
 
 [00:08:46] Will:  
-Oh, Gary. Okay. Yeah, I was very excited. I'm, I. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an inner light kind of Patrick Stewart. It could be. I don't know.
+Oh, Gary. Okay. Yeah, I was very excited. There's so many different ways you could go with that Patrick Stewart thing. Like it could be like an inner light kind of Patrick Stewart. It could be. I don't know.
 
 [00:09:02] Norm:  
 I don't think. I mean, and certainly many people listening to this podcast are of our generation who maybe watched Next Generation or Star Trek back in the early '90s. But a lot of millennials or younger folk don't realize how how big of a cultural phenomenon just watched Star Trek was.

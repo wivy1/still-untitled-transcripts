@@ -662,7 +662,7 @@ Ooh, ooh, Shizen vegan sushi on 14th and Valencia. S H I Z E N.
 I've heard about this.
 
 [00:24:15] Adam:  
-It will, I just, it will rock your world.
+It will rock your world.
 
 [00:24:19] Jen:  
 Really?

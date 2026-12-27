@@ -41,7 +41,7 @@ No, never. I hate it. It makes me crazy.
 I used to.
 
 [00:01:02] Will:  
-Oh, you slowed down on old man.
+Oh, you've slowed down, old man.
 
 [00:01:03] Norm:  
 Yeah, I know.

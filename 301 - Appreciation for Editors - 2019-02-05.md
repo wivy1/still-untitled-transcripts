@@ -893,7 +893,7 @@ Wow.
 That is neat.
 
 [00:31:59] Norm:  
-Wow. Yeah, and then I sat back down.
+Yeah, and then I sat back down.
 
 [00:32:01] Adam:  
 You're reminding me that in high school, my best friend wanted to show me Quadrophenia, and we were watching Quadrophenia, and I was like, " Oh, is that Sting? Oh my god, I think that's Sting." And he was like, " Okay," and he paused it, and he was like, " I don't think you understand. Quadrophenia is on the television, and you're talking. Please stop." Oh no, he was a little bit of a dick.

@@ -1616,7 +1616,13 @@ We, I was used to buy TV shows for people like favorite, favorite. There was a y
 Yes,
 
 [00:33:15] Will:  
-and probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that. In a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry. Oh, far out. Your $8 a month is taking care all the TVs there. Yeah. The thing that just happened was I set on I set the accessibility alert so that when I get a ringtone, my light flashes, which is annoying and awesome.
+and probably on VHS, maybe DVD, I guess, but I think Netflix has ruined that. In a lot of cases, because you know your $8 a month that everybody's paying for. Oh, that was me. Sorry.
+
+[00:33:25] Adam:  
+Oh, far out.
+
+[00:33:26] Will:  
+Your $8 a month is taking care all the TVs there. Yeah. The thing that just happened was I set on I set the accessibility alert so that when I get a ringtone, my light flashes, which is annoying and awesome.
 
 [00:33:38] Adam:  
 I thought I was having an aneurysm.
