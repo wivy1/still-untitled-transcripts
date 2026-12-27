@@ -386,7 +386,7 @@ culture? Well, so I'll tell you a couple years ago, John Landis took me on a wal
 Right. They're still accessible.
 
 [00:07:57] Adam:  
-They're still totally accessible, and it is actually. It was. It is the high point of Comic Con to me to walk all the way to the back of the floor to artist alley where the real art is happening, and some of these guys are incredible and they're part of the history of the reason Comic Con is there, and you can actually interact with them. Unlike way out on the floor, if somebody like Nathan Fillion or Robert Downey Jr. comes out to do an appearance, man, you can't get within 1,000 feet of them.
+They're still totally accessible, and it is actually the high point of Comic Con to me to walk all the way to the back of the floor to artist alley where the real art is happening, and some of these guys are incredible and they're part of the history of the reason Comic Con is there, and you can actually interact with them. Unlike way out on the floor, if somebody like Nathan Fillion or Robert Downey Jr. comes out to do an appearance, man, you can't get within 1,000 feet of them.
 
 [00:08:25] Will:  
 or you wait in line for three hours and you buy something to sign, and then you walk up, you don't get a hello, you don't get a hi, you put it in front of them, what's your name?

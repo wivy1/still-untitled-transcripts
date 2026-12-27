@@ -899,7 +899,7 @@ just doing the knife game on dummy hands all day.
 Oh, that's wonderful.
 
 [00:24:42] Will:  
-It's I mean the thing that I love about it is. So we've been to both New York Maker Faire and San Francisco Maker Faire. And New York Maker Faire has a kind of it's kind of it has a little bit of a different flavor, just because it's all around all the New York Northeast engineering colleges, right? So like, there's a lot of robotic stuff. There's a lot more 3D printing stuff typically. A lot more kind of general CNC stuff, small CNC mills and stuff like that. And then this, the San Francisco one, a lot of the burners come in, a lot of the Burning Man folks come in, and they bring their big art projects. And it's a second venue to show their work. So they both have a completely different tone. Like I like both of them a lot.
+It's I mean the thing that I love about it is. So we've been to both New York Maker Faire and San Francisco Maker Faire. And New York Maker Faire has a little bit of a different flavor, just because it's all around all the Northeast engineering colleges, right? So like, there's a lot of robotic stuff. There's a lot more 3D printing stuff typically. A lot more kind of general CNC stuff, small CNC mills and stuff like that. And then this, the San Francisco one, a lot of the burners come in, a lot of the Burning Man folks come in, and they bring their big art projects. And it's a second venue to show their work. So they both have a completely different tone. Like I like both of them a lot.
 
 [00:25:20] Adam:  
 Yeah.

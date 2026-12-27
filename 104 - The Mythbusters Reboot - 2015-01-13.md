@@ -968,7 +968,7 @@ Yeah.
 Right. And
 
 [00:34:19] Adam:  
-well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and I got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? Where do we? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That's the mental work is has doubled to make the show for me.
+well, you don't know either. I mean you, sometimes the footage comes back, and the experiment was so much fun and screwed up so many times in so many hilarious ways that the first rough cut comes in at like 60 minutes, and they got to cut it down to 42 and a half, and you're like, oh man. Well, it means a lot of new media for the web and stuff like that, but still, it's that again. Those mental calisthenics of how does the sequence fit? Where do we start it? Where do we end it? How do we talk about the stuff in the middle? We have lists of things that we want to get to touch upon. This is important. This is important. This is important. That's the mental work is has doubled to make the show for me.
 
 [00:35:02] Will:  
 I think that's about it. I think this is as good a place as any to wrap up.

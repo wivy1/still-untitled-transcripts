@@ -71,7 +71,7 @@ Right.
 Are you finding ways then you know if you say one phrase too often, then you got to choose five or six things that you can replace that with, that then you ingrain in your brains. You naturally go to the
 
 [00:03:24] Adam:  
-yeah. There is some of that for a phrase for a verbal tic. I it's not hard for me to start a talk and just know you are not going to do that this time. No, so I can keep that. I can run that as a subroutine while I am talking. But more than that, I think that I can, as a speaker, get too comfortable with the off the cuff with the off the cuff narrative, and I'll give that narrative an arc. And sometimes I'll give a talk, and it'll be like four of those arcs all going to the same level and doing the same kind of travel. So on a graph, it just whereas really what I want is a graph that climbs.
+yeah. There is some of that for a phrase for a verbal tic. I it's not hard for me to start a talk and just know you are not going to do that this time. No, so I can keep that. I can run that as a subroutine while I am talking. But more than that, I think that I can, as a speaker, get too comfortable with the off the cuff narrative, and I'll give that narrative an arc. And sometimes I'll give a talk, and it'll be like four of those arcs all going to the same level and doing the same kind of travel. So on a graph, it just whereas really what I want is a graph that climbs.
 
 [00:04:05] Will:  
 Do you want a stair step, not not a wave.
