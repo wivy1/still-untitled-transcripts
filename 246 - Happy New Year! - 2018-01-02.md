@@ -80,7 +80,7 @@ Jesus Christ, Will.
 I forgot the one. Forgot to carry.
 
 [00:00:50] Adam:  
-So yeah, I never thought about. I never thought as far as 2018. I if you'd asked me in the mid '90s, I would have thought that 2018 might feel a little closer to Blade Runner. Then it currently does.
+So yeah, I never thought about. I never thought as far as 2018. if you'd asked me in the mid '90s, I would have thought that 2018 might feel a little closer to Blade Runner than it currently does.
 
 [00:01:06] Will:  
 That’s grim, but okay.

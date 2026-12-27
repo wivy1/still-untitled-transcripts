@@ -857,7 +857,7 @@ Yeah,
 it's very heartwarming. There's a lot of heart in that series.
 
 [00:26:57] Adam:  
-Yeah, there really is. What's so What's coming up on Tested this week?
+Yeah, there really is. What's coming up on Tested this week?
 
 [00:27:00] Norm:  
 We have the rest of our Comic Con videos coming up, including the last Incognito walks, some more booth tours. We just this week you had to watch this video, Adam. You were there for the unveiling of a magic wheelchair.

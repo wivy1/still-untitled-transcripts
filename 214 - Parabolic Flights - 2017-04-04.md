@@ -143,7 +143,7 @@ Yeah, yeah. My sons are digital natives. There. That's the generation. Simone, I
 I'm like borderline. I'm born 1990. I feel like it's like it's right up there. I mean, I remember a time before having a cell phone and where internet were like the web. Page was loading top bottom.
 
 [00:08:13] Adam:  
-I remember we used to have conversations like, " Dude, last weekend, did you download the new version of of Netscape?"
+I remember we used to have conversations like, " Dude, last weekend, did you download the new version of Netscape?"
 
 [00:08:21] Norm:  
 Yeah, this version lets you turn off downloading images so that you can download web pages faster and click on the images one at a time because that was a consideration. Adam, you mentioned Hamilton. I finally got to see it.
@@ -662,7 +662,7 @@ Oh my god,
 What? Oh, it's been a long time coming.
 
 [00:31:05] Norm:  
-Yeah, a couple things I want to give shout outs to on the site. I alluded to it last week, but didn't know if it was gonna be done. But Joey finished finally his Arctic. A video from our trip to Greenland and Canadian High Arctic. It's a 18-minute short film that he wrote and narrated and put together. And I think we're going to try to find a place like a film festival to submit this to because it's really that good.
+Yeah, a couple things I want to give shout outs to on the site. I alluded to it last week, but didn't know if it was gonna be done. But Joey finished finally his Arctic video from our trip to Greenland and Canadian High Arctic. It's a 18-minute short film that he wrote and narrated and put together. And I think we're going to try to find a place like a film festival to submit this to because it's really that good.
 
 [00:31:29] Simone:  
 A lot of beautiful footage.

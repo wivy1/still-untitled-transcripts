@@ -506,7 +506,7 @@ And you said, " Leave it with me."
 Leave it with. I needed to. I needed some quiet time.
 
 [00:14:08] Norm:  
-And I came back, and you said, " Oh, I, I fix it. I got the filter off." But then you told the story of how you took it to a bandsaw.
+And I came back, and you said, " Oh, I fixed it. I got the filter off." But then you told the story of how you took it to a bandsaw.
 
 [00:14:17] Adam:  
 So Norm, like Norm, you contorted into a sort of a question mark where you were almost hovering off your chair at the thought because I had to take this camera lens to the bandsaw to notch both sides of the lens without actually messing up your expensive lens, and I did it. Well, so then you dropped the camera. This is like a year and a half ago.

@@ -1010,7 +1010,7 @@ And so he has, I believe, learned what it means to love because he has learned t
 and he's told to have a purpose is to be the closest they can be to human.
 
 [00:30:41] Adam:  
-Exactly. But so I can I think that the idea to me isn't to be human; it's another evolution of sentience. That's to me. There is a difference, and look, the end of the movie has Deckard and K, and again, Deckard's replicant. Deckard's a replicant.
+Exactly. But so I think that the idea to me isn't to be human; it's another evolution of sentience. That's to me. There is a difference, and look, the end of the movie has Deckard and K, and again, Deckard's replicant. Deckard's a replicant.
 
 [00:31:07] Norm:  
 I think Deckard’s

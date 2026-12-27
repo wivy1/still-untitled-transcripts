@@ -254,7 +254,7 @@ Let's let's. When you scroll on a web page and they have those ads that that win
 Yep, they can bite me. I can't stand that. Drives me absolutely insane.
 
 [00:15:05] Will:  
-Pits. Sorry.
+Pits.
 
 [00:15:06] Norm:  
 Well, specifically with Justice League and speaking about aggregates obviously Rotten Tomatoes. Is the aggregate that most people go to look at reviews, and they did something different this year for Justice League. They held their page, they held their tomato meter score because they want to announce and unveil the score because it's so important now. I guess
