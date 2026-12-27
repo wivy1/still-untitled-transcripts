@@ -320,10 +320,10 @@ Yes.
 Here, let's talk about moving materials because if what you want is wiring relays, and motors and stuff like that, the pick-and-pull auto yard.
 
 [00:08:28] Will:  
-Oh, like a like go to the junkyard.
+Oh, like go to the junkyard.
 
 [00:08:31] Adam:  
-Yeah. You so I, again, I'm not sure how many there are in other cities, but in San Francisco there's a couple in San Francisco. There's a couple out in the East Bay out on Hegenberger Road. And when I had my Volvo, that's where I was buying new window motors and stuff. But when you're making robots, R2-D2 here is pow- was powered at one point by a couple of window motors in his feet.
+Yeah. So I, again, I'm not sure how many there are in other cities, but in San Francisco there's a couple in San Francisco. There's a couple out in the East Bay out on Hegenberger Road. And when I had my Volvo, that's where I was buying new window motors and stuff. But when you're making robots, R2-D2 here is pow- was powered at one point by a couple of window motors in his feet.
 
 [00:08:45] Unknown speaker:  
 Yeah.

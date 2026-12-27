@@ -1004,7 +1004,7 @@ Yeah. Well look, when I'm in a hotel in the middle of nowhere, it's all about th
 Plans and diagrams.
 
 [00:38:07] Adam:  
-Plans and diagrams. Yeah. Things of nature.
+Plans and diagrams. Yeah. Things of that nature.
 
 [00:38:09] Will:  
 The last question comes from Karen, and she wants to know how does the MythBusters universe connect to education for a healthier, more sustainable future?
