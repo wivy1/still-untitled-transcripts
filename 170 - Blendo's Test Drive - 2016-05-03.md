@@ -338,7 +338,7 @@ Hello, Cleveland.
 Hello, Cleveland. To get a day long tour of how Cleveland is addressing Cleveland's problems with maker spaces and open access to making at Every possible level for kids.
 
 [00:08:09] Will:  
-Cleveland is one of those cities that has been hit hard by the manufacturing, the loss of manufacturing jobs, and and all that.
+Cleveland is one of those cities that has been hit hard by the manufacturing, the loss of manufacturing jobs, and all that.
 
 [00:08:15] Adam:  
 Right. Cleveland was the city hit hardest by the mortgage crisis. They lost more buildings than any other. And we were talking to them about this and like Philly or something. There's all these abandoned buildings. All Detroit. The difference is is that in Philly and Detroit, a lot of those buildings are brick, so they're not taken down because it's really expensive. In Cleveland, yeah, it's just empty lots everywhere.

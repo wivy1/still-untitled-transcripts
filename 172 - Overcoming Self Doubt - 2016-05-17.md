@@ -376,7 +376,7 @@ And what you take away from that path is the that's the benefit and the utility.
 [00:14:13] Adam:  
 Exactly. If you always knew the outcome of what you were going to do, you'd just be rubber stamping something
 
-[00:14:13] Unknown speaker (Will or Adam):  
+[00:14:13] Will:  
 every single
 
 [00:14:13] Adam:  
