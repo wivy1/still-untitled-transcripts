@@ -302,7 +302,7 @@ Yeah, about 30 years after that. So yeah, that's my jam. I build props and costu
 This is your San Francisco shop.
 
 [00:08:15] Bill:  
-It is. I'm actually getting quite comfortable in the shop. I know where every almost everything is.
+It is. I'm actually getting quite comfortable in the shop. I know where almost everything is.
 
 [00:08:20] Adam:  
 Yeah. I've been watching you move around, and the tested makerspace is also well well appointed.

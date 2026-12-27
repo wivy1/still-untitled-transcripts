@@ -563,7 +563,7 @@ Blake Lively, thanks.
 What is the premise?
 
 [00:17:52] Will:  
-So, like,
+So it's like,
 
 [00:17:54] Norm:  
 they sold it as Paul Feig's dark movie, and he did Bridesmaids. He did the Ghost, Last Ghostbusters film, and It's spy, I think. Yes, and I think this one's also co-written by is is it Gillian Flynn? Is it the Gone Girl writer?

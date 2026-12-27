@@ -961,7 +961,7 @@ Yeah, the paintings.
 [00:35:35] Norm:  
 Those exactly the paintings of the cross sections of what would farms like be if they were on these rings around planets. Yeah, those these are massive. The originals are there, and getting up close to see that that painted detail is just
 
-[00:35:45] Adam:  
+[00:35:45] Will:  
 At MoMA?
 
 [00:35:46] Norm:  
