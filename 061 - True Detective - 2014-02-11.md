@@ -1229,10 +1229,10 @@ Oh gosh,
 Every scene has very specific purpose. Sometimes the scenes are not very subtle. It is a writer friendly show. There are monologues, long monologues.
 
 [00:23:46] Will:  
-Well, but that's a part of the framework story mechanism. Usually, like
+Well, but that's a part of the framework story mechanism. Usually.
 
 [00:23:50] Adam:  
-I. I'll just say, I mean, I've never seen McConaughey better, quieter, more contemplative, more riveting. I mean,
+And I like it. I'll just say, I mean, I've never seen McConaughey better, quieter, more contemplative, more riveting. I mean,
 
 [00:23:58] Will:  
 did you see Mud?

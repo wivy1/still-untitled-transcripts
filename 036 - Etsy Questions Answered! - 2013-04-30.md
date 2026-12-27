@@ -179,7 +179,7 @@ This one came off at Vermont, where I got off to go to work. Turned left by the 
 That's fascinating. I love that thing. So, I got a - when I got a ride in it, I was - my eyes were glued to its, the computer showing its brain and its thinking methods, even down to watching it parse the lane as it merged to get off the freeway. That was awesome.
 
 [00:04:23] Will:  
-The neat thing, I - the thing that was unexpected to me and makes sense is it uses lidar. The sensor uses lidar. It's made by a company that makes headphones as well. It starts with a V, and I can't remember it. Norm, do you remember?
+The thing that was unexpected to me and makes sense is it uses lidar. The sensor uses lidar. It's made by a company that makes headphones as well. It starts with a V, and I can't remember it. Norm, do you remember?
 
 [00:04:35] Norm:  
 Velodyne.

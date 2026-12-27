@@ -149,7 +149,7 @@ The next question comes from Nelson. Oh wait Drobert. I'm not going to ask you a
 Oh it's funny. I've been neglecting to show him on Tested because he needs new motors in his feet, and I didn't want to show him off until he was ready to go. But, um, maybe I've got a little time this summer. I will spend some time getting R2-D2 back up and running and fully remote control, and then we can do a nice introduction because he deserves to be seen. He's beautiful.
 
 [00:06:44] Will:  
-And, well, he - and he was one of your - he, you built him yourself, right? I mean, you, from scratch.
+And, well, you built him yourself, right? I mean, you, from scratch.
 
 [00:06:49] Adam:  
 Most, yes, he is. He is from parts that were laser cut and then I welded them together. There's a whole internal frame structure. Yeah, he's built from scratch over about a six-year period.
