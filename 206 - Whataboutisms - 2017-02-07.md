@@ -593,7 +593,7 @@ Not people.
 What did you make?
 
 [00:22:01] Simone:  
-But I made a staircase. So I got a new loft bed. I moved into a new house. So I made a staircase for the loft. That also doubles as like a shelf system. I made a shelf for my projector. I made a coffee table. I don't know. I've just been, yeah. I've just been doing random stuff. It's like a good way to kind of shut your brain off.
+But I made a staircase. So I got a new loft bed. I moved into a new house. So I made a staircase for the loft bed that also doubles as like a shelf system. I made a shelf for my projector. I made a coffee table. I don't know. I've just been, yeah. I've just been doing random stuff. It's like a good way to kind of shut your brain off.
 
 [00:22:21] Adam:  
 I totally agree. It's a, it's meditative.

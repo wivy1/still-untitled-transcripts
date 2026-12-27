@@ -689,7 +689,7 @@ Yeah, they're like eight feet across most of them. It is, like is before they ha
 Yeah,
 
 [00:22:25] Will:  
-I mean, I assume it's composited. Maybe maybe that's all a giant nightmare practical set.
+I mean, I assume it's composited. Maybe that's all a giant nightmare practical set.
 
 [00:22:29] Adam:  
 I have no idea.

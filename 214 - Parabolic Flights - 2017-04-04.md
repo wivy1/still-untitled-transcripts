@@ -443,7 +443,7 @@ The one with the asymmetrical cut.
 Yes. Yeah. Yep.
 
 [00:22:18] Adam:  
-Did you see the? Did you see the? I tweeted this, I think, yesterday or this morning. The Logan and X One X-23 cosplay.
+Did you see the? I tweeted this, I think, yesterday or this morning. The Logan and X One X-23 cosplay.
 
 [00:22:26] Norm:  
 Yes. Yeah.
