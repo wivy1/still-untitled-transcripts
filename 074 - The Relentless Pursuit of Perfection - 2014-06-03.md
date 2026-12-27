@@ -665,7 +665,7 @@ Yes.
 But if you keep your scraps, you almost always find a use for them. In my experience,
 
 [00:23:55] Adam:  
-As Jamie points out, I he and I will take the same amount of time to get to a finished project, but he'll build it once, and I'll build it three times. And frankly, I think I've learned a lot more along the way.
+As Jamie points out, he and I will take the same amount of time to get to a finished project, but he'll build it once, and I'll build it three times. And frankly, I think I've learned a lot more along the way.
 
 [00:24:04] Norm:  
 But you've built it three times to get to one finished build.

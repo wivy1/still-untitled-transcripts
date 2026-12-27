@@ -362,7 +362,7 @@ Thumbnails do.
 Right. I have found searching Flickr directly much more fruitful than trying to do image search.
 
 [00:13:39] Will:  
-Yes, definitely. Yeah. But using doing image search on those two places will a lot of times give you a picture of the thing you need. Yeah. And then from there you can figure out the name. Do you know about TinEye?
+Yes, definitely. Yeah. But doing image search on those two places will a lot of times give you a picture of the thing you need. Yeah. And then from there you can figure out the name. Do you know about TinEye?
 
 [00:13:47] Norm:  
 TinEye.

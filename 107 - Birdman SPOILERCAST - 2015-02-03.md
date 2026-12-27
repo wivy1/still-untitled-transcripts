@@ -530,7 +530,7 @@ Wait, what?
 The conceit is the movie is shot in a single shot,
 
 [00:10:46] Norm:  
-not one take, but the whole it is structurally filmed.
+not one take, but it is structurally filmed.
 
 [00:10:49] Will:  
 So there's no cuts.

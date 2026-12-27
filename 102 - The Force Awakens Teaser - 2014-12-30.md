@@ -344,7 +344,7 @@ It has to be the close one.
 The black one at the end. The one that's on.
 
 [00:05:03] Adam:  
-Oh no, it's the main one you see. That you see. So the one that Matt Damon wears is pretty much the same as the one that.
+Oh no, it's the main one that you see. So the one that Matt Damon wears is pretty much the same as the one that.
 
 [00:05:09] Frank:  
 A little bigger, a little clunkier.

@@ -1493,7 +1493,7 @@ that's binge watching every other day of the year.
 Yeah, yeah. There's so much SVU.
 
 [00:30:39] Norm:  
-So many episodes. Just
+So many episodes.
 
 [00:30:41] Will:  
 yeah. I mean, at this point,
