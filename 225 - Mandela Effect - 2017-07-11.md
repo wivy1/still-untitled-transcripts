@@ -728,7 +728,7 @@ one of our listeners
 And the Great Wall, really, what you saw in the trailer, if you were like, " Mmm," that's precisely what. That is the movie is exactly what you think you're going to get from watching the trailers.
 
 [00:21:01] Norm:  
-To cap it into that Con Air story, one of our listeners was the visual effects supervisor on that film,
+To cap an end to that Con Air story, one of our listeners was the visual effects supervisor on that film,
 
 [00:21:01] Adam:  
 Terrific.

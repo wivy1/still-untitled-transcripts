@@ -671,7 +671,7 @@ and that's how he bumped into Stephen Colbert.
 Right. Well, the, I mean, the ratio, but the amazing thing about that wasn't the volume; it was the quality you got at the volume you were doing, which was astounding.
 
 [00:16:25] Adam:  
-I it's one of my favorite things about Comic Con is your compendium of who you saw and what you saw,
+It's one of my favorite things about Comic Con is your compendium of who you saw and what you saw,
 
 [00:16:32] Norm:  
 And they’re now people I know and I'm friends with, and the venue sets up. I mean, they're spending the time putting on the costume, hours.

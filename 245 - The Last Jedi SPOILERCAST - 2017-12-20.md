@@ -1394,7 +1394,7 @@ It's a diaspora of the Force,
 right?
 
 [00:43:10] Will:  
-I wonder if they're gonna if it's the last Jedi because now they're gonna do the silent J and it's gonna be a Jedi situation going forward.
+I wonder if they're gonna if it's the last Jedi because now they're gonna do the silent J and it's gonna be a Yeti situation going forward.
 
 [00:43:19] Norm:  
 Wah wah! Way to kill the conversation. Well, I think we're out of time. There's a lot more to think about.

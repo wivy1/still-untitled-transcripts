@@ -1172,7 +1172,7 @@ Dan Laustsen was the cinematographer, the DP.
 It's amazing. It's beautiful, and as you said, not only layered, but layered like a painting. Like every scene has lighting and detail going deep into the back.
 
 [00:29:03] Norm:  
-Something I did not know until I read the art of the book, which is highly recommended if you love the film. Is that in the sets? So one of the sets she lives in apartment that mirrors neighbors with Richard Jenkins. Richard Jenkins is the other guy who's not Bradley Whitford in Cabin in the Woods.
+Something I did not know until I read the art of the book, which is highly recommended if you love the film. Is that in the sets? So one of the sets she lives in an apartment that mirrors neighbors with Richard Jenkins. Richard Jenkins is the other guy who's not Bradley Whitford in Cabin in the Woods.
 
 [00:29:20] Adam:  
 Okay.

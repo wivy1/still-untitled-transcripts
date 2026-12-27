@@ -59,7 +59,7 @@ Now Mars does not mean Mars the planet.
 No, it stands for machine learning, artificial intelligence, automation, robotics, and space exploration.
 
 [00:01:14] Will:  
-Oh yeah, the four, the most four most important nouns.
+Oh yeah, the four most important nouns.
 
 [00:01:18] Adam:  
 Of course, it was about 200 attendees, 200 of the just some of the best people in the world in each of those fields, and it was really wonderful. I guess if you looked at it from outside, it looks a little like TED, right? Because there's talks. You several people make presentations on a couple of the mornings, but the comparison ends there because this is a much more highly curated in every aspect kind of event where dinners each night you're at a table for six people and you're like. Your place has been.

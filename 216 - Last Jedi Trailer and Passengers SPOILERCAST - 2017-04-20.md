@@ -335,7 +335,7 @@ you know that the trailer opens as you are sure the movie does with the training
 must
 
 [00:07:19] Adam:  
-end. Whether he means that that means that they finally brought peace to the universe or somehow he is turned to the dark side, we don't know.
+end. Jedi must end. Whether he means that that means that they finally brought peace to the universe or somehow he is turned to the dark side, we don't know.
 
 [00:07:28] Norm:  
 I think it's enough for there to be some fun speculation, and we are in the camp where we think the speculation of this kind is fun, but not so much that I don't think we can be spoiled. And you're right; I think it succeeds in getting us ready for the film without giving us too much.
