@@ -47,7 +47,7 @@ Things have been fantastic. I just got back from Minneapolis, where we do Skepti
 That's your last one.
 
 [00:01:46] Rebecca:  
-Last one. Last one. In Minneapolis.
+Last one. Last one.
 
 [00:01:48] Adam:  
 I was just going to ask. How do I get invited to Skepticon?

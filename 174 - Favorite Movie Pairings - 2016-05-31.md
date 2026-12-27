@@ -247,14 +247,11 @@ Yes, that's correct.
 [00:04:06] Will:  
 Okay. So it is Judge Reinhold.
 
-[00:04:11] Unknown speaker:  
-Judge Reinhold.
-
 [00:04:12] Adam:  
 Was in Fast Times at Ridgemont High.
 
 [00:04:13] Will:  
-Right. He played the pirate pirate secret sauce guy.
+Right. He played the pirate secret sauce guy.
 
 [00:04:17] Adam:  
 Loved Phoebe Cates.

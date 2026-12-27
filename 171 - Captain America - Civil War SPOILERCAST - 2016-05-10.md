@@ -233,13 +233,13 @@ It's One of the best seasons of TV ever.
 I totally agree. Second season was fascinating and interesting, but as subsequent seasons happen, there are many things that those girls did that really pissed me off.
 
 [00:05:25] Norm:  
-But it's maybe that was the point.
+But maybe that was the point.
 
 [00:05:26] Will:  
 Yeah,
 
 [00:05:26] Adam:  
-could be absolutely. But this last season is it actually surpasses the first season?
+could be absolutely. But this last season, it actually surpasses the first season.
 
 [00:05:33] Will:  
 Really?

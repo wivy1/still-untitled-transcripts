@@ -317,7 +317,7 @@ Oh no! Photo shoots are perfect.
 Oh yeah. I have. We should talk.
 
 [00:09:12] Adam:  
-But and but like Totoro is not a costume that hasn't been done. Totoro has been done. There's many many many wonderful totally spanning the spectrum versions of Totoro. In fact, Ippolito sent me a picture from Dragon Con of a Tron Totoro, of Totoro with like Tron lights all over.
+But and but like Totoro is not a costume that hasn't been done. Totoro has been done. There's many many many wonderful totally spanning the spectrum versions of Totoro. In fact, Ippolito sent me a picture from Dragon Con of a Tron Totoro, of Totoro with like Tron lights all over it.
 
 [00:09:32] Will:  
 I don't know. I just that's a mashup. I reject this. I reject this.

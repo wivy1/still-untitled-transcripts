@@ -434,7 +434,7 @@ Dot com. A lot of stink eye. A lot of side eye. And then. But it was fun. The th
 Rideables sounds pretty good.
 
 [00:11:40] Will:  
-I love it. They feel it. It feels almost like I imagine riding the conveyor belt and the Jetsons would, right? It feels effortless because after you internalize controls, you just kind of think the thing that you want to do, and then it happens.
+I love it. They feel it. It feels almost like I imagine riding the conveyor belt on the Jetsons would, right? It feels effortless because after you internalize controls, you just kind of think the thing that you want to do, and then it happens.
 
 [00:11:53] Adam:  
 And being, I'm a very experienced unicycle rider. [unclear: Uh,/-] I can go up and down stairs and juggle on it and everything. And I love the SBU. [unclear: I pre./Um, I perf,] I think the Onewheel gives me even more of that. I'm looking at a place, and I am heading over there now.

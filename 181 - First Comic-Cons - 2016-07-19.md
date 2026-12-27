@@ -566,10 +566,10 @@ Who are you missing?
 Probably Gates.
 
 [00:12:48] Adam:  
-Who am I missing? I haven't met. I haven't met Picard.
+Who am I missing? I haven't met Picard.
 
 [00:12:53] Norm:  
-I bet. I bet Patrick Stewart's the one who doesn't hang. He's the one that's probably busier.
+I bet Patrick Stewart's the one who doesn't hang. He's the one that's probably busier.
 
 [00:12:57] Rebecca:  
 He's the dad who's always away at work.

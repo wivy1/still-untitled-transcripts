@@ -251,7 +251,7 @@ Julia, my wife, she wasn't with me, but we were talking a couple of times a day,
 I had a question. You've done talks, all sorts of talks. You've done talks like TED at like the EG conference, which you can Google and find. There's a great talk about the Maltese Falcon and the Dodo Bird sculpture. You've done Moth, which is a pure storytelling exercise, but TED has different goals. So when Chris gives you feedback, is it more in terms of the structure of it, or is it in terms of like you're not getting what he as the TED organizer wants the talk to do?
 
 [00:08:34] Adam:  
-[unclear: No] He was so I was part of a I was part of a rubric for this group of talks, session two called Repatterning, radical repatterning. That was helped me in thinking about this.
+[unclear: No] He was—so I was part of a rubric for this group of talks, session two called Repatterning, radical repatterning. That was helped me in thinking about this.
 
 [00:08:48] Will:  
 what does repatterning mean?

@@ -359,10 +359,10 @@ It's a vanity play.
 It's beautiful. I mean, it's actually from a visual standpoint. I was like, " Well done, everybody." I mean, that's really complex and intense.
 
 [00:11:24] Will:  
-well. That's why you. That's why you pay for Sam Mendes, right? Is you get a beautiful movie.
+well. That's why you pay for Sam Mendes, right? Is you get a beautiful movie.
 
 [00:11:27] Adam:  
-I and you know that's the other thing. This is movie is lovely, but the problem is Sky Roger Deakins Skyfall is such a fucking masterpiece visually. It's maybe the most beautiful Bond film, even though I don't think it's the best.
+And you know that's the other thing. This is movie is lovely, but the problem is Roger Deakins’ Skyfall is such a fucking masterpiece visually. It's maybe the most beautiful Bond film, even though I don't think it's the best.
 
 [00:11:41] Norm:  
 Let’s just talk about the Manor fight scene when they lit up the entire the Skyfall Manor at night with those all those lights. It is a movie with great moments. I think Spectre and a movie with a lot of terrible moments. The most boring, fast-paced car chase scene. I’ve seen
