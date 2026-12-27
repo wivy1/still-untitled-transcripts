@@ -824,7 +824,13 @@ yeah,
 that it might have been a region coding thing. He might have moved to a different region,
 
 [00:29:05] Will:  
-so he like went to Japan or something, and it didn't work because he was in Japan.
+so he like went to Japan or something, and it
+
+[00:29:07] Adam:  
+didn't work because he
+
+[00:29:07] Will:  
+was in Japan.
 
 [00:29:08] Adam:  
 If you owned a DVD that was region coded, which they almost all of them are,

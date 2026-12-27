@@ -833,7 +833,7 @@ against the place where they live.
 It's fascinating, fascinating, and the levels of that complexity that plays across their faces as they move through the narrative of this show is something that I find endlessly fascinating.
 
 [00:23:53] Will:  
-It's just just unpacking a performance. It's the kind of show that like I'm not going to say this because I don't want to do it. I don't think, but like each episode has something, a level of complexity with a performance that there's something to unpack and figure out. Okay, that this actor is doing this and this is leading to this and this is leading to this and it's leading to this and all of these motivations are showing and it's astounding.
+It's just unpacking a performance. It's the kind of show that like I'm not going to say this because I don't want to do it. I don't think, but like each episode has something, a level of complexity with a performance that there's something to unpack and figure out. Okay, that this actor is doing this and this is leading to this and this is leading to this and it's leading to this and all of these motivations are showing and it's astounding.
 
 [00:24:16] Adam:  
 Well, there's so this isn't a spoiler because this happens a lot. At one point, Keri Russell is working somebody and she's pretending to be somebody else and she's romantically involved with this person. And you've seen this several times before. They both have romantic entanglements with people that they are running as it were.

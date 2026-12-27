@@ -302,7 +302,13 @@ Okay.
 Yeah, we can reveal. I mean, people have already seen.
 
 [00:08:51] Adam:  
-I was Wiley Post, the developer of the very first spacesuit in 1934. Wiley Post is totally worth looking up. He wore a white eye patch.
+I was Wiley Post, the
+
+[00:08:52] Norm:  
+developer
+
+[00:08:53] Adam:  
+of the very first spacesuit in 1934. Wiley Post is totally worth looking up. He wore a white eye patch.
 
 [00:08:59] Simone:  
 Oh, really?
@@ -719,7 +725,7 @@ Yeah, totally.
 So you have to watch the video when that comes out. But I'm looking for that's like going to be one of the big highlights of Comic Con this year.
 
 [00:20:27] Adam:  
-You have do you have a secret plan you're looking to implement while you're here, or you're just along for the ride and looking for some wonderful distraction?
+Do you have a secret plan you're looking to implement while you're here, or you're just along for the ride and looking for some wonderful distraction?
 
 [00:20:34] Simone:  
 I am very planless.
