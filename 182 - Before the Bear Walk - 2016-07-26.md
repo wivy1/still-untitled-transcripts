@@ -500,7 +500,7 @@ yeah,
 yeah. So this is like the time travel story. It went. It went great. It went great.
 
 [00:19:41] Adam:  
-Great. We don't know how it's going to go. We don't know how long it's going to take for someone to recognize me. It's I'm fascinated by what's going to happen here.
+Great. We don't know how it's going to go. We don't know how long it's going to take for someone to recognize me. I'm fascinated by what's going to happen here.
 
 [00:19:50] Simone:  
 Are you worried about anything?

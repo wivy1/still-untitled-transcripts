@@ -194,10 +194,10 @@ But it does feel like home and then I'm downstairs and I'm like what are you doi
 that's cool
 
 [00:06:25] Norm:  
-Did you were able to stay in touch with pop culture media news
+Were you able to stay in touch with pop culture media news
 
 [00:06:29] Adam:  
-yes actually I have been this is going to be a long longer than longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
+yes actually I have been this is going to be a longer podcast than most I suspect I spent I just finished last night the 13 episodes of Jessica Jones
 
 [00:06:38] Norm:  
 incredible

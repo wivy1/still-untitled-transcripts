@@ -701,7 +701,7 @@ The worst people to play against are the tight conservatives that when that occa
 Yeah,
 
 [00:15:08] Will:  
-that that's completely unpredictable.
+that's completely unpredictable.
 
 [00:15:10] Adam:  
 It is totally unpredictable, and we've you know it was a lovely game for a while, but we've been thinking lately we've got to do it again. And I think in January I'm going to start up a regular night game because it's really fun to do. Have you had a poker game?

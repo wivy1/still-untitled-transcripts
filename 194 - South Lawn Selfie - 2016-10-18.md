@@ -119,7 +119,7 @@ and it was rainy and crappy,
 Sorry.
 
 [00:03:29] Will:  
-but still really good. Like it was wet and it wasn't it wasn't you know it wasn't springtime in New York, which is the best New York.
+but still really good. Like it was wet and you know, it wasn't springtime in New York, which is the best New York.
 
 [00:03:37] Adam:  
 Well, no, I see. New York has these two periods, and it's in April and it's in October, and those two seasons, if you will New York is like it's this perfect temperature. Everyone, I mean, I just I love New York. I lived there, I grew up there. I and going back there in October and taking my kid and his girlfriend. Was just thrilling to watch them become intoxicated with Manhattan,

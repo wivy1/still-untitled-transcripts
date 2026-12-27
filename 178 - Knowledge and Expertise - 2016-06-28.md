@@ -794,7 +794,7 @@ it's written by Neal Stephenson, who's famous for, along with William Gibson, es
 I know in two hours. That's you got to break it up. I feel like it's got to be a trilogy.
 
 [00:25:51] Adam:  
-I don't know. I have no idea. I this is not something that I know. It's a lot of material to cover. And the book has three distinct parts to it.
+I don't know. I have no idea. This is not something that I know. It's a lot of material to cover. And the book has three distinct parts to it.
 
 [00:25:58] Norm:  
 Yeah.
