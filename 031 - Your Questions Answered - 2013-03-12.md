@@ -443,7 +443,7 @@ If I say, " Cut me a piece of wood that's two feet long with a hole in either en
 Blueprints matter; otherwise, just eyeball. Okay, there you go. Christoph wants to know. He was visiting our about page on the site. I didn't even know we had an about page on the site, but I guess we must have written it at some point. And it says that you were restoring a car, so he wants to know if the car was possibly that beautiful Volvo 245 and how far into the project you are in a little background.
 
 [00:14:46] Adam:  
-Well, no, I the Volvo 245 that I wrote about in Wired last year with clouds all over that was my first car bought in 1990 1990 it was a '78 245 DL. I loved that car. We destroyed a couple of Volvo station wagons yesterday on MythBusters. I can't. Can't say why, but what was great about them is that sitting in that Volvo, it smelled like my early 20s.
+Well, no, the Volvo 245 that I wrote about in Wired last year with clouds all over that was my first car bought in 1990 1990 it was a '78 245 DL. I loved that car. We destroyed a couple of Volvo station wagons yesterday on MythBusters. I can't. Can't say why, but what was great about them is that sitting in that Volvo, it smelled like my early 20s.
 
 [00:15:14] Will:  
 Really?
@@ -479,7 +479,7 @@ And I learned to work on cars on that car. That that was the car that taught me.
 Oh, cool!
 
 [00:15:52] Adam:  
-It is from it's from New Zealand, so it's right hand drive. It's beautiful. And I had it fully restored from the studs on up, except for the engine, which is dying. And not only is it dying, this thing is a beast. It's a beautiful Land Cruiser. There's pictures of it in my Twitter feed. I'll send you guys some to post on the site for this. And it's gorgeous. And it'll climb a muddy wall in the rain.
+It's from New Zealand, so it's right hand drive. It's beautiful. And I had it fully restored from the studs on up, except for the engine, which is dying. And not only is it dying, this thing is a beast. It's a beautiful Land Cruiser. There's pictures of it in my Twitter feed. I'll send you guys some to post on the site for this. And it's gorgeous. And it'll climb a muddy wall in the rain.
 
 [00:16:20] Will:  
 Oh yeah.

@@ -62,7 +62,7 @@ Yeah.
 But most of it, most of what we talked about was just as an appreciation of the film and the work that went into making the film and kind of reflecting on what that what what's changed over the 10 13 years since that film since that movie came out.
 
 [00:00:50] Adam:  
-And I worked on it for more than a year. And I had a you know a it was a really wonderful project to work on. So it was great to see it again. I have a higher opinion of the movie now than I did when it first came out.
+And I worked on it for more than a year. And, you know, it was a really wonderful project to work on. So it was great to see it again. I have a higher opinion of the movie now than I did when it first came out.
 
 [00:01:02] Will:  
 It's interesting to me. To hear you say, " Oh, I worked on that movie for a year, and then we saw maybe what a couple of dozen shots all told."

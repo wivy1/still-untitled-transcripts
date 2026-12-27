@@ -53,7 +53,7 @@ I'm doing pretty good. The holidays were incredibly nice and quiet for me.
 That's not usual for you because the last time you had a break from the show, you went on this whirlwind tour of North America, it seemed like.
 
 [00:00:48] Adam:  
-Yeah. And so this, this, the Christmas break was in the end three weeks of real quiet followed by two first weeks of January of real quiet, so it's been quite gentle. Sketchfest is here in the city right now.
+Yeah. And so the Christmas break was in the end three weeks of real quiet followed by two first weeks of January of real quiet, so it's been quite gentle. Sketchfest is here in the city right now.
 
 [00:01:01] Norm:  
 Wonderful, and you're kind of its honorary mascot.

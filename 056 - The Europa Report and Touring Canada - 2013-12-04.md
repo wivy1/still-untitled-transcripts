@@ -71,7 +71,7 @@ Yeah.
 Norm, what did you think about it? Like, are you ready for a tour gig? Are you ready to get on the bus?
 
 [00:02:30] Norm:  
-A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. It I love the idea that you're seeing you're waking up in a new place every day.
+A month is a perfect amount of time, and the way you're doing it, Adam, is that you're on the bus, you know, a couple most of the time, but then you also fly to some places, and there's some nights that you do get to stay at hotels. I love the idea that you're seeing you're waking up in a new place every day.
 
 [00:02:47] Adam:  
 I'm waking up in a new place every day, and in contrast to the last time we did this tour, I am really, really trying to get out every single day. It's quite easy to calcify into the bus and never leave the bus. And then after like five or six cities, you're like, " What have I been doing?" So actually, I went to a bookstore today. When I'm done with you guys, I might actually go out and buy a scarf. And it's lovely to actually see each town that I'm in and actually get you know some pictures and some memories of each place. It actually makes it feel much more. Strangely, it makes me feel more relaxed having that activity.
