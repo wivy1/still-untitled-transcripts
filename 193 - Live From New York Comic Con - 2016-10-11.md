@@ -212,7 +212,7 @@ I'm not going to do that.
 No, I don't. Think so,
 
 [00:05:02] Adam:  
-but I actually have a wig of my hair that you could wear. You could cosplay as me.
+but I actually have a wig of my hair that you could wear. You can cosplay as me.
 
 [00:05:06] John Scalzi:  
 That's a thought.

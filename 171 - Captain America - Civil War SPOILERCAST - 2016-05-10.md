@@ -1028,7 +1028,7 @@ And Paul Rudd, yeah. I love him, big fan. Hey.
 And grabs his shoulders, which was an impromptu moment. They wrote that like that morning. It was it that they like because Paul Rudd, likable guy.
 
 [00:23:46] Adam:  
-Well, let's also point out that I mean, you say it's a great time for good action hero movies. One of the reasons is is because all of the casts are top notch actors. Really, I mean, I will defend every single one of them as really among the best actors. Chris, Chris, sorry, Chris Evans is amazing as Cap. All of the supporting smaller characters, I Robert Downey Jr. Of course, it's like it's and again the
+Well, let's also point out that I mean, you say it's a great time for good action hero movies. One of the reasons is because all of the casts are top notch actors. Really, I mean, I will defend every single one of them as really among the best actors. Chris, Chris, sorry, Chris Evans is amazing as Cap. All of the supporting smaller characters, I Robert Downey Jr. Of course, it's like it's and again the
 
 [00:24:12] Norm:  
 they got their money's worth when they paid for Robert Downey Jr.

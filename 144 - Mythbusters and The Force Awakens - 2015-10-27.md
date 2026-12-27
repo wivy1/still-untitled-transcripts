@@ -125,10 +125,10 @@ Well, and I mean, I have to imagine that that has to be. I mean, it's emotional 
 Yes,
 
 [00:05:09] Will:  
-but the like just just the people is the thing that that that I got I get upset about.
+but, like, just the people is the thing that I get upset about.
 
 [00:05:15] Adam:  
-Yeah, well one thing is Jamie and I do extracurricular stuff. We've done some stuff for corporations. The fact is, is whenever we do we try and hire our people to do it, and most of the time we're successful. And I truly hope to keep as many of these folks busy in the next year as I can because I work incredibly well with this group. And one of the things we say to clients is, if you'd like this video to be done in the time frame that we want to do it in, because it's very tight you got to hire our crew because our crew knows exactly how to work with us.
+Yeah, well one thing is Jamie and I do extracurricular stuff. We've done some stuff for corporations. The fact is, whenever we do we try and hire our people to do it, and most of the time we're successful. And I truly hope to keep as many of these folks busy in the next year as I can because I work incredibly well with this group. And one of the things we say to clients is, if you'd like this video to be done in the time frame that we want to do it in, because it's very tight you got to hire our crew because our crew knows exactly how to work with us.
 
 [00:05:51] Norm:  
 So how do you feel though? I mean, how do you feel looking back? You've had a few weeks to digest. and go through the interviews.

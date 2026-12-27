@@ -167,7 +167,7 @@ It feels like that. It feels a little like Blade Runner. And I'm can I talk arch
 Yeah,
 
 [00:04:48] Adam:  
-absolutely. So one of the things that they've been doing with their money is trying to build a genuinely a genuine real metropolis, not a fake one, and they're spending tons of dough bringing radical and interesting and amazing architecture to the place. If I was an architecture student, I would absolutely be moving there because this is where they're willing to try radical things that are awesome.
+absolutely. So one of the things that they've been doing with their money is trying to build a genuine real metropolis, not a fake one, and they're spending tons of dough bringing radical and interesting and amazing architecture to the place. If I was an architecture student, I would absolutely be moving there because this is where they're willing to try radical things that are awesome.
 
 [00:05:12] Will:  
 Well,

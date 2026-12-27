@@ -527,7 +527,7 @@ Rap battles, epic epic lip sync battle has like you know they get everybody.
 Yes,
 
 [00:12:11] Adam:  
-and now this Doll & Em, it's like you know John Cusack in an episode and it's just it's wonderful. Susan Sarandon plays crazy Susan Sarandon.
+and now this Doll & Em, it's like you know John Cusack's in an episode and it's just it's wonderful. Susan Sarandon plays crazy Susan Sarandon.
 
 [00:12:21] Will:  
 Oh, that's great, but I mean that kind of started with Curb, right? Or Entourage, really?

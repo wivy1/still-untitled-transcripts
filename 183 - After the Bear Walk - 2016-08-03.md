@@ -272,7 +272,7 @@ and it's only been like a week and a day, so not much time, but so much has gone
 The bear walk was super successful.
 
 [00:06:51] Will:  
-Does anybody guess?
+Did anybody guess?
 
 [00:06:51] Adam:  
 No,

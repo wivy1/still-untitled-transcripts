@@ -602,7 +602,7 @@ Oh God, I can't read more than 10 of them before I'm so depressed. I have to mov
 Right.
 
 [00:15:11] Will:  
-Well, but the idea of a cognitive
+Well, but the idea of a cognitive bias.
 
 [00:15:12] Adam:  
 these are all the ways. Sorry, a cognitive bias is all the ways in which we fool ourselves. We have confirmation bias. We have the fallacy of false equivalence. We have always all these ways in which we can get in the way of our own understanding of things because of the way we expect them to be.

@@ -566,7 +566,7 @@ The gist of the Big Short is that they saw that the mortgage securities were wea
 There were several players who saw what was happening coming down the pike,
 
 [00:15:43] Norm:  
-and these aren't the people who caused the financial crisis. And there are some of the people, like in all levels, from Standard and Poor’s, some rating agencies, to the people giving out rating loans. All those people and banks.
+and these aren't the people who caused the financial crisis. And there are some of the people, like in all levels, from Standard and Poor’s, some rating agencies, to the people giving out writing loans. All those people and banks.
 
 [00:15:55] Will:  
 The guy who wrote the software that made the swaps actually happen -

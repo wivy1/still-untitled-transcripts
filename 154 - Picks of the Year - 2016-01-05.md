@@ -674,7 +674,7 @@ Really,
 it totally works.
 
 [00:18:49] Adam:  
-Wow, I've want I've got to see it. I saw that it existed. I didn't watch it yet.
+Wow, I've got to see it. I saw that it existed. I didn't watch it yet.
 
 [00:18:54] Will:  
 I really like Mad Max. I saw Trainwreck over the break, which I thought was a lovely.

@@ -275,7 +275,7 @@ It is still janky to a point that I'm very anxious about putting the security of
 But I still, however, put a digital lock on my front gate.
 
 [00:08:13] Will:  
-Right, that's it. I don't like the chance of me messing that up when I program it, or it messing up when something you know when the power goes off.
+Right, that's it. The chance of me messing that up when I program it, or it messing up when something you know when the power goes off.
 
 [00:08:20] Adam:  
 Right,
@@ -299,7 +299,7 @@ So then you can have like an email and something else open at the same time, whi
 That's cool.
 
 [00:08:44] Will:  
-It's other than that, it's kind of like a bunch of small cosmeticy stuff. The there's more contextual information. So the one thing that they did that I really like is they brought back. Remember the old slide in from the like when you're on the home screen and you went left one. Yeah, the search window that page is back, and it has stuff like the most frequently contacted. It has
+It's other than that, it's kind of like a bunch of small cosmeticy stuff. The there's more contextual information. So the one thing that they did that I really like is they brought back. Remember the old slide in from the like when you're on the home screen and you went left one. There's a search window. That page is back, and it has stuff like the most frequently contacted. It has
 
 [00:09:04] Adam:  
 that's very useful feature to me.
