@@ -563,7 +563,7 @@ Button off when you're out of tape or Blu-ray.
 Assume, assume like Top Chef or something like that, where they're in a confined environment. There's like 20 people in there,
 
 [00:19:55] Adam:  
-and that's being edited by a director in the truck. That's being it's basically all the footage is being grabbed. On MythBusters, we don't have that luxury. We have one main camera. We have two cameras for discussions between Jamie and I, so we don't have to redo them, and that keeps it more natural. But for the most part, our cameramen have to think like editors, and that means something has to be moving in the shot all the time. You'll notice my favorite shots are the ones where it's like let's say it's raining during the lawnmower episode last year, or was it this year? I don't think lawnmowers aired yet.
+and that's being edited by a director in the truck. It's basically all the footage is being grabbed. On MythBusters, we don't have that luxury. We have one main camera. We have two cameras for discussions between Jamie and I, so we don't have to redo them, and that keeps it more natural. But for the most part, our cameramen have to think like editors, and that means something has to be moving in the shot all the time. You'll notice my favorite shots are the ones where it's like let's say it's raining during the lawnmower episode last year, or was it this year? I don't think lawnmowers aired yet.
 
 [00:20:35] Norm:  
 Has it?

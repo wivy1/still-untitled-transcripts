@@ -275,7 +275,7 @@ it's fantastic, and I think that let's just talk about the Mad Max Road Warrior 
 I think that's a general, a very safe statement.
 
 [00:07:51] Adam:  
-Mad Max the first one, which is much. Darker and really disturbing and upsetting film is the second best, and Beyond Thunderdome has some redeeming qualities, although it's a little more comic,
+Mad Max the first one, which is a much darker and really disturbing and upsetting film is the second best, and Beyond Thunderdome has some redeeming qualities, although it's a little more comic,
 
 [00:08:03] Norm:  
 more B movie.
