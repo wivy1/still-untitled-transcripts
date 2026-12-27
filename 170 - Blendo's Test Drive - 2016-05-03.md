@@ -533,7 +533,7 @@ okay,
 also a really amazing guy, and it was an eye opening journey. I'm going to I'm still gathering all the data about the visits, but we're going to do a post where I link to all these different organizations I visited on tested because it was just so transformative, and I'm going to go to other cities in the next few months.
 
 [00:16:04] Will:  
-If people want to know, if people, if librarians or people in city city government are listening to this now and want to know. How to do this on their scale?
+If people want to know, if librarians or people in city government are listening to this now and want to know how to do this on their scale,
 
 [00:16:13] Adam:  
 Yes.

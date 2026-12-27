@@ -296,10 +296,10 @@ No rule, no exceptions.
 There is no excuses.
 
 [00:05:00] Adam:  
-No excuses. The the response when you are caught is to be like, " My bad." Not double down and be like, " I am in a modified version of my living room," and everyone just needs to deal.
+No excuses. The response when you are caught is to be like, " My bad." Not double down and be like, " I am in a modified version of my living room," and everyone just needs to deal.
 
 [00:05:10] Will:  
-This is, it was a really important call.
+It was a really important call.
 
 [00:05:12] Norm:  
 Now, the food service. Do

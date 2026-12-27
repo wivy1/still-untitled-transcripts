@@ -749,7 +749,7 @@ what other things came out of Comic Con. I hosted the Expanse panel.
 Oh yeah, yeah, yeah. I didn't get to see that.
 
 [00:17:08] Adam:  
-So it was great. Not only is Expanse terrific, and by the way, I know we back when watched the first four episodes. Have you continued on?
+So it was great. Not only is the Expanse terrific, and by the way, I know we back when watched the first four episodes. Have you continued on?
 
 [00:17:15] Norm:  
 I have not finished the rest of the series.

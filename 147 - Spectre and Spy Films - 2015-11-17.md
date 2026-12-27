@@ -152,7 +152,7 @@ yeah, yeah. And they recently for Halloween they replayed the mom under the bed 
 House, I think is what that one was called.
 
 [00:05:17] Adam:  
-It’s the most messed up. I mean, I've seen that one, and it is it will haunt your dreams.
+It’s the most messed up. I mean, I've seen that one, and it will haunt your dreams.
 
 [00:05:22] Will:  
 Yeah, yeah.

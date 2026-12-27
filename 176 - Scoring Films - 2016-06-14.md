@@ -455,7 +455,7 @@ Yeah,
 yeah,
 
 [00:14:08] Norm:  
-fantastic. I love movie scores. I think they don't get enough appreciation. The one thing I wish composer - I don't know who decides this - if it's composer,
+fantastic. I love movie scores. I think they don't get enough appreciation. The one thing I wish composer - I don't know who decides this - if it's a composer,
 
 [00:14:17] Will:  
 yeah -

@@ -704,10 +704,10 @@ Oh, I can't.
 I went to The Big Short. So this is here's the pitch. It's a semi comedy about the financial disaster of 2007, 2008. It gives you a. Here's the thing. In order for you to get what's going on in this movie, you it is required that you understand the financial instruments of credit, default swaps, and all of that. And in order to get through this exposition, they have famous people show up randomly in the middle of the film. Like now, to explain what a credit default swap is, here's Margot Robbie in a bathtub. Here's Anthony Bourdain cooking some meat while he tells you about how this works.
 
 [00:20:02] Will:  
-Oh, that's great! And
+Oh, that's great!
 
 [00:20:02] Adam:  
-it's brilliant. It takes you out of the film, gives you a little bit of knowledge, drops you back into the film where the cast is unbelievable. Ryan Gosling,
+And it's brilliant. It takes you out of the film, gives you a little bit of knowledge, drops you back into the film where the cast is unbelievable. Ryan Gosling,
 
 [00:20:11] Norm:  
 Christian Bale,

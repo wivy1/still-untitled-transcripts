@@ -593,10 +593,10 @@ She's a poisonous character, Julia. Yeah. And there is so much that they take yo
 like literally as the world is
 
 [00:18:14] Adam:  
-as the world is ending. Neal has an amazing ear for that that oscillation between the micro and the macro.
+as the world is ending. Neal has an amazing ear for that oscillation between the micro and the macro.
 
 [00:18:24] Will:  
-It's just it's astounding because, like I said, the things that had the biggest impact were the smallest, smallest things, the loss of some robots or the you know something that that yeah
+It's just astounding because, like I said, the things that had the biggest impact were the smallest, smallest things, the loss of some robots or the you know something that that yeah
 
 [00:18:35] Adam:  
 yeah. So there is the book is packed with these beautiful moments, and you are really wondering as you are reading it how it's going to come about. Like, okay, so now I know the white rain is the hard rain is going to happen. So I am wondering when they're going to get to it, right? Like, are they going to get to it early? Because it feels at the beginning of the book like you are moving along at a very fast clip,

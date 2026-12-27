@@ -71,7 +71,7 @@ And you're an artist.
 I'm not. I'm not cool enough to be an artist. I feel
 
 [00:05:02] Tom:  
-you're an artist because your robots are self proclaimed shit. What do you call these shitty robots?
+you're an artist because your robots are self proclaimed shit. What do you call shit robots?
 
 [00:05:10] Simone:  
 Shitty robots. Not I. I Google translated a headline on a Spanish article, and it said " Simone Giertz builds robot of shit." They're not made of shit. They're shitty robots. But I mean, because you have this like whole thought process around it, and this very like good way to talk about what you do. This beautiful way of talking about what you do. Do you feel that that's like telling the story of what you do is a big part of your artistry, or is it mainly the art itself?

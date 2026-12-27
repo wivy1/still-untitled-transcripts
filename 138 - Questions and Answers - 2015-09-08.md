@@ -377,7 +377,7 @@ Yeah.
 Is the fiction section, which is sorted alphabetically by author, and the two hardest sections to scan the ISBNs of. Our poetry section and our fiction section, and it's because a lot of the poetry books and the fiction books are old, and they don't have either UPC symbols that Delicious just scans in, which means you have to do it manually. And this is where, you know, this is where this project ground to a complete halt. So, people who think that I'm just constantly productive, please know that for everything I finish, there's a bloody body of an unfinished project lying by the side of the road, and those books all spine up is like basically half my fiction section, which I have not yet gotten the energy to manually type in the ISBN.
 
 [00:14:21] Will:  
-Now, Delicious, you can just take a picture of the cover, and if Amazon has that that that edition anywhere in there, if it's not more than 40 years old,
+Now, Delicious, you can just take a picture of the cover, and if Amazon has that edition anywhere in there, if it's not more than 40 years old,
 
 [00:14:30] Adam:  
 well, so I do have a fair number that are.
@@ -386,7 +386,7 @@ well, so I do have a fair number that are.
 that might work. It might help a little bit.
 
 [00:14:34] Adam:  
-All right, so that that that there's another answer.
+All right, so there's another answer.
 
 [00:14:37] Will:  
 There you go. We're answering stuff people didn't even ask.
