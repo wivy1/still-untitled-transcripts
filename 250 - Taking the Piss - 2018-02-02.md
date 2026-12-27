@@ -719,7 +719,7 @@ It's in Chicago. Gone. It's always in like January, which is the best time of ye
 Nice.
 
 [00:20:55] Will:  
-I saw a bunch of friends of Tested Dan Shapiro and a bunch of other folks that that you guys all know. I learned how to. I got to so Ord Camp is a it's a foo camp alike. So it's like a build your own conference. They just bring a bunch of interesting people and give everybody post it notes at the start of the at the start of the conference and tell you tell people to either. Write something that they're happy to teach people, or write something they'd like to learn about, and then you stick it on a big board, and it kind of self organizes into a schedule.
+I saw a bunch of friends of Tested Dan Shapiro and a bunch of other folks that that you guys all know. I learned how to. I got to so Ord Camp is a it's a foo camp alike. So it's like a build your own conference. They just bring a bunch of interesting people and give everybody post it notes at the start of the conference and tell people to either. Write something that they're happy to teach people, or write something they'd like to learn about, and then you stick it on a big board, and it kind of self organizes into a schedule.
 
 [00:22:29] Adam:  
 That sounds really cool.

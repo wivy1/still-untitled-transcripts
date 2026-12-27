@@ -191,7 +191,7 @@ No, actually, so understand that he signed that contract or whatever that deal g
 Yeah.
 
 [00:07:34] Adam:  
-And so we sat down at dinner before the interview, and I said, " You want to bring it up, or should we let the audience bring it up?" He's like, " Let's let the audience bring it up." And I totally agree with that. That's the organic way to let that happen.
+And so we sat down at dinner before the interview, and I said, " You want to bring it up, or shall we let the audience bring it up?" He's like, " Let's let the audience bring it up." And I totally agree with that. That's the organic way to let that happen.
 
 [00:08:02] Norm:  
 I was. Okay.

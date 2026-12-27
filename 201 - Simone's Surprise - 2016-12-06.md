@@ -272,7 +272,7 @@ Oh, I thought it was. I thought it was like the firewall on a throttle.
 We talked about this on the podcast before.
 
 [00:08:06] Adam:  
-The balls to the wall is so an elevator when it's going down has a little parallelograms of these steel balls on a. On a thing that basically, as it's spinning faster, they go out and they slow it down, the centrifugal force. Wow. And so it's called a governor. And when you say we're going to go balls out, that means you're going as fast as the governor will allow you to go.
+The balls to the wall is so an elevator when it's going down has a little parallelograms of these steel balls on a thing that basically, as it's spinning faster, they go out and they slow it down, the centrifugal force. Wow. And so it's called a governor. And when you say we're going to go balls out, that means you're going as fast as the governor will allow you to go.
 
 [00:08:06] Simone:  
 [unclear: But / But I love balls / But I love balls to the wall].

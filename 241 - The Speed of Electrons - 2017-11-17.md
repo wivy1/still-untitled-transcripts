@@ -239,7 +239,7 @@ Also, this is a film where they had a ton of reshoots. They brought in Joss Whed
 Oh no doubt, and a movie like this, there's thousands or tens of thousands of effects shots, right? With like probably six or seven companies all working on different bits and pieces. You know, if it's like the Marvel movies, then you look at the VFX reel at the end of that, and there's a half dozen companies at least on any one of those films. So it's a big undertaking.
 
 [00:14:12] Adam:  
-Digg had that classic link that they usually do for big blockbusters. Busters like this, which is the what are the reviews overall saying about Justice League? And I clicked on it because I tend to like that aggregate that they do. But on my mobile phone, I could not get past whatever pop up ad they had. It would show up and just take over the whole screen, and there was no way to get rid of it or scroll past it without signing up for some bullshit ref. So I just was like, nah, never mind. See you later.
+Digg had that classic link that they usually do for big blockbusters like this, which is the what are the reviews overall saying about Justice League? And I clicked on it because I tend to like that aggregate that they do. But on my mobile phone, I could not get past whatever pop up ad they had. It would show up and just take over the whole screen, and there was no way to get rid of it or scroll past it without signing up for some bullshit ref. So I just was like, nah, never mind. See you later.
 
 [00:14:42] Will:  
 Can we talk about what grinds my gears, Adam?

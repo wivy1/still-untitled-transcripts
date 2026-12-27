@@ -629,7 +629,7 @@ It is, yeah. I feel like I'm gonna hurt myself one one day badly because you're 
 Yourself,
 
 [00:23:03] Simone:  
-and it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it's like leaning on like two 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
+and it was it's a pretty big. Like they built the bed like a fucking house. Like it's heavy. I bet it's like leaning on like 200-300 pounds. And I'm like, no, I'm just gonna lower it. I could call over my friend, but no, I'm just gonna do it myself. And I just, I don't know. It's just a lot of folly.
 
 [00:23:42] Adam:  
 I do the same thing. I had I used to have a benchtop Enco Mill here. It weighs 600 pounds, and I got it onto its stand myself alone here. And I did it carefully. Don't worry. But I love doing stuff like that. I'm like you. I'm not gonna call people on a Sunday. I'm just gonna be like, let's just work through this problem.

@@ -176,7 +176,7 @@ I remember that when we filmed our Pussy Grabs Back video for your channel, Laur
 Is that true?
 
 [00:07:38] Norm:  
-And so it's about like what's the story you want to tell? Like you're going to get different types of enjoyment from watching Simone's video versus one of your videos. It's all about the same like variants of a process. But I mean, a lot of people I think out there who want to start making videos for YouTube or different platforms and show the things they're making have to go through these the same steps.
+And so it's about like what's the story you want to tell? Like you're going to get different types of enjoyment from watching Simone's video versus one of your videos. It's all about the same like variance of a process. But I mean, a lot of people I think out there who want to start making videos for YouTube or different platforms and show the things they're making have to go through these the same steps.
 
 [00:07:59] Adam:  
 Well, and I love Simone's videos, and I love your videos, Laura. And it wouldn't occur to me to try and imitate them, right? Like, there's this, and it's not even like I'm trying to hit a certain style. I have a rhythm with the folks that I work with, and you guys do too. And I know that having traveled around the country with Michael Stevens from Vsauce, there's a lot of teenagers, and I'm sure you get this, who ask questions of him because it's clear in their mind they're thinking, " Oh man, making videos for YouTube has to be the easiest lifestyle there is." And the answer is, holy hell, it is a tremendous gargantuan volume of work. And when you want to do it right, and when you want to do it with quality, it's like it takes everything you have.
