@@ -23,7 +23,7 @@ Yes, the electrons are moving a little faster this week, I think.
 it's possible. It's entirely possible. I am in Buffalo, New York, this afternoon. I'm actually going to see our tested contributor Terry Dunn later on today.
 
 [00:01:15] Norm:  
-Ah, you got to fly some RC RC planes or quadcopters.
+Ah, you got to fly some RC planes or quadcopters.
 
 [00:01:19] Adam:  
 I don't know what he has in store for me, but he's picking me up later on, and we're going to hang out before the show.

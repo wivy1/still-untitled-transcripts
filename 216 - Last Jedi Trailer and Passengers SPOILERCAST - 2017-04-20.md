@@ -527,7 +527,7 @@ okay. I'd really like to read that.
 So,
 
 [00:13:23] Norm:  
-and Jon Spaihts also was one of the first writers on Prometheus, and this was a script to give you some sense context of why Hollywood. When you talk to a lot of people who filmmakers, they say this. Everyone says the script was so good. The script was so good. The reason they're saying that is that passengers, the script that Jon Spaihts wrote, this is almost a. A decade ago now was on the blacklist as the blacklist was being formed, and this is the
+and Jon Spaihts also was one of the first writers on Prometheus, and this was a script to give you some sense context of why Hollywood. When you talk to a lot of people who are filmmakers, they say this. Everyone says the script was so good. The script was so good. The reason they're saying that is that passengers, the script that Jon Spaihts wrote, this is almost a decade ago now was on the blacklist as the blacklist was being formed, and this is the
 
 [00:13:47] Adam:  
 famous, famous yearly compendium of unproduced genius scripts,

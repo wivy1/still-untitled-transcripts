@@ -163,7 +163,7 @@ Really? Are you okay, Adam?
 [00:04:05] Adam:  
 No, I am.
 
-[00:04:05] Unknown speaker:  
+[00:04:05] Simone:  
 Did you not get that?
 
 [00:04:05] Adam:  
