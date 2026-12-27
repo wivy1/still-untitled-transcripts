@@ -419,7 +419,7 @@ No, I know. It's like the first -
 That's fantastic.
 
 [00:09:16] Adam:  
-Yeah, it's totally worth listening to.
+Yeah, it's totally worth it.
 
 [00:09:17] Will:  
 Oh, I'm gonna go. I know what I'm doing tonight. Hey, Gina, guess what? We're watching The Matrix again.

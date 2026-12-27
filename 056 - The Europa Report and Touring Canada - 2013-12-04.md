@@ -296,7 +296,7 @@ It seems grim. Yeah,
 it is. It is super grim. There was an off Broadway show in New York years ago that was nothing but dramatic reenactments of it. And the thing that you will find most shocking is how calm everybody is. I almost always just before the end, there's an " oh shit" or something like that, which they usually edit out of respect for the families, honestly. But for the most part, you hear pilots going, " All right, it's been a pleasure working with you. I’m really sorry about this." And then they crash. Like these folks who train to do this stuff really train, and they get those jobs because they are unflappable. You want someone like that flying a 747 through a storm? You want someone like that piloting the ISS through a you know solar storm?
 
 [00:17:06] Norm:  
-Adam, have have you have we talked about the movie Sunshine, the Danny Boyle movie?
+Adam, have we talked about the movie Sunshine, the Danny Boyle movie?
 
 [00:17:11] Adam:  
 I have we haven't, and I haven't seen it.

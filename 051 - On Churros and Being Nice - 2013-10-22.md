@@ -314,7 +314,7 @@ in a kind of organized way.
 Right.
 
 [00:06:32] Will:  
-Has scientifically shown been scientifically shown to change people's opinions
+Has been scientifically shown to change people's opinions
 
 [00:06:38] Adam:  
 Yes.
@@ -1052,7 +1052,7 @@ I block a lot.
 I block a lot.
 
 [00:29:52] Adam:  
-I will tell you, I block a lot when some if someone says something really shitty, and I don't mind being disagreed with. I get disagreed with a lot, and for instance, when I posted that PopSci article, I immediately got a rebuttal, and I posted that too, and that's like I'm happy to show both sides of the debate and still say that I'm not sure where I fall, and this conversation's part of coming to that, right? But definitely, when people say crappy things, I totally
+I will tell you, I block a lot if someone says something really shitty, and I don't mind being disagreed with. I get disagreed with a lot, and for instance, when I posted that PopSci article, I immediately got a rebuttal, and I posted that too, and that's like I'm happy to show both sides of the debate and still say that I'm not sure where I fall, and this conversation's part of coming to that, right? But definitely, when people say crappy things, I totally
 
 [00:30:17] Will:  
 right. It's not worth the time. Like when if you have a limited amount of time to spend on stuff like Twitter and talking to people, why spend it with people who are pissed off at you and don't like you? When you can spend it with somebody who's going to be excited to talk to you.

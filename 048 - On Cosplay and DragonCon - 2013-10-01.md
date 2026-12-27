@@ -242,7 +242,7 @@ Because Artist's alley is the coolest part of Comic Con.
 It is, and you can just bring a couple hundred bucks in cash and buy prints, and
 
 [00:07:12] Adam:  
-go up and meet your heroes, have buy a print directly from them, signed to you. It's totally amazing.
+go up and meet your heroes, buy a print directly from them, signed to you. It's totally amazing.
 
 [00:07:18] Norm:  
 Get a commission, even.
