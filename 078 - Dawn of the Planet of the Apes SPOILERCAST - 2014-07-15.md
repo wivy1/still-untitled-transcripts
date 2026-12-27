@@ -1235,7 +1235,7 @@ which was also
 that was pretty good,
 
 [00:27:11] Adam:  
-yeah, yeah, pretty good. But so the fur was amazing. They did a lot of they played around a lot with bokeh with depth of field to make stuff really feel like you were looking at film of ape hands, and then the sound design of the rough hands touching, which was a key element in the film, was terrific. I thought that some of the animation of the apes swinging and landing.
+yeah, yeah, pretty good. But so the fur was amazing. They played around a lot with bokeh with depth of field to make stuff really feel like you were looking at film of ape hands, and then the sound design of the rough hands touching, which was a key element in the film, was terrific. I thought that some of the animation of the apes swinging and landing.
 
 [00:27:37] Norm:  
 Didn't have weight?

@@ -1406,7 +1406,7 @@ Like a cherry pitter too. I felt like such a loser when I realized how great tho
 Oh yeah,
 
 [00:37:53] Adam:  
-making cherry pie. It just it's got a little bowl with a hole in it, and you got a little thing that punches the
+making a cherry pie. It's got a little bowl with a hole in it, and you got a little thing that punches the
 
 [00:37:53] Will:  
 pushes it straight through, right?

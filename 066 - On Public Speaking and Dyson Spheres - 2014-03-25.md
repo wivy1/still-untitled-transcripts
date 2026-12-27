@@ -710,7 +710,7 @@ Yeah, and it just doesn't work. But I really like. I find that really engaging w
 animated gifs. Yeah, that's the future.
 
 [00:21:21] Norm:  
-And tell me, animation.
+In terms of animation,
 
 [00:21:21] Adam:  
 They take a gigawatt of power.

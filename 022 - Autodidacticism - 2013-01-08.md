@@ -410,7 +410,7 @@ Sanding is something that I was surprised when I taught at the Academy of Art. I
 Yeah.
 
 [00:18:32] Adam:  
-But students will still sit there. Like watching these students work made me realize that when I eventually write my model making manual, that I am going to have a whole chapter on sanding. Using, you know, this is one place where there is it's a false economy if you try to get too much out of a single piece of sandpaper.
+But students will still sit there. Like watching these students work made me realize that when I eventually write my model making manual, that I am going to have a whole chapter on sanding. Using, you know, this is one place where it's a false economy if you try to get too much out of a single piece of sandpaper.
 
 [00:18:52] Will:  
 Yeah, well, you are just spending calories on nothing.
@@ -419,7 +419,7 @@ Yeah, well, you are just spending calories on nothing.
 Exactly.
 
 [00:18:55] Will:  
-Exactly. Using the - I'm using an orbital sander because I'm doing lots of plain surfaces.
+Exactly. I'm using an orbital sander because I'm doing lots of plain surfaces.
 
 [00:18:59] Adam:  
 Oh, that makes lots of dust. Oh, don't you have a vacuum attachment for that orbital sander?
