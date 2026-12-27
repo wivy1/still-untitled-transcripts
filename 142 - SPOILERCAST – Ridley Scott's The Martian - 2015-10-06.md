@@ -941,7 +941,7 @@ they did that.
 There was Times Square and the cheering, but not like the looking up at the bars.
 
 [00:31:21] Adam:  
-I actually, it's funny. It's funny that you say that. I also felt that that was they left a little bit of drama on the table there. The other place I felt that drama was left on the table was in Watney's first hearing of Commander Lewis's voice in his comm.
+I actually, it's funny. It's funny that you say that. I also felt that they left a little bit of drama on the table there. The other place I felt that drama was left on the table was in Watney's first hearing of Commander Lewis's voice in his comm.
 
 [00:31:36] Will:  
 I thought

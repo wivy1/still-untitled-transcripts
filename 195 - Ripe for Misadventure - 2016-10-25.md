@@ -755,7 +755,7 @@ So, I want to know if there is an archive dot org equivalent for these. I bet so
 You've just spoken the magic words to make sure that if there is, someone will link to it in the comments.
 
 [00:20:29] Will:  
-Well, that's what I wanted. That's I did it. It wasn't an accident.
+Well, that's what I wanted. I did it. It wasn't an accident.
 
 [00:20:31] Adam:  
 Yeah, no, obviously.
@@ -773,7 +773,7 @@ Halloween's on a Monday this year. Next Monday for you guys listening out there.
 Are you doing anything for Halloween?
 
 [00:20:44] Norm:  
-I am likely not doing things special for Halloween.
+I am likely not doing anything special for Halloween.
 
 [00:20:49] Will:  
 Do you look at Halloween as the way you know people who are heavy drinkers look at New Year's and St. Patrick's Day?

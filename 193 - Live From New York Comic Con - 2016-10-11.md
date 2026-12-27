@@ -635,7 +635,7 @@ I have a t. I have a t-shirt that I made specific, which says, " I am here to us
 Right.
 
 [00:17:07] John Scalzi:  
-I just need someone for exposition. Right. And I write them, and they say something interesting, and I'm like, " All right, well, you’ve earned another line." And then the next thing I know, they've become a major character that that move the plot. You read the Ghost Brigade, right?
+I just need someone for exposition. Right. And I write them, and they say something interesting, and I'm like, " All right, well, you’ve earned another line." And then the next thing I know, they've become a major character that that move the plot. You read The Ghost Brigades, right?
 
 [00:17:07] Adam:  
 Yeah.
@@ -659,7 +659,7 @@ The moral heart of that book, and it started off, I just needed him for the firs
 Amazing.
 
 [00:17:35] John Scalzi:  
-But then later on, I was like, I need a character to explain things. I'm going to bring him back, and then as the more he talks, the more I realize that he was actually literally the heart of that story.
+But then later on, I was like, I need a character to explain things. I'm going to bring him back, and then as the more he talked, the more I realized that he was actually literally the heart of that story.
 
 [00:17:45] Adam:  
 And that turn that you reveal through him, where the audience, where the reader gets to experience a sort of a 180 degree shift in their clarity about a situation. It's one of those lovely.

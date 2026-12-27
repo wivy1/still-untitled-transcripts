@@ -878,7 +878,7 @@ I it is my belief that and then your tweet but people don't read it as that they
 right
 
 [00:23:35] Norm:  
-and I I it must be that
+and it must be that
 
 [00:23:38] Will:  
 it's also really hard to know what your audience is on Twitter you know I mean there's there are ways to get that information kind of but not really so like I don't have no idea what his audience is on Twitter

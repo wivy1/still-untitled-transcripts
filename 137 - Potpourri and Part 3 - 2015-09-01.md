@@ -734,7 +734,7 @@ It doesn't. It doesn't wrap up all the threads. The first two parts of the book,
 Oh, he's I mean the most. Optimistic disaster novel ever written. Actually, because it, because of the big reveal at the end.
 
 [00:19:48] Norm:  
-Yes, and when you think of it, the reveal being 5,000 years later, humanity is one. We've if we have survived for 5,000 years and repopulated a point, any measure. If you look, we've had more than our current civilization. Have we're talking about 3000 BC to 2000 AD now? It could have ended just there. We made it. We did.
+Yes, and when you think of it, the reveal being 5,000 years later, humanity is one. We've if we have survived for 5,000 years and repopulated to a point, any measure. If you look, we've had more than our current civilization. Have we're talking about 3000 BC to 2000 AD now? It could have ended just there. We made it. We did.
 
 [00:19:48] Will:  
 Yeah.

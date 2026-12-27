@@ -833,7 +833,7 @@ You might not be able to take its gore on repeated viewing. I
 think if you look at the oeuvre of a of Tarantino, Inglourious Basterds and Django work. They're similar movies. They're timepieces. They're revenge movies.
 
 [00:23:41] Will:  
-Well, they're about about building tension and releasing it all at once.
+Well, they're about building tension and releasing it all at once.
 
 [00:23:43] Norm:  
 All most of his movies have that. But like Reservoir Dogs and Hateful Eight, maybe go together as a pairing. They're different types of movies, and some types you can watch more than others.
