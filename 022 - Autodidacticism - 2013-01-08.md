@@ -110,13 +110,7 @@ Well, your brain also needs to understand what it can prioritize from the inform
 Yeah.
 
 [00:03:22] Adam:  
-But when you are just starting out, and you need to understand how do I hold the hammer, how do I move the wood to make sure that it's the right shape, what are the measurements that are critical to this operation, and what are the measurements that I can make sure are pretty close? Where can I fudge things?
-
-[00:03:36] Unknown speaker:  
-Yeah.
-
-[00:03:37] Adam:  
-Because you are never going to do everything perfectly. You never have all the right machinery at your disposal. You watch Norm Abrams in his shop, and the joke is that he doesn't change router bits; he changes routers, and it makes it look really easy.
+But when you are just starting out, and you need to understand how do I hold the hammer, how do I move the wood to make sure that it's the right shape, what are the measurements that are critical to this operation, and what are the measurements that I can make sure are pretty close? Where can I fudge things? Because you are never going to do everything perfectly. You never have all the right machinery at your disposal. You watch Norm Abrams in his shop, and the joke is that he doesn't change router bits; he changes routers, and it makes it look really easy.
 
 [00:03:49] Unknown speaker:  
 Yeah. Yeah. Yeah.
@@ -305,7 +299,7 @@ So okay, so normally you sit down, do a little bit of research, go get some mate
 Yeah.
 
 [00:11:56] Will:  
-And then. At some point, you have a base level of knowledge. You maybe you you're nowhere near where you want to be.
+And then. At some point, you have a base level of knowledge. Maybe you're nowhere near where you want to be.
 
 [00:12:04] Adam:  
 Right.
@@ -446,7 +440,7 @@ Yeah, shop expendables is one of the things that home crafts people tend to igno
 Yeah.
 
 [00:19:59] Adam:  
-And you've just broken - and that last eighth-inch drill bit you had, and you don't have another one. That's where. Making sure you've got enough saw blades, enough sandpaper, and you know honestly bought the good quality sandpaper.
+And you've just broken that last eighth-inch drill bit you had, and you don't have another one. That's where. Making sure you've got enough saw blades, enough sandpaper, and you know honestly bought the good quality sandpaper.
 
 [00:20:10] Unknown speaker:  
 Mm-hmm.

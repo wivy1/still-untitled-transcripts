@@ -413,7 +413,7 @@ Yeah.
 And there was like pottery, and there was like jewelry, and there was this other stuff, and I remember just having a crazy great time doing it.
 
 [00:18:56] Will:  
-It was, it's amazing because one of the things in my high school that they did, there was an innovation in the seven- in the, well, I guess this was the '80s by then. But they separated out all the vocational stuff, all the making stuff, all of the-
+It's amazing because one of the things in my high school that they did, there was an innovation in the seven- in the, well, I guess this was the '80s by then. But they separated out all the vocational stuff, all the making stuff, all of the-
 
 [00:19:06] Adam:  
 Right.
