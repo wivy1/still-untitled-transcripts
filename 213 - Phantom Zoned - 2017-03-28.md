@@ -299,13 +299,13 @@ Station Eight is a book by I think Elizabeth Spears, and it's basically a super 
 That's exactly what's going to happen. I totally guarantee it. There's an immediacy to being in a theater as an audience member and as a performer that just doesn't exist anywhere else. We've been very careful with the promotional material for Brain Candy not to show too much of even the small things that we're doing on stage because seeing a picture of one of the things we do just does not communicate the experience of how much we stack the stuff we're doing on the show on top of each other. It'd be easy for you to look at a picture of us doing one little gag and being like, " Oh, I get what kind of show that is," and you totally don't get what kind of show this is and Michael Stevens and I talk about it frequently. How different audiences get totally different performances out of you, and different houses have different flavors.
 
 [00:16:10] Will:  
-It's actually it was Station Eleven by Emily St. John Mandel. Sorry,
+Actually, it was Station Eleven by Emily St. John Mandel. Sorry,
 
 [00:16:15] Adam:  
 got it. Okay, Station Eleven.
 
 [00:16:17] Will:  
-Highly recommended. It's short. The I'm really excited to see this because when we went to your first show, the one of the first ones that you did with Jamie after we started working with you a few years ago,
+Highly recommended. It's short. I'm really excited to see this because when we went to your first show, the one of the first ones that you did with Jamie after we started working with you a few years ago,
 
 [00:16:17] Adam:  
 yeah,

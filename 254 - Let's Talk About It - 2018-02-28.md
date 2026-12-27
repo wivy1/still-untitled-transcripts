@@ -413,7 +413,7 @@ No, Fred Rogers would never.
 There were soap operas and smoke operas. Yeah.
 
 [00:19:51] Norm:  
-Do you see it? Us. Is it Sundance that there's a Fred Rogers documentary coming out? I heard. Very highly anticipated.
+Do you see at Sundance that there's a Fred Rogers documentary coming out? I heard. Very highly anticipated.
 
 [00:19:58] Adam:  
 Isn't there a movie coming out?

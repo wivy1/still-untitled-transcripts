@@ -2047,8 +2047,11 @@ Again, he's given so much expositional dialogue to cover that yeah, it's a lot o
 [01:01:45] Will:  
 Yeah, he explains most of the stuff that's I think in the anime. In that first kind of monologue.
 
-[01:01:45] Unknown speaker (Norm or Will):  
-Right, right, yeah.
+[01:01:45] Will:  
+Right,
+
+[01:01:45] Norm:  
+Right, yeah.
 
 [01:01:51] Adam:  
 What are we forgetting here?

@@ -245,7 +245,7 @@ I walked out of the movie theater behind a guy with a man bun last night It was 
 good.
 
 [00:13:37] Norm:  
-I think that was a for comic book fans, right? The a little bit of how the sausage was made. Like Marvel cannot do a standalone Hulk movie contractually, like because Universal still owns the rights to standalone Hulk films.
+I think that was for comic book fans, right? A little bit of how the sausage was made. Like Marvel cannot do a standalone Hulk movie contractually, like because Universal still owns the rights to standalone Hulk films.
 
 [00:13:51] Will:  
 I didn't know that.

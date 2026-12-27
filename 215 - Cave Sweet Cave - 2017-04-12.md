@@ -1568,7 +1568,7 @@ Kenneth Branagh Thor. That's great.
 Oh my god, it's so
 
 [00:43:50] Adam:  
-oh that too cheesy.
+Oh, that's too cheesy.
 
 [00:43:52] Norm:  
 Have you seen the trailer for the new Thor?

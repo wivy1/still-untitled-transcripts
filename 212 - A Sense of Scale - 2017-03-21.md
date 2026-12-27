@@ -290,7 +290,7 @@ the black hole is going to destroy. They're going to destroy the earth. There, m
 And even popular media, they're controlling the conversation about this work, and it's important that it's an exchange, and it's not just a one-sided conversation.
 
 [00:13:04] Will:  
-Well, and it's especially tough for particle physicists because the a lot of what they're talking about is intangible and incredibly difficult to comprehend if you don't have like at least a bachelor in science, bachelor's degree in science.
+Well, and it's especially tough for particle physicists because a lot of what they're talking about is intangible and incredibly difficult to comprehend if you don't have like at least a bachelor in science, bachelor's degree in science.
 
 [00:13:04] Adam:  
 Right, right, right.

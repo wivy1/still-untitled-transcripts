@@ -320,7 +320,7 @@ this is true. This is totally true. And it's different if they're on the phone a
 and it's okay to go
 
 [00:11:12] Adam:  
-change over time. It's just I interviewing is both hard and super fun all at the same time.
+change over time. It's just interviewing is both hard and super fun all at the same time.
 
 [00:11:17] Will:  
 It's a muscle. It's like anything else. The more you do it, the better you get at it. And like it's one of the things that I fear having taken essentially two. Like I used to interview people every day. Now I do it once a month, maybe if I'm really, really working hard.

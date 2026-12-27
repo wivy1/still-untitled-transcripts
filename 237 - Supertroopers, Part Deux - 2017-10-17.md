@@ -422,7 +422,7 @@ and then subverts those again.
 Yes,
 
 [00:15:53] Adam:  
-and so you basically about halfway through, you're like, I'm just along for the ride. I hope, I hope this all works out.
+and so you basically about halfway through, you're like, I'm just along for the ride. I hope this all works out.
 
 [00:15:59] Norm:  
 And one step ahead,
