@@ -329,7 +329,7 @@ Yeah.
 Well, but so the Emco is strictly a machine tool company, from what I understand. And I had the system way back in the day, and like I said, it was super precise right out of the gate. I loved that thing. It was terrific. I had an Enco bench top, which is more so Enco E N C O is another company, and they make a kind of a 500 pound. Like four foot tall mill. That was my first mill that I had in this space. Well, the very first tiny mill.
 
 [00:16:59] Will:  
-Yeah, that the yeah, I remember that one.
+Yeah, I remember that one.
 
 [00:17:01] Adam:  
 And that one also took a lot of work to get it up to snuff, to get it to be really rigid and square and perfect.
@@ -416,7 +416,7 @@ It's not going to be cheap. You might end up spending a couple grand on the whol
 That's more than I want to spend right now. But yeah, that like it's a thing that would be incredibly useful to have.
 
 [00:20:14] Adam:  
-You could do it in you could do it in stages.
+You could do it in stages.
 
 [00:20:16] Will:  
 Okay.

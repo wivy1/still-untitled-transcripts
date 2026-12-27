@@ -89,7 +89,7 @@ Oh no, it's so amazing. And then they did this beautiful deep dive into the urba
 Oh,
 
 [00:02:26] Adam:  
-right. This is like this is a kind of an ur 99 pi subject.
+right. This is like a kind of an ur 99 pi subject.
 
 [00:02:31] Will:  
 Like, designing Cities for shade.

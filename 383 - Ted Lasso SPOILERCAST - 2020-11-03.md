@@ -461,7 +461,7 @@ because they had the rights to broadcast Premier League in the states.
 I see. Okay.
 
 [00:36:15] Norm:  
-So developing, he'd been developing it for a decade now, and it found its home into an Apple TV, which is funny because watching that show, I'm like, this show was clearly filmed in 2018 because they're using the iPhone XS and not the 11 Pro. Apple show.
+So he'd been developing it for a decade now, and it found its home into an Apple TV, which is funny because watching that show, I'm like, this show was clearly filmed in 2018 because they're using the iPhone XS and not the 11 Pro. Apple show.
 
 [00:36:34] Adam:  
 Because part of me was thinking this is because I caught in the opening credits the first time I watched it based on some predecessor material. But the fact is, is this show is very franchisable. You could make this show in every language in every country, and you not only that, Ted could constantly bounce season by season from team to team.

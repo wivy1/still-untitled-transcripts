@@ -62,7 +62,7 @@ If you do do multiple iPhones long term, we do a thing. We have a Blackmagic swi
 We use the exact same one, the Blackmagic ATEM Mini ISO Pro, I believe. Yes. Not his head, probably. Yeah.
 
 [00:04:04] Adam:  
-Is that why you're? Is that why you're borrowing the production iPhone on Monday?
+Is that why you're borrowing the production iPhone on Monday?
 
 [00:04:07] Norm:  
 Yes, and when we do the live streams, that's what I'm using, Adam.

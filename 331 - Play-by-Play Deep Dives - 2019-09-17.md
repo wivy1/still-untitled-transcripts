@@ -1508,7 +1508,7 @@ No,
 They have that.
 
 [00:42:01] Adam:  
-so they've released a compendium of Dark Knight in large in a larger format, like 40% larger.
+so they've released a compendium of Dark Knight in a larger format, like 40% larger.
 
 [00:42:07] Will:  
 I have the Sandman absolutes that are repainted, yeah,
