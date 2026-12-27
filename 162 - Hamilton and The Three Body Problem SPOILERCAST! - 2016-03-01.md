@@ -260,7 +260,7 @@ and you know what, the framework story I got it wrong. The framework story is in
 The framework story is in for a little past. Modern day, so it's jumps between nineteen, late, late '70s and 2020 say forty more than 40 years later.
 
 [00:11:02] Adam:  
-It sets up some things where you're like, I have no idea how they're going to explain that that happened, and then they explain how it happened, and you're like, Oh, that is so cool! Like, there's a but. There's several times reading it, I was kind of blown away and actually a little destabilized. And here's where I think we should get to spoilers here.
+It sets up some things where you're like, I have no idea how they're going to explain that that happened, and then they explained how it happened, and you're like, Oh, that is so cool! Like, there's a but. There's several times reading it, I was kind of blown away and actually a little destabilized. And here's where I think we should get to spoilers here.
 
 [00:11:19] Will:  
 Okay, so spoilers start now.

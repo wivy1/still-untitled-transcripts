@@ -434,7 +434,7 @@ No, and it's not even making it very black and white. Like there's lots of conve
 And it's one of those cases where the truth, as strange it is, those coincidences that happen, the perfect timing, the finding of the certain people - in reality, these are things that actually happen. And it's why investigation works, is because people are careless and they don't think a long picture. And when people and when journalists investigate, they can find these ties.
 
 [00:12:33] Will:  
-If you keep hammering at it long enough, you can the story gets knocked loose. You find the right person.
+If you keep hammering at it long enough, the story gets knocked loose. You find the right person.
 
 [00:12:38] Norm:  
 Will mention that one of the things you love about these kind of docudramas is how they pinpoint these historical pivots

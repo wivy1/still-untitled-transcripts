@@ -134,7 +134,7 @@ It will be here when you're done.
 Okay.
 
 [00:05:21] Adam:  
-So the first portion of the book is really is is is almost on a day by day basis concerned with how humanity one deals with the scientists of the world, letting the rest of the world know that the world is about to end,
+So the first portion of the book is really almost on a day by day basis concerned with how humanity one deals with the scientists of the world, letting the rest of the world know that the world is about to end,
 
 [00:05:37] Will:  
 and there's literally nothing you can do about it.

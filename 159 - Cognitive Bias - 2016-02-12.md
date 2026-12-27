@@ -479,7 +479,7 @@ The Kennedy things totally -. I've been there. That's a hell of a shot.
 And there is a human need. It is the same, I think, personally, that it has a similar impetus as people believing that the world's about to end. We want to believe we're that that that that famous what do you call it wish that you can give to someone: may you live in interesting times, right? I think that that -
 
 [00:11:47] Norm:  
-that the 50 to 100 years that we occupy is a special significance in the history of not only mankind but of Earth and the universe on a cosmic scale.
+that the 50 to 100 years that we occupy is of special significance in the history of not only mankind but of Earth and the universe on a cosmic scale.
 
 [00:11:57] Will:  
 I mean, if you look at

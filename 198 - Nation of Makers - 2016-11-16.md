@@ -953,7 +953,7 @@ yeah, and it's not like jump cuts. Everything is really, really, really clear
 Hmm.
 
 [00:28:44] Adam:  
-and perfectly done. I mean, really, really wonderful. So Lee Child is an author. I'm. I guarantee you, he's completely inspired by Raymond Chandler.
+and perfectly done. I mean, really, really wonderful. So Lee Child is an author. I guarantee you, he's completely inspired by Raymond Chandler.
 
 [00:28:53] Norm:  
 Hmm.

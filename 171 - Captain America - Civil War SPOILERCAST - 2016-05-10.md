@@ -1397,7 +1397,7 @@ Well, domestic protector Vision.
 even though he doesn't eat.
 
 [00:33:22] Norm:  
-Yeah, and wearing the sweater, like that's a great. interpretation of android.
+Yeah, and wearing the sweater, like that's a great-
 
 [00:33:26] Adam:  
 I found myself wondering. I actually found myself wondering because Paul Bettany. It's probably three hours just to get in the face makeup.

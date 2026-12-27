@@ -773,7 +773,7 @@ So. Okay, I'm not going to say that, but we'll talk about it later. Yeah, it's a
 The terrain, yeah,
 
 [00:21:58] Will:  
-it's a like you suddenly have an understanding of what geo geological time, the difference in geological time between the Appalachians and the and the Sierras.
+it's like you suddenly have an understanding of what geological time, the difference in geological time between the Appalachians and the and the Sierras.
 
 [00:22:07] Adam:  
 So where did you go? Well, you also

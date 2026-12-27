@@ -683,7 +683,7 @@ No, I never saw that.
 Oh, I never saw it.
 
 [00:18:48] Norm:  
-It was exactly what you expected. It was about fracking.
+It was exactly what you expected to be. It was about fracking.
 
 [00:18:51] Adam:  
 Oh, that one! Right, right, right. Okay. Where were we? Did we have a theme for this podcast?

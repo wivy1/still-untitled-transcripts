@@ -410,7 +410,7 @@ Well, I also love Papalote.
 Yeah, but it's like hipster burrito.
 
 [00:11:10] Adam:  
-It is, except that they're. I get what you mean, and it's funny because I've lived in the Mission since long before Papalote, so I still think of them as that new burrito place, even though they've been there for 18 years.
+It is, except that I get what you mean, and it's funny because I've lived in the Mission since long before Papalote, so I still think of them as that new burrito place, even though they've been there for 18 years.
 
 [00:11:20] Simone:  
 Oh wow!

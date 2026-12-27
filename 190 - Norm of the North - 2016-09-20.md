@@ -578,7 +578,7 @@ Yeah.
 Wow,
 
 [00:14:35] Adam:  
-it's that big, and it's that like, and they would have challenges with each other as to who can spot a human settlement, and they would go hours and hours in a plane, not seeing any sign of human habitation.
+it's that big, and it's that like, and they would have challenges with each other as to who can spot a human settlement, and they would go hours and hours and hours and hours in a plane, not seeing any sign of human habitation.
 
 [00:14:46] Will:  
 I have to imagine, like I've been to Alaska before, but the more settled, like Anchorage and parts south, right?
