@@ -782,7 +782,7 @@ He turns out to be a. He turns out to be very similar to Guillermo and I in his 
 one of his caves
 
 [00:22:26] Adam:  
-spent a cup about two and a half hours geeking out over all sorts of props and objects and things. He has an unfathomable collection of amazing stuff.
+spent a couple, about two and a half hours geeking out over all sorts of props and objects and things. He has an unfathomable collection of amazing stuff.
 
 [00:22:36] Will:  
 Oh my god.

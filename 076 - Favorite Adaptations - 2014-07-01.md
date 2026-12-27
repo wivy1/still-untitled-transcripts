@@ -185,7 +185,16 @@ That's not what I was thinking about. No, no, but I'm sure it is.
 Oh, yeah, it's linguist. You are linguist. Language has meaning.
 
 [00:03:42] Will:  
-Is it an adaptation, perchance? No.
+Is it an adaptation, perchance?
+
+[00:03:42] Unknown speaker:  
+Mm-mm.
+
+[00:03:42] Will:  
+No?
+
+[00:03:46] Unknown speaker:  
+Mm-mm.
 
 [00:03:46] Adam:  
 Nice segue, though, because I like adaptations. Why do you ask?

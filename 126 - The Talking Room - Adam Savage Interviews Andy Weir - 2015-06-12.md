@@ -659,7 +659,7 @@ right? Right. Exactly. And then just so the things I wanted to do for the crew, 
 Right.
 
 [00:28:29] Andy Weir:  
-Nothing on the ship catches them off guard. They don't have to like try to figure. They know how everything works.
+Nothing on the ship catches them off guard. They don't have to like try to figure it. They know how everything works.
 
 [00:28:34] Adam:  
 And that's the way astronauts work. That's the way astronauts are. Through every worst case scenario possible,

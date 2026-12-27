@@ -659,7 +659,7 @@ Yeah,
 it's dark stuff.
 
 [00:14:21] Adam:  
-And yet it's also a great movie. So I like the idea that that we go back, we see Han Solo again 30 years later. I mean, he is the he's the rogue's rogue man. He's the one of my favorite characters in film.
+And yet it's also a great movie. So I like the idea that that we go back, do we see Han Solo again 30 years later? I mean, he is the he's the rogue's rogue man. He's the one of my favorite characters in film.
 
 [00:14:32] Will:  
 Is Han Solo 30 years later fat on the couch? I mean, it looks like a different

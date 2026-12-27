@@ -95,7 +95,7 @@ and may I say these accommodations are just lovely.
 I like the wall art a lot better.
 
 [00:02:05] Adam:  
-Well, the view is great. We've got the midway right out the window here. The room service and food is great. The customer service not not to say that the Marriott Marquis is a bad hotel, but this it's an older hotel, and they are they suffer from what I feel is one could describe as Comic Con fatigue.
+Well, the view is great. We've got the midway right out the window here. The room service and food is great. The customer service not not to say that the Marriott Marquis is a bad hotel, but this it's an older hotel, and they suffer from what I feel is one could describe as Comic Con fatigue.
 
 [00:02:24] Will:  
 I think they're building a new tower.

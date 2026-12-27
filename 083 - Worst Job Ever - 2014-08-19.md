@@ -464,7 +464,7 @@ Yeah, I was going to see if I could transition from getting the first pickup tru
 first car, make the money. No.
 
 [00:10:03] Will:  
-So. Okay, I'm pretty sure I know all of Norm's employment history. But I bet that you have some interesting terrible jobs. Deep in your past.
+So. Okay, I'm pretty sure I know all of Norm's employment history. But I bet that you have some interesting terrible jobs.
 
 [00:10:11] Adam:  
 Well, I just I thought that yeah, I thought that's a great you know we get a lot of wonderful conversational response in the comments on our podcasts when we talk about interesting inventories, and you know I think we should talk about first apartments and stuff like that. Yeah,

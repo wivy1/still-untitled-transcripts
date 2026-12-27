@@ -239,13 +239,13 @@ So,
 the one thing we didn't talk about was on the video, at least, was ventilation, the circulation not functioning for the purpose of that walk.
 
 [00:06:53] Adam:  
-Well, and that was just that was the aliens I built. I finished two alien suits and they both shorted out in the same exact way, which was I had there are two switches on the side of the backpack that that are in the original prop, big Lucas electric toggle switches.
+Well, and that was just that was the aliens I built. I finished two alien suits and they both shorted out in the same exact way, which was, there are two switches on the side of the backpack that that are in the original prop, big Lucas electric toggle switches.
 
 [00:07:11] Will:  
 They're red red with the flippy top. Or
 
 [00:07:11] Adam:  
-no, no, no, no, they're black. Yeah, black toggles, and they one of them does the backpack lights and the other does the fan. And for some reason, the backpack lights worked and the helmet lights worked. I turn on the fan, everything shorted, and it was time to walk. We were behind schedule already. It was just I got to take it.
+no, no, no, no, they're black. Yeah, black toggles, and one of them does the backpack lights and the other does the fan. And for some reason, the backpack lights worked and the helmet lights worked. I turn on the fan, everything shorted, and it was time to walk. We were behind schedule already. It was just I got to take it.
 
 [00:07:33] Will:  
 Well, and but you had talked about walking with the fan off so that the helmet would fog up, so you'd look like Kane when he had the face hugger on.
