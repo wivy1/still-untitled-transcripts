@@ -323,7 +323,7 @@ Yeah,
 and so it's interviews with the people who made movies like Ghostbusters.
 
 [00:06:55] Adam:  
-So they the three I watched. I watched Die Hard.
+So the three I watched. I watched Die Hard.
 
 [00:06:58] Norm:  
 Mm-hmm.

@@ -317,10 +317,10 @@ That's why you have to do multiple sides.
 Yeah,
 
 [00:04:46] Adam:  
-That’s nifty. I'm those are cur. I'm curious about those. I’m light curious.
+That’s nifty. I'm curious about those. I’m light curious.
 
 [00:04:50] Will:  
-I was going to say, there's a guy in the well. They've gotten they've reduced in price dramatically each year they've been out so far. So like next year or the year after, they'll be affordable for more people. Well,
+I was going to say, there's a guy in the well. They've reduced in price dramatically each year they've been out so far. So like next year or the year after, they'll be affordable for more people. Well,
 
 [00:04:59] Adam:  
 then the question is, can you use them for cosplay?
@@ -858,9 +858,6 @@ latest one from the Sandler verse.
 
 [00:20:09] Adam:  
 So it's not the Sandler verse. It is. This is his. If he doesn't get an Oscar nomination for this. There's no justice
-
-[00:20:15] Unknown speaker:  
-Really?
 
 [00:20:15] Adam:  
 because it's an unbelievable lifetime performance what he does in this film, and it's super. Basically, I love the movie. You should go see it. I never want to sit through it again.

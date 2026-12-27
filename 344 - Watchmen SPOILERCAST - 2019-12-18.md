@@ -377,7 +377,7 @@ Christmas. It's a Christmas miracle.
 All right.
 
 [00:07:29] Will:  
-I'm. I'm curious to see if they're going to try to tie it into the new series of movies because it takes place between the old one, the original trilogy, and the current trilogy. And that's why they're pushing stuff.
+I'm curious to see if they're going to try to tie it into the new series of movies because it takes place between the old one, the original trilogy, and the current trilogy. And that's why they're pushing stuff.
 
 [00:07:41] Norm:  
 A very mastermindy thing for them to do.
