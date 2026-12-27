@@ -518,10 +518,7 @@ You're doing what's called in-camera compositing.
 So, I assume no one else does this because it's really tedious and took a long time.
 
 [00:16:42] Adam:  
-It's incredibly tedious and incredibly expensive, and it took months and months.
-
-[00:16:43] Unknown speaker:  
-Okay.
+It's incredibly tedious and incredibly expensive, and it took months and months and months and months.
 
 [00:16:46] Adam:  
 But in Blade Runner, most of those cityscape shots were between something like 15 and 20 in-camera passes.

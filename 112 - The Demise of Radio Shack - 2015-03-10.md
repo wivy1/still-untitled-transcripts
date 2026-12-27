@@ -326,7 +326,7 @@ could be
 Well, because when you look at a search results page, you only see the 10 things that you that were that the recommendation engine thinks you want to see.
 
 [00:16:07] Adam:  
-And there's a, it's the accidental occurrence that a store environment or catalog gives you that I would love to see. Well, I mean, I'd love to see McMaster try it on their catalog. Like, flip, flip, flip, stop. What is that? I mean, you know that those accidents have yielded so many really interesting solutions for me in the making of things.
+And it's the accidental occurrence that a store environment or catalog gives you that I would love to see. Well, I mean, I'd love to see McMaster try it on their catalog. Like, flip, flip, flip, stop. What is that? I mean, you know that those accidents have yielded so many really interesting solutions for me in the making of things.
 
 [00:16:30] Will:  
 The fundamental problem with online purchasing versus catalogs or retail, and it's funny I hadn't thought about catalogs. I always thought about catalogs as being closer to online. But I think you're probably right because you jam at least in like a McMaster-Carr situation, you're jamming so many things. Or Campmor, you're jamming so many things on one page because every inch of space is valuable.

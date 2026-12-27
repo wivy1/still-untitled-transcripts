@@ -1112,7 +1112,7 @@ Right.
 and I think it's less about like if you're happy with the organization you have, clutter is not bad. It's about appreciating the things that you have.
 
 [00:32:41] Will:  
-She she's very into. It seems like she's into venerating the objects that you love,
+She's very into. It seems like she's into venerating the objects that you love,
 
 [00:32:45] Adam:  
 and that's
@@ -1124,13 +1124,13 @@ and that's the thing that I think you can like. Yeah,
 she has ritualized the understanding that you get rid of things that you don't necessarily feel ready to get rid of,
 
 [00:32:56] Norm:  
-and deeper behind
+and deeper behind that
 
 [00:32:58] Adam:  
 It’s a difficult thing, some people yeah
 
 [00:33:00] Norm:  
-is is the understanding of your relationship with those things to a point, and it's okay if like you go through the things and you actually don't want to get rid of things because you have deep connections with everything. It's finding those connections again.
+is the understanding of your relationship with those things to a point, and it's okay if like you go through the things and you actually don't want to get rid of things because you have deep connections with everything. It's finding those connections again.
 
 [00:33:10] Adam:  
 I watched the trailer for that and I found it uplifting as it was intended. It's a well cut trailer and it looks like an enjoyable show. I found myself worried that the show would do this classic American television thing of. Hey, you can fix your whole life by Thursday if you only have the right guidance and willpower.

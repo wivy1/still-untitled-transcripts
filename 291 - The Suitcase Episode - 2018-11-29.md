@@ -542,7 +542,7 @@ seven minutes, terror. Yeah.
 So amazing, so inspiring. I mean, I I got choked up for a couple of days afterwards. Each time I was telling someone the story.
 
 [00:13:37] Will:  
-What was the room? I mean, was the room operating in real time with the two minute delay the whole time, or was there like a two minute period when like, okay, well, it should be down now, but we are not going to know.
+What was the room? I mean, was the room operating in real time with the two minute delay the whole time, or was there like a two minute period where like, okay, well, it should be down now, but we are not going to know.
 
 [00:13:48] Adam:  
 No, it was basically you were getting the real time update that was two minutes late.

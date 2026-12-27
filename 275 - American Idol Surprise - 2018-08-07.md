@@ -263,7 +263,7 @@ Digital ELPH,
 completely on purpose, I'm sure.
 
 [00:06:14] Will:  
-Oh, like the I had the Pentax Optio S1 or something, which was
+Oh, like I had the Pentax Optio S1 or something, which was
 
 [00:06:14] Adam:  
 Same thing.
@@ -296,7 +296,7 @@ And I have that backup somewhere.
 Quick time stitching. Yeah,
 
 [00:06:42] Adam:  
-but I can't. I don't know where it is. It's on one of those CDs, so I haven't yet gone through because, of course, no computers have CD drives anymore. So I had to pull out one of my old USB CD drives.
+but I don't know where it is. It's on one of those CDs, so I haven't yet gone through because, of course, no computers have CD drives anymore. So I had to pull out one of my old USB CD drives.
 
 [00:06:53] Will:  
 So I

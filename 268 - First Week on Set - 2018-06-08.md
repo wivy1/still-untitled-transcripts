@@ -494,7 +494,7 @@ It's those big. Whenever you see a big, high ceiling, arched window building in 
 Wow.
 
 [00:13:43] Adam:  
-Huh. So yeah, we're taking the train. It's my the train is my favorite way to travel of any.
+Huh. So yeah, we're taking the train. The train is my favorite way to travel of anything.
 
 [00:13:49] Kayte:  
 Amazing.
