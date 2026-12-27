@@ -734,7 +734,13 @@ And I think we got a little spoiled in the maybe the past two years when you wer
 Oh, this is the best part about me not working here anymore.
 
 [00:19:28] Norm:  
-Okay, so when you come in once a week, yeah,
+Okay, so when you come
+
+[00:19:28] Will:  
+in once a week,
+
+[00:19:28] Norm:  
+Yeah.
 
 [00:19:28] Will:  
 and I'm like, and it's like Adam does show and tell, and I'm like, oh man, you've been really busy this week. This is all good stuff.
