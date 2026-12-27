@@ -341,7 +341,7 @@ I remember putting $5.18 into an envelope and sending it to get one of those rub
 Yeah, the back of comic book catalogs.
 
 [00:05:39] Adam:  
-I got. I bought all sorts of stuff from those,
+I bought all sorts of stuff from those,
 
 [00:05:42] Norm:  
 and the way they sold them, how much they could, the imagination that they could pack into like a three-inch by four-inch ad.

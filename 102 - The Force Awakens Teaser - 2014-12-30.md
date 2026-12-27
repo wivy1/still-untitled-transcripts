@@ -671,7 +671,7 @@ Harrison Ford isn't fat on the couch. Well, I also think Mark Hamill's beard loo
 But it has to be bad, or it wouldn't be interesting.
 
 [00:14:50] Adam:  
-And if and I know that Damon Lindelof doesn't have anything to do with this movie, but he did say as soon as you're spending $200 million at a movie, the fate of the universe has to be hanging in the balance. So clearly, we're probably meeting them when they're all old and don't want to be galvanized, and you get to watch these three characters
+And I know that Damon Lindelof doesn't have anything to do with this movie, but he did say as soon as you're spending $200 million at a movie, the fate of the universe has to be hanging in the balance. So clearly, we're probably meeting them when they're all old and don't want to be galvanized, and you get to watch these three characters
 
 [00:15:09] Frank:  
 like reluctantly get

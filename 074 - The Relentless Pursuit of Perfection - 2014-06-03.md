@@ -692,7 +692,7 @@ Or more importantly, it takes the risk out of that first piece.
 It does. It totally does. It allows you to kind of like, oh, I wonder if this cut will work. Nope.
 
 [00:25:23] Norm:  
-We're not just risk the burden of that first piece to be perfect.
+Or not just risk, the burden of that first piece to be perfect.
 
 [00:25:27] Adam:  
 And yeah, and you know when you're working on like it's like you know if I'm making some sort of space helmet and I'm cutting acrylic to size, the acrylic takes a while. You have to order it from what acrylicdomes.com, I think, and it takes a couple of weeks to get there. And if you screw up the one you have or you crack it, you're really boned for a while. So if I ever have a visor to order, I order two or three so that I've got the frangibles, the ones that I can, the ones that I can mess up. Yeah, removing that burden of having to make the perfect cut in the single piece, it's really key. And look, I also recognize that not everyone can afford to do that, but you know you can afford to do it with small projects that you're doing. Make two sets of parts, cut two sets of pieces of plywood, cut two sets of plastic, laser cut two sets of the parts that you need so that you can really figure out how it should go.
@@ -713,7 +713,7 @@ Sanding is it's funny when I taught at the Academy of Art College, which I did i
 Like a nail file. Yeah,
 
 [00:27:24] Adam:  
-yeah. And I'm going. I mean, it's literally like one pass and looking, and then it gets so so subtle. Moving down through that from 80 grit all the way up to 400 grit, and then polishing something, it is - it's a whole set of processes that if you do it wrong, will take you five times as long.
+yeah. And I'm going. I mean, it's literally like one pass and looking, and then it gets so so subtle. Moving down through that from 80 grit all the way up to 400 grit, and then polishing something, it's a whole set of processes that if you do it wrong, will take you five times as long.
 
 [00:27:49] Will:  
 Yeah, if you start with 220 instead of 80, it's going to take forever.

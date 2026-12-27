@@ -515,7 +515,7 @@ Well, it depends. On of main camera footage and second camera coverage, it's pro
 Wow!
 
 [00:17:58] Adam:  
-So there's definitely times though where we bring the A camera and we wave so that they know this is important. And we're like, editors, editors, pay attention. What we're about to do is this and this. Now you realize you could cut it in one of two ways. You might want to cut this bit before that bit, but you might want to cut it after. So I'm going to give you two pieces of to-camera, so you can cut it either way.
+So there's definitely times though where we bring the A camera and we wave so that they know this is important. And we're like, editors, editors, pay attention. What we're about to do is this and this and this. Now you realize you could cut it in one of two ways. You might want to cut this bit before that bit, but you might want to cut it after. So I'm going to give you two pieces of to-camera, so you can cut it either way.
 
 [00:18:44] Norm:  
 Oh my goodness!

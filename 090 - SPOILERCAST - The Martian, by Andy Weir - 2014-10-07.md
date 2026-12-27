@@ -932,7 +932,7 @@ I was going to ask,
 totally like, oh, it's so great!
 
 [00:24:29] Norm:  
-He blurb the back of the book.
+He blurbed the back of the book.
 
 [00:24:31] Adam:  
 Yeah, he did, and it was a genuine, genuine passion. He just thought it was incredible, and he wants to talk to Weir. He's like, I don't know where he got his information, but it's amazing.

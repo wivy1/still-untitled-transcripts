@@ -326,7 +326,13 @@ Oh my goodness! I don't know anything about this.
 It's really good. I'll send it to you.
 
 [00:08:27] Adam:  
-We love, we loves Jamie Kilstein.
+We love—
+
+[00:08:27] Rebecca:  
+it, and we—
+
+[00:08:27] Adam:  
+love Jamie Kilstein.
 
 [00:08:29] Rebecca:  
 Yeah, he's great.

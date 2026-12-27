@@ -575,7 +575,7 @@ Yeah, yeah, yeah. That's good. I just doesn't
 the infrastructure fascinates me.
 
 [00:14:04] Will:  
-Like as a design challenge, Disney World is and Disneyland are fascinating.
+Like as a design challenge, Disney World and Disneyland are fascinating.
 
 [00:14:07] Adam:  
 When I went to Disney World and saw, I saw one of their 3D films. But what most astonished me about the 3D film was that they could fill a 3,000-4,000 seat auditorium in about six minutes.

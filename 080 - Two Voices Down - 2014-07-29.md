@@ -380,7 +380,7 @@ The prop store guys, Brandon Alinger, who started the RPF, was there.
 Stephen Lane, yeah, who owns Prop Store of London, yeah, was there.
 
 [00:10:56] Will:  
-I just, I at one point, I looked over, I saw Mike Mcmasters and Frank Ippolito talking to each other, and I was like, I know that this has got to be a super interesting conversation.
+At one point, I looked over, I saw Mike Mcmasters and Frank Ippolito talking to each other, and I was like, I know that this has got to be a super interesting conversation.
 
 [00:11:05] Norm:  
 Oh, they're talking about materials.
