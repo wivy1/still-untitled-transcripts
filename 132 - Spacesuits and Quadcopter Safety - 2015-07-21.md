@@ -1424,7 +1424,7 @@ brought their R2 units. Like
 I never got a chance to spend some up close time with that R2 unit. I was a little sad. It looked much better than mine.
 
 [00:43:35] Will:  
-Well, it was. He just finished it about six months ago or a year ago, and still working on it. But I had a nice chat. I had a nice chat with him. Um, yeah, it's amazing, and a lot of people ask how we hung the Han Solo from with carbonite from the ceiling. The answer is very, very carefully.
+Well, it was. He just finished it about six months ago or a year ago, and still working on it. But I had a nice chat. I had a nice chat with him. Um, yeah, it's amazing, and a lot of people ask how we hung the Han Solo with carbonite from the ceiling. The answer is very, very carefully.
 
 [00:43:51] Adam:  
 I also heard from people like, " Wow, how did you afford to make the ceiling look like that?" And it was like a large. Do you

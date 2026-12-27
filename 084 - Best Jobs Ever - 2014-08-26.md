@@ -500,7 +500,7 @@ And I mean, when you are 19 years old, or at least when I was 19 years old. I di
 No,
 
 [00:15:05] Will:  
-I didn't realize both how much more complex I thought everything was than I actually than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
+I didn't realize both how much more complex I thought everything was than I actually thought it was, and I didn't know like the odds of getting crap jobs versus good jobs. And like I had a job right out of college that was a kind of bad job, but the guy that I worked for was amazing, and that made the whole thing great. I worked with this guy named Rod Bun, who was a like he was a microscope tech is what his initial like that's what he trained to do.
 
 [00:15:38] Adam:  
 Yeah,

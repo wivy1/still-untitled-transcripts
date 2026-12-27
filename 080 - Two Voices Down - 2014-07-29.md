@@ -245,7 +245,7 @@ Oh, she was so good. Yeah,
 She had the full face and the it was incredible.
 
 [00:06:46] Norm:  
-So people came in costume. I mean, people came to the from Comic Con. It wasn't just you know hobnobbing with friends and VIPs. It was. Tested members and people from the community and just Comic Con fans,
+So people came in costume. I mean, people came from Comic Con. It wasn't just you know hobnobbing with friends and VIPs. It was. Tested members and people from the community and just Comic Con fans,
 
 [00:06:59] Adam:  
 and it served all those purposes. I got to see so many of my favorite people at Comic Con in one place. I have to iterate again how much fun it is to go to parties that I throw and not be drinking.

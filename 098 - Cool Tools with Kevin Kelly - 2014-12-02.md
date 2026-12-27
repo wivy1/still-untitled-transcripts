@@ -86,7 +86,7 @@ So you spoke at XO earlier this year.
 That's right.
 
 [00:03:25] Will:  
-And talked kind of about the future. I think is the if I had to guess. Yeah. If I had to encompass everything into one gap, you talked a little bit about travels, and then you talked about cool tools a lot, which we've had on the site before. I think everybody here is is a fan of what you've done with this book.
+And talked kind of about the future. I think is the if I had to guess. Yeah. If I had to encompass everything into one gap, you talked a little bit about travels, and then you talked about cool tools a lot, which we've had on the site before. I think everybody here is a fan of what you've done with this book.
 
 [00:03:45] Adam:  
 We bought two cases of these from Kevin last year and gave them away to everyone for Christmas.

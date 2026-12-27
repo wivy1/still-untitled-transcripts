@@ -854,7 +854,7 @@ You want to give them freedom.
 I want to give them freedom, and I want to see what their response is. I'm not going to take too much care of them because that's not how the world works. Your boss isn't going to hold your hand through the whole thing. I'm going to want someone to ask questions. I'm going to want someone who's curious and interested in how things work, but I'm also going to want someone who can absolutely take a ball and run with it, and who understands the answer to their question, or if they don't feel like it's fully answered, asks again. You know. So, what do you think? I mean, you've probably actually supervised more interns than I have.
 
 [00:30:43] Will:  
-I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like these are you're required to do these as part of the job,
+I've both. I've been an intern, and then I supervised tons of interns over the 10 years I was in magazine publishing. And the thing, including some mutual friends, the thing that we did was we had a set of assigned tasks. Here are the things that you have to do. Like you're required to do these as part of the job,
 
 [00:30:43] Adam:  
 right?
