@@ -1121,7 +1121,7 @@ like the one that looks like a watercolor almost or chalk or whatever.
 Harrison Ford's turning, and he's - look, I mean, it's just his his pictures are almost weirdly.
 
 [00:23:48] Will:  
-It's like the montage, right? The ones with were the ones like they take four or five key moments from the film and put them all in
+It's like the montage, right? The ones like they take four or five key moments from the film and put them all in
 
 [00:23:55] Adam:  
 All superimposed upon each other.

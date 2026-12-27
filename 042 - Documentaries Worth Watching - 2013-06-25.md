@@ -1301,7 +1301,7 @@ Uh, yeah, and I think Tim Daly helped produce that.
 I didn't know that.
 
 [00:28:07] Adam:  
-Yeah it's a beautiful documentary. That NASA stuff. I mean, Tom is totally obsessed with it, and it deserves. He's done a really good job for us culturally by bringing it such to force that we understand how amazing the accomplishments of those of all those men and women at NASA and what they did in the early.
+Yeah it's a beautiful documentary. That NASA stuff. I mean, Tom is totally obsessed with it, and it deserves. He's done a really good job for us culturally by bringing it such to force that we understand how amazing the accomplishments of all those men and women at NASA and what they did in the early.
 
 [00:28:27] Will:  
 If you ever, yeah. If you ever watched the right stuff or Apollo 13, we're like, I'd like to know more about this. Would you like to know more? Yeah, exactly. That's a whole different genre.

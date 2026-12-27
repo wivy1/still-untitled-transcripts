@@ -263,7 +263,7 @@ Well, I mean, it's. I'm called back to a memory I had at a cocktail party years 
 Yeah.
 
 [00:06:12] Adam:  
-I, Con Air is inexorably what it is, right?
+Con Air is inexorably what it is, right?
 
 [00:06:14] Will:  
 This is Wesley Snipes, and
