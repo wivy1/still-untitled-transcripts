@@ -887,10 +887,10 @@ on the computer screen, like in high con,
 sure,
 
 [00:22:37] Adam:  
-high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire. Oh my
+high contrast. And IBM had told Kubrick's people that this would be possible. We'll be able to make an object in 3D in the computer, but they couldn't quite do it yet. So that wireframe graphic on that computer screen, and the computer screen, by the way, is a 16 millimeter projector on a loop projecting at a back rear projection screen. That wireframe is a model of the antenna built in wire.
 
 [00:23:03] Will:  
-god, you've got to be kidding me! It’s an actual wire?
+Oh my god, you've got to be kidding me! It’s an actual wire?
 
 [00:23:04] Adam:  
 Photographed in high contrast and posterized to make the computer graphic. So the wireframe is an actual wireframe.
