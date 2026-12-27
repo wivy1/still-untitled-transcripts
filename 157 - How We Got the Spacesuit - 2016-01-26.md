@@ -494,7 +494,7 @@ And I've gotten access from my own collection to be sure. But having a studio of
 It felt like a heist. It really that whole day.
 
 [00:18:03] Adam:  
-So, a little bit of backdrop. Will you post the pic? Frank sent me a picture of him driving his van with the with a huge crate in the back, with this look on his face, and he's like, " I have what did he say?
+So, a little bit of backdrop. Will you post the pic? Frank sent me a picture of him driving his van with a huge crate in the back, with this look on his face, and he's like, " I have what did he say?
 
 [00:18:11] Norm:  
 He's like, " He's like something's afoot."
@@ -515,7 +515,7 @@ the picture.
 It was hold on, where is it?
 
 [00:18:23] Norm:  
-While you pick that, I'll give people a little background because we have a lot more content around this.
+While you pick it up, I'll give people a little background because we have a lot more content around this.
 
 [00:18:27] Adam:  
 I have the football. I have the picture.
