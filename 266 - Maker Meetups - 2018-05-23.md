@@ -19,7 +19,7 @@ You said I was so...
 [00:00:49] Adam:  
 understated. I barely knew you were there.
 
-[00:00:51] Unknown speaker (Will or unknown speaker then Norm then Will):  
+[00:00:51] Will:  
 I was too hot. Bringing it down. Guys,
 
 [00:00:54] Adam:  
