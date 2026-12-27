@@ -173,7 +173,7 @@ Yeah. Anyway. Um, Okay. So,
 so what do you do in Canada on the road for Thanksgiving.
 
 [00:03:34] Adam:  
-Well, on so we on the road we work six day weeks.
+Well, on the road we work six day weeks.
 
 [00:03:40] Will:  
 Okay.
