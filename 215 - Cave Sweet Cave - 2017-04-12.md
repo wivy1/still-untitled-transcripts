@@ -572,7 +572,7 @@ Did you get any for me?
 We did pick a couple extra. I'll show you later. Yes,
 
 [00:16:07] Will:  
-is it like painting kits, like sculptures you can paint,
+is it like painting kits, like sculpts you can paint,
 
 [00:16:09] Norm:  
 Yeah, so they are all castings
