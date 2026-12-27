@@ -545,7 +545,7 @@ a little more robust because I think
 it's a good topic.
 
 [00:13:55] Adam:  
-I'm Very pleased with the topic. Yeah. I’m very pleased with the message. There was a there was there's so much material I developed that I didn't put in there. So many pieces of ideas that didn't need to make it in, but now I see there are places where some other stuff could go, some development. You know. More of a deep talking about like what it's like to stand in front of a public stuff like
+I'm Very pleased with the topic. Yeah. I’m very pleased with the message. There's so much material I developed that I didn't put in there. So many pieces of ideas that didn't need to make it in, but now I see there are places where some other stuff could go, some development. You know. More of a deep talking about like what it's like to stand in front of a public and stuff like that.
 
 [00:14:16] Norm:  
 we talk about like performance before and in comedy but it's amazing what the disconnect there is between what resonates universally across audiences nationwide when you go on tour and how unfamiliar you are with that and where that can come from, you don't realize that that is the thing that resonates.

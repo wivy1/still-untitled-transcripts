@@ -89,7 +89,7 @@ touring a lot.
 Will oh, could you start that again?
 
 [00:03:40] Will:  
-Yeah, I just so after seeing what it's like on the tour bus, I can kind of imagine. I understand why people who spend a lot of time on the road like buy playstations and xboxes and all that stuff loaded on there and just play video games for hours and hours a day. Because like if you're not if you don't have other stuff to do and you're driving that whole time instead of parked in a city, it's a little different situation.
+Yeah, I just so after seeing what it's like on the tour bus, I can kind of imagine. I understand why people who spend a lot of time on the road like buy playstations and xboxes and all that stuff loaded on there and just play video games for hours and hours and hours a day. Because like if you're not if you don't have other stuff to do and you're driving that whole time instead of parked in a city, it's a little different situation.
 
 [00:04:02] Adam:  
 That is, and actually, I've got a lot to do. We are working on some new shows for Discovery. I've, as obviously, you guys know, I've been blogging every day, so it's like I've got a task list of things to take care of every day that actually makes the days feel quite full. And in real stark contrast to the last time we went on tour.

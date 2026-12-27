@@ -503,7 +503,7 @@ Well, and by, by the time you wear out those shirts, something else will be in f
 exactly, exactly. So you were in the middle of the life cycle of your jeans.
 
 [00:20:02] Will:  
-Oh, the life cycle of the jeans. They start out as the nice jeans you wear out in the evening, and then they become the jeans you wear to work, and then they wear become the jeans you wear when you're working around the house, and then eventually they become the jeans that you wear when you don't you can't wear sweats sweatpants because of social reasons. But they're so soft and like worn out and broken in and run down that they're it's like wearing a chambray shirt.
+Oh, the life cycle of the jeans. They start out as the nice jeans you wear out in the evening, and then they become the jeans you wear to work, and then they become the jeans you wear when you're working around the house, and then eventually they become the jeans that you wear when you can't wear sweatpants because of social reasons. But they're so soft and like worn out and broken in and run down that it's like wearing a chambray shirt.
 
 [00:20:23] Adam:  
 I have this thing that my jeans wear out pretty quickly in the knees and as soon as they do, I really don't want to wear them anymore. I don't, I can't stand wearing jeans with big holes in the knees anymore.

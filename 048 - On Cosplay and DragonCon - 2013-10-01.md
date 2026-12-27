@@ -575,7 +575,7 @@ or craft, or sell masks and helmets and stuff. Etsy is a great place for that.
 Etsy is a fantastic place for that. You can also buy patterns. You can also download. Often, many people I've been finding when I've been looking up Admiral Nelson's uniform, I found lots of sites devoted to Regency era clothing, in which the sites would have hundreds of clothing patterns you could just download and try sewing yourself with guides and step-by-step directions on how to do it.
 
 [00:21:55] Norm:  
-I think that I really want to communicate to people who might want to like buy commissions that they have to take it seriously. It's not just like a Halloween costume that you can buy online on Amazon. These things are they take a lot of time.
+I think that I really want to communicate to people who might want to like buy commissions that they have to take it seriously. It's not just like a Halloween costume that you can buy online on Amazon. These things take a lot of time.
 
 [00:22:07] Adam:  
 They take a lot of time, and I would actually say that given this is coming out at the beginning of October, if you are contacting a seller on Etsy about hand making a costume, I can tell you you'd be lucky if they could finish it for you in time.

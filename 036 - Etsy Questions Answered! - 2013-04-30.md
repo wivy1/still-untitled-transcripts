@@ -785,7 +785,7 @@ Agreed. You know, the other thing I would say, and here is where being a child i
 to look forward to.
 
 [00:31:38] Adam:  
-And you really need to embrace that. A scientist is willing to change their mind based on new data. You need to be willing to be wrong. You need to be willing to have your mind changed, and you will find. The smartest people that you meet as you move through life are the ones who are willing to ask the most questions and say, " No, I have no idea who that musician you're talking about is. Can you tell me about them?" Instead of, " Oh yeah, I know who that is,"
+And you really need to embrace that. A scientist is willing to change their mind based on new data. You need to be willing to be wrong. You need to be willing to have your mind changed, and you will find that the smartest people that you meet as you move through life are the ones who are willing to ask the most questions and say, " No, I have no idea who that musician you're talking about is. Can you tell me about them?" Instead of, " Oh yeah, I know who that is,"
 
 [00:32:03] Will:  
 and then frantically to Google. Right.
