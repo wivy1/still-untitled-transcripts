@@ -239,7 +239,7 @@ I saw somebody posted a picture this morning from the East Coast blizzard, which
 really,
 
 [00:14:59] Will:  
-yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. They the it's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
+yeah. I mean, so that restaurant, Noma, has won Best Restaurant at the James Beard Awards multiple times over the last five or six years. It's a relatively new restaurant. It's a completely unique experience. They collect flavors like artists collect colors palettes and tools, and they do a lot of foraging and things like that to find novel ingredients and flavors that people have never tasted before. So
 
 [00:15:27] Adam:  
 what really? Yeah, I'm adventurous, but that sounds scary.

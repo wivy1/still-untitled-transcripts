@@ -185,7 +185,7 @@ holding court throughout the evening.
 Yeah.
 
 [00:09:37] Adam:  
-And it's there's been so many nights when it's like. I introduced a feminist to the founder of Reddit, and they became really good friends.
+And there's been so many nights when it's like. I introduced a feminist to the founder of Reddit, and they became really good friends.
 
 [00:09:37] Janet Varney:  
 Nice, nice.

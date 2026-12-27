@@ -647,7 +647,7 @@ I've read the script for Passengers, and it is an absolutely lovely script. It's
 [unclear: you Google] the film will not be able to take that away from you.
 
 [00:14:21] Will:  
-Oh, okay. And it's a lovely. I enjoyed it so much. I was crying at the end. I flipped it around and read read it right straight through from the beginning. I mean, it's like 40 minutes to read a script, so it's not a big commitment. But yeah, I was blown away.
+Oh, okay. And it's a lovely. I enjoyed it so much. I was crying at the end. I flipped it around and read it right straight through from the beginning. I mean, it's like 40 minutes to read a script, so it's not a big commitment. But yeah, I was blown away.
 
 [00:14:35] Adam:  
 I will totally read it.

@@ -362,7 +362,7 @@ Yes.
 Right, like Elon Musk. Right. So what are some of the ideas other people have that you've learned about space cities that may differ or be well you had in mind too?
 
 [00:10:55] Andy:  
-Of course, anything that isn't my idea is wrong. Right. No, lots of ideas for space cities. I was just on a panel here earlier today where one of the panelists was talking about. You might not want to build space cities out of local stuff. You might want to grow them, and so the idea is you take like this thin plastic bubble, and then it's inflatable or whatever, and you let first a layer of fungus grow, then you let thicker things grow, and so on, and in the end you have this like spherical, like woody substance that provides the structure you need.
+Of course, anything that isn't my idea is wrong. Right. No, lots of ideas for space cities. I was just on a panel here earlier today where one of the panelists was talking about. You might not want to build space cities out of local environment stuff. You might want to grow them, and so the idea is you take like this thin plastic bubble, and then it's inflatable or whatever, and you let first a layer of fungus grow, then you let thicker things grow, and so on, and in the end you have this like spherical, like woody substance that provides the structure you need.
 
 [00:10:55] Adam:  
 Wow.
