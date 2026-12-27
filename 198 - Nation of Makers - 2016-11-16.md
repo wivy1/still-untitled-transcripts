@@ -922,8 +922,8 @@ The first one. The first one is very very enjoyable. I'm not going to say it's b
 [00:27:53] Norm:  
 I mean, you know what you're getting into when you're getting into a Tom Cruise, but it's clever and it's also written by and directed by Christopher McQuarrie.
 
-[00:27:53] Unknown:  
-[speaker unclear: Adam / Norm] So
+[00:27:53] Adam:  
+So
 
 [00:27:53] Norm:  
 the screenplay.

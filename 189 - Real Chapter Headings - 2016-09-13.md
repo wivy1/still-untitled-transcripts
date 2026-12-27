@@ -875,7 +875,7 @@ Can we get a picture of that?
 Yeah, absolutely. Yeah, it's really cool.
 
 [00:19:12] Norm:  
-Dude, that's the whole analog feel. Like the road trip is a it feels like it's a dying art, and I don't know how many people do it. It used to be this the rite of passage. Cross the country, get a car, drive across the country, and now I think Rick Rick Prelinger actually has a film about this. Where his thesis is, it's the drive cross-country across America is now more of a drive into America, even if you're actually crossing it.
+Dude, that's the whole analog feel. Like the road trip is a it feels like it's a dying art, and I don't know how many people do it. It used to be this the rite of passage. Cross the country, get a car, drive across the country, and now I think Rick Prelinger actually has a film about this. Where his thesis is, it's the drive cross-country across America is now more of a drive into America, even if you're actually crossing it.
 
 [00:19:35] Adam:  
 It really is because you. It's hard to overestimate how beautiful this country is. Any look, any place where you're really driving long enough to feel differences in the undulations of the terrain, coming out of the Rockies, going through the river valleys, going into Big Sky Country, going into sedimentary rock formations, and
