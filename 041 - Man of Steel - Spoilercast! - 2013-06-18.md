@@ -1064,7 +1064,7 @@ Oh, it's so bad.
 Don't be self aware that way.
 
 [00:21:45] Will:  
-Well, we were the internet was still new back then. They were still learning. Give give give Brett Ratner a chance, man.
+Well, the internet was still new back then. They were still learning. Give give give Brett Ratner a chance, man.
 
 [00:21:53] Norm:  
 I think a lot of people who don't like Man of Steel because people like Superman for different reasons. There is so many different interpretations. A lot of people love Donner, and

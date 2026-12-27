@@ -650,7 +650,7 @@ Yeah, you can now buy. Again, when I was first starting out, the minimum price o
 I bought a really nice one for $25.
 
 [00:18:35] Adam:  
-Yeah, and i - it's not expensive. I'll tell you, in general, the cheap ones are every bit as useful to you as the expensive ones. Make sure it's made of metal. Don't buy the plastic ones; they are really, really cheap.
+Yeah, and it's not expensive. I'll tell you, in general, the cheap ones are every bit as useful to you as the expensive ones. Make sure it's made of metal. Don't buy the plastic ones; they are really, really cheap.
 
 [00:18:48] Will:  
 In my experience, the difference between the cheap and the expensive on calipers is that the cheap ones lose their zero, and you have to keep re-zeroing which is fine if you're just going to make one or two measurements a day.
@@ -974,7 +974,7 @@ Yeah.
 And you can get a really good grip with them. Yeah, eyebrow tweezers. Allen wrenches.
 
 [00:29:00] Will:  
-Uh, yeah, a set of Allen wrenches. Like so, so there's two options with Allen wrenches. You can get them all in like the little bag where they're just floating around loose, or you can get the thing with the that looks like a fold out. It's look like it looks like a pocket knife with Allen wrenches on the end.
+Uh, yeah, a set of Allen wrenches. Like so, so there's two options with Allen wrenches. You can get them all in like the little bag where they're just floating around loose, or you can get the thing that looks like a fold out. It looks like a pocket knife with Allen wrenches on the end.
 
 [00:29:11] Adam:  
 So I would say you get them loose. That pocket knife one tends to inhibit your ability to use. Again, after years of making, I will say beware of the thing that is like all in one.

@@ -521,7 +521,7 @@ If you ask both of us our favorite novel you know my early the first half of my 
 Yes.
 
 [00:18:19] Adam:  
-And then the other thing that unites us is that we both read voraciously. We both are constantly reading. Jamie has pretty much given up fiction. He's there's too much nonfiction. There's too much information for him out there, and he wants to gather it all. I still read a pretty even balance of fiction and nonfiction.
+And then the other thing that unites us is that we both read voraciously. We both are constantly reading. Jamie has pretty much given up fiction. There's too much nonfiction. There's too much information for him out there, and he wants to gather it all. I still read a pretty even balance of fiction and nonfiction.
 
 [00:18:37] Will:  
 Do biographies or histories or -

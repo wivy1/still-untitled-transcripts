@@ -962,7 +962,7 @@ Which part?
 So I bought this beautiful. Well, I'll show it. We'll do a podcast where I'll show it. I had never searched for UNIVAC on eBay, and now I believe some people will.
 
 [00:36:41] Will:  
-The market for that stuff just went.
+The market for that stuff just went through -
 
 [00:36:43] Adam:  
 I'm glad I got in on the ground floor.

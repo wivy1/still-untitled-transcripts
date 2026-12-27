@@ -314,7 +314,7 @@ They look gorgeous. They released one TV that was 84 inches late in November, I 
 That's $24,500 more than I want to pay for a TV.
 
 [00:05:53] Will:  
-Exactly. That's the right, that's the right response.
+Exactly. That's the right response.
 
 [00:05:55] Norm:  
 Yeah. And you know what? It's not worth $24,500 more in terms of your enjoyment.
