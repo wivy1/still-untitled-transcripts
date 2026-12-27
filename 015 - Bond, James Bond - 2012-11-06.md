@@ -722,7 +722,7 @@ Oh, that's a great idea. That's a great - we talk about telepresence as somethin
 Yeah.
 
 [00:12:42] Adam:  
-Just as a way to help us steer cars. We were actually talking about it just this morning, and it's so difficult to transmit video over a radio signal over a smartphone, over a significant distance under any kind of duress, like an - with a car engine running nearby, and then to steer without being able to see what direction you're going in.
+Just as a way to help us steer cars. We were actually talking about it just this morning, and it's so difficult to transmit video over a radio signal over a significant distance under any kind of duress, like an - with a car engine running nearby, and then to steer without being able to see what direction you're going in.
 
 [00:13:00] Will:  
 Well, and you're used to having a 160-degree field of vision, and you're cut down to about 35 on a - even on a wide angle -

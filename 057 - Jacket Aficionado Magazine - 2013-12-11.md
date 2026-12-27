@@ -176,7 +176,7 @@ It kind of depends on how big the plate.
 Oh, go ahead.
 
 [00:07:21] Will:  
-Well, I was just gonna say it depends on how big the plates are too. If you're in like a 14 course French restaurant and you have like, a big plate, you're going to get a lot of food. like you know a half a bite per course sometimes, sharing that how you're not going to dole that out six ways.
+Well, I was just gonna say it depends on how big the plates are too. If you're in like a 14 course French restaurant and you have like, you know, a half a bite per course sometimes, sharing that how you're not going to dole that out six ways.
 
 [00:07:34] Adam:  
 I totally agree.

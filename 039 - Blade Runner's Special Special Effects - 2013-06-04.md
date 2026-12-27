@@ -362,7 +362,7 @@ They could paint a matte painting, which means they actually paint a cityscape o
 And well, and sometimes, sometimes they even do like perspective paintings on the glass because they'll know which angle the shot's going to be from and stuff like that, right?
 
 [00:09:43] Adam:  
-Absolutely, absolutely. No, they'll even look at a cityscape. They'll look at a street they're going to film from an angle and cut out exactly that street. A street's worth of the angle from the glass so that they can map these two things together.
+Absolutely, absolutely. No, they'll even look at a cityscape. They'll look at a street they're going to film from an angle and cut out exactly that street's worth of the angle from the glass so that they can map these two things together.
 
 [00:09:57] Will:  
 That's crazy.

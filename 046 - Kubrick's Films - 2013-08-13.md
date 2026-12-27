@@ -197,7 +197,7 @@ I didn't see Godzilla. I remember him being in Mission Impossible. Doesn't he di
 The first one. Maybe he might be the he. He's the other team, right?
 
 [00:03:22] Adam:  
-I think he's the other team. I can't remember. At any rate, he is an unbelievable genius in this movie. If you like Jean Reno in that and Femme Nikita, also, you should check out The Big Blue, which is one of Luc Besson's early films.
+I think he's the other team. At any rate, he is an unbelievable genius in this movie. If you like Jean Reno in that and Femme Nikita, also, you should check out The Big Blue, which is one of Luc Besson's early films.
 
 [00:03:36] Will:  
 That's the free diving movie, right?

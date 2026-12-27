@@ -83,7 +83,7 @@ And there, it's it can be very difficult to find. So there, I mean, there are wh
 Yeah.
 
 [00:02:20] Adam:  
-You might want a certain type of toggle switch, but DigiKey doesn't necessarily list - it doesn’t list - exactly how big that toggle switch is. I've ordered things that seemed like they were the right size, and they've shown up, and they were half the size I thought, or double the size I thought.
+You might want a certain type of toggle switch, but DigiKey doesn't necessarily list exactly how big that toggle switch is. I've ordered things that seemed like they were the right size, and they've shown up, and they were half the size I thought, or double the size I thought.
 
 [00:02:32] Will:  
 Yeah.
