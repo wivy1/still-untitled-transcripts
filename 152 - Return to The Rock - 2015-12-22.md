@@ -548,7 +548,7 @@ So I'm going to use a communication trick. I'm going to give you one answer whil
 That’s perfect.
 
 [00:26:01] Dave Miller:  
-The you know space station when we when space station first became was put together and permanently occupied back 15 years ago. You know to get hardware up on station, you had to go through arduous procedures, made sure everything was just right, and really made it custom. Where right now, actually in the last five years, we've been putting things that are up there much more as is from terrestrial research laboratories, and that's really helped a lot because researchers are used to using microscopes and whatever glove boxes and so forth in their labs on the ground. Might as well just get those up in space so that we can get them up quicker, get the research done, and that the researchers are used to using that kind of equipment.
+The you know space station when space station first became was put together and permanently occupied back 15 years ago. You know to get hardware up on station, you had to go through arduous procedures, made sure everything was just right, and really made it custom. Where right now, actually in the last five years, we've been putting things that are up there much more as is from terrestrial research laboratories, and that's really helped a lot because researchers are used to using microscopes and whatever glove boxes and so forth in their labs on the ground. Might as well just get those up in space so that we can get them up quicker, get the research done, and that the researchers are used to using that kind of equipment.
 
 [00:26:44] Will:  
 Is it just making sure it's qualified for like the fire safety and all that stuff?

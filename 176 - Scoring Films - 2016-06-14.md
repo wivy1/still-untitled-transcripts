@@ -431,7 +431,7 @@ So I looked at his IMDb page.
 Yeah.
 
 [00:13:34] Will:  
-I didn't realize. So he did not just The Incredibles, but he also did Inside Out, which is I think my favorite of the Pixar scores with by a with a bullet. It has, it’s just amazing.
+I didn't realize. So he did not just The Incredibles, but he also did Inside Out, which is I think my favorite of the Pixar scores with a bullet. It has, it’s just amazing.
 
 [00:13:49] Adam:  
 And up he did up as well.

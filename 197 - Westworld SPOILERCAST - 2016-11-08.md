@@ -47,7 +47,7 @@ Yeah.
 Just one way though.
 
 [00:01:33] Adam:  
-Yeah, it's that that's how I that's the rough estimation. There still might be another couple of trips before the year is out.
+Yeah, that's the rough estimation. There still might be another couple of trips before the year is out.
 
 [00:01:41] Norm:  
 But we promise today is not about travel.

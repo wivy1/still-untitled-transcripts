@@ -1109,7 +1109,7 @@ Yeah, and watching, yeah, it was amazing watching a scoring session because ther
 Wow! I just like he did the score for Inside Out, which is I think my favorite score of the last several years, far and away.
 
 [00:27:58] Adam:  
-Well, and John Landis is John Landis says the Incredibles is the best James Bond score that's ever been
+Well, and John Landis says the Incredibles is the best James Bond score that's ever been
 
 [00:28:02] Will:  
 Oh my God, it’s so good. It's and Zootopia. If you've not heard the Zootopia score, it's just outstanding.

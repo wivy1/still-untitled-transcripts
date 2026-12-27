@@ -404,7 +404,7 @@ That's a good question because I think so because I think what I'd really like t
 You can trade.
 
 [00:12:54] Adam:  
-I can trade, and that's something I really would like to do. Is is trade the stuff,
+I can trade, and that's something I really would like to do. Is trade the stuff,
 
 [00:12:59] Norm:  
 especially with members of the tested community who are building, oftentimes, their own projects and costumes.

@@ -383,10 +383,10 @@ And Patsy Trish is also Hellcat. [unclear: We'll also add Hellcat / Will also is
 Do we want to just roll into a spoiler cast discussion of the show? if you remember?
 
 [00:13:25] Adam:  
-[unclear onset: Oh] By all means, absolutely.
+By all means, absolutely.
 
 [00:13:26] Norm:  
-Yeah, so if you haven't seen the show yet, now is the time to pause, go watch all 13 episodes, and then come back as we'll be talking about it.
+Let's do it. Yeah, so if you haven't seen the show yet, now is the time to pause, go watch all 13 episodes, and then come back as we'll be talking about it.
 
 [00:13:35] Adam:  
 Now, if you are a functioning human being, I will tell you that you might find it difficult to binge watch Jessica Jones. I personally
