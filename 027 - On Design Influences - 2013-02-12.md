@@ -68,7 +68,7 @@ Oh, that's wonderful!
 Which was very -
 
 [00:01:33] Norm:  
-RiffTrax, I didn't see the actual, the performance.
+RiffTrax, I didn't see the actual performance.
 
 [00:01:35] Unknown speaker:  
 Yeah.
