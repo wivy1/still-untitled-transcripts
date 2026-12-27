@@ -488,7 +488,7 @@ Exactly, exactly.
 And that kind of that that is, I mean, that's something you miss in the early. If you're just learning guitar chords, especially, there's nothing worse in the world than you make your finger like this, and then you make your finger like this, and you make - yeah.
 
 [00:22:16] Adam:  
-Without any purpose to it. Yeah, and so I think that a lot of people get they get stopped along the line of wanting to learn a skill because it seems daunting to figure out all of these parameters. But if you figure out something you really, really, and if you don't have something you really, really want to learn that skill with, maybe it's not time to learn that skill.
+Without any purpose to it. Yeah, and so I think that a lot of people get stopped along the line of wanting to learn a skill because it seems daunting to figure out all of these parameters. But if you figure out something you really, really, and if you don't have something you really, really want to learn that skill with, maybe it's not time to learn that skill.
 
 [00:22:40] Will:  
 Learn a different skill. Yeah.

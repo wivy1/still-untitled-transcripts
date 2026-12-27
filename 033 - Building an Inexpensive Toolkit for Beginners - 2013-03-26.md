@@ -839,7 +839,7 @@ A square is fantastic. A level, you are not going to need that as a beginning ma
 That's a carpenter thing.
 
 [00:25:17] Adam:  
-Yeah, it's a carpenter thing, and it's if you are doing home repair stuff. But it's really not an early necessary tool. I will tell you are going to want a box to store this stuff in. And with the single greatest piece of advice I can give a young maker is to put your tools back in the box when you are done with them.
+Yeah, it's a carpenter thing, and it's if you are doing home repair stuff. But it's really not an early necessary tool. I will tell you, you are going to want a box to store this stuff in. And the single greatest piece of advice I can give a young maker is to put your tools back in the box when you are done with them.
 
 [00:25:32] Unknown speaker:  
 Yeah.
