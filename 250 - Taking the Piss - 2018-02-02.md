@@ -650,7 +650,7 @@ I did. I got to meet one of my YouTube heroes, John Plant, A.K.A. Primitive Tech
 Awesome!
 
 [00:19:27] Adam:  
-I know. I have heard the man speak. That felt to me like an like a life achievement.
+I know. I have heard the man speak. That felt to me like a life achievement.
 
 [00:19:32] Will:  
 I love. He did a video of like how to build a hut.
@@ -659,7 +659,7 @@ I love. He did a video of like how to build a hut.
 Yeah.
 
 [00:19:32] Will:  
-That I feel like everybody who ever goes on Survivor should should commit to full memory.
+That I feel like everybody who ever goes on Survivor should commit to full memory.
 
 [00:19:42] Adam:  
 John is an incredible person. We've been corresponding for several months. I reached out because I'm such a huge fan. No, I'm not going to tell you where he lives. No, I'm not going to tell you any more information than is on his page. He is he's private and deservedly so. I appreciate that because his work really speaks for itself. Primitive Technologies is one of my favorite YouTube channels in the world. I watch them all in the moment they come out, and it was thrilling to talk to him about this behind the scenes. I have I had so many technical questions and engineering questions. That was the that was really thrilling.
@@ -890,7 +890,7 @@ Logan Lucky is fabulous, isn't it?
 Amazing.
 
 [00:28:17] Will:  
-Yeah. No, it's this it's a Soderbergh ass heist movie.
+Yeah. No, it's a Soderbergh ass heist movie.
 
 [00:28:24] Adam:  
 Every bit as much fun as you hope that it is.

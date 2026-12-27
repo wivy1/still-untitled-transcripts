@@ -1076,10 +1076,10 @@ What's that?
 He refused to explain what it was about.
 
 [00:29:45] Adam:  
-Yeah, Kubrick famously didn't want to talk about his films, and because he wanted the film itself to talk about itself, he wanted the document to be the only intersection with it. He destroyed most of the props. Many, I know the Kubrick exhibit has a lot of stuff in it, but not because Kubrick saved it because he thought it was important. Yes, he saved lots of stuff from his films, but he also destroyed tons and tons of the spaceships and the original props and pieces because, for him. The final product was what he was going for. I
+Yeah, Kubrick famously didn't want to talk about his films, and because he wanted the film itself to talk about itself, he wanted the document to be the only intersection with it. He destroyed most of the props. Many, I know the Kubrick exhibit has a lot of stuff in it, but not because Kubrick saved it because he thought it was important. Yes, he saved lots of stuff from his films, but he also destroyed tons and tons of the spaceships and the original props and pieces because, for him. The final product was what he was going for.
 
 [00:30:18] Will:  
-mean, yeah, sounds good. We should go. I'll go and watch 2010. 2001. Sorry,
+I mean, yeah, sounds good. We should go. I'll go and watch 2010. 2001. Sorry,
 
 [00:30:24] Adam:  
 2010 is also terrific.

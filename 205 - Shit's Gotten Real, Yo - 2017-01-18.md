@@ -101,7 +101,7 @@ I'm a pretender. I'm a spy in the House of Love, no matter what. But one of the 
 You mean the comedy club in the basement of the Holiday Inn in Albuquerque? It's a great place to go. Everybody loves that.
 
 [00:05:55] Adam:  
-Look, you. I've been on stage with Mike Birbiglia, who seems like he's totally like, " Hey, you know, whatever" kind of thing. But when you're on stage with someone who's that practiced at the road, the laser crazy focus of their ability to smell the audience on this tiny granularity.
+Look. I've been on stage with Mike Birbiglia, who seems like he's totally like, " Hey, you know, whatever" kind of thing. But when you're on stage with someone who's that practiced at the road, the laser crazy focus of their ability to smell the audience on this tiny granularity.
 
 [00:06:13] Janet Varney:  
 I totally agree, and I don't have that need to go. Like, I would have never been the Holiday Inn in Albuquerque. All due respect to Albuquerque.

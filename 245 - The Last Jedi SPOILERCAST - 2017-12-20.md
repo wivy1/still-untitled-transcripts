@@ -1289,7 +1289,7 @@ And then he winks at. C-3PO. I am like, okay, he's oh, they're not doing that, a
 Yep,
 
 [00:40:59] Will:  
-I wondered I wondered if that was a late you speaking about the filmmaking. I wonder if that was a late change.
+I wondered if that was a late you speaking about the filmmaking. I wonder if that was a late change.
 
 [00:41:05] Adam:  
 No,

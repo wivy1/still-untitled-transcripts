@@ -1916,7 +1916,7 @@ You're sitting on the what are you sitting on the bus chair? Yeah, the bus seat.
 Yes, and this whole episode is just building up for next week's episode,
 
 [00:47:46] Adam:  
-which will be discussing. There's a movie.
+which we'll be discussing. There's a movie.
 
 [00:47:49] Will:  
 Well, Justice League comes out this weekend, so we're going to go see that.

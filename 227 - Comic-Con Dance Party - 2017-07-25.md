@@ -1196,7 +1196,7 @@ Yeah.
 Oh, oh, oh! And then he said, " It's not." He said, " He said performance-wise, it's all it's anchored by Andy, and it's a really a craftsman atmosphere. You know, they're really working to craft these excellent performances." And he said, " It's not like they're painting over my face. It's just a thin film of CG. It's like every nuance makes it onto the camera. Every nuance of performance. And you've seen the pictures of the actors with the black dots tracking their skin movement. This is the movie in which it's been. It feels like it's been perfected.
 
 [00:34:41] Danica:  
-Yeah, the subtlety in those performances that are so present are it really is something special.
+Yeah, the subtlety in those performances that are so present, it really is something special.
 
 [00:34:46] Norm:  
 And that's not necessarily a credit to. It is a credit to the technology partly, but the technology can be used. They could use the same technology, and if an animation director or a CG director said, " Performance is great, but let's do it this way,"
