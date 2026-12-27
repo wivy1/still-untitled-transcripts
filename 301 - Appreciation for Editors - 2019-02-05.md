@@ -392,13 +392,19 @@ Actively recovering mansplainer. Sorry, what was that, Norm?
 I fill the hole.
 
 [00:13:43] Will:  
-But yeah, make make your circles look like Pac-Man instead of like a circle when you're at a group, and then you'll meet interesting people because people will see that you're talking about something that they're interested in. They'll want to join in. They always have something good to add.
+But yeah, make your circles look like Pac-Man instead of like a circle when you're at a group, and then you'll meet interesting people because people will see that you're talking about something that they're interested in. They'll want to join in. They always have something good to add.
 
 [00:13:53] Adam:  
 Yeah.
 
 [00:13:54] Will:  
-So yeah, Wow. There you go.
+So yeah.
+
+[00:13:54] Adam:  
+Wow.
+
+[00:13:54] Will:  
+There you go.
 
 [00:13:56] Adam:  
 That's really cool.
