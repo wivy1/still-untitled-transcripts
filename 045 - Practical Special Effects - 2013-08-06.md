@@ -356,7 +356,7 @@ And there's a collaboration between the puppeteers working the animatronics and 
 Those Ninja Turtles are amazing, amazing, and I think the second Ninja Turtle movie is particularly incredible for the monster villains.
 
 [00:10:48] Will:  
-So we should explain how they how those work. They were men, obviously men inside the big foam suits.
+So we should explain how those work. They were men, obviously men inside the big foam suits.
 
 [00:10:51] Adam:  
 Yes,

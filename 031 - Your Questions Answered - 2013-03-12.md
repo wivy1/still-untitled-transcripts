@@ -518,7 +518,7 @@ Nice. Yeah, I talked to a friend of mine years ago about doing electrical conver
 Yeah.
 
 [00:17:51] Will:  
-it's a. Anyway,
+Anyway,
 
 [00:17:53] Adam:  
 I love this car. I did a lot of work on it. Did all the carpeting, interior myself. Did the ceiling and the

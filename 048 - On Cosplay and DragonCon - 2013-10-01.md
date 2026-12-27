@@ -521,7 +521,7 @@ because they're entire competitions,
 absolutely.
 
 [00:18:25] Norm:  
-And these are this isn't not it's not like the show floor. They there's a stage. There's a panel of judges. There's a whole multi hour evaluation period.
+And it's not like the show floor. There's a stage. There's a panel of judges. There's a whole multi hour evaluation period.
 
 [00:18:35] Adam:  
 And there's whole things about whether or not your costume was commissioned or whether it was handmade, et cetera.

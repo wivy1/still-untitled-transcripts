@@ -155,7 +155,7 @@ Oh, it's picking the words based on the sounds,
 right?
 
 [00:03:04] Will:  
-So your, and there, all get mixed up.
+So "your, your, your" and "there, there, there" all get mixed up.
 
 [00:03:09] Norm:  
 But it is a hybrid system.
@@ -167,10 +167,10 @@ Yes. I do think it's a hybrid.
 Cyborgs? I love like that's the kind of job.
 
 [00:03:15] Adam:  
-Samantha Morton sitting there
+Samantha Morton sitting there like -
 
 [00:03:16] Will:  
-like. That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
+That's the kind of job that I love learning about because like anything else, there's a Super Bowl of that. Like there's there is someone who is the best stenographer in the world who does that kind of live closed captioning, and I got to imagine that like it's probably not that they work for the State of the Union for the networks for the State of the Union because those guys get the script in advance.
 
 [00:03:16] Adam:  
 Right,
@@ -881,7 +881,7 @@ Could you order at the seat, or do you have to get up during the movie?
 So what happens is you sit down, and that's why there aren't that many seats. Is it's all there's a bench in front of you. You know put your phone or whatever, and there's a menu. And before the movie starts, they play amazing trailers and cut clips from old movies. And you write down on a little piece of paper what you'd like, and then a person ninja like sneaks around, grabs all the tickets.
 
 [00:19:37] Will:  
-That’s a hard waiting waiting job.
+That’s a hard waiting job.
 
 [00:19:38] Adam:  
 Incredible.

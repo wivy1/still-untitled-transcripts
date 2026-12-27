@@ -137,7 +137,7 @@ It's you, when you get up there, when Commander Hadfield's on the station, he go
 Right,
 
 [00:03:02] Will:  
-right. But i - if you really want to go down a wiki hole, go look at spacesuits from how they've changed from the shuttle period, the beginning of the shuttle period in 1981, to today on the ISS.
+right. But if you really want to go down a wiki hole, go look at spacesuits from how they've changed from the shuttle period, the beginning of the shuttle period in 1981, to today on the ISS.
 
 [00:03:14] Adam:  
 Oh, really?
