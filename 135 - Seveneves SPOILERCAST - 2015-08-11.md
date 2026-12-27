@@ -788,7 +788,7 @@ maddening.
 It was super super stressful. And then you keep on wondering. So as you're reading it's like, the this is why books are better than movies, I think, on a kind of on a deep scale
 
 [00:23:45] Will:  
-for especially for stuff that has like nuance.
+especially for stuff that has like nuance.
 
 [00:23:47] Adam:  
 Well, yeah. Well, you in a movie, it's like if the actor who gets $20 million hasn't is is in danger, you kind of know he's not going to die.

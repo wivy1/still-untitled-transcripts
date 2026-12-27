@@ -845,7 +845,7 @@ You write your own story,
 totally, totally.
 
 [00:24:41] Will:  
-What about? We could go some weird meta level. Do you see Stranger Stranger than Fiction?
+What about? We could go some weird meta level. Do you see Stranger than Fiction?
 
 [00:24:47] Adam:  
 No, I haven't seen Stranger than Fiction. Marvel Universe. What about the Marvel Universe?

@@ -209,7 +209,7 @@ Stanley Tucci. Oh my God! Every single one of these actors does something that i
 Hunger Games, not him in Hunger Games.
 
 [00:04:45] Adam:  
-It's very understated and real. It's a it's terrific. Liev Schreiber plays the new editor in chief of the Boston Globe and comes in and it's almost disappears into the role.
+It's very understated and real. It's terrific. Liev Schreiber plays the new editor in chief of the Boston Globe and comes in and almost disappears into the role.
 
 [00:04:59] Will:  
 This is the guy that played in

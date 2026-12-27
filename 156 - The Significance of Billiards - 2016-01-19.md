@@ -278,7 +278,7 @@ Yeah, it's the Halloween candy analysis. You look at the house, you look at the 
 maybe not. Yeah,
 
 [00:06:29] Will:  
-I’m, I'm a little weird about eating. When we get people send us food all the time at Tested, and for a long time we just ate it without thinking about it. Then somebody was like, Are you out of your fucking mind?
+I'm a little weird about eating. When we get people send us food all the time at Tested, and for a long time we just ate it without thinking about it. Then somebody was like, Are you out of your fucking mind?
 
 [00:06:42] Adam:  
 And then every now, and, yeah, yeah, yeah, thinking about it, all of a sudden you ask a question that cannot be unasked.

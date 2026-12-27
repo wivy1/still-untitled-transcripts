@@ -218,7 +218,7 @@ That's the best.
 but restaurant, Customers.
 
 [00:06:41] Adam:  
-restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant customer stories, and I read them with the same glee that anyone does about entitled, crazy people. But then I also realize that we are systematically in this country destroying the middle class, and that there's a whole bunch of people that just think I need to get something for free. I need to screw somebody over to get something for free. So there is just a whole type of person who is like, " Well, if I complain." I'll get precisely what I want, and then they've built their identity around the " I need the fresh cup of coffee" because that's just the kind of precision person I am. And it ends up making me not mad at them; it just makes me a little sad.
+restaurant. Sorry, so right, so yeah. To go back, I read worst restaurant customer stories, and I read them with the same glee that anyone does about entitled, crazy people. But then I also realize that we are systematically in this country destroying the middle class, and that there's a whole bunch of people that just think I need to get something for free. I need to screw somebody over to get something for free. So there is just a whole type of person who is like, " Well, if I complain, I'll get precisely what I want," and then they've built their identity around the " I need the fresh cup of coffee" because that's just the kind of precision person I am. And it ends up making me not mad at them; it just makes me a little sad.
 
 [00:07:18] Unknown speaker:  
 So,

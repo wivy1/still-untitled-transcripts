@@ -305,7 +305,7 @@ yeah, but also also
 It was a change of pace.
 
 [00:10:48] Adam:  
-It’s a totally a change of pace,
+It's totally a change of pace,
 
 [00:10:49] Norm:  
 even when you're working
@@ -314,7 +314,7 @@ even when you're working
 A completely different set of processes, more organic,
 
 [00:10:52] Norm:  
-right? And when you're working on maybe project A, even in the back of your mind, you're maybe thinking a little bit of project B.
+right? And when you're working on maybe project A, even in the back of your mind, you're maybe thinking a little bit about project B.
 
 [00:10:57] Adam:  
 Oh yeah,

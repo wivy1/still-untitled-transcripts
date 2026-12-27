@@ -776,7 +776,7 @@ Yeah, and Walter Scoggins, you'd know him as the villain from Justified, but he'
 It was. Kurt Russell was like this. Is one of the great, not that Kurt Russell needed dredging up in the same way that John Travolta did before * Pulp Fiction*, but we haven't seen Kurt Russell like this in a really, really long time.
 
 [00:16:48] Adam:  
-Also, let’s be clear: [unclear: that Kurt Russell is a great -] this movie, the entire movie, including its setting, is an homage to * The Thing*.
+Also, let's be clear: this movie, the entire movie, including its setting, is an homage to * The Thing*.
 
 [00:16:53] Will:  
 Yeah.

@@ -461,7 +461,7 @@ Yeah.
 You had trouble?
 
 [00:08:33] Rebecca:  
-Yeah. I. It's funny. I did. I had a dream at one point that I was in bed and thinking like, " Ugh, my bed is so much softer than that ground was." So it's like a perfect dream to have. Yeah.
+Yeah. It's funny. I did. I had a dream at one point that I was in bed and thinking like, " Ugh, my bed is so much softer than that ground was." So it's like a perfect dream to have. Yeah.
 
 [00:08:47] Adam:  
 Already. Wow.

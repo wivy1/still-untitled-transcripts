@@ -332,7 +332,7 @@ you brought up this amazing Anovos helmet for me.
 Yeah.
 
 [00:07:14] Adam:  
-And it fits me beautifully, except without without glasses on, so I would need to wear contact lenses for it. But it is an incredibly comfortable helmet, and it also is finished really nicely on the inside.
+And it fits me beautifully, except without glasses on, so I would need to wear contact lenses for it. But it is an incredibly comfortable helmet, and it also is finished really nicely on the inside.
 
 [00:07:26] Norm:  
 On the inside, the padding on the inside, yeah, really nice.

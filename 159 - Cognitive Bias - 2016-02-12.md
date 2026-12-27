@@ -386,7 +386,7 @@ That's just taking like a picture of a globe, a 2D picture, and cutting it out t
 Wow, that's not. How do they deal with the Bering Strait?
 
 [00:08:19] Norm:  
-It's this is the one. There's if you it's in a on Wikipedia Commons the square and stationary Earth, where the Earth is flat, but is also I'm going to blow this up.
+This is the one. There's if you it's on Wikipedia Commons the square and stationary Earth, where the Earth is flat, but is also I'm going to blow this up.
 
 [00:08:31] Will:  
 I have a hard time with this
