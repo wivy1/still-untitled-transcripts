@@ -59,7 +59,7 @@ We're coming up for number 17.
 17. That's Susan Lucci territory.
 
 [00:00:54] Sam Farrell:  
-It is. She lost at 19, I believe. Oh, sorry, won the first one at 19, and with the 17th coming up, I was looking at an article the other day that showed us. Who is likely to win, and who is who should win, and the deserves to win? That put us in third place, and who is likely to win? They put us at sixth place. So I'm not doing anything except crossing my fingers.
+It is. She lost at 19, I believe. Oh, sorry, won the first one at 19, and with the 17th coming up, I was looking at an article the other day that showed us. Who is likely to win, and who should win, and the deserves to win? That put us in third place, and who is likely to win? They put us at sixth place. So I'm not doing anything except crossing my fingers.
 
 [00:01:17] Adam:  
 Well, Okay, just to bellyache a little bit about the Television Academy, when you look at the list of nominees in our category, which is scripted reality,
