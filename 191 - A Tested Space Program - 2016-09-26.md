@@ -260,7 +260,7 @@ So the drill is stuck in the ice. And I can see that there there's some struts o
 That's amazing.
 
 [00:09:57] Adam:  
-So Gever gets on the microphone and says, " Now the the astronauts' team mission was called Shackleton One, which is great because they're going to the ice planet."
+So Gever gets on the microphone and says, " Now the astronauts' team mission was called Shackleton One, which is great because they're going to the ice planet."
 
 [00:10:04] Norm:  
 Oh right right right.

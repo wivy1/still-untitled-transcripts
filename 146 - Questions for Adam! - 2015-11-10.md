@@ -470,7 +470,7 @@ It's really gorgeous. It's the nicest thing I've seen so far today. So,
 and one of the things as you were showing us photos from your trip is before we show the video is his workspace. The thing that you really wanted to point out was you don't need a lot of workspace, a big shop, even a shop this size to build something this amazing.
 
 [00:12:01] Adam:  
-No, Ryan has a. From what I saw, he's got a couple of folding tables and like a row of cabinets, and that's the entirety of his shop. He keeps a very neat workspace. I know that it can probably get messy like anybody's, but he's got an. He seems to have a really quite impeccable working process. It's really exciting.
+No, Ryan has a. From what I saw, he's got a couple of folding tables and like a row of cabinets, and that's the entirety of his shop. He keeps a very neat workspace. I know that it can probably get messy like anybody's, but he seems to have a really quite impeccable working process. It's really exciting.
 
 [00:12:22] Will:  
 I can't wait to see the video that you guys do with him. I'm really stoked.

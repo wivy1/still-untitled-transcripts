@@ -347,7 +347,7 @@ yes
 and be met and be imposing which also pulls upon his role in the Magnificent Seven. For that gunslinger persona.
 
 [00:08:11] Will:  
-So for me though, the old the original movie is more. It's almost as if a robot amusement park met like one of the old west kind of tourist destinations it’s like Tombstone or Central City or something like that. It there's no, they aren't trying to make a realistic experience. They're trying to make a real world. They're trying to make a they're trying to make an amusement park ride. Whereas the modern incarnation of Westworld feels much more
+So for me though, the old the original movie is more. It's almost as if a robot amusement park met like one of the old west kind of tourist destinations it’s like Tombstone or Central City or something like that. There's no, they aren't trying to make a realistic experience. They're trying to make a real world. They're trying to make an amusement park ride. Whereas the modern incarnation of Westworld feels much more
 
 [00:08:37] Norm:  
 fully immersive.
