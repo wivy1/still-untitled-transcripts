@@ -836,7 +836,7 @@ Yeah, right, right, right,
 yeah, this year.
 
 [00:23:26] Will:  
-Yeah, so I, you know, this is completely off topic. I want to shout out. I finally watched Justice League, which is not a good movie in a lot of really important ways, but it was fun.
+Yeah, so, you know, this is completely off topic. I want to shout out. I finally watched Justice League, which is not a good movie in a lot of really important ways, but it was fun.
 
 [00:23:35] Adam:  
 Okay,

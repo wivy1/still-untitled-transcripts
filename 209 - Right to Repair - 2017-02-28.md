@@ -113,7 +113,7 @@ I mean, all the time you spent there. I'm sure it's weird to be away now. So hey
 Yeah, let's talk about that.
 
 [00:03:00] Will:  
-We went to an escape room in Japan Town called Escape from the Puzzle Room, and I think Norm, I mean, I've talked about escape rooms before because I did I've done a bunch over the years, but I think this was your first time, right?
+We went to an escape room in Japan Town called Escape from the Puzzle Room, and I think Norm, I mean, I've talked about escape rooms before because I've done a bunch over the years, but I think this was your first time, right?
 
 [00:03:14] Norm:  
 It was my very first time doing an escape room, and it was an amazing experience. I've been thinking about it for the past couple days. Adam, have you done one of these before?
