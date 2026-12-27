@@ -974,7 +974,7 @@ Okay,
 so so you get riddance as far as I'm concerned.
 
 [00:26:56] Will:  
-I've I have two glitter thoughts. One is that you can get metal glitter. in addition to plastic glitter.
+I have two glitter thoughts. One is that you can get metal glitter. in addition to plastic glitter.
 
 [00:27:00] Adam:  
 That's one.
@@ -1493,7 +1493,7 @@ Did we finish talking at all about Mind Hunter, or did I just talk about watchin
 I don't think I haven't still haven't seen it yet. No, there were a couple of shows. I'm actually holding off and watching a lot of great Netflix shows because I have a new TV coming, and so I feel like Fifth Element was on TV a couple days ago, and I'm like I can't watch this right now because I have the 4K Blu-ray. And I'm gonna wait till my TV comes before I watch it again.
 
 [00:38:21] Will:  
-I we so we started watching The Americans finally,
+So we started watching The Americans finally,
 
 [00:38:23] Adam:  
 yeah,
@@ -1508,7 +1508,7 @@ yeah.
 And the first like three episodes of that are unbelievable.
 
 [00:38:29] Adam:  
-See, I thought the pilot was left me really uninvolved. It was, and then I thought I should watch the next two because I've judged a lot of shows on their pilot and have been wrong.
+See, I thought the pilot left me really uninvolved. It was, and then I thought I should watch the next two because I've judged a lot of shows on their pilot and have been wrong.
 
 [00:38:38] Will:  
 I thought the pilot was hard to watch in a lot of important for a lot of reasons.

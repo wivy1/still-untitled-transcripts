@@ -611,7 +611,7 @@ How many shows have you done in total?
 30. 34. I have six left. So yeah, no, 35 shows, and I have six left.
 
 [00:29:08] Simone:  
-That is a crazy amount. I don't. Do you like? Ever like feel that your brain? I mean, your you must definitely like confuse the different shows between one another.
+That is a crazy amount. I don't. Do you like? Ever like feel that your brain? I mean, you must definitely like confuse the different shows between one another.
 
 [00:29:19] Adam:  
 Oh yeah, no, no, no. I can't remember one theater from the next. I'm terrible about that institutional memory, which blows me away about my crew because my crew will walk in and remember a lot of the folks they're working with in each theater by name.

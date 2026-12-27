@@ -143,7 +143,7 @@ Completely, no, no, no. So, I said this in a lot of the press, but Syfy didn't S
 they want, I mean, I hope I would hope with your network of people they would come in and say, pick your 25 favorite science fiction people, right?
 
 [00:03:46] Adam:  
-It wasn't even like that. They were just like, we don't have, we don't want to impose any. Outside thing on this, we want to work it out with you, and so I called up the people that I knew, people like Jonathan Frakes and Neil Gaiman, and you know the guys at ILM, Doug Chiang, John, John Knoll,
+It wasn't even like that. They were just like, we don't have, we don't want to impose any. Outside thing on this, we want to work it out with you, and so I called up the people that I knew, people like Jonathan Frakes and Neil Gaiman, and you know the guys at ILM, Doug Chiang, John Knoll,
 
 [00:04:04] Norm:  
 Rick Baker,

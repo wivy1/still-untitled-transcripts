@@ -677,7 +677,7 @@ Across 20 people, that's $500.
 They do tour groups and charter groups. I think they can. Pack like 70 people on a car.
 
 [00:16:10] Adam:  
-If you brought like 30 30 close friends and you're just all together, that could be amazing.
+If you brought like 30 close friends and you're just all together, that could be amazing.
 
 [00:16:15] Norm:  
 And some of the private cars there are three in the country. I'll wrap up with this.

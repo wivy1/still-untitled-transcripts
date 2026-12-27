@@ -155,7 +155,7 @@ I don't know. I mean,
 as an institution, it is just - I don't think any more valid than you know the SAG Awards or Independent Spirit Awards. It's just the one that's the most well-known.
 
 [00:04:04] Will:  
-Well, it's they've been doing it for 90 years, and the Academy Motion Picture Arts and Sciences is like, I mean they're movies.
+Well, it's they've been doing it for 90 years, and the Academy of Motion Picture Arts and Sciences is like, I mean they're movies.
 
 [00:04:13] Norm:  
 Ah, now I know you didn't see this because you didn't watch it, but Adam, did you see the commercial for the museum? That was the riff on the shining.

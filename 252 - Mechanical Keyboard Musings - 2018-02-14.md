@@ -820,7 +820,7 @@ Done.
 [00:20:39] Norm:  
 Gold stars.
 
-[00:20:40] Unknown speaker:  
+[00:20:40] Adam:  
 Um,
 
 [00:20:41] Norm:  

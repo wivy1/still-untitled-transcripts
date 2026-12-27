@@ -695,7 +695,7 @@ I just all I wanted back then was a please leave me the hell alone haircut. I ne
 No.
 
 [00:22:06] Adam:  
-Yeah, I just wanted one that's like blend into the background. I would have shaved it all off if I could.
+Yeah, I just wanted one that's like blended into the background. I would have shaved it all off if I could.
 
 [00:22:11] Norm:  
 I do feel like

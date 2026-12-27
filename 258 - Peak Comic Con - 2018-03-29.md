@@ -656,7 +656,7 @@ Yeah.
 What are you working on, Adam, in the shop these days?
 
 [00:15:42] Adam:  
-I just received a sculpture from Steve Neill, who made my beautiful Moonwatcher mask. It is a. I think we tweeted a picture of it yesterday. It is a the Star Child. It is a full size sculpture of the Star Child.
+I just received a sculpture from Steve Neill, who made my beautiful Moonwatcher mask. It is a. I think we tweeted a picture of it yesterday. It is the Star Child. It is a full size sculpture of the Star Child.
 
 [00:15:55] Will:  
 It's lovely.

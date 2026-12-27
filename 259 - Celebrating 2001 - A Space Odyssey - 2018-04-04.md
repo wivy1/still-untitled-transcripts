@@ -803,7 +803,7 @@ So all the spaceship shots in 2000. I could be wrong, and I'm sorry if I am wron
 Yeah.
 
 [00:20:20] Adam:  
-Right, and not only that, this is '68, so it's nine years before Star Wars. It's like it's. Given its vision of life in space, it's an astounding achievement for what it is.
+Right, and not only that, this is '68, so it's nine years before Star Wars. It's like, given its vision of life in space, it's an astounding achievement for what it is.
 
 [00:20:32] Will:  
 Well, and it used images from one of the space probes, probably from Pioneer, right?

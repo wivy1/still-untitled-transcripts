@@ -464,7 +464,7 @@ Yeah, all I could hear was the creator's voice. Like, why don't you just buy two
 Yeah, but you wanted it in a different material.
 
 [00:18:56] Norm:  
-Yeah, yeah. But I can also once I've designed the files, I can make as many as I want my own.
+Yeah, yeah. But I can also once I've designed the files, I can make as many as I want on my own.
 
 [00:19:00] Adam:  
 Yeah, I guess. But I mean, as long as you're not providing those files to other people and taking up their market share. To me, again, I still think you're within a reasonable moral ground. Again, that's arguable, but I feel pretty good.

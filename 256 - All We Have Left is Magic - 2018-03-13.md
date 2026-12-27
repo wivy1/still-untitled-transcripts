@@ -161,7 +161,7 @@ Oh, yeah.
 A couple weeks ago. Yes.
 
 [00:03:10] Adam:  
-And I'm, I now am inspired enough that I've started to take apart the toes and make them myself. So
+And I now am inspired enough that I've started to take apart the toes and make them myself. So
 
 [00:03:17] Norm:  
 Oh, you’re going to machine them?

@@ -1157,7 +1157,7 @@ and like you can't do 40 hours of testing on a set of products.
 No,
 
 [00:29:39] Will:  
-for a 500 500 word review that you're going to get paid $30 for.
+for a 500 word review that you're going to get paid $30 for.
 
 [00:29:43] Adam:  
 Indeed.
@@ -1169,7 +1169,7 @@ Yeah. So anyway, yeah, support people, pay them what they're worth.
 Exactly,
 
 [00:29:47] Norm:  
-and it's also law now that if you're looking for a job, your employer, prospective employer, cannot ask you
+and it's also law now that if you're looking for a job, your employer or prospective employer cannot ask you
 
 [00:29:52] Will:  
 in California

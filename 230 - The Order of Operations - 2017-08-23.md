@@ -527,7 +527,7 @@ for 10 years. And when you went like Beats, which now Apple owns, was a monster 
 Mm-hmm.
 
 [00:18:09] Norm:  
-And seeing the booth change from Monster to Beats to now, you know that small announcement part of Apple is crazy.
+And seeing the booth change from Monster to Beats to now, you know that small, now it's part of Apple, is crazy.
 
 [00:18:16] Adam:  
 Yeah. Yeah. No. That's if you can. I can't remember who wrote the long. There's a long.
