@@ -446,7 +446,7 @@ because I can't get with the program. I'm so sorry.
 Two of us have watched the movie.
 
 [00:21:43] Norm:  
-We will want. We will get to it maybe next week.
+We will get to it maybe next week.
 
 [00:21:46] Adam:  
 I will watch it. I will watch it. I promise. I promise. I promise.

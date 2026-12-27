@@ -839,7 +839,7 @@ Oh my, like.
 But it's not only was the entire street a set, but apparently they were going around to like wrecking yards and dumps and other places and buying chunks of the city to make this set feel super realistic. These old signs and old doors and old windows.
 
 [00:24:14] Will:  
-I mean, we say lived in a lot here, but it it's. Definitely, it has been lived in, and then some.
+I mean, we say lived in a lot here, but definitely, it has been lived in, and then some.
 
 [00:24:19] Adam:  
 The idea that every space that you, pretty much every space that you are witnessing in that film, is a space completely constructed, is kind of astounding.

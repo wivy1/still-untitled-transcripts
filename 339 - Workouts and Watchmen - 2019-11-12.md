@@ -842,7 +842,7 @@ and Steve Carell, but also Billy Crudup, who plays Doctor Manhattan in the Watch
 Oh, I didn't know he was in that. I haven't watched it yet.
 
 [00:22:25] Adam:  
-Not only is Billy Crudup in it, but in a roster of terrific actors: Mark Duplass, Steve Carell, Jennifer Aniston, Reese Witherspoon. Billy Crudup is like. He's in almost in a different show, and it's so much fun to watch him go. He is Billy Crudup has played some great villains over the years. In this specific role, he is leaning out over his villainy with a glee that is sheer delight - it's a delight to watch.
+Not only is Billy Crudup in it, but in a roster of terrific actors: Mark Duplass, Steve Carell, Jennifer Aniston, Reese Witherspoon. Billy Crudup is like. He's in almost in a different show, and it's so much fun to watch him go. He is Billy Crudup has played some great villains over the years. In this specific role, he is leaning out over his villainy with a glee that is sheer delight to watch.
 
 [00:22:53] Will:  
 Yeah,

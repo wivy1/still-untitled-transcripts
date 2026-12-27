@@ -413,7 +413,7 @@ The spaces would have the spaces we would have picked would have been completely
 right. I am curious about the actual pipeline. So you get back to your edit suite, and you've got the stereo VR, and then you've got all these other camera coverage. How do you start? How did you start to work out the pipeline of how to parse this stuff just for yourself before cutting it together?
 
 [00:31:44] Joey Fameli:  
-It was a process. I mean, eight episodes. I probably didn't feel super confident in. A good being on my own and a good having a good pipeline until like episode four.
+It was a process. I mean, eight episodes. I probably didn't feel super confident in being on my own and having a good pipeline until like episode four.
 
 [00:31:54] Adam:  
 Wow!

@@ -1193,7 +1193,7 @@ All right,
 Succession is great. It's just it's really dark.
 
 [00:31:00] Will:  
-I hey, one last hit on Bull Durham. Shout out to Robert Wuhl because his performance as like the assistant manager is
+Hey, one last hit on Bull Durham. Shout out to Robert Wuhl because his performance as like the assistant manager is
 
 [00:31:07] Adam:  
 Totally right.

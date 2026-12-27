@@ -653,7 +653,7 @@ Oh no no no no
 Right. I think it would be tough for them to do that. So it had to be a CG overlay on top of a body double for the action.
 
 [00:31:01] Adam:  
-There's an aspect that I found super thrilling, which is at At '83, so at 16, when I saw Jedi, I remember being moved about how far Luke had come since Empire.
+There's an aspect that I found super thrilling, which is at '83, so at 16, when I saw Jedi, I remember being moved about how far Luke had come since Empire.
 
 [00:31:16] Joey or Norm (uncertain):  
 Right, that time
