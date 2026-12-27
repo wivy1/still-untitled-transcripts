@@ -784,9 +784,6 @@ I think it's the short. I think it's the short wheelbase.
 [00:20:10] Adam:  
 Well, the FJ and the BJ are hard to determine. You have to know your Land Cruisers to tell the difference between them.
 
-[00:20:10] Unknown speaker:  
-I don’t know them that well.
-
 [00:20:16] Norm:  
 Well, we'll definitely do a piece on it.
 

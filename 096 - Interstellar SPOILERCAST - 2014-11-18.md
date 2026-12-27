@@ -812,7 +812,7 @@ Right.
 I like I prefer the Contact ending.
 
 [00:19:40] Will:  
-Oh. God, the Contact endings.
+Oh, God.
 
 [00:19:40] Norm:  
 When they said they, the first moment they said ghosts in the you know the first movie, I'm like okay, it's going to be a time loop thing. And then I'm like, okay, but time travel doesn't work that way. And then they kind of explain themselves out of it.

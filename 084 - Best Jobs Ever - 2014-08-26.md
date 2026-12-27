@@ -674,7 +674,7 @@ almost always is a positive. Even if you'd end up not agreeing with them, it mea
 Absolutely. When I first got so after I worked for Jamie, I worked for Zoob, the toy company, ball and socket jointed building toy, for about a year plus
 
 [00:22:23] Will:  
-out here.
+Is that out here?
 
 [00:22:23] Adam:  
 Yeah.
@@ -983,7 +983,7 @@ It's absolutely true.
 We're flying blind here.
 
 [00:31:07] Adam:  
-But I, one of the particular things I like is crazy bosses who you realize later were awesome.
+But one of the particular things I like is crazy bosses who you realize later were awesome.
 
 [00:31:15] Will:  
 Oh, that's all. That's a good. That's a. It sounds like a TV cliche, but it's actually a good thing.

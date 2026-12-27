@@ -440,7 +440,7 @@ It's all good. Nobody's checking. It's the internet. They don't care about the m
 What this started out was I wanted in any advanced shop, you don't just have drill indices. You actually have what are called Drill, drill, drill bit drawers. I think they're called Huot dispensers. Is the main main maker of them. You can buy them on Amazon. They're not cheap. These drawers are about $100 a piece. These sets of drawers.
 
 [00:17:00] Will:  
-It's like a tall. It's like a three and a half or four foot tall.
+It's like a three and a half or four foot tall.
 
 [00:17:04] Adam:  
 No, no, no, no. They're individuals.

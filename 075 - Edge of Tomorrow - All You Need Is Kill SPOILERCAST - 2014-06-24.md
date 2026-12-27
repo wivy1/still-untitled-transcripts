@@ -145,11 +145,14 @@ Hey guys, did you see Edge of Tomorrow? Because I didn't.
 [00:03:53] Norm:  
 It's a spoiler cast.
 
+[00:03:54] Adam:  
+Spoiler cast.
+
 [00:03:54] Will:  
 Spoiler cast.
 
 [00:03:54] Adam:  
-Spoiler cast. Yes, I saw Edge of Tomorrow the day it came out. I was in New York with my buddy David, and we had gone out to dinner for a lovely meal in this Japanese restaurant in the basement of an office building.
+Yes, I saw Edge of Tomorrow the day it came out. I was in New York with my buddy David, and we had gone out to dinner for a lovely meal in this Japanese restaurant in the basement of an office building.
 
 [00:03:54] Will:  
 Oh,
