@@ -701,7 +701,7 @@ Is it really?
 For me, it's like when I think animatronics, I think eye mechs. You show me a picture of eye mechs, I know animatronics or I guess robot hand, maybe like a armature.
 
 [00:17:16] Will:  
-Yeah, but you know when you're you're right when we when I when we're thinking about like the Fifth Element masks that had the blinking eyes and the whole thing, yeah, I think about that and I like that was that is very much a relic of the '90s '90s film design to me.
+Yeah, but you know, you're right, when we're thinking about like the Fifth Element masks that had the blinking eyes and the whole thing, yeah, I think about that and I like that was that is very much a relic of the '90s '90s film design to me.
 
 [00:17:29] Norm:  
 Yeah.

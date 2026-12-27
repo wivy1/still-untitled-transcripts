@@ -310,9 +310,6 @@ Yes, because it's so tied to the hardware that it runs on.
 [00:11:21] Adam:  
 So the pong isn't coded in software.
 
-[00:11:21] Unknown speaker:  
-It's in hardware?
-
 [00:11:21] Adam:  
 Pong's operation is hardware.
 
