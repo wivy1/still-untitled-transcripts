@@ -188,7 +188,7 @@ yeah, I mean, it's a moment that they've been working toward. Like I am in a wei
 You and me both.
 
 [00:04:59] Will:  
-As if it was like, well, what does it Stephen King says? We picture ourselves in our heads forever as we were when we were 19 years old.
+As if it was like, well, what is it Stephen King says? We picture ourselves in our heads forever as we were when we were 19 years old.
 
 [00:05:05] Adam:  
 Yes, yeah, yeah.

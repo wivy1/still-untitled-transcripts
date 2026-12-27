@@ -305,7 +305,13 @@ I don't even like going on the normal planes.
 Normal planes. So,
 
 [00:09:41] Andy:  
-but in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes? And I want to run because there's some action elements in the story. How do I run? Would I just like Fred Flintstone? My not not able to get traction.
+but in that episode, you did the you did you had these wire work guys who put you in a harness that kind of, I mean, it wasn't perfect, but it was like pretty good at that. And what I was trying to figure out is how do you how would you run in zero g because this is a situation that hasn't come up in the real world before where people are in a pressurized environment. And moving around, so you don't have an EVA suit on or anything like that, but it's still one six G. I'm like, what kind of traction would you get with shoes?
+
+[00:10:10] Adam:  
+Oh, right.
+
+[00:10:11] Andy:  
+And I want to run because there's some action elements in the story. How do I run? Would I just like Fred Flintstone? My not not able to get traction.
 
 [00:10:19] Adam:  
 You get bigger strides.
