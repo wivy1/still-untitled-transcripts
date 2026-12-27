@@ -599,13 +599,13 @@ Do they do like fourth wall break? And they
 totally. They'll say this thing, this conversation, this crazy thing actually happened, and you watch it. And then there's a thing that they do.
 
 [00:16:59] Adam:  
-There's this point at which Steve Carell again. A world-beating performance from Steve Carell and Christian Bale, both playing very different people than they normally play. Christian Bale plays a guy who's so Asperger'sy he's barely there, and yet so compelling to watch. And Carell is completely on the other end of the spectrum, just like noisy and gets up in the middle of this meeting and yells. And there is Ryan
+There's this point at which Steve Carell again. A world-beating performance from Steve Carell and Christian Bale, both playing very different people than they normally play. Christian Bale plays a guy who's so Asperger'sy he's barely there, and yet so compelling to watch. And Carell is completely on the other end of the spectrum, just like noisy and gets up in the middle of this meeting and yells. And there's this.
 
 [00:17:24] Norm:  
-Gosling.
+Ryan Gosling.
 
 [00:17:25] Adam:  
-Ryan Gosling turns the camera and goes, " This really happened. He really did this in this meeting, and no one cared."
+Ryan Gosling turns to the camera and goes, " This really happened. He really did this in this meeting, and no one cared."
 
 [00:17:30] Norm:  
 And then there are moments where they took turn the camera and goes, " Well, this meeting didn't happen exactly like we portrayed it, but for the sake of storytelling, it's way more interesting to show this."

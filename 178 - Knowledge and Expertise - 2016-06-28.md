@@ -659,13 +659,13 @@ I hear you.
 He's a stickler.
 
 [00:21:34] Adam:  
-He is a stickler for the facts. For the
+He is a stickler for the facts.
 
 [00:21:36] Norm:  
-facts. For
+For the facts.
 
 [00:21:37] Adam:  
-the facts.
+For the facts.
 
 [00:21:38] Norm:  
 Oh. We haven't talked about this since recorded last, but before recording, we're talking about books. Like you read The Martian, Simone.

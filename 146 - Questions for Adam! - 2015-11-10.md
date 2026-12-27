@@ -293,10 +293,10 @@ From what I understand, from behind the scenes, Disney put out a different film 
 I can see. I mean, they
 
 [00:07:11] Norm:  
-bought the Jeff Jensen script.
+bought the Jeff Jensen script. The script
 
 [00:07:12] Adam:  
-The script was a lot darker.
+was a lot darker.
 
 [00:07:14] Norm:  
 What even? Wait, the actually the filming script.
