@@ -440,7 +440,7 @@ I'm surprised I don't know, but I don't off the top of my head. I remember becau
 Awesome.
 
 [00:07:18] Adam:  
-I know. Would that be awesome? Like, well, that looks ludicrous.
+I know. Wouldn't that be awesome? Everyone's like, boy, that looks ludicrous.
 
 [00:07:21] Norm:  
 Walk us through your thought process as you’re -
