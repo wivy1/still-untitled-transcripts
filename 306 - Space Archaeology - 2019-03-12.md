@@ -62,7 +62,7 @@ Okay.
 But not a literal X-ray. A lot of inferences and a lot of just guessing, and using that evidence.
 
 [00:02:50] Sarah:  
-Yeah. So so we use pretty standard off-the-shelf remote sensing software. So it's the same software that you know biologists use to map different parts of the rainforest, or that meteorologists use to look at look for differences in climate.
+Yeah. So we use pretty standard off-the-shelf remote sensing software. So it's the same software that you know biologists use to map different parts of the rainforest, or that meteorologists use to look at look for differences in climate.
 
 [00:03:04] Adam:  
 And in addition, you're crowdsourcing. This discovery process - that's one of the things I find most exciting about this - is you're giving civilians a chance to join in the journey.

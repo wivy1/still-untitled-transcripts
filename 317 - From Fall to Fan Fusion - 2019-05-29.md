@@ -689,7 +689,7 @@ So really, yeah, I agree.
 And Solo kind of falls a little flat. But they had a similar like how do they have a similar like how how do they do it right with one and swing and miss right?
 
 [00:18:00] Adam:  
-I, this is, I have no idea.
+I have no idea.
 
 [00:18:01] Will:  
 this is the billion dollar question.

@@ -182,7 +182,7 @@ Yeah,
 so so gorgeous. At 6 a.m. with raking sunlight across the valley, it was the perfect time.
 
 [00:06:02] Will:  
-Is the, I'm bad about my Shining stuff, but is the Overlook is actually there, right?
+I'm bad about my Shining stuff, but is the Overlook is actually there, right?
 
 [00:06:08] Adam:  
 So the Overlook is based on a couple of different hotels. The exterior is based on one. The interior is based on the Ahwahnee Hotel. But yes,
@@ -1136,10 +1136,10 @@ I gave you the. Flickr Creative Commons segue, like 20 minutes ago.
 I looked, I saw that one hanging there. I saw that one hanging there.
 
 [00:35:44] Adam:  
-Norm better, and
+You know Norm better.
 
 [00:35:46] Will:  
-I knew we weren't going to make it there. I knew it wasn't time yet.
+And I knew we weren't going to make it there. I knew it wasn't time yet.
 
 [00:35:50] Adam:  
 So, Comic Con, you are leaving tomorrow morning.

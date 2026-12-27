@@ -1109,10 +1109,16 @@ Yes, starring that great actor who played the bad guy from Lost,
 Men in Black.
 
 [00:26:54] Adam:  
-I love that guy, and I have not watched the show yet, but I've finished my third Harry Bosch novel.
+I love that guy, and I have not watched the show yet, but I've finished my third
 
-[00:26:59] Norm:  
-What's that? Titus Welliver.
+[00:26:58] Norm:  
+Harry Bosch novel.
+
+[00:26:59] Adam:  
+What's that?
+
+[00:27:00] Norm:  
+Titus Welliver.
 
 [00:27:01] Will:  
 It's a deep cut, Norm.

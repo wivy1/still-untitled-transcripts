@@ -908,7 +908,7 @@ This was my third time. Yeah, that was delightful.
 I finally saw Spider Man last week.
 
 [00:33:33] Adam:  
-I have not yet
+I have not yet seen it.
 
 [00:33:33] Will:  
 that movie's. I thoroughly enjoyed it.
