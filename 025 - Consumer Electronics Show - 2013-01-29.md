@@ -1415,7 +1415,7 @@ We did see a Samsung flexible display.
 Did you actually handle it?
 
 [00:28:04] Norm:  
-No, they were behind glass and stuff. They had one that was on a cell phone. One thing was cool that we actually missed, but I saw after the fact, was a cell phone where it looks like a flat LCD, but when you bring up the keyboard bubbles up.
+No, they were behind glass and stuff. They had one that was on a cell phone. One thing was cool that we actually missed, but I saw after the fact, was a cell phone where it looks like a flat LCD, but when you bring up the keyboard, the keyboard bubbles up.
 
 [00:28:18] Adam:  
 Now, I saw that. I saw some footage of that, and it looked like air pressure.
