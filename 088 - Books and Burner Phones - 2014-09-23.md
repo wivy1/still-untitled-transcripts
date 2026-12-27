@@ -266,7 +266,7 @@ but it's not like I grew up in a house where the TV was in like the kitchen, lik
 Yeah.
 
 [00:05:19] Norm:  
-You ate food and watched the TV, and the more I think about it, people, it's better to say, like. I would love living at home where you couldn’t see the TV in any of the public. spaces.
+You ate food and watched the TV, and the more I think about it, people, it's better to, like, I would love living at home where you can see the TV in any of the public. spaces.
 
 [00:05:28] Adam:  
 Oh, see, we this the TV we have in the kitchen here. We love it. We love turning it on at certain points.

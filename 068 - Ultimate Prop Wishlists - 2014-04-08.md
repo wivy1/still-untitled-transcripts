@@ -266,10 +266,10 @@ Okay. Tyson's credited as a writer, right?
 He's not a writer.
 
 [00:06:07] Adam:  
-He's not a
+He's not a writer.
 
 [00:06:07] Norm:  
-writer. He's not a writer. One of the original writers of the original Cosmos. She's a writer,
+He's not a writer. One of the original writers of the original Cosmos. She's a writer,
 
 [00:06:16] Adam:  
 but I'm just wondering how much he participated creatively in it because creatively he's an incredible mind,

@@ -278,7 +278,7 @@ No, and it amazes me that my kids are in school and they're learning all sorts o
 Sounds like ninth grade.
 
 [00:06:26] Adam:  
-But they're not. Yes, but they're not They’re not - learning about how to balance a checkbook.
+But they're not. Yes, but they're not learning about how to balance a checkbook.
 
 [00:06:30] Will:  
 Well, the things that they actually need to know, like here's here's how in car insurance and house insurance work.
