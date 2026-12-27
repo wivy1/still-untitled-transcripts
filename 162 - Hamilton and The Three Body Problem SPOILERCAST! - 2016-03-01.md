@@ -656,7 +656,7 @@ sorry. Yeah,
 the story falls apart a little bit. The potential of the human civilization, alien civilization interaction, being an echo and being really infused with the lingering aspects of the Cultural Revolution. I think it does fall apart at the end.
 
 [00:23:25] Adam:  
-Well, again, though, there's a there's so it's this is the first book of a trilogy, and I didn't realize that until I was almost done with it.
+Well, again, though, this is the first book of a trilogy, and I didn't realize that until I was almost done with it.
 
 [00:23:31] Will:  
 Neither did I.

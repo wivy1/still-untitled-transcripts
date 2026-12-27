@@ -122,7 +122,7 @@ I think WALL-E's about the singularity. So I think WALL-E contains the spark of 
 Oh, fascinating!
 
 [00:02:59] Will:  
-And I, I, I say this because I have a three year old and I've watched WALL-E probably 100 times in the last year.
+And I say this because I have a three year old and I've watched WALL-E probably 100 times in the last year.
 
 [00:02:59] Unknown speaker:  
 Sure.

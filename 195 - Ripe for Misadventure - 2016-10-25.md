@@ -1187,7 +1187,7 @@ dress up as me. I will say that almost steadfastly, if the couple is a heterosex
 We have to ask some questions here. How does this make you feel, Adam?
 
 [00:29:59] Adam:  
-This is. Are you kidding? It's wonderful. I love the idea that our show has such resonance that people want to dress up as me, little kids with a goatee drawn on their face and a and an Indiana Jones hat. I to me that's amazing.
+Are you kidding? It's wonderful. I love the idea that our show has such resonance that people want to dress up as me, little kids with a goatee drawn on their face and an Indiana Jones hat. To me that's amazing.
 
 [00:30:11] Will:  
 I love the engineering that small children put into their Jamie mustaches and goatees.

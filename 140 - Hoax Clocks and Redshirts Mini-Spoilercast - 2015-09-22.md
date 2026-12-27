@@ -185,7 +185,7 @@ What does weight matter if you are just going to keep it on top of it?
 Weight doesn't matter; it's just easier for me to put it up if it doesn't weigh 100 pounds.
 
 [00:05:02] Will:  
-I am so the tent I've been most interested in for the last, let's say year and a half, two years since I knew it existed are the tree hammock tents.
+So the tent I've been most interested in for the last, let's say year and a half, two years since I knew it existed are the tree hammock tents.
 
 [00:05:10] Adam:  
 Oh yeah,
