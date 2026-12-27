@@ -130,9 +130,6 @@ will say that the LA one, for even though there's less square footage in Disneyl
 [00:02:24] Adam:  
 So I have a business taking me to Orlando in the next couple of months, and I'm certainly planning to head over to Galaxy's Edge..
 
-[00:02:32] Unknown speaker:  
-You're going to visit Batuu?
-
 [00:02:32] Adam:  
 I've got to go do it. It's like I'm.
 

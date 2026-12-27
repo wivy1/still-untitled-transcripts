@@ -629,7 +629,7 @@ It's not you don't want pop up videos. You want to feel what the Russo brothers 
 I mean, I wish that some of those Marvel movies actually. It's one of the things that they don't do on the Marvel movies very much is commentary tracks, and I feel like they've kind of faded off as we move towards streaming.
 
 [00:33:18] Adam:  
-And I miss that. I really really miss it. And it was occurring to me that we should do another unauthorized commentary simply because I want to put more commentaries out into the world.
+And it's a real loss. I really really miss it. And it was occurring to me that we should do another unauthorized commentary simply because I want to put more commentaries out into the world.
 
 [00:33:28] Will:  
 It turns out now you can watch together on Plex and it will sync up everybody's playing at the same time. So if it's something we have on backlog, we it's we've used that a lot lately.

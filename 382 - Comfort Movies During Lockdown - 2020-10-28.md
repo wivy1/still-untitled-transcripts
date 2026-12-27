@@ -98,7 +98,7 @@ I wonder how much of things are being pulled out of the archive from like years 
 There has to be a huge roster because every time you look at the IMDb of anybody you like, there's at least like half a dozen movies you've never heard of. Right. In Gary Oldman's filmography, you're like, when did he do that? Or Kate Hudson, you're like, I never heard of this film, and it's like some direct-to-video thing.
 
 [00:03:17] Joey:  
-I've seen actors like I've I can't remember them off the top of my head, but there has been actors who kind of blew up, and then they start pulling those movies out that they've been sitting on that they'd never released for some reason or another, and like got you know got the rights to whatever that they're kind of waiting on. But just rush some of these out.
+I've seen actors like I can't remember them off the top of my head, but there has been actors who kind of blew up, and then they start pulling those movies out that they've been sitting on that they'd never released for some reason or another, and like got you know got the rights to whatever that they're kind of waiting on. But just rush some of these out.
 
 [00:03:32] Norm:  
 Chris Hemsworth.

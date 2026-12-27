@@ -59,16 +59,16 @@ It was the one of the scariest things I've done because if we did it wrong, bad 
 The stakes felt crazy high but there was also this lovely dance while we were doing that with the guys on the ground there at the Hood Aerodrome who work on the planes. Because at first they were like, eh, and then by the end of the week they were like, yeah, go ahead and put that over there. We trust you.
 
 [00:01:24] Zach:  
-Yeah, no, it was great to go that transition between like, what are we going to do? What are these guys doing to our planes? To oh my gosh, this is so much fun.
+Yeah, no, it was great to go that transition between like, what are these guys doing to our planes? To oh my gosh, this is so much fun.
 
 [00:01:30] Adam:  
-I it was something I got to experience on MythBusters a whole bunch, and I'm I would guess you in your career have also experienced is the that switch over from distrust to trust from a fellow engineer.
+It was something I got to experience on MythBusters a whole bunch, and I would guess you in your career have also experienced is that switch over from distrust to trust from a fellow engineer.
 
 [00:01:41] Zach:  
 It's it's yeah, you have to prove your competence. I mean, every time you walk in a room, there's a little bit of just moments of like, oh, okay, this person knows what they're doing, and we all do it. Yeah, just we listen to the way people answer questions and talk and whatever. Yeah, no, absolutely.
 
 [00:01:53] Adam:  
-Well, we are you are here because we're talking about some exciting future tested projects.
+Well, you are here because we're talking about some exciting future tested projects.
 
 [00:01:58] Zach:  
 Yeah,
