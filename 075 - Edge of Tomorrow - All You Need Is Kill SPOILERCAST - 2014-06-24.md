@@ -104,10 +104,10 @@ And soon they'll be on our wrists, and they'll be like handcuffs for our attenti
 No, it's
 
 [00:03:17] Will:  
-gonna
+gonna, as soon as
 
 [00:03:18] Adam:  
-as soon as it's an iris scanner, then we're all screwed because everyone's gonna have wandering eye, and you're wondering what they're surfing while you're talking to them.
+it's an iris scanner, then we're all screwed because everyone's gonna have wandering eye, and you're wondering what they're surfing while you're talking to them.
 
 [00:03:23] Will:  
 That's when the lazy eye becomes a you know a pro instead of a con on the evolutionary hierarchy.
@@ -1262,7 +1262,7 @@ And I’m Norm.
 Hey, thanks for joining us, everybody.
 
 [00:28:48] Will:  
-It was a good show this week. So edge of tomorrow, like I just I'm just bummed. When a science fiction movie that reviews well seems like it's pretty pretty well thought out, maybe a couple of holes comes out and it doesn't do well in movie theaters. I get a little bummed out because we had a long stretch there where nobody made big budget science fiction movies because they bombed.
+It's a good show this week. So edge of tomorrow, like I'm just bummed. When a science fiction movie that reviews well seems like it's pretty pretty well thought out, maybe a couple of holes comes out and it doesn't do well in movie theaters. I get a little bummed out because we had a long stretch there where nobody made big budget science fiction movies because they bombed.
 
 [00:28:48] Adam:  
 Yeah. And it - Would be a shame if this was part of the same trend.

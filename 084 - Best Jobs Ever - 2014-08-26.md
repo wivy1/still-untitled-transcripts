@@ -839,7 +839,7 @@ And it was just it
 like did you just show up at the office?
 
 [00:26:33] Norm:  
-just yeah no call people and mail letters and back then people answered actual letters written letters
+Yeah, no, just call people and mail letters and back then people answered actual letters, written letters.
 
 [00:26:33] Will:  
 wow
