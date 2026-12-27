@@ -1082,7 +1082,7 @@ Oh my God!
 I am going to keep you from having Christmas.
 
 [00:21:54] Norm:  
-I said. I've said I would turn down the time machine because I am happy with my life. No, I would take the time machine to visit young Will
+I've said I would turn down the time machine because I am happy with my life. No, I would take the time machine to visit young Will
 
 [00:21:59] Will:  
 to come by a Christmas

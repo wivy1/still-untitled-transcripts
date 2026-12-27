@@ -788,7 +788,7 @@ even before we knew you, right? Like because I know you have a relationship, and
 Mm hmm.
 
 [00:16:56] Will:  
-But like I saw Hellboy in the theater. I saw Hellboy, and I was like, " This is this is an amazing filmmaker, Pan's Labyrinth." Was like I walked out of that movie just wrecked,
+But like I saw Hellboy in the theater. I saw Hellboy, and I was like, " This is this is an amazing filmmaker." Pan's Labyrinth was like I walked out of that movie just wrecked,
 
 [00:17:04] Adam:  
 yeah.
