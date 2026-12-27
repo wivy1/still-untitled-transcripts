@@ -548,7 +548,7 @@ You did.
 I did.
 
 [00:14:04] Norm:  
-There was a chance you might not have make made it.
+There was a chance you might not have made it.
 
 [00:14:07] Adam:  
 No,

@@ -206,7 +206,7 @@ Yeah,
 I really had no idea.
 
 [00:04:00] Norm:  
-And there, I guess there are hundreds, if not like thousands, of different kits out there. When I was in China. A couple weeks ago, I went. It was in Hong Kong, and I went to one of these buildings where it's like seven stories of nothing but toy stores, Lego stores, and these Gundam stores. And
+And there, I guess there are hundreds, if not like thousands, of different kits out there. When I was in China. A couple weeks ago, I was in Hong Kong, and I went to one of these buildings where it's like seven stories of nothing but toy stores, Lego stores, and these Gundam stores. And
 
 [00:04:18] Adam:  
 wow,

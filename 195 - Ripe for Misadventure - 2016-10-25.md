@@ -344,7 +344,7 @@ Not at all. Not even remotely. No. No. I'm the first person I think in decades t
 So pure visual connection.
 
 [00:09:17] Adam:  
-Because no one else cares. I mean, really. I mean, who who who who would?
+Because no one else cares. I mean, really. I mean, who would?
 
 [00:09:20] Will:  
 Well, but I mean, who puts a pamphlet like this? Is the kind of pamphlet you get at like the welcome center when you drive into a state, or at the you go to some tourist trap, and there's always a rack of other tourist trap pamphlets there. Right. And just to be clear, Central City, total tourist trap.

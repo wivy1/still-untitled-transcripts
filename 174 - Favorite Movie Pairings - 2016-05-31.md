@@ -637,7 +637,7 @@ And you get one page of the notebook. I want to know what's on the other pages.
 [00:11:53] Adam:  
 Well, so do you know about that notebook? What was on the pages of that notebook changed depending on the market they showed.
 
-[00:12:00] Unknown speaker:  
+[00:12:00] Adam:  
 Really?
 
 [00:12:01] Will:  

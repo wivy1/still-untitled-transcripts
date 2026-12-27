@@ -68,7 +68,7 @@ Okay. So let me give. Let me use that as a way to describe who I am.
 Nice intro.
 
 [00:02:55] Dave Miller:  
-I think of myself as the pirate. As the Parrot on the pirate's shoulder. So I provide advice to the leadership and the agency, and as long as I keep good, giving good advice, I stay on that shoulder.
+I think of myself as the pirate. As the Parrot on the pirate's shoulder. So I provide advice to the leadership in the agency, and as long as I keep giving good advice, I stay on that shoulder.
 
 [00:03:07] Adam:  
 So it's like, ah, want to use ion engines?

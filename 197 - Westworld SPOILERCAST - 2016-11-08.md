@@ -398,7 +398,7 @@ I don't know.
 All right, moving on.
 
 [00:09:58] Norm:  
-Anyway, it’s a this is a big thing. Like HBO wanted a Game of Thrones level success in a show, and they knew they had their fantasy. So they wanted something that's science fiction, and so this is their big sci-fi show. getting both
+Anyway, this is a big thing. Like HBO wanted a Game of Thrones level success in a show, and they knew they had their fantasy. So they wanted something that's science fiction, and so this is their big sci-fi show. getting both
 
 [00:10:10] Will:  
 major genres.

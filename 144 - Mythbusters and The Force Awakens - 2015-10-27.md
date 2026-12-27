@@ -1118,7 +1118,7 @@ Oh, I'm making the assumption that the girl's the hero.
 Maybe they're both.
 
 [00:33:43] Norm:  
-You know what? I think that the thing he'll might take from Star Trek is camaraderie, and Star Wars is that it's going to be about they're all of their relationships, their friendships.
+You know what? I think that the thing he might take from Star Trek is camaraderie, and Star Wars is that it's going to be about all of their relationships, their friendships.
 
 [00:33:51] Adam:  
 Right, right, right.

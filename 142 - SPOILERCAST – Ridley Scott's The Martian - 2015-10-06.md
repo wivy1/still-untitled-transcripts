@@ -1160,7 +1160,7 @@ some of the biggest laughs in the. So it's a really funny movie. We didn't say t
 The book is hugely hilarious, and the movie retains that deep sense of humor, even gallows humor. That the book had, and that's the audience we saw it with was laughing uproariously through many, many, many parts of the movie.
 
 [00:37:22] Will:  
-Yeah, the his overall performance was really delightful.
+Yeah, his overall performance was really delightful.
 
 [00:37:22] Adam:  
 Matt Damon.
@@ -1169,7 +1169,7 @@ Matt Damon.
 Matt Damon is incredible.
 
 [00:37:29] Adam:  
-Matt Damon is is wonderful and dynamic and perfect, perfect casting for Watney
+Matt Damon is wonderful and dynamic and perfect, perfect casting for Watney
 
 [00:37:36] Will:  
 and carries. I mean, that the movie doesn't work if he isn't able to convey four emotions simultaneously

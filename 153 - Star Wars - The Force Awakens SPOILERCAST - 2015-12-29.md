@@ -911,10 +911,10 @@ No, he comes back.
 Okay, the pilot from Lost.
 
 [00:25:56] Adam:  
-The pilot that dies is the pilot of Lost.
+The pilot that dies in the pilot of Lost.
 
 [00:25:59] Norm:  
-He’s Felicity, he's a he's in Star Trek 2009 as James Kirk's voice, the stepfather on the on on the bring back my car. Yeah,
+He’s Felicity, he's in Star Trek 2009 as James Kirk's voice, the stepfather on the on on the bring back my car. Yeah,
 
 [00:26:08] Will:  
 did you like the Daniel Craig cameo?
@@ -923,7 +923,7 @@ did you like the Daniel Craig cameo?
 What was his cameo?
 
 [00:26:10] Will:  
-He's the stormtrooper that that that Rey mind controls.
+He's the stormtrooper that Rey mind controls.
 
 [00:26:14] Norm:  
 Yeah.

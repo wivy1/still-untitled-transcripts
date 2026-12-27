@@ -161,10 +161,10 @@ So I will say something about this Comic Con right up front that I find really e
 Yes,
 
 [00:05:23] Adam:  
-and that I find really exciting. Now, one of the symptoms of this is is the Force Awakens. There's tons and tons of girls and women dressed as Rey from the Force Awakens, and I love that costume. It's everyone looks great.
+and that I find really exciting. Now, one of the symptoms of this is the Force Awakens. There's tons and tons of girls and women dressed as Rey from the Force Awakens, and I love that costume. It's everyone looks great.
 
 [00:05:39] Norm:  
-And in previous years, we saw like the rise of gender-crossing cosplay. Like you would be groups would come in where the roles would be reversed. You'd have women playing Superman and Batman, and men playing Wonder Woman and a lot of the female heroes. And now, yeah,
+And in previous years, we saw like the rise of gender-crossing cosplay. Like, groups would come in where the roles would be reversed. You'd have women playing Superman and Batman, and men playing Wonder Woman and a lot of the female heroes. And now, yeah,
 
 [00:05:56] Adam:  
 I saw a female. I saw a drag Thor.

@@ -359,13 +359,13 @@ And they were packing as much of that stuff as they could: memory chips, CPUs, a
 Yeah,
 
 [00:11:10] Will:  
-that that you're not going to be able to manufacture without a massive infrastructure behind you.
+that you're not going to be able to manufacture without a massive infrastructure behind you.
 
 [00:11:15] Adam:  
 Right.
 
 [00:11:15] Will:  
-It's very analogous to the old. There was an article on in the Atlantic or something a few years ago about the possibility of making a cheeseburger in a pre agrarian in an agrarian society. And like you don't think about it, but getting the cow slaughtered at the right time to have cheese that's fresh, and that tomatoes are in season, and that lettuce is in season, and that you can have bread because you have the flour that's been milled. It's it doesn't happen unless you have this massive civilization behind you, which is I think where the whole story kind of breaks down a little bit. But
+It's very analogous to the old. There was an article on in the Atlantic or something a few years ago about the possibility of making a cheeseburger in a pre agrarian in an agrarian society. And like you don't think about it, but getting the cow slaughtered at the right time to have cheese that's fresh, and that tomatoes are in season, and that lettuce is in season, and that you can have bread because you have the flour that's been milled. It doesn't happen unless you have this massive civilization behind you, which is I think where the whole story kind of breaks down a little bit. But
 
 [00:11:50] Adam:  
 interesting. Okay, I hadn't thought about that. So there's a tremendous amount of time in the first part of the book covering the building of an infrastructure on an existing infrastructure to allow people to survive, to get as many people up there as scientists, thinkers, people who have the ability to make this habitat bigger.
