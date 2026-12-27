@@ -515,7 +515,13 @@ Three directors,
 yes, three directors. One of the co writers was, I believe, Chris Miller, Phil Lord, the directors and writers of the Lego Movie, 21 Jump Street. They were producers on this, so you had their sensibility. I mean, watching this,
 
 [00:21:26] Adam:  
-it's also laugh out loud funny. It is. A bunch of really, really funny jokes all the way through.
+it's also laugh out loud funny.
+
+[00:21:28] Norm:  
+It is.
+
+[00:21:28] Adam:  
+A bunch of really, really funny jokes all the way through.
 
 [00:21:31] Norm:  
 I mean, it makes me wish they stuck with Solo because it feels like they have so much an abundance of creative energy.

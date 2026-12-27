@@ -1079,16 +1079,22 @@ exquisite corpse, yeah.
 He's done interviews now. He's in like this promo tour for the series and talking about how writing the book, writing the series today, and how that differs in writing the book and what he wanted to keep because you know they have to make these 90 or 60 minutes because it's a partnership with the BBC. But there are scenes.
 
 [00:27:29] Adam:  
-six episodes total.
+There are six episodes total.
 
 [00:27:30] Norm:  
-Six episodes total. And it's a very like they go all over the place. It looks like a very expensive show. The characters are
+Six episodes total. And they go all over the place. It looks like a very expensive show. The characters are
 
 [00:27:37] Adam:  
 They got a lot of bang for their buck.
 
 [00:27:38] Norm:  
-Great, Michael Sheen. Michael Sheen. And David Tennant. And David Tennant are like ship them now
+Great, Michael Sheen.
+
+[00:27:40] Adam:  
+Michael Sheen.
+
+[00:27:41] Norm:  
+And David Tennant. And David Tennant are like ship them now
 
 [00:27:43] Adam:  
 as an angel and a demon.

@@ -974,7 +974,7 @@ no, of course.
 Regenerative braking is the great metaphor for achievement in our life. If you reach the top of the mountain, that's all you need. It's like Gattaca, just energy to get there. You don't need to save anything for the way back.
 
 [00:32:26] Adam:  
-Wow, that is that's deeply philosophical. We're going to leave you with that deep thought this week.
+Wow, that's deeply philosophical. We're going to leave you with that deep thought this week.
 
 [00:32:30] Will:  
 Yeah, next week on Norm's deep thoughts.
