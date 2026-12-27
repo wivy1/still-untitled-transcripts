@@ -380,7 +380,7 @@ People do the opposite.
 Yeah, I'm usually the other way, Adam.
 
 [00:11:15] Adam:  
-I - what I find is that the sorting by the highest price first. I don't do that because I want to spend the most money. I do that because I tend to find, you tend to find the most robust product at that highest price, and it gives you an idea about the spectrum. And when you sort by lowest price on eBay, what you've got is like 4,000 like things that cost $0.03.
+What I find is that the sorting by the highest price first. I don't do that because I want to spend the most money. I do that because I tend to find, you tend to find the most robust product at that highest price, and it gives you an idea about the spectrum. And when you sort by lowest price on eBay, what you've got is like 4,000 like things that cost $0.03.
 
 [00:11:41] Will:  
 Right. If you if you're searching for camera stuff, then it'll be the screw that you use to hold the camera on the tripod.
