@@ -314,7 +314,7 @@ When you were showing it to me, and you just tapped on a section of the floor fr
 yeah,
 
 [00:07:47] Will:  
-and it just was like, okay, I got this, and walked over there, and kind of shimmyed over to the left to avoid an obstacle, and then walked around, and then got to where it was supposed to be, and then you did the same thing by backing it up, and I was just like, oh. Okay, this is this works better than I expected.
+and it just was like, okay, I got this, and walked over there, and kind of shimmyed over to the left to avoid an obstacle, and then walked around, and then got to where it was supposed to be, and then you did the same thing by backing it up, and I was just like, oh. Okay, this works better than I expected.
 
 [00:08:01] Adam:  
 You know the Boston Dynamics folks have been friends of mine for a few years, and we've had a lot of time to get to know each other. And I've been seeing, I've been following their progress actually since the early '90s. That's the first time Marc Raibert's early work came across my attention, and it's so exciting to have him here. We turn him on every day. We play around with different things. We have a whole bunch of different plans for him. And just like a good any good TV show, there are some things we want to do that are part of an overall plot, and there are some bottle episodes. I even have an idea for helping him to poop.
@@ -1400,7 +1400,7 @@ but you realize it's this man who's been living underneath the house. He's liter
 moving around the house,
 
 [00:37:44] Norm:  
-turning on lights for them, and he runs to have to do it every time. And he has become a little a ghost in this house.
+turning on lights for them, and he runs to have to do it every time. And he has become a little ghost in this house.
 
 [00:37:51] Adam:  
 And so it's.

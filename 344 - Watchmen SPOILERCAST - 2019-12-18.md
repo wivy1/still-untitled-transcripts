@@ -731,7 +731,7 @@ Like Looking Glass.
 Nor do you think you'd have trouble recognizing Red Scare anywhere.
 
 [00:19:58] Will:  
-You're like you you're going to see that guy. He's going to be wearing a red and white tracksuit.
+You're like you're going to see that guy. He's going to be wearing a red and white tracksuit.
 
 [00:20:01] Adam:  
 Right.

@@ -1013,7 +1013,7 @@ So,
 yeah, it was fine.
 
 [00:24:35] Adam:  
-Look, I mean, again, I am just going to go back to saying this. You are just going to end up with something this big. My favorite thing about it is there is nothing about it that was stupid or dumb, which is frankly something that happens to a lot of big capper movies. Like there ends up being so much deus ex.
+Look, I mean, again, I am just going to go back to saying this. You are just going to end up with something this big. My favorite thing about it is there is nothing about it that was stupid or dumb, which is frankly something that happens to a lot of big capper movies. Like there ends up being so much deus ex machina.
 
 [00:24:55] Norm:  
 It was safe.
