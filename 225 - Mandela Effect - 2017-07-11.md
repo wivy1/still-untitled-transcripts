@@ -1034,10 +1034,10 @@ Yeah.
 And his collaboration with those directors makes those movies great. Yeah. I the reason I didn't remember, and I brought up * Hero* because I knew there was a connection there. But * Hero* in the Great Wall, same director.
 
 [00:32:29] Adam:  
-Same director. It
+Same director.
 
 [00:32:30] Norm:  
-blows my mind. And one is amazing, and one is a little bit forgettable.
+It blows my mind. And one is amazing, and one is a little bit forgettable.
 
 [00:32:34] Adam:  
 One is yeah, yeah.

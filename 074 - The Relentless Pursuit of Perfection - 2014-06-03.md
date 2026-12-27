@@ -763,9 +763,6 @@ That'd be great.
 [00:29:13] Will:  
 where we just answer questions you guys post.
 
-[00:29:15] Unknown speaker:  
-That'd be awesome.
-
 [00:29:15] Will:  
 So on YouTube and on the site. So that'll do it for us today.
 
