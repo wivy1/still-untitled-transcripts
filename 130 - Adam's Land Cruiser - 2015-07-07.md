@@ -595,9 +595,6 @@ Here's the thing that I found that I really like about it that's different than 
 [00:14:27] Will:  
 Is it? I assume that the wheels steering's nice and loose, and you're kind of bouncing all over.
 
-[00:14:31] Unknown speaker:  
-The steering is -
-
 [00:14:31] Adam:  
 So the BJ42, the 82 version, was actually built with power steering.
 
@@ -605,7 +602,7 @@ So the BJ42, the 82 version, was actually built with power steering.
 Wow.
 
 [00:14:35] Adam:  
-Yeah, but you can hear it splashing around. Like you turn to the right, it's like you can hear someone go. Move that.
+Yeah, but you can hear it splashing around. Like you turn to the right, it's like you can hear someone go, you know, to move that.
 
 [00:14:43] Will:  
 The little elves are working real hard up there.

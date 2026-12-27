@@ -316,9 +316,6 @@ Yeah.
 [00:07:32] Adam:  
 If you remember, season three opener is.
 
-[00:07:34] Unknown speaker:  
-Nope,
-
 [00:07:34] Will:  
 I didn't watch Lost. Never
 

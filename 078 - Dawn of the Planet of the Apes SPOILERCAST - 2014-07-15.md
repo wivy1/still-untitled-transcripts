@@ -1193,7 +1193,7 @@ Well, I spent half the movie.
 I spent about first 20% of the movie whenever an ape is on screen. That looks like really good CG. Like trying to pick out. The CG
 
 [00:26:41] Will:  
-So were your first three rows,
+So were you first three rows?
 
 [00:26:42] Norm:  
 I was the back three rows.

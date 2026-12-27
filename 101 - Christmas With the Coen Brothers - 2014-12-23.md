@@ -1406,10 +1406,10 @@ We should.
 It's just just movies that feature Karl Urban.
 
 [00:29:20] Adam:  
-I totally. I love
+I totally. I love that.
 
 [00:29:21] Will:  
-that. Run out the Castro for a day. Run. Eight films back to back. See the evolution of urban.
+Run out the Castro for a day. Run. Eight films back to back. See the evolution of urban.
 
 [00:29:27] Adam:  
 I think that there is something in a film festival that we should talk about. That okay, like seriously?
