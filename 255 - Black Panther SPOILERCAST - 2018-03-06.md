@@ -107,7 +107,7 @@ it's nice to vacate. I think, but Peter Rabbit, I would say, is probably a hard 
 Well, I enjoyed the Oscars last night. I, you know, it is often a grind, and this year was no no no difference. But at the same time, a lot of great stuff was deservedly awarded for its excellence.
 
 [00:02:41] Will:  
-Like the they looking at the list of winners, I got I have very few complaints, which is unusual,
+Like, looking at the list of winners, I got I have very few complaints, which is unusual,
 
 [00:02:47] Norm:  
 isn't it? I mean, leading up to the Oscars past couple of years, you have all these math models you see on like Five Thirty Eight, and even I think New York Times did one of like statistical models leading up for the anticipation. And so, isn't it almost like you're watching just to see if the model's wrong?

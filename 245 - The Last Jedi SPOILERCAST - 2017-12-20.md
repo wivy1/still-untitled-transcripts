@@ -791,7 +791,7 @@ Yeah,
 at the in the casino scene when Finn's like, " We got him," and we took we punched that city in the face, and she and then she lets the and now she
 
 [00:27:23] Adam:  
-yes yes so Rian Johnson's partner Karina Longworth, whose podcast you must remember, this is one of my favorite podcasts. Clearly, obviously, he's enmeshed and embedded and infused with film history. I saw one shot that I think comes from a 1927 silent movie called Wings, which has one of the earliest super advanced tracking shots through this bar, where you're going over tables, past characters, and it's completely mirrored in the casino in the opening shot of the casino. Right. As you're going past all the characters,
+yes yes so Rian Johnson's partner Karina Longworth, whose podcast You Must Remember This is one of my favorite podcasts. Clearly, obviously, he's enmeshed and embedded and infused with film history. I saw one shot that I think comes from a 1927 silent movie called Wings, which has one of the earliest super advanced tracking shots through this bar, where you're going over tables, past characters, and it's completely mirrored in the casino in the opening shot of the casino. Right. As you're going past all the characters,
 
 [00:27:58] Will:  
 that's fascinating.

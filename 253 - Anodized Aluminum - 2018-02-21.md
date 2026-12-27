@@ -50,7 +50,7 @@ San Francisco cold.
 San Francisco. It's in the 40s, and everyone's losing their minds.
 
 [00:01:01] Will:  
-It's. Look, there was a. I saw a little tiny bit of frost in my backyard this morning. Well,
+Look, I saw a little tiny bit of frost in my backyard this morning. Well,
 
 [00:01:04] Adam:  
 you're down there, so yeah,

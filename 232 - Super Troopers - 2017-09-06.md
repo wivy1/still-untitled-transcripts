@@ -266,16 +266,16 @@ You may have heard of her.
 May have heard of her.
 
 [00:07:54] Adam:  
-National treasure.
+She's a national treasure.
 
 [00:07:56] Ryan Kiser:  
 Very well. As you can see, I talk about her almost daily. I find a way to segue her into something. I'm actually a big outside person, so I'm learning a lot, and it is no joke. They do explain a lot of things to me. There's a lot of I give this look that Norm is very familiar with, and he just immediately talks it down to my level, so I understand what he's talking about.
 
 [00:08:16] Adam:  
-He Ryan explains it.
+He Ryan-splains it.
 
 [00:08:17] Ryan Kiser:  
-Ryan explains it. I actually, is a great story that I always tell people. It actually happened on MythBusters. Is Eric, one of our producers, I came in and Adam used to have you had this. I'm going to say it correctly. Stormtrooper, yeah, that's not bad of you guys. Stormtrooper outfit, and I walked in, and I was like, oh, I was like, I love super troopers, and I was not allowed in that office like an entire day. I was not allowed to come in.
+Ryan-splains it. Actually, there's a great story that I always tell people. It actually happened on MythBusters. Is Eric, one of our producers, I came in and Adam used to have you had this. I'm going to say it correctly. Stormtrooper, yeah, that's not bad of you guys. Stormtrooper outfit, and I walked in, and I was like, oh, I was like, I love super troopers, and I was not allowed in that office like an entire day. I was not allowed to come in.
 
 [00:08:46] Norm:  
 That's amazing.
