@@ -605,7 +605,7 @@ It's true. That's totally true.
 You stay in your own thing. You don't make eye contact, and everybody lives in their own little bubble.
 
 [00:13:25] Norm:  
-Occasionally, look in the car window. Yeah, look at reflection, and that's it.
+Occasionally, look in the car window. Yeah, look at your reflection, and that's it.
 
 [00:13:28] Adam:  
 Exactly. So, I we never we like forgot the segue. We were going to talk about it.
@@ -614,7 +614,7 @@ Exactly. So, I we never we like forgot the segue. We were going to talk about it
 It was a good segue, though.
 
 [00:13:34] Adam:  
-It was a good segue. You gave like four intro.
+It was a good segue. You gave like four intros.
 
 [00:13:37] Norm:  
 There were there there were many opportunities.

@@ -272,7 +272,7 @@ No, you're not faking it.
 But you learn the bits that are important to you.
 
 [00:10:25] Adam:  
-You are learning the bits that are important to you, and where you know where it comes to like a guild-level crafts person, that's not what your aim is there. Your aim is the completion of the project, not the craft. And so the trick is to learn what you can along the way, and that's what I'm an expert at. I'm I - as I've often said, I'm not an expert in any of the skills I have, but each of them becomes like an arrow in my quiver that I can apply.
+You are learning the bits that are important to you, and where you know where it comes to like a guild-level crafts person, that's not what your aim is there. Your aim is the completion of the project, not the craft. And so the trick is to learn what you can along the way, and that's what I'm an expert at. As I've often said, I'm not an expert in any of the skills I have, but each of them becomes like an arrow in my quiver that I can apply.
 
 [00:10:50] Will:  
 A skilled generalist.
