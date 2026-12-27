@@ -812,13 +812,13 @@ really. I mean,
 Hollywood. We'll find a way.
 
 [00:23:05] Will:  
-Any time you cut to a movie theater filled with normal people during the Oscars, you're like, oh, right, this is why these people are movie stars. That
+Any time you cut to a movie theater filled with normal people during the Oscars, you're like, oh, right, this is why these people are movie stars.
 
 [00:23:11] Adam:  
-bit was
+That bit was weird.
 
 [00:23:12] Will:  
-weird. Yeah. That bit's always weird. They did it before. Didn't they?
+Yeah. That bit's always weird. They did it before. Didn't they?
 
 [00:23:15] Adam:  
 Visiting the Proles is a weird thing to

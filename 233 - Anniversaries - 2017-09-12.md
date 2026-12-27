@@ -505,7 +505,7 @@ And it's similar enough to our second.
 [00:15:37] Will:  
 So yeah, it's an actual like it. They found the they probably found the thing that vibrated the right speed to make it the second.
 
-[00:15:37] Unknown speaker:  
+[00:15:37] Norm:  
 Right?
 
 [00:15:37] Will:  
@@ -527,7 +527,7 @@ So anyway, kiloseconds, here’s some more. Yeah.
 All right.
 
 [00:15:49] Will:  
-You should get Charlie Stross. If you get to do this again, you need to get Charlie Stross because he's he is a fascinating interviewer.
+You should get Charlie Stross. If you get to do this again, you need to get Charlie Stross because he is a fascinating interview.
 
 [00:15:55] Adam:  
 I totally will. I totally will. And we're going to go out to dinner to a nice dinner tonight.

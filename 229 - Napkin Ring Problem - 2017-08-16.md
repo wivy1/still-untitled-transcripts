@@ -146,7 +146,7 @@ But anyway, yeah. So what's been up to this last few weeks?
 Well, we got back from Comic Con. We had a lovely time there.
 
 [00:03:22] Norm:  
-Yeah, and all our content's out here out by now. The panel is great, actually. One of the things that we had done at the panel that we didn't get to do the panel is get a camera on the audience. And the last person who asked a question built
+Yeah, and all our content's out by now. The panel is great, actually. One of the things that we had done at the panel that we didn't get to do the panel is get a camera on the audience. And the last person who asked a question built
 
 [00:03:22] Adam:  
 Yes.
