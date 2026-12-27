@@ -482,7 +482,7 @@ What's the marker?
 Well unsuccessful. One of my problems as a writer is I tend to tell not show. I and you know I'm sure that now I'm revealing this. I'll get comments from people. Adam, you're telling not showing. I always have to remember to myself when I'm writing something out. Give examples. Take time to explain this thing.
 
 [00:10:35] Will:  
-That that's the that's one of the things that you when you do the kind of writing that Norm and I do, it's the key.
+That's one of the things that when you do the kind of writing that Norm and I do, it's the key.
 
 [00:10:42] Adam:  
 I'm overly.

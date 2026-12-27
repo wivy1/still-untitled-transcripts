@@ -671,7 +671,7 @@ Wiki has its own problem of its own moderators
 Exactly.
 
 [00:17:16] Norm:  
-Exactly. There's no solution. How about being having common sense and you know when you read comments, being able to filter and think about
+Exactly. There's no solution. How about having common sense and you know when you read comments, being able to filter and think about
 
 [00:17:25] Will:  
 well

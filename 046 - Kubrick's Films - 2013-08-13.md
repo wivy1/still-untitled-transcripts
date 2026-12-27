@@ -1529,7 +1529,7 @@ Go see Barry Lyndon and. Yeah, let's. We should sit and watch AI.
 So the DVD of Barry Lyndon, the one that I have is a bad print. I'm not going to give that to you. I think we should find it. Find out if it's the
 
 [00:39:06] Norm:  
-there's those. It's on Blu-ray.
+It's on Blu-ray.
 
 [00:39:07] Will:  
 Okay, it is on Blu-ray.

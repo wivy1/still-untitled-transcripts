@@ -719,13 +719,7 @@ So Scalzi is a renowned science fiction author, New York Times bestseller. He's 
 Agent to the Stars. which is also great.
 
 [00:18:13] Adam:  
-Agent to the Stars, which I still haven't read,
-
-[00:18:13] Unknown speaker:  
-That's good.
-
-[00:18:13] Adam:  
-but I've been plowing through. Scalzi this week, this last couple of weeks. I think I've polished off four, but Redshirts is about your classic Star Trek original series ensigns and yeomen.
+Agent to the Stars, which I still haven't read, but I've been plowing through Scalzi this week, this last couple of weeks. I think I've polished off four, but Redshirts is about your classic Star Trek original series ensigns and yeomen.
 
 [00:18:29] Will:  
 It's kind of like Below decks, the episode of TNG.

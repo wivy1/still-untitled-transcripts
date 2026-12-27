@@ -814,11 +814,8 @@ Right.
 [00:28:34] Will:  
 because there’s nothing that. In a well-constructed movie or TV show, there shouldn't be a lot that's left out there, left hanging for no reason, right?
 
-[00:28:42] Unknown speaker:  
-Right.
-
 [00:28:42] Adam:  
-So, I would rec strongly recommend the amazing video series " The History of Film," narrated by this Irishman whose name escapes me right now. Have you not seen this?
+So, I would strongly recommend the amazing video series " The History of Film," narrated by this Irishman whose name escapes me right now. Have you not seen this?
 
 [00:28:54] Will:  
 No, I've not seen this.
