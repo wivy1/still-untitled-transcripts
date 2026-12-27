@@ -353,7 +353,7 @@ They had the NASA mission control, their fake version of NASA mission control, a
 Right,
 
 [00:09:12] Norm:  
-and then they press the button, and then with the line, the screen image change.
+and then they press the button, and then with the line, the screen image changed.
 
 [00:09:42] Adam:  
 Wait, Jeff Bridges

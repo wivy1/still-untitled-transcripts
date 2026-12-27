@@ -797,10 +797,10 @@ The Secret of the,
 Secret of NIMH.
 
 [00:19:05] Adam:  
-yeah, really dark. Yeah, there was an article about. I saw that when it came out.
+yeah, really dark. Yeah, there was an article about it. I saw that when it came out.
 
 [00:19:10] Norm:  
-Yeah, and there are parts of it just just sticking your brain. The
+Yeah, and there are parts of it just sticking in your brain. The
 
 [00:19:13] Adam:  
 borrowers and the rescuers; those are two different movies.
