@@ -140,7 +140,7 @@ So, the surfing of it all is not there, or it is delayed. It is delayed. Surfing
 I've never done that.
 
 [00:09:58] Mike Birbiglia:  
-So but I have done standup, and I and I've lived the experience of um, well Seinfeld always said that I think his analogy was surfing, and it was I, in the interviews I've heard him say that the laugh. It's like a it's like this. It's like the laugh goes up, and then when it starts to go down is when you go into the next setup.
+So but I have done standup, and I and I've lived the experience of um, well Seinfeld always said that I think his analogy was surfing, and it was I, in the interviews I've heard him say that the laugh. It's like this. It's like the laugh goes up, and then when it starts to go down is when you go into the next setup.
 
 [00:10:30] Adam:  
 Right.

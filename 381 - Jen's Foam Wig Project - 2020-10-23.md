@@ -233,7 +233,7 @@ Amazing! It looks stunning. I can't wait to watch this video.
 Thanks.
 
 [00:18:19] Adam:  
-I have seen various executions of foam wigs. People have done it on superhero costumes at Comic Con, but I don't think I've ever seen one quite that large. It's just, I feel like you almost want to hold some sort of, you know, the Pope carries that staff, the what's called a crozier.
+I have seen various executions of foam wigs. People have done it on superhero costumes at Comic Con, but I don't think I've ever seen one quite that large. It's just, I feel like you almost want to hold some sort of, you know, the Pope carries that staff, what's called a crozier.
 
 [00:18:39] Jen:  
 Huh.
