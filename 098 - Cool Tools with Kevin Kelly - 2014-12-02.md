@@ -101,7 +101,7 @@ Yeah. That so one of the things I did and talked about at XO XO was this self pu
 We do that right here, right? If you look at this, 20 years ago, this would have been a room in a special building, a special room in a special building with at least one and probably two people on the other side. More if we were actually doing real video, right? And yeah, everything. And this is a thousand, maybe $1,200 worth of gear. Exactly, and it's a little bit overkill for what we do.
 
 [00:05:35] Kevin:  
-So that amplification, which is what the this digital technology brings, is is really very powerful, particularly for individuals or small groups. And that's what the allowed me to self publish this book, which was about has about 1,500 different tools, and each one of them is a positive review. So these are recommendations. There are 1,500 recommendations of something that would allow you to leverage. And accomplish something. So these are things that allow you to make things and to make things happen. That's how my definition is.
+So that amplification, which is what this digital technology brings, is really very powerful, particularly for individuals or small groups. And that's what allowed me to self publish this book, which was about has about 1,500 different tools, and each one of them is a positive review. So these are recommendations. There are 1,500 recommendations of something that would allow you to leverage. And accomplish something. So these are things that allow you to make things and to make things happen. That's how my definition is.
 
 [00:06:09] Norm:  
 Is it from one time period or from the whole 10 years?

@@ -1211,7 +1211,7 @@ You know, it did this time, which made me feel both kind of good and like I was 
 Yeah.
 
 [00:31:38] Adam:  
-I picked up the Captain Cook book in a bookstore in Australia, mostly because I love seafaring stories. I read we talked about this. I read all the Captain Patrick O'Brian novels last year, and I've been reading books about like the transatlantic. Race the Vendée Globe around the Drake Passage, Southern Ocean race. I love that stuff. Maybe because I know I'm never ever going to do it. I don't have that desire to sail around the world, but I love the idea of it. So I read a lot about it, and Captain Cook satisfied that.
+I picked up the Captain Cook book in a bookstore in Australia, mostly because I love seafaring stories. I read we talked about this. I read all the Patrick O'Brian novels last year, and I've been reading books about like the transatlantic. Race the Vendée Globe around the Drake Passage, Southern Ocean race. I love that stuff. Maybe because I know I'm never ever going to do it. I don't have that desire to sail around the world, but I love the idea of it. So I read a lot about it, and Captain Cook satisfied that.
 
 [00:32:13] Norm:  
 Cool.
