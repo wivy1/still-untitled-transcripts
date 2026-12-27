@@ -236,10 +236,10 @@ It is a famous honeymoon town. There's a beautiful seaside town with lots of gre
 Not great bodegas, though. Weirdly enough, I visited the bodega and you know it was fine.
 
 [00:03:58] Norm:  
-Yeah, they didn't
+Yeah, they didn't have.
 
 [00:03:59] Adam:  
-have. Bodega Bay has bad bodegas.
+Bodega Bay has bad bodegas.
 
 [00:04:00] Rebecca:  
 Yeah, like I was expecting more.

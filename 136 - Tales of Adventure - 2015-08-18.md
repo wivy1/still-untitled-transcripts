@@ -521,13 +521,13 @@ You took the far eastern route.
 Yeah, so did a circle.
 
 [00:16:59] Adam:  
-What route did you take up there?
+What route did you take up there? Five?
 
 [00:16:59] Norm:  
-5.
+Five.
 
 [00:16:59] Adam:  
-[unclear: Five.] Oh, so you went past? Went past Shasta.
+Oh, so you went past? Went past Shasta.
 
 [00:17:04] Norm:  
 Yeah, yeah. Redding.

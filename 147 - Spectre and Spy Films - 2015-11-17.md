@@ -512,7 +512,7 @@ I don't like Quantum at all. But I think like in the list of great Bond movies, 
 Right.
 
 [00:12:38] Will:  
-Her Majesty’s Secret Service and like Thunderball. Right. Those are that's my list.
+Her Majesty’s Secret Service and like Thunderball. Right. That's my list.
 
 [00:12:44] Norm:  
 Not Never Say Never Again.

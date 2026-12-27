@@ -662,7 +662,7 @@ And there's nothing stronger than your own sense of conviction.
 Yeah,
 
 [00:17:35] Norm:  
-and that's that was the premise.
+and that was the premise.
 
 [00:17:37] Adam:  
 And it shows that when I mean, I know that there's been studies that when you try and can give someone logical arguments against their conviction, it often makes them dig in.
@@ -671,7 +671,7 @@ And it shows that when I mean, I know that there's been studies that when you tr
 Well, and on
 
 [00:17:46] Adam:  
-And all we any of us need to do is look inside our own relationships to see the points at which we've dug into things that were dumb because we.
+And any of us need to do is look inside our own relationships to see the points at which we've dug into things that were dumb because we.
 
 [00:17:55] Will:  
 Yeah.

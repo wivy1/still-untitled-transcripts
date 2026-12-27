@@ -470,7 +470,7 @@ No, no. In terms of everyone, all types of.
 I gotta try one of those boards.
 
 [00:12:48] Norm:  
-Yes. Well, well. I know. I have an email to the founder, and we'll get you.
+Yes. Well, I know. I have an email to the founder, and we'll get you.
 
 [00:12:51] Adam:  
 Let's get one over here. I’m gonna ride it around.

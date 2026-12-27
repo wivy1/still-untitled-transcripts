@@ -725,7 +725,7 @@ it's an earnestness.
 Yeah,
 
 [00:19:48] Norm:  
-both on Aziz's part, and it's true to himself and his own insecurities. What I, if you like Aziz's art, he has all his specials, I believe, on Netflix or HBO. One thing that a lot of people haven't seen that he's great in is the roast of James Franco.
+both on Aziz's part, and it's true to himself and his own insecurities. If you like Aziz's art, he has all his specials, I believe, on Netflix or HBO. One thing that a lot of people haven't seen that he's great in is the roast of James Franco.
 
 [00:20:03] Adam:  
 Oh, really? Okay,

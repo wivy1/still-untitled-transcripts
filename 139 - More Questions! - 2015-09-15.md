@@ -95,7 +95,7 @@ well, there's some missing sequences. There's like a fair amount of missing time
 Yeah,
 
 [00:02:11] Will:  
-between like Jules and the and Marvin and the Wolf.
+between like Jules and Marvin and the Wolf.
 
 [00:02:16] Adam:  
 Yeah, I can't quite remember. And the breakfast.
@@ -110,7 +110,7 @@ Um.
 Anyway,
 
 [00:02:20] Adam:  
-I also I'm a huge fan of Jackie Brown.
+Also, I'm a huge fan of Jackie Brown.
 
 [00:02:25] Will:  
 I we rewatched that recently, and it is like just the we're spoilers for Jackie Brown.

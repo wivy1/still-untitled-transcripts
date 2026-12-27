@@ -1097,7 +1097,7 @@ are, and then that's where you get.
 That's probably better. Yeah, I'd watch that.
 
 [00:36:25] Adam:  
-Normalism. I would expect to see it.
+I would expect to see it.
 
 [00:36:27] Norm:  
 Let's fan edit.
