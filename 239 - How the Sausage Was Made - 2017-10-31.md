@@ -437,10 +437,10 @@ like the opposite of Hamilton.
 It was the opposite of the anti-Hamilton.
 
 [00:16:49] Kishore:  
-Well, anyway, backstage, I got unfiltered thoughts about iOS 11 from him and I thought was
+Well, anyway, backstage, I got unfiltered thoughts about iOS 11 from him that I thought was the best part.
 
 [00:16:55] Norm:  
-your best part. Did you really need that?
+Did you really need that?
 
 [00:16:57] Adam:  
 No, that's totally the best inside.

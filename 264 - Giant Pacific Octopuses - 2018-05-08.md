@@ -617,7 +617,7 @@ Or did you make any videos while you were there?
 We did. So those will hopefully be on the site in next week or so.
 
 [00:14:00] Adam:  
-They found a local macrame artist.
+I found a local macrame artist.
 
 [00:14:02] Norm:  
 Okay. We did do the local like there was some downtime, so we drove around the local town trying to see if they had

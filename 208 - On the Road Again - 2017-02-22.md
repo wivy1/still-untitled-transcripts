@@ -104,7 +104,7 @@ Bugs Bunny cartoon.
 Norm, you and I worked together almost as long as Jamie and Adam did. I guess we started working together what like 2005 or 2006.
 
 [00:04:36] Norm:  
-I think so. Yeah, if we were had to set up an event and were put in a room and had to dance, perform, I think we could fall into rhythm. Just
+I think so. Yeah, if we had to set up an event and were put in a room and had to dance, perform, I think we could fall into rhythm. Just
 
 [00:04:45] Will:  
 well, I mean, like when we did the live show in October, we kind of rolled right back into it. Like it's when you work with somebody for a long time. I see that like it makes sense, right?
