@@ -308,7 +308,7 @@ I'm lumping them all together into one group. I am a, I'm, I, I. Here's the thin
 Because it's packaged entertainment.
 
 [00:08:35] Adam:  
-No, not that. I have no. I don't know philosophical problem. It's a direct, visceral problem with riding on eating crappy food and riding on things that makes you throw that crappy food up. Standing on lines on hot days. I don't like
+No, not that. I don't have no philosophical problem. It's a direct, visceral problem with riding on eating crappy food and riding on things that makes you throw that crappy food up. Standing on lines on hot days. I don't like
 
 [00:08:48] Norm:  
 the lines. The lines agree.

@@ -80,7 +80,7 @@ Do you want a stair step, not not a wave.
 Yeah, so that's more the global reprogramming, and then the local reprogramming is. That will just log in my head, and I'll be like, " Nope, you're not going to do that." And I don't. I mean, I generally don't. I don't ah when I speak, and that's conscious. That's based on a conscious effort. I pause when I'm pausing. I know to be quiet because time is moving much faster for me than it is for people listening, and I have the comfort of being able to search my mind and think of where that next thing is coming from.
 
 [00:04:38] Will:  
-Completely good point. That time is moving much faster for you than the people who are listening.
+Really good point. That time is moving much faster for you than the people who are listening.
 
 [00:04:42] Norm:  
 Any time you are doing something that will be recorded or in front of a live audience, there is a time distortion field happening locally.

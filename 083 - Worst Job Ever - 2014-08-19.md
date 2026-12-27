@@ -857,7 +857,7 @@ Yeah.
 Right. The rest was like shots of Tom’s bird feeder or you know sunrises over the Hudson River.
 
 [00:22:21] Will:  
-And this was at the Like the this was pre Wayne's World, so it's the pinnacle of public access television,
+And this was pre Wayne's World, so it's the pinnacle of public access television,
 
 [00:22:27] Adam:  
 '83, '84. Yeah,

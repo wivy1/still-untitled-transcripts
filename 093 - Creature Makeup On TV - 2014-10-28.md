@@ -656,7 +656,7 @@ almost totally gone.
 There's a handful of people like Guillermo that are still like you know really champions of building. Practical monsters.
 
 [00:16:57] Adam:  
-Well, so and I was. There's a shot from Pacific Rim when the fist punches all the way through the building and then tips over the cup of coffee.
+Well, so. There's a shot from Pacific Rim when the fist punches all the way through the building and then tips over the cup of coffee.
 
 [00:17:03] Frank:  
 Yeah.

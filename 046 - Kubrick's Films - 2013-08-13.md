@@ -527,7 +527,7 @@ very early '90s. It was in the whole Leaving Las Vegas and that era,
 See, when you started talking about this, I thought you were talking about Sea of Love, which is Al Pacino and
 
 [00:10:58] Adam:  
-John Goodman and Ellen Barkin.
+Al Pacino, John Goodman and Ellen Barkin.
 
 [00:10:59] Will:  
 it's actually kind of a good movie,

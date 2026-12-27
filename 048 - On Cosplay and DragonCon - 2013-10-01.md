@@ -209,7 +209,7 @@ There seems to be like a hierarchy, or maybe not like a linear hierarchy, but a 
 Right.
 
 [00:06:03] Norm:  
-Because you have local conventions, whether it's a board game convention or even like a comic book convention, you can have your small ones, which are more independent artist based and maybe not as commercial and not big name. And then Comic Con seems like a good if you can get in these days, a good way to just get immerse yourself in geek culture.
+Because you have local conventions, whether it's a board game convention or even like a comic book convention, you can have your small ones, which are more independent artist based and maybe not as commercial and not big name. And then Comic Con seems like, if you can get in these days, a good way to just immerse yourself in geek culture.
 
 [00:06:22] Adam:  
 Yes,

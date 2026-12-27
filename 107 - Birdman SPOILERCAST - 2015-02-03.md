@@ -1031,7 +1031,7 @@ behind them. Yeah.
 Or between two actors in a mirror because they're in a dressing room and you see them. And the way they do this, when you think about it, it's not that simple. Is they there is no mirror there? There's actually just another camera, and they green screen it. And they actually, it's not. It's a synchronized performance. Those are two separate performances in the mirror
 
 [00:27:18] Will:  
-that they're just repeating identically.
+that they're just repeating and they're repeating.
 
 [00:27:20] Norm:  
 And your brain knows that it's not perfect because it can never be 100 percent perfect. But
