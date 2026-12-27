@@ -560,7 +560,7 @@ with a two foot Fresnel? If I had, if only I had, like$20, and you were a kid. B
 Exactly.
 
 [00:23:16] Norm:  
-What else are you doing right now? Anything fun in your travels?
+What else are you doing right now? Anything?
 
 [00:23:18] Kevin:  
 I spend a lot of time. I'm headed to China again. I go back to China a lot. One of my constant messages to people in America listening is, wake up to China. There's something happening. They have been, as a culture, a copy culture, as America was in relationship to the Europe for very long time. We were copy. We were pirates. We stole everything, and eventually, by by becoming a student, we became masters. We generated our own. And China has been the same way. They've been copying, ripping off stuff from America and the West, but they are very rapidly starting to innovate. And I'm going there to see the kind of innovation that they're coming up with, and it's they don't there's no product right now that is breakthrough, but they are working very hard, and I can easily imagine some electric car coming out of China that was really well designed, well crafted, and everybody in the world wanted one.
