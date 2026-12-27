@@ -1154,13 +1154,10 @@ some real diehard, awesome, awesome Comic Con fans, and Jay Justice is a legend,
 She's so good,
 
 [00:29:53] Norm:  
-Yeah. She had some really good questions for Jay Justice and for the audience.
-
-[00:29:53] Unknown speaker:  
-She really did.
+Yeah. She had some really good questions for Jay Justice and for the audience. Yeah.
 
 [00:29:57] Adam:  
-Yeah, she really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? where they Venn, as it were, and that was great. I saw the sorry. The other thing I got excited about was I saw Neil Gaiman. Who's a friend? And I saw him on the carpet at the EW party with his entire American Gods cast.
+She really opened up. Also, that exactly what I was hoping to do was to talk about the similarities in what a costume designer is doing and what a cosplayer is doing. What's that? where they Venn, as it were, and that was great. I saw the sorry. The other thing I got excited about was I saw Neil Gaiman. Who's a friend? And I saw him on the carpet at the EW party with his entire American Gods cast.
 
 [00:30:24] Will:  
 Oh my god!
