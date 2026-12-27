@@ -1183,9 +1183,6 @@ Right.
 [00:32:21] Adam:  
 Right. You can give them a story. You can give them an arc that is your story. Doesn't necessarily place you in opposition to another. Or you can give a commensurate story. Like, yeah, the other guy who's doing it, he and I have actually almost an identical background, which makes me feel very simpatico as we continue towards this thing.
 
-[00:32:35] Unknown speaker:  
-You're smarter than me.
-
 [00:32:36] Adam:  
 It doesn't matter what story they're going to cut with. They're they tend to. Producers will tend to go for the easiest story they can see, yeah, because they've got a lot of stories to tell. Those, how many cameras? 16, 20 cameras running constantly. They're editing thousands of hours of footage down to 50 minutes per week. Their job is tough. Oh yeah, so they're looking for the low hanging fruit. The trick is, if you're one of the contestants, you don't have to give them exactly what they're asking for. You can, but you'll be in better position if you give them something else that works.
 

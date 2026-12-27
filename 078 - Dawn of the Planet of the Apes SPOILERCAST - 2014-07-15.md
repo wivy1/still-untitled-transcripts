@@ -1001,7 +1001,7 @@ cut exactly. But because they can't get 800 people or pay for 800 people from pr
 people who win the radio shows.
 
 [00:21:25] Norm:  
-Exactly. Yeah, we're all in the same room. There were plenty of people there who won the radio shows, and they tell you to get there early. They park. Also, they had a full security detail there, telling people where to go, and a whole fleet of like black suburban SUVs, tinted windows in the back.
+Exactly. There were plenty of people there who won the radio shows, and they tell you to get there early. They park. Also, they had a full security detail there, telling people where to go, and a whole fleet of like black suburban SUVs, tinted windows in the back.
 
 [00:21:37] Adam:  
 Yes, and I would I want to just tell you is yeah I'll let you continue, but I will tell you that as I walk like a cordon through something like this. One of my favorite things is the security people because they are absolutely a core MythBusters fan base, and the world over, guys who work security, guys and women who work security at places like this, are incredibly professional. They've seen everything, they've seen everyone, they are hard to impress, and they are, like I said, a absolute manifestation of professionalism. And still, I frequently see a little gleam in the eye when they see me and a little simpatico. So, as I was leaving last night, I just walked up to this door one of those Exploratorium doors. It's like 40 feet tall.

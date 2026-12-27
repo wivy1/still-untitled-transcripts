@@ -526,9 +526,6 @@ Oh, Okay. Okay.
 [00:16:24] Adam:  
 That's all styrene. And You can buy it in sheets, and it's what you use for vacuum forming and thermoforming. Styrene. I can build anything out of styrene, and in minutes, using weld-on glue and sanding sticks, and it's incredibly versatile and super forgiving. You can even have a hole, and you can patch it in minutes.
 
-[00:16:42] Unknown speaker:  
-Mm-hmm.
-
 [00:16:44] Adam:  
 Acrylic, harder, more difficult to use. It cracks. It shatters. It doesn't glue very fast. So you end up choosing materials that allow you to do that kind of thing. As far as the hiding of the specific hidings, as far as hiding the specific crimes in each of those materials, it really is like thinking through that build. It's like so much of my building process is now mental.
 
@@ -555,9 +552,6 @@ R2's periscope one,
 
 [00:18:37] Adam:  
 yeah, sort of like that, but even more complicated given the art director's drawing, and I tried something that hadn't been done before, which was I laser cut something, and then I thermoformed a laser cut thing, and I'm I so what I did was I laser cut this elaborate sort of lattice structure as a flat piece of sixteenth inch plex, and then I knew the bowl that I wanted, so I lathed the bowl in a modeling plastic called RenShape, a modeling urethane,
-
-[00:19:09] Unknown speaker:  
-Mm-hmm.
 
 [00:19:09] Adam:  
 and I lathed both sides of the bowl. I lathed the negative concave and a convex. Okay, then I put the concave underneath a vacuum form heater, and I laid the acrylic on top of it, and then once it was soft, I pressed the top on. Now the moment I'm doing this. Lorne Peterson comes over. Lorne Peterson, one of the gods of model making. Lorne Peterson is the guy that found cyanoacrylate glue at Eastman Kodak, bought it in this large brown bottle, and introduced crazy glue to model making,

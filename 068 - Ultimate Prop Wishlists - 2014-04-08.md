@@ -1042,9 +1042,6 @@ and the Enterprise D is that they droop, and you can’t to build tooling to mol
 [00:22:05] Will:  
 And They'll sell what 5,000 of them at most.
 
-[00:22:06] Unknown speaker:  
-Right.
-
 [00:22:06] Adam:  
 It’s not enough to amortize the cost. Enterprise D and Millennium Falcon traditionally you'd mold them in resin, but resins they creep over time. They you expose them to heat and light and all sorts of stuff, and they can change their shape. And there's all this stuff about Enterprise D's the original icons, Enterprise D's drooping, and they have to have steel infrastructure. That it's a big problem, and I understand that, and it's expensive to do fiberglassing on a per part basis. And I also know it's really hard to get you know people to paint this stuff really well. So there's like lots of painting tutorials for repainting your Millennium Falcon. The Millennium Falcon, the fiberglass shells that I have will make the one of my dreams with lights in it, and you know the cockpit and getting it all exactly right. So that's
 

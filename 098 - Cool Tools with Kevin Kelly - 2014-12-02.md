@@ -371,7 +371,7 @@ And surprisingly, those things don't change very often.
 Yeah, in fact, it's very likely that something brand new is not going to be really, really classic because it takes two or three years for people to kind of see and compare it to other things that they had, and you know the novelty of a new tool wear off pretty quickly. So a lot of the tools in cool tools are older ones, the ones that are not brand new this year. In fact, I shy away from trying to review the latest camera even because cameras are on this exponential improvement.
 
 [00:16:47] Norm:  
-They iterate. Right. So quickly. Right.
+They iterate so quickly.
 
 [00:16:48] Kevin:  
 that whatever is the best this
