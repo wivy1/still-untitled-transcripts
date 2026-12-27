@@ -530,16 +530,16 @@ I’m ready to punch the universe.
 I'm already excited. I'm dying to go.
 
 [00:19:51] Will:  
-Yeah, I would go see it right now if it were an option. What
+Yeah, I would go see it right now if it were an option.
 
 [00:19:55] Adam:  
-else has come up on come up lately?
+What else has come up lately?
 
 [00:19:59] Will:  
-So, Enter the Spider Verse. I'm going to see this weekend because the trailers for the reviews for that have been unbelievable, and
+So, Enter the Spider Verse. I'm going to see this weekend because the trailers for the reviews for that have been unbelievable.
 
 [00:20:04] Adam:  
-the trailers are magnificent.
+And the trailers are magnificent.
 
 [00:20:04] Will:  
 Oh yeah,

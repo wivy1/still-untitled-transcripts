@@ -167,7 +167,7 @@ Obviously, I as a vegetarian, I've always just gone nuts for the sides. Even as 
 yams with marshmallow topping.
 
 [00:04:55] Will:  
-I don’t like the marshmallow. I like look. I'll go. I'll go. I'll go hog on a green bean casserole, but the marshmallow yams, not so much. We were just a sliced sweet potatoes with some brown sugar on top.
+I don’t like the marshmallow. I like look. I'll go hog on a green bean casserole, but the marshmallow yams, not so much. We were just a sliced sweet potatoes with some brown sugar on top.
 
 [00:05:05] Adam:  
 No, I like the full yams. I love love Pecan pie too.

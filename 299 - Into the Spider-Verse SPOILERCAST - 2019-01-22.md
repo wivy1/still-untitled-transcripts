@@ -698,7 +698,7 @@ Oh, but now I have some work to do.
 Is that a Wikipedia thing? Can you find like a certain?
 
 [00:12:26] Ben:  
-No, you. You assert it, and no one can argue it.
+No, you assert it, and no one can argue it.
 
 [00:12:29] Norm:  
 Yes, I guess that's true.
