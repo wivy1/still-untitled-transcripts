@@ -764,7 +764,7 @@ I didn't mind the voice. The voice I thought was good because I thought the modu
 The modulation was terrifying of Kylo Ren. It was perfect.
 
 [00:21:31] Norm:  
-It was like what they did with Xerxes in three 300. Right, the same actor. They didn't use two actors, but it actually did. You heard him through the voice,
+It was like what they did with Xerxes in 300. Right, the same actor. They didn't use two actors, but it actually did. You heard him through the voice,
 
 [00:21:31] Adam:  
 yes,

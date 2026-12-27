@@ -62,7 +62,7 @@ All the hotel plans, ever rewards plan ever.
 It’s a lot. Vacations. Yeah, that's 40 cross countries.
 
 [00:02:14] Adam:  
-It's it works out to something close to that. I mean we were in Abu Dhabi this summer, and
+It works out to something close to that. I mean we were in Abu Dhabi this summer, and
 
 [00:02:19] Norm:  
 hey, we try not burying the lead, but let's talk about that Star Wars trailer.

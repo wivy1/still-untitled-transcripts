@@ -86,16 +86,16 @@ Yeah, for CERN. Yeah, yeah. If you remember, we like walked down in escalators i
 Oh.
 
 [00:02:58] Adam:  
-what hotel they offer you sounds sketchy.
+what hotel they offer you sounds—
 
 [00:03:00] Joey Fameli:  
 yeah. It was it's basically around airports. They just got like a couple of hotels. They put you at. And the thing was, my suitcase was checked in, so they said we're gonna hold on to your suitcase upon the next flight. I was like, I but I need things. I am wearing one pair of clothes and toothbrush, so I ran around downtown Frankfurt eight p.m. and bought American Apparel in Germany to have new underwear for the next day.
 
 [00:03:23] Norm:  
-A patriot, a real patriot. That's
+A patriot, a real patriot.
 
 [00:03:25] Adam:  
-hilarious. Yeah. I had an hour and a half layover at Heathrow and barely made it.
+That's hilarious. Yeah. I had an hour and a half layover at Heathrow and barely made it.
 
 [00:03:31] Joey Fameli:  
 It's been a long time since I’ve been to Heathrow. That's a pretty nice
@@ -110,13 +110,13 @@ which part of Children of Men?
 You just
 
 [00:03:44] Norm:  
-it's not the nice place. The
+it's not the nice place.
 
 [00:03:45] Adam:  
-dystopic
+The dystopic part.
 
 [00:03:45] Norm:  
-part. Okay, yeah.
+Okay, yeah.
 
 [00:03:46] Adam:  
 Look, it's not as bad as it used to be. I mean, you really used to be there like you'd you'd be allowed to enter the United States with two bags, but while switching, we went to Africa through Heathrow while switching to the African plane. Heathrow was like one bag, and they literally it was like one bag, and if you are going to join your two bags, you've got like. 30 seconds to do it, and you have to get it on your first try. Otherwise, they send you back out of the airport to come back through security. This was years ago, but the other day when I was coming through Heathrow, my bag got flagged because I had a thing of hair product. That's all. Hmm.

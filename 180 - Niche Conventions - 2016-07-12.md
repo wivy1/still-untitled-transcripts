@@ -1097,7 +1097,7 @@ Before the movie comes out, because only a known quantity of like the official p
 Yeah. Yeah.
 
 [00:28:13] Norm:  
-The release shots, and so it feels like you can complete all everything that's available.
+The release shots, and so it feels like you can complete everything that's available.
 
 [00:28:17] Adam:  
 But it's also there’s a deep pleasure to finding information in other like when we were doing research on. I mean, I remember on one of my props was only on a German DVD. A German release of the DVD had extra materials that showed the prop behind the scenes being fitted by an effects guy. So I bought the German DVD.

@@ -245,7 +245,7 @@ I mean, you know how that is.
 Yeah.
 
 [00:05:27] John Scalzi:  
-You show up. You go do a panel. People are there to see you perform. If you walk on the floor, there are always gonna be some people who are gonna recognize you. You will see people that and so that you will have that discussion. So for me, it's a combination of getting to be a nerd and nerding out and doing business.
+You show up. You go do a panel. People are there to see you perform. If you walk on the floor, there are always gonna be some people who are gonna recognize you. You will see people that you know, and so then you will have that discussion. So for me, it's a combination of getting to be a nerd and nerding out and doing business.
 
 [00:05:48] Adam:  
 Yeah. Right. Right. Yeah.

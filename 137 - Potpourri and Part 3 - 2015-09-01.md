@@ -1091,10 +1091,10 @@ These are weta artists, but I don't think there's any other. illustrations.
 Are there prints of those you can buy?
 
 [00:31:55] Norm:  
-I was, I looked, and there are none. I would, I wanted the Izzy one real bad.
+I looked, and there are none. I would, I wanted the Izzy one real bad.
 
 [00:31:58] Will:  
-The cradle. This is the concept of the cradle as a thing that dangles from orbit and has docking stations around the globe. That there's enough slack on this unbelievably long, unbelievably strong tether that you can just stay there for a couple of days and then get lifted out and move on. Yeah, is it's the most counterintuitive, but the best space elevator I've ever heard of.
+The cradle. This is the concept of the cradle as a thing that dangles from orbit and has docking stations around the globe. That there's enough slack on this unbelievably long, unbelievably strong tether that you can just stay there for a couple of days and then get lifted out and move on. Yeah, it's the most counterintuitive, but the best space elevator I've ever heard of.
 
 [00:32:20] Adam:  
 I agree. I agree, and I love that the space elevator itself has its own culture separate from the ring and from Earth.

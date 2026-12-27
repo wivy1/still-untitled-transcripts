@@ -635,7 +635,7 @@ Yeah, because the pilots are always bad. Yeah, except for the one that you guys 
 No, I know, if you guys performed it already,
 
 [00:28:50] Adam:  
-yeah, we did. So at part of Sketchfest, we did. We I participated in a cast reading of the Dead Pilots Society, which is a podcast that reads pilots that were bought but never produced. And one of them we read yesterday with John John Hodgman's " The Only Child,"
+yeah, we did. So at part of Sketchfest, we did. We I participated in a cast reading of the Dead Pilots Society, which is a podcast that reads pilots that were bought but never produced. And one of them we read yesterday with John Hodgman's " The Only Child,"
 
 [00:29:07] Rebecca:  
 so goddamn funny.

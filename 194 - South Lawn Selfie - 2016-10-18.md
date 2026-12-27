@@ -677,10 +677,10 @@ Yeah,
 so I went. I went down to the Oculus, which is the new PATH transit hub at World Trade Center.
 
 [00:22:11] Adam:  
-Oh, I've I did not know about this.
+Oh, I did not know about this.
 
 [00:22:13] Will:  
-So it's a it's basically the train station where the trains come in from New Jersey and they hit the subway in New York.
+So it's basically the train station where the trains come in from New Jersey and they hit the subway in New York.
 
 [00:22:20] Adam:  
 Sure,
