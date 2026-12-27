@@ -395,7 +395,7 @@ Yeah, let them run down and get into all the creases and crevices and look like 
 Yeah,
 
 [00:32:45] Richard Taylor:  
-and I said to the young chap that had done a beautiful job painting them let let the gravity and nature take over and bring this.
+and I said to the young chap that had done a beautiful job painting them let the gravity and nature take over and bring this.
 
 [00:32:56] Adam:  
 Because it’s.
@@ -434,7 +434,7 @@ Yeah. It's that kind of instinct thing. The best thing I've learned from my own 
 Yeah, yeah.
 
 [00:35:20] Johnny Fraser-Allen:  
-I never captures that that same angles and the life that's in that sketch.
+I never captures the same angles and the life that's in that sketch.
 
 [00:35:24] Richard Taylor:  
 Vitality, the vitality.
