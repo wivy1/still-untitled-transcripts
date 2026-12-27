@@ -2396,10 +2396,10 @@ suave guy.
 I will say, Crazy Stupid Love is not a great movie. It is great every moment that Gosling and or Emma Stone are on camera.
 
 [01:10:50] Will:  
-I can see that it
+I can see that.
 
 [01:10:51] Adam:  
-is riveting, it is riveting with all of those scenes, so it's worth watching just for their performances because they're really wonderful.
+It is riveting with all of those scenes, so it's worth watching just for their performances because they're really wonderful.
 
 [01:10:57] Norm:  
 Hey, he's doing Neil next.

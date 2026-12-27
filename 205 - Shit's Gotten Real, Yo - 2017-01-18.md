@@ -472,8 +472,8 @@ Contrasting colors are nice.
 [00:23:13] Janet Varney:  
 Yeah,
 
-[00:23:14] Will:  
-I had. I had. Oh, go ahead.
+[00:23:14] Adam:  
+I had... Oh, go ahead.
 
 [00:23:15] Janet Varney:  
 Oh, I was gonna say one more thing. I have like eight things floating around my head because of all the cool stuff you guys have been saying. But to take it around back around to what some of the interests are of your viewers and listeners, I also want to say I understand. We all love a story about the rebel on the outside, and we all love the idea of leadership on the outside. I look over and think about Captain Kirk. I think about Luke Skywalker. I think about Han. So there's sort of we all want. We love the idea. It's a very compelling narrative.

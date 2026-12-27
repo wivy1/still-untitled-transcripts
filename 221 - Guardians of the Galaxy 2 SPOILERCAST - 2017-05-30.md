@@ -140,7 +140,7 @@ at the same time.
 Whoa, it's been a while.
 
 [00:02:28] Will:  
-Well superhero movies only come out 12 months a year now, so it's tough to tough
+Well superhero movies only come out 12 months a year now, so it's tough
 
 [00:02:28] Norm:  
 That’s right.

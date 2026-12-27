@@ -332,7 +332,7 @@ Spoiler free first.
 Yeah.
 
 [00:12:53] Adam:  
-I loved the crap out of it. I and I loved its humor. I loved the I loved her performance. Gal Gadot's performance.
+I loved the crap out of it. And I loved its humor. I loved her performance. Gal Gadot's performance.
 
 [00:13:05] Danica:  
 Uh, Gadot.

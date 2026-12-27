@@ -440,13 +440,13 @@ Quiz-o-Tron is Rebecca's. It's Rebecca's quiz show.
 Yes.
 
 [00:12:35] Adam:  
-I since I have never participated before.
+Since I have never participated in it before.
 
 [00:12:37] Will:  
 Oh, you’ve never done it before, okay?
 
 [00:12:38] Adam:  
-More than I do. about what it entails.
+You know more than I do about what it entails.
 
 [00:12:40] Will:  
 It is a. It is kind of a bullshit quiz show.
