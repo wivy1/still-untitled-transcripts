@@ -698,7 +698,7 @@ Yeah, I felt really happy about it. But next time I'm gonna get into a costume b
 Yeah, and I was walking as Kylo yesterday, and I saw a Rey walk past, and she was probably like 16, and she was like there's a lot of parts to Rey, and they wrap, and it's a lot of bits, and I know the Star Wars clothes, the how they hang is really important, but it's not always easy to construct them to hang right. And she's there, and she's fiddling with some part, and she looks a little like kind of pissed off about it, and it gave me this really warm feeling because. That's part of the costume. It's uncomfortable. It's it really takes this commitment, and it's just like being uncomfortable in your costume is one of the things that's going to happen.
 
 [00:27:07] Simone:  
-Maybe it was the same Rey I saw. I saw Rey who, who was so like she had looked like she cried for hours. Yeah, she was crying and like walking around with what's the name of the other character?
+Maybe it was the same Rey I saw. I saw Rey who was so like she had looked like she cried for hours. Yeah, she was crying and like walking around with what's the name of the other character?
 
 [00:27:18] Norm:  
 Finn.

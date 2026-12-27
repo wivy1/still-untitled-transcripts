@@ -224,7 +224,7 @@ of your like hamster cage.
 Exactly. Yeah. Well, and out in that shop, like that's exactly. Even if you gave me another 5,000 square feet, which by the way I would love, so I could pull my Land Cruiser in and work on it indoors. But I'd still have my tools arranged pretty much how they're arranged, so that I don't have to walk too far to get to anything.
 
 [00:04:41] Norm:  
-Right, right, and most of it would otherwise would be storage, but you don't want to have to traverse long distance.
+Right, right, and most of it otherwise would be storage, but you don't want to have to traverse long distance.
 
 [00:04:45] Adam:  
 No,

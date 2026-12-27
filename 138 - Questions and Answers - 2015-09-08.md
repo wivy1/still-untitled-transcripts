@@ -326,7 +326,7 @@ the wheels are in motion.
 We did it for Andy Weir, and it was a massive success. And then that Andy Weir talking room ended up being the biggest one we've had to date. Like 150,000 people watched it. So my hope is that. The pod. If we do the podcast, the deal is that you guys have to tell your friends to go watch the YouTube. That's all I ask.
 
 [00:11:53] Adam:  
-See one, do one. And one of the lead questions was from a bibliophile, a book lover, who wanted to who wanted a tested video of a tour through my library, which is I think a great idea.
+See one, do one. And one of the lead questions was from a bibliophile, a book lover, who wanted a tested video of a tour through my library, which is I think a great idea.
 
 [00:12:09] Will:  
 We can totally do that.
@@ -338,7 +338,7 @@ And I totally think we should do that. But the questioner also asked, " Why am I
 You put the spine down or spine up sometimes.
 
 [00:12:23] Adam:  
-I put the spine. I put the spine up instead of spine out.
+I put the spine up instead of spine out.
 
 [00:12:25] Will:  
 Mm-hmm.

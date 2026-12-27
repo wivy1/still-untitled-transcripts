@@ -476,7 +476,7 @@ And one of my favorites of the year,
 really,
 
 [00:13:57] Norm:  
-by far. loved it
+by far. I loved it.
 
 [00:13:58] Adam:  
 I don't think Emily Blunt will ever love me as much as I love her. Is she terrific in it?

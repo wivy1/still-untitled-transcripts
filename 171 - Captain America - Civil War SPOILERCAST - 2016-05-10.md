@@ -746,13 +746,19 @@ Yeah, well, okay, that's a really good,
 like, more of a character.
 
 [00:17:05] Adam:  
-I what I'm fascinated by is the fact that I'm not sure your question refines the point.
+What I'm fascinated by is the fact that I'm not sure your question refines the point.
 
 [00:17:12] Will:  
 Right.
 
 [00:17:15] Adam:  
-You see what I'm saying? You're actually thinking that there's going to be a separation between people who go for the image and splash of Iron Man and agree with his politics, and I don't think that there's.
+You see what I'm saying? You're actually thinking that there's going to be a separation between people who go—
+
+[00:17:21] Will:  
+for the image
+
+[00:17:21] Adam:  
+and splash of Iron Man and agree with his politics, and I don't think that there's.
 
 [00:17:26] Will:  
 I think either you feel Iron Man deep in your heart. Yeah, exactly.

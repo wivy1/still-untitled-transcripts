@@ -323,7 +323,7 @@ I do believe that the first digital character ever in a film is young Sherlock H
 Ah, yes,
 
 [00:07:34] Adam:  
-The full - is the stained glass knight from Young Sherlock Holmes.
+is the stained glass knight from Young Sherlock Holmes.
 
 [00:07:37] Norm:  
 But the first digital representation of a real person is Peter Fonda in Future World.

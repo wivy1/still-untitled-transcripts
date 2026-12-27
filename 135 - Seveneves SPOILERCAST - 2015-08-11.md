@@ -971,7 +971,7 @@ Right.
 and then cover it and fill it with air.
 
 [00:28:57] Adam:  
-Now and one of the one of these one of the remaining characters is a biologist who has
+Now and one of the remaining characters is a biologist who has
 
 [00:29:04] Will:  
 Moira.

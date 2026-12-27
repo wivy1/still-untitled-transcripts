@@ -65,7 +65,7 @@ I know.
 That’s so good. Do you find that taking reference photos with the iPhone sucks because of the wide-angle lens?
 
 [00:01:46] Adam:  
-You. That's an interesting question. I hadn't thought about it. I mean, reference photos are always difficult. Ah. I don't know. That’s a really... That's a really good question, Norm. I don't know if I have.
+You. That's an interesting question. I hadn't thought about it. I mean, reference photos are always difficult. Ah. I don't know. That's a really good question, Norm. I don't know if I have.
 
 [00:02:03] Norm:  
 At a certain distance, it won't matter as much,

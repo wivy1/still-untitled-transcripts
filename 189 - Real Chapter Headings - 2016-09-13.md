@@ -404,7 +404,7 @@ That was so much fun, and it was really like slow and lugubrious. Didn't see ano
 The chairlift in general, you’re exhausted, usually by the time you get on the chairlift, you're really really tired, and you're like, well, at least the chairlift will give me like 10 minutes to kind of relax, and you always feel like I don't take my phone out on the chairlift, and I see people on the phone and you're like, I don't know, no, no, no, no, bad idea.
 
 [00:10:31] Adam:  
-And we were we got like it was like, oh man, this is wow, this is high, and then we got to the top and realized, oh, after lunch, we're gonna have to go back down, and then you're looking at the-
+And we got like it was like, oh man, this is wow, this is high, and then we got to the top and realized, oh, after lunch, we're gonna have to go back down, and then you're looking at the-
 
 [00:10:40] Will:  
 oh my god, riding down is so much worse.
