@@ -389,7 +389,7 @@ Yeah, and that's the kind of degree you want. You might not be interested in pro
 or at least understand enough about the other stuff down the line from the part that you do, so you don't get fleeced or make bad choices or whatever.
 
 [00:14:52] Adam:  
-Exactly. So there's industrial design. There's art. And there's a lot of other things that you can do that are…again, people might feel like an Art degree is too nebulous. A degree in making a living at as an artist is really difficult. I submit that making a living doing anything really specific is incredibly difficult. Any degree, any any specific, you know, if you want to be a forensic pathologist, I'll wager high-paying jobs in forensic pathology are highly competitive
+Exactly. So there's industrial design. There's art. You know, again, people might feel like an Art degree is too nebulous. A degree in making a living at as an artist is really difficult. I submit that making a living doing anything really specific is incredibly difficult. Any degree, any any specific, you know, if you want to be a forensic pathologist, I'll wager high-paying jobs in forensic pathology are highly competitive
 
 [00:15:19] Will:  
 and take a while to get there.

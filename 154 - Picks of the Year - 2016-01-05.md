@@ -290,7 +290,7 @@ You are.
 Can I get a recommendation? Do I know anybody? Put in a good word for me. I'm out there.
 
 [00:08:22] Adam:  
-Yeah, I, maybe I'll ask Chris to write me a letter.
+Yeah, maybe I'll ask Chris to write me a letter.
 
 [00:08:24] Unknown speaker:  
 Yeah.
