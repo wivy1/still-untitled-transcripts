@@ -881,7 +881,7 @@ we have a set of yep, and we have a set of resources on the nationofmakers.us we
 or needs,
 
 [00:37:21] Steph:  
-yeah, or needs, right? So you want to be able to kind of allocate for limited resources, minimal resources, and you know,
+yeah, or needs, right? So you want to be able to kind of allocate for limited resources, middle resources, and you know,
 
 [00:37:28] Will:  
 everything from like a tool lending library where everybody chucks in some tools up to your $50 million amazing fab lab.

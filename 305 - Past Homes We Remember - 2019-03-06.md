@@ -524,10 +524,10 @@ face reactions, yeah, just reactions.
 Oh my god, it's Roy Scheider going whoop into frame.
 
 [00:15:04] Will:  
-Yeah, and
+Yeah, and dolly pan,
 
 [00:15:06] Norm:  
-dolly dolly zooms,
+dolly zooms,
 
 [00:15:07] Will:  
 but yeah, that like that. Anytime somebody tries who's established and massively successful like Spielberg is, and it feels like they're pulling up the ladder, that feels icky.

@@ -320,7 +320,7 @@ it's really great it's going really really great
 it's really cool
 
 [00:08:39] Adam:  
-the I'm you know every new show is its own entity just like every film you work on has its own culture and everything this one feels like we're up and running at full bore right away which is super cool
+You know, every new show is its own entity just like every film you work on has its own culture and everything this one feels like we're up and running at full bore right away which is super cool
 
 [00:08:55] Will:  
 and well you have a lot of the same team from before

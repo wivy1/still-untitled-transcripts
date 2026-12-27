@@ -227,7 +227,7 @@ We were. I was out of town for some reason.
 Yeah, and we shot in Sacramento at the Crocker Art Museum, and we made some pretty good TV there. It was exciting. It was Sacramento's a sweet. City, it's one of those one of the things I've discovered about being on Antiques Roadshow is these smaller cities, and I hope Sacramento doesn't mind me calling it that. But no, Sacramento. You were talking about Cleveland earlier, Fort Worth. These second cities are where all the energy is. It's great. Obviously, obviously, the big cities they've got their reputations. Everybody knows about them, but they're kind of jaded. They know what they are. These smaller cities are fun to visit.
 
 [00:05:38] Norm:  
-Is it part of how you decide the where you go in a season, or
+Is it part of how you decide where you go in a season, or
 
 [00:05:43] Sam Farrell:  
 well, we like to spread ourselves across the country as much as possible, and so you know, if we've been somewhere, we have a rule that we'll never return to that city in less than five years. The stuff doesn't come in very different each time, and we know the people and so on and so forth. And if you go back too often, it loses its. Edge.

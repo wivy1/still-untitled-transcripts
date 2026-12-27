@@ -1127,19 +1127,19 @@ It might be a novella, but I. It's certainly more than a short story.
 Look, David Brin books are usually like six pounders. Like anything,
 
 [00:30:22] Adam:  
-oh anything that's like 250
+oh anything that's like 250 pages.
 
 [00:30:23] Will:  
-pages. Yeah, exactly. I don't know. I don't know what the I don't know the line is, but yeah, the Postman I read. I like the movie The Postman, even though it is very poorly executed.
+Yeah, exactly. I don't know. I don't know what the I don't know the line is, but yeah, the Postman I read. I like the movie The Postman, even though it is very poorly executed.
 
 [00:30:31] Adam:  
 Um,
 
 [00:30:32] Norm:  
-There was a guy named Ford Lincoln Mercury.
+A guy named Ford Lincoln Mercury.
 
 [00:30:33] Will:  
-That look, Ford Prefect is one of the greatest characters in modern fiction. So,
+Look, Ford Prefect is one of the greatest characters in modern fiction. So,
 
 [00:30:39] Norm:  
 but you're right. The Postman had a lot of potential. That that kind of post-apocalypse, what it takes to rebuild. The idea of America, yeah, in that world.

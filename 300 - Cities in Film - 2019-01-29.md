@@ -395,7 +395,7 @@ just
 mind-boggling.
 
 [00:12:11] Adam:  
-The logistics involved in that are they beggar my imagination.
+The logistics involved in that, they beggar my imagination.
 
 [00:12:11] Jen:  
 Yeah,
@@ -410,7 +410,7 @@ I'm thinking about like the one or two trucks that we have to pack up at the end
 Right, right,
 
 [00:12:26] Adam:  
-and that's I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
+and I'm assuming they're spreading it out, but they might not. Maybe it's 15 trucks in a single day, and there's just someone with a walkie knowing where everything is.
 
 [00:12:35] Norm:  
 And all the trucks become the walls of the city.

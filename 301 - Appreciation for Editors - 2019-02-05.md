@@ -641,10 +641,19 @@ But the English subtitles is the dialogue from. The script, the English version,
 No, the dialogue's still terrible. It's just less terrible when you can kind of put it in your own head. You're not listening to people.
 
 [00:25:32] Norm:  
-I wish it was like a localization where like they took the Japanese and they translated it back.
+I wish it was like a localization where like they
+
+[00:25:35] Will:  
+translated it back
+
+[00:25:36] Norm:  
+and translated it back.
+
+[00:25:37] Adam:  
+Oh,
 
 [00:25:37] Will:  
-Oh, I you, I think you were the one who told me that the not Janet on the good place in the second season.
+I think you were the one who told me that the not Janet on the good place in the second season.
 
 [00:25:44] Adam:  
 Oh, bad Janet.
