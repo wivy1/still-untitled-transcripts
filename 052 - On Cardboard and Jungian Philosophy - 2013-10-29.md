@@ -764,7 +764,7 @@ It's very much like. So for those who don't know Carl Jung, he was a cohort of F
 Yeah.
 
 [00:24:04] Adam:  
-And Jung ended up inspiring Joseph Campbell, who wrote Hero of a Thousand Faces, which is a book that he wrote, which is the book and the series of books that George Lucas was inspired by when he wrote Star Wars.
+And Jung ended up inspiring Joseph Campbell, who wrote Hero of a Thousand Faces, which is the book and the series of books that George Lucas was inspired by when he wrote Star Wars.
 
 [00:24:15] Will:  
 So it all comes back around to Star Wars.

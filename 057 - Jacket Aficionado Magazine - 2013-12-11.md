@@ -161,7 +161,7 @@ So the fanciest chicken and waffles you've ever had?
 It wasn't even the fanciest. It this was, it was just the best. I mean, it's kind of it. It really feels almost like eating in one of David Chang's places because it feels like comfort food, but it's like the best version you've ever had. My friend Angel had had the macaroni and cheese, which was fantastic. We had a crab cake, which was mind blowing. I asked the waiter what I should have for an entree if this was my first time here and he suggested the yard bird, which is all dark meat fried chicken served with okra and mashed potatoes. Wow. I have to say, I was not a big fan of okra. I am now a giant fan of okra. Well, I just I didn't know enough about okra. I didn't know how good it could be, but boy, Marcus cooks it with. It's got a little spice and a little bite to it, and it's super. I mean, it was like, it's a brand new comfort food, which is a rare thing.
 
 [00:06:13] Will:  
-It's true. Okra bad. Okra cooked badly is slimy, and the fried stuff falls off the sides, and it's limp and not good. But it cooked well. It's amazing.
+It's true. Okra cooked badly is slimy, and the fried stuff falls off the sides, and it's limp and not good. But it cooked well. It's amazing.
 
 [00:06:22] Norm:  
 So Adam, when you go dining with friends, are you open to sharing and trying everyone's dishes?

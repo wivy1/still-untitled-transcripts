@@ -272,7 +272,7 @@ I mean, you, I just, I started out doing something because it was fun.
 Exactly.
 
 [00:08:39] Will:  
-And then I, it ended up that I was pretty good at it, and one thing led to another, and here I am.
+And then it ended up that I was pretty good at it, and one thing led to another, and here I am.
 
 [00:08:43] Adam:  
 Yeah.
