@@ -503,7 +503,7 @@ like that. That is very clearly a technology problem. And the way I look at it i
 Right.
 
 [00:11:46] Will:  
-And you know the fact that they had a toxic comment environment is unfortunate. But that that's you know they had if they had set up and said, hey, look, we haven't been paying attention to this for five years. We haven't invested any kind of technology in this. We haven't spent time, energy, money, or thought on this, and it's really bad. So we're just going to turn it off. That's fine.
+And you know the fact that they had a toxic comment environment is unfortunate. But, you know, if they had set up and said, hey, look, we haven't been paying attention to this for five years. We haven't invested any kind of technology in this. We haven't spent time, energy, money, or thought on this, and it's really bad. So we're just going to turn it off. That's fine.
 
 [00:12:04] Adam:  
 That is totally fine. And if it is a manpower issue, and two to four full-time moderators is an expensive proposition.

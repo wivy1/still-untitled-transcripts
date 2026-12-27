@@ -620,7 +620,7 @@ One of the things you did at the South by Talk that I've not seen you do before 
 Yeah.
 
 [00:17:44] Will:  
-And it's the thing that I think Larry Lessig does famously. Um, yeah. Will Wheat, not Will Wheat, Will Will Wright the creator of SimCity and Maxis stuff and all that, did a talk I think at the Spore launch at the Academy of Arts and Sciences.
+And it's the thing that I think Larry Lessig does famously. Um, yeah. Will Wheat, not Will Wheat, Will Wright the creator of SimCity and Maxis stuff and all that, did a talk I think at the Spore launch at the Academy of Arts and Sciences.
 
 [00:17:59] Adam:  
 I remember hearing about this?

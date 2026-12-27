@@ -167,7 +167,7 @@ We went to the place that the people who go to space go before they go to the pl
 That's not Russia.
 
 [00:03:40] Will:  
-That's not Russia. So we - before they're in Russia, they go to Houston, Texas, Johnson Space Center -
+That's not Russia. So before they're in Russia, they go to Houston, Texas, Johnson Space Center -
 
 [00:03:41] Adam:  
 Right. Yes.

@@ -359,7 +359,7 @@ Mm-hmm.
 They could paint a matte painting, which means they actually paint a cityscape on glass and film it with a movie camera. Sometimes cutting out a portion of the glass and putting people behind it, but because you've exposed the light, it actually looks like the cityscape's behind the people.
 
 [00:09:37] Will:  
-And well, and sometimes, sometimes they even do like perspective paintings on the glass because they'll know which angle the shot's going to be from and stuff like that, right?
+And well, sometimes they even do like perspective paintings on the glass because they'll know which angle the shot's going to be from and stuff like that, right?
 
 [00:09:43] Adam:  
 Absolutely, absolutely. No, they'll even look at a cityscape. They'll look at a street they're going to film from an angle and cut out exactly that street's worth of the angle from the glass so that they can map these two things together.
@@ -428,7 +428,7 @@ Precisely. So you see all those people in the old movies driving in the projecti
 Right. The wheel's turning one way and the car is going the other, and the whole thing's off.
 
 [00:12:50] Adam:  
-Rear projector. That's a rear projection, and that's - that also has a generational loss because not - it's, you're - it's not as crisp. It can never be as crisp because you're looking through a screen.
+Rear projector. That's a rear projection, and that's - that also has a generational loss because it's not as crisp. It can never be as crisp because you're looking through a screen.
 
 [00:13:03] Will:  
 Right.
