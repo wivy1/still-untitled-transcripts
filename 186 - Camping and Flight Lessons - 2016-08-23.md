@@ -788,7 +788,7 @@ Yes, well, like all Uber drivers. Yes. And what I really like is when they put o
 at any point.
 
 [00:21:20] Adam:  
-At any point, it could be any one of them. Yeah. I mean, I've been doored. Before I used to ride a bicycle in Manhattan in the '80s, so I definitely have hit my share of car doors.
+At any point, it could be any one of them. Yeah. I mean, I've been doored before. I used to ride a bicycle in Manhattan in the '80s, so I definitely have hit my share of car doors.
 
 [00:21:30] Rebecca:  
 Yeah, I was doored in Boston. I've been hit by cars several times.

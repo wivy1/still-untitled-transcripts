@@ -680,10 +680,10 @@ I never saw American.
 I like it.
 
 [00:18:49] Norm:  
-It's very breaking the fourth wall. Through
+It's very breaking the fourth wall.
 
-[00:18:51] Will:  
-American Splendor,
+[00:18:50] Will:  
+I got through American Splendor.
 
 [00:18:53] Adam:  
 24 hour party people's masterful and does tons of breaking the fourth wall, and Coogan is incredible. It's the first time I saw Steve Coogan, and he's a genius.

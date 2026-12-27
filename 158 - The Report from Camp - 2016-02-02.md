@@ -290,7 +290,7 @@ I know it's shocking, isn't it? So I was at in Chicago for a unconference called
 right
 
 [00:07:12] Will:  
-And it I've been twice so far it has been a good event both times
+And I've been twice so far it has been a good event both times
 
 [00:07:17] Adam:  
 well and it is sort of one of the things about the EG conference that I've loved for all the years that I've been going which is almost all the years it's been going is hanging out with the other presenters

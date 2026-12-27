@@ -149,7 +149,7 @@ No, I think I'm too nervous. I don't think I'm equipped to do it
 mentally.
 
 [00:09:14] Tom:  
-Yeah, and also I've done a lot of astronaut training, and I still kind of keep up with it. Like things like, I well, I stopped with this with the underwater pressure stuff, but I still do alpine mountaineering, and that's pretty much the exact same thing thing in terms of like preparation, training, and technical risk, all that stuff. It's about as dangerous. And I don't as much as I do it. I don't think I I love it. And to quote Adam Steltzner the most dangerous place on Earth is 10 times safer than the most friendly place on Mars, and the Earth is like a big warm wet kiss, and I want to explore. Earth before going.
+Yeah, and also I've done a lot of astronaut training, and I still kind of keep up with it. Like things like, I well, I stopped with this with the underwater pressure stuff, but I still do alpine mountaineering, and that's pretty much the exact same thing in terms of like preparation, training, and technical risk, all that stuff. It's about as dangerous. And I don't as much as I do it. I don't think I I love it. And to quote Adam Steltzner the most dangerous place on Earth is 10 times safer than the most friendly place on Mars, and the Earth is like a big warm wet kiss, and I want to explore. Earth before going.
 
 [00:10:05] Will:  
 Okay,

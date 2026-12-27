@@ -983,7 +983,7 @@ It's a gorgeous looking film. I found it impressively hard to take. I was really
 Oh, it was.
 
 [00:23:50] Adam:  
-I mean, the ending is as the ending is by far Tarantino's bleakest of all his endings.
+I mean, the ending is by far Tarantino's bleakest of all his endings.
 
 [00:23:56] Will:  
 Well, Django is way worse.

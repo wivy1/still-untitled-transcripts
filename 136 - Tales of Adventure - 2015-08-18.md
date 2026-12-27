@@ -257,7 +257,7 @@ Golf cart?
 It's not a golf cart. It's bigger than a golf cart. I'd say in size, it was roughly equivalent. You could stand up in it, so it was like about the height of a sprinter if you cut a sprinter in half, and it had four wheels and side opening doors and all glass. That's what it looked like.
 
 [00:09:43] Norm:  
-Another benefit of designing a city from scratch: you can build an infrastructure.
+Another benefit of designing a city from scratch: you can build in infrastructure.
 
 [00:09:47] Adam:  
 Well, and so apparently in the infrastructure they embedded magnets. In the ground, so that the cars always know where they are and stay on the path. But they also have motion detectors. So one of the women guiding me around was telling me, " You can step out into the path of a car, and it will stop a set distance from you. And if you move back, it'll also move with you. And they'll basically, it'll follow you like a dog if you can't stay on the track."

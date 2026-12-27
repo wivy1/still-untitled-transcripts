@@ -944,7 +944,7 @@ Probably badly. Or if you can stay in low Earth orbit and just keep dodging rock
 right,
 
 [00:28:21] Will:  
-is makes it pretty evident that is a losing scenario.
+makes it pretty evident that is a losing scenario.
 
 [00:28:24] Adam:  
 Yeah. So eventually, the remainder of humanity ends up being able to replicate the protection of Amalthea and fly their little compound into one of the remaining chunks of the moon.

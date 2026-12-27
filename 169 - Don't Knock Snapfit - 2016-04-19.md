@@ -395,7 +395,7 @@ Does he walk around with the same kind of authority that Ironsides?
 No, he's much more affable.
 
 [00:07:24] Adam:  
-Peter has is much more affable. Yeah, and I suspect that Michael Ironsides is probably a really awesome guy.
+Peter is much more affable. Yeah, and I suspect that Michael Ironsides is probably a really awesome guy.
 
 [00:07:29] Will:  
 He seems like he might be kind of a teddy bear when he's off camera.

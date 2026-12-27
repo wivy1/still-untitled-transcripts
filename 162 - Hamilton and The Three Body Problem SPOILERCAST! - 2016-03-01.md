@@ -824,13 +824,13 @@ The failures explained to you.
 Yeah,
 
 [00:27:15] Will:  
-the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed. I'm going to read the next one, even though I kind of I wish that it wasn't necessary.
+the failures are way more interesting than the success, as is frequently the case. Yeah, so I thoroughly enjoyed it. I'm going to read the next one, even though I kind of wish that it wasn't necessary.
 
 [00:27:29] Norm:  
 There, I mean, I think it's also it's a book that you could reread and see a lot of the themes that repeat itself. Like for example, in the game, they explained in Trisolaran history, they attempted to build a computer with 3 million of their soldiers.
 
 [00:27:42] Will:  
-That was a amazing part that explains how computers work.
+That was an amazing part that explains how computers work.
 
 [00:27:47] Norm:  
 Right, gates,

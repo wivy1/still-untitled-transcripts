@@ -875,10 +875,10 @@ because he owns BB-8, right?
 He was supposed to die in the original screenplay.
 
 [00:25:17] Will:  
-[unclear: Oh, really / Yeah, he was, oh, really, and they found a way]. In
+Oh, really?
 
 [00:25:18] Adam:  
-fact, when they cast Oscar Isaac, they told him, " You're not after after the crash on Jakku. That's it for you." And he was like, " Okay, I'll do it." And when he's apparently just at the same time, he agreed to do it. Abrams was like, " Ah, he should have an arc through the whole film."
+In fact, when they cast Oscar Isaac, they told him, " You're not after after the crash on Jakku. That's it for you." And he was like, " Okay, I'll do it." And when he's apparently just at the same time, he agreed to do it. Abrams was like, " Ah, he should have an arc through the whole film."
 
 [00:25:32] Norm:  
 And when his return, when the X wings come, that is a chilling moment when you see them in the distance. It's the Resistance,

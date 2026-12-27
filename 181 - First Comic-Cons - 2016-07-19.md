@@ -473,7 +473,7 @@ Thank God we corrected that on camera, so I would have gotten so many angry. God
 In point of fact, Rebecca, I was at that very w00tstock 5.0 or whatever.
 
 [00:10:54] Norm:  
-And Wil is the type of guy who he's interesting because we know him, of course. He his claim to fame was playing Wesley Crusher on Star Trek, but then he's much more interesting outside of that character.
+And Wil is the type of guy who he's interesting because we know him, of course. His claim to fame was playing Wesley Crusher on Star Trek, but then he's much more interesting outside of that character.
 
 [00:11:04] Adam:  
 He’s Also in Stand By Me,
@@ -494,7 +494,7 @@ Oh, absolutely,
 LeVar Burton just marching in the Black Lives Matter protest in D.C.
 
 [00:11:23] Adam:  
-I in L.A. I told this on the podcast, but I went to this Paramount event with Norm where we showed the new Star Trek trailer, and then afterwards I went to a meeting of secret nerds.
+In L.A. I told this on the podcast, but I went to this Paramount event with Norm where we showed the new Star Trek trailer, and then afterwards I went to a meeting of secret nerds.
 
 [00:11:36] Rebecca:  
 Oh, secret nerd meeting!

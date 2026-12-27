@@ -329,7 +329,7 @@ And that pivot really did sort of surprise me with how invigorating I felt to wo
 the important thing isn't the project or what you did. It's that you got back. You know the old saying: you get back on the horse when you get thrown off.
 
 [00:11:23] Adam:  
-Success is failing with repeatedly with enthusiasm. Right,
+Success is failing repeatedly with enthusiasm. Right,
 
 [00:11:27] Norm:  
 as somebody really curious how this applies to athletes because when they get Into a rut, they can't change things up. They sometimes have to do the same thing.

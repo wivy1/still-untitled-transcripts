@@ -779,7 +779,7 @@ So the other thing about the Expanse. Interview panel is that the cast is not on
 The characters don't kind of meet up every each other until the end of the fourth or fifth episode.
 
 [00:18:20] Adam:  
-There's a lot of work to do, but they the cast loves each other, and that was something that came out in the panel and hanging out with them backstage. Is like they all actually go out; they are friends, and it comes across on screen, and it really comes across in person how much fun they're having.
+There's a lot of work to do, but the cast loves each other, and that was something that came out in the panel and hanging out with them backstage. Is like they all actually go out; they are friends, and it comes across on screen, and it really comes across in person how much fun they're having.
 
 [00:18:36] Will:  
 Well, so I've read I think all of those books except for maybe the one that came out this summer. The books are great. I mean, the books are each one each kind of arc is a little capsule. And James S A Corey, which I think is two writers, actually. They do a thing that that oh god, Richard Morgan, who wrote Altered Carbon and the Takeshi Kovacs books. You would love the first one. It's called Altered Carbon. You should totally read it. We should do a book club about it because it's one of my favorite books of the 2000s.
