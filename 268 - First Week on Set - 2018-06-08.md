@@ -536,7 +536,7 @@ three or four hours. Yeah. You get up early in the morning. You get breakfast, a
 yeah.
 
 [00:16:23] Will:  
-And like I as I was riding, I was like, oh man, like not only am I seeing stuff that hasn't changed in 100 years, but also I'm seeing stuff that you're never going to be able to see from the road. Right. And I somehow was in a vehicle that was moving for four hours without seeing McDonald's, which is also has its own special appeal. Like if. It felt like you were someplace that you don't normally get to see,
+And like I as I was riding, I was like, oh man, like not only am I seeing stuff that hasn't changed in 100 years, but also I'm seeing stuff that you're never going to be able to see from the road. Right. And I somehow was in a vehicle that was moving for four hours without seeing McDonald's, which is also has its own special appeal. Like it felt like you were someplace that you don't normally get to see,
 
 [00:16:45] Kayte:  
 right?

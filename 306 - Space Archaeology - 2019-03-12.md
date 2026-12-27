@@ -47,7 +47,7 @@ So let's define our terms. What is a space archaeologist?
 What is a space archaeologist? So a space archaeologist is someone who uses different kinds of remotely sensed data, either taken from satellites or a laser system that's placed on an airplane, and we use the data, especially different parts of the light spectrum, to discover past civilizations and features like pyramids and cities and ancient watercourses. And archaeologists have used this to find tens of thousands of previously unknown archaeological sites around the world.
 
 [00:01:46] Will:  
-So so so basically, you can use satellite imagery and plane imagery to see stuff, see the shadows of the things that used to be there. Is that safe? Is that a
+So basically, you can use satellite imagery and plane imagery to see stuff, see the shadows of the things that used to be there. Is that safe? Is that a
 
 [00:01:58] Unknown speaker:  
 [unclear: Yeah / Yes].

@@ -674,7 +674,7 @@ Well, so this is one of the key things that I've learned is, and I'm sitting her
 Yeah,
 
 [00:35:21] Sam Farrell:  
-I could. I could look around here and say " ooh" and " ah" at a lot of things and recognize some of them. I, if I'm in an antique store, I would find it very hard to pick out one phenomenal piece. But when I'm called to a table by our appraisers, and they're holding this, or the guest is holding this, I know there's something they've seen.
+I could look around here and say " ooh" and " ah" at a lot of things and recognize some of them. If I'm in an antique store, I would find it very hard to pick out one phenomenal piece. But when I'm called to a table by our appraisers, and they're holding this, or the guest is holding this, I know there's something they've seen.
 
 [00:35:42] Adam:  
 Right, right, something important.

@@ -623,7 +623,7 @@ for the first photo
 the lens cap on one.
 
 [00:17:53] Adam:  
-So everyone's everyone's you know there's jocularity and hugging, and then the photo's starting to come in. So now everyone gathers around a computer.
+So everyone's, you know there's jocularity and hugging, and then the photo's starting to come in. So now everyone gathers around a computer.
 
 [00:18:00] Will:  
 Are they literally watching just like one line of pixels. It's like loading.

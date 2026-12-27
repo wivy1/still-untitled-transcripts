@@ -503,7 +503,7 @@ But also, we've just made decisions to film certain things in different ways, an
 right?
 
 [00:17:34] Adam:  
-It's just an assembly of the story, but it doesn't have a point of view, and you kind of find that point of view in the first two or three episodes, and then you start to understand what you're working with. And it's that's been really fun.
+It's just an assembly of the story, but it doesn't have a point of view, and you kind of find that point of view in the first two or three episodes, and then you start to understand what you're working with. And that's been really fun.
 
 [00:17:48] Norm:  
 This reminds Did you read that io nine interview with one of the editors of Black Panther?

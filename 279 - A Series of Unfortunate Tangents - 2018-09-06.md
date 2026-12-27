@@ -890,7 +890,7 @@ Well, that. And then the scene at the airport with Pacino and Robert De Niro whe
 hotel yeah the hotel yeah yeah yeah
 
 [00:22:17] Will:  
-and it's like that that is just like at that point De Niro and Pacino were at the peaks of their
+and it's like that is just like at that point De Niro and Pacino were at the peaks of their
 
 [00:22:17] Norm:  
 so amazing

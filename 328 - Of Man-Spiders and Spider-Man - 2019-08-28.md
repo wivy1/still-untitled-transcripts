@@ -1265,7 +1265,7 @@ I mean, Kevin Feige. I think they're. He said it best. He said they knew they on
 And so they should be.
 
 [00:32:51] Will:  
-Well, and Sony came out and said a couple days ago that that they were they completely understand Disney's lack of a lack of interest in putting someone whose time is as valuable as Feige's on a product that that they don't own.
+Well, and Sony came out and said a couple days ago that they completely understand Disney's lack of interest in putting someone whose time is as valuable as Feige's on a product that they don't own.
 
 [00:33:05] Adam:  
 Right. Right.
