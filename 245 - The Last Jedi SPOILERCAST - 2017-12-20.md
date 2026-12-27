@@ -1100,7 +1100,7 @@ Oh yeah. I didn't get the dark side experience.
 Like you don't understand why she did that?
 
 [00:35:44] Will:  
-I no, I understood why she did that because she had, the plot demanded it, but I don't understand what she got out of it.
+No, I understood why she did that because she had, the plot demanded it, but I don't understand what she got out of it.
 
 [00:35:48] Norm:  
 It's not about so that what Luke says is you know what we've understood of the Force is that you're either light or you're dark and you're pulled by one or the other. And for her, it's not about I choose light. It's a spectrum, and she can jump in the dark willingly. She did because she wants the answers, but that doesn't make her bad. And she's still good.

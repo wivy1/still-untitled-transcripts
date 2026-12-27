@@ -944,7 +944,7 @@ it's crazy,
 holy hell!
 
 [00:24:42] Adam:  
-And then you, the more you know about how they did it, the more crazy it gets, right?
+And then the more you know about how they did it, the more crazy it gets, right?
 
 [00:24:46] Will:  
 Well, and then the last one is the. I mean, there's actually way more than this, but the pod bay doors scene when they're or not the pod bay doors, when they're sitting in the when the pod and talking to each other and Hal's reading their lips and you're like the way that's shot and like

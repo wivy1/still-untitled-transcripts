@@ -1298,7 +1298,7 @@ Yeah.
 I haven't watched Starship Troopers in 20 years. I think it's about time.
 
 [00:39:16] Jeremy:  
-I'm not in the Starship Trooper fan brigade. I don't. I don't know. Maybe I won't be invited back.
+I'm not in the Starship Trooper fan brigade. I don't know. Maybe I won't be invited back.
 
 [00:39:21] Adam:  
 No, no, no, no, no. So what I remember is, as a friend of mine pointed out quite rightfully, is it's an absurd story.

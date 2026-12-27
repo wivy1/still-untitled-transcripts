@@ -739,8 +739,11 @@ imperial theme. His is so good.
 [00:19:00] Norm:  
 We’ve gone three minutes, guys.
 
-[00:19:02] Unknown speaker:  
-Okay, okay.
+[00:19:02] Adam:  
+Okay.
+
+[00:19:02] Will:  
+Okay.
 
 [00:19:03] Adam:  
 So all right, let's go.

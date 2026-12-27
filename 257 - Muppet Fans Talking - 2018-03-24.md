@@ -452,7 +452,7 @@ No, not in that regard. I guess what I mean is there was no at some of these eve
 The hierarchy.
 
 [00:13:09] Adam:  
-Yeah, this one was really. It was just a really even playing field for conversation and for learning from each other.
+Yeah, it was just a really even playing field for conversation and for learning from each other.
 
 [00:13:16] Norm:  
 Safe space.

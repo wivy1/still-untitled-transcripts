@@ -431,7 +431,7 @@ It's very good.
 All right, homework to watch, and both of you guys, I know, I assume, have not watched Logan.
 
 [00:20:28] Frank Ippolito:  
-No, haven't seen Logan yet.
+No, I haven't seen Logan yet.
 
 [00:20:28] Adam:  
 No,
