@@ -551,7 +551,7 @@ I'll go even further and say that cons are popping up so fast and furiously all 
 It's ritualistic,
 
 [00:13:29] Adam:  
-yeah. And those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding your you know your cosplayers of your of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
+yeah. And those are things that yes are special about San Diego Comic Con. But a lot of the other things about going to see your people and finding, you know, your cosplayers of the genre that you like to Cosplay, in, you could probably find something within a couple hundred miles of you.
 
 [00:13:44] Will:  
 Well, and that, as somebody who's gone to a lot, I've been to like 10 Comic Cons, and then stopped when I stopped working here full time.

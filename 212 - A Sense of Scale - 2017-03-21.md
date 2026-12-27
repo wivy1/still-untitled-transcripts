@@ -683,7 +683,7 @@ the little sleeping nooks.
 Right, all of that is actually much much closer than I had comprehended in my head. It's very very claustrophobic up there.
 
 [00:28:46] Will:  
-Well, so I when we were in the scale model, I didn't feel like it was claustrophobic. Part of that is because they're not all of the modules have like actual or actually connected to the other modules. Some of that sometimes you have go outside into the big room. I felt like that that VR thing felt a lot smaller than what we saw even. It's really neat. It's totally worth checking out. I think it's free on the Oculus Store.
+Well, so when we were in the scale model, I didn't feel like it was claustrophobic. Part of that is because they're not all of the modules have like actual or actually connected to the other modules. Some of that sometimes you go outside into the big room. I felt like that that VR thing felt a lot smaller than what we saw even. It's really neat. It's totally worth checking out. I think it's free on the Oculus Store.
 
 [00:29:08] Norm:  
 I'll share it with you when you get back to the shop, Adam.

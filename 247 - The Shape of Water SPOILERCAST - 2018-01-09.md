@@ -815,7 +815,7 @@ and very clearly he is a visual artist, like from his sketchbooks, which he's in
 Right, right.
 
 [00:18:19] Norm:  
-Like, what do what would you say you get when you buy into buy a ticket to watch a Guillermo del Toro film if you know nothing about it? Like, what is the through line of his films?
+Like, what would you say you get when you buy into buy a ticket to watch a Guillermo del Toro film if you know nothing about it? Like, what is the through line of his films?
 
 [00:18:29] Adam:  
 There is always there. There is always on at least one character's part a search for this a really important emotional search for some missing part of their heart. As far as I, that's right off the top of my head. I haven't spent time thinking about this. It's a great question.
