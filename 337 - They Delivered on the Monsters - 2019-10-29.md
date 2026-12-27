@@ -1055,7 +1055,7 @@ Wow.
 Yeah, I would never have like having read that on a e-reader.
 
 [00:35:10] Adam:  
-I would strongly recommend. So the other thing about Murakami, and this is real for me when I when I'm confronted by writers who's who don't write in English.
+I would strongly recommend. So the other thing about Murakami, and this is real for me when I'm confronted by writers who don't write in English.
 
 [00:35:19] Will:  
 Yeah,

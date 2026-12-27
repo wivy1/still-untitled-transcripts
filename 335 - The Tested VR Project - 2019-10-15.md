@@ -47,7 +47,7 @@ That's been our friendship since its inception. Eric brought a Lytro camera over
 something like that. It's hard to remember now.
 
 [00:02:12] Adam:  
-And then when we were working with DJI, you were there, and we were doing some stuff with you there. And now now you have brought you've brought VR into the tested sphere, and that's been like it's been really exciting. The announcements that we just made, and we'll talk about it, are the tip of an iceberg that's been like 18 months in development or give or take.
+And then when we were working with DJI, you were there, and we were doing some stuff with you there. And now you've brought VR into the tested sphere, and that's been like it's been really exciting. The announcements that we just made, and we'll talk about it, are the tip of an iceberg that's been like 18 months in development or give or take.
 
 [00:02:32] Eric Cheng:  
 Yeah, absolutely. It's been a thanks for having me on again.
@@ -425,7 +425,7 @@ I mean, because there was all a lot of new data. You having to stitch things tog
 right. Editing itself requires a massive sort of dump into your head and wrapping your head around all this material, and then you're doing that at the same time as you're using technology that's brand new and some of it's buggy and not necessarily perfect.
 
 [00:32:16] Joey Fameli:  
-Right. Yeah. I mean, just getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
+Right. Yeah. I mean, just getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
 
 [00:32:41] Adam:  
 So did you have to keep uploading sample videos up to the headset to watch them, or can it be part of the pipeline?
@@ -749,7 +749,7 @@ You try to handhold it; it can work, but it might not.
 Interesting.
 
 [00:46:49] Joey Fameli:  
-I was just talking to I was just talking to a professional snowboarder. We're at a YouTube event, and she was like, I want to do 180 3D video, but I want to like hold it while I'm snowboarding. I'm like, I don't know if that's the best idea. Like, but it was like it's like you're right there with me. I'm like, well, you should try it first.
+I was just talking to a professional snowboarder. We're at a YouTube event, and she was like, I want to do 180 3D video, but I want to like hold it while I'm snowboarding. I'm like, I don't know if that's the best idea. Like, but it was like it's like you're right there with me. I'm like, well, you should try it first.
 
 [00:47:07] Adam:  
 Try.
