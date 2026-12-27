@@ -200,16 +200,16 @@ We have done this once before. We did it at XOXO last month, and people from The
 I'm looking forward to this.
 
 [00:04:53] Will:  
-You've not been. You've not actually tried the thing that I built.
+You've not actually tried the thing that I built.
 
 [00:04:55] Adam:  
-I have not tried the thing that you built, so this is going to be. I'm a. I'm a test monkey.
+I have not tried the thing that you built, so this is going to be. I'm a test monkey.
 
 [00:04:59] Will:  
 Yeah, this is going to be your first experience with this. So Norm's seen it before, but. But
 
 [00:05:04] Adam:  
-I just want to say, for the record, I have no nothing against monkeys.
+I just want to say, for the record, I have nothing against monkeys.
 
 [00:05:06] Will:  
 No, and remember, we have to be really careful because if you die in VR, you die in the real world.

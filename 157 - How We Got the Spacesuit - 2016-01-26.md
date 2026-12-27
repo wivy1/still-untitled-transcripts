@@ -716,7 +716,7 @@ I'm not sure.
 I can't remember where it is, but if you see one of the Magic of Myth exhibits that Lucasfilm has going around, or at Celebration, see some of the original Star Wars ships, you'll see this technique used repeatedly because it's so effective.
 
 [00:27:52] Norm:  
-That's it's like an optical illusion.
+It's like an optical illusion.
 
 [00:27:54] Adam:  
 Yeah, it is.
@@ -737,7 +737,7 @@ I have no idea how to deal with that aspect.
 Yeah. Do you need to make a half dozen? Send out six people at once.
 
 [00:28:09] Adam:  
-Maybe maybe I get because now I got. I've got this. I've got all the spacesuits set up over there. I've got my. I've got my Mercury. I've got the Nagata Apollo. I've got the 2001. I've got the alien suit. The Martian suit belongs over there. I have a couple of other spacesuits I'm interested in replicating this year.
+Maybe maybe I get because now I got. I've got this. I've got all the spacesuits set up over there. I've got my Mercury. I've got the Nagata Apollo. I've got the 2001. I've got the alien suit. The Martian suit belongs over there. I have a couple of other spacesuits I'm interested in replicating this year.
 
 [00:28:27] Will:  
 Okay.

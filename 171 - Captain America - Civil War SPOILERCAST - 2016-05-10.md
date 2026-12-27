@@ -623,7 +623,7 @@ You got to see something good about him before you get to his presidency, becaus
 yeah. Well, we're figuring it out. Yeah, this good presidents and bad presidents, Adam.
 
 [00:14:30] Adam:  
-You know the thing I'm curious about how the show will treat this Hamilton sort of ghost running of Adams's entire cabinet.
+You know the thing I'm curious about how the show will treat is Hamilton's sort of ghost running of Adams's entire cabinet.
 
 [00:14:37] Norm:  
 Exactly, and it was one of the reasons I wanted to watch the show.

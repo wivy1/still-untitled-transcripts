@@ -527,7 +527,7 @@ Okay, yeah.
 But I completely agree with you, Will. Where the beauty of narrative is how he this this the main character, one of the main characters, is exposed to the world of Trisolarians, and it's through this video game.
 
 [00:19:14] Will:  
-Because you're the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that that sells this incredibly high concepts high high science fiction concept. The Sophon,
+Because you're the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that sells this incredibly high concepts high high science fiction concept. The Sophon,
 
 [00:19:25] Norm:  
 it's a very very great unpacking, and there's a great Star Trek episode.
@@ -545,7 +545,7 @@ There's a great Star Trek Next Generation episode called " The Inner Light," whi
 we've talked about this before on the podcast.
 
 [00:19:43] Norm:  
-entire memory,
+the entire memory,
 
 [00:19:44] Adam:  
 yeah,

@@ -767,7 +767,7 @@ they have tons of slop, but they also don't support humans.
 Oh right,
 
 [00:23:42] Norm:  
-and they're also different material.
+and they're also made of different materials.
 
 [00:23:44] Adam:  
 They're made of. So this is all. I don't know how this is going to respond when I put my weight on top of it. It may

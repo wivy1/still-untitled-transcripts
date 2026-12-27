@@ -236,7 +236,7 @@ yeah,
 it was very honest.
 
 [00:09:36] Adam:  
-Yeah, and that's a shocking. It's really shocking how rare that really is that someone can bring both that theatricality and yet you feel like you are seeing something wholly genuine,
+Yeah, and it's really shocking how rare that really is that someone can bring both that theatricality and yet you feel like you are seeing something wholly genuine,
 
 [00:09:36] Norm:  
 yeah.

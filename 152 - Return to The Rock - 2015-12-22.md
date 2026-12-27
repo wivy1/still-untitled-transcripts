@@ -401,7 +401,7 @@ Happy to. I'll be the fifth. I don't care about the number.
 Now Adam, I sent a letter to Ronald Reagan when I was in fourth grade that said, " Hey, I'd like to be an astronaut. I'm cool with taking the risk. I'm eight, maybe nine. I can't remember." You said something interesting there that I missed. You said we would first go to orbit around Mars. Are we? Is the plan really to send people to orbit, take the long trip to Mars in orbit, and then come back like we did with the early Apollo missions?
 
 [00:18:52] Dave Miller:  
-Well, Apollo 8 did that. Yeah. So did Apollo 10. Right. So you know it you want to take a stepping stone approach. You don't want to try to have too many miracles to happen on one particular mission.
+Well, Apollo 8 did that. Yeah. So did Apollo 10. Right. So you know, you want to take a stepping stone approach. You don't want to try to have too many miracles to happen on one particular mission.
 
 [00:19:04] Will:  
 It's such a long trip though.

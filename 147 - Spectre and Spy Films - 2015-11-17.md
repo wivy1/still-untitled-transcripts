@@ -1052,7 +1052,7 @@ good. That makes me happy.
 Brilliant. In fact, it's darker than most people would make a movie these days. Her weird, difficult relationship with Jeff Bridges throughout that film is really kind of upsetting.
 
 [00:26:02] Will:  
-That's an early like, oh, Jeff Bridges. There's something going on here that you maybe didn't think about. How? Who directed that? It's it was a nominated for Oscars and everything
+That's an early like, oh, Jeff Bridges. There's something going on here that you maybe didn't think about. How? Who directed that? It was nominated for Oscars and everything
 
 [00:26:13] Adam:  
 that movie. Fabulous Baker Boys. Oh God, I can't remember. I can't remember. Oh, if only the internet were in my pocket.
@@ -1079,7 +1079,7 @@ Written by. Oh, that was me. Steve Kloves directed, and written by Steve Kloves.
 Steve Kloves. What else did Steve Kloves do?
 
 [00:26:43] Will:  
-Clicking on that link right now.
+I'm clicking on that link right now.
 
 [00:26:44] Adam:  
 Come on, Will.
@@ -1097,7 +1097,7 @@ As a screenwriter,
 a screenwriter,
 
 [00:26:49] Will:  
-and he did. He's renowned for adaptation adaptations of novels.
+and he did. He's renowned for adaptations of novels.
 
 [00:26:51] Adam:  
 Renowned,
