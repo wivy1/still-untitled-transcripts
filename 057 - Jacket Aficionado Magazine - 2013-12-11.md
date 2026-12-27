@@ -143,7 +143,7 @@ It's in Queens but it is a wonderful, wonderful museum about cinema and filmmaki
 Oh, fantastic! Okay.
 
 [00:04:38] Will:  
-Well, and then there's art. I mean, the art museums, and there's there's there are plenty of it's a city ripe with museums.
+Well, and then there's art. I mean, the art museums, and there are plenty of it's a city ripe with museums.
 
 [00:04:45] Adam:  
 Oh yeah, no no no, New York is it's terrific. So I ate last night at the amazing Red Rooster, Marcus Samuelsson's restaurant up in Harlem.

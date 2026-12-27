@@ -119,7 +119,7 @@ We've been.
 And it turned out great.
 
 [00:04:46] Adam:  
-We've been expecting to do hand-cut pasta using the Hamilton Beach pasta attachment but haven't gotten around to it. I still want Joey to do a to show him hand cutting some pasta for Tested.
+We've been expecting to do hand-cut pasta using the Hamilton Beach pasta attachment but haven't gotten around to it. I still want Joey to show him hand cutting some pasta for Tested.
 
 [00:05:00] Unknown speaker (Norm or Will):  
 Oh, and

@@ -158,7 +158,7 @@ I have long long said it is my favorite weekend of the year. That has only becom
 Yeah,
 
 [00:05:45] Will:  
-but it's it is it's always exceptional, and I'm sure you're in town partly for that, among other things.
+but it's always exceptional, and I'm sure you're in town partly for that, among other things.
 
 [00:05:45] Ian:  
 I am,

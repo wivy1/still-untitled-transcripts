@@ -587,7 +587,7 @@ Well, Simone, I'll tell you while we were making MythBusters full time, I got ma
 Oh, jeez.
 
 [00:30:22] Adam:  
-That's about it. That was a good week. Three or four hours a week was like a good week for me. So you've known me in the most. I have had more time in my shop in the last 18 months than I have in my whole previous life combined. Because I've we've just been able to be filming here. It's been absolutely luxurious. But again, that that won't last. That'll change.
+That's about it. That was a good week. Three or four hours a week was like a good week for me. So you've known me in the most. I have had more time in my shop in the last 18 months than I have in my whole previous life combined. Because I've we've just been able to be filming here. It's been absolutely luxurious. But again, that won't last. That'll change.
 
 [00:30:50] Norm:  
 I think what Simone said actually it echoes not just for people who make things, but who do any make videos of any type of things. I know people like who if you watch YouTube or watch Twitch for people who play video games or build things or do any type of turning what they love into the content. Like they have to turn off that streaming sometime and just do it for themselves, or else they'll stop enjoying it.

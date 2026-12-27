@@ -560,7 +560,7 @@ I'm a total asshole. I haven't seen it.
 Spoilers.
 
 [00:15:37] Norm:  
-Okay, you can contribute to the second weekend gross.
+It's okay, you can contribute to the second weekend gross.
 
 [00:15:37] Unknown speaker (Norm or Adam):  
 Yeah.
