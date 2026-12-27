@@ -787,9 +787,6 @@ a wonderful voice characterization of the character. You are immediately drawn t
 [00:27:17] Norm:  
 New Girl,
 
-[00:27:17] Unknown speaker, possibly Norm or Adam:  
-New Girl.
-
 [00:27:18] Norm:  
 yes, and Jurassic World.
 

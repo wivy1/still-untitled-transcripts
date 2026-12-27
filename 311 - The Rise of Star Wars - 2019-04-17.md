@@ -577,7 +577,7 @@ Start from scratch, and so he and Chris Terrio, who was co-writer on Justice Lea
 [00:11:18] Norm:  
 wrote
 
-[00:11:24] Will:  
+[00:11:24] Norm:  
 Episode Nine:
 
 [00:11:26] Norm:  
