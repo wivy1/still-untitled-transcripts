@@ -383,7 +383,7 @@ Well, so the other thing that they do, and this is another part of being inclusi
 Nice.
 
 [00:13:26] Will:  
-And that that's something like that. That is a it's good for listening exercises because I think at least Adam, you and I probably have problems listening sometimes.  Norm’s a much better listener than either of us..
+And that's something like that. It's good for listening exercises because I think at least Adam, you and I probably have problems listening sometimes.  Norm’s a much better listener than either of us..
 
 [00:13:38] Adam:  
 Actively recovering mansplainer. Sorry, what was that, Norm?

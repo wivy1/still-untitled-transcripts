@@ -803,7 +803,7 @@ I'm not sure I agree with that. I actually think ultimately the Expanse is quite
 Ultimately, well, so I think most modern science fiction is optimistic about people as a singular and pessimistic about people as a plural as a whole.
 
 [00:23:47] Adam:  
-I'd actually counter that. I think that that that the thrust at the end of season three is the opposite of that.
+I'd actually counter that. I think that the thrust at the end of season three is the opposite of that.
 
 [00:23:54] Will:  
 I haven’t watched all of season three.

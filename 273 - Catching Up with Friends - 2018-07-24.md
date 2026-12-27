@@ -47,10 +47,10 @@ Well, it's so good to see you. It's been a minute.
 Yeah, it's good to be on the pod. Yeah, I can't remember the last time I was on.
 
 [00:00:45] Adam:  
-I. It's months.
+It's months.
 
 [00:00:46] Norm:  
-Months. It definitely it's been months since before Adam started production on Junior.
+Months. It definitely has been months since before Adam started production on Junior.
 
 [00:00:51] Adam:  
 Right. That's two months ago. Yeah.

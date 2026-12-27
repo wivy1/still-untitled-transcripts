@@ -431,7 +431,7 @@ Mail out books. That's very important. Make sure that most of the important emai
 Yep.
 
 [00:10:57] Bill:  
-And all the we our one employee, Paige, does a lot of the administrative stuff. Our one guy, Everett, does a lot of the more strategy type stuff, the big picture type things, so that make we so we make sure that we're steering the ship in the right direction.
+And our one employee, Paige, does a lot of the administrative stuff. Our one guy, Everett, does a lot of the more strategy type stuff, the big picture type things, so that make we so we make sure that we're steering the ship in the right direction.
 
 [00:11:12] Adam:  
 Yeah.

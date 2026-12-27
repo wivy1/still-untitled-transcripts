@@ -170,7 +170,7 @@ The whole pace changes. Yeah, and I really appreciate that. I imagine, I mean, I
 Yeah,
 
 [00:06:30] Adam:  
-changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what that what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
+changing up the whole structure. There's just a lot of shows. I mean, I know you know on Lost they had different philosophical battles each season about what the focus of the show was, and this was that's a really important conversation to have. I feel like on the Good Place they're just like thinking of more ways to have fun with these great characters,
 
 [00:06:49] Joey:  
 especially the third season. I mean, every episode they're going through some different existential crisis or becoming other people, and it seemed like a lot of the writers’ room in that must have been a lot of fun just to be a part of or watch.
