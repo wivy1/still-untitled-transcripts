@@ -272,7 +272,7 @@ Robert Pattinson is sparkly, sparkly Terminator.
 I don't think Cedric Diggory is. Going to make a good Terminator,
 
 [00:06:00] Will:  
-but he's running and it's such a mechanical, like the mechanism is repeated in a way that normal that humans don't do when they run.
+but he's running and it's such a mechanical, like the mechanism is repeated in a way that humans don't do when they run.
 
 [00:06:09] Norm:  
 It really is about that that weird gap between Uncanny Valley, and they went way over the top in the most recent Terminator films, and well, what if it just looked like a robot with some like skin pasted on it? That's not Uncanny Valley. With a dog, it's like it doesn't need to look like a robot, a dog. But anyone who's watched the Boston Dynamics videos sees Uncanny Valley in that because we impose upon it life.

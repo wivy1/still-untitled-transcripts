@@ -599,7 +599,7 @@ And fortune cookies.
 Well,
 
 [00:24:51] Adam:  
-it's just as I was saying that down in Australia, New Zealand, where the Asian food feels totally tastes totally different. There are all sorts of different tastes. Their proximity to Asia. I mean, they have a much wider variety of Asian tastes. Even like, I didn't know Northern Chinese food was a specific subset, and had a radically different meal than I've ever had.
+it's just as I was saying that down in Australia and New Zealand, where the Asian food tastes totally different. There are all sorts of different tastes. Their proximity to Asia. I mean, they have a much wider variety of Asian tastes. Even like, I didn't know Northern Chinese food was a specific subset, and had a radically different meal than I've ever had.
 
 [00:25:13] Norm:  
 Oh, right! Like, you know, that country is - it's like a continent. Every province is as big as a country in Europe.

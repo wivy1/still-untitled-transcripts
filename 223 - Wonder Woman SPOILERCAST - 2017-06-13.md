@@ -284,13 +284,13 @@ Okay, we should go back.
 So while you guys were traveling, we all went and saw a movie in separate cities, and I want to talk about it. Yeah, we haven't talked about it on the podcast.
 
 [00:11:29] Norm:  
-It is the title of this podcast. It is going to be a spoiler cast. The funny story for us is, and we're first time talking about Wonder Woman.
+It is the title of this podcast. It is going to be a spoiler cast. The funny story for us is, and we're of course talking about Wonder Woman.
 
 [00:11:29] Adam:  
 Yeah,
 
 [00:11:29] Norm:  
-the movie came out I think June 1. First, I want to say in the states, and we the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating what how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
+the movie came out I think June 1. First, I want to say in the states, and the ramp up, the contextual ramp up, like the buzz for this film was building. The reviews had come out. Rotten Tomatoes, 95%, glowing reviews everywhere. Studios were reevaluating how much money you think it was going to make. I think they initially estimated 75 million at most. Comparing it to Thor and Captain America,
 
 [00:12:05] Adam:  
 they thought that globally or U S.
