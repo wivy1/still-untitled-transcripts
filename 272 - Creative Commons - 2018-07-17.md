@@ -115,7 +115,7 @@ It was that was really awesome. That being said, everyone in Aspen drives a spee
 [00:04:33] Will:  
 Well, okay. So having grown up in a small town where a large portion of the city's revenue comes from speeding tickets,
 
-[00:04:40] Unknown speaker (Adam and Will boundary):  
+[00:04:40] Will:  
 And there's not enough traffic.
 
 [00:04:42] Adam:  
@@ -1171,7 +1171,7 @@ What's the collective noun for Totoros?
 [00:36:18] Adam:  
 I want to say a collective noun for Totoros is an embrace of Totoros.
 
-[00:36:23] Unknown speaker (Will or Norm):  
+[00:36:23] Will:  
 I like that,
 
 [00:36:23] Adam:  
@@ -1465,7 +1465,7 @@ I think about the stress of that landing and the tension of that landing, and th
 [00:42:44] Adam:  
 Right, and just to be alive at that point, and then you're like, boy, I hope this thing takes back off and meets Michael Collins up in the
 
-[00:42:51] Unknown speaker, Will or Adam:  
+[00:42:51] Will:  
 But like, even if it doesn't, you know, hey, at least we made it this far.
 
 [00:42:55] Adam:  

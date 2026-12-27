@@ -107,7 +107,7 @@ even Jango. Exactly. This was the marshal. It was a suave it's full-on western b
 I'd be curious to see like how what those shots looked like without the augmented because the volume itself. I mean, you can't get that wide of shots, right? And so you're seeing in those raw clips, you're probably seeing a huge amount. And they just they use. This is the first time, not the first time, but this is a good example of how the volume is there to assist the larger scope of the production, not just be there as the one crutch thing to do.
 
 [00:06:16] Adam:  
-Well, I and we haven't talked about it, but I feel like one of the most important things the volume does is give everyone endless amounts of sunset and sunrise light.
+Well, and we haven't talked about it, but I feel like one of the most important things the volume does is give everyone endless amounts of sunset and sunrise light.
 
 [00:06:26] Norm:  
 Yeah,

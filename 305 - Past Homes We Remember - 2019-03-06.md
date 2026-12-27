@@ -799,7 +799,7 @@ Yeah, we're just talking about this. So you are looking for a new camera, and yo
 [00:23:01] Adam:  
 Yeah, I had the
 
-[00:23:01] Unknown speaker (Adam or Will):  
+[00:23:01] Adam:  
 [unclear: the R5 / the R5?].
 
 [00:23:01] Adam:  

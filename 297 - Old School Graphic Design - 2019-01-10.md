@@ -358,7 +358,7 @@ and switched from QuarkXPress to InDesign, and then nothing's changed.
 [00:10:31] Adam:  
 I've never been able to figure out InDesign even a little bit.
 
-[00:10:37] Unknown speaker (Norm or Will):  
+[00:10:37] Norm:  
 You're a Quark person.
 
 [00:10:38] Adam:  
