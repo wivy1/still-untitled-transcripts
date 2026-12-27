@@ -146,7 +146,7 @@ Yes,
 right. It looked like a mascot, like a very plushy, so huggable. You just want to squeeze.
 
 [00:03:44] Will:  
-Yeah, it looked. It looked like the old Justin Timberlake Fallon.
+Yeah, it looked like the old Justin Timberlake Fallon.
 
 [00:03:47] Adam:  
 There's the Lego spacemen.
@@ -155,10 +155,10 @@ There's the Lego spacemen.
 Oh my god, those are so good!
 
 [00:03:50] Adam:  
-I know. I mean that that saturated blue. They really nailed it.
+I know. I mean that saturated blue. They really nailed it.
 
 [00:03:54] Will:  
-I the thing that so I've never been to Dragon Con. I've always wanted to go, but not enough to go to Atlanta and Labor Day. But it seems like it's the place that the hardcore cosplay community goes to really show off.
+So I've never been to Dragon Con. I've always wanted to go, but not enough to go to Atlanta and Labor Day. But it seems like it's the place that the hardcore cosplay community goes to really show off.
 
 [00:04:07] Adam:  
 Oh, yeah, yeah, no, it's San Diego is

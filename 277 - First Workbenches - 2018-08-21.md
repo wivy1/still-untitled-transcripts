@@ -188,13 +188,13 @@ Well, and you're somewhat educated, but boy sitting and reading through an entir
 They’re not afraid to have it all out there,
 
 [00:07:52] Adam:  
-not not at all. I a few years ago, I successfully completed a complete set of Cinefex.
+not not at all. A few years ago, I successfully completed a complete set of Cinefex.
 
 [00:08:01] Kayte Sabicer:  
 Whoa!
 
 [00:08:02] Adam:  
-And it started. It started with maybe the greatest Craigslist find ever, which is I guess this is probably now about 10, 12 years ago. I do a lot of regular eBay searches, but every now and then I port my eBay searches over to Craigslist, and most of the time I don't find stuff. But if you can hold, I found someone selling issues, Cinefex issues 1 through 15, for like $250.
+And it started with maybe the greatest Craigslist find ever, which is I guess this is probably now about 10, 12 years ago. I do a lot of regular eBay searches, but every now and then I port my eBay searches over to Craigslist, and most of the time I don't find stuff. But if you can hold, I found someone selling issues, Cinefex issues 1 through 15, for like $250.
 
 [00:08:27] Unknown speaker:  
 Wow!

@@ -389,7 +389,7 @@ Yeah, if the cops like him, then somebody else hates him.
 Exactly. But it was it felt lovely to be able to talk about those forward thinking policies about bringing technology and also equalizing access to maker spaces. I mean, everything that NOMCon stands for is what Chattanooga is about, and other cities that I've gotten to spend time in, places like Cleveland and Pittsburgh are also looking towards the same methods to uplift their populace and you know do what we want to do, which is train a generation of digital natives.
 
 [00:10:56] Will:  
-Well, that's it. Provide provide opportunity for people so that everybody doesn't move to San Francisco and New York and all these other places.
+Well, that's it. Provide opportunity for people so that everybody doesn't move to San Francisco and New York and all these other places.
 
 [00:11:02] Norm:  
 Yeah, they don't need to.
@@ -398,7 +398,7 @@ Yeah, they don't need to.
 They can’t. Yeah.
 
 [00:11:05] Norm:  
-did you feel like this year? Lessons from last year had had evolved or bore fruit, or
+did you feel like this year? Lessons from last year had evolved or bore fruit, or
 
 [00:11:14] Adam:  
 that's a really good question. I'm not sure I have a direct. I was so on the ground. I mean, I spent three hours on Saturday just talking to attendees out in the hallway, which was super awesome. Everyone brings different. Everyone brings their experience, and the great thing about NomCon is there's space for everyone to learn from each other's experience.

@@ -581,10 +581,10 @@ But I'm not. But I'm not. I mean, I I I like
 Cixin Liu. I've just read Ball Lightning, the Three Body Problem trilogy.
 
 [00:18:55] Max:  
-Oh yeah, yeah,
+Oh yeah, yeah, okay.
 
 [00:18:55] Adam:  
-okay. And Ball Lightning, which is kind of a prequel to it, which I just read.
+And Ball Lightning, which is kind of a prequel to it, which I just read.
 
 [00:19:00] Max:  
 Okay.

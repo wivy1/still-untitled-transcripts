@@ -1280,7 +1280,7 @@ That's what I hear.
 I want to remake that film.
 
 [00:33:23] Will:  
-That that is a good remake. Otherwise, I'd remake the Fountain too.
+That is a good remake. Otherwise, I'd remake the Fountain too.
 
 [00:33:27] Adam:  
 The Fountain. Darren Aronofsky.
@@ -1613,10 +1613,10 @@ it's really good. Still,
 still perfect.
 
 [00:41:58] Will:  
-Yeah.
+Yeah. Anyway.
 
 [00:42:00] Norm:  
-Anyway, that's as good as place any to wrap it up.
+That's as good as place any to wrap it up.
 
 [00:42:02] Adam:  
 There's a lot of culture this week.

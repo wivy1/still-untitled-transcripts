@@ -488,13 +488,13 @@ Yes, exactly. The I think the levee breaking was an issue at one point. The fire
 And what a big year for you too, Kayte! Like a lot of first conventions for you.
 
 [00:23:36] Kayte:  
-Oh, yeah, exactly. I went to at least five conventions this year. All all my firsts.
+Oh, yeah, exactly. I went to at least five conventions this year. All my firsts.
 
 [00:23:41] Adam:  
 Amazing.
 
 [00:23:41] Kayte:  
-I had never been to any comic cons before. I it was nice starting out. I eased my way in with Silicon Valley,
+I had never been to any comic cons before. It was nice starting out. I eased my way in with Silicon Valley,
 
 [00:23:49] Adam:  
 a gentle con if there ever was one.

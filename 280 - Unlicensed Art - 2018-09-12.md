@@ -512,7 +512,7 @@ sure, right? Yeah,
 you make what you can't not make because you are a fan of these things, and then you can, after doing that, maybe get bored of it, and maybe that's you start making derivatives, and then becomes original.
 
 [00:16:00] Adam:  
-So, obviously, the internet's packed with people doing doing exactly this, but there is the other half of this equation which you were talking about in the beginning, Will, which is you make prints of your own thing, and somebody else rips it and is selling it somewhere else in the world as theirs.
+So, obviously, the internet's packed with people doing exactly this, but there is the other half of this equation which you were talking about in the beginning, Will, which is you make prints of your own thing, and somebody else rips it and is selling it somewhere else in the world as theirs.
 
 [00:16:15] Norm:  
 Yeah,

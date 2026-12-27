@@ -569,7 +569,7 @@ and so I came like I saw
 So important for two so totally different reasons.
 
 [00:16:27] Will:  
-I but kind of the same reason because they like it was a when you go back and look at them now it shows you can make a serious film in animation
+But kind of the same reason because they like it was a when you go back and look at them now it shows you can make a serious film in animation
 
 [00:16:35] Adam:  
 absolutely

@@ -419,7 +419,7 @@ Yeah.
 That is much more helpful to me, even though it's pretty selfish to take somebody's 30 minutes, whatever than trying to blow through the other way.
 
 [00:12:47] Norm:  
-I mean that's been a big complaint for software. Like we started with the before we got to phones and tablets, very complex pieces of software that required training and expertise to master. What you're talking about with vectors or even Photoshop,
+I mean that's been a big complaint for software. Like we started with, before we got to phones and tablets, very complex pieces of software that required training and expertise to master. What you're talking about with vectors or even Photoshop,
 
 [00:13:01] Will:  
 yeah,
