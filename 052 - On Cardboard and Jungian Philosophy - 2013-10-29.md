@@ -488,7 +488,7 @@ So sorry. Oh no, it's okay. So the price gun was a thing that took a little. It 
 Oh, right, yeah, this is pre barcode
 
 [00:16:31] Will:  
-right would would put that on, set it to a price. He'd dial it on the side
+right would put that on, set it to a price. He'd dial it on the side
 
 [00:16:35] Adam:  
 two ninety seven,

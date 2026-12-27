@@ -86,7 +86,7 @@ I do. So every now and then on eBay, I have my things. I go search for. I might 
 and these are just saved searches on eBay.
 
 [00:02:19] Adam:  
-Exactly, and they're just it's when I am bored, when I am on a plane, and it's like a breath I'll take from something else. And one of the things I search for regularly are Strandbeests, which is Theo Jansen's walking. We did a segment on Tested me building one,
+Exactly, and it's when I am bored, when I am on a plane, and it's like a breath I'll take from something else. And one of the things I search for regularly are Strandbeests, which is Theo Jansen's walking. We did a segment on Tested me building one,
 
 [00:02:33] Norm:  
 and actually, we saw a mechanical one at Maker Faire in the Bay Area. The leg movements, the mechanical design, was inspired by a Strandbeest, but this guy also put like a geodesic dome on top,
