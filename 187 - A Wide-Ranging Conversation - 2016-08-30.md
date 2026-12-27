@@ -350,13 +350,7 @@ Yeah, but the important thing is that this movie is a metaphor about our depende
 I'm just wondering if that is like one of the main differences because to me in the projects I do I shy away from having a reason to do them because people always ask me why do you do it and I'm like why not I think the building process is a reason in itself and if it feels for you there's a lot of like reason around it and a lot of focus on the reason as well as to why you build these things.
 
 [00:19:00] Tom:  
-Well, I think there's. There's probably more reasons behind why you build them than you're admitting, and or that you are even aware of. And I don't think it's necessarily important for you to convey those in the way I'm conveying them now. I'm interested in conveying them because I think the storytelling help opens the door for different ways of understanding the work.
-
-[00:19:00] Unknown speaker:  
-Right.
-
-[00:19:00] Tom:  
-These are just my interpretations of my work. You'll come and see it hopefully later today, and maybe you'll have your own views. And I don't think that they're wrong, even if they're divergent. I think if this was the only way that you could look at what I do, it would be propaganda. I'm not interested in that. I want the work to have a little openness. Now, smarter artists than myself say nothing.
+Well, I think there's. There's probably more reasons behind why you build them than you're admitting, and or that you are even aware of. And I don't think it's necessarily important for you to convey those in the way I'm conveying them now. I'm interested in conveying them because I think the storytelling help opens the door for different ways of understanding the work. These are just my interpretations of my work. You'll come and see it hopefully later today, and maybe you'll have your own views. And I don't think that they're wrong, even if they're divergent. I think if this was the only way that you could look at what I do, it would be propaganda. I'm not interested in that. I want the work to have a little openness. Now, smarter artists than myself say nothing.
 
 [00:19:48] Will:  
 I mean, when I so when I haven't seen anything you've made in person. I don't. I mean, I obviously like the stuff, the bags and stuff like that that you've made, which are these unbelievable. Kind of, they look like artifacts from an alternate space reality, right? Because you make them out of the, what's the spacesuit material? Oh God,

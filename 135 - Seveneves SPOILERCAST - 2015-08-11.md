@@ -152,7 +152,7 @@ Yes.
 How humanity and just to be clear, not an immediate apocalypse. I think they're looking at three or four years is how as the first part of the book.
 
 [00:05:54] Adam:  
-Yeah. Yes. It's on the order of a couple of years at least, and so they've. There's time. There's time to sort of figure out, but he keeps on oscillating wonderfully between a sort of the micro and the macro, right? He chooses characters who are science communicators, who are also in relationships of their own, so they're dealing on a personal level with the tragedy that is happening, but they're also dealing on a global level with the tragedy that is happening, and it becomes quite riveting for that because Neal's very smart. He's thought about thought this through on many many different levels about how people would react to this,
+Yeah. Yes. It's on the order of a couple of years at least, and so they've. There's time. There's time to sort of figure out, but he keeps on oscillating wonderfully between a sort of the micro and the macro, right? He chooses characters who are science communicators, who are also in relationships of their own, so they're dealing on a personal level with the tragedy that is happening, but they're also dealing on a global level with the tragedy that is happening, and it becomes quite riveting for that because Neal's very smart. He's thought this through on many many different levels about how people would react to this,
 
 [00:06:29] Will:  
 and you know the fascinating parts. So the book has three parts. If you read this, you know the book has three parts. The first part deals with the aftermath of the event. I think they call it right. So e plus zero to three years when the hard rain starts.

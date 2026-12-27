@@ -728,7 +728,7 @@ Yeah.
 and in here. Right.
 
 [00:19:13] John Scalzi:  
-Well, that's the whole thing about. There was a. It's almost 10 years now, but there was a real argument in science fiction circles about fanfic and whether it was gross appropriation or if it was positive. And my feeling was has was and always has been, if you have people making fanfic of your worlds, go ahead and buy that Mercedes because they are so invested in what you're doing that they literally can't wait for you. They're going to go on ahead and they're going to build up. And you may not necessarily follow where they go, but the point is they are thinking about the worlds that you built. That they are completists, they are.
+Well, that's the whole thing about. There was a. It's almost 10 years now, but there was a real argument in science fiction circles about fanfic and whether it was gross appropriation or if it was positive. And my feeling was and always has been, if you have people making fanfic of your worlds, go ahead and buy that Mercedes because they are so invested in what you're doing that they literally can't wait for you. They're going to go on ahead and they're going to build up. And you may not necessarily follow where they go, but the point is they are thinking about the worlds that you built. That they are completists, they are.
 
 [00:19:51] Adam:  
 They're thinking about it while you're not thinking about it.

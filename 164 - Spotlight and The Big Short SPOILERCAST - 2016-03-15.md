@@ -443,7 +443,7 @@ Will mention that one of the things you love about these kind of docudramas is h
 the pivots, right?
 
 [00:12:46] Norm:  
-And when we're talking about a movie like The Big Short, this is a movie that does that and really excels in making a piece of entertainment because it too is telling a series of events, historical events in from 2005 to 2008. Eight in the financial crisis and the mortgage crisis. And one, like I mentioned earlier, they have to explain these incredibly complex ideas in finance, and then they do it elegantly
+And when we're talking about a movie like The Big Short, this is a movie that does that and really excels in making a piece of entertainment because it too is telling a series of events, historical events in from 2005 to 2008 in the financial crisis and the mortgage crisis. And one, like I mentioned earlier, they have to explain these incredibly complex ideas in finance, and then they do it elegantly
 
 [00:13:10] Adam:  
 about what credit default. They do it. I don't say that that's elegant. I say it's informational and wonderful because they have to communicate these really complicated things. So they're like, " Here's Margot Robbie in a bathtub telling you about credit default swaps."

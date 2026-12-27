@@ -515,7 +515,7 @@ I certainly do. Oh yeah, yeah, yeah. No, no, no. Absolutely, I have a unique per
 Do you like that idea when actors play versions of themselves?
 
 [00:11:29] Adam:  
-Well, I think it's actually. So I think it's really cool. I think Emily Mortimer is fearless because she does not. There's no no no care is taken for her dignity in this. To quote Mary Karr, quoting Tobias Wolff. Anyway she so it's a very complicated relationship, but you really do love both women, and there's it's fascinating watching it play out. And wait, there was one more thing I was going to say, but oh, right, everybody's in it. Everybody, because it's just like there's this whole new thing. There's no more any stigma for movie stars to appear on television,
+Well, I think it's actually. So I think it's really cool. I think Emily Mortimer is fearless because she does not. There's no no no care is taken for her dignity in this. To quote Mary Karr, quoting Tobias Wolff. Anyway she so it's a very complicated relationship, but you really do love both women, and it's fascinating watching it play out. And wait, there was one more thing I was going to say, but oh, right, everybody's in it. Everybody, because it's just like there's this whole new thing. There's no more any stigma for movie stars to appear on television,
 
 [00:12:06] Norm:  
 That’s right.

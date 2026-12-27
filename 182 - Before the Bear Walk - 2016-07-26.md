@@ -86,7 +86,7 @@ Every streak begins with one.
 Ah, yeah. To live long and prosper, my Comic Con adventure. Hope it continues.
 
 [00:01:56] Adam:  
-I very much enjoy seeing Comic Con through somebody new's eyes because it's an overwhelming slog. It. Is it is like a freight train, and for me, I'm up from like eight a.m. till two a.m. five days in a row, and I go home and I kind of recover. But when I see it through someone, someone's eyes who hasn't been before, it kind of freshens it up.
+I very much enjoy seeing Comic Con through somebody new's eyes because it's an overwhelming slog. It is like a freight train, and for me, I'm up from like eight a.m. till two a.m. five days in a row, and I go home and I kind of recover. But when I see it through someone's eyes who hasn't been before, it kind of freshens it up.
 
 [00:02:22] Simone:  
 Yeah, yeah. I think I mean it was a lot of fun, and especially yesterday, we went to a lot of different parties, and I didn't really expect that aspect of it. I thought it was mainly just the convention and people walking around, but there's just so much stuff going around or going on around it. But I think I mean yesterday because we were filming. I was filming in the center for maybe four hours, and it's just like it's it demands so much processing power of your brain just to navigate big crowds and all the impressions, and it just like I don't know. I feel like I could stare into a wall for a long time and not be bored.
