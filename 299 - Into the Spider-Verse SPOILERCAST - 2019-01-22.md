@@ -1207,8 +1207,8 @@ I really - it's the first movie in a really long time I walked out of was like, 
 [00:27:23] Adam:  
 I don't think we needed it.
 
-[00:27:23] Will:  
-None of us have seen it in 3D.
+[00:27:23] Adam:  
+None of us have seen it in 3D?
 
 [00:27:23] Unknown speaker:  
 No,
