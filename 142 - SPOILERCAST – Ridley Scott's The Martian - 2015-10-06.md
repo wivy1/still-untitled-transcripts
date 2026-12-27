@@ -995,7 +995,7 @@ yeah? So, the thing is, is that in a PG-13 movie, you are only allowed, apparent
 allegedly.
 
 [00:32:51] Adam:  
-Allegedly. Now there are movies that make great use of this single usage case. Probably the greatest ever is Ron Burgundy, in which Ron Burgundy is tricked into reading the teleprompter and saying " fuck you, San Diego," and it’s the - it is the hinge of the plot of the film.
+Allegedly. Now there are movies that make great use of this single usage case. Probably the greatest ever is Ron Burgundy, in which Ron Burgundy is tricked into reading the teleprompter and saying " fuck you, San Diego," and it is the hinge of the plot of the film.
 
 [00:33:09] Will:  
 It's the beginning of his downfall.

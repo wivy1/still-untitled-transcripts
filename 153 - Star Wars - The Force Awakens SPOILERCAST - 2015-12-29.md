@@ -1355,7 +1355,7 @@ In the Star Wars universe, there's no paper and no steps,
 no guardrails.
 
 [00:35:20] Norm:  
-I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed the an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head,
+I think this goes to the puppetry, and you have to appreciate the way BB-8 was designed, an elegant form, two circles, which is when an artist draws a figure, any figure, you have basically two circles, a body and a head,
 
 [00:35:33] Adam:  
 right?
