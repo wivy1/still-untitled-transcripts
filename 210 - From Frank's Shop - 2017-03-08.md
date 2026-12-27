@@ -389,7 +389,7 @@ Well, here's the thing I want to say without a spoiler because I really so let's
 Now, I'll completely agree with you with all that. Now, a lot of the reviews that I've been seeing call it a horror movie, and I've had this conversation on my podcast before. There's no supernatural element in it, so I don't think it's a horror. I think it's a thriller, and people are just dummies and keep saying horror because it's scary.
 
 [00:18:05] Adam:  
-And I think it's genuinely what's really funny is if you watch old Hitchcock movies, you are like, " That's scary," but the journey that the main protagonist goes through in Get Out is completely akin to what Jimmy Stewart goes through in Vertigo. It is completely similar to The Birds in its in the oppressive atmosphere that he weaves filmically, visually, texturally.
+And I think it's genuine. What's really funny is if you watch old Hitchcock movies, you are like, " That's scary," but the journey that the main protagonist goes through in Get Out is completely akin to what Jimmy Stewart goes through in Vertigo. It is completely similar to The Birds in its in the oppressive atmosphere that he weaves filmically, visually, texturally.
 
 [00:18:35] Norm:  
 So, as a viewer, you are unnerved as the main character becomes unnerved.

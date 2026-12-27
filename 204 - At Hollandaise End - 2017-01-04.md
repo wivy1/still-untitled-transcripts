@@ -1274,13 +1274,13 @@ Go see La La Land. Nothing we’ve said will spoil this movie for you.
 Yeah, and it's
 
 [00:35:28] Adam:  
-it's really really lovely, and more than that, in an age where everything is a franchise, is a remake, is a reboot, this is an original idea, an original movie that's a that that we need more of. The world would be better if more movies were trying to cast their net as wide as La La Land does.
+it's really really lovely, and more than that, in an age where everything is a franchise, is a remake, is a reboot, this is an original idea, an original movie that we need more of. The world would be better if more movies were trying to cast their net as wide as La La Land does.
 
 [00:35:50] Will:  
-I said last week that I it looked like the kind of thing that Neil Patrick Harris should have been in, which was completely wrong. Couldn't have been more, I think, like my thought was oh it's an Anna Kendrick Neil Patrick Harris movie that other people are in. I was wrong. I apologize.
+I said last week that it looked like the kind of thing that Neil Patrick Harris should have been in, which was completely wrong. Couldn't have been more, I think, like my thought was oh it's an Anna Kendrick Neil Patrick Harris movie that other people are in. I was wrong. I apologize.
 
 [00:36:02] Norm:  
-The other thing I want to give recommendation too I watched all of The Crown.
+The other thing I want to give a recommendation to: watch all of The Crown.
 
 [00:36:02] Will:  
 Oh,
