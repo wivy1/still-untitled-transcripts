@@ -446,7 +446,7 @@ This is a video game problem too. I mean, video games have had this problem for 
 Right.
 
 [00:11:02] Will:  
-Because and it turns out that gets boring as hell after a while.
+And it turns out that gets boring as hell after a while.
 
 [00:11:04] Norm:  
 Totally. Totally.

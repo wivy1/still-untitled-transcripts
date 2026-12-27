@@ -383,7 +383,7 @@ very much with food trucks.
 Okay,
 
 [00:11:40] Adam:  
-and it was also a way of highlighting the last eight years of what the Obama administration has done and pushed out into the world, but also looking towards the future about what is the legacy of what this administration has already done. This is the you know this is an administration where some of the people who work at the White House were telling me. This is insane. Like eight years ago, if you'd suggested this, you'd be carried out of the White House in a straitjacket. And now here we are, where it's like your rich uncle has decided to throw the best, most informative block party ever.
+and it was also a way of highlighting the last eight years of what the Obama administration has done and pushed out into the world, but also looking towards the future about what is the legacy of what this administration has already done. You know, this is an administration where some of the people who work at the White House were telling me. This is insane. Like eight years ago, if you'd suggested this, you'd be carried out of the White House in a straitjacket. And now here we are, where it's like your rich uncle has decided to throw the best, most informative block party ever.
 
 [00:12:13] Will:  
 And like, I assume everything that would happen there was recorded and is either available or will be available.

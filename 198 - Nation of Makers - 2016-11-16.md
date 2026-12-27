@@ -746,16 +746,16 @@ I was trying to get you there.
 Another perfect segue ruined.
 
 [00:22:25] Adam:  
-Wow, he did it! That's incredible. It was incepted. It was literally
+Wow, he did it! That's incredible. It was incepted.
 
 [00:22:27] Norm:  
-I couldn’t -
+It was literally, I couldn’t -
 
 [00:22:30] Adam:  
-that's incredible. He like tipped a switch in my brain that I didn't even know it got tipped. I was in Toronto this weekend. I did an appearance and ended up emceeing Chris Hadfield, Chris Hadfield's Generator, which was a lovely variety show performance about two and a half hours long at Massey Hall in Toronto on Saturday night. We had pretty much a full house of really one of the best crowds I've performed for in a long time. Just loving, really smart, really engaged. It was fantastic. A couple people were there who were on your Arctic trip.
+that's incredible. He like tipped a switch in my brain and I didn't even know it got tipped. I was in Toronto this weekend. I did an appearance and ended up emceeing Chris Hadfield, Chris Hadfield's Generator, which was a lovely variety show performance about two and a half hours long at Massey Hall in Toronto on Saturday night. We had pretty much a full house of really one of the best crowds I've performed for in a long time. Just loving, really smart, really engaged. It was fantastic. A couple people were there who were on your Arctic trip.
 
 [00:23:02] Norm:  
-yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of the their presentations or some?
+yeah, on the Generator Arctic trip, yeah, Tom Scott and I believe Vivienne Gucwa, photographer from New York and YouTuber, yeah, they were there. I don't know about the other presenters. Can you tell us about some of their presentations or some?
 
 [00:23:16] Adam:  
 We had a wonderful. We had this wonderful autistic comedian who was really brilliant. He was. Hilarious! We had an appearance from the Lucky Iron Fish Company, a local entrepreneur who built a lucky iron fish. He sells for dirt cheap, and you throw it in your pot and you boil your stew, and it gives you all your [speaker unclear: Norm / Adam] daily dose of [speaker unclear: Norm / Adam] iron.

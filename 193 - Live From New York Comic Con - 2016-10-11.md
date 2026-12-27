@@ -719,7 +719,7 @@ Right,
 it's all about that. Like I'm going to need to read everything ever about this.
 
 [00:19:05] Norm:  
-They, the books and the TVs are just tiny windows into worlds that exist in there
+The books and the TVs are just tiny windows into worlds that exist in there
 
 [00:19:05] John Scalzi:  
 Yeah.

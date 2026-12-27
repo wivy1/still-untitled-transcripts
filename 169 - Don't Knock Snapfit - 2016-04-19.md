@@ -758,7 +758,7 @@ Okay, so he built a, but he basically built the
 Oh, right. He built a console that is, yeah.
 
 [00:14:08] Will:  
-It's just the end of the pinball machine that you interact with, and he uses it when he's playing the VR pinball game. Lines it up and works brilliantly. There's a whole world of those kinds of crazy sim games. There was a great article, and I think The Guardian the other day about about people who play things like London Subway Simulator and Bus Driving Simulator and Euro Truck Simulator and Farm Simulator. And I think that all there's a cottage industry in building custom control panels for like your London subway train, so that you have a you have all the physical switches and knobs and dials in the right place.
+It's just the end of the pinball machine that you interact with, and he uses it when he's playing the VR pinball game. Lines it up and works brilliantly. There's a whole world of those kinds of crazy sim games. There was a great article, and I think The Guardian the other day about people who play things like London Subway Simulator and Bus Driving Simulator and Euro Truck Simulator and Farm Simulator. And I think that all there's a cottage industry in building custom control panels for like your London subway train, so that you have all the physical switches and knobs and dials in the right place.
 
 [00:14:42] Adam:  
 I totally agree

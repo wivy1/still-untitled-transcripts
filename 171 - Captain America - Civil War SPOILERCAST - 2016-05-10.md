@@ -431,7 +431,7 @@ having seen that before, Gina and I just started watching that. Maybe like she s
 Yeah, no, totally.
 
 [00:10:54] Will:  
-Like the uses of silence. You are so used to the boom, boom, boom, boom, boom, boom, boom, boom, boom, boom of commentary and in those in that Sorkin script that when there is a pause, like every you kind of it's like if you are in a room full of people and somebody screams and then everything just stops.
+Like the uses of silence. You are so used to the boom, boom, boom, boom, boom, boom, boom, boom, boom, boom of commentary and in those in that Sorkin script that when there is a pause, like everything, you kind of it's like if you are in a room full of people and somebody screams and then everything just stops.
 
 [00:11:13] Adam:  
 Right, right,

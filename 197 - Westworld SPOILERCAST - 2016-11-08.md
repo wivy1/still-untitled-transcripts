@@ -1496,7 +1496,7 @@ I usually don't participate in this side. Yeah. No. Usually I come in late.
 Me absolutely. I’m the same.
 
 [00:39:59] Will:  
-I still haven't watched Lost. Don't tell Lloyd. The is there anything else? Anything else on TV new this fall that you guys have watched that's been good?
+I still haven't watched Lost. Don't tell Lloyd. Is there anything else? Anything else on TV new this fall that you guys have watched that's been good?
 
 [00:40:13] Adam:  
 I watched again the Netflix special Ali Wong Baby Cobra, which is comedian Asian American comedian Ali Wong did her special her first comedy special. She's been stand up comedian for 15 years

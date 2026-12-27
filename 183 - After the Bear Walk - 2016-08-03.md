@@ -824,7 +824,7 @@ Did they have mimes for that? That seems like mime work to me.
 See, it's a more physical performance than many other shows.
 
 [00:20:05] Adam:  
-And so, actually, speaking of Raymond Chandler, who you were quoting before, my opening question to Thomas Jane was: " You're playing the gumshoe. You're playing the the detective." And I asked him about the search for his hidden truth. And at first, he was like, " I didn’t know this was going to be a therapy session." And then later on, he referred back to the question to talk about that. Really, what had been awakened in him was seeing the girl, the rich girl, the out of place girl, and then found a cause, and that woke something up in him.
+And so, actually, speaking of Raymond Chandler, who you were quoting before, my opening question to Thomas Jane was: " You're playing the gumshoe. You're playing the detective." And I asked him about the search for his hidden truth. And at first, he was like, " I didn’t know this was going to be a therapy session." And then later on, he referred back to the question to talk about that. Really, what had been awakened in him was seeing the girl, the rich girl, the out of place girl, and then found a cause, and that woke something up in him.
 
 [00:20:32] Norm:  
 I saw the two of them walking through Comic Con on Sunday. They were showing her comics, and he was walking barefoot.
