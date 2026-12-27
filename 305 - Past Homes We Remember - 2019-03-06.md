@@ -773,7 +773,7 @@ He has curly hair,
 short hair. Very handsome, incredibly handsome. He's got a painting in the attic. He looks way younger than he should.
 
 [00:22:19] Will:  
-Chiseled, chiseled, Grecian features.
+Chiseled, chiseled, Grecian.
 
 [00:22:20] Adam:  
 Oh, yeah. I mean, absolutely gorgeous. Yeah. He's married to Lisa Rinna. I met him at the Emmys one year, right after losing at the Emmys. I saw him and Lisa Rinna ahead of me, and I called to them, and they were insanely polite and sweet, and made me feel so much better immediately. Not with any commiseration, just by being lovely  humans,

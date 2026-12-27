@@ -569,7 +569,7 @@ Oh.
 And he went, I'm sorry, you're right. It's the only time I've ever pulled MythBuster rank.
 
 [00:19:37] Will:  
-That's one of my favorite. Like I, back in the days when you used to go to retail to buy electronics, I would you'd be walking around the store and you'd hear somebody usually giving good advice to customers. Like it's usually in people's best interest to tell them the right thing.
+That's one of my favorite. Like I, back in the days when you used to go to retail to buy electronics, you'd be walking around the store and you'd hear somebody usually giving good advice to customers. Like it's usually in people's best interest to tell them the right thing.
 
 [00:19:48] Adam:  
 Absolutely.

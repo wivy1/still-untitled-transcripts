@@ -179,7 +179,7 @@ He left and did it on his own, and that's what caused their relationship to crum
 that happens in the first three minutes of the movie.
 
 [00:03:25] Norm:  
-I also like that this was they're both directed by Peyton Reed, and of course, the first film had the specter of Edgar Wright leaving the film, and so a lot of the talk of that was " quote unquote" creative differences of what was Edgar Wright's contribution versus what was Peyton Reed's contribution, and the second film doesn't have that at all because it is full Peyton Reed.
+I also like that they're both directed by Peyton Reed, and of course, the first film had the specter of Edgar Wright leaving the film, and so a lot of the talk of that was " quote unquote" creative differences of what was Edgar Wright's contribution versus what was Peyton Reed's contribution, and the second film doesn't have that at all because it is full Peyton Reed.
 
 [00:03:45] Adam:  
 I actually think the second film is funnier. I mean, and that's not to say that the. I mean, who. None of us will ever know the full story about how the first one gets made, right?

@@ -821,7 +821,7 @@ There's no way when Humphrey Bogart is holding it in the photo that he's holding
 Okay.
 
 [00:22:56] Adam:  
-But it's a resin bird, and I start. I did a bunch of research into resins from the '40s. They'd be what they would have used, and even whether they were using polyester or epoxies, the shrinkage would have been somewhere between like 10 and between like 7 and 12%
+But it's a resin bird, and I did a bunch of research into resins from the '40s. They'd be what they would have used, and even whether they were using polyester or epoxies, the shrinkage would have been somewhere between like 10 and between like 7 and 12%
 
 [00:23:48] Will:  
 because it cures.
@@ -1358,7 +1358,7 @@ Yeah. Oh yeah. Oh yeah.
 I ended up meeting the director of that episode. She's a friend of a friend of mine, and you always seek some sort of commonality. And so I was like, " Oh, you know what one of my favorite episodes was?" And I mentioned that. She's like, " I directed that one." So I got to hear stories of what it's like to be on set because apparently, when Jon Hamm and Elisabeth Moss get on set together, they do what they will do in the best way. They unpack parts of those characters that the writers didn't expect, and they do things that are really amazing. And apparently, it's it was electric when they had scenes together.
 
 [00:33:58] Will:  
-Well, I mean, so that the thing that that whole show works because the characters are awful and fascinating and so well realized.
+Well, I mean, that whole show works because the characters are awful and fascinating and so well realized.
 
 [00:34:07] Adam:  
 John Slattery, man.

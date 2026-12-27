@@ -29,7 +29,7 @@ Wow, I don't have my Zojirushi. I got a new Zojirushi.
 What the heck is a Zojirushi?
 
 [00:01:00] Will:  
-It's this thing. It's a Zojirushi.
+That is a Zojirushi.
 
 [00:01:01] Adam:  
 Oh, that's Tom Sachs loves those, too.
@@ -41,7 +41,7 @@ It's a thermal mug.
 Yeah,
 
 [00:01:04] Will:  
-it's a. It's not a thermos.
+It's not a thermos.
 
 [00:01:05] Adam:  
 I've got one in the Clavius base lunchbox over there that Tom Sachs built.
