@@ -1265,7 +1265,7 @@ which is like a long podcast.
 Right. It's like a narrative driven podcast.
 
 [00:32:53] Adam:  
-Lastly, I will say I read a book by a native New Zealander called Wulf W U L F. Oh, and I also just read The Luminaries, which is a book about the gold rush in New Zealand. It's a bestseller right now. Yeah, yeah. A lot of bookstores are putting it front and center. It's a lovely book. It's really riveting with some amazing characters. I'm not sure in the end if I think it's a truly great book because it's just it's a big heavy book. I mean, it's like a lot goes. I sound like an idiot.
+Lastly, I will say I read a book by a native New Zealander called Wulf W U L F. Oh, and I also just read The Luminaries, which is a book about the gold rush in New Zealand. It's a bestseller right now. A lot of bookstores are putting it front and center. It's a lovely book. It's really riveting with some amazing characters. I'm not sure in the end if I think it's a truly great book because it's just it's a big heavy book. I mean, it's like a lot goes. I sound like an idiot.
 
 [00:33:25] Will:  
 There's a lot goes on in there. And there's a lot of shit happens.

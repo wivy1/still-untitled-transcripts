@@ -485,7 +485,7 @@ right? And so that's the kind of stuff we've been doing. Being able having a thr
 How involved are you in the post production, the sign posting?
 
 [00:16:39] Adam:  
-The sign posting, not incredibly. We'll talk to the camera very specifically before we're doing anything and explain carefully to the editors and to Katie back in Sydney who does the. Who does the animations and does that that that beautiful tracking shots of the measurements appearing. This next week, which is the Indiana Jones special, shows this in like some of my favorite details.
+The sign posting, not incredibly. We'll talk to the camera very specifically before we're doing anything and explain carefully to the editors and to Katie back in Sydney who does the animations and does that beautiful tracking shots of the measurements appearing. This next week, which is the Indiana Jones special, shows this in like some of my favorite details.
 
 [00:17:07] Will:  
 This is where you braid the whip.

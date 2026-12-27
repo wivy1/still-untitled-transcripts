@@ -752,7 +752,7 @@ it's just. I mean, of course, you get in the cab. You say I'm going to Weta work
 Yeah.
 
 [00:21:06] Adam:  
-But it is just building after building, and it was so satisfying because I'm I lament the loss of Industrial Light and Magic's model shop. Those folks, the men and women that I worked with there, just they formed me in a significant way, and it felt like going home. The people at Weta were could not have been nicer. There are a lot of fans among them, and a lot who just know my skill base and know where I come from. So it was every conversation was as someone once said to me started in the middle.
+But it is just building after building after building, and it was so satisfying because I'm I lament the loss of Industrial Light and Magic's model shop. Those folks, the men and women that I worked with there, just they formed me in a significant way, and it felt like going home. The people at Weta were could not have been nicer. There are a lot of fans among them, and a lot who just know my skill base and know where I come from. So it was every conversation was as someone once said to me started in the middle.
 
 [00:21:42] Will:  
 Yeah, I assume you have a little bit different experience than a civilian coming through on a tour like that or on a visit like that.

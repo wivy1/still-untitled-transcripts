@@ -1094,7 +1094,7 @@ And I so I always have a corded one,
 Right?
 
 [00:38:01] Adam:  
-And I've been a Dremel user for 30 years. I mean, it's just a totally indispensable model making tool with all the different bits and saws and sanders and flap sanders. It's just gotten better and better. And now they have real cordless Dremels with genuine good batteries. The old ones, the first iteration, was not that good. But I'm a moderate user. I mean, when I use it. But I'm a moderate user, and I've had two failures in the last.
+And I've been a Dremel user for 30 years. I mean, it's just a totally indispensable model making tool with all the different bits and saws and sanders and flap sanders. It's just gotten better and better and better. And now they have real cordless Dremels with genuine good batteries. The old ones, the first iteration, was not that good. But I'm a moderate user. I mean, when I use it, I use it. But I'm a moderate user, and I've had two failures in the last.
 
 [00:38:32] Kevin:  
 Is it the battery failing or the motor failing?
