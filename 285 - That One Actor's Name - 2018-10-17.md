@@ -1517,7 +1517,7 @@ All right.
 Yeah.
 
 [00:40:26] Norm:  
-Normals. I was pan the camera off to the side.
+Normals. Let's pan the camera off to the side.
 
 [00:40:31] Adam:  
 Exactly.

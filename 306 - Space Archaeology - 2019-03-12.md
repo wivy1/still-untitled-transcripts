@@ -341,7 +341,7 @@ That's true. Yeah.
 Yeah.
 
 [00:23:19] Will:  
-I mean, I'm gonna ask one more archaeology question, then I'll then we can talk about the.
+I mean, I'm gonna ask one more archaeology question, then we can talk about the.
 
 [00:23:23] Norm:  
 I got one more too.

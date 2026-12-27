@@ -617,7 +617,7 @@ Yeah.
 Everyone’s just. Where do they live? Do we just set up?
 
 [00:12:42] Norm:  
-food? Where do we have enough food?
+food? Do we have enough food?
 
 [00:12:42] Will:  
 Yeah,

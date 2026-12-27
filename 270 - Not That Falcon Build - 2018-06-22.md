@@ -1661,22 +1661,22 @@ Julia was. I showed her the finale this morning, and she was wondering which one
 That that might have been Teague.
 
 [00:41:00] Adam:  
-It might have been
+It might have been Teague.
 
 [00:41:00] Norm:  
-Teague. Like it was amazing that the three of us in three suits all had different personalities,
+Like it was amazing that the three of us in three suits all had different personalities,
 
 [00:41:04] Adam:  
 You had very different personalities,
 
 [00:41:05] Norm:  
-and we had not put on the suits until that morning. Right. And you immediately
+and we had not put on the suits until that morning. Right. And you immediately...
 
 [00:41:09] Will:  
 is that the first time?
 
 [00:41:10] Norm:  
-Found a personality within your dinosaur?
+found a personality within your dinosaur.
 
 [00:41:12] Will:  
 Is that the first time you'd worn one of those inflatable suits?
@@ -1691,7 +1691,7 @@ they're really fun, aren't they?
 Oh, they're super fun,
 
 [00:41:16] Adam:  
-endlessly fun. My one of my all-time favorites is the person who does a bunch of the American Ninja Challenge wearing the dinosaur suit.
+endlessly fun. One of my all-time favorites is the person who does a bunch of the American Ninja Challenge wearing the dinosaur suit.
 
 [00:41:16] Will:  
 Yeah, God.

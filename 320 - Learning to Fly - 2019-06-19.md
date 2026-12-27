@@ -1670,7 +1670,7 @@ Wow,
 I've watched the first season twice, and I plan to watch it again. I really can't get enough of this show.
 
 [00:44:15] Will:  
-And this is it's over.
+And it's over.
 
 [00:44:17] Adam:  
 Yeah, that's it.
