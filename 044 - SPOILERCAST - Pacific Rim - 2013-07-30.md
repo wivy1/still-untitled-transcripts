@@ -118,9 +118,6 @@ Okay, that's standard.
 [00:03:19] Adam:  
 That is standard. That is one inch equals one foot. So a human would be six inches tall.
 
-[00:03:25] Unknown speaker:  
-Okay. Okay.
-
 [00:03:25] Adam:  
 Dollhouse scale for a real house is giant. Most dollhouses are actually quite small houses when you think about the size of your average house.
 

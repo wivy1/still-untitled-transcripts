@@ -172,9 +172,6 @@ Marketing. No, no, it's marketing. It was made by the marketing departments befo
 [00:04:14] Adam:  
 Well, so it, doing, I did RiffTrax with the MST3K guys at the Castro, and that's the third year I've done it. I've also done it with them in other locations although they escape me right now. And I have so many friends and friend acquaintances that come through town over Sketchfest. It gets quite busy and then it gets quiet again. And I have yet we're already, we've finished one month of the year, and I have not yet gotten on a plane.
 
-[00:04:42] Unknown speaker:  
-Wow.
-
 [00:04:42] Adam:  
 That is anomalous in the last couple of years. I flew 140,000 miles last year, so it's quite nice to, you know. I am flying in two weeks.
 

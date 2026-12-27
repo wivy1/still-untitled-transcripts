@@ -149,7 +149,7 @@ Okay.
 And then we watched it again together because they felt so guilty. They know how important and how influential that movie is for me.
 
 [00:04:35] Will:  
-Oh, for me that was the first time. I mean, I'd seen. I love Star Wars and I love Indiana Jones and all that. But I was a freshman in college that year, and it was a an absolute revelation about what film could be for me.
+Oh, for me that was the first time. I mean, I'd seen. I love Star Wars and I love Indiana Jones and all that. But I was a freshman in college that year, and it was an absolute revelation about what film could be for me.
 
 [00:04:47] Adam:  
 so important. Yeah. I mean, you. I walked out of the movie theater just thinking something really important just happened to me.

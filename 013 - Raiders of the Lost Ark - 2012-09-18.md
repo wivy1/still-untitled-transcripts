@@ -416,7 +416,7 @@ And that's just kind of gross.
 Yeah.
 
 [00:12:26] Adam:  
-So I was in a hotel in Vegas because I was we were performing our Behind the Myths tour at the Palazzo in Vegas this weekend and I used a hand towel which I wet and scrubbed it until it got up the grease and it now looks fine. What I did to the hand towel is really kind of wrong.
+So I was in a hotel in Vegas because we were performing our Behind the Myths tour at the Palazzo in Vegas this weekend and I used a hand towel which I wet and scrubbed it until it got up the grease and it now looks fine. What I did to the hand towel is really kind of wrong.
 
 [00:12:43] Norm:  
 Oh no.
