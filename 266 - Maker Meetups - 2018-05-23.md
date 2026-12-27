@@ -626,7 +626,7 @@ But the coolest thing I saw the trains. I met some wonderful train folks.
 Steam trains?
 
 [00:20:44] Norm:  
-There are two train groups at Maker Faire.
+There are two train groups.
 
 [00:20:46] Will:  
 What really? I only saw one.

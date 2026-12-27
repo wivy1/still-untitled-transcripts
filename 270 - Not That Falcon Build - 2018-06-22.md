@@ -1517,7 +1517,7 @@ that's the original.
 Yeah, I couldn't get more than an hour into it.
 
 [00:37:28] Norm:  
-Is
+It is.
 
 [00:37:28] Will:  
 it's hard

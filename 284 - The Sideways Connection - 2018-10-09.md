@@ -79,8 +79,8 @@ Here's a hint for people on the hunt for Adam. He likes spacesuits. That is a go
 [00:03:56] Adam:  
 I am not wearing a spacesuit to the next con.
 
-[00:04:00] Adam, possibly Kishore:  
-What
+[00:04:00] Kishore:  
+What?
 
 [00:04:01] Kishore:  
 challenge extended?

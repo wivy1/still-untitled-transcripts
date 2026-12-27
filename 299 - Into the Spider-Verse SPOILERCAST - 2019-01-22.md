@@ -1468,11 +1468,11 @@ You need something to swing off of and something to perch on.
 [00:35:00] Ben:  
 Which the Tobey Maguire Spider Man movie, the poster was him just standing over the city, and I was like,
 
-[00:35:05] Unknown speaker:  
-wasn't he on
+[00:35:05] Will:  
+wasn't he on the
 
 [00:35:06] Ben:  
-the three steps forward
+three steps forward
 
 [00:35:07] Will:  
 trade center or something? Or it was in the background.

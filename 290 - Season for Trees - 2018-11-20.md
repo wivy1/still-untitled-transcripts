@@ -364,7 +364,7 @@ it's like a ballet.
 [00:09:32] Will:  
 Yeah. If I didn't feel like a jerk, I would have put a lawn chair out in the backyard, just propped up, so I could watch them the whole time.
 
-[00:09:32] Unknown speaker (Will or Adam):  
+[00:09:32] Adam:  
 Yeah.
 
 [00:09:32] Will:  
