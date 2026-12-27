@@ -251,13 +251,13 @@ Right?
 It's a very precise, narrow sanding, but hard bit.
 
 [00:10:02] Adam:  
-And yeah, and I came across this on Clickspring because Chris the clockmaker uses it for. It's like after he's worked out all the mechanics of the clock, they do it. There's something it's called cutting out, crossing out. I can't remember how it's what it's called, but it's when you cut all the negative space out of a gear so it's as light as possible, right?
+And yeah, and I came across this on Clickspring because Chris the clockmaker uses it for. It's like after he's worked out all the mechanics of the clock, they do it. There's something it's called cutting out, crossing out. I can't remember what it's called, but it's when you cut all the negative space out of a gear so it's as light as possible, right?
 
 [00:10:25] Norm:  
 Okay.
 
 [00:10:25] Adam:  
-And when you do that, what he does is he gets within probably 50 thou using a scroll saw, and then the die filer is how he brings it into that final profile. And if you the die filer is a perfectly vertical file, and you actually has replaceable files, so you can put a round one, a square one, a triangular one in there, and it gives you this tremendous amount of control over that last filing operation, and you don't have to worry that you're like you know adding curves by using your hands
+And when you do that, what he does is he gets within probably 50 thou using a scroll saw, and then the die filer is how he brings it into that final profile. And the die filer is a perfectly vertical file, and you actually has replaceable files, so you can put a round one, a square one, a triangular one in there, and it gives you this tremendous amount of control over that last filing operation, and you don't have to worry that you're like you know adding curves by using your hands
 
 [00:10:56] Norm:  
 because it's perpendicular. But is it also analog, where like a sewing machine, you can Or is it a fixed rate?
@@ -281,7 +281,7 @@ Yeah, everything on it was just a raw chunk of metal when I began. And now it wi
 That's awesome. Hey, Adam, do you have opinions? I saw there was a conversation in one of the discords I'm in the other day about like desk lathes, like little like they're not like desk wood lathes, but a desk metal lathe for making small, but not like clock small parts, but for like in between stuff. Yeah, like is that yeah?
 
 [00:13:48] Adam:  
-There are a lot of options. I have played with a couple of them. Sherline is the big player in this space, and The benefit of Sherline, Sherline, I think that's how you pronounce it, is that it's a - there's a ton of supporting material. Like if you buy the lathe, you can buy an attachment and put a mill on top of it. You can there are extra parts you can buy to make it CNC. They've just done a tremendous amount of work to support the to support it. So it's a whole system you're kind of buying into. However, for like real precision from the Sherline, from what I understand, you got to have some real machining chops. Like, and this is true of a lot of entry level machine tools, like those three in one lathe mill combos.
+There are a lot of options. I have played with a couple of them. Sherline is the big player in this space, and The benefit of Sherline, Sherline, I think that's how you pronounce it, is that it's a - there's a ton of supporting material. Like if you buy the lathe, you can buy an attachment and put a mill on top of it. There are extra parts you can buy to make it CNC. They've just done a tremendous amount of work to support it. So it's a whole system you're kind of buying into. However, for like real precision from the Sherline, from what I understand, you got to have some real machining chops. Like, and this is true of a lot of entry level machine tools, like those three in one lathe mill combos.
 
 [00:14:41] Unknown speaker (Will or Norm):  
 Yeah.

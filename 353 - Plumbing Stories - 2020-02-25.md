@@ -932,13 +932,13 @@ So the number one tip that I have about plumbing is don't ever use an effing gar
 Okay,
 
 [00:20:56] Will:  
-and they're they clog up your pipe. So
+and they clog up your pipe. So
 
 [00:21:00] Adam:  
 so they use potato peels.
 
 [00:21:01] Will:  
-I had finished all of my pre night cooking. I am in the shower and I am sitting there. I am like, wow, that's weird. This potato peels coming out of the emergency overflow drain of the tub.
+I had finished all of my pre night cooking. I am in the shower and I am sitting there. I am like, wow, that's weird. This potato peels coming out of the emergency overspill drain of the tub.
 
 [00:21:10] Adam:  
 Oh.

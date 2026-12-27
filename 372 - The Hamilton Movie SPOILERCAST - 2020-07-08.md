@@ -71,7 +71,7 @@ before they left to do the other things, and it is for the vast majority of peop
 yeah,
 
 [00:04:29] Norm:  
-it was what a what an interesting interesting way to one film and release this phenomenon, this musical and not adapt it to be a film movie, not shorten it in any way, you know, the purity of the two hour and 40 minute length time, like they really wanted to make it feel like you were you went you had a ticket to the theater and Got you know the best seat, and then watched it for two and a half hours.
+it was what an interesting interesting way to one film and release this phenomenon, this musical and not adapt it to be a film movie, not shorten it in any way, you know, the purity of the two hour and 40 minute length time, like they really wanted to make it feel like you were you went you had a ticket to the theater and Got you know the best seat, and then watched it for two and a half hours.
 
 [00:04:59] Adam:  
 Well, so let me. You've seen the show twice, right?

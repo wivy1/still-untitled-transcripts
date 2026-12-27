@@ -1322,7 +1322,7 @@ And this is where everything from her ringing the doorbell, like already watchin
 You're waiting for something to happen, and then the doorbell rings, and it gets much worse.
 
 [00:36:24] Adam:  
-And the doorbell rings, and it's the housekeeper. Like, what does the housekeeper do? And then she goes downstairs, and it turns out that downstairs there's a secret door, and her husband's been living underground in this house for a decade?
+And the doorbell rings, and it's the housekeeper. Like, what does the housekeeper do? And then she goes downstairs, and it turns out that downstairs there's a secret door, and her husband's been living underground in this house for like a decade?
 
 [00:36:35] Will:  
 Four years, five years

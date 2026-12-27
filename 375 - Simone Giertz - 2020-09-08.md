@@ -428,7 +428,7 @@ It is so scary.
 Over the years, and they're awful, and I hate the table saw. I love it, and I'm terrified every time I use it.
 
 [00:31:48] Simone:  
-I'm so scared when I use it. I think having a SawStop would help with that fear or just - I mean, kickbacks can still happen, but just knowing that it wouldn't cut my finger off, yeah. But that I really want to get better at that and do some really nice wood projects.
+I'm so scared when I use it. I think having a SawStop would help with that fear or just - I mean, kickbacks can still happen, but just knowing that it wouldn't cut my finger off, yeah. But I really want to get better at that and do some really nice wood projects.
 
 [00:32:06] Adam:  
 Yeah.
