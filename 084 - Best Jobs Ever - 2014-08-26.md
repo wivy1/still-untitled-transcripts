@@ -101,7 +101,7 @@ Yeah, it ruins everything. Don't even.
 It's a lot of projecting.
 
 [00:01:32] Adam:  
-Did you ever? Did you ever see? There's a terrific film called Searching for Debra Winger.
+Did you ever see? There's a terrific film called Searching for Debra Winger.
 
 [00:01:37] Norm:  
 No,

@@ -155,7 +155,7 @@ Savages.
 But boy, they're unique all over the place. It's quite fascinating.
 
 [00:03:04] Will:  
-When you sent the trucks, this is a weird question. But when you said that, like one of the things that always blew me away in Australia is they do three and four deep tractor trailers through like the central part of the country, right? And I just I like that is a. I mean, I know that it's a big. Then there's lots of empty, and there's not much traffic. I assume, but an 18 wheeler with four trailers on it seems just reckless and wild and out of order. Out of control.
+When you sent the trucks, this is a weird question. But when you said that, like one of the things that always blew me away in Australia is they do three and four deep tractor trailers through like the central part of the country, right? And I just I like that is a. I mean, I know that it's a big. Then there's lots of empty, and there's not much traffic. I assume, but an 18 wheeler with four trailers on it seems just reckless and wild and out of control.
 
 [00:03:26] Adam:  
 Except that there's almost nobody on those roads, from what I understand, and the distance between gas stations is so great that passenger cars pretty much don't make the trip because you have to bring extra fuel.

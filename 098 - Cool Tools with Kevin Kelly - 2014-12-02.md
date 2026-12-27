@@ -538,9 +538,6 @@ Oh, Kroil is great.
 [00:22:42] Kevin:  
 Right. So so the idea of penetrating oil is not like lubricating oil. That's normally how you think about oil. You're going to add it to your bike chain or whatever it is, or gear or bearing. Penetrating oil is used to unloosen things, and the way this Kroil works is that it's particularly thin oil that that. Almost like capillary action seeps into things, and so you put it on a bolt or anything that’s rusty that you want to get off, and you may actually need to leave it there for an hour.
 
-[00:22:42] Unknown:  
-Or days.
-
 [00:23:13] Adam:  
 I've soaked some stuff in overnight, yeah,
 
@@ -689,7 +686,7 @@ Bondhus. Yeah, yeah, yeah.
 I think they're French.
 
 [00:27:28] Kevin:  
-So another one that I am a big that would certainly put in this one is a 25 foot wide tape measure, the kind that rolls up. You know, your standard tape measure. And the idea here is is get a 25 foot one because they're not much heavier.
+So another one that I am a big that would certainly put in this one is a 25 foot wide tape measure, the kind that rolls up. You know, your standard tape measure. And the idea here is is get a 25 foot one because they're not much -
 
 [00:27:47] Will:  
 It's not much bigger than a 12 foot,

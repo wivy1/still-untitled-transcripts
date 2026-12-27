@@ -509,7 +509,7 @@ Oh, no! I was talking about the actual farts, but yes, that's it. Yes.
 Yes. I have there. There is a because we've talked about my dodo birds on tested and on the podcast. I want to talk about maybe one of my favorite moments on the tour, which was early on. We played Canada during the week of Thanksgiving because they don't care.
 
 [00:11:54] Will:  
-America. American Thanksgiving.
+American Thanksgiving.
 
 [00:11:54] Adam:  
 American Thanksgiving. Yeah, Canadian Thanksgiving happens in October, and they don't know why they do it. At least most of the Canadians I asked were like, " Yeah, we're not really sure."
