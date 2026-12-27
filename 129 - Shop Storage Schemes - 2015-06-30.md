@@ -41,10 +41,10 @@ A small percentage is not an insignificant absolute amount.
 No, no, no. I want to do the same for Seveneves, Neal Stephenson’s new book.
 
 [00:01:51] Will:  
-I feel like maybe he doesn't need as much help. It's not a first novel.
+I feel like maybe he doesn't need as much help. No, I don't. It's not a first novel.
 
 [00:01:53] Adam:  
-No, I don't. No, I'm not saying. I'm not saying that this is. It's just that I want to trumpet to the world how great this book is.
+No, I'm not saying that this is. It's just that I want to trumpet to the world how great this book is.
 
 [00:02:03] Norm:  
 Well, his books are a little less accessible than The Martian.

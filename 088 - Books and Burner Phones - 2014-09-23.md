@@ -524,13 +524,13 @@ Because I'm in Verizon, it's not so trivial, and you have to jailbreak your phon
 No, no, with Verizon, all the GSM slots are unlocked, so you can even take Verizon and put on AT&T.
 
 [00:11:37] Adam:  
-Okay, so I didn't. I had spent so much time investigating it in Scotland, only to find out that I really couldn't do anything back
+Okay, so I didn't. I had spent so much time investigating it in Scotland, only to find out that I really couldn't do anything.
 
 [00:11:43] Norm:  
-then. Sure, with your two
+Back then, sure, with your—
 
 [00:11:45] Adam:  
-years ago, so I didn't investigate it in Australia.
+Two years ago, so I didn't investigate it in Australia.
 
 [00:11:47] Will:  
 It's gotten less complex as Apple has started selling iPhones in more markets because now they just make the same. Like
@@ -1223,7 +1223,7 @@ We talked about the Martian a little bit. We're going to do more on that.
 We’re going to do more on that.
 
 [00:32:17] Will:  
-So if you want, this is probably a good time to tell people we're going to read. We're all going to reread the book. You're going to listen to it on audio. Norm's going to read it for the first time. I'm probably going to read the physical version again, and then
+So if you want, this is probably a good time to tell people we're all going to reread the book. You're going to listen to it on audio. Norm's going to read it for the first time. I'm probably going to read the physical version again, and then
 
 [00:32:26] Adam:  
 Of The Martian.

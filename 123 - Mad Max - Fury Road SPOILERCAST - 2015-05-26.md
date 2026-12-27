@@ -488,7 +488,7 @@ I'll put like a boom, boom, boom or something in there. Yeah. Spoiler cast. Ther
 Just animate to his fingers. Yeah.
 
 [00:13:26] Will:  
-I'll put some sparkles out of them or something. That that should be something. It'll be easy to do. It won't take me hours to figure out.
+I'll put some sparkles out of them or something. That should be something that'll be easy to do. It won't take me hours to figure out.
 
 [00:13:32] Adam:  
 From his head.

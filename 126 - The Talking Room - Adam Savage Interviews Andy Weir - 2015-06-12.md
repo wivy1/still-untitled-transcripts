@@ -1355,10 +1355,10 @@ I would certainly enjoy such a mission, but I find it hard to believe that I wou
 I'm also curious about. Your book, the accuracy in your book is such a key point that that that is so clear. What did you think of gravity?
 
 [00:52:44] Andy Weir:  
-Well, okay, so I'm
+Well, okay, so I—
 
 [00:52:45] Adam:  
-sure this question's come up before.
+I'm sure this question's come up before.
 
 [00:52:46] Andy Weir:  
 It has. So first off, I thought it was cinematically beautiful, like it was just stunningly beautiful. And I've heard from astronauts that that really is what things look like.

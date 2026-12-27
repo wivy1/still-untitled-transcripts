@@ -146,7 +146,7 @@ So Aereo was streaming a television signal to you via the interwebs
 and saving it and then cloud services.
 
 [00:03:12] Adam:  
-But they were they had a they had, they, their assertion was that they had an antenna in their building with your name on it, and that was your antenna you were renting to them.
+But their assertion was that they had an antenna in their building with your name on it, and that was your antenna you were renting to them.
 
 [00:03:21] Will:  
 So the phone thing was a unanimous decision, right?

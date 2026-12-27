@@ -431,7 +431,7 @@ Well, last year you missed it because you were in Australia. So
 yes,
 
 [00:13:04] Will:  
-yeah. So this will be it'll be fun to be back.
+Yeah. So it'll be fun to be back.
 
 [00:13:05] Adam:  
 Yeah, absolutely. But let's talk about Comic Con. Let's download.
