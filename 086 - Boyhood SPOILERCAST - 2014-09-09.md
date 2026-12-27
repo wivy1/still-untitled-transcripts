@@ -326,7 +326,7 @@ Oh, yeah.
 negative three seconds. And the posters are on eBay. They're expensive. They're about $600.
 
 [00:06:34] Norm:  
-You have it, Tyler Stout.
+It's Tyler Stout.
 
 [00:06:46] Adam:  
 I bought it. I bought it. I paid real money for it. I didn't get a deal on it. I paid real money for it. We're having it framed.
@@ -1088,7 +1088,7 @@ Patricia Arquette said that that was that last shoot was the hardest one because
 Yeah,
 
 [00:27:39] Adam:  
-they used the same crew. They shot on 35 millimeter film, which for most of the crew was the only with for the last five years was the only time anyone was using 35 millimeter film. It was all the same grips and everybody, and on the last two scenes take place about eight hours apart in Texas, and so they piled the entire crew into a bus and drove them to the last location for the last scene.
+they used the same crew. They shot on 35 millimeter film, which for most of the crew, for the last five years, was the only time anyone was using 35 millimeter film. It was all the same grips and everybody, and on the last two scenes take place about eight hours apart in Texas, and so they piled the entire crew into a bus and drove them to the last location for the last scene.
 
 [00:28:14] Will:  
 They shoot it contiguously. I mean, I know obviously they shot the years.

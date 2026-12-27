@@ -1115,7 +1115,7 @@ Oh yeah, all the time.
 And are there things that you feel like you're going to replace because it's not good enough?
 
 [00:24:45] Adam:  
-Ah I have a really well. There's always stuff that I'm going to replace because it's not good enough, but it's that list gets smaller and smaller. I have a fourth category, which is things from the world that I've always wanted. Like last year, I picked up a Curta hand computer. Did we do a piece on the Curta computer?
+Well, there's always stuff that I'm going to replace because it's not good enough, but it's that list gets smaller and smaller. I have a fourth category, which is things from the world that I've always wanted. Like last year, I picked up a Curta hand computer. Did we do a piece on the Curta computer?
 
 [00:25:04] Unknown speaker:  
 No.
