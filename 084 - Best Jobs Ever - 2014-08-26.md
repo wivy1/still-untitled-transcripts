@@ -368,7 +368,7 @@ Oh yeah,
 but brightening the colors as you go because and
 
 [00:11:49] Adam:  
-well, I was I so those are two separate operations.
+Well, I was—so those are two separate operations.
 
 [00:11:49] Will:  
 Okay.

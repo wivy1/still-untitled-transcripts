@@ -851,7 +851,7 @@ Two pounds is probably two kilograms. Rather is a good. This is the one I use mo
 Yeah, I totally agree. It's also easy. It's a brilliant design and really really robust.
 
 [00:23:45] Will:  
-You can also get if you if that's too much for you can get an instant read thermometer for about $10. It has a dial on it. You calibrate it by putting it in boiling water.
+If that's too much for you, you can get an instant read thermometer for about $10. It has a dial on it. You calibrate it by putting it in boiling water.
 
 [00:23:52] Adam:  
 I believe they make one that plugs into the iPhone.

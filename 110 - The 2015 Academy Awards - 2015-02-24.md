@@ -620,7 +620,7 @@ All right, but I really wanted Michael Keaton to win, and him not winning kind o
 Oh.
 
 [00:14:09] Norm:  
-it was like his only chance, kind of thing, opportunity. Like I don't, I I
+it was like his only chance, kind of thing, opportunity. Like I don't—
 
 [00:14:15] Will:  
 I think we’ll see a second act for Michael Keaton.

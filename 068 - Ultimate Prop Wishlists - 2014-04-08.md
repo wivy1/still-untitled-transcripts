@@ -140,7 +140,7 @@ Yes, and also one of the lead writers and directors is Brannon Braga, producer o
 Oh. He was of Enterprise and later stuff,
 
 [00:01:50] Norm:  
-right? That Star Trek fans don't particularly like. He kind of he was one that people said kind of ruined Star Trek. So maybe that was Rick Berman.
+right? That Star Trek fans don't particularly like. He was one that people said kind of ruined Star Trek. So maybe that was Rick Berman.
 
 [00:01:58] Will:  
 Yeah, that was Rick Berman.
@@ -149,7 +149,7 @@ Yeah, that was Rick Berman.
 Controversial, regardless.
 
 [00:02:00] Will:  
-Is is so they get Neil deGrasse Tyson because everybody loves him. To kind of counteract the Seth MacFarlane and Brent Ruggles,
+So they get Neil deGrasse Tyson because everybody loves him. To kind of counteract the Seth MacFarlane and Brent Ruggles,
 
 [00:02:07] Norm:  
 no, he's a recognizable face in science and astrophysics. And did you read the story?
