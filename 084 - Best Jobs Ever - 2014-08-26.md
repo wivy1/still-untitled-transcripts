@@ -584,7 +584,7 @@ Pre MythBusters, 2003. Jamie hires me out of the theater industry to work in com
 doing stage design.
 
 [00:18:34] Adam:  
-I was well in Woman Warrior. There are these all these ghost ghosts appear all over the place, and they appear and manifest by things moving. So I made like a laundry pressing machine that was sentient, and I made a lazy boy chair and an ottoman that could drive themselves around the stage.
+Well, in Woman Warrior, all these ghosts appear all over the place, and they appear and manifest by things moving. So I made like a laundry pressing machine that was sentient, and I made a lazy boy chair and an ottoman that could drive themselves around the stage.
 
 [00:18:34] Unknown speaker:  
 Oh, cool!

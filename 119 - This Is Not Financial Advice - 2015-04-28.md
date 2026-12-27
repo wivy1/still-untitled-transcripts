@@ -671,7 +671,7 @@ Yeah.
 A little entitled.
 
 [00:17:20] Will:  
-I just I think about like the things that I learned the hard way were house house financing.
+I think about like the things that I learned the hard way were house house financing.
 
 [00:17:29] Adam:  
 Yeah.

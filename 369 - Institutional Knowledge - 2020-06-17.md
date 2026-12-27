@@ -272,7 +272,7 @@ By the brazing compound, right? And it's like so we think we tend to think as we
 Well, the end result may be better, but the process is completely different. Is the point? Right.
 
 [00:13:26] Adam:  
-This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I'm in the process of re I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.
+This is so. This is really germane that you bring this up, Will, about that institutional knowledge, because right now I've fallen back in love with the ACES helmet, the orange shuttle suit, the whole suit and the helmet, and it's never one I thought was amazing until I replicated it, and then I fell totally in love with it.
 
 [00:13:45] Will:  
 It looks really good when you're wearing it. Like it looks like a spacesuit.
