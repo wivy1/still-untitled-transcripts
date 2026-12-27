@@ -1067,7 +1067,7 @@ Yeah,
 not even computers. Like all the devices go away except for glasses.
 
 [00:29:20] Will:  
-Yeah. It's it's it is definitely worth reading. I want to when I finish it, I want to dig in and talk about it more because there's a lot happening there.
+Yeah. It is definitely worth reading. When I finish it, I want to dig in and talk about it more because there's a lot happening there.
 
 [00:29:29] Adam:  
 Yeah, we should see if we can get Neal down here.

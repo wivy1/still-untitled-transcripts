@@ -239,7 +239,7 @@ Oh, that scene, and that was I think what you're referring to.
 That's what I was referring to. Yeah.
 
 [00:05:45] Adam:  
-That that one's a little bit difficult. I appreciated the fact that in Thor, sorry. In Guardians of the Galaxy Two, the Kurt Russell flashback stuff was all makeup.
+That one's a little bit difficult. I appreciated the fact that in Thor, sorry. In Guardians of the Galaxy Two, the Kurt Russell flashback stuff was all makeup.
 
 [00:05:56] Norm:  
 The combination.

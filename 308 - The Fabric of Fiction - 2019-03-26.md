@@ -1208,7 +1208,7 @@ How do you know what to do? So, do you take a pad of paper and do you make a che
 That's not true. You, I mean, sometimes you do a checklist, but when you sit down to build, usually you just start working on it and then you fix it as it goes.
 
 [00:38:23] Adam:  
-No, no, no, but you don't know the so all the builds you've ever seen me do on Tested.
+No, no, no, but you don't know... So all the builds you've ever seen me do on Tested.
 
 [00:38:27] Will:  
 Yeah,

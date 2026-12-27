@@ -320,10 +320,10 @@ That's exciting.
 To Adam's point about this year having things like cosplay and prop making, I mean full full. Disclosure: Will and I are on the advisory board, and we have good relationships with Make. Like one of the things that in conversations with the people putting on the convention ahead of Maker Faire is letting them know that we'd love to see more of these things
 
 [00:07:26] Will:  
-and different. Like I went in and talked about virtual reality and mixed reality and stuff like that. We talked about, and then we ended up talking about board games. So they, I don't think we made it in time. We had the conversation in time to get them in for this San Mateo, although there were some board game people there. But like designing board game, a board game is a designed object just like a car or a rocket or anything else, and
+and different. Like I went in and talked about virtual reality and mixed reality and stuff like that. We talked about, and then we ended up talking about board games. So I don't think we made it in time. We had the conversation in time to get them in for this San Mateo, although there were some board game people there. But like designing board game, a board game is a designed object just like a car or a rocket or anything else.
 
 [00:07:46] Adam:  
-they that has a rabid and dedicated fandom and ecosystem. Yeah,
+And that has a rabid and dedicated fandom and ecosystem. Yeah,
 
 [00:07:52] Will:  
 well, and in a way that like video games are more egalitarian now than they have been since the '80s or '90s. But it's still you know depending on the type of game you want, it's a big investment to make a game. A board game is something that you can take dice and paper and cards,

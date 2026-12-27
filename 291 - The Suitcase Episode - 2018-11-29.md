@@ -737,7 +737,7 @@ The best of us. Hey, speaking of the opposite of the best of us, I can't stop wa
 That's a very good TV show.
 
 [00:21:37] Adam:  
-We. When I first told you I was watching it, you said suitcase, and I didn't know what you meant. Yeah, and I got to. I think it's the second or third episode in the third season.
+When I first told you I was watching it, you said suitcase, and I didn't know what you meant. Yeah, and I got to. I think it's the second or third episode in the third season.
 
 [00:21:37] Will:  
 Yeah, and I should probably say they're going to be spoilers here.

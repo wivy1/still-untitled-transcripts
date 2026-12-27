@@ -845,7 +845,7 @@ Yeah, I mean, I think if you identify as a maker and you are actively part of th
 N O M C O N.
 
 [00:33:23] Steph:  
-Yep, N-O-M-C-O-N dot org. Yes, I can spell. And then the other thing that we're doing this year, which I'm really excited about, is we actually this started when we had a little gathering at. At Adams Cave last May, where we got to talk about
+Yep, N-O-M-C-O-N dot org. Yes, I can spell. And then the other thing that we're doing this year, which I'm really excited about, is... Actually, this started when we had a little gathering at. At Adams Cave last May, where we got to talk about
 
 [00:33:41] Adam:  
 Maker Faire. Yeah,
