@@ -584,7 +584,7 @@ Steely-eyed missile, yeah, yeah, yeah. Sorry.
 What? No, I mean, I really love like Donald Glover.
 
 [00:24:40] Adam:  
-Yeah, no, me too. It's the cast sounds great. The only thing I worry about is, well, I'll state this and then I have a question. But I worry they can't fit everything into the book, into even a three-hour movie. I think
+Yeah, no, me too. The cast sounds great. The only thing I worry about is, well, I'll state this and then I have a question. But I worry they can't fit everything into the book, into even a three-hour movie. I think
 
 [00:24:54] Andy Weir:  
 you'd be surprised. They did a good job.
