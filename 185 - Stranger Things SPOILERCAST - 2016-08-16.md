@@ -584,7 +584,7 @@ anyway, I did not think she was neglectful. I thought that she was subverting th
 Right.
 
 [00:14:43] Rebecca:  
-And if it, one of the things that Stranger Things suffers from is, I think the problem of if everybody was just honest with each other, there would be much fewer conflicts.
+And one of the things that Stranger Things suffers from is, I think the problem of if everybody was just honest with each other, there would be much fewer conflicts.
 
 [00:14:58] Norm:  
 Communication.

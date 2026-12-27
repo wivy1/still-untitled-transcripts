@@ -527,7 +527,7 @@ Okay, we're gonna finish Seveneves. So
 from this point on. Spoilers abound.
 
 [00:13:48] Adam:  
-Spoilers abound. Also, I really appreciate. I read the comment on Tested where someone, or maybe someone, tweeted to me, " [unclear: Hmm,] The third time Will and Adam said, 'Don't listen any further if you don't want to spoil,' they actually, I think it was a she, she actually turned the podcast off at that point." Thank you. That is exactly how this works. I didn't want to spoil what Seveneves is about. So, if you are going to continue to listen to this, and you want to read Seven, actually, I'll just say this: if you want to read Seveneves, don’t listen to anything we’re about to say.
+Spoilers abound. Also, I really appreciate. I read the comment on Tested where someone, or maybe someone, tweeted to me, " Hmm, the third time Will and Adam said, 'Don't listen any further if you don't want to spoil,' they actually, I think it was a she, she actually turned the podcast off at that point." Thank you. That is exactly how this works. I didn't want to spoil what Seveneves is about. So, if you are going to continue to listen to this, and you want to read Seven, actually, I'll just say this: if you want to read Seveneves, don’t listen to anything we’re about to say.
 
 [00:14:17] Will:  
 we don't want you to listen anymore.

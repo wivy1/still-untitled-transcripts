@@ -212,7 +212,7 @@ So that used to be my biggest fear on stage. The I am standing up there, and all
 Yeah,
 
 [00:06:50] Will:  
-and then at XO a few weeks ago, when we did the Foo Show live on stage, and I am standing on a stage with a bunch of goggles on, with goggles on, so I can't a I can't see where the stage is. As soon as we teleport around a little bit, you can't remember where the state where the actual people even are.
+and then at XO a few weeks ago, when we did the Foo Show live on stage, and I am standing on a stage with a bunch of goggles on, with goggles on, so I can't a I can't see where the stage is. As soon as we teleport around a little bit, you can't remember where the actual people even are.
 
 [00:07:07] Unknown:  
 [speaker unclear: Norm / Will] Yeah,

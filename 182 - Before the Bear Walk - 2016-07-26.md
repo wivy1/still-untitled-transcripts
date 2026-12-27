@@ -629,7 +629,7 @@ Yes, that’s right.
 I think with your coffee.
 
 [00:23:21] Adam:  
-Yeah. Exactly. So yeah, I they someone caught me leaving ritual with my coffee carrier, changing my sunglasses while on the Onewheel and making a U turn. Yeah. So I love that thing, and it's been. I think next year we should bring electric, more electric vehicles for the crew to be able to move around.
+Yeah. Exactly. So yeah, someone caught me leaving Ritual with my coffee carrier, changing my sunglasses while on the Onewheel and making a U turn. Yeah. So I love that thing, and it's been. I think next year we should bring more electric vehicles for the crew to be able to move around.
 
 [00:23:41] Norm:  
 Hotels should definitely have this, like things you can get for guests to rent or loan for the day. Yeah. To get around.
