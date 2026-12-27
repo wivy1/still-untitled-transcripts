@@ -368,7 +368,7 @@ Both of them got it. Got it. They're both. They came up in a. I'm. I'm. I'm watc
 It's a stunning sequel, and it's so good. And they're both such. They're both so wonderfully scary, and neither of them lets up.
 
 [00:18:42] Will:  
-I mean, there, there's that, there's the quiet bit in the middle of Aliens that you need the thing that's amazing about Aliens is when they land on the planet and you expect the monsters to come out and start, start attacking them immediately, and then you have like a 20 minute sequence where they don't, there's no monsters, right? Like, it's, yeah, in the middle of what should be the scariest part of the movie, they just let it breathe, and it's such a, it's such an unusual, it's interesting because, I mean, obviously both that the sequel isn't really the same genre movie as the, as
+I mean, there, there's that, there's the quiet bit in the middle of Aliens that you need the thing that's amazing about Aliens is when they land on the planet and you expect the monsters to come out and start, start attacking them immediately, and then you have like a 20 minute sequence where they don't, there's no monsters, right? Like, it's, yeah, in the middle of what should be the scariest part of the movie, they just let it breathe, and it's such an unusual, it's interesting because, I mean, obviously both that the sequel isn't really the same genre movie as the, as
 
 [00:19:14] Adam:  
 oh totally different genres, yeah,

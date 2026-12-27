@@ -473,7 +473,7 @@ It is. It's less of the plot; it's the human story,
 right, right,
 
 [00:23:22] Norm:  
-right. Like the first half before intermission is the founding of the country, and it's exciting because it's these it's U.S. history, and then the second half is the human story of this person. And I think so many people listen to the first half more because
+right. Like the first half before intermission is the founding of the country, and it's exciting because it's U.S. history, and then the second half is the human story of this person. And I think so many people listen to the first half more because
 
 [00:23:41] Adam:  
 yeah,
@@ -575,7 +575,7 @@ Yes. Yeah, i - it's meticulous. I think that's one of those things that because 
 Yeah.
 
 [00:27:22] Norm:  
-It has to flow. The physical movement has to flow as well, and that's something I don't think they get enough credit for. Is all the background performances,
+It has to flow. The physical movement has to flow as well, and that's something I don't think they get enough credit for. Is all the background performing,
 
 [00:27:33] Adam:  
 dude. When you
