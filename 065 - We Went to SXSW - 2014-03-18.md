@@ -289,8 +289,11 @@ Oh, perfect!
 [00:06:01] Adam:  
 I ordered myself both Commander and Science.
 
+[00:06:07] Will:  
+That's great.
+
 [00:06:07] Norm:  
-That's great. They're $10. They're of course well worth buying.
+They're $10. They're of course well worth buying.
 
 [00:06:10] Adam:  
 There we go. Hey, ladies, where are you going?

@@ -1727,7 +1727,7 @@ Also, the pro tip is always if you are going to watch a 3D movie, bring lens wip
 Ooh!
 
 [00:46:43] Will:  
-Oh, nice. Always well done. You have you taught me the secret of IMAX 3D movies.
+Oh, nice. Always well done. You taught me the secret of IMAX 3D movies.
 
 [00:46:48] Adam:  
 Sitting in the back,

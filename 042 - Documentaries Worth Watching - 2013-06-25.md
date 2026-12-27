@@ -953,7 +953,7 @@ Those women are crazy.
 Crazy.
 
 [00:22:20] Will:  
-So Grey Gardens is about I guess, their heiresses in like the
+So Grey Gardens is about I guess, they're heiresses in like the
 
 [00:22:24] Adam:  
 Kennedy clan. Yeah.

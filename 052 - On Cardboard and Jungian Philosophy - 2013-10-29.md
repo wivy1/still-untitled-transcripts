@@ -722,7 +722,7 @@ You mother F, and back to you, Adam.
 So, so cardboard, I would totally buy that shit back from my old principal if he had somehow been hoarding it all these years.
 
 [00:21:00] Will:  
-And cardboard is was a was the great equalizer. That's why we chose cardboard.
+And cardboard was the great equalizer. That's why we chose cardboard.
 
 [00:21:04] Adam:  
 It really was. It really was. It was one of the first times I felt like I was like peeking above the clouds and realizing, oh, I could. I actually have a skill here, and I can utilize it to do some really impressive stuff, and it's very exciting. It's an exciting sort of, um. Well, Jung always talked about the Parsifal Grail legend as a great analogy for male upbringing.

@@ -422,7 +422,7 @@ boy clap. While yeah, and his the screenwriter of Twelve Years a Slave did not t
 Steve McQueen.
 
 [00:07:25] Adam:  
-Steve McQueen, and we were all laughing. We were laughing about it. And I was like, " Mark my words, this will be the GIF of the day tomorrow morning." And like my friend Arlene, it was over. She was like, " Yep, sure thing. First thing on Gawker, there it is."
+Steve McQueen, and we were all laughing. We were laughing about it. And I was like, " Mark my words, this will be the GIF of the day tomorrow morning." And like my friend Arlene was over. She was like, " Yep, sure thing. First thing on Gawker, there it is."
 
 [00:07:25] Will:  
 It's pronounced Jif, Adam.
