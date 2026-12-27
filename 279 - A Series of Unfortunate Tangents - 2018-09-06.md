@@ -53,7 +53,7 @@ I am. I am. So we wrapped Mythbusters Junior. on Friday.
 Welcome to unemployment.
 
 [00:00:41] Adam:  
-Thank you. No, no, no. I'm still gainfully employed. I'm already in pre-production on the next show. That's. I was. I. We're recording this at about five o'clock today. It's not airing today. It's going out tomorrow.
+Thank you. No, no, no. I'm still gainfully employed. I'm already in pre-production on the next show. We're recording this at about five o'clock today. It's not airing today. It's going out tomorrow.
 
 [00:00:56] Norm:  
 Tomorrow morning. Yes.

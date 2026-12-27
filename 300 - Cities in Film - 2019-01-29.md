@@ -728,10 +728,10 @@ Really?
 Yeah, that's really good.
 
 [00:25:48] Adam:  
-Oh, that's fabulous. Jen, have you been watching any any? Have you been abiding any media lately? I know we've been working really hard, but
+Oh, that's fabulous. Jen, have you been watching any? Have you been imbibing any media lately? I know we've been working really hard, but
 
 [00:25:56] Jen:  
-I just started reading the Kindle version of the right stuff, which I was talking about the other day. I hadn't had. I hadn't had a chance to read it. A friend got it for me for Christmas, and it is like I can't put it down. It's riveting. Have you ever? Have you ever
+I just started reading the Kindle version of the right stuff, which I was talking about the other day. I hadn't had a chance to read it. A friend got it for me for Christmas, and it is like I can't put it down. It's riveting. Have you ever? Have you ever
 
 [00:26:13] Unknown speaker (Norm or Jen):  
 read it?

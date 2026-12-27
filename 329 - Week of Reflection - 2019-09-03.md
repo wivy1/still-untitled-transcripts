@@ -935,7 +935,7 @@ and where Hero and House Flying Daggers and Great Wall are colorful.
 Yeah,
 
 [00:26:33] Norm:  
-this is a monochromatic. It's color, but it's all the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
+this is a monochromatic. It's color, but the palette is all black and white. It's all light and dark. And the movie's a little slow. It does become a little bit of like a palace melodrama. Times has crazy action stuff toward the end, but visually, I found it to be one of his best.
 
 [00:26:50] Adam:  
 Wow.

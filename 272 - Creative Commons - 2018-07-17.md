@@ -1037,7 +1037,7 @@ I mean, yeah, and one of the ways you kind of ensure that is by having life-size
 Here's one other last question: Is, uh, no, no, I think that's it.
 
 [00:32:11] Will:  
-Maybe, maybe you, maybe you put maybe instead of saying, " Hey, make click, click this donate donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
+Maybe, maybe you, maybe you put maybe instead of saying, " Hey, click this donate link to get the plans," or " Don't donate" if you want to see what people make with the plans. Maybe you put the plans out there and say, " Hey, you know, I'm going to take these for free, but I promise to share photos of what I build with it with you at the end." Right? Maybe you see the product of this thing
 
 [00:32:32] Adam:  
 and make that part of the transaction. I'd rather it be voluntary.
