@@ -397,8 +397,11 @@ regardless of whether it's good for the brand or not.
 [00:10:14] Adam:  
 Right.
 
+[00:10:15] Adam:  
+Which and -
+
 [00:10:15] Norm:  
-Which is.
+This is -
 
 [00:10:16] Adam:  
 and MythBusters has run into this many, many, many, many times. We just did an episode. I can't really give too many details away about it, but we used two very commonly used products, and one of them we got a trade out with. That means that they supplied us with a bunch of the material, and we'll mention it and show the logo of the maker on air, and that's fine. The other one, their PR department was totally excited to participate in our episode. Their legal department shut it down completely, and this idea of brand control is a really it's pervasive within corporate culture. And it's nefarious, and it's antithetical. I think it's antithetical to what I think of as proper business practice. And proper business practice is you're dealing with the people that use your product. Yeah. And the idea that you can totally control how everyone uses that product and then you know talks about how they use it in the world is ludicrous.

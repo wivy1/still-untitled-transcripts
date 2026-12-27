@@ -302,7 +302,7 @@ It was actually one of my Kennedy stacks.
 Wow.
 
 [00:11:54] Adam:  
-Which is. I mean, I picked it up on Craigslist years ago for a good deal. I my shop assistants took it away; they're very happy with it. and I'm happy not to have it, and I now have a rolling stand whose footprint is about 24 by 30, I believe.
+Which is. I mean, I picked it up on Craigslist years ago for a good deal. my shop assistants took it away; they're very happy with it. and I'm happy not to have it, and I now have a rolling stand whose footprint is about 24 by 30, I believe.
 
 [00:12:10] Norm:  
 It’s not that big.

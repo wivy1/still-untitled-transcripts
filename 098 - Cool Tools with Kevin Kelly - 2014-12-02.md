@@ -1694,7 +1694,7 @@ So 10x, 10x,
 It's pretty crazy.
 
 [00:54:06] Kevin:  
-It's pretty crazy, and they're very effective for astronomy. So going back to, I have a couple more. And there's Evermore, but
+It's pretty crazy, and they're very effective for astronomy. So going back to, I have a couple more. And there's ever more, but
 
 [00:54:16] Will:  
 You have a whole book.

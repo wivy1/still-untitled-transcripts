@@ -638,7 +638,7 @@ It did.
 I think the one of the reasons, the big reason that the Marvel movies do so well is because they're fun.
 
 [00:16:27] Adam:  
-Well, look, I mean, there’s a, there’s space for both. Oh, sorry, I am talking through a dog.
+Well, look, I mean, there’s space for both. Oh, sorry, I am talking through a dog.
 
 [00:16:33] Will:  
 It's okay.
