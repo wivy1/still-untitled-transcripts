@@ -251,7 +251,7 @@ So I told my daughter. My daughter was like, " Hey, are you going to dress up fo
 Whoa!
 
 [00:07:10] Will:  
-Wait, what? Come on. That is a big. You're three. You got to build up to that over a few. So okay. So I came in here. I mentioned it casually, and you laughed, and we're like, " Hey, I have a Baymax costume. You can totally use it." I think it happened on the podcast.
+Wait, what? Come on. That is a big. You're three. You got to build up to that over a few. So okay. So I came in here. I mentioned it casually, and you laughed, and were like, " Hey, I have a Baymax costume. You can totally use it." I think it happened on the podcast.
 
 [00:07:21] Norm:  
 Yeah.
@@ -350,7 +350,7 @@ So in order to move the arms and like hug, people came up like let me say, I. So
 Right, right, right.
 
 [00:09:53] Will:  
-And you, as soon as I hit the door of the mall, I was just mobbed by people.
+And as soon as I hit the door of the mall, I was just mobbed by people.
 
 [00:10:01] Norm:  
 Wow, they thought you were an attraction.

@@ -671,7 +671,7 @@ Control panel. It's the Earth gauge that shows you where you are above Earth. So
 Yeah, only useful on orbit.
 
 [00:12:20] Adam:  
-No, I know, and but it's an it's the most beautiful gauge. I actually occasionally I go on eBay and I buy small globes. I'm still searching for like the ideal little globe that that has that right feel to make a gauge.
+No, I know, and but it's the most beautiful gauge. I actually occasionally I go on eBay and I buy small globes. I'm still searching for like the ideal little globe that has that right feel to make a gauge.
 
 [00:12:36] Will:  
 Don't you think they just bought one off the shelf back then? You didn't make one, probably right to make the gauge.

@@ -1079,7 +1079,7 @@ Oh yeah, it's great.
 I did still keep hearing Tony Zhou’s Every Frame a Painting about Jackie Chan's fight scene choreography because the Russo brothers also cut on the punches. Like American directors,
 
 [00:25:23] Norm:  
-and they crank up their shutter, so everything was a little bit faster. That scene in the airport. I mean, I I would only say and it’s a masterpiece of choreography and and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
+and they crank up their shutter, so everything was a little bit faster. That scene in the airport. I mean, I would only say and it’s a masterpiece of choreography and fight writing because you're talking about eight characters that you have to juggle back and forth, give them individual moments.
 
 [00:25:39] Will:  
 More than eight, it's 12,

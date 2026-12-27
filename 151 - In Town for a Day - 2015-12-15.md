@@ -1169,7 +1169,7 @@ What kind of anime? Is it like hand-drawn animation?
 No, it’s stop motion puppet character animation with replacement faces.
 
 [00:33:11] Norm:  
-Yes, and the eyes on these puppets are the are they're the opposite of Zemeckis' dead eyes.
+Yes, and the eyes on these puppets are the opposite of Zemeckis' dead eyes.
 
 [00:33:17] Adam:  
 Yeah,

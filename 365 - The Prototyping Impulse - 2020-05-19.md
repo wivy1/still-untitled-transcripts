@@ -580,7 +580,7 @@ Hey, before we wrap this up, I want to tell you I tried watching What's Up, Doc,
 [00:30:50] Will:  
 Was that on our homework for this week?
 
-[00:30:51] Unknown speaker (Norm or Adam):  
+[00:30:51] Norm:  
 No, it wasn't. It was
 
 [00:30:53] Adam:  

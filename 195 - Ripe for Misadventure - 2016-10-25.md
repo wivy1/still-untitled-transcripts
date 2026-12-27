@@ -1175,7 +1175,7 @@ Let's call it ripe for misadventure.
 Yeah, that's good. That's exactly it. That's the name of the episode.
 
 [00:29:32] Adam:  
-I so the other thing that happens on Halloween, and I'm curious to see how it happens this year, is that people dress up as me and Jamie. Oh yeah,
+So the other thing that happens on Halloween, and I'm curious to see how it happens this year, is that people dress up as me and Jamie. Oh yeah,
 
 [00:29:40] Will:  
 I love those. Couples
