@@ -220,9 +220,6 @@ Yes.
 [00:06:00] Will:  
 Watch the happy. Watch the dark.
 
-[00:06:03] Unknown speaker:  
-Maybe the other way around.
-
 [00:06:03] Adam:  
 Well, and the happy and the dark aren't that radically different. There's only a few key differences in them. But so I can't really watch Brazil anymore.
 

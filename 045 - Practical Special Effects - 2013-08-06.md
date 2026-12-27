@@ -115,7 +115,7 @@ So maybe there's a revival of these giant creature movies,
 [00:02:14] Will:  
 or it will all implode and we'll see none ever again for the next 20 years.
 
-[00:02:17] Unknown speaker:  
+[00:02:17] Norm:  
 We're hoping for the former.
 
 [00:02:18] Will:  

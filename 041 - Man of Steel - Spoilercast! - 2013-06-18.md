@@ -1081,7 +1081,7 @@ I went and saw it twice in the theater. My review of it was Superman loves you. 
 [00:22:22] Norm:  
 loves Donner. Superman loves Donner more. than you.
 
-[00:22:24] Unknown speaker:  
+[00:22:24] Will:  
 But I love.
 
 [00:22:24] Will:  
