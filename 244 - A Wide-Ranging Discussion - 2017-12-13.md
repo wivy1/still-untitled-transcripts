@@ -320,7 +320,7 @@ No, that's the Stereo Belt.
 Oh, that's the Stereo Belt.
 
 [00:09:03] Norm:  
-Yeah, that was the pre-Sony Walkman first prototype of the of a some type of cassette player.
+Yeah, that was the pre-Sony Walkman first prototype of some type of cassette player.
 
 [00:09:08] Will:  
 Same kind of like. Weird, pointy down headphones.

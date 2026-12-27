@@ -1325,7 +1325,7 @@ Wow.
 I don't know. Maybe maybe five is. If they're both, if you're perfectly lined up at the closest point, I'm not sure what it is, but it's some single digit number of minutes.
 
 [00:52:04] Adam:  
-So has NASA asked for your help with?
+So has NASA asked for your help with that?
 
 [00:52:08] Andy Weir:  
 No,

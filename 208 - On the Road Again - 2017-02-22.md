@@ -92,7 +92,7 @@ Yeah, that was really fun. Actually. Look, he and I might not get along on a day
 is this the first time you've seen him in a while?
 
 [00:04:03] Adam:  
-I think that we did a corporate appearance together like seven or eight months ago, and yeah, this is the first time I've seen him in that period of time. And what's hilarious is there's never any ceremony about it. It's like, hey, hey, we're like the we're like Foghorn Leghorn and the dog from that Bugs Bunny commercial.
+I think that we did a corporate appearance together like seven or eight months ago, and yeah, this is the first time I've seen him in that period of time. And what's hilarious is there's never any ceremony about it. It's like, hey, hey, we're like Foghorn Leghorn and the dog from that Bugs Bunny commercial.
 
 [00:04:25] Will:  
 So that like

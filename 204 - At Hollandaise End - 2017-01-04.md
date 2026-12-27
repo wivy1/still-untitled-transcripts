@@ -227,10 +227,10 @@ No, we didn't take a class. We actually we live nearby Ritual Coffee here on Val
 Well, that's awesome,
 
 [00:04:13] Adam:  
-and it was a lovely afternoon. They were a little flummoxed by being in my house. Yeah, that was they were sweet about it, and ultimately, after three hours of like walking through all the different ways you can adjust this machine, we can, we tried a bunch of different coffees and we came up with the way that we brew coffee. So I think everyone has just the way they do it on their machine.
+and it was a lovely afternoon. They were a little flummoxed by being in my house. Yeah, they were sweet about it, and ultimately, after three hours of like walking through all the different ways you can adjust this machine, we can, we tried a bunch of different coffees and we came up with the way that we brew coffee. So I think everyone has just the way they do it on their machine.
 
 [00:04:37] Will:  
-I mean, people some people like a long shot, some people like a pre infusion. It's all there's all sorts of stuff you can do.
+I mean, some people like a long shot, some people like a pre infusion. There's all sorts of stuff you can do.
 
 [00:04:41] Adam:  
 Yeah,

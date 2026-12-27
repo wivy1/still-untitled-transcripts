@@ -386,7 +386,7 @@ Okay.
 Right.
 
 [00:10:01] Will:  
-Really cool.
+That's really cool.
 
 [00:10:01] Adam:  
 Now this is a lovely device, which is completely obviated by a magnetized needle.

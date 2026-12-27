@@ -86,7 +86,7 @@ some sparks
 to bring there,
 
 [00:03:49] Adam:  
-or make something and bring it. Yes, some something to put on the walls because they need to. I get obviously. I gain energy from chaos.
+or make something and bring it. Yes, something to put on the walls because they need to. I get obviously. I gain energy from chaos.
 
 [00:03:49] Unknown speaker:  
 Right, right, right.

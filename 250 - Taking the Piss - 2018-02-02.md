@@ -761,13 +761,13 @@ Oh yeah,
 and they all know each other's style very uniquely. It's very interesting.
 
 [00:24:49] Will:  
-Well, one of the things so there was a Q and A along with the along with the session. Like basically people are asking questions. We talk about like Caroll Spinney and how Caroll Spinney does Big Bird. Yeah. And what like that that he's still doing TV puppetry because he's looking at a monitor down on his chest, which is incredible.
+Well, one of the things so there was a Q and A along with the session. Like basically people are asking questions. We talk about like Caroll Spinney and how Caroll Spinney does Big Bird. Yeah. And what like that he's still doing TV puppetry because he's looking at a monitor down on his chest, which is incredible.
 
 [00:25:06] Adam:  
 Yeah.
 
 [00:25:06] Will:  
-And then we one of the most interesting questions we had out of that session because I know people here like puppeteers was how you do two puppets that are puppeted by the same person in the same scene.
+And then one of the most interesting questions we had out of that session because I know people here like puppeteers was how you do two puppets that are puppeted by the same person in the same scene.
 
 [00:25:06] Unknown speaker:  
 Wow.

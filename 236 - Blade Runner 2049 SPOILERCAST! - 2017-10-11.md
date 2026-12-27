@@ -1034,7 +1034,7 @@ I love that.
 That was great. That was.
 
 [00:32:00] Adam:  
-That was when I felt I was in really good hands. Was like, oh, they're dispensing this question right away,
+That was when I felt I was in really good hands. I was like, oh, they're dispensing with this question right away,
 
 [00:32:05] Norm:  
 and then they do just enough to convince you he's the child, and then they do the gut. Punch the false, but they

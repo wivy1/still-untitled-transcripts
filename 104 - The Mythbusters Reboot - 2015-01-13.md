@@ -221,7 +221,7 @@ and I think this is probably going to go up not tomorrow but Tuesday following.
 Okay.
 
 [00:06:38] Will:  
-Because the conversation we had earlier, I think probably needs to be more timely than this one. It's up to you, kind of.
+Because the conversation we had earlier, I think probably needs to be more timely than this one. It's up to you, kind of, I guess.
 
 [00:06:46] Adam:  
 No, let's put this one up. Okay, let's put this one up tomorrow.
@@ -233,7 +233,7 @@ Okay, so then we're not going to.
 So this is two. You're hearing us talk about this
 
 [00:06:52] Will:  
-24 hours later. Yeah,
+It's 24 hours later. Yeah,
 
 [00:06:53] Adam:  
 yeah. After the MythBusters episode aired.

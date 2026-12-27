@@ -785,7 +785,7 @@ High points for Austin meals, because it is like we had some of the best barbecu
 It was really good.
 
 [00:23:04] Adam:  
-We went to a bar called Whistlers that had a food truck attached to it.
+We went to a bar called Whisler's that had a food truck attached to it.
 
 [00:23:10] Will:  
 That sounds good.
@@ -809,16 +809,16 @@ This was world class.
 Wow.
 
 [00:23:34] Adam:  
-Genuinely incredible. Where else? No, Whistlers was Friday night. Saturday night was a sit down dinner, and we ate breakfast at the hotel again. Our breakfast at the hotel was a pork. Slices of pork sandwich that was stunning.
+Genuinely incredible. Where else? No, Whisler's was Friday night. Saturday night was a sit down dinner, and we ate breakfast at the hotel again. Our breakfast at the hotel was a pork. Slices of pork sandwich that was stunning.
 
 [00:23:55] Will:  
-Sounds good. Whistler's was the name of the fancy place.
+Sounds good. Whisler's was the name of the fancy place.
 
 [00:23:58] Adam:  
-Whistler's, yes, I know about Whistler’s.
+Whisler's, yes, I know about Whisler's.
 
 [00:23:59] Will:  
-Is strong.
+Whisler's is strong.
 
 [00:24:00] Adam:  
 Yeah,

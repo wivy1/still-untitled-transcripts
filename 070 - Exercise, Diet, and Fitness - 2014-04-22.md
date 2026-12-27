@@ -314,7 +314,7 @@ I know, Jesus.
 It's not a proven franchise.
 
 [00:05:35] Adam:  
-If they're, I'm that makes me sad that they're rebooting Battlestar Galactica. What are they going to do next? The Sopranos.
+That makes me sad that they're rebooting Battlestar Galactica. What are they going to do next? The Sopranos.
 
 [00:05:43] Norm:  
 They've rebooted Knight Rider already.
@@ -329,7 +329,7 @@ They'll never reboot.
 No - that's that makes me very sad.
 
 [00:05:52] Norm:  
-It was - speaking of original television, though and you mentioned Lost, and when you talk to Damon Lindelof
+Speaking of original television, though and you mentioned Lost, and when you talk to Damon Lindelof
 
 [00:05:57] Adam:  
 Yeah.

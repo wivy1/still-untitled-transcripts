@@ -731,10 +731,10 @@ That cold open is really strong, and then the whole rest of the movie fails to d
 Wow, okay.
 
 [00:17:49] Will:  
-gorgeous! It is the it's like I'm really glad that he still gets to make movies. If that makes like, I didn't like the movie, but I'm really glad that that movie exists. How's that?
+gorgeous! It's like I'm really glad that he still gets to make movies. If that makes like, I didn't like the movie, but I'm really glad that that movie exists. How's that?
 
 [00:17:59] Adam:  
-I you know I think we've talked about this before. I think what is the last Wachowski?
+You know, I think we've talked about this before. I think what is the last Wachowski?
 
 [00:18:07] Will:  
 Jupiter Ascending.
