@@ -293,7 +293,7 @@ a little pamphlet we got.
 Yeah, about the technologies that trickle.
 
 [00:13:58] Dave Miller:  
-Every year that comes out talks about probably 1,000 or so spinoff technologies into non aerospace sectors that that NASA makes every year, and we publish these. You can download them from our website, NASA Spinoffs. The there's a lot of examples of things that we've spun off.
+Every year that comes out talks about probably 1,000 or so spinoff technologies into non aerospace sectors that NASA makes every year, and we publish these. You can download them from our website, NASA Spinoffs. The there's a lot of examples of things that we've spun off.
 
 [00:14:16] Will:  
 Stuff like Velcro and Tang.
