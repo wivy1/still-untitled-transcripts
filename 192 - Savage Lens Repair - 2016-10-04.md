@@ -338,7 +338,7 @@ It's a normal. It's what the most
 having an audience.
 
 [00:09:38] Will:  
-There’s another Seinfeld joke. More people are afraid of talking in front of a crowd of people, speaking at the funeral, and being in it.
+There’s another Seinfeld joke. More people are afraid of talking in front of a crowd of people, speaking at your funeral, and being in it.
 
 [00:09:46] Norm:  
 It's why we do it with it in front of the camera, not actual real people. And even an audience of one can be stressful.
