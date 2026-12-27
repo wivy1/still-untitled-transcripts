@@ -784,17 +784,17 @@ No, no, he's Keanu Reeves.
 [00:24:11] Will:  
 You are thinking of a different movie, dude.
 
-[00:24:12] Unknown speaker:  
+[00:24:12] Norm:  
 No, I no.
 
 [00:24:12] Adam:  
 It's Jeff. Sorry, you are thinking of Speed.
 
 [00:24:16] Will:  
-It's Jeff Daniels. No,
+It's Jeff Daniels.
 
-[00:24:17] Adam:  
-no, no, no. Hold... Continue, and I will.
+[00:24:17] Norm:  
+No, no, no, no. Hold... Continue, and I will.
 
 [00:24:20] Will:  
 You are right. Gary Busey is his partner in Speed, isn't he?

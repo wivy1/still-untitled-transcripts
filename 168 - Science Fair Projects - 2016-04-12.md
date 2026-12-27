@@ -254,13 +254,13 @@ But still,
 as opposed to these $60 monsters.
 
 [00:06:39] Adam:  
-One would assume. I mean, one of the reasons you have government is to make sure that everyone's going to play by the rules, and these there was no there was there was no so. There is now legislation requiring parking meters to be accurate, and it's called Lammer’s Law.
+One would assume. I mean, one of the reasons you have government is to make sure that everyone's going to play by the rules, and these there was no, so. There is now legislation requiring parking meters to be accurate, and it's called Lammer’s Law.
 
 [00:06:53] Norm:  
 Wow!
 
 [00:06:54] Adam:  
-That's that is that's science.
+That's science.
 
 [00:06:56] Norm:  
 But she took away the ability for the guy who'd know which meters would be the best ones to park at. The insider, the valuable local guide information.

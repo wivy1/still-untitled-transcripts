@@ -287,7 +287,7 @@ How many? Look at that! Like that track. Right, if they had individual mics or a
 So many.
 
 [00:10:17] Adam:  
-90 tracks. It's it is incredible how much is actually going on and how calm everybody is while they're doing it. It literally, it was so inspiring to watch. But even more, like they're just spooling it up. All right, we're gonna go to scene 42B times one-seven. Great, everyone ready? Yeah. And we're talking. All of a sudden, they're just playing like and recording, and they're like, " Oh, we like that one. Let's do it again."
+90 tracks. It is incredible how much is actually going on and how calm everybody is while they're doing it. It literally, it was so inspiring to watch. But even more, like they're just spooling it up. All right, we're gonna go to scene 42B times one-seven. Great, everyone ready? Yeah. And we're talking. All of a sudden, they're just playing like and recording, and they're like, " Oh, we like that one. Let's do it again."
 
 [00:10:44] Norm:  
 I keep thinking about that scene in " Forgetting Sarah Marshall," where his character does the score for a CSI type show.

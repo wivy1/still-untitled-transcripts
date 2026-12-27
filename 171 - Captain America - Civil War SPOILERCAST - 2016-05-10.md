@@ -971,7 +971,7 @@ Mentally unprepared.
 Aunt May is played by Marisa Tomei. Who I fear will never love me as much as I love her,
 
 [00:22:26] Norm:  
-but Tony Tony Stark says as much in the movie.
+but Tony Stark says as much in the movie.
 
 [00:22:29] Adam:  
 Yeah, like
@@ -986,7 +986,7 @@ I love a little age appropriate flirting too. Yeah, thank you, movies.
 Right. Um. Well, but
 
 [00:22:42] Adam:  
-Tom Holland, so he plays the classic Marvel Spider-Man. He talks through constantly through all the action sequences. And there's a point
+Tom Holland, so he plays the classic Marvel Spider-Man. He talks constantly through all the action sequences. And there's a point
 
 [00:22:50] Will:  
 two people.

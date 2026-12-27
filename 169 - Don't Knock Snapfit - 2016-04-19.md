@@ -641,7 +641,7 @@ What
 they have a concrete saw now?
 
 [00:11:47] Adam:  
-Oh, I love that. I have a one of those Husqvarna cut off
+Oh, I love that. I have one of those Husqvarna cut off
 
 [00:11:51] Will:  
 the chain, the
@@ -659,7 +659,7 @@ I have actually with that very device.
 I've it's been documented.
 
 [00:11:58] Adam:  
-It's been documented. But wait, there is a there is an instrument on the dashboard, a dashboard of Apollo 11
+It's been documented. But wait, there is an instrument on the dashboard, a dashboard of Apollo 11
 
 [00:12:05] Will:  
 control panel.
