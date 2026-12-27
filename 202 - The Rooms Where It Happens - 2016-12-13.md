@@ -50,10 +50,10 @@ And he's actually breaking down what's wrong with it because it definitely one o
 Open that up as much as possible.
 
 [00:02:22] Adam:  
-It's hard to unlearn that. And so he's referring to Katharine Hepburn's particular way of speaking. That's it's an accent, but it's not really an accent from a place as much as it is from a person. It's an
+It's hard to unlearn that. And so he's referring to Katharine Hepburn's particular way of speaking. That's it's an accent, but it's not really an accent from a place as much as it is from a person.
 
 [00:02:31] Will:  
-East Coast prep school accent, is what it is.
+It's an East Coast prep school accent, is what it is.
 
 [00:02:34] Adam:  
 Yes, but it's also still quite hers and hers alone. So he calls it an idiolect.
