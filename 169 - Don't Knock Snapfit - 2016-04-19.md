@@ -107,7 +107,7 @@ Yes, they're still going on.
 Jackhammering
 
 [00:01:47] Norm:  
-still from last week. The water problem is still there. But Bandai makes they own Gundam and the whole Gundam universe. But they make they've perfected the art of making these model kits that are just snap kits.
+still from last week. The water problem is still there. But Bandai makes they own Gundam and the whole Gundam universe. But they've perfected the art of making these model kits that are just snap kits.
 
 [00:02:02] Will:  
 Oh, they're snap kits. They're not glue.

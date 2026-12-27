@@ -115,7 +115,10 @@ Here's what happened: is he was staring through the door, trying. I was aware of
 [00:02:25] Rebecca:  
 Did you stand up holding like I'm picturing you with like a bunch of old banana peels in one hand
 
-[00:02:30] Unknown speaker:  
+[00:02:30] Adam:  
+Mannequin hands.
+
+[00:02:31] Rebecca:  
 Mannequin hands.
 
 [00:02:32] Adam:  

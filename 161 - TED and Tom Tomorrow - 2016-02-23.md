@@ -173,7 +173,7 @@ Chris Anderson, not Wired's Chris Anderson, but future and now of course TED's C
 Chris Anderson, who apparently got out of the magazine industry at just the right time.
 
 [00:03:33] Will:  
-It was I waited 10 more years before after he left, and I was like, " That well, that was 10 10 years down the tube." But no, Chris is an incredibly smart guy, and he's put together this conference that is - it's almost become a parody of itself in some ways, but it's still - it sounds like an amazing event, something I've always wanted to go to.
+It was I waited 10 more years before after he left, and I was like, " Well, that was 10 years down the tube." But no, Chris is an incredibly smart guy, and he's put together this conference that is - it's almost become a parody of itself in some ways, but it's still - it sounds like an amazing event, something I've always wanted to go to.
 
 [00:03:51] Adam:  
 It is definitely a gold standard in public speaking of a certain type. It is not a stump speech campaign, but it is like TED has almost invented its own style of a certain kind of talk. They last between 14 and 18 minutes. Some of them are as short as six minutes if you're a TED fellow. And the requirement is ideas worth spreading. So everyone has their own style of doing these kind of talks. And I, like I said, I've done talks in this genre before, but to do this up on the main stage on the big red dot in front of a crowd of 1,600 of really some of the biggest brains in the world right now.

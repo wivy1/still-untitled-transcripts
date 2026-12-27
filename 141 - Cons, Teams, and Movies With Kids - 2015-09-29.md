@@ -254,7 +254,7 @@ And when you have the chronology of the temporal aspect of a party that lasts fo
 Oh my God!
 
 [00:05:26] Norm:  
-Die Hard in one evening to transition from.
+Die Hards in one evening to transition from.
 
 [00:05:29] Adam:  
 Oh, no way!

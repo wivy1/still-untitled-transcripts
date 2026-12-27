@@ -329,7 +329,7 @@ Edison's last breath
 Oh, right!
 
 [00:12:27] Will:  
-is in the Henry Ford Museum. It's one another one of the great museums.
+is in the Henry Ford Museum. It's another one of the great museums.
 
 [00:12:33] Norm:  
 So 12 years later.

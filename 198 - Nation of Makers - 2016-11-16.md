@@ -434,7 +434,7 @@ Yeah.
 Centered inside.
 
 [00:11:13] Will:  
-Right. Like my feet were hanging out the bottom in a way that it probably wasn't intended, but that's fine. A pair of white sneakers. At some point, nobody minded.
+Right. Like my feet were hanging out the bottom in a way that it probably wasn't intended, but that's fine. A pair of white sneakers. Nobody minded.
 
 [00:11:19] Norm:  
 You should just burst through. Like.

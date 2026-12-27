@@ -272,7 +272,7 @@ pamphlets and other stuff. And so I started to think, I started to realize when 
 How big on the frame was that?
 
 [00:07:27] Adam:  
-It's tiny. I mean, you really could see. I mean, it's as if I'm holding it 30 feet away from you. Okay, but I could I could tell I'm looking at big roads and small roads.
+It's tiny. I mean, you really could see. I mean, it's as if I'm holding it 30 feet away from you. Okay, but I could tell I'm looking at big roads and small roads.
 
 [00:07:35] Norm:  
 You knew it was a map.
