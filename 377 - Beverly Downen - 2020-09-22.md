@@ -338,7 +338,7 @@ Right, yeah.
 I've certainly on Halloween here in San Francisco, I tend to put on a costume. But last Halloween, I put on Captain America, and I rode my Onewheel across San Francisco as Captain America therapy because I thought my therapist should see me in my natural state.
 
 [00:29:33] Beverly:  
-That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. the other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. There’s a, I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
+That's amazing. That's great. Yeah, we'll see what Halloween looks like this year. the other thing I've been noticing that a lot of cosplayers are doing is they are pivoting to creating content, like creating tutorials, or starting a YouTube channel, or like starting a Patreon, or Finding the time, they're finding the time to focus on these smaller projects and recording them, documenting them, and making tip sheets, and kind of putting putting more things back out into the community, which I think is awesome. I feel like almost everyone that I know has been doing some version of that, which is kind of neat, and I am sure that that's gonna -
 
 [00:30:21] Adam:  
 That's really exciting.
