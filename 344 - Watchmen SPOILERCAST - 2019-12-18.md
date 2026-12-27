@@ -764,7 +764,7 @@ It'll be a hoot.
 Yeah, exactly. It is. It is. It's something. It's just lovely. It's lovely to see all that stuff done and writ large and made into a real place.
 
 [00:20:36] Adam:  
-Really agreed. I and I loved like at the top line. I loved the finale. I loved the wrap up of this series.
+Really agreed. And I loved like at the top line. I loved the finale. I loved the wrap up of this series.
 
 [00:20:45] Will:  
 So like famously now Lindelof said he's only in for one season on this, but maybe eh.

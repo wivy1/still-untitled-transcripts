@@ -272,7 +272,7 @@ I just got done watching Happy, so just hearing Patton Oswalt as weird creatures
 Did you do the same double take I did? I was like, " That has to be Patton Oswalt," but it can't be Patton Oswalt. Hold on, let me check. And it was.
 
 [00:19:04] Norm:  
-It's one of the benefits of Amazon owning IMDb. You pause it in Prime, it tells you all the names of the characters. It's like, oh, that's Patton Oswalt.
+It's one of the benefits of Amazon owning IMDb. You pause it in Prime, it tells you all the names of the characters. It's like -
 
 [00:19:10] Joey:  
 really.

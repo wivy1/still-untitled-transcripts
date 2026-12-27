@@ -437,7 +437,7 @@ Whoa, fancy!
 Wow.
 
 [00:21:30] Will:  
-But yeah, the first that first season of The Good Place. I'm going to go back and watch the whole rest of it because I haven't watched the last season, which just aired earlier this year or late last year.
+But yeah, that first season of The Good Place. I'm going to go back and watch the whole rest of it because I haven't watched the last season, which just aired earlier this year or late last year.
 
 [00:21:38] Adam:  
 Yeah, I haven't either. I haven't either.
