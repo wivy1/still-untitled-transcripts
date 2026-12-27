@@ -338,7 +338,7 @@ No, as I say, it's just - Halloween's just a social event, and that you know cos
 I know it's very curious. I'm. I'm kind of interested to see how it plays out here in San Francisco, which is a very famously celebratory town for Halloween.
 
 [00:22:03] Jen:  
-Yeah I mean, I feel like everyone's doing a different version of it, but it'll - it's always like you watch the Halloween movies, you get the pumpkins, you do all that stuff. But it'd be cool to see. I don't - I haven't been invited to any yet, but it'd be cool to see if people do some like online Halloween stuff. Costume parties, and I've heard of - I think there's a pet costume party that I've heard about. So there's
+Yeah I mean, I feel like everyone's doing a different version of it, but it'll - it's always like you watch the Halloween movies, you get the pumpkins, you do all that stuff. But it'd be cool to see. I haven't been invited to any yet, but it'd be cool to see if people do some like online Halloween stuff. Costume parties, and I've heard of - I think there's a pet costume party that I've heard about. So there's
 
 [00:22:25] Adam:  
 I have always wanted to take my terrier and do the two dogs carrying a package costume for her.

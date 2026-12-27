@@ -1373,7 +1373,7 @@ But you can kind of tell the energy is slightly different
 Ooh.
 
 [00:30:23] Norm:  
-because they've it's a different take, or because they've they've. you know.
+because it's a different take, or because they've. you know.
 
 [00:30:26] Adam:  
 You should be able to gloss over that with ADR and stuff like that, shouldn't you?

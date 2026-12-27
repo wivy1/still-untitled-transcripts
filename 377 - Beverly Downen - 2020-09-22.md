@@ -257,7 +257,7 @@ And I often need a lot of guidance. Norm is a fabulous photographer for me becau
 Right.
 
 [00:21:43] Adam:  
-"Uh, left shoulder out a little bit, chin out." I mean, he'll do all these weird things that get the result for me, and I really need that.
+"Uh, left shoulder out a little bit, chin out." I mean, he'll do all these weird things that get the result from me, and I really need that.
 
 [00:21:50] Norm:  
 And that's the years of building, like knowing what parts of the costume that you want to show, Adam, or which as you've been building it, what in your head trying to. Understand what you visualize in.

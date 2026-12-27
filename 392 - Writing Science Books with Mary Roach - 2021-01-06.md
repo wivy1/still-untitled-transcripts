@@ -407,7 +407,7 @@ but you were being constructive. I mean, and that's what he saw.
 Yeah I was. It was exactly it was constructive criticism.
 
 [00:27:57] Adam:  
-I was a little shocked. I'm going to just mention another writer. I was a little shocked when Susan Orlean came out recently and said she reads everything on a on an e reader.
+I was a little shocked. I'm going to just mention another writer. I was a little shocked when Susan Orlean came out recently and said she reads everything on an e reader.
 
 [00:28:07] Mary Roach:  
 Does she?

@@ -800,7 +800,7 @@ Okay. I, for some reason, my wife does think does does like what's his name who 
 Jason Momoa. Worth, I think it's worth watching. There are two more episodes to this season of The Mandalorian. We'll come back and we'll recap it in a month or so time.
 
 [00:49:17] Adam:  
-I'm nervous. I'm nervous. I the moment in the first season that really nailed me was when IG, not IG-88, but the
+I'm nervous. I'm nervous. The moment in the first season that really nailed me was when IG, not IG-88, but the
 
 [00:49:25] Norm:  
 IG-11,

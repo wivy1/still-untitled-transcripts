@@ -26,7 +26,7 @@ Hello. We return, the three of us, just two weeks after we got together last to 
 The season has finished.
 
 [00:00:18] Norm:  
-So many of you out there have been pinging us about our thoughts and, of course, discussing among yourselves the reactions to all the revelations, not only from the end of second season of the Mandalorian, but from that big Disney announcement of their slate of Star Wars shows that Lucasfilm is now producing,
+So many of you out there have been pinging us about our thoughts and, of course, discussing among yourselves the reactions to all the revelations, not only from the end of the second season of the Mandalorian, but from that big Disney announcement of their slate of Star Wars shows that Lucasfilm is now producing,
 
 [00:00:38] Joey:  
 the Marvelization.

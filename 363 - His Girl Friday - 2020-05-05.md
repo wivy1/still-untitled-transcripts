@@ -410,13 +410,13 @@ Okay.
 As he's meeting the fiance and pretending he's mistaking the fiance for somebody else, he's doing all of these levels of stuff. They're both having like two conversations each, and then there's two other characters that are attempting to speak. And Cary, both Cary Grant and Rosalind Russell's complete mastery of every little beat. I've been watching 30 Rock, and one of my favorite things about 30 Rock is watching how well actors like Alec Baldwin hit every comedy note with just the perfect amount of inflection, like Yo-Yo Ma. And watching Cary Grant and Rosalind Russell going back and forth, having these conversations at a speed which seems impossible. One of the things I was grateful for, Norm, was that you told me to turn on subtitles, and
 
 [00:16:46] Will:  
-Yes. So I didn't turn on subtitles. My favorite scene was the when Cary Grant comes to the press room in the Hall of Justice.
+Yes. So I didn't turn on subtitles. My favorite scene was when Cary Grant comes to the press room in the Hall of Justice.
 
 [00:16:54] Adam:  
 Yeah.
 
 [00:16:54] Will:  
-And they they're they've. They've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it's it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
+And they've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it's it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
 
 [00:17:35] Norm:  
 It's I Love Lucy, right?

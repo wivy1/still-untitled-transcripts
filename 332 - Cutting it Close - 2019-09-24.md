@@ -1091,7 +1091,7 @@ But I think it makes the movie a little bit more timeless in a way than if it wa
 Susan Sarandon's luminous in the film.
 
 [00:28:37] Will:  
-Like it's that that that role. Her name is Annie Savoy, I think. Is just it's such a she's so full of shit.
+Like it's that role. Her name is Annie Savoy, I think. Is just it's such a she's so full of shit.
 
 [00:28:45] Adam:  
 Yep, and actually the stuff that I found held up the least were the things that were the big selling points of the movie back when it came out. So his speech about I'll tell you what I believe in is unwatchable to me now.
