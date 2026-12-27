@@ -422,13 +422,13 @@ Hey I was able to stop into the cave over the weekend. I guess when you weren't 
 Are you noticing a slight difference in my output?
 
 [00:19:51] Norm:  
-Oh my! I mean, if we notice it through the Dropbox that you populate on such a regular basis now, but it's so cool to see all these things in person. You know the die filer, the well, I don't want to give away because some of these we haven't published yet. But one of the things that really struck me were the stands that you put them on.
+Oh my! I mean, if we notice it through the Dropbox that you populate on such a regular basis now, but it's so cool to see all these things in person. You know the die filer, well, I don't want to give away because some of these we haven't published yet. But one of the things that really struck me were the stands that you put them on.
 
 [00:20:11] Adam:  
 Yeah,
 
 [00:20:11] Norm:  
-and are is that something that you are thinking about more now because of the small scale of these tools that you are making? That these wooden stands they're so beautiful.
+and is that something that you are thinking about more now because of the small scale of these tools that you are making? That these wooden stands they're so beautiful.
 
 [00:20:21] Adam:  
 I am, um, yeah, I am. I am still often leaving it till the end to think about what to put it on, but as you saw with my mini drill press,

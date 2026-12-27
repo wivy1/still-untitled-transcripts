@@ -460,7 +460,7 @@ Yeah, that that one I can see. That one there’s a through line there from ther
 [00:13:34] Adam:  
 I think. Am I? He's in a couple of those Merchant Ivory films, but I also get him confused sometimes with Anthony. What's his name? Silence of the Lambs.
 
-[00:13:49] Unknown speaker (Will or Norm):  
+[00:13:49] Will:  
 Hopkins.
 
 [00:13:49] Adam:  

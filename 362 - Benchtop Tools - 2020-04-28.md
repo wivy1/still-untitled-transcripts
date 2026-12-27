@@ -542,7 +542,7 @@ The philosophical explorations, you know, when William is first indoctrinated in
 and I feel like they've earned that. They've totally earned that. I have no problem with them going that far afield.
 
 [00:26:45] Norm:  
-I will say that the third season is departure thematically as well, where those themes are not explored, and it's more plot driven as to what happens as a consequence of the things that happen in season one and season two. And that is one of the reasons why I think season one, season two are better because it's it explores those philosophical ideas more thoroughly, and also with Anthony Hopkins and all of his like poetic exposition, you don't get that in the third season.
+I will say that the third season is departure thematically as well, where those themes are not explored, and it's more plot driven as to what happens as a consequence of the things that happen in season one and season two. And that is one of the reasons why I think season one, season two are better because it explores those philosophical ideas more thoroughly, and also with Anthony Hopkins and all of his like poetic exposition, you don't get that in the third season.
 
 [00:27:14] Adam:  
 There's a type of - there's a wonderful online breakdown of Hopkins' performance of one of his scenes in the first season, and they really are able to show how Hopkins works every emotional beat of the scene into his acting. Like the great actors do, you know. They're not just servicing a character; they're weaving a whole narrative of that character for you as you're watching. And Hopkins is amazing at it.
