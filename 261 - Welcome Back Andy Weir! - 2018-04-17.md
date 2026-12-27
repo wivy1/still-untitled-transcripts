@@ -235,7 +235,7 @@ Are you talking about Ready Player One?
 [00:07:46] Andy:  
 Well, okay, fair. That's very fair. That's very fair. I don't like dystopia, but I love Ready Player One.
 
-[00:07:53] Unknown speaker (Norm or Adam):  
+[00:07:53] Norm:  
 Yeah, I saw on Twitter. You like that?
 
 [00:07:53] Andy:  
