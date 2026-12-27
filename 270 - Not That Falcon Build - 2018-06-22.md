@@ -862,8 +862,11 @@ Yep, yep, yep.
 [00:23:49] Adam:  
 where a lot of it's going to be recorded by me on my phone as I go, and then we'll do a final reveal.
 
-[00:24:35] Unknown speaker (Will or Norm):  
-Cool. I'm so excited.
+[00:24:35] Unknown speaker:  
+Cool.
+
+[00:24:36] Norm:  
+I'm so excited.
 
 [00:24:36] Adam:  
 No, me too. Me too. I cannot wait to hold. So we're gonna do we're gonna do a bronze one. That's that's what we're using their foundry at Anderson.

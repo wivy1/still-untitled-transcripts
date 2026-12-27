@@ -838,8 +838,11 @@ Yeah,
 [00:34:02] Norm:  
 it's a foley artist's dream.
 
-[00:34:04] Unknown speaker (Kayte Sabicer then Norm or Kayte Sabicer):  
-It sounds, or nightmare.
+[00:34:04] Kayte Sabicer:  
+It sounds,
+
+[00:34:04] Norm:  
+or nightmare.
 
 [00:34:05] Kayte Sabicer:  
 At times, it can sound like an unbalanced washing machine too, where you're just like something is slamming around. Yeah.
