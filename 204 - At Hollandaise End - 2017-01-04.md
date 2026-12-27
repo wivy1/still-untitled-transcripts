@@ -1028,7 +1028,7 @@ So we literally rolled from Alamo and then walked over, and yeah, like
 oh, that's so cool.
 
 [00:27:50] Will:  
-It was. It was. We had a. We had like a nice dinner beforehand, and then it was awesome. And that movie. I realized some things about myself in musicals that I hadn't understood before. So we talked about it a little bit last week, right? I thought it was a phenomenal, lovely, lovely. It's not phenomenal; it's a lovely movie, right?
+It was. It was. We had like a nice dinner beforehand, and then it was awesome. And that movie. I realized some things about myself in musicals that I hadn't understood before. So we talked about it a little bit last week, right? I thought it was a phenomenal, lovely, lovely. It's not phenomenal; it's a lovely movie, right?
 
 [00:28:06] Adam:  
 I thought it was phenomenal. I really blew my mind.

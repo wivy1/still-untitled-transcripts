@@ -662,13 +662,10 @@ oh my God, was he considered at one point
 in my head
 
 [00:19:45] Adam:  
-in the norm in Norm's film studio?
+in Norm's film studio, in his head?
 
-[00:19:47] Norm:  
+[00:19:48] Norm:  
 Yeah.
-
-[00:19:47] Adam:  
-in his head
 
 [00:19:49] Will:  
 So the thing, the big. Usually, I see a movie like I watched Blade Runner, which was a fantastic film last year, and I kind of was able to take in. Plot and set design and props and characters and the whole thing all in one pass. And this movie was just so so relentless and overwhelming without being tiring.

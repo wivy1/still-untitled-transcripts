@@ -329,7 +329,7 @@ and that's actually this plays on the dark side of that mirror.
 So everybody has mustaches.
 
 [00:07:07] Adam:  
-It's a really amazing episode. In fact, the layers within layers that that episode gets to, I won't spoil it for you. Just to say that if it looks to you like it's the most lighthearted of that of this season's Black Mirror episodes, get ready because that one's still pretty freaking dark.
+It's a really amazing episode. In fact, the layers within layers that that episode gets to, I won't spoil it for you. Just to say that if it looks to you like it's the most lighthearted of this season's Black Mirror episodes, get ready because that one's still pretty freaking dark.
 
 [00:07:23] Will:  
 No, I mean, look, it's the way Black Mirror works is you're watching episodes, and at some point I'll watch it. But 2018 so far has been a little rough. Like at some point you're watching it, and then you realize that there's a turn coming, but you have no idea what the turn is. And then next thing you're kind of in a ball on the floor, weeping for the future of humanity.
@@ -542,7 +542,7 @@ I know.
 That is a terrible thing. If I have nothing to hide, what do I have to fear? That's the worst.
 
 [00:11:58] Will:  
-But I mean. The I guess the question is the thing is we're talking about Black Mirror. I'm thinking this is the closest thing we have to Twilight Zone now.
+But I mean, I guess the question is, the thing is we're talking about Black Mirror. I'm thinking this is the closest thing we have to Twilight Zone now, right?
 
 [00:11:58] Adam:  
 Oh yeah, no, like no doubt a perfectly modern updated Twilight Zone.

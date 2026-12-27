@@ -1484,13 +1484,7 @@ I don't think.
 I just assumed.
 
 [00:35:47] Adam:  
-No, you're thinking of
-
-[00:35:49] Will:  
-Aren't you thinking of
-
-[00:35:49] Adam:  
-Better Better Better off
+No, you're thinking of... Aren't you thinking of Better Off...
 
 [00:35:53] Will:  
 Better off Ted?
