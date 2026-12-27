@@ -134,7 +134,7 @@ Yeah. Oh man, I really want to ask them. I want to sit down with Filoni for a da
 Huh.
 
 [00:08:49] Adam:  
-Way back during Episode One, he talked about that switch, about that like learning how he wanted to. Guide the visual look and how these paintings worked out, and I feel like this is such a. There's been so many years, and we've seen so much maturation. This it's an uncommonly gorgeous show.
+Way back during Episode One, he talked about that switch, about that like learning how he wanted to. Guide the visual look and how these paintings worked out, and I feel like this is such a. There's been so many years, and we've seen so much maturation. It's an uncommonly gorgeous show.
 
 [00:09:06] Norm:  
 There's a thing that I know we're getting a little behind, maybe in terms of the episodes, but there's a podcast where the editors of the first season. So, some of the interesting things is it was a team of editors that worked on the first season of the Mandalorian. They had ever all their eight episodes in one essentially project file, and so they were working off of an Avid editing machine, system where they could pull shots and know and see the other sequences essentially from the other editors working on their edits.

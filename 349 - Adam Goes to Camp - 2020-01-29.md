@@ -1010,7 +1010,7 @@ Oh, I also love. I did this twice at the conference. Was finding out that one pe
 That's the best.
 
 [00:30:09] Adam:  
-and I was really come over here. Okay, you go and like I did that a couple times, and later on, like two folks I introduced were talking on a couch for two hours,
+and I was really, come over here, come over here. Okay, you go and like I did that a couple times, and later on, like two folks I introduced were talking on a couch for two hours,
 
 [00:30:18] Will:  
 Yep.
