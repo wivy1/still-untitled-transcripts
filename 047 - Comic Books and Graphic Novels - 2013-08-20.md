@@ -62,7 +62,7 @@ I want people to know how that kind of stuff really gets built.
 Absolutely.
 
 [00:00:52] Adam:  
-I'm really glad that's. Yeah. I'm proud of that as a piece of content.
+I'm really glad that's. I'm proud of that as a piece of content.
 
 [00:00:55] Norm:  
 And you know what? People actually called out because they obviously enjoyed the seeing the progression.

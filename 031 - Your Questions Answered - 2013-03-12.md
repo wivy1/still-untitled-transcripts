@@ -806,7 +806,7 @@ and that meant that I got to really lay into something because I knew it was goi
 If you can find somebody who'll supply tools and materials, go nuts.
 
 [00:26:46] Adam:  
-And that's theater, and that's film. I mean, I built an entire padded cell for a friend's senior thesis film at NYU for something like $25, because that's all that we had, and that refined my brain. You know, that limitation, and that's just finding that finding those ways to just get access to materials and get your hands dirty is great.
+And that's theater, and that's film. I mean, I built an entire padded cell for a friend's senior thesis film at NYU for something like $25, because that's all that we had, and that refined my brain. You know, that limitation, and that's just finding those ways to just get access to materials and get your hands dirty is great.
 
 [00:27:08] Will:  
 We're almost there. I think we're on time, so. On that note, thank you as always, Adam.

@@ -731,7 +731,7 @@ Yeah, it's, you'd have to have a slide rule like 20 feet long to do that.
 Oh, yeah, no, this is nontrivial what you can do, and one of the things it was used for very frequently was rallying for calculating rally times while racing. Um, yeah, this is.
 
 [00:15:43] Will:  
-Yeah, at some point, some guy looked up and was like, "I've I've cracked it, guys! We've broken the slide rule. We - you throw out your slide rules. This thing is going to change the world." And then nobody could figure out.
+Yeah, at some point, some guy looked up and was like, "I've cracked it, guys! We've broken the slide rule. You throw out your slide rules. This thing is going to change the world." And then nobody could figure out.
 
 [00:15:51] Adam:  
 They made something like they made hundreds of thousands of these between the '50s and the early '70s when the Texas Instruments first digital -

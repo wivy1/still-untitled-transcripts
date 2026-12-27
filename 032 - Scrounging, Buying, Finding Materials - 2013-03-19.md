@@ -266,7 +266,7 @@ It is a function of the San Francisco Unified School District. If you are a manu
 Oh, that's fantastic.
 
 [00:06:40] Adam:  
-Now I haven't gone there in years because I can afford and I can afford real materials, and I don't need to take materials from people who are trying to buy them cheaply. That's the main reason. But SCRAP supplied me with art supplies for 15 years. I love that place. I'm not actually even sure where they are right now. They might be on Napoleon or down in the, around the Bayshore district, Bayshore corridor down there.
+Now I haven't gone there in years because I can afford real materials, and I don't need to take materials from people who are trying to buy them cheaply. That's the main reason. But SCRAP supplied me with art supplies for 15 years. I love that place. I'm not actually even sure where they are right now. They might be on Napoleon or down in the, around the Bayshore district, Bayshore corridor down there.
 
 [00:07:09] Will:  
 But how would you find out about? I mean, it's, I don't know what you'd look for in the phone book.
