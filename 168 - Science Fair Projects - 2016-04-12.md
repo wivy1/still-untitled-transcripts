@@ -38,7 +38,7 @@ we do.
 It's a refreshing change. What's going on with everybody this week? Anything exciting happening today?
 
 [00:01:16] Adam:  
-Very. Thank you for asking. I'm getting on a plane tonight and taking a red eye to Washington D.C. Where in the morning I'm going to go meet my friend Dave Lavery I’m going to go meet him at NASA just to talk about some stuff. But after that,
+Very. Thank you for asking. I'm getting on a plane tonight and taking a red eye to Washington D.C. Where in the morning I'm going to go meet my friend Dave Lavery at NASA just to talk about some stuff. But after that,
 
 [00:01:30] Will:  
 at Goddard or downtown NASA? NASA,

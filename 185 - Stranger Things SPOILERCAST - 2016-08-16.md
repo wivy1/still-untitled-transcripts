@@ -1160,7 +1160,7 @@ Here's the other thing I really loved about the show. It's hilarious to hear Win
 Absolutely.
 
 [00:30:25] Adam:  
-And you know that voice of hers. I grew up with it, right? Yeah. I grew up with it in Heathers and Roxy Carmichael and Mermaids and everything. Girl interrupted. Mm-hmm. And she her acting is fantastic. She has to carry a lot of being the person who's sounding the alarm the earliest. The alarm sounds like it's crazy. She knows this, and repeatedly in the opening few episodes, she keeps on saying. She keeps on ending up going. I know. I know this sounds crazy. Yeah. I need you to trust me. And there's a way in which she brings a genuineness to that delivery each time it happens that drew me back into the character.
+And you know that voice of hers. I grew up with it, right? Yeah. I grew up with it in Heathers and Roxy Carmichael and Mermaids and everything. Girl interrupted. And her acting is fantastic. She has to carry a lot of being the person who's sounding the alarm the earliest. The alarm sounds like it's crazy. She knows this, and repeatedly in the opening few episodes, she keeps on saying. She keeps on ending up going. I know. I know this sounds crazy. Yeah. I need you to trust me. And there's a way in which she brings a genuineness to that delivery each time it happens that drew me back into the character.
 
 [00:30:45] Rebecca:  
 Yeah,
@@ -1310,7 +1310,7 @@ Yeah.
 So if they tell him look, okay, so this is what happened. We think she's still out there. So he's going to play along so that he can continue to get that information and come back and save Eleven.
 
 [00:34:09] Adam:  
-And speaking of, I think the centerpiece of the show to me is the actors. The acting performance of the girl that plays Eleven.
+And speaking of, I think the centerpiece of the show to me is the acting performance of the girl that plays Eleven.
 
 [00:34:17] Rebecca:  
 Yes, amazing.

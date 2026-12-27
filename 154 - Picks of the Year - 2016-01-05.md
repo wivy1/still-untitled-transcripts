@@ -953,7 +953,7 @@ Okay, that's pretty good. I played a game while you were on the phone.
 Yeah.
 
 [00:26:38] Will:  
-Mario Maker. So Mario Maker is a. It's exactly what the name says. Yeah. It is the. It is art assets and rules from Mario, Super Mario Brothers 3, Super Mario World. I think that's it.
+Mario Maker. So Mario Maker is a. It's exactly what the name says. Yeah. It is the. It is art assets and rules from Super Mario Brothers, Super Mario Brothers 3, Super Mario World. I think that's it.
 
 [00:26:53] Adam:  
 Yeah.

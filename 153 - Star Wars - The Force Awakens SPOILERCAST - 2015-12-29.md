@@ -125,7 +125,7 @@ Just as a side note, if you live in San Francisco, and more specifically, if you
 Some hyper local Star Wars.
 
 [00:02:54] Adam:  
-Hyper local, wonderful movie theater, with a full bar and full restaurant - restaurant menu with good food, good people. Five different movie theaters, one 90 seat, several between 30 and 40 seats, and then one. I guess it's like 300.
+Hyper local, wonderful movie theater, with a full bar and full restaurant menu with good food, good people. Five different movie theaters, one 90 seat, several between 30 and 40 seats, and then one. I guess it's like 300.
 
 [00:03:11] Norm:  
 Yeah, the 300 one. That's the one actually playing 2D Star Wars.
@@ -461,7 +461,7 @@ Super
 Eight is to me, you know, it is. He's bottle fed on Spielberg, and he takes that, and I felt like he was giving me back my childhood, what I wanted from Episode One.
 
 [00:10:15] Will:  
-Well, that had the twist. That had enough. That had more of a twist on the ET formula than this does on the Star Wars formula. And I think part of the problem with taking the theme and the structure of Star Wars and updating it is that it's the core theme that shaped cinema, this type of cinema for the last 30 40 years, which is you know it's a it's the hero's journey, right? It's the unknown comes up, goes blah blah blah all the way through, saves the universe.
+Well, that had the twist. That had enough. That had more of a twist on the ET formula than this does on the Star Wars formula. And I think part of the problem with taking the theme and the structure of Star Wars and updating it is that it's the core theme that's shaped cinema, this type of cinema for the last 30 40 years, which is you know it's a it's the hero's journey, right? It's the unknown comes up, goes blah blah blah all the way through, saves the universe.
 
 [00:10:43] Norm:  
 You talk about the two most successful per movie franchises in cinema history. It's Star Wars and Harry Potter, and both of those. Are the same story,

@@ -308,7 +308,7 @@ I agree. I agree. But the yeah, David Tennant's a terrific, complex. You're abso
 She's the one I didn't like that much in the show.
 
 [00:10:48] Adam:  
-Oh man, she's yeah, she's a terrific actress. I thought Luke, the guy that’s in the show, the guy that played Luke Cage was wonderful. Again, we should do a full spoiler cast about this, but Jessica Jones, full marks.
+Oh man, she's yeah, she's a terrific actress. I thought the guy that played Luke Cage was wonderful. Again, we should do a full spoiler cast about this, but Jessica Jones, full marks.
 
 [00:10:57] Will:  
 You convinced me.

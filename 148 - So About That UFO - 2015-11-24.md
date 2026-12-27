@@ -692,7 +692,7 @@ Oh yeah,
 Everybody watched TV shows.
 
 [00:14:35] Adam:  
-Television viewing per show has gone way down, so radically down. I was reading the recent oral history of Sports Night, Aaron Sorkin's first big show with Felicity Huffman, Josh Charles, and Peter Krause, and That show was canceled, and its ratings were 17 to 18 million viewers a week. That’s crazy. That would be the number one show on television today. Oh, yeah. But back then that was cancelable numbers.
+Television viewing per show has gone way down, so radically down. I was reading the recent oral history of Sports Night, Aaron Sorkin's first big show with Felicity Huffman, Josh Charles, and Peter Krause, and That show was canceled, and its ratings were 17 to 18 million viewers a week. That would be the number one show on television today. But back then that was cancelable numbers.
 
 [00:15:02] Will:  
 Well, and I mean now, if you look at like the whole breadth of cable TV, a tested video gets 50 or 60 thousand views over the 24 hour period. Probably has more people watching it than a lot of stuff on like B and C tier cable.

@@ -1013,7 +1013,7 @@ I took. I took. So I watched the first two episodes, one after the other. I just
 To digest,
 
 [00:30:19] Will:  
-At least. so I can think about it and then roll back and watch the like. If I if there is like the second episode, I'd watch the first. I'd watched it before. I watched it again last night. I am gonna go back and pick some certain bits of that Mm-hmm. Because I want to see like the interaction between. I can't remember the programmer's name, but he's the he's from Hunger. He's the guy from Hunger Games. He played Beetee in Hunger Games.
+At least. so I can think about it and then roll back and watch the like. If I if there is like the second episode, I'd watch the first. I'd watched it before. I watched it again last night. I am gonna go back and pick some certain bits of that because I want to see like the interaction between. I can't remember the programmer's name, but he's the he's from Hunger. He's the guy from Hunger Games. He played Beetee in Hunger Games.
 
 [00:30:40] Adam:  
 Yeah. Yeah, he's one of the Hemsworths. He's right.

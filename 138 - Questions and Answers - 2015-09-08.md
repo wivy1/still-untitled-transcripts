@@ -602,7 +602,7 @@ Exactly, but that practice of so, let's see, best practices. One is to have your
 And the finer your sandpaper, the more frequently you have to switch it, right?
 
 [00:21:15] Adam:  
-It's true, absolutely. You'll gum it up quickly, and then with your so you're, so you'll have a toolbox, but then you'll also have the project box, and I recommend those be separate. That means that you could even let's say have a box with the towel in it and the work inside the towel, and the towel goes like that, so that when you want to sand, you open it up, pull it out, you sand above it, you work on it, and then you pop. Do it. Put it back away.
+It's true, absolutely. You'll gum it up quickly, and then with your, so you'll have a toolbox, but then you'll also have the project box, and I recommend those be separate. That means that you could even let's say have a box with the towel in it and the work inside the towel, and the towel goes like that, so that when you want to sand, you open it up, pull it out, you sand above it, you work on it, and then you pop. Do it. Put it back away.
 
 [00:21:39] Will:  
 So when you say a project box and a toolbox, you mean a place to keep your tools that's separate from, and then you keep a separate box for your projects.
