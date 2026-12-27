@@ -430,7 +430,7 @@ Kishore was there.
 [00:13:04] Norm:  
 A couple panels. Sorry.
 
-[00:13:05] Unknown:  
+[00:13:05] Adam:  
 Mayor McCheese.
 
 [00:13:05] Unknown:  
