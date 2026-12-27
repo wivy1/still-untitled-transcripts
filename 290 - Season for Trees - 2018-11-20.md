@@ -638,7 +638,7 @@ Well, it's the old, you know, when you play like a video game that involves you 
 I mean, I basically learned how to drive on Monaco Grand Prix on Sega Genesis.
 
 [00:22:57] Will:  
-Pretty good.
+It's pretty good.
 
 [00:22:57] Unknown speaker:  
 It’s a good game.
@@ -665,7 +665,7 @@ Super enjoyable.
 It's a pretty good decade.
 
 [00:23:09] Adam:  
-Weird to have a decade when I was already a functioning, rent-paying adult be a decade of nostalgia. That's peculiar. But now we're watching the '70s, and that's even cooler because that's my childhood. That's my youth, right?
+It's weird to have a decade when I was already a functioning, rent-paying adult be a decade of nostalgia. That's peculiar. But now we're watching the '70s, and that's even cooler because that's my childhood. That's my youth, right?
 
 [00:23:24] Will:  
 A lot of screen-printed shirts.

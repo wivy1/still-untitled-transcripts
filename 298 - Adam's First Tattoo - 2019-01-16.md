@@ -140,7 +140,7 @@ Yeah.
 But is it like [unclear: a / uh, i-] is it the commitment to the object? You don't know what that object is. Or the mental hurdle of this is going to be with you for the rest of your life.
 
 [00:03:59] Adam:  
-It's both of those things, and I think it's thinking. I for me, it was thinking. I also had the added thing of I wanted utility out of it, and that's when I realized, oh my god, I should get a ruler. I would use it all the time. There's famously there's a chef who has, and I can't remember who it is. They have two dotted lines on their left palm, one for a teaspoon and one for a tablespoon of salt.
+It's both of those things, and I think it's thinking. For me, it was thinking. I also had the added thing of I wanted utility out of it, and that's when I realized, oh my god, I should get a ruler. I would use it all the time. There's famously there's a chef who has, and I can't remember who it is. They have two dotted lines on their left palm, one for a teaspoon and one for a tablespoon of salt.
 
 [00:04:22] Norm:  
 That's really cool.
@@ -149,7 +149,7 @@ That's really cool.
 Yeah,
 
 [00:04:23] Norm:  
-but how how high?
+but how high?
 
 [00:04:25] Adam:  
 Well, I think well, there's a standard mound, right? It makes that angle of repose that that particulate matter does, and it's meant to accommodate that. Unfortunately, over the years, areas that move a lot tend to wear away the tattoo, so it requires. I would wager they've had to have it touched up. But yeah, so the pressure of like, what am I going to get? It's going to be permanent. I'm going to live with it for the rest of my life.

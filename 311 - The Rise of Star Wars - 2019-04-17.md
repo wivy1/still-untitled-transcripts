@@ -497,10 +497,10 @@ Can we talk about celebration now?
 Let's do it. Okay. So, Star Wars. Being a Monsterpalooza meant I was not in Chicago for Star Wars Celebration.
 
 [00:09:59] Will:  
-Being in San Francisco meant I wasn't in Chicago for Celebration. I'll
+Being in San Francisco meant I wasn't in Chicago for Celebration.
 
 [00:10:03] Norm:  
-actually confess, our press application was denied.
+I'll actually confess, our press application was denied.
 
 [00:10:06] Jeremy:  
 What? Yeah.

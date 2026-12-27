@@ -227,7 +227,7 @@ A fine CBS product.
 The one that Stephen King was the one he signed off on because he hated the movie. That one was shot, I believe. In the hotel, that was it that actually inspired the book.
 
 [00:06:49] Will:  
-That that thing with the movie and the author of the book not agreeing with each other,
+That thing with the movie and the author of the book not agreeing with each other,
 
 [00:06:54] Adam:  
 totally fine.
@@ -239,7 +239,7 @@ Yeah, it's totally fine. Like it happened with 2001. I mean, even though that wa
 Interesting. Different mediums.
 
 [00:07:03] Will:  
-Yeah, it's a different. It's a different. It's a little bit different story, even. Yeah, and the book Shining is very different from the movie Shining, but yeah, they're both
+Yeah, it's a little bit different story, even. Yeah, and the book Shining is very different from the movie Shining, but yeah, they're both
 
 [00:07:11] Adam:  
 oh yeah,

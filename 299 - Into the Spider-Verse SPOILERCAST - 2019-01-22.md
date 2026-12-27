@@ -1445,7 +1445,7 @@ yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm th
 Oh, right, okay.
 
 [00:34:03] Will:  
-But you know the you know there's any number of those kind of witty bon mots that go back and forth like four lines too long. And then the scene with the roommate when they're in Miles Morales' dorm room is some like straight up '30s style silent movie physical comedy genius.
+But you know there's any number of those kind of witty bon mots that go back and forth like four lines too long. And then the scene with the roommate when they're in Miles Morales' dorm room is some like straight up '30s style silent movie physical comedy genius.
 
 [00:34:23] Adam:  
 So much fun and such

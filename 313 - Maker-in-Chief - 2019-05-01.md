@@ -134,13 +134,13 @@ There has been a lot going on. There are a lot of projects to alert people to. I
 There's a copy.
 
 [00:01:33] Adam:  
-There is a. Here is a. So, a couple of things when you write a book, which is harder than I. Everyone says writing a book is hard.
+Here is a copy. So, a couple of things when you write a book, which is harder than I. Everyone says writing a book is hard.
 
 [00:01:40] Will:  
 It's hard.
 
 [00:01:40] Adam:  
-I'm here to say they're all right. It's really hard. Simon and Schuster's imprint Atria were my partners in this. They were amazing, but getting your hardcover, getting the hardcover book with a jacket. In the end papers and all the illustrations is so thrilling.
+I'm here to say they're all right. It's really hard. Simon and Schuster's imprint Atria were my partners in this. They were amazing, but getting your hardcover, getting the hardcover book with a jacket and the end papers and all the illustrations is so thrilling.
 
 [00:01:55] Steph:  
 The tangible,

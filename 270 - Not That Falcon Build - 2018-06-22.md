@@ -416,7 +416,7 @@ yeah,
 yeah, six positions, yeah. It's a whole thing
 
 [00:10:13] Will:  
-world's most nightmare survivor puzzle.
+world's most nightmarish survivor puzzle.
 
 [00:10:15] Adam:  
 It was really fun,
@@ -425,7 +425,7 @@ It was really fun,
 yeah,
 
 [00:10:15] Adam:  
-and deeply satisfying to figure, shunk shunk shunk, and figure it out, and then gluing it all together with caulk
+and deeply satisfying to figure it, shunk shunk shunk, and figure it out, and then gluing it all together with caulk
 
 [00:10:15] Unknown speaker:  
 Mm-hmm.
