@@ -1255,9 +1255,6 @@ Okay, Deadpool. Yeah. And, the Jungle Book.
 [00:30:41] Will:  
 What about Zootopia?
 
-[00:30:41] Unknown speaker:  
-Wasn't it in there?
-
 [00:30:43] Norm:  
 Zootopia is also there, but I am going to instead I am going to say the Jungle Book.
 
