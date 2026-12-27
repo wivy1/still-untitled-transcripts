@@ -22,10 +22,10 @@ Wow, they didn't hear that.
 [00:00:41] Will:  
 Oh, we're going to put the whole thing.
 
-[00:00:43] Unknown speaker (Will or Adam):  
+[00:00:43] Will:  
 [unclear: You should just start the whole thing in / You should just start the whole thing?].
 
-[00:00:45] Unknown speaker (Norm or Norm then Adam or Will then Norm):  
+[00:00:45] Norm:  
 No, no, no, no, no, no.
 
 [00:00:47] Will:  

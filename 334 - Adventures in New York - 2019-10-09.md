@@ -1045,7 +1045,7 @@ That sound and then clapping gasp and then cheers.
 [00:28:04] Adam:  
 Yeah,
 
-[00:28:04] Unknown speaker (Adam or Will):  
+[00:28:04] Will:  
 it was so good.
 
 [00:28:05] Adam:  

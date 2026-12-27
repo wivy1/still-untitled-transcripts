@@ -976,7 +976,7 @@ Is Vincent D'Onofrio the first one? Right,
 [00:28:28] Adam:  
 Vincent D'Onofrio.
 
-[00:28:28] Unknown speaker (Adam or Will):  
+[00:28:28] Adam:  
 The first one is the first one.
 
 [00:28:29] Will:  
