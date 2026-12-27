@@ -740,7 +740,7 @@ No, I was gonna say if there is a movie you want us to watch and talk about, and
 Excellent.
 
 [00:32:47] Will:  
-On the Tech Pod this week at techpod.content.town, we had a friend of tested Mike Mika on and talked about how old video games worked. So we talked about like how electronics wizards turned dumb circuits into games like Pong, all the way through how you own and maintain arcade machines, and like the we talked about the end of CRTs and. All the way through to like FPGA-based emulators that can basically reprogram these FPGA emulators are amazing because you can buy a thing for $150 that basically replicates the actual circuitry in an old console or arcade machine.
+On the Tech Pod this week at techpod.content.town, we had a friend of tested Mike Mika on and talked about how old video games worked. So we talked about like how electronics wizards turned dumb circuits into games like Pong, all the way through how you own and maintain arcade machines, and like we talked about the end of CRTs and. All the way through to like FPGA-based emulators that can basically reprogram these FPGA emulators are amazing because you can buy a thing for $150 that basically replicates the actual circuitry in an old console or arcade machine.
 
 [00:33:30] Adam:  
 Oh my god! Wow.

@@ -203,7 +203,7 @@ right? Yeah. And there's a way, like I really love that shared experience, but I
 Yeah.
 
 [00:05:23] Adam:  
-So I think I my biggest problem as a writer when I'm trying to make a joke is that I don't set up my jokes enough. I suffer Chris Rock's admonition that you got to set your joke up really solid. So I got to work on that one.
+So I think my biggest problem as a writer when I'm trying to make a joke is that I don't set up my jokes enough. I suffer Chris Rock's admonition that you got to set your joke up really solid. So I got to work on that one.
 
 [00:05:37] Mark Rober:  
 Yeah, I feel like there is something there. I think that is the truth of it. Like everyone has that experience. It's just like your problem is you just have made and have dealt with and have seen so much cool stuff that your junk drawer is just by definition much larger than everyone else's.

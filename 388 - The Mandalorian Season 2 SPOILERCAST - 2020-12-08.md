@@ -56,7 +56,7 @@ That's amazing.
 Yeah.
 
 [00:00:39] Norm:  
-We're gonna get to the episode. So as we're recording this depending on when you're listening to this episode Mandalorian, Mandalorian season two has not finished airing yet on a week by week basis. We are through episode -
+We're gonna get to the episode. So as we're recording this depending on when you're listening to this episode, Mandalorian season two has not finished airing yet on a week by week basis. We are through episode -
 
 [00:00:51] Adam:  
 two episodes left, right?
