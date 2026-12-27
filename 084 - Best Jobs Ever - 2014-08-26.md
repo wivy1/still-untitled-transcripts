@@ -293,7 +293,7 @@ Earthquaker truck.
 Garbage day.
 
 [00:08:06] Adam:  
-Oh right, and that that those animations were done by an illustrator, a wonderful illustrator named Bob Blechman, and he had an animation company in Midtown, actually in the Diamond District on 47th Street, called the Ink Tank. Still one of the great names for an animation company ever. Yeah, and his office was on the top floor of this 14-story building in the Diamond District, and he had when he rented it, it was drop ceiling and like drywall, and he knocked out the drywall to find all of this like wood wainscoting from the turn of the century and restored the office to its turn of the century glory.
+Oh right, and those animations were done by an illustrator, a wonderful illustrator named Bob Blechman, and he had an animation company in Midtown, actually in the Diamond District on 47th Street, called the Ink Tank. Still one of the great names for an animation company ever. Yeah, and his office was on the top floor of this 14-story building in the Diamond District, and he had when he rented it, it was drop ceiling and like drywall, and he knocked out the drywall to find all of this like wood wainscoting from the turn of the century and restored the office to its turn of the century glory.
 
 [00:08:45] Unknown speaker:  
 Wow.
