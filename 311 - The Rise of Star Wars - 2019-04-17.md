@@ -1379,13 +1379,13 @@ Did you guys play Battlefront 2?
 or is he a sentinel robot with a hologram head? But I don't know how canonical that is.
 
 [00:26:03] Jeremy:  
-It's interesting that they visit. I feel
+It's interesting that they visit.
 
 [00:26:05] Will:  
-like that's canonical, isn't that? I What Mitch said?
+I feel like that's canonical, isn't that? What Mitch said?
 
 [00:26:06] Norm:  
-think it is, but they're also not mutually exclusive.
+I think it is, but they're also not mutually exclusive.
 
 [00:26:06] Will:  
 That’s true.
@@ -1829,7 +1829,7 @@ Third person, wall running. Yeah, And then the other -
 The Jedi does wall run.
 
 [00:35:00] Norm:  
-Yeah. Yes. Yes. The big other big panel was for. The Mandalorian, the Star Wars TV show.
+Yeah. Yes. Yes. The other big panel was for. The Mandalorian, the Star Wars TV show.
 
 [00:35:06] Will:  
 No, that's actually Boba Fett helmet. He is a Mandalorian, but he's not the Mandalorian.

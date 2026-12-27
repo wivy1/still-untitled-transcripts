@@ -1478,16 +1478,10 @@ It's the red wedding.
 Red Wedding, I was going to say.
 
 [00:33:30] Will:  
-I was going to say red wedding. I haven't even watched Game of Thrones. Like having watched people on Twitter watch Game of Thrones, having read the books and knowing what was coming, I was
-
-[00:33:39] Norm:  
-like, " Is this
-
-[00:33:39] Will:  
-going to be the episode? Oh, yeah, this is
+I was going to say red wedding. I haven't even watched Game of Thrones. Like having watched people on Twitter watch Game of Thrones, having read the books and knowing what was coming, I was like, "Is this going to be the episode? Oh, yeah, this is the episode."
 
 [00:33:41] Norm:  
-the episode. That's the reason, right? You have this incredible fan base that withheld and it wouldn't exist today.
+That's the reason, right? You have this incredible fan base that withheld and it wouldn't exist today.
 
 [00:33:48] Adam:  
 So they're talking

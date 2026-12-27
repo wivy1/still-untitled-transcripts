@@ -449,7 +449,7 @@ I but I am seriously looking forward. To New York Comic Con,
 yeah, you are going to be wearing the Martian suit. It's going to be really great. People are going to be really excited.
 
 [00:12:08] Adam:  
-It's not the Martian suit. We're not done. We're just started.
+It's not the Martian suit. We're not done. We just started.
 
 [00:12:13] Norm:  
 Just

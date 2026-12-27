@@ -77,7 +77,7 @@ I always try to be very like. Sort of non-confrontational, or like I ease people
 You know, it's funny
 
 [00:02:21] Adam:  
-Also, the stakes are low.
+The stakes are low.
 
 [00:02:22] Kayte:  
 Yeah.
