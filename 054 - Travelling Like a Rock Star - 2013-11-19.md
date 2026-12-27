@@ -932,10 +932,10 @@ He's the Winter Soldier.
 I have no internet, so I'm not going to know when Canadian Thanksgiving is. I bet people will tell us in the comments.
 
 [00:25:17] Adam:  
-Yes, tell us in the comments when Canadian Thanksgiving. We love Canada.
+Yes, tell us in the comments when Canadian Thanksgiving. We love Canadia.
 
 [00:25:19] Will:  
-I love Canada, dude.
+I love Canadia, dude.
 
 [00:25:24] Adam:  
 Poutine?

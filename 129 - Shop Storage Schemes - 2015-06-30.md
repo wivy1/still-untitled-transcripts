@@ -407,7 +407,7 @@ Has enjoyed, but he's done it in his shop.
 Yeah.
 
 [00:15:19] Adam:  
-One of the things I do to do that is I don't just go and buy the cheap black wheel wheels that you can get at the hardware store. I buy my wheels in bulk on eBay and I buy them in lots because that's the cheapest way you can find great colored non-marking rubber.
+One of the things I do to do that is I don't just go and buy the cheap black wheels that you can get at the hardware store. I buy my wheels in bulk on eBay and I buy them in lots because that's the cheapest way you can find great colored non-marking rubber.
 
 [00:15:36] Will:  
 Casters. And they're probably coming off of like somebody who's scrapping out a bunch of hardware for steel, and then they just take the casters off and put them on eBay.

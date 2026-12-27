@@ -89,7 +89,7 @@ Exactly. But it's fresh in my mind because I've been learning a bunch of woodwor
 Right.
 
 [00:01:43] Will:  
-And I wanted I was just curious about you know what your - like if you have a usual approach or if it kind of changes on a product on a project-by-project basis.
+And I wanted I was just curious about you know what your - like if you have a usual approach or if it kind of changes on a project-by-project basis.
 
 [00:01:50] Adam:  
 Well, of course there are particulars that change on a project-by-project basis, but the way you phrase that there is kind of telling. I think from a cultural standpoint. Because you listed out the things that anybody would, anybody reasonable would put on a list of ways to learn something. You read, you ask people, you ask for advice, you seek out videos, et cetera. And then at the end, you said, "And I made some mistakes, and I learned something." But the that last part that makes some mistakes that's 90% of it. I mean, that's so. To me, I can't learn. I can learn about things in the abstract, but to learn things themselves, I need a project and I need to apply myself to getting something done that I want in order to learn that thing.

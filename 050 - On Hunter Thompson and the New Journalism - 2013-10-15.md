@@ -575,7 +575,7 @@ Oh, I can only imagine.
 And Ali laughs his ass off, and they were literally like 20 minutes later. Ali's manager comes in, is like, " What's the no? You know, everyone's in trouble, including the champ."
 
 [00:14:44] Will:  
-Oh yeah. Well, I mean, the thing about it was he was so kind of the mainstream press didn't like Hunter Thompson.
+Oh yeah. Well, I mean, the thing about him was he was so kind of the mainstream press didn't like Hunter Thompson.
 
 [00:14:53] Adam:  
 Yeah.

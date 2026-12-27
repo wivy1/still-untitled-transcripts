@@ -380,7 +380,7 @@ that whatever is the best this
 month.
 
 [00:16:52] Kevin:  
-month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not. They're not. Moving that fast, or other kind of gear that you might recommend. So yeah.
+month is not going to be the best next month. But there are some camera stuff that let's say a tripod. They're not moving that fast, or other kind of gear that you might recommend. So yeah.
 
 [00:17:05] Will:  
 So do you want to you prepared a list, I think?

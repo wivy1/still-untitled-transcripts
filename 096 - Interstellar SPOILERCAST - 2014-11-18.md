@@ -227,7 +227,7 @@ Okay.
 And also, it's Thor's thing.
 
 [00:03:56] Adam:  
-So it definitely there are ways in which, in ways in which the film is incredibly sophisticated in learning from past filmmakers like Kubrick, and also I there's there's shades of feeling a little like Gravity, but exploiting the silence of space. That were really, really lovely.
+So it definitely there are ways in which, in ways in which the film is incredibly sophisticated in learning from past filmmakers like Kubrick, and also there's shades of feeling a little like Gravity, but exploiting the silence of space. That were really, really lovely.
 
 [00:04:21] Norm:  
 Shot like a documentary in some ways.

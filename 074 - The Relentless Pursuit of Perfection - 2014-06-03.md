@@ -707,7 +707,7 @@ Yeah, or can you sand the whole thing down and hit it with a coat of spray paint
 Yeah. Can you get the disc sander out and just feed that two by four into it?
 
 [00:26:38] Adam:  
-Sanding is it's funny when I taught at the Academy of Art College, which I did in like '99, 2000, around there. I didn't realize that sanding was something that could fill an entire chapter of a book to get people to understand. It's a really key thing to understand the minute taking off of material with the sander. And what a lot of people don't realize is is that they're either not using their sander robust enough, like just plow your material into it, cut loose, sand close, or they're not sanding subtly enough. Like when I'm working on a model, like a museum quality model, I'm taking a sanding stick of like a you know 220 grit sanding fingernail.
+Sanding is it's funny when I taught at the Academy of Art College, which I did in like '99, 2000, around there. I didn't realize that sanding was something that could fill an entire chapter of a book to get people to understand. It's a really key thing to understand the minute taking off of material with the sander. And what a lot of people don't realize is that they're either not using their sander robust enough, like just plow your material into it, cut loose, sand close, or they're not sanding subtly enough. Like when I'm working on a model, like a museum quality model, I'm taking a sanding stick of like a you know 220 grit sanding fingernail.
 
 [00:27:24] Will:  
 Like a nail file. Yeah,
