@@ -416,7 +416,7 @@ dump in the show notes. It was a really it's all it's a good way to learn things
 Absolutely.
 
 [00:16:48] Adam:  
-That that was my MythBusters research model.
+That was my MythBusters research model.
 
 [00:16:51] Will:  
 Yeah, yeah. Do just keep asking really smart people really dumb questions, right? Yeah,

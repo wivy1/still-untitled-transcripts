@@ -947,7 +947,7 @@ Oh, Simone, we could totally make that work.
 I just want more dramatic entrances in my life.
 
 [00:33:33] Adam:  
-That's totally possible. You could completely do that. You'd need a proximity sensor and have to fire up the smoke machine like half an hour before you got half an hour before you left.
+That's totally possible. You could completely do that. You'd need a proximity sensor and have to fire up the smoke machine like half an hour before you left.
 
 [00:33:43] Norm:  
 Alexa,

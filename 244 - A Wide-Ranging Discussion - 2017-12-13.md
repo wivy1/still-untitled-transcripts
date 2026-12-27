@@ -1577,7 +1577,7 @@ Yeah.
 Even Stranger Things.
 
 [00:40:09] Adam:  
-Look, I found the whole episode of Hop yelling at Eleven to be excruciating. And like I could have that you could have told me that in five minutes, and I would have been had enough of it.
+Look, I found the whole episode of Hop yelling at Eleven to be excruciating. And like you could have told me that in five minutes, and I would have had enough of it.
 
 [00:40:09] Norm:  
 Yeah.

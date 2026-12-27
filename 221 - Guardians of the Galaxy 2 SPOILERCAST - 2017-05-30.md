@@ -1040,7 +1040,7 @@ That it's really good.
 Um,
 
 [00:26:56] Adam:  
-the I've only watched one episode from season two, but it's New York, I love you.
+I've only watched one episode from season two, but it's New York, I love you.
 
 [00:27:01] Norm:  
 Oh my! you jump right in the…

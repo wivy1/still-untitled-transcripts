@@ -485,7 +485,7 @@ I loved downsizing. Yeah, it's a weird movie, and it's not the movie that they'r
 I don't watch trailers, but hearing people talk about the movie like that sounds it sounds bonkers.
 
 [00:19:56] Adam:  
-Yeah, just don't listen to any of it and go see it. I also being down here, I'm thinking a lot about Taika Waititi did Thor Ragnarok and also one of my favorite movies from last year, Hunt for the Wilderpeople.
+Yeah, just don't listen to any of it and go see it. I also being down here, I'm thinking a lot about Taika Waititi, who did Thor Ragnarok and also one of my favorite movies from last year, Hunt for the Wilderpeople.
 
 [00:20:08] Norm:  
 Yes,

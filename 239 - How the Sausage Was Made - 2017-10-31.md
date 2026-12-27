@@ -695,7 +695,7 @@ How about you guys? No,
 we're. I mean, now that the live show is over, I get to watch Stranger Things season two.
 
 [00:25:54] Adam:  
-Yes, I'm now. I'm now four episodes in,
+Yes, I'm now four episodes in,
 
 [00:25:55] Norm:  
 three episodes in. So
@@ -707,7 +707,7 @@ wow,
 yeah, this is. I'm sorry, Kishore, you have a science festival.
 
 [00:26:00] Kishore:  
-I am. I am zero in. Of course,
+I am zero in. Of course,
 
 [00:26:01] Adam:  
 it's intense.

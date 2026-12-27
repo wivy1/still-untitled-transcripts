@@ -134,7 +134,7 @@ That was so. House Industries just released a 25 year retrospective book. That's
 right. Yeah.
 
 [00:03:49] Adam:  
-And there is there are fewer there are few phrases that I could sink my teeth into deeper than that one because I it's my whole life is based upon that on that principle and that understanding.
+And there are few phrases that I could sink my teeth into deeper than that one because my whole life is based upon that principle and that understanding.
 
 [00:04:00] Norm:  
 Yeah, and you know they so eloquently said that it's what that means is just got to do the work, right? If you do the work, you find inspiration as you do it. You don't just sit around looking and thinking about things.

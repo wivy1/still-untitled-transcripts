@@ -752,7 +752,7 @@ Honest Trailers is like give up four hours of your night tonight.
 Okay,
 
 [00:24:06] Adam:  
-because you will just one after the boom and yeah.
+because you will just one after the boom and boom and yeah.
 
 [00:24:07] Ryan Kiser:  
 Okay,
