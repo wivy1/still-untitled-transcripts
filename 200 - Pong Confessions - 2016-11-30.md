@@ -572,10 +572,10 @@ Yeah, I'm saying San Francisco has a chip on their…. Most San Franciscans are 
 Yeah.
 
 [00:19:51] Adam:  
-Listen, L. A. isn't L. A. isn't a city that has a kind of, it doesn't have an architectural focus. It's way too big for that. Like New York and Chicago, Philly, San Francisco, all have very architecturally focused downtowns and different areas. L. A. is much more spread out. I agree, but I think culturally, it's a very vital and vibrant city. That's to be sure.
+Listen, L. A. isn't a city that has a kind of, it doesn't have an architectural focus. It's way too big for that. Like New York and Chicago, Philly, San Francisco, all have very architecturally focused downtowns and different areas. L. A. is much more spread out. I agree, but I think culturally, it's a very vital and vibrant city. That's to be sure.
 
 [00:20:16] Simone:  
-I will say that. I mean, I've had every time I've been in L. A. I've had a lot of fun. Like it's a really fun city to be in. But
+I will say that. I mean, every time I've been in L. A. I've had a lot of fun. Like it's a really fun city to be in. But
 
 [00:20:22] Adam:  
 yeah,

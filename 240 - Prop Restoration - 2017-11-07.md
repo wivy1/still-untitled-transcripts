@@ -1226,7 +1226,7 @@ No big spoilers. There’s plenty to it.
 No, no, that's fine. That's fantastic.
 
 [00:32:40] Norm:  
-We've done a good job teetering on the edge.
+I think we've done a good job teetering on the edge.
 
 [00:32:42] Adam:  
 We have. This has been a medium spoiler episode.

@@ -1436,7 +1436,7 @@ I know Danny just the littlest bit. I've met him a few times. We share some. We 
 He's good in literally like his manic turns in Always Sunny are the funniest things that's been on TV in the last 15 years. I think.
 
 [00:36:53] Adam:  
-You know, this is we've talked about this before, but it's like there are actors you put them in your thing; they're just going to make your thing better. Karl Urban in Ragnarok, right? Like that's a role that a lot of people could have just fulfilled, but he brings something more and lovely to it. He's a Skurge.
+You know, we've talked about this before, but it's like there are actors you put them in your thing; they're just going to make your thing better. Karl Urban in Ragnarok, right? Like that's a role that a lot of people could have just fulfilled, but he brings something more and lovely to it. He's a Skurge.
 
 [00:37:10] Will:  
 Oh, he's what's her name's

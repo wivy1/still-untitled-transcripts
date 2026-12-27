@@ -587,7 +587,7 @@ That's not the best thing I did that day.
 What did you do?
 
 [00:23:21] Adam:  
-Double take, will. We also got a an extensive tour of the VAB or Vehicle Assembly Building.
+Double take, will. We also got an extensive tour of the VAB or Vehicle Assembly Building.
 
 [00:23:32] Will:  
 You went in the big building.

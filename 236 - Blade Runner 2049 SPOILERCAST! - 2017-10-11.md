@@ -2285,7 +2285,7 @@ Well, I mean that's Blade Runner Day, right? That's when did the blackout happen
 Is that the? Is it?
 
 [01:08:43] Will:  
-Did the blackout happen before, after the child was born?
+Did the blackout happen before or after the child was born?
 
 [01:08:43] Adam:  
 After.

@@ -1298,7 +1298,7 @@ Wow. It's an amazing film. It blew me away. Even though I'll admit I thought som
 Mm-hmm.
 
 [00:37:59] Adam:  
-Not even clunky. I just thought there was the middle was. Weirdly shaped as a narrative, it doesn't matter. I was so moved, and I was so involved. And Caesar's an amazing character, and Maurice. Maurice, don't you just want Maurice like for counsel?
+Not even clunky. I just thought the middle was. Weirdly shaped as a narrative, it doesn't matter. I was so moved, and I was so involved. And Caesar's an amazing character, and Maurice. Maurice, don't you just want Maurice like for counsel?
 
 [00:37:59] Norm:  
 Yes,

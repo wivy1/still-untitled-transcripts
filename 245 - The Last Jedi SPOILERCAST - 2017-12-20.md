@@ -71,7 +71,7 @@ Yeah.
 No, I don't
 
 [00:01:57] Adam:  
-Let's just say you don't want spoilers. I manage. I will tell you, I did an. Admirable job of not reading the second half of all those Reddit posts
+Let's just say you don't want spoilers. I managed. I will tell you, I did an. Admirable job of not reading the second half of all those Reddit posts
 
 [00:02:05] Will:  
 Yeah.

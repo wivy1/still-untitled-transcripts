@@ -1145,13 +1145,13 @@ I think it's a really interesting cinematic achievement.
 I will see how much of it I can make it through.
 
 [00:29:25] Norm:  
-You can watch it the first half, no problem. But you will know at a point where you can't watch it, and it's a perfect place to stop.
+You can watch through the first half, no problem. But you will know at a point where you can't watch it, and it's a perfect place to stop.
 
 [00:29:31] Adam:  
 Okay,
 
 [00:29:31] Norm:  
-O K, J A.
+Okja.
 
 [00:29:33] Will:  
 I watched Riverdale. Riverdale, the Archie and Veronica and Betty teen drama.

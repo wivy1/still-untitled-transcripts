@@ -1874,7 +1874,7 @@ important in the film canon
 from like Close Encounters.
 
 [00:52:30] Adam:  
-1978, all the way through like 1980. Five, you had just this incredible string every single year. It's hard for me to go back to my at that point 13 year old brain and re reconstitute the excitement.
+1978, all the way through like 1985, you had just this incredible string every single year. It's hard for me to go back to my at that point 13 year old brain and reconstitute the excitement.
 
 [00:52:47] Will:  
 You're aware of different stuff now than you are then.
@@ -1883,13 +1883,13 @@ You're aware of different stuff now than you are then.
 Yeah, it's a totally different culture.
 
 [00:52:51] Will:  
-But yeah, I'm I can't even like this is the first time I've had a chance to have that feeling right in a theater.
+But yeah, I can't even like this is the first time I've had a chance to have that feeling right in a theater.
 
 [00:52:58] Adam:  
 Right, right.
 
 [00:52:59] Will:  
-And I was it was tainted by knowing the meta that people have contracts and that people are on.
+And it was tainted by knowing the meta that people have contracts and that people are on.
 
 [00:53:04] Adam:  
 I haven't paid attention to any of that contractual discussion, so I'm psyched.

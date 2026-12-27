@@ -329,7 +329,7 @@ Yeah,
 and so we got up really early. I think at like 6:30 in the morning, and yeah, we were home by four. It was great.
 
 [00:08:15] Will:  
-I was. I wish I'd known you were going there. I would have told you. There is a the Tillamook factory is there.
+I wish I'd known you were going there. I would have told you. The Tillamook factory is there.
 
 [00:08:19] Adam:  
 We actually, what we did was the Tillamook factory.

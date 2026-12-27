@@ -1127,7 +1127,7 @@ Done a ton, yeah.
 And they vary from a box you get to a one room you're in, and
 
 [00:26:59] Will:  
-yes so the common theme is usually that you have some a sequence of puzzles to solve,
+yes so the common theme is usually that you have a sequence of puzzles to solve,
 
 [00:27:06] Norm:  
 right?

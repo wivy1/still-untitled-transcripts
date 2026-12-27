@@ -611,7 +611,7 @@ like
 like Kenner Star Wars scale,
 
 [00:18:02] Adam:  
-except instead of the Kenner, he turned the Kenner logo into a tested logo.
+except instead of the Kenner logo, he turned the Kenner logo into a tested logo.
 
 [00:18:05] Will:  
 Oh my god!

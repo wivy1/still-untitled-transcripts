@@ -284,7 +284,7 @@ That's amazing.
 A lot of explaining that's done to me, but
 
 [00:08:49] Adam:  
-that was you said that to Eric Haven, legendary Star Wars nerd, MythBusters producer, and award winning comic book artist. You are literally. You were I was almost like harming what you were doing.
+that was you said that to Eric Haven, legendary Star Wars nerd, MythBusters producer, and award winning comic book artist. You are literally. You were almost like harming what you were doing.
 
 [00:09:02] Ryan Kiser:  
 I think I did a little bit. Yeah, we were. We never quite were this close after that. But yeah,
@@ -302,7 +302,7 @@ Right, Silicon Valley Comic Con,
 Silicon Valley, and
 
 [00:09:16] Norm:  
-then we're you also helped. We ran the booth at the Crunchyroll Expo
+then you also helped. We ran the booth at the Crunchyroll Expo
 
 [00:09:16] Ryan Kiser:  
 Yes.
