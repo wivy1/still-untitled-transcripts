@@ -137,7 +137,7 @@ And there was it was less. I mean, it was definitely like a I need a Ted Lasso i
 Ted might be one of the more emotionally centered, healthy people I've seen on television, and he's a remarkable character because he's not without any flaws by any stretch of the imagination. But he is so okay with himself that it's kind of mind blowing.
 
 [00:08:43] Norm:  
-Yeah, and it's the same feeling I felt. Even on this podcast a couple weeks ago, we had Dave Goelz on, and one of the things he said that's really stuck with me is he talked about way back working with Jim Henson and the That company and how people would compliment each other when the other person wasn't there, right? Like as opposed to talking shit about each other, they would give compliments about their coworkers and their fellow puppeteers not in their presence. And that's not something. I mean, sorry to say, it's not something we see a lot of.
+Yeah, and it's the same feeling I felt. Even on this podcast a couple weeks ago, we had Dave Goelz on, and one of the things he said that's really stuck with me is he talked about way back working with Jim Henson and that company and how people would compliment each other when the other person wasn't there, right? Like as opposed to talking shit about each other, they would give compliments about their coworkers and their fellow puppeteers not in their presence. And that's not something. I mean, sorry to say, it's not something we see a lot of.
 
 [00:09:20] Adam:  
 Yeah. So before we get to spoilers, I want to talk about a little bit of structure here because I think it's really interesting. So I think people listening who haven't watched the show are kind of wondering, well, okay, Kansas coach comes to coach a sport he's never sport. How is that not a fish out of water story? And the thing that I found really beautiful about it was how little the show is about soccer.
@@ -374,7 +374,7 @@ Yeah, yeah. Also, Anthony Head, Giles from Buffy, plays what he plays. I guess t
 Oh, is that who that is?
 
 [00:27:45] Adam:  
-That's, yeah, Giles. Is I mean, with all that charisma, you've never seen Giles do anything but a Hugh Grant impression so far. And Anthony Head shows up, and he's all like, " Hello, darlings." So that episode, that's we watched that last night, and I had some new ideas about that episode. So this is the episode in which the team has its annual fundraising dinner, and the players all get auctioned off to rich old ladies. There's a lot of opportunity for comedy and jealousy, and Ted engineers to have the two warring soccer players at the same table, Jamie and
+That's, yeah, Giles. Is I mean, with all that charisma, you've never seen Giles do anything but a Hugh Grant impression so far. And Anthony Head shows up, and he's all like, " Hello, darlings." So that episode, we watched that last night, and I had some new ideas about that episode. So this is the episode in which the team has its annual fundraising dinner, and the players all get auctioned off to rich old ladies. There's a lot of opportunity for comedy and jealousy, and Ted engineers to have the two warring soccer players at the same table, Jamie and
 
 [00:28:22] Norm:  
 and Roy,

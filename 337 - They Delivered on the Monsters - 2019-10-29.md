@@ -827,7 +827,7 @@ If there's anything Spider-Man has taught us, is that everybody loves a good ori
 Oh my god! I hope that we end up like just not having any more origin stories for a while.
 
 [00:27:59] Will:  
-I speaking of origin stories and superheroes, we haven't talked about the Coppola and
+Speaking of origin stories and superheroes, we haven't talked about the Coppola and
 
 [00:28:09] Adam:  
 oh,
@@ -839,7 +839,7 @@ do we want to get it?
 No, I tweeted about it. You know. Old man yells at cloud.
 
 [00:28:16] Will:  
-It was a really good vulture article about it. Is what I was gonna plug.
+There was a really good vulture article about it. Is what I was gonna plug.
 
 [00:28:18] Adam:  
 Oh yeah, tell me what did vulture what was vulture take on this? So just to be clear for podcast listeners, Francis Ford Coppola said last week that he found the Marvel films not just bad, he found them despicable.
@@ -1289,7 +1289,7 @@ Oh, yeah. No, she's going deep. The first episode's out, and it's fantastic. I'm
 I had, we had the most wonderful conversation about movies at South by Southwest when I had 15 years ago. When I had no, we were sitting at a bar on 6th Street, just casually, and was like, " Oh, what do you do? I do a podcast about movies. What do you do? I make computer stuff." And we just chatted about movies for 20 minutes while we drank a beer.
 
 [00:40:49] Adam:  
-She's amazing. I've listened to dozens and dozens of hours of " You Must Remember This." It is one of the best podcasts. It is such dense scholarship.
+She's amazing. I've listened to dozens and dozens and dozens of hours of " You Must Remember This." It is one of the best podcasts. It is such dense scholarship.
 
 [00:40:59] Will:  
 It's so much information.

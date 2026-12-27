@@ -527,7 +527,7 @@ No, I got some homework to do.
 Oh boy.
 
 [00:35:36] Adam:  
-Also, can who's what is the name of the actor that plays Serac?
+Also, what is the name of the actor that plays Serac?
 
 [00:35:40] Norm:  
 Oh, he's the guy in Ocean's Twelve, right? The the.
@@ -545,7 +545,7 @@ So
 always,
 
 [00:35:53] Adam:  
-But I have to say, there have been movies in which I think he might have been poorly directed because I didn't think. I didn't think a lot of the performance he gave in Black Swan. I just didn't feel a lot of character in that role, but he's terrific in Westworld. He's really wonderful,
+But I have to say, there have been movies in which I think he might have been poorly directed because I didn't think a lot of the performance he gave in Black Swan. I just didn't feel a lot of character in that role, but he's terrific in Westworld. He's really wonderful,
 
 [00:36:13] Norm:  
 Vincent Cassel, and I think he brings the acting gravitas that kind of replaces Hopkins for season three. The monologue

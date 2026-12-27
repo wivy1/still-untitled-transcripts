@@ -296,7 +296,7 @@ So I started to collate what I learned from the orange suit, and I'm I may end u
 yeah.
 
 [00:15:18] Adam:  
-Weird side projects from makers can sometimes yield whole like icebergs of the of institutional knowledge that gets lost unless you call unless you codify it somewhere. So that's why I'm thinking about doing this.
+Weird side projects from makers can sometimes yield whole like icebergs of institutional knowledge that gets lost unless you call unless you codify it somewhere. So that's why I'm thinking about doing this.
 
 [00:15:33] Will:  
 Obsession, it turns out, leads to knowledge.
@@ -320,13 +320,13 @@ and the bailer bar latch actually works. Chris Gilman at Global Effects sent me 
 Ooh, wow!
 
 [00:16:22] Adam:  
-And that just like satisfies me. So I will go into that one and make functioning wrist rings and a functioning neck, well, functioning function. Make a an aluminum neck ring and make all the parts as high fidelity as I possibly can. And again, even a careful viewer might not be able to tell the difference between the other two suits and this one. But yeah, I am making one perfectly.
+And that just like satisfies me. So I will go into that one and make functioning wrist rings and a functioning neck, well, functioning function. Make an aluminum neck ring and make all the parts as high fidelity as I possibly can. And again, even a careful viewer might not be able to tell the difference between the other two suits and this one. But yeah, I am making one perfectly.
 
 [00:16:46] Norm:  
 That's awesome.
 
 [00:16:47] Will:  
-Are you gonna? Are you? I assume. I mean, I know lots of those go out for trade and stuff. But are you gonna do one that's like all weathered? I mean, I guess. I guess those suits never really got dirty because they go from like the dressing room to the up the elevator into the clean room into the cockpit.
+Are you gonna? Are you? I assume. I mean, I know lots of those go out for trade and stuff. But are you gonna do one that's like all weathered? I mean, I guess. I guess those suits never really got dirty because they go from like the dressing room up the elevator into the clean room into the cockpit.
 
 [00:17:02] Adam:  
 You can. You can. You can't really notice any actual weathering. On the Snoopy caps, you can because there's a lot of training they did in white and black Snoopy caps, and those tended to get really worn out.
@@ -440,7 +440,7 @@ performative conversation.
 Performative conversation, exactly. And I I one of the things that I love doing is both bringing all of like the overwrought intellectualism I like to bring to film analysis in the middle of a rowdy bunch of comedians slagging off on movies is really fun. And then I also don't ever mind taking the super contrarian position that a hot dog is a sandwich. I'm always happy to be the villain that Gotham needs rather than the hero that they want.
 
 [00:23:25] Will:  
-That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the thing that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
+That sounds awesome. Hey, thanks to everybody. A few weeks ago, I asked about CAD programs, and a bunch of people recommended Fusion 360, which I spent. I've watched a lot of YouTube videos over the last three weeks, and finally on Friday afternoon at like five o'clock, I had that moment where everything started clicking, and all of a sudden, all the stuff that I kind of understood. But didn't really get just slotted into place, and I managed to get, like millimeter precise mounting holes and stuff like that for a bunch of electronics parts on the things that I'm working on. And the advice that everybody gave on Twitter was hugely, hugely helpful. So thank you all.
 
 [00:24:03] Adam:  
 Nice.

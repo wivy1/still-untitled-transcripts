@@ -752,7 +752,7 @@ I had a burger.
 They were stunning. I actually was eating them so assiduously that it didn't occur to me to tell Norm they were amazing until I was done, and then I was like, " Norm, these were amazing, and I should have given him one." It just didn't even occur to me because I was just plowing them into my face.
 
 [00:15:54] Norm:  
-You're, you said I'm in the middle of composing a tweet about how good these dumplings are. I don't think I should share where we are right now.
+You know, you said I'm in the middle of composing a tweet about how good these dumplings are. I don't think I should share where we are right now.
 
 [00:16:01] Adam:  
 I literally was going to send it while I was sitting there, because this is something else. I'm way more famous in New Zealand than I am here in the United States.
@@ -764,7 +764,7 @@ Really?
 Oh yeah. Everywhere I was going in Wellington, there were people like, " Oh, you're going to fly more planes with Peter Jackson." Everyone is
 
 [00:16:16] Norm:  
-excellent.
+That's excellent.
 
 [00:16:16] Adam:  
 It's just, yeah, it was very, very sweet. Oh, but because I'd eaten, I did not eat on the flight home.
