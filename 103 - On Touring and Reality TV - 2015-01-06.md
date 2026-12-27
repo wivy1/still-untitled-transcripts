@@ -590,7 +590,7 @@ We're treating you like a visiting researcher.
 Wow. Wow. That’s awesome.
 
 [00:14:08] Adam:  
-I had a desk set up to it next to it.
+I had a desk set up next to it.
 
 [00:14:10] Frank Ippolito:  
 White gloves.

@@ -506,7 +506,7 @@ It's really. I built a ghost trap. I've and it was an incredibly pleasurable one
 But now you can get a strip of blue LEDs from Amazon for $15. So.
 
 [00:15:19] Adam:  
-It's true, but even still, people are gonna people. A lot of people are gonna prefer that entry level. Put a nine volt battery, and it's got the
+It's true, but even still, a lot of people are gonna prefer that entry level. Put a nine volt battery, and it's got the
 
 [00:15:26] Will:  
 oh yeah,
@@ -515,7 +515,7 @@ oh yeah,
 the little chaser in it, and your ghost trap looks totally like it's factory made.
 
 [00:15:32] Norm:  
-We did a video with Frank Frank Ippolito, and for the people want to get into effects and want to learn materials, because that's something that Frank talks about all the time.
+We did a video with Frank Ippolito, and for the people want to get into effects and want to learn materials, because that's something that Frank talks about all the time.
 
 [00:15:39] Adam:  
 Yes,

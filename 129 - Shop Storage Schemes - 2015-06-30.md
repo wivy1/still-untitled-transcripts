@@ -494,7 +494,7 @@ So. So the other thing that you've done recently that I absolutely love, and it'
 Go ahead.
 
 [00:19:01] Will:  
-But the airline the carts for foods in airlines that are the narrow width that fit down the aisle you can get them on eBay. Prior to this episode, they were not terribly expensive
+But the carts for foods in airlines that are the narrow width that fit down the aisle you can get them on eBay. Prior to this episode, they were not terribly expensive
 
 [00:19:11] Adam:  
 They’re about $250 a piece,

@@ -1061,7 +1061,7 @@ They always show up late.
 At the end of a day like that, I have to assume you feel great. You feel great. You feel great. You get in the car and you're unconscious.
 
 [00:25:54] Eric Cheng:  
-Well, actually, our the bumper got fell off of the car on the way back. So
+Well, actually, the bumper fell off of the car on the way back. So
 
 [00:26:00] Adam:  
 I'm no expert, but that's not recommended.

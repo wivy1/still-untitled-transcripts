@@ -161,7 +161,7 @@ Oh no way!
 So it was nice get together, and we'll have videos on that in a couple weeks.
 
 [00:03:40] Adam:  
-Oh, that's awesome! Very exciting. I should host one up here.
+Oh, that's very exciting. I should host one up here.
 
 [00:03:44] Norm:  
 Speaking of obsession, research.
