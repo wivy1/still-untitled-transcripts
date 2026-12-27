@@ -1100,7 +1100,7 @@ Oh wait, it's not okay. I thought you're saying Norm
 And I know that we need to talk about Star Trek, but the other movie I may still be in theaters, but. Please watch Kubo and the Two Strings.
 
 [00:30:11] Adam:  
-Oh, Kubo and the Two  [speaker unclear: Will / Adam] Strings.
+Oh, Kubo and the Two Strings.
 
 [00:30:12] Will:  
 Have you seen it?
