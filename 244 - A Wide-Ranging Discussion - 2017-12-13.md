@@ -356,7 +356,7 @@ Title II delineation of it as a public utility,
 yeah,
 
 [00:10:13] Adam:  
-and. This is, I'm assuming, I this is a terrible thing.
+and. This is, I'm assuming, this is a terrible thing.
 
 [00:10:19] Will:  
 It's potentially really really damaging and bad. Meaning, what Title II basically says is that all services, the internet is an open pipe. It's open to all. So whether you're Facebook or my company or something that you guys just chuck up on the web for funsies, we all get the same priority when we're going through the pipe, and that the ISPs aren't allowed to charge the users more or the companies more for preferred access to end users.

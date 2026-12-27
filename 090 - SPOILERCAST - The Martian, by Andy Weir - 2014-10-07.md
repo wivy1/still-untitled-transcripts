@@ -1409,7 +1409,7 @@ Oh, on Skylab, they just turned off the radio and were like, " We're taking a va
 Right. Well, but also NASA learned about the personality types that might work in space.
 
 [00:38:15] Will:  
-Well, and also learned about schedule. I mean, this when we talked about Hadfield. One other thing they hit on that they that he missed, Hadfield, and we know about it because we talked to Hadfield about cooking in space.
+Well, and also learned about schedule. I mean, this when we talked about Hadfield. One other thing they hit on that he missed, Hadfield, and we know about it because we talked to Hadfield about cooking in space.
 
 [00:38:15] Adam:  
 Yeah.

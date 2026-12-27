@@ -293,7 +293,7 @@ No, no,
 that you could get for like $70 or $80, and these like musculature big like Arnold Schwarzenegger type body types, Yes. and he would just take the heads off and put you know like Minotaur heads or something on them.
 
 [00:07:28] Will:  
-My favorite thing when we went to that first Mad God video, we went over there to see was like walking through Phil's graveyard of toys and potential Mad, Mad, Mad God set and costume and creature design stuff. It was incredible.
+My favorite thing when we went to that first Mad God video, we went over there to see was like walking through Phil's graveyard of toys and potential Mad God set and costume and creature design stuff. It was incredible.
 
 [00:07:42] Adam:  
 Well, and it you know Jamie and I used to talk about this in light of the kind of builds that would come out of his shop. Every shop. Every single shop, whether it's in your closet or in a case or in a building or a room, is a philosophy about how to work, and the things that are kept in that shop inform what then later comes out of that shop. And yeah, I being having been in Phil's space many times and seeing the graveyard, there's a type of shopping that he does with his mind, with his aesthetic through that graveyard. That's really important to projects like Mad God, and it's really exciting to watch them grow out of this labeled boxes of things like long sliders and little balls and

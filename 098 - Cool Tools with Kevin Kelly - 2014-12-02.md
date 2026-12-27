@@ -1436,7 +1436,7 @@ You think Jamie's mustache is real?
 We’re taking a real weird Matrix turn here.
 
 [00:47:08] Kevin:  
-I like vise grips. The classic vise grip is to me. What should be in your box, and then and there is a variety of them. So I I like to put in ones that look like that have like I have one that has a parallel flat.
+I like vise grips. The classic vise grip is to me. What should be in your box, and then and there is a variety of them. So I like to put in ones that look like that have like I have one that has a parallel flat.
 
 [00:47:26] Adam:  
 Yeah.
@@ -1910,10 +1910,10 @@ and then you're not surprised. And so it's always I'll look at whatever I'm goin
 God, AV equipment. It's essential.
 
 [01:00:46] Adam:  
-Yeah, yeah, yeah,
+Yeah, yeah, yeah, totally.
 
-[01:00:47] Kevin:  
-totally. Even my plumber came to my house. He was working on some kind of fancy faucet. He was on his iPad looking at the manual.
+[01:00:48] Kevin:  
+Even my plumber came to my house. He was working on some kind of fancy faucet. He was on his iPad looking at the manual.
 
 [01:00:55] Adam:  
 Oh, that's great.

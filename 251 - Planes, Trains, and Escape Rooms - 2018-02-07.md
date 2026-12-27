@@ -383,7 +383,7 @@ I kind of like the equality of it all.
 Don't waste your life on this food.
 
 [00:08:21] Adam:  
-Yeah, no, no, no, no. But they look very confused. I a shout out to the incredible flight crews of New Zealand Air.
+Yeah, no, no, no, no. But they look very confused. A shout out to the incredible flight crews of New Zealand Air.
 
 [00:08:29] Will:  
 Okay,

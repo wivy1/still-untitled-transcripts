@@ -599,7 +599,7 @@ Yeah. Well, they okay.
 Nifty.
 
 [00:17:27] Will:  
-I don't. I don't know that they made the second part, but we'll talk about that in a little bit. The point, but my thing was they made me much more curious about the world without going through and saying, okay, this is how all of these things happen, and this is why the world is like this, and this was the apocalypse that we had, and this was the blah blah blah, and this was the it's a it was and they didn't answer the outstanding mysteries from the first movie
+I don't know that they made the second part, but we'll talk about that in a little bit. The point, but my thing was they made me much more curious about the world without going through and saying, okay, this is how all of these things happen, and this is why the world is like this, and this was the apocalypse that we had, and this was the blah blah blah, and this was the it's a it was and they didn't answer the outstanding mysteries from the first movie
 
 [00:17:50] Norm:  
 for a world that for a movie that had so much. World building, as much as the first movie, it still ended up being a story about a person.

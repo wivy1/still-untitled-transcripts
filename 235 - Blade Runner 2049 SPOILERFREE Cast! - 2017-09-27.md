@@ -476,7 +476,7 @@ Yeah, he looks like a bear.
 He is, but he's incredibly facile with his. Yeah, it was really a genuine treat.
 
 [00:22:42] Mark:  
-And good things have been said about like his. I mean, I've heard things in advance, but like you can actually see it in this trailer. He does come across as like a very. He has a very nuanced, delicate performance, and he everybody's used to him as Drax, right? Who's kind of like my turds are famously huge, but in this one, it's like he comes like you're watching it, and it's like it's a different person you. You recognize his giant frame, but at the same time, it's like, wow like he comes across as being very like just very reserved and quiet.
+And good things have been said about like his. I mean, I've heard things in advance, but like you can actually see it in this trailer. He does come across as like a very. He has a very nuanced, delicate performance, and everybody's used to him as Drax, right? Who's kind of like my turds are famously huge, but in this one, it's like he comes like you're watching it, and it's like it's a different person you. You recognize his giant frame, but at the same time, it's like, wow like he comes across as being very like just very reserved and quiet.
 
 [00:23:17] Adam:  
 If I was a working film director today, I would be looking for a weird, non-standard role for Bautista to play in a like romantic comedy. I mean, I because I think he's a really fine actor, and I think that as he goes, we'll get to see more and more of the breadth of what he can do because it's really it's real. He's a genuine performer,
