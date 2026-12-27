@@ -655,9 +655,6 @@ I'm partial to the Uniball, but they’re only they’re 0.3 - two eight or 0.38
 [00:13:57] Adam:  
 Yeah, so I am going. I am going so crazy
 
-[00:13:57] Unknown speaker:  
-Easy -
-
 [00:13:57] Adam:  
 small with some of these details. I am literally like taking off my glasses and like. And I'm going to eventually scan these and also add to them digitally. I've got places where you know I've got an exploded diagram where I want to do the screw paths in red, so that you see where everything goes all over.
 

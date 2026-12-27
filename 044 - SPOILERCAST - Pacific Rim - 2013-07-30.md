@@ -1018,9 +1018,6 @@ There's a subwoofer in the seats, and they're all on little actuators, and they 
 [00:28:31] Norm:  
 and it's programmed. So someone watches the movie, and so for a movie like Fast Furious or Fast Five, it's moving as
 
-[00:28:38] Unknown speaker:  
-the car...
-
 [00:28:39] Will:  
 you leave.
 

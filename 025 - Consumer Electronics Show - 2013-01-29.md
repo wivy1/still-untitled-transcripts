@@ -1024,7 +1024,7 @@ Super hydrophobic. So it's essentially like a lipid layer in a cell.
 [00:20:28] Norm:  
 So we're taking iPads and phones that have been treated, and you have headphone jacks and stuff. None of that's plugged up. Drop it in water, regular H2O, still works. Turn it on, still works.
 
-[00:20:37] Unknown speaker:  
+[00:20:37] Will:  
 It's amazing.
 
 [00:20:38] Adam:  
