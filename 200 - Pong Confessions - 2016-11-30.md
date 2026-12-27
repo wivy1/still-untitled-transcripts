@@ -74,7 +74,7 @@ This is Fahrenheit. Yeah,
 just let us whine.
 
 [00:03:51] Norm:  
-So this is our first time getting together. First time for you on the show. On the podcast, in a while Simone, but we just had Thanksgiving.
+So this is our first time getting together. First time for you on the podcast, in a while Simone, but we just had Thanksgiving.
 
 [00:03:58] Adam:  
 Wait, first

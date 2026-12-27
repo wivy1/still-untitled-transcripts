@@ -1037,7 +1037,7 @@ the competing one.
 I have that. This is stuff I hadn't seen yet.
 
 [00:27:28] Will:  
-Like it's interesting. I don't know. I don't know. Like if you're if the first episode grabs you, keep going. You'll be rewarded. If not, the final the last couple episodes are both problematic and really, really incredibly well done, which is it's thought provoking, I guess.
+Like it's interesting. I don't know. I don't know. Like if the first episode grabs you, keep going. You'll be rewarded. If not, the final the last couple episodes are both problematic and really, really incredibly well done, which is it's thought provoking, I guess.
 
 [00:27:40] Adam:  
 And in the next podcast I want to say we're going to talk about we're going to talk about Frank Oz's film Muppet Guys Talking. I’m just giving a shout-out.

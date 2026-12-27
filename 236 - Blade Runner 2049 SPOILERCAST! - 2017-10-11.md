@@ -1751,7 +1751,7 @@ but her the way her performance as well
 She’s wonderful.
 
 [00:51:29] Norm:  
-the device that she used to make her to make those dreams
+the device that she used to make those dreams
 
 [00:51:36] Adam:  
 and that device. I got to handle that device in Doug Harlocker's prop room, and let me tell you, it was entirely practical.

@@ -740,7 +740,7 @@ Was the one that made him the most vulnerable.
 Right.
 
 [00:21:00] Will:  
-Well, that that and then the little snippets of the larger world that they showed Sly Stallone and Michelle Yeoh as Ravager captains.
+Well, that and then the little snippets of the larger world that they showed Sly Stallone and Michelle Yeoh as Ravager captains.
 
 [00:21:08] Norm:  
 Oh God, Sly Stallone.
