@@ -860,7 +860,7 @@ yeah, it's going to be really nice.
 So that's your next. 37 days.
 
 [00:23:48] Adam:  
-holiday season. Oh, we are going to. There is a question of what do you do over Thanksgiving? We're going to Canada, where they don't care about
+That's my holiday season. Oh, we are going to. There is a question of what do you do over Thanksgiving? We're going to Canada, where they don't care about
 
 [00:23:55] Will:  
 Thanksgiving. eh? And that was in July.

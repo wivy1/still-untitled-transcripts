@@ -119,7 +119,7 @@ Or at least it used to be.
 It's like stenographers
 
 [00:02:21] Norm:  
-for news. I think now, and this is how I would do it. It's it's got to be a combination where the person's filtering out words.
+for news. I think now, and this is how I would do it. It's got to be a combination where the person's filtering out words.
 
 [00:02:28] Adam:  
 No, actually, I think it is very specifically, having watched a bunch of them, because I kind of get off on that stuff.

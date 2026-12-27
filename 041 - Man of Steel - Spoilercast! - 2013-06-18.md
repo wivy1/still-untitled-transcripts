@@ -347,10 +347,10 @@ Yeah, Kevin Costner as, yeah.
 Costner is great. Brilliant.
 
 [00:06:58] Norm:  
-And then the other promise was also the villain was someone who would be, would, would try to live up to at least Terence Stamp's Zod.
+And then the other promise was also the villain was someone who would try to live up to at least Terence Stamp's Zod.
 
 [00:07:04] Adam:  
-And he exceeds it. I what's his name again?
+And he exceeds it. What's his name again?
 
 [00:07:07] Norm:  
 He is, uh, uh, oh gosh! He put it on the spot.
