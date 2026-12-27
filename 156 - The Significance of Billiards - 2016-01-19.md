@@ -476,13 +476,13 @@ yeah, 15 ball,
 Oh my god, I've never played that.
 
 [00:13:27] Will:  
-Oh, it's it is a complete position game.
+Oh, it is a complete position game.
 
 [00:13:29] Adam:  
 Oh, that seems so. This one pocket is too. Each of you chooses one pocket, and you have to sink all your balls in that pocket. So it's banking nightmare.
 
 [00:13:35] Will:  
-This is my picture of my grandfather is changing a little bit based on the pool hall stories we're getting now because I never really thought about it, but like growing up playing billiards when you were in the '30s, a little bit of a rough thing.
+My picture of my grandfather is changing a little bit based on the pool hall stories we're getting now because I never really thought about it, but like growing up playing billiards when you were in the '30s, a little bit of a rough thing.
 
 [00:13:48] Adam:  
 Oh no, no, no, always. Yeah, like if you go hang out in pool halls, you are going to meet some interesting characters, and you’re going to learn some really cool stuff. There’s there’s. Pool played an incredibly important role in my life. It is one of those skills that helped me learn how to learn other skills. And the best, I have a huge library of billiard books going back to the 1800s. I think my favorite book I ever read on pool is Tim Gallwey's " The Inner Game of Tennis." It is a fantastic diatribe on getting yourself into the headspace of playing the sport that you're concentrating on and physicalizing it rather than mentalizing it. And I'm teaching thing one and thing two how to be darn good pool players.

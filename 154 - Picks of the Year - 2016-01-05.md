@@ -212,7 +212,7 @@ Did you tell him that you had the casting?
 I didn't. I totally forgot to tell him
 
 [00:06:20] Will:  
-I had the casting.
+I told him you had the casting.
 
 [00:06:21] Norm:  
 You did.

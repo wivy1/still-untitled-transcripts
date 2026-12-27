@@ -623,7 +623,7 @@ Like all the stress from that shit, I can't watch those plots, and they
 they're infuriating.
 
 [00:15:57] Adam:  
-They're infuriating, and they're go all the way back to I Love Lucy and the Flintstones, and up to Seinfeld and whatever.
+They're infuriating, and go all the way back to I Love Lucy and the Flintstones, and up to Seinfeld and whatever.
 
 [00:16:03] Norm:  
 But it's honest in there, like when the two kids, when the best friends fight because they can't admit that they're jealous of you know of Eleven.
