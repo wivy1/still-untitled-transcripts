@@ -68,10 +68,10 @@ the online test takes the online course takes something like 20 hours.
 Wow,
 
 [00:02:07] Adam:  
-it's a bunch of time. I'm not positive that's exactly 20 hours, but he did it over Christmas.
+it's a bunch of time. I'm not positive that's exactly 20 hours, but he did it over Christmas, I think.
 
 [00:02:15] Will:  
-I think it's a lot of like watching videos and stuff like that.
+It's a lot of like watching videos and stuff like that?
 
 [00:02:17] Adam:  
 I think so, and a lot of just gathering information. And then he went to the DMV and took the test, failed it the first time.

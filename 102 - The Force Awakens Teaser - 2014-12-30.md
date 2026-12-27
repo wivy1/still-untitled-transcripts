@@ -1034,7 +1034,7 @@ But I had friends once.
 For the most part
 
 [00:26:31] Frank:  
-all of this stuff is on the internet. It's all stuff that I. Everything that I'm saying is stuff that I've read somewhere on the internet.
+all of this stuff is on the internet. Everything that I'm saying is stuff that I've read somewhere on the internet.
 
 [00:26:37] Adam:  
 Yeah,

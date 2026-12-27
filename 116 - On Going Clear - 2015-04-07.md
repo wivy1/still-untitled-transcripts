@@ -569,7 +569,7 @@ Going Clear,
 going deep is something different.
 
 [00:14:43] Adam:  
-It's shocking. And by the way, if you if have you read the book?
+It's shocking. And by the way, have you read the book?
 
 [00:14:47] Norm:  
 I haven't read the book.

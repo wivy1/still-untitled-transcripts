@@ -20,7 +20,7 @@ Good afternoon.
 Good evening.
 
 [00:02:30] Adam:  
-Oh, it is just it's five minutes after noon.
+Oh, it's five minutes after noon.
 
 [00:02:32] Will:  
 I was gonna say. It was a good afternoon, good evening, or good night.

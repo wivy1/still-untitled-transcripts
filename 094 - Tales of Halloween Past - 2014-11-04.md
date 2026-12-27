@@ -1172,7 +1172,7 @@ You never got that memo.
 Blending in.
 
 [00:27:22] Adam:  
-I tried to. I so I made the two costumes I can distinctly remember for Halloween. Oh, I'm sorry. At least several years in a row, we would go to Baskin Robbins where the ice cream came in those giant tubs.
+I tried to. So I made the two costumes I can distinctly remember for Halloween. Oh, I'm sorry. At least several years in a row, we would go to Baskin Robbins where the ice cream came in those giant tubs.
 
 [00:27:22] Will:  
 Yeah.
