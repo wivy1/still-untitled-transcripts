@@ -452,7 +452,7 @@ It's got to be so exciting when you realize you've got one of the good stories,
 yes.
 
 [00:19:55] Will:  
-Like the moment that you live for and you how many of them do you get a day like how often does that happen?
+Like the moment that you live for, and how many of them do you get a day like how often does that happen?
 
 [00:20:00] Sam Farrell:  
 Well, we're recording somewhere around 60 or 70 items a day, and I

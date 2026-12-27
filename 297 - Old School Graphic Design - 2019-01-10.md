@@ -1109,7 +1109,7 @@ It was there's a beautiful 99% invisible about some LA pranksters.
 Yes, I was just thinking about that.
 
 [00:35:11] Adam:  
-Who who took a? There was a street, a highway sign that was not as clear as it should be.
+Who took a? There was a street, a highway sign that was not as clear as it should be.
 
 [00:35:11] Norm:  
 Oh, remember this? Yeah, dividing between like 405 and

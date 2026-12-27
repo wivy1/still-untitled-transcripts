@@ -1115,7 +1115,7 @@ No, we went and saw this weekend. We saw both The Incredibles and Sorry to bothe
 Oh wow! What a pair!
 
 [00:36:26] Adam:  
-What not not on the same day? This is strange double feature.
+What, not on the same day? This is strange double feature.
 
 [00:36:29] Norm:  
 Okay. Yeah.
@@ -1127,7 +1127,7 @@ Both amazing.
 Yeah.
 
 [00:36:30] Adam:  
-I you've seen Sorry to bother you?
+You've seen Sorry to bother you?
 
 [00:36:33] Norm:  
 Yes.

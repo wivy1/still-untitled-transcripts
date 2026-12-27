@@ -1430,10 +1430,7 @@ So, what planet are they on, or what
 Endor.
 
 [00:26:39] Norm:  
-are they actually on? And Endor is a gas. Is a gas giant.
-
-[00:26:39] Unknown (Will or Jeremy):  
-It’s a moon.
+are they actually on? And Endor is a gas giant.
 
 [00:26:46] Will:  
 Well, okay the third moon of Endor, whatever the gas,
@@ -1481,7 +1478,7 @@ I think Endor's a gas. I want to say it’s a gas giant. So
 what's the moon that called End like Steve?
 
 [00:27:24] Norm:  
-They whatever they want to call it.
+Whatever they want to call it.
 
 [00:27:26] Will:  
 Biff?

@@ -356,7 +356,7 @@ very much, yeah, very much
 just to set the expectations. right away.
 
 [00:12:24] Michael Green:  
-Well you. You have to. You go into it thinking, okay, what are the things we all love about Blade Runner? What are we thinking about Blade Runner? Okay, so at core, it's about. You didn't want to go and just try to recreate the is he or isn't he?
+Well, you have to. You go into it thinking, okay, what are the things we all love about Blade Runner? What are we thinking about Blade Runner? Okay, so at core, it's about. You didn't want to go and just try to recreate the is he or isn't he?
 
 [00:12:37] Adam:  
 Right.

@@ -956,7 +956,7 @@ Fleabag.
 That sounds great.
 
 [00:23:58] Adam:  
-Fleabag is it's in its it's already completed its second season. It's a BBC BBC show showrun starring and written by Phoebe Waller Bridge.
+Fleabag, it's already completed its second season. It's a BBC BBC show showrun starring and written by Phoebe Waller Bridge.
 
 [00:24:09] Norm:  
 Oh,
