@@ -74,13 +74,13 @@ Seems like a Carol Burnett.
 I could be wrong about that.
 
 [00:01:18] Will:  
-We'll find out. The comments will tell us. Anyway, I just wanted to tell you guys. A lot of people said, " Hey, I want to send this to my hard of hearing or deaf relatives that don't want to talk about this stuff." But the closed captions were done automatically by YouTube, and they were really, really not right and funny. For example, every time you say " operation," it I think it thought it was something Haitian. Haitian. Anyway, yeah,
+We'll find out. The comments will tell us. Anyway, I just wanted to tell you guys. A lot of people said, " Hey, I want to send this to my hard of hearing or deaf relatives that don't want to talk about this stuff." But the closed captions were done automatically by YouTube, and they were really, really not right and funny. For example, every time you say " operation," I think it thought it was something Haitian. Haitian. Anyway, yeah,
 
 [00:01:18] Adam:  
 Out for Haitian?
 
 [00:01:18] Will:  
-I spent some time this morning, and those comments, the captions are fixed. So if you want to see them, you can send them to YouTube. Tell them to hit the CC button, and the transcript is human. We're not going to do that for every video because we do long videos, and it takes a lot of time. And it was funny for the first two minutes, and then terrible for the next three hours.
+I spent some time this morning, and the captions are fixed. So if you want to see them, you can send them to YouTube. Tell them to hit the CC button, and the transcript is human. We're not going to do that for every video because we do long videos, and it takes a lot of time. And it was funny for the first two minutes, and then terrible for the next three hours.
 
 [00:02:02] Norm:  
 The good thing is that those things will get better over time.
