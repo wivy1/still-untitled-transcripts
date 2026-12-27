@@ -254,13 +254,13 @@ It is a very rough ride. It is really unpleasant.
 I'm almost done with the first season again, which is, I think, one of the better seasons of TV ever made.
 
 [00:04:16] Adam:  
-Well, so Bill Prady, who's the creator of Big Bang Theory, is a friend, and he, when he told me that he's the one that got me to watch Battlestar Galactica, and he said, " Do not let anyone tell you anything, and just watch - all I want you to do is watch the two hour pilot. That's it. " And he was totally right. That two hour pilot is like lost. Isn't that?
+Well, so Bill Prady, who's the creator of Big Bang Theory, is a friend, and he, when he told me that he's the one that got me to watch Battlestar Galactica, and he said, " Do not let anyone tell you anything, and just watch - all I want you to do is watch the two hour pilot. That's it. " And he was totally right. That two hour pilot is like Lost in that -
 
 [00:04:16] Will:  
 It's amazing.
 
 [00:04:16] Adam:  
-It grabs you by the throat and shakes you for two seconds. It's totally riveting.
+it grabs you by the throat and shakes you for two seconds. It's totally riveting.
 
 [00:04:42] Will:  
 And I would even extend it to the first episode.

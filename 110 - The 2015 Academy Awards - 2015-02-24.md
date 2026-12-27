@@ -251,10 +251,10 @@ That is the kind of thing we would traditionally spoiler cast.
 Okay, so anyway, to go back to the Oscars, I will say we are a giant household of Neil Patrick Harris fans. Like he's just he's amazing.
 
 [00:06:23] Will:  
-It's a country of Neil Patrick Harris fans. Right, you can't not love Neil Patrick Harris.
+It's a country of Neil Patrick Harris. Right, you can't not love Neil Patrick Harris.
 
 [00:06:27] Adam:  
-He hits every mark. He is the consummate professional. I mean, he really is. Like he's like the Donald O'Connor, the he's like an old timey movie star in that he can do all these things. Yeah, he can sing and he can dance and he's charming and he's funny. His ad libs from the stage were brilliant.
+He hits every mark. He is the consummate professional. I mean, he really is. Like he's like the Donald O'Connor, he's like an old timey movie star in that he can do all these things. Yeah, he can sing and he can dance and he's charming and he's funny. His ad libs from the stage were brilliant.
 
 [00:06:46] Will:  
 He's he is he, but he is like that opening number. Usually, I don't like Oscar opening numbers. I thought last night, while a little bit long, maybe and maybe had a little bit too much Jack Black.
