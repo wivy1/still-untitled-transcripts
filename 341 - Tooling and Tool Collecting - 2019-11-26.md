@@ -287,19 +287,7 @@ And there's this one guy who is an artist, or I always thought of it more like t
 Yeah.
 
 [00:10:42] Norm:  
-And they've been doing it for decades, and you can buy them for you know $50, $60, and they go out, they sell out, and eventually, like you literally piece them together to build out your scale model of Disneyland. And I think the company is like the Olszewski or something that but it's actually one guy. It's one artist.
-
-[00:11:01] Unknown speaker (Adam or Zach):  
-Oh, wow.
-
-[00:11:01] Norm:  
-He's like 74 years old. He's been doing it forever,
-
-[00:11:06] Unknown speaker (Adam or Zach):  
-Oh, my God.
-
-[00:11:06] Norm:  
-and he got the contract, and he makes everything out of You know - yeah, it’s foam core and small, and he prototypes everything by hand, and then sends it off to Disney, and then they turn into a product. And he was there with his prototypes,
+And they've been doing it for decades, and you can buy them for you know $50, $60, and they go out, they sell out, and eventually, like you literally piece them together to build out your scale model of Disneyland. And I think the company is like the Olszewski or something that but it's actually one guy. It's one artist. He's like 74 years old. He's been doing it forever, and he got the contract, and he makes everything out of You know - yeah, it’s foam core and small, and he prototypes everything by hand, and then sends it off to Disney, and then they turn into a product. And he was there with his prototypes,
 
 [00:11:20] Adam:  
 wow,

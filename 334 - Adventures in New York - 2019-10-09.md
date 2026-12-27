@@ -1289,13 +1289,7 @@ I did not get to meet or see either of those insanely talented, awesome women, b
 Wow!
 
 [00:35:30] Adam:  
-And that's because the cosplayers are sharing their yeah their data. Yeah, and as I said this at my panel, 10 years ago there was a vigorous debate on the online
-
-[00:35:42] Unknown speaker:  
-I don't know.
-
-[00:35:43] Adam:  
-maker community about what was craft and what was art.
+And that's because the cosplayers are sharing their yeah their data. Yeah, and as I said this at my panel, 10 years ago there was a vigorous debate on the online maker community about what was craft and what was art.
 
 [00:35:46] Norm:  
 Yeah, yeah.
