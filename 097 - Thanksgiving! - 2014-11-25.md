@@ -509,7 +509,13 @@ every day.
 I think they have a turkey dinner most of the time. [unclear: They probably do.] It might be one of their weekly blue plates. I've had turkey dinner not on Thanksgiving,
 
 [00:10:32] Norm:  
-and people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary, O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall. Yeah, cash only, open till two a.m. and it's a bar. Yeah, and seating in the back.
+and people ask for recommendations about San Francisco all the time. Tommy's Joynt, you can't miss it. It's on Van Ness, Geary or O'Farrell, Geary, I think, O'Farrell. And then there is a big it's the mural on the side of the wall.
+
+[00:10:43] Adam:  
+Yeah.
+
+[00:10:44] Norm:  
+Cash only, open till two a.m. and it's a bar. Yeah, and seating in the back.
 
 [00:10:48] Adam:  
 Service is spotty sometimes, but they're really, really awesome in there. Like the guy, the people behind the counter are awesome. Sometimes I've had trouble getting a glass of water, but the food is great. Ambience is amazing, and like I said, it's been there for it, and it feels like it. It feels like a set from a David Fincher film.
