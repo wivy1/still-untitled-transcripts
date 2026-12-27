@@ -260,7 +260,7 @@ So yeah, the diaper thing is, is I've made a lot of late-night trips to Target, 
 Oh my God.
 
 [00:06:44] Will:  
-I've been cooking a lot. I like the nice thing about this is I've had, I get to cook a lot more than I normally do.
+I've been cooking a lot. The nice thing about this is I get to cook a lot more than I normally do.
 
 [00:06:49] Adam:  
 That's awesome.

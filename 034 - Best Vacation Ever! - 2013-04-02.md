@@ -368,7 +368,7 @@ Yes, there were. Oh yeah, no, it was the serious.
 You're throwing MythBusters weight around.
 
 [00:10:42] Adam:  
-It was look that that is a fine way to go to an amusement park.
+It was look that is a fine way to go to an amusement park.
 
 [00:10:46] Will:  
 Did Jamie wear a beret with the ears?

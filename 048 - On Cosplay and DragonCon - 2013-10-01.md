@@ -104,7 +104,7 @@ So the models I have of the Strandbeests on my shelf that are my favorites are f
 I think the kit is called Gakken, and it's like science for adults, is the translation.
 
 [00:03:10] Adam:  
-And they're expensive; they're about $120 for one of these. But something happened, and now they're like $11. I don't quite understand, except that the magazine itself has been torn out, and I wonder if that if this is like kind of like a remaindered book where they tear the cover off. But this is just the Strandbeest kit and the directions. And I got one for you. I got one for Will too when he shows up.
+And they're expensive; they're about $120 for one of these. But something happened, and now they're like $11. I don't quite understand, except that the magazine itself has been torn out, and I wonder if this is kind of like a remaindered book where they tear the cover off. But this is just the Strandbeest kit and the directions. And I got one for you. I got one for Will too when he shows up.
 
 [00:03:36] Norm:  
 So this is exactly. It's not like a bootleg kit.
