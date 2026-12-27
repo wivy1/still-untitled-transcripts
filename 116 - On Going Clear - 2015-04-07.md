@@ -1118,7 +1118,7 @@ Yeah, but it does have some power.
 Oh yeah.
 
 [00:28:52] Adam:  
-You - I think in modern cars you can no longer grind the gears. I think they're too smart for that. 
+I think in modern cars you can no longer grind the gears. I think they're too smart for that. 
 
 [00:28:57] Will:  
 Really.

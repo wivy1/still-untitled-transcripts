@@ -443,7 +443,7 @@ Every piece of the world has a long
 tail.
 
 [00:12:15] Norm:  
-Well, if you think of the series Mad Max: Road Warrior, Thunderdome, he says even though this movie is set you know decades in our time, film decades later, it's only supposed to be only a few years later, and it's the same Max. Tom Hardy surprisingly, around the same age as Mel Gibson was when he did Road Warrior.
+Well, if you think of the series Mad Max: Road Warrior, Thunderdome, he says even though this movie is set you know decades in our time, filmed decades later, it's only supposed to be only a few years later, and it's the same Max. Tom Hardy surprisingly, around the same age as Mel Gibson was when he did Road Warrior.
 
 [00:12:36] Adam:  
 Really,

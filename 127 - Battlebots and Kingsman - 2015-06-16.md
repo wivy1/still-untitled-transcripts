@@ -845,10 +845,10 @@ I mean, there is a big difference between
 I'd like to talk about something that I bet annoyed the hell out of you, and I found it wasn't a deal breaker, but it was one of the film's weakest point was the villain. Sam Jackson plays the villain.
 
 [00:27:21] Norm:  
-No, I, he I loved him.
+No, I loved him.
 
 [00:27:23] Will:  
-Really, like Sam Jackson, yeah.
+Really? I like Sam Jackson, yeah.
 
 [00:27:24] Norm:  
 And that's

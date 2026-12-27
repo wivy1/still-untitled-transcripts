@@ -92,7 +92,7 @@ Yeah.
 More so in that it's the same character. But you see the '60s and the '70s and '80s and '90s.
 
 [00:01:26] Adam:  
-My favorite Roger Moore movie is Live and Let Die. I mean, I think it's the most -
+My favorite Roger Moore movie is Live and Let Die. I mean, I think it's the one -
 
 [00:01:30] Will:  
 Is Live and Let Die the one with the voodoo, or the -? Yeah, that one's with Jane Seymour. It's fantastic.

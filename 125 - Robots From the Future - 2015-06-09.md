@@ -884,7 +884,7 @@ I'm thinking of I, Robot.
 Yeah, he had the robot. He had the robot arm.
 
 [00:30:14] Will:  
-Yeah, yeah. His his his authentic 2012 or 2010, whatever it was.
+Yeah, yeah. His authentic 2012 or 2010, whatever it was.
 
 [00:30:19] Adam:  
 Yeah,
