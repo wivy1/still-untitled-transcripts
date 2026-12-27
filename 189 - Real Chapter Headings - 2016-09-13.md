@@ -1220,7 +1220,7 @@ Summer, so
 so it's light all the time,
 
 [00:31:03] Norm:  
-Light all the time.
+All the time.
 
 [00:31:03] Will:  
 Oh, bummer.
