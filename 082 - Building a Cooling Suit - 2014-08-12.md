@@ -200,7 +200,7 @@ Any movement at all.
 So, when people watch the video, we saw it's a vest. We want to describe it? Right. And are they designed to release like over time? Like, what's the standard use time for that type of
 
 [00:05:21] Adam:  
-standard use time? Is they say about 30 minutes in the fridge and about an hour in the freezer?
+Standard use time is, they say, about 30 minutes in the fridge and about an hour in the freezer.
 
 [00:05:21] Norm:  
 Okay.

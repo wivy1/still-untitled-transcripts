@@ -194,7 +194,7 @@ It permeated throughout all the press materials about it, and Gravity too talked
 Relativity
 
 [00:06:14] Adam:  
-and honest about it. Yes, and Gravity. Chris Hadfield told me that Gravity really does is the first film he saw that really gets you to feel what it's like to be on a spacewalk and look down and see Earth.
+and honest about it. Yes, and Gravity. Chris Hadfield told me that Gravity is the first film he saw that really gets you to feel what it's like to be on a spacewalk and look down and see Earth.
 
 [00:06:27] Unknown speaker:  
 Yeah.

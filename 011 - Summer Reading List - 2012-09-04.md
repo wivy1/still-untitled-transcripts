@@ -545,7 +545,7 @@ Yes.
 Um. Well, very good. So that's a hell of a summer reading list.
 
 [00:20:06] Adam:  
-No, that's the last couple of years of my reading. But, but good luck.
+No, that's the last couple of years of my reading. But good luck.
 
 [00:20:10] Will:  
 Yeah. Do you do like Goodreads or anything like that, where you kind of keep track of stuff, or do you just - is it all?
@@ -554,7 +554,7 @@ Yeah. Do you do like Goodreads or anything like that, where you kind of keep tra
 What do you mean?
 
 [00:20:14] Will:  
-So there's this, there's a site called Goodreads.
+So there's a site called Goodreads.
 
 [00:20:17] Adam:  
 Yeah.

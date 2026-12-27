@@ -251,19 +251,19 @@ Wow,
 and I was nervous about this interview. These guys are like legends.
 
 [00:06:02] Will:  
-Well, they have a like they clearly have worked together long enough, not just on Spinal Tap but on other stuff too. That they have a Like a rhythm and a language that, like they know what the jokes what the punchlines are going to be.
+Well, they clearly have worked together long enough, not just on Spinal Tap but on other stuff too, that they have a rhythm and a language that, like they know what the jokes what the punchlines are going to be.
 
 [00:06:13] Adam:  
 I don't know whether I am going to be able to be part of that or not, and which is going to be funny. And also, I don't even know do they still like each other? I really didn't know the answers to these questions.
 
 [00:06:22] Norm:  
-Is it kind of like Monty Python?
+It's kind of like Monty Python.
 
 [00:06:22] Adam:  
 Right. You wonder what it's going to be like to get them all in the same room.
 
 [00:06:26] Will:  
-Well, and the added layer that there's that they're a rock band, they're a faux rock band, so they could come out and just decide to be dicks during the interview with you because that's the thing that rock bands do.
+Well, and the added layer that they're a rock band, they're a faux rock band, so they could come out and just decide to be dicks during the interview with you because that's the thing that rock bands do.
 
 [00:06:36] Adam:  
 So, in addition to all this, the Nourse is right around the corner from Traci Des Jardins’ restaurant Jardinière, so I offered to buy them dinner, and I really that was pro forma. I didn't think they would accept because I thought these three cranky old guys they've been in show business forever they don't want to go out to dinner with their moderator.
