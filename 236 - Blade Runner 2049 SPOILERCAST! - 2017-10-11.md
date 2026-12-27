@@ -1337,7 +1337,7 @@ Well, and when you're talking about that, yeah, that's where Harrison Ford's per
 Oh my God,
 
 [00:38:03] Adam:  
-gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers of wonderful storytelling on his face of the. Narrative with just the way he's moving his eyes and his head and his body.
+gets better and better each time I've seen it. And I was watching him getting chills as I described this, but I was watching it the third time, and I was watching him go, and I was like, right, that's what you get when you have a movie star of this caliber. He comes in and just layers and layers and layers of wonderful storytelling on his face of the. Narrative with just the way he's moving his eyes and his head and his body.
 
 [00:38:25] Norm:  
 It’s got to be his face. It’s not with his wardrobe. Not with that t-shirt.
@@ -1973,7 +1973,7 @@ Did you get?
 Go, go ahead.
 
 [00:57:16] Adam:  
-I was just going to say, let's be clear. Like filmmakers and writers, they put, they start with a framework. They write it from you can try and invest it with all of these allegorical, metaphors, metaphorical themes, but you're not even going to be as smart as your internal emotional mind is, right? Tarantino says, I write the script, and only later do I start to understand how it references itself and all of the chains and links that. Tie pieces of it together into other films that I've made, and this is no different. I mean, there are aspects to what we're talking about that I'm sure Fancher and Green thought about when they were writing this with Ridley and Denis, but I'm also just as sure that there's aspects of this that they would go, " Oh yeah, I never thought of that."
+I was just going to say, let's be clear. Like filmmakers and writers, they put, they start with a framework. They write it from you can try and invest it with all of these allegorical, metaphorical themes, but you're not even going to be as smart as your internal emotional mind is, right? Tarantino says, I write the script, and only later do I start to understand how it references itself and all of the chains and links that. Tie pieces of it together into other films that I've made, and this is no different. I mean, there are aspects to what we're talking about that I'm sure Fancher and Green thought about when they were writing this with Ridley and Denis, but I'm also just as sure that there's aspects of this that they would go, " Oh yeah, I never thought of that."
 
 [00:58:02] Will:  
 I mean, and that's I think that's the way all film works, right? That's

@@ -455,7 +455,7 @@ One, then you get a big, big package with all the issues again. Do you get a bre
 Is it like $650 instead of $1,000?
 
 [00:19:18] Norm:  
-I don't think so. Yeah, you have to check. But like, they their website has pretty good models. I did some research because I'm also on a Enterprise Star Trek Enterprise model kick, and I have some Bandai ones and Jim and you and I built some Bandai ones. But DeAgostini had one that they prototype and they had to ad for video ad for, and then it failed, like because it they did not enough orders. They went through like eight issues, and this is an Enterprise D with a cutaway, so you can see all the decks and all the levels.
+I don't think so. Yeah, you have to check. But like, they their website has pretty good models. I did some research because I'm also on a Enterprise Star Trek Enterprise model kick, and I have some Bandai ones and Jim and you and I built some Bandai ones. But DeAgostini had one that they prototype and they had to ad for video ad for, and then it failed, like because it they did not enough orders. So they went through like eight issues, and this is an Enterprise D with a cutaway, so you can see all the decks and all the levels.
 
 [00:19:48] Jeremy Williams:  
 Oh, it stopped mid shipment.
