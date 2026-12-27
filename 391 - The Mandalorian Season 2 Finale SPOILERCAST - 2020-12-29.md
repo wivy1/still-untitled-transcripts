@@ -947,7 +947,7 @@ Totally.
 They have the technology.
 
 [00:46:33] Adam:  
-We're gonna meet. We're gonna meet impulsive Yoda. Had to work out a lot. I did.
+We're gonna meet impulsive Yoda. Had to work out a lot. I did.
 
 [00:46:44] Norm:  
 Fantastic season overall. Like, I don't think any of us expected not only where this season would go, but that it was laying the groundwork for so much more.

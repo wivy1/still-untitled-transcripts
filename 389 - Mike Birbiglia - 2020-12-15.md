@@ -32,7 +32,7 @@ Camera four is insane. Camera four is madness.
 That makes me feel comfortable. I'm used to seeing all of that equipment. We've been filming since March on my iPhone as well.
 
 [00:03:04] Mike Birbiglia:  
-I mean the. I mean I don't want to become an iPhone ad, but it's like the quality of the camera is almost like it's almost like what the hell's going on here.
+I mean I don't want to become an iPhone ad, but it's like the quality of the camera is almost like it's almost like what the hell's going on here.
 
 [00:03:15] Adam:  
 And the microphone. It's also-
