@@ -215,7 +215,7 @@ That's amazing.
 So how serious he takes the construction and attention to detail is also in the procedures.
 
 [00:07:09] Adam:  
-Absolutely, and the work is real. I don't mean to say that it's a it's real space exploration, but I mean the amount of system checks and people having to cooperate with each other for this to run smoothly, is absolutely analogous to NASA and what they do, and it's exemplified by the fact that many NASA employees, including my friend Dave Lavery, are huge fans of Tom. They have given him lots of support and advice and material ideas over the years, which led to actually one of my favorite moments this weekend. So the performance of space program lasted almost six hours, five hours
+Absolutely, and the work is real. I don't mean to say that it's real space exploration, but I mean the amount of system checks and people having to cooperate with each other for this to run smoothly, is absolutely analogous to NASA and what they do, and it's exemplified by the fact that many NASA employees, including my friend Dave Lavery, are huge fans of Tom. They have given him lots of support and advice and material ideas over the years, which led to actually one of my favorite moments this weekend. So the performance of space program lasted almost six hours, five hours
 
 [00:07:09] Will:  
 Wow.
