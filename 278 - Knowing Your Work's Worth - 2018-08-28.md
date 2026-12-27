@@ -962,7 +962,7 @@ Yes.
 So I 3D modeled it and used Pepakura Designer to plan out the forms, and then had it cut out with a laser.
 
 [00:31:05] Adam:  
-Now, does Pepakura has Pepakura expanded to foam yet?
+Now, has Pepakura expanded to foam yet?
 
 [00:31:10] Bill:  
 Yes.

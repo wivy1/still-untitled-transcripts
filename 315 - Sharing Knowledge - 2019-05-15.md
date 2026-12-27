@@ -586,8 +586,11 @@ and that's ethos, of course, that we'll see a lot of this weekend because
 [00:26:17] Adam:  
 absolutely
 
-[00:26:17] Unknown speaker (Adam then Kevin or Norm or unidentified speaker then Kevin):  
+[00:26:17] Adam:  
 because Maker Faire.
+
+[00:26:18] Kevin:  
+Maker Faire.
 
 [00:26:19] Norm:  
 Bay Area Maker Faire.

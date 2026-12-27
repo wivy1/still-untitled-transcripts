@@ -389,7 +389,7 @@ it's really fun.
 Park subsection of the park that feels like it's a whole thing. Yeah.
 
 [00:11:27] Adam:  
-I watched some great television and some terrible television, and I let's see, I wa, I finished Band of Brothers.
+I watched some great television and some terrible television, and I let's see, I finished Band of Brothers.
 
 [00:11:34] Norm:  
 Okay,

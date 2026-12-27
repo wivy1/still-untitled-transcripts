@@ -1181,7 +1181,7 @@ Ah, did it make you want to tidy up your house?
 It it's so much triggering things. I'm like, no, I can't do this.
 
 [00:33:48] Will:  
-What what's the? I like I just honestly I just want her reaction when she gets the front door.
+What's the? I like I just honestly I just want her reaction when she gets the front door.
 
 [00:33:52] Adam:  
 You want? Okay.

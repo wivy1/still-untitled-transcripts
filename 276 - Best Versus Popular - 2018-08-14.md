@@ -1025,10 +1025,10 @@ So the exercise I want to go through is let's go through the past, like say five
 Okay,
 
 [00:26:23] Norm:  
-and I am going to give you five options for each year. These are movies that made a lot of money, which is by one metric a way you be considered the top of
+and I am going to give you five options for each year. These are movies that made a lot of money, which is by one metric a way you be considered...
 
 [00:26:23] Adam:  
-your list. Let's see how obvious this becomes.
+Let's see how obvious this becomes.
 
 [00:26:32] Norm:  
 Yeah, exactly.

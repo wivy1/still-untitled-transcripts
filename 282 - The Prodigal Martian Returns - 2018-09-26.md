@@ -124,8 +124,8 @@ getting getting home at 2 a.m. was pretty not good.
 [00:01:32] Adam:  
 But I tweeted the picture.
 
-[00:01:33] Unknown speaker (Norm and Adam boundary):  
-Oh yeah. Yeah.
+[00:01:33] Norm:  
+Oh, yeah.
 
 [00:01:36] Norm:  
 so the reason we were there, yeah, we were hanging out with our old friend Frank Ippolito, and this

@@ -668,7 +668,7 @@ I mean, what are the stunts that can happen?
 What’s that?
 
 [00:23:53] Norm:  
-What are the stunts? What other stunts? Right. The joke online is it’ll go to space before the Fast and the Furious films go to space. Space.
+What are the stunts? What other stunts? Right. The joke online is it’ll go to space before the Fast and the Furious films go to space.
 
 [00:24:01] Adam:  
 I think Jason already went to space.
