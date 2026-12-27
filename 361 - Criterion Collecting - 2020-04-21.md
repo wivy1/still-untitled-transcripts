@@ -56,7 +56,7 @@ so we had so one of the issues I've been having lately is some interesting diffi
 So you had to recreate the whole thing.
 
 [00:03:20] Adam:  
-We didn't. We just had to do it on one of our little laptops. We had to do the whole thing on one little laptop because there was this problem occurred at one minute to the time everyone was showing up.
+We didn't. We just had to do it on one of our little laptops. We had to do the whole thing on one little laptop because this problem occurred at one minute to the time everyone was showing up.
 
 [00:03:31] Will:  
 Oh boy.

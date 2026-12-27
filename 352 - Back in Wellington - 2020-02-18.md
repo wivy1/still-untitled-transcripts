@@ -266,7 +266,7 @@ and you learnt so much from that. And from Richard hired me straight out of high
 Yeah, yeah.
 
 [00:18:04] Johnny Fraser-Allen:  
-he acquired all of that from me, which was which enabled me to not so I was able to create these in the creative mecca chocolate factory that is Weta, which was enough just just because you're surrounded by genius, right?
+he acquired all of that from me, which enabled me to not so I was able to create these in the creative mecca chocolate factory that is Weta, which was enough just because you're surrounded by genius, right?
 
 [00:18:25] Adam:  
 Yeah.

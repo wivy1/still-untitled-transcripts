@@ -428,7 +428,7 @@ right. Editing itself requires a massive sort of dump into your head and wrappin
 Right. Yeah. I mean, just getting to the edit suite, I think, was the challenge. But once I got into Premiere, like it's it was familiar enough that I can cut. But then and then just going through you really have to you have to watch it in headset, right? So it was it wasn't where I can edit, look at a little screen nope, that video is great, export. It was I'd edit a video and be like, all right, let's let's try this out.
 
 [00:32:41] Adam:  
-So did you have to keep uploading sample videos up to the headset to watch them, or does can it be part of the pipeline?
+So did you have to keep uploading sample videos up to the headset to watch them, or can it be part of the pipeline?
 
 [00:32:47] Joey Fameli:  
 I had a headset that was doing like a live feed.
