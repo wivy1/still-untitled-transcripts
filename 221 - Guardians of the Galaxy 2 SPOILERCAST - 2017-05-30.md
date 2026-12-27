@@ -359,7 +359,7 @@ So back to Guardians.
 Yes,
 
 [00:10:13] Adam:  
-back to I think it's I think we should talk about some spoilers because the screenwriters whose name names escape me right now because I'm dumb and I didn't do my homework but I believe it's a man and a woman.
+back to I think we should talk about some spoilers because the screenwriters whose names escape me right now because I'm dumb and I didn't do my homework but I believe it's a man and a woman.
 
 [00:10:26] Will:  
 I'll look while you talk.

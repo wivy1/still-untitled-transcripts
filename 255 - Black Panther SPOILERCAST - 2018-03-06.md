@@ -284,7 +284,7 @@ what's that?
 Inclusion riders.
 
 [00:06:32] Adam:  
-Inclusion riders. Also, my I think my favorite moment last night was Best Picture. They, Faye Dunaway and Maureen Beatty announced that it is a Shape of Water. And Guillermo comes up on stage, gets the envelope, and holds it, looks at it, and turns to the camera and goes, " It is Shape of Water."
+Inclusion riders. Also, I think my favorite moment last night was Best Picture. They, Faye Dunaway and Maureen Beatty announced that it is a Shape of Water. And Guillermo comes up on stage, gets the envelope, and holds it, looks at it, and turns to the camera and goes, " It is Shape of Water."
 
 [00:06:50] Will:  
 Somebody, I want to say Laura Hall on my Twitter feed, who's a game designer in Portland, had tweeted a picture of the envelope and was like, " Look, they fixed the graphic design problem that made that. Like, there were multiple things that compounded the mistake last year."

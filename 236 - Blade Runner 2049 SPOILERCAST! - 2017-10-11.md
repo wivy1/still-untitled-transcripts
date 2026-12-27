@@ -1052,7 +1052,7 @@ And then they mess with you and I love that.
 And then they use Joi to reinforce that because she fuels it. She convinces you just as much as she convinces him because that's her purpose.
 
 [00:32:26] Will:  
-That that is what annoyed me because that felt to me like they were oh hey in case people didn't pick up the subtle cues that were liberal, liberally sprinkled throughout the first third of the movie. Hey, we gotta really say you're the special.
+That is what annoyed me because that felt to me like they were oh hey in case people didn't pick up the subtle cues that were liberally sprinkled throughout the first third of the movie. Hey, we gotta really say you're the special.
 
 [00:32:38] Norm:  
 Well, but that's also defines her character. Is that she says what you want to hear?

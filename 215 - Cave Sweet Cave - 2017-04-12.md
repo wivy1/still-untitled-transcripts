@@ -950,7 +950,7 @@ Yeah. So what I wanted to talk about was, and this is spoiler alert, because I'm
 Yes,
 
 [00:26:59] Adam:  
-this we're going to talk about. We're going to talk about Ghost in the Shell, and we're going to talk about spoilers.
+This is a spoiler. We're going to talk about Ghost in the Shell, and we're going to talk about spoilers.
 
 [00:27:09] Will:  
 Oh, the anime classic,

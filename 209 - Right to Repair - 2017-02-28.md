@@ -170,13 +170,13 @@ It was really good. So that's like that that whole concept. Like my Sandy, my fr
 Oh my god! It sounds like so much fun. I know that Julia would love, love that kind of thing too.
 
 [00:10:02] Norm:  
-And I would recommend going really with people like we.
+And I would recommend going really with people you know, like we.
 
 [00:10:02] Adam:  
 Oh yeah.
 
 [00:10:02] Norm:  
-Want to find a group of 10 or 12 people because I know a lot of a lot of these rooms are set up and these events are set up for team building or for. I mean, sometimes people go. Will's done a bunch where you were you and someone was just like the only people knew each other and.
+Want to find a group of 10 or 12 people because I know a lot of a lot of these rooms are set up and these events are set up for team building or for. I mean, sometimes people go. Will's done a bunch where you were you and someone was just like the only people who knew each other and.
 
 [00:10:20] Will:  
 Yeah.
