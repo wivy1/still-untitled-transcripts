@@ -464,7 +464,7 @@ Apple TV opened up Apple TV Plus to everyone last week, and if you haven't had a
 I gotta get on that.
 
 [00:22:35] Will:  
-Yeah, it's I like look. It's one of those things. It's like the Man in High Castle. You're gonna watch the first episode of it, and if you like it, you're gonna know immediately. You're gonna like ride it all the way down, and if not, you're gonna back slowly away and be totally okay with that too. But it's a like it is obviously made with a lot of love and care from yeah from the artists that work on the props and costumes and stuff.
+Yeah, it's I like look. It's one of those things. It's like the Man in High Castle. You're gonna watch the first episode of it, and if you like it, you're gonna know immediately. You're gonna like ride it all the way down, and if not, you're gonna back slowly away and be totally okay with that too. But like it is obviously made with a lot of love and care from yeah from the artists that work on the props and costumes and stuff.
 
 [00:22:58] Adam:  
 So two people have now expressed to me an issue with wearing masks in public that I did not expect. And they both have roughly the same story. And one of them is my wife, who was walking down the street, listening to a podcast on her AirPods when she took her mask off, and the mask kicked both her AirPods out and into a sewer grate.
