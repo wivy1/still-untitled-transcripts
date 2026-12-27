@@ -1907,7 +1907,7 @@ Watchmen. I'm sold on Lindelof since since
 leftovers.
 
 [00:42:47] Norm:  
-Leftovers. Yeah, so I'm gonna I'm gonna give it a chance.
+Leftovers. Yeah, so I'm gonna give it a chance.
 
 [00:42:50] Adam:  
 The thing that I always know that I'm gonna get with Damon Lindelof's productions is a genuine emotion. He's really interested in character and emotional arcs, and it's always going to be deep. I'm one of the fans who loves the ending of Lost. I know that not everybody does. I've watched it twice. Yeah, big fan. I'm really excited.

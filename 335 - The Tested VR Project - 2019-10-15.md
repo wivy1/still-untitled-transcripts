@@ -506,7 +506,7 @@ Yeah. There's a whole there's like second generation of the camera that that we 
 amazing.
 
 [00:36:13] Joey Fameli:  
-Where's motion land now? Where are we at with there? Is people are people trying that?
+Where's motion land now? Where are we at with there? Are people trying that?
 
 [00:36:17] Adam:  
 What do you mean?
