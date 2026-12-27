@@ -470,7 +470,7 @@ Yeah, it was. It was gross.
 That's great.
 
 [00:34:59] Will:  
-That's I mean we can keep asking questions for hours. Yeah, we'll have to have you back, Ariel, when Adam's back. I think.
+I mean we can keep asking questions for hours. Yeah, we'll have to have you back, Ariel, when Adam's back. I think.
 
 [00:35:06] Norm:  
 And Ariel, I know this is an ongoing project because not only did you document a lot, you filmed videos of yourself, and you're waiting for samples to come back from the trip to do further work on it. But eventually, this stuff will, and your stories will make their way not only on your YouTube channel but also on your website and the site you're setting up. Is that

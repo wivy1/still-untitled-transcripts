@@ -785,13 +785,13 @@ in four days, so it's a very busy front half of 2019.
 Too bad you have so much free time right now. I'm awfully sorry.
 
 [00:26:10] Adam:  
-We may get a little we may get a little light on the one day builds over the next couple of months.
+We may get a little light on the one day builds over the next couple of months.
 
 [00:26:15] Norm:  
 A few pocketed,
 
 [00:26:16] Adam:  
-and we have a few pocketed, and I we may have to do a couple of weekend day builds.
+and we have a few pocketed, and we may have to do a couple of weekend day builds.
 
 [00:26:21] Norm:  
 Yeah, no problem.

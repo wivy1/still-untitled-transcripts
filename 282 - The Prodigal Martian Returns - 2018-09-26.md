@@ -920,10 +920,16 @@ The Assassin's Creed game that came out last fall did something that they've nev
 Exactly, yeah, yeah and they actually had a mode that you could flip on to just go explore the world and not have to play the game
 
 [00:26:21] Adam:  
-that's all I want out of any game
+That's all I want. That's all I want out of any game.
 
 [00:26:23] Will:  
-yeah no no I know that's what you're looking for yeah I hope that like
+Yeah, no, no, I know that's what you're looking for.
+
+[00:26:23] Adam:  
+Yeah.
+
+[00:26:23] Will:  
+I hope that like
 
 [00:26:28] Adam:  
 What do I have to buy to enjoy that

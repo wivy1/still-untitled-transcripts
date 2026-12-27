@@ -881,10 +881,10 @@ Oh, fabulous!
 I'm glad there's the costuming getting some recognition, at least, even though not on the Oscars. Yeah,
 
 [00:30:23] Jen:  
-yeah, I haven't seen First Man. I for the same reasons you're talking about, I really enjoyed Interstellar because it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
+Yeah, I haven't seen First Man. For the same reasons you're talking about, I really enjoyed Interstellar because it's a movie about the human condition, and just happens to have this backdrop of space travel. But it's it it's not it's a space movie, but it's not just a movie about space.
 
 [00:30:38] Adam:  
-Yeah, I agree. I it's actually I have huge issues with Interstellar.
+Yeah, I agree. It's actually I have huge issues with Interstellar.
 
 [00:30:43] Jen:  
 Oh, really?

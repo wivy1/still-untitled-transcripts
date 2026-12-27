@@ -1420,13 +1420,13 @@ That first season of True Detective was like it was all of the stuff that was in
 [00:32:54] Adam:  
 Amazing. Yeah. And boy, that second season of True Detective just really disappointed me. Yeah.
 
-[00:32:59] Norm:  
+[00:32:59] Will:  
 Should we start? We have three left.
 
-[00:33:00] Will:  
+[00:33:00] Norm:  
 Three left.
 
-[00:33:01] Norm:  
+[00:33:01] Will:  
 So should we guess what shows the three are?
 
 [00:33:02] Adam:  
