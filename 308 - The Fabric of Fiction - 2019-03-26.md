@@ -680,7 +680,7 @@ Much darker.
 fun and I enjoy, but it's not it doesn't feel the same as Star Trek to me.
 
 [00:21:02] Will:  
-I think the third one is more of a traditional Star Trek. Like the third one is is is very much a the one that made like $8 million or something.
+I think the third one is more of a traditional Star Trek. Like the third one is very much a the one that made like $8 million or something.
 
 [00:21:08] Max:  
 I like the opening scene.

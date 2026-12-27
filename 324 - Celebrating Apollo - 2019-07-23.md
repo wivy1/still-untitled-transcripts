@@ -928,7 +928,7 @@ Yes, Tom Sachs has spacesuits there as well in a wonderful display.
 [00:34:20] Adam:  
 Oh, his display is beautiful because it's four sided. So he's got the suit, but the in all the interior parts are displayed with it.
 
-[00:34:26] Norm:  
+[00:34:26] Will:  
 Other sides,
 
 [00:34:27] Adam:  

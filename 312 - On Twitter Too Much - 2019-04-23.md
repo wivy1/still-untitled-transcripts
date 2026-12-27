@@ -533,7 +533,7 @@ The script is done, and he's moving into this new thing. So what I should do is 
 Yeah.
 
 [00:22:03] Michael Green:  
-Ask questions if say say something, see something. I mean, writer on set, like when there's a certain a concern, there are absolutely times and ways to voice that. But I also knew I'd seen a bunch of his movies. This guy,
+Ask questions if say something, see something. I mean, writer on set, like when there's a certain a concern, there are absolutely times and ways to voice that. But I also knew I'd seen a bunch of his movies. This guy,
 
 [00:22:16] Adam:  
 yeah,

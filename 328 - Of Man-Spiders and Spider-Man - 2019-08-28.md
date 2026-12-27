@@ -391,17 +391,17 @@ calling me Hulk.
 [00:08:02] Norm:  
 I do want to give a couple shout outs at Silicon Valley Comic Con. Got a chance to walk through the artist alley.
 
-[00:08:07] Unknown (Norm or Will):  
+[00:08:07] Norm:  
 Yeah.
 
 [00:08:08] Norm:  
-And I mean, artist alley, I think for a con like this size, is the best place. Where artists have small. Small tables, and you can you find all sorts of diverse art. There was someone there doing Miyazaki inspired art, but set in San Francisco, like Catbus running through the Golden Gate Bridge.
+And I mean, artist alley, I think for a con like this size, is the best place. Where artists have small tables, and you can find all sorts of diverse art. There was someone there doing Miyazaki inspired art, but set in San Francisco, like Catbus running through the Golden Gate Bridge.
 
 [00:08:23] Will:  
 Oh, man. Really?
 
 [00:08:24] Norm:  
-Oh, man. I think we bought a T-shirt from him. There was a tested fan who she paints animals in cosplay, so like corgis and owls.
+I think we bought a T-shirt from him. There was a tested fan who she paints animals in cosplay, so like corgis and owls.
 
 [00:08:35] Will:  
 Oh, that's so good!
