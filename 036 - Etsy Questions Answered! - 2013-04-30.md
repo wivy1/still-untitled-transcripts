@@ -833,7 +833,7 @@ Okay.
 It was funky though, man.
 
 [00:32:59] Will:  
-Do you when you're doing that stuff? Do you stick to water-based highly viscous stuff?
+When you're doing that stuff, do you stick to water-based highly viscous stuff?
 
 [00:33:04] Adam:  
 Yeah. Well, actually, for that, it was just simply cost. I mean, guar gum is not cheap, and mixing up 10,000 or 20,000 gallons of it is expensive. Yeah. Better get it right.

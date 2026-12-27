@@ -902,10 +902,10 @@ Oh.
 so R O O M N O. It's like if you take those letters,
 
 [00:21:35] Adam:  
-you can spell other words.
+you can spell other words with some of the letters.
 
 [00:21:37] Norm:  
-You can also spell moron with those letters too. That the hell is that was in a review of that movie, yeah,
+You can also spell moron with those letters too. That was in a review of that movie, yeah,
 
 [00:21:45] Adam:  
 awesome.
@@ -1196,7 +1196,7 @@ that Star Child is the one from 2001, because someone was telling me that the on
 And you know why it's worth doing that? If you see photos of it being exhibited in Frankfurt, Berlin, and in Sydney, the museum curators they all arrange it and present the material in very, very different ways and very unique ways.
 
 [00:29:43] Adam:  
-And in fact, in Los Angeles, I met. Oh, I wish I could remember her name, but we could call it up on the website. Is a female female production designer in L.A., a movie production designer who designed the layout of the Kubrick exhibit at LACMA.
+And in fact, in Los Angeles, I met. Oh, I wish I could remember her name, but we could call it up on the website. Is a female production designer in L.A., a movie production designer who designed the layout of the Kubrick exhibit at LACMA.
 
 [00:29:56] Will:  
 Oh, really?

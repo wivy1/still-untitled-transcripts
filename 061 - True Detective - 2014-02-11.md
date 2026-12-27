@@ -980,7 +980,7 @@ No, they do.
 They do.
 
 [00:17:07] Adam:  
-Do they? Because in the third episode, they don't say a word. They don't at all.
+Do they? Because in the third episode, they don't say a word at all.
 
 [00:17:11] Will:  
 They don't come in until you're not even sure what the when you see the modern Harrelson.
