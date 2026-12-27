@@ -374,7 +374,7 @@ We're here for you.
 It is just so important to stick to the stuff that you can work with, and that's something that I learned from you and also from Tom. You're so specific about certain things. No, it has to be this pencil. I can only work with this pencil. And I always felt like there are certain things that I need to have in order to do my job good. But expressing these things when working in teams, I also always felt like a diva. But it is - it's not like I'm asking for 100 white roses. I just need this certain kind of gaffer's tape. Otherwise, it won't look the way I want it to look. So being okay with being very specific, like the Paper Mate pencils, you are a big fan of those too, right? I need to have them. Otherwise, I can't write.
 
 [00:25:35] Adam:  
-I'm totally there with you. I, people keep sending me beautiful mechanical pencils.
+I'm totally there with you. People keep sending me beautiful mechanical pencils.
 
 [00:25:39] Laura:  
 No, I want them. Yeah, it's interesting.

@@ -290,7 +290,7 @@ yeah, yeah.
 Feels pretty reasonable. Yeah.
 
 [00:06:11] Will:  
-Well, so the scoring is interesting because the Beat Saber is a little esoteric, right? The Beat Saber it's like about the arm, the motion of your arm, and the length of your swing, and the speed, and the timing, and there's a bunch of stuff. that goes in there.
+Well, so the scoring is interesting because the Beat Saber is a little esoteric, right? The Beat Saber it's like about the arm, the motion of your arm, and the length of your swing, and the speed, and the timing, and there's a bunch of stuff.
 
 [00:06:23] Adam:  
 I was told by a Beat Saber expert last week that a lot of people game it just by moving their wrists. So like real professional players aren't moving very much at all, despite the game's attempt to. The

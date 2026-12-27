@@ -74,7 +74,7 @@ We'll have that opportunity as well. But really, this is to make sure that the e
 But there is something that I noticed, which is the first time I met Ira Glass, which was about 15 years ago. I was so starstruck meeting Ira Glass, and I told him that I had spent a year working on the Matrix films on - at a computer listening to the entire back catalog of This American Life, and he was like, his eyes got way open, right? Like, whoa! And I thought, wow, he's really impressed that I listened to the whole back catalog. I mean, he made the show. But now I get that. Like I hear people have listened to the whole thing. I'm like, wow, that's a thing.
 
 [00:07:02] Norm:  
-That whole archive will still be there. It's still that piece of Tested history. And we'll, we're going to move on to the next thing.
+That whole archive will still be there. It's still that piece of Tested history. And we're going to move on to the next thing.
 
 [00:07:11] Adam:  
 Yeah. Well, and thank you, guys, all of you listening. Thank you. Thank you. Thank you. Your voices made a difference, and we really appreciate it. And we will continue to engage.
