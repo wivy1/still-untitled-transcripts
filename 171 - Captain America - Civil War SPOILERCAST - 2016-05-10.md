@@ -329,7 +329,7 @@ No, not watched any of it.
 Ah, okay. Catastrophe is about an American man on a business trip in London who has a five night stand with a wonderful Irish woman, gets her pregnant, moves to Ireland, moves to London, marries her.
 
 [00:07:41] Will:  
-So as 21st century, yeah. What's what you do?
+So as 21st century, yeah. that's what you do.
 
 [00:07:45] Adam:  
 It's called catastrophe, and. It is so. Rob Delaney,

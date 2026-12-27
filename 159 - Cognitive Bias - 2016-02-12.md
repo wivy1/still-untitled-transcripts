@@ -518,7 +518,7 @@ We are, as Tim Minchin says insignificant specks of carbon.
 Well, and that kind of goes against the genetic code that we have to procreate and to of survival.
 
 [00:12:42] Adam:  
-Yeah, it's the it's that there are no animal conspiracy theorists. It is a result of our sentience, and I think it's a construction. I don't know. But you think there's some
+Yeah, it's that there are no animal conspiracy theorists. It is a result of our sentience, and I think it's a construction. I don't know. But you think there's some
 
 [00:12:52] Will:  
 I think raccoons may be.

@@ -815,7 +815,7 @@ right,
 and mission all that stuff.
 
 [00:20:56] Adam:  
-And what's really funny is if you actually look at, let's say, the first season of the original series, it's like every time the landing crew goes down, they they're minus a crew member when they come back, and the book just starts to casually go through these figures. Like, do you realize in the last like nine missions they've lost 12? People,
+And what's really funny is if you actually look at, let's say, the first season of the original series, it's like every time the landing crew goes down, they're minus a crew member when they come back, and the book just starts to casually go through these figures. Like, do you realize in the last like nine missions they've lost 12? People,
 
 [00:20:56] Will:  
 Yeah.

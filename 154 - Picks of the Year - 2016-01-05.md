@@ -743,7 +743,7 @@ I did. I saw the roadshow cut at the Kabuki, and I don't want to talk about Hate
 We'll save it.
 
 [00:20:43] Adam:  
-I found it incredibly intense, more intense than I expected to, even though I'm a deep Tarantino fanatic. I want to see this movie again, maybe even two more times, to feel like I understand it. I think there's sub. I think there's subroutines going on in this film that are really important to talk about. And I think it might have some flaws. But again, I need to see it again.
+I found it incredibly intense, more intense than I expected to, even though I'm a deep Tarantino fanatic. I want to see this movie again, maybe even two more times, to feel like I understand it. I think there's subroutines going on in this film that are really important to talk about. And I think it might have some flaws. But again, I need to see it again.
 
 [00:21:12] Norm:  
 It merits a full spoiler cast. It's a lot of fun. We'll save it for that.

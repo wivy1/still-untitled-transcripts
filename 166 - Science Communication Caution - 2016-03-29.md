@@ -842,10 +842,10 @@ When I'm about to tweet a joke, I absolutely like hold it up and look at it from
 Wow! It's either the best or the worst thing you could say about somebody.
 
 [00:22:07] Norm:  
-I think it speaks to the larger or larger culture's tendency with platforms like Twitter and the immediacy from which we have a the time between we have a thought and then we can spread that thought to. Spread that thought in order to get attention to spread it in the form of a declarative.
+I think it speaks to the larger or larger culture's tendency with platforms like Twitter and the immediacy from which we have the time between we have a thought and then we can spread that thought to. Spread that thought in order to get attention to spread it in the form of a declarative.
 
 [00:22:23] Will:  
-Well, these are this is the challenge of Twitter, right? Twitter gives us a unique way to have this one to many, but then also a reciprocal conversation with a massive number of people that's completely unfettered by any kind of bureaucracy or organization. I guess is better than bureaucracy,
+Well, this is the challenge of Twitter, right? Twitter gives us a unique way to have this one to many, but then also a reciprocal conversation with a massive number of people that's completely unfettered by any kind of bureaucracy or organization. I guess is better than bureaucracy,
 
 [00:22:40] Norm:  
 right?

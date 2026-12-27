@@ -773,7 +773,7 @@ Let me. Let me just wait. Let me just that. I know. Let me make this point thoug
 I want a more sensual iPhone experience, Adam.
 
 [00:25:06] Adam:  
-Look, my sensual life iPhone experience is is based on. Taking my iPhone's clothes off at night and fondling it. I take the case off.
+Look, my sensual life iPhone experience is based on Taking my iPhone's clothes off at night and fondling it. I take the case off.
 
 [00:25:16] Will:  
 I

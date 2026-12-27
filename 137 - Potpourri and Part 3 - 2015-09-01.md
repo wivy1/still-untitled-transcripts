@@ -692,7 +692,7 @@ and how effective it is,
 and how effective and poisonous it is.
 
 [00:17:43] Will:  
-And and [unclear: I,/-] it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
+And it's been a while since I read this, Ada. Was she Ieda? Like her, I thought. I thought even worse than Julia was the Ieda character. Her manipulation of the willful ignorance. This we did talk about this a little bit. Like the the rise of modern American conservatism,
 
 [00:18:00] Adam:  
 and it was fascinating to me as they went 5,000 years in the future that you had a culture built on a suspicious approach to that type of [unclear: well, some help./some healthy.]

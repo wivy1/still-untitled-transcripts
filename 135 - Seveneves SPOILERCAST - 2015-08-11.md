@@ -1130,7 +1130,7 @@ I thought so.
 Science fiction, and it's very optimistic about the tenacity of life in general and humanity specifically.
 
 [00:32:51] Will:  
-It's a it's. I mean, the first part was the part one was an incredible page turner for me. I literally couldn't stop. Part two was incredibly depressing. Yeah, just because I
+I mean, part one was an incredible page turner for me. I literally couldn't stop. Part two was incredibly depressing. Yeah, just because I
 
 [00:33:04] Adam:  
 totally agree. And the getting and maybe that's what makes the reveal of the title why the title is what it is so intense is because you've endured so much stress to get to this. You realize, I guess that's it. You realize, oh right, humanity will survive, and it will survive because of these seven women.

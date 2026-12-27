@@ -704,13 +704,13 @@ Yeah,
 I want to announce like I'm gonna go to this con as Totoro I'm gonna. Go to San Silicon Valley Comic Con. I'm going to bring a big costume that'll be a reveal, like it always is. But I'm also going to bring Totoro because, shit, he's easy to travel and he's so much fun to wear.
 
 [00:24:26] Joey Fameli:  
-Yeah, it's a great. It was just a great thing to watch. Just people running up, hugging, and just conventions are great when it was really good energy out.
+Yeah, it was just a great thing to watch. Just people running up, hugging, and just conventions are great when it was really good energy out.
 
 [00:24:33] Norm:  
 And it's and like you said, you're modifying it.
 
 [00:24:35] Adam:  
-I am modifying. So I've been modifying him in terms of how easy it is to perform in him. But Jeremy has been helping me with another key modification in his performative abilities, which will be revealed at the next con he goes to. And then I have like at least three tiers of improvements to make on Totoro. So each con I bring him to will be revealing another facet of his versatility. Are do you have some more travel coming up, Joey?
+I am modifying. So I've been modifying him in terms of how easy it is to perform in him. But Jeremy has been helping me with another key modification in his performative abilities, which will be revealed at the next con he goes to. And then I have like at least three tiers of improvements to make on Totoro. So each con I bring him to will be revealing another facet of his versatility. Do you have some more travel coming up, Joey?
 
 [00:25:05] Joey Fameli:  
 I don’t think so. Well,

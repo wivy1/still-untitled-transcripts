@@ -418,8 +418,8 @@ The 24-80,
 [00:12:18] Norm:  
 24-70. Yeah.
 
-[00:12:19] Unknown:  
-[unclear: Will: “Oh” - Adam: “wow” / Will: “Oh, wow” / onset absent in M].
+[00:12:19] Will:  
+Oh.
 
 [00:12:21] Unknown:  
 [unclear: Adam: “Wow. He was very stressed” / unnamed speaker: “And so, wow” - Adam: “It’s very stressed” / Norm: “And so, wow. Very sad”].

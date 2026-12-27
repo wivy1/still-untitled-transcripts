@@ -581,7 +581,7 @@ Yeah.
 Who got his first big start as Basquiat in an amazing Julian Schnabel film, which is actually incredible.
 
 [00:16:40] Norm:  
-You may recognize him also in the Bond films, the most recent Bond, who plays Felix. He also
+You may recognize him also in the Bond films, the most recent Bond. He plays Felix. He also
 
 [00:16:45] Adam:  
 Okay.
