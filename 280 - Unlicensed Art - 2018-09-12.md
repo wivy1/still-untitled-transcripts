@@ -1222,7 +1222,7 @@ I have to have like a laundry line or something.
 [00:35:15] Adam:  
 Where would that happen?
 
-[00:35:16] Unknown speaker (Norm or Will):  
+[00:35:16] Norm:  
 I know.
 
 [00:35:16] Will:  

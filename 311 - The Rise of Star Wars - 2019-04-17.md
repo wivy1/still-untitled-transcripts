@@ -2057,7 +2057,7 @@ That’s very Star Wars.
 couldn't be more cliche, but it's like I'm on board.
 
 [00:38:55] Will:  
-Did you did they was Nick Nolte in the things that they leaked? I didn't see him.
+Was Nick Nolte in the things that they leaked? I didn't see him.
 
 [00:38:58] Norm:  
 I didn't see Nick Nolte,
@@ -2069,7 +2069,7 @@ Yeah, but he's in this.
 Is he in the Mandalorian?
 
 [00:39:01] Will:  
-Yeah, he's in the Mandalorian. I the Taika Waititi is playing IG88, the tall, silly robot from Empire.
+Yeah, he's in the Mandalorian. Taika Waititi is playing IG88, the tall, silly robot from Empire.
 
 [00:39:07] Norm:  
 It is not actually IG88.

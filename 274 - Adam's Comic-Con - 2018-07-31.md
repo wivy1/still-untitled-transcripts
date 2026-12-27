@@ -1106,7 +1106,7 @@ Oh, it's
 and it's. She said it was exceptional, and they're doing it some of the other Ghibli movies as well.
 
 [00:28:00] Unknown speaker, possibly Will or Norm:  
-Well, so yeah.
+So yeah.
 
 [00:28:00] Adam:  
 So I saw Ponyo when it came out, and it is absolutely incredible.
