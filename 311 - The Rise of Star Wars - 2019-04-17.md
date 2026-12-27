@@ -2141,7 +2141,7 @@ You say that.
 open minded
 
 [00:41:49] Will:  
-launching a whole service the deals on the service the details on the service finally came out too yeah yeah it's like $7 a month
+launching a whole service the details on the service finally came out too yeah yeah it's like $7 a month
 
 [00:41:56] Norm:  
 Oh, we’re gonna talk about part two.

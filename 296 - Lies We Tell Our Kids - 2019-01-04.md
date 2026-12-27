@@ -485,7 +485,7 @@ Is it?
 Well, you're only ever. I mean, you're only ever a couple of feet above your crash pad.
 
 [00:12:26] Will:  
-And the one in the one over here, you get like 15, 20 feet.
+And the one over here, you get like 15, 20 feet.
 
 [00:12:28] Adam:  
 Oh, I haven't been to that one.
@@ -1025,7 +1025,7 @@ It's an interesting thing. I can't say that it doesn't stick the landing, but I 
 Ooh.
 
 [00:30:38] Adam:  
-I there's a specific showdown between two of the characters who have been secretly in opposition the whole time, and yet only one of them knew it. And that showdown feels exactly right. That that that denouement that that it feels terrific.
+I there's a specific showdown between two of the characters who have been secretly in opposition the whole time, and yet only one of them knew it. And that showdown feels exactly right. That denouement, it feels terrific.
 
 [00:30:59] Will:  
 It's a very Breaking Bad situation

@@ -1288,7 +1288,7 @@ And is this on a cloud somewhere? Is it just a folder on your desktop?
 [00:40:46] Adam:  
 No, no, I keep it on my hard drive.
 
-[00:40:47] Unknown (Adam or Max):  
+[00:40:47] Max:  
 Okay.
 
 [00:40:48] Adam:  

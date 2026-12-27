@@ -368,7 +368,7 @@ Yeah,
 yeah.
 
 [00:14:17] Adam:  
-It's I've played that and Tonandi both for hours and hours. I love to try that. I find it endlessly interesting and thrilling.
+It's I've played that and Tonandi both for hours and hours and hours. I love to try that. I find it endlessly interesting and thrilling.
 
 [00:14:24] Will:  
 The way the Tonandi thing evolves over time, I haven't played enough to know if it's different every time, but it seems

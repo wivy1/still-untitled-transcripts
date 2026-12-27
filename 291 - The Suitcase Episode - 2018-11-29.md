@@ -199,9 +199,6 @@ because they're flat.
 [00:05:59] Adam:  
 They're flat and they have a hole in the middle, and they can't suction them. There's no way they can pick up a washer.
 
-[00:06:00] Unknown speaker (Adam or Will):  
-That’s really funny.
-
 [00:06:00] Adam:  
 Another one is this is my favorite: a bottle of Hershey's syrup.
 
