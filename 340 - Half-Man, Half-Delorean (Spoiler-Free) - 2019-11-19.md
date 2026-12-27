@@ -608,7 +608,7 @@ All of that was grabbed by Sergio Leone and then reinterpreted by Clint Eastwood
 It's in the conversation,
 
 [00:19:01] Adam:  
-and the yeah, and the Mandalorian is great. Can I talk about how great Pedro is?
+yeah, and the Mandalorian is great. Can I talk about how great Pedro is?
 
 [00:19:06] Norm:  
 Pedro Pascal.

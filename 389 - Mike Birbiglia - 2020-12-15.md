@@ -479,7 +479,7 @@ Yeah, and was good and uh not that I'm any Chris Farley, who is, but I think lik
 Yes. No, I get that. I just was you tend to talk about it being uncoordinated, and I'm just going to say that those are two of my favorite bits of physical comedy ever.
 
 [00:39:58] Mike Birbiglia:  
-That make that means the world to me. It's that interesting thing about that. Both of those bits, and this is sort of an interesting. If people are writers or performers, this is sort of an artist journey tidbit, which is those are both bits that I had thought of doing on stage. 10 years earlier, when I was maybe 20 to 23 years old, but early on in my career, I was just doing like one-liners, and I didn't move on stage. I just had microphone stand, and I would say my one-liners, and I couldn't conceive of the idea that this Mike Birbiglia persona on stage could ever act out what it looked like to be a roller suitcase.
+That make that means the world to me. It's that interesting thing about that. Both of those bits, and if people are writers or performers, this is sort of an artist journey tidbit, which is those are both bits that I had thought of doing on stage. 10 years earlier, when I was maybe 20 to 23 years old, but early on in my career, I was just doing like one-liners, and I didn't move on stage. I just had microphone stand, and I would say my one-liners, and I couldn't conceive of the idea that this Mike Birbiglia persona on stage could ever act out what it looked like to be a roller suitcase.
 
 [00:40:45] Adam:  
 Right.

@@ -431,7 +431,7 @@ Okay.
 And we will.
 
 [00:09:40] Adam:  
-And we will. I also thought more and more these big tentpole films, even if they're terrible, they're beautiful, and that's something this film also is in spades, like. It used to be you'd see the Ralph McQuarrie paintings of Star Wars, and then you see what they shot. And you'd be like, " Wow, they they got as close as they could for 1977 or 81 or 83."
+And we will. I also thought more and more and more these big tentpole films, even if they're terrible, they're beautiful, and that's something this film also is in spades, like. It used to be you'd see the Ralph McQuarrie paintings of Star Wars, and then you see what they shot. And you'd be like, " Wow, they they got as close as they could for 1977 or 81 or 83."
 
 [00:10:04] Unknown speaker:  
 Mm-hmm.

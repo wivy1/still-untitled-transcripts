@@ -284,7 +284,7 @@ Oh.
 Touchscreen all the time. Yeah.
 
 [00:09:41] Adam:  
-That that that I ran into that recently where the screen just would not shut off, or every time an announcement it would stay on, and I'd just be like, I I I. Yeah. Were you the one telling me about the iPad?
+I ran into that recently where the screen just would not shut off, or every time an announcement it would stay on, and I'd just be like, I I I. Yeah. Were you the one telling me about the iPad?
 
 [00:09:53] Norm:  
 No.
