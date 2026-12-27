@@ -190,7 +190,7 @@ yeah.
 [00:06:05] Adam:  
 14 years,
 
-[00:06:07] Norm, possibly Will:  
+[00:06:07] Norm:  
 As an anniversary.
 
 [00:06:07] Adam:  

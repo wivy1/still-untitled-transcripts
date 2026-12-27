@@ -2029,8 +2029,11 @@ The train is the friends we made along the way.
 [00:49:11] Adam:  
 Also, regarding your saying, yes, it's really hard to make a thing. I totally appreciate that. I was discussing things I didn't like about Zack Snyder last week, and I did include the caveat that he's directed a bunch of movies which I have not, and I don't know, have any idea how hard that is for a person to do, and I respect that he has achieved that. And so, you're right; that is like these are people trying to make good things, even if they don't resonate with us.
 
+[00:49:39] Will:  
+No, nobody.
+
 [00:49:39] Unknown speaker:  
-No, nobody. But if
+But if
 
 [00:49:40] Ben:  
 Superman don't smile, it ain't Superman.

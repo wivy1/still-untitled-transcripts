@@ -259,7 +259,7 @@ Yeah. Pick up that latest issue. Get Kayte to autograph it.
 [00:10:48] Kayte Sabicer:  
 Yeah.
 
-[00:10:48] Unknown speaker (Norm or Kayte Sabicer):  
+[00:10:48] Kayte Sabicer:  
 Maybe I will.
 
 [00:10:48] Norm:  

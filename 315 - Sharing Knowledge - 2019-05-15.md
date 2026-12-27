@@ -631,7 +631,7 @@ Yes, they have a great parking system for bikes there, and I highly recommend pe
 [00:26:45] Adam:  
 I'm really looking forward to it. In the meantime, before I get to Maker Faire, I'm speaking in Santa Cruz tonight. I'm in Seattle. Tomorrow and Thursday.
 
-[00:26:45] Unknown speaker (Kevin or unidentified speaker then Adam):  
+[00:26:45] Kevin:  
 Oh my God.
 
 [00:26:45] Adam:  

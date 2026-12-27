@@ -307,7 +307,7 @@ you, it's two thirds the size, but then you add 43 feet for the walker for the t
 [00:11:06] Norm:  
 right? And so I didn't know if it was going to go take off and then you'd not see it, but they, it's like as if a camera was on it and tracking it, and you would see it slowly, go up.
 
-[00:11:15] Unknown speaker:  
+[00:11:15] Will:  
 yeah,
 
 [00:11:15] Will:  

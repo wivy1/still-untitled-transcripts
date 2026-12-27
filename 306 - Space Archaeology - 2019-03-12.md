@@ -430,7 +430,7 @@ Oh yeah. Yeah.
 [00:25:21] Sarah:  
 yeah. I know it’s, they’re really scary looking.
 
-[00:25:23] Unknown speaker:  
+[00:25:23] Will:  
 Yeah.
 
 [00:25:24] Norm:  

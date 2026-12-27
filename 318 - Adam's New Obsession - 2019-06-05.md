@@ -503,7 +503,7 @@ I've got all whatever. I played all 25 songs that you can get right now for the 
 That's good.
 
 [00:12:38] Adam:  
-And on a couple, I've done expert, not expert plus, and I'm not saying I'm getting 100% of these bricks. I'm it's not competition grade. Survival. But I find it really fun, and it's a little bit. It makes me a little sweaty. It feels good to move my body around. What hundred dollar bills?
+And on a couple, I've done expert, not expert plus, and I'm not saying I'm getting 100% of these bricks. I'm it's not competition grade. But I find it really fun, and it's a little bit. It makes me a little sweaty. It feels good to move my body around. What hundred dollar bills?
 
 [00:12:56] Will:  
 Yeah.
