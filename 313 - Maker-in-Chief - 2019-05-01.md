@@ -236,7 +236,7 @@ Well, I mean, the amazing thing about writing this book probably is that now you
 And there are pieces of this book that I have dived into in various places in my talks at Maker Faire, in the art, in I spent a year writing a regular column for Wired magazine, and there's a lot of bits and pieces that I have delved into, but never at the depth that this book is. So I'm really curious to hear exactly the feedback of what resonates with people. That only helps me be a better storyteller. Later, because I mean, one of the key things this book is about is the ways in which I found my freak flag and learned how to fly it unabashedly, and how much I learned how to enjoy that and to share that with others. And in the introduction, I say this book is a permission slip. I think of myself as a human permission slip, and this book is my calling card. And it's to go find that thing that you can't stop thinking about and delve into it because even though it's weird, and my hobbies are all weird it's going to teach you about yourself.
 
 [00:05:30] Will:  
-There's a line from that the trailer for Rocketman, the Elton John biop biopic. Is that what we say here? Yeah. Yeah.
+There's a line from the trailer for Rocketman, the Elton John biop biopic. Is that what we say here? Yeah. Yeah.
 
 [00:05:38] Norm:  
 we’re not biopic people.
