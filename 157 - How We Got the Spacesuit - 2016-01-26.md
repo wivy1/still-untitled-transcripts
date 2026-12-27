@@ -623,7 +623,7 @@ They do auctions, and they’re, yeah, sometimes directors have stuff destroyed 
 Sometimes directors keep stuff at the end of films, or they buy it themselves,
 
 [00:23:41] Adam:  
-or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those, those, those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value. The props very much.
+or executives, high executives with the company, will get key pieces. That's you know, that's how Maltese Falcon made it around. It was given to William Conrad by the studio. Those. Absolutely, there are many other channels in which stuff becomes available. And frankly, for the longest time, Hollywood itself didn't value. The props very much.
 
 [00:24:00] Will:  
 That's a story that's told over and over again across all mediums, right? For a long time, early NES cartridges were really really expensive, and then as people who grew up with the NES got old, nostalgia kicked in, and all of a sudden they get the

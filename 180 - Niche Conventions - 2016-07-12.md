@@ -524,7 +524,7 @@ I also didn’t want - look, I built this thing out in front of a crowd. Nobody 
 That's the difficult part. Acknowledging and recognizing that missing measurement is one thing, but if there was no way to change it, at least not in a day's time, I mean, one possibility would have been to take. A lot of it apart,
 
 [00:12:49] Adam:  
-and I was prepared to do that. So what I was up from four a.m. to six a.m. that morning, running through various ways to change the geometry, and they got, as usually happens in my head, they went from very complicated and elegant, very complicated and fancy, to simple and dumb, and simple and dumb won the day,
+and I was prepared to do that. So I was up from four a.m. to six a.m. that morning, running through various ways to change the geometry, and they got, as usually happens in my head, they went from very complicated and elegant, very complicated and fancy, to simple and dumb, and simple and dumb won the day,
 
 [00:13:10] Rebecca:  
 as it usually does in engineering.

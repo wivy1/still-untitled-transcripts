@@ -890,15 +890,15 @@ Let me say this. Good Drew Goddard is one of the best screenwriters going right 
 Right.
 
 [00:28:36] Adam:  
-right? And in order to make that a real plot point, you need to also give it a resolution. Now, I think that so I think that it is a very reasonable plot choice to make, even though it is overwrought. Again, I remember we're sullied by having read and loved the book with all of its luxurious time for laying out a story.
+right? And in order to make that a real plot point, you need to also give it a resolution. Now, I think that it is a very reasonable plot choice to make, even though it is overwrought. Again, I remember we're sullied by having read and loved the book with all of its luxurious time for laying out a story.
 
-[00:29:55] Norm:  
+[00:29:55] Will:  
 well and nuance, yeah,
 
 [00:29:55] Adam:  
 Mm-hmm.
 
-[00:29:55] Norm:  
+[00:29:55] Will:  
 yeah.
 
 [00:29:57] Adam:  

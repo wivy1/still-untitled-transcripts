@@ -272,7 +272,7 @@ we saw a lot of cool stuff.
 This is okay. So you said it was a little bit like Blade Runner. You don't mean that in a dystopian sense. You mean in a it feels like you're in the future sense.
 
 [00:10:20] Adam:  
-It does feel like you're in a future sense, but very specifically, I'm referring to one of the aesthetics that Syd Mead draws in a lot of his in a lot of the paintings he did of the Blade Runner of the city and Blade Runner. He has buildings that have a smaller footprint than their actual buildings. So you have this footprint that's about 10 feet, 15, 20 feet smaller than the actual building will be. So on the first or second floor, it juts out.
+It does feel like you're in a future sense, but very specifically, I'm referring to one of the aesthetics that Syd Mead draws in a lot of his in a lot of the paintings he did of the Blade Runner of the city in Blade Runner. He has buildings that have a smaller footprint than their actual buildings. So you have this footprint that's about 10 feet, 15, 20 feet smaller than the actual building will be. So on the first or second floor, it juts out.
 
 [00:10:45] Will:  
 There's a building in Seattle that does that. That's just hypnotic. I just I kind of just like to walk around it.

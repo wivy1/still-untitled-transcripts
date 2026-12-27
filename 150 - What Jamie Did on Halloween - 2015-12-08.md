@@ -44,7 +44,7 @@ I so I I managed my expectations incredibly well until that last trailer came ou
 What you actually said was, " If this movie sucks, I'm going to be so mad."
 
 [00:01:55] Will:  
-I'm I like look. Everything looks good so far. I remain optimistic.
+I like look. Everything looks good so far. I remain optimistic.
 
 [00:02:01] Norm:  
 Can we talk about how unfortunate it is that part of the movie was shot in IMAX, and yet it's only going to be actually in 70 millimeter IMAX at like half a dozen locations in the U.S.
@@ -1064,7 +1064,7 @@ Yeah.
 You can have it good and fast, but it won't be cheap. You can have it good and cheap, but it won't be fast. Etc. Etc. And I have this manual of really going deeply into model making the way we do it in film, which is with time and with time being a significant factor to be defeated, as it were. So I don't have time to spray something with a clear coat and let it dry for a week. I need it to be shiny right now and handleable right now. So instead of using a clear lacquer, clear coat, I'll actually airbrush floor wax onto something because I can build up super shiny coats with that.
 
 [00:27:42] Will:  
-Well, this kind of thing. This is one of the things that when we first started coming into your shop and watching you work, I was absolutely like, I was flummoxed, right? Because you regularly do things that if you go to high school shop class or even even I assume a higher level, you know, an artisan school or trade school, then like they would frown upon. So things you know, the old measure twice, cut once. Your approach is, in my experience, has been cut it. We'll figure it out if it doesn't work. A lot of times, which works.
+Well, this is one of the things that when we first started coming into your shop and watching you work, I was absolutely like, I was flummoxed, right? Because you regularly do things that if you go to high school shop class or even even I assume a higher level, you know, an artisan school or trade school, then like they would frown upon. So things you know, the old measure twice, cut once. Your approach is, in my experience, has been cut it. We'll figure it out if it doesn't work. A lot of times, which works.
 
 [00:28:11] Adam:  
 I like to build that way. I build, yeah, I build very organically.
@@ -1091,7 +1091,7 @@ Speaking speaking of Make, and this is a side, I apologize, but I was at a Make 
 Oh, really?
 
 [00:29:29] Will:  
-From people that we have covered on the past, Norm. I know you talked to Zach from Inventables. About the Carvey, which is a desktop router, a desktop CNC router, yeah, milling machine that looks rad. But I also saw, I also met Brook from Printrbot. Oh, we've covered his 3D printers in the past. He they make the Printrbot Metal Simple, which is a 530 printer printer kit, 3D printer kit that's a great way to learn about 3D printers if you want to get into that and start making stuff. You can tune it to make some incredible things. Jeremy and I both had pretty good success with it. But he has a variable size router that you can basically CNC router that rides on top of a piece of four by eight plywood. It has rails you can extend it in and out.
+From people that we have covered on the past, Norm. I know you talked to Zach from Inventables. About the Carvey, which is a desktop router, a desktop CNC router, yeah, milling machine that looks rad. But I also saw, I also met Brook from Printrbot. Oh, we've covered his 3D printers in the past. He they make the Printrbot Metal Simple, which is a 530 printer kit, 3D printer kit that's a great way to learn about 3D printers if you want to get into that and start making stuff. You can tune it to make some incredible things. Jeremy and I both had pretty good success with it. But he has a variable size router that you can basically CNC router that rides on top of a piece of four by eight plywood. It has rails you can extend it in and out.
 
 [00:30:14] Unknown speaker:  
 Oh my gosh.

@@ -272,7 +272,7 @@ You know what she is? Is she's the least Afraid of her crazy.
 You think that's it?
 
 [00:06:03] Adam:  
-I. She is the one who's most unabashedly like she. She continues to circle back and love her crazy. I mean, this is arguably Hannah's entire arc on girls, but Shosh has always been there. And Shosh goes to Japan, and there's an episode shot in Japan. Actually, a couple, but there's one main one shot in Japan that I swear rivals Lost in Translation as a magnificent meditation on an American in Tokyo.
+She is the one who's most unabashedly like she continues to circle back and love her crazy. I mean, this is arguably Hannah's entire arc on girls, but Shosh has always been there. And Shosh goes to Japan, and there's an episode shot in Japan. Actually, a couple, but there's one main one shot in Japan that I swear rivals Lost in Translation as a magnificent meditation on an American in Tokyo.
 
 [00:06:32] Will:  
 Wow,

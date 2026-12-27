@@ -539,7 +539,7 @@ because what they've essentially done is put human faces on what are typically v
 Right, right,
 
 [00:14:49] Will:  
-and The behavior that say Ed Harris exhibits in the first episode of the show, and even even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
+and The behavior that say Ed Harris exhibits in the first episode of the show, and even going forward for what I've seen so far, is exactly the kind of stuff that players do in games like World of Warcraft and Skyrim, and without even without without any kind of thought or consequence.
 
 [00:15:15] Norm:  
 We're moving into spoiler territory as we talk about that character, but you're right. I think the, I think the producers, the showrunners, the writers of the show have been very forthcoming in saying that they look to video games as their bible and how and it's relatable. It's how the viewers of the show can relate, and it's the first thing people talk about when they talk about, oh my god, this is just like that video game, where this is I've never thought of the video game characters like this, thinking those things to a logical extreme.

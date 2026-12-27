@@ -728,7 +728,7 @@ That's right. Yeah. And in relation to Star Trek 2009 and Into Darkness, and thi
 I was gonna say that reminded me of the tracking shot that you mentioned in Return of the Jedi too. That's what I saw there.
 
 [00:20:02] Norm:  
-Yep. Yeah, and I think he was playing homage to that when Finn chases after Rey and when she's being kidnapped and there's a long running shot. That is the same. He practiced that in Mission Impossible Three. He practiced it that in Into Darkness, and that is the moment. That is the Khan moment done right. And so I think, but the most interesting thing I think, and the thing that almost took me out of this movie is in watching Star Trek 2009. I felt like you think, okay, is Zachary Quinto getting Spock right? Like, there's a moment of is oh my god, bones. They, yeah, Karl Urban got bones right.
+Yep. Yeah, and I think he was playing homage to that when Finn chases after Rey and when she's being kidnapped and there's a long running shot. That is the same. He practiced that in Mission Impossible Three. He practiced it in Into Darkness, and that is the moment. That is the Khan moment done right. And so I think, but the most interesting thing I think, and the thing that almost took me out of this movie is in watching Star Trek 2009. I felt like you think, okay, is Zachary Quinto getting Spock right? Like, there's a moment of is oh my god, bones. They, yeah, Karl Urban got bones right.
 
 [00:20:36] Adam:  
 Unbelievable.
