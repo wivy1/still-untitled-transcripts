@@ -794,7 +794,7 @@ Absolutely.
 and that's a good way to learn that stuff.
 
 [00:25:59] Adam:  
-In fact, I all when I was freelancing, when I was in the mid '90s, early '90s through the late '90s through the early 2000s was my freelancing days, about 12 years. 14 years, I would have a price structure where I'd often say to people, " They would say, 'We got, we don't have enough money to do this.'" And I'd say, " Great, I will build it for you for your budget if you cover materials, but I get to keep it when we're done."
+In fact, when I was freelancing, when I was in the mid '90s, early '90s through the late '90s through the early 2000s was my freelancing days, about 12 years. 14 years, I would have a price structure where I'd often say to people, " They would say, 'We got, we don't have enough money to do this.'" And I'd say, " Great, I will build it for you for your budget if you cover materials, but I get to keep it when we're done."
 
 [00:26:24] Will:  
 Yeah.

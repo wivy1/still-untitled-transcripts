@@ -53,7 +53,7 @@ I can't say.
 Oh my goodness! Oh, the view is gorgeous.
 
 [00:00:57] Adam:  
-That, that. I took so many panoramas, and it was so. I've, I love panoramas. I've been stitching panoramas since the mid '90s, and I love the process. I love the view. I always want to see everything.
+That, that. I took so many panoramas, and it was so. I love panoramas. I've been stitching panoramas since the mid '90s, and I love the process. I love the view. I always want to see everything.
 
 [00:01:11] Will:  
 Yeah.

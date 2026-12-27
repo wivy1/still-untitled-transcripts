@@ -293,7 +293,7 @@ Was two things going on. One is it's a visual pun, but that's secondarily. Prima
 That's right.
 
 [00:07:25] Adam:  
-And that was the thing that was really remarkable was trying to bring a character out of a drawing into 3D. Again, this is not my. This is not. I'm not going to say it's not my strong point, but it's not something I've done very much. And I'm really pleased with how the bear came on. I do believe I'll remake his head. I'm looking at him right now. He's over there at the front door. I will remake his head because I think his head's just a little too small. I got a great, great email.
+And that was the thing that was really remarkable was trying to bring a character out of a drawing into 3D. Again, this is not my. This is not. I'm not going to say it's not my strong point, but it's not something I've done very much. And I'm really pleased with how the bear came out. I do believe I'll remake his head. I'm looking at him right now. He's over there at the front door. I will remake his head because I think his head's just a little too small. I got a great, great email.
 
 [00:07:58] Norm:  
 Oh, you did!

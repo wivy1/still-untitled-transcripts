@@ -1007,7 +1007,7 @@ Right, a lot of repetition. There are some critical mechanical things going on t
 Oh,
 
 [00:19:13] Adam:  
-yeah. The feet are totally critical to the functioning of a large, Strandbeest. In terms of how they, in terms of how they sit and how much play there is in them, and it's actually the view from the side of a Strandbeest walking is like intoxicating. But from the back, where you get to watch the feet, they do this little sort of kick that is feels almost like a Charlie Chaplin move.
+yeah. The feet are totally critical to the functioning of a large, Strandbeest. In terms of how they sit and how much play there is in them, and it's actually the view from the side of a Strandbeest walking is like intoxicating. But from the back, where you get to watch the feet, they do this little sort of kick that is feels almost like a Charlie Chaplin move.
 
 [00:20:05] Norm:  
 Right. So,
@@ -1175,7 +1175,7 @@ right? And I was actually a little nervous when I decided to make mine out of st
 Wiggliness,
 
 [00:24:29] Adam:  
-wiggliness. Yeah, the material is imperfect, but he loves those the limitations the material imposes, and feels that the product he gets out of those limitations is better than what he would get with any other material. So he's in that. And look, having been an assistant to a machine artist, I understand exactly that relationship of the triumph of the machine over its own problems with locomotion. I mean,
+wiggliness. Yeah, the material is imperfect, but he loves the limitations the material imposes, and feels that the product he gets out of those limitations is better than what he would get with any other material. So he's in that. And look, having been an assistant to a machine artist, I understand exactly that relationship of the triumph of the machine over its own problems with locomotion. I mean,
 
 [00:24:55] Norm:  
 it's applicable to any material, but he's just working with a specific type of constraints,

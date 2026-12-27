@@ -35,7 +35,7 @@ And, well, and now you can do it in iMovie.
 But do you remember? Oh, really?
 
 [00:00:53] Will:  
-Yeah, there's like basically the essential, the equivalent of an Instagram filter, which Norm's going to yell at me for saying. But you load your video in there, and it makes the trailer.
+Yeah, there's like basically the equivalent of an Instagram filter, which Norm's going to yell at me for saying. But you load your video in there, and it makes the trailer.
 
 [00:01:01] Adam:  
 Before we even get started, I have a tangent, which is the one thing I dislike about credits in iMovie is, can, please, people, you start your YouTube videos just right away and not give me 45 seconds of opening credits for everything?

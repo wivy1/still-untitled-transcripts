@@ -901,9 +901,6 @@ Oh yeah. Well, Age of Ultron was
 [00:20:25] Norm:  
 yes, right.
 
-[00:20:26] Unknown speaker:  
-Not good.
-
 [00:20:26] Norm:  
 And here's and the fact that you that's a potential downside of a movie being perfectly enjoyable but not having some resonance, and that you're saying that out of a superhero movie speaks to how great superhero movies have been.
 

@@ -275,7 +275,7 @@ of like introduce and learning also.
 And I think it's really nice, just that notion of like not mocking people for not knowing is like as soon as you have that in an environment, you're going to create a place where people are afraid of sharing what they don't know or asking questions.
 
 [00:07:47] Adam:  
-Exactly, and even down to in the U.S., there's a cultural thing that we do when someone says, " I've never seen Blade Runner," and you you go like this: " Really? Oh, yeah." And you go, " You've never seen Blade Runner." You make them say it again, which is in and of itself a little bit aggressive, right? You're actually, you know what it's like when someone says, " Let me put it this way." You're doing a project, and you tell someone, " We're going to do this this way," and they go, " Okay." Do you really want to do it this way? And you're like, " Really? You're going to make me say it again?" And that's that's it's that it's aggressive.
+Exactly, and even down to in the U.S., there's a cultural thing that we do when someone says, " I've never seen Blade Runner," and you you go like this: " Really? Oh, yeah." And you go, " You've never seen Blade Runner." You make them say it again, which is in and of itself a little bit aggressive, right? You're actually, you know what it's like when someone says, " Let me put it this way." You're doing a project, and you tell someone, " We're going to do this this way," and they go, " Okay." Do you really want to do it this way? And you're like, " Really? You're going to make me say it again?" And it's aggressive.
 
 [00:08:22] Simone:  
 It is, and I think like -

@@ -179,16 +179,16 @@ It's forbidden. Yeah, you don't poop on the bus. The thing is, from what I under
 If you've ever fixed a marine toilet, you know what a masticator is, and you'd want nothing to do with that.
 
 [00:09:22] Adam:  
-Do you know? I tell you, if you want some fun on the next podcast with Jamie, ask him about his attempts to improve upon the marine toilet when he lived on a boat in the Bahamas. He has got he's got a half hour of storytelling that is solid gold.
+Do you know? I tell you, if you want some fun on the next podcast with Jamie, ask him about his attempts to improve upon the marine toilet when he lived on a boat in the Bahamas. He's got a half hour of storytelling that is solid gold.
 
 [00:09:37] Will:  
-Oh, we'll definitely get into that. I like I when I was in college, I was looking at buying a houseboat because for what I would rent an apartment for, I could buy a shitty old houseboat, live on the water for a year.
+Oh, we'll definitely get into that. When I was in college, I was looking at buying a houseboat because for what I would rent an apartment for, I could buy a shitty old houseboat, live on the water for a year.
 
 [00:09:48] Adam:  
 Right.
 
 [00:09:48] Will:  
-And the marine toilet was the thing that turned me off of the whole deal. I just, just there's no way. It's not not for a year. No, no.
+And the marine toilet was the thing that turned me off of the whole deal. I just, there's no way. It's not not for a year. No, no.
 
 [00:09:55] Adam:  
 Wow,

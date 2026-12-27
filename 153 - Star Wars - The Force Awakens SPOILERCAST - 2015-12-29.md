@@ -392,7 +392,7 @@ No, no.
 Oh, James Cameron.
 
 [00:08:21] Adam:  
-I’m starting with Cameron, but I'm going to transfer to Abrams. Is you know the thing about Terminator 2 and the thing about Aliens are so great is they very closely follow the structure of their predecessors while elaborating in some deeper ways.
+I’m starting with Cameron, but I'm going to transfer to Abrams. Is you know the thing about Terminator 2 and the thing about Aliens that are so great is they very closely follow the structure of their predecessors while elaborating in some deeper ways.
 
 [00:08:36] Norm:  
 Now, I think we’re going to disagree.

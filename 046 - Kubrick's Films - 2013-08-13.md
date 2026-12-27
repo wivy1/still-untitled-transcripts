@@ -674,10 +674,10 @@ And then I remember a huge blizzard in New York when I was a kid. I was in high 
 Yeah, like you're in the house for a week, and you're boiling water, boiling snow to make water. and all that.
 
 [00:14:38] Adam:  
-It wasn't that bad, but it was like everything got quiet, and I watched Clockwork Orange, and I remember being like, " Wow, now I I love Clockwork Orange, but I am I always get a little suspicious of people who are like, 'That is my favorite movie.'
+It wasn't that bad, but it was like everything got quiet, and I watched Clockwork Orange, and I remember being like, " Wow, now I love Clockwork Orange, but I always get a little suspicious of people who are like, 'That is my favorite movie.'
 
 [00:14:50] Will:  
-Yeah, it's a little that's it's not something you come out and say, right?
+Yeah, it's a little - it's not something you come out and say, right?
 
 [00:14:52] Adam:  
 No, lots of people say that.

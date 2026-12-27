@@ -178,9 +178,6 @@ Oh no, they did?
 [00:03:19] Norm:  
 They did! They did not knowing it was a Gillette thing. They're like, oh, you know, the guys from MythBusters talk about the LHC, and it's ridiculous.
 
-[00:03:26] Unknown speaker:  
-Oh, that's awesome.
-
 [00:03:26] Norm:  
 Yeah. And I also found out that in their library, their, in the LHC library, it's all nonfiction. It's all science books, but the only fiction book they have seven copies -
 

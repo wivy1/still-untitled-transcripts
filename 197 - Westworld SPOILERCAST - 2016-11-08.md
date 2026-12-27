@@ -842,7 +842,7 @@ And it's astounding to watch.
 It’s wonderful.
 
 [00:25:42] Norm:  
-And it falls into the logic of the world where these robots have their dialogue pre-programmed, but then they also are able to be… They’re able to be creative in mixing their dialogue. The reason they chat with each other is to practice their small talk, and the reason one of the mechanisms that you can do with these time these loops. And remember, Jonathan Nolan wrote Memento. Which is also like a Groundhog Day, like loops.
+And it falls into the logic of the world where these robots have their dialogue pre-programmed, but then they also are able to be… They’re able to be creative in mixing their dialogue. The reason they chat with each other is to practice their small talk, and the reason one of the mechanisms that you can do with these loops. And remember, Jonathan Nolan wrote Memento. Which is also like a Groundhog Day, like loops.
 
 [00:25:42] Will:  
 Just loops, yeah.

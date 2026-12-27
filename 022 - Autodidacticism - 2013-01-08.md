@@ -71,7 +71,7 @@ Okay. Well, that was a dynamo, a short dynamo of activity there. I'm going to tu
 Okay.
 
 [00:01:07] Will:  
-Because it's something you know you have you are an autodidact, didact.
+Because it's something you know you are an autodidact, didact.
 
 [00:01:12] Adam:  
 Yes, I am. Autodidact.
