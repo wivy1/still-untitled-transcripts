@@ -796,7 +796,7 @@ Some of the pop art.
 [00:22:42] Adam:  
 Yeah, absolutely.
 
-[00:22:43] Unknown speaker:  
+[00:22:43] Will:  
 Color palettes, maybe.
 
 [00:22:44] Adam:  

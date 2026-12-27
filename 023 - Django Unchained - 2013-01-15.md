@@ -70,7 +70,7 @@ No, I'm sorry.
 [00:01:19] Will:  
 Yeah, no technology for me. At this point, for once, we've all seen. Like, I'm usually the one that lags on this stuff. I've seen Django. You've seen Django.
 
-[00:01:27] Unknown speaker:  
+[00:01:27] Adam:  
 I've seen Django.
 
 [00:01:28] Will:  
