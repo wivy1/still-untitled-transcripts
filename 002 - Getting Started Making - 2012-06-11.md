@@ -167,7 +167,7 @@ They're a couple thousand bucks, but that price point will probably go down. Peo
 Or a laser. I mean, a laser cutter is $7,000.
 
 [00:07:59] Adam:  
-The same thing. Yeah. Yeah. And even that is going to get simpler and simpler. I know that Autodesk is working on software that helps convert things from 3D to 2D so that you can build it yourself in lots of different ways.
+The same thing. Yeah. Yeah. And even that is going to get simpler and simpler and simpler. I know that Autodesk is working on software that helps convert things from 3D to 2D so that you can build it yourself in lots of different ways.
 
 [00:08:16] Will:  
 Yeah.
@@ -299,7 +299,7 @@ Right.
 And you'll have this whole story along the way.
 
 [00:13:49] Adam:  
-It's telling that people should know at a place like Industrial Light & Magic where we're about to build a set, we always build a preliminary set. So for Terminator 3, I built a particle accelerator set that's behind the window as the Terminator and Claire Danes are running past this window. I built the set behind that window. Now the set I eventually built with my team was about eight feet wide and eight feet deep and four feet tall. It was huge, but my friend Fon Davis and I built a mockup of it that was about two feet by one foot in a day and a half.
+It's telling that people should know at a place like Industrial Light & Magic where we're about to build a set, we always build a preliminary set. So for Terminator 3, I built a particle accelerator set that's behind the window as the Terminator and Claire Danes are running past this window. I built the set behind that window. Now the set I eventually built with my team was about eight feet wide and eight feet deep and four feet tall. It was huge, but my friend Fon Davis and I built a mockup of it that was about two feet by two feet by one foot in a day and a half.
 
 [00:14:24] Will:  
 So you made a diorama.

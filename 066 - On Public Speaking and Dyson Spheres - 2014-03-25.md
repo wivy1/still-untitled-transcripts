@@ -527,7 +527,7 @@ Well, I had given a. I said when we were at South by, I said I had done a versio
 Did you know Kevin at the South by talk - at this point?
 
 [00:12:52] Adam:  
-I did. I did. Okay, yeah, we were friends, and he said you should work on that. You could turn it into a really nice talk, and it had never occurred to me to workshop something. Yeah. So then I went and did it at Porchlight at Cafe du Nord, and I did it like two more times at other events to kind of refine and cajole it into something.
+I did. Okay, yeah, we were friends, and he said you should work on that. You could turn it into a really nice talk, and it had never occurred to me to workshop something. Yeah. So then I went and did it at Porchlight at Cafe du Nord, and I did it like two more times at other events to kind of refine and cajole it into something.
 
 [00:13:08] Will:  
 It's the thing that Chris Hardwick talks about on his podcast a lot. That when he does a stand-up show, he goes back and listens to the tapes, and all a lot of comics. I think all the good comics probably do to see where people react, because you can't be doing it and remember at the same time.

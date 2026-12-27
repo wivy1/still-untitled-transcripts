@@ -248,10 +248,10 @@ Yeah.
 Everyone looks a little better in the movies.
 
 [00:05:41] Will:  
-The thing I didn't realize is that the mission control that was used because they have multiple mission controls. It's not like there's just one, which makes sense. But the one that they used for the Apollo 11 landing is a national historic place, so it's preserved as it was.
+The thing I didn't realize is that the mission control that was used because they have multiple mission controls. It's not like there's just one, which makes sense. But the one that they used for the Apollo 11 landing is a national historic place, so it's preserved as it was during the Apollo missions.
 
 [00:05:54] Adam:  
-Right. I remember during the Apollo missions.
+Right. I remember, I read about that recently.
 
 [00:05:56] Will:  
 Yeah. Yeah.
