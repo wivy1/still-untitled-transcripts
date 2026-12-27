@@ -236,7 +236,7 @@ I very specifically talk about making, and I don't limit it to physical objects.
 Yeah.
 
 [00:14:12] Adam:  
-So that could be a dress, or a poem, or a song, or a table, and when you say a forum for telling stories to makers, I Richard and I were talking this weekend about one of my favorite books is Self Reliance by Ralph Waldo Emerson, and one of the very first paragraphs he says, " To know that what is true in your private heart is true for all, that is genius."
+So that could be a dress, or a poem, or a song, or a table, and when you say a forum for telling stories to makers, Richard and I were talking this weekend about one of my favorite books is Self Reliance by Ralph Waldo Emerson, and one of the very first paragraphs he says, " To know that what is true in your private heart is true for all, that is genius."
 
 [00:14:36] Unknown speaker, likely Johnny Fraser-Allen:  
 Right.

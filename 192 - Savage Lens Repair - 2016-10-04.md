@@ -644,7 +644,13 @@ So, well, I'm away from the glass, and all I did was cut a notch out of 180 degr
 Okay.
 
 [00:16:31] Adam:  
-And then, so now I had a little notch, and it operates like the back of a watch, right? Right. So I then took a piece of aluminum stock, chucked it into my vice with just an eighth inch protruding, socked the notch onto that piece of aluminum, and with both hands grabbed the lens. Wow, I was able to twist it off.
+And then, so now I had a little notch, and it operates like the back of a watch, right?
+
+[00:16:37] Will:  
+Right.
+
+[00:16:37] Adam:  
+So I then took a piece of aluminum stock, chucked it into my vice with just an eighth inch protruding, socked the notch onto that piece of aluminum, and with both hands grabbed the lens. Wow, I was able to twist it off.
 
 [00:16:51] Unknown:  
 [speaker unclear: Will / Adam] Wow.

@@ -617,13 +617,13 @@ I started to watch the X Files and fell asleep on the couch because I was up unt
 Okay.
 
 [00:16:55] Will:  
-Station Eleven by Emily St. John Mandel. It's a very, it's unusually well written. In the same way that Pat Rothfuss's books are unusually delightful prose in fantasy.
+Station Eleven by Emily St. John Mandel. It's unusually well written. In the same way that Pat Rothfuss's books are unusually delightful prose in fantasy.
 
 [00:17:05] Adam:  
 Yeah.
 
 [00:17:06] Will:  
-it was a really lovely construction, and it's told in a pretty unique way in that genre, and has some really interesting things to say. I think about about it's worth reading.
+it was a really lovely construction, and it's told in a pretty unique way in that genre, and has some really interesting things to say. I think about, it's worth reading.
 
 [00:17:17] Norm:  
 Post apocalypse. Any other details?

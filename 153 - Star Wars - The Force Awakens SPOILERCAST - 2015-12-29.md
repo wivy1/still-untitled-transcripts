@@ -470,7 +470,7 @@ You talk about the two most successful per movie franchises in cinema history. I
 right?
 
 [00:10:43] Norm:  
-It's the hero's journey. Joseph Campbell, hero with a thousand faces, and so if his approach is, and this could be his plan, it's on the macro level where his new trilogy is the idea of taking a myth and myths get reborn, maybe literally, maybe figuratively. Here, then he has succeeded because this is Star Wars, the myth reborn.
+It's the hero's journey. It's Joseph Campbell, hero with a thousand faces, and so if his approach is, and this could be his plan, it's on the macro level where his new trilogy is the idea of taking a myth and myths get reborn, maybe literally, maybe figuratively. Here, then he has succeeded because this is Star Wars, the myth reborn.
 
 [00:11:11] Adam:  
 Yes, and I think that's exactly. I don't. I can't say that I wanted more than that. You know that that if that for Abrams to say, and then I'm going to put my personal stamp to change this thing. I

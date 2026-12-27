@@ -365,7 +365,7 @@ because that's.
 No, I know both of us. Yeah, okay, go ahead.
 
 [00:13:42] Norm:  
-Are we getting? And understandably, in that era, like so much, so many of these films of the mid '30s and early '40s have to be viewed through that kind of even pre Mad Men lens, where the audience is readily accepted. That type of male-female relationship, right? When you think of movies like The Thin Man, right? That is a loving couple, right? But they are and they are ripping each other. But it's clearly an unequal relationship where the man is still at the top here, and we see that here as well.
+Are we getting? And understandably, in that era, like so much, so many of these films of the mid '30s and early '40s have to be viewed through that kind of even pre Mad Men lens, where the audience has readily accepted that type of male-female relationship, right? When you think of movies like The Thin Man, right? That is a loving couple, right? But they are and they are ripping each other. But it's clearly an unequal relationship where the man is still at the top here, and we see that here as well.
 
 [00:14:13] Adam:  
 The sexual and gender hierarchies are totally extant. The politics are bizarre. There is some outright crazy racism right in the middle of everything.

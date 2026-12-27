@@ -497,13 +497,13 @@ It's very much like Commonwealth Club.
 Nice.
 
 [00:13:04] Will:  
-So I came and talked about how the pace of technology is is accelerating and actually what that means because we hear that a lot. Nobody knows. People kind of think, oh well, my computer is going to be faster, my video games work better,
+So I came and talked about how the pace of technology is accelerating and actually what that means because we hear that a lot. Nobody knows. People kind of think, oh well, my computer is going to be faster, my video games work better,
 
 [00:13:04] Adam:  
 right?
 
 [00:13:04] Will:  
-But beyond that, you don't know what it means. And I kind of broke it down to before the smartphone, you know, everything led up to the smartphone, and then all of the things that that branch out from the smartphone,
+But beyond that, you don't know what it means. And I kind of broke it down to before the smartphone, you know, everything led up to the smartphone, and then all of the things that branch out from the smartphone,
 
 [00:13:04] Adam:  
 right?

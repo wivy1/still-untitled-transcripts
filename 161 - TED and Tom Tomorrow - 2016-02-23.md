@@ -290,7 +290,7 @@ yeah, exactly. In terms, and I, it was very intense. And when I do something lik
 Yeah.
 
 [00:09:44] Adam:  
-And then I do something like this where I'm just running the talk dozens and dozens of times in my room. I'm walking around my room doing stuff and just repeating the talk. And every time I get to a transition where language is fuzzy, or I don't feel like it's tight as a drum. I'll either pull it out, change it, modify it, alter it. It's like it is like polishing with finer grits of sandpaper.
+And then I did something like this where I'm just running the talk dozens and dozens of times in my room. I'm walking around my room doing stuff and just repeating the talk. And every time I get to a transition where language is fuzzy, or I don't feel like it's tight as a drum. I'll either pull it out, change it, modify it, alter it. It's like it is like polishing with finer grits of sandpaper.
 
 [00:10:06] Norm:  
 Let's write talk for the right venue and for the right audience. So were you cognizant of the audience outside of the venue? Because TEDs it's gonna be online.

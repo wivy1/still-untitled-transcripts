@@ -758,13 +758,13 @@ you saw a hand, but you didn’t see who did it.
 And you don't see in the 70 mill either. But I'm saying, as a play, you could
 
 [00:15:16] Adam:  
-you might be able to catch that. Yeah,
+you might be able to block it. Yeah,
 
 [00:15:18] Norm:  
 you can have that as part of the story.
 
 [00:15:20] Adam:  
-There's something I really loved. So, a key bit in the film is that Sam Jackson has the Lincoln letter, supposedly the letter written to him from Abraham Lincoln, and it's it features fairly heavily between him and Kurt Russell's character. And at a certain point. Walter Scoggins, who, by the way, gets a standout as like an amazing performance in this.
+There's something I really loved. So, a key bit in the film is that Sam Jackson has the Lincoln letter, supposedly the letter written to him from Abraham Lincoln, and it features fairly heavily between him and Kurt Russell's character. And at a certain point. Walter Scoggins, who, by the way, gets a standout as like an amazing performance in this.
 
 [00:15:42] Will:  
 He played the Confederate major, right?

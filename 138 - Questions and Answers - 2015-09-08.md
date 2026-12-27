@@ -866,7 +866,7 @@ Like I, I sit and my wife and I will watch the movie, and then three weeks later
 Absolutely,
 
 [00:31:42] Will:  
-because they're they like they have a shared they have shared language they have shared language for things that may or may not have names, and then they also have this the part of their brain that deals with language is better at that particular part of language.
+because they have shared language for things that may or may not have names, and then they also have the part of their brain that deals with language is better at that particular part of language.
 
 [00:31:55] Adam:  
 Right, right, right.

@@ -476,7 +476,7 @@ But yeah, like the things that she reacted to, and the things that the other kid
 Do you have a specific example that I mean? I just loved Inside Out. I found it incredibly moving.
 
 [00:14:28] Norm:  
-There is just in the writing, a little in jokes. There’s a scene. I mean, there’s this is not spoiler at all because this movie's been out for a long time. A scene where they're running down. There’s a big chase scene, and they go through like the French fry area. She does a pole vault with a joy. Does a pole vault with a French fry. Does a barrel roll afterward, and then licks her hands. And like you don't expect kids to get that, but that's like a little thing that you know when you touch a French fry, you lick your hands after you want to get the salt.
+There is just in the writing, a little in jokes. There’s a scene. I mean, there’s this is not spoiler at all because this movie's been out for a long time. A scene where they're running down. There’s a big chase scene, and they go through like the French fry area. Joy does a pole vault with a French fry. Does a barrel roll afterward, and then licks her hands. And like you don't expect kids to get that, but that's like a little thing that you know when you touch a French fry, you lick your hands after you want to get the salt.
 
 [00:14:55] Adam:  
 Yeah,
