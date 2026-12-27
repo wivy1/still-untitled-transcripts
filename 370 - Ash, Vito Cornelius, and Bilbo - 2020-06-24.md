@@ -161,7 +161,7 @@ The shootout over the train track.
 Oh wow! I've seen that, but I've never seen the actual movie. I'll have to go. I'll have to dig that up and watch it.
 
 [00:04:46] Adam:  
-When you watch it, the thing about Once Upon a Time in the West will is that when you watch it, you think that like the Western is defined by the [cert?] by the man with no name, fistful of dollars, few dollars more. Once Upon a Time in the West is like the icing on all of that cake.
+When you watch it, the thing about Once Upon a Time in the West will is that when you watch it, you think that like the Western is defined by the man with no name, fistful of dollars, few dollars more. Once Upon a Time in the West is like the icing on all of that cake.
 
 [00:05:01] Will:  
 Huh? More than like Magnificent Seven and stuff like that?

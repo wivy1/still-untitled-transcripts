@@ -146,7 +146,7 @@ Which goes back to the very first test, which was literally across the workbench
 right? And then just going from there, we would just think about what are the areas that they can't get to, right? Like sitting that close to a welding, you know, a welding bench, or like being that close to a bandsaw. Like, will that be disorienting, or will that be someplace that the viewer can kind of almost be become a fly on the wall that they couldn't do as a human?
 
 [00:11:13] Norm:  
-Because we could do that in traditional flat screen video. Like, you can do very artsy shots, like right up to a [bandsaw?]
+Because we could do that in traditional flat screen video. Like, you can do very artsy shots, like right up to a -
 
 [00:11:18] Joey Fameli:  
 right, yeah. You're kind of determining the point of view of the person,

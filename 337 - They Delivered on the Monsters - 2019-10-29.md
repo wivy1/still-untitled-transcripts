@@ -284,7 +284,7 @@ Yeah, it's a really nice change.
 Thanks, technology.
 
 [00:11:15] Adam:  
-The I can't gush enough. I had never been to Spain. I can't gush enough about how much I loved Spain and the people of Spain. I just I want to go back. We're already talking about going back next year. We just had the loveliest time, and the food in Barcelona specifically was fantastic. I mean, in all over Barcelona, when you go into various places, whether they sell pastries or groceries, they're constantly selling these little bullet sandwiches with the copa and the other kinds of like the sliced meat, and they're like $1.50 for one of these sandwiches. We just made sure we had a fresh one every night because when jet lag woke us up at two in the morning, we wanted to chew on something.
+I can't gush enough. I had never been to Spain. I can't gush enough about how much I loved Spain and the people of Spain. I just I want to go back. We're already talking about going back next year. We just had the loveliest time, and the food in Barcelona specifically was fantastic. I mean, in all over Barcelona, when you go into various places, whether they sell pastries or groceries, they're constantly selling these little bullet sandwiches with the copa and the other kinds of like the sliced meat, and they're like $1.50 for one of these sandwiches. We just made sure we had a fresh one every night because when jet lag woke us up at two in the morning, we wanted to chew on something.
 
 [00:12:03] Will:  
 Yeah.
