@@ -635,10 +635,10 @@ Yeah.
 Wow. It was wonderful. Look, I mean sitting down and talking movies with Guillermo is one of the Rare, lovely pleasures.
 
 [00:20:17] Will:  
-Was it all? Was it all? Kind of your scary horror movie, creepy creepfests, or was it? Did he have some stuff that was surprising to you?
+Was it all kind of your scary horror movie, creepy creepfests, or was it? Did he have some stuff that was surprising to you?
 
 [00:20:25] Adam:  
-That is a really, really excellent question. Wow, it was. They all fell into this category of you know you totally understood why they inspired him. But then you know we were talking and we were talking about Coppola because I had a lot of material on Coppola having just interviewed him for the Commonwealth Club, and Guillermo said he want he said I want to stop and single out Francis specifically as an amazing filmmaker because he has never fallen into a groove of doing one kind of movie. Every single movie is totally different on its own merits. You may like them, you may not, but this is a guy devoted to pushing himself and pushing his art in any way that he finds. Inspires him, and he's totally right.
+That is a really, really excellent question. Wow, it was. They all fell into this category of you know you totally understood why they inspired him. But then you know we were talking and we were talking about Coppola because I had a lot of material on Coppola having just interviewed him for the Commonwealth Club, and Guillermo said I want to stop and single out Francis specifically as an amazing filmmaker because he has never fallen into a groove of doing one kind of movie. Every single movie is totally different on its own merits. You may like them, you may not, but this is a guy devoted to pushing himself and pushing his art in any way that he finds. Inspires him, and he's totally right.
 
 [00:20:25] Will:  
 Yeah,
