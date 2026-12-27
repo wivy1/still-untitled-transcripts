@@ -404,7 +404,7 @@ right?
 I love finding out about that stuff because it's super fascinating.
 
 [00:14:01] Adam:  
-Totally. I love asking kids what they're working on. You know what's the latest project you built? I when people tell me that they've gone into engineering because of MythBusters, I'm dying to hear what branch and what they're finding exciting about it. I really enjoy that conversation.
+Totally. I love asking kids what they're working on. You know what's the latest project you built? When people tell me that they've gone into engineering because of MythBusters, I'm dying to hear what branch and what they're finding exciting about it. I really enjoy that conversation.
 
 [00:14:20] Will:  
 Yeah, and always avoid asking what you do for work. That's always my move. I try to avoid asking just in general what people do for a living because it's the least. It should be assuming we're all well-rounded individuals. That should be the least interesting thing about you, with a few exceptions.
