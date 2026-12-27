@@ -329,7 +329,7 @@ Taylor Tries.
 She's a world class master juggler who every one of her videos ends with a drop.
 
 [00:10:46] Will:  
-It's she is I I went I was on her channel last night. Yeah, I was like she did four clubs on stage
+She is. I was on her channel last night. Yeah, I was like she did four clubs on stage
 
 [00:10:53] Adam:  
 right

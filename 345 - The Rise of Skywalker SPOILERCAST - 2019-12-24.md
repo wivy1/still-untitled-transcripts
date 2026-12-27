@@ -248,7 +248,7 @@ Yep.
 So we'll get the five minute impressions. Of course, people may already have read like some reviews and the Rotten Tomatoes score, whatever. Fresh out of the movie theaters, both of you Will, let's go.
 
 [00:03:45] Will:  
-I yeah, it was fine. There were so.
+Yeah, it was fine. There were so.
 
 [00:03:51] Adam:  
 You were disappointed.
