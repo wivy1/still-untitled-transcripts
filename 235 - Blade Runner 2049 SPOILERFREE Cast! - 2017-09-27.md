@@ -208,11 +208,11 @@ Sicario was the one. Yeah.
 [00:05:33] Norm:  
 He's like a Canadian. He's Canadian, right? So he did a Canadian film,
 
-[00:05:33] Unknown speaker (Norm or Mark):  
-Incendies. Incendies.
+[00:05:33] Mark:  
+Incendies.
 
 [00:05:33] Norm:  
-Oh my god,
+Incendies. Oh my god,
 
 [00:05:38] Mark:  
 which is fantastic. But I mean, after I saw Sicario, I knew it was going to be in good hands because he could go to some very, very dark places, and that's what this film needed.

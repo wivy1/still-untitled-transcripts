@@ -596,7 +596,7 @@ I had no idea that was Fincher. I'm really, but infinitely more because like you
 We all remember, yeah,
 
 [00:13:59] Will:  
-yeah, and I mean, still not great, but you can see that. There's like it's shot brilliantly. It's a lovely film.
+yeah, and I mean, it's still not great, but you can see that. There's like it's shot brilliantly. It's a lovely film.
 
 [00:14:05] Norm:  
 Does it feel?

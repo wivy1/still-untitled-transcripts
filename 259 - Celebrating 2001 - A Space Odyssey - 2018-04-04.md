@@ -689,10 +689,10 @@ Yeah, I saw it first time in high school, and I think it was one of those films.
 Okay. Yeah, like
 
 [00:17:32] Adam:  
-Wait, you’ve got to see this. Here we go. Oh
+Wait, you’ve got to see this. Here we go.
 
 [00:17:35] Norm:  
-my god.
+Oh my god.
 
 [00:17:35] Will:  
 Whoa. Whoa.
@@ -710,7 +710,10 @@ and then
 post it as a gif.
 
 [00:17:48] Norm:  
-Yeah, yeah, yeah?
+Yeah, yeah, yeah.
+
+[00:17:49] Will:  
+GIF.
 
 [00:17:51] Adam:  
 A JIF.

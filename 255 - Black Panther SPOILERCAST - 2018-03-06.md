@@ -662,7 +662,7 @@ Self-actualization.
 exactly, but it's much more powerful because it's about what the person asking the question sees in the character.
 
 [00:18:56] Adam:  
-Yeah, and it like I love Marvel for getting out of the way of its own movies.
+Yeah, and like I love Marvel for getting out of the way of its own movies.
 
 [00:19:02] Will:  
 That's what sometimes

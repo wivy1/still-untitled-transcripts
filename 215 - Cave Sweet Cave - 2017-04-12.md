@@ -431,7 +431,7 @@ Really?
 Oh yeah. Just and they filled the capacity, and I don't think
 
 [00:12:50] Adam:  
-Pasadena.
+I love Pasadena.
 
 [00:12:50] Norm:  
 Yeah, it's such a nice town. I mean, one of them like an oasis in L.A.

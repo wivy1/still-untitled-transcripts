@@ -455,7 +455,7 @@ The older guy with the little girl - they're so awesome.
 Yes. Yeah. So a lot of the movie just came out, and definitely I saw three. I think old man Logans, Wolverines, which were very cool.
 
 [00:22:40] Adam:  
-It's opening up a whole. It's opening up a whole new spectrum for older cosplayers.
+It's opening up a whole new spectrum for older cosplayers.
 
 [00:22:45] Norm:  
 And that's the thing with like it's the diversity and body types and ages. Like, no matter who you are, you can find a character that's going to fit you, or maybe a character that you want to adapt to fit you.
