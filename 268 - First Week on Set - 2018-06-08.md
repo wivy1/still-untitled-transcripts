@@ -38,7 +38,7 @@ But you have, I think, instigated a kind of a renaissance of model making in Nor
 Aw.
 
 [00:01:11] Adam:  
-I noticed that. You've been working on a project with me here for a while, but I noticed that Norm has been reaching out and grabbing you for builds more and they're all the ones that he's super excited about.
+I noticed that. You've been working on a project with me here for a while, but I noticed that Norm has been reaching out and grabbing you for builds more and more, and they're all the ones that he's super excited about.
 
 [00:01:24] Kayte:  
 Yeah.

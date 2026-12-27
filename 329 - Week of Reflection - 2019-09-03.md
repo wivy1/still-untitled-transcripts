@@ -338,7 +338,7 @@ There's no. So that's when we talk about cosplay. The thing that is great about 
 really,
 
 [00:10:22] Norm:  
-because the they're afraid from policy standpoint. People, if you work at Disney, feel free to correct me. My understanding is, if you go in cosplay, they won't let you in because you're you can get confused with cast members.
+because the they're afraid from policy standpoint. People, if you work at Disney, feel free to correct me. My understanding is, if you go in cosplay, they won't let you in because you can get confused with cast members.
 
 [00:10:33] Adam:  
 Sure.

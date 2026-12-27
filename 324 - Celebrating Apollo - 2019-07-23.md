@@ -125,7 +125,7 @@ Yes.
 Okay.
 
 [00:02:59] Adam:  
-Yeah. Yeah. And I, we, I got to spend. I made a new friend in Lisa Young, the conservator who spent the last few years working on the on Neil Armstrong’s suit. I got to meet Neil Armstrong suit before the museum opened.
+Yeah. Yeah. And I, we, I got to spend. I made a new friend in Lisa Young, the conservator who spent the last few years working on Neil Armstrong’s suit. I got to meet Neil Armstrong's suit before the museum opened.
 
 [00:03:14] Norm:  
 Is that at Hazy?

@@ -167,7 +167,7 @@ Well, and I. That's a fundamental difference.
 I'm not saying that I know why Lucasfilm screwed up. I don't know if they got in the way or got way too out of the way. Like, and that might not be a knowable thing.
 
 [00:05:01] Norm:  
-I think that with the Star Wars universe, and it's all under the same umbrella under Disney, right? Although, of course, Marvel has its own executive team, and of course, Lucas has his own executive team. In terms of what the fans expect with the with Marvel, there's a comic universe that the first like six movies were really reverent to,
+I think that with the Star Wars universe, and it's all under the same umbrella under Disney, right? Although, of course, Marvel has its own executive team, and of course, Lucas has his own executive team. In terms of what the fans expect with Marvel, there's a comic universe that the first like six movies were really reverent to,
 
 [00:05:22] Adam:  
 right?

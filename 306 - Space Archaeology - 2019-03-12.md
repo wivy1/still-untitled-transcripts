@@ -38,7 +38,7 @@ Amazing.
 We usually put the guests in that chair just in case it doesn't work out.
 
 [00:01:08] Sarah:  
-Okay, I can go through [unclear: this / the].
+Okay, I can go through the…
 
 [00:01:10] Norm:  
 So let's define our terms. What is a space archaeologist?
