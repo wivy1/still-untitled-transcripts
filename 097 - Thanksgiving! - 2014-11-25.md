@@ -716,7 +716,7 @@ Pumpkin and pecan?
 pecan.
 
 [00:16:25] Adam:  
-I love the pecan pie. I love pecan pie. I love it. It's pretty good. I really love it. I crave it. I'll eat it for days afterward with glasses of milk. It's one of my favorite densities of sweet.
+I love the pecan pie. I love pecan pie. I love it. I really love it. I crave it. I'll eat it for days afterward with glasses of milk. It's one of my favorite densities of sweet.
 
 [00:16:38] Will:  
 And it's if you do it right, it's a it's that purest of pure sweet, like maple syrup.

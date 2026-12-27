@@ -41,13 +41,13 @@ And the microphone. It's also-
 The microphone. Yeah.
 
 [00:03:18] Adam:  
-There's only so much. There's so much bandwidth you have, and on the first week, Norm set up a camera in the corner with like a microphone for me to wear and all this stuff to do, and I was like, no, I can't do any of that.
+There's only so much bandwidth you have, and on the first week, Norm set up a camera in the corner with like a microphone for me to wear and all this stuff to do, and I was like, no, I can't do any of that.
 
 [00:03:29] Mike Birbiglia:  
 Yes, yes.
 
 [00:03:30] Adam:  
-I need it to be really, really simple.
+I need it to be really simple.
 
 [00:03:33] Mike Birbiglia:  
 Yeah, we do. Do you do multiple iPhones?

@@ -383,10 +383,10 @@ I you said that the video you're about to release is a musical instrument. Is th
 Now it's packed up in boxes, so but yeah, maybe later I will happily send it to somebody with more musical talent than me, and they can play on it. It doesn't sound great, and it looks really eerie, but I think it's fun. Yeah, I like it. Yeah,
 
 [00:29:48] Adam:  
-I've been I've you've been giving me little hints of the build as it's been going. I can't wait to see the finished thing. The finished thing.
+You've been giving me little hints of the build as it's been going. I can't wait to see the finished thing. The finished thing.
 
 [00:29:55] Simone:  
-It's weird. It might be. I mean, this is it's a long list of things, but it might be one of the weirdest things I built.
+It's weird. It might be. I mean, it's a long list of things, but it might be one of the weirdest things I built.
 
 [00:30:04] Adam:  
 I'm super glad for that.
