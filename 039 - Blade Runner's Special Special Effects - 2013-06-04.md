@@ -286,9 +286,6 @@ And weathering, weathering has had to be like super exciting for you.
 [00:06:13] Adam:  
 It was months, yeah, and there's a building down right at the Powell Street exit off of 80, heading towards the Golden Gate Bridge, yeah, heading towards the Bay Bridge. Excuse me that was being built at the time. So I was using as reference all of these images from the Kobe earthquake of buildings that had fallen over and snapped in half.
 
-[00:06:30] Unknown speaker:  
-Mm-hmm.
-
 [00:06:35] Adam:  
 Literally, just unbelievable stuff. And then I was also watching this building being built, commuting every day, and we thought, I swear, we all thought we were working on another Blade Runner.
 

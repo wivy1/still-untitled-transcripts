@@ -446,7 +446,7 @@ Oh, yeah.
 Ever.
 
 [00:10:09] Will:  
-I, you just get rid of the pan, put acid in there.
+You just get rid of the pan, put acid in there.
 
 [00:10:11] Adam:  
 Yeah, and then the omelet. I've really, I've perfected the omelet over the last couple of years.

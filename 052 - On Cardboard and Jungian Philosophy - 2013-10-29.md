@@ -53,7 +53,7 @@ So. It's very fun to watch people at a party who are super gregarious, and then 
 But you're on the TVs.
 
 [00:01:17] Adam:  
-I'm on the TVs, and I'm very cognizant that when I'm out in public, people are surreptitiously watching me the whole time I'm out in public. So, as people say, " What's that like?" and I point out, " You remember when you were 15 and you think that everyone gives a crap about what's going on with you, and you're like you're performing for whoever might be watching, and you're nobody is watching." It's just like that, except somebody is watching.
+I'm on the TVs, and I'm very cognizant that when I'm out in public, people are surreptitiously watching me the whole time I'm out in public. So, as people say, " What's that like?" and I point out, " You remember when you were 15 and you think that everyone gives a crap about what's going on with you, and you're like you're performing for whoever might be watching, and nobody is watching." It's just like that, except somebody is watching.
 
 [00:01:40] Norm:  
 Does that require practice, like in a mirror?

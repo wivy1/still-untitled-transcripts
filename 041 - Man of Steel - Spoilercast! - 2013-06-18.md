@@ -1483,9 +1483,6 @@ and he's running from left to right like it's a long tracking shot. Yeah. Gorgeo
 [00:29:15] Will:  
 Right. Right. It's reminiscent of the Bond movie. The which one is one that he was in Thailand or Vietnam or something or Hong Kong maybe even.
 
-[00:29:22] Unknown speaker:  
-I don't know. I don't know.
-
 [00:29:22] Will:  
 But there's that same thing along a canal.
 
