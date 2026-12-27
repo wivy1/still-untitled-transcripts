@@ -1346,7 +1346,7 @@ That's what the money's for.
 Yeah. Oh yeah. Oh yeah.
 
 [00:33:26] Adam:  
-I ended up meeting the director of that episode. She's a friend of mine, and you always seek some sort of commonality. And so I was like, " Oh, you know what? One of my favorite episodes was." And I mentioned that. She's like, " I directed that one." So I got to hear stories of what it's like to be on set because apparently, when Jon Hamm and Elisabeth Moss get on set together, they do what they will do in the best way. They unpack parts of those characters that the writers didn't expect, and they do things that are really amazing. And apparently, it's it was electric when they had scenes together.
+I ended up meeting the director of that episode. She's a friend of a friend of mine, and you always seek some sort of commonality. And so I was like, " Oh, you know what one of my favorite episodes was?" And I mentioned that. She's like, " I directed that one." So I got to hear stories of what it's like to be on set because apparently, when Jon Hamm and Elisabeth Moss get on set together, they do what they will do in the best way. They unpack parts of those characters that the writers didn't expect, and they do things that are really amazing. And apparently, it's it was electric when they had scenes together.
 
 [00:33:58] Will:  
 Well, I mean, so that the thing that that whole show works because the characters are awful and fascinating and so well realized.

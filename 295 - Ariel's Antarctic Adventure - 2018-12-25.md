@@ -230,7 +230,7 @@ Yeah, so you have a phone like a old school phone in your dorm. You have an old 
 I love it.
 
 [00:16:22] Will:  
-So I know you probably posted pictures of the stuff to your Instagram and Twitter and other places, but what like what does it when you go to NASA stuff? Then you walk around and you're like, oh man, everything seems really clean, and then you get into the places where people actually work, and it feels much more not quite like a factory floor, but it feels industrial, right? It feels like places that that that serious work is happening, and I have to imagine McMurdo has been there for a really long time now in different incarnations. Like what does it feel like a place that has been there for 40 years, or does it feel like?
+So I know you probably posted pictures of the stuff to your Instagram and Twitter and other places, but what like what does it when you go to NASA stuff? Then you walk around and you're like, oh man, everything seems really clean, and then you get into the places where people actually work, and it feels much more not quite like a factory floor, but it feels industrial, right? It feels like places that serious work is happening, and I have to imagine McMurdo has been there for a really long time now in different incarnations. Like, does it feel like a place that has been there for 40 years, or does it feel like?
 
 [00:16:56] Ariel:  
 I mean, it definitely has, and I would actually say you know most government facilities, NASA included, are not like all sleek and clean, like

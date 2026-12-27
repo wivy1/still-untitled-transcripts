@@ -1040,7 +1040,7 @@ Can I ask you questions?
 By all means.
 
 [00:29:31] Max:  
-Okay. Here's I have on the topic of attention span length thing. I'm actually very I'm actually really interested in this. So I'm a big fan. I've been following your career for a long time, and I watched MythBusters all boy. I mean, at least all through college, but if not before. And it really helped. It made it gave me a feeling of I could do it. I could just do it. That there were that there are these big things out. There are these big impossible things out there that are so huge in their ambition and so crazy and so dumb in some cases.
+Okay. Here's I have on the topic of attention span length thing. I'm actually very I'm actually really interested in this. So I'm a big fan. I've been following your career for a long time, and I watched MythBusters all boy. I mean, at least all through college, but if not before. And it really helped. It gave me a feeling of I could do it. I could just do it. That there were that there are these big things out there, these big impossible things out there that are so huge in their ambition and so crazy and so dumb in some cases.
 
 [00:30:05] Adam:  
 Yeah, totally.
