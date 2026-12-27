@@ -247,9 +247,6 @@ Which one,
 [00:07:02] Adam:  
 Spaceman Don? I brought the A7L. And then when it came time to put up talks, I literally wrote, " I brought a spacesuit." And 60 people showed up. I helped five, four or five people try on the spacesuit in the course of an hour. Kjell and Don both came, and
 
-[00:07:17] Unknown speaker:  
-No pressure.
-
 [00:07:17] Adam:  
 actually did a significant amount of talking about what it's like to wear spacesuits.
 

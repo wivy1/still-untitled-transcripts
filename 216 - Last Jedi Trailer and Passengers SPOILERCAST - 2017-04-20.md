@@ -407,13 +407,7 @@ So that's where I ended up. Joey did this years before any of us even considered
 Yeah.
 
 [00:09:59] Will:  
-Like every time I go into one of these big science fiction movies, Get Out, I went in completely cold.
-
-[00:09:59] Unknown speaker:  
-Right.
-
-[00:09:59] Will:  
-You. The result is that I have the pure experience. It's what the filmmaker intended, not what the marketing department wanted me to get excited about going to the movie for.
+Like every time I go into one of these big science fiction movies, Get Out, I went in completely cold, right? You. The result is that I have the pure experience. It's what the filmmaker intended, not what the marketing department wanted me to get excited about going to the movie for.
 
 [00:10:26] Norm:  
 Right.

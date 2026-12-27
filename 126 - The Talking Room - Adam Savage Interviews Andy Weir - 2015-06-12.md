@@ -512,10 +512,16 @@ Right.
 So they make their money off their content. So you must charge at least $0.99. Well, basically, it works out to be the lowest you can set your share to is 30%, and the lowest price you can set is $0.99. So I'm like, okay, $0.99. My royalty is thirty thirty big pennies per copy. There you go. So I say, all right, everybody, now you can read it my website, or you can download it for free for your e reader here, or you can pay $1 to have Amazon put it on your e reader for you. Basically, think of it that way. And within a month or two, more people had bought it from Amazon than had downloaded it for free. Because
 
 [00:22:00] Adam:  
-That's hilarious. That's just the cost of convenience.
+That's hilarious.
+
+[00:22:00] Andy Weir:  
+That's just the reach.
+
+[00:22:01] Adam:  
+The cost of convenience.
 
 [00:22:02] Andy Weir:  
-Yes, the and I guess people $1 is not a big barrier to entry for a lot of people.
+Yes, and I guess $1 is not a big barrier to entry for a lot of people.
 
 [00:22:07] Adam:  
 Well, I assume it very quickly started getting reviews on Amazon.

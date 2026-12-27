@@ -1130,7 +1130,7 @@ it's also very Jesus. Really,
 there were 280 books that were wiped away in the extended universe. The petition on change.org explains exquisitely in detail.
 
 [00:36:30] Adam:  
-Okay I, I, I, it's very Buddhist. The idea of erasing your past. It is a very Buddhist idea that our self is construct. I think that there's. I'm going to have to see it again, but upon The first pass in my brain, I’m going to have to see Rey going to the down into the hole and seeing reflections of herself, and that delay. I think what she's looking at is the long tail of her actions always end up with her, right? So whatever you do, it is still you. You are still at the end of this tail of action. There's something there to scratch the surface of about what the force means, and you know what she says. What she thinks the force is is exactly what most people would say. Oh, it's a power that Jedi have so that they can float shit.
+Okay, it's very Buddhist. The idea of erasing your past. It is a very Buddhist idea that our self is construct. I think that there's. I'm going to have to see it again, but upon the first pass in my brain, Rey going to the down into the hole and seeing reflections of herself, and that delay. I think what she's looking at is the long tail of her actions always end up with her, right? So whatever you do, it is still you. You are still at the end of this tail of action. There's something there to scratch the surface of about what the force means, and you know what she says. What she thinks the force is is exactly what most people would say. Oh, it's a power that Jedi have so that they can float shit.
 
 [00:37:21] Will:  
 And guess what? People do what they want, and make

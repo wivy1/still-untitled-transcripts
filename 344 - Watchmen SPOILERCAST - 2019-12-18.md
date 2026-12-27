@@ -488,7 +488,7 @@ Jean Smart,
 Tim Blake Nelson,
 
 [00:09:53] Adam:  
-Tim Blake Nelson, Jeremy Irons, the that wonderful actress that plays Lady Trieu,
+Tim Blake Nelson, Jeremy Irons, that wonderful actress that plays Lady Trieu,
 
 [00:09:58] Norm:  
 oh Hong Chau,

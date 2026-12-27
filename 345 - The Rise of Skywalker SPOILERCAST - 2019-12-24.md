@@ -1343,7 +1343,7 @@ that pyramid thing
 is really good.
 
 [00:30:54] Norm:  
-Very cool prop. They only made two of them, Adam.
+They only made two of them, Adam.
 
 [00:30:57] Adam:  
 I can make another. There is another.

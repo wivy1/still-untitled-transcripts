@@ -218,7 +218,7 @@ We do.
 You have one for this whole year.
 
 [00:04:39] Adam:  
-For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to. Really interesting problems that we might not have even encountered yet, and I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed when I see it.
+For this whole year, we are developing for him. We are going to give him some new skills, and we are going to also help him walk out of the uncanny valley, hopefully, so that he doesn't creep people out. Because when I see Spot, I see a magnificent piece of engineering and a solution to. Really interesting problems that we might not have even encountered yet, and I see a future that I like. A lot of people, when they see Spot, they see a different narrative, and I get it. I get why they see that narrative, and I know that they're affected by things like Metalhead, the beautiful season four episode of Black Mirror. But I would like everyone to see the engineering feat that I witnessed.
 
 [00:05:21] Will:  
 You're trying to get on the good side of the robots before they come for us.
