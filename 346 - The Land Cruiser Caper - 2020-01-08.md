@@ -1217,7 +1217,7 @@ One thing that's interesting with Little Women because it is an adaptation is th
 Oh, I didn't think of it structurally that way.
 
 [00:27:01] Norm:  
-Structurally, that's it's. I think part of the magic of this, but then also the way they talk and the way they dress, it all feels very modern.
+Structurally, it's, I think, part of the magic of this, but then also the way they talk and the way they dress, it all feels very modern.
 
 [00:27:08] Adam:  
 Yeah. It's the ensemble work of the sisters, the scenes of them in every pairing that there could be

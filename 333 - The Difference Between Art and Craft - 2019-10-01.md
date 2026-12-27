@@ -341,7 +341,7 @@ And then because they love sharing the assets, they put turnarounds all the grap
 many of these finalists had plenty of deals and commissions from video game companies, so it's this wonderful self perpetuating.
 
 [00:14:10] Will:  
-Well, and when you see a situation with a game like Overwatch, when they release a new character or or respawn, when they release a new character for Apex Legends, they show enough of those characters before they're even released in the game that people can start working on costumes and have reference. And some of them even release like models and the whole thing, so they can take it apart and digitally and like have assets.
+Well, and when you see a situation with a game like Overwatch, when they release a new character or respawn, when they release a new character for Apex Legends, they show enough of those characters before they're even released in the game that people can start working on costumes and have reference. And some of them even release like models and the whole thing, so they can take it apart and digitally and like have assets.
 
 [00:14:32] Adam:  
 There was a mind blowing like eight and a half foot tall Nuka-Cola costume on stilts, and the entire thing was 3D printed. Apparently, the guy had four 3D printers running simultaneously for weeks.
@@ -518,7 +518,7 @@ That's really cool, and I'm really interested. So this is a call for some inform
 I can send you a couple.
 
 [00:20:24] Adam:  
-Yeah, I would really appreciate that. If anybody wants to put them in the comments, I will chase these links. I'm really curious about about this because I love the idea of that long. form.
+Yeah, I would really appreciate that. If anybody wants to put them in the comments, I will chase these links. I'm really curious about this because I love the idea of that long. form.
 
 [00:20:34] Will:  
 It might be better to add you because I think on YouTube the comments will get filtered out.

@@ -791,7 +791,7 @@ Yeah,
 Every iteration is a labor.
 
 [00:21:59] Adam:  
-Well, and not only that, it's funny as I'm going deeply into the research material again and looking at. The first generation casting I have pictures of is, it's different, and the same in many ways. But if you look at the one in the movie, it's different than either of the two lead birds that were sold at auction. Like there are aspects to this thing that has changed over time. Each sculpt was slightly different. Each lost wax casting was probably working with a slightly different sculpt. There are the exactitude is a moving target.
+Well, and not only that, it's funny as I'm going deeply into the research material again and looking at. The first generation casting I have pictures of is different, and the same in many ways. But if you look at the one in the movie, it's different than either of the two lead birds that were sold at auction. Like there are aspects to this thing that has changed over time. Each sculpt was slightly different. Each lost wax casting was probably working with a slightly different sculpt. The exactitude is a moving target.
 
 [00:22:29] Will:  
 Did they do multiple? Like was that at a time when they would have had a stunt version for when people are handling it and one that goes on a pedestal, or is it

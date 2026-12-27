@@ -53,7 +53,7 @@ Yeah.
 It's a much more livable city for me as a mid 40s creative type than it was as a mid 20s creative.
 
 [00:00:34] Adam:  
-Oh, that checks out. Yeah. Yeah. I mean, there's a rivalry between San Francisco and Los Angeles that San Francisco feels very strongly about, and I don't think Los Angeles really knows about.
+Oh, that checks out. Yeah. I mean, there's a rivalry between San Francisco and Los Angeles that San Francisco feels very strongly about, and I don't think Los Angeles really knows about.
 
 [00:00:44] Will:  
 Look, I can hate the Dodgers and love Los Angeles.

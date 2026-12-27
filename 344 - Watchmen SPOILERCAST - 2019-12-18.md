@@ -593,7 +593,7 @@ Well, there's no point because he wrote what he wrote was for that medium, for t
 talked about that in the podcast, right? Yeah.
 
 [00:15:41] Adam:  
-And we have had decades now of different executions of taking the storytelling from comic books and putting it into other media, and we've seen everything from Frank Miller's disastrous Spirit movie, and The Zack Snyder films, which take comic books almost as a verbatim form, an attempt to just make it moving pictures with live action people. in them.
+And we have had decades now of different executions of taking the storytelling from comic books and putting it into other media, and we've seen everything from Frank Miller's disastrous Spirit movie, and The Zack Snyder films, which take comic books almost as a verbatim form, an attempt to just make it moving pictures with live action people.
 
 [00:16:12] Norm:  
 Exercises in media adaptation. Same with Sin City, Frank Miller to Robert Rodriguez. Literally taking the panels. They're to evoke the emotion for people. Taking the power of the image.

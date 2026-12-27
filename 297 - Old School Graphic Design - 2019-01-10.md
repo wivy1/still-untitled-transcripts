@@ -1103,7 +1103,7 @@ Yeah,
 and it was really controversial because the font that was in place before was designed specifically to be readable at like 600 meters or something like that when you're going 70 miles an hour in the dark with just headlights reflecting off of it. And it was an infinitesimal font change, but yeah, you know, a huge undertaking, and like that design was all done 60, 70 years, 75 years ago now.
 
 [00:35:03] Adam:  
-It was there's a beautiful 99% invisible about some LA pranksters.
+There's a beautiful 99% invisible about some LA pranksters.
 
 [00:35:10] Norm:  
 Yes, I was just thinking about that.

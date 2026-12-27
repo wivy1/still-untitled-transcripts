@@ -512,7 +512,7 @@ That is a genre that is yours. Yeah, it is. You've made them the way you wanted 
 Right.
 
 [00:15:39] Adam:  
-So that's a, the specific thing. In each video, you have a set of invisible algorithms that you hold it up to see this is right. This show is a whole new beast,
+So that's the specific thing. In each video, you have a set of invisible algorithms that you hold it up to see this is right. This show is a whole new beast,
 
 [00:15:49] Mark Rober:  
 Yeah.
