@@ -245,7 +245,7 @@ And like drinking the elixir?
 Yeah, yeah, the goo from the bottom of the thing
 
 [00:18:54] Adam:  
-When you say the code [unclear: in / into] the book and it unlocks for you,
+When you say the code in the book and it unlocks for you,
 
 [00:18:57] Will:  
 the biochemist always tests everything, tastes everything. So I assume that the archaeologists are the same way.

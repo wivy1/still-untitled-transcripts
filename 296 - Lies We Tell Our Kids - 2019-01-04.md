@@ -1343,7 +1343,7 @@ Oh, I finally watched Mute, the Duncan Jones, the third, I think, maybe of the M
 Right, right, right. How is it?
 
 [00:36:13] Will:  
-[unclear: Potentially.] It's neat. It's not what I was expecting at all. It's not as it's no it's I loved the visual design of the film. I loved that it was ever so loosely connected to Moon. I really liked Paul Rudd in it. He's not what you your typical Paul Rudd, which I can see would maybe turn people off.
+It's neat. It's not what I was expecting at all. It's not as it's no it's I loved the visual design of the film. I loved that it was ever so loosely connected to Moon. I really liked Paul Rudd in it. He's not what you your typical Paul Rudd, which I can see would maybe turn people off.
 
 [00:36:31] Adam:  
 Yeah.

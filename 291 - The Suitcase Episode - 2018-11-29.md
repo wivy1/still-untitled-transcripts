@@ -848,7 +848,7 @@ No, it's so so not glamorous. But at a certain point in this romantic entangleme
 of this. There's the performance for the character that she plays. There's the performance for the person that she's playing, and then there's the performance for us watching at home. It's and it's it is a tour de force. I assume this show has won a bunch of awards. I don't know. Okay, good. That makes me feel better.
 
 [00:25:17] Norm:  
-It stuck [unclear: to landing / the landing] from what I've read. So that was I was waiting for it to.
+It stuck the landing from what I've read. So that was I was waiting for it to.
 
 [00:25:21] Will:  
 This is done now, right?

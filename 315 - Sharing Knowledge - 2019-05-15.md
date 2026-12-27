@@ -343,8 +343,8 @@ This is solicitation. Somebody out there, make the tutorial for repairing.
 [00:12:04] Adam:  
 Help me fix my. Help me, Obi Wan Kenobi. You're my only hope.
 
-[00:12:08] Unknown speaker (Adam then Norm or Adam or Norm):  
-for warm water.
+[00:12:08] Norm:  
+I need warm water.
 
 [00:12:08] Norm:  
 Adam, you started talking about your book and reading reviews, and you just came back from some travel. How was the these stops in the book tour?

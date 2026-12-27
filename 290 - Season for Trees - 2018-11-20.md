@@ -560,7 +560,7 @@ Actually, the other part of this story is that as I bought that TV, it was the o
 Wow. And this is an important lesson, Adam.
 
 [00:19:05] Adam:  
-[unclear: No / I know], and it’s because it's because I was buying the television at Best Buy, and the guys at Best Buy are awesome. And then he's like, " Oh yeah, we'll set you up with this TV." And this other guy comes over and he goes, " Hey, are you going to plug that TV into the wall?" And I'm like, that's the plan. He’s like, [unclear: you’re going to need a power scrubber for that / you’re going to need a power scrubber, you’re going to need a power scrubber for that]. And I'm like, no, I won't. It's got a transformer built right in. And he goes, no, you really need a power scrubber. And I said, who do you think you're talking to?
+[unclear: No / I know], and it’s because it's because I was buying the television at Best Buy, and the guys at Best Buy are awesome. And then he's like, " Oh yeah, we'll set you up with this TV." And this other guy comes over and he goes, " Hey, are you going to plug that TV into the wall?" And I'm like, that's the plan. He’s like, you’re going to need a power scrubber for that. And I'm like, no, I won't. It's got a transformer built right in. And he goes, no, you really need a power scrubber. And I said, who do you think you're talking to?
 
 [00:19:05] Kayte:  
 Oh.
@@ -793,8 +793,11 @@ more reality showish a little bit, where it's like much more drama. Like the mus
 [00:28:09] Adam:  
 I think the only season I've watched all the way through is season two.
 
-[00:28:12] Unknown speaker (Kayte or Kayte then Will):  
-Okay. Okay.
+[00:28:12] Kayte:  
+Okay.
+
+[00:28:12] Will:  
+Okay.
 
 [00:28:12] Adam:  
 That's back with Mary Berry and Paul Hollywood,
