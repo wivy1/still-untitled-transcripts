@@ -122,7 +122,7 @@ Understand, understand. We've been working on an outline for a year. We have had
 Some of the photos you shared were not in the venue you performed last night. Like it looked almost like a hotel, rented hotel ballroom or something. Can you describe it?
 
 [00:06:51] Adam:  
-Yeah, that was so. When you want to rehearse your show, sometimes renting out a big theater that would house your show is is prohibitively expensive, and that was the case here. It was going to cost us a crap ton of money. But in Fayetteville, we were in this lovely complex that had a convention center and a theater and all sorts of other stuff. And the conference center gave us a great deal on just this big old room for two days, where we could use power tools and we could set up everything from this truck. This show travels with two 18 wheelers full of equipment. We were able to unload all of it, unpack it all, and really start talking about it and getting it all going.
+Yeah, that was so. When you want to rehearse your show, sometimes renting out a big theater that would house your show is prohibitively expensive, and that was the case here. It was going to cost us a crap ton of money. But in Fayetteville, we were in this lovely complex that had a convention center and a theater and all sorts of other stuff. And the conference center gave us a great deal on just this big old room for two days, where we could use power tools and we could set up everything from this truck. This show travels with two 18 wheelers full of equipment. We were able to unload all of it, unpack it all, and really start talking about it and getting it all going.
 
 [00:07:34] Norm:  
 And do all the blocking and before this, you hadn't done any rehearsals with Michael, right? It was
@@ -680,7 +680,7 @@ yeah,
 Giving you a much better sense of the flow of the scene.
 
 [00:36:40] Adam:  
-It's totally. I mean, that that that feeling of I've talked about this before of the filmmaker not abandoning you in space.
+It's totally. I mean, that feeling of I've talked about this before of the filmmaker not abandoning you in space.
 
 [00:36:49] Will:  
 Yeah.

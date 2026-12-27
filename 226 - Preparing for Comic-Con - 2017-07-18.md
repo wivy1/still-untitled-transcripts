@@ -977,7 +977,7 @@ Yeah.
 And they're you know they're gargantuan, and most people have never seen a drill bit that big. And every now and then, when I show someone that, they go, " What is that used for?" And I go. Drilling big holes. Next stupid question.
 
 [00:25:01] Will:  
-No such thing as stupid question, Adam. Wow, I have completely lost the thread of what we were talking about at this point.
+No such thing as a stupid question, Adam. Wow, I have completely lost the thread of what we were talking about at this point.
 
 [00:25:09] Adam:  
 We were talking about Comic Con. We're talking about Kubo. We're talking about puppets.

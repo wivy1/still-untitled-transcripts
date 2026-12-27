@@ -2207,9 +2207,9 @@ Yeah. God, I'm trying to think of what else.
 I completely forgot about that.
 
 [01:05:17] Adam:  
-I love, so, I asked Denis. I said, " When you started making this, did you just make a list of all the ways you you you could fuck it up so that you didn't? Because among the one of the things, the questions I had was, what's the opening shot going to be? Is it going to be the Hades landscape? Is it going to be a version of the Hades landscape? A lot of filmmakers would have made that choice. Oh, let me upgrade, update the Hades landscape. Denis, not even close. In fact, the the cityscapes. It was when I saw Sicario that I thought, oh, his cityscapes and Blade Runner are going to be amazing.
+I love, so, I asked Denis. I said, " When you started making this, did you just make a list of all the ways you could fuck it up so that you didn't? Because among the one of the things, the questions I had was, what's the opening shot going to be? Is it going to be the Hades landscape? Is it going to be a version of the Hades landscape? A lot of filmmakers would have made that choice. Oh, let me upgrade, update the Hades landscape. Denis, not even close. In fact, the cityscapes. It was when I saw Sicario that I thought, oh, his cityscapes and Blade Runner are going to be amazing.
 
-[01:05:17] Unknown speaker (Adam or Norm):  
+[01:05:17] Norm:  
 And it paid off.
 
 [01:05:17] Adam:  

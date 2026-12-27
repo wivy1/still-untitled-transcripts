@@ -659,7 +659,7 @@ I just were killing Norm.
 The look of appalled disrespect from you for that segue was really delightful for me.
 
 [00:16:28] Will:  
-Look, when he came in at the wrong beat on the intro, the third one we did today, we're all even now. Nobody, there's no nobody has any place to cast stones today. So Norm, what do you got?
+Look, when he came in at the wrong beat on the intro, the third one we did today, we're all even now. Nobody has any place to cast stones today. So Norm, what do you got?
 
 [00:16:42] Norm:  
 Adam was talking earlier about this shop being a place where he dives into projects, and one of the projects talked about last week was a the Star Child from the film 2001: Space Odyssey. And it turns out this week is the 50th anniversary of 2001: Space Odyssey.

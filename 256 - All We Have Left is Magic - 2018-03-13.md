@@ -824,10 +824,10 @@ serialized,
 serialized Yeah. the week, the wait,
 
 [00:22:46] Will:  
-right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that that week. To digest and think about and run through all the potential outcomes.
+right? Well, you need to think about it, right? Like if you think about if they had dropped 23 episodes of Lost at one time, you wouldn't have had that week. To digest and think about and run through all the potential outcomes.
 
 [00:22:58] Adam:  
-You’ve talked about this. Yeah, you. I don’t like bingeing. you have held to watching shows like that one night, one in.
+You’ve talked about this. Yeah, you have held to watching shows like that one night, one in.
 
 [00:23:03] Will:  
 I've given up on it. At this point, it's all, look, I watched six episodes of The Good Place at once.

@@ -77,7 +77,7 @@ The video itself, the build was gorgeous, and I want one. But the video itself a
 Yeah, thank you. Well,
 
 [00:01:43] Simone:  
-I just to me, it's like I watch Laura's videos when I feel that everything is wrong in the world, and I just want to feel like everything is the way it should be.
+To me, it's like I watch Laura's videos when I feel that everything is wrong in the world, and I just want to feel like everything is the way it should be.
 
 [00:01:52] Adam:  
 Well, it's why we make right
