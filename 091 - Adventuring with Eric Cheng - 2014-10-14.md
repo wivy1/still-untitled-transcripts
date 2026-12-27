@@ -56,7 +56,7 @@ It’s here. Yeah. Anyway,
 depends who you ask. I think.
 
 [00:00:52] Will:  
-But there's other stuff that you're kind of an adventurer, and I say kind of, but I really mean you're an adventurer, and you go around, [unclear: you go around] the world to different places. And shoot video of stuff that is amazing that I can't imagine seeing in person.
+But there's other stuff that you're kind of an adventurer, and I say kind of, but I really mean you're an adventurer, and you go around the world to different places. And shoot video of stuff that is amazing that I can't imagine seeing in person.
 
 [00:01:06] Eric Cheng:  
 Yeah, yeah. Actually, I mean, the last one was this volcano thing, which is one of my favorites.
