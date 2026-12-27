@@ -956,7 +956,7 @@ and it feels
 Drop you in.
 
 [00:29:03] Adam:  
-It also feels quite non-linear. They're bouncing you between storylines, and there's fan theories that they maybe even be bouncing you back and forth through decades of time.
+It also feels quite non-linear. They're bouncing you between storylines, and there's fan theories that they may even be bouncing you back and forth through decades of time.
 
 [00:29:13] Norm:  
 I subscribe to those.

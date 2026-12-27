@@ -605,19 +605,13 @@ Small Change.
 He goes. He's a clown. It's a great heist.
 
 [00:17:29] Adam:  
-Small Change has one of the greatest -
-
-[00:17:29] Unknown speaker:  
-I don't know.
-
-[00:17:29] Adam:  
-it’s one of the greatest film continuity errors ever.
+Small Change has one of the greatest film continuity errors ever.
 
 [00:17:36] Will:  
 Okay.
 
 [00:17:36] Adam:  
-And you guys will get this continuity error at some point. Bill Murray makes a phone call to the police from a street corner in Brooklyn. Yet, hanging directly above his head is a sign proclaiming that this is part of the 49-mile scenic drive.
+And you guys will get this continuity error. At some point, Bill Murray makes a phone call to the police from a street corner in Brooklyn. Yet, hanging directly above his head is a sign proclaiming that this is part of the 49-mile scenic drive.
 
 [00:17:54] Will:  
 I didn't know that was shot here.

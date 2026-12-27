@@ -380,7 +380,7 @@ Wait, when you were filming that episode of Mythbusters?
 Oh, right. Maybe it's been longer that I've had it. But yes, I
 
 [00:06:40] Norm:  
-You had used it one the one time.
+You had used it the one time.
 
 [00:06:41] Adam:  
 I did.

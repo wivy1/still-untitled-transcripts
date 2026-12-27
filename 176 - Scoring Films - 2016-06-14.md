@@ -638,7 +638,7 @@ We're in the thick of summer right now. Are you guys going to find some time to 
 How is X Men?
 
 [00:17:45] Norm:  
-I liked it more than the Rotten Tomatoes score would would indicate.
+I liked it more than the Rotten Tomatoes score would indicate.
 
 [00:17:49] Adam:  
 Oh, okay.
@@ -653,7 +653,7 @@ How did you like it? For I love Days of Future Past.
 I thought it was super good.
 
 [00:17:56] Norm:  
-Yeah, not as good as Days of Future Past, but he unabashedly Bryan Singer with unabashedly goes full. '90s X Men writing, like the way the comics were written back then.
+Yeah, not as good as Days of Future Past, but Bryan Singer unabashedly goes full '90s X Men writing, like the way the comics were written back then.
 
 [00:17:56] Adam:  
 Oh,

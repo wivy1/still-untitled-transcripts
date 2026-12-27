@@ -800,7 +800,7 @@ the one who.
 Yeah, he's very rarely on screen as something other than a voice.
 
 [00:18:09] Adam:  
-I might be able to help. I know. I know. I know some of the other cast of.
+I might be able to help. I know some of the other cast of.
 
 [00:18:12] Rebecca:  
 I know Lucky from Archer, and so

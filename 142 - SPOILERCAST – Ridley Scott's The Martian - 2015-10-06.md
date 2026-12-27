@@ -1016,7 +1016,7 @@ No, no.
 he has a communication with
 
 [00:33:42] Will:  
-because he has the he has all the chatter in the in that opening sequence when he's out doing those soil samples
+because he has all the chatter in that opening sequence when he's out doing those soil samples
 
 [00:33:42] Adam:  
 after the disaster.

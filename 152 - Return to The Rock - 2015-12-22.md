@@ -326,7 +326,7 @@ Okay, memory foam. Those winglets on the end of airplane wings, anti skid runway
 Really? Hold on. What do the winglets do?
 
 [00:15:17] Dave Miller:  
-The winglets. It. It. It. You want me to get nerdy?
+The winglets. You want me to get nerdy?
 
 [00:15:20] Will:  
 Yeah, get nerdy.
@@ -338,7 +338,7 @@ So
 you are in good company.
 
 [00:15:23] Dave Miller:  
-So high pressure under the wing, low pressure on top of the wing, and at the tip of the wing, the high pressure wants to sneak around and come up onto top side, and that. That induces a that energy into a vortex, a vorticity, and so that helps to prevent that leaking of the high pressure into low pressure.
+So high pressure under the wing, low pressure on top of the wing, and at the tip of the wing, the high pressure wants to sneak around and come up onto top side, and that induces that energy into a vortex, a vorticity, and so that helps to prevent that leaking of the high pressure into low pressure.
 
 [00:15:39] Will:  
 So does it increase like efficiency or something?

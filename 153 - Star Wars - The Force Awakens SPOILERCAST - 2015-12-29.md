@@ -1268,7 +1268,7 @@ Coruscant. It’s Coruscant, not with a hard C on the C.
 No hard C.
 
 [00:33:45] Adam:  
-Back in ILM, we used to say Coruscant. Maybe we the movie hadn't come out yet, so we didn't know.
+Back in ILM, we used to say Coruscant. Maybe the movie hadn't come out yet, so we didn't know.
 
 [00:33:53] Norm:  
 It's both Han and Han.

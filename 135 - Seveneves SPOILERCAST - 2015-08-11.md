@@ -185,7 +185,7 @@ Basically.
 Yeah,
 
 [00:07:07] Will:  
-I mean it's basically like all of human history up until this point, and then there's 5,000 years living in chunks of the moon. Yeah, and then then they come back to Earth. The the
+I mean it's basically like all of human history up until this point, and then there's 5,000 years living in chunks of the moon. Yeah, and then they come back to Earth. The the
 
 [00:07:11] Adam:  
 so I would like in this spoiler cast to not spoil. Oh, do should we spoil what the title means?

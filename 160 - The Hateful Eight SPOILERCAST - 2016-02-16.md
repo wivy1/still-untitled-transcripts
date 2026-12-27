@@ -353,7 +353,7 @@ The third. I must have been one of the 30 seaters.
 Oh, okay.
 
 [00:06:11] Norm:  
-I don't know if I want to watch that for a movie. I'm really, really invested and want to pay full attention to.
+I don't know if I want to watch that for a movie I'm really, really invested in and want to pay full attention to.
 
 [00:06:17] Will:  
 I. So I found in the small theater, and we had kind of the bad seats in the small. So we're in the first row up near the front for Anomalisa,
