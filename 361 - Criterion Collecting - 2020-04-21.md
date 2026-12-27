@@ -266,7 +266,7 @@ Yeah, or Norm, if you can send me an image without you sitting there of your bac
 Hey, last week we talked about the possibility of doing a spoiler cast, and I know we're not going to do it obviously this week. We won't. We want to be able to announce the movie ahead of time, but I want to discuss the type of movies that you guys are watching these and what do you think would work well for discussion?
 
 [00:16:59] Adam:  
-Well, we were bouncing some back and forth this weekend, and one came up which I really I have never seen, but I'm a big fan of the work. It's called Mikey and Nicky with Peter Falk and John Cassavetes.
+Well, we were bouncing some back and forth this weekend, and one came up which I really have never seen, but I'm a big fan of the work. It's called Mikey and Nicky with Peter Falk and John Cassavetes.
 
 [00:17:11] Will:  
 Yeah.

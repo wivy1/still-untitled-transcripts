@@ -986,7 +986,7 @@ believable.
 I'm in that movie because I recently watched Bull Durham only about three or four months ago.
 
 [00:26:31] Will:  
-It's it is like the that that triangle is exceptional in that you know you have the young up and comer
+It is like, that triangle is exceptional in that you know you have the young up and comer
 
 [00:26:39] Adam:  
 which
