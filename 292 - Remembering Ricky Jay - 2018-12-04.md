@@ -805,9 +805,6 @@ We have you before the podcast. We were looking at a beautiful object that Kayte
 [00:26:19] Jeremy:  
 This is one not to miss. I'm telling you, like I mean that from the heart. This is amazing.
 
-[00:26:24] Unknown speaker:  
-I think people are going to like it.
-
 [00:26:25] Adam:  
 I'm trying to figure out. So yeah, I'm trying to figure out exactly how to display it, how to properly display it. That'll be the next thing. Oh, that's such a tease. I'm so sorry, everybody. It’s a Blade Runner prop.
 

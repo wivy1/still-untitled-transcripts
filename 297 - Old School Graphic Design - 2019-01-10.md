@@ -217,7 +217,7 @@ They were awesome. Not that not to say that like they it was a fantastic situati
 [00:05:58] Will:  
 Witches of Eastwick situation in there?
 
-[00:05:59] Unknown speaker:  
+[00:05:59] Will:  
 No, it was not.
 
 [00:06:00] Adam:  
