@@ -839,10 +839,7 @@ Have you heard about this?
 No, I've read. I've read the ones about the film.
 
 [00:21:01] Adam:  
-In almost every scene that is not specifically, basically, every human based scene, someone's eating is apparently what is
-
-[00:21:01] Unknown speaker (Adam then Will or Adam):  
-being said.
+In almost every scene that is not specifically, basically, every human based scene, someone's eating is apparently what is being...
 
 [00:21:11] Will:  
 I mean, the ham sandwich does come into play.

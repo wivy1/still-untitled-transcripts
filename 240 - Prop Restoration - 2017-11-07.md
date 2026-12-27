@@ -1058,7 +1058,7 @@ right?
 Do you feel like there was a hook like that? I think that they encapsulated perfectly from the '80s.
 
 [00:29:47] Adam:  
-I love that you asked that because I thought that the that D and D scene, which I recently read, they wrote in like as long as it took to for it to be performed. They wrote that scene almost like bang, like that, and I thought it was a great challenge.
+I love that you asked that because I thought that the D and D scene, which I recently read, they wrote in like as long as it took for it to be performed. They wrote that scene almost like bang, like that, and I thought it was a great challenge.
 
 [00:29:47] Tom Spina:  
 Yeah,

@@ -89,7 +89,7 @@ Prague was kind of magical. I think that fourth city was a little bit of a toss 
 From what I understand, Prague is more walkable than Berlin. Berlin. I was in Berlin recently for the first time and spent a couple of days there. And it's big, big city. There's a lot to see, and it's really beautiful. And I felt like a little overwhelmed by how giant it was.
 
 [00:01:58] Norm:  
-And Prague is it's totally walkable. It's also very picturesque in a different way than surprisingly, I think, for us. Amsterdam was also very picturesque.
+And Prague is totally walkable. It's also very picturesque in a different way than surprisingly, I think, for us. Amsterdam was also very picturesque.
 
 [00:02:07] Adam:  
 Amsterdam blew my freaking mind when I went.

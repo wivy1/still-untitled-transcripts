@@ -1121,7 +1121,7 @@ It's mind blowing because there's a real intelligence there. It's looking at you
 Well, it only has one eye, right? Or no, that's squid. Two eyes, okay.
 
 [00:26:44] Adam:  
-But I mean, it's looking at you, and then it's like testing you, and you play with it, and you give it some food, and like, it's a genuine mind you're dealing with. I find it really fascinating. Plus, it is a physical structure that you've never felt, which is like the strongest muscle that becomes like jello if it releases that that muscle. It's they can fit their whole body through anything they can fit their beak through.
+But I mean, it's looking at you, and then it's like testing you, and you play with it, and you give it some food, and like, it's a genuine mind you're dealing with. I find it really fascinating. Plus, it is a physical structure that you've never felt, which is like the strongest muscle that becomes like jello if it releases that muscle. They can fit their whole body through anything they can fit their beak through.
 
 [00:27:06] Unknown speaker (Adam or Will):  
 Wow! Wow!

@@ -761,7 +761,7 @@ We showed her Thanksgiving. Which is maybe one of the greatest episodes of telev
 That won that actress, the Emmy. I feel like that. That episode, that without a doubt,
 
 [00:27:22] Adam:  
-incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet and so straightforward. Like this, just
+incredible, incredible, incredible. I mean, just it's so heartfelt and so sweet and so straightforward. Like there's just...
 
 [00:27:22] Kishore:  
 just honest.

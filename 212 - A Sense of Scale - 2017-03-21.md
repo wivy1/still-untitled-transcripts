@@ -122,7 +122,7 @@ Yeah.
 Oh, that's super cool.
 
 [00:05:10] Norm:  
-Yeah, and because they're just you know SVG vector files, you can make it any size out there. People out there, we're going to be releasing it in coming weeks as we finish editing the video. But the putting together of a scavenger hunt - that's not easy.
+Yeah, and because they're just you know SVG vector files, you can make it any size. People out there, we're going to be releasing it in the coming weeks as we finish editing the video. But the putting together of a scavenger hunt - that's not easy.
 
 [00:05:22] Will:  
 Well, I was going to say how do you, especially when you're doing it someplace like Austin during South by, you want to make the things hard enough to find that somebody's not going to accidentally stumble into them because you want the person who finds the piece to be to know what to do with it, right?
