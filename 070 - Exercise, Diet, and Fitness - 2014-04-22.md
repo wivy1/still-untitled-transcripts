@@ -242,7 +242,7 @@ Right, right. It was very optimistic.
 I have. I was thinking about that because I was watching. I realized that I stopped watching, as I do, Battlestar, the reboot of Battlestar Galactica, let's say midway through the third season. So after they got off of New Caprica, I was just like, I'm done. I've had enough.
 
 [00:04:04] Adam:  
-New, that New Caprica season is a rough -
+That New Caprica season is a rough one.
 
 [00:04:04] Will:  
 It sucked.

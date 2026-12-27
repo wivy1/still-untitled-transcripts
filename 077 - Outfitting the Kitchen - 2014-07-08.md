@@ -1373,7 +1373,7 @@ the ones that the
 It spins.
 
 [00:37:09] Adam:  
-Michael Graves. Yeah. No, no, it's just it's a little. It's like a little. Bullet on three legs like a tripod.
+Michael Graves. Yeah. No, no, it's like a little bullet on three legs like a tripod.
 
 [00:37:14] Will:  
 Oh, you got one of those?

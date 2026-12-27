@@ -335,7 +335,7 @@ Oh, right,
 of course. He wanted to see my attention to detail. I need, I mean, the wrapping of the presents even included because even included. I want you to go to the post office at Rockefeller Center. They have a very agreeable postman there who will let you choose which cancellation stamp you put on the thing. And so I want you to go get a sample of three of them. To we'll choose one. Like this was how specific Bob's deal was. So I got hired. I ended up working for Bob as an assistant animator and color mixer for a year.
 
 [00:10:48] Will:  
-What do you? What does a color mixer do?
+What does a color mixer do?
 
 [00:10:49] Adam:  
 So when you are animating, like on the Flintstones, right? Fred's house is a painting. That's a background. Fred Flintstone himself is painted on clear acetate, and the way they do it is they ink his outline from the front, and then they paint him on the back, right? So they paint his colors on the back.
