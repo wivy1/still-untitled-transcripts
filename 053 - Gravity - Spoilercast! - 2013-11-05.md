@@ -1763,7 +1763,7 @@ If you have other movies you'd like to see us spoiler cast, let us know. Comment
 I think maybe we should next time maybe go to the movies together. Go see a new
 
 [00:47:42] Will:  
-movie together. That's good idea. and come back and
+movie together and come back and
 
 [00:47:44] Adam:  
 Spoiler cast it right away.

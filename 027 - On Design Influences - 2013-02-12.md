@@ -908,7 +908,7 @@ I, you know, the other day I was gonna post a pedantic comment on the internet, 
 Someone just reposted that classic XKCD comic of, "Honey, are you coming to bed? I'll be there in a minute." Someone's wrong on the internet.
 
 [00:27:01] Will:  
-Bad signal. See you guys next week.
+Bat signal. See you guys next week.
 
 [00:27:03] Adam:  
 Bye.

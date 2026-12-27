@@ -710,7 +710,7 @@ It didn't get very dark.
 It didn't get very dark, and he was a very lighthearted guy, and I think he kind of excused it with him being like this, like kind of. Yay! Everything is. I'm just going to solve this problem. But I would just want to have a little bit more of like, how does how would that actually affect a person?
 
 [00:22:59] Adam:  
-Well, this is the thing: is that the they select astronauts based on their excellent physical and intelligence characteristics as much as they do upon their personality. It's a very specific personality type that makes an astronaut, and that personality type is very unflappable.
+Well, this is the thing: is that they select astronauts based on their excellent physical and intelligence characteristics as much as they do upon their personality. It's a very specific personality type that makes an astronaut, and that personality type is very unflappable.
 
 [00:23:16] Norm:  
 And in the movie, I think you get a little bit of that because and Matt Damon delivers it perfectly because he talks about being the first person to do this, the first person to do that, and he ends with " I'm the first person to ever be alone on a planet." And when he says that, it's you feel it.

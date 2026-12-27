@@ -290,7 +290,7 @@ Well, like I think that everybody is because you can't be surgical about how you
 Yeah, and I kind of live by the philosophy of like if I find something interesting, there are probably other people who find it interesting too, and I don't really tax myself with having to have a goal or a purpose with what I do.
 
 [00:07:55] Adam:  
-Well, so I said to you when we were first talking on the phone, I love how subversive your jokes are, your shitty machines, and what I mean is, there's a there's an aspect to them where You both love the technology, and you're showing its limits and how your ambivalence towards the technology at the same time.
+Well, so I said to you when we were first talking on the phone, I love how subversive your jokes are, your shitty machines, and what I mean is, there's an aspect to them where You both love the technology, and you're showing its limits and how your ambivalence towards the technology at the same time.
 
 [00:08:14] Simone:  
 Yeah, it's both the possibilities and the limits. I mean, I had a lot of people comment, and they're like, " All of your machines are just like different versions of the same like rotary motion." And I think it's, I mean, that's in some way, I'm like, " Whoa, that's great!" Because just showing like with a tiny thing, you can do all these different things.

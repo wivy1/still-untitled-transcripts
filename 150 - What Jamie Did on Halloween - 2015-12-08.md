@@ -1061,7 +1061,7 @@ Yep.
 Yeah.
 
 [00:27:06] Adam:  
-You can have it good and fast, but it won't be cheap. You can have it good and cheap, but it won't be fast. Etc. Etc. And I have this manual of really going deeply into model making the way we do it in film, which is with time and with time being a significant factor to be defeated, as it were. So I don't have time to spray something with a clear coat and let it dry for a week. I need it to be shiny right now and handleable right now. So instead of using a clear lacquer, clear coat, I'll actually airbrush floor wax onto something because I can build up super shiny coats with that.
+You can have it good and fast, but it won't be cheap. You can have it good and cheap, but it won't be fast. Etc. Etc. And I have this manual of really going deeply into model making the way we do it in film, which is with time being a significant factor to be defeated, as it were. So I don't have time to spray something with a clear coat and let it dry for a week. I need it to be shiny right now and handleable right now. So instead of using a clear lacquer, clear coat, I'll actually airbrush floor wax onto something because I can build up super shiny coats with that.
 
 [00:27:42] Will:  
 Well, this is one of the things that when we first started coming into your shop and watching you work, I was absolutely like, I was flummoxed, right? Because you regularly do things that if you go to high school shop class or even even I assume a higher level, you know, an artisan school or trade school, then like they would frown upon. So things you know, the old measure twice, cut once. Your approach is, in my experience, has been cut it. We'll figure it out if it doesn't work. A lot of times, which works.
