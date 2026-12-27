@@ -707,10 +707,10 @@ That's a that's really hard to do now, though. I mean, if you look at it, like y
 Yeah, it's a good question.
 
 [00:18:17] Will:  
-All that stuff. A lot of the computer stuff
+All that stuff. A lot of the
 
 [00:18:18] Adam:  
-they could afford. which would still be a 10-year-old car, still very workable.
+cars they could afford, which would still be a 10-year-old car, still very workable.
 
 [00:18:22] Will:  
 Yeah,

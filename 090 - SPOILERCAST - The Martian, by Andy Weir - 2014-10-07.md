@@ -1616,7 +1616,7 @@ He would be amazing at that
 when he tells off Teddy.
 
 [00:41:32] Will:  
-I have I I'd mark that one.
+I'd mark that one.
 
 [00:41:35] Adam:  
 What's the name of the lead guy from Deadwood?

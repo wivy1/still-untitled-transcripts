@@ -302,7 +302,7 @@ We have more time to do it.
 Yeah,
 
 [00:08:51] Adam:  
-it's really simply that that that difference.
+it's really simply that difference.
 
 [00:08:55] Will:  
 But that's something that I guarantee you, a significant portion of the audience was like, oh. That's how the toilet works. It's just a crook.

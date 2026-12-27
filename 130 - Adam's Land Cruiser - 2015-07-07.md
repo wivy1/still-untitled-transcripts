@@ -170,7 +170,7 @@ I. I did too. I thought filmmaking wise, it was absolutely gorgeous. Plot wise, 
 It's. It's a Matrix do-over.
 
 [00:03:52] Adam:  
-I. Yeah, sort of.
+Yeah, sort of.
 
 [00:03:53] Will:  
 There's a secret world. We're not going to spoil, but there's secret worlds in the like the whole first act is building to this big reveal, and then the big reveal comes. You're like, wait, what? And then it gets real weird from there.

@@ -200,7 +200,7 @@ Well, Blade Runner is on that list. I love Philip K. Dick for his ideas, um, not
 I'd say almost all of the Philip K. Dick, almost all the stuff based on Philip K. Dick short stories. The ideas are great, and the writing, the actual like he wasn't very good at dialogue.
 
 [00:04:40] Adam:  
-No, no. But also Blade Runner, it's that is apples and oranges because Blade Runner the movie is a very different movie, and is looking at a very different
+No, no. But also Blade Runner, that is apples and oranges because Blade Runner the movie is a very different movie, and is looking at a very different
 
 [00:04:50] Will:  
 Which Blade Runner?

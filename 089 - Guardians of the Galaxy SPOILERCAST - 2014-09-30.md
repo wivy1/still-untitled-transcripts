@@ -1520,7 +1520,7 @@ It doesn’t matter.
 Because it's gonna be in the cheapest theaters right now.
 
 [00:37:13] Adam:  
-I saw it in 2D and I, in 3D and it. I was like, yeah, it doesn't matter.
+I saw it in 2D and in 3D, and I was like, yeah, it doesn't matter.
 
 [00:37:13] Will:  
 It’s 3D, yeah.

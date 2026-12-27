@@ -122,7 +122,7 @@ Yeah,
 I watched this weekend and that was astounding.
 
 [00:03:17] Adam:  
-Her she is incendiary in it, totally worth watching the movie for.
+She is incendiary in it, totally worth watching the movie for.
 
 [00:03:21] Norm:  
 We’ve done so. We've done spoiler casts of two of the frontrunners, the two frontrunners for Best Picture, which
