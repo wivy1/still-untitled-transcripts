@@ -800,7 +800,7 @@ Absolutely gorgeous. I'll totally give you that. I found dramatically. I wasn’
 That's kind of like I was like this is intense for intense sake. This is a period I don't really care that much about. It's music I don't really care that much about. But the way it's shot was enough to get me to watch the second episode. And I'll probably go through and watch the other six or whatever.
 
 [00:22:02] Adam:  
-Bobby Bobby Cannavale.
+Bobby Cannavale.
 
 [00:22:02] Will:  
 Yeah.

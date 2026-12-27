@@ -428,7 +428,7 @@ It is.
 They still vet the attendees.
 
 [00:14:10] Adam:  
-Well, then the attend yeah they vet the attendees. It costs a lot.
+Well, yeah, they vet the attendees. It costs a lot.
 
 [00:14:14] Will:  
 Yeah.
