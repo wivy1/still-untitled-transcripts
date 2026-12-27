@@ -131,10 +131,10 @@ like a amuse-bouche.
 Yes. So when Michael Hawley called me up and said, " You know, do you want to come do something at EG?" I said, " Yes, I've got this piece on juggling. I'd really love to work it and come in. I think I could make it something pretty fine." And I told him roughly what its outline was, and he said, " Yes, by all means, come and do it." What he did not tell me is that in the audience I would be performing for would be all of the Flying Karamazov Brothers, my childhood heroes, who I saw them perform Comedy of Errors at Alice Tully Hall at Lincoln Center in 1986. These Guys are my gods, and I you know they've had a revolving cast, but there are at least two or three original members who I had seen in my late teens. For Christ's sake,
 
 [00:06:03] Norm:  
-when did you realize this?
+when did you realize this? That they were -
 
 [00:06:05] Adam:  
-That they were in the audience. The morning I was performing.
+The morning I was performing.
 
 [00:06:07] Will:  
 Oh, before?

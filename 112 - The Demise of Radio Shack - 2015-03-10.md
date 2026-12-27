@@ -59,7 +59,7 @@ right?
 But when I was in college, the place you would go to buy - people are going to yell at us for chomping chips on the podcast, Adam. The place I would go.
 
 [00:02:48] Adam:  
-That would be the last one I do. I'm sorry.
+Last one I do. I'm sorry.
 
 [00:02:49] Will:  
 It's okay. Just, just get it all out. Let, let's let everybody enjoy it. Did you bring enough for everyone?

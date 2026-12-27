@@ -254,7 +254,13 @@ I got nothing. I got nothing.
 I thought you meant an actual segue.
 
 [00:05:58] Will:  
-Yeah, I was waiting for. I've got one. I figured you've been working on it all this time.
+Yeah, I was waiting for it.
+
+[00:05:58] Adam:  
+I've got one.
+
+[00:05:58] Will:  
+I figured you've been working on it all this time.
 
 [00:06:02] Adam:  
 Well, Norman and I had a fun night last night. We went and saw the world premiere, which rarely happens here in San Francisco. We saw a world premiere of Rise of Planet of the - Dawn. Sorry, Dawn. Rise -

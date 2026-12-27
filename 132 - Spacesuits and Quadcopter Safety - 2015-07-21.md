@@ -1400,10 +1400,10 @@ Anyway,
 I think we've gone on long.
 
 [00:42:41] Will:  
-Yeah, we
+Yeah.
 
 [00:42:41] Adam:  
-covered a lot of ground.
+We've covered a lot of ground.
 
 [00:42:43] Will:  
 Yeah. Any other? This is our last chance to talk about Comic Con. So, is there anything else you want to talk about?
