@@ -353,7 +353,7 @@ Yeah,
 but I am excited about this one.
 
 [00:30:41] Adam:  
-I that is really exciting to hear about that because you know that's one of my favorite things about the cosplay community is that it spontaneously embraced open source and sharing of information, despite the fact that there are small corners of the whole. Of the whole genre, where people don't like to talk about their things, but those are isolated, and I'm glad for that.
+That is really exciting to hear about that because you know that's one of my favorite things about the cosplay community is that it spontaneously embraced open source and sharing of information, despite the fact that there are small corners of the whole genre, where people don't like to talk about their things, but those are isolated, and I'm glad for that.
 
 [00:31:04] Beverly:  
 Yeah, I think it speaks to people's confidence in themselves as well because when you put your things, your work out online and say, " Hey, I know how to do this, and here's how to do it," that making that leap is like a big. It's putting yourself out there. It's making yourself vulnerable to a lot, and I haven't talked to anyone specifically about this, but I can from my own experience, I I know how scary it can be sometimes when you haven't done a lot of that and you're trying it out for the first time, and so I see some risk taking as well, which is great. And it might also speak to the fact that people just want to have that interaction with people.

@@ -698,7 +698,7 @@ There is something I've been meaning to mention to you. Hold on, just a second. 
 I have not,
 
 [00:36:52] Adam:  
-dude. I am sending this to you, and this is something we can talk about next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is a is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
+dude. I am sending this to you, and this is something we can talk about next time we're talking about this. It's totally amazing. Basically, this guy has gone through every bit of canon reference, every documentary, and pulled together all the details he can. He literally has Ralph McQuarrie's very first sketch the day he read the script for Star Wars, and how that is of the what was the pirate ship and became the Rebel blockade runner, and all of the different details that led. As best he could figure to the design and implementation of the Millennium Falcon. So talks about Colin Cantwell, talks about Joe Johnston, and each of these guys does interviews within this.
 
 [00:37:34] Norm:  
 Oh, that's awesome!
