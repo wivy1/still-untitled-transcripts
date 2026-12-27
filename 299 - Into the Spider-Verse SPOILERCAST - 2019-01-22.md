@@ -989,7 +989,7 @@ No, no, no, no. So this is actually I've thought about this because I think that
 Right.
 
 [00:22:43] Norm:  
-So Tony Stark says in Homecoming, " If you need the suit, then
+That's what Tony Stark says in Homecoming, " If you need the suit, then
 
 [00:22:46] Ben:  
 right, and that's not just anyone." Which I guess is the point of the thing. But literally, it could be anyone under the mask. Is not. It's not.

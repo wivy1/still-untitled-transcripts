@@ -1090,7 +1090,7 @@ ah, interesting. I hadn't even considered that.
 [00:34:57] Will:  
 Like the cut fabric?
 
-[00:34:59] Unknown speaker (Adam or Norm):  
+[00:34:59] Norm:  
 yeah,
 
 [00:35:00] Adam:  

@@ -554,7 +554,7 @@ Lit, really, like sharp lighting with like.
 You mean like that
 
 [00:13:14] Will:  
-blinds or like Venetian blinds or something like that? I can't remember.
+vertical blinds or like Venetian blinds or something like that? I can't remember.
 
 [00:13:17] Adam:  
 That I don't quite remember, but so that time shifting is also a central, central storytelling aspect of the Limey. So clearly, Soderbergh, and again, if I ever meet him, I'm going to ask all about this.

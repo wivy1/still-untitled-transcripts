@@ -1253,7 +1253,7 @@ I mean, Uniball Vision Elite.
 It's extra fine. It's the one I love, and I buy them by the case. And so I'll so if it's a simple build like oh I'm going to organize a drawer with foam core, I do just jump in and start grabbing. But if it's has any level of complexity to it, I will sit and think about how I want it to. I want the overall structure to be, and so there's I can't begin until I've solved a certain level of the problems, and it may be only 10% of the problems, but I've solved the ones that I know are going to kick my ass mentally. And one of the ways I do that is I just I start drawing the thing, I do sketches of it, and then I start doing sketches of the components. Okay, it's going to require some electronics. Going to try five buttons, which means I got to do a wiring diagram, and then I start to think it through. And in some cases, I have sketches of the same prop in four different sketchbooks over the last eight years.
 
 [00:39:53] Will:  
-The other thing you do that I think is really interesting is you have that catalog. You like you catalog photos in a exhaustively like research materials and photos.
+The other thing you do that I think is really interesting is you have that catalog. You like you catalog photos exhaustively, like research materials and photos.
 
 [00:40:01] Adam:  
 Yeah.
