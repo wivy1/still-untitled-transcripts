@@ -338,7 +338,7 @@ Yeah.
 I love. I love how different in tenor and tone. New York Maker Faire is from Bay Area Maker Faire,
 
 [00:06:00] Adam:  
-and it's. I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know this that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different. Is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
+and I totally agree with that, and by the same token, how New York Comic Con is radically different from San Diego Comic Con. I mean, it's great to you know to know a thing right. Like we know the San Mateo Maker Faire really well. I know that fair. It's the same way that I know San Diego Comic Con, and then you go to a place where it happens, and it's very culturally different. Is a real eye opener because it shows you just how how how much more scope there can be to any given thing.
 
 [00:06:31] Norm:  
 It's geographically different. The layout of the you know the grounds is different. Much bigger area because it's in Flushing. It's where the World's Fair was.

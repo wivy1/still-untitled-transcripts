@@ -1397,7 +1397,7 @@ I don’t know how. I don't know what that'll do for me in any other circumstanc
 it's a real. Yeah, that's a real. That's a real niche market there, Adam. Congratulations.
 
 [00:35:56] Adam:  
-It is, but there's a way in which when you when you're in your own head trying to fit something together, and you get it to go, and you hear a crowd behind you, go, oh, and you're like, oh, it's like your own mental landscape being voiced by this Greek chorus around you.
+It is, but there's a way in which when you're in your own head trying to fit something together, and you get it to go, and you hear a crowd behind you, go, oh, and you're like, oh, it's like your own mental landscape being voiced by this Greek chorus around you.
 
 [00:36:09] Will:  
 There was a moment in that build when I was watching on the live stream when you were trying to get the window in, I think, and you just picked up the mallet and started working on it. And there were gasps, like the audience gasped, and then when it went in, they were like, " Ooh, it's very good. It's very satisfying."

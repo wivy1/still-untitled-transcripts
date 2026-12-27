@@ -494,7 +494,7 @@ It's too easy to ignore the emails to yourself. Turns out.
 Yeah.
 
 [00:22:16] Adam:  
-I have texted myself things that I wanted to show people without sending it to them, but it's a quicker it's quicker to access the thing from my text app than it is from my email app. Sometimes.
+I have texted myself things that I wanted to show people without sending it to them, but it's quicker to access the thing from my text app than it is from my email app. Sometimes.
 
 [00:22:27] Greg:  
 I don't think I ever considered the fact that you could text.
@@ -509,7 +509,7 @@ Like what does it look like? It actually for me it says voicemail.
 Yeah.
 
 [00:22:31] Adam:  
-That's what it says. It's coming from.
+That's what it says it's coming from.
 
 [00:22:37] Will:  
 So I have to imagine at some point some network engineer was like, " Why the hell would anybody ever want to text themselves? You don't need to do this. There's no need for a loopback on this system."

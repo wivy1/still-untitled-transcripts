@@ -593,7 +593,7 @@ When I lived in New York, I used to go to the Empire State Building once a year.
 Okay.
 
 [00:16:19] Kishore:  
-Oh, it's it. That's one of my favorites.
+Oh, that's one of my favorites.
 
 [00:16:21] Norm:  
 I will look forward to it.
