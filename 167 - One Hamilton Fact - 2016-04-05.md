@@ -140,7 +140,7 @@ yeah, that's where I go to get my beans because I don't have a Ritual in my neig
 Yes, so I go back and forth between Ritual and Stanza on 16th Street. And at Ritual, this guy came up to me and he goes. I'm a big fan, and I said, " Oh, thank you very much." And he said, " I'm listening to your podcast right now."
 
 [00:03:06] Will:  
-Well, that is that has never happened.
+Well, that has never happened.
 
 [00:03:09] Adam:  
 I was like, " You got any questions?" I actually didn't say that, but random dude at Ritual listening to the podcast, welcome.

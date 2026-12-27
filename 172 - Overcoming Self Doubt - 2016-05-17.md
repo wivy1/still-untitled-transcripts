@@ -80,7 +80,7 @@ He died a few years ago. At any rate, the black and white. Townspeople start get
 Kind of, because yeah,
 
 [00:02:19] Adam:  
-because you've you vend your allegory onto reality wrong.
+because you vend your allegory onto reality wrong.
 
 [00:02:24] Norm:  
 It's too on the nose.

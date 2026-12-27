@@ -1127,7 +1127,7 @@ Always looking at the big picture.
 When can we get exosuits? That's all I want. I want something that lets me lift up a car.
 
 [00:23:24] Adam:  
-They're here. It's the they're here,
+They're here. They're here,
 
 [00:23:28] Will:  
 but they're assistive. I want something that makes me super strong, superhero suit.

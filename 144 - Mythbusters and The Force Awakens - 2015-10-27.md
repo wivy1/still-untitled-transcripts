@@ -509,7 +509,7 @@ Yeah.
 I don't know.
 
 [00:19:06] Will:  
-I've got a. I've got a pair. I've got four for the Kabuki at four o'clock on Friday.
+I've got a pair. I've got four for the Kabuki at four o'clock on Friday.
 
 [00:19:10] Adam:  
 Nice

@@ -437,7 +437,7 @@ I mean, look, I look at RoboCop as the as a perfect script for retribution. The 
 We talked about it.
 
 [00:13:34] Adam:  
-Yeah, it's the opening is so horrifying.
+Yeah, the opening is so horrifying.
 
 [00:13:37] Will:  
 It's hard to watch it 20 years later.

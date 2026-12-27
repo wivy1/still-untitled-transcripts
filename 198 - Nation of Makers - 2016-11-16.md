@@ -371,7 +371,7 @@ Oh my.
 Um.
 
 [00:10:14] Will:  
-Yeah, so so
+Yeah, so
 
 [00:10:15] Adam:  
 In January in Sketchfest, Scott Adsit is usually a regular at Sketchfest. [unclear: Yeah / acknowledgment absent in Q/M] He did the voice of Baymax. You could get him to record you some phrases for next year.

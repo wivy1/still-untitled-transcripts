@@ -122,7 +122,7 @@ Two thirds of Earth's landscape, he rules.
 Yeah, it's the bad two thirds.
 
 [00:04:08] Norm:  
-King Arthur. Speaking of flight, did you guys see that video the that Emirates, the Emirates Airlines put out?
+King Arthur. Speaking of flight, did you guys see that video the Emirates Airlines put out?
 
 [00:04:16] Adam:  
 No.
