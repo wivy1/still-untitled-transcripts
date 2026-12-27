@@ -638,7 +638,7 @@ and they also exhibit each of the characters exhibits exactly why you love them.
 So, so as opposed to like Breaking Bad, where they spread that moment out over like each character, each pair of characters got kind of got their own scene.
 
 [00:17:20] Adam:  
-So, I it's hard to compare it to Breaking Bad because I think that Breaking Bad that the last eight episodes of Breaking Bad are the best television I've ever seen.
+So, it's hard to compare it to Breaking Bad because I think that the last eight episodes of Breaking Bad are the best television I've ever seen.
 
 [00:17:28] Norm:  
 Okay, and that's what I kind of wish. I wish that they knowing that it was going to be the last season of The Americans. I wish it wasn't nine episodes of build-up to essentially one scene with a lot of plot points. Kind of falling by the wayside. I wish they had gone to Breaking Bad.

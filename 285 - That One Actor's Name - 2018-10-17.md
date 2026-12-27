@@ -785,7 +785,7 @@ and the pitch is that they
 set up the pitch in the
 
 [00:18:54] Norm:  
-the these friends play have been playing this game of tag forever
+these friends have been playing this game of tag forever
 
 [00:18:58] Will:  
 For decades.
@@ -1277,7 +1277,7 @@ No, and a F A 18 is the Hornet is such an ludicrously stable machine that no, I 
 There was no shaking or anything like that?
 
 [00:31:36] Adam:  
-no, no, no, no, no. These that is that's the apex of our. It's not the apex, but like that is a machine built to do that. This is the sequence in the X-15. It's like that's the first plane to go this crazy fast, and when he's bouncing off the atmosphere, that was so intense.
+no, no, no, no, no. That's the apex of our. It's not the apex, but like that is a machine built to do that. This is the sequence in the X-15. It's like that's the first plane to go this crazy fast, and when he's bouncing off the atmosphere, that was so intense.
 
 [00:31:52] Will:  
 Yeah.

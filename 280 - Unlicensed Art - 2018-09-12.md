@@ -434,7 +434,7 @@ I'm not even sure that's true. I think a lot of companies pay attention to who i
 You think there's a spreadsheet somewhere that they're like, " Here's a spreadsheet of all the Etsy stores," and they're going, " You know." Executive Order 66, or whatever, to send it all the C and Ds.
 
 [00:13:21] Will:  
-I think that there's a. I think Adam's right. I think there's an absolute threshold,
+I think Adam's right. I think there's an absolute threshold,
 
 [00:13:26] Adam:  
 and it's different for every company. Clearly, for Mattel, just saying the word Barbie, they want to charge you $1.

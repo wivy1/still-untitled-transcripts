@@ -617,7 +617,7 @@ Are you going to see any shows?
 That's the thing. I think like the one time I went and saw like three shows in once, and we have only tickets for one show, and it's a show that I think both of you have seen, and it's in and of itself
 
 [00:16:56] Kishore:  
-so good.
+So good. So good.
 
 [00:16:58] Norm:  
 I've only been told not to be told much about it.
@@ -923,9 +923,9 @@ Spader, yes. Spader is great. Spader's terrific in this movie. But Soderbergh wr
 Does your language change then too? Do you say this is my Falcon as opposed to the Falcon?
 
 [00:35:42] Adam:  
-Absolutely. Actually, yes, and that's informed by. I made a joke a couple of weeks ago during the Ken Goldberg building. Ken Goldberg's golden arms.
+Absolutely. Actually, yes, and that's informed by. I made a joke a couple of weeks ago during the Ken Goldberg building. Ken Goldberg's.
 
-[00:35:55] Kishore:  
+[00:35:55] Norm:  
 Dave Goldberg, yeah.
 
 [00:35:55] Adam:  

@@ -152,13 +152,13 @@ Mm-hmm.
 The last time I went to visit him, I actually rolled in and I pulled up to the one of the old shops, and I was like, " Hey, I'm banging on the door. Nobody's here." And texted him, and he was like, " Where are you? Nobody's banging on the door." And then I had to drive someplace else, so that was great.
 
 [00:02:21] Adam:  
-Well, it was awesome. It was great to he Frank. His shop is very busy. He's got a whole bunch of employees working full time. He's been working on a bunch of really cool projects. And the Martian is a there are hundreds of pieces to this costume.
+Well, it was awesome. It was great to he Frank. His shop is very busy. He's got a whole bunch of employees working full time. He's been working on a bunch of really cool projects. And there are hundreds of pieces to this costume.
 
 [00:02:35] Norm:  
 Yep.
 
 [00:02:35] Adam:  
-Okay, let's say dozens and every one is like a custom part that needs to get finished, painted.
+Okay, let's say dozens and dozens, and every one is like a custom part that needs to get finished, painted.
 
 [00:02:40] Norm:  
 There are hundreds of processes and steps to get to a suit,

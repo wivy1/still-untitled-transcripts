@@ -401,7 +401,7 @@ I've never read or I've never engaged with any of that.
 Oh, okay. So first of all, the books are very readable, and there's three written by the original author post mortem, sorry, published post mortem, and they're. I'm sorry to say this. They're terrible books. I mean, they're good. They're trashy, trashy pulpy books. Yeah, with like the number of coincidences that help Lisbeth Salander get out of trouble. It's so myriad and exhausting. It's
 
 [00:12:29] Norm:  
-ridiculous. It's written as a book where the chapter end and you the every chapter end is a cliffhanger.
+ridiculous. It's written as a book where every chapter end is a cliffhanger.
 
 [00:12:34] Adam:  
 Yeah, totally. But the movies are great. [unclear: The new me replaced the]
