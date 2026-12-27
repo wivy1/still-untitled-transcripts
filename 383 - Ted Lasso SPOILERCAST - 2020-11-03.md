@@ -473,7 +473,7 @@ Or different sport. All of a sudden, next year.
 yeah, or two seasons with soccer, and then he's doing cricket or bowling or crokinole or whatever.
 
 [00:37:08] Norm:  
-Yeah, it's yeah, soccer football fans apparently. Love the show as well.
+Yeah, soccer football fans apparently. Love the show as well.
 
 [00:37:13] Adam:  
 Do they? Oh, I'm so glad to hear that.

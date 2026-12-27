@@ -257,7 +257,7 @@ He's J. Jonah Jameson. He's the editor of the paper.
 Yeah,
 
 [00:09:51] Will:  
-right. Like he's there. He's doing the work day to day. It is very quickly becomes clear that he's probably a little bit crooked in a way that a lot of like high powered business people in that time period might have been. And
+right. Like he's there. He's doing the work day to day. It very quickly becomes clear that he's probably a little bit crooked in a way that a lot of like high powered business people in that time period might have been. And
 
 [00:10:06] Adam:  
 Oh, go ahead.

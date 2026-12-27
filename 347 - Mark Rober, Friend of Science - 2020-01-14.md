@@ -767,7 +767,7 @@ I'm sort of like, yeah, I feel a little shame.
 Yeah, how did you? I mean, not just get to that point, but let's say a year ago, you were thinking about 2020. Like, did you look back and say these are my dream projects?
 
 [00:23:38] Mark Rober:  
-Yeah. So I've been making videos for since 2011, so like nine years. And at first, there was always the fear that you're going to run out of ideas.
+Yeah. So I've been making videos since 2011, so like nine years. And at first, there was always the fear that you're going to run out of ideas.
 
 [00:23:45] Adam:  
 Right.

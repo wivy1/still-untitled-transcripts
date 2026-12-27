@@ -269,7 +269,7 @@ and they make it their own,
 and they make it their own. Yeah,
 
 [00:12:52] Norm:  
-and that's one thing I noticed mostly about this because. I was I started off watching this Hamilton version, making those very same comparisons because you're talking about the end of their 2016 run versus when they recorded the cast album, which was toward the beginning of the show. So already you see the places.
+and that's one thing I noticed mostly about this because. I started off watching this Hamilton version, making those very same comparisons because you're talking about the end of their 2016 run versus when they recorded the cast album, which was toward the beginning of the show. So already you see the places.
 
 [00:13:10] Adam:  
 Yes, you hear differences in the deliveries

@@ -644,7 +644,7 @@ Especially if we can't adjust the shutter, because we had no ND on.
 Yeah, you can't adjust the shutter, but that was how you were essentially controlling the exposure.
 
 [00:41:57] Norm:  
-We can't lock our shutter and say our ideal shutter. Yeah. Frame rate. Yeah.
+We can't lock our shutter into our ideal shutter. Yeah. Frame rate. Yeah.
 
 [00:42:00] Joey Fameli:  
 Yeah. Wait. So the the K the second camera has bigger sensor, 30 super 35.
