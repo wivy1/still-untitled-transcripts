@@ -77,7 +77,7 @@ And it hadn't even occurred to me to do one more than once, or to workshop it or
 Exactly.
 
 [00:03:14] Adam:  
-That was a lovely opening up for me in terms of a whole new way of looking at things. Thanks.
+That was a lovely opening up for me in terms of a whole new way of looking at things.
 
 [00:03:25] Will:  
 So you spoke at XO earlier this year.

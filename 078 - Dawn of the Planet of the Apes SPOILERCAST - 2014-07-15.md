@@ -494,7 +494,7 @@ but
 Marky Mark doesn't like to be called Marky Mark. Also,
 
 [00:09:58] Norm:  
-mentioning that movie because that, that was the last Planet of the Apes movie where they actually use makeup. You said Rick, Rick Baker, and it's they actually had, when they cast the actors, it's for their ability to portray like apes in costume.
+mentioning that movie because that, that was the last Planet of the Apes movie where they actually use makeup. You said Rick Baker, and it's they actually had, when they cast the actors, it's for their ability to portray like apes in costume.
 
 [00:10:10] Will:  
 To Andy Serkis, but in real life,

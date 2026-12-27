@@ -188,7 +188,7 @@ Those guys have everything. It's really good. The people that work there are kno
 it doesn't need to be a Radio Shack.
 
 [00:10:14] Will:  
-But the vast majority of them, when they pivoted to selling sale cell phones 10 years ago, have been. It's just been one disaster after the next.
+But the vast majority of them, when they pivoted to selling cell phones 10 years ago, have been. It's just been one disaster after the next.
 
 [00:10:23] Adam:  
 Well, and I mean, does it, it's like what is the business model? The whole idea of Radio Shack was that it was a tinkerer's paradise. That's the beginning, and then of course that's not a supportable national franchise business. Of course, I say of course. It's like smart people made the attempt, and then they you know they sold phones, they sold computers, they sold the batteries for your cordless phones, and ridiculously expensive digital media.

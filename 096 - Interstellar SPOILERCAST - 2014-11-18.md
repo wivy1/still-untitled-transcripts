@@ -506,7 +506,7 @@ I guess. I and I there's look. There are plenty of movies that I can point to wh
 Love literally transcends space and time.
 
 [00:12:16] Adam:  
-Again, which I'm not sure is a bad thesis. Ah, frankly, our sentience is the most mysterious thing of anything science could possibly study. I am a bunch of atoms. There are more non-human cells in me than human cells, and just like all of us, I am colonized by all sorts of different bacteria that affect my mood, etc. And I am sentient, and I can think for myself. That's astonishing. So I don't think that love can transcend time is actually a terrible thesis to build a movie. off of.
+Again, which I'm not sure is a bad thesis. Ah, frankly, our sentience is the most mysterious thing of anything science could possibly study. I am a bunch of atoms. There are more non-human cells in me than human cells, and just like all of us, I am colonized by all sorts of different bacteria that affect my mood, etc. And I am sentient, and I can think for myself. That's astonishing. So I don't think that love can transcend time is actually a terrible thesis to build a movie.
 
 [00:12:43] Norm:  
 But the evidence that they use to support that, where at the end he just he has the revelation. TARS, it's fifth-dimensional beings. That's hyper-evolved humans, and they can't find her because I can. Because it's love. The bookshelf, and it was gravity, and I'm going to use gravity to change the watch hands. None of that made sense.

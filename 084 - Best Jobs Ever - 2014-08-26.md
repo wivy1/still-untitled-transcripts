@@ -653,7 +653,7 @@ Yeah yeah we have very low turnover. Yeah okay. Very very low. I so I couldn't p
 More often than not, they're going to say, " That's great. Here's what what what are you what are you interested in? What can we do to make?" Because they want to keep you happy
 
 [00:21:24] Adam:  
-as an employer. Yeah, as an employer, when I have an employee who's interested, I know they're going to do really well. They're going to be have a leg up, right? The other one is you got to tell people what you're doing. Like you got to crow a little bit about what you're doing, and I don't mean brag about it, but I just mean when you're doing something cool, you got to talk about it so that people understand you're the only one out there selling your value.
+as an employer. Yeah, as an employer, when I have an employee who's interested, I know they're going to do really well. They're going to have a leg up, right? The other one is you got to tell people what you're doing. Like you got to crow a little bit about what you're doing, and I don't mean brag about it, but I just mean when you're doing something cool, you got to talk about it so that people understand you're the only one out there selling your value.
 
 [00:21:50] Will:  
 But the other benefit of talking about stuff with people, especially when you're in a great work environment,

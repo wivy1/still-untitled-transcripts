@@ -667,9 +667,6 @@ file formats.
 [00:14:11] Adam:  
 So, Duke's Duncan. Everyone on our team has a nickname. So, our camera, our cameraman Scott Sorensen is Saza. Duncan Clark is Duke or Duky. I told him I can't believe
 
-[00:14:11] Unknown speaker:  
-I'm not going to ask why.
-
 [00:14:11] Adam:  
 I know it's just because it's Dunk Dunk Duke or Duky, and I am like I can't believe you let Duky be your nickname. And he's like, it happens.
 
