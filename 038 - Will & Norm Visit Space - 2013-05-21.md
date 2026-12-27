@@ -1025,10 +1025,10 @@ Thanks. Sorry.
 So the freeze-dried shrimp was truly -
 
 [00:23:02] Will:  
-Well, it's a, the freeze dried shrimp is an experience. I kind of want to get some and give them to people as a trap food. You put it in your mouth, and at first you're like, "Oh, it's not so bad. It tastes like shrimp." It's maybe a little hint of like a fish flake a -
+Well, it's a, the freeze dried shrimp is an experience. I kind of want to get some and give them to people as a trap food. You put it in your mouth, and at first you're like, "Oh, it's not so bad. It tastes like shrimp." It's maybe a little hint of like a fish flake.
 
 [00:23:14] Norm:  
-Fish food. This is - we ate it freeze-dried. We didn't infuse it with water.
+This is - we ate it freeze-dried. We didn't infuse it with water.
 
 [00:23:17] Will:  
 We did not. We did not.
