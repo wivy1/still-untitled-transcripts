@@ -527,7 +527,7 @@ people.
 They actually deal with the dysfunctional parts of the NASA culture.
 
 [00:14:03] Norm:  
-You have the elements of the Apollo Apollo 13, where like dump everything on the table, solve this problem, except to much larger scale.
+You have the elements of the Apollo Apollo 13, where like dump everything on the table, solve this problem, except a much larger scale.
 
 [00:14:03] Adam:  
 Yeah.
