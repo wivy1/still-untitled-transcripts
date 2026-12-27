@@ -344,7 +344,7 @@ Yeah, yeah
 and it seems like we're in the latter right now.
 
 [00:10:43] Adam:  
-We are totally in the latter right now, and it's not. I am actually I am spending less time in the shop than normal. I am only coming in for like 25 minutes every morning before work to just do one thing and then head out to go work.
+We are totally in the latter right now, and it's not that I'm actually – I am spending less time in the shop than normal. I am only coming in for like 25 minutes every morning before work to just do one thing and then head out to go work.
 
 [00:10:54] Will:  
 So how do you keep? So I was working on a super simple project,

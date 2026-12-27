@@ -299,7 +299,7 @@ We tried starting at a high temperature and coming down to a low to finish. We t
 in terms of both the technique, the texture, and the taste. So you can look cooking on one level can be quite easy. It can be like baking. You just follow a recipe and do what the recipe say. And different cookbooks are better and worse at writing a recipe that's easy to follow and delivers a result.
 
 [00:08:42] Will:  
-Well, in that level, and at that level, the difficulty comes in understanding decoding the lingo. So knowing that a julienne is a thin sliced chop of whatever,
+Well, at that level, the difficulty comes in understanding decoding the lingo. So knowing that a julienne is a thin sliced chop of whatever,
 
 [00:08:51] Adam:  
 or knowing even as simple as things like, yeah, if you're going to chop something, chop them all the same size so that they cook at the exact same rate. Those are little bits. But what cooks does is you can either just follow the recipe and get a great meal, or you can learn the philosophy of the recipe, which allows you to improvise. It gives you another way.

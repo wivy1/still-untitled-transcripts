@@ -1130,7 +1130,7 @@ I think that it's a story he wanted to tell. Obviously, so the way it's told is 
 Yeah.
 
 [00:29:30] Norm:  
-The boy, he gets very the last third. He gets very mired in. Being existential as young men are -
+The boy, the last third, he gets very mired in being existential as young men are -
 
 [00:29:39] Will:  
 that’s the right thing to happen when you're 17.

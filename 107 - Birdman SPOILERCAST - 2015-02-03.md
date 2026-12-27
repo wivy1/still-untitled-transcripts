@@ -827,7 +827,7 @@ Oh, that movie again. We talked about that. Oh, I just watched it like a week ag
 which I think so. Birdman also.
 
 [00:22:50] Will:  
-Yeah, I watched. I watched it, but it was probably two years ago at this point. I watched it when it first came out on Netflix.
+Yeah, I watched it, but it was probably two years ago at this point. I watched it when it first came out on Netflix.
 
 [00:22:50] Adam:  
 It’s really, really good.
