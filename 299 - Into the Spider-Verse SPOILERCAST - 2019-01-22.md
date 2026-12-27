@@ -1331,7 +1331,7 @@ You like the slash order, not the cuts order. Wow, bold. But yeah, back to the S
 Back to the Spider Verse, I guess. Is there any inkling of what those guys might tackle next? Because the idea that this could have a follow up is really exciting.
 
 [00:31:19] Norm:  
-They've already talked about a sequel is in the works. Plus, I think at least two spinoffs: a Spider Gwen spinoff, and they are talking about, I believe, Spider Ham having maybe like a TV show or something.
+They've already talked about it. A sequel is in the works. Plus, I think at least two spinoffs: a Spider Gwen spinoff, and they are talking about, I believe, Spider Ham having maybe like a TV show or something.
 
 [00:31:30] Ben:  
 Better, I mean, John Mulaney's the funniest human.

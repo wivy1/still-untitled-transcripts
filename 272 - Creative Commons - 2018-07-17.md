@@ -56,7 +56,7 @@ Wow!
 At the end of the my time there, we poured five 40 plus pound bronzes.
 
 [00:01:48] Will:  
-What what's so? I know a little bit about like aluminum casting and stuff like that. What's different when you get into something like bronze? Is it just temperatures and stuff?
+So, I know a little bit about like aluminum casting and stuff like that. What's different when you get into something like bronze? Is it just temperatures and stuff?
 
 [00:01:54] Adam:  
 So, when you are asking what's different, the answer is I have no idea because this is my first time. This is my first rodeo for doing this. But I took the microcrystalline wax master that I'd spent about 50 hours sculpting here before I left. I added sprue to it, which is I added wax pathways for the metal to move. And it's a - I tweeted some pictures of it.

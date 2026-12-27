@@ -806,7 +806,7 @@ There's a lot of good alliteration there.
 first time in Phoenix Fan Fusion, it was fantastic. A little alliteration.
 
 [00:23:39] Norm:  
-yeah, I know. And you did an incognito, real incognito this time. Tell us about your walk through the convention.
+yeah, I know. And you did an incognito, real incognito this time. Tell us about your...
 
 [00:23:49] Adam:  
 Well, I didn't tell people I was hitting the floor. I brought a costume. I brought a costume that I had not worn in public before. Well, actually, I tell a lie. I wore this costume actually in order to go see End Game with Kishore.

@@ -1718,13 +1718,13 @@ Guardians made so much more money, almost 100 million more.
 Not who makes the most money. This isn’t the Grammys
 
 [00:37:42] Adam:  
-going. I would agree with you on that. I would agree. I'm Guardians Two is so fantastic. I am putting some of its quality in Guardians.
+going. I would agree with you on that. I would agree with you. Guardians Two is so fantastic. I am putting some of its quality in Guardians.
 
 [00:37:50] Will:  
 Guardians One's way better than Guardians Two.
 
 [00:37:53] Adam:  
-Oh no, I love Guardians Two. I've actually watched. I've watched that like four times already.
+Oh no, I love Guardians Two. I've actually watched that like four times already.
 
 [00:37:56] Will:  
 So okay, here's the thing about Winter Soldier. Yeah. Every scene in Winter Soldier, I'm going to describe a scene. You're going to say, " Oh man, that is my favorite scene in the movie."
