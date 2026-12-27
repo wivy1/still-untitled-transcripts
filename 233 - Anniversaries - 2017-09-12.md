@@ -1310,7 +1310,7 @@ making sure I actually just double checked all the water jugs I keep in the hous
 One of the things we added last year to ours is a water filtration kit because you can keep enough water, but if you can clean the water that you can collect or get from creeks or whatever, then that helps a ton.
 
 [00:32:50] Adam:  
-I use a gravity system that for my camping. I did a lot of research of. A couple of years ago, and found that the gravity feed camping filters actually filter more water faster than almost any other specific type.
+I use a gravity system that for my camping. I did a lot of research a couple of years ago, and found that the gravity feed camping filters actually filter more water faster than almost any other specific type.
 
 [00:33:03] Will:  
 Are these like the big canvas sacks that you just run down to the lake or creek or whatever and fill up, and then hang from a tree, and it gives you a spigot at the bottom?

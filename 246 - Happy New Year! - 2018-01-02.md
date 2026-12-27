@@ -419,7 +419,7 @@ Over the hills south of Crescent City, a
 Prius.
 
 [00:10:24] Adam:  
-In no no no, we rented a Nissan Armada.
+No, no, no, we rented a Nissan Armada.
 
 [00:10:28] Norm:  
 What
@@ -827,7 +827,7 @@ it's a bad job.
 And then having acting wiping that milk off your face, off your beard, that Mark Hamill does.
 
 [00:19:45] Will:  
-Well, but not only that, like the pure kind of not giving a fuckedness of the way he plays that is just so is so good.
+Well, but not only that, like the pure kind of not giving a fuckedness of the way he plays that is just so good.
 
 [00:19:55] Adam:  
 I also love when Rey says. I followed you around. You are not busy,

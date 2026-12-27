@@ -218,7 +218,7 @@ Yes,
 right. I think George Lucas had to learn the hard way when he came back and did the original trilogy or the prequels. You know that maybe to let it go, and he did let it go eventually. But yeah, the audience member did bring up the question. I thought very very gracefully too in asking about lessons learned. What lessons would you take from seven to nine?
 
 [00:09:38] Adam:  
-So don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million year contract with Paramount
+So don't get me wrong. There's Part of me that actually, I absolutely would love to know the inner machinations. I just read about the fact that Luke, that Lucasfilm and Disney had to pay Paramount a large sum to get JJ out of his $10 million a year contract with Paramount
 
 [00:09:38] Norm:  
 Right.

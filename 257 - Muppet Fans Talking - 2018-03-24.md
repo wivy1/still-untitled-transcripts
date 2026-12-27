@@ -842,13 +842,13 @@ a mic stand, yeah, and then put it on a ball head. And
 I guarantee you, in every dumpster full of stuff out of an apartment that you've ever driven past, there is one of these arms.
 
 [00:25:30] Will:  
-I mean, yeah, I was going to say you can get these lamps at like before we bought the real ones for the we I had made one out of a lamp like a lamp head that I got at Target or someplace for like $15
+I mean, yeah, I was going to say you can get these lamps at like before we bought the real ones for the... I had made one out of a lamp like a lamp head that I got at Target or someplace for like $15
 
 [00:25:43] Adam:  
 exactly.
 
 [00:25:44] Norm:  
-And then there is also the week before we published a one day build, which was a collaboration with Bill Doran making the gauntlets your Nazgul gauntlets, which are on your pool table, but then patterning those and making out of foam,
+And then there is also the week before we published a one day build, which was a collaboration with Bill Doran making the gauntlets your Nazgul gauntlets, which are on your pool table, but then patterning those and making them out of foam,
 
 [00:25:57] Adam:  
 which and they look so badass.

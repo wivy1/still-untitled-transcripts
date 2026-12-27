@@ -962,13 +962,13 @@ He's got a good. He's got a real face for acting, Like he's got a Karl Urban kin
 But his like at one point his body is so sculpted it's actually disconcertingly pushed me out of the narrative.
 
 [00:26:19] Will:  
-So is there is the first episode doesn't have the other Takeshi Kovacs right?
+So the first episode doesn't have the other Takeshi Kovacs right?
 
 [00:26:24] Adam:  
 I don't think so.
 
 [00:26:24] Will:  
-You're Kovatch. So, the other guy who plays. So the setup of the show is that you can be your consciousness is fungible. You can be beamed from body to body,
+You're Kovatch. So, the other guy who plays. So the setup of the show is that your consciousness is fungible. You can be beamed from body to body,
 
 [00:26:35] Adam:  
 uploadable to new body,

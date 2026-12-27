@@ -698,7 +698,7 @@ Yes.
 Yes, I was wondering what that retail is.
 
 [00:22:02] Adam:  
-I, we can find that for you.
+I, we can find that out for you.
 
 [00:22:04] Norm:  
 Yeah,
@@ -710,7 +710,7 @@ it's beautiful.
 Yeah, it's really lovely, and one of the things about UD Replicas is everything's made out of leather. So everything is. It's not urethane. They're not movie props. They're making motorcycle armor and. It's real and like it's made for humans, not for superheroes.
 
 [00:22:20] Danica:  
-Is when you're looking at it and the form is beautiful. Being able to see the stitching, it's not trying to be metal.
+What I enjoyed about it is when you're looking at it and the form is beautiful. Being able to see the stitching, it's not trying to be metal.
 
 [00:22:20] Adam:  
 Right,

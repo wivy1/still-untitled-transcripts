@@ -377,7 +377,7 @@ kill time if you need between setups or whatever.
 exactly
 
 [00:09:02] Adam:  
-just a little bit. And that was that's a fun gig to do, you know. It's not a you're just moving things forward, and that's that was really entertaining.
+just a little bit. And that's a fun gig to do, you know. It's not a you're just moving things forward, and that was really entertaining.
 
 [00:09:12] Will:  
 That's rad,
@@ -392,7 +392,7 @@ That's really good.
 Wow,
 
 [00:09:14] Adam:  
-that was incredible. And London is beautiful. It was a little bit rainy, but it was warm. We had there was sort of an October warm rush, and it was you know London one of my favorite cities. What's that?
+that was incredible. And London is beautiful. It was a little bit rainy, but it was warm. There was sort of an October warm rush, and it was you know London one of my favorite cities. What's that?
 
 [00:09:27] Will:  
 Were you there for the hurricane?

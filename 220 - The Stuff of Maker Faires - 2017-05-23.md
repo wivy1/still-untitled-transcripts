@@ -473,7 +473,7 @@ Yes. So we actually had them here. They were set up in our studio last week. The
 What is it?
 
 [00:17:19] Norm:  
-It's a basically think of like an easel, and you can put a four by eight on there, and then with
+Basically think of like an easel, and you can put a four by eight on there, and then with
 
 [00:17:26] Will:  
 A sheet of plywood,
