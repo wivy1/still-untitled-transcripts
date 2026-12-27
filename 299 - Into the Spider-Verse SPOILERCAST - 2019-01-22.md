@@ -1723,10 +1723,13 @@ But that feels like a cartoon almost. Like you know,
 [00:39:31] Ben:  
 because they went over every shot and hand drew the whole thing.
 
-[00:39:35] Unknown speaker:  
-The rotoscoping is my favorite part.
+[00:39:35] Will:  
+The rotoscoping is
 
-[00:39:38] Unknown speaker:  
+[00:39:37] Adam:  
+my favorite part.
+
+[00:39:38] Norm:  
 All the ways. Yeah. You were saying, Ben? You like it's shows that you like.
 
 [00:39:44] Ben:  
