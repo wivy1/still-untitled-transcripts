@@ -1067,7 +1067,7 @@ Or the time you went to Budapest and saw the Blade Runner being shot.
 Or the time you went to the UK and made a suit of armor. Yeah, I mean, but it was really cool that we got to go to Portland a couple of times. We tested when I was here. Thanks, guys.
 
 [00:25:00] Adam:  
-You got to go take David David Chang to the worst taco.
+You got to go take David Chang to the worst taco.
 
 [00:25:03] Will:  
 to the worst restaurant he'd ever been to. Yeah, he liked the decor though. So yeah, I'll put that in the Yelp review.

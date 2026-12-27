@@ -113,22 +113,22 @@ I did a solo panel. They put me in a much bigger room this year, so we didn't ha
 It was still packed.
 
 [00:03:04] Adam:  
-If you did get turned away, I am really sorry. It was a again; it was packed. We filled the room. It was delight. The same room we did the Star Trek StarTalk panel.
+If you did get turned away, I am really sorry. Again, it was packed. We filled the room. It was delight. The same room we did the Star Trek StarTalk panel.
 
 [00:03:12] Norm:  
 Yes, 2,200 people.
 
 [00:03:14] Adam:  
-Wow, an awesome crowd. I love. I just love that crowd. Do
+Wow, an awesome crowd. I love. I just love that crowd.
 
 [00:03:17] Will:  
-a little of your spoken word poetry.
+Do a little of your spoken word poetry.
 
 [00:03:18] Adam:  
-Yeah, exactly. Whoa, man! Whoa, man! That's
+Yeah, exactly. Whoa, man! Whoa, man!
 
 [00:03:23] Will:  
-the best Mike Myers movie, right? Can we all agree?
+That's the best Mike Myers movie, right? Can we all agree?
 
 [00:03:26] Adam:  
 I have great affection for Austin Powers.

@@ -884,7 +884,7 @@ there are some that I'm going past, and one of them is the masterclass series.
 Oh, the Aaron
 
 [00:17:36] Adam:  
-Werner Herzog and Aaron Sorkin. Yeah, those look really interesting. Those look really fascinating, and I've the Aaron Sorkin one is in particular.
+Werner Herzog and Aaron Sorkin. Yeah, those look really interesting. Those look really fascinating, and the Aaron Sorkin one is in particular.
 
 [00:17:44] Will:  
 Is that the screenwriting class thing that he's doing? I haven't seen any ads for that yet. You must get better ads in it. Mine are always for like deodorant.

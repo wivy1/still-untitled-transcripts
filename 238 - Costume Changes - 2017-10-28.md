@@ -431,7 +431,7 @@ It was lovely.
 Stephen's people are so welcoming and hospitable. I've done the show a couple times now, and they've just like welcome back, and you know. They're just. I love doing that show.
 
 [00:10:01] Will:  
-It's. It seems like and Ed Sullivan Theater is another one of those great theaters, right?
+It seems like and Ed Sullivan Theater is another one of those great theaters, right?
 
 [00:10:06] Adam:  
 Yeah. No. It’s totally. It’s total and it's legendary. That last time I went, Stephen showed me. He said, " This is precisely the place where Dave used to stand."
