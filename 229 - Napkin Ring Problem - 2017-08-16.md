@@ -140,7 +140,7 @@ Yeah. You were on tour, I think, when we did that. Maybe or away someplace.
 I missed it by a couple of hours. Yeah, like I could have if I'd flown back home and run to do it, but I couldn't quite do it.
 
 [00:03:15] Will:  
-But anyway, yeah. So what's been up to this last few weeks?
+But anyway, yeah. So what's everybody been up to this last few weeks?
 
 [00:03:19] Adam:  
 Well, we got back from Comic Con. We had a lovely time there.

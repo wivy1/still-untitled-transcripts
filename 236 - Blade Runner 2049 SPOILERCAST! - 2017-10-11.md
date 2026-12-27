@@ -1127,7 +1127,7 @@ I think I, I think absolutely.
 I think so. I think yeah, I think. I mean, the billboard's so big. The fact that he spends his money on it to play house, like he so desperately wants to,
 
 [00:33:52] Will:  
-and like it was a precious thing, like that that pocket projector thing was a
+and like it was a precious thing, like that pocket projector thing was a
 
 [00:33:52] Adam:  
 the emanator,
@@ -1139,10 +1139,10 @@ yeah,
 Yeah.
 
 [00:33:52] Will:  
-the emanator. I
+the emanator.
 
 [00:33:59] Norm:  
-think you clearly, it's very clear from the film's intent that she has no real agency, but illusion of agency,
+I think you clearly, it's very clear from the filmmaker's intent that she has no real agency, but the illusion of agency,
 
 [00:33:59] Adam:  
 yeah.
