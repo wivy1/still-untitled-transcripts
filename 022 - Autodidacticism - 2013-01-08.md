@@ -254,7 +254,7 @@ No, and you know that takes thousands and thousands of hours and hundreds of tho
 And it's kind of a shit job until you reach a certain level too.
 
 [00:09:39] Adam:  
-It's you have to pay your dues just like any job.
+You have to pay your dues just like any job.
 
 [00:09:41] Will:  
 Yeah.

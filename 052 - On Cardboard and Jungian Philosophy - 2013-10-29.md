@@ -302,7 +302,7 @@ I just never stopped.
 Well, you looked at a big stack of cardboard and saw endless potential.
 
 [00:10:42] Adam:  
-Right, right, right. I just, I still remember the feeling of cutting and making and just the glorious feeling.
+Right, right, right. I still remember the feeling of cutting and making and just the glorious feeling.
 
 [00:10:49] Will:  
 Well, and the neat thing about it is you need something to cut on that you don't care if it gets scarred up, whether it's a mat or a table or something.

@@ -518,7 +518,7 @@ Well, I draw sketches and diagrams and plans all day long.
 Yeah,
 
 [00:08:35] Adam:  
-And I'm pretty good at it. I understand one, single point and two point perspective, orthographic views, and that kind of stuff. I've always understood that, but as you know, I like to get obsessed about the projects, and I like to really foment the obsession.
+And I'm pretty good at it. I understand single point and two point perspective, orthographic views, and that kind of stuff. I've always understood that, but as you know, I like to get obsessed about the projects, and I like to really foment the obsession.
 
 [00:08:50] Will:  
 I'm looking at it right now.

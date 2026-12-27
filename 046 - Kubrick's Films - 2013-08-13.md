@@ -1361,7 +1361,7 @@ and you know Spielberg maintains it is Kubrick's vision.
 I accept that, and I revere Spielberg as a director. But I think there are fundamental differences, and I know that Kubrick revered Spielberg as a director and a friend. I think there are fundamental differences in the way the two filmmakers work.
 
 [00:34:34] Will:  
-Well, two any two people look at the world in a different way.
+Well, any two people look at the world in a different way.
 
 [00:34:36] Adam:  
 Absolutely, and I would have loved to have seen. I feel like there are things that there are punches that AI pulls that Kubrick would not have pulled.
