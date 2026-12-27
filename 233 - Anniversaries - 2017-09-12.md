@@ -77,7 +77,7 @@ I know. Well, the way I've been pitching it is that you know people have watched
 It's a big boy podcast.
 
 [00:01:31] Norm:  
-It is an interview series, much like we used to do with a talking room.
+It is an interview series, much like we used to do with the Talking Room.
 
 [00:01:31] Will:  
 Yeah, yeah.
@@ -86,7 +86,7 @@ Yeah, yeah.
 Except not having to worry about video and some of them you could do remotely.
 
 [00:01:39] Adam:  
-I did. I did about about half of them remotely, which wasn't as awesome as doing them direct.
+I did. I did about half of them remotely, which wasn't as awesome as doing them direct.
 
 [00:01:44] Will:  
 Yeah, I find like having done a lot of podcasts in the last year year and a half, guest spots and stuff. I really like going into a room where you can look people in the eye. There's something you can't.

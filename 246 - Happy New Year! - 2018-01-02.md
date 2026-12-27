@@ -1088,10 +1088,10 @@ right?
 And like the thing that he does on his blog, I can't is it on the Mule Designs blog or is it on his Medium blog? That's
 
 [00:28:28] Adam:  
-a good question. I'm not exactly sure. If
+a good question. I'm not exactly sure. If you...
 
 [00:28:30] Will:  
-you if you search for Mike Monteiro, it's M O N T E I R O, I think.
+If you search for Mike Monteiro, it's M O N T E I R O, I think.
 
 [00:28:30] Adam:  
 Mm-hmm.

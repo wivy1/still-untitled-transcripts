@@ -575,13 +575,13 @@ Yeah. So,
 are we going to enter spoiler territory?
 
 [00:16:55] Will:  
-No, no, no. Let's give it a sec. Because here’s the
+No, no, no. Let's give it a sec. Because here’s...
 
 [00:16:57] Adam:  
-thing
+Let's give it a sec.
 
 [00:16:58] Will:  
-that I loved about the movie more than anything else. I saw it on Thursday night. Is that you know where John Wick two came through and explained all of the weird, interesting things that you were curious about, probably didn't actually want explained about the John Wickiverse. Yeah. Blade Runner expanded that universe without explaining things like the mysteries of the initial film.
+The thing that I loved about the movie more than anything else. I saw it on Thursday night. Is that you know where John Wick two came through and explained all of the weird, interesting things that you were curious about, probably didn't actually want explained about the John Wickiverse. Yeah. Blade Runner expanded that universe without explaining things like the mysteries of the initial film.
 
 [00:17:18] Adam:  
 They deepened it.

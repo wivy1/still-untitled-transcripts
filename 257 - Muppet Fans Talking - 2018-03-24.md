@@ -908,7 +908,7 @@ It is. I don't. Let's not go that far. That's that's
 powers of ten.
 
 [00:27:02] Will:  
-Bit much. Yeah. I mean, I did say powers of ten, which I guess brings it on. It's very good.
+Bit much. Yeah. I mean, I did say powers of ten, which I guess brings it on, but it's very good.
 
 [00:27:04] Adam:  
 I recently ran into someone who. Had never heard of this film, and I realize a lot of people haven't. Norm is referring to Charles and Ray Eames' film made, I believe, in conjunction with IBM a long time ago. But that's not important. Charles and Ray Eames, two important mid-century designers, made this incredible film that zooms from the from an atom.

@@ -47,7 +47,7 @@ Back at Weta.
 Back at Weta.
 
 [00:01:10] Adam:  
-Yeah, we were here last 2016.
+Yeah, we were here last in 2016.
 
 [00:01:13] Norm:  
 Yeah, a year and a half ago. Well, I want to say summer, but it was June. It was because their summer is our winter.
