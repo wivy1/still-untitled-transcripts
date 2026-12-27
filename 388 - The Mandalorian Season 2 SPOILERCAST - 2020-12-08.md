@@ -251,7 +251,7 @@ Well, yeah. Well, I mean,
 I think they went down one path.
 
 [00:16:08] Joey:  
-yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give my give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus uh, uh, the last movie was the last
+yeah, yeah. But then it just started. It started making me think of the things that I really. I'm gonna like. I'm gonna give myself. People are gonna skewer me for this, but a lot of the things that I really liked about the Last Jedi versus uh, uh, the last movie was the last
 
 [00:16:27] Norm:  
 Rise of Skywalker.

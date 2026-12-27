@@ -671,7 +671,7 @@ Oh right, Mafia's the old stuff.
 Mafia's the old Mafia and werewolf kind of. It's unclear which one evolved first.
 
 [00:20:54] Norm:  
-That would be a good talk about the where it came from and yeah
+That would be a good talk about where it came from and yeah
 
 [00:20:57] Adam:  
 yeah totally.

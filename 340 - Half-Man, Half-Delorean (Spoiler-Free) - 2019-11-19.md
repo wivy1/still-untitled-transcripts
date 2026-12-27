@@ -581,7 +581,7 @@ Transporter. Uh,
 Fast Seven had that as a whole sequence. It's all pulled from Lone Wolf and Cub.
 
 [00:17:59] Will:  
-So. So the thing that struck me about Mandalorian, watching it, having never seen Wolf, Lone Wolf and Cub, is it feels like it's paced. The first episode, especially, is paced like a spaghetti western.
+So. So the thing that struck me about Mandalorian, watching it, having never seen Lone Wolf and Cub, is it feels like it's paced. The first episode, especially, is paced like a spaghetti western.
 
 [00:18:11] Adam:  
 Yep,

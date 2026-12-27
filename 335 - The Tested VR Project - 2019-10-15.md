@@ -533,7 +533,7 @@ Here's a question. Sometimes in VR, when I'm looking at the a static shot like o
 Yeah, I have seen some creators do that on the playback side. You know, where they're faking six-DOF movement. Within some very small head volume, you can move your head around, and forward and backward is usually done by zooming because there's no real 3D information. It's just stereoscopic.
 
 [00:37:19] Adam:  
-But within a small frame, that might be enough? How, what's your experience of that?
+But within a small frame, that might be enough? What's your experience of that?
 
 [00:37:22] Eric Cheng:  
 Yeah, it's interesting. I've seen it done pretty effectively. I think it also depends how close objects are. If objects are very close, and you would expect motion parallax, and you don't get it,

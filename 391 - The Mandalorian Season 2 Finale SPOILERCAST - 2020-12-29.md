@@ -932,7 +932,7 @@ acolyte.
 Yeah, it's, uh, it's gonna be in the High Republic.
 
 [00:45:59] Joey:  
-High Republic, right? That sounds like it could be interesting if they play that. Right, I want to see. I want to. I want to see like a good city, urban noirish Star Wars. That's not just like let's just put an alien as a cook at a diner. Like I want to see what the urban development is like with when you have that many different species and people. And
+High Republic, right? That sounds like it could be interesting if they play that right, I want to see. I want to see like a good city, urban noirish Star Wars. That's not just like let's just put an alien as a cook at a diner. Like I want to see what the urban development is like with when you have that many different species and people. And
 
 [00:46:19] Adam:  
 I have a guarantee: if it's hundreds of years in the past, we're gonna meet Yoda,

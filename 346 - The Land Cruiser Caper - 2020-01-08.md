@@ -689,7 +689,7 @@ We are Broadway nerds for this show.
 We are super Broadway nerds for this show.
 
 [00:14:58] Norm:  
-For example, the first time it came through San Francisco, it was the then the Chicago Hamilton, who then went on tour for us, and then this technically is a tour they called the And Peggy tour, and it started last February in San Francisco, and they kept on extending it, so it's now going through end of May. But the company does swap out. Some of the performers.
+For example, the first time it came through San Francisco, it was then the Chicago Hamilton, who then went on tour for us, and then this technically is a tour they call it the And Peggy tour, and it started last February in San Francisco, and they kept on extending it, so it's now going through end of May. But the company does swap out. Some of the performers.
 
 [00:15:18] Will:  
 yes, and I think the show that I saw was one of the last with the brunt of that cast on Sunday, and then they split up and are going different ways.
