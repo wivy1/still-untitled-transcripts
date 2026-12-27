@@ -74,7 +74,7 @@ So yeah, so there are only a couple hundred of us space archaeologists around th
 And I mean, one of the things you were showing me last time I visited the lab in Alabama was that you could easily see from the satellite imagery a site that had already been discovered and looted. And that was the thing is like if there are details tell me if I'm wrong about this but if there are details that are visible from the ground someone has dug in to try and find stuff and what you're finding is all these really pristine potential sites that are pristine that no one has discovered yet
 
 [00:04:17] Sarah:  
-That's right. So you know it's one thing for archaeologists to survey you know near a city or maybe they go off a couple hours and you know they're off in the middle of nowhere and it’s fun. It’s fine but sometimes you have to travel for weeks and weeks to get to these remote places. It's just almost impossible to visit them and in some cases they're completely obscured and hidden beneath the rainforest of Central America and without this data you can't you can't find them. They're otherwise totally invisible.
+That's right. So you know it's one thing for archaeologists to survey you know near a city or maybe they go off a couple hours and you know they're off in the middle of nowhere and it’s fine but sometimes you have to travel for weeks and weeks to get to these remote places. It's just almost impossible to visit them and in some cases they're completely obscured and hidden beneath the rainforest of Central America and without this data you can't you can't find them. They're otherwise totally invisible.
 
 [00:04:43] Adam:  
 It's like throwing a dart into a bush.
