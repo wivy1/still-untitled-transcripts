@@ -329,7 +329,7 @@ It's riveting. It's a phenomenal movie. It's one of my favorites. Sam Neill is i
 Is that good or bad?
 
 [00:25:10] Adam:  
-No, it's great. It's great because that's what this kind of thing takes. It takes a little bit of obsession, and look, it's really fun to step out on the precipice of a technology and a mode of communicating, and find ways in which it can resonate even deeper because we're looking for that experience for ourselves, and then ancillaryly, we're looking to give that experience to others.
+No, it's great. It's great because that's what this kind of thing takes. It takes a little bit of obsession, and look, it's really fun to step out on the precipice of a technology and a mode of communicating, and find ways in which it can resonate even deeper because we're looking for that experience for ourselves, and then ancillarily, we're looking to give that experience to others.
 
 [00:25:34] Eric Cheng:  
 So this precipice that you talk about, I think it's really interesting because I think this particular precipice has been a journey of hundreds of years, or maybe 100 something years. But panorama I was actually in your bathroom, and you have a. A picture. You have a bunch of pictures printed out. You know, that's a panorama in there of a workbench, and that kind of work has happened since the beginning of film. People have been doing panoramic photography and looking for ways to experience it. Other than a giant print, there was no way to look at it in the past.

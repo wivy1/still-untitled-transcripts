@@ -809,7 +809,13 @@ Yeah, can't assume everyone listened or watched the Super Bowl.
 You mean the superb owl?
 
 [00:19:31] Norm:  
-Yeah, the big game. The big game. Superb owl. I like, that's pretty good.
+Yeah, the big game. The big game.
+
+[00:19:33] Adam:  
+There was some
+
+[00:19:34] Norm:  
+Superb owl. I like, that's pretty good.
 
 [00:19:35] Will:  
 It's my favorite.

@@ -188,7 +188,7 @@ Exactly. That sometimes are built, or to have physicalised digital things, but i
 And you can totally understand why, because the vernacular of effects and film today is in that world, and it's not. I've never really seen it as a competition. It's the right. Solution for the particular challenge, and I like the fact that we can complement Weta Digital and other companies as they do us,
 
 [00:09:00] Adam:  
-and to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, was also the also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
+and to be able to talk to each other because you're doing stuff that has to match. I love the fact that in I am Mother the robot actor, our friend and your wonderful colleague Luke Hawker, also built the costume, worked on the team that built the costume, so he had to get bolted into this. We shot a Tested video about this, watching him get bolted into this robot costume, which is not trivial for anyone, but made much easier by the fact that he helped design.
 
 [00:09:27] Richard Taylor:  
 Oh yeah, sure, and he's got no grounds for complaint. He's going to have to suffer if he designed and built it along with the team.

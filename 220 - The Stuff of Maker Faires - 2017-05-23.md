@@ -377,7 +377,7 @@ Yeah, some of the more spectacular things. They're in the big expo hall. There's
 Oh, that’s.
 
 [00:15:07] Norm:  
-the with 3D designs. So he brought his completely one third scale working engines. Wow. Not completely working. They are 3D 3D all all 3D printed. 95% with some minor hardware.
+the with 3D designs. So he brought his completely one third scale working engines. Wow. Not completely working. They are all 3D printed. 95% with some minor hardware.
 
 [00:15:26] Ian:  
 Files online.

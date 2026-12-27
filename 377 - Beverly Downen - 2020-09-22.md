@@ -38,7 +38,7 @@ Yeah.
 which feels like I don't know about you guys, but it feels like it was 16 years ago.
 
 [00:00:39] Adam:  
-New York Comic Con feels both like 16 years ago and about a month ago because I had I ended up with having the most epic and weird and amazing week that week where I met all sorts of new friends and New York was electric and I had a Onewheel ride around empty Central Park in the middle of the night that was like transformative.
+New York Comic Con feels both like 16 years ago and about a month ago because I ended up with having the most epic and weird and amazing week that week where I met all sorts of new friends and New York was electric and I had a Onewheel ride around empty Central Park in the middle of the night that was like transformative.
 
 [00:01:01] Beverly:  
 Oh my God!

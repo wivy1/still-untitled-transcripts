@@ -1538,7 +1538,7 @@ without needing to use exposition to tell their backstory.
 Right.
 
 [00:36:24] Norm:  
-You get it to the end, just just to win their relationship.
+You get it to the end, just when their relationship.
 
 [00:36:27] Will:  
 Well, that's it, and it's another place that they use to highlight the uncertainty of the time. Is Darth Vader a real thing? The people don't kind of know yet,
@@ -1547,7 +1547,7 @@ Well, that's it, and it's another place that they use to highlight the uncertain
 right, right, right.
 
 [00:36:34] Will:  
-Is is is the Force still a real thing, or is it just some religion that people focus? Because it's been 20 years, and we know how quickly you can forget things in 20 years.
+Is the Force still a real thing, or is it just some religion that people focus? Because it's been 20 years, and we know how quickly you can forget things in 20 years.
 
 [00:36:42] Adam:  
 Yeah, yeah.

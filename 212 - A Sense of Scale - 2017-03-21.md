@@ -230,7 +230,7 @@ Atlas
 Atlas experiment
 
 [00:10:30] Norm:  
-right yes so our primary contact the physicists who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per hour that's being sent away to be analyzed. And it's all
+right yes so our primary contact the physicist who part of the outreach program invited us they are Steven Goldfarb he also he works for the Atlas experiment so the way it's organizationally works is there's the LHC which is the ring and then along the ring there are four detectors or experiments where the particles collide and then they built these giant room size underground cavern machines that detect them and study them and we're talking about petabytes of data you know per hour that's being sent away to be analyzed. And it's all
 
 [00:11:03] Will:  
 petabyte is 1,000 terabytes.
@@ -494,7 +494,7 @@ so awesome!
 But high-speed train from Paris to Geneva, it's like three, two and a half hours, three hours, and it. I love the train ride. Yeah.
 
 [00:18:50] Adam:  
-Oh, the train is. I mean, I've said this many, many times. It's my completely my favorite mode of conveyance of all modes of conveyance.
+Oh, the train is. I mean, I've said this many, many times. It's completely my favorite mode of conveyance of all modes of conveyance.
 
 [00:18:59] Norm:  
 Yeah.

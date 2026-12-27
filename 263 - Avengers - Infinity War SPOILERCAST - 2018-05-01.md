@@ -587,7 +587,7 @@ See, I was thinking about. Gina hasn't been yet, so I was thinking about taking 
 I'm sure that would be just as good.
 
 [00:17:20] Will:  
-Which see, which we saw, I think, Last Jedi there, and it was the best theater experience I think I've ever had. I saw a 2D screening; thought it was fine. I thought it was good.
+Which we saw, I think, Last Jedi there, and it was the best theater experience I think I've ever had. I saw a 2D screening; thought it was fine. I thought it was good.
 
 [00:17:28] Adam:  
 I always prefer those.

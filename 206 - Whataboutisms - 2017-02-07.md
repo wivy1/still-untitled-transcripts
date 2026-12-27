@@ -542,7 +542,7 @@ yeah.
 I did not like the asymmetric cut on his coat or like on his cloak. That really put me off because it just looked like it was like sewn a little bit wrong.
 
 [00:20:45] Adam:  
-I. I also love love love love Tilda Swinton.
+I also love love love love Tilda Swinton.
 
 [00:20:51] Simone:  
 Who's that?

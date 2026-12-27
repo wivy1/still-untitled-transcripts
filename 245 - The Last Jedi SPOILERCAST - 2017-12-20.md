@@ -269,10 +269,13 @@ We're going into some spoiler territory. Let's say, which of the performances di
 I felt Mark Hamill's.
 
 [00:11:09] Norm:  
-I 100% agree. I felt Mark Hamill’s.
+I 100% agree.
 
 [00:11:11] Will:  
 Carrie Fisher was astounding, as well.
+
+[00:11:12] Norm:  
+Oh my goodness.
 
 [00:11:13] Adam:  
 I and I will tell you, I've been reading some of the interviews with Rian Johnson about what it was like to work with Mark Hamill, and I hear between the lines. I'm sensing between the lines that Mark Hamill is a handful.
