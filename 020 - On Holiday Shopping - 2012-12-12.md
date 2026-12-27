@@ -527,7 +527,7 @@ Yes.
 Yes.
 
 [00:10:49] Will:  
-The card. See, I've always objected to the fact that I don't know what it is. I've objected to cards. Because of the Hallmark effect, the oh, you got to go and flip, and you find the one that has the oh, it says this poem perfectly expresses my love for you.
+The card. See, I've always objected to cards. Because of the Hallmark effect, the oh, you got to go and flip, and you find the one that has the oh, it says this poem perfectly expresses my love for you.
 
 [00:11:02] Unknown speaker:  
 Yeah.

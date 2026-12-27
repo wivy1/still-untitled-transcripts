@@ -941,7 +941,7 @@ I want.
 You strive to be Mike Doonesbury.
 
 [00:24:24] Adam:  
-I do. I do. But yeah, Hunter Thompson had his was saturated in our culture at the time that I was 19, 20 years old.
+I do. I do. But yeah, Hunter Thompson was saturated in our culture at the time that I was 19, 20 years old.
 
 [00:24:34] Will:  
 So this is something you may know. Is the character Gonzo on Muppets?
@@ -953,7 +953,7 @@ I do not know. That's a great question, and I have no idea. Even though I know D
 We got to get to the bottom of this.
 
 [00:24:56] Adam:  
-I, so yes, we must get to the bottom of this, and we will.
+So yes, we must get to the bottom of this, and we will.
 
 [00:24:59] Will:  
 Okay, and on that note,

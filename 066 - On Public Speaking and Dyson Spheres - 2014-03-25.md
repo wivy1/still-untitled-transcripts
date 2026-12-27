@@ -851,7 +851,7 @@ I had built it. No, so it often depends upon how comfortable and familiar I am w
 So you did that, so you know how long you were going to run and kind of find the beats on the slides?
 
 [00:27:36] Adam:  
-yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And one and then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.
+yeah, and I just started. I started working through stuff, and it's mostly like polishing off the rough spots. So I am going, going, going, going, going, going, going. That transition felt weird. Okay, let me see what's wrong with that. And I go and I find pictures, or I'll find a rhythm or a cadence or a link that works, and then I okay, start from a little bit back from that. Go go go go go go go until the next one doesn't quite work. And then I go through it again. I start at the beginning and I do the same thing again. And I take little breaks, take five minutes, 10 minutes to you know watch some TV and take a bath, and then come jump back into it. And each time, I'm finding new stuff. Just like editing writing.
 
 [00:28:08] Will:  
 Yeah.

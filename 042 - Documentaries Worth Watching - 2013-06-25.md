@@ -1397,7 +1397,7 @@ Like when you meet in the last year, we've met many more interesting people in p
 Yeah,
 
 [00:30:20] Will:  
-But meeting JD Salinger at a party would be like a would be a like what do you say? Like what's the conversation? The you know,
+But meeting JD Salinger at a party would be like, what do you say? Like what's the conversation? The you know,
 
 [00:30:29] Adam:  
 see, I would feel like I'm not sure I would have a lot to talk about with Salinger, but if I ran into, let's say Thomas Pynchon.
