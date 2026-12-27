@@ -566,7 +566,7 @@ so when you're talking about instead of the ones that go twang when you wobble.
 I'm talking about one. It's what, it's got a long bamboo-wrapped handle and it has a trapezoidal blade with usually a fine fine tooth on one side and a rough tooth on the other and it'll cut through everything. You take good care of that. I still have the first one I ever. Excuse me, I still have the first one I ever bought and three others besides it because you can do really, really, really fine cuts.
 
 [00:15:48] Norm:  
-That's a good question. How long do these, do you expect these to last?
+That's a good question. How long do you expect these to last?
 
 [00:15:52] Adam:  
 Um, so -
@@ -599,7 +599,7 @@ Well, so when I was a beginning maker, one of the deals I came up with, and I'm 
 Yeah, I think you mentioned. Yeah.
 
 [00:17:12] Adam:  
-You, where I would often take a job for just the cost of materials plus a little bit, and that would afford me to buy like a tool,
+Where I would often take a job for just the cost of materials plus a little bit, and that would afford me to buy like a tool,
 
 [00:17:19] Will:  
 yeah,
@@ -671,7 +671,7 @@ I know that there's a ton of stuff in here that you probably went out and bought
 yeah.
 
 [00:19:17] Will:  
-And it's just sitting here, but when you have when you when you start using stuff, you find out, oh, okay, this is something that I'm going to use a ton. I use my table saw 10 times a day. I'm really glad that I spent a lot of money on this
+And it's just sitting here, but when you start using stuff, you find out, oh, okay, this is something that I'm going to use a ton. I use my table saw 10 times a day. I'm really glad that I spent a lot of money on this
 
 [00:19:29] Adam:  
 Right.

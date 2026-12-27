@@ -683,7 +683,7 @@ How long until my phone records in 4K? At least five years, right?
 No, I think one year.
 
 [00:13:02] Will:  
-Yeah, probably two. The thing is, we're, storage is kind of a problem when you're talking about 4K.
+Yeah, probably two. The thing is, storage is kind of a problem when you're talking about 4K.
 
 [00:13:06] Adam:  
 Yeah. It's a pipeline.
