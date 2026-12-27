@@ -314,7 +314,7 @@ Sapien's
 great. Abe Sapien's fantastic.
 
 [00:08:14] Will:  
-Was he was make, he was in makeup?
+Was he in makeup?
 
 [00:08:15] Adam:  
 Oh, that's Doug Jones. Wow, I didn't know that
@@ -329,7 +329,7 @@ He did the voice for the second one.
 And David Hyde Pierce did the voice for the first one, which is also he did a great voice.
 
 [00:08:21] Adam:  
-Yeah, and Doug Jones is a terrific actor to boot. Yeah, and he has been. I asked Rick about him, and Rick has dressed him in a few costumes. He said, " Oh no, he's just amazing to work with." I mean, you know, the other thing you have to remember about these guys is when they get suited up, they are in. First of all, it might take six or more hours to get put into that makeup. Second of all, they are on a hot set with lights, even with the cool burning Kino Flo sets, get warm, and you are in a full body covering. You get warm and warm.
+Yeah, and Doug Jones is a terrific actor to boot. Yeah, and he has been. I asked Rick about him, and Rick has dressed him in a few costumes. He said, " Oh no, he's just amazing to work with." I mean, you know, the other thing you have to remember about these guys is when they get suited up, they are in. First of all, it might take six or more hours to get put into that makeup. Second of all, they are on a hot set with lights, even with the cool burning Kino Flo sets, get warm, and you are in a full body covering. You get warm and warm and warm.
 
 [00:08:52] Will:  
 Do they wear like cool cool shirts underneath?

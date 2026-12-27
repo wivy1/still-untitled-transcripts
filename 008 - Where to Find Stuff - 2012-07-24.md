@@ -353,7 +353,7 @@ And I put a really high quality vacuum in it. I put high quality air evacuation 
 Yeah, we’ll post it on the site.
 
 [00:12:45] Adam:  
-Where it's literally a wooden box with tinfoil and a heater at the bottom, and you just the when the form gets soft enough, when the plastic gets soft enough, you just lift it up and put it over here, and he's got a platen with a vac, literally a vacuum, not even a shop vac, just a vacuum hooked up to it. The Dyson vacs have a tremendous amount of suction.
+Where it's literally a wooden box with tinfoil and a heater at the bottom, and when the form gets soft enough, when the plastic gets soft enough, you just lift it up and put it over here, and he's got a platen with a vac, literally a vacuum, not even a shop vac, just a vacuum hooked up to it. The Dyson vacs have a tremendous amount of suction.
 
 [00:13:02] Will:  
 Oh yeah.

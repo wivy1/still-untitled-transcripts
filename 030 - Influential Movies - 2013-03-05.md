@@ -158,7 +158,7 @@ so important. Yeah. I mean, you. I walked out of the movie theater just thinking
 Yeah, I don't know what that movie was, but I want to watch it again, and I want to I want more like this.
 
 [00:04:58] Adam:  
-And every time I watch it, something new happens, or I just like, oh, I love watching this progress. You know the first close-up of the movie, Jules is looking over at at Brett. While sipping his soda, and that look in his eyes. I just purchased from the Replica Prop Forum, a really nice replica of the briefcase.
+And every time I watch it, something new happens, or I just like, oh, I love watching this progress. You know the first close-up of the movie, Jules is looking over at Brett. While sipping his soda, and that look in his eyes. I just purchased from the Replica Prop Forum, a really nice replica of the briefcase.
 
 [00:05:18] Will:  
 Oh, okay.
@@ -263,7 +263,7 @@ Yeah, it's like a compressed version of that 10 minute conversation. the thing a
 Yep.
 
 [00:08:56] Will:  
-When I first saw it, and I was 20 years old, 18 years old, the Jules the part that stuck with me was the Hitman arc. As I get older, the Butch arc is is I I I feel for Butch. Butch has made bad choices and has had a hard life and is put in an impossible situation.
+When I first saw it, and I was 20 years old, 18 years old, the Jules the part that stuck with me was the Hitman arc. As I get older, the Butch arc is—I feel for Butch. Butch has made bad choices and has had a hard life and is put in an impossible situation.
 
 [00:09:13] Adam:  
 But and

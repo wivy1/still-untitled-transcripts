@@ -107,7 +107,7 @@ User interface.
 This week's episode.
 
 [00:01:43] Adam:  
-What movie tickets did you buy?
+What tickets did you buy?
 
 [00:01:44] Norm:  
 What? What Neutral Milk Hotel.
