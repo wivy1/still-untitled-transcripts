@@ -1031,7 +1031,7 @@ It's amazing.
 How is that possible?
 
 [00:20:39] Will:  
-So it works like the lipid layer in a, in your cell wall. So you know your cell wall is two. I can't remember exactly how this works. I'm gonna mess it up, and people are gonna tear me apart. But basically there's, there's a, there's one, one end of the, one edge of the cell wall. It's hydrophobic, very, very repellent to water. One that and that isn't. And when you put those things together, where they're facing each other, then basically what they've done is a way to do that without having to have the two hydrophobic ends face each other.
+So it works like the lipid layer in a, in your cell wall. So you know your cell wall is two. I can't remember exactly how this works. I'm gonna mess it up, and people are gonna tear me apart. But basically there's one end of the, one edge of the cell wall. It's hydrophobic, very, very repellent to water. One that and that isn't. And when you put those things together, where they're facing each other, then basically what they've done is a way to do that without having to have the two hydrophobic ends face each other.
 
 [00:21:03] Adam:  
 Interesting.

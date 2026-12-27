@@ -602,7 +602,7 @@ You know, the Bazaar Bizarre and stuff like that.
 Well, it's not just Etsy.
 
 [00:22:33] Adam:  
-The Bazaar Bizarre is great. I've been going there for five years, and that's a terrific example of yeah, those that that sort of craft thing. I think it's only getting stronger. I think also with communities part of the ancillary part of the not ancillary but other parts of the DIY community, Arduino, Raspberry Pi, robotic control, that kind of stuff is also part and parcel of the craft community, and so on and so forth. And The more we're able to hack our home electronics to our real specific needs, the stronger that community gets. At the same time, you've got a corporate culture which is trying to limit that. I mean, it's my one one beef with Apple is the idea of the completely closed system. I should be allowed to move my fucking songs to more than five devices.
+The Bazaar Bizarre is great. I've been going there for five years, and that's a terrific example of yeah, those that that sort of craft thing. I think it's only getting stronger. I think also with communities part of the ancillary part of the not ancillary but other parts of the DIY community, Arduino, Raspberry Pi, robotic control, that kind of stuff is also part and parcel of the craft community, and the more we're able to hack our home electronics to our real specific needs, the stronger that community gets. At the same time, you've got a corporate culture which is trying to limit that. I mean, it's my one one beef with Apple is the idea of the completely closed system. I should be allowed to move my fucking songs to more than five devices.
 
 [00:23:22] Norm:  
 Really, they still have the five song, the five device limit.

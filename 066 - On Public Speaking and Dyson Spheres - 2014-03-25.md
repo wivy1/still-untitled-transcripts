@@ -530,7 +530,7 @@ Did you know Kevin at the South by talk - at this point?
 I did. I did. Okay, yeah, we were friends, and he said you should work on that. You could turn it into a really nice talk, and it had never occurred to me to workshop something. Yeah. So then I went and did it at Porchlight at Cafe du Nord, and I did it like two more times at other events to kind of refine and cajole it into something.
 
 [00:13:08] Will:  
-It's the thing that Chris Hardwick talks about on his podcast a lot. That when he does a stand-up show, he goes back and listens to the tapes, and all a lot of comics. I think all the good comics probably do to see where people react, because you can't be doing it. Right. And remember at the same time.
+It's the thing that Chris Hardwick talks about on his podcast a lot. That when he does a stand-up show, he goes back and listens to the tapes, and all a lot of comics. I think all the good comics probably do to see where people react, because you can't be doing it and remember at the same time.
 
 [00:13:08] Adam:  
 And I did a ton of that on this last tour with the Behind the Myths tour. I had tapes every night. I wasn't listening to the entire show every night. I was specifically attacking groups of jokes or sections of the show that I thought the writing could be tighter or the transitions could be better, or I just knew there was a laugh that I wasn't getting and I was greedy for it. Okay. So this talk, the one I did at South by, I think I will work it a bit more, and I will adjust it and modify it and try and develop it into something

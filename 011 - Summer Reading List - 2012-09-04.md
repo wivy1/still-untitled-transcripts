@@ -104,7 +104,7 @@ Yes.
 Oh, I just saw it last week.
 
 [00:02:39] Adam:  
-So he wrote. He wrote slowly. He wrote character-driven, as we talked about on the podcast about Quentin Tarantino. So, and he often combined short stories that he'd written or scenes from short stories that he'd written into some of his books. So there are some clunky, clunky plot maneuvers. But the seven books that he wrote, starting with The Big Sleep and finishing with The Long Goodbye,
+So he wrote. He wrote slowly. He wrote character-driven, as we talked about on the podcast about Quentin Tarantino. So, and he often combined short stories that he'd written or scenes from short stories that he'd written into some of his books. So there are some clunky plot maneuvers. But the seven books that he wrote, starting with The Big Sleep and finishing with The Long Goodbye,
 
 [00:03:05] Will:  
 Mm-hmm.

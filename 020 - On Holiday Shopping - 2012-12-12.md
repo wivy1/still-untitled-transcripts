@@ -635,7 +635,7 @@ And this one's called. This one's actually so they brand everything. This is Bes
 Okay.
 
 [00:13:17] Adam:  
-And I will tell you the box that they ship stuff in in and of itself - the box itself is a work of art. Each object comes wrapped in paper with a stamp that says Best Made. The paper itself, the paper packages itself, are surrounded by like wood shavings. I'm not kidding. It came with wood shavings and like hemp spun.
+And I will tell you the box that they ship stuff in, in and of itself, is a work of art. Each object comes wrapped in paper with a stamp that says Best Made. The paper itself, the paper packages itself, are surrounded by like wood shavings. I'm not kidding. It came with wood shavings and like hemp spun.
 
 [00:13:38] Will:  
 Now this sounds a little precious, Adam. Let's see the compass. Come on.
