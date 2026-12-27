@@ -302,7 +302,7 @@ Yeah, with like smoke and a truck full of speakers. Like I, when they were descr
 And they're doing a whole bunch of these over the whole week. They're doing it at different times of the day and the night. There's actually one show at 3 a.m. when it's super quiet. I don't think I'm going to get a lot of sleep next week in DC.
 
 [00:16:28] Norm:  
-And I know they did. They released a four to six part documentary series. I think on PBS. That's under Smithsonian. And then also the data sets. When you talk about scale, something that Jen you brought up. Today is the scan of the not just the hatch but the whole capsule can be now viewed on your phone or tablet in AR, so you can place it in your environment.
+And I know they did. They released a four to six part documentary series. I think on PBS. That's under Smithsonian. And then also the data sets. When you talk about scale, something that Jen you brought up today is the scan of the not just the hatch but the whole capsule can be now viewed on your phone or tablet in AR, so you can place it in your environment.
 
 [00:16:46] Unknown speaker:  
 Oh wow!

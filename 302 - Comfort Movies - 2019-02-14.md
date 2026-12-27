@@ -752,7 +752,7 @@ I think eight episodes.
 Eight episodes. Yeah. Okay.
 
 [00:21:09] Norm:  
-Really, really good. You mentioned comfort movies. I have my comfort movies are not great movies. I put on comfort comfort movies are the bad movies in the series, that otherwise are great series. So, for example,
+Really, really good. You mentioned comfort movies. My comfort movies are not great movies. I put on comfort comfort movies are the bad movies in the series, that otherwise are great series. So, for example,
 
 [00:21:22] Will:  
 been watching a lot of Thor two: The Dark World.

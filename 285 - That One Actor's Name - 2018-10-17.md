@@ -380,13 +380,13 @@ it's Charlie Day, Sofia Boutella
 Jodie Foster,
 
 [00:09:11] Will:  
-Jodie Foster, Jenny Slates, Dave Bautista, Jeff Goldblum.
+Jodie Foster, Jenny Slate, Dave Bautista, Jeff Goldblum.
 
 [00:09:11] Adam:  
 Jenny Slate’s in it?
 
 [00:09:11] Will:  
-Yeah, Jenny Slates in it.
+Yeah, Jenny Slate's in it.
 
 [00:09:15] Adam:  
 I didn’t get far, that far,

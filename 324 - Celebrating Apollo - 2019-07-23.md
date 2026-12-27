@@ -764,7 +764,7 @@ From different departments. And so Luke, who was the builder and the actor insid
 Yeah, cool.
 
 [00:30:02] Norm:  
-They had some stuff from you know anniversary planet. It was the 50th anniversary of Comic Con. Did you realize that?
+They had some stuff from, you know, anniversary of Planet of the Apes. It was the 50th anniversary of Comic Con. Did you realize that?
 
 [00:30:07] Adam:  
 No.

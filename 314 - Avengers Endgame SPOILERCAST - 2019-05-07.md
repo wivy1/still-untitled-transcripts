@@ -1394,7 +1394,7 @@ Yes.
 Oh wow.
 
 [00:34:24] Norm:  
-Yes. Nice. Real town. 40,000 people live there, and also where Odin fought the Frost Giants way back in Thor One.
+Yes. Nice. It's a real town. 40,000 people live there, and also where Odin fought the Frost Giants way back in Thor One.
 
 [00:34:29] Will:  
 Oh.

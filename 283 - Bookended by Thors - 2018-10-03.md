@@ -503,7 +503,7 @@ right?
 But I wondered if that stuff can apply to things like the custom textiles and stuff like that.
 
 [00:13:32] Adam:  
-Absolutely. And then you dimensional screen printing is one of the big things that's on the Martian suit.
+Absolutely. And then dimensional screen printing is one of the big things that's on the Martian suit.
 
 [00:13:38] Will:  
 What is dimensional screen printing?

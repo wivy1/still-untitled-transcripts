@@ -440,7 +440,7 @@ Oh, so it's that was my next question.
 Yeah, the sea floor. So I know that the sea floor depth around that area is around 75 meters or 75 feet. Sorry, 75 feet. So you're Sort of suspended in the middle between the sea ice and the seafloor.
 
 [00:33:29] Will:  
-How how what's the sea life like on the floor under the like I I assume there's not like kelp forests and stuff like that because there's not light.
+What's the sea life like on the floor under the ice? Like, I assume there's not like kelp forests and stuff like that because there's not light.
 
 [00:33:37] Ariel:  
 There’s a lot of life. There's a lot. You have crinoids, which are those weird little I don't know the
