@@ -1085,7 +1085,7 @@ You can change day to day.
 Absolutely, absolutely. And walking through the Mojave Desert as opposed to walking on exposed ridges of Oregon mountain range. You know, where there's snow, but it's still 95 degrees, and you're blistering at the same time as you know the moment there's shade, it's freezing. It's a terrific read, and I really can't recommend it enough. Definitely check that. Given that the movie's coming out, like go get it.
 
 [00:28:05] Will:  
-Get out in front of that. You don't want to. Terrific. The movie comes out bad. You don't want to be. Plus,
+Get out in front of that. You don't want to—if the movie comes out bad, you know, you don't want to be. Plus,
 
 [00:28:09] Norm:  
 you don't want the copy of the book. That's a

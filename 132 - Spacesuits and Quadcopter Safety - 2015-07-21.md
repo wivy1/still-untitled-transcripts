@@ -950,7 +950,7 @@ The helmets are really lovely work. There, that white is not paint. That is actu
 Really.
 
 [00:27:06] Adam:  
-Yeah. So they're and they're fiberglass. They're just really real, real works of art. He did the sewing for the all the sewing and assembly for the soft part, and he did the front pack. My contribution was all the machining and construction and mold making for the backpack. And the coolant internals. But Mike did the rest. I'd say 90%. It's just beautiful work.
+Yeah. So they're fiberglass. They're just really real, real works of art. He did the sewing for the all the sewing and assembly for the soft part, and he did the front pack. My contribution was all the machining and construction and mold making for the backpack. And the coolant internals. But Mike did the rest. I'd say 90%. It's just beautiful work.
 
 [00:27:31] Will:  
 It's the helmet. Like I think you talked about this in the video. I can't remember if I made the cut or not. But when you put the helmet on and you start breathing, you realize that the sound of Dave Bowman breathing at the end of the movie in the spacesuit is literally just a person in the spacesuit mic'd, because it sounds exactly the same.

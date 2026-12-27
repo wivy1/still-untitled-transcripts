@@ -734,16 +734,19 @@ right?
 They have to compare that any risks they're going to take with them versus the risks they want to take to help Watney.
 
 [00:30:46] Adam:  
-I'm sure that you read, you've read Feynman's analysis of the
+I'm sure that you read, you've read Feynman's analysis of the—
 
 [00:30:51] Andy Weir:  
-space shuttle.
+Of the space shuttle.
 
-[00:30:52] Unknown:  
+[00:30:52] Adam:  
+Yeah.
+
+[00:30:52] Andy Weir:  
 Yeah.
 
 [00:30:52] Adam:  
-yeah. I mean, just in terms of him talking specifically about the difference between the way the engineers look at risk and the way the managers of the engineers look at risk.
+I mean, just in terms of him talking specifically about the difference between the way the engineers look at risk and the way the managers of the engineers look at risk.
 
 [00:31:00] Andy Weir:  
 Right. Well, and that the kind of like red alert status of this problem gets diminished over time with every level up in management you go. That was his main conclusion.

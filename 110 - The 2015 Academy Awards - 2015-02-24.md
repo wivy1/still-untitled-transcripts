@@ -179,7 +179,10 @@ Or * Theory of Everything*, and maybe those should be a combination.
 Yeah.
 
 [00:05:12] Will:  
-Well, they're kind of they’re
+Well, they're—
+
+[00:05:12] Adam:  
+Kind of, they’re—
 
 [00:05:13] Norm:  
 they’re both

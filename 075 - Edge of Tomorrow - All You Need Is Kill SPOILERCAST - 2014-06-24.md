@@ -767,7 +767,7 @@ Right. interesting.
 And it's kind of like kind of pop fiction is what I assume. Is it's not something that's it's not like Murakami where you know you're reading this and you're feeling enlightened. This is just a trashy action novel.
 
 [00:17:34] Adam:  
-Well, I think that I also think the film does well with the twist
+Well, I also think the film does well with the twist
 
 [00:17:40] Norm:  
 at the end.

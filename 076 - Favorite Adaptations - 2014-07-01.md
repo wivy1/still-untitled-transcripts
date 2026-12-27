@@ -545,7 +545,7 @@ Nicolas Cage, and Meg Ryan.
 Yes, we talked about this.
 
 [00:18:12] Adam:  
-And wait, this is the best part. This is this will sound like a Hollywood pitch meeting joke, but it's not. In the Wim Wenders's film Wings of Desire, which is by the way fully to be recommended and totally amazing, the it's about a ghost who wanders through Berlin and falls in love with this woman who's alive. She can't see him, and he just sort of follows her around.
+And wait, this is the best part. This will sound like a Hollywood pitch meeting joke, but it's not. In the Wim Wenders's film Wings of Desire, which is by the way fully to be recommended and totally amazing, the it's about a ghost who wanders through Berlin and falls in love with this woman who's alive. She can't see him, and he just sort of follows her around.
 
 [00:18:34] Will:  
 So he's a creeper
