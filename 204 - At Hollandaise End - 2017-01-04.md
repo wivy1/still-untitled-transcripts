@@ -698,7 +698,7 @@ I haven't watched it yet.
 One of the
 
 [00:15:32] Norm:  
-so we talked about in our last podcast, but the, our last one of the year, our favorite piece of the media, and Adam said in two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
+so we talked about in our last podcast, but our last one of the year, our favorite piece of the media, and Adam said in two well respected media journalists rated this Yeah, documentary series, ESPN documentary series, which is on iTunes and on Hulu.
 
 [00:15:46] Adam:  
 Yep.

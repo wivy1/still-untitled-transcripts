@@ -590,7 +590,7 @@ the '30s.
 Okay.
 
 [00:33:20] Adam:  
-the Beast makeup is mind-blowingly lovely and weird and other and complicated and intense. It's really it's a really amazing piece. I learned a lot watching the list that Guillermo asked me to watch.
+the Beast makeup is mind-blowingly lovely and weird and other and complicated and intense. It's a really amazing piece. I learned a lot watching the list that Guillermo asked me to watch.
 
 [00:33:42] Norm:  
 Yeah, yeah. It's 1946, and it is. It's a beautiful…

@@ -506,7 +506,7 @@ So this has been a weekend of basically total inspiration on every kind of front
 What a wonderful world that I can go from - you know - leading a global. March to wearing a cheeseburger on my head,
 
 [00:27:08] Adam:  
-Kishore. It is something. It might be my favorite quality about you. And I really can't believe how how what I think we should finish on this. I really can't believe how much dedication and how much energy you put into this, and yet you are still easygoing, sweet, fun to talk to, Kishore. You're not like ah, I'm totally overwhelmed. I don't know how you stay from being completely overwhelmed, but you do.
+Kishore. It is something. It might be my favorite quality about you. And I really can't believe how what I think we should finish on this. I really can't believe how much dedication and how much energy you put into this, and yet you are still easygoing, sweet, fun to talk to, Kishore. You're not like ah, I'm totally overwhelmed. I don't know how you stay from being completely overwhelmed, but you do.
 
 [00:27:33] Kishore:  
 You’re my secret?
