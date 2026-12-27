@@ -556,9 +556,6 @@ So you're shifting with the wrong hand.
 [00:13:07] Adam:  
 You're shifting with the left hand.
 
-[00:13:07] Unknown speaker:  
-Ooh, weird.
-
 [00:13:09] Will:  
 Is it still first on the left? Are the gears still in the same spot?
 
