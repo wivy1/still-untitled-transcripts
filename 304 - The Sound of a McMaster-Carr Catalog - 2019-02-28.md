@@ -308,7 +308,7 @@ The really, it's a show anchored by two of the best actors. Going right now. I m
 The wigs are great on the show.
 
 [00:10:57] Adam:  
-Yeah, the so much good wig work.
+Yeah, so much good wig work.
 
 [00:10:59] Norm:  
 Yeah, yeah, which it needs.

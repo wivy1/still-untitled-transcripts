@@ -88,8 +88,11 @@ Every time you guys say it, [unclear: it’s 40 20 / I need to / it’s 420]. Ed
 [00:01:28] Will:  
 Just we've just ruined Norm's day. Okay.
 
+[00:01:28] Adam:  
+All right.
+
 [00:01:28] Unknown speaker:  
-All right. All right.
+All right.
 
 [00:01:28] Will:  
 We can just start over at this point.

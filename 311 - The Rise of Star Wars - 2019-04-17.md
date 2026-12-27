@@ -278,7 +278,7 @@ Everybody has gaps, Jeremy.
 Well, that's the good one.
 
 [00:05:33] Norm:  
-Did you let you borrow the 4K HDR Blu Ray disc?
+Did you say you borrow the 4K HDR Blu Ray disc?
 
 [00:05:35] Jeremy:  
 Did you see the Dark Crystal?

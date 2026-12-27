@@ -1682,7 +1682,7 @@ She walks away. She waves to us.
 She's all done. And I mean, the second season is maybe one of the best six episodes of television I've seen in ages.
 
 [00:44:26] Will:  
-Like God bless England, because if this was made when they make when they remake this for the United States, it's going to be 12 seasons.
+Like God bless England, because if this was made, when they remake this for the United States, it's going to be 12 seasons.
 
 [00:44:26] Adam:  
 Wow,

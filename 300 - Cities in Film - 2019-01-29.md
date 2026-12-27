@@ -455,7 +455,7 @@ yeah so they that will be pulled to attract lightning if there's a storm. They k
 The amount of technical wizardry involved in any Cirque du Soleil show is mind blowing, let alone a touring one.
 
 [00:15:04] Norm:  
-Well, that's I think that's the thing that surprised me the most because I really only. Knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
+Well, I think that's the thing that surprised me the most because I really only. Knew about the show from, and most people in America probably know about the show from it's the residencies in Vegas,
 
 [00:15:13] Adam:  
 yeah,
@@ -650,7 +650,7 @@ Yeah, I love the salsa at Papalote on 24th and Valencia, and their grilled quesa
 El Farolito,
 
 [00:23:48] Adam:  
-El Farolito, the burritos and the green salsa, the tomatillo salsa verde at El Farolito is my is just the best.
+El Farolito, the burritos and the green salsa, the tomatillo salsa verde at El Farolito is just the best.
 
 [00:23:56] Jen:  
 I'll check that out. I did get dim sum last weekend off of. I'm trying to think. It's like 24th Street, and I've wandered around Valencia a little bit. There, yeah, there's So much good food here.

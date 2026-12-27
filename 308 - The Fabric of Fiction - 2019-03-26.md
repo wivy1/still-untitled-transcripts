@@ -458,16 +458,16 @@ Was Jeff Bezos there?
 Yeah.
 
 [00:15:36] Max:  
-Did you meet him?
+Did you meet him? Do you know him?
 
 [00:15:38] Adam:  
-No, Jeff. I do know Jeff.
+I do know Jeff.
 
 [00:15:39] Max:  
 You do. What's he like?
 
 [00:15:40] Adam:  
-He's he has an infectious laugh. He is intensely curious. On an interpersonal level, I really like him. He his his effect on the world has large positive things and large negative things, and I recognize that on a personal level. I you know.
+He has an infectious laugh. He is intensely curious. On an interpersonal level, I really like him. He his his effect on the world has large positive things and large negative things, and I recognize that on a personal level. I you know.
 
 [00:15:59] Will:  
 Do you think he's aware of that?

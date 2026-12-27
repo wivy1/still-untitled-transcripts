@@ -1118,7 +1118,7 @@ Well, you don't have to, but it's way easier.
 Right, right, right.
 
 [00:31:52] Will:  
-It's either have to ride a horse in, basically.
+It's either that or ride a horse in, basically.
 
 [00:31:54] Adam:  
 Okay, so I don't have a horse, but I could get a kayak easier than I can find a horse
