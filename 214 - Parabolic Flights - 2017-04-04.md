@@ -599,7 +599,7 @@ Can we help out?
 Yeah, actually, after this podcast, if you guys want to look around for it and see if a big box has arrived, I'd love to know.
 
 [00:28:28] Simone:  
-You have a lot of boxes in here. There's a. You're not only going to be welcomed by us, but also by a bunch of packages.
+You have a lot of boxes in here. You're not only going to be welcomed by us, but also by a bunch of packages.
 
 [00:28:35] Adam:  
 Right, and I have to clean the shop. There's. You can see that it's in a bit of a state because I was in furious production before leaving for Brain Candy back in early February. Holy cow! So there's a lot to take care of to just get things back up and running.

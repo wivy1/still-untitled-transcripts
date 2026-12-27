@@ -1253,7 +1253,7 @@ And it's like 20 minutes of excruciating, amazing, intense, horrifying.
 Wow! That's the worst.
 
 [00:32:23] Norm:  
-It's like if you book David Lynch, he will not talk about his films. He wants to talk about transcendental meditation.
+It's like if you book David Lynch, he will not talk about his films. He just wants to talk about transcendental meditation.
 
 [00:32:27] Adam:  
 Yep.

@@ -299,7 +299,7 @@ But one of them was that it was designed to be pretty and not to be legible, lik
 Right.
 
 [00:07:11] Will:  
-what the categories was. Just a small line along the bottom, or something like that. And this year, it was like some big ass, like 40 point Futura best picture on the outside of the envelope,
+what the category was. It was just a small line along the bottom, or something like that. And this year, it was like some big ass, like 40 point Futura best picture on the outside of the envelope,
 
 [00:07:21] Adam:  
 big enough for old people.

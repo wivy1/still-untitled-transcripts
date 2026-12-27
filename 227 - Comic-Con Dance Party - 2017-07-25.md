@@ -857,7 +857,7 @@ Beautiful.
 Yeah. Yeah. The cosplay and the people, everyone walking around as superheroes and being kind of like drinking cokes and like complaining and moving straps and stuff. It's always the best.
 
 [00:25:23] Norm:  
-Mm-hmm. Yeah, I have definitely some my eyes on some of the toys, on the floor that I want to pick up. Oh yeah. Got to see the 1:72 scale Millennium Falcon that Bandai is is releasing.
+Mm-hmm. Yeah, I have definitely my eyes on some of the toys, on the floor that I want to pick up. Oh yeah. Got to see the 1:72 scale Millennium Falcon that Bandai is releasing.
 
 [00:25:23] Adam:  
 Yes.
@@ -893,7 +893,7 @@ Yeah. So he works at Quantum Mechanix.
 Yes.
 
 [00:26:03] Norm:  
-He runs their. They're shop in Florida. The model shop.
+He runs their shop in Florida, the model making shop.
 
 [00:26:07] Adam:  
 John and I were colleagues at Industrial Light Magic and have been friends ever since. And he does the most incredible work.

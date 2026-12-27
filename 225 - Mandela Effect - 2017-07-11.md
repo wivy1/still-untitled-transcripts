@@ -812,7 +812,7 @@ a long way of talking important politics to get around to say this is a fantasti
 It feels like a movie made by committee, and you would like when you. On paper, if you give me Crouching Tiger with the cultural exchange, that's interesting. But this is not Crouching Tiger. Is
 
 [00:26:07] Jeremy:  
-Matt Damon okay? I mean, is is he sort of like
+Matt Damon okay? I mean, is he sort of like
 
 [00:26:09] Norm:  
 his accent, his weird accent?
@@ -839,7 +839,7 @@ which is another example of that very thing happening.
 And
 
 [00:26:48] Norm:  
-and the Netflix funded sequel, which is in all in English,
+and the Netflix funded sequel, which is all in English,
 
 [00:26:52] Adam:  
 is all in English. It stars Michelle Yeoh,

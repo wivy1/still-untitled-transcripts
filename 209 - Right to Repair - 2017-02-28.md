@@ -626,7 +626,7 @@ and any predictions?
 I think Amy Adams wins Best Actress. I finally saw Arrival. That was amazing. Like, if she doesn't win, then I don't know what happens.
 
 [00:33:30] Norm:  
-Oh well. Will poke fun of the fact that she was accidentally listed as a nominee, but actually was not nominated, but she's still presenting.
+Oh well. Will's poking fun of the fact that she was accidentally listed as a nominee, but actually was not nominated, but she's still presenting.
 
 [00:33:40] Will:  
 Yeah, wait,

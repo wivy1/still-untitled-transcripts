@@ -836,7 +836,7 @@ Get that on the way to Dubai.
 Okay,
 
 [00:27:02] Adam:  
-not not but Air New Zealand, without a doubt, full stop. My favorite airline. I just they have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies. That Bill Murray's in, that was like one of the choices you could make.
+not not but Air New Zealand, without a doubt, full stop. My favorite airline. They have like hundreds and hundreds of movies. Last time I flew them, not this time, but last time they had a category of movies. That Bill Murray's in, that was like one of the choices you could make.
 
 [00:27:19] Will:  
 I can't imagine a better cat. Did they have quick change? That's the one you know, the deep cut, I guess.

@@ -974,7 +974,7 @@ And you've got this ring,
 a thin strip.
 
 [00:22:48] Adam:  
-Now the tennis ball ring. The tennis ball ring and the beach ball ring are both the same height.
+Now the tennis ball ring and the beach ball ring are both the same height.
 
 [00:22:53] Will:  
 Okay.

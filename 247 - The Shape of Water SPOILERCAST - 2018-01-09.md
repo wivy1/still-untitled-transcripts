@@ -1196,7 +1196,7 @@ And it's one of Guillermo's famous or his favorite paintings, apparently, becaus
 Oh.
 
 [00:29:43] Norm:  
-And it's a it's all cracked, and they the production designer painted it on the wall, and it's all falling apart. But that's just. There,
+And it's all cracked, and the production designer painted it on the wall, and it's all falling apart. But that's just. There,
 
 [00:29:57] Adam:  
 awesome.

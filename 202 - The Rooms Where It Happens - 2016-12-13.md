@@ -821,7 +821,7 @@ I mean, I guess the place that Norman and I went - the Civic Coliseum in Bakersf
 You went to the biggest one there is. That is my - that's my favorite because the buses pull in right behind the stage. Yeah, we were
 
 [00:27:26] Will:  
-indoors. We drove away. We rolled in, and I texted you, " Is like, hey, where where should we meet?" You was like, " You were like, just come up to the loading dock. You'll see." And there were four, three 18 wheelers and two buses parked there. It was amazing.
+indoors. We drove away. We rolled in, and I texted you, " Is like, hey, where should we meet?" You were like, " Just come up to the loading dock. You'll see." And there were four, three 18 wheelers and two buses parked there. It was amazing.
 
 [00:27:36] Adam:  
 Two 18 wheelers.

@@ -425,7 +425,7 @@ Kishore is delightful to watch with. Kishore, as a good dyed-in-the-wool nerd, g
 I can see that.
 
 [00:13:23] Adam:  
-He showed me the Thanos figure that he's had for decades. He brought it with him and it sat on our. So we went to the Alamo Drafthouse here, a few blocks away in the Mission, and we enjoyed. I enjoyed a grilled cheese sandwich while and a milkshake while I watched this wonderful movie.
+He showed me the Thanos figure that he's had for decades. He brought it with him and it sat on our. So we went to the Alamo Drafthouse here, a few blocks away in the Mission, and we enjoyed. I enjoyed a grilled cheese sandwich and a milkshake while I watched this wonderful movie.
 
 [00:13:40] Will:  
 Was it like Thor's grilled cheese sandwich or a
@@ -455,7 +455,7 @@ Anyway, yeah. So Kishore was delightful. Also, he's laughing at every single ins
 Okay.
 
 [00:14:00] Adam:  
-And I'm at sea when it comes to the level of depth to which he knows this. This plot.
+And I'm at sea when it comes to the level of depth to which he knows this plot.
 
 [00:14:06] Norm:  
 You also went in cold.
