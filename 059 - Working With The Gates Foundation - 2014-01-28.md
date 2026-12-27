@@ -671,7 +671,7 @@ That turns out to be the way that I keep it from being awkward and to my best ab
 That makes it more
 
 [00:22:08] Adam:  
-fun. Something to work for.
+fun. That gives me something to work towards.
 
 [00:22:09] Will:  
 It's exactly. And on that note, unless there's anything else,

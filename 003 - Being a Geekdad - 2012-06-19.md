@@ -368,7 +368,7 @@ Yeah. Now that idea, which is you can't fail, which is really you can't fail, fa
 Yeah.
 
 [00:16:12] Adam:  
-Is, is, is actively doing bad in the world because they're making accidents more likely.
+Is actively doing bad in the world because they're making accidents more likely.
 
 [00:16:18] Will:  
 Yeah.

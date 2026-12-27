@@ -248,7 +248,7 @@ he'll take a simple phrase and the way he keeps repeating it as you're going to 
 Jim Gaffigan does something similar.
 
 [00:16:35] Adam:  
-Yes, I do agree. They're not dissimilar. Jim Gaffigan has a wonderful way of taking taking. Well, one of the things I love about him is he takes something really mundane and just by shifting a word or two makes you understand how totally absurd it is.
+Yes, I do agree. They're not dissimilar. Jim Gaffigan has a wonderful way of taking - Well, one of the things I love about him is he takes something really mundane and just by shifting a word or two makes you understand how totally absurd it is.
 
 [00:16:49] Norm:  
 Yeah, I think hot pockets is one bit that he does. I like.
