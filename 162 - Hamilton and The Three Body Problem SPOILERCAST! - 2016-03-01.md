@@ -563,22 +563,22 @@ dead culture and through him it he it lives through him, and so the idea that a 
 Yeah,
 
 [00:20:06] Norm:  
-that I think is the big the next big idea of this book.
+that I think is the next big idea of this book.
 
 [00:20:09] Adam:  
 And it's a video game that you put on with virtual reality goggles and a suit that makes you hot or cold as it needs to, and gives you sensations. And it's
 
 [00:20:18] Norm:  
-as a reader, like you are reading through it. In the first few times he enters the game, it feels very video game like.
+but as a reader, like you are reading through it. In the first few times he enters the game, it feels very video game like.
 
 [00:20:22] Will:  
-You are wondering why this is happening. Like it makes it's totally a side note for the main plot.
+You are wondering why this is happening. Like it's totally a side note for the main plot.
 
 [00:20:28] Adam:  
 It's like the third time you go to the video game, I am like, really, we're going back to this? And then the fourth time, I am like, when can we get back to this?
 
 [00:20:33] Norm:  
-Exactly, because the moment he unravels the three body solution, and he intuits the idea that oh, the world of the video game is supposed to represent a world not like Earth. It's a world where there are three suns, and he solves that problem. And as a reader, you solve the problem along with him. The the then you become invested as he does in that world.
+Exactly, because the moment he unravels the three body solution, and he intuits the idea that oh, the world of the video game is supposed to represent a world not like Earth. It's a world where there are three suns, and he solves that problem. And as a reader, you solve the problem along with him. Then you become invested as he does in that world.
 
 [00:20:51] Will:  
 The problem is literally so. The problem works through basic physics. And mirrors ancient cultures, moves forward each time with Earth's ancient cultures, and then the moment you realize around that third or fourth time that oh they're trying to solve this because they want to know they want to be able to predict you know when the third sun is going to come up that's going to fry their what fry you know raise the heat I mean they all have to hibernate and not because I think the bit the biological bit we haven't talked about and people who read the book know is that if you don't if they don't dehydrate properly if the sun comes out before they dehydrate properly then they all die

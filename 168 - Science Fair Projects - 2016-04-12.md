@@ -599,13 +599,13 @@ Oh, I'm sure.
 It worked one time for the press demo,
 
 [00:17:22] Adam:  
-right? That that somebody requires what I would have need. What I would need is someone almost full time to manage this bloody system. It's probably
+right? That that somebody requires what I would need is someone almost full time to manage this bloody system. It's probably
 
 [00:17:30] Norm:  
 cheap. At some point you have the gnome sitting in behind the walls, following, watching, and pulling the switches. Yeah.
 
 [00:17:38] Will:  
-So, rather than build the perfect system, it's cheaper to just pay some guy to sit in the control room and be like, " Oh, Bill's Bill's moving to the living room"
+So, rather than build the perfect system, it's cheaper to just pay some guy to sit in the control room and be like, " Oh, Bill's moving to the living room"
 
 [00:17:44] Adam:  
 I can't even remember where I heard this, but I did hear that Bill was like, Bill himself was like, " Ah, can you know?" Frustrated, and so that made my frustration a little easier to take.

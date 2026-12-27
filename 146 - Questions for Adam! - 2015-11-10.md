@@ -275,7 +275,7 @@ banker, Dad,
 rugged country, Dad. Man, he plays that to perfect to a perfection that I feel like Dennis Quaid must look at and be like, 'God damn it!
 
 [00:06:40] Norm:  
-Yeah, it is. It is the Dennis Quaid role. A lot of character actors. You like, yeah."
+Yeah, it is. It is the Dennis Quaid role. A lot of character actors. You're like, yeah."
 
 [00:06:47] Adam:  
 And McGraw plays it really low, and you know he's very super compelling. It's just anyway,

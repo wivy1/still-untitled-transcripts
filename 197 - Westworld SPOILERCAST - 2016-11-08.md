@@ -71,9 +71,9 @@ Norm. I just have to say, I know Joey probably said it,
 I said it too.
 
 [00:01:51] Will:  
-but your talk about your trip to the Arctic. I was I heard it in practice, and I was almost in tears during the real thing. It was absolutely lovely,
+but your talk about your trip to the Arctic. I heard it in practice, and I was almost in tears during the real thing. It was absolutely lovely,
 
-[00:02:05] Unknown speaker:  
+[00:02:05] Norm:  
 hilarious.
 
 [00:02:05] Adam:  
@@ -86,7 +86,7 @@ Yeah,
 so that people can see it
 
 [00:02:11] Will:  
-It was so so so well done. Totally, not the rest of the show wasn't also awesome, but
+It was so so so well done. Not that the rest of the show wasn't also awesome, but
 
 [00:02:11] Norm:  
 garbage.

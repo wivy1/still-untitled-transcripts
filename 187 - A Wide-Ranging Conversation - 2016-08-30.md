@@ -359,7 +359,7 @@ Right.
 These are just my interpretations of my work. You'll come and see it hopefully later today, and maybe you'll have your own views. And I don't think that they're wrong, even if they're divergent. I think if this was the only way that you could look at what I do, it would be propaganda. I'm not interested in that. I want the work to have a little openness. Now, smarter artists than myself say nothing.
 
 [00:19:48] Will:  
-I mean, when I so when I haven't seen anything you've made in person. I don't. I mean, I obviously like the stuff, the bags and stuff like that that you've made, which are these unbelievable. Kind of, they look like artifacts from an alternate space reality, right? The because you make them out of the my the what's the spacesuit material? Oh God,
+I mean, when I so when I haven't seen anything you've made in person. I don't. I mean, I obviously like the stuff, the bags and stuff like that that you've made, which are these unbelievable. Kind of, they look like artifacts from an alternate space reality, right? Because you make them out of the, what's the spacesuit material? Oh God,
 
 [00:20:11] Tom:  
 ortho fiber,

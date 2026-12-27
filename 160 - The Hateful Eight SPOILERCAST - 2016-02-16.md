@@ -923,7 +923,7 @@ Martin is no longer loaning guitars from their museum to films ever again.
 Who in the set knew at that moment?
 
 [00:20:37] Will:  
-So there was a. It was a DP, I think, said, " Look, the situation was that everybody on set knew, except for Kurt, and they just didn't. They didn't cut. They missed the cut, or he missed the cut, or whatever.
+So it was a DP, I think, said, " Look, the situation was that everybody on set knew, except for Kurt, and they just didn't. They didn't cut. They missed the cut, or he missed the cut, or whatever.
 
 [00:20:37] Adam:  
 It's heartbreaking.

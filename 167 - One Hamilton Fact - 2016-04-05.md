@@ -467,13 +467,13 @@ The social aspect.
 Yes. Yeah. Absolutely.
 
 [00:10:55] Will:  
-When you get in the room with other people and they're, I mean, there's a lot. Norm and I, we’ll we'll talk about this on this is only a test this week, I'm sure, but. I mean, basically, we don't. We only show you other people. We don't show you yourself because then your proprioception doesn't jack up the what we're rendering in the headset.
+When you get in the room with other people and they're, I mean, there's a lot. Norm and I, we'll talk about this on this is only a test this week, I'm sure, but. I mean, basically, we don't. We only show you other people. We don't show you yourself because then your proprioception doesn't jack up the what we're rendering in the headset.
 
 [00:11:12] Adam:  
 Yeah.
 
 [00:11:12] Will:  
-But when you're in a room with 3D modeled avatars that that move and behave like an actual human, you know, when you it turns out it doesn't take that much body language to make something read as human. When Norm and I saw Oculus Touch, which just showed a wireframe head and wireframe frame hands, I realized within like 20 30 seconds of being in there that my brain was treating that wireframe as if it was a person,
+But when you're in a room with 3D modeled avatars that that move and behave like an actual human, you know, it turns out it doesn't take that much body language to make something read as human. When Norm and I saw Oculus Touch, which just showed a wireframe head and wireframe frame hands, I realized within like 20 30 seconds of being in there that my brain was treating that wireframe as if it was a person,
 
 [00:11:32] Adam:  
 right?

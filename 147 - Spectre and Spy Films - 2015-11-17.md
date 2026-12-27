@@ -344,7 +344,7 @@ Right, and that's why
 which was also in Goldeneye.
 
 [00:09:03] Norm:  
-Just to be clear, right, and he was it was a personal vendetta, and his story was supposed to, or Daniel Craig's story, because he is abandoned also at some he's presumed dead in the beginning of the movie, and you should have seen Skyfall by now. I am sorry, yeah,
+Just to be clear, right, and he was it was a personal vendetta, and his story was supposed to, or Daniel Craig's story, because he is abandoned also at some point, he's presumed dead in the beginning of the movie, and you should have seen Skyfall by now. I am sorry, yeah,
 
 [00:09:16] Will:  
 wow, that was a hard turn. Norm,

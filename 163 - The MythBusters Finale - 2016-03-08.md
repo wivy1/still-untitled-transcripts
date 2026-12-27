@@ -980,7 +980,7 @@ Yes, the it was the Avengers homage.
 Oh no, I did see that.
 
 [00:29:46] Adam:  
-We sat eating shawarmas in the exact pose. It's exact. Where
+We sat eating shawarmas in the exact pose of the Avengers. Where
 
 [00:29:48] Norm:  
 what venue? Where place was that? Because they didn't sweep or you didn't

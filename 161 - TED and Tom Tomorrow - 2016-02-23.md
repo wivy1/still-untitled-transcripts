@@ -716,7 +716,7 @@ I think everybody feels like that.
 [unclear: Yeah. So it’s actually] if he's president, that's kind of my biggest nightmare. I mean as a citizen, as a civilian, as a citizen, but also as a cartoonist,
 
 [00:24:21] Will:  
-When Jon Stewart. Jon Stewart's feeling when Obama won, right?
+Jon Stewart's feeling when Obama won, right?
 
 [00:24:24] Dan:  
 Yeah,
