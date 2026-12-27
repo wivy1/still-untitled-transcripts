@@ -1094,7 +1094,7 @@ playing you know a dead body or and you know the wife and is it reincarnation? W
 I agree. I totally agree. I was very moved by that. I wasn't expecting to be moved so much at the end of such a fun. I mean, it's I wouldn't say silly, but there is a silly sense of humor to the book.
 
 [00:28:39] Will:  
-It's light. It's light. It's light, not in terms of narrative or dramatic sense, but it is a it's a fast, easy, fun read.
+It's light. It's light. It's light, not in terms of narrative or dramatic sense, but it's a fast, easy, fun read.
 
 [00:28:46] Adam:  
 It's also like you know we were saying he doesn't take an easy way out. It's rigorous. I mean, he chooses. He figures out how to grid on top of this reality, and it's he rigorously holds to it.

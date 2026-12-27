@@ -1121,7 +1121,7 @@ But even like Spider Man swinging,
 it's yeah,
 
 [00:26:49] Will:  
-you still know where he is. You know that he's swinging around the yeah, like it's really hard to do those tracking shots. Like the thing that that J J Abrams did in the Force Awakens in the Jakku Millennium Falcon escape sequence,
+you still know where he is. You know that he's swinging around the yeah, like it's really hard to do those tracking shots. Like the thing that J J Abrams did in the Force Awakens in the Jakku Millennium Falcon escape sequence,
 
 [00:27:01] Norm:  
 right?

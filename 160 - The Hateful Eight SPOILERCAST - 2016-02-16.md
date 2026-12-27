@@ -473,7 +473,7 @@ That's pretty much it. Yeah. I thought, I. It was as Tarantino films have been r
 Oh, more compelling.
 
 [00:08:09] Will:  
-I absolutely. I walked out of the theater from seeing this and just wanted to talk to people about it. And I was I would have turned around and gone back in and watched it again.
+I absolutely. I walked out of the theater from seeing this and just wanted to talk to people about it. And I would have turned around and gone back in and watched it again.
 
 [00:08:18] Adam:  
 What do you what did you what was your takeaway about what was so compelling?

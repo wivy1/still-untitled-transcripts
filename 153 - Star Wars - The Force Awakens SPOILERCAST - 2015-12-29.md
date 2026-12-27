@@ -1757,7 +1757,7 @@ Yeah,
 like dad grew up on a desert planet. You have to too. I don't think that's going to be.
 
 [00:45:45] Adam:  
-But I think that I think there's going to be.
+But I think there's going to be.
 
 [00:45:49] Will:  
 She's clearly not Han and Leia's kid.

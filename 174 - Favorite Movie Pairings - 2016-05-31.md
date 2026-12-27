@@ -878,10 +878,10 @@ Soda bottles.
 Yeah.
 
 [00:16:37] Will:  
-Well, so. The neat thing about the Strandbeest work is you can make them walk by just pushing them.
+Well, so. The neat thing about the way Strandbeests work is you can make them walk by just pushing them.
 
 [00:16:41] Adam:  
-Right? You can make them walk by just pushing them. But he puts them on the beach and uses sails that are adjustable in terms of their pressure, profile to let them walk down the beach. And so he did this at the beach at Crissy Field.
+Right? You can make them walk by just pushing them. But he puts them on the beach and uses sails that are adjustable in terms of their profile to let them walk down the beach. And so he did this at the beach at Crissy Field.
 
 [00:16:53] Will:  
 But like when he like this one that's in front of us, the demo one, which is one of the ones from one of the Japanese

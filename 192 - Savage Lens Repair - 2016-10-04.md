@@ -485,13 +485,7 @@ yeah yeah yeah
 okay.
 
 [00:13:21] Norm:  
-And
-
-[00:13:22] Adam:  
-I tried everything.
-
-[00:13:22] Norm:  
-so the process that Adam went to fix it, he told me after the fact because it may have been too stressful for me to watch him do it.
+And so the process that Adam went to fix it, he told me after the fact because it may have been too stressful for me to watch him do it.
 
 [00:13:30] Adam:  
 It would have been too stressful for him to watch, and that would have been stressful for me to problem solve.

@@ -854,7 +854,7 @@ I was sad. So yeah, the pirate ninja bit is one of my favorite parts of the book
 Yeah,
 
 [00:27:41] Adam:  
-and he that phrase is too laborious for him to keep writing, so he just decides to shorten it to pirate ninjas.
+and that phrase is too laborious for him to keep writing, so he just decides to shorten it to pirate ninjas.
 
 [00:27:54] Will:  
 Yeah,

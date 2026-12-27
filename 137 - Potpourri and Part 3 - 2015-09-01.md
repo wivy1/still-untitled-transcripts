@@ -380,7 +380,7 @@ I'm not surprised.
 Of course, self balancing unicycle.
 
 [00:10:42] Will:  
-Yeah, it's the thing I tested last year on the site. That thing I've never had a more a such a varied reaction to any piece of technology I've ever tested. We haven't talked about it here.
+Yeah, it's the thing I tested last year on the site. That thing I've never had such a varied reaction to any piece of technology I've ever tested. We haven't talked about it here.
 
 [00:10:53] Adam:  
 Other people's reaction.

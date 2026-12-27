@@ -227,7 +227,7 @@ Oh,
 right. Like I love the deep link into the thing that I used the most. I wish that the apps that used it let you configure it.
 
 [00:04:56] Adam:  
-Let's talk about a configure a configurable parameter that almost that killed me and ate up my entire data plan.
+Let's talk about a configurable parameter that almost that killed me and ate up my entire data plan.
 
 [00:05:06] Will:  
 Oh, the Wi-Fi assist.

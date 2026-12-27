@@ -260,7 +260,7 @@ yeah, and this this idea came to him back then, and like we said, he's worked on
 That's amazing because it's like a 900 page book or something.
 
 [00:09:07] Adam:  
-It is deeply satisfyingly long. So, you so the one of the very first things that happens is humanity realizes that survival of the human race will not happen on Earth.
+It is deeply satisfyingly long. So, one of the very first things that happens is humanity realizes that survival of the human race will not happen on Earth.
 
 [00:09:18] Will:  
 Right.
