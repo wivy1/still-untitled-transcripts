@@ -302,7 +302,7 @@ okay
 they had one narrator with an Englishy voice and one narrator with a not Englishy voice so yeah
 
 [00:10:09] Adam:  
-so the it's part of an experimental procedure to figure out how to mine asteroids in space
+so it's part of an experimental procedure to figure out how to mine asteroids in space
 
 [00:10:15] Will:  
 Right.

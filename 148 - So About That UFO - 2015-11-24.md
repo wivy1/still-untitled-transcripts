@@ -566,7 +566,7 @@ The Dyson sphere around the star that's 100, 1,100, 1,500 light years away -
 the potential Dyson sphere.
 
 [00:12:02] Will:  
-Is there a Dyson sphere? Like you know, this is small scale because millions of people couldn't see it at the same time. Yeah. But for the people who read that news, the idea that Kepler found a star that randomly 20% of its light is blocked -
+Like you know, this is small scale because millions of people couldn't see it at the same time. Yeah. But for the people who read that news, the idea that Kepler found a star that randomly 20% of its light is blocked -
 
 [00:12:14] Adam:  
 yeah -

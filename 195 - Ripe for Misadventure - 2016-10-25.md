@@ -1295,7 +1295,7 @@ Right, but have the logo and have the picture and the logo
 trident and things.
 
 [00:32:36] Will:  
-It's like no, it's not even a trident. It's just a fucking wand. It's it is so offensive to me.
+It's like no, it's not even a trident. It's just a fucking wand. It is so offensive to me.
 
 [00:32:41] Adam:  
 Sorry.

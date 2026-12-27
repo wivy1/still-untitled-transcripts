@@ -233,7 +233,7 @@ We let's just make a commitment. Sometime in the next year, you and I should go 
 love.
 
 [00:04:20] Adam:  
-and to do some do a couple tested things there.
+and to do a couple tested things there.
 
 [00:04:23] Will:  
 Yeah, there's a lot of interesting science and technology happening truly all the time.

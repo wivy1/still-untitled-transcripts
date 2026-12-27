@@ -530,7 +530,7 @@ That's going to be the warm part of the journey.
 Yeah.
 
 [00:21:19] Norm:  
-Last year, because we're we took a cart when you and Chris Hadfield were in the water cooled astronaut suit, the 2001 suit. We were carted all the way there, yeah. And this one, there's also almost more of a performance because you'll be you have an accessory.
+Last year, because we took a cart when you and Chris Hadfield were in the water cooled astronaut suit, the 2001 suit. We were carted all the way there, yeah. And this one, there's also almost more of a performance because you have an accessory.
 
 [00:21:34] Adam:  
 Yeah, I do. I do have a big accessory.

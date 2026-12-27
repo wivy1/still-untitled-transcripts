@@ -1322,7 +1322,7 @@ bye,
 bye, guys.
 
 [00:41:01] Norm:  
-You know when we were talking about Inside Out last time, I the thing that stuck with me is that movie is such a weird head trip about and it is about inside your head about determinism because those characters have zero agency.
+You know when we were talking about Inside Out last time, the thing that stuck with me is that movie is such a weird head trip about and it is about inside your head about determinism because those characters have zero agency.
 
 [00:41:14] Will:  
 Oh yeah,
@@ -1340,7 +1340,7 @@ They think they do,
 right?
 
 [00:41:19] Norm:  
-But they are just manifestations of the human actor. I mean, you can think of it two different ways. You can think of it as she has no the little girl has no agency.
+But they are just manifestations of the human actor. I mean, you can think of it two different ways. You can think of it as the little girl has no agency.
 
 [00:41:29] Will:  
 That's the way I thought of it.

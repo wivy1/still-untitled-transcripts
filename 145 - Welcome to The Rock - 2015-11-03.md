@@ -170,7 +170,7 @@ No, he's just literally doing this.
 He's going in circles.
 
 [00:05:50] Adam:  
-he's actually he said since then that he could tell I was doing a lot of the work, so he figured he didn't have to.
+actually, he said since then that he could tell I was doing a lot of the work, so he figured he didn't have to.
 
 [00:05:56] Will:  
 Wow. So that's one of those things. If you're out with three people in a boat, at least one of them is not going to know how to paddle.

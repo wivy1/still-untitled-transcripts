@@ -608,7 +608,7 @@ I you know I love eight ball. I love eight ball, and I love straight pool. I lik
 I never played straight pool. Straight is that where you go 1 to 15?
 
 [00:20:43] Adam:  
-No, straight pool is literally you break the rack and sink as many balls as you can. The trick to straight pool is when you only have a couple balls left on the table. When you have one ball left on the table, you re rack the other 14 without the heads without the head ball.
+No, straight pool is literally you break the rack and sink as many balls as you can. The trick to straight pool is when you only have a couple balls left on the table. When you have one ball left on the table, you re rack the other 14 without the head ball.
 
 [00:21:00] Will:  
 So you do it twice?
