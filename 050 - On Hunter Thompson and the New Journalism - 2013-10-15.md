@@ -539,7 +539,7 @@ In that, the core tenet is: Hey, you can't. You Heisenberg's uncertainty princip
 No, now I'm remembering. My favorite bit from one of the compilations was the he managed to snake a late night interview with Muhammad Ali. Do you remember this story?
 
 [00:13:12] Will:  
-I've read this one, but I don't remember the details.
+I've read this one, but I don't remember this one.
 
 [00:13:13] Adam:  
 So he,
