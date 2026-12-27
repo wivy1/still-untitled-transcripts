@@ -71,7 +71,7 @@ It's only cold because our houses aren't built very well.
 By the same token, when I was visiting, when we were down in New Zealand in Wellington, the week we were there, they were having a heat wave and it was as high as 80 degrees Fahrenheit, which is what like 34 Celsius. I can’t quite remember.
 
 [00:01:34] Will:  
-98.6 is is oh man, 20 degrees is room temperature. 70 degrees, 20 degrees Celsius is 70 degrees Fahrenheit.
+98.6 is, oh man, 20 degrees is room temperature. 70 degrees, 20 degrees Celsius is 70 degrees Fahrenheit.
 
 [00:01:42] Adam:  
 Well, at any rate, it was like 80 degrees Fahrenheit, and everyone in Wellington was losing their minds, and they were like apologizing, " We're really sorry for this crazy, debilitating heat." And I'm like, " That is so cute that you guys think this is debilitating heat.

@@ -983,7 +983,7 @@ Like everybody who comes in the shop should put on the helmet, right?
 It's the coolest. So when I went to the Mars conference, I had a lot of people try on the helmet, and they were like, " You're right."
 
 [00:26:07] Will:  
-Yeah, it's I it's the first. Also, it's incredible that it was a big budget Hollywood movie that was the hardest of hard sci-fi. It was Arthur C. Clarke writing a The novel for this and the screenplay for this simultaneously.
+Yeah, it's I it's the first. Also, it's incredible that it was a big budget Hollywood movie that was the hardest of hard sci-fi. It was Arthur C. Clarke writing the novel for this and the screenplay for this simultaneously. I forget.
 
 [00:26:23] Adam:  
 In conjunction with Kubrick, right?
