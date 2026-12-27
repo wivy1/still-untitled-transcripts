@@ -188,7 +188,7 @@ I remember, and then the next year they had changed the carpet in the hotel,
 right?
 
 [00:05:26] Will:  
-Yeah, yeah. It's just I mean, but the that makes the costume even better in my eyes, right?
+Yeah, yeah. It's just I mean, but that makes the costume even better in my eyes, right?
 
 [00:05:32] Adam:  
 Totally. So I loved seeing the pictures coming out of DragonCon. That was very, very. wonderful.

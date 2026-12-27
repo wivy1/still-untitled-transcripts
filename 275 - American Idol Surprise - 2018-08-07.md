@@ -683,7 +683,13 @@ This is this is the kind of of parental scheme that is very good.
 So we go down to the Biltmore, which is classic old Hollywood hotel, amazing hallways. You feel like you're in a Chandler novel.
 
 [00:18:36] Will:  
-Nokia? What's that? Is it at the Nokia Theater?
+Is it at Nokia?
+
+[00:18:36] Adam:  
+What's that?
+
+[00:18:36] Will:  
+Is it at the Nokia Theater?
 
 [00:18:36] Adam:  
 Yeah.

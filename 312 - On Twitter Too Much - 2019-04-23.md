@@ -887,7 +887,7 @@ That has happened.
 That's got to be far out.
 
 [00:35:23] Michael Green:  
-It's it's a strange one. I I can't look. My relationship with anything I've ever worked on is. Once it is out of my hands, whether that oh, I just noticed you have the fifth element, the elements. Oh, sorry. There's a lot to look at here, and it's very hard to maintain eye contact in this particular room.
+It's a strange one. I can't look. My relationship with anything I've ever worked on is. Once it is out of my hands, whether that oh, I just noticed you have the fifth element, the elements. Oh, sorry. There's a lot to look at here, and it's very hard to maintain eye contact in this particular room.
 
 [00:35:39] Adam:  
 It's true,

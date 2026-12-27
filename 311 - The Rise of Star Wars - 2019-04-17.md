@@ -1856,7 +1856,7 @@ if and
 nobody aimed a camera at the screen and put it on YouTube within moments of leaving the theater, nobody would ever do that.
 
 [00:35:32] Norm:  
-I cannot advise whether that's something you can can or cannot do. But
+I cannot advise whether that's something you can or cannot do. But
 
 [00:35:37] Will:  
 the casting’s bonkers.
@@ -1984,7 +1984,7 @@ really. I know him from Narcos.
 [00:37:28] Unknown (Will or Jeremy):  
 The Viper.
 
-[00:37:28] Jeremy:  
+[00:37:28] Will:  
 Which one?
 
 [00:37:32] Will:  

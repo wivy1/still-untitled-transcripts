@@ -350,13 +350,13 @@ That's, it's mind boggling to think about.
 Oh my God! And that's not even that's. Oh, I can't even.
 
 [00:11:06] Norm:  
-I. It really felt like a small city
+It really felt like a small city
 
 [00:11:06] Adam:  
 Yeah.
 
 [00:11:06] Norm:  
-gets deployed because in San Francisco, where it plays, is in basically the the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
+gets deployed because in San Francisco, where it plays, is in basically the. We don't have a fairgrounds in the city proper, so it's the parking lot of our local baseball stadium.
 
 [00:11:20] Adam:  
 Oh yeah, yeah. That's where they always play.

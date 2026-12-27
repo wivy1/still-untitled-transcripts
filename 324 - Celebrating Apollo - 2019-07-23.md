@@ -599,7 +599,7 @@ No, I'm terribly sorry. I can't remember all the makers off the top of my head. 
 And now you want to build another one?
 
 [00:24:07] Adam:  
-I want to build some more. Oh yeah! I first of all, I definitely
+I want to build some more. Oh yeah! First of all, I definitely
 
 [00:24:07] Norm:  
 You need a hatch -
