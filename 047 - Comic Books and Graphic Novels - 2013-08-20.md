@@ -950,7 +950,7 @@ But with every writer and artist, you can separate the person from the work.
 Yes,
 
 [00:25:27] Norm:  
-absolutely, and Frank Miller did he did 300.
+absolutely, and Frank Miller did 300.
 
 [00:25:31] Will:  
 300 is great.

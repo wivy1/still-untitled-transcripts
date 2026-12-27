@@ -527,7 +527,7 @@ Absolutely.
 I think we have to do a springtime in New York trip outside of Maker Faire.
 
 [00:21:23] Adam:  
-Totally agree. It is it, his shop is an amazing wonderland, and I took a whole bunch of pictures this time
+Totally agree. His shop is an amazing wonderland, and I took a whole bunch of pictures this time
 
 [00:21:30] Will:  
 Did you follow the rules?

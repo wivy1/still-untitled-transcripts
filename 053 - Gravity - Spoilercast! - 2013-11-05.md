@@ -365,7 +365,7 @@ But I mean, so let's talk about that opening shot. It's 18 minutes long. It star
 You see the space shuttle in the Hubble.
 
 [00:08:07] Norm:  
-You see something smooth move very slowly across the screen on the right. And you wonder what that is, and if you're first of all, you're just basking in Earth. Right.
+You see something smooth move very slowly across the screen on the right. And you wonder what that is, and first of all, you're just basking in Earth. Right.
 
 [00:08:15] Will:  
 This is a gorgeous, gorgeous shot.

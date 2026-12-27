@@ -794,7 +794,7 @@ No, not only, I mean, yeah -
 Look, no, but I mean actually, in addition to inventing it himself -
 
 [00:24:03] Adam:  
-Doing it all alone. No, no, no. John Landis and I did an interview on the L.A. radio. It's on -
+Doing it all alone. No, no, no. John Landis and I did an interview on -
 
 [00:24:09] Will:  
 You can find it on the site.
