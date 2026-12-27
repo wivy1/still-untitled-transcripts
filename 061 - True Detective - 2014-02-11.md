@@ -950,7 +950,7 @@ well, we can spoil. Yeah, the premise. The premise, as we'll talk about, is Loui
 Right.
 
 [00:16:26] Norm:  
-And so that itself is world building. They're for callback 1995. There Clinton references.
+And so that itself is world building. They're for callback 1995. There are Clinton references.
 
 [00:16:32] Adam:  
 I mean, I will tell you, watching the third episode, I couldn't figure out because Louisiana is all like I was like, am I watching something from the '50s?

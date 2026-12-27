@@ -1217,7 +1217,7 @@ But it is totally conductive and fantastic. You can also buy it in copper. I act
 Cool.
 
 [00:36:09] Adam:  
-I also want to talk glues. If you are going to use, if you are going to get only a few kinds of glue my recommendation would be Elmer's glue,
+I also want to talk glues. If you are going to get only a few kinds of glue my recommendation would be Elmer's glue,
 
 [00:36:18] Will:  
 like white school glue,

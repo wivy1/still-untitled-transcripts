@@ -839,7 +839,7 @@ you got more time than you think. And it takes you know that
 time distortions. It's that and also, oh, only five minutes.
 
 [00:26:39] Adam:  
-Yeah, look, you know, the first time we did Letterman, it felt like it lasted all of about six seconds, and I'm sure that Dave could see all the jokes and responses coming from miles away because he's so he's you know when you practice anything, it slows down for you. But the key lesson to me is relax, relax, relax. Relax your body, relax your voice, relax your breathing, and you will do substantively better because you are more interesting to watch.
+Yeah, look, you know, the first time we did Letterman, it felt like it lasted all of about six seconds, and I'm sure that Dave could see all the jokes and responses coming from miles away because, you know, when you practice anything, it slows down for you. But the key lesson to me is relax, relax, relax. Relax your body, relax your voice, relax your breathing, and you will do substantively better because you are more interesting to watch.
 
 [00:27:04] Will:  
 So, hold on, I am going to go back again. Does that mean? I mean when you go in for a talk like South by, did you practice that? Were you practicing that in the hotel room? Were you practicing it before you came out, or had you just built the structure in your head and came and delivered it?
