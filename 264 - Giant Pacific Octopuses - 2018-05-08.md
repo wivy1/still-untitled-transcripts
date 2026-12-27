@@ -1208,7 +1208,7 @@ Yeah, I think you could probably solve it.
 Find out. Find out next time.
 
 [00:29:36] Adam:  
-If you can't resist shrimp, I believe you'll solve the puzzle quickly.
+If you can't resist shrimp, I believe you'll solve this puzzle quickly.
 
 [00:29:40] Will:  
 Cool. That's amazing. Yeah,

@@ -344,7 +344,7 @@ Yeah, she was very Bond villain.
 Very Bond villain had a distinct like her personality was her being mute. Not a spoiler, but yeah, she was a great character.
 
 [00:15:12] Adam:  
-So yeah, I yeah, man, I'll watch it again with you, Norm, when it comes out on.
+So yeah, man, I'll watch it again with you, Norm, when it comes out on.
 
 [00:15:18] Norm:  
 I would implore you. That's that. That's my hope. Like,

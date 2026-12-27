@@ -932,7 +932,7 @@ it's the best. What I need is a web browser plugin that for sites that track any
 Well, That would be smart,
 
 [00:18:39] Norm:  
-right? And then if you want it to curate, you want to curate your what Google thinks of you, then you can hit hit it.
+right? And then if you want it to curate, you want to curate your what Google thinks of you, then you can hit it.
 
 [00:18:44] Will:  
 I don't want to curate anything.
