@@ -479,7 +479,7 @@ alternative, and I was like, " You bastards, exactly!" But
 Like a movie director on a movie poster. Like,
 
 [00:32:11] Adam:  
-well, here's the rub. I don't think I have a copy of it right near me, but if you take the book jacket off my book, on the spine is still that old font, and I can't abide it. I can't bear to look at.
+well, here's the rub. I don't think I have a copy of it right near me, but if you take the book jacket off my book, on the spine is still that old font, and I can't abide it. I can't bear to look at it.
 
 [00:32:23] Mary Roach:  
 Ah, oh my God! I just talked to a guy. I just talked to you know, the podcast Sawbones.

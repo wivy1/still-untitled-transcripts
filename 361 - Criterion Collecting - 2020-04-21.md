@@ -284,7 +284,7 @@ Yeah,
 look, everyone involved, I like. Yeah,
 
 [00:17:29] Adam:  
-Cassavetes is really, really important in American filmmaking, and not not outside of film school doesn't get a lot of play, doesn't make a lot of top 10 lists. But like he's one of the sort of architects of the independent film business. He was doing independent film before it was called that, and the actors that he worked with early in his career, who then because of their incredible acting skills became big stars. I mean, there's this joke about how in the '70s they learned that ugly people could be movie stars.
+Cassavetes is really, really important in American filmmaking, and outside of film school doesn't get a lot of play, doesn't make a lot of top 10 lists. But like he's one of the sort of architects of the independent film business. He was doing independent film before it was called that, and the actors that he worked with early in his career, who then because of their incredible acting skills became big stars. I mean, there's this joke about how in the '70s they learned that ugly people could be movie stars.
 
 [00:18:02] Will:  
 But it's true.

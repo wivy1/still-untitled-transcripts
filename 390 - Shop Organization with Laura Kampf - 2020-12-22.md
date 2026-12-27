@@ -488,7 +488,7 @@ Awesome! You could increase the gluing surface area if you made it not vertical 
 Ooh! Oh, now we're getting funky. Yeah, cool. I will try that.
 
 [00:33:58] Adam:  
-It's been funny doing carpentry this week because number one, I forgot about the dust. I, it's just my whole life is dust right now. But I also forgot my. I used to say this. I find welding and steel way more forgiving than wood, and a lot. I was surprised when I first had that point of view, but I hold to it because if I screw something up in welding, it's way easier for me to fill it, grind it, and go back to zero. Whereas wood, it's like always just got to throw that piece out and start again.
+It's been funny doing carpentry this week because number one, I forgot about the dust. It's just my whole life is dust right now. But I also forgot my. I used to say this. I find welding and steel way more forgiving than wood, and a lot. I was surprised when I first had that point of view, but I hold to it because if I screw something up in welding, it's way easier for me to fill it, grind it, and go back to zero. Whereas wood, it's like always just got to throw that piece out and start again.
 
 [00:34:31] Laura:  
 Yes, yes, yes, yes. Wood is tricky, especially if you go into the fine woodworking stuff where it matters about moisture of the wood and your chisels really have to be sharp and movement and all of these things. Once you get to that level, it gets tricky. I try to ignore all of these facts and just try to have fun.

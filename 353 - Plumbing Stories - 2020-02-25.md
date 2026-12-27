@@ -1301,7 +1301,7 @@ what on earth is that?
 Was that my Siri? Oh, Siri, somehow I said something that she thought. I didn't. Stop! Stop! Anyway. Uh. Yes, maker cosplay the open source sharing economy of the make of the cosplay community and the maker community. I'm like I love when those two intersect on this deep level, and we plan to help.
 
 [00:31:23] Will:  
-So you want to see some places where people could come and take the. The hard-earned lessons and share them with other people so that they are less hard-earned.
+So you want to see some places where people could come and take the hard-earned lessons and share them with other people so that they are less hard-earned.
 
 [00:31:29] Adam:  
 Yeah, because what have we been doing the last few years, but just covering wonderful innovations by all sorts of different people working in their shops across the country. It's time to like codify more and more of that sharing of information.
