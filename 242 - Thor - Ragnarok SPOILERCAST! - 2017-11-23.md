@@ -335,7 +335,7 @@ Right, and I, as soon as I realized that was Karl Urban, I was like, " Oh, this 
 Well, so
 
 [00:19:19] Norm:  
-Thor, Thor fits in the film festival.
+Thor fits in the film festival.
 
 [00:19:21] Will:  
 Another entry for the Karl Urban film festival. That's all I was thinking the entire time.

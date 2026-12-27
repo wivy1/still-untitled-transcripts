@@ -641,7 +641,7 @@ It's like a super special interest.
 It is a very weird interest. But so what I'm wondering is, do you have a like a specific go to project that's your kind of like get your oil back in your joints project?
 
 [00:33:13] Laura Kampf:  
-I usually try to improve my shop and try some try to find something that I can make the background nicer or build a new shelf or try to figure out a new organizing system. That is what makes me very very happy.
+I usually try to improve my shop and try to find something that I can make the background nicer or build a new shelf or try to figure out a new organizing system. That is what makes me very very happy.
 
 [00:33:24] Adam:  
 I totally agree. Yeah.
@@ -650,7 +650,7 @@ I totally agree. Yeah.
 Yeah, I mean, I can tell by the way.
 
 [00:33:28] Adam:  
-I finally I realize it's about probably 15 to 20 percent of what I do in the shop is just infrastructure. Just figuring out a new place to put a shelf, or looking at that - that pile's been there for three months. Maybe I need to make a shelf space for it.
+Finally I realize it's about probably 15 to 20 percent of what I do in the shop is just infrastructure. Just figuring out a new place to put a shelf, or looking at that - that pile's been there for three months. Maybe I need to make a shelf space for it.
 
 [00:33:44] Laura Kampf:  
 Yes, and that's another cool aspect about YouTube because with these videos, I get to share my shop, which is the heart of everything for me. And if I'm just there selling my products or doing client work, they don't get to see the best part of it.
