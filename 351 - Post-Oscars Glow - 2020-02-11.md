@@ -1310,7 +1310,7 @@ Space cruise.
 I don't know if we'll have a podcast next week. We might, but it might be on location somewhere because we're doing a little bit of traveling, international travel. I think we're not embargoed to say that we're visiting some of our best friends around the world..
 
 [00:33:18] Adam:  
-We should do a tally up of how many different out, international travel locations we've traveled to because Joey and I have been to the corners of the world together.
+We should do a tally up of how many different out, international locations we've traveled to because Joey and I have been to the corners of the world together.
 
 [00:33:24] Will:  
 You went to Australia. You went to New Zealand. You went to

@@ -416,7 +416,7 @@ Yes. So I didn't turn on subtitles. My favorite scene was when Cary Grant comes 
 Yeah.
 
 [00:16:54] Will:  
-And they've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it's it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
+And they've locked the MacGuffin in the desk, and they're on the phone, and they're running, I think, three or four different simultaneous phone calls between the two of them, while running interference on anybody who comes to the door, and it is just the most like madcap slapstick four minute scene, and like it's interesting because the cinematography is really straightforward. Yeah, it's a straight shot across the table, and you just see all these phones sitting around, and she has one thing up to one ear, one thing up the other. They're leaning around, they're using the physicality of the phones. It's very good. It made me very happy the whole way.
 
 [00:17:35] Norm:  
 It's I Love Lucy, right?
