@@ -521,7 +521,13 @@ Yeah. So if you are going to invest in these and you want them to hold weight, I
 UHMW.
 
 [00:20:07] Adam:  
-UHMW is a type of bearing plastic that, if you look it up, UHMW, you can buy scraps of this on eBay, or you can buy it in sheets at any supplier like McMaster-Carr. It stands for ultra high molecular weight plastic, and you can buy it in white or black. It's easy to drill, easy to sand, easy to machine. It doesn't gall up like nylon does, but it has this very specific property that's awesome. We used it. I first used it in the theater industry. Its main mechanical property is that it feels a little like Teflon in its density, but not slippery like that. But UHMW has this property that the harder you push on it, the better it slides. Wow. So the runners on your refrigerator. That's UHMW.
+UHMW is a type of bearing plastic that, if you look it up, UHMW, you can buy scraps of this on eBay, or you can buy it in sheets at any supplier like McMaster-Carr. It stands for ultra high molecular weight plastic, and you can buy it in white or black. It's easy to drill, easy to sand, easy to machine. It doesn't gall up like nylon does, but it has this very specific property that's awesome. We used it. I first used it in the theater industry. Its main mechanical property is that it feels a little like Teflon in its density, but not slippery like that. But UHMW has this property that the harder you push on it, the better it slides.
+
+[00:20:48] Norm:  
+Wow.
+
+[00:20:49] Adam:  
+So the runners on your refrigerator. That's UHMW.
 
 [00:20:52] Will:  
 Oh, okay.

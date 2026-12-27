@@ -239,7 +239,7 @@ So the it went off really well.
 That's great.
 
 [00:08:25] Adam:  
-It went off. The piece went very well. I I'm I was very happy with how it came off. Immediately upon leaving the stage, one of the Karamazov brothers came over and said that was wonderful. And then he, the Karamazov brothers, do a thing called a Chautauqua, the old time Chautauqua, which is what people don't realize is that the precursor to the TED Talk was happening in the '10s and '20s all over the United States, which were these effectively traveling lecture road entertainment shows called Chautauquas.
+It went off. The piece went very well. I was very happy with how it came off. Immediately upon leaving the stage, one of the Karamazov brothers came over and said that was wonderful. And then the Karamazov brothers do a thing called a Chautauqua, the old time Chautauqua, which is what people don't realize is that the precursor to the TED Talk was happening in the '10s and '20s all over the United States, which were these effectively traveling lecture road entertainment shows called Chautauquas.
 
 [00:08:53] Will:  
 You didn't have radio or TV to watch, so people went out to the Community hall at night and the Moose Lodge,
