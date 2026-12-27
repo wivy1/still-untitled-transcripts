@@ -623,7 +623,7 @@ Right?
 Right, right.
 
 [00:23:17] Norm:  
-So John Scalzi wrote a piece on his blog, his impressions of the film, and he says like he doesn't care about plot holes and nitpicking, and there was plenty of nitpicking for fans to be have. Some people thrive on it. It's entire. I mean, if you treat Star Wars like a religion, you're going to do that. Like Star Wars is a myth, right? And you can view this film as this is a story from a long time ago, far far away, as told by. Now it's stories passed down, and even if you watch it through the lens of this is all told by C-3PO or R2 at the end of it all,
+So John Scalzi wrote a piece on his blog, his impressions of the film, and he says like he doesn't care about plot holes and nitpicking, and there was plenty of nitpicking for friends that we have. Some people thrive on it. It's entire. I mean, if you treat Star Wars like a religion, you're going to do that. Like Star Wars is a myth, right? And you can view this film as this is a story from a long time ago, far far away, as told by. Now it's stories passed down, and even if you watch it through the lens of this is all told by C-3PO or R2 at the end of it all,
 
 [00:23:50] Adam:  
 right,
@@ -650,7 +650,7 @@ the way this, I so again, if you are listening to this and you haven't watched t
 Too late,
 
 [00:24:13] Adam:  
-but the that central thread of the conflict between of Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
+but that central thread of the conflict between Kylo with his good side and Rey with the bad side of being able to see the totality of the Force was really lovely, and I can't remember I said it on the podcast or just in my head, but I did have a suspicion that the Last Jedi meant that Jedi were not. A ex an exclusive order, but that the force was something that anybody could access.
 
 [00:24:42] Will:  
 Ben says that in the first Obi Wan Kenobi says in the first movie it flows through all of us. It's between the rock and the stone, and Yoda says in the second movie. Like

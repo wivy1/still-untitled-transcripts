@@ -311,7 +311,7 @@ The pithy pedantic. The pithy pedantic. It’s a new children’s book.
 I'm more than happy to watch, and other people who have since bought the set because I think you can buy it overseas now. I enjoy watching their videos too of them building. There's some really really great ones out there. People are like just meticulous in how they made like they've done stop motion videos really. Beautiful, like it's relaxing to watch people assemble Lego.
 
 [00:12:50] Adam:  
-And finishing that beautiful, it was about 33 inches long. It's a large, yeah, it's a large model. Got me to pull down my DeAgostini Falcon. I've been a subscriber to the net to the DeAgostini Millennium Falcon. It's 100 separate steps, a separate issues. You get four per month for two years, and it's $50 a month. So I guess I paid just under $1,000 for this thing, which is honestly for a 32 inch model kit of the Millennium Falcon, which is the size of the studio scale one for Empire Strikes Back. It's pretty damn good deal.
+And finishing that beautiful, it was about 33 inches long. It's a large, yeah, it's a large model. Got me to pull down my DeAgostini Falcon. I've been a subscriber to the DeAgostini Millennium Falcon. It's 100 separate steps, a separate issues. You get four per month for two years, and it's $50 a month. So I guess I paid just under $1,000 for this thing, which is honestly for a 32 inch model kit of the Millennium Falcon, which is the size of the studio scale one for Empire Strikes Back. It's pretty damn good deal.
 
 [00:13:27] Jeremy Williams:  
 I didn't know it was the same size.

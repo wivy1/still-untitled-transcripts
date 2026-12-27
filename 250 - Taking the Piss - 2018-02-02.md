@@ -623,7 +623,7 @@ Oh, it's so pretty amazing to see.
 We have some of those photos. I'm going to put them in the video. So you guys can check those out.
 
 [00:18:12] Adam:  
-Cool. The fans were there's a very regular thing we hear from the fans, and I might have said this last. I came in the last time I came back from the tour. If a if someone in their late 20s comes up. I they grew up on my show. If someone in their early 20s shows up, what they say is, " I got them through high school math, and Michael Stevens got them through college physics." And there was that repeated refrain: " Like Michael's demographic is about 10 years younger than mine, which totally makes sense." And that that that fan split of doing the meet and greets each night and meeting these different Australian fans who Vsauce and MythBusters had meant something to. It's never-endingly inspiring. People kept bringing us stuff that they'd made and bringing us pictures of stuff that they'd built. That that was great, and the crowds in Australia were, if anything, better than the last time I toured with Jamie. They were really enthusiastic, loving, great crowd.
+Cool. The fans were there's a very regular thing we hear from the fans, and I might have said this last. I came in the last time I came back from the tour. If someone in their late 20s comes up, they grew up on my show. If someone in their early 20s shows up, what they say is, " I got them through high school math, and Michael Stevens got them through college physics." And there was that repeated refrain: " Like Michael's demographic is about 10 years younger than mine, which totally makes sense." And that that that fan split of doing the meet and greets each night and meeting these different Australian fans who Vsauce and MythBusters had meant something to. It's never-endingly inspiring. People kept bringing us stuff that they'd made and bringing us pictures of stuff that they'd built. That that was great, and the crowds in Australia were, if anything, better than the last time I toured with Jamie. They were really enthusiastic, loving, great crowd.
 
 [00:19:08] Will:  
 This is the first time you went to Australia with Michael, right?
@@ -779,7 +779,7 @@ Usually and you know the answer was basically hey there's an understudy. And one
 Fascinating.
 
 [00:25:33] Will:  
-Yeah, it was super good. Ord camp. If you have a chance to go to a Foo Camp, a Foo Foo Camp like thing, highly recommend it. If you think it sounds cool, start one yourself. Like Ord camp had 400 people, 450 people. They're basically as big as they can get for the space they have now. I think, and it started as 35 people or 50 people 10 years ago. Now, so
+Yeah, it was super good. Ord camp. If you have a chance to go to a Foo Camp, a Foo Camp like thing, highly recommend it. If you think it sounds cool, start one yourself. Like Ord camp had 400 people, 450 people. They're basically as big as they can get for the space they have now. I think, and it started as 35 people or 50 people 10 years ago. Now, so
 
 [00:25:54] Adam:  
 I so want to go. I've never been able to make the time work. We were in New Zealand.
