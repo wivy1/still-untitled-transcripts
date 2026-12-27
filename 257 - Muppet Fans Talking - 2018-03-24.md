@@ -632,7 +632,7 @@ I loved hearing Frank talk about the variegated history of Miss Piggy, how two d
 It's more of a Yoda when you do it, but it's close.
 
 [00:19:19] Adam:  
-And he did it several times, and you realize, right, this is he's finding this intersection to get into the character. And then they show the characters doing the stuff. They also did this lovely convention within the film, which is the pup talking about being a puppeteer is talking about physical discomfort.
+And he did it several times, and you realize, right, this is he's finding this intersection to get into the character. And then they show the characters doing the stuff. They also did this lovely convention within the film, which is the pup talking about being a Muppeteer is talking about physical discomfort.
 
 [00:19:19] Unknown speaker:  
 Yeah.

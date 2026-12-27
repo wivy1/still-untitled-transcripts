@@ -863,10 +863,10 @@ like, look! If you look at, it's fascinating to look at like late '60s science f
 yeah,
 
 [00:21:28] Will:  
-you're like you're solid 80% of the way there, guys.
+you're like you're a solid 80% of the way there, guys.
 
 [00:21:57] Adam:  
-They, I there's also the fact that all the beautiful flat screen computer screens in 2001 also have these big push buttons next to them.
+There's also the fact that all the beautiful flat screen computer screens in 2001 also have these big push buttons next to them.
 
 [00:21:57] Norm:  
 Yeah,

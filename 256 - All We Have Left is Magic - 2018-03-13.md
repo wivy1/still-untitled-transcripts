@@ -266,7 +266,7 @@ and so on and so like it's incredible. It's an incredible, incredible thing. Thi
 I remember being when the movie came out, like doing searches to find out the toys from this. And Hot Toys was supposed to do a version of this. A figure came out a couple years ago, which I have in my collection, and it's lovely. But this is really this is one of the best pieces in my whole collection, and you know I love Phil. I owe him a deep life debt. Someday he will call upon me, Adam.
 
 [00:06:40] Norm:  
-It's funny. Well, Last time I visited Phil, he was doing his most recent Kickstarter for Mad God, and they were doing some puppets, and he is work still working on Mad God, and which is a stop motion short film. Unending, many parts
+It's funny. Well, Last time I visited Phil, he was doing his most recent Kickstarter for Mad God, and they were doing some puppets, and he is still working on Mad God, and which is a stop motion short film. Unending, many parts
 
 [00:06:54] Adam:  
 been doing for like 20 years. It's amazing

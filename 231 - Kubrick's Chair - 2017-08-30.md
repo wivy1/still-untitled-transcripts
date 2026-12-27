@@ -686,7 +686,7 @@ yeah,
 You guys needed some more cons in your lives.
 
 [00:15:39] Adam:  
-I mean, yeah, it's not like we need more things to go traveled to, but this one for a first year con, it was fantastic. The energy from people, like I said, was really lovely. I love. I'm going to. The only reason No Face didn't go down is that he Kaonashi needs a refurb. I need to resew all of his costume parts and make put him on a mannequin so he can travel.
+I mean, yeah, it's not like we need more things to go travel to, but this one for a first year con, it was fantastic. The energy from people, like I said, was really lovely. I love. I'm going to. The only reason No Face didn't go down is that he Kaonashi needs a refurb. I need to resew all of his costume parts and make put him on a mannequin so he can travel.
 
 [00:16:00] Will:  
 We learned that he did not travel well when we took him to San Diego that first year.
