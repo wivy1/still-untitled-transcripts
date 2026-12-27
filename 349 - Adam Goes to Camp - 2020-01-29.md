@@ -650,10 +650,10 @@ That's real werewolf talk, right there.
 I'm a producer, so if I see a lag, I'm going to push the game away from the lag, which means I'm very aggressive, and I'm always pointing out any little tells I can see, and I'm usually wrong about what I'm surmising from those tells. But I also like I don't mind being the villain Gotham needs. So I had so much fun playing like four straight hours.
 
 [00:20:23] Will:  
-Were you the werewolf? Straight
+Were you the werewolf ever?
 
 [00:20:24] Adam:  
-werewolf. I was never the werewolf. I've only ever been the werewolf once in my life.
+I was never the werewolf. I've only ever been the werewolf once in my life.
 
 [00:20:27] Will:  
 So it's straight werewolf.

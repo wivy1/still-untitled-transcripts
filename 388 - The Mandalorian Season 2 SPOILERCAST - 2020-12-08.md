@@ -443,7 +443,7 @@ Nevarro Nevarro. Right, where Carl Weathers is now, like the magistrate. And the
 Somewhat abandoned or undermanned.
 
 [00:27:04] Norm:  
-This one felt a little bit like a filler episode because there was so much promise in the episode right before of seeing Ahsoka Tano. Like Bo-Katan says, you got to find Ahsoka Tano. Go to Corvus. That's where we're going to find her, and we're all bracing for it. And it wasn't until the episode after this, and so I was like, it was. It felt like it. It felt like you know like a roadblock a pullback.
+This one felt a little bit like a filler episode because there was so much promise in the episode right before of seeing Ahsoka Tano. Like Bo-Katan says, you got to find Ahsoka Tano. Go to Corvus. That's where we're going to find her, and we're all bracing for it. And it wasn't until the episode after this, and so I was like, it felt like you know like a roadblock.
 
 [00:27:31] Adam:  
 I feel like it's a pulling back on the reins, and I think that makes sense. You when you have something as important as Ahsoka Tano showing up in the live action series. And played by Rosario Dawson, who's so amazing. I thought it was nice that they made us wait an extra. I mean, we heard about her. Was the first time we heard her name in the Bo-Katan episode?

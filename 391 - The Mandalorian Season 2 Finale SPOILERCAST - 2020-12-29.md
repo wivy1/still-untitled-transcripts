@@ -644,13 +644,13 @@ Burn it with fire. I mean, they specifically didn't have him emote too much.
 Yeah.
 
 [00:30:43] Norm:  
-And so I'm I I think at least I'm I don't I'm glad they didn't recast, right? Like they didn't just have Sebastian Stan in a wig.
+And so I think at least I'm I don't I'm glad they didn't recast, right? Like they didn't just have Sebastian Stan in a wig.
 
 [00:30:50] Adam:  
 Oh no no no no
 
 [00:30:52] Norm:  
-Right. It's I think it would be tough for them to do that. So it had to be a CG overlay on top of a body double for the action.
+Right. I think it would be tough for them to do that. So it had to be a CG overlay on top of a body double for the action.
 
 [00:31:01] Adam:  
 There's an aspect that I found super thrilling, which is at At '83, so at 16, when I saw Jedi, I remember being moved about how far Luke had come since Empire.

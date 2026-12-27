@@ -1577,7 +1577,7 @@ It was a beautiful exhibit, and Joseph Becker took us through it. It was. Stunni
 That's cool.
 
 [00:47:19] Adam:  
-Yeah. We we are we got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a ginormous year for Tested in all of the fronts that we play in, and I'm really excited to start unveiling the different aspects.
+Yeah. We got some things in the can this week that will air in January. There's some really really fun stuff being plotted and planned for next year. Seriously, 2020 is shaping up to be a ginormous year for Tested in all of the fronts that we play in, and I'm really excited to start unveiling the different aspects.
 
 [00:47:42] Will:  
 How long are the spacesuits at MoMA at SF MoMA?

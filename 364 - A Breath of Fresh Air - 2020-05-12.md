@@ -260,7 +260,7 @@ And yeah, and that’s not -
 also more money.
 
 [00:15:34] Norm:  
-Yes, and that's not to discount the like personal value or utility in that last 1%, or in the perceived value because perceived value is a form of value, right? It's just knowing who's making the ask. If the person making the ask is the type of person that really that's what they want to pay the extra because they get a lot from that part of it. Then that might be right.
+Yes, and that's not to discount the like personal value or utility in that last 1%, or in the perceived value because perceived value is a form of value, right? It's just knowing who's making the ask. If the person making the ask is the type of person that really that's what they want. They want to pay the extra because they get a lot from that part of it. Then that might be right.
 
 [00:15:55] Adam:  
 Yeah, well, no, look, I - it’s like it's. I mean, very specifically for all of the obvious reasons, I am not looking to spend money right now, but I can certainly see a point in the future where. A windfall came in, and I thought to myself, " I am going to go buy the Cadillac of Chucks, and I'm going to love that thing till the end of my days." You know, that is that type of pleasure of augmenting and upgrading your stuff is a deep and abiding pleasure, and it's really like I've pursued it at many points in my life, just not right now.
