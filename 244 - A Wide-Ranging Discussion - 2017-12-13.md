@@ -1058,7 +1058,7 @@ And the bit basically said, " Look, Rowan Atkinson originally in the script was 
 right?
 
 [00:29:08] Will:  
-But also would have completely ruined the movie if they made it really explicit and clear in the telling of the film. So anyway." So I watched Love Actually for the first time. It was I was entertained.
+But also would have completely ruined the movie if they made it really explicit and clear in the telling of the film. So anyway." So I watched Love Actually for the first time. I was entertained.
 
 [00:29:19] Norm:  
 That's your Christmas movie, alternative Christmas movie of choice.

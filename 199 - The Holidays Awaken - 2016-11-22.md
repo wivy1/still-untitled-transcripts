@@ -341,7 +341,7 @@ Wow.
 Yeah.
 
 [00:08:27] Norm:  
-All right. Yeah. High recommendations. Yeah. Do you guys watch movies with families or friends in on Thanksgiving weekend?
+All right. Yeah. High recommendations. Yeah. Do you guys watch movies with families or friends on Thanksgiving weekend?
 
 [00:08:27] Adam:  
 Oh,
