@@ -320,7 +320,7 @@ right? It was really cool.
 That's a that is a very designy thing to do.
 
 [00:09:26] Adam:  
-Yeah. So in 1980. In 1986, Christmas of 1986, Bob, I had called him and he called me and he said, " Listen, I could use you for about three days. I need you to wrap my Christmas presents and take them to the post office." And then I went in and met with him, and he was like, " Bob is like the quintessential white rabbit kind of dude. It's very there's always stuff going on, and he's very you know, frenetic." And he said, "
+Yeah. So in 1986, Christmas of 1986, Bob, I had called him and he called me and he said, " Listen, I could use you for about three days. I need you to wrap my Christmas presents and take them to the post office." And then I went in and met with him, and he was like, " Bob is like the quintessential white rabbit kind of dude. It's very there's always stuff going on, and he's very you know, frenetic." And he said, "
 
 [00:09:52] Will:  
 How is he an animator?"

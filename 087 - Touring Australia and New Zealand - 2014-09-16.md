@@ -1154,7 +1154,7 @@ You know what I've started doing over the last few years is is I add. It only wo
 Yeah.
 
 [00:36:11] Will:  
-So anything that I've been to, like that, I if I'm in a city that I've been to before and I've had good meals, I can just go hit. Hey, here's what's near in the bookmarks, and you get a list of like five awesome things.
+So anything that I've been to, like that, if I'm in a city that I've been to before and I've had good meals, I can just go hit. Hey, here's what's near in the bookmarks, and you get a list of like five awesome things.
 
 [00:36:27] Adam:  
 Yeah. Oh, and thanks to the California legislature, you can no longer be sued for a bad Yelp review.

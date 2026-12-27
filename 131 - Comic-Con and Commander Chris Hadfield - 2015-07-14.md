@@ -554,10 +554,10 @@ LCVG, liquid cooling ventilation garment.
 It's the mesh shirt with the tubes running through it.
 
 [00:18:55] Chris Hadfield:  
-Yeah, yeah, we wear them when we're training underwater. But those ones they're connected to an umbilical, so there's a big chiller outside that's pumping cold water around your body the whole time you're in there. And it's weird if you get a little hot, you say, could you turn down my suit? You just announce it to the world. Could someone please turn my temperature down? And you get a little cooler. It's kind of weird. But then on the space walking suit outside the space shuttle or the space station. There's a dial on your chest. The printing on it is backwards because you have to be able to read it in the mirror on your wrist, and it just chooses how much of that cooling water is going to go through the flash evaporator and how much is just going to keep recirculating around your bodies. It works works pretty well.
+Yeah, yeah, we wear them when we're training underwater. But those ones they're connected to an umbilical, so there's a big chiller outside that's pumping cold water around your body the whole time you're in there. And it's weird if you get a little hot, you say, could you turn down my suit? You just announce it to the world. Could someone please turn my temperature down? And you get a little cooler. It's kind of weird. But then on the space walking suit outside the space shuttle or the space station. There's a dial on your chest. The printing on it is backwards because you have to be able to read it in the mirror on your wrist, and it just chooses how much of that cooling water is going to go through the flash evaporator and how much is just going to keep recirculating around your bodies. It works pretty well.
 
 [00:19:35] Adam:  
-I was I did a test in my house a couple of weeks ago.
+I did a test in my house a couple of weeks ago.
 
 [00:19:38] Chris Hadfield:  
 Your house is different than my house.

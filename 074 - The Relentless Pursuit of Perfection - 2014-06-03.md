@@ -742,11 +742,8 @@ Yes, keep changing. I also don't use whole sheets of sandpaper. I rarely use who
 [00:28:32] Will:  
 When I realized that my orbital sander was sized to take a quarter of a sheet of sandpaper,
 
-[00:28:38] Unknown speaker:  
-Yes.
-
 [00:28:38] Will:  
-it's like, oh, this changes everything. I've sanded four times as much. Yes. Yeah. Anyway. Exactly. So I think that's a good. I think that's a good place to end. Anything else?
+Yes. It's like, oh, this changes everything. I've sanded four times as much. Yes. Yeah. Anyway. Exactly. So I think that's a good place to end. Anything else?
 
 [00:28:47] Adam:  
 I think that's a good place to end. I'll tell you something. This is a great place for questions in the comments for this podcast. I'd love anyone to have specific questions about hiding crimes and workflow and stuff like that. I know there's stuff that we're not thinking about that would be fun to cover in this topic, and we can include it the next time. We do some of that.

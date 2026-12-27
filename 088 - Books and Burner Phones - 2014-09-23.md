@@ -593,7 +593,7 @@ What?
 Did you play a lot of Snake?
 
 [00:12:44] Adam:  
-I looked for the first thing I did was look for Snake. It wasn't on the phone.
+The first thing I did was look for Snake. It wasn't on the phone.
 
 [00:12:48] Norm:  
 Oh, that's a bummer. So. If you're gonna use a crappy Nokia,

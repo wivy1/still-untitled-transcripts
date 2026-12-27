@@ -695,7 +695,7 @@ And speaking of actual positive and negative results of research, I have to say 
 If you are going to post them,
 
 [00:25:14] Adam:  
-if you are going to post them, if you are going to post it so that people can see what you are doing. Again, I am big about the open-source stuff, and yes, I am protecting some sources of stuff that I am not supposed to know about, or people want to keep close, and we all do that in the prop community. But if you are going to put pictures of your stuff up online, make it nice so I can see it when I go. When I go to your props, I feel look. Amazon does the same thing in large image. Boom, whole window comes up with the image the same size.
+if you are going to post them, if you are going to post it, post it so that people can see what you are doing. Again, I am big about the open-source stuff, and yes, I am protecting some sources of stuff that I am not supposed to know about, or people want to keep close, and we all do that in the prop community. But if you are going to put pictures of your stuff up online, make it nice so I can see it when I go. When I go to your props, I feel look. Amazon does the same thing. Enlarge image. Boom, whole window comes up with the image the same size.
 
 [00:25:39] Will:  
 Sometimes it's big though. It's like 30% of the time.

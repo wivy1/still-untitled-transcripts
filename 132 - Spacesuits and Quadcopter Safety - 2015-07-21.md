@@ -1091,10 +1091,10 @@ over the years. He's had them signed by Keir Dullea and other people from 2001. 
 I can only imagine.
 
 [00:33:07] Adam:  
-I don't know how he did it. He had the parts made, but then he did all the final assembly. He's a triple threat. He does the sewing, he does the mold making, does the actual fabrication. And they're just. I couldn't be happier with these suits. They're wonderful.
+I don't know how he did it. He had the parts made, but then he did all the final assembly. He's a triple threat. He does the sewing, he does the mold making, does the actual fabrication. And they're just. I couldn't be happier with these suits. They're—
 
 [00:33:21] Will:  
-So what’s the URL again?
+Pretty good. So what’s the URL again?
 
 [00:33:24] Adam:  
 I know. I made Chris sign my lunchbox. The
