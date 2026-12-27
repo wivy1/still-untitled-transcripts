@@ -383,7 +383,7 @@ Ta ta ta.
 If I remember, I'll edit this out, but I probably won't remember. I'll be perfectly honest.
 
 [00:12:53] Adam:  
-We are going to the resort, Qasr Al Sarab Desert Resort. Now, apparently, they shot some of the new Star Wars film out here, and it's totally clear why. I we it's two hours, it's 200 kilometers south of Abu Dhabi, due south. So you're about 20 clicks from the Saudi border, in a place called the Empty Quadrant. I think it's one of the largest unbroken deserts in the world. It is amazing.
+We are going to the resort, Qasr Al Sarab Desert Resort. Now, apparently, they shot some of the new Star Wars film out here, and it's totally clear why. It's two hours, it's 200 kilometers south of Abu Dhabi, due south. So you're about 20 clicks from the Saudi border, in a place called the Empty Quadrant. I think it's one of the largest unbroken deserts in the world. It is amazing.
 
 [00:13:22] Will:  
 Just sand dunes.

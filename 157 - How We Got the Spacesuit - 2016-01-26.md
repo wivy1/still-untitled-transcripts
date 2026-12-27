@@ -299,7 +299,7 @@ I do too. Everyone should work in the food service industry. My kids that we've 
 Did it change the way they went to restaurants? Their behavior.
 
 [00:10:34] Adam:  
-Well we have a funny relationship with restaurants because we're frequently going to a place where the you know the restaurant knows who I am, and sometimes people get excited and they send out other stuff, and so I I can’t, I've always tried to tell them this isn't real. This is a passing thing. This is you know this is really great. Therefore, if someone ever gives you a dish, I add that cost of the dish to the check and tip based on that, not on the number they've given me,
+Well we have a funny relationship with restaurants because we're frequently going to a place where, you know, the restaurant knows who I am, and sometimes people get excited and they send out other stuff, and so I I can’t, I've always tried to tell them this isn't real. This is a passing thing. This is you know this is really great. Therefore, if someone ever gives you a dish, I add that cost of the dish to the check and tip based on that, not on the number they've given me,
 
 [00:11:01] Will:  
 and that counts if they do like a make good too, right? Like if the guy's like, " Hey, I'm sorry, this is taking so long. Here's an extra beer," then you tip based on the Yeah.
