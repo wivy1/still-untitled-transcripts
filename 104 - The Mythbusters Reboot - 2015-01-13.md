@@ -479,7 +479,7 @@ Exactly. So one of the things that we'll do that we that we've been doing is lik
 And then you got to clean up afterwards,
 
 [00:16:23] Adam:  
-right? And so that's the kind of stuff we've been doing. Being able having a three member camera crew gives us the luxury of being able to go back over that stuff and pull out just some of the most awesome shots.
+right? And so that's the kind of stuff we've been doing. Having a three member camera crew gives us the luxury of being able to go back over that stuff and pull out just some of the most awesome shots.
 
 [00:16:35] Norm:  
 How involved are you in the post production, the sign posting?
@@ -605,7 +605,7 @@ Oh God, no, no, no, no, no, no, no, no, because that's all about the timing and 
 You guys are just setting them up to then succeed and make the pieces. Yeah,
 
 [00:21:40] Adam:  
-I mean, I just remember our first cameraman, Paul Henry, who's An amazing, amazing cameraman and one of the sweetest humans alive, and was so great as like a trainer cameraman for us because we'd finish to take the camera and he just look over and go, " I thought that was great."
+I mean, I just remember our first cameraman, Paul Henry, who's An amazing, amazing cameraman and one of the sweetest humans alive, and was so great as like a trainer cameraman for us because we'd finish a take to camera and he'd just look over and go, " I thought that was great."
 
 [00:21:55] Will:  
 That's it, and that and when you're starting out and you haven't done because Norman and I did this too, like we started out with no video experience basically.

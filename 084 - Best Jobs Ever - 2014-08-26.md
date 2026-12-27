@@ -410,7 +410,7 @@ Background.
 can you watch old cartoons and see any mistakes where like the layering is wrong? And so like Fred is brighter and
 
 [00:12:36] Adam:  
-no, that would usually that would end up being reshot or cut in.
+No, that would usually end up being reshot or cut in.
 
 [00:12:40] Will:  
 Because once you've done the paintings, the reshooting is not. I mean, it's time consuming. I'm sure.

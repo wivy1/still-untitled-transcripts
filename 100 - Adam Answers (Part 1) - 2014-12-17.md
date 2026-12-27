@@ -971,7 +971,7 @@ I have it in a portfolio and I show a physical document. I don't email those doc
 oh. I'm saying if you didn't take the photos, how would you? How would you?
 
 [00:35:13] Adam:  
-Because like, well, you could say you could and you could probably take you could probably find screenshots or screen grabs and stuff like that to show to but
+Because like, well, you could probably find screenshots or screen grabs and stuff like that to show to but
 
 [00:35:22] Will:  
 but that's not like unedited work.
