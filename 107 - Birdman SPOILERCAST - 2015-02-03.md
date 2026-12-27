@@ -365,7 +365,7 @@ Oh my god, that was okay. Wow, true spoiler.
 Back to spoilers. I haven't seen. I don't think I want that spoiled.
 
 [00:07:46] Adam:  
-No, we don't have. We shouldn't spoil for you.
+No, we don't have to. We shouldn't spoil for you.
 
 [00:07:46] Unknown speaker:  
 Okay,

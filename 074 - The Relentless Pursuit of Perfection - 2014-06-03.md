@@ -161,7 +161,7 @@ Yes.
 Did it ever feel like the design of those characters at that time was a reflection of the type of things they would be doing, the puppetry they would be doing? For example, they were constrained because they knew it had to be a maquette of these proportions.
 
 [00:04:00] Adam:  
-Right. Well, I mean, I think of course. I mean, any good designer is going to do that. The thing with Baker is that he and his His engineering is so amazing that he's able to. That actually is not a restriction.
+Right. Well, I mean, I think of course. I mean, any good designer is going to do that. The thing with Baker is that his engineering is so amazing that he's able to. That actually is not a restriction.
 
 [00:04:14] Unknown speaker:  
 Mm-hmm.

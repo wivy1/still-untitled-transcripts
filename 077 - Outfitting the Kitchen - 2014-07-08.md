@@ -1562,7 +1562,7 @@ it was amazing I'm gonna try it we'll try it
 totally should try it.
 
 [00:40:10] Will:  
-I think on that note. I think on that note, we're going to.
+I think on that note, we're going to.
 
 [00:40:13] Adam:  
 Toilet brush is the most and strangest of your kitchen implements, and yet

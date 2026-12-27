@@ -50,7 +50,7 @@ A rare occurrence. I woke up and heard the. Shh. Shh. Of the garbage truck,
 Uh-huh.
 
 [00:01:34] Adam:  
-and made it downstairs in time to get my garbage off the street.
+and made it downstairs in time to get my garbage on the street.
 
 [00:01:46] Will:  
 You made the run

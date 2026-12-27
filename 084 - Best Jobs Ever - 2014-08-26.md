@@ -167,7 +167,7 @@ I mean, just to be clear,
 yeah,
 
 [00:03:32] Will:  
-we can't the terrible jobs. Like, I had jobs that I didn't stay in because I didn't like the people, or didn't want to be become that person,
+we can't the terrible jobs. Like, I had jobs that I didn't stay in because I didn't like the people, or didn't want to become that person,
 
 [00:03:32] Adam:  
 right?
