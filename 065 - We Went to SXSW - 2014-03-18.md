@@ -398,7 +398,7 @@ has it.
 Oh, really? The S's are on the.
 
 [00:07:51] Adam:  
-It's not the S's, but it is. It’s a shield. It's got a waffle pattern.
+It's not the S's, but it is. It's got a waffle pattern.
 
 [00:07:54] Will:  
 Okay.

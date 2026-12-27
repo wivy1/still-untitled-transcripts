@@ -239,7 +239,7 @@ It is really, really beautiful, isn't it? And the 3D isn't overbearing. Sorry, t
 I told you that people are working upstairs, right?
 
 [00:05:31] Adam:  
-That is the electrician. Don't worry about it, everyone. It's cool. Sorry about the extra noise.
+That is the electrician. Don't worry about it, everyone. I'm sorry about the extra noise.
 
 [00:05:35] Will:  
 It's Adam's fault.
