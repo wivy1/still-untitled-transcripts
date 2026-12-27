@@ -388,11 +388,8 @@ When the DVD release comes out, we'll sit down and watch it together, man.
 [00:12:27] Adam:  
 I will tell you that my crew went and most of them slept through it. Julia missed about an hour in the middle.
 
-[00:12:34] Unknown speaker:  
-Oh, it's a long movie too.
-
-[00:12:35] Unknown speaker:  
-It drags.
+[00:12:34] Norm:  
+Oh, it's a long movie too. It drags.
 
 [00:12:36] Adam:  
 It's a long movie. I enjoyed it. I thought Ralph Fiennes did fine and given some terrible dialogue.

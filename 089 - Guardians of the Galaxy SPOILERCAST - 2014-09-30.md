@@ -1214,7 +1214,7 @@ Yeah, yeah, yeah. We all joined together. It's like the last Starfighter. Oh, ok
 Yeah.
 
 [00:29:28] Will:  
-And you go watch this movie. You'll you'll enjoy it.
+And you go watch this movie. You'll enjoy it.
 
 [00:29:54] Adam:  
 Yeah, the ensemble. You find yourself wondering after seeing the trailer when you're in the film. How are these guys going to start to work together? It's they're setting it up as very very opposed to each other all over the place, and yet it ends up being a very natural progression.

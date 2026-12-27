@@ -677,7 +677,7 @@ Yeah,
 yeah, and I think it could have won for editing too because. That's a film where editors like, oh, that's a nice hidden cut.
 
 [00:15:03] Unknown speaker:  
-What did the editor do?
+The editor too.
 
 [00:15:05] Will:  
 [unclear], what's not right?? They roll it again every morning for his thing.

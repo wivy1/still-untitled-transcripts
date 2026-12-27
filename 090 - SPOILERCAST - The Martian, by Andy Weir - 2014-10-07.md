@@ -377,7 +377,7 @@ I think from him writing this because he has to write not only the problems that
 It's really amazing, and because it's all he even shows his math and it's never tedious.
 
 [00:09:43] Will:  
-Like. Like like talking about the calories,
+Like talking about the calories,
 
 [00:09:45] Adam:  
 calories, right? He's like he has enough food for 400 days, but he has to survive for at least 950 days if he's going to wait until the other crew comes back to the

@@ -1004,7 +1004,7 @@ Said in an interview a few months ago look. I can get a movie made for $2 millio
 No,
 
 [00:24:19] Will:  
-so yeah, I mean that that stuff's hard. What won best animated?
+so yeah, I mean that stuff's hard. What won best animated?
 
 [00:24:34] Norm:  
 Big Hero Six. What best animated against? There was a Studio Ghibli movie. How to Train Your Dragon was there. No Lego movie. Boxtrolls was there.
