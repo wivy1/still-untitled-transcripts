@@ -506,7 +506,7 @@ So it was really fun. I like. I totally. You always said walking around as Chewb
 It's really like an antidepressant.
 
 [00:12:47] Will:  
-Well, and it's really it's lovely to just be be in a place where people are excited about
+Well, and it's really, it's lovely to just be in a place where people are excited about
 
 [00:12:53] Adam:  
 Yeah.

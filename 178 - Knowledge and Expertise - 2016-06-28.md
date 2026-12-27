@@ -716,7 +716,7 @@ Well, this is the thing: is that the they select astronauts based on their excel
 And in the movie, I think you get a little bit of that because and Matt Damon delivers it perfectly because he talks about being the first person to do this, the first person to do that, and he ends with " I'm the first person to ever be alone on a planet." And when he says that, it's you feel it.
 
 [00:23:29] Adam:  
-And actually, in the book, I think it gets much deeper into that where he's cursing all the time and complaining and. But friends of mine who are astronauts have said there is no book that exemplifies the astronauts' way of the ideal astronauts' way of thinking than that book.
+And actually, in the book, I think it gets much deeper into that where he's cursing all the time and complaining and. But friends of mine who are astronauts have said there is no book that exemplifies the ideal astronauts' way of thinking than that book.
 
 [00:23:45] Simone:  
 Oh, really? Because it is very like okay, all everything is fucked up, but I'm just going to focus on the problem at hand.

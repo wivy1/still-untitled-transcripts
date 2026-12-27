@@ -593,7 +593,7 @@ Now you are not going to sand like a shelf or something like that in your.
 No, no, I am thinking that you are sanding garage kits or model kits or something like that, adding bondo to something,
 
 [00:20:15] Will:  
-finishing your 3D 3D prints stuff like that.
+finishing your 3D prints stuff like that.
 
 [00:20:17] Adam:  
 Exactly, but that practice of so, let's see, best practices. One is to have your tools and your sanding stuff in a place that is accessible to you, so it's not like inside a box that's inside a box. So make that accessible too. And people, I was amazed when I taught at the Academy of Art how much people needed help with this, but. Everyone sands wrong, in my opinion. Everyone takes, they use a piece of sandpaper way past its utility, and like sandpaper is relatively inexpensive, and your time is worth more. So go ahead and keep on refreshing that piece of sandpaper as soon as it's gummed up. I find blue jeans, by the way, are great for getting dust out of sandpaper. But as soon as that piece of sandpaper isn't really gripping or grading with the right amount of grit, toss it out, tear off a new one, and keep on sanding.

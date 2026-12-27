@@ -1505,7 +1505,7 @@ Well, of course,
 like they just didn't hit. As far as I could tell, the first time I saw it, there wasn't a wrong moment in the film. Then I started to think about some of the things that might have been weak here and there. But frankly, God damn, what a fun
 
 [00:40:04] Will:  
-so. My sorry my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
+So, sorry, my big gripe and it's a pretty substantial one is that the relationship between Kylo Ren slash Ben and Han was comp and and the pay you know the when Kylo Ren kills Han maybe Han helps it's kind of unclear totally unearned I thought that was completely unearned
 
 [00:40:25] Adam:  
 well maybe they're gonna earn it in the next film
