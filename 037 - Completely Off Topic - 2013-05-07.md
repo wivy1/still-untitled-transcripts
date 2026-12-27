@@ -211,8 +211,8 @@ Well, it's extra materials, fun moments, because I got a couple of stories on th
 [00:04:17] Will:  
 The two - the one summer Terminator Salvation and Wolverine both came out at the same time. They were both bad movies in the theater.
 
-[00:04:23] Unknown speaker:  
-And they both sucked.
+[00:04:23] Norm:  
+And they both -
 
 [00:04:26] Norm:  
 Yeah, yeah, yeah.
@@ -267,9 +267,6 @@ Let me tell you the reason why that movie's bad.
 
 [00:04:51] Adam:  
 Okay. All right.
-
-[00:04:52] Unknown speaker:  
-Norman Chan speaks.
 
 [00:04:53] Norm:  
 And so, Wolverine -
@@ -804,9 +801,6 @@ Right. Well -
 
 [00:17:07] Adam:  
 And, oh, sorry -
-
-[00:17:07] Unknown speaker:  
-More stuff on the list.
 
 [00:17:07] Adam:  
 The reason I mention this is because there's a line in it in which Peter O'Toole says, "How, how tall is King Kong?" And the response is, is something like, "He's six feet tall." He's small, right? Because it's the movies and it's movie magic, and there is no King Kong. There is no -

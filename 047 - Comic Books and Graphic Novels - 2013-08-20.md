@@ -427,7 +427,7 @@ He should have just apologized for hours.
 [00:10:57] Adam:  
 He was on Terry Gross. Actually, you got to listen to a recent interview with Schumacher on Terry Gross.
 
-[00:11:01] Unknown speaker:  
+[00:11:01] Will:  
 On Fresh Air?
 
 [00:11:02] Adam:  

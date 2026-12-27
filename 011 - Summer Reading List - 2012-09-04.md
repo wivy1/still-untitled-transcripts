@@ -367,7 +367,7 @@ All right.
 [00:13:02] Will:  
 Cryptonomicon was the same thing for me. I read the first maybe five, six chapters of Cryptonomicon three or four times, and it wasn't until I took it someplace and it was the only book I had, and I pushed through that initial hump and it was like, okay. I'm in.
 
-[00:13:15] Unknown speaker:  
+[00:13:15] Adam:  
 This is fantastic.
 
 [00:13:15] Adam:  
