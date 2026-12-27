@@ -400,7 +400,7 @@ Thanks, Joel Schumacher.
 [00:10:37] Adam:  
 Did he actually say that?
 
-[00:10:40] Unknown speaker:  
+[00:10:40] Norm:  
 Fuck, yes.
 
 [00:10:40] Norm:  

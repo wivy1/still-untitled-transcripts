@@ -346,9 +346,6 @@ And you didn't give that gun to him.
 [00:06:50] Adam:  
 That's good. That is absolutely the kind of thing that can totally lose me. My friend David loves the bit that is like in Batman Dark Knight Rises: "No one has ever gotten out of this prison, except for an 11-year-old girl." But extra materials, I exhort you to go and watch the extra materials commentary for The Matrix, the first DVD release of The Matrix.
 
-[00:07:19] Unknown speaker:  
-Who's on it?
-
 [00:07:20] Adam:  
 It is John Gaeta, the effects director. Yeah. Carrie-Anne Moss. Okay. Trinity, and I think the editor. I can't remember.
 
