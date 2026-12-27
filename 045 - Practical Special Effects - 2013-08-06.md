@@ -161,7 +161,7 @@ Yeah, Frank Ippolito did the Ackbar, and so I you know that was really fun to wo
 Could have glued it to your face.
 
 [00:03:10] Adam:  
-We could have the first movie quality piece that I've commissioned in the course of getting a costume made.
+We could have. The first movie quality piece that I've commissioned in the course of getting a costume made.
 
 [00:03:17] Will:  
 Well, and in the write up for it, you described Ackbar as your second favorite non human character.
