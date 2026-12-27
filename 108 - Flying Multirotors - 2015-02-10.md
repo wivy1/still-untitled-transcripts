@@ -188,7 +188,7 @@ Yes. Okay, so I interviewed Spinal Tap on stage here in San Francisco as part of
 It's Sketchfest. We should explain what Sketchfest is because probably people don't know.
 
 [00:04:23] Adam:  
-It’s a two-week plus festival of comedy that takes place in San Francisco. It is. It was started by Janet Varney and Cole Stratton, and oh, I'm forgetting the third guy's name.
+Sketchfest is a two-week plus festival of comedy that takes place in San Francisco. It was started by Janet Varney and Cole Stratton, and oh, I'm forgetting the third guy's name.
 
 [00:04:35] Norm:  
 David.
