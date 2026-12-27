@@ -71,10 +71,10 @@ So one broke down outside of the shop here, and I went out to taunt them and say
 Oh, that's perfect.
 
 [00:01:29] Adam:  
-And they're about the same size.
+And they were about the same size.
 
 [00:01:39] Will:  
-There was a there was like the guy pushing the ice cream cart looked at it and was like shook his head. Wow,
+There was like the guy pushing the ice cream cart looked at it and was like shook his head. Wow,
 
 [00:01:44] Norm:  
 that's like a scene out of what dystopian choose your dystopian future movie Looper or something.

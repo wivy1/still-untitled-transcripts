@@ -1310,7 +1310,7 @@ Yeah,
 we're about to spoil.
 
 [00:31:53] Norm:  
-Know that Will's guess about the show.
+Know that Will's guess about this show.
 
 [00:31:57] Will:  
 Laughably wrong or just wrong?
@@ -1328,7 +1328,7 @@ Totally interesting.
 It's totally interesting.
 
 [00:32:01] Norm:  
-And the Adam was compelled by the spoiler to binge it. I was compelled by the reviews and the ravings to binge it.
+And Adam was compelled by the spoiler to binge it. I was compelled by the reviews and the ravings to binge it.
 
 [00:32:10] Adam:  
 And it also it might be that that is actually also part and parcel of a future spoiler.

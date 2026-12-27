@@ -197,7 +197,7 @@ Yeah.
 Yeah, absolutely. I don't gloat. I don't taunt. I don't laud.
 
 [00:07:06] Simone:  
-Yeah, I'm. I'm like a pretty good loser. I'm a horrible winner, though. I get so smug. I can't stop laughing and just be so pleased with myself. Hilarious. Yeah, it even makes me hate myself, and then just think about other people see me.
+Yeah, I'm like a pretty good loser. I'm a horrible winner, though. I get so smug. I can't stop laughing and just be so pleased with myself. Hilarious. Yeah, it even makes me hate myself, and then I just think about how other people see me.
 
 [00:07:21] Norm:  
 In a random tangent, when you mentioned ping pong, it made me think the best ping pong player I saw recently was on the icebreaker ship. They had a ping pong table there, and it was a ping pong table tethered to the ground, like seven large pieces of rope tying it in the middle to the ground. But the Russians who ran the ship, they would work out in the gym late at night, and they would be Killer!

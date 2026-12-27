@@ -1796,7 +1796,7 @@ and all of that was built by Harlocker. And again, none of it was overdone, and 
 Well, and the interesting thing to me about the memory making UI thing is that it's kind of the antithesis of the Minority Report Tom Cruise twisting hands,
 
 [00:53:20] Norm:  
-right? Not over like it's small deliberate actions.
+right? It's not over, it's small deliberate actions.
 
 [00:53:23] Will:  
 Yeah, because like we have the capability to make those kinds of UIs now in VR. No one likes them. They suck.
@@ -1804,11 +1804,11 @@ Yeah, because like we have the capability to make those kinds of UIs now in VR. 
 [00:53:28] Norm:  
 They're terrible.
 
-[00:53:29] Unknown speaker (Will or Adam):  
+[00:53:29] Adam:  
 Yeah.
 
 [00:53:29] Will:  
-So like this is this seems like a much it's really good. Yeah.
+So like this seems like a much it's really good. Yeah.
 
 [00:53:33] Norm:  
 Thematically, I like that. If she's supposed to be their savior, like there is a bit of her in every replicant, because she's putting her, she's sneaking her memories and the thing that's real into them, and that's making them real as well.
