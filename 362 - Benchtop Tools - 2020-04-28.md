@@ -572,7 +572,7 @@ There's a moment in the first season when Anthony Hopkins is. I don't want to do
 yeah,
 
 [00:28:57] Will:  
-and with him, you realize, you know, it again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
+and with him, you realize, you know, again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.
 
 [00:29:27] Adam:  
 It's wonderful. It's really great television. I'm really liking the second season way better than the first. And by the way, all the money is on the screen.

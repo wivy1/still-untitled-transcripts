@@ -713,7 +713,7 @@ I might have figured out a way. To cosplay looking glass,
 ooh,
 
 [00:20:53] Adam:  
-that is to my satisfaction. Knowing, by the way, that I hate it when you can see where the operator is looking out from, and so on. Looking glasses, the problem with doing looking glasses hood is that it's fully reflective, and you can't see out of any super reflective material. I've been ordering them for weeks, and everything I've got is either not reflective enough, or if it is, you can't see out of it. I think I have a solution.
+that is to my satisfaction. Knowing, by the way, that I hate it when you can see where the operator is looking out from, and so on. Looking glasses, the problem with doing Looking Glass’s hood is that it's fully reflective, and you can't see out of any super reflective material. I've been ordering them for weeks, and everything I've got is either not reflective enough, or if it is, you can't see out of it. I think I have a solution.
 
 [00:21:17] Norm:  
 And so much of it is environment that you can't control. They control when they're filming the environment, the lights, and the places that they put looking glass in. When you're talking about a costume or cosplay, you are in some of the best lighting environments in a studio or a photoshoot, or some of the very worst lighting environments in a convention center, outdoors, or in the rain. And same with the Mandalorian; they chose a sheen and a reflectivity so that it looks heavy. It looks maybe not even heavy. It looks like has importance and weight, and yet, it doesn't betray like the filming of it.
