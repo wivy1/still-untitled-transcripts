@@ -626,13 +626,7 @@ I it's funny that movie I liked more on multiple watchings. I think we talked ab
 Oh,
 
 [00:21:57] Will:  
-and then of course it came out on video at home, and I've watched it 60 times since then.
-
-[00:22:00] Unknown speaker:  
-Yeah,
-
-[00:22:00] Will:  
-and each time it gets a little bit better.
+and then of course it came out on video at home, and I've watched it 60 times since then. Yeah, and each time it gets a little bit better.
 
 [00:22:02] Adam:  
 You guys aren't Succession heads, are you?
@@ -983,7 +977,7 @@ Okay,
 so 1Q84 I have read twice and I still don't understand it. Right it still has all this depth to it that like escapes me. Its structure. I felt like I read that. I felt like I read two different books.
 
 [00:31:47] Will:  
-I, 1Q84 feels like two books when you're reading.
+1Q84 feels like two books when you're reading.
 
 [00:31:50] Adam:  
 Well, and you read it a second time, that'll be four books.

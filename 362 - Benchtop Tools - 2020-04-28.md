@@ -248,7 +248,7 @@ Yes.
 Right?
 
 [00:09:57] Norm:  
-It's - it's a hard - it's a - it's a very precise, narrow sanding, but hard bit.
+It's a very precise, narrow sanding, but hard bit.
 
 [00:10:02] Adam:  
 And yeah, and I came across this on Clickspring because Chris the clockmaker uses it for. It's like after he's worked out all the mechanics of the clock, they do it. There's something it's called cutting out, crossing out. I can't remember how it's what it's called, but it's when you cut all the negative space out of a gear so it's as light as possible, right?
