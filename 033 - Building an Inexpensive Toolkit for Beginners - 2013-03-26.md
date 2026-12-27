@@ -959,7 +959,7 @@ Yes.
 Because as soon as you drop them, they're done.
 
 [00:28:39] Adam:  
-Yeah, they're totally done. You have to take. You have to put their ends in a cork.
+Yeah, they're totally done. You have to put their ends in a cork.
 
 [00:28:41] Norm:  
 Is that something that they're making fewer now of because fewer people use them?
@@ -1178,7 +1178,7 @@ Okay.
 It's just that 3M logo on the tape. Yeah, Scotch thing. Get the foam double stick that is really pliable, and that stuff holds things forever.
 
 [00:34:58] Will:  
-Well, if you don't need to stick both sides together, if you just need to fill some space, you can get that that stuff in the it's like what you use for weather stripping almost, and it's the same stuff. It's just only one side sticky.
+Well, if you don't need to stick both sides together, if you just need to fill some space, you can get that stuff. It's like what you use for weather stripping almost, and it's the same stuff. It's just only one side sticky.
 
 [00:35:09] Adam:  
 Oh, okay.
