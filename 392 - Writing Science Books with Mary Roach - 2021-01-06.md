@@ -431,7 +431,7 @@ Deckled edge.
 Yes, thank you. I was going to say beveled edge, but that's the fireplace we were working on. Beveled, deckled. Yeah, I love the deckling. I wish I were the kind of writer that got deckling. I'm not though. I'm not. You got to be literary.
 
 [00:29:54] Adam:  
-No, you know what? What you need to do is you need to do. Oh, this is a great pitch. You need to do an a like a first edition callback time travel edition of like six of your books all done in like the old cloth covers.
+No, you know what? What you need to do is you need to do. Oh, this is a great pitch. You need to do like a first edition callback time travel edition of like six of your books all done in like the old cloth covers.
 
 [00:30:10] Mary Roach:  
 Yes.
