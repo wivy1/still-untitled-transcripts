@@ -767,7 +767,7 @@ it's in all sorts of movies, like Pacific Rim. Dozens of Griffin has a page that
 I have one of those. They're beautiful.
 
 [00:21:46] Will:  
-Yeah, it's a this milled aluminum. It's really really pretty. The Saitek X52
+Yeah, it's this milled aluminum. It's really really pretty. The Saitek X52
 
 [00:21:46] Adam:  
 yeah

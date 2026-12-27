@@ -410,16 +410,16 @@ It was pretty cool. That backstage at the Nokia, like we've seen a handful. Oh, 
 Yeah,
 
 [00:08:32] Will:  
-it is un like it's like a it's like it's institutional. It's like a school.
+It's institutional. It's like a school.
 
 [00:08:37] Adam:  
 Yeah.
 
 [00:08:37] Will:  
-and it's just dressing rooms as far as the eye can
+and it's just dressing rooms as far as the eye can see.
 
 [00:08:39] Adam:  
-see. Yeah, of course, they it's an it seats almost 6,000 people in that house, and when you consider that everyone who comes through with a big stadium type show comes through that theater in LA if they're not playing one of the ballparks, the dressing rooms can accommodate all manner of lots of different groups of famous people. So you can imagine American Idol back there; it's got to be pretty cool.
+Yeah, of course, it seats almost 6,000 people in that house, and when you consider that everyone who comes through with a big stadium type show comes through that theater in LA if they're not playing one of the ballparks, the dressing rooms can accommodate all manner of lots of different groups of famous people. So you can imagine American Idol back there; it's got to be pretty cool.
 
 [00:09:01] Norm:  
 right. You had a typical, very stark dressing room with a private bathroom, with a row of window or mirrors

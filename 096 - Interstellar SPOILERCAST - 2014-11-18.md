@@ -640,14 +640,14 @@ And I also thought that the whole Harvey Dent line was was was felt like overkil
 [00:16:02] Norm:  
 And where the only two movies, the big two movies he's done after the Batman movies, Inception and Interstellar. And Inception, while I think much better movie than Interstellar, ended ambiguously, and I love that the spinning top at the end and wondering and making you look back at the movie. I think a lot of people didn't like that, and this movie has three extra endings that it doesn't need.
 
+[00:16:23] Adam:  
+No.
+
 [00:16:23] Will:  
-No. So here's the thing. Well, they set up a sequel too, which.
+So here's the thing. Well, they set up a sequel too, which.
 
 [00:16:26] Norm:  
 No, I don't think they set up a sequel.
-
-[00:16:27] Will:  
-You don’t think they set up a sequel?
 
 [00:16:28] Norm:  
 I think they gave they wanted to give you closure.

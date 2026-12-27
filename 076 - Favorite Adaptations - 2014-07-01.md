@@ -158,7 +158,7 @@ yes, pretty short. Hit a wall.
 One son is named after a famous 1940s film character, and the other is named after Sam Neill's first major television role in the '80s.
 
 [00:03:11] Norm:  
-That that you just gave it away.
+You just gave it away.
 
 [00:03:13] Adam:  
 Still pretty.
