@@ -1268,16 +1268,13 @@ one of those.
 How many tries did it take you to get it to work? Just out of curiosity.
 
 [00:28:00] Adam:  
-Okay, so yeah, I built it in my office. They sent me one when they first sent shipped them out. So I sat there in my office for a couple days and put it together. And I, I, I’m, I’m, I’m not sure I can tell you I got a good print out of it.
+Okay, so yeah, I built it in my office. They sent me one when they first shipped them out. So I sat there in my office for a couple days and put it together. And I’m not sure I can tell you I got a good print out of it.
 
 [00:28:13] Will:  
 We eventually got okay prints on that.
 
 [00:28:14] Adam:  
-I think I tried three times, and it messed up.
-
-[00:28:17] Unknown speaker:  
-So many
+I think I tried three times, and it messed up. So many...
 
 [00:28:17] Norm:  
 putting nuts in nut slots and bolting things together, and

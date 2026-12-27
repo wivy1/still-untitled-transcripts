@@ -908,7 +908,7 @@ Very limited.
 I really hope this film has legs at the box office and with the Oscars because it is the kind of exciting, non-franchise, original project that we need more of in the movies.
 
 [00:22:16] Norm:  
-You know, the last year in 2017, the only movie I think made it in the top 10 box office wise as original story was Dunkirk.
+You know, the last year in 2017, the only movie I think that made it in the top 10 box office wise as an original story was Dunkirk.
 
 [00:22:23] Adam:  
 Right. Yeah. Right. Everything else was a franchise or an adaptation.

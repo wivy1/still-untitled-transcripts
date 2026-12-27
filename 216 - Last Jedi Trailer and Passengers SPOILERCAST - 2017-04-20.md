@@ -374,7 +374,7 @@ right? Or that's a smaller percentage of their ultimate goal. I also watched thi
 is that the one with the split of the Force Awakens and the?
 
 [00:08:33] Adam:  
-Oh no, no, no, no. This is Honest Trailers, so they're they say things like featuring a. Banned a cast of people who let's how do we say this just don't get too attached to them.
+Oh no, no, no, no. This is Honest Trailers, so they're they say things like featuring a band, a cast of people who let's how do we say this just don't get too attached to them.
 
 [00:08:45] Norm:  
 They do great voiceovers and oh,

@@ -551,7 +551,7 @@ some young intern who really didn't know better. I am really giving them the ben
 actually. But Yeah,
 
 [00:15:11] Adam:  
-at Sundance, and they basically copied this whole framework of the entry into Derek's show in for this opening at Sundance, and it was shitty. And they were it was a dumb move on that part, and it was sad.
+at Sundance, and they basically copied this whole framework of the entry into Derek's show in for this opening at Sundance, and it was shitty. And it was a dumb move on that part, and it was sad.
 
 [00:15:29] Norm:  
 But when you say six magic tricks in 70 minutes, it means that the seven the construction of the 70 minutes is is the like the performance. It's not just the six tricks.

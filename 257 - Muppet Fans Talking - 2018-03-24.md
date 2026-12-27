@@ -290,7 +290,7 @@ No, and to give you an idea, like I think a highly skilled person can pick up 60
 Can but robots? But turns out, you know what, Adam? You don't have to pay the robots. So let me tell you,
 
 [00:07:19] Adam:  
-there was also a couple of amazing talks about gravitational wave detection, both from both using LIGO and also using pulsars,
+there was also a couple of amazing talks about gravitational wave detection, both using LIGO and also using pulsars,
 
 [00:07:27] Will:  
 the newest form of astronomy.

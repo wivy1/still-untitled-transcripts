@@ -404,7 +404,7 @@ So, I watched. Speaking of movies that you shouldn't watch, I watched Now You Se
 Oh God, what were you thinking?
 
 [00:25:27] Norm:  
-I - you see the first one, Will?
+You see the first one, Will?
 
 [00:25:29] Will:  
 Yeah. Look, I look. I like Woody Harrelson and Zuckerberg's good, and. Look, Eisenberg!
@@ -719,7 +719,7 @@ Oh, I have. Okay, I'm gonna watch that right after this.
 The other one I really want to see, and if it's out there, I'd love it if somebody tells me. I would love to see a breakdown on Kubo and the Two Strings to see what's real and what's digital, and what they did with puppets and scenery and stuff like that. Because I watched that movie and I literally can't tell.
 
 [00:38:34] Adam:  
-Yeah, no, that movie is. Is so gorgeous and so beautiful, and there was a featurette about the making of it that didn't go deeply enough into the making of it, and it drove me a little crazy. I wanted more.
+Yeah, no, that movie is so gorgeous and so beautiful, and there was a featurette about the making of it that didn't go deeply enough into the making of it, and it drove me a little crazy. I wanted more.
 
 [00:38:45] Will:  
 Yeah. Well, cool. Okay. Well, I guess that's as good a place as any to wrap up. So,
