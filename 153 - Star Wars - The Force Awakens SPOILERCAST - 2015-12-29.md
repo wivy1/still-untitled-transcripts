@@ -1400,7 +1400,7 @@ Bill Hader did the voice. Basically, J J Abrams had an iPad app hitting buttons,
 That's amazing. I had no idea. I love that.
 
 [00:36:53] Will:  
-So did like Ben Ben Burtt wasn't involved at all in like the sound. and the [unclear: pulling] and all that stuff, or no?
+So did like Ben Ben Burtt wasn't involved at all in like the sound. and the Foley and all that stuff, or no?
 
 [00:36:57] Norm:  
 I'm not sure who the sound engineers were.

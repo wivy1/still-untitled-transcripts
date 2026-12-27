@@ -104,7 +104,7 @@ Right,
 even Jango. Exactly. This was the marshal. It was a suave it's full-on western because they wanted for people who may not be so familiar with the lore to say this is not Boba Fett. That's clearly, yeah, clearly it's just a guy who found the armor, and they're going to go on this adventure. And of course, they have then they hunt the krayt dragon. One of the things I was really struck by in this episode is the scope of it. Even though we know so much of it was shot in the volume, they went, they were able to show wider shots, full outdoors, large action scenes. The blend of them on jetpacks to then fighting behind rocks, even though shot in this. Completely CG backdrop, it looked really convincing. I was really impressed by that.
 
 [00:05:55] Joey:  
-I'd be curious to see like how what those shots looked like without the augmented because the volume itself. I mean, you can't get that wide of shots, right? And so you're seeing in those raw clips, you're probably seeing a huge amount. And they just they use. This is the first time, not the first time, but this is a good example of how the volume is there to assist the larger scope of the production, not just be there as the one crutch thing to do.
+I'd be curious to see like what those shots looked like without the augmented because the volume itself. I mean, you can't get that wide of shots, right? And so you're seeing in those raw clips, you're probably seeing a huge amount. And they just they use. This is the first time, not the first time, but this is a good example of how the volume is there to assist the larger scope of the production, not just be there as the one crutch thing to do.
 
 [00:06:16] Adam:  
 Well, and we haven't talked about it, but I feel like one of the most important things the volume does is give everyone endless amounts of sunset and sunrise light.
@@ -815,13 +815,13 @@ The myth, the evolving myth of the Mandalorians that we're being privy to with B
 Yeah, and that's going to be. I mean, maybe that's one of those things of like Pascal was like, really, and they're like, trust us. Three seasons in, you'll be taking it off for cocktail parties.
 
 [00:50:09] Norm:  
-I would love for his if they were to do that for his personality be very. Different, a confidence to be removed or something.
+I would love for his if they were to do that for his personality to be very. Different, a confidence to be removed or something.
 
 [00:50:16] Joey:  
 Right.
 
 [00:50:16] Norm:  
-With this helmet off, just or yeah, there's a lot of interesting storytelling opportunities there.
+With his helmet off, just or yeah, there's a lot of interesting storytelling opportunities there.
 
 [00:50:21] Joey:  
 Or he's going to show up to the rest of the Mandalorians from his own clan, take his helmet off, and be treated like the maskers versus the anti-maskers in your family.
