@@ -338,16 +338,10 @@ That’s lost knowledge.
 Yeah, then there has to be lost knowledge, and they have to be going back and recreating all this stuff from
 
 [00:08:23] Adam:  
-Good question. I don’t know the answer to that. Wow the third man people could not have been more welcoming or helpful. I mean, it was just that was a fantastic trip.
+It's a good question. I don’t know the answer to that. Wow the third man people could not have been more welcoming or helpful. I mean, it was just that was a fantastic trip.
 
 [00:08:34] Norm:  
-And also, just watching it when the recording when you sit up on stage because it is a stage
-
-[00:08:34] Adam:  
-Yeah, a little stage.
-
-[00:08:34] Norm:  
-with an audience, yeah, and you recorded onto a really interesting microphone,
+And also, just watching it when the recording when you sit up on stage because it is a stage with an audience, yeah, and you recorded onto a really interesting microphone, too.
 
 [00:08:44] Adam:  
 a ribbon microphone. So it literally is a ribbon of stainless steel or some fine material, yeah. And they set them up in this. I can't remember what he called it. The figure eight. So that one was pointed, one ribbon was pointed directly at my mouth, and the other was pointed directly at my uke, and they really didn't pick up anything that was outside their signal band.

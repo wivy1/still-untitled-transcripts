@@ -1673,7 +1673,7 @@ The start. The stormtrooper doll.
 The I mean, just like in Iceland, hadn’t it be windy with green grass? It looked gorgeous, and it didn't look like anything we'd seen in Star Wars before.
 
 [00:39:26] Will:  
-Well, and so they did. The screenwriters and Gareth Brown did the thing where they referenced the old movies without like saying, " Hey, look, guys, there’s a, there’s a, there’s this thing over here." Yeah. Like it was just clearly made by people who love love Star Wars and know Star Wars, but didn't need to go back and explain why the Kessel Run took 12 parsecs instead of an amount of time.
+Well, and so they did. The screenwriters and Gareth Brown did the thing where they referenced the old movies without like saying, " Hey, look, guys, there’s this thing over here." Yeah. Like it was just clearly made by people who love love Star Wars and know Star Wars, but didn't need to go back and explain why the Kessel Run took 12 parsecs instead of an amount of time.
 
 [00:39:49] Adam:  
 Right.

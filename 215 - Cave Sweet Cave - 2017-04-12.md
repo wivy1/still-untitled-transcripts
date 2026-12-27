@@ -491,10 +491,10 @@ No, just personal, and they're all personal projects.
 Wow!
 
 [00:14:09] Will:  
-Is it the skin the Lego the creepy Lego minifig?
+Is it like the skin, like the Lego, like the creepy Lego minifig?
 
 [00:14:12] Norm:  
-But there, his version of that. There is a sculptor named Nick Marra, and he did that. I don't know if you saw the Yul Brynner from Westworld,
+But they're his version of that. There is a sculptor named Nick Marra, and he did that. I don't know if you saw the Yul Brynner from Westworld,
 
 [00:14:12] Will:  
 oh yeah,

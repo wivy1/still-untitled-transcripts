@@ -1226,7 +1226,7 @@ No. He's in fact. When I met him the first time, he said, " Hey, Penn Jillette s
 Octopuses love magic. Who knew?
 
 [00:30:07] Adam:  
-He used to live in Vegas and be a professional juggler, and Penn Jillette got his start as a juggler. As some people know, and I said, okay, then walk me from professional juggler in Las Vegas, hanging out with Penn and Teller, to being a cephalopod expert at the Academy Sciences. And he said, he raised a lot of them in captivity and gained an expertise that few people in the world had in dealing with cephalopods in captivity.
+He used to live in Vegas and be a professional juggler, and Penn Jillette got his start as a juggler. As some people know, and I said, okay, then walk me from professional juggler in Las Vegas, hanging out with Penn and Teller, to being a cephalopod expert at the Academy of Sciences. And he said, he raised a lot of them in captivity and gained an expertise that few people in the world had in dealing with cephalopods in captivity.
 
 [00:30:31] Will:  
 That's amazing.

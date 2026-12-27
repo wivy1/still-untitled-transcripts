@@ -1220,7 +1220,7 @@ How much I love the fact that people run around being mobile repair stations, an
 that's awesome! I'm so excited that it's finally happening. So
 
 [00:30:01] Adam:  
-it's a wonderful idea, and it's you know it's about also giving back to this amazing community that has given me so much and given us so much. It's the egalitarianism and the just sharing of information, techniques, enthusiasm, inspiration. It's a thrilling and lovely community.
+it's a wonderful idea, and it's you know it's about also giving back to this amazing community that has given me so much and given us so much. It's the egalitarianism and the sharing of information, techniques, enthusiasm, inspiration. It's a thrilling and lovely community.
 
 [00:30:21] Will:  
 That's awesome.

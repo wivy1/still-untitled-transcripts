@@ -851,7 +851,7 @@ Oh, family traditions are a thing.
 And I exterior lighted the house for the first time in my life.
 
 [00:23:45] Norm:  
-Oh, I am curious about your thoughts on exterior lighting of a house because, Willem, we were discussing this.
+Oh, I am curious about your thoughts on exterior lighting of a house because, Will, we were discussing this.
 
 [00:23:45] Will:  
 Yeah.

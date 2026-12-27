@@ -1661,7 +1661,7 @@ in that space. The old Tyrell headquarters, I guess Wallace Corporation headquar
 That is to me the specific callback to the first one, in which light's always moving. And Ridley Scott said specifically he wanted it to feel like you were always being looked at or trying to be found. Like there was nowhere you could escape this world. There was no quiet space.
 
 [00:49:58] Will:  
-Well, except the places that that didn't happen were the ruined parts of the world, right? Like when he went to San Diego, when he went to the Orchard, when he went to the Orphanage.
+Well, except the places that that didn't happen were the ruined parts of the world, right? Like when he went to San Diego, when he went to the Orphanage.
 
 [00:50:06] Adam:  
 How great was the Dickensian chapter of this book, going to the orphanage?

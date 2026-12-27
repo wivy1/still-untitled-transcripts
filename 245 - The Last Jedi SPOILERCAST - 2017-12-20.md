@@ -866,7 +866,7 @@ Yeah.
 Oh, I didn't know that.
 
 [00:29:33] Norm:  
-Yeah, Snoke, and you saw from Tarkin last year. The same kind of sheen. Andy Serkis, great performance.
+Yeah, Snoke, and you saw from Tarkin last year. He had the same kind of sheen. Andy Serkis, great performance.
 
 [00:29:39] Adam:  
 Andy Serkis, man, Andy, I love you.

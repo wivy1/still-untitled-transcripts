@@ -563,7 +563,7 @@ such are my powers of storytelling.
 It's amazing. People are absolutely convinced, and I think some one way they tried to justify it was they think that there was a similar reaction that Michael Stevens had when you did the video with him when you tweaked his glasses to put the microphone in. Oh,
 
 [00:16:23] Adam:  
-that was dremeling, and people found it awful to watch me dremeling close to glasses lenses.
+that was dremeling, and people found it awful to watch me Dremel close to glasses lenses.
 
 [00:16:27] Norm:  
 Exactly. Yeah,

@@ -959,10 +959,10 @@ You're getting a really awesome ringside seat to play with these guys.
 Yeah,
 
 [00:25:13] Unknown speaker:  
-It's awesome. Fabulous.
+It's awesome.
 
 [00:25:13] Will:  
-And like you know, the Dave Willis who plays Carl is like you. He basically comes in with a list of topics he's going to hit, and then just does like six minutes off the cuff on the topics and goes through segments. And I mean, Carl's a horrible, horrible person. Just to be clear, he's not. Dave is a lovely human being. Carl is an absolute dirt bag.
+Fabulous. And like you know, the Dave Willis who plays Carl is like you. He basically comes in with a list of topics he's going to hit, and then just does like six minutes off the cuff on the topics and goes through segments. And I mean, Carl's a horrible, horrible person. Just to be clear, he's not. Dave is a lovely human being. Carl is an absolute dirt bag.
 
 [00:25:37] Norm:  
 Were you in Atlanta for DragonCon?
