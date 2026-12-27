@@ -326,7 +326,7 @@ Oh, I had an interesting occurrence in Boston.
 Okay,
 
 [00:09:57] Adam:  
-I had I caught an early flight home. 7:40 a.m. flight, so I'm in downtown Boston. My car was to pick me up at 6 a.m. That's plenty of time for me to make a 7:40 a.m.
+I caught an early flight home. 7:40 a.m. flight, so I'm in downtown Boston. My car was to pick me up at 6 a.m. That's plenty of time for me to make a 7:40 a.m.
 
 [00:10:11] Norm:  
 Yeah, it's close,
@@ -338,7 +338,7 @@ right? So as I normally do, I never set one alarm. I set three or four, all with
 Yeah.
 
 [00:10:18] Adam:  
-So I my alarm went off at 5:40 a.m. I hit snooze because I knew there was one for 5:45, 5:55.
+So my alarm went off at 5:40 a.m. I hit snooze because I knew there was one for 5:45, 5:55.
 
 [00:10:24] Norm:  
 Sure, the plan snooze is best.

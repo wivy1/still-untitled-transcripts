@@ -827,7 +827,7 @@ It's it is both scary and sexy in a way that will surprise you.
 It's called Cat People.
 
 [00:38:28] Adam:  
-Cat People. It's the original Cat People, the one that was remade into a film with Nastassia Kinski. Ed Begley Jr. loses his arm, and it's not a great reboot. But the original Cat People, about a werewolf, effectively about people who turn into cats, is a genuinely scary kind of monster movie horror film.
+Cat People. It's the original Cat People, the one that was remade into a film with Nastassia Kinski. Ed Begley Jr. loses his arm, and it's not a great reboot. But the original Cat People, about a werecat, effectively about people who turn into cats, is a genuinely scary kind of monster movie horror film.
 
 [00:38:50] Norm:  
 All right, I'm going to dig it up.

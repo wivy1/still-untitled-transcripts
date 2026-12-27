@@ -626,7 +626,7 @@ Yeah. So what they could have done, what they could have done was instead of R2 
 Joey, I won't consider my life complete until you direct a horror feature. I'm just I'm laying that out there.
 
 [00:29:29] Norm:  
-But of course the reaction from the fans have been just one of immense satisfaction, because this is a fulfillment of on live action at least. And I think you know it bears mentioning that you know Luke Skywalker has been portrayed in novelizations, in comic form, in video games, in animation. But there is something about live action that people hold especially precious. As even though everything else may or may not be canon, to see it on screen, to see the choreography, that that checked a box for a lot of people.
+But of course the reaction from the fans have been just one of immense satisfaction, because this is a fulfillment of on live action at least. And I think you know it bears mentioning that you know Luke Skywalker has been portrayed in novelizations, in comic book form, in video games, in animation. But there is something about live action that people hold especially precious. As even though everything else may or may not be canon, to see it on screen, to see the choreography, that that checked a box for a lot of people.
 
 [00:30:02] Adam:  
 And Actually, in some of the cursory research I did, apparently within the novelizations of the extended Star Wars universe, there's still precious little plotting about what Luke is doing post Jedi before we meet him in the sequels.

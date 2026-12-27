@@ -359,13 +359,13 @@ No, no, no, no, no.
 Okay.
 
 [00:13:37] Adam:  
-Um, yeah, I so Spain really moved me. How much I loved it, and Barcelona is an incredibly walkable city. We probably walked five miles a day every single day.
+Um, yeah, so Spain really moved me. How much I loved it, and Barcelona is an incredibly walkable city. We probably walked five miles a day every single day.
 
 [00:13:49] Will:  
 Wow.
 
 [00:13:49] Adam:  
-I mean, we just, we every, we walked everywhere and Google Maps makes that so freaking easy, especially being able to see where you're pointed.
+I mean, we just, we walked everywhere and Google Maps makes that so freaking easy, especially being able to see where you're pointed.
 
 [00:13:58] Will:  
 Yeah.
@@ -719,13 +719,13 @@ Yeah,
 I majored in marketing, Jerry. I came to play. She's so amazing. So I can't wait to see her in this.
 
 [00:24:05] Will:  
-So this her performance in this first episode was enough that I was like, man, I should go back and watch the leftovers because I never finished that.
+So her performance in this first episode was enough that I was like, man, I should go back and watch the leftovers because I never finished that.
 
 [00:24:12] Norm:  
 Oh, yeah, worth watching.
 
 [00:24:12] Will:  
-The, this, the thing that I didn't expect. So this watching this first episode made me. Wonder if this is what the Watchmen graphic novel made people feel like in 1984 or whatever it came out.
+The thing that I didn't expect. So watching this first episode made me. Wonder if this is what the Watchmen graphic novel made people feel like in 1984 or whatever it came out.
 
 [00:24:23] Norm:  
 They're 100% for that. Like, is not plot-wise, it is not connected to the graphic novel as much as some people would like. It's not a retelling of that.

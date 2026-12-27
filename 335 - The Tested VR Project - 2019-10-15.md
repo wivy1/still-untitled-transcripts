@@ -542,10 +542,10 @@ Yeah, it's interesting. I've seen it done pretty effectively. I think it also de
 right,
 
 [00:37:32] Eric Cheng:  
-it can feel a little bit off. Um, uh, yeah, and but I think this whole space moving cameras, it's there's a lot of debate in the industry about it. Because there hasn't been enough done. Every everybody who's done moving camera shots understands how they feel about the stuff that they've shot, but they don't have a greater sense of what it means for storytelling in the medium itself, not yet.
+it can feel a little bit off. Um, uh, yeah, and but I think this whole space moving cameras, it's there's a lot of debate in the industry about it. Because there hasn't been enough done. Everybody who's done moving camera shots understands how they feel about the stuff that they've shot, but they don't have a greater sense of what it means for storytelling in the medium itself, not yet.
 
 [00:37:54] Adam:  
-There's an so right now. I'd like to just ask the audience something, which is if you guys have specific questions about this process, these technologies, I'd love you guys to put them in the comments, and then we can come back in a month or two and answer some of these questions because we still have our own questions about this. Again, this is sort of brand new territory, and I like the idea of starting a dialogue because, as far as I'm concerned, I want to make a ton more of these.
+So right now. I'd like to just ask the audience something, which is if you guys have specific questions about this process, these technologies, I'd love you guys to put them in the comments, and then we can come back in a month or two and answer some of these questions because we still have our own questions about this. Again, this is sort of brand new territory, and I like the idea of starting a dialogue because, as far as I'm concerned, I want to make a ton more of these.
 
 [00:38:22] Norm:  
 And we hear a lot from not only people who've watched that are makers that would love to have their own stuff filmed, and that's really kind of opened the floodgates in terms of the creative side and coming up with ideas, but also people who want to experiment filming, and it's not difficult. To buy something for a couple hundred dollars off the shelf and start at least getting good quality at 180 VR.

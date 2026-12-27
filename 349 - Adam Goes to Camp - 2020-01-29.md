@@ -503,7 +503,7 @@ but you also need them thawed enough to be able to peel the viscera off the. Yea
 That and then you are preserving and stuffing.
 
 [00:15:08] Adam:  
-Yep. I went to. I went to all the space themed ones this year. So Cady Coleman, who's one of my heroes of the world, she and Mary Robinette what's that?
+Yep. I went to all the space themed ones this year. So Cady Coleman, who's one of my heroes of the world, she and Mary Robinette what's that?
 
 [00:15:21] Norm:  
 Kowal.
