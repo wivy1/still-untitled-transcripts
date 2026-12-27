@@ -1435,11 +1435,11 @@ Can he really say that?"
 [00:33:50] Norm:  
 But well, I think you're talking about almost like a Kevin Smith, Joss Whedon, like let the characters.
 
-[00:33:56] Unknown speaker:  
-Like just one up each other,
+[00:33:56] Will:  
+Like just one
 
 [00:33:57] Norm:  
-and yeah,
+up each other, and yeah,
 
 [00:33:58] Will:  
 yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm thinking about specifically.

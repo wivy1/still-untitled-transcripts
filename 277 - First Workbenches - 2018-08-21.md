@@ -707,13 +707,10 @@ It cheap cheaper than the model making paint house paint. Wow. And now he's laun
 Wait for the full 20 foot long one?
 
 [00:30:52] Norm:  
-I think in various themes,
-
-[00:30:52] Unknown speaker (Norm then Adam or Norm):  
-like, you could buy pieces and parts,
+I think in various themes, like, you could
 
 [00:30:54] Adam:  
-and like model trains.
+buy pieces and parts, and like model trains.
 
 [00:30:57] Norm:  
 Yeah. And castles and villages and some of the engineering he did that because it's all for gaming.

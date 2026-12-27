@@ -349,7 +349,7 @@ the algae, right?
 [00:26:39] Ariel:  
 It's not algae; it's actually iron oxide. They originally thought that it was algae, but it's iron oxide that hasn't hit oxygen for like millions of years, And then like is just hitting it.
 
-[00:26:50] Unknown speaker:  
+[00:26:50] Will:  
 It's bright red and
 
 [00:26:50] Will:  

@@ -619,7 +619,7 @@ I totally yeah.
 [00:16:51] Norm:  
 It is a 12-minute scene where you are literally watching six seasons of a show for this one scene
 
-[00:16:56] Unknown speaker (Norm or Will):  
+[00:16:56] Will:  
 come to a point,
 
 [00:16:57] Norm:  

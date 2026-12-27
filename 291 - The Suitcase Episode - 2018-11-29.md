@@ -1189,7 +1189,7 @@ I everyone's been emailing me and texting me saying this is incredible.
 [00:36:35] Norm:  
 It is the Coen Brothers' new film
 
-[00:36:37] Unknown speaker (Adam or Will):  
+[00:36:37] Adam:  
 or a series of films.
 
 [00:36:38] Norm:  
