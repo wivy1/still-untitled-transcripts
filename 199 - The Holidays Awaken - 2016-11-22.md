@@ -545,7 +545,7 @@ Yeah.
 Whose dream?
 
 [00:12:33] Adam:  
-I don’t know if that was his dream. In the end, it turns out to be all his dream.
+I don’t know if it was his dream. In the end, it turns out to be all his dream.
 
 [00:12:36] Norm:  
 So, was it? Was he guilt ridden at the end, or was it like? Was it a fantasy?

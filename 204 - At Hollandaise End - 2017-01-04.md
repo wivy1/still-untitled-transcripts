@@ -1322,7 +1322,7 @@ It's a whole transformation.
 Oh boy.
 
 [00:36:33] Norm:  
-And I can’t, I’ve been trying to do a, my own Churchill the whole week because after you watch him oh, I can do a Churchill.
+And I can’t, I’ve been trying to do my own Churchill the whole week because after you watch him, like, oh, I can do a Churchill.
 
 [00:36:40] Adam:  
 Well, you know that Gary Oldman also just played him in a movie that they just finished. You got to look up. You got to Google Gary Oldman
