@@ -317,10 +317,10 @@ Well, the Kurosawa collection on there is the thing I started browsing at first,
 Oh, yeah.
 
 [00:19:48] Will:  
-He did like a bunch of hard-boiled kind of detective kind of crime stories that I added to the list of things I want to watch because I kind of I feel like I saw one of those when I was in as part of like a theater a film series when I was in college at the school theater, but I had completely forgotten about it and am excited about digging back into that stuff too.
+He did like a bunch of hard-boiled kind of detective kind of crime stories that I added to the list of things I want to watch because I kind of I feel like I saw one of those as part of like a theater a film series when I was in college at the school theater, but I had completely forgotten about it and am excited about digging back into that stuff too.
 
 [00:20:11] Adam:  
-Also, if you go through some of the interviews, you can find a whole set of interviews that I did with Guillermo del Toro. There they're up there. I flew to Toronto a few years ago and sat down with Guillermo for an afternoon, and that was cut into a bunch of small interviews.
+Also, if you go through some of the interviews, you can find a whole set of interviews that I did with Guillermo del Toro. They're up there. I flew to Toronto a few years ago and sat down with Guillermo for an afternoon, and that was cut into a bunch of small interviews.
 
 [00:20:26] Norm:  
 I popped into one because I was I saw the Guillermo thumbnail for Beauty and the Beast, the original French one.
