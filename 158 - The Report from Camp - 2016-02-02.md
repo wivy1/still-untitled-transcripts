@@ -566,7 +566,7 @@ Yeah. Anyway, so that's it. That's what I did this weekend.
 Interesting.
 
 [00:15:59] Adam:  
-That's really, I've been wanting to go to one of those for years. I've never had the time. I you're inspiring me to want to accept the next time an invitation comes in for a foo or.
+That's really, I've been wanting to go to one of those for years. I've never had the time. You're inspiring me to want to accept the next time an invitation comes in for a foo or.
 
 [00:16:11] Will:  
 Well, I'll remind you next year. As long as they keep inviting me, I'll keep going. It's entirely worthwhile. So anyway,

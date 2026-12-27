@@ -524,10 +524,10 @@ depending on different areas.
 Okay, yeah.
 
 [00:19:04] Norm:  
-But I completely agree with you, Will. Where the beauty of narrative is how he this this the main character, one of the main characters, is exposed to the world of Trisolarians, and it's through this video game.
+But I completely agree with you, Will. Where the beauty of narrative is how the main character, one of the main characters, is exposed to the world of Trisolarians, and it's through this video game.
 
 [00:19:14] Will:  
-Because you're the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that sells this incredibly high concepts high high science fiction concept. The Sophon,
+Because the thing that's interesting is you're seeing the world through that main character's perspective, and it unpacks the world in a way that sells this incredibly high concepts high high science fiction concept. The Sophon,
 
 [00:19:25] Norm:  
 it's a very very great unpacking, and there's a great Star Trek episode.
