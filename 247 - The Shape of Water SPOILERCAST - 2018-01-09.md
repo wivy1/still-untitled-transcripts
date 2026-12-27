@@ -100,11 +100,8 @@ Right, it's like that sense of homey feeling on the holidays.
 [00:02:05] Will:  
 Yeah,
 
-[00:02:06] Unknown speaker:  
-the antithesis of the
-
-[00:02:06] Unknown speaker:  
-Virginia Woolf feeling.
+[00:02:06] Will:  
+It's the antithesis of the Virginia Woolf.
 
 [00:02:07] Norm:  
 I feel like culture would be improved if we all use these words regularly as a way to express ourselves.

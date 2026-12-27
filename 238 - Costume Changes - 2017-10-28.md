@@ -1088,7 +1088,7 @@ you'll be in the audience.
 Hey, if the shoe fits.
 
 [00:27:42] Norm:  
-Correlation, correlation, clearly.
+Correlation, correlation, purely.
 
 [00:27:46] Adam:  
 Does not indicate correlation.

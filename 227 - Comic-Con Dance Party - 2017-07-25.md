@@ -947,7 +947,7 @@ That's unacceptable. That's right. What a heartbreaker.
 That is crushing.
 
 [00:27:05] Adam:  
-What whatever they spent.
+Whatever they spent.
 
 [00:27:07] Norm:  
 Yeah, it would never be -
@@ -956,7 +956,7 @@ Yeah, it would never be -
 most of what they spent was on that model, right? And there, it's somewhere in the ether.
 
 [00:27:13] Norm:  
-Fell off the back of a truck. That that is so hard to believe. Yeah, I,
+Fell off the back of a truck. That is so hard to believe. Yeah, I,
 
 [00:27:17] Adam:  
 I'm terrified every time I ship something.

@@ -1151,7 +1151,7 @@ Yeah, and it may not be that like it's one person per puzzle, but like you don't
 Yeah.
 
 [00:27:41] Will:  
-And you end up with something that that like I've taken a bunch of people who don't play video games and who aren't people who play board games or really even into puzzles to escape rooms, and people always have fun because if it's a well designed room, then there's literally something that appeals to everyone. Yeah. There should be.
+And you end up with something that like I've taken a bunch of people who don't play video games and who aren't people who play board games or really even into puzzles to escape rooms, and people always have fun because if it's a well designed room, then there's literally something that appeals to everyone. Yeah. There should be.
 
 [00:27:57] Norm:  
 Yeah. Yeah. And the production value is this one was extraordinary.
