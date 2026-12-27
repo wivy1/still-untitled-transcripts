@@ -473,7 +473,7 @@ Yeah, I want him to show up at some point with a dark sword.
 He's on all the prestige, all for every prestige show. I think we're just about out of time, so we're gonna. Any last thoughts before we're in the final two episodes?
 
 [00:31:08] Adam:  
-Yeah, I just want to talk about this a little bit of like that the difficulty. The boys makes it look easy, but the it is a non trivial thing to take an over the top, graphically horrifying graphic novel and turn it into interesting television or film like that. Just that translation, we've seen so many ridiculous and terrible attacks upon that problem that this is. They're doing an incredible job with it.
+Yeah, I just want to talk about this a little bit of like that the difficulty. The boys makes it look easy, but it is a non trivial thing to take an over the top, graphically horrifying graphic novel and turn it into interesting television or film like that. Just that translation, we've seen so many ridiculous and terrible attacks upon that problem. They're doing an incredible job with it.
 
 [00:31:34] Norm:  
 Yeah, yeah, and I think it's so successful. They did announce they're going to do a spinoff of The Boys.

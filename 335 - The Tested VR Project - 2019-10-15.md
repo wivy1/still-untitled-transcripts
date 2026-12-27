@@ -176,7 +176,7 @@ Yeah, yeah.
 And that is crazy. You know, the amount of work it takes to craft a story with three second cuts over 90 minutes or two hours is staggering. And so I think one of the things that That is so appealing to this format for me is that the story sort of is about the place and feeling like you're in that location without having that cinematographer working.
 
 [00:13:57] Adam:  
-Well, you so you describe to me the most important aspect of this, which is the videos I find the stuff in VR I find most compelling is the stuff that allows me to look around, not the stuff that is attempting to tell me where to go and where to look. That's interesting, and that's exactly what that is. Is it feels so much more autonomous to be the one I'm guiding my focus. The camera isn't dragging me there, and so there was a way in which when you so you got you eventually came up with a the close up on a fly in flag at a to a certain extent.
+Well, so you describe to me the most important aspect of this, which is the stuff in VR I find most compelling is the stuff that allows me to look around, not the stuff that is attempting to tell me where to go and where to look. That's interesting, and that's exactly what that is. Is it feels so much more autonomous to be the one I'm guiding my focus. The camera isn't dragging me there, and so there was a way in which when you so you got you eventually came up with a the close up on a fly in flag at a to a certain extent.
 
 [00:14:30] Joey Fameli:  
 Yeah, essentially we did a, you know, picture in picture and just put this object into I guess the 3D space and then

@@ -134,7 +134,7 @@ Yeah, no, it's its own thing. I mean, like. Yeah. When I try to describe it to p
 Well, I'm curious because it changes all things about timing, doesn't it? You don't get an immediate feedback; it's delayed by a half second. So, are you? I would, I mean, I'm not a standup comedian, but I imagine that when you get certain kinds of feedback, you can surf on that like a wave. But the delay, that's not there. So, does it change your whole kind of procedure? Yeah.
 
 [00:09:45] Mike Birbiglia:  
-So, the surfing of it all is not there, or it is delayed. It is delayed. I, surfing is not a great analogy for me because I'm terrible at surfing.
+So, the surfing of it all is not there, or it is delayed. It is delayed. Surfing is not a great analogy for me because I'm terrible at surfing.
 
 [00:09:58] Adam:  
 I've never done that.
