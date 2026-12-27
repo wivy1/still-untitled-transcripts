@@ -464,7 +464,7 @@ That is a universal gesture in almost every culture for trying to sense the esse
 Right, I'm rubbing my fingers, my two fingers against my thumb.
 
 [00:36:20] Richard Taylor:  
-Yeah, John Howe does it when he's trying to capture the moment. When I'm with Chinese creatives, which I work with frequently up in China, they'll feel the moment between their fingers, and I see it commonly in people that are trying to find that moment. And I wonder if there's something in it.
+Yeah, John Howe does it when he's trying to capture the moment. When I'm with Chinese creatives, which I work with frequently up in China, they'll feel the moment between their fingers, and I see it commonly amongst people that are trying to find that moment. And I wonder if there's something in it.
 
 [00:36:41] Adam:  
 I know it's totally true. It's also the universal symbol for money, right? But or value,

@@ -62,10 +62,10 @@ it's been it's always a pleasure. And I mean, I've enjoyed this because you are 
 And like. This progression from the small experiment that Norman and I did in the cave. Well, let's just talk this one through. Let's walk through this history because I think it's really interesting and instructive. Because we didn't figure anything out, we ended up solving some problems. There's a whole bunch of other problems to still solve, right, within this frame. But like we executed this project, and where it began was with the Oculus Go. All of us at Tested ended up grabbing them as soon as they came out, and we're playing with them and talking about the content and starting to play with our own.
 
 [00:03:31] Norm:  
-And this was a year. This is like last spring.
+And this was a year ago. This is like last spring.
 
 [00:03:33] Adam:  
-It was last year.
+It was last spring.
 
 [00:03:34] Norm:  
 It was like a year ago. And in terms of the VR space, because we're talking about video and VR people have had desktop headsets for a couple of years now, and there's kind of this big boom, from my perspective, of people making you know cameras to film video for viewing in headsets. Now they were all different because I know like Samsung had some off the shelf 360 cameras, and people started. Building their own GoPro rigs way back, but really around last year there was this sea change in terms of like the Go being really accessible, the image quality being good, and then also the cameras being 3D and 3D 180 being where a lot of people ended up making their hardware.

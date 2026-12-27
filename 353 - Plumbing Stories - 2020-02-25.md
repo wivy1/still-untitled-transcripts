@@ -713,7 +713,7 @@ It went away. It popped away.
 Oh no!
 
 [00:15:00] Norm:  
-I love that you know right. And oh, that's why, but it was fast because no one realized the Wi-Fi was back on.
+I just love that you know right. And oh, that's why, but it was fast because no one realized the Wi-Fi was back on.
 
 [00:15:06] Will:  
 Do you think they rebooted the router?

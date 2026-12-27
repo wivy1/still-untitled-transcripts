@@ -443,7 +443,7 @@ With like the endless forewords, one after the other. X I. All the fake page num
 Totally, I would love that. No, I've tried. I've always. I want a boxed set. I want them to do a boxed set, like really gorgeous kind of box. Yeah, I've suggested it. Never happens.
 
 [00:30:29] Adam:  
-I want. I want to help design the case for the box set because I feel. Oh, that's awesome.
+I want to help design the case for the box set because I feel. Oh, that's awesome.
 
 [00:30:36] Mary Roach:  
 Yeah, I'll tell them that you're going to be on the hook.

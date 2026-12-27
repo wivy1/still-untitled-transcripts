@@ -680,13 +680,13 @@ This is, and when we finish this podcast, I'm going home to watch Watchmen.
 I've watched Watchmen. I think two times, maybe two and a half. At this point, yeah,
 
 [00:22:49] Norm:  
-really. First episode out came out this past weekend, or by the time you're listening this, the second episode will be out already.
+really. First episode came out this past weekend, or by the time you're listening to this, the second episode will be out already.
 
 [00:22:55] Will:  
 Right, right, right.
 
 [00:22:55] Norm:  
-But I wasn't super enthused about before it came out. Like, I do we need this?
+But I wasn't super enthused about before it came out. Like, do we need this?
 
 [00:23:01] Will:  
 I don't. I didn't think we needed that.

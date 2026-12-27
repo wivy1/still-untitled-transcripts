@@ -65,7 +65,7 @@ Yeah.
 and just kind of hose yourself clean with air afterward. It's about the tool access, and looks like the apron you have has right in the center of your chest places for your Pica pens, your pencil. It's
 
 [00:02:20] Adam:  
-it's fantastic. I've got two loops for little thwackers that I can carry on my belt. I've got it's got a plethora of pockets, and I'm really digging this one. Right here's my square. It was in the wrong pocket.
+it's fantastic. I've got two loops for little thwackers that I can carry on my belt. It's got a plethora of pockets, and I'm really digging this one. Right here's my square. It was in the wrong pocket.
 
 [00:02:37] Norm:  
 Anyway, utility belt, utility apron.
@@ -845,7 +845,7 @@ All right, yeah. My can I shout out my favorite thing about this movie is that a
 The actor.
 
 [00:39:14] Will:  
-It's the actor. Yeah, it's the easiest joke in the world in a film. But it has cracked me up every single time it's ever happened, except for maybe in whichever of the Ocean's movie Julia Roberts played somebody who looked kind of Julia like Julia Roberts.
+It's the actor. Yeah, it's the easiest joke in the world in a film. But it has cracked me up every single time it's ever happened, except for maybe in whichever of the Ocean's movie Julia Roberts played somebody who looked kind of like Julia Roberts.
 
 [00:39:27] Adam:  
 And Ralph Bellamy was at the peak of his fame.

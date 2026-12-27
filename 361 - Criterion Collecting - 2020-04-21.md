@@ -251,7 +251,7 @@ I think that's Skype only, Adam. My depth of field looks nice. Because I'm using
 Oh wow! It's not an effect.
 
 [00:16:18] Norm:  
-No, it's an actual. It's an actual Canon lens.
+No, it's an actual Canon lens.
 
 [00:16:22] Will:  
 Next week, I'm going to make a video and blur out the background for you. So,
