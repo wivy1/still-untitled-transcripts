@@ -728,7 +728,7 @@ Just in like the few last remaining desolate parts of the country, right? Yeah. 
 Oh, that's cool.
 
 [00:17:36] Will:  
-And it's like one of those things that like last year I was talking to one of the organizers, a friend of mine. She was telling me that they actually like it's become such a big deal for Amtrak. They're very excited about every year that they had a snow plow run in front of them to clear the pass because last year we had so much snow and like they weren't sure the train was going to be able to get through.
+And it's like one of those things that like last year I was talking to one of the organizers, a friend of mine. She was telling me that they actually like it's become such a big deal for Amtrak. They're very excited about it every year that they had a snow plow run in front of them to clear the pass because last year we had so much snow and like they weren't sure the train was going to be able to get through.
 
 [00:17:55] Adam:  
 Right, right, right.

@@ -707,7 +707,7 @@ and we're all guilty of this to some extent, right?
 Totally.
 
 [00:21:51] Norm:  
-The gut response. Social media and internet makes it really easy to be snarky, to put something out that is funny but can can be demeaning or mean to, and not productive to the creative process.
+The gut response. Social media and internet makes it really easy to be snarky, to put something out that is funny but can be demeaning or mean to, and not productive to the creative process.
 
 [00:22:05] Adam:  
 So, who did Jordan Vogt Roberts have a problem with?

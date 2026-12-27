@@ -1073,7 +1073,7 @@ Oh, the fact that they got the Hulk fight out of the way in the beginning.
 I
 
 [00:29:51] Adam:  
-I was that that was one thing that I kept on being disappointed and like, come on, Hulk! I was like. We I wanted more Hulk. I wanted
+That was one thing that I kept on being disappointed and like, come on, Hulk! I was like. We I wanted more Hulk. I wanted
 
 [00:29:59] Norm:  
 save it for second part.

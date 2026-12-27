@@ -998,7 +998,7 @@ Yeah,
 I missed Cake Wrecks so much, and Glitter Nightmares could be a very, very valid successor.
 
 [00:27:43] Will:  
-Yeah, it would. It's a good time anyway. Should we talk? I we've reached the holiday movie watching.
+Yeah, it would. It's a good time anyway. Should we talk? We've reached the holiday movie watching.
 
 [00:27:49] Adam:  
 Talk about holiday movies?

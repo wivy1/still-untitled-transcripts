@@ -1193,7 +1193,7 @@ an American film.
 Exactly.
 
 [00:33:21] Adam:  
-Yeah. And you know the problem is is that I don't know who who can be privy to the meetings in which they're like, look, let's just elide this, right? I hope that films like Get Out can give studios more courage to realize that they can approach these issues in sophisticated and multi layered ways, both direct, emotional, and meta, that satisfy on multiple layers for multiple cultures.
+Yeah. And you know the problem is is that I don't know who can be privy to the meetings in which they're like, look, let's just elide this, right? I hope that films like Get Out can give studios more courage to realize that they can approach these issues in sophisticated and multi layered ways, both direct, emotional, and meta, that satisfy on multiple layers for multiple cultures.
 
 [00:33:51] Will:  
 I mean, can we compare and contrast this with Speed Racer for a minute?

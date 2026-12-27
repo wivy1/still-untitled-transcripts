@@ -461,7 +461,7 @@ yeah, unbelievable? I love this shit out of it. What's that?
 You had gone into it relatively cold.
 
 [00:12:01] Adam:  
-I so we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
+So we're playing around and doing some projects with Broken Nerd, a wonderful maker who I met on Twitter, and he's been doing some Black Panther cosplay props that he's 3D printing and finishing, doing great work on. Watching his videos of. Making Black Panther cosplay props is the only spoiler I allowed myself. I haven't seen a single trailer. I avoided all plot twists. I'd seen a couple of shots of Michael B. Jordan with his shirt off, because that seems to be inescapable on the web right now.
 
 [00:12:32] Will:  
 I mean, look,

@@ -233,13 +233,13 @@ If you don't know what bullet time is, you should go to Google and look up the. 
 Yeah,
 
 [00:06:31] Adam:  
-that and that is that was a absolutely groundbreaking technique in 1999.
+that was a absolutely groundbreaking technique in 1999.
 
 [00:06:31] Danica:  
 Seven?
 
 [00:06:36] Norm:  
-Yeah, eight or nine, nine Matrix was nine, but I guess they filmed in eight.
+Yeah, eight or nine, nine Matrix was nine, but I guess they filmed it in eight.
 
 [00:06:41] Adam:  
 Yeah.

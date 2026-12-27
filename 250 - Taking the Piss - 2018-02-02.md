@@ -803,7 +803,7 @@ I'm so sad that I missed it. I wished I. It's the first year I haven't had a gat
 Totally, yes, cool. Yeah, it feels like the year finally can kick off.
 
 [00:26:40] Will:  
-What are you guys doing that long flight? Just out of curiosity.
+What do you guys do on that long flight? Just out of curiosity.
 
 [00:26:43] Adam:  
 I you I actually got a lot of flight across the ocean. A lot of sleep across the ocean.

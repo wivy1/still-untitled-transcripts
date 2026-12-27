@@ -566,10 +566,10 @@ I mean, I was super skeptical when Hans Zimmer said he was going to headline Coa
 Fascinating, fascinating. Yeah. So, actually, no, I won't say that. Never mind. I had a little tiny spoiler to tell about one of the things we talked about tonight, but I realized I shouldn't.
 
 [00:23:00] Norm:  
-The fact that there are spoilers makes this a very intriguing event, and I'm envious that of everyone who's going to be there in London with you.
+The fact that there are spoilers makes this a very intriguing event, and I'm envious of everyone who's going to be there in London with you.
 
 [00:23:09] Adam:  
-I'm really psyched. I also get to see some friends in London, so yeah. I will be I'll be gone about a week, and then we'll be back again and recording another podcast the following week.
+I'm really psyched. I also get to see some friends in London, so yeah. I'll be gone about a week, and then we'll be back again and recording another podcast the following week.
 
 [00:23:20] Norm:  
 Yeah, and Also, one of one final shout out. I know Brain Candy is going back on tour in November.
