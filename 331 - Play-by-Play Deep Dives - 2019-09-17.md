@@ -1051,7 +1051,7 @@ With Steve Coogan, remember?
 [00:30:55] Norm:  
 I forgot about that.
 
-[00:30:57] Unknown speaker:  
+[00:30:57] Norm:  
 Are you Elisabeth Shue?
 
 [00:30:57] Norm:  

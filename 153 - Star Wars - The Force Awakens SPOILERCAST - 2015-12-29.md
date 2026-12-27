@@ -1415,7 +1415,7 @@ Okay.
 That I hadn't noticed before. So. Obviously, for this film, they're creating what you call set extensions. So the actors are on a set that extends to about two, three feet above their head, and then the digital CG artists are augmenting and putting the whole world in there. And they did a ton of practical sets and practical, you know, the Millennium Falcon they built full scale for real in England, etc. But there were some huge CG landscapes in the film, and one of the things I think I noticed was that Abrams, when he was giving you a full CG landscape, would often give you in forced perspective right up front a piece of that landscape in such high, beautiful detail with like light falling across it and a textural clarity that you were like, oh, that looks totally real. And then you bought the entire thing.
 
 [00:37:55] Will:  
-The shots of Jakku, specific like the AT-AT walker when it's laying on its side and she set up camp there. You it drops down and you see the whole world behind it, but you have
+The shots of Jakku, specific like the AT-AT walker when it's laying on its side and she set up camp there. It drops down and you see the whole world behind it, but you have
 
 [00:38:05] Adam:  
 one of the places I got misty seeing her camping in the shadow of an AT-AT.

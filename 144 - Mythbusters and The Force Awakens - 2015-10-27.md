@@ -215,7 +215,7 @@ Now, speaking of burying the lead, we are going to talk about the Star Wars trai
 Okay, I love stories.
 
 [00:10:34] Adam:  
-You will. You'll just. You're not prepared for how intense the story is.
+You will. You're not prepared for how intense the story is.
 
 [00:10:39] Will:  
 I'll set my phone to silent.
@@ -734,7 +734,7 @@ They've never put a character in one costume and had another character do the vo
 They've in captions in Vanity Fair. Yes, it's very clear. Adam Driver is Kylo Ren. Okay, so where's Luke? The obviously the Han Solo and little Princess Leia relationship and every their appearances, and I think Han Solo has the best line in the trailer.
 
 [00:24:02] Will:  
-I think that's the important most important thing from the trailer. Is all true. Is the it's all true?
+I think that's the most important thing from the trailer, is the "it's all true."
 
 [00:24:06] Adam:  
 Right you realize it's become mythology over the last 30 years.

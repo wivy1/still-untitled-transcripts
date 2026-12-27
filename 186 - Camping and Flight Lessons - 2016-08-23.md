@@ -209,7 +209,7 @@ It's kosher.
 It's kosher.
 
 [00:03:18] Norm:  
-Oh dear.
+Oh boy.
 
 [00:03:20] Rebecca:  
 And yet, so now you guys get an idea of how much we were roughing it, which is not at all.
