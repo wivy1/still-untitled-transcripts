@@ -257,7 +257,7 @@ We made our own each one set.
 to make a do a run because you were figuring out the order of operations as you were going. So If you had the wrong order of operations, you were doing five at a time. That's five pieces wasted.
 
 [00:08:06] Will:  
-And with hand machining, it's not like making 50 of them. You not. It's not like there's efficiencies in making 50 of them versus three. Like once you get the process down, you'll be a little bit faster each time. But you're not going to be an order of magnitude faster each time, like you would with casting or something like that.
+And with hand machining, it's not like making 50 of them. It's not like there's efficiencies in making 50 of them versus three. Like once you get the process down, you'll be a little bit faster each time. But you're not going to be an order of magnitude faster each time, like you would with casting or something like that.
 
 [00:08:21] Adam:  
 I lost a lot of time double and triple checking everything. Yeah. This is where just basic experience helps you run the disasters off at the pass. Where I was really nervous about running into disasters.

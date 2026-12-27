@@ -782,7 +782,7 @@ Fascinating.
 Yeah, it was super good. Ord camp. If you have a chance to go to a Foo Camp, a Foo Foo Camp like thing, highly recommend it. If you think it sounds cool, start one yourself. Like Ord camp had 400 people, 450 people. They're basically as big as they can get for the space they have now. I think, and it started as 35 people or 50 people 10 years ago. Now, so
 
 [00:25:54] Adam:  
-I'm so I so want to go. I've never been able to make the time work. We were in New Zealand.
+I so want to go. I've never been able to make the time work. We were in New Zealand.
 
 [00:26:00] Will:  
 Yeah, I mean it's unfortunate you were a half a world away.

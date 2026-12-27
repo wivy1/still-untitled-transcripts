@@ -29,7 +29,7 @@ Mine every year. Every year we do this podcast on Saturday morning, and I sound 
 Yeah. Yeah. Chain smokers, but that's I think a sign of a good Comic Con.
 
 [00:01:23] Adam:  
-Oh yeah, no, no, no, it was great. This has been a really good Comic-Con. It’s been a really good Comic-Con. It’s been a really, this has been a curiously busy one, and I know they're always busy, but this one has felt particularly packed, and maybe it's because of the wide variety of stuff that we're doing.
+Oh yeah, no, no, no, it was great. This has been a really... this has been a curiously busy one, and I know they're always busy, but this one has felt particularly packed, and maybe it's because of the wide variety of stuff that we're doing.
 
 [00:01:36] Norm:  
 Yeah.

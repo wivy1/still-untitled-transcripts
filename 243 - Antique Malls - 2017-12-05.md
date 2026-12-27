@@ -26,7 +26,7 @@ We just spent what 30,
 20 minutes, just trying to use multiple programs on multiple computers, just so we can talk.
 
 [00:01:09] Will:  
-We are reasonably smart people, I think, as a group. I think we can all agree highs and lows. But we're okay, and we're pretty good at technology. And the so the stuff that we use to record while you're remote, Adam, just in case not an endorsement, but we use Zencastr and Skype, so we can see each other, and know when to interrupt. And it usually works. I would say okay, even though your recording situation is often not ideal, and internet in the cave where Norm is is sometimes a little spotty. My internet sometimes a little spotty. But sometimes everything just doesn't work. And last week the sound quality wasn't great because of reasons that were kind of outside of our control. Today we kind of like just nothing worked. Like it was just bad.
+We are reasonably smart people, I think, as a group. I think we can all agree highs and lows. But we're okay, and we're pretty good at technology. And so the stuff that we use to record while you're remote, Adam, just in case not an endorsement, but we use Zencastr and Skype, so we can see each other, and know when to interrupt. And it usually works. I would say okay, even though your recording situation is often not ideal, and internet in the cave where Norm is is sometimes a little spotty. My internet sometimes a little spotty. But sometimes everything just doesn't work. And last week the sound quality wasn't great because of reasons that were kind of outside of our control. Today we kind of like just nothing worked. Like it was just bad.
 
 [00:01:58] Adam:  
 We can't figure out why Zencastr thinks that the terabyte of free space on my hard drive is only 60 megabytes.
