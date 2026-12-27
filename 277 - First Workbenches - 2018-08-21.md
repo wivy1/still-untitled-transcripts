@@ -601,7 +601,7 @@ Did you get the projectors?
 [00:27:07] Adam:  
 No.
 
-[00:27:07] Unknown speaker (Adam or Kayte Sabicer):  
+[00:27:07] Norm:  
 [unclear: Aww / Oh].
 
 [00:27:07] Adam:  

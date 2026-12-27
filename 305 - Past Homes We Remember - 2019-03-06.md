@@ -260,7 +260,7 @@ put more movies into me. And it is a totally different consciousness. takes a yo
 Put your phone down.
 
 [00:07:15] Adam:  
-And when companies like Netflix are, and this is a dumb word, but it applies here, really disrupting the standard way films have been made, I think ultimately that's a net good because you end up with a lot more experimentation, and the studios aren't doing experimentation. I so we talked about Bull Durham last week.
+And when companies like Netflix are, and this is a dumb word, but it applies here, really disrupting the standard way films have been made, I think ultimately that's a net good because you end up with a lot more experimentation, and the studios aren't doing experimentation. So we talked about Bull Durham last week.
 
 [00:07:37] Will:  
 Oh, good God!
@@ -272,7 +272,7 @@ I just started watching it again.
 Oh, it's an April tradition in my house.
 
 [00:07:43] Adam:  
-Oh, it's so it's a terrific movie. But what's really surprising is it's a wholesome romantic comedy where people say the f word and. Cursing constantly, it's a hard R film 
+Oh, so it's a terrific movie. But what's really surprising is it's a wholesome romantic comedy where people say the f word and. Cursing constantly, it's a hard R film 
 
 [00:07:43] Will:  
 [unclear: ∅ / Yeah].

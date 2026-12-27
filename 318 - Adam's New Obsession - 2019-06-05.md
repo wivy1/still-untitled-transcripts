@@ -164,7 +164,7 @@ Oh, actually,
 Being interviewed by Ira Flatow, one of my heroes, Science Friday. Ira Flatow, yeah, it was awesome, super awesome.
 
 [00:03:37] Will:  
-Randall Munroe, I have a bunch of his books, but the one that I like the best is the thing explainer book, the 1,000 words. It's it's. I think he uses the 1,000 most common words in the English language to explain incredibly complicated things like quantum mechanics and the space shuttle. It is awesome with your young child.
+Randall Munroe, I have a bunch of his books, but the one that I like the best is the thing explainer book, the 1,000 words. I think he uses the 1,000 most common words in the English language to explain incredibly complicated things like quantum mechanics and the space shuttle. It is awesome with your young child.
 
 [00:03:52] Adam:  
 I love that guy. It’s bizarre and fun being between two of my heroes.
