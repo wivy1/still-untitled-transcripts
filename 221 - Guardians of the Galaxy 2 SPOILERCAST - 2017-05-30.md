@@ -716,7 +716,7 @@ Excuse me. I loved the fact that Drax laughed so much. This is something I've ta
 Yeah, I mean that's the thing.
 
 [00:20:33] Norm:  
-Well, I think the character that ended up being the surprise revelation was it was Yondu, like the one that had the biggest turn
+Well, I think the character that ended up being the surprise revelation was Yondu, like the one that had the biggest turn
 
 [00:20:33] Adam:  
 right

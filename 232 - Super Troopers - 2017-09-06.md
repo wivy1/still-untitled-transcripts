@@ -494,7 +494,7 @@ Yeah, so DragonCon's been in downtown Atlanta, and it is like three or four diff
 They're all connected by like walkways.
 
 [00:14:43] Norm:  
-By walkways, that was. You never have to leave outside. All AC because it's summer in Atlanta. And
+Between the hotels. You never have to leave outside. All AC because it's summer in Atlanta. And
 
 [00:14:49] Adam:  
 hot Atlanta

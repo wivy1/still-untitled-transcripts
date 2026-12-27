@@ -869,7 +869,7 @@ Um,
 Timon
 
 [00:27:56] Will:  
-Who's Timon and who's Puma?
+Who's Timon and who's Pumbaa?
 
 [00:27:58] Norm:  
 the Lion King. Pumbaa, the Pumbaa.
@@ -878,7 +878,7 @@ the Lion King. Pumbaa, the Pumbaa.
 Gotcha, gotcha.
 
 [00:28:01] Will:  
-That was the worst segue ever done, Norm. The good news is we can cut this out. Yeah.
+That was the worst segue you've ever done, Norm. The good news is we can cut this out. Yeah.
 
 [00:28:04] Norm:  
 I'm not going to.

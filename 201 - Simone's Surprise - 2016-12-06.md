@@ -908,10 +908,10 @@ Mm-hmm. [unclear: And / Mm-hmm / …]. That's pretty good.
 Yeah. Yeah. I'm thinking. I'm just thinking of what I should make him.
 
 [00:23:31] Will:  
-[unclear: Oh, and / Oh, good], right now all the woodworkers slash space nerds are really. Oh my god! I'm gonna get a robot. It's gonna be so 
+[unclear: Oh, and / Oh, good], right now all the woodworkers slash space nerds are really. Oh my god! I'm gonna get a robot. It's gonna be so shitty.
 
 [00:23:31] Adam:  
-shitty. I am participating in the Imgur Secret Santa.
+I am participating in the Imgur Secret Santa.
 
 [00:23:41] Simone:  
 Yeah, there's one of those.
@@ -929,10 +929,10 @@ Yeah.
 Lucky
 
 [00:23:46] Will:  
-you. How's that? How's that? We get. I don't. What are you? I have no 
+you. How's that? How's that? We get. I don't. What are you? You have no common ground there.
 
 [00:23:47] Adam:  
-common ground there. Drawing a total blank. Actually, I already figured out their gift, and it's so cool. I'm gonna make two of them because I gotta make one for myself too. I'm gonna do it as a build on Tested.
+Drawing a total blank. Actually, I already figured out their gift, and it's so cool. I'm gonna make two of them because I gotta make one for myself too. I'm gonna do it as a build on Tested.
 
 [00:24:03] Simone:  
 So yeah, I was thinking about that too. 

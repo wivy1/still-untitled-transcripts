@@ -200,7 +200,7 @@ Can I tell you how many Rick and Morty costumes there were at Comic Con?
 I bet there were a lot.
 
 [00:04:55] Adam:  
-There seemed to be the costume of the con this year. It's last year. It was Rey,
+There seemed to be the costume of the con this year. Last year, it was Rey,
 
 [00:05:01] Will:  
 yeah, from

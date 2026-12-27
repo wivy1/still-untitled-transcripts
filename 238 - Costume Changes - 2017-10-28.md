@@ -524,7 +524,7 @@ Have you guys been watching Mind Hunter?
 No, this is a David Fincher show.
 
 [00:12:25] Adam:  
-So I also came across, and I'll have to get you the link so we can post it here. I just I watched. There is a thing called the director’s series, and I am forgive me for not knowing the name of the filmmaker who put this together, but he's making multi part series on different directors.
+So I also came across, and I'll have to get you the link so we can post it here. I just I watched. There is a thing called the director’s series, and forgive me for not knowing the name of the filmmaker who put this together, but he's making multi part series on different directors.
 
 [00:12:41] Norm:  
 Okay,

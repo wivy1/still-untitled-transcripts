@@ -587,7 +587,7 @@ Hux with the H.
 Yes.
 
 [00:22:18] Norm:  
-And that is literally like the third line in the film. I think you, your expectations should be set.
+And that is literally like the third line in the film. I think your expectations should be set.
 
 [00:22:25] Adam:  
 Yeah.
