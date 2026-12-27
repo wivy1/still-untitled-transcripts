@@ -211,9 +211,6 @@ It's not a lot of parts to screw up with, but he makes basically a garbage can t
 [00:10:12] Will:  
 Well, but so when you're moving from Lego, when I think there's a big cognitive jump, though, from going out and buying an X-wing kit from Lego to buying a whole bunch of blocks and figuring out how to make something on your own.
 
-[00:10:24] Adam:  
-Yeah.
-
 [00:10:27] Will:  
 And I think Lego can be, because it's kind of, because for lack of a better word, the pixels are big, right?
 
