@@ -938,7 +938,7 @@ It's a little hard to watch. Like
 It might be much harder to watch these days.
 
 [00:29:02] Will:  
-Yeah. The yeah probably. Yeah, the Michael Douglas character is problematic, probably in a way.
+Yeah. Yeah, probably. Yeah, the Michael Douglas character is problematic, probably in a way.
 
 [00:29:09] Adam:  
 Oh, he's super problematic. Yeah, yeah. No, he's the hero. He's a villain both at the same time.

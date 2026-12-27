@@ -74,7 +74,7 @@ Yeah, it's ridiculous.
 Yeah.
 
 [00:03:03] Adam:  
-How have you found your output over the past six months versus before? I mean, you - I don't think you've ever spent so much time in a personal shop before, have you?
+How have you found your output over the past six months versus before? I mean, I don't think you've ever spent so much time in a personal shop before, have you?
 
 [00:03:14] Simone:  
 No, and I think that's what the thing, like the perk of quarantine, is that I've traveled so much less. Obviously, because usually, I mean, I travel like twice a month and do speaking engagements or I'm on shows, and now it's just been so chill, and I've just been able to like, yeah, be in overalls and hang out in the workshop. So it's actually been really nice. I feel like I haven't been living my life as like a builder until now. So that's been great, and just like having a lot of time to spend because before there was this thing where I'd always feel guilty for spending time on projects and like rushing it, and now I'm like sorting screws. That's a great use of my time. So that part has really been nice. I feel like I've connected with making things and actually like. I mean, but that's also like stepping away from building shitty robots because I used to just

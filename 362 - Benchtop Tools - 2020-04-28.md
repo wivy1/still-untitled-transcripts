@@ -695,7 +695,7 @@ And he gets placed into like the host apartment as this single woman who's Japan
 later in his career?
 
 [00:33:03] Will:  
-It's later. It's it's it's. I mean, it's set. It's probably 1960, 65 somewhere in there. And it was probably the first Cary Grant movie I saw because it used to be on cable in the afternoons. And I I yeah, I don't know. Maybe we should just cut this part out.
+It's later. I mean, it's set. It's probably 1960, 65 somewhere in there. And it was probably the first Cary Grant movie I saw because it used to be on cable in the afternoons. And I I yeah, I don't know. Maybe we should just cut this part out.
 
 [00:33:19] Norm:  
 Feels like a, uh, not peak Cary Grant.

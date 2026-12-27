@@ -626,7 +626,7 @@ Yeah, there's a moment when -
 goes back to Yoda, right, saying, " I can't train Luke; he's too old. Right, he's too emotional."
 
 [00:37:49] Joey:  
-There was a moment too. I think it was. I think it was in this episode near the end when it's just them too, Mando and Grogu flying, and I think Grogu's like interacting with him some way, and Mando even just says like I need to take you there. Like, I don't know how. Like, I I'm not good enough to help you at this point. There's this like awareness that is actually like having that character Mando himself like grow into this a very different character than we saw in the very first season first couple episodes.
+There was a moment too. I think it was in this episode near the end when it's just them too, Mando and Grogu flying, and I think Grogu's like interacting with him some way, and Mando even just says like I need to take you there. Like, I don't know how. Like, I I'm not good enough to help you at this point. There's this like awareness that is actually like having that character Mando himself like grow into this a very different character than we saw in the very first season first couple episodes.
 
 [00:38:19] Adam:  
 Well, and that's a perfect segue to the opening of the most recent episode without giving away too many spoilers. The opening of the of this last week's episode is this long sequence of Mando and Grogu sort of connecting with each other in the bridge of the Razor Razor. I keep wanting to say Razor Quest, Razor Crest and it's a really sweet and weird scene. We don't. We haven't seen. We've never seen the Mando go. Well, I mean, we've you know that's just not a sound that he's made up till now.
