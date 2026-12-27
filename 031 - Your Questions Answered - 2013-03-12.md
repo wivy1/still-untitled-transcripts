@@ -677,7 +677,7 @@ Well, the it's. I'm not even sure. The play the place in which you would get int
 okay
 
 [00:22:52] Adam:  
-so to me I would say the intersection for that is to go into the go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program. But look for a degree within that design school that gave you access to the largest number of departments in that school.
+so to me I would say the intersection for that is to go into design and if you really are interested in the model making and the props clearly that means you're interested also in multidisciplinary skills and in that case I would look for a school that not only had a solid design program. But look for a degree within that design school that gave you access to the largest number of departments in that school.
 
 [00:23:18] Unknown speaker:  
 Okay.

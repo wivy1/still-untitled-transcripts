@@ -152,7 +152,7 @@ So anyway, I guess that'll do it for us this week.
 No.
 
 [00:02:24] Will:  
-Christmas holiday gift giving season is upon us. Right here. Yeah, Christmas, Hanukkah, the whole thing, it's all about giving gifts and you know there's a bunch of ways you can do this. You can go tromp down through the shopping district and go buy the stuff that you know with all the people that are in the crowds and -
+Christmas holiday gift giving season is upon us. Yeah, Christmas, Hanukkah, the whole thing, it's all about giving gifts and you know there's a bunch of ways you can do this. You can go tromp down through the shopping district and go buy the stuff that you know with all the people that are in the crowds and -
 
 [00:02:39] Adam:  
 You can -

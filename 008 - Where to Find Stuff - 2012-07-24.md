@@ -143,7 +143,7 @@ And there are other places you can go for that, which are places like junkyards,
 Hold on. Explain what a pick and pull yard is.
 
 [00:04:30] Adam:  
-There’s a bunch of them out here in the Bay Area, but it's basically a junkyard full of cars where they don't have parts for sale. You go in and yank the part you need from a car that's out there, and you bring it, and they're like, " Eh, $10." I mean, and everything is what you know what they decide to charge for it, and it's all as is.
+There’s a bunch of them out here in the Bay Area, but it's basically a junkyard full of cars where they don't have parts for sale. You go in and yank the part you need from a car that's out there, and you bring it, and they're like, " Eh, $10." I mean, and everything is, you know, what they decide to charge for it, and it's all as is.
 
 [00:04:48] Will:  
 Yeah.

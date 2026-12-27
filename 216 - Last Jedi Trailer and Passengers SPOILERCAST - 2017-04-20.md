@@ -443,7 +443,7 @@ so there's three.
 Yeah,
 
 [00:11:04] Adam:  
-and many sites are putting them all up in line so you can watch them all together. She Gal Gadot is Wonder Woman. Aside from being preternaturally beautiful, as you'd expect them to cast, she seems amazing in the role. And from my friends at FBFX, who worked on her costume, she's totally a delight to work with. On she's they've now worked with her on three films. So there's Batman versus Superman, the Wonder Woman film, and now the Justice Justice League. And say she's just wonderful to work with, and the costumes are magnificent. And I don't know how that movie is going to be. It could totally blow. So I feel like for Wonder Woman, I'm like I'm enjoying the trailers so much. I'm just going to keep watching them and enjoying a movie that might not be the one I end up seeing.
+and many sites are putting them all up in line so you can watch them all together. Gal Gadot is Wonder Woman. Aside from being preternaturally beautiful, as you'd expect them to cast, she seems amazing in the role. And from my friends at FBFX, who worked on her costume, she's totally a delight to work with. On she's they've now worked with her on three films. So there's Batman versus Superman, the Wonder Woman film, and now the Justice Justice League. And say she's just wonderful to work with, and the costumes are magnificent. And I don't know how that movie is going to be. It could totally blow. So I feel like for Wonder Woman, I'm like I'm enjoying the trailers so much. I'm just going to keep watching them and enjoying a movie that might not be the one I end up seeing.
 
 [00:11:55] Norm:  
 In many cases, the trailer is the best part. And like

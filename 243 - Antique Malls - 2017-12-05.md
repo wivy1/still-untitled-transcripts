@@ -56,10 +56,10 @@ Yeah.
 And I mean, we're getting dangerously near Andy Rooney territory here, but like everything is nothing. The more complex things get, the less likely they are to work. Like Windows on my machine just. Every once in a while, for some reason, just won't boot. You press the button, it runs halfway through the boot. The little dot, the circle of waiting, freezes, and then the only thing you can do is reboot. And I have to reset a bunch of settings to make it come back up. And I have - I've been making computers, building computers for 20 years. I am - I used to run a magazine, entirely about building computers. I am good at building computers, and the fact that I can't get shit to work is - it means that there are some larger problems out there in terms of like where we are with technology.
 
 [00:03:39] Adam:  
-I would also point out that we've had MP3 players now for 20 some odd years, and iTunes. I - I'm not exaggerating here. iTunes is a scourge on humanity. There's what I'm.
+I would also point out that we've had MP3 players now for 20 some odd years, and iTunes. I'm not exaggerating here. iTunes is a scourge on humanity. There's what I'm saying.
 
 [00:03:52] Will:  
-I'm going to. I'm going to introduce you to an i. Look, I have an iPhone. I came back to an iPhone from Android, despite the iOS being the worst part of that experience. The hardware is really nice. The OS is a flaming hot mess right now. Go get Spotify. You're going to be really happy with it.
+I'm going to introduce you to an i. Look, I have an iPhone. I came back to an iPhone from Android, despite the iOS being the worst part of that experience. The hardware is really nice. The OS is a flaming hot mess right now. Go get Spotify. You're going to be really happy with it.
 
 [00:04:10] Adam:  
 I understand Spotify. The problem I have is that I own over 16,000 songs on this, and every time I open it up, the stupidest cheapo solitaire program I have on this phone remembers the game I was playing five months ago. But iTunes every morning says we have no idea what you were just listening to. What playlist? Why don't you choose from scratch every single time?

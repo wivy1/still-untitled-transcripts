@@ -302,7 +302,7 @@ No, I am. I am. Holy Terror? I updated about every about every year.
 Okay.
 
 [00:08:30] Adam:  
-I'll go to the comic book store and I'll just be like, " What? What don't I have?" And I'll just get it, and then spend a couple of days reading it all. But most of it in its original form, as well as its digested graphic novel form. So the original Ronin's those are so good. Elektra Assassin,
+I'll go to the comic book store and I'll just be like, " What? What don't I have?" And I'll just get it, and then spend a couple of days reading it all. But most of it in its original form, as well as its digested graphic novel form. So the original Ronin's, Elektra Assassin,
 
 [00:08:45] Will:  
 okay,
