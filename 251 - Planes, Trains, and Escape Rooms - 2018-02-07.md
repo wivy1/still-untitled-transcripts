@@ -53,7 +53,7 @@ It is
 purely cost savings..
 
 [00:01:19] Adam:  
-You mean just because it's still so cheap to make that chair?
+You mean just because it's still so cheap to make that?
 
 [00:01:22] Norm:  
 that type of buckle, as opposed, and we could have much better buckles, but
@@ -905,7 +905,7 @@ I am not going to watch anything else.
 I have. It's. I am in the middle of a very busy work time. I have a lot of stuff going on. I literally have not been dealing with the internet very much. at all.
 
 [00:21:38] Norm:  
-You know, this could be your opportunity to go into that movie totally clean.
+You know, this could be your opportunity to go into that movie completely clean.
 
 [00:21:41] Adam:  
 You know what? Maybe I should. Maybe I should.

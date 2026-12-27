@@ -533,7 +533,7 @@ so Park City, though, like it, just especially coming from the East Coast, it fe
 Relatively young,
 
 [00:16:26] Will:  
-and yeah, geologically speaking, and it just felt like someplace. It felt like someplace out of a movie but not a western. It felt like Middle Earth or something. I don't know.
+and yeah, geologically speaking, and it just felt like someplace. It felt like someplace out of a movie, you know, but not a western. It felt like Middle Earth or something. I don't know.
 
 [00:16:37] Adam:  
 Yeah, Utah really has a lock on some of the most beautiful scenery in America, and I know. Look, actually, who could say? I drove across the country this summer, and every state has its amazing merits, and it's just beautiful place. But Utah, like I even in Salt Lake, looking around. Not even in Salt Lake, but in Salt Lake, the first time I went, I was like, " Oh my god, I've never." I didn't realize it was surrounded by such a beautiful mountain.

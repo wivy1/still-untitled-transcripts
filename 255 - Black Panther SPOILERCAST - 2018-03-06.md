@@ -215,7 +215,7 @@ Is the site of the new Academy of Motion Picture Arts and Sciences museum.
 That's fabulous.
 
 [00:05:19] Adam:  
-Yeah, and look if they want some Shining props, I might be able to help them out.
+Yeah, and you know, look, if they want some Shining props, I might be able to help them out.
 
 [00:05:25] Will:  
 You can. You can. They know who to call.

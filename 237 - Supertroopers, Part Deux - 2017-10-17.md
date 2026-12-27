@@ -611,7 +611,7 @@ Tested deconstructed.
 Yeah, and so we're doing lots of builds in the office this week with the team. Something's happening in our studio right now, so we'll hopefully see some of you there.
 
 [00:25:10] Adam:  
-It's really I love it when this place when our co offices become hives of activity. Because there's people over in the makerspace and the tested offices, and then we'll drift over here for supplies and advice and ideas, and it just that feverish intensity of those kind of builds makes me very happy.
+It's really I love it when this place when our co offices become hives of activity. Because, you know, there's people over in the makerspace and the tested offices, and then we'll drift over here for supplies and advice and ideas, and it just that feverish intensity of those kind of builds makes me very happy.
 
 [00:25:33] Norm:  
 Us too,
@@ -622,7 +622,7 @@ yeah,
 [00:25:33] Norm:  
 yeah,
 
-[00:25:34] Unknown speaker:  
+[00:25:34] Norm:  
 it's very exciting.
 
 [00:25:35] Norm:  

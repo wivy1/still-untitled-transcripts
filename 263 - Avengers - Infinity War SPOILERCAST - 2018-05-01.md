@@ -1205,7 +1205,7 @@ And so these are the rules, the world building.
 And I appreciated that.
 
 [00:33:57] Will:  
-Yeah, it's a return to the Arthur C. Clarkeian technology so advanced we think it's magic view of the Asgardian civilization, which is good.
+Yeah, it's a return to the Arthur C. Clarkeian, you know, technology so advanced we think it's magic view of the Asgardian civilization, which is good.
 
 [00:34:04] Adam:  
 Yeah. I loved Groot. I loved the fact that Thor speaks Groot.

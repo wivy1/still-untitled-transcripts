@@ -1532,7 +1532,7 @@ I'm going to start it again. Yeah, absolutely. It's time.
 It's been like look, the internet wasn't really a thing probably the last time I read Neuromancer. So here we are.
 
 [00:37:04] Adam:  
-Count zero. Count zero is the one where the robot is making Joseph Joseph is making Joseph Cornell type sculptures in the satellite.
+Count zero. Count zero is the one where the robot is making Joseph Cornell type sculptures in the satellite.
 
 [00:37:12] Will:  
 Yeah, yeah.
