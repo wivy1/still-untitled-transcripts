@@ -668,12 +668,12 @@ Oh.
 Which consisted of me learning that it was about George Bush and Dick Cheney. Me thinking, oh man, wow! They really made Christian Bale look like George Bush. He looks almost like Sam Rockwell in this movie. And then me being said, being wait, is Dick Cheney? Is Christian Bale Dick Cheney? Oh wow!
 
 [00:23:24] Adam:  
-Also, Amy Adams is revelation.
+Also, Amy Adams is a revelation.
 
-[00:23:24] Will:  
-She's always as she's always good.
+[00:23:28] Will:  
+She's always, she's always good.
 
-[00:23:24] Adam:  
+[00:23:29] Adam:  
 No, I know she's always good. She's incredible in this film. It's really worth watching. And then we saw Crazy Rich Asians. Oh, which I very enjoyed. I mean, I I can't remember if you said this, but someone told me it's basically a Stanley Donen film. It's like watching Singing in the Rain.
 
 [00:23:46] Norm:  

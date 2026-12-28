@@ -916,17 +916,17 @@ Oh, cool.
 [00:26:59] Adam:  
 Yeah. So somebody on Twitter recently, somebody I follow, I've been following a lot of female journalists, and one of them, somebody on there was like, " Hey, post your most outlandish thing that you want, and I'll support you." And it was just this sort of fun free for all where someone was like, " I love this dress," and she's like, " You deserve it."
 
-[00:26:59] Unknown (Will or Norm):  
+[00:27:22] Unknown (Will or Norm):  
 Okay.
 
-[00:26:59] Adam:  
+[00:27:23] Adam:  
 Somebody else was like, " I love this puppy," and she's like, " Go get it." And somebody else was like, " I want this ridiculous $5 million house in Garrison, New York," and they posted this Zillow ad for this ludicrous $5 million house in Garrison, New York. And I went and looked at it because I love real estate porn.
 
-[00:26:59] Unknown speaker (Adam or Norm):  
+[00:27:39] Unknown speaker (Adam or Norm):  
 Oh yeah!
 
-[00:26:59] Adam:  
-[unclear: And I’m flipping / Flipping].
+[00:27:40] Adam:  
+And I'm flipping -
 
 [00:27:40] Will:  
 And here, like just to be clear, here a $5 million house is like four bedrooms, three baths.

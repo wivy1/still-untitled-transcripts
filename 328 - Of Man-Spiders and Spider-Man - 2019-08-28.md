@@ -877,10 +877,10 @@ The Washington Monument was the tallest he'd ever climbed. He was more about fiv
 [00:20:17] Will:  
 Yeah, like there's no there's not even that moment from Spider-Verse where Miles Morales takes the leap of faith and. Falls into the city from the 40 40 story building.
 
-[00:20:17] Norm:  
+[00:20:26] Norm:  
 Yep.
 
-[00:20:17] Will:  
+[00:20:27] Will:  
 Yeah, and this movie continues to reinforce that. But this movie is about that struggle of him feeling like he needs to fill the void that was left by Tony Stark, and also find the father figure that Tony Stark that he lost when Tony Stark dies.
 
 [00:20:43] Adam:  

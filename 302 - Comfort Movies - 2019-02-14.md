@@ -499,10 +499,10 @@ Yeah, so the point at which Clarice and her partner, the the other FBI female FB
 [00:16:50] Will:  
 I mean, I remember seeing that movie in the theater and being so uncomfortable by the Hannibal Lecter by Anthony Hopkins talking to the Talking to Clarice because he's talking to you.
 
-[00:16:50] Adam:  
+[00:16:59] Adam:  
 Yeah,
 
-[00:16:50] Will:  
+[00:17:00] Will:  
 I need to go back and rewatch that. It's been a long time since I've seen that movie.
 
 [00:17:03] Adam:  

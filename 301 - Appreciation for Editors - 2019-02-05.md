@@ -347,16 +347,16 @@ Yeah,
 And I was like, " Oh, buddy, I am so glad to welcome you to the club."
 
 [00:11:54] Will:  
-Well, so and so one of the things that Fitz and Zach do at the beginning is they say, " Look, everybody's here because for a reason, right? If you were invited to come here, your or your application was accepted, you are interesting and you have something to add, whether it's in terms of presenting or sharing something that you know, or just." Asking questions or listening and being generally interesting, right? Like there's no right or wrong, and everybody contributes, and it's a lovely weekend. So
+Well, so and so one of the things that Fitz and Zach do at the beginning is they say, " Look, everybody's here because for a reason, right? If you were invited to come here, your or your application was accepted, you are interesting and you have something to add, whether it's in terms of presenting or sharing something that you know, or just asking questions or listening and being generally interesting, right? Like there's no right or wrong, and everybody contributes, and it's a lovely weekend." So
 
 [00:12:24] Norm:  
 I have a variation on that.
 
-[00:12:24] Will:  
+[00:12:27] Will:  
 Okay.
 
-[00:12:24] Norm:  
-The definition definition you gave of imposter syndrome of being at a event or in a room, any place where you feel like the other person in the room definitely belongs there and you don't belong. I think the variation I have is not that they belong here, but that someone in my field should be here instead of me.
+[00:12:28] Norm:  
+The definition you gave of imposter syndrome of being at a event or in a room, any place where you feel like the other person in the room definitely belongs there and you don't belong. I think the variation I have is not that they belong here, but that someone in my field should be here instead of me.
 
 [00:12:48] Will:  
 I think that I mean I think that's a that's very apt. Yeah, I think that's absolutely 

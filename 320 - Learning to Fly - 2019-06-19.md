@@ -478,16 +478,16 @@ corn dogs, fried butter.
 [00:14:59] Will:  
 We had corn dog. I didn't see any fried butter, but there were fried Oreos. And I had a chocolate dipped ice cream cone that was pretty pretty pretty banger.
 
-[00:14:59] Adam:  
+[00:15:08] Adam:  
 That's awesome.
 
-[00:14:59] Will:  
+[00:15:09] Will:  
 Yeah, highly recommend. If you have kids, this is a good activity.
 
-[00:14:59] Adam:  
+[00:15:12] Adam:  
 Yeah,
 
-[00:14:59] Will:  
+[00:15:13] Will:  
 Yeah.
 
 [00:15:13] Norm:  
