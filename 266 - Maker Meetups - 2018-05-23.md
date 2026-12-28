@@ -1064,7 +1064,7 @@ I described my problem. They knew exactly the kit I was talking about. That pers
 Amazing.
 
 [00:30:41] Norm:  
-And that he and he tested. We tested there. And then I hung out for like half an hour in his garage, looking at his scratch builds, his model kits, and learned that there's a model kit club that's like half a mile from my house in San Francisco that meets every month.
+And that he and he tested. We tested there. And then I hung out for like half an hour in his garage, looking at his scratch builds and his model kits, and learned that there's a model kit club that's like half a mile from my house in San Francisco that meets every month.
 
 [00:30:56] Adam:  
 Oh wow! There you go. So I know what you're doing next month.

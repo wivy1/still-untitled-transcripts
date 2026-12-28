@@ -479,7 +479,7 @@ So that’s it.
 Yeah.
 
 [00:14:38] Will:  
-So this seconds thing though is one of my favorite science fiction tropes. Like when you think about an interstellar civilization, days are meaningless, right? Because days are based around the orbit of one particular the rotation one particular planet around one particular sun. So really. The way to think about days is in terms of kiloseconds, right? So if you look at like the Iain Banks culture novels, which are my all-time favorite science fiction novels, or I think this Charlie Stross post-singularity stuff does this too. It's all kiloseconds, which requires a
+So this seconds thing though is one of my favorite science fiction tropes. Like when you think about an interstellar civilization, days are meaningless, right? Because days are based around the orbit of one particular the rotation one particular planet around one particular sun. So really, the way to think about days is in terms of kiloseconds, right? So if you look at like the Iain Banks culture novels, which are my all-time favorite science fiction novels, or I think this Charlie Stross post-singularity stuff does this too. It's all kiloseconds, which requires a
 
 [00:15:08] Adam:  
 1,000 seconds per hour.
