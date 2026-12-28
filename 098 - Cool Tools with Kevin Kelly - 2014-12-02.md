@@ -1840,7 +1840,7 @@ great.
 [00:58:25] Kevin:  
 Yeah, those are cool tools. So,
 
-[00:58:25] Adam:  
+[00:58:25] Kevin:  
 Do you want to keep going?
 
 [00:58:31] Will:  
