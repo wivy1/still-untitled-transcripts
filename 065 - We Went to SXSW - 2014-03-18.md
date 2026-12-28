@@ -863,7 +863,7 @@ I stayed a couple extra days, few extra days to watch movies. And it's difficult
 It used to be so much better in the old days.
 
 [00:18:38] Norm:  
-At the Alamo Drafthouse, yeah, which is the movie chain, the movie theater chain in Austin. There's gonna be one in San Francisco, but there's a theater, the Ritz Theater holds. There's two rooms. One holds like 60 people. One holds 120 people. They had a screening of the original Godzilla remastered with 40 minutes of additional footage. And a wonderful poster. Wow! Massive line for that. I didn't get to see that. That was the one I really wanted to see, because people with badges go in first.
+At the Alamo Drafthouse, yeah, which is the movie chain, the movie theater chain in Austin. There's gonna be one in San Francisco, but there's a theater, the Ritz Theater holds - there's two rooms. One holds like 60 people. One holds 120 people. They had a screening of the original Godzilla remastered with 40 minutes of additional footage. And a wonderful poster. Wow! Massive line for that. I didn't get to see that. That was the one I really wanted to see, because people with badges go in first.
 
 [00:19:04] Will:  
 It's going to be out on DVD soon. I'm sure.

@@ -1502,7 +1502,7 @@ You did. Thank you so much.
 You're welcome.
 
 [00:36:00] Will:  
-We, friend of the site and former whiskey media. Coworker of Norm's and mine, Brad Shoemaker and I, are doing a single-topic, once-weekly tech podcast where we just talk about one thing for 30 or 45 minutes.
+We, friend of the site and former Whiskey Media coworker of Norm's and mine, Brad Shoemaker and I, are doing a single-topic, once-weekly tech podcast where we just talk about one thing for 30 or 45 minutes.
 
 [00:36:13] Adam:  
 I love the idea of this.

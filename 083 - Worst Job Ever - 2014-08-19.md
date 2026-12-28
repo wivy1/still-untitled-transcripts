@@ -64,16 +64,19 @@ You do the math as you’re driving.
 [00:00:55] Adam:  
 Yeah, and I'm bad enough at it that I've actually run out of gas twice.
 
-[00:00:59] Norm:  
+[00:00:59] Unknown speaker:  
+Really?
+
+[00:01:00] Norm:  
 So how far past empty does?
 
 [00:01:01] Adam:  
 Oh God! Like you can, I don't want to tell anyone what to do. But 30 miles at least.
 
-[00:01:01] Norm:  
+[00:01:08] Norm:  
 Really?
 
-[00:01:01] Adam:  
+[00:01:08] Adam:  
 Oh yeah.
 
 [00:01:09] Norm:  
@@ -88,16 +91,16 @@ No, they know we're idiots.
 [00:01:19] Norm:  
 Well, they also know that in the country there's in the middle of the country.
 
-[00:01:19] Adam:  
+[00:01:22] Adam:  
 Yeah, yeah, yeah.
 
-[00:01:19] Norm:  
+[00:01:23] Norm:  
 Wide expanses.
 
-[00:01:19] Adam:  
+[00:01:23] Adam:  
 They give you at least I'd say probably a gallon and a half of gas, which means if you're in one of those Escalades, you've got like six minutes
 
-[00:01:23] Will:  
+[00:01:30] Will:  
 Six miles. Yeah.
 
 [00:01:31] Norm:  

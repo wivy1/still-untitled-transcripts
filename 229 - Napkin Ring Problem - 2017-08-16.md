@@ -467,7 +467,7 @@ Seems like an apropos.
 Spacesuit.
 
 [00:13:55] Norm:  
-He told some really good stories. This the video of that is actually on Exploratorium's. Facebook page. They did a live stream of that, but something I did not know: why did Sputnik beep?
+He told some really good stories. This the video of that is actually on the Exploratorium's Facebook page. They did a live stream of that, but something I did not know: why did Sputnik beep?
 
 [00:14:06] Adam:  
 Right. That okay. This is super, super, super cool.

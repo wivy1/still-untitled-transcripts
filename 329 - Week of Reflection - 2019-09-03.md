@@ -1244,7 +1244,7 @@ Yes. No, I’m...
 Yeah. This is our happy place.
 
 [00:31:53] Adam:  
-The Second we finish this podcast, I'm pulling foam core and starting the mechanics.
+The second we finish this podcast, I'm pulling foam core and starting the mechanics.
 
 [00:31:56] Will:  
 Go build.
