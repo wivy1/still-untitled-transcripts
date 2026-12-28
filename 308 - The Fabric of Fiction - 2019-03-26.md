@@ -1280,7 +1280,7 @@ So for the okay, so for the Mecha Hand there, the Hellboy Mecha Hand I started o
 And where do those go?
 
 [00:40:25] Adam:  
-Those go into I have a folder on my computer called Creative Projects, and in there I'll make a fold. I'll actually. In creative projects, there's a Guillermo del Toro folder, and in Guillermo del Toro, there's a Hellboy, and in Hellboy, there's already a bunch of things which I've already built, and the Mechahand becomes one. So Rasputin's Mechahand becomes a folder.
+Those go into I have a folder on my computer called Creative Projects, and in there I'll make a fold- actually, in Creative Projects, there's a Guillermo del Toro folder, and in Guillermo del Toro, there's a Hellboy, and in Hellboy, there's already a bunch of things which I've already built, and the Mechahand becomes one. So Rasputin's Mechahand becomes a folder.
 
 [00:40:43] Max:  
 And is this on a cloud somewhere? Is it just a folder on your desktop?

@@ -389,7 +389,7 @@ It makes me think about like there is so much interesting stuff happening in boa
 Mm-hmm.
 
 [00:12:40] Will:  
-A few years ago, Matt Leacock, I think, made the Pandemic, or well, they started making a Risk Legacy game, which is a game of Risk that's designed to be played 12 times, and the board changes as you play.
+A few years ago, Matt Leacock, I think, made the Pandemic, or well, they started out making a Risk Legacy game, which is a game of Risk that's designed to be played 12 times, and the board changes as you play.
 
 [00:12:52] Norm:  
 Oh, so you only play it 12 times, and you have to buy a new set because you want to physically
