@@ -206,7 +206,7 @@ And it's the most interesting singularity I've ever I've read. So I'm not gonna.
 Yeah. I'm just gonna say that there's this point at which a central theme of the book becomes clear, that both Will and I, in our respective places, were reading it, just spontaneously burst into tears.
 
 [00:07:15] Will:  
-It's not a good idea to burst into tears on an airplane out of nowhere. People act real weird. Flight attendants come over. You all right, sir? It's not what you're looking for.
+It's not a good idea to burst into tears on an airplane out of nowhere. People act real weird. Flight attendants come over. Are you all right, sir? It's not what you're looking for.
 
 [00:07:23] Adam:  
 Oh, hilarious.

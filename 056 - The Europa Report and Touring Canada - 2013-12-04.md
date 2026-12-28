@@ -662,7 +662,7 @@ I don't think we're going to do any better than that.
 So there was what happened. You guys froze for a minute after I spoke, and then there was nothing, and then you just piped in, and I heard you go, " He's just an actor." It was almost like an admonition of me, like, " Shut up, talking about this guy."
 
 [00:23:58] Will:  
-Well, so the funny thing is, all through this, and the people watching will be able to tell when it happens to us, but not when it happens to you, because your video freezes, and you'll usually you end up talking for a little bit, and we come in right at the punchline. So it's been an exercise in improv podcasting, I guess, is what we would call this. That's good.
+Well, so the funny thing is, all through this, and the people watching will be able to tell when it happens to us, but not when it happens to you, because your video freezes, and you'll usually - you end up talking for a little bit, and we come in right at the punchline. So it's been an exercise in improv podcasting, I guess, is what we would call this. That's good.
 
 [00:24:16] Adam:  
 I'm looking forward to trying this from another city entirely.

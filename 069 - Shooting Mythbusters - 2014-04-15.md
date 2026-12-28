@@ -50,16 +50,16 @@ He seems larger than life.
 I know. I met him at Comic Con last year. He's
 
 [00:00:44] Will:  
-Was he was there for Pacific Rim, I guess.
+He was there for Pacific Rim, I guess.
 
 [00:00:46] Adam:  
 Yeah, and like many actors, he's got a giant head.
 
-[00:00:46] Will:  
+[00:00:50] Will:  
 Right,
 
-[00:00:46] Adam:  
-Right. I mean, he's he fills a lot of space.
+[00:00:50] Adam:  
+Right. I mean, he fills a lot of space.
 
 [00:00:53] Norm:  
 What Entourage says, you need the big head.

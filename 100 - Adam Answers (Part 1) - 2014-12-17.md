@@ -620,7 +620,7 @@ No, not as a token gesture. There are big directors who love using practical eff
 Gimbal's based stuff, yeah, things like that.
 
 [00:18:51] Adam:  
-Yeah, a Steadicam. Steadicam, for if you don't know, is a camera stabilization platform that the operator wears on their body. It was invented by Garrett Brown in the '70s, used in films like Rocky, American Werewolf in London, and The Shining, and then in every movie you've ever seen since Steadicam shots just they allowed. Filmmakers to be freed from the dolly shot and do all sorts of unbelievable things with cameras.
+Yeah, a Steadicam. Steadicam, for if you don't know, is a camera stabilization platform that the operator wears on their body. It was invented by Garrett Brown in the '70s, used in films like Rocky, American Werewolf in London, and The Shining, and then in every movie you've ever seen since Steadicam shots just, they allowed filmmakers to be freed from the dolly shot and do all sorts of unbelievable things with cameras.
 
 [00:19:13] Will:  
 It's the shot of him following the little boy on the big wheel. Yeah, is the one that I always think of as the first. Like that's the first one I think of as this is the Steadicam
