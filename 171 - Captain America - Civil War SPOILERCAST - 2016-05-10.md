@@ -659,7 +659,7 @@ Years ago at the what do you call it? The Young Scientists Challenge, which is a
 It sounds like that should be like an evil contest, right?
 
 [00:15:07] Adam:  
-Well, so at one of the early ones, Jamie and I were judges. This is like 2004 or something like that, and Walter Isaacson gave the keynote speech on the final night of the Young Scientists Challenge. And he's a wonderful writer, very important historian, but boy, did that guy not read a room.
+Well, so at one of the early ones, Jamie and I were judges. This is like 2004 or something like that, and Walter Isaacson gave the keynote speech on the final night of the Young Scientist Challenge. And he's a wonderful writer, very important historian, but boy, did that guy not read a room.
 
 [00:15:27] Will:  
 Oh yeah!

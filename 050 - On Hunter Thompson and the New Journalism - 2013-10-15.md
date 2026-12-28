@@ -296,7 +296,7 @@ The Vegas one is
 I've been there recently.
 
 [00:05:14] Will:  
-It's [unclear: what the whole hip world]. Yeah, and it is terrifying. Like it is the picture he paints in Fear and Loathing. The movie is. I can't imagine what it was like in the '70s when people were doing a lot more drugs,
+It's what the whole hip world. Yeah, and it is terrifying. Like it is the picture he paints in Fear and Loathing. The movie is. I can't imagine what it was like in the '70s when people were doing a lot more drugs,
 
 [00:05:25] Adam:  
 right?
