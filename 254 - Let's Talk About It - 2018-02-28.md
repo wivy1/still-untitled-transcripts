@@ -608,7 +608,7 @@ Oh, right! Like, you know, that country is - it's like a continent. Every provin
 Yeah.
 
 [00:25:20] Norm:  
-So, why is it lumped as one thing, Chinese food? I mean, when you talk about authenticity, the first episode, pizza. I'm not going to go into too many spoilers. Like, they go to Naples, where pizza was invented hundreds of years ago. And if you want Neapolitan pizza, there is an consortium, an organization that has the rules of what your cooking methods and what your ingredients have to be considered official Neapolitan pizza. Otherwise, it's like champagne.
+So, why is it lumped as one thing, Chinese food? I mean, when you talk about authenticity, the first episode, pizza. I'm not going to go into too many spoilers. Like, they go to Naples, where pizza was invented hundreds of years ago. And if you want Neapolitan pizza, there is an consortium, an organization that has the rules of what your cooking methods and what your ingredients have to be to be considered official Neapolitan pizza. Otherwise, it's like champagne.
 
 [00:25:45] Adam:  
 Right, right, right.

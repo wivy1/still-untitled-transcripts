@@ -323,19 +323,19 @@ It's like Iron Man, like when Tony Stark has [unclear: this / his] Robert Downey
 Wait, you just glossed it. Why do you need iPhones to power a Totoro?
 
 [00:19:36] Adam:  
-So one iPhone is wirelessly looking at the through the GoPro that's on my head, so that's how I see out
+So one iPhone is wirelessly looking through the GoPro that's on my head, so that's how I see out
 
 [00:19:42] Norm:  
 and illuminating his face
 
 [00:19:44] Adam:  
-and illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he meant, he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So I can make sounds.
+and illuminating my face. But then I also wanted Totoro to have a voice, so Jeremy Williams found me an app called Robo Voice, which does a pitch shift. And he did the research and found me the correct splitter that works with the iPhone to split off out of the iPhone's jack, both a microphone and a headphone jack that goes to a UE Boom speaker underneath Totoro. So I can make sounds.
 
 [00:19:44] Unknown speaker:  
 [unclear: Roar! / I can roar.]
 
 [00:19:44] Adam:  
-It's I can roar. It's wonderful. And I am using an old iPhone. I am look. I am profligate in my technology purchasing, so I have a few old iPhones, and I used a second one just for the pitch modulation.
+It's I can roar. It's wonderful. And I am using an old iPhone. Look, I am profligate in my technology purchasing, so I have a few old iPhones, and I used a second one just for the pitch modulation.
 
 [00:20:23] Kishore:  
 I deeply want you to walk into an Apple store and be like, " I got Apple Care on my Totoro." Can you help me out here?

@@ -437,7 +437,7 @@ yeah
 or is it just to yeah you know put me down or to make me stop doing what I'm doing
 
 [00:20:41] Laura Kampf:  
-yeah yeah and also especially those negative comments I always think if you have a problem with a Girl, work working in a shop, you know that says so much more about you than it says about me. Because I just showed you my video, like that. That's just the work that I do, and you being offended by this, I don't know. There's nothing I can do about it.
+yeah yeah and also especially those negative comments I always think if you have a problem with a girl working in a shop, you know that says so much more about you than it says about me. Because I just showed you my video, like that. That's just the work that I do, and you being offended by this, I don't know. There's nothing I can do about it.
 
 [00:21:00] Adam:  
 No, there's nothing.
