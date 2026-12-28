@@ -1390,7 +1390,7 @@ And every time I bring it up, they're like, " You asshole! You showed it to us w
 [00:41:34] Norm:  
 But then they get the satisfaction now of watching it when they're older and overcoming their fears.
 
-[00:41:34] Jeremy:  
+[00:41:39] Jeremy:  
 Yeah, yeah.
 
 [00:41:39] Norm:  

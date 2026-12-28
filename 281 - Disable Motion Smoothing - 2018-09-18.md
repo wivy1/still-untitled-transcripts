@@ -739,7 +739,7 @@ It used to be the cool thing. I love getting socks. Like socks are so uncool, bu
 [00:27:25] Will:  
 And I mean, the other thing about the streaming services that I love about getting discs is you get all the extra stuff,
 
-[00:27:25] Adam:  
+[00:27:31] Adam:  
 Right?
 
 [00:27:31] Will:  

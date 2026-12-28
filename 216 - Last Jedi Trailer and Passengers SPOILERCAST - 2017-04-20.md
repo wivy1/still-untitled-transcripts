@@ -67,7 +67,7 @@ Yeah.
 [00:01:29] Adam:  
 So one broke down outside of the shop here, and I went out to taunt them and say hi, and an ice cream cart came by at the same time.
 
-[00:01:29] Unknown speaker:  
+[00:01:38] Unknown speaker:  
 Oh, that's perfect.
 
 [00:01:39] Adam:  
@@ -547,7 +547,7 @@ To the script,
 [00:14:26] Norm:  
 And it's not radical changes; it's radical direction.
 
-[00:14:26] Adam:  
+[00:14:29] Adam:  
 Yeah,
 
 [00:14:29] Norm:  

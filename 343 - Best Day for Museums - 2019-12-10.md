@@ -656,7 +656,7 @@ There's a lot to do.
 We have. Can I say we were just looking at a build that I've been working on. I've been working on this build. It's a thing that I've been wanting to build for years. It came up as a new thing to build for this project we've got coming in this week, and last week I started diving into it, and it's grown into something that kind of exceeded my expectations entirely.
 
 [00:14:54] Norm:  
-When you described it. Everyone's like, " Okay, we get this build. It's in support of this other cool thing, but it is it is way more, you're way more obsessed about it, and you built it. The little details you're adding to it show are the signifiers for your level of love for this thing,
+When you described it. Everyone's like, " Okay, we get this build. It's in support of this other cool thing, but it is way more, you're way more obsessed about it, and you built it. The little details you're adding to it show are the signifiers for your level of love for this thing,
 
 [00:15:11] Adam:  
 Indeed. And it, those little details all come from bins and boxes and bags of stuff that I've been storing for years.

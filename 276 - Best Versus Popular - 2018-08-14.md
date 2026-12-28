@@ -970,7 +970,7 @@ How are they?
 [00:25:12] Will:  
 They've aged okay. The effects are rough.
 
-[00:25:12] Adam:  
+[00:25:15] Adam:  
 Yeah.
 
 [00:25:15] Will:  

@@ -49,7 +49,7 @@ Absolutely,
 [00:02:13] Adam:  
 But I visited a space called Incite Focus in Detroit just last week. Again, every time you visit a makerspace, it's like a whole other philosophy about what's possible. Incite Focus is geared towards getting people in Detroit who need housing to put in sweat equity and build houses out of the makerspace. They're using a shopbot to basically groove studs to build inexpensive small houses to code working with the city of Detroit,
 
-[00:02:13] Ian:  
+[00:02:43] Ian:  
 Wow,
 
 [00:02:43] Adam:  
@@ -517,7 +517,7 @@ Does Make have demographic information about who travels in? Because the first c
 [00:19:15] Adam:  
 Well, certainly is now. With the number of people arriving,
 
-[00:19:15] Norm:  
+[00:19:19] Norm:  
 Yeah.
 
 [00:19:19] Adam:  

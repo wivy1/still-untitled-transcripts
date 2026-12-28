@@ -217,7 +217,7 @@ Absolutely, I'm sure cats are easy to shave.
 [00:07:10] Norm:  
 One of the fun things about working with Ryan at Tested is everyone assumes people who work with us is a super nerd,
 
-[00:07:10] Adam:  
+[00:07:18] Adam:  
 Right?
 
 [00:07:18] Norm:  

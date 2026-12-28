@@ -1042,7 +1042,7 @@ And then they do just enough to convince you he's the child, and then they do th
 [00:32:10] Adam:  
 Do just enough to make you feel like you figured out he's the child early, like maybe early,
 
-[00:32:10] Norm:  
+[00:32:15] Norm:  
 Yeah.
 
 [00:32:15] Adam:  

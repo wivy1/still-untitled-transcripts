@@ -19,7 +19,7 @@ Hey, it seems like we just left here just minutes ago.
 [00:00:54] Adam:  
 We had a bit of a false start there. You guys don't know about it, but our equipment was fuzzy.
 
-[00:00:54] Norm:  
+[00:01:00] Norm:  
 Yeah,
 
 [00:01:00] Adam:  

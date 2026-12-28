@@ -859,7 +859,7 @@ Bring a whiteboard out. Bring the cards out. Do enough preparation where we can,
 [00:21:51] Adam:  
 You know, the thing to do would be to do it in an hour on a panel at a con.
 
-[00:21:51] Will:  
+[00:21:55] Will:  
 Oh man,
 
 [00:21:56] Adam:  
@@ -910,7 +910,7 @@ Wow. Well, so then you also need somebody who's willing to stir the pot. You nee
 [00:23:05] Adam:  
 You need a couple of you. I think you'd want a couple of like really professional critics.
 
-[00:23:05] Norm:  
+[00:23:10] Norm:  
 Yeah,
 
 [00:23:10] Adam:  

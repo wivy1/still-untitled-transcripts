@@ -1294,7 +1294,7 @@ I think you freak out a little bit. You know, your life has radically changed be
 [00:33:32] Will:  
 I mean one of the things game developers are kind of on the same time frame a lot of times because they're anywhere from like 18 months to four or five years sometimes. And usually when you ask them what they want to get out of the thing that they're making right then, they tell you they say, look, we just want to sell enough of these that we get to do this again,
 
-[00:33:32] Adam:  
+[00:33:48] Adam:  
 Right?
 
 [00:33:48] Will:  

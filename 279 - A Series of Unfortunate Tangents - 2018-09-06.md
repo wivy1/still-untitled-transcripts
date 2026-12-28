@@ -364,7 +364,7 @@ Discovery would be great. But yeah,
 [00:08:23] Adam:  
 I don't want to talk about it because it's too freaking depressing. I'd like to talk about a movie I watched recently because I thought, ah, I haven't watched that movie in a long time. I wonder if it holds up. I watched Out of Sight.
 
-[00:08:23] Unknown speaker:  
+[00:08:36] Unknown speaker:  
 Ooh.
 
 [00:08:36] Adam:  

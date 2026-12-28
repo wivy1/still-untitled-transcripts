@@ -103,7 +103,7 @@ It may be expensive, or but often the cost can't be met by going and buying it p
 [00:12:11] Adam:  
 Well, you seem so fearless about the. There are some shops I know in Los Angeles where everyone builds everything by hand and it's hand sculpted, and you guys are doing that. But you're also using the latest scanning equipment, the latest photogrammetry, the latest 3D printing, rapid prototyping techniques. I saw the titanium sintered fingers on the armor of a robot yesterday that I had never. You know, a level of precision and tightness to an actor that was impossible five years ago.
 
-[00:12:11] Richard:  
+[00:12:44] Richard:  
 Correct.
 
 [00:12:44] Adam:  

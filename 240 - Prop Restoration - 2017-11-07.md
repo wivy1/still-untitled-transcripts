@@ -1204,7 +1204,7 @@ It wasn't pastiche it didn't feel that way anyway it was just yeah like oh there
 [00:32:21] Adam:  
 I just realized of course how great is it that they cast Sean Astin.
 
-[00:32:21] Tom Spina:  
+[00:32:24] Tom Spina:  
 Oh gosh!
 
 [00:32:25] Adam:  

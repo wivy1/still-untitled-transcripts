@@ -340,7 +340,7 @@ The cut and sew, and the sheer rank, the wrangling of the sheer number of pieces
 [00:07:35] Will:  
 Looking like looking at that film, even just like the little boom that they hung the GoPros on the shoulders is like six different pieces,
 
-[00:07:35] Adam:  
+[00:07:42] Adam:  
 Yeah,
 
 [00:07:43] Will:  

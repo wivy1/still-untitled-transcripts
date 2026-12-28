@@ -94,7 +94,7 @@ If you wanted to really have it. Yeah.
 [00:02:13] Adam:  
 I've got that casting too over by the welding table. That's a casting of me when I was 25 years old.
 
-[00:02:13] Unknown speaker (Norm or Jeremy):  
+[00:02:20] Unknown speaker (Norm or Jeremy):  
 Wow.
 
 [00:02:20] Adam:  
@@ -151,7 +151,7 @@ Not only that, but the process is just so much more complicated and so much more
 [00:05:55] Norm:  
 Right, and like we're in the business of documenting process. That's what we do with one day builds. And as we've learned, unless it's being documented, even when it's being documented, there's so much. There's still 50% you don't see on camera. And so, also, I mean, part of what you do is process archaeology.
 
-[00:05:55] Adam:  
+[00:06:13] Adam:  
 Yeah,
 
 [00:06:13] Norm:  
@@ -256,7 +256,7 @@ Half a dozen people at any given time.
 [00:11:12] Jeremy Williams:  
 The box is literally so big that if you buy it at retail, I'm told,
 
-[00:11:12] Norm:  
+[00:11:16] Norm:  
 Yes,
 
 [00:11:17] Jeremy Williams:  
@@ -319,7 +319,7 @@ I didn't know it was the same size.
 [00:13:29] Adam:  
 Yeah, that's exactly the size of the one from Empire.
 
-[00:13:29] Jeremy Williams:  
+[00:13:32] Jeremy Williams:  
 Wow.
 
 [00:13:32] Norm:  

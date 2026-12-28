@@ -355,7 +355,7 @@ Well, so I also have another hope about the film, which is I recognize its U.S. 
 [00:13:40] Norm:  
 And while we talk about shows like Black Mirror, and I know there's a resurgence in these anthology science fiction shows. Spielberg just signed up to do Amazing Stories for Apple, which could be an anthology show, and also there's the Philip K. Dick Electric Dreams series that Bryan Cranston's doing. Those are great, and those are going to expand the horizon for a lot of these stories. But they're not the cinematic experience,
 
-[00:13:40] Unknown speaker:  
+[00:14:01] Unknown speaker:  
 Right.
 
 [00:14:01] Norm:  

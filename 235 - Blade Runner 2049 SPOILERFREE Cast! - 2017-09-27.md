@@ -604,7 +604,7 @@ Dozens of times.
 [00:30:33] Adam:  
 Very different than optical compositing, which is the other style of special effects back then. And for this film, almost all of the sets were done as much of the sets as they could build. So the actor Ryan Gosling said that he often had to go to the sets a couple of hours before it was time for him to film on them, so he wouldn't be overwhelmed by the sets when he was filming on them.
 
-[00:30:33] Mark:  
+[00:30:58] Mark:  
 Oh wow!
 
 [00:30:59] Adam:  

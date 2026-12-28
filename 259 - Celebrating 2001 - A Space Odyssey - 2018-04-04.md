@@ -823,7 +823,7 @@ Right, and not only that, this is '68, so it's nine years before Star Wars. It's
 [00:20:32] Will:  
 Well, and it used images from one of the space probes, probably from Pioneer, right?
 
-[00:20:32] Adam:  
+[00:20:37] Adam:  
 I can’t remember.
 
 [00:20:38] Will:  

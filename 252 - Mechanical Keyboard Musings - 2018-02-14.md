@@ -1303,7 +1303,7 @@ Look, I'll take the Morpheus. Okay. Five years ago, I would have unhesitatingly 
 [00:31:50] Norm:  
 Okay. All right, and for people out there, same deal with you.
 
-[00:31:50] Will:  
+[00:31:53] Will:  
 Yeah,
 
 [00:31:53] Adam:  

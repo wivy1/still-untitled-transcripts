@@ -49,7 +49,7 @@ Yes. In a World. And then there was also a movie written, directed, I want to sa
 [00:01:38] Adam:  
 Lake Bell, written and directed by Lake Bell, co-starring Dan Marino from Party Down.
 
-[00:01:38] Will:  
+[00:01:44] Will:  
 Okay.
 
 [00:01:45] Adam:  
@@ -226,7 +226,7 @@ I it's fascinating to me. I mean, obviously, sorry, not obviously. I will say th
 [00:06:41] Will:  
 The Nikon what FT seven or whatever the manual with the light meter
 
-[00:06:41] Adam:  
+[00:06:48] Adam:  
 Yeah
 
 [00:06:48] Will:  

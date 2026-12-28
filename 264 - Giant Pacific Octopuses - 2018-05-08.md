@@ -844,7 +844,7 @@ Well, the thing I found is that I was so distracted by watching him dance that I
 [00:20:20] Norm:  
 Single-handedly saving the solo movie,
 
-[00:20:20] Will:  
+[00:20:22] Will:  
 Yeah,
 
 [00:20:23] Norm:  

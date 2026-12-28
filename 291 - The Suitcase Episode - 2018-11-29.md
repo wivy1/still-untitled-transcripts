@@ -1477,7 +1477,7 @@ There's a lot of Marty Sid Marty Krofft stuff. They
 [00:43:11] Adam:  
 Have Davy and Goliath stop motion puppet.
 
-[00:43:11] Will:  
+[00:43:15] Will:  
 Wow!
 
 [00:43:16] Adam:  

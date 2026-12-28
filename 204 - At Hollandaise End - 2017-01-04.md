@@ -199,7 +199,7 @@ That's a it's a hard machine. Just to be clear,
 [00:03:15] Adam:  
 Well, it's not. It's actually not. But it there's many pieces and parts to it. And if you search the internet for how to make the right cup of coffee, the noise to signal ratio on coffee is one.
 
-[00:03:15] Will:  
+[00:03:29] Will:  
 Yeah,
 
 [00:03:30] Adam:  
@@ -760,7 +760,7 @@ But you don’t know what happened.
 [00:16:53] Adam:  
 Actually, no. The thing was, was it turned out to be an amazing way to watch it? Because we got to see some of the cultural fallout, and then we watched the origin story, and we actually watched. So we watched the last three hours, or like two. We watched. How do you say this? We watched everything but the final hour.
 
-[00:16:53] Norm:  
+[00:17:14] Norm:  
 Right.
 
 [00:17:14] Adam:  

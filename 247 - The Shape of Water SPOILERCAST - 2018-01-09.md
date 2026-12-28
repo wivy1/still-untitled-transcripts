@@ -916,7 +916,7 @@ He plays Caesar still,
 [00:20:42] Adam:  
 Yeah, yeah. And he's played Caesar for the all three of those movies. He also famously played King Kong. He played Snoke in the Last Jedi. Played Gollum in the Lord of the Rings, and the industry and the culture is still trying to figure out how to award people. Right, he hasn't been nominated for anything, even though he's recognized as a great actor doug Jones, too. Has been a muse for Guillermo since the beginning of his career. He's played many of the big monsters in his films, and he's an incredible physical performer. So much so that it's actually his voice that it's his voice in Hellboy too, not David Hyde Pierce.
 
-[00:20:42] Will:  
+[00:21:18] Will:  
 Right.
 
 [00:21:18] Adam:  

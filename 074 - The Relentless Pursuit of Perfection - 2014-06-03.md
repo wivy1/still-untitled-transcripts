@@ -404,7 +404,7 @@ Somebody's right by now.
 At any rate so it is only through hard won experience that I know I can't do it this way. I have to slow down and do it that way, or I could do it this way, but it's actually faster if I just throw some epoxy on there and cut it off later. That is actually one of the. Sorry, go ahead.
 
 [00:13:00] Norm:  
-Oh no, does the order of operations also inform you where? Like, if you cheat in one side, in one direction, then the, we're at the end. As opposed to going the other way around, then you can you can hide more crimes in in one place.
+Oh no, does the order of operations also inform you where? Like, if you cheat in one side, in one direction, then the, we're at the end. As opposed to going the other way around, then you can hide more crimes in in one place.
 
 [00:13:14] Adam:  
 Exactly, exactly. The order of operations is almost everything. It is really the key thing, and it's really difficult. That just takes a sense where you kind of build it in your head, wondering how am I screwing up? How am I screwing up? And you just build it, build it, build it. And you're like, oh, okay. If I do that first, and I don't have this properly cut, I'm going to need to build it once, and then take it all the way apart to fit that, and then build it again. And you're like I'm lazy. I don't want to do that.

@@ -175,7 +175,7 @@ So this is a weird question, Adam. But we met you way after everybody would have
 [00:06:56] Adam:  
 I said, he said, " What is it?" I said, " It's a science show on Discovery. We prove and disprove urban legends and popular misconceptions with science."
 
-[00:06:56] Will:  
+[00:07:07] Will:  
 Okay, perfect.
 
 [00:07:07] Adam:  
@@ -376,7 +376,7 @@ Yeah, and there are a couple stories out there, Will, about the visual design of
 [00:21:32] Will:  
 I see people carrying iPads around with you know, the little yeah, I like it was. It was just so interesting to see how they depicted that whole like sequence of events with the language, and then like it had a twist that I didn't see coming. Like, I thought it was a really well put together film.
 
-[00:21:32] Adam:  
+[00:21:51] Adam:  
 Yeah,
 
 [00:21:51] Norm:  

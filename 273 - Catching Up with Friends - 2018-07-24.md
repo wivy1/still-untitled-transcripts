@@ -295,7 +295,7 @@ I did.
 [00:08:45] Norm:  
 So let's talk a little about that.
 
-[00:08:45] Adam:  
+[00:08:49] Adam:  
 Okay.
 
 [00:08:49] Norm:  

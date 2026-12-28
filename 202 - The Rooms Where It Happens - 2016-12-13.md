@@ -178,7 +178,7 @@ I meant to ask you if, in your Kickstarter video, if you tried the oh hi, I didn
 [00:04:31] Will:  
 We did that. The first time we did that was when we moved into a new office before Whalerock bought us in 2010 or 2011. Yeah. And at that point, I thought at that point, I we did that and we watched the video and I was like, oh wait, probably a little late on this one.
 
-[00:04:31] Adam:  
+[00:04:46] Adam:  
 Yeah.
 
 [00:04:47] Will:  
@@ -934,7 +934,7 @@ I absolutely will. Yes, I will mule.
 [00:28:46] Adam:  
 Awesome. I'll make a stack for you right here.
 
-[00:28:46] Norm:  
+[00:28:49] Norm:  
 Yeah,
 
 [00:28:49] Adam:  
