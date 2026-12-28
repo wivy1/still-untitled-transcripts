@@ -812,7 +812,7 @@ It's totally true.
 Gotta get him back.
 
 [00:30:03] Adam:  
-We have to get him back. We have to talk about that because yeah, a lot of people. Well, we talked about it while building Legos about how voiceovers are recorded for those. Films. They record a scratch track long before they bring in the movie stars, so that they have something to storyboard and animate against.
+We have to get him back. We have to talk about that because yeah, a lot of people. Well, we talked about it while building Legos about how voiceovers are recorded for those films. They record a scratch track long before they bring in the movie stars, so that they have something to storyboard and animate against.
 
 [00:30:16] Simone:  
 I'll do. I'll do a scratch track. Yeah, I do anything. I just want. It seems like a really fun thing to do.

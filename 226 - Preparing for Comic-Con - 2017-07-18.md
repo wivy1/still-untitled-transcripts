@@ -974,7 +974,7 @@ I'm cracking myself up. I have my drill bit sorters over there, and the multiple
 Yeah.
 
 [00:24:49] Adam:  
-And they're you know they're gargantuan, and most people have never seen a drill bit that big. And every now and then, when I show someone that, they go, " What is that used for?" And I go. Drilling big holes. Next stupid question.
+And they're you know they're gargantuan, and most people have never seen a drill bit that big. And every now and then, when I show someone that, they go, " What is that used for?" And I go, drilling big holes. Next stupid question.
 
 [00:25:01] Will:  
 No such thing as a stupid question, Adam. Wow, I have completely lost the thread of what we were talking about at this point.

@@ -332,7 +332,7 @@ And the apartment is packed. I'm not kidding with models.
 Okay.
 
 [00:07:49] Adam:  
-They're all like six and a half feet tall. They're there, and you know their eye line is a plane. Yeah. And I am not in that plane, either physically, mentally, or in any other fact.
+They're all like six and a half feet tall. They're there, and you know their eye line is a plane. Yeah. And I am not in that plane, either physically, mentally, or in any other fashion.
 
 [00:08:02] Will:  
 The wrong decade for platform shoes.

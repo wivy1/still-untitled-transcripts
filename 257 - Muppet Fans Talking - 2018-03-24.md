@@ -608,7 +608,7 @@ Totally.
 The best thing that has come out of every learning I've had about the Muppets and the people who worked on all the Henson projects is that none of them were dicks to each other. Because you like,
 
 [00:18:22] Adam:  
-Well, they're constantly dicks to each other in this low but in a loving, sweet way.
+Well, they're constantly dicks to each other in this low-level sweetness.
 
 [00:18:25] Will:  
 Yeah, totally. Yeah, but I mean, it's like you can tell like we've all worked in places where the environment's a little bit toxic and like people are kind of low key shitty to each other all the time, and this is the exact opposite of that.

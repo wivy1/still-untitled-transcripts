@@ -320,7 +320,7 @@ So they cast somebody that looks like Megan Fox five years ago, and they cast so
 Oh. The thing about the Transformers trailer, I know we're driving off the road here, but the thing about the Transformers trailer I find hilarious is all these shots of Marky Mark like rolling out of the way while giant building size monsters roll around him, and somehow it's basically. I was thinking, oh, this is the kind of movie ants would tell themselves living around humans. It's like every time an ant escapes, it's like I escape because I'm the chosen.
 
 [00:08:52] Will:  
-And the other thing, the plot that they set up in that trailer is literally the same exact plot from I think. All four pre-existing Transformers movies.
+And the other thing, the plot that they set up in that trailer is literally the same exact plot from I think all four pre-existing Transformers movies.
 
 [00:09:03] Norm:  
 There wasn't a plot in two of them, so

@@ -305,10 +305,10 @@ Yeah, it was thrilling. It was absolutely an amazing, like I said, fantasy camp 
 Well, it's like in the end of
 
 [00:11:12] Adam:  
-Everyone in the building, even the whole orchestra was like, we can't believe we're playing this.
+Everyone in the building, even the whole orchestra was like,
 
 [00:11:15] Will:  
-How long? Like how this is a multi-day process. I assume?
+We can't believe we're playing this. How long? Like how this is a multi-day process. I assume?
 
 [00:11:19] Adam:  
 Yeah, multi-day. I have no idea how long, but I mean, I was asking. I was like, on Lost, and he was like, yeah, we had to do this every week

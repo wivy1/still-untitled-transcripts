@@ -452,7 +452,7 @@ It was not LACMA. It was not LACMA. It was actually the Academy. Was next door t
 Okay. Anyway, but what they did with mannequins there was unbelievable.
 
 [00:12:44] Adam:  
-Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume. The mannequin was holding up
+Every single one of those mannequins was custom built to the dimensions of the actor that wore the costume the mannequin was holding up
 
 [00:12:52] Will:  
 And featured like representations of key props and stuff like that, too.
@@ -623,7 +623,7 @@ Yeah.
 Go ahead.
 
 [00:16:49] Adam:  
-The thing I was going to point out was my favorite spacesuit in film, and I wore the beautiful FBFX Covenant suit, and I've talked about those my friends there. A lot because they do such amazing work, but their hard suit for Danny McBride for Alien Covenant for Tennessee is one of the coolest things I've ever seen,
+The thing I was going to point out was my favorite spacesuit in film, and I wore the beautiful FBFX Covenant suit, and I've talked about those my friends there a lot because they do such amazing work, but their hard suit for Danny McBride for Alien Covenant for Tennessee is one of the coolest things I've ever seen,
 
 [00:16:49] Unknown speaker:  
 Really?

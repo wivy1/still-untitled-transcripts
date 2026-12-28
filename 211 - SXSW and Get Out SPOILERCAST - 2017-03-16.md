@@ -398,7 +398,7 @@ Amazing, and it's totally deserved. And the thing that I found most surprising a
 Much much scarier than I. So like I went into it. Yeah, I expected.
 
 [00:21:55] Adam:  
-So I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just. Don't pay attention to anything about and go see it. Turn off the podcast now.
+So I think that we should tell people if you want to listen to if you want to watch it unsullied, which we strongly recommend, just don't pay attention to anything about and go see it. Turn off the podcast now.
 
 [00:22:06] Will:  
 Yeah, I think that's. I think that's. If you have, it's definitely worth your you know $20, whatever it costs to go to the movies now. And I would encourage you to turn off the podcast now and come back later.

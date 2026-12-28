@@ -59,7 +59,7 @@ Well, and my wife yesterday, yesterday the day before went to the most comedy ev
 It was the first time, yeah.
 
 [00:03:51] Will:  
-And she just came out. She was just. So excited she was beside, and it was a tough ticket to pull. So
+And she just came out. She was just so excited she was beside, and it was a tough ticket to pull. So
 
 [00:03:56] Janet Varney:  
 Yeah, yeah, well done.

@@ -278,7 +278,7 @@ Which we haven't talked about.
 No.
 
 [00:06:48] Will:  
-But I watched it twice. Once on a plane and once on a laptop because you know that's my life now.
+But I watched it twice, once on a plane and once on a laptop because you know that's my life now.
 
 [00:06:54] Adam:  
 Yeah.
@@ -701,7 +701,7 @@ Hallmark Holidays. I miss a good romantic comedy.
 A good 90 minute, 80 minute. Yeah,
 
 [00:15:07] Adam:  
-I'm a big fan of a good romantic. Comedy, Bridget Jones' Diary, Notting Hill.
+I'm a big fan of a good romantic comedy, Bridget Jones' Diary, Notting Hill.
 
 [00:15:12] Will:  
 Notting Hill is so good.

@@ -302,7 +302,7 @@ Yeah. One day,
 Your decorative glasses.
 
 [00:06:03] Norm:  
-Yeah. Hey, last week, one of the things that we didn't talk about was what you had done just that weekend before.
+Yeah. Hey, last week, one of the things that we didn't talk about was what you had done just that weekend before. You were out of town.
 
 [00:06:11] Adam:  
 That was a crazy, crazy, crazy thing we left out.

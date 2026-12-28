@@ -203,7 +203,7 @@ Well, it's not. It's actually not. But it there's many pieces and parts to it. A
 Yeah,
 
 [00:03:15] Adam:  
-I mean, it's just everyone feels that there's only one method, and everybody else is an idiot. So there's no way to Venn or overlap advice in the coffee realm. as far as I can tell,
+I mean, it's just everyone feels that there's only one method, and everybody else is an idiot. So there's no way to Venn or overlap advice in the coffee realm as far as I can tell,
 
 [00:03:39] Will:  
 It's also complicated by the fact that a lot of times what people like in terms of coffee is what they grew up with. So if you grew up in a house where somebody had a percolator, then you're going to prefer horrible, nasty, burned percolator coffee. If you grew up in a house where somebody's making espresso in Australia, then you're going to be into espresso and
@@ -1247,7 +1247,7 @@ It's true. I had a problem with the mix in the theater I saw La La Land in. I th
 Yeah, I did. I thought it was a problem with the theater too.
 
 [00:34:58] Will:  
-That's probably the center channel. Busted in the theater.
+That's probably the center channel busted in the theater.
 
 [00:35:00] Adam:  
 Well, so most of the people I've seen... Oh, really? You heard them just fine?

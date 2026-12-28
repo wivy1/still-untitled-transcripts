@@ -47,7 +47,7 @@ And one of the things that drives me crazy about visiting makerspaces is they're
 Absolutely,
 
 [00:02:13] Adam:  
-But I visited a space called Incite Focus in Detroit just last week. Again, every time you visit a makerspace, it's like a whole other philosophy about what's possible. Incite Focus is geared towards getting people in Detroit who need housing to put in sweat equity and build houses out of the makerspace. They're using a shopbot to basically groove studs to build inexpensive small houses. To code working with the city of Detroit,
+But I visited a space called Incite Focus in Detroit just last week. Again, every time you visit a makerspace, it's like a whole other philosophy about what's possible. Incite Focus is geared towards getting people in Detroit who need housing to put in sweat equity and build houses out of the makerspace. They're using a shopbot to basically groove studs to build inexpensive small houses to code working with the city of Detroit,
 
 [00:02:13] Ian:  
 Wow,

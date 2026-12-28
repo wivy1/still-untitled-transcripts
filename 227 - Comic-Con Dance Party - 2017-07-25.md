@@ -794,7 +794,7 @@ Oh my goodness!
 I've figured out that the legs. I can put my arms in the legs, but it is so beautiful. It's so beautiful.
 
 [00:23:56] Adam:  
-That is the thing that happens here at Comic Con. Is you see some people you see on television, you're like, oh my god, they are so skinny.
+That is the thing that happens here at Comic Con is you see some people you see on television, you're like, oh my god, they are so skinny.
 
 [00:24:03] Danica:  
 Yes. And short.
@@ -1100,7 +1100,7 @@ And yeah, so Blade Runner's there, and it's like you don't even need a Comic Con
 Yeah.
 
 [00:30:59] Norm:  
-The convention. Like they had Star Trek Discovery had all their costumes and props. Right in the Gaslamp District,
+The convention. Like they had Star Trek Discovery had all their costumes and props right in the Gaslamp District,
 
 [00:31:04] Adam:  
 Yeah.
@@ -1175,7 +1175,7 @@ But when I watch it,
 Thoroughly enjoyed.
 
 [00:32:38] Adam:  
-Yeah, and the first one it's anchored by Andy Serkis's performance as Caesar. As Caesar becomes self aware, the second film much more about the apes. I think the apes are like 65% of the screen time, and you don't care. And the performances again, Judy Greer, Andy Serkis, a host of really great actors. Only playing apes, not appearing as themselves in the movie at all. This movie, it's official. I we have left the uncanny valley,
+Yeah, and the first one it's anchored by Andy Serkis's performance as Caesar. As Caesar becomes self aware, the second film much more about the apes. I think the apes are like 65% of the screen time, and you don't care. And the performances again, Judy Greer, Andy Serkis, a host of really great actors only playing apes, not appearing as themselves in the movie at all. This movie, it's official. I we have left the uncanny valley,
 
 [00:33:05] Norm:  
 At least for these animals. There are scenes, and without going into the plotty, there are scenes and close-ups of the faces of Andy Serkis and Maurice, the orangutan, and the emotion that you get out of them. Just camera held onto a face for 10 seconds. It's unbelievable.

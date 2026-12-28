@@ -506,7 +506,7 @@ Well, you have to remember that half of the voting body is also hairstylists, so
 And I think what you're pointing out is really valid, Frank. There are these are industry professionals who, like you, look at a film like that with a completely different eye towards what is executed, but also how it's executed, how the story gets told. There are subtleties to how those stories get told that a civilian would never spot or realize is ludicrously difficult.
 
 [00:25:52] Norm:  
-And it's because of those subtleties that sometimes they’re recognized because, every movie has makeup, every movie has costumes, but sometimes it's what you don't see and the things like Logan going back, incredible makeup because they made Hugh Jackman look. Really old, not just because of the gore,
+And it's because of those subtleties that sometimes they’re recognized because, every movie has makeup, every movie has costumes, but sometimes it's what you don't see and the things like Logan going back, incredible makeup because they made Hugh Jackman look really old, not just because of the gore,
 
 [00:25:52] Frank Ippolito:  
 Yeah,

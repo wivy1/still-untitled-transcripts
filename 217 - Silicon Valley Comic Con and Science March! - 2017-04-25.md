@@ -197,7 +197,7 @@ Yeah, and then we've also at this very table been doing some demos. We have Fran
 The floor is amazing.
 
 [00:13:53] Norm:  
-So it's Silicon Valley Comic Con, and everyone here listening is obviously or knows of it, but out there, it's a different convention in that it merges. Some parts of technology and also pop culture, and these things mesh really well. NASA has a great booth. SETI has a great booth here.
+So it's Silicon Valley Comic Con, and everyone here listening is obviously or knows of it, but out there, it's a different convention in that it merges some parts of technology and also pop culture, and these things mesh really well. NASA has a great booth. SETI has a great booth here.
 
 [00:14:10] Kishore:  
 Buzz Aldrin was here, right?

@@ -1178,7 +1178,7 @@ Because there's snow instead of ice.
 Ah,
 
 [00:28:59] Will:  
-So where I learned to ski, you skied on. Solid sheets of packed ice that were made by machines.
+So where I learned to ski, you skied on solid sheets of packed ice that were made by machines.
 
 [00:29:04] Simone:  
 Yeah,

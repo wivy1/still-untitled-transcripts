@@ -23,7 +23,7 @@ We had a bit of a false start there. You guys don't know about it, but our equip
 Yeah,
 
 [00:00:54] Adam:  
-I think it was a. Static electricity in your frame, or something like that.
+I think it was a static electricity in your frame, or something like that.
 
 [00:01:03] Will:  
 I got nothing. Like I got crazy static going on right now. I don't know what's happening over here.

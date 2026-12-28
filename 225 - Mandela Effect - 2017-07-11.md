@@ -200,7 +200,7 @@ And it's me from because I was born in the '70s, and I was like, oh yeah, reed s
 Now the beautiful thing is, like nowadays, anybody can make Arduino code because it's also accessible. And it just you look for a change in a pin. It looks like a switch, whether it's a leaf switch or a reed switch or whatever you want.
 
 [00:04:51] Adam:  
-I have an idea for your Adventure Time chair build. Is we could try doing it with something like LittleBits. Which really ought to be able to handle,
+I have an idea for your Adventure Time chair build is we could try doing it with something like LittleBits. Which really ought to be able to handle,
 
 [00:05:00] Jeremy:  
 Yeah,
@@ -347,7 +347,7 @@ You can go on a deep dive into fake UI for film, even modern-day films, relative
 Oh no! I missed that.
 
 [00:09:12] Norm:  
-They had the NASA mission control, their fake version of NASA mission control, and this was explained how on set, they the people at the stations at like Capcom, but they weren't actually pressing the buttons. They didn't wire that up, but you have an AV team with a separate director in their ears, and saying, " Okay, Jeff Bridges is about to say this line. Give me motion graphic two and three.
+They had the NASA mission control, their fake version of NASA mission control, and this was explained how on set, they the people at the stations at like Capcom, but they weren't actually pressing the buttons. They didn't wire that up, but you have an AV team with a separate director in their ears, and saying, " Okay, Jeff Bridges is about to say this line: give me motion graphic two and three.
 
 [00:09:12] Adam:  
 Right,

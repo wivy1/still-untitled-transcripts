@@ -206,7 +206,7 @@ You know, the Citigroup Center is the building in Manhattan that's like built on
 It's cantilevered down to the single corner. It's over there on 3rd Avenue or something like that.
 
 [00:05:06] Will:  
-Yeah, something like that. And there's like basically there's a cathedral and they sold the airspace above, but they had to leave the cathedral and couldn't be touched by the building. Right, right, right. And then it had a flaw, and some architecture student was like was doing her dissertation or her senior project, and was like. Hey, I'm sure you know about this. Send a letter to the architect of the building. Hey, I'm sure you know about this. But anyway, you should listen to that episode. It's fantastic.
+Yeah, something like that. And there's like basically there's a cathedral and they sold the airspace above, but they had to leave the cathedral and couldn't be touched by the building. Right, right, right. So they built this building, and then it had a flaw, and some architecture student was like was doing her dissertation or her senior project, and was like. Hey, I'm sure you know about this. Send a letter to the architect of the building. Hey, I'm sure you know about this. But anyway, you should listen to that episode. It's fantastic.
 
 [00:05:27] Adam:  
 Okay, I will totally go find that. Anyway, so I listened to a bunch of 99 Pi. What were we talking about?

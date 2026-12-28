@@ -197,7 +197,7 @@ I think that my biggest struggle with YouTube is like the constant. I feel like 
 So I feel when I come in here, like I came in on Monday, and we weren't filming anything, and I just built two things in about four hours just to kind of like get my hands working. And we didn't. I didn't film them, and I felt guilty. Right,
 
 [00:09:59] Norm:  
-And I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all. Because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
+And I walked in, and I knew that you felt guilty, and that's why I didn't mention it at all, because I know you don't need that right now. You don't need us to bring in a camera crew in this moment, coming recently back in your shop. You just needed to build.
 
 [00:10:12] Adam:  
 But at the same time it's like I'm fully cognizant that I could probably grow my Twitter followers much at a much higher pace with a different level of engagement with that platform, and yet the engagement's what it is. I mean, I love the fact that Michael Stevens only produces like eight videos a year. You know that he's found a rhythm for that. So I like I fully know what you mean about feeling like the creeping tide of like you want to keep producing those videos.
