@@ -566,10 +566,10 @@ Yeah, yeah, yeah.
 It’s a very commercial event, yeah. Which is there are good things about that and bad things about that. The biggest complaint I've seen is that it's less of a place to discover a new interesting media, new bands, and new services, as more of a place for existing big services. To celebrate themselves,
 
 [00:10:58] Adam:  
-right? And so again, just like Comic Con used to be, and Sundance and Telluride used to be, or not used. I mean, still there's a lot of discoveries that happen at those film festivals. But the moment they get any traction by discovering good stuff, the Harvey Weinstein's of the world come in and have a bidding war, and well, then it's a fait accompli where your big film is debuting at these big festivals
+Right? And so again, just like Comic Con used to be, and Sundance and Telluride used to be, or not used. I mean, still there's a lot of discoveries that happen at those film festivals. But the moment they get any traction by discovering good stuff, the Harvey Weinstein's of the world come in and have a bidding war, and well, then it's a fait accompli where your big film is debuting at these big festivals
 
 [00:11:25] Norm:  
-because there's audience there,
+Because there's audience there,
 
 [00:11:25] Adam:  
 Right?

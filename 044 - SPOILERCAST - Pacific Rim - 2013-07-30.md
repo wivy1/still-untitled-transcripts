@@ -941,7 +941,7 @@ Well, an hour later, let's trash it.
 What's his name? And
 
 [00:26:44] Norm:  
-like in The Walking Dead, only one side of the highway is packed, and the other side is completely clear.
+Like in The Walking Dead, only one side of the highway is packed, and the other side is completely clear.
 
 [00:26:50] Adam:  
 Right, right, right.

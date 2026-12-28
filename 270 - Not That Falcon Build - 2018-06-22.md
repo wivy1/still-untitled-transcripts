@@ -389,7 +389,7 @@ We the Builders which is a Todd Blatt and Jen Schachter
 They've done sculptures in the past but I don't think anything of the scale
 
 [00:09:14] Adam:  
-No this is definitely the biggest
+No, this is definitely the biggest one.
 
 [00:09:15] Norm:  
 And I understand from a structural standpoint like it was a sculpture that Jen did of Rosie the Riveter the external shell of that it makes sense right you piece together it's a puzzle right but 2600 piece puzzle that's three dimensional I couldn't wrap my head around the logistics of piecing the internal pieces and how everything fit together

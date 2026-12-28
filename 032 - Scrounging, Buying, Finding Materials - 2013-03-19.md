@@ -113,7 +113,7 @@ This is dangerously close to an episode of Always Sunny in Philadelphia, but yea
 Absolutely.
 
 [00:02:14] Will:  
-because people would get a new TV and their old like 1955 Victrola, which was an amazing console thing. I made an awesome fish tank out of that.
+Because people would get a new TV and their old like 1955 Victrola, which was an amazing console thing. I made an awesome fish tank out of that.
 
 [00:02:20] Adam:  
 Now, so I'll tell you about looking for raw materials. It's catch as catch can to go through the dumpsters in a neighborhood. However, on a Sunday, driving to an industrial area where there's a lot of companies that make stuff, those dumpsters, if they're not locked, are actually often going to be full of lots of great stuff,

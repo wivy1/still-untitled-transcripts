@@ -1100,13 +1100,13 @@ Now a major motion.
 Oh, the Kindle version. That's the worst thing about the digital versions. They all update. My copy of All You Need Is Kill now has Tom Cruise on the cover,
 
 [00:28:21] Adam:  
-which is that movie is no longer called.
+Which is that movie is no longer called.
 
 [00:28:23] Will:  
 It's still called that. Now
 
 [00:28:24] Adam:  
-they Edge of Tomorrow. Now it's called Live Die Repeat.
+They Edge of Tomorrow. Now it's called Live Die Repeat.
 
 [00:28:27] Norm:  
 Yes, they changed it again for the release.
@@ -1130,7 +1130,7 @@ Edge of Tomorrow. It still says Edge of Tomorrow.
 Yeah, no, I know, but apparently for the DVD release or the digital release, they're now calling it Live Die Repeat
 
 [00:28:42] Will:  
-because that'll help sales. Nice job, guys.
+Because that'll help sales. Nice job, guys.
 
 [00:28:45] Adam:  
 That's like changing the night your show is on and wondering why people aren't tuning in.

@@ -482,7 +482,7 @@ They are, and I got to see my old director Alice and one of my cameramen Timmy, 
 It's on the west coast, right?
 
 [00:14:05] Adam:  
-On the west coast, and then Melbourne, the San Francisco of Australia. I visited a dinosaur factory down there.
+It's on the west coast, and then Melbourne, the San Francisco of Australia. I visited a dinosaur factory down there.
 
 [00:14:14] Norm:  
 Oh, I saw some photos on Facebook. So this is the Walking with Dinosaurs people.

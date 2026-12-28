@@ -77,7 +77,7 @@ I learned something fascinating this morning thanks to the internet. I learned t
 Yeah.
 
 [00:03:16] Will:  
-she is describing Kill Bill.
+She is describing Kill Bill.
 
 [00:03:19] Adam:  
 Yes, exactly.

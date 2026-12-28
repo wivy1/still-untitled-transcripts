@@ -953,7 +953,7 @@ They're like $300. If you -
 Costco has a cheaper one,
 
 [00:25:47] Will:  
-so get the good one. If you're going to buy one of those, don't buy the one with the flip top, the tilt top, because it has a lower lower torque motor, and eventually you'll separate the grease and burn the whole thing up. If you make like pizza dough in it, for example,
+So get the good one. If you're going to buy one of those, don't buy the one with the flip top, the tilt top, because it has a lower lower torque motor, and eventually you'll separate the grease and burn the whole thing up. If you make like pizza dough in it, for example,
 
 [00:26:00] Adam:  
 I see.

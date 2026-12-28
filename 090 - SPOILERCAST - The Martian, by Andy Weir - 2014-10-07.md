@@ -1145,7 +1145,7 @@ I wish. Right now, more than almost anything else, I want to see the art departm
 Rover, the trailer and the rover,
 
 [00:30:04] Adam:  
-the trailers, the hab, the terrain, the filling it up with the Pathfinder, filling the second rover with the oxygenator and the water tanks, all of that stuff.
+The trailers, the hab, the terrain, the filling it up with the Pathfinder, filling the second rover with the oxygenator and the water tanks, all of that stuff.
 
 [00:30:14] Norm:  
 And I imagine a lot of that in the screenwriting process gets transferred over back to NASA as they problem solve because they're in committee form. They will verbalize the stuff.

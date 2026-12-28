@@ -209,7 +209,7 @@ And I was not one of the chefs this year. I was one of the sous chefs, and it wa
 Wow,
 
 [00:03:26] Adam:  
-it was very close. The food quality was incredibly high, and it's just I was we were cooking from like three p.m. until 10:30 p.m.
+It was very close. The food quality was incredibly high, and it's just I was we were cooking from like three p.m. until 10:30 p.m.
 
 [00:03:33] Will:  
 So is this a positive experience? Or was it Top Chef style, where everybody's screaming at each other all the time?

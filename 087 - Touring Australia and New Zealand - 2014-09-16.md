@@ -1316,7 +1316,7 @@ Yeah, and that's everybody should read American Gods. You American Gods is $0.99
 But the Martian,
 
 [00:40:49] Adam:  
-the Martian, the Martian's the book I want to say just killed me and was so amazing.
+The Martian, the Martian's the book I want to say just killed me and was so amazing.
 
 [00:40:53] Will:  
 The setup, the first chapter, maybe chapter and a half of that is so. It is an unbelievable first chapter of a book, and

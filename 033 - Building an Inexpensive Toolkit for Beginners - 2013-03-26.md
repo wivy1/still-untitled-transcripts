@@ -176,7 +176,7 @@ It's a David Clark company.
 Not by hand,
 
 [00:04:18] Adam:  
-but they're the direct descendant of the best seamstresses at Playtex, which was the division that made the original AL7 spacesuits, because Playtex was the company that had the knowledge of how to fit hard things to soft body parts in ways that weren't chafing and difficult. I'd love that. It's one of my favorite. There's a great book on the spacesuit, which is written in a nonchronological fashion because they break down the suit in terms of the components and the design problems. It's a beautiful book, and I just read it. It's lovely for any spacesuit aficionados out there.
+But they're the direct descendant of the best seamstresses at Playtex, which was the division that made the original AL7 spacesuits, because Playtex was the company that had the knowledge of how to fit hard things to soft body parts in ways that weren't chafing and difficult. I'd love that. It's one of my favorite. There's a great book on the spacesuit, which is written in a nonchronological fashion because they break down the suit in terms of the components and the design problems. It's a beautiful book, and I just read it. It's lovely for any spacesuit aficionados out there.
 
 [00:04:51] Will:  
 Do you remember what it's called?

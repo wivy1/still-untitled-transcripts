@@ -1334,7 +1334,7 @@ Yeah. So Walking Dead has been going on forever, and he's he has basically his o
 I think people know who. I think we're good. I think people Walking Dead is a safe thing to recommend. Yeah,
 
 [00:32:53] Norm:  
-but not the Walking Dead. All his other stuff is excellent.
+But not the Walking Dead. All his other stuff is excellent.
 
 [00:32:56] Will:  
 All right. Superhero stuff,

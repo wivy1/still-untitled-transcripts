@@ -233,7 +233,7 @@ Well, and the other thing I like to do is watch people watching
 Yeah.
 
 [00:06:27] Will:  
-what you do. So like, if you take something you cut it, you think, wow, this is the best I can do. And then you show it to somebody else, and they're like, yeah, it was okay. Maybe move on. And the same thing applies to other stuff too. Like if you if you're starting on if you start trying to learn carpentry or joinery or whatever, and you spend hours and hours on it, and you're like, oh, this is pretty good, but you didn't have a blast. Like it's not fun. It's not satisfying to you. Then drop it and move on.
+What you do. So like, if you take something you cut it, you think, wow, this is the best I can do. And then you show it to somebody else, and they're like, yeah, it was okay. Maybe move on. And the same thing applies to other stuff too. Like if you if you're starting on if you start trying to learn carpentry or joinery or whatever, and you spend hours and hours on it, and you're like, oh, this is pretty good, but you didn't have a blast. Like it's not fun. It's not satisfying to you. Then drop it and move on.
 
 [00:06:50] Norm:  
 Do you derive less satisf-satisfaction from something, for example, in a prop that you've made versus something or someone else has made versus something you've made, if even though they can do it much better because they've built it many times?
@@ -566,7 +566,7 @@ Yeah.
 Especially with the two tanks, and I'm not positive about this, but someone told me this is that I could run biodiesel in the rear tank and regular diesel in the front tank, and basically start the car on diesel, swap to biodiesel, run it on biodiesel, and then Like five minutes before I am done driving, swap back to the front tank,
 
 [00:19:11] Will:  
-clean out
+Clean out
 
 [00:19:11] Adam:  
 To flush it out.

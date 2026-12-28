@@ -1034,7 +1034,7 @@ Whistler's fantastic. We went to Whistler in the summer a few years ago.
 Yeah, we did a couple last year
 
 [00:27:25] Will:  
-because I don't like cold. I'm anti cold weather. But we went to Whistler in the summer and we went like mountain biking and just kind of hiking.
+Because I don't like cold. I'm anti cold weather. But we went to Whistler in the summer and we went like mountain biking and just kind of hiking.
 
 [00:27:33] Adam:  
 All those trails named after songs by the Dead Kennedys.
@@ -1058,7 +1058,7 @@ I had in Whistler one of the top five meals of my life in the basement of a Best
 Wow,
 
 [00:28:00] Will:  
-there's a restaurant.
+There's a restaurant.
 
 [00:28:00] Norm:  
 Is it like the Fight Club?

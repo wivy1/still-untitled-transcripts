@@ -206,7 +206,7 @@ All You Need Is Kill.
 All You Need Is Kill,
 
 [00:04:47] Adam:  
-which is such a much better title.
+Which is such a much better title.
 
 [00:04:49] Norm:  
 It was originally titled that too.
@@ -284,7 +284,7 @@ Best unproduced screenplays.
 Interesting,
 
 [00:05:59] Norm:  
-as rated by all the readers.
+As rated by all the readers.
 
 [00:06:01] Adam:  
 The screenplay has a lot going for it. There's some great characterizations. Bill Paxton is absolutely a scene stealer.
@@ -311,7 +311,7 @@ So he’s in command of all the squads,
 And he monologues,
 
 [00:06:29] Adam:  
-and he monologues constantly, and so fun. I mean, you could just tell. I met Bill Paxton last year at Comic Con, and he's a sweetheart. But he talked about movie roles as like I had so much fun on that one, and I mean, you could just tell he is absolutely having a blast every day. He's showing up; he's having fun with these lines. And
+And he monologues constantly, and so fun. I mean, you could just tell. I met Bill Paxton last year at Comic Con, and he's a sweetheart. But he talked about movie roles as like I had so much fun on that one, and I mean, you could just tell he is absolutely having a blast every day. He's showing up; he's having fun with these lines. And
 
 [00:06:48] Will:  
 Bill Paxton, just to be clear. Hicks,

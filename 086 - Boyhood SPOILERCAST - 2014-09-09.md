@@ -221,7 +221,7 @@ Yeah, yes.
 The thing from the trailer is how I always think of this. Yeah,
 
 [00:04:38] Adam:  
-but I'll tell you that the seeing it all at once is phenomenal. Like it the movie the two movies breathe as one in a way that you don't really get when you watch them separately.
+But I'll tell you that the seeing it all at once is phenomenal. Like it the movie the two movies breathe as one in a way that you don't really get when you watch them separately.
 
 [00:04:51] Will:  
 That break at the end after, by the way, Kill Bill spoilers.
@@ -1220,7 +1220,7 @@ I know,
 And it's a little late to go back and do reshoots. It turns out.
 
 [00:32:26] Adam:  
-it really is a revelatory film, and I swear. I don't think there's anything we've said here that will make this film less exciting to sit through, because I'm dying to see it again.
+It really is a revelatory film, and I swear. I don't think there's anything we've said here that will make this film less exciting to sit through, because I'm dying to see it again.
 
 [00:32:40] Will:  
 It sounds like it's not particularly plotty.

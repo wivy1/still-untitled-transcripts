@@ -368,7 +368,7 @@ And the one thing I've been meaning to do is my cameraman Saza told me that ther
 Well, that's the bonus,
 
 [00:09:17] Adam:  
-and I'm dying to see that stuff that happens. What?
+And I'm dying to see that stuff that happens. What?
 
 [00:09:17] Will:  
 I didn't know that.
