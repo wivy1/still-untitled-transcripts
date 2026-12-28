@@ -1021,7 +1021,7 @@ He's actually such a sweetheart.
 [00:33:38] Will:  
 Really?
 
-[00:33:38] Kayte:  
+[00:33:41] Kayte:  
 Where he's like, " There's no screaming. There's no yelling. "
 
 [00:33:43] Adam:  

@@ -424,7 +424,7 @@ Is that Chris Hardwick's favorite of the Plastic Winds?
 [00:23:07] Will:  
 Ah, I don't know.
 
-[00:23:07] Adam:  
+[00:23:11] Adam:  
 Is that the one you blow into the piano?
 
 [00:23:13] Will:  

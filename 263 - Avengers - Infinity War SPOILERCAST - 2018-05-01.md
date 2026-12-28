@@ -799,10 +799,10 @@ Yeah.
 [00:24:28] Adam:  
 I was so not ready for the entire film to be a cliffhanger of.
 
-[00:24:34] Norm:  
+[00:24:36] Norm:  
 Oh really?
 
-[00:24:34] Adam:  
+[00:24:37] Adam:  
 The most I really didn't. I had no idea. I had no idea what I was gonna do.
 
 [00:24:41] Will:  

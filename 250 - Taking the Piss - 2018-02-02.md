@@ -49,10 +49,10 @@ Yes, a little bit time shifted. We're
 [00:00:24] Adam:  
 Speaking of. I'm time shifted.
 
-[00:00:24] Norm:  
+[00:00:26] Norm:  
 Yeah.
 
-[00:00:24] Adam:  
+[00:00:27] Adam:  
 I'm still not quite back from the jet lag.
 
 [00:00:30] Will:  

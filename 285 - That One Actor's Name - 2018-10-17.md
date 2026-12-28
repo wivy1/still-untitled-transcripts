@@ -757,10 +757,10 @@ It was the chair one when he climbed up the 30 chairs.
 [00:18:25] Norm:  
 You know when you stack chairs and they're wobbly and he's on top and then
 
-[00:18:25] Will:  
+[00:18:28] Will:  
 Yeah
 
-[00:18:25] Norm:  
+[00:18:29] Norm:  
 He did a whole sliding thing where he was
 
 [00:18:31] Will:  

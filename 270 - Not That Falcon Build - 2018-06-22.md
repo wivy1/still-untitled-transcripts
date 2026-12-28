@@ -1177,10 +1177,10 @@ Yeah.
 [00:30:25] Will:  
 The whole movie is worth it for that scene.
 
-[00:30:25] Adam:  
+[00:30:29] Adam:  
 Yeah.
 
-[00:30:25] Will:  
+[00:30:30] Will:  
 Danny Trejo's in it as always. Like it is.
 
 [00:30:32] Adam:  

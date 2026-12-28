@@ -1396,10 +1396,10 @@ The wife relationship.
 [00:32:39] Norm:  
 Yes. Clear and present danger.
 
-[00:32:39] Will:  
+[00:32:42] Will:  
 Yeah.
 
-[00:32:39] Norm:  
+[00:32:42] Norm:  
 You need to rewatch that.
 
 [00:32:43] Adam:  

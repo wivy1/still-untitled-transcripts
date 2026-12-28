@@ -1120,10 +1120,10 @@ Right. Right.
 [00:24:52] Will:  
 Well, we tried that.
 
-[00:24:52] Norm:  
+[00:24:54] Norm:  
 That seems experimentally difficult to prove.
 
-[00:24:52] Will:  
+[00:24:56] Will:  
 I mean, I think the people in Canada might be upset.
 
 [00:24:57] Adam:  

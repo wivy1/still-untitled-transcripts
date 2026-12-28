@@ -595,10 +595,10 @@ They are in various places. I was all over the place, so I couldn't tell you whi
 [00:18:42] Norm:  
 The service I always point people to is Fandor.
 
-[00:18:42] Adam:  
+[00:18:45] Adam:  
 Fandor.
 
-[00:18:42] Norm:  
+[00:18:45] Norm:  
 Fandor. F A N D O R, and they do a lot of independent films and film festival films that never get distribution.
 
 [00:18:51] Adam:  
