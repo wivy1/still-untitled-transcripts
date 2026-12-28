@@ -497,7 +497,7 @@ Well, not [unclear: an opportunity / an oppor]. It’s, I think of it as less an
 Right?
 
 [00:16:56] Adam:  
-But also, we've just made decisions to film certain things in different ways, and to choose to cover different aspects of the narrative, and then once it's in the edit suite, then a show comes out of that, and we're not sure what that show is going to feel like, right? Like that's the coolest part to me, is that you do your best on set, and then. In post, this show comes out of it, and the fact is that the first rough cut of post I talked about this the last time with Junior. The first rough cut out of post always unhinges me because it's not a show yet;
+But also, we've just made decisions to film certain things in different ways, and to choose to cover different aspects of the narrative, and then once it's in the edit suite, then a show comes out of that, and we're not sure what that show is going to feel like, right? Like that's the coolest part to me, is that you do your best on set, and then in post, this show comes out of it, and the fact is that the first rough cut of post I talked about this the last time with Junior. The first rough cut out of post always unhinges me because it's not a show yet;
 
 [00:17:33] Will:  
 Right?

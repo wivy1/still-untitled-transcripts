@@ -359,7 +359,7 @@ I always find even in YouTube videos back there, watching things that don't work
 Yes.
 
 [00:13:22] Kevin:  
-Than than not. And I'm always perplexed why people don't include more of that. And maybe it's a time issue, maybe it's embarrassment, but in fact, you are conveying more information about how you recover from it. You're teaching more because this you’re telling people. No, something doesn't work. So the problem with science is they often don't report negative results.
+Than than not. And I'm always perplexed why people don't include more of that. And maybe it's a time issue, maybe it's embarrassment, but in fact, you are conveying more information about how you recover from it. You're teaching more because this—you’re telling people, no, something doesn't work. So the problem with science is they often don't report negative results.
 
 [00:14:00] Adam:  
 We need to be able to this not publishing null result scientific papers is so much damage to our.

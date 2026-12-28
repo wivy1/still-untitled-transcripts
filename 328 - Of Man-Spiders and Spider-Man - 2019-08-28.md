@@ -712,13 +712,13 @@ Behind the camera, in front of camera?
 [00:14:17] Will:  
 A little bit of both. Everybody had to do everything.
 
-[00:14:17] Adam:  
+[00:14:20] Adam:  
 Yeah.
 
-[00:14:17] Norm:  
+[00:14:20] Norm:  
 Okay.
 
-[00:14:17] Will:  
+[00:14:20] Will:  
 Yeah.
 
 [00:14:23] Adam:  
