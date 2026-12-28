@@ -856,10 +856,10 @@ because you realize Poe is really smart. He’s a leader. Even in this. He's bee
 [00:25:02] Norm:  
 He's like the rogue leader.
 
-[00:25:02] Adam:  
+[00:25:04] Adam:  
 Yeah,
 
-[00:25:02] Norm:  
+[00:25:04] Norm:  
 And I like that. He's a he's actually a supporting cast member. You don't get his arc. He has he's like Wedge in the original Star Wars.
 
 [00:25:10] Will:  
@@ -1762,10 +1762,10 @@ But I think there's going to be.
 [00:45:49] Will:  
 She's clearly not Han and Leia's kid.
 
-[00:45:49] Norm:  
+[00:45:51] Norm:  
 Yes,
 
-[00:45:49] Will:  
+[00:45:51] Will:  
 because Leia would have known that she had another kid, probably.
 
 [00:45:53] Norm:  

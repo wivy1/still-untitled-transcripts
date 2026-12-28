@@ -419,7 +419,7 @@ Absolutely.
 That was my MythBusters research model.
 
 [00:16:51] Will:  
-Yeah, yeah. Do just keep asking really smart people really dumb questions, right? Yeah,
+Yeah, yeah. Dude, just keep asking really smart people really dumb questions, right? Yeah,
 
 [00:16:55] Adam:  
 Exactly.

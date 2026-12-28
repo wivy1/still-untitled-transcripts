@@ -595,10 +595,10 @@ To to bring them in, and then you have a multi generational thing too. which has
 [00:17:54] Adam:  
 Yeah, no, it's a great question.
 
-[00:17:54] Will:  
+[00:17:56] Will:  
 Okay.
 
-[00:17:54] Adam:  
+[00:17:57] Adam:  
 Cool. Yeah. So Cleveland rocks. I know that Drew Carey said it for a long time. I'm here to tell you, Cleveland was it was a fantastic day.
 
 [00:18:04] Will:  

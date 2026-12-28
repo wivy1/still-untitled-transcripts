@@ -640,10 +640,10 @@ Well, and JJ JJ usually cuts pretty good trailers like that. If you think about 
 [00:12:17] Jeremy:  
 I remember seeing the stabilized footage of that, and it was like actually it's not doing anything that complicated, but the camera work is.
 
-[00:12:17] Will:  
+[00:12:24] Will:  
 Yeah,
 
-[00:12:17] Jeremy:  
+[00:12:24] Jeremy:  
 It was cool.
 
 [00:12:24] Norm:  

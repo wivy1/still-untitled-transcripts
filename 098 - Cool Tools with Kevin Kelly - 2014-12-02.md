@@ -34,7 +34,7 @@ So wait, the WELL - you helped birth the first trolls.
 [00:01:43] Kevin:  
 Exactly. I was there for the first flame.
 
-[00:01:43] Adam:  
+[00:01:46] Adam:  
 Wow.
 
 [00:01:47] Norm:  

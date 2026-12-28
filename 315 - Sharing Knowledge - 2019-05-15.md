@@ -229,10 +229,10 @@ Oh my gosh, what a great! I had no idea this existed.
 [00:08:25] Kevin:  
 So you search for something and add journal club on YouTube.
 
-[00:08:25] Adam:  
+[00:08:29] Adam:  
 Oh man!
 
-[00:08:25] Kevin:  
+[00:08:30] Kevin:  
 And then this is the way you learn. Like if you want to know millimeter wave beamforming in 5G, this is where you go to look for a journal club report on YouTube. So it's not just the making, which is certainly accelerating, but even in the scientific and technical world, if you want to learn about a new paper, you see the person giving the presentation, reading the paper, and then discussing it. So it's a huge underappreciated catalyst
 
 [00:09:01] Adam:  

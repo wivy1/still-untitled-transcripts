@@ -811,10 +811,10 @@ Briefly. Oh. Sure. I was meeting somebody who felt the need to tell me within tw
 [00:21:25] Rebecca:  
 Oh.
 
-[00:21:25] Norm:  
+[00:21:26] Norm:  
 Wow.
 
-[00:21:25] Adam:  
+[00:21:27] Adam:  
 And they felt the need to say that twice within the first three minutes.
 
 [00:21:31] Rebecca:  

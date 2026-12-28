@@ -923,7 +923,7 @@ No, it truly, truly. Yeah, I can't wait for the world to see Junior. We're going
 Cool. I guess that's it for. I have a hard out today. I'm sorry.
 
 [00:28:35] Adam:  
-All right, and have a lovely night.
+All right, man. Have a lovely night.
 
 [00:28:36] Will:  
 Yeah, thank you. See you guys next time. Well, I guess this is it till next year, right?

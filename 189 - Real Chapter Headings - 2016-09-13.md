@@ -709,10 +709,10 @@ So we did all of those national parks, and I said this on Twitter, and I really 
 [00:15:01] Will:  
 I've never so I've only been on the South Road. I've only gone across 40 because I'm usually coming or going to Tennessee.
 
-[00:15:01] Adam:  
+[00:15:07] Adam:  
 Yeah,
 
-[00:15:01] Will:  
+[00:15:08] Will:  
 And 40 is great, and you get to go to the Grand Canyon if you want to drive a couple hours extra, and there's like things like Meteor Crater, and but It's not like this route that you went. I think if you are talking about kind of the top, the Big 10 national parks.
 
 [00:15:22] Adam:  
@@ -1204,13 +1204,13 @@ So stay tuned.
 [00:30:58] Will:  
 What? What? Did you see aurora borealis?
 
-[00:30:58] Norm:  
+[00:31:01] Norm:  
 No,
 
-[00:30:58] Adam:  
+[00:31:01] Adam:  
 No.
 
-[00:30:58] Will:  
+[00:31:02] Will:  
 It's the wrong time of year, right?
 
 [00:31:02] Norm:  

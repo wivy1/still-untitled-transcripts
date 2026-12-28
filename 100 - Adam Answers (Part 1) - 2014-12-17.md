@@ -926,7 +926,7 @@ Jacob Slotta. I think we were talking about casting, probably, and stuff like th
 It's going back to recasting.
 
 [00:33:32] Will:  
-I think it was when we were talking about recasting and things that maybe you've made and you cast a version of your for yourself before it goes out or whatever.
+I think it was when we were talking about recasting and things that maybe you've made and you cast a version of yours for yourself before it goes out or whatever.
 
 [00:33:42] Adam:  
 So. Oh yeah, yeah. No, we're just guessing here because this is in the context of a larger conversation that I can't quite recall.

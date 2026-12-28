@@ -385,10 +385,10 @@ This is what you don't see in the video is Adam walks from the hotel, which is a
 [00:10:03] Will:  
 Wait, you walked in the bear suit?
 
-[00:10:03] Norm:  
+[00:10:04] Norm:  
 Yeah.
 
-[00:10:03] Will:  
+[00:10:05] Will:  
 Was it the normal like 100 degree surface of the Sun Comic Con, or was it nice?
 
 [00:10:08] Adam:  

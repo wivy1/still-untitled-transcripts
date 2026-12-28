@@ -157,10 +157,10 @@ San Francisco is on the same latitude as Boston.
 [00:01:50] Adam:  
 That is totally bizarre to me.
 
-[00:01:50] Will:  
+[00:01:52] Will:  
 Yeah,
 
-[00:01:50] Adam:  
+[00:01:52] Adam:  
 Because they don't have anything close to the same weather.
 
 [00:01:54] Will:  
@@ -556,10 +556,10 @@ I totally agree. Right, he did the one with Keri Russell.
 [00:10:44] Will:  
 It was so and. Philip Seymour Hoffman,
 
-[00:10:44] Adam:  
+[00:10:46] Adam:  
 Right,
 
-[00:10:44] Will:  
+[00:10:47] Will:  
 As the best villain of a
 
 [00:10:48] Adam:  

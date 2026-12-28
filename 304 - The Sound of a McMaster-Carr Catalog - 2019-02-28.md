@@ -367,10 +367,10 @@ That's pretty uneventful. I mean, in terms of a celebration of film, and we alwa
 [00:13:31] Adam:  
 We've got to talk to them about doing a piece about that.
 
-[00:13:31] Norm:  
+[00:13:33] Norm:  
 Yes,
 
-[00:13:31] Adam:  
+[00:13:34] Adam:  
 I would love to go down and visit that.
 
 [00:13:35] Norm:  

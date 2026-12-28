@@ -1087,7 +1087,7 @@ What's wrong with loving Donner? Donner was good.
 [00:22:28] Adam:  
 Donner was good. Donner was the first superhero movie,
 
-[00:22:28] Will:  
+[00:22:30] Will:  
 Yeah.
 
 [00:22:30] Adam:  

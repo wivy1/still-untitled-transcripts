@@ -310,10 +310,10 @@ You're saying it could fall over at any minute?
 [00:12:24] Adam:  
 No, I'm saying it has a massive welded steel infrastructure.
 
-[00:12:24] Norm:  
+[00:12:28] Norm:  
 Yeah.
 
-[00:12:24] Adam:  
+[00:12:29] Adam:  
 And so it's in many parts. It's stored in a storage warehouse, and it comes out here in a bunch of trucks. It's a huge endeavor. So Tom and his team were here for more than a month in San Francisco, getting all these things in, getting them up, getting all the systems running. The amount of cabling for video throughout this whole gallery is gobsmacking. It's a massive endeavor.
 
 [00:12:49] Will:  

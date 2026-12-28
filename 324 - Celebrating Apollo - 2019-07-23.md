@@ -202,10 +202,10 @@ But the American History Museum, the Natural History Museum, the art museums, th
 [00:05:46] Adam:  
 We got a little bit of a night tour of the Museum of Natural History.
 
-[00:05:46] Will:  
+[00:05:51] Will:  
 Oh wow,
 
-[00:05:46] Adam:  
+[00:05:51] Adam:  
 Yeah, which is Okay. Okay. So. You know the Steinhart Aquarium has an incredible collection of specimens, over I think 1.5 million specimens going back to 1850.
 
 [00:06:01] Norm:  
