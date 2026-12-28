@@ -365,7 +365,7 @@ Yeah, yeah.
 There's just so many, and they're all good.
 
 [00:25:09] Norm:  
-And they're the complete opposite of hanging out. They're like nothing but plot, plot, plot, plot, plot, action, action, action, sequence. Like it's just yeah, nonstop, made for you know short attention span.
+And they're the complete opposite of hanging out. They're like nothing but plot, plot, plot, plot, plot, action, action, action, sequel. Like it's just yeah, nonstop, made for you know short attention span.
 
 [00:25:19] Joey:  
 There was a tweet I made not too long ago comparing like the very first movie and like the latest movie, and it's I mean this is a movie about the very first movie is about a bunch of street racers hijacking TVs from semi trucks, and then the last movie you have the Rock pulling a helicopter down from the sky with his with a rope on the back of a truck. I'm like these movies are gone way so far from their origin.

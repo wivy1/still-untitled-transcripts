@@ -704,12 +704,12 @@ Traditionally male. Yeah,
 yeah, in a traditional like drama comedy, because this is funny and it's really dark and it's really philosophical. It's fantastic. I'm really enjoying the spit out of it, and I still have three episodes to go.
 
 [00:20:34] Norm:  
-When Ben Ackers here a couple episodes ago, we talked about one of his recommendations, which was Sex Education on Netflix.
+When Ben Acker was here a couple episodes ago, we talked about one of his recommendations, which was Sex Education on Netflix.
 
-[00:20:34] Adam:  
+[00:20:40] Adam:  
 Yes, yes, yes,
 
-[00:20:34] Norm:  
+[00:20:41] Norm:  
 And I watched the first two episodes. It is fantastic.
 
 [00:20:43] Will:  

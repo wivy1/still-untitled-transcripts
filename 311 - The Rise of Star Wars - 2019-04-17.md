@@ -727,19 +727,19 @@ You liked it.
 [00:14:05] Norm:  
 Yeah, I really liked it. I think there's parts that I don't like, like the Canto Bight. I think could have been better.
 
-[00:14:05] Jeremy:  
+[00:14:10] Jeremy:  
 Okay,
 
-[00:14:05] Norm:  
+[00:14:11] Norm:  
 The casino scene. But I like everything about it.
 
-[00:14:05] Jeremy:  
+[00:14:14] Jeremy:  
 Okay,
 
-[00:14:05] Norm:  
-Everything else about it?
+[00:14:14] Norm:  
+Everything else about it.
 
-[00:14:05] Jeremy:  
+[00:14:14] Jeremy:  
 All right,
 
 [00:14:15] Will:  

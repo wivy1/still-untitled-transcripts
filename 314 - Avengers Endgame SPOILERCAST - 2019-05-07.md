@@ -428,7 +428,7 @@ And that's.
 And these characters? And they did it.
 
 [00:11:03] Adam:  
-It’s amazing. They totally did it. I came away from the film having so you. It's often written when you write about great producers, people like Gale Anne Hurd and you know Kevin Feige, and you articles come out about them. There's often a phrase in the article says like, " Not many people know what a producer really does." But then you look at a film like Endgame, and you realize that Feige and his team conceptualized this, and I'm sure they gave themselves a lot of outs along the way of ways in which this might not go the way they planned, and yet, holy shit, it really did go the way they planned as a full arc 22 film.
+It’s amazing. They totally did it. I came away from the film having so you. It's often written when you write about great producers, people like Gale Anne Hurd and you know Kevin Feige, and you—articles come out about them. There's often a phrase in the article says like, " Not many people know what a producer really does." But then you look at a film like Endgame, and you realize that Feige and his team conceptualized this, and I'm sure they gave themselves a lot of outs along the way of ways in which this might not go the way they planned, and yet, holy shit, it really did go the way they planned as a full arc 22 film.
 
 [00:11:42] Will:  
 At least it felt like it had a plan. Yeah,
