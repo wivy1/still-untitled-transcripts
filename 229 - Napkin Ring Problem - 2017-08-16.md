@@ -515,7 +515,7 @@ Oh, because if it gets hotter, the beeping's going to go slower and slower, some
 Wow. So that became more regular than the radio equipment would work. Wow!
 
 [00:15:02] Will:  
-I assume it was something like they were measuring Doppler because they want to know how fast things were going. But I guess they knew how because they have radar. But that's bonkers.
+I assume it was something like they were measuring Doppler because they wanted to know how fast things were going. But I guess they knew how because they have radar. But that's bonkers.
 
 [00:15:09] Adam:  
 Yeah. So Nicholas is full of wonderful stuff like that. We talked about the history of the spacesuit, the development, the design, how Hollywood's gotten it right and wrong. I would have loved to have had the Martian spacesuit there, still being still working on it. But to me, it's I love pointing out to people that the spacesuit is the most futuristic part of the movie, The Martian.
@@ -923,7 +923,7 @@ No. Okay. So again, picture that you're taking a tennis ball and coring out almo
 Yes.
 
 [00:22:23] Adam:  
-So that the out so that that ring that is that you haven’t cored.
+So that the out so that that ring that isn't, that you haven’t cored.
 
 [00:22:27] Will:  
 Yeah.

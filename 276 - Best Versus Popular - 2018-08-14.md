@@ -125,7 +125,7 @@ The number of the number basically every article I read today is missing critica
 No, They're just using the predictive keyboards and they're bad.
 
 [00:03:42] Adam:  
-Yeah, yeah. At any rate, wait. What does all this was by way of saying? Your thing about using the three intros reminded me of a suggestion that Kevin had. He's a big fan of Tested,
+Yeah, yeah. At any rate, wait. What is... All this was by way of saying? Your thing about using the three intros reminded me of a suggestion that Kevin had. He's a big fan of Tested,
 
 [00:03:42] Unknown speaker:  
 Uh-huh.
