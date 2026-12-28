@@ -347,7 +347,7 @@ Yes.
 But all the handles are accessible. why things at the top and why things are things for when you're standing and things when you're sitting?
 
 [00:13:28] Adam:  
-Ah, no, I didn't think of it quite like that in terms of standing and sitting, but I did think how what's the highest density I can achieve of these tools? So I spent a lot of time, and it was actually kind of disruptive to my shop because I don't want to be hasty about something like this. I want to be able to build it once.
+Ah, no, I didn't think of it quite like that in terms of standing and sitting, but I did think what's the highest density I can achieve of these tools? So I spent a lot of time, and it was actually kind of disruptive to my shop because I don't want to be hasty about something like this. I want to be able to build it once.
 
 [00:13:48] Norm:  
 Yep.

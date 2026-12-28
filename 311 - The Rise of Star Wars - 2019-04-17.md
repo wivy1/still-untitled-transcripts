@@ -2246,7 +2246,7 @@ right
 So it probably wants to feel different. I think Star Wars as a franchise and as Lucasfilm as a company probably doing a little bit soul searching and but they also have these characters that people love, and so we're going to still see more of those. I would love to see a new Star Wars trilogy that has nothing to do with any of the characters or any of the things we've seen before.
 
 [00:44:23] Will:  
-I mean, I think that's like I would like to see them move away from Skywalker. Is ironically right. I mean, so far everything about Star Wars has been about these this kind of fucked up family and the stuff that I'm interested about. Like my favorite Star Wars game is still Dark Forces because you got to play the special agent that broke in and steal the Death Star plans.
+I mean, I think that's like I would like to see them move away from Skywalkers, ironically, right. I mean, so far everything about Star Wars has been about these this kind of fucked up family and the stuff that I'm interested about. Like my favorite Star Wars game is still Dark Forces because you got to play the special agent that broke in and steal the Death Star plans.
 
 [00:44:41] Jeremy:  
 Kyle Katarn.

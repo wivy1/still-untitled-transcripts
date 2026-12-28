@@ -479,13 +479,13 @@ Right.
 just because of the way you're the way you're looking at that on a 2D surface. So we were overcompensating by like zooming in on the 16:9 camera way more than we should have because I knew at that point going into editing, like this is not gonna.
 
 [00:35:21] Norm:  
-And so much of this almost analogous to the very early days of film filmmaking because we were essentially like testing daily shots.
+And so much of this almost analogous to the very early days of filmmaking because we were essentially like testing daily shots.
 
 [00:35:28] Adam:  
 Right.
 
 [00:35:28] Norm:  
-Like we were doing a couple on the first few of these videos and trips, we'd shoot a bunch different distances, and then there's a whole process to ingest that, to upload that to a headset, and then in the hotel room, literally going through, oh, I like version 3 the best. So next day, that's the those are distances that we measure out and film for, yeah.
+Like we were doing a couple on the first few of these videos and trips, we'd shoot a bunch different distances, and then there's a whole process to ingest that, offload that to a headset, and then in the hotel room, literally going through, oh, I like version 3 the best. So next day, that's the those are distances that we measure out and film for, yeah.
 
 [00:35:48] Adam:  
 So, just casting our minds forward, if we do more of these are there some specific things you're dying to try out, or that you feel like didn't quite nail that, or excited about adding some aspect?

@@ -466,8 +466,11 @@ really wonderful debut as a doctor. Very different. Like everyone expects a litt
 [00:26:56] Adam:  
 I did on Sunday. I did Sci Fi Channel's The Great Debate, hosted by Aisha Tyler, with some great folks. It was really really funny as it always is. But there was something I wanted to point out because we were talking about figuring out the order of best films within the MCU,
 
-[00:27:14] Unknown speaker (Adam or Kishore):  
-[unclear: right? Yes / sure, yes / sure, right, yes].
+[00:27:14] Unknown speaker:  
+[unclear: Sure / Right].
+
+[00:27:14] Norm:  
+Yes.
 
 [00:27:15] Adam:  
 So one of the questions we had in the Great Debate is what is the worst sequel? Is it Spider Man Three, Superman Three, and I can't remember what the third one was

@@ -362,7 +362,7 @@ I think they can. I think they can. And Satan Ceramics is fairly well represente
 Can't wait for that.
 
 [00:13:57] Adam:  
-We are super super lucky as a city to get this and. Tested will be covering key parts of this as it as it continues. It's really exciting.
+We are super super lucky as a city to get this and. Tested will be covering key parts of this as it continues. It's really exciting.
 
 [00:14:07] Norm:  
 Was it the type of art gallery that feels a little intimidating to go into, or kind of welcoming?

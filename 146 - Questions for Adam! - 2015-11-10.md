@@ -581,7 +581,7 @@ Most that are like that. 95% are local and drivable.
 And then sometimes you are in Mojave.
 
 [00:17:41] Adam:  
-I was in Mojave this earlier this week. That was our last location shoot ever.
+I was in Mojave earlier this week. That was our last location shoot ever.
 
 [00:17:48] Unknown speaker:  
 Wow.

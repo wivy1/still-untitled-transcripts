@@ -1094,7 +1094,7 @@ It's good. It's good for them.
 Totally, totally. You know, it is. It's great to for me to kick off the season by by showing how the sausage gets made because we had such an incredible sausage factory there. You know, the crew. I said it on tour a million times, and it just bears repeating infinitely. MythBusters wasn't just Jamie and I; it was this cadre of 18 people in San Francisco. The crew, when we were running at full bore with Kari, Grant and Tory as well, was about 22 people. Still, an incredibly small crew by television standards, which means that everybody is a Swiss Army knife. Everybody is putting their all into what they're doing, and a good portion of the crew, like a farm team, started out as runners and interns and became producers and a camera people, b camera people, drone operators, and wonderful, wonderful. Experience to let them shine on the show.
 
 [00:32:04] Will:  
-That's all. I mean, it turns out the best way to make sure you get people who are reliable and awesome is to, you know, only is to only hire people at the low level and train them into the awesome, amazing people that you want them to be.
+That's all. I mean, it turns out the best way to make sure you get people who are reliable and awesome is to, you know, only hire people at the low level and train them into the awesome, amazing people that you want them to be.
 
 [00:32:14] Adam:  
 Dave Eggers told me that they do a lot of that at Eight Two Six. They. It's a wonderful methodology for finding out if someone has the dovetails right with the organization, as it were.
