@@ -836,7 +836,7 @@ Uh huh.
 The colors were cotton candy. It was what was it? Pink, green, and purple.
 
 [00:24:42] Adam:  
-Yes, David Silverman took some pictures and showed them to me. That's he's like these guys were stopping the clock wherever they were, which is totally incredible. And that pink Chewbacca, the hot pink was like
+Yes, David Silverman took some pictures and showed them to me. That's he's like these guys were stopping the clock wherever they were, which is totally incredible. And that pink Chewbacca, the hot pink one was like
 
 [00:24:52] Norm:  
 With a really great Ackbar companion. That was also hot pink.

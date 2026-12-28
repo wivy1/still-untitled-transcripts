@@ -110,7 +110,7 @@ Good. Very good. Very good. I've been spacesuit obsessed. I know I am spacesuit 
 Well, you're curating them. Well,
 
 [00:01:49] Adam:  
-I'm a completist, so I'm starting to actually now look to have representation of each aspect of America's space spacesuit development.
+I'm a completist, so I'm starting to actually now look to have a representation of each aspect of America's space spacesuit development.
 
 [00:02:01] Will:  
 Have you?
@@ -122,7 +122,7 @@ So you had Mercury. You can go through. You had Mercury. You had your first one 
 No,
 
 [00:02:08] Norm:  
-Was that a seven?
+Was that A7?
 
 [00:02:09] Adam:  
 The A7L that was a wedding present from the MythBusters crew is now on the set of MythBusters Junior.
