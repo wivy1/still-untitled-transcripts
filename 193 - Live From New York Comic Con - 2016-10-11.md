@@ -278,7 +278,7 @@ And now you know his internet handle.
 Bless his heart, yes.
 
 [00:07:04] Adam:  
-Bless his heart. which is How you say, go to hell in the South.
+Bless his heart, which is how you say, "Go to hell."
 
 [00:07:06] John Scalzi:  
 Right. Right. Exactly. That's it's it's the most Polite way to say " screw you" that you you can possibly that you can possibly do.
