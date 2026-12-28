@@ -401,7 +401,7 @@ You're under Bugs Bunny. Yeah.
 Tell no, I was under my name." And so I called a cab. There was a cab right there at the hotel. I got in the cab. I said, " Hey, how fast can you get to the airport? Because I'm really late. My flight leaves in 50 minutes." Five zero
 
 [00:11:40] Will:  
-So you're 10 minutes from the well. Your carry on, I assume.
+So you're 10 minutes from the... Well, your carry-on, I assume.
 
 [00:11:43] Adam:  
 I was

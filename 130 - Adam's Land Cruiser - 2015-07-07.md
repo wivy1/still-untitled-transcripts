@@ -545,7 +545,7 @@ yada yada yada." And I thought, I'll sell it. It's worth a bunch. You know, the 
 I've never driven a right hand car in a right in a left hand car country.
 
 [00:12:57] Adam:  
-But you've driven a left. Oh, you've driven a right hand. car in a right hand car country.
+But you've driven a left. Oh, you've driven a right hand car in a right hand car country.
 
 [00:13:00] Will:  
 I've driven right handed automatic cars in right hand car countries before.

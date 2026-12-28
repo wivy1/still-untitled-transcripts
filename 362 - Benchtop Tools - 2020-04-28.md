@@ -233,7 +233,7 @@ I am a filthy bird because I've been machining cast iron. I can't stop machining
 Where do you get cast iron to machine?
 
 [00:09:33] Adam:  
-Well, so that's the thing. Is has the die filer video gone out yet?
+Well, so that's the thing is, has the die filer video gone out yet?
 
 [00:09:38] Norm:  
 Yes. Yes. So you made a die filer, which is you had to explain what that is. I don't know what that is in the video.

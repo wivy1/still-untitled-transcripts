@@ -101,7 +101,7 @@ And she was talking about books and literature, she's a huge book nerd,
 Yeah.
 
 [00:03:10] Norm:  
-And telling us and like if you watch the video, we're listening, but we're also a little like we're staring at our laptops. We’re staring forward. And she says she describes a genre of literature or a specific book in which there was like samurai, and then she says with Pokemon, and the moment she says with Pokemon, all three of our heads look up as if that's the cue. Like that was something interesting.
+And telling us and like if you watch the video, we're listening, but we're also a little like we're staring at our laptops or staring forward. And she says she describes a genre of literature or a specific book in which there was like samurai, and then she says with Pokemon, and the moment she says with Pokemon, all three of our heads look up as if that's the cue. Like that was something interesting.
 
 [00:03:33] Will:  
 It's like when you watch a meerkat video and there's a predator coming. It's like what?

@@ -607,29 +607,29 @@ bulk, and so it was. We hired extra people. Old friends of mine from ILM came do
 [00:20:01] Norm:  
 Because for some, you have a whole series of things, 200 objects or so.
 
-[00:20:01] Adam:  
+[00:20:05] Adam:  
 Right,
 
-[00:20:01] Norm:  
+[00:20:05] Norm:  
 They all get a fraction of the time on camera.
 
-[00:20:01] Adam:  
+[00:20:08] Adam:  
 Yeah,
 
-[00:20:01] Norm:  
+[00:20:08] Norm:  
 The car is going to get a lot of camera time.
 
-[00:20:01] Adam:  
+[00:20:10] Adam:  
 Yeah,
 
-[00:20:01] Norm:  
+[00:20:10] Norm:  
 But little things. All that matters.
 
 [00:20:12] Will:  
-How many? How did? How did you get that stuff over there? Was it just a couple of trucks,
+How many? How did? How did you get that stuff over there? Was it just a couple of trucks?
 
 [00:20:16] Adam:  
-Trucks, and trucks? And trucks.
+Trucks and trucks and trucks.
 
 [00:20:16] Will:  
 Yeah, constant ferrying back and forth.

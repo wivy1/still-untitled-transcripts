@@ -923,7 +923,7 @@ Yeah, see, I'm. I'm. I'm in Never Neverland because I'm too young for a Gen X an
 There's Y.
 
 [00:24:01] Will:  
-No, they dropped that. It doesn't exist anymore. It's been retcon. Anyway, it's it is not as kind of self obsessed as girls is. So, which I found much more palatable.
+No, they dropped that. It doesn't exist anymore. It's been retcon. Anyway, it is not as kind of self obsessed as girls is. So, which I found much more palatable.
 
 [00:24:19] Adam:  
 Lastly, I would be remiss if I didn't keep mentioning Hamilton because I am still obsessed with it.

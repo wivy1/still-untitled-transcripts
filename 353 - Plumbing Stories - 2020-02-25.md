@@ -329,7 +329,7 @@ You had some, and that was the thing. Like we went with the plan because you've 
 Farewell to Arms.
 
 [00:08:06] Norm:  
-Very different parameters, right? This time it was. Under the umbrella of a project they're working on, but we said specifically we want Adam to get his hands dirty. We want you getting involved, and they love it when you are working with them and not just interviewing them.
+Very different parameters, right? This time it was under the umbrella of a project they're working on, but we said specifically we want Adam to get his hands dirty. We want you to get involved, and they love it when you are working with them and not just interviewing them.
 
 [00:08:20] Adam:  
 And it's very

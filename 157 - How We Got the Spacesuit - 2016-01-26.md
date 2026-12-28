@@ -116,7 +116,7 @@ Wow.
 Now they ran this restaurant, and Russ would come up to me and he'd go, " Hey, get up on a chair and pretend to adjust the air conditioning." And I'd be like, " Why?" And he'd be like, " Ah, some some dumbass is complaining that it's too cold and too hot. Something. They won't, it won't change the temperature in here before they leave, so just pretend to change it."
 
 [00:03:04] Will:  
-We always had that we always had the mostly old ladies who were secretaries at the hospital would come in for lunch and they were always good for at least a nickel tip but they would ask for fresh coffee as every time they came in so it got to the point that I saw them coming put a fresh pot of coffee on you'd bring it over and they say this coffee tastes old will you make a fresh pot for us And I'd say yes I'd go take their coffee dump it out pour the other coffee the same coffee right back in take it back over to them and yeah anyway
+We always had that we always had the mostly old ladies who were secretaries at the hospital would come in for lunch and they were always good for at least a nickel tip but they would ask for fresh coffee as every time they came in so it got to the point that I saw them coming put a fresh pot of coffee on you'd bring it over, and they say, "This coffee tastes old. Will you make a fresh pot for us?" And I'd say, "Yes." I'd go take their coffee dump it out pour the other coffee the same coffee right back in take it back over to them and yeah anyway
 
 [00:03:34] Adam:  
 Jezebel's cooking or restaurant site kitchenette seems to have shut down which makes me kind of sad

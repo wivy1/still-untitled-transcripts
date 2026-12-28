@@ -668,10 +668,10 @@ And to experience that scene with just the music and the reading of a script is 
 Totally. Well, so they read it before they played it. They're not reading it alongside.
 
 [00:26:36] Norm:  
-Oh, because you're also going through the composer's head and musician's head, what they how they interpret and funnel the creative story into emotion.
+Oh, because you're also going through the composer's head and musician's head, how they interpret and funnel the creative story into emotion.
 
 [00:26:45] Adam:  
-Right. Exactly. So they're giving Giacchino the emotions that he wants to hit. So the script then says, " We." It says something like, " And now Giacchino writes something really soft and sad because of all the deaths we've witnessed, we know that this one's going to hurt the most."
+Right. Exactly. So they're giving Giacchino the emotions that he wants to hit. So the script then says something like, " And now Giacchino writes something really soft and sad because of all the deaths we've witnessed, we know that this one's going to hurt the most."
 
 [00:27:04] Norm:  
 Yeah.
