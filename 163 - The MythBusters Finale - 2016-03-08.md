@@ -152,7 +152,7 @@ From here, yeah, and it was. I've never had this on Twitter. Often when we're do
 did it explode at the end?
 
 [00:05:30] Adam:  
-I have no idea. But I really, the fans turned out to celebrate it in their way, and it was amazing. I've personally gone through. We've talked about this in the podcast before. The catharsis of ending something so long. I've personally already passed through a lot of that, so I didn't find I wasn't feeling very elegiac this weekend. You know, it was mostly just really glad to be able to tweet it to the fans and talk to my old friends and old staff members and really sort of. Get to feel how what the wonderful thing that we built
+I have no idea. But I really, the fans turned out to celebrate it in their way, and it was amazing. I've personally gone through, we've talked about this in the podcast before, the catharsis of ending something so long. I've personally already passed through a lot of that, so I didn't find I wasn't feeling very elegiac this weekend. You know, it was mostly just really glad to be able to tweet it to the fans and talk to my old friends and old staff members and really sort of get to feel how what the wonderful thing that we built
 
 [00:06:04] Will:  
 It's almost like a reunion more than a funeral

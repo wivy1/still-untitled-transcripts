@@ -767,7 +767,7 @@ Is that right? The only thing, the only one it can't do is right between the thu
 Oh, fascinating.
 
 [00:27:12] Norm:  
-To amputees and they've had some success with like a double amputee with two these arms performing simple tasks with training.
+To amputees and they've had some success with like a double amputee with two of these arms performing simple tasks with training.
 
 [00:27:22] Will:  
 But both ways, so it's not just control; it's also feedback back.

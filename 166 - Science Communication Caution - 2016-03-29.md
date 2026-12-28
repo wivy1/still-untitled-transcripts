@@ -1004,7 +1004,7 @@ Does YouTube have a comments section? I've never looked at it.
 Yeah you can get a Chrome plugin that just removes the comments from every YouTube video.
 
 [00:28:39] Norm:  
-Okay, I ban you from YouTube, Adam, so you don't see it.
+It's okay, I ban you from YouTube, Adam, so you don't see it.
 
 [00:28:44] Adam:  
 That is good. I don't ever want to read a YouTube comment.

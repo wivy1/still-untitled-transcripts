@@ -761,7 +761,7 @@ Where to take it to get the top machine, and then how to put it back together. A
 Yeah,
 
 [00:19:08] Will:  
-But at least when I go to the mechanic, I understand the basic language. When he says, " Hey, your alternator is not connected to your to your Rasmuskeater," I like, no, that sounds like bullshit, man.
+But at least when I go to the mechanic, I understand the basic language. When he says, " Hey, your alternator is not connected to your to your Rasmuskeater," I'm like, no, that sounds like bullshit, man.
 
 [00:19:18] Norm:  
 Give
