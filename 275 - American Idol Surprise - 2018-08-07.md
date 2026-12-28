@@ -1247,7 +1247,7 @@ and she they. They transcribe out the Sue Hawk speech, the monologue she gives, 
 about how he double crossed her,
 
 [00:28:46] Norm:  
-right? About like like she. This is about Mother Nature, and you're the snake, and you went after the prey, and at the end, it's about the snake eating the rat, and like, and it's all [unclear: exuberantius / superannious] and
+right? About like like she. This is about Mother Nature, and you're the snake, and you went after the prey, and at the end, it's about the snake eating the rat, and like, and it's all extemporaneous and
 
 [00:28:58] Will:  
 it's so like that show has drafted on that moment for 20 years,
