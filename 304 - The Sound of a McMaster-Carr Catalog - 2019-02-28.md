@@ -362,7 +362,7 @@ a quick cut to the teleprompter in the background so you can track ahead.
 And what Julia said was they didn't fill out nearly any of them because nothing interesting happened during this Oscar telecast.
 
 [00:13:01] Norm:  
-That's pretty uneventful. I mean, in terms of a celebration of film, and we always look for reasons to celebrate film. The Oscars, I think today, yes, it still has meaning, and people still hold it on a pedestal. But there are so many different communities and places that you can celebrate film and so many different ways to celebrate film that you don't need this one institution. I will say, in terms of institutions, though, there was a segment, a quick commercial for their upcoming opening of their museum. So they are have been building that facility down next to LACMA.
+That's pretty uneventful. I mean, in terms of a celebration of film, and we always look for reasons to celebrate film, the Oscars, I think today, yes, it still has meaning, and people still hold it on a pedestal. But there are so many different communities and places that you can celebrate film and so many different ways to celebrate film that you don't need this one institution. I will say, in terms of institutions, though, there was a segment, a quick commercial for their upcoming opening of their museum. So they are have been building that facility down next to LACMA.
 
 [00:13:31] Adam:  
 We've got to talk to them about doing a piece about that.
@@ -761,7 +761,7 @@ During New York Toy Fair, and we didn't get to go, and I didn't get to go, and s
 Really cool.
 
 [00:28:21] Norm:  
-Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the. Boxes of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
+Their warehouse and just see basically a museum of old prototype wax sculptures of toys, paint prototypes, original artwork that was shrunken down for the boxes of you know '80s and '90s toys, and then a toy photographer came by, and we did some shoots with him where he demonstrated some effects like putting fireworks in the in the background and creating some really beautiful small scale eight scale kind of portraits of these collectibles.
 
 [00:28:48] Adam:  
 Many years ago, when I was doing toy prot, when I was a model maker, I often took extra freelance work, and one of the things I did for a while was toy prototyping for Galoob. So I did prototypes of four Star Wars ships for Galoob back in around 2000 2001, and they asked me to if I would do some test photographs of them in situ, and so I took some of Galoob's toys and photographed them in miniature sets that looked like Naboo or Beggars Canyon.

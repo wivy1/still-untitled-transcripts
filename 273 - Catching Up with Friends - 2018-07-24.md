@@ -284,7 +284,7 @@ So have you noticed? Because I have done my cosplay walk, but I was staring thro
 No. I thought it would be Deadpool this year again because the movie came out, and there's a lot of Deadpool presence in general. Like, but not there's nothing. And maybe it speaks a way for Saturday. Saturday is the crazy costume day, and it's going to be the crazy, most packed day on the floor. And I'll have to keep an eye out for trends. Yeah, not. I think it's a little more mellow this year, and I like that. Yeah, I like Comic Con just being a little more mellow. People just enjoying themselves.
 
 [00:08:28] Adam:  
-It's also more mellow for us. We haven't overscheduled this year. Yeah, we've had space. But normally, on every day, I'm going from about seven a.m. till about one in the morning, and it's like I can do that. But it's really nice that we're not doing that. That there's like a few hours here and there between these things.
+It's also more mellow for us. We haven't overscheduled this year. Yeah, we've had space. But normally, on every day, I'm going from about seven a.m. till about one in the morning, and it's fun, like I can do that, but it's really nice that we're not doing that. That there's like a few hours here and there between these things.
 
 [00:08:45] Norm:  
 And you did your costume walk already.

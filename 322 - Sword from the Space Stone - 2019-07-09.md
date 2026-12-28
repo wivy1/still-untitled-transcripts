@@ -425,7 +425,7 @@ Okay,
 and you could actually almost skip the whole episode where Hop and Eleven are yelling at each other.
 
 [00:10:01] Norm:  
-Okay, yeah, yeah, it takes a while for them to bring her. Back into the fold, yeah. Season three is so much better.
+Okay, yeah, yeah, it takes a while for them to bring her back into the fold, yeah. Season three is so much better.
 
 [00:10:05] Unknown speaker (Adam or Will):  
 Oh, good!

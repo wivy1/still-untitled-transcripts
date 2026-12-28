@@ -1097,7 +1097,7 @@ Who would have thought that Tony's the one that can move on, right? Of all of th
 Yeah,
 
 [00:25:48] Will:  
-like he puts that aside after they lose and goes and starts a. Human life.
+like he puts that aside after they lose and goes and starts a human life.
 
 [00:25:55] Adam:  
 Ooh, ooh! Before the time skip, I really, really, really dug the sultry stare down between Thor and Captain Marvel. I thought that there was some delightful sexual tension there between those two. Both of them being gods made me very excited for a potential future.
