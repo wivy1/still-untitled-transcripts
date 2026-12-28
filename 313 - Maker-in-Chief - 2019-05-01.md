@@ -826,10 +826,10 @@ Everyone should come to NomCon in Chattanooga. It's open. People can come. Yeah,
 [00:32:50] Will:  
 So, computer programmers, roboticists, 3D printers, laser cutters, sewers,
 
-[00:32:50] Adam:  
+[00:32:56] Adam:  
 Yep,
 
-[00:32:50] Will:  
+[00:32:57] Will:  
 Food, food cooks, chefs,
 
 [00:32:59] Adam:  

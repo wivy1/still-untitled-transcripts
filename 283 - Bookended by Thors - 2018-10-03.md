@@ -848,7 +848,7 @@ Yeah, I mean, like it's a fine line between hey, your work inspired me. You know
 Yeah,
 
 [00:25:45] Will:  
-Yeah. So you have to keep evolving and keep doing new stuff as an artist at the same time. A vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
+Yeah. So you have to keep evolving and keep doing new stuff as an artist. At the same time, a vendor that's knocking off somebody's designs that they've sold before to sell more like that that's shady
 
 [00:25:56] Adam:  
 And there's

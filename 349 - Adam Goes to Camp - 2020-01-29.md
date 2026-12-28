@@ -716,7 +716,7 @@ I got to see the very smallest cassette ever built and the largest cassette ever
 How small? The
 
 [00:22:13] Adam:  
-Smallest cassette is this big, and the largest looks like a normal tape cassette, except it's this big and it's real.
+The smallest cassette is this big, and the largest looks like a normal tape cassette, except it's this big and it's real.
 
 [00:22:18] Will:  
 It's yeah, it works. Did you see that? Did he show you the vinyl tape? The German

@@ -820,7 +820,7 @@ But Ocean's Eight, I really like. I super good. I think it's better than * Twelv
 [00:18:15] Will:  
 Oh, no doubt. The cast is great. I mean, Cate Blanchett, Sandra Bullock, Sarah Polley,
 
-[00:18:15] Adam:  
+[00:18:21] Adam:  
 Sarah Polley,
 
 [00:18:23] Norm:  

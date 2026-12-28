@@ -676,10 +676,10 @@ My wife remembers vividly her first easy bake oven and making of stuff, and then
 [00:20:29] Will:  
 So, so my I assume I haven't looked yet, but I assume that there is a site someplace that is easy bake oven hacks
 
-[00:20:29] Adam:  
+[00:20:36] Adam:  
 Oh, I'm sure.
 
-[00:20:29] Will:  
+[00:20:37] Will:  
 That actually tells you how to make good stuff with the easy bake oven.
 
 [00:20:39] Adam:  
