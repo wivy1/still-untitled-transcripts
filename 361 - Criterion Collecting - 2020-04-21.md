@@ -62,7 +62,7 @@ We didn't. We just had to do it on one of our little laptops. We had to do the w
 Oh boy.
 
 [00:03:32] Norm:  
-Yeah. I feel like I'm getting a little bit of that Zoom anxiety. Like I we're now four five weeks into this, and I think the first three weeks we definitely joked about it. People using different backgrounds, all the novel ways people were making use of this new, basically, like you said, a social media network. It's a whole platform that people they didn't expect to become. And then we've done like the Zoom cocktail hours and chatting with friends. And what I realized is. I don't usually go out to see these people and hang out with them in a bar, anyway. And if I do, I usually have a way out, and there's no easy way to end those things. It just like kind of peters off.
+Yeah. I feel like I'm getting a little bit of that Zoom anxiety. Like I we're now four five weeks into this, and I think the first three weeks we definitely joked about it. People using different backgrounds, all the novel ways people were making use of this new, basically, like you said, a social media network. It's a whole platform that people they didn't expect to become. And then we've done like the Zoom cocktail hours and chatting with friends. And what I realized is, I don't usually go out to see these people and hang out with them in a bar, anyway. And if I do, I usually have a way out, and there's no easy way to end those things. It just like kind of peters off.
 
 [00:04:09] Will:  
 Norm, you have a kid. You have the perfect oh, the baby's crying. We got to go.
