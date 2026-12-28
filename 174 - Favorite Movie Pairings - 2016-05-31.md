@@ -1052,7 +1052,7 @@ Well, I mean,
 I asked if any of them ever get away if they get into the water, and he's like, the waves are really good at pushing them back.
 
 [00:21:25] Norm:  
-And he has systems now to detect whether. They have entered the water,
+And he has systems now to detect whether they have entered the water,
 
 [00:21:29] Adam:  
 Right, right,

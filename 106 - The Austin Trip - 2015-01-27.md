@@ -233,7 +233,7 @@ I'm looking up the name of something so I don't mess it up because it was good t
 All right,
 
 [00:06:08] Will:  
-But I went for breakfast on one morning. I can't remember Friday maybe. I went to a place called a Little Goat Diner with a friend, and it is by Stephanie Izard, I think, who was on Top Chef, like one of the early seasons. of Top Chef was the winner, and I had for breakfast a thing that had a biscuit. Then on top of the biscuit was a slice of pork belly. Top of the pork belly was a poached egg, and then there was some kimchi and like a kale salad. And then there was this sauce, and it has a name, but I don't remember the name. That was like pureed salt cod and potatoes.
+But I went for breakfast on one morning. I can't remember Friday maybe. I went to a place called a Little Goat Diner with a friend, and it is by Stephanie Izard, I think, who was on Top Chef, like one of the early seasons of Top Chef was the winner, and I had for breakfast a thing that had a biscuit. Then on top of the biscuit was a slice of pork belly. Top of the pork belly was a poached egg, and then there was some kimchi and like a kale salad. And then there was this sauce, and it has a name, but I don't remember the name. That was like pureed salt cod and potatoes.
 
 [00:06:43] Adam:  
 Wow.

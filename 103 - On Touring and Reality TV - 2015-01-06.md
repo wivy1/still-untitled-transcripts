@@ -980,7 +980,7 @@ Yeah, it's pretty nuts.
 And you when you guys travel, it's the two buses, one for you, one for Jamie, and the crew splits between them.
 
 [00:24:59] Adam:  
-Yeah, and then the buses are sectioned into three parts. There's a suite in the back. That's where Jamie or I sleep, and in the middle there's space for six bunks. And we had 11 crew on this, so we were almost totally full up. And in the front of each bus is a lounge, couches, couple of televisions running cable, and we have internet and cable dish. On the buses, so it was like we don't.
+Yeah, and then the buses are sectioned into three parts. There's a suite in the back. That's where Jamie or I sleep, and in the middle there's space for six bunks. And we had 11 crew on this, so we were almost totally full up. And in the front of each bus is a lounge, couches, couple of televisions running cable, and we have internet and cable dish on the buses, so it was like we don't.
 
 [00:25:19] Will:  
 Oh, we shot tour. We shot a tour of your bus last year, not this year.

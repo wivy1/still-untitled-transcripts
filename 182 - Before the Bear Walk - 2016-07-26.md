@@ -635,7 +635,7 @@ Yeah. Exactly. So yeah, someone caught me leaving Ritual with my coffee carrier,
 Hotels should definitely have this, like things you can get for guests to rent or loan for the day. Yeah. To get around.
 
 [00:23:48] Adam:  
-Let's be clear, Comic Con is a Warren of one way streets here in the Gaslamp District. So jumping in an Uber to drive three blocks can take 30 minutes during Comic Con. At any time of day or night.
+Let's be clear, Comic Con is a Warren of one way streets here in the Gaslamp District. So jumping in an Uber to drive three blocks can take 30 minutes during Comic Con at any time of day or night.
 
 [00:23:59] Norm:  
 Well, there's also other ways getting around. There were the

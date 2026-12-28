@@ -554,7 +554,7 @@ Like, and that's exactly it. I mean, that's the push pull, is the asteroid peopl
 And it's believable that you know they look the same with slight differences, but culturally and from what their sense of who they are, identity wise, is is not.
 
 [00:18:57] Adam:  
-So this is the biggest thing that I think is really exciting about it is its ambition is really high, and it seems to me right now on the basis of four episodes that. They are up to the challenge, and that's really exciting to me about television right now in general.
+So this is the biggest thing that I think is really exciting about it is its ambition is really high, and it seems to me right now on the basis of four episodes that they are up to the challenge, and that's really exciting to me about television right now in general.
 
 [00:19:14] Will:  
 Oh yeah,

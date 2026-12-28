@@ -1106,7 +1106,7 @@ Like so, I was listening to the Untitled Rothfuss podcast the other day, which j
 Yeah.
 
 [00:29:12] Will:  
-And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world. Is the fun of the book, right? Is a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's you're kind of taking apart this puzzle.
+And part of the thing that appeals to a lot of people who read genre fiction is that figuring out that internal that that logical consistency consistent world is the fun of the book, right? Is a lot of the fun of the book. That's why a lot of genre fiction doesn't have to have lovely prose in order to be successful. It's you're kind of taking apart this puzzle.
 
 [00:29:30] Adam:  
 It's like a different part of your brain is activated.

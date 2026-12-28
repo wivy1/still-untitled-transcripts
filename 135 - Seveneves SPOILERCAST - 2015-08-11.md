@@ -56,7 +56,7 @@ Sure,
 And then we'll give you guys a warning if you haven't finished it yet when there's going to be spoilers.
 
 [00:02:44] Adam:  
-Yeah, and the spoilers are significant, so like, don't listen to the spoiler portion of this podcast if you're planning on reading the book because I think that I think it's pretty important to go into it. Without much foreknowledge,
+Yeah, and the spoilers are significant, so like, don't listen to the spoiler portion of this podcast if you're planning on reading the book because I think that I think it's pretty important to go into it without much foreknowledge,
 
 [00:03:00] Will:  
 As cold as possible.
@@ -218,7 +218,7 @@ With and because in original it was seven chunks of the moon. I also noticed tha
 Yes,
 
 [00:07:44] Adam:  
-And so I found myself wondering what palindromic structure Neal found interesting to call it Seveneves. So let's walk through the spoilers of the book. So basically, the moon blows up into seven large chunks and thousands of tiny, tiny chunks, and it seems like fairly stable. Those chunks are up there in the. sky roughly where the moon was, but then after a very short period of time, in the order of a couple weeks
+And so I found myself wondering what palindromic structure Neal found interesting to call it Seveneves. So let's walk through the spoilers of the book. So basically, the moon blows up into seven large chunks and thousands of tiny, tiny chunks, and it seems like fairly stable. Those chunks are up there in the sky roughly where the moon was, but then after a very short period of time, in the order of a couple weeks
 
 [00:08:07] Will:  
 Couple weeks, yeah,

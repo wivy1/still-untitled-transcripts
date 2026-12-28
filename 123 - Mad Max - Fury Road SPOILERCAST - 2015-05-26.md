@@ -374,7 +374,7 @@ Yeah, if it's a two hour car chase, they have a lot of material to work with,
 And they really managed to do. I really appreciated that the trailer showed a lot that did not spoil nearly any of the film for me.
 
 [00:10:47] Will:  
-So the thing that I love the most about this is that. It's clear George Miller had spent the last 25 years thinking about this world, right?
+So the thing that I love the most about this is that it's clear George Miller had spent the last 25 years thinking about this world, right?
 
 [00:10:54] Adam:  
 Yeah,

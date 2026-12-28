@@ -14,7 +14,7 @@ I am Adam,
 And I'm Norm.
 
 [00:00:49] Will:  
-Some people have suggested that we might it might finally, after like 130 episodes, be time to come up with a title. For Still Untitled,
+Some people have suggested that we might it might finally, after like 130 episodes, be time to come up with a title for Still Untitled,
 
 [00:00:58] Adam:  
 You’re wrong.

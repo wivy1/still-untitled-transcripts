@@ -329,7 +329,7 @@ I don't want to go into too many details. It was related to that party that you 
 They're bonded
 
 [00:07:41] Norm:  
-And bonded. And it was something that made me think about the difference of how I feel about the Star Trek movie. You have Star Trek's 50th anniversary coming up, and they've been filming the new movie. And if you think about all the Star Trek shows, something that like you know Patrick Stewart and you know LeVar Burton, the Next Generation era, and even the original cast talk about when you're filming for five years or seven years on this show that is a cultural touchstone and has an intense fan base. There's a bond you get that we actually don't get. When you just have the movie reboots, and I'm sure the cast of Star Trek and Into Darkness and the new one and Beyond are close, but it's not the same.
+And bonded. And it was something that made me think about the difference of how I feel about the Star Trek movie. You have Star Trek's 50th anniversary coming up, and they've been filming the new movie. And if you think about all the Star Trek shows, something that like you know Patrick Stewart and you know LeVar Burton, the Next Generation era, and even the original cast talk about when you're filming for five years or seven years on this show that is a cultural touchstone and has an intense fan base. There's a bond you get that we actually don't get when you just have the movie reboots, and I'm sure the cast of Star Trek and Into Darkness and the new one and Beyond are close, but it's not the same.
 
 [00:08:20] Adam:  
 Yeah, no. A few years ago at DragonCon again, we went up to the top floor. Is it the Marriott that the top floor is Yuri's Bar?

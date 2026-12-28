@@ -53,7 +53,7 @@ He had thoughts.
 How did you? How would you describe a beautiful formula? Is it in the simplicity of it, is it in the way of effect?
 
 [00:00:55] Adam:  
-Pythagoras theorem is a beautiful formula. It reveals a hidden depth. About a triangle,
+Pythagoras theorem is a beautiful formula. It reveals a hidden depth about a triangle,
 
 [00:01:01] Will:  
 It has some symmetry.

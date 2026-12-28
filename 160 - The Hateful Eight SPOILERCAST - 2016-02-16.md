@@ -944,7 +944,7 @@ But it’s - don’t don't go to the fallacy of false equivalency.
 Wow, got a reference
 
 [00:21:22] Will:  
-From the future or the past? I don't know which. The thing that I loved, one of the things that I loved watching this the first time. Was the number and use of hand props and costumes and you know each of the characters had a thing or multiple things that were their bits
+From the future or the past? I don't know which. The thing that I loved, one of the things that I loved watching this the first time was the number and use of hand props and costumes and you know each of the characters had a thing or multiple things that were their bits
 
 [00:21:44] Adam:  
 And I got to talk to Samm Levine a few years ago. Kevin Pollak came up to San Francisco and interviewed me on his wonderful podcast, and Samm Levine is his right hand in that podcast. Samm Levine was in Freaks and Geeks; it's a wonderful actor, and he's also in. He is also in. I'm sorry, Inglourious Basterds.

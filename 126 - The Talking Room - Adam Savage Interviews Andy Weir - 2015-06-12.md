@@ -14,7 +14,7 @@ After devouring The Martian in one sitting and then listening to it as an audiob
 Thanks for having me.
 
 [00:00:52] Adam:  
-I barely know. Where to begin? I loved this book. I loved this book so much that immediately after reading it, I listened to it. I listened to the audio book just to get the whole experience again, and it doesn't diminish at all upon a second reading. I plan to read it a third time.
+I barely know where to begin. I loved this book. I loved this book so much that immediately after reading it, I listened to it. I listened to the audio book just to get the whole experience again, and it doesn't diminish at all upon a second reading. I plan to read it a third time.
 
 [00:01:09] Andy Weir:  
 Thanks.
