@@ -586,10 +586,10 @@ I knew we would get to it at some point.
 [00:10:10] Will:  
 Nice job, Chan.
 
-[00:10:10] Norm:  
+[00:10:15] Norm:  
 So for example,
 
-[00:10:10] Adam:  
+[00:10:15] Adam:  
 He’s the only one with his eye on the ball here today.
 
 [00:10:17] Will:  

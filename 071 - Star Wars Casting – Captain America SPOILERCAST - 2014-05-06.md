@@ -535,16 +535,16 @@ Yeah.
 [00:13:38] Adam:  
 We’ll see her at Comic Con.
 
-[00:13:38] Will:  
+[00:13:39] Will:  
 Oh, good.
 
-[00:13:38] Adam:  
+[00:13:40] Adam:  
 She’ll be there.
 
-[00:13:38] Norm:  
+[00:13:41] Norm:  
 You’ll be doing a w00tstock at Comic Con.
 
-[00:13:38] Adam:  
+[00:13:43] Adam:  
 Yes, yes,
 
 [00:13:44] Norm:  

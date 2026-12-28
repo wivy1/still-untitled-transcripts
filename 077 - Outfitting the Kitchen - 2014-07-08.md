@@ -460,22 +460,22 @@ Smoking or shimmering?
 [00:15:16] Adam:  
 Uh, no, not smoking, but definitely shimmering. It's hot. Okay, like my candy thermometer doesn't go higher than 400, right? So it starts beeping. When it beeps, I know it's ready. So just around 400 degrees, and I throw in a handful at a time but and then cook them for exactly five minutes.
 
-[00:15:16] Will:  
+[00:15:31] Will:  
 Okay,
 
-[00:15:16] Adam:  
+[00:15:32] Adam:  
 And scoop them into a paper bag.
 
-[00:15:16] Will:  
+[00:15:33] Will:  
 Just one cook though.
 
-[00:15:16] Adam:  
+[00:15:34] Adam:  
 One cook.
 
-[00:15:16] Will:  
+[00:15:35] Will:  
 Oh, really?
 
-[00:15:16] Adam:  
+[00:15:36] Adam:  
 I got to tell you, they’re phenomenal.
 
 [00:15:37] Will:  
@@ -832,16 +832,16 @@ Especially if you are going to do any kind of baking, is super vital because mea
 [00:22:48] Adam:  
 Absolutely
 
-[00:22:48] Will:  
+[00:22:57] Will:  
 Depending on the relative humidity and all that stuff.
 
-[00:22:48] Adam:  
+[00:22:59] Adam:  
 Really a stickler about that -
 
-[00:22:48] Norm:  
+[00:23:00] Norm:  
 Sifting because -
 
-[00:22:48] Adam:  
+[00:23:01] Adam:  
 Of that.
 
 [00:23:01] Will:  
