@@ -794,7 +794,7 @@ This incredibly dense, like richly layered, like thing, like a puzzle box to kin
 The second episode will make you very happy.
 
 [00:24:18] Will:  
-I watched the second.
+I watched the second episode.
 
 [00:24:18] Adam:  
 Okay, you have.
