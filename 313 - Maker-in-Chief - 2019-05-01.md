@@ -923,10 +923,10 @@ Cosplay is a new addition to the Bay Area Maker Faire.
 They did it last year too, right? Because you were one of the judges, right?
 
 [00:38:12] Norm:  
-I'm one this year,
+I'm one this year, not...
 
 [00:38:13] Will:  
-[unclear: not / Oh] this year.
+Oh, this year.
 
 [00:38:14] Unknown speaker (Norm or Will):  
 Okay,
@@ -940,14 +940,14 @@ Beautiful.
 [00:38:15] Norm:  
 Yeah.
 
-[00:38:16] Unknown speaker (Adam or Will):  
+[00:38:16] Adam:  
 Awesome,
 
 [00:38:16] Will:  
-Okay. Well, we'll see all at Maker Faire. Thank you so much for coming by, Steph.
+Okay. Well, we'll see you all at Maker Faire. Thank you so much for coming by, Steph.
 
 [00:38:19] Adam:  
-This is going up tomorrow right?.
+This is going up tomorrow, right?
 
 [00:38:19] Steph:  
 Thanks for having me. This is fun.
