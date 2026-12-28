@@ -977,13 +977,13 @@ Yeah, I haven't tried that. I am interested in the engraving video of the watch.
 So you have to only maintain the pressure.
 
 [00:29:05] Adam:  
-Yeah, and so I'm curious what that rig looks like, and I've started to I went and looked for engraver's vise, engraver's work setup. I'm sure somebody listening will will post where I could see this. But it's almost like they've got some sort of Potter's wheel type thing. They're moving with their feet, but it's really heavy and holds this thing rigidly.
+Yeah, and so I'm curious what that rig looks like, and I've started to I went and looked for engraver's vise, engraver's work setup. I'm sure somebody listening will post where I could see this. But it's almost like they've got some sort of Potter's wheel type thing. They're moving with their feet, but it's really heavy and holds this thing rigidly.
 
 [00:29:24] Norm:  
 But you get mechanical assistance and precision.
 
 [00:29:27] Adam:  
-That's what it looks like.
+That's what it looks like to me.
 
 [00:29:28] Will:  
 It seems like you could do like a friction clamp where you just push your foot down to release it and turn, and then let up and or something like that.

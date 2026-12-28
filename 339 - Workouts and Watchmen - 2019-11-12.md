@@ -884,7 +884,7 @@ Ripped from the [unclear]. Yeah, he sexually harasses, sexual impropriety at the
 So if we think about the list of shows that are the framework of the show within the show, we have like Larry Sanders and Garry Shandling. We have Newsroom. We have Studio 60. Like we have 30 Rock. Where does this land on the on like? Um, well, from what you've seen is it because it's a drama, right?
 
 [00:24:24] Adam:  
-Yeah, it feels as a drama. It feels more akin to like The Good Wife, like that kind of ensemble drama of good actors, and occasionally the dialogue can be stupid, turgid. Mark Duplass, by the way. An actor, the Duplass brothers are two actors, the founders of Mumblecore, and they've been in many, many different things, including the a whole bunch of television you've seen. Mark Duplass is terrific in this, playing this tired director. The supporting cast is terrific. I like it more than I don't like it.
+Yeah, it feels as a drama. It feels more akin to like The Good Wife, like that kind of ensemble drama of good actors, and occasionally the dialogue can be stupid, turgid. Mark Duplass, by the way. An actor, the Duplass brothers are two actors, the founders of Mumblecore, and they've been in many, many different things, including a whole bunch of television you've seen. Mark Duplass is terrific in this, playing this tired director. The supporting cast is terrific. I like it more than I don't like it.
 
 [00:24:55] Will:  
 Okay,
@@ -926,7 +926,7 @@ the amount of weight and timing and stakes they're adding to their dialogue is l
 Yeah.
 
 [00:26:36] Adam:  
-And There's a turn in the scene, and the turn - I'm getting chills just thinking about it. The turn in the scene that both of them - it's like because they're comedians, they have explored within an art form that has - immediately had an immediate stakes. People laugh or they don't laugh, depending on how good you served the joke. And those stakes, I think, make comedians truly great actors because they understand within the narrative arc of a set of lines where the turn is, where the punch is, where your emotional arc is going to be. And watching the two of them talk is chilling.
+And There's a turn in the scene, and the turn - I'm getting chills just thinking about it. The turn in the scene that both of them - it's like because they're comedians, they have explored within an art form that has immediate stakes. People laugh or they don't laugh, depending on how good you served the joke. And those stakes, I think, make comedians truly great actors because they understand within the narrative arc of a set of lines where the turn is, where the punch is, where your emotional arc is going to be. And watching the two of them talk is chilling.
 
 [00:27:13] Will:  
 It's the difference, like the difference in cadence between a huge audience laugh and a huge audience groan. Right? Same words, same delivery, same timing, even.

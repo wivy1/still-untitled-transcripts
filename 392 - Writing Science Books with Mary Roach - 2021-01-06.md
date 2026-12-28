@@ -236,7 +236,7 @@ Okay. See, well, you there was the what? Yeah.
 No. What is Beforeigners?
 
 [00:14:51] Mary Roach:  
-Okay. It's Norwegian. Yeah. So you got your sub subtitles. So you know. Okay. It's Norwegian. And any way I describe the premise, it's going to sound really dumb, but it's not. It's really good. So here's the premise: you're it's set in contemporary Oslo, right? Okay, and it's a police department. There's people work in the police department. Okay, what's going on is all of a sudden some kind of weird portal has opened up in the water, off the bay, whatever the hell the bay is outside Oslo. I've never been there, but people from the Viking era, people from the Edwardian era, they're popping up and they're just arriving, and the and it's just it's done so well. This sounds dumb, right? It sounds terrible.
+Okay. It's Norwegian. Yeah. So you got your subtitles. So you know. Okay. It's Norwegian. And any way I describe the premise, it's going to sound really dumb, but it's not. It's really good. So here's the premise: you're it's set in contemporary Oslo, right? Okay, and it's a police department. There's people work in the police department. Okay, what's going on is all of a sudden some kind of weird portal has opened up in the water, off the bay, whatever the hell the bay is outside Oslo. I've never been there, but people from the Viking era, people from the Edwardian era, they're popping up and they're just arriving, and the and it's just it's done so well. This sounds dumb, right? It sounds terrible.
 
 [00:15:35] Adam:  
 No, it sounds amazing.

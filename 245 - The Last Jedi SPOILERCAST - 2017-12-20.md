@@ -1339,9 +1339,6 @@ Where was this?
 [00:41:58] Adam:  
 This is I. I can't even remember. It might have been in Portland or it might have been in San Francisco, but it might have been Soma. But Fon keeps pulling into this parking garage, parking lot, and like once he's established it once, yeah, they let him park there for.
 
-[00:42:10] Unknown speaker:  
-Yeah. Yeah. Yeah. Yeah. Yeah. Yeah.
-
 [00:42:10] Adam:  
 And then one day, after several months of this, he pulls up to the thing, and now it's the same kind of sweet dumb guy he's been fooling this whole time, and that guy's boss is standing there and looks at Fon and goes, " Hey, man, your Jedi mind tricks aren't going to work anymore."
 
