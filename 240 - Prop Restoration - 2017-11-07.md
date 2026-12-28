@@ -1207,7 +1207,7 @@ I just realized of course how great is it that they cast Sean Astin.
 [00:32:21] Tom Spina:  
 Oh gosh!
 
-[00:32:21] Adam:  
+[00:32:25] Adam:  
 And the original ensemble child actor.
 
 [00:32:27] Norm:  

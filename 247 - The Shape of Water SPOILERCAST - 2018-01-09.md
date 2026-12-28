@@ -181,7 +181,7 @@ There's a new one this season.
 [00:03:56] Will:  
 Norm,
 
-[00:03:56] Norm:  
+[00:03:58] Norm:  
 I'll just give you the premise because you don't have to get.
 
 [00:04:00] Will:  
@@ -1315,7 +1315,7 @@ Yeah. So go see Shape of Water.
 [00:33:15] Norm:  
 Yeah.
 
-[00:33:15] Adam:  
+[00:33:18] Adam:  
 Give it your go see it in the theater. It is super worth seeing in the theater.
 
 [00:33:22] Norm:  

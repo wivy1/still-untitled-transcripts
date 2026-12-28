@@ -781,7 +781,7 @@ Yeah, so I guess they're doing a big auction in September, and they have you kno
 [00:23:36] Danica:  
 Which is
 
-[00:23:36] Norm:  
+[00:23:45] Norm:  
 A Val Kilmer Batman.
 
 [00:23:46] Danica:  

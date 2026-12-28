@@ -406,7 +406,7 @@ Monkey Brains does line of sight to Sutro Tower, I think, or maybe maybe no the 
 [00:24:27] Adam:  
 Okay.
 
-[00:24:27] Will:  
+[00:24:40] Will:  
 Starts with a B.
 
 [00:24:40] Adam:  

@@ -223,7 +223,7 @@ Like we filmed the Onewheel
 [00:11:19] Norm:  
 Yep
 
-[00:11:19] Adam:  
+[00:11:23] Adam:  
 Stop video for a couple of hours, and then we got back, and a few days later, we were like, " Let's just."
 
 [00:11:27] Norm:  
@@ -232,7 +232,7 @@ And it felt great in the moment.
 [00:11:27] Adam:  
 Yeah,
 
-[00:11:27] Norm:  
+[00:11:29] Norm:  
 And it's okay to throw things away. Yeah, it's okay.
 
 [00:11:32] Adam:  

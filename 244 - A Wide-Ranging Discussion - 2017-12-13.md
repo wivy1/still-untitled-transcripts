@@ -52,7 +52,7 @@ Lake Bell, written and directed by Lake Bell, co-starring Dan Marino from Party 
 [00:01:38] Will:  
 Okay.
 
-[00:01:38] Adam:  
+[00:01:45] Adam:  
 And fantastic! In a World is a really funny, sweet, weird, awesome movie.
 
 [00:01:50] Will:  
@@ -1630,7 +1630,7 @@ I'm sorry, but I felt the same way at the end of Westworld.
 [00:41:43] Norm:  
 Ah,
 
-[00:41:43] Adam:  
+[00:41:46] Adam:  
 I felt like Westworld was about four and a half, five hours of great filmmaking.
 
 [00:41:52] Will:  

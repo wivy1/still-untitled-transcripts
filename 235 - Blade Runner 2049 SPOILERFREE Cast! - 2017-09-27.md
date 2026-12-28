@@ -619,7 +619,7 @@ That is not a question I know the answer to. I really don't know.
 [00:31:16] Mark:  
 Yeah,
 
-[00:31:16] Adam:  
+[00:31:20] Adam:  
 They. I really don't know
 
 [00:31:21] Mark:  

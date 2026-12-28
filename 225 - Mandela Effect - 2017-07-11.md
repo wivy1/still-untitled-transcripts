@@ -73,7 +73,7 @@ No, I've done countless. This is only a test podcast, but
 [00:01:23] Adam:  
 Right.
 
-[00:01:23] Jeremy:  
+[00:01:26] Jeremy:  
 This is the short one. I'm looking forward to it.
 
 [00:01:27] Norm:  
@@ -700,7 +700,7 @@ I watched it in a hotel in England.
 [00:20:09] Jeremy:  
 Okay.
 
-[00:20:09] Adam:  
+[00:20:12] Adam:  
 I think, or it could have been Seattle. I can't remember.
 
 [00:20:15] Norm:  
@@ -976,7 +976,7 @@ He directed the Great Wall.
 [00:30:48] Adam:  
 Oh.
 
-[00:30:48] Norm:  
+[00:30:51] Norm:  
 This is why I'm bringing it up.
 
 [00:30:52] Adam:  

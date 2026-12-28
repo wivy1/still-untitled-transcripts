@@ -442,7 +442,7 @@ It's it's. I saved a couple of big chunks of like the heartwood of the tree.
 [00:13:23] Unknown speaker (Will or Kayte):  
 Yeah.
 
-[00:13:23] Will:  
+[00:13:29] Will:  
 That have just been sitting in my garage aging, so that so they dry out basically.
 
 [00:13:32] Kayte:  
@@ -943,7 +943,7 @@ And they all try to help each other. If somebody's running behind, the other one
 [00:31:36] Adam:  
 Oh, I know.
 
-[00:31:36] Kayte:  
+[00:31:41] Kayte:  
 " And you're just like, " Oh, humanity!"
 
 [00:31:42] Adam:  

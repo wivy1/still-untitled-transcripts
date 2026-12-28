@@ -202,7 +202,7 @@ Well, it's not. It's actually not. But it there's many pieces and parts to it. A
 [00:03:15] Will:  
 Yeah,
 
-[00:03:15] Adam:  
+[00:03:30] Adam:  
 I mean, it's just everyone feels that there's only one method, and everybody else is an idiot. So there's no way to Venn or overlap advice in the coffee realm as far as I can tell,
 
 [00:03:39] Will:  
@@ -211,7 +211,7 @@ It's also complicated by the fact that a lot of times what people like in terms 
 [00:03:39] Adam:  
 Yeah,
 
-[00:03:39] Will:  
+[00:03:56] Will:  
 All like there's a local anyway.
 
 [00:03:59] Adam:  
@@ -583,7 +583,7 @@ Oh, we can do that. We can do that as a build.
 [00:13:34] Will:  
 Yeah,
 
-[00:13:34] Adam:  
+[00:13:38] Adam:  
 I can clear away a lot of this garbage up here.
 
 [00:13:40] Will:  
@@ -1153,7 +1153,7 @@ It's an achievement.
 [00:30:37] Will:  
 Yeah,
 
-[00:30:37] Norm:  
+[00:30:39] Norm:  
 Like you can't make that movie. Like it's one of those things you think you can't make a movie like that today, and then they did.
 
 [00:30:44] Adam:  
@@ -1372,7 +1372,7 @@ That’s much better than John Lithgow visually.
 [00:37:16] Will:  
 Wow.
 
-[00:37:16] Norm:  
+[00:37:20] Norm:  
 Yeah, that's a real transformation.
 
 [00:37:21] Adam:  

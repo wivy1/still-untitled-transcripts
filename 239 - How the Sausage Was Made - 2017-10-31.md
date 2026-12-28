@@ -703,7 +703,7 @@ Three episodes in. So
 [00:25:55] Kishore:  
 Wow,
 
-[00:25:55] Norm:  
+[00:25:57] Norm:  
 Yeah, this is. I'm sorry, Kishore, you have a science festival.
 
 [00:26:00] Kishore:  

@@ -149,7 +149,7 @@ Why does Jamie like what? Myths.
 Funny myths.
 
 [00:25:52] Adam:  
-Funny myths. Jamie hates funny myths. I don't know if he hates them. I don't know if he feels emotions that strongly. And Jamie's sense of humor is so not. For television, it's really dark, but I mean, so is mine. Next question.
+Funny myths. Jamie hates funny myths. I don't know if he hates them. I don't know if he feels emotions that strongly. And Jamie's sense of humor is so not for television, it's really dark, but I mean, so is mine. Next question.
 
 [00:26:09] Unknown speaker:  
 What other shows are you thinking about doing?

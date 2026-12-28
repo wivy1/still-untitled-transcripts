@@ -790,7 +790,7 @@ Encapsulated thing,
 [00:23:51] Will:  
 Yeah.
 
-[00:23:51] Norm:  
+[00:23:53] Norm:  
 And HBO did come in and stop production a year and a half ago at around episode six, so they did reshoots, but everything after episode six has their renewed focus in their story.
 
 [00:24:04] Adam:  

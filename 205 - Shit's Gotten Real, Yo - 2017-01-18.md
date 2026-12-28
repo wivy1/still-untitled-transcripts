@@ -751,7 +751,7 @@ I know, just to hear the voice,
 [00:31:53] Janet Varney:  
 He seems pretty chill, right?
 
-[00:31:53] Adam:  
+[00:31:56] Adam:  
 It's like it's such an iconic voice in my. It's like knowing Peter Sagal, right? When you make Peter Sagal laugh, you're like, " Oh my God, the sounds coming out of him!"
 
 [00:32:04] Janet Varney:  
@@ -883,7 +883,7 @@ Oh god.
 [00:34:18] Will:  
 Oh god.
 
-[00:34:18] Adam:  
+[00:34:23] Adam:  
 I think that’s a great place to finish.
 
 [00:34:23] Will:  

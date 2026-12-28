@@ -352,7 +352,7 @@ I would implore you. That's that. That's my hope. Like,
 [00:15:18] Adam:  
 Okay,
 
-[00:15:18] Norm:  
+[00:15:20] Norm:  
 Maybe get rid of like going into it a second time, having different expectations, knowing what the plot is going to be about, and just focusing on the choreography and the action. I think you might appreciate it a little differently.
 
 [00:15:32] Adam:  

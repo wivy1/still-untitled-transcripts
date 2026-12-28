@@ -361,7 +361,7 @@ Right? I mean, they did they live stream and debuted at Celebration,
 [00:08:05] Adam:  
 Yeah.
 
-[00:08:05] Norm:  
+[00:08:10] Norm:  
 And it needs to be for everyone, but serve all the purposes.
 
 [00:08:14] Will:  
@@ -487,7 +487,7 @@ I haven't seen it, but hold on, let me guess.
 [00:12:43] Norm:  
 You seen the film?
 
-[00:12:43] Will:  
+[00:12:45] Will:  
 I’ve seen the film.
 
 [00:12:46] Adam:  
@@ -550,7 +550,7 @@ And it's not radical changes; it's radical direction.
 [00:14:26] Adam:  
 Yeah,
 
-[00:14:26] Norm:  
+[00:14:29] Norm:  
 And they had to present it and market it and edit it in a certain way because of those actors.
 
 [00:14:33] Adam:  
@@ -982,7 +982,7 @@ And you had the Martian. The same thing of him trying to work the problem, going
 [00:25:31] Will:  
 Right?
 
-[00:25:31] Norm:  
+[00:25:36] Norm:  
 Which they touch on in the film.
 
 [00:25:38] Will:  

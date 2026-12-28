@@ -580,7 +580,7 @@ And you never feel like you're being sold something
 [00:23:07] Will:  
 Yeah.
 
-[00:23:07] Norm:  
+[00:23:10] Norm:  
 When you're chatting with someone
 
 [00:23:11] Adam:  
@@ -745,7 +745,7 @@ But when you won that, that that was then fuel, right?
 [00:29:10] Adam:  
 Yes,
 
-[00:29:10] Ian:  
+[00:29:13] Ian:  
 That was fuel to get you to do the next thing.
 
 [00:29:15] Adam:  

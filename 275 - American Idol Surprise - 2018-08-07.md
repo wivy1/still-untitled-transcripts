@@ -211,7 +211,7 @@ But now I'm back out. Now I don't think I can do it. I don't think I can get rid
 [00:04:36] Adam:  
 Yeah.
 
-[00:04:36] Will:  
+[00:04:44] Will:  
 But you know, what if I do one day? What if I'm like, oh man, I wish I had my Lotus Notes database from 1998. That'd be really handy.
 
 [00:04:51] Adam:  
@@ -757,7 +757,7 @@ Scheming for good cause,
 [00:19:51] Adam:  
 Yeah,
 
-[00:19:51] Norm:  
+[00:19:54] Norm:  
 To make some other person happy is one of the best things you can do.
 
 [00:19:58] Adam:  
@@ -862,7 +862,7 @@ You know, the thing to do would be to do it in an hour on a panel at a con.
 [00:21:51] Will:  
 Oh man,
 
-[00:21:51] Adam:  
+[00:21:56] Adam:  
 You put together the right team and you gotta put together the right -
 
 [00:21:58] Will:  
@@ -913,7 +913,7 @@ You need a couple of you. I think you'd want a couple of like really professiona
 [00:23:05] Norm:  
 Yeah,
 
-[00:23:05] Adam:  
+[00:23:10] Adam:  
 People who write constantly about this. Somebody from Deadline or something like that,
 
 [00:23:14] Will:  
@@ -1111,7 +1111,7 @@ Kind of, yeah. They get lost. They're like -
 [00:26:22] Adam:  
 Sonatine?
 
-[00:26:22] Will:  
+[00:26:25] Will:  
 They're literally driving around a forest, just talking to each other the whole time. It's like a capsule episode, pretty much.
 
 [00:26:28] Norm:  

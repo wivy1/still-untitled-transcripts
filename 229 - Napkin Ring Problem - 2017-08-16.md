@@ -112,7 +112,7 @@ It's like four degrees of separation.
 [00:02:40] Will:  
 Yeah.
 
-[00:02:40] Norm:  
+[00:02:42] Norm:  
 They went to Europe session on the site, and
 
 [00:02:45] Will:  
@@ -736,7 +736,7 @@ And I mean, you look at what you can get on like Adafruit or something like that
 [00:19:03] Unknown speaker:  
 Totally.
 
-[00:19:03] Will:  
+[00:19:07] Will:  
 And you can buy little kits that are like three-inch LCD or OLED screens. The
 
 [00:19:10] Adam:  

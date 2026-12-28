@@ -790,7 +790,7 @@ The Secret of the,
 [00:19:05] Norm:  
 Secret of NIMH.
 
-[00:19:05] Adam:  
+[00:19:07] Adam:  
 Yeah, really dark. Yeah, there was an article about it. I saw that when it came out.
 
 [00:19:10] Norm:  

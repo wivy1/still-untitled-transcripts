@@ -826,7 +826,7 @@ Well, and it used images from one of the space probes, probably from Pioneer, ri
 [00:20:32] Adam:  
 I can’t remember.
 
-[00:20:32] Will:  
+[00:20:38] Will:  
 For the Jupiter shots and all that stuff.
 
 [00:20:39] Adam:  

@@ -505,7 +505,7 @@ Incredible technology!
 [00:14:25] Norm:  
 Wow,
 
-[00:14:25] Adam:  
+[00:14:27] Adam:  
 Absolutely beautiful. Creature Technologies is the name of the shop, and their creative director invited me, reached out to me through Tested, I think, and invited me to come by their shop in Melbourne. And holy hell, these guys are doing! They have with the smallest amount of stage trickery, they've built effectively full-size walking T-Rexes that can walk around an open space.
 
 [00:14:53] Will:  

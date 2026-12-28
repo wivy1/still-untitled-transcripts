@@ -55,7 +55,7 @@ I saw the Mandalorians,
 [00:01:20] Adam:  
 Yes, yes,
 
-[00:01:20] Will:  
+[00:01:22] Will:  
 As well, which I hadn't seen in a con in ages, so that was cool.
 
 [00:01:25] Adam:  
@@ -643,7 +643,7 @@ Yes, which we're not going to talk about.
 [00:20:52] Will:  
 Oh.
 
-[00:20:52] Norm:  
+[00:20:54] Norm:  
 But we did see some trains in one point in the past year. One group, model train builders who make steam real steam trains that run on Welsh coal, clean Welsh coal, and they. Not electric.
 
 [00:21:11] Will:  
@@ -895,7 +895,7 @@ A little bit of subversive move, he said, because he did it on the week that Sol
 [00:27:00] Adam:  
 Ah.
 
-[00:27:00] Norm:  
+[00:27:04] Norm:  
 Which is a subtle reminder that we all have homework this week. Because I'm sure we'll be talking about the movie next week.
 
 [00:27:09] Adam:  

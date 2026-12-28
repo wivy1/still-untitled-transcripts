@@ -103,7 +103,7 @@ And amazing.
 [00:03:05] Adam:  
 Really nifty like oh, this is even deeper than I thought it would be.
 
-[00:03:05] Will:  
+[00:03:09] Will:  
 Yeah, that's their job.
 
 [00:03:10] Adam:  
@@ -1036,7 +1036,7 @@ Let's see how obvious this becomes.
 [00:26:32] Norm:  
 Yeah, exactly.
 
-[00:26:32] Adam:  
+[00:26:34] Adam:  
 I feel like it's going to be quite obvious.
 
 [00:26:35] Norm:  
@@ -1630,7 +1630,7 @@ Did Return of the Jedi win Best Picture?
 [00:36:25] Norm:  
 No,
 
-[00:36:25] Adam:  
+[00:36:27] Adam:  
 I don't think so.
 
 [00:36:28] Norm:  

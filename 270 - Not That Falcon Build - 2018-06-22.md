@@ -1693,7 +1693,7 @@ Is that the first time you'd worn one of those inflatable suits?
 [00:41:12] Norm:  
 Yes,
 
-[00:41:12] Will:  
+[00:41:15] Will:  
 They're really fun, aren't they?
 
 [00:41:16] Norm:  

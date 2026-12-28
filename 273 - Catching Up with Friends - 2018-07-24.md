@@ -40,7 +40,7 @@ Different kind of kit.
 [00:00:35] Simone:  
 Yeah.
 
-[00:00:35] Norm:  
+[00:00:38] Norm:  
 Well, it's so good to see you. It's been a minute.
 
 [00:00:40] Simone:  
@@ -298,7 +298,7 @@ So let's talk a little about that.
 [00:08:45] Adam:  
 Okay.
 
-[00:08:45] Norm:  
+[00:08:49] Norm:  
 Yeah, we can reveal. I mean, people have already seen.
 
 [00:08:51] Adam:  

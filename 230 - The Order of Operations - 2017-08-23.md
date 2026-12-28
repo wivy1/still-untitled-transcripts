@@ -757,7 +757,7 @@ It's remarkable.
 [00:24:22] Jeremy Williams:  
 Yeah,
 
-[00:24:22] Adam:  
+[00:24:24] Adam:  
 Yeah. Especially watching it. So I've seen it. I've actually seen of the various cuts. I've seen one, two, three. I've seen four of the original cuts as they were released in the theater. Those famous compromise cut in the early '90s that was released here in the city in LA. I saw that. The first director's cut and then the final director's cut.
 
 [00:24:45] Norm:  

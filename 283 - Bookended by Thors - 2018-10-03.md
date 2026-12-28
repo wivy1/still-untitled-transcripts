@@ -343,7 +343,7 @@ Looking like looking at that film, even just like the little boom that they hung
 [00:07:35] Adam:  
 Yeah,
 
-[00:07:35] Will:  
+[00:07:43] Will:  
 And it's all articulated. I think too, yeah,
 
 [00:07:44] Adam:  

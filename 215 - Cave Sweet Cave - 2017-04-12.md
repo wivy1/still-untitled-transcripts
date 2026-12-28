@@ -22,7 +22,7 @@ We had a bit of a false start there. You guys don't know about it, but our equip
 [00:00:54] Norm:  
 Yeah,
 
-[00:00:54] Adam:  
+[00:01:00] Adam:  
 I think it was a static electricity in your frame, or something like that.
 
 [00:01:03] Will:  
@@ -127,7 +127,7 @@ I like it's funny what the dogs remember. I had Chloe in the car the other day, 
 [00:04:10] Adam:  
 Yeah,
 
-[00:04:10] Will:  
+[00:04:33] Will:  
 So you'll be shocked at what they remember and what they don't. Like they're much more astute, but the sense of time they definitely do not have.
 
 [00:04:38] Adam:  
@@ -1213,7 +1213,7 @@ Oh my god, it's so good!
 [00:34:02] Adam:  
 Oh really?
 
-[00:34:02] Will:  
+[00:34:04] Will:  
 Oh, it's one of my all time favorites.
 
 [00:34:06] Adam:  

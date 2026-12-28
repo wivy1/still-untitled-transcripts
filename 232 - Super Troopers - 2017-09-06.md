@@ -220,7 +220,7 @@ One of the fun things about working with Ryan at Tested is everyone assumes peop
 [00:07:10] Adam:  
 Right?
 
-[00:07:10] Norm:  
+[00:07:18] Norm:  
 Right, like they are.
 
 [00:07:19] Ryan Kiser:  

@@ -1045,7 +1045,7 @@ Do just enough to make you feel like you figured out he's the child early, like 
 [00:32:10] Norm:  
 Yeah.
 
-[00:32:10] Adam:  
+[00:32:15] Adam:  
 And then they mess with you and I love that.
 
 [00:32:17] Norm:  
@@ -1378,7 +1378,7 @@ It's outstanding.
 [00:39:14] Unknown speaker (Norm or Will):  
 Yeah.
 
-[00:39:14] Will:  
+[00:39:16] Will:  
 He’s absolutely not a replicant. Also,
 
 [00:39:18] Unknown speaker (Will or Norm):  
@@ -1705,7 +1705,7 @@ I was you know 100% positive she was the kid or a kid.
 [00:50:50] Adam:  
 Oh really
 
-[00:50:50] Will:  
+[00:50:55] Will:  
 The moment I saw her
 
 [00:50:56] Adam:  

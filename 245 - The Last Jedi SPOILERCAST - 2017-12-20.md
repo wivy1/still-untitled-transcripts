@@ -511,7 +511,7 @@ But like I wear glasses, and double glasses suck no matter how nice the glasses 
 [00:19:29] Adam:  
 You know how they have those like. Double glasses.
 
-[00:19:29] Will:  
+[00:19:31] Will:  
 Yo, dog! I heard you like glasses.
 
 [00:19:32] Norm:  

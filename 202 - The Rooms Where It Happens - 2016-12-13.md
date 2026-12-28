@@ -181,7 +181,7 @@ We did that. The first time we did that was when we moved into a new office befo
 [00:04:31] Adam:  
 Yeah.
 
-[00:04:31] Will:  
+[00:04:47] Will:  
 So that was six years ago.
 
 [00:04:49] Adam:  
@@ -937,7 +937,7 @@ Awesome. I'll make a stack for you right here.
 [00:28:46] Norm:  
 Yeah,
 
-[00:28:46] Adam:  
+[00:28:49] Adam:  
 I've got some moon boots for him. Cool. We can talk about that right here on the podcast.
 
 [00:28:52] Will:  

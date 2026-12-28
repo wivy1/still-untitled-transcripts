@@ -853,7 +853,7 @@ Some of them are having good lives. Some of them not so much.
 [00:20:19] Adam:  
 All right,
 
-[00:20:19] Will:  
+[00:20:23] Will:  
 And you know, yeah,
 
 [00:20:24] Adam:  
@@ -922,7 +922,7 @@ For Apollo era,
 [00:21:15] Adam:  
 For real life stuff?
 
-[00:21:15] Norm:  
+[00:21:18] Norm:  
 Yes, real real life space films.
 
 [00:21:19] Will:  

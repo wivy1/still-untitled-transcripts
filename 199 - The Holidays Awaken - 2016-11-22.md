@@ -229,7 +229,7 @@ Right. You know what they call Sprite in Australia?
 [00:06:13] Unknown speaker:  
 What?
 
-[00:06:13] Adam:  
+[00:06:16] Adam:  
 Have we already done this?
 
 [00:06:17] Norm:  
@@ -346,7 +346,7 @@ All right. Yeah. High recommendations. Yeah. Do you guys watch movies with famil
 [00:08:27] Adam:  
 Oh,
 
-[00:08:27] Norm:  
+[00:08:33] Norm:  
 Is that like a thing?
 
 [00:08:34] Adam:  

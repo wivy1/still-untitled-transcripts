@@ -1480,7 +1480,7 @@ Have Davy and Goliath stop motion puppet.
 [00:43:11] Will:  
 Wow!
 
-[00:43:11] Adam:  
+[00:43:16] Adam:  
 I mean, that is.
 
 [00:43:16] Will:  

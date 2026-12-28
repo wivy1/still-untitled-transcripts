@@ -241,7 +241,7 @@ It's so flat. You so there's two ways they can pick it up with a grasp or they c
 [00:06:03] Will:  
 Yeah,
 
-[00:06:03] Adam:  
+[00:06:09] Adam:  
 And both work great. But like a washer, neither
 
 [00:06:11] Will:  

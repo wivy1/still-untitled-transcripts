@@ -73,7 +73,7 @@ It is a charming, well shot movie.
 [00:01:20] Adam:  
 Okay.
 
-[00:01:20] Will:  
+[00:01:23] Will:  
 Of the kind that isn't made anymore.
 
 [00:01:26] Norm:  
@@ -886,7 +886,7 @@ It seems like two decades ago that Westworld came out.
 [00:24:10] Adam:  
 Yeah, I know,
 
-[00:24:10] Will:  
+[00:24:15] Will:  
 Like it literally seems like 10 years ago.
 
 [00:24:17] Norm:  

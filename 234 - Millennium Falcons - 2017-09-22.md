@@ -589,7 +589,7 @@ Harry Dean Stanton is the last movie he did
 [00:26:43] Norm:  
 The Avengers.
 
-[00:26:43] Adam:  
+[00:26:46] Adam:  
 The Avengers, where he's there was. As the Hulk wakes up.
 
 [00:26:49] Norm:  

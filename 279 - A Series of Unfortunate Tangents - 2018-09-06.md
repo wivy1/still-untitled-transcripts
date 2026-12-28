@@ -175,7 +175,7 @@ Yeah.
 [00:03:29] Unknown speaker:  
 Go.
 
-[00:03:29] Norm:  
+[00:03:32] Norm:  
 Not only you're returning, but also a lot of the stuff is returning with you.
 
 [00:03:36] Adam:  

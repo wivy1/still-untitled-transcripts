@@ -121,7 +121,7 @@ So speaking of tricks,
 [00:02:16] Adam:  
 Yeah,
 
-[00:02:16] Will:  
+[00:02:21] Will:  
 I think we've finally all seen
 
 [00:02:23] Adam:  
@@ -145,7 +145,7 @@ Well superhero movies only come out 12 months a year now, so it's tough
 [00:02:28] Norm:  
 That’s right.
 
-[00:02:28] Will:  
+[00:02:32] Will:  
 To kind of pack them all in.
 
 [00:02:34] Adam:  
@@ -178,7 +178,7 @@ Okay, we'll save that for later then. Okay.
 [00:02:57] Adam:  
 It’s gonna be amazing.
 
-[00:02:57] Will:  
+[00:02:59] Will:  
 I really want to talk about that.
 
 [00:03:01] Adam:  
@@ -721,7 +721,7 @@ Well, I think the character that ended up being the surprise revelation was Yond
 [00:20:33] Adam:  
 Right
 
-[00:20:33] Norm:  
+[00:20:40] Norm:  
 By the end of the film.
 
 [00:20:41] Adam:  
@@ -817,7 +817,7 @@ I also loved it when he stole the batteries from the planet of golden Tilda Swin
 [00:22:44] Will:  
 Yes
 
-[00:22:44] Adam:  
+[00:22:48] Adam:  
 I know Tilda Swinton isn't in this movie but she, that was a planet
 
 [00:22:51] Will:  

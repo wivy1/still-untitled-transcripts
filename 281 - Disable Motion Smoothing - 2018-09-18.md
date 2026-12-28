@@ -742,7 +742,7 @@ And I mean, the other thing about the streaming services that I love about getti
 [00:27:25] Adam:  
 Right?
 
-[00:27:25] Will:  
+[00:27:31] Will:  
 Like I've learned so much from listening to director's commentaries over the years,
 
 [00:27:34] Adam:  
@@ -796,7 +796,7 @@ No, and on Windows, on Mac, and but the service for buying, I'm for renting movi
 [00:28:30] Adam:  
 Bought a movie,
 
-[00:28:30] Norm:  
+[00:28:38] Norm:  
 Thought they bought a movie as
 
 [00:28:39] Will:  

@@ -238,7 +238,7 @@ Welcome back, Simone.
 [00:11:42] Simone:  
 Thank you.
 
-[00:11:42] Adam:  
+[00:11:44] Adam:  
 What have you been doing? What have you been working on?
 
 [00:11:46] Simone:  
