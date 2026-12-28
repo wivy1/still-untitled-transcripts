@@ -835,7 +835,7 @@ That is the greatest way to wrap a podcast I've ever heard.
 [00:24:41] Norm:  
 Thank you so much.
 
-[00:24:41] Adam:  
+[00:24:45] Adam:  
 See you at the unicorn buffet. Right. It's right past the rainbow drinks.
 
 [00:24:49] Andy:  

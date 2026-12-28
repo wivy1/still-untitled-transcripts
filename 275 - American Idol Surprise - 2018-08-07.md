@@ -19,10 +19,10 @@ I think you clipped right off the bat there, Will.
 [00:00:07] Will:  
 It's really hard to say. Project, did I clip? Okay, we'll do it again.
 
-[00:00:07] Adam:  
+[00:00:11] Adam:  
 No, no, no.
 
-[00:00:07] Will:  
+[00:00:12] Will:  
 I don't like to clip. Okay, like makes this look unprofessional.
 
 [00:00:14] Adam:  

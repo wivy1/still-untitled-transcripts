@@ -580,10 +580,10 @@ Oh yeah,
 [00:12:32] Adam:  
 pi being calculated to n degree. Turns out that 39 places, pi to 39 places, that's memorizable by any one of us on a bet.
 
-[00:12:32] Norm:  
+[00:12:42] Norm:  
 Sure,
 
-[00:12:32] Adam:  
+[00:12:42] Adam:  
 Sure.
 
 [00:12:42] Norm:  

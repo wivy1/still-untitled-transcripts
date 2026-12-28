@@ -157,10 +157,10 @@ Yeah, yeah. You're actually asking. You're actually going back through the whole
 [00:06:24] Norm:  
 Videos are documents of record.
 
-[00:06:24] Adam:  
+[00:06:27] Adam:  
 Yeah,
 
-[00:06:24] Norm:  
+[00:06:28] Norm:  
 And even though we can't search them and parse them, and they're produced differently than writing 1,000 words in an article, it is the same thing. It's really interesting topic because the three of you guys make videos all differently with different production processes, and doing it for different amounts of times. Like we've been making videos one day builds with Adam for years now. We've developed a workflow. We have the support of you know editor and shooter,
 
 [00:06:53] Adam:  

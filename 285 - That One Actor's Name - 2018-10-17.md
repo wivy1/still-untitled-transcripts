@@ -613,7 +613,7 @@ And you can see in the behind the scenes photos.
 [00:15:20] Adam:  
 Oh, okay, got it.
 
-[00:15:20] Norm:  
+[00:15:24] Norm:  
 And it's not like that tight because there's a lot of movement. The sound doesn't move around the theater like that, but definitely feels like the best in theater concert experience you could have. They paid so close attention to the sound.
 
 [00:15:38] Adam:  

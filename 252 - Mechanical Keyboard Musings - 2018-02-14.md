@@ -142,10 +142,10 @@ You don't know what's going on outside your house right now.
 [00:03:51] Adam:  
 That's when I clicked on the tracking number. It says, " We're sorry, it's not there."
 
-[00:03:51] Will:  
+[00:03:54] Will:  
 Yeah.
 
-[00:03:51] Adam:  
+[00:03:54] Adam:  
 But we don't know. Clearly, they don't seem to know. Yeah, it's like it's literally the equivalent of the text of the yeah yeah
 
 [00:04:00] Will:  

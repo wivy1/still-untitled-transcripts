@@ -37,10 +37,10 @@ I'm not complaining about weather. I love the rain. I love the rain.
 [00:00:43] Will:  
 But when you talk about rain here, people think we're complaining about the weather.
 
-[00:00:43] Norm:  
+[00:00:46] Norm:  
 We're complaining about the people.
 
-[00:00:43] Will:  
+[00:00:47] Will:  
 And right now, on the East Coast, it's what like negative 200. Basically, you walk outside, your eyelashes freeze. Dennis Quaid turns into an ice sculpture right in front of you, and it's all over. There's nothing you can do.
 
 [00:00:58] Norm:  

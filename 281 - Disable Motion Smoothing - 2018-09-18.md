@@ -691,7 +691,7 @@ Right? 2001?
 [00:25:12] Adam:  
 Actually, I don’t remember.
 
-[00:25:12] Will:  
+[00:25:15] Will:  
 70 mil. It's super. Anyway, but yeah. So this is like the interesting thing is now we're at a point with televisions: a turn off motion smoothing. B don't be the person that goes to people's houses and turns off motion smoothing for them. Have a conversation, but don't be a shitbag about it.
 
 [00:25:34] Adam:  

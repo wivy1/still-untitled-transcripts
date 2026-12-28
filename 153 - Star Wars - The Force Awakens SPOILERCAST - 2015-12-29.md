@@ -247,10 +247,10 @@ And by the way, if your life requires you to like change your username for somet
 [00:05:29] Will:  
 I got spoiled by BuzzFeed.
 
-[00:05:29] Norm:  
+[00:05:31] Norm:  
 Really?
 
-[00:05:29] Will:  
+[00:05:31] Will:  
 Yeah.
 
 [00:05:32] Norm:  

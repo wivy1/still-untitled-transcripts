@@ -775,10 +775,10 @@ And then, then like the hit that they get from kids and adults too, but mostly k
 [00:24:46] Adam:  
 What they want to give you is the experience of engaging with the droid.
 
-[00:24:46] Will:  
+[00:24:50] Will:  
 Yeah,
 
-[00:24:46] Adam:  
+[00:24:50] Adam:  
 Like what could be? When I built the R2, my best friend was like, " Dude, you're making a happiness machine. Because if R2 is in your house, how could you be sad?"
 
 [00:24:56] Will:  

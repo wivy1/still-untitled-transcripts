@@ -238,7 +238,7 @@ Well, it's the benefit of designing a city from scratch rather than, like Norm s
 [00:09:13] Adam:  
 Right. There's autonomous cars that drive you around.
 
-[00:09:13] Will:  
+[00:09:16] Will:  
 Oh, really?
 
 [00:09:16] Adam:  
@@ -730,7 +730,7 @@ The thing I've always found in Canadian in the Canadian Rockies is that like the
 [00:20:32] Norm:  
 Yeah, I mean, and you're driving right up alongside them, and it is you think, oh, how tall can that be? And it is much taller than you think.
 
-[00:20:32] Will:  
+[00:20:40] Will:  
 Yeah.
 
 [00:20:40] Adam:  

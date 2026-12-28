@@ -82,7 +82,7 @@ That was the worst one ever.
 [00:02:43] Adam:  
 That was good. That was good.
 
-[00:02:43] Will:  
+[00:02:47] Will:  
 Terrible.
 
 [00:02:47] Adam:  

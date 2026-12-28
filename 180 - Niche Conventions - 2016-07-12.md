@@ -937,7 +937,7 @@ Yeah,
 [00:25:21] Norm:  
 Yeah. Or when that computer company went out of business, all the prop companies bought that computer up and then put in better light bulbs.
 
-[00:25:21] Adam:  
+[00:25:28] Adam:  
 Amazing!
 
 [00:25:28] Rebecca:  

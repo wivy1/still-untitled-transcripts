@@ -1387,7 +1387,7 @@ JJ, sorry, there's like so much going on.
 [00:34:40] Unknown speaker:  
 What?
 
-[00:34:40] Adam:  
+[00:34:43] Adam:  
 Yeah, yeah, yeah. I am interviewing JJ on stage at City Arts and Lectures alongside Andy Cruz from House Industries, the House Industries wonderful font shop and design house has just released a book. Called enthusiasm. The process is the enthusiasm. Is sorry. The process is the inspiration, which of course speaks deeply to everything that I believe in my whole life. So the three of us are going to have a long form conversation on stage at the Nourse Auditorium here in San Francisco on Thursday night. I'm really looking forward to it.
 
 [00:35:18] Norm:  

@@ -82,10 +82,10 @@ Sneak into a golf course.
 [00:01:40] Will:  
 Yeah, well, no, no. So I mean, Golden Gate Park is the largest municipal park in the country.
 
-[00:01:40] Adam:  
+[00:01:44] Adam:  
 Really?
 
-[00:01:40] Will:  
+[00:01:45] Will:  
 Yes, it's bigger than Central Park. It's bigger than the one on the coast of.
 
 [00:01:49] Norm:  
