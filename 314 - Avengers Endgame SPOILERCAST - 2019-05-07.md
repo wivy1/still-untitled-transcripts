@@ -2324,7 +2324,7 @@ Get the next people in, people were walking out like crying, shell shocked, masc
 It’s so beautiful.
 
 [00:52:47] Will:  
-But also. Like it was silent.
+But also, like, it was silent.
 
 [00:52:49] Adam:  
 Yeah,

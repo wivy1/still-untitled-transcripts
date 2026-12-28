@@ -655,10 +655,10 @@ popped in apartment and the new family living there thought she was like
 [00:13:19] Will:  
 grandmother thought I was a mistress. The kids thought I was a home invader or something.
 
-[00:13:19] Adam:  
+[00:13:23] Adam:  
 Oh, I forgot about that.
 
-[00:13:19] Will:  
+[00:13:24] Will:  
 My favorite is when the they so they do this in a really good in the first like two minutes of the movie five minutes of the movie where the school like the school video news program that happens at start school every day.
 
 [00:13:35] Adam:  
@@ -887,12 +887,12 @@ Yeah, and this movie continues to reinforce that. But this movie is about that s
 And also, he's a. I think that this the desire to keep it small is is right. It's from some trauma, right? Like, and that's pretty clearly part of the character is his sense of fortitude. Is that he wants? He needs to keep it small, and he needs to still somehow be 16. That's a tremendous amount of self awareness for a kid in the middle of adolescence who also happens to be an Avenger.
 
 [00:21:11] Norm:  
-And to the credit of you know the Marvel Studios and the writers and the filmmakers, they can communicate all that with. Out having to show Ben Parker's Uncle Ben's death,
+And to the credit of you know the Marvel Studios and the writers and the filmmakers, they can communicate all that without having to show Ben Parker's Uncle Ben's death,
 
-[00:21:11] Adam:  
-yeah,
+[00:21:22] Adam:  
+Yeah,
 
-[00:21:11] Norm:  
+[00:21:22] Norm:  
 And without having to say the great power.
 
 [00:21:25] Will:  
@@ -907,11 +907,11 @@ Yeah, she's astounding. Like the scene on the bridge when she when the scene whe
 [00:21:42] Norm:  
 But then the vulnerability they both have when they lie, then lie to each other. Is that why you were following me?
 
-[00:21:42] Adam:  
+[00:21:47] Adam:  
 Yeah,
 
-[00:21:42] Norm:  
-And then that again is the heart of it. Is the teenage relationship that
+[00:21:48] Norm:  
+And then that again is the heart of it, is the teenage relationship that
 
 [00:21:52] Adam:  
 Well, and

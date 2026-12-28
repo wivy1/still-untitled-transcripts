@@ -35,7 +35,7 @@ Hmm. So it's visibility. It's not.
 Yeah.
 
 [00:01:09] Norm:  
-Well, It's the tinting of the sky, even the subtlest tinting.
+Well, it's the tinting of the sky, even the subtlest tinting.
 
 [00:01:14] Adam:  
 Yeah.

@@ -718,10 +718,10 @@ Peter Parker’s birthday is May 10.
 [00:12:37] Adam:  
 Making up stuff on Wikipedia, I know that there's at least one god that Neil Gaiman made up for American Gods that is that now has its own Wikipedia page.
 
-[00:12:37] Will:  
+[00:12:46] Will:  
 Really?
 
-[00:12:37] Adam:  
+[00:12:47] Adam:  
 Yeah.
 
 [00:12:47] Will:  

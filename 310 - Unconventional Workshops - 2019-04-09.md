@@ -409,11 +409,11 @@ just based on my consciousness, and it has nothing to do with where the shop act
 [00:19:18] Norm:  
 And it goes back to like the disconnect you have, and when in a space that you are sharing,
 
-[00:19:18] Adam:  
+[00:19:23] Adam:  
 Yeah.
 
-[00:19:18] Norm:  
-And it's not just the when I visited, it wasn't just striking the physical size; it was also the fact that I had to serve the dual purpose. You couldn't be messy in your space, Melissa, right? Because you needed also to be presentable as a place of business.
+[00:19:23] Norm:  
+And it's not just the when I visited, it wasn't just striking the physical size; it was also the fact that it had to serve the dual purpose. You couldn't be messy in your space, Melissa, right? Because you needed also to be presentable as a place of business.
 
 [00:19:37] Melissa:  
 Yeah, yeah. I just feel like hearing both of your stories about this. I feel like I have a lot of things to reflect on right now because I definitely haven't really separated it yet at all, to be honest. And I feel like a lot of on my social media, I look like I I am. I feel like I have it together for the most part, but. Yeah, my private life and my work life is totally intertwined. Yeah. And right now, if I'm not working in the office, I'm working on it the moment I get out of bed. And I thought that made me happy. And I'm still not sure if I found that answer, whether or not it's like what you're describing. Like maybe I I'll be going through what you said. You thought that's what you wanted.

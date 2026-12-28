@@ -655,10 +655,10 @@ Was it the thing you wrote last?
 [00:27:58] Adam:  
 The first and last chapter were both the last thing that I wrote.
 
-[00:27:58] Kevin:  
+[00:28:01] Kevin:  
 Yeah.
 
-[00:27:58] Adam:  
+[00:28:02] Adam:  
 And the very first time I read the last chapter out loud to my wife, I got really choked up. I had written these words, I had labored over them, but hearing them extant. And in fact, I will tell you that as I read the last chapter, I'm constantly editing. I'm constantly changing word order and sentence structure, and I'm actually making notes for the next edition as I feel like I like certain flourishes because there's things that work better when you say them out loud than when you read them.
 
 [00:28:28] Kevin:  

@@ -218,7 +218,7 @@ Paul Reubens, yeah.
 And Jenna is in the bathroom debating whether or not to like hook up with this crippled inbred nightmare. And
 
 [00:13:52] Norm:  
-is that Martin Martin Short?
+Is that Martin Short?
 
 [00:13:54] Adam:  
 No, no,
