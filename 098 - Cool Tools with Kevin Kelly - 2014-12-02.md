@@ -1832,13 +1832,13 @@ I particularly like The Wihas,
 Wihas, exactly.
 
 [00:58:14] Adam:  
-Wihas. They have a they're black with a red back end, and the back end spins, which is actually really nice because you can keep pressure with one finger and turn with the other two or turn. It's just it's ideal. It's
+Wihas. They're black with a red back end, and the back end spins, which is actually really nice because you can keep pressure with one finger and turn with the other two or turn. It's just it's ideal. It's
 
 [00:58:25] Will:  
 great.
 
 [00:58:25] Kevin:  
-Yeah, those are really those are cool tools. So,
+Yeah, those are cool tools. So,
 
 [00:58:25] Adam:  
 Do you want to keep going?

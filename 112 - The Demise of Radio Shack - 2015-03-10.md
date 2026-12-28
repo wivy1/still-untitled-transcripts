@@ -560,7 +560,7 @@ Yeah, it was in like 15 pieces.
 Oh no!
 
 [00:23:14] Adam:  
-And I walked up and I said, " I, I, I, I have to tell you guys, batteries in the film. It's not in the camera." They're like, " Oh, thank you so much." I mean, they were very grateful, including the guy behind the counter. But that that typifies my joke. Radio Shack's tagline used to be, " You have questions, we have answers." The moment they came out with that, and this is the early '90s, I believe.
+And I walked up and I said, " I, I, I, I have to tell you guys, batteries in the film. It's not in the camera." They're like, " Oh, thank you so much." I mean, they were very grateful, including the guy behind the counter. But that typifies my joke. Radio Shack's tagline used to be, " You have questions, we have answers." The moment they came out with that, and this is the early '90s, I believe.
 
 [00:23:36] Will:  
 Yeah.

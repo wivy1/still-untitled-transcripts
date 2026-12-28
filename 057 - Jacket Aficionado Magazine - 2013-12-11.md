@@ -167,7 +167,7 @@ It's true. Okra cooked badly is slimy, and the fried stuff falls off the sides, 
 So Adam, when you go dining with friends, are you open to sharing and trying everyone's dishes?
 
 [00:06:28] Adam:  
-I am open to sharing. It is on a case by case basis. I am a funny I'm a funny eater that way. When I order the thing that I want, I'm usually like, this is what I'm going to eat, and so I'm very unidirectional in that way. I know that there are some people who are like, I've got to get the biggest taste profile of this restaurant, and that's not exactly my mo. But in this case my buddy Davey, my Lomi had the fish, and I had a bite of that. It was terrific. And Angel had the like I said, the mac and cheese, which was phenomenal. So I did get bites of everything on the table last night. Oh, and dessert, dessert was these.
+I am open to sharing. It is on a case by case basis. I'm a funny eater that way. When I order the thing that I want, I'm usually like, this is what I'm going to eat, and so I'm very unidirectional in that way. I know that there are some people who are like, I've got to get the biggest taste profile of this restaurant, and that's not exactly my mo. But in this case my buddy Davey, my Lomi had the fish, and I had a bite of that. It was terrific. And Angel had the like I said, the mac and cheese, which was phenomenal. So I did get bites of everything on the table last night. Oh, and dessert, dessert was these.
 
 [00:07:15] Will:  
 It kind of depends on how big the plate.

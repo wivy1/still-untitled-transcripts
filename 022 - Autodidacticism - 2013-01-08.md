@@ -398,7 +398,7 @@ There you go.
 So I think that's probably my saving grace. But -
 
 [00:17:52] Adam:  
-Sanding is something that I was surprised when I taught at the Academy of Art. I taught advanced model making over there, and one of the courses I had, among the courses I had, people had assignments to do for other classes, and they would do them in my class. So my main job was just putting out fires and suggesting more efficient ways to do things. That was a fantastic lesson in something I didn't know, other people didn't know, which is sanding is a great one because most people will take a piece of 100-grit sandpaper and just work at something and after like really eight minutes, that piece of sandpaper is smooth.
+Sanding is something that I was surprised when I taught at the Academy of Art. I taught advanced model making over there, and one of the courses I had, among the courses I had, people had assignments to do for other classes, and they would do them in my class. So my main job was just putting out fires and suggesting more efficient ways to do things. That was a fantastic lesson in something I didn't know, other people didn't know, which is sanding is a great one because most people will take a piece of 100-grit sandpaper and just work at something and work at something and work at something, and after like really eight minutes, that piece of sandpaper is smooth.
 
 [00:18:32] Will:  
 Yeah.
