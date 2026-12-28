@@ -164,7 +164,7 @@ He Fon said in the early days it was a lot of like special effects and robot peo
 Absolutely
 
 [00:04:32] Will:  
- like people from the community up here, and it was just a bunch of people who got together and they wanted to do something that was fun, so they built some robots and then destroyed them with each other.
+ Like people from the community up here, and it was just a bunch of people who got together and they wanted to do something that was fun, so they built some robots and then destroyed them with each other.
 
 [00:04:45] Adam:  
 And it was before there was any science to it of like figuring out how you would deal with opponents. People strapped electric drills, they strapped chainsaws. It was I was there. When it was realized how powerful a simple powerful wedge could be, Jamie's design of Blendo was the very first robot to use rotational energy as a weapon, and it was astonishingly powerful. And a lot of people know this story, but we entered Blendo into the original Robot Wars twice, and each time, even though he passed [unclear speaker/wording: it was a lot of people who were able to use it and it was a lot of people who were able to] all the safety checks, after his first battle in each of the two Robot Wars Blendo participated in, he threw pieces of his opponents up and over the 10-foot barriers and into the audience, and thus was judged too dangerous to compete and awarded a first prize in lieu of competition, commensurate with the other first prize to be given two years in a row. We were legendary,
@@ -299,7 +299,7 @@ I mean, the arena, in my eyes, the arena should exist to keep everybody honest a
 To level the playing field,
 
 [00:11:03] Will:  
- exactly.
+ Exactly.
 
 [00:11:11] Adam:  
 Yeah.
@@ -1079,13 +1079,13 @@ That's that was good writing there because it was so uncharacteristic at that po
 Yeah,
 
 [00:32:02] Norm:  
- for his character, that you were taken aback not just by the what was actually going on, but by why. 
+ For his character, that you were taken aback not just by the what was actually going on, but by why. 
 
 [00:32:09] Adam:  
 Yeah,
 
 [00:32:09] Norm:  
- it was going on, and then explains to you that was the villain's plot, and that's what made Sam Jackson so diabolical.
+ It was going on, and then explains to you that was the villain's plot, and that's what made Sam Jackson so diabolical.
 
 [00:32:14] Adam:  
 Yeah, yeah, I agree. I totally agree. So very enjoyable film in many ways, hugely problematic in many other ways. It's polarizing. I and I don't disagree with any of your problems with it.
