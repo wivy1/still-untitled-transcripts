@@ -107,7 +107,7 @@ Of some of his process.
 Okay.
 
 [00:01:54] Norm:  
-And then I went over to Pasadena for. the Monsterpalooza the spring Monsterpalooza there's two of them there's a fall one called son of Monsterpalooza
+And then I went over to Pasadena for the Monsterpalooza, the spring Monsterpalooza. There's two of them there's a fall one called son of Monsterpalooza
 
 [00:02:02] Unknown (Will or Jeremy):  
 Whoa.
@@ -404,7 +404,7 @@ It's not a free show, is it?
 No, it's not a free show. In fact, it's maybe it's getting really big. So it used to be in one of those like hotel convention centers, like the Burbank Marriott, and it moved to the Pasadena Convention Center, which is where DesignerCon used to be. And now it feels like it's been there for three or four years, and it's too big for that. Like, doors open at 11, and outside in the April heat in Southern California, you have like thousands of people waiting in line outside, waiting to get in, and waiting some people waiting to buy tickets.
 
 [00:08:52] Will:  
-So so this was your first. Trip with the baby, right?
+So so this was your first trip with the baby, right?
 
 [00:08:56] Norm:  
 Yes.

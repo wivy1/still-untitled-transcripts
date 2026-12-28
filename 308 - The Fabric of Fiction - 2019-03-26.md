@@ -254,7 +254,7 @@ oh yeah I know I listen to the giant bombcast I'm aware
 so kayfabe you I mean I hope I don't get this wrong I'm sure I'll hear about it online if I do but I'm not a big wrestling fan but I love this idea so kayfabe is the fabric of fiction that sits over wrestling and if you're in professional wrestling you maintain kayfabe at all times meaning you never go into the media even in your your private life or whatever you never like go like ah it's all show it’s all fake. Right, right you're you're in it you're in the fiction.
 
 [00:08:46] Will:  
-if you're beefing with the rock you're always beefing with the Rock.
+If you're beefing with the rock you're always beefing with the Rock.
 
 [00:08:49] Max:  
 Yeah, yeah yeah no I appreciate
@@ -359,7 +359,7 @@ Can I just get pills that make me not do this anymore? Is there some sort of cur
 I wish.
 
 [00:11:48] Will:  
-How do I get? How do I get average?
+How do I get average?
 
 [00:11:49] Max:  
 I don't know. Maybe a couple of zannies and we can stop checking Twitter all the time. But that kind of blew my mind because it really reinforced to me that when you're talking about oh like. The people's opinions about Biden or this or that, like most people, Biden's the only one anyone's heard of. Like nobody knows who Kamala Harris. We do because we're
@@ -602,7 +602,7 @@ It’s Kim Stanley Robinson's also Red Mars,
 Green Mars. Red Mars, Green Mars, Blue Mars?
 
 [00:19:13] Max:  
-I'm thinking so. I do love all this stuff, and I agree with you. Like they're showing like a way for the human. Spirit to triumph even in the face of this like catastrophe. Although, where's the like really optimistic science fiction where we don't destroy the planet in some way? We don't have a catastrophe. But not only that, but also like if you look at the stuff that breaks through into the mainstream, you know the really mainstream stuff, like it's all superhero content now.
+I'm thinking so. I do love all this stuff, and I agree with you. Like they're showing like a way for the human spirit to triumph even in the face of this like catastrophe. Although, where's the like really optimistic science fiction where we don't destroy the planet in some way? We don't have a catastrophe. But not only that, but also like if you look at the stuff that breaks through into the mainstream, you know the really mainstream stuff, like it's all superhero content now.
 
 [00:19:33] Adam:  
 Right.
@@ -722,7 +722,7 @@ It felt very Star Trek-y to me.
 Yeah, it felt way too Laurel and Hardy to me.
 
 [00:21:35] Will:  
-It was a little. It was a little farcical.
+It was a little farcical.
 
 [00:21:37] Adam:  
 Yeah.

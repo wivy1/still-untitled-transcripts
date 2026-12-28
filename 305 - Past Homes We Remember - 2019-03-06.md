@@ -68,7 +68,7 @@ No, it’s from the end of the
 It’s the song. It’s the song by you know some. Call me a space cowboy. Some call me the gangster of love.
 
 [00:01:39] Will:  
-but it's also from the end of Cowboy Bebop. Every episode closes with " See a space cowboy."
+But it's also from the end of Cowboy Bebop. Every episode closes with " See a space cowboy."
 
 [00:01:44] Adam:  
 Well, there you go. See,
@@ -605,7 +605,7 @@ No, no, no. I stopped after the suitcase, but it was a bit much.
 It's a it's prestige television show, right? I think it's in the same family as Breaking Bad, as The Sopranos, The Wire, in that people are invested in these characters, in that type of serial storytelling.
 
 [00:16:21] Adam:  
-and they’re being built by wonderful ensembles of writers and directors and actors who are doing some of the best work.
+And they’re being built by wonderful ensembles of writers and directors and actors who are doing some of the best work.
 
 [00:16:28] Norm:  
 And absolutely, and by nature, the story they're telling is about tension not only between the main characters but about these opposing forces that culminates. Like you can feel the last season is about a culmination of the tension, and I will say because I am trying to talk. Around spoilers, the payoff for that specific build-up was 100% worth it.
@@ -746,7 +746,7 @@ I mean, here's the thing: Don's story climax with the Hershey bar episode, when 
 That's when Roger says, " Hey, you really shit the bed in there," and Don goes, " Yeah, well."
 
 [00:21:33] Will:  
-Yeah, but I mean, but like that's the moment Don's whole story. It's been leading up to that moment because you know he's going to break, and he breaks, and then everything after that is a disappointment for him because. He's a broken man.
+Yeah, but I mean, but like that's the moment Don's whole story. It's been leading up to that moment because you know he's going to break, and he breaks, and then everything after that is a disappointment for him because he's a broken man.
 
 [00:21:44] Adam:  
 Can we just talk for a second about what an incredible chimeric enigma Harry Hamlin was on Mad Men? I just love his character.

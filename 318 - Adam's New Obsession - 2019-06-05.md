@@ -680,7 +680,7 @@ Like
 Any tracking loss?.
 
 [00:17:04] Will:  
-They're not losing tracking at the edges. No, I haven't. I haven't hit that. Either. I was kind of surprised.
+They're not losing tracking at the edges. No, I haven't. I haven't hit that either. I was kind of surprised.
 
 [00:17:07] Adam:  
 Look, I do find sometimes when the batteries of the handsets are below 40%, they start to cut out when I'm really, really swinging them hard.

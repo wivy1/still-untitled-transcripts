@@ -239,7 +239,7 @@ And there are pieces of this book that I have dived into in various places in my
 There's a line from the trailer for Rocketman, the Elton John biop biopic. Is that what we say here? Yeah. Yeah.
 
 [00:05:38] Norm:  
-we’re not biopic people.
+We’re not biopic people.
 
 [00:05:40] Will:  
 Where one of the old like session musicians tells him, " Look, you got to kill the guy you were born to become the person you you want to be."
@@ -389,7 +389,7 @@ It's some of the most fun and most astounding thing I've ever participated in, a
 I mean, look, we don't all have 3D titanium printers, Adam. This isn't something that comes up in normal conversation.
 
 [00:11:33] Adam:  
-the 3D printing was donated by EOS, who makes these printers. I've actually intersected with these printers before because when I did that tested shoot for GE, I went to a rocket factory on the East Coast that was printing the vanes of jet engines using these using 3D printed titanium.
+The 3D printing was donated by EOS, who makes these printers. I've actually intersected with these printers before because when I did that tested shoot for GE, I went to a rocket factory on the East Coast that was printing the vanes of jet engines using these using 3D printed titanium.
 
 [00:11:33] Will:  
 Wow.
@@ -605,7 +605,7 @@ Well put.
 Cool.
 
 [00:17:39] Norm:  
-At NOMCon, you guys, one of the missions you have is to help communities and. Places figure out how to build up makerspaces and develop makerspaces in the curriculum,
+At NOMCon, you guys, one of the missions you have is to help communities and places figure out how to build up makerspaces and develop makerspaces in the curriculum,
 
 [00:17:48] Adam:  
 And to lower the threshold to entry to as close to zero as it can get.

@@ -436,14 +436,14 @@ Mummy Returns, Brendan Fraser
 [00:19:06] Unknown speaker (Norm then Kevin or Norm):  
 Running in the shit.
 
-[00:19:08] Kevin:  
+[00:19:09] Kevin:  
 It's a miracle.
 
-[00:19:08] Unknown speaker (Adam or Kevin):  
+[00:19:10] Adam:  
 It is.
 
-[00:19:08] Kevin:  
-Yeah,
+[00:19:10] Kevin:  
+Yeah.
 
 [00:19:11] Norm:  
 Kevin, you also publish books. You've written books. You got a new book, Recomendo.
@@ -644,7 +644,7 @@ It's both. I've been playing around with what I'm reading at the front end. I'd 
 Have you considered actually giving a presentation with slides and things?
 
 [00:27:37] Adam:  
-I haven't up till now simply because I love the loose format of. Well, number one, I love the loose format of the Q and A, and I also that what I've been reading is the last chapter, or is actually the last half of the last chapter, because. It's not a spoiler. It is the central thesis of the book.
+I haven't up till now simply because I love the loose format of. Well, number one, I love the loose format of the Q and A, and I also that what I've been reading is the last chapter, or is actually the last half of the last chapter, because it's not a spoiler. It is the central thesis of the book.
 
 [00:27:55] Unknown speaker (Kevin or Norm):  
 Great.

@@ -842,7 +842,7 @@ Also I mean, let's be clear: we're not going to get a beat. We this podcast won'
 But that's the next that's we have
 
 [00:20:53] Norm:  
-The big emotional thing is the confrontation because. Even though there's hugs when Tony Stark comes back, there's I told you so.
+The big emotional thing is the confrontation because even though there's hugs when Tony Stark comes back, there's I told you so.
 
 [00:21:00] Adam:  
 And Tony's really pissed at Cap. And I thought that that denouement that that discussion between them was really intense and felt really real.
@@ -1535,7 +1535,7 @@ The Cinemax is out. Do you have the is the like you get that he has not taken th
 No.
 
 [00:36:53] Norm:  
-not at all. I mean, it's very on the nose. They don't say his name, and it's another moment for Banner's confidence to shine. When Thor gets angry, Banner takes his hand off of him, and like. And he doesn't use strength; they don't fight it out.
+Not at all. I mean, it's very on the nose. They don't say his name, and it's another moment for Banner's confidence to shine. When Thor gets angry, Banner takes his hand off of him, and like. And he doesn't use strength; they don't fight it out.
 
 [00:37:03] Will:  
 No,

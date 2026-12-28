@@ -164,7 +164,7 @@ Yeah, I think you know we tend to fetishize the past. You look at beautiful gold
 And speaking of time machine, we haven't talked since over Thanksgiving. My wife and I spent the Thanksgiving holiday in Mexico City, and we went to the Museum of Anthropology there. Which holy hell! What a journey! What a trip! But and the gold stuff was interesting, but I found shocking. The variety of pottery, of characters within the pottery, of figures and stuff. But the thing that blew me the most away were these tiny, fine obsidian shaving razors. That there's this like a pile of like eight of them, and the amount of handwork that had to have gone into making them really had that a similar empathetic effect on me of realizing the need was met by these, the need that was met by these, and the craftsmanship that went into them felt so immediate.
 
 [00:15:30] Sarah:  
-Yeah, I mean, so when whenever I take a friend to the Metropolitan Museum of Art in New York, my favorite thing to show them because the question is, well, how did you know this great civilization and pyramids and amazing sculptures? Where did it all begin? And I take them to the Neolithic case. So this is more than 7,000 years ago, and you look at these stunning, beautifully carved Neolithic flint blades, and there's something very Egyptian about them, even. Many thousands of years before the pyramids, and it's clear that they'd mastered stone.
+Yeah, I mean, so when whenever I take a friend to the Metropolitan Museum of Art in New York, my favorite thing to show them because the question is, well, how did you know this great civilization and pyramids and amazing sculptures? Where did it all begin? And I take them to the Neolithic case. So this is more than 7,000 years ago, and you look at these stunning, beautifully carved Neolithic flint blades, and there's something very Egyptian about them, even many thousands of years before the pyramids, and it's clear that they'd mastered stone.
 
 [00:16:01] Unknown speaker:  
 Right.
@@ -803,7 +803,7 @@ Yeah, I think so.
 Oh, cool.
 
 [00:39:09] Will:  
-See you all next week, Norm. Anything on the site this week? Anything exciting Do you know what day it is?
+See you all next week, Norm. Anything on the site this week? Anything exciting? Do you know what day it is?
 
 [00:39:14] Norm:  
 I have a child. Yeah. I have a four-month-old. Okay. But there's some good stuff.
