@@ -769,7 +769,7 @@ Over breakfast, when the idea was brought to him, he said, " That's my next movi
 [00:16:16] Will:  
 Wow.
 
-[00:16:16] Norm:  
+[00:16:23] Norm:  
 And the movie's out. And it is an adult fairy tale.
 
 [00:16:27] Adam:  
@@ -1261,7 +1261,7 @@ Right, right, right. No, no, no. I took ASL in college.
 [00:31:59] Adam:  
 Oh, okay.
 
-[00:31:59] Will:  
+[00:32:03] Will:  
 I was bad at it. It was really phenomenally hard. But yeah, like there's English and Spanish, and yeah, everybody has a different kind of flavor.
 
 [00:32:10] Norm:  

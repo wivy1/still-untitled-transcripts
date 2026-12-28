@@ -832,10 +832,10 @@ I control this, I can't control this, I hate this, I must destroy this.
 [00:26:43] Adam:  
 The other thing that happened very recently, might even be today, is that Colin Trevorrow has been announced that he is leaving Star Wars Episode Nine.
 
-[00:26:43] Norm:  
+[00:26:51] Norm:  
 Yeah,
 
-[00:26:43] Adam:  
+[00:26:52] Adam:  
 I'd like to pause here and make a brief announcement to Kathy Kennedy. Kathy Kennedy, is that my compressor going?
 
 [00:27:02] Unknown:  

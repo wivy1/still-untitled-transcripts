@@ -301,7 +301,7 @@ And I have one I'm very happy with.
 [00:07:50] Unknown speaker:  
 Yeah.
 
-[00:07:50] Norm:  
+[00:07:54] Norm:  
 And it works over USB. And some of them you need PS2, which you're not going to have on your Mac.
 
 [00:07:57] Adam:  

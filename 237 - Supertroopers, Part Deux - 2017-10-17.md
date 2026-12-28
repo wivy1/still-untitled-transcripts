@@ -586,10 +586,10 @@ BrainCandyLive.com. See if we're coming to a city near you. Please come on out. 
 [00:24:18] Norm:  
 It's one of those things that just before we sat down to record this. Podcast. Ryan and I were privy to some of your experimentation to develop
 
-[00:24:18] Adam:  
+[00:24:25] Adam:  
 Yes.
 
-[00:24:18] Norm:  
+[00:24:25] Norm:  
 Things for the show, and it's awesome. It was just incredible to be a fly on the wall to watch you build something and tinker with something that these thousands of people are going to get to see.
 
 [00:24:36] Adam:  

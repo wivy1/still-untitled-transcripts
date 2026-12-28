@@ -1297,7 +1297,7 @@ Well, I'm saying that in terms of the big event being like a two parter Harry Po
 [00:36:35] Adam:  
 Sure, sure,
 
-[00:36:35] Norm:  
+[00:36:37] Norm:  
 Part One, Part Two.
 
 [00:36:38] Will:  

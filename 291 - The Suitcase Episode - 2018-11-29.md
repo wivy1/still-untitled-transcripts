@@ -169,7 +169,7 @@ Well, that's one where drones are radically changing everything. Because as you 
 [00:04:56] Will:  
 Right?
 
-[00:04:56] Adam:  
+[00:05:05] Adam:  
 But with drones and imaging technology now, you can do a flyby and get a complete picture of what your crop is, with any crop you want.
 
 [00:05:13] Norm:  

@@ -1225,7 +1225,7 @@ I will have to tell you in a tiny way in which I've been lucky enough in my life
 [00:28:46] Will:  
 Yeah,
 
-[00:28:46] Adam:  
+[00:29:16] Adam:  
 Right. I've been there where he and I are the oh yeah, let's go.
 
 [00:29:19] Norm:  

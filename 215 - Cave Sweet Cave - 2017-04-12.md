@@ -1456,10 +1456,10 @@ Well, and it's I mean nobody's setting out to make a bad racist movie when they 
 [00:40:50] Adam:  
 Right? Yes, Angus MacLane from Pixar said to me, he goes, " Oh no, the axiom is your film wants to be bad."
 
-[00:40:50] Will:  
+[00:40:57] Will:  
 Yeah,
 
-[00:40:50] Adam:  
+[00:40:58] Adam:  
 Your film is trying to be bad, and your goal as a director is to stop it. You're trying to run it off its own track, and its track is oh, I want to be terrible.
 
 [00:41:08] Will:  

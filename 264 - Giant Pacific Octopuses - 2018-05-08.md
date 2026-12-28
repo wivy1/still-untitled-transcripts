@@ -847,7 +847,7 @@ Single-handedly saving the solo movie,
 [00:20:20] Will:  
 Yeah,
 
-[00:20:20] Norm:  
+[00:20:23] Norm:  
 Or making it interesting.
 
 [00:20:23] Will:  

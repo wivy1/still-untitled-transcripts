@@ -484,7 +484,7 @@ It's scary in a big crowd, like even without the suit on. And the thing that I t
 [00:13:13] Adam:  
 Yeah.
 
-[00:13:13] Will:  
+[00:13:30] Will:  
 At minimum, and often it's really uncomfortable to walk around in that stuff. So you have to be respectful of people's time.
 
 [00:13:34] Adam:  
@@ -745,7 +745,7 @@ All right, so go watch the film.
 [00:22:09] Will:  
 Don’t, don’t.
 
-[00:22:09] Norm:  
+[00:22:11] Norm:  
 And then come back because there'll be plenty to talk about.
 
 [00:22:13] Will:  

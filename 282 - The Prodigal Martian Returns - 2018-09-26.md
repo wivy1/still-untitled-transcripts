@@ -934,7 +934,7 @@ Yeah, no, no, I know that's what you're looking for.
 [00:26:23] Adam:  
 Yeah.
 
-[00:26:23] Will:  
+[00:26:27] Will:  
 I hope that like
 
 [00:26:28] Adam:  

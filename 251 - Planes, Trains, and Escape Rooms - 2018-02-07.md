@@ -1114,7 +1114,7 @@ Those are the only ones in the Bay Area that I haven't done yet, just because I 
 [00:26:38] Norm:  
 Yeah,
 
-[00:26:38] Will:  
+[00:26:40] Will:  
 And the people that I know that have seen them have said that they are by far among the best production value escape rooms they've seen anywhere.
 
 [00:26:46] Norm:  

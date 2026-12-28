@@ -676,10 +676,10 @@ It's one of my favorite things about Comic Con is your compendium of who you saw
 [00:16:32] Norm:  
 And they’re now people I know and I'm friends with, and the venue sets up. I mean, they're spending the time putting on the costume, hours.
 
-[00:16:32] Adam:  
+[00:16:39] Adam:  
 Yeah,
 
-[00:16:32] Norm:  
+[00:16:39] Norm:  
 In some cases, it's like, wow, you can arrange a photo shoot to have all this preparation done, and enjoyed documenting it.
 
 [00:16:49] Adam:  

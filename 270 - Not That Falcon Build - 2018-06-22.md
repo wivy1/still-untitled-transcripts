@@ -484,7 +484,7 @@ We all got on.
 [00:11:22] Unknown speaker:  
 Wow.
 
-[00:11:22] Adam:  
+[00:11:49] Adam:  
 It was a 17-hour.
 
 [00:11:50] Will:  
@@ -727,7 +727,7 @@ This is so funny because I know you're on set so to give people a little bit of 
 [00:18:48] Adam:  
 Yeah
 
-[00:18:48] Norm:  
+[00:19:10] Norm:  
 And I think we got a little spoiled in the maybe the past two years when you were on hiatus between filming because we would get to watch you build a lot of this stuff. And now we're back in that world where I'm coming into the cave and you have something cool to show. Like, when did you build this? How did you find the time?
 
 [00:19:26] Will:  
@@ -787,7 +787,7 @@ It's so funny because when you say, " Oh, you you missed it by 10% too short or 
 [00:21:33] Adam:  
 Yeah,
 
-[00:21:33] Norm:  
+[00:21:56] Norm:  
 Every iteration is a labor.
 
 [00:21:59] Adam:  
@@ -1747,10 +1747,10 @@ It is. My my legs are exhausted. My like ankles fall asleep. I have to take brea
 [00:42:50] Norm:  
 Well, that's why I think you love it so much is because while it's electric powered and it gets you that last mile much more efficiently than if you were walking or running
 
-[00:42:50] Will:  
+[00:42:59] Will:  
 Or 12,
 
-[00:42:50] Norm:  
+[00:42:59] Norm:  
 You still have control. You are still it is you have there's skill involved in riding it, and that's why you're using your muscles.
 
 [00:43:07] Adam:  

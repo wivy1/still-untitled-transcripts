@@ -316,7 +316,7 @@ Hey, mm hmm. Yeah. No, I didn't do that special folder, Norm. But yeah, it's ama
 [00:07:12] Adam:  
 Right?
 
-[00:07:12] Will:  
+[00:07:22] Will:  
 So it knows what's photos and knows what's not photos, and like it kind of breaks down with scans. But for the most part, I found a ton of stuff from like that era, the time when digital photos were kind of like transitory. Like yeah, the quality was bad enough that you kind of didn't keep them. Probably
 
 [00:07:39] Adam:  

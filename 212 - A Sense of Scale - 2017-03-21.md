@@ -130,7 +130,7 @@ Well, I was going to say how do you, especially when you're doing it someplace l
 [00:05:22] Norm:  
 Yeah.
 
-[00:05:22] Will:  
+[00:05:37] Will:  
 Or else, then the whole thing breaks.
 
 [00:05:37] Adam:  

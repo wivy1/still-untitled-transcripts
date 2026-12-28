@@ -841,10 +841,10 @@ And just like kind of dealing with it. And I mean, it's beautiful.
 [00:29:40] Kishore:  
 Right. I hope Netflix doesn't try to rush a season three because you like to have what came out of that takes a lot of time.
 
-[00:29:40] Adam:  
+[00:29:49] Adam:  
 Yeah.
 
-[00:29:40] Kishore:  
+[00:29:50] Kishore:  
 And so Alan Yang and Aziz, I think they've been very non-committal about season three.
 
 [00:29:55] Adam:  

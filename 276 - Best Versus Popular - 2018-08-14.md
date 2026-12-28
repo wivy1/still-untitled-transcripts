@@ -130,7 +130,7 @@ Yeah, yeah. At any rate, wait. What does all this was by way of saying? Your thi
 [00:03:42] Unknown speaker:  
 Uh-huh.
 
-[00:03:42] Adam:  
+[00:03:53] Adam:  
 And he listens to this podcast. Hi, Kevin.
 
 [00:03:56] Will:  

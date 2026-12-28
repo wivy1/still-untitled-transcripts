@@ -259,7 +259,7 @@ The box is literally so big that if you buy it at retail, I'm told,
 [00:11:12] Norm:  
 Yes,
 
-[00:11:12] Jeremy Williams:  
+[00:11:17] Jeremy Williams:  
 It comes with its own dolly,
 
 [00:11:18] Norm:  

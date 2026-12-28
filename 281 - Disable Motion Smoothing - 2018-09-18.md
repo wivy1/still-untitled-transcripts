@@ -235,10 +235,10 @@ Me and Megan Amram are on the same team,
 [00:07:12] Norm:  
 And Kumail from Silicon Valley. Silicon Valley has won whatever the streak is for losing every single Emmy they've ever been nominated for.
 
-[00:07:12] Adam:  
+[00:07:20] Adam:  
 Really?
 
-[00:07:12] Norm:  
+[00:07:20] Norm:  
 Yeah. Every acting, every you know, everything they've been nominated so many times.
 
 [00:07:25] Adam:  
