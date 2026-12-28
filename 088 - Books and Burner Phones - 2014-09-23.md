@@ -1285,10 +1285,10 @@ Were you not entertained?
 [00:33:35] Adam:  
 I was entertained.
 
-[00:33:35] Will:  
+[00:33:36] Will:  
 Okay.
 
-[00:33:35] Adam:  
+[00:33:36] Adam:  
 All the way through, but I wasn't left with anything that felt. Well, I kind of was. Anyway, I read The Luminaries, which would be standard reading for anyone visiting New Zealand because it covers the Hokitika and Dunedin and. Dunedin, Dunedin. I can't remember how to pronounce it. Again, people are yelling at their computers right now, telling me
 
 [00:33:55] Will:  

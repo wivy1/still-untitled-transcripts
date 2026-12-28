@@ -1298,7 +1298,7 @@ He’s really good at patching.
 Yeah.
 
 [00:44:26] Kevin:  
-Yeah. No, this try the magnetic stud finder because it actually is pretty good. Another one I like is another old tool. It's been around as a hand tool. It's very simple. It's just an offset screwdriver. So it's a screwdriver that instead of just having a vertical shaft, actually has a two 90 degree bends. It's like a little
+Yeah. No, try the magnetic stud finder because it actually is pretty good. Another one I like is another old tool. It's been around as a hand tool. It's very simple. It's just an offset screwdriver. So it's a screwdriver that instead of just having a vertical shaft, actually has a two 90 degree bends. It's like a little
 
 [00:44:26] Adam:  
 Really?

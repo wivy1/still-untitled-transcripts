@@ -451,10 +451,10 @@ Emoticon boobies.
 [00:12:03] Norm:  
 Yeah, yeah. Now that's the one thing that I thought in terms of the writing. It's his first book.
 
-[00:12:03] Adam:  
+[00:12:09] Adam:  
 Yeah.
 
-[00:12:03] Norm:  
+[00:12:09] Norm:  
 He like the balance. Oh,
 
 [00:12:12] Will:  

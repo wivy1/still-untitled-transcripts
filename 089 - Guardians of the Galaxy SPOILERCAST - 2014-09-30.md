@@ -1546,10 +1546,10 @@ The cat, the whole cast, just absolutely stunning. But he is a terrific one to l
 [00:37:56] Will:  
 It's at the end of that movie. I told you, and it's the same thing that happened at the end of the first of the Star Wars reboot, J J Abrams' first Star Wars Star Trek movie. Sorry, where I saw it, and I just wanted I wanted to see what the adventures. I want to see those adventures.
 
-[00:37:56] Adam:  
+[00:38:10] Adam:  
 Yes.
 
-[00:37:56] Will:  
+[00:38:11] Will:  
 I want to see them every week on television. I want to be entertained on a more regular basis than every other year.
 
 [00:38:16] Adam:  

@@ -1069,7 +1069,7 @@ Yeah,
 [00:25:00] Will:  
 That’s awesome.
 
-[00:25:00] Adam:  
+[00:25:01] Adam:  
 So much fun to build, they were like, " You!" And they couldn't believe we had been planning.
 
 [00:25:07] Will:  

@@ -1003,10 +1003,10 @@ I like the stick blender as a starter because it's $20. Yes, and you can fix a l
 [00:27:20] Adam:  
 We have one. We have not yet used it. I just I got it. I got it for Christmas.
 
-[00:27:20] Will:  
+[00:27:23] Will:  
 You have a real blender though, so it's a different thing. Yes, like if you don't if you haven't shelled out for a blender, then like it you can fix gravy if you get lumpy gravy.
 
-[00:27:20] Adam:  
+[00:27:31] Adam:  
 One of the when is this airing? When are we gonna
 
 [00:27:34] Will:  

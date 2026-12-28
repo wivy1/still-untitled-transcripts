@@ -505,5 +505,5 @@ Yeah, I'll talk to you soon. Take care of both of you. Bye.
 [00:35:22] Adam:  
 Bye.
 
-[00:35:23] Unknown speaker (Adam or Norm):  
+[00:35:23] Adam:  
 Bye, guys.

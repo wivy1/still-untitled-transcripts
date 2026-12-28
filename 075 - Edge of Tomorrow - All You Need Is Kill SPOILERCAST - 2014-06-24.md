@@ -727,10 +727,10 @@ Definitely do a good job at allowing you to feel like the resets are happening m
 [00:15:36] Norm:  
 And that he’s gone through trial and error hundreds of times.
 
-[00:15:36] Adam:  
+[00:15:40] Adam:  
 Yes.
 
-[00:15:36] Norm:  
+[00:15:41] Norm:  
 And do a good job not saying, “Oh, how many, how many, how long we’ve been stuck in this loop?” And no dramatic, “I’ve been stuck here for.”
 
 [00:15:46] Will:  
