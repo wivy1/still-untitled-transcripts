@@ -248,7 +248,7 @@ And this website is like Bobby Fischer playing this game or that game, and Spass
 And are they talking about why they made the moves that they made?
 
 [00:05:42] Adam:  
-Precisely, not only talking about why they make the moves that they make, but oh, while it would seem to you natural for so and so to take the queen to take the bishop in this case, only five moves of prognostication show that that's the wrong move, and here's how this will go. And then they'll rewind and say, and this is the other thing that he could have done, but this is also why he didn't do that. And then this is why this is considered the best move. That anyone's ever made in chess,
+Precisely, not only talking about why they make the moves that they make, but oh, while it would seem to you natural for so and so to take the queen to take the bishop in this case, only five moves of prognostication show that that's the wrong move, and here's how this will go. And then they'll rewind and say, and this is the other thing that he could have done, but this is also why he didn't do that. And then this is why this is considered the best move that anyone's ever made in chess,
 
 [00:06:06] Will:  
 it's fascinating because I played chess every weekend with my grandmother as a kid growing up. Like, we played Sunday mornings until we both got tired of playing, and I never got to a point that I was able to see more than like a move or two ahead.
