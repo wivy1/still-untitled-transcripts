@@ -362,7 +362,7 @@ And we might do two episodes of Q and A. We got a bunch of good questions.
 Awesome.
 
 [00:07:54] Will:  
-Okay, but let's see how far we get down the list. I'm going to start. The first question is actually there's two questions that they kind of feed into each other, so I'm going to read them both, and then we can address them. And I'll make sure we circle back. Okay. And as always, if you have a question, the email address is podcast@tested.com. Put it the subject line " Questions for Adam," just so we can separate these from the other questions we get, and that'll make it a lot easier for us.
+Okay, but let's see how far we get down the list. I'm going to start. The first question is actually - there's two questions that they kind of feed into each other, so I'm going to read them both, and then we can address them. And I'll make sure we circle back. Okay. And as always, if you have a question, the email address is podcast@tested.com. Put it the subject line " Questions for Adam," just so we can separate these from the other questions we get, and that'll make it a lot easier for us.
 
 [00:08:14] Adam:  
 It really will. And making it easier for us is your job.
@@ -914,7 +914,7 @@ So it worked for everyone.
 Yeah, yeah, yeah. It's hard. Delegation is its own work, right? Making the list and figuring out how they're going to get it done.
 
 [00:33:08] Will:  
-Um. Okay. So our next question. Sorry, I had to pay my parking meter. So Evernote closed. Hi. Hey guys. I was watching one of your videos with Adam about model making. In it, you mentioned that there are unspoken rules in the model making world. Would you like to talk about any of those rules on the podcast? Can you?
+Um. Okay. So our next question. Sorry, I had to pay my parking meter, so Evernote closed. Hi. Hey guys. I was watching one of your videos with Adam about model making. In it, you mentioned that there are unspoken rules in the model making world. Would you like to talk about any of those rules on the podcast? Can you?
 
 [00:33:08] Adam:  
 Unspoken rules.
