@@ -1031,10 +1031,10 @@ But Twitter because people know that I'm going to respond. I'm could respond to 
 You're going to see it,
 
 [00:29:25] Adam:  
-Yeah. There is a level of civility on Twitter in general, at least in my experience. That I find really refreshing on the web,
+Yeah. There is a level of civility on Twitter in general, at least in my experience, that I find really refreshing on the web,
 
 [00:29:35] Will:  
-And because it's because each person's experience on Twitter and Facebook too, for that matter, is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
+And because each person's experience on Twitter and Facebook too, for that matter, is tailored to them. If somebody doesn't like you, the only way they're going to see you is if somebody else that they follow retweets you,
 
 [00:29:46] Norm:  
 And they face the repercussion of the block.

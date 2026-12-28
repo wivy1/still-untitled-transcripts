@@ -926,7 +926,7 @@ No. No. No. No.
 Not at all.
 
 [00:23:22] Will:  
-But I mean I'm just saying we've walked the path the casting the hype all of the building of the excitement culminating with me sitting in a line for 12 hours waiting to get into the movie on at midnight.
+But I mean I'm just saying we've walked the path: the casting, the hype, all of the building of the excitement culminating with me sitting in a line for 12 hours waiting to get into the movie on at midnight.
 
 [00:23:35] Adam:  
 Yeah.
