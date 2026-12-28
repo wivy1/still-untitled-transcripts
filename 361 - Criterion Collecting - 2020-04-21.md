@@ -194,7 +194,7 @@ And we moved. This sounds so bourgeois to say. We moved the fiction section from
 You mean hardest part was sorting?
 
 [00:13:56] Adam:  
-It's the hardest part with like they all need to get together at some point, right? Like they have to get together. I don't like them being different. For instance, I needed to do some research last night, and I didn't have. The Incal, the Jodorowsky Moebius collaboration. I didn't have it at the house. Oh my God! Inside Moebius Part One. Oh Jesus Christ! Yeah, yeah. I got a. I just, There's, there's. I have doubles of stuff that I got to get rid of. So I know that I'm bouncing all over the place. But one of the things I've been considering doing is making one of those little mini libraries, just bolting it to a street corner.
+It's the hardest part with like they all need to get together at some point, right? Like they have to get together. I don't like them being different. For instance, I needed to do some research last night, and I didn't have The Incal, the Jodorowsky Moebius collaboration. I didn't have it at the house. Oh my God! Inside Moebius Part One. Oh Jesus Christ! Yeah, yeah. I got a. I just, There's, there's. I have doubles of stuff that I got to get rid of. So I know that I'm bouncing all over the place. But one of the things I've been considering doing is making one of those little mini libraries, just bolting it to a street corner.
 
 [00:14:36] Will:  
 Oh, we have those in our neighborhood. They're fabulous. I take books that I don't want anymore and put them in there, and I grab books. My daughter grabs books. It's such a delightful thing to see. It tells you a lot about your neighbors, though. Sometimes not great. It's one that's full of dianetics.

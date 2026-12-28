@@ -227,7 +227,7 @@ She loves the energy that I have when I do it, but frankly, when I come home wit
 Yeah.
 
 [00:19:03] Adam:  
-Because she's seeing the deepest part of this hobby in. In me, do you have that experience with your husband as well?
+Because she's seeing the deepest part of this hobby in me. Do you have that experience with your husband as well?
 
 [00:19:11] Beverly:  
 Oh, totally, absolutely. Yeah, I, I definitely do. I think that having the having this part of your life that is like just so close to your heart all the time, and like you're immersed in it all the time, and then but you're also you are sharing this space and these ideas and these events and like all the behind the scenes things that happen, you share all those things. I share all those things with my husband who is the most tolerant and supportive man. I I'm so lucky to have him. He and the fact that he is an artist in his own right as well, which is I'm I'm very fortunate for. But yeah, it's so when we're talking about the photo shoots I have to back up just a smidge because we just basically last year right after New York Comic Con, we moved to a new house, and that this house has this space that I have for my shop. So that means that I don't. I'm not building things in my dining room anymore. So he doesn't have to visually look at it. It's not in his face all the time anymore.
