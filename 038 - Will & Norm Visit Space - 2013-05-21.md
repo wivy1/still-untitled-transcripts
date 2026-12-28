@@ -512,7 +512,7 @@ Hold on, we got to talk about the space shuttle first.
 Oh, yes. Oh my goodness.
 
 [00:10:47] Will:  
-Because my dream as a small child I had that book that had the fold-out thing in the inside that was the control panel of the space shuttle. Yeah, and I never thought I'd be able to climb up when they retired them all. I thought my opportunity to get in into a cockpit of a spaceship had gone from very very low of a space shuttle had gone from very very small to gone when they retired them all because they're
+Because my dream as a small child I had that book that had the fold-out thing in the inside that was the control panel of the space shuttle. Yeah, and I never thought I'd be able to climb up. When they retired them all, I thought my opportunity to get in into a cockpit of a spaceship had gone from very very low of a space shuttle had gone from very very small to gone when they retired them all because they're
 
 [00:11:07] Adam:  
 Right, but

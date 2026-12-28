@@ -728,7 +728,7 @@ Yeah,
 And look gorgeous. You're somewhere in the middle where you have this purpose, where, like you said, you want to draw something where someone could follow along and recreate the prop that you're working on. But in that, you come out with something that's beautiful.
 
 [00:17:15] Adam:  
-Well, and it's a difficult problem because you've got all these things going on. You've got information. You've got graphics. My time spent as a graphic designer is really key in this to get a balance of elements. To where do the titles go? Where does how does this communicate what's going on here? Where is the measurement for that?
+Well, and it's a difficult problem because you've got all these things going on. You've got information. You've got graphics. My time spent as a graphic designer is really key in this to get a balance of elements. To where do the titles go? How does this communicate what's going on here? Where is the measurement for that?
 
 [00:17:33] Will:  
 Where should the white space be?
@@ -739,7 +739,7 @@ Exactly.
 [00:17:34] Norm:  
 And you're thinking about that as you're drawing because you're not going to fix that in post.
 
-[00:17:34] Adam:  
+[00:17:38] Adam:  
 No, I'm not going to fix it in post.
 
 [00:17:39] Will:  
