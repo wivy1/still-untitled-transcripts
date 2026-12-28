@@ -281,7 +281,7 @@ Yeah, the bombing scene where blood ends up on the camera lens, and that was a m
 Ah.
 
 [00:05:46] Adam:  
-That was actually a happenstance that Cuarón really loved and utilized to a great effect in Gravity. And this is all of a long way of saying that Cuarón feels he's not doing long shots just for a long shot's sake. It's not just I'm going to do my Touch of Evil or the beginning of The Player type of shot. He is was very specific about Gravity being worth watching in 3D and using 3D in a way that other people haven't. And one of the things that he feels. Is that rapid cutting in 3D pulls you out of the 3D experience because we don't see the world in edited cuts. So he wants those protracted takes because it makes it more of an immersive experience for us, the viewer.
+That was actually a happenstance that Cuarón really loved and utilized to a great effect in Gravity. And this is all of a long way of saying that Cuarón feels he's not doing long shots just for a long shot's sake. It's not just I'm going to do my Touch of Evil or the beginning of The Player type of shot. He was very specific about Gravity being worth watching in 3D and using 3D in a way that other people haven't. And one of the things that he feels is that rapid cutting in 3D pulls you out of the 3D experience because we don't see the world in edited cuts. So he wants those protracted takes because it makes it more of an immersive experience for us, the viewer.
 
 [00:06:26] Norm:  
 And the movie is near. I mean, from a plot perspective, it's near real time. Little some segments are condensed, but the idea is that it
