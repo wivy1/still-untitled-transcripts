@@ -724,10 +724,10 @@ Vanity Fair issues.
 [00:16:41] Will:  
 Andy Serkis.
 
-[00:16:41] Adam:  
+[00:16:42] Adam:  
 Andy Serkis.
 
-[00:16:41] Will:  
+[00:16:43] Will:  
 In a role yet to be determined.
 
 [00:16:44] Adam:  

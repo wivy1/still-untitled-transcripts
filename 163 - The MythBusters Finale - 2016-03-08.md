@@ -28,16 +28,16 @@ We did.
 [00:00:59] Will:  
 I just, like. I think we should skip the preamble this week.
 
-[00:00:59] Adam:  
+[00:01:03] Adam:  
 Okay,
 
-[00:00:59] Will:  
+[00:01:03] Will:  
 Something big happened.
 
-[00:00:59] Adam:  
+[00:01:05] Adam:  
 Something big.
 
-[00:00:59] Will:  
+[00:01:05] Will:  
 Two things big happened in the last week.
 
 [00:01:06] Adam:  

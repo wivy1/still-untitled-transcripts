@@ -118,10 +118,10 @@ So the go ahead Norm.
 [00:02:45] Norm:  
 The vast majority of people listening to this weren't there unfortunately,
 
-[00:02:45] Will:  
+[00:02:48] Will:  
 Sorry, guys.
 
-[00:02:45] Norm:  
+[00:02:49] Norm:  
 And we'll have photos and video and stuff of the event. So let's describe the event. What was it?
 
 [00:02:54] Will:  

@@ -55,10 +55,10 @@ I never let it get to 16 miles to empty.
 [00:00:47] Norm:  
 The how long can I make it ride? Not the not as far as Kramer, but like on a road trip from LA or something like -
 
-[00:00:47] Will:  
+[00:00:53] Will:  
 Oh yeah.
 
-[00:00:47] Norm:  
+[00:00:53] Norm:  
 You do the math as you’re driving.
 
 [00:00:55] Adam:  

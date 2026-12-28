@@ -601,7 +601,7 @@ No, no, no, no. It's a separate electric device that sits in our pantry.
 [00:20:44] Unknown speaker:  
 Oh.
 
-[00:20:44] Adam:  
+[00:20:49] Adam:  
 So I made a couple of pressed panini chicken sandwiches with mayo, some red onions, and some cheese.
 
 [00:20:58] Joey Fameli:  

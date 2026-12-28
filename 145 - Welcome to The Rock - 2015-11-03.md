@@ -796,10 +796,10 @@ Sean Connery. That was that. I love older Sean Connery.
 [00:21:13] Will:  
 Mine, not yours.
 
-[00:21:13] Adam:  
+[00:21:15] Adam:  
 What
 
-[00:21:13] Will:  
+[00:21:15] Will:  
 My Sean Connery? What's your Sean? What's your favorite Sean Connery?
 
 [00:21:18] Adam:  

@@ -266,7 +266,7 @@ WTF? It is a Tina Fey film. It is loosely based on the account of a reporter's t
 Is it a comedy?
 
 [00:04:55] Adam:  
-It's it is a little bit of it's a one of those movies that is semi genreless.
+It is a little bit. It's one of those movies that is semi genreless.
 
 [00:05:01] Will:  
 Oh,

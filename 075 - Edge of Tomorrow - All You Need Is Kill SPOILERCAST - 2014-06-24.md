@@ -602,7 +602,7 @@ But wait a second. I want to also talk about a little bit about the Trinity prob
 She doesn't require the rescue.
 
 [00:12:55] Will:  
-They make her a damsel
+They make her a damsel in the movie.
 
 [00:12:56] Norm:  
 She does - no. She’s not a damsel, not at all.

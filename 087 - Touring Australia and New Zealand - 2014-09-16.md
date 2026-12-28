@@ -952,10 +952,10 @@ Yeah, the fracking boom in North Dakota. So coming back into the United States, 
 [00:30:22] Will:  
 It's the thing that I found the last time I went to Canada is something as simple as when the crosswalk is counting down and it has 10 seconds left, and somebody's in turning right out of the street that that that it has the green light right now.
 
-[00:30:22] Adam:  
+[00:30:36] Adam:  
 Yeah.
 
-[00:30:22] Will:  
+[00:30:36] Will:  
 The Canadians stop, motion the car through the traffic light because they're like, " Well, pal, you're not going to get through if I start walking, even though I could totally make it."
 
 [00:30:47] Adam:  

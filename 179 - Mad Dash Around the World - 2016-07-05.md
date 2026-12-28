@@ -650,12 +650,12 @@ Okay.
 And I am I'm seriously up against it. I'm actually so this is now five days ahead. I'm genuinely no Friday, Saturday, Sunday, Monday. I got to load in on Tuesday morning. I'm seriously stressed out about this.
 
 [00:18:41] Will:  
-This is the most stressed I've seen you since you did the Kubr since you had to finish the Kubrick maze.
+This is the most stressed I've seen you since you had to finish the Kubrick maze.
 
-[00:18:41] Adam:  
+[00:18:46] Adam:  
 Yeah.
 
-[00:18:41] Will:  
+[00:18:46] Will:  
 Which speaking of, that's coming on display in San Francisco this week, too.
 
 [00:18:49] Norm:  

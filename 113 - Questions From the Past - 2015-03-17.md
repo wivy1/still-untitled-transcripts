@@ -1064,16 +1064,16 @@ Yeah.
 Really does. And sometimes I want that. I just want to label it and put it away.
 
 [00:37:44] Will:  
-You have a different scale than I think most.
+You have a different scale than I think most people have.
 
 [00:37:46] Adam:  
 Oh, I do. I do. But again, even if you're working out of a small apartment, having a nice clear bin that can go away or under the bed or down into the garage instead of a table full of stuff that has to remain like that, that makes a big difference.
 
-[00:37:46] Will:  
+[00:37:59] Will:  
 Yeah.
 
-[00:37:46] Adam:  
-But then we're answering a different question. Question.
+[00:37:59] Adam:  
+But then we're answering a different question.
 
 [00:38:00] Will:  
 Yeah, that is a different question. So that'll do it for us on questions this week. If you have a question, as always, the email address is podcast@tested.com. Use the subject line " Questions for Adam."
