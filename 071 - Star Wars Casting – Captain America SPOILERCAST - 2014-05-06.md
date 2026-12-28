@@ -1258,11 +1258,14 @@ Just his makeup on the arm, the bionic arm,
 [00:31:51] Adam:  
 Yeah,
 
-[00:31:51] Norm:  
-Was really using new special effects. Techniques, also
+[00:31:52] Norm:  
+Was really using new special effects techniques, also.
 
-[00:31:51] Adam:  
-Was it? It wasn’t just CG.
+[00:31:55] Will:  
+Really?
+
+[00:31:55] Adam:  
+Was it? It wasn’t just CG?
 
 [00:31:57] Norm:  
 It wasn't. No, no, practical arm,

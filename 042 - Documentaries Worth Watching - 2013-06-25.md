@@ -58,10 +58,10 @@ Oh, the which?
 [00:00:36] Will:  
 Well, we mentioned a dome, and people got really confused and scared, and then we said we can never ever show it.
 
-[00:00:36] Adam:  
+[00:00:40] Adam:  
 Oh.
 
-[00:00:36] Will:  
+[00:00:42] Will:  
 And then they were angry, it turns out. So...
 
 [00:00:44] Adam:  

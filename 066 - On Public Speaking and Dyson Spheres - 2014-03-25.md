@@ -47,7 +47,7 @@ Oh no, I don't know about
 Is that right?
 
 [00:00:29] Norm:  
-TNG. There was definitely you’re talking about transporters. Two big transport episodes in Star Trek: The Next Generation. One where they brought Scotty back. He kept himself alive indefinitely.
+TNG. There was definitely you’re talking about transporters. Two big transporter episodes in Star Trek: The Next Generation. One where they brought Scotty back. He kept himself alive indefinitely.
 
 [00:00:39] Will:  
 In a transporter buffer.

@@ -890,7 +890,7 @@ What’s the Hobbit?
 It's like that fourth Indiana Jones movie.
 
 [00:29:50] Adam:  
-I don’t know what you think about. What there's more than two Indian. There's more than one Indiana Jones film.
+I don’t know anything about - what, there's more than two Indiana - there's more than one Indiana Jones film?
 
 [00:29:54] Will:  
 Oh. Oh,
