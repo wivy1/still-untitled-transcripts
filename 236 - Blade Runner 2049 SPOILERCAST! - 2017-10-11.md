@@ -293,7 +293,7 @@ And there were great costumes, and it was so lovely to just wander around anonym
 That's really good.
 
 [00:07:24] Adam:  
-Yeah, that was maybe the high point for me. And Norm, Norm, we
+Yeah, that was awesome. That was maybe the high point for me. And Norm, Norm, we
 
 [00:07:28] Will:  
 I know

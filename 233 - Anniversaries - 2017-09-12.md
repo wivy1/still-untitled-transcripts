@@ -1226,7 +1226,7 @@ Yeah.
 Oh man,
 
 [00:30:25] Norm:  
-It is.
+That’s what it is.
 
 [00:30:30] Will:  
 Look,
