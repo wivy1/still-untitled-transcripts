@@ -107,13 +107,16 @@ Oh, was it good? the Key and Peele movie?
 The Key and Peele movie, yeah, is stupendously dumb in the best possible way.
 
 [00:03:17] Norm:  
-Okay, Popstar dumb.
+Okay. Popstar dumb?
 
-[00:03:20] Unknown:  
-[unclear wording/speaker sequence: Will “It’s it’s. I kid you”; Adam “not” / Will “Ah, it’s, it’s, it is a different”].
+[00:03:19] Will:  
+Ah, it is a different -
 
-[00:03:21] Adam:  
-I should see that.
+[00:03:20] Adam:  
+I keep hearing that I should see that.
+
+[00:03:22] Norm:  
+You got to.
 
 [00:03:22] Will:  
 You should see Popstar.
@@ -224,13 +227,19 @@ The red A visitor. Yeah, I think so. Yeah, and it was, you know, it was super in
 Yep.
 
 [00:06:54] Norm:  
-But you were there working in addition to attending the party,
+But you were there working in addition to attending the party, which I’d love to hear about.
 
-[00:06:57] Unknown:  
-[unclear reply/speaker sequence: “which I’d love to hear about. You were there working. Yeah” / Adam “In addition to the party, I did”; Will “Working”].
+[00:06:56] Adam:  
+In addition to attending the party, I did -
+
+[00:06:57] Norm:  
+You were there working.
+
+[00:06:58] Adam:  
+Yeah.
 
 [00:06:58] Norm:  
-I think a lot of people don't realize. I mean, you see the White House, whether it's portrayed in media or entertainment, as a place for a showy place, but it is also a place of work.
+And I think a lot of people don't realize. I mean, you see the White House, whether it's portrayed in media or entertainment, as a place for a showy place, but it is also a place of work.
 
 [00:07:09] Adam:  
 Yeah, it's a place of work, and it's tiny, and the Eisenhower Office Building next door is also. I mean, it's a big building, but there's a ton of people in it, and there's not a lot of space for all of them.
@@ -649,10 +658,10 @@ You know, it was lovely to hear one an encomium of you know one of the greatest 
 [00:21:23] Norm:  
 You've interviewed filmmakers from Coppola to Guillermo, who's a friend. Is there a filmmaker you haven't interviewed that you like? Who's your dream interview?
 
-[00:21:23] Unknown:  
-[unclear reply/speaker: Norm “There is a whole board” / Adam “Hmm”].
+[00:21:31] Adam:  
+Hmm. There's a whole bunch.
 
-[00:21:23] Norm:  
+[00:21:32] Norm:  
 And why isn't it Miyazaki?
 
 [00:21:35] Adam:  

@@ -98,7 +98,7 @@ Yes.
 Any other recommendations for parents to be?
 
 [00:04:05] Adam:  
-Oh gosh, yeah. I will have to. I will have to comb through. But that's a significant one. That's a really important one.
+Oh gosh, yeah. I will have to comb through. But that's a significant one. That's a really important one.
 
 [00:04:11] Karen Savage:  
 It's one of my favorites, and I've read it many times and loved it. I tell you, I still think Doctor Spock is wonderful. The first line of Doctor Spock is, " You know more than you think you do."

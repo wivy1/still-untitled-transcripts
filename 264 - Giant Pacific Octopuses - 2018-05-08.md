@@ -56,10 +56,16 @@ You don't know what tomorrow is.
 It could be Sunday. It could have already happened.
 
 [00:00:38] Adam:  
-We could have recorded this already.
+We could have recorded this at any -
 
-[00:00:39] Unknown speaker (Will and Norm boundary):  
-[Will] This is... [Norm] Any day. [Will] We could have recorded this last Friday.
+[00:00:39] Will:  
+This is...
+
+[00:00:40] Norm:  
+Any day.
+
+[00:00:40] Will:  
+We could have recorded this last Friday.
 
 [00:00:41] Norm:  
 Yeah, I'm going to be cognizant of that.
@@ -1085,10 +1091,10 @@ Octopuses.
 And you got to meet a giant Pacific octopus.
 
 [00:25:24] Will:  
-What?
+What did - hold on. What -
 
-[00:25:24] Will / Adam:  
-[Will] What did, hold on. [Adam] In the course of shooting this, I met two of them.
+[00:25:25] Adam:  
+In the course of shooting this, I met two of them.
 
 [00:25:26] Will:  
 What does meet an octo? How do you? How does one meet an octopus?
@@ -1265,7 +1271,7 @@ I operate on people all the time. It's frowned upon, but
 Anything else on the site that do you want to let people know about?
 
 [00:31:14] Norm:  
-I'm hoping to have those NASA videos up this week, so stay tuned for those. And oh, remind people that next weekend is Maker Fair, not this Saturday weekend May 19th, Bay Area Maker Fair, World Maker Fair, and it's Friday, Saturday, Sunday.
+I'm hoping to have those NASA videos up this week, so stay tuned for those. And oh, remind people that next weekend is Maker Faire, not this Saturday weekend May 19th, Bay Area Maker Faire, World Maker Faire, and it's Friday, Saturday, Sunday.
 
 [00:31:31] Will:  
 I think Friday is not open to the public, that's the same.

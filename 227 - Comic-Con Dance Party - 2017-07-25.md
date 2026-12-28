@@ -1055,7 +1055,7 @@ I well, if this is made from some real gun parts, then yes. I don’t know anyth
 You knew that it would take as long to make that as it took to make,
 
 [00:29:43] Adam:  
-I can't tell you at the beginning of a project how obsessed I might end up. I will. There was also a. There was also a really cool. There was a Ryan Gosling's jacket that you can see in the trailer. Was there? Yeah,
+I can't tell you at the beginning of a project how obsessed I might end up. I will. There was also a really cool - There was a Ryan Gosling's jacket that you can see in the trailer. Was there? Yeah,
 
 [00:30:00] Norm:  
 That big collar jacket,

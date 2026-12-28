@@ -989,7 +989,7 @@ Jug Band. It's Jug Band.
 Yeah,
 
 [00:28:45] Will:  
-Emmett Otter's Jug Band band.
+Emmet Otter's Jug Band band.
 
 [00:28:47] Adam:  
 I haven't watched that yet. Is it great?

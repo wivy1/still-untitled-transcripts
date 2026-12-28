@@ -878,7 +878,7 @@ Yeah.
 Yeah, yeah. But with enough preparation, the basis.
 
 [00:22:05] Adam:  
-The first person I want on the team is Will Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Will's gut reaction to stuff is always like a hot take that I want to know about.
+The first person I want on the team is Wil Wheaton. I don't know. I. I feel like he has this wonderful encyclopedic memory and a tremendous gut. Like Wil's gut reaction to stuff is always like a hot take that I want to know about.
 
 [00:22:19] Will:  
 So, you have to have somebody who's willing to traffic cop, right? Right. Somebody who's willing to cut somebody off if they're talking too much, if they're commanding the conversation. You need a
@@ -1097,7 +1097,7 @@ The pilot.
 The College Visit,
 
 [00:26:12] Norm:  
-Pine Barrens, Season Three, Episode 11, the one where Christopher and Polly botch the shakedown and end up lost in New Jersey.
+Pine Barrens, Season Three, Episode 11, the one where Christopher and Paulie botch the shakedown and end up lost in New Jersey.
 
 [00:26:20] Will:  
 Oh, okay, that one's good.
@@ -1688,7 +1688,7 @@ Because you
 Know I would curate Lost for you.
 
 [00:37:43] Will:  
-Like, really, I want. Remember when? Who was it? Topher Grace, or supposedly, or no, Joseph Gordon Levitt.
+Like, really, I want. Remember when? Who was it? Topher Grace, or supposedly, or no, Joseph Gordon-Levitt.
 
 [00:37:43] Norm:  
 Topher Grace

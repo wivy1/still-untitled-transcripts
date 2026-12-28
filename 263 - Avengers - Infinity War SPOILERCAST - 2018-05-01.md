@@ -1379,10 +1379,10 @@ The only thing that offends are people who want completed box sets because they'
 Yeah,
 
 [00:38:56] Norm:  
-It's like I'm waiting for. the last one.
+It's like I'm waiting for the last one.
 
 [00:38:57] Adam:  
-I will say I had one issue with I had one issue with the plotting of this movie. I thought that they redounded to the same plot device at three separate times, which was give me the Infinity Stone. No, the whole universe will destroy itself if you if I do. Give me the Infinity Stone. No, okay, I'm going to hurt someone you love. Okay, here's my Infinity Stone.
+I will say I had one issue with the plotting of this movie. I thought that they redounded to the same plot device at three separate times, which was give me the Infinity Stone. No, the whole universe will destroy itself if you if I do. Give me the Infinity Stone. No, okay, I'm going to hurt someone you love. Okay, here's my Infinity Stone.
 
 [00:39:17] Will:  
 Well,
@@ -1745,7 +1745,13 @@ What do you think? I'm curious what Josh Brolin wears for the mocap sessions. Is
 Well, that so. Norm pointed this out earlier, but like as Thanos got as the glove got more powerful, Thanos was wearing less and less clothing. The whole way through the movie.
 
 [00:50:37] Adam:  
-Oh, interesting. It's so I can't wait to see I can't wait to see more detailed shots of the filming gauntlet. I've not been a fan up till now, but now I'm a fan.
+Oh, interesting. It's so -
+
+[00:50:39] Will:  
+So, you know, a loincloth?
+
+[00:50:41] Adam:  
+I can't wait to see more detailed shots of the filming gauntlet. I've not been a fan up till now, but now I'm a fan.
 
 [00:50:53] Will:  
 You're ready to go.
