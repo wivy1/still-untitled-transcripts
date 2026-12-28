@@ -671,13 +671,13 @@ Probably yeah.
 I'll bet that comes from actual research.
 
 [00:21:58] Will:  
-The rich, rich, rich
+The Rich
 
 [00:21:58] Norm:  
-Parnell is
+Parnell
 
-[00:21:58] Will:  
-A steely-eyed rocket man.
+[00:21:59] Will:  
+Is a steely-eyed rocket man.
 
 [00:21:59] Adam:  
 I will tell you
