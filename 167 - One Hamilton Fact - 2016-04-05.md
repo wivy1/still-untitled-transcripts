@@ -824,7 +824,7 @@ Really?
 Devoted to Hamilton. One of which are from these comedy writers who have never seen the show and still are obsessed like you are.
 
 [00:21:55] Adam:  
-So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had drinks with a bunch of the writers from Big Bang Theory. Half of whom are totally obsessed with Hamilton and hadn't seen it. We talked about it then, and then Thursday night, I was in Los Angeles. I did Thrilling Adventure Hour, my friends Acker and Blacker's wonderful stage show at Largo. And again, it's most of what we were talking about backstage among everybody was Hamilton, Hamilton, Hamilton.
+So I will tell you, I had. Where was it? Jesus Christ! Where was I? I was. I had drinks with a bunch of the writers from Big Bang Theory, half of whom are totally obsessed with Hamilton and hadn't seen it. We talked about it then, and then Thursday night, I was in Los Angeles. I did Thrilling Adventure Hour, my friends Acker and Blacker's wonderful stage show at Largo. And again, it's most of what we were talking about backstage among everybody was Hamilton, Hamilton, Hamilton.
 
 [00:22:28] Norm:  
 I'll say that you know I was also on the fence about whether to listen to it before eventually seeing it. Listening to it helps so much more because it's so dense.

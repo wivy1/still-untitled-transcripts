@@ -800,7 +800,7 @@ Yeah.
 So I think in planar forms, and as I've said before, laser cutting, sewing, welding, carpentry - they're all the same thing. They're all moving planar forms together under certain rules and restrictions.
 
 [00:24:40] Norm:  
-2D objects and their 3D objects.
+2D objects and the 3D objects.
 
 [00:24:42] Adam:  
 Yeah, and that's I also when I first started playing with a laser cutter at ILM in '99, I felt like I was seeing an entirely new vista.

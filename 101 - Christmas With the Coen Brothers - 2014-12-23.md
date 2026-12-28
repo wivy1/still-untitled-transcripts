@@ -1595,7 +1595,7 @@ That's the thing. You can go to a bookstore. I'm sure they still exist.
 That's one of the things that I used to like. Well,
 
 [00:32:08] Adam:  
-You can go to real bookstores, and I mean non-chain bookstores like Dogeared Books in the Mission or Green Apple over in the Sunset, and find old copies. If someone has a favorite book, buy them a first edition of it. Yeah, that is a great. Gift. It's a lovely. I bought Julia a limited edition of only. They were only printed 50 books of this poem, " Morning in Suburbia," by her favorite poet. And I bought a. I bought one of the monographs signed by the poet, and it was not crazy, crazy expensive.
+You can go to real bookstores, and I mean non-chain bookstores like Dogeared Books in the Mission or Green Apple over in the Sunset, and find old copies. If someone has a favorite book, buy them a first edition of it. Yeah, that is a great gift. It's a lovely. I bought Julia a limited edition of only. They were only printed 50 books of this poem, " Morning in Suburbia," by her favorite poet. And I bought one of the monographs signed by the poet, and it was not crazy, crazy expensive.
 
 [00:32:38] Will:  
 Well, and I mean, we always talk about Etsy in this context.

@@ -479,7 +479,7 @@ Standing,
 Yes,
 
 [00:15:32] Will:  
-The arch of your foot serving as both a shock absorber and a rebound mechanism, so stores energy and then pushes it back up into the leg. Like the reason our bipedal walking is efficient is because the base of our brain basically does an incredible amount of math without any conscious thought whatsoever.
+The arch of your foot serving as both a shock absorber and a rebound mechanism, so it stores energy and then pushes it back up into the leg. Like the reason our bipedal walking is efficient is because the base of our brain basically does an incredible amount of math without any conscious thought whatsoever.
 
 [00:15:49] Norm:  
 Yeah, and the robots they are most of them were bipedal. The ones you know developed by Boston Dynamics because they are built to interact with our world because the world is made for us.
