@@ -1253,7 +1253,7 @@ What's going on in Toronto and Washington? Anything you can talk about?
 [unclear: Let’s see / Uh, uh, uh, uh, uh, let’s see. Um]. In Washington, I am meeting some amazing people, some colleagues, about some future plans, both for nation of makers, and for some other future plans about making, moving forward, and getting kids interested in making and building infrastructures for that sort of thing. And in Toronto, I'll be doing. I think I'll be seeing Guillermo del Toro under the auspices of a new potential venture. So I'm going to be interviewing him, and that interview should be available to the public after the next few months.
 
 [00:31:55] Will:  
-His his the pictures that you took in his LACMA. Exposition
+His his the pictures that you took in his LACMA exposition
 
 [00:31:59] Adam:  
 In the LACMA

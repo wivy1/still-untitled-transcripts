@@ -427,10 +427,10 @@ It can be competitive in terms of getting contracts. So,
 [00:11:27] Frank:  
 But that's such an upper echelon thing. Like for the base, like people that want to get started in effects, or people that want to just learn some pretty advanced things. All of the information is out there.
 
-[00:11:27] Adam:  
+[00:11:37] Adam:  
 It really is.
 
-[00:11:27] Frank:  
+[00:11:38] Frank:  
 And everybody shares all of their different ways of doing things because there's never one way to do everything.
 
 [00:11:41] Norm:  

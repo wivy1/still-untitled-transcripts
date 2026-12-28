@@ -110,10 +110,10 @@ Right, because I actually - a was an upside down v.
 Yeah, exactly.
 
 [00:02:25] Adam:  
-V was yeah. It
+V was yeah.
 
-[00:02:25] Will:  
-Just removed ambiguity from basic characters.
+[00:02:26] Will:  
+It just removed ambiguity from basic characters.
 
 [00:02:28] Adam:  
 Every letter was reduced to its critical line.
