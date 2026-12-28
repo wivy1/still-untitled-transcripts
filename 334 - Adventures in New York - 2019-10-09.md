@@ -965,7 +965,7 @@ Did you? Have you? Has the video gone up yet?
 It'll go up tomorrow.
 
 [00:25:19] Will:  
-Oh well, I don't want to spoil it, but there was a part of that costume that is my absolute favorite. That I think was like. Oh no,
+Oh well, I don't want to spoil it, but there was a part of that costume that is my absolute favorite that I think was like— Oh no,
 
 [00:25:24] Adam:  
 You can spoil it. Go ahead.

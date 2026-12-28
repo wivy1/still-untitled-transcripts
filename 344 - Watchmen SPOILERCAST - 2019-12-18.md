@@ -1556,7 +1556,7 @@ Yeah,
 And that's a good place as any to end.
 
 [00:46:43] Adam:  
-Well, It was Christmas, a Christmas miracle.
+Well, it was Christmas, a Christmas miracle.
 
 [00:46:46] Will:  
 Anything cool on the site this week, Norm? Maybe later this week.

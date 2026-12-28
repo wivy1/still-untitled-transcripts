@@ -41,7 +41,7 @@ That's exactly it.
 We had a tree trimming little tree trimming party.
 
 [00:00:29] Jen Schachter:  
-Oh, you're ahead of the game.
+Oh, we're ahead of the game.
 
 [00:00:31] Adam:  
 So Totoro. So now in our window is Totoro next to our Christmas tree.
