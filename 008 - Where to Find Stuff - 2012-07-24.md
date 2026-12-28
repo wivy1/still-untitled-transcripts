@@ -299,7 +299,7 @@ Yes, is all that's all thermoform.
 Awesome.
 
 [00:10:03] Adam:  
-Now that's a thermoplastic, PET, PETG, something like that. And it when you heat it up, it softens, and when it's no longer hot, it when it cools down and it hardens. So what you can do is you can make a form like a stormtrooper face, and take white plastic, heat it up until it's soft, put it over that form, and then draw a vacuum underneath, and the plastic will adhere. Well, not adhere. It will conform to the shape of the buck. The buck is what you form over.
+Now that's a thermoplastic, PET, PETG, something like that. And it when you heat it up, it softens, and when it's no longer hot, when it cools down and it hardens. So what you can do is you can make a form like a stormtrooper face, and take white plastic, heat it up until it's soft, put it over that form, and then draw a vacuum underneath, and the plastic will adhere. Well, not adhere. It will conform to the shape of the buck. The buck is what you form over.
 
 [00:10:31] Will:  
 Okay.

@@ -62,7 +62,7 @@ Well, I decided to finally muscle through and figure out how to put all the song
 Yeah, the fact that iTunes as a piece of software is the gateway between all the data on your mobile device and on your desktop device, which are made by the same company, like you have to convert it, and they want you to use iTunes Match, which I hate. Like the idea that they catalog your library and then have you download their version of the song with their bit rates, it's just it makes no sense to me.
 
 [00:03:33] Simone:  
-I feel Like overall, iTunes is such a weird program. Like especially that you're syncing your phone throughout iTunes. It's just like a remnant of an old infrastructure that really doesn't make sense.
+I feel like overall, iTunes is such a weird program. Like especially that you're syncing your phone throughout iTunes. It's just like a remnant of an old infrastructure that really doesn't make sense.
 
 [00:03:45] Norm:  
 Yeah, because they want people to stream, right? They want people to use the Apple Music with the bought Beats Music to do just that. It's even worse for me the other way around. Like I film a lot of video with my phone, Simone. I know you do too. But getting your photos and your video, like 15 20 minute long videos off of the phone onto a computer, they want you to use iCloud. They want you to send it up

@@ -62,7 +62,7 @@ No. That's also pretty old.
 Okay.
 
 [00:00:40] Adam:  
-I have just been. We've been getting our photos and art in line here at the house, pulling stuff out and having more stuff framed. There's never. It's never. It's - nothing's ever done.
+I have just been - we've been getting our photos and art in line here at the house, pulling stuff out and having more stuff framed. Nothing's ever done.
 
 [00:00:50] Will:  
 When you do the pictures of the big - the prints of the big pictures, do you print them yourself? Or do you send them out someplace?
