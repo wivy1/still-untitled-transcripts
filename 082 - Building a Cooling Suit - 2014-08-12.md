@@ -40,10 +40,10 @@ We’ve we've broken a few that way.
 [00:00:35] Will:  
 Um, yeah, it's it was a good Comic Con. We talked about that already, though.
 
-[00:00:35] Adam:  
+[00:00:39] Adam:  
 We did.
 
-[00:00:35] Will:  
+[00:00:40] Will:  
 What else did you guys do after we pod? Like, I left pretty much after the podcast. I went and walked the floor with Jamie, where people were really confused.
 
 [00:00:46] Adam:  

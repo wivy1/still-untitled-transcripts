@@ -658,10 +658,10 @@ Yeah. I mean, if you haven't read Batman Year One, Frank Miller's Batman origin 
 [00:17:10] Will:  
 I felt like they pulled some stuff from that for Batman Begins.
 
-[00:17:10] Adam:  
+[00:17:14] Adam:  
 They certainly did.
 
-[00:17:10] Will:  
+[00:17:15] Will:  
 Clearly lifted all the Carmine Falcone and all that stuff.
 
 [00:17:18] Adam:  

@@ -370,7 +370,7 @@ A bolt being slightly bad.
 [00:09:15] Adam:  
 Yeah.
 
-[00:09:15] Norm:  
+[00:09:18] Norm:  
 I think from him writing this because he has to write not only the problems that naturally come from how do you survive without enough food and come with ingenious ways, but also then incorporate new new challenges that just and then reverse engineer ways to solve that from writer perspective is incredible.
 
 [00:09:37] Adam:  
@@ -622,7 +622,7 @@ Is an endless backbreaking operation of moving
 [00:16:43] Will:  
 Yeah.
 
-[00:16:43] Adam:  
+[00:16:47] Adam:  
 Hundreds of trips of Martian soil, wetting it down, combining it, and doubling it with the soil he's already growing to get the bacterial growth. And he's going to grow in a way that you wouldn't ever farm because it'll deplete the soil. But all he needs is a you know a
 
 [00:17:03] Will:  
@@ -976,10 +976,10 @@ Start again. But there's a bit of a mutiny, and the mutiny is announced. By the 
 [00:25:37] Will:  
 That's awesome." Well, and then there's a moment. There's a moment as the Hermes is coming into Earth where.
 
-[00:25:37] Adam:  
+[00:25:42] Adam:  
 Hold on.
 
-[00:25:37] Will:  
+[00:25:43] Will:  
 Okay.
 
 [00:25:44] Adam:  

@@ -1324,10 +1324,10 @@ The setup, the first chapter, maybe chapter and a half of that is so. It is an u
 [00:41:01] Adam:  
 You have to read it.
 
-[00:41:01] Norm:  
+[00:41:02] Norm:  
 I’ll read it.
 
-[00:41:01] Adam:  
+[00:41:02] Adam:  
 So that we can do a cast on it because the thing about it is everything in it is technologically feasible now.
 
 [00:41:10] Will:  

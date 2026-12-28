@@ -1115,7 +1115,7 @@ And then we'll take the week between. I'll pull up an old episode of classic.
 There we go.
 
 [00:32:06] Norm:  
-Between Christmas and New Year's. I'll end with one story. At lunch today, we were chatting with a friend, and holiday parties are. We did our holiday party for our team, but a lot of holiday party going on. A lot of gift giving. We don't do a gift exchange really at tested. I think really tough to do, but overheard recent holiday party where they did a white elephant for 30 people. White elephant exchange gifts.
+Between Christmas and New Year's. I'll end with one story. At lunch today, we were chatting with a friend, and holiday parties are. We did our holiday party for our team, but a lot of holiday parties going on. A lot of gift giving. We don't do a gift exchange really at Tested. I think it'd be really tough to do, but overheard recent holiday party where they did a white elephant for 30 people. White elephant exchange gifts.
 
 [00:32:30] Will:  
 Those are bad gifts. Is that what the white elephant?
