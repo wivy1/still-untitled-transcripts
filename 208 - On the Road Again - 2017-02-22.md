@@ -287,7 +287,7 @@ So this is the first. Well, I guess you went out with Jamie for a short tour aft
 Just after, yeah, we wrapped MythBusters in I think November 11th, 2015, and I think by November 13th, we started a 32 city tour. So and that was the last tour with Jamie.
 
 [00:16:39] Will:  
-So this is the first time you're coming onto this having not. Been working on the show for like really really hard. Like usually, you work on the show really really hard, and then as soon as your show goes on hiatus, you would get on the bus and go go out on tour. This is the first time you've had like kind of a not a break, but you know you're you've not been going just balls to the wall right up until the moment that it's time to go. And do you think that that puts you in a position to maybe take more advantage of being away or?
+So this is the first time you're coming onto this having not been working on the show for like really really hard. Like usually, you work on the show really really hard, and then as soon as your show goes on hiatus, you would get on the bus and go go out on tour. This is the first time you've had like kind of a not a break, but you know you're you've not been going just balls to the wall right up until the moment that it's time to go. And do you think that that puts you in a position to maybe take more advantage of being away or?
 
 [00:17:07] Adam:  
 Yeah, that's a really good question. I was thinking about that. Yeah, MythBusters was such a constant constant brain suck of all of my faculties that I would find pockets of time to deal with upcoming tours while filming, but it was always sort of robbing from Peter to pay Paul in terms of my creative output, and you know it was trying to find the right spaces to be able to do those shifts.
