@@ -359,7 +359,7 @@ Etsy and eBay.
 Yeah,
 
 [00:10:13] Adam:  
-There is a Twitter Twitter account that I follow called For Exposure.
+There is a Twitter account that I follow called For Exposure.
 
 [00:10:17] Will:  
 Oh yeah, that's

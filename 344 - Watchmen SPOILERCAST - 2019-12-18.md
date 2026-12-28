@@ -185,7 +185,7 @@ Okay,
 What was that? Was it someone yelling?
 
 [00:03:37] Will:  
-Somebody's yelling. Yeah, somebody's yelling on the street. Sorry. They basically told the story of him going into interview this person and then sending him over to Caroll Spinney first. And he had taken off the top of Big Bird and was just wearing the legs and was resting. And he said. He said in the big bird voice, " Oh hi, how how are you?" And the reporter just started crying, just burst into tears, right?
+Somebody's yelling. Yeah, somebody's yelling on the street. Sorry. They basically told the story of him going into interview this person and then sending him over to Caroll Spinney first. And he had taken off the top of Big Bird and was just wearing the legs and was resting. And he said in the big bird voice, " Oh hi, how how are you?" And the reporter just started crying, just burst into tears, right?
 
 [00:03:57] Norm:  
 Yeah, certain people have that effect. I mean, it's the same. This year was also the year that we lost Peter Mayhew. So we're talking about character performers.
