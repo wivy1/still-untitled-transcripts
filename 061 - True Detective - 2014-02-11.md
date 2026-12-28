@@ -979,7 +979,7 @@ No, they do.
 [00:17:07] Norm:  
 They do.
 
-[00:17:07] Adam:  
+[00:17:08] Adam:  
 Do they? Because in the third episode, they don't say a word at all.
 
 [00:17:11] Will:  

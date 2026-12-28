@@ -25,10 +25,10 @@ Yes, and we've been here in Wellington now for just about a week.
 [00:00:16] Norm:  
 Just about a week.
 
-[00:00:16] Adam:  
+[00:00:18] Adam:  
 You’ve been here a little longer.
 
-[00:00:16] Norm:  
+[00:00:19] Norm:  
 Yeah, yeah. We are here working on some projects, but also covering, and this feels like visiting family members.
 
 [00:00:25] Richard:  

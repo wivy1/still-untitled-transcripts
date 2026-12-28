@@ -973,7 +973,7 @@ And long trails.
 [00:24:28] Adam:  
 And long.
 
-[00:24:28] Will:  
+[00:24:29] Will:  
 You can hike the length of the Andes in South America.
 
 [00:24:32] Adam:  

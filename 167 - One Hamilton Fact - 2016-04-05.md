@@ -473,7 +473,7 @@ When you get in the room with other people and they're, I mean, there's a lot. N
 Yeah.
 
 [00:11:12] Will:  
-But when you're in a room with 3D modeled avatars that that move and behave like an actual human, you know, it turns out it doesn't take that much body language to make something read as human. When Norm and I saw Oculus Touch, which just showed a wireframe head and wireframe frame hands, I realized within like 20 30 seconds of being in there that my brain was treating that wireframe as if it was a person,
+But when you're in a room with 3D modeled avatars that that move and behave like an actual human, you know, it turns out it doesn't take that much body language to make something read as human. When Norm and I saw Oculus Touch, which just showed a wireframe head and wireframe hands, I realized within like 20 30 seconds of being in there that my brain was treating that wireframe as if it was a person,
 
 [00:11:32] Adam:  
 Right?

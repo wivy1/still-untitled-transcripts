@@ -890,7 +890,7 @@ Tom Sachs's A Space Program. It's still at Yerba Buena Center for the Arts. If y
 Yeah, and even like the lobby and the cafe, it's all decked out.
 
 [00:29:11] Adam:  
-Absolutely, you get the full Sachs experience. Tom is, the world's been lucky this year. They've so far there's. Been four major Tom Sachs exhibits at the Noguchi Museum, the Brooklyn Museum, at the Jeffrey Deitch Gallery in New York, and now at Yerba Buena. And I think there's still another one. Oh yeah, he just had an exhibit in Japan.
+Absolutely, you get the full Sachs experience. Tom is, the world's been lucky this year. So far there's been four major Tom Sachs exhibits at the Noguchi Museum, the Brooklyn Museum, at the Jeffrey Deitch Gallery in New York, and now at Yerba Buena. And I think there's still another one. Oh yeah, he just had an exhibit in Japan.
 
 [00:29:30] Norm:  
 Wow, wow! Exploratorium. Our friend Herbie, who's our stage manager for our live show, he's telling me about an upcoming automata exhibit in November.

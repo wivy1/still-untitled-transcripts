@@ -1013,7 +1013,7 @@ The other thing we had talked about doing, you ended up using just ice sunk into
 Yes.
 
 [00:31:06] Will:  
-And the downside, it's funny, is we were walking. You guys were riding the cart back, and I was walking back with Phil Plait and Andy Weir, and we were talking about how how less efficient the your cooling system was again as soon as all the ice melted and it stopped being a phase change and just how much water, how much heat can the water absorb?
+And the downside, it's funny, as we were walking, you guys were riding the cart back, and I was walking back with Phil Plait and Andy Weir, and we were talking about how how less efficient the your cooling system was again as soon as all the ice melted and it stopped being a phase change and just how much water, how much heat can the water absorb?
 
 [00:31:23] Adam:  
 Yeah.

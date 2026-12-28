@@ -647,7 +647,7 @@ Would you like to know more?
 Commercials and stuff like that.
 
 [00:14:01] Adam:  
-Full of commercials and the over the top acting and the over the top dialogue. It's actually probably one of the most like, what do you call it, faithful adaptations from source material in terms of science fiction. And the movie it's is almost has this extra layer of comedy because you get to understand how
+Full of commercials and the over the top acting and the over the top dialogue. It's actually probably one of the most like, what do you call it, faithful adaptations from source material in terms of science fiction. And the movie almost has this extra layer of comedy because you get to understand how
 
 [00:14:19] Norm:  
 It’s dark.

@@ -305,7 +305,7 @@ And the pace at which it was moving indicated that it must have been lower to th
 Visually, they seem to move slower.
 
 [00:07:12] Norm:  
-Exactly. So, for this item, for this object to move this fast, it must have been closer. Okay, this helicopter flying over Soma, and then it disappeared. It went behind the Bay Bridge. It went under Treasure Island. Other side, it was gone. Tweeted about it. Check Twitter. And the most interesting thing was that it was spotted by people across California.
+Exactly. So, for this item, for this object to move this fast, it must have been closer. Okay, there's a helicopter flying over Soma, and then it disappeared. It went behind the Bay Bridge. It went under Treasure Island. Other side, it was gone. Tweeted about it. Check Twitter. And the most interesting thing was that it was spotted by people across California.
 
 [00:07:33] Will:  
 Yeah, that was the weird because people in Southern California saw it too.

@@ -338,7 +338,7 @@ So
 You are in good company.
 
 [00:15:23] Dave Miller:  
-So high pressure under the wing, low pressure on top of the wing, and at the tip of the wing, the high pressure wants to sneak around and come up onto top side, and that induces that energy into a vortex, a vorticity, and so that helps to prevent that leaking of the high pressure into low pressure.
+So high pressure under the wing, low pressure on top of the wing, and at the tip of the wing, the high pressure wants to sneak around and come up on the top side, and that induces that energy into a vortex, a vorticity, and so that helps to prevent that leaking of the high pressure into low pressure.
 
 [00:15:39] Will:  
 So does it increase like efficiency or something?
