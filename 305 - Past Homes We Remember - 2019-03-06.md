@@ -74,7 +74,7 @@ but it's also from the end of Cowboy Bebop. Every episode closes with " See a sp
 Well, there you go. See,
 
 [00:01:45] Norm:  
-[unclear: I I just have a / I just have the / I just have a]
+I just have a
 
 [00:01:46] Will:  
 It’s a common term of phrase,

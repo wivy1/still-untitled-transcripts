@@ -1331,7 +1331,7 @@ No, no, no. Actually, I think I had a contest against one of my kids. They were 
 The problem with the mixer and whipped cream is that you make butter half the time. Well, you can go too far.
 
 [00:36:33] Adam:  
-The line is very. The [unclear: bad] line is very small.
+The line is very small.
 
 [00:36:36] Will:  
 Avoid mixers and food processors and stuff like that when you're starting out. You probably don't need it. By the time you need it, you'll know.

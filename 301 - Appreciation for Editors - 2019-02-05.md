@@ -1190,7 +1190,7 @@ We made so they'd shot in a landmark courtroom in New Orleans, and then they rep
 Wow. Well, I guess that's I mean no better place to stop that
 
 [00:39:07] Norm:  
-[unclear: on / than] the radiators from the coldest part of the country right now.
+On the radiators from the coldest part of the country right now.
 
 [00:39:10] Will:  
 Yeah,

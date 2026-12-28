@@ -836,7 +836,7 @@ Right. Think about that for a minute. Oh, 36. Sorry, 35 was last year.
 That's cray cray. Yeah and it's still not only just - not only does it hold up; it's an exemplary example of film special effects. Still, it is something to be compared.
 
 [00:25:12] Will:  
-Well, it's - it is [unclear] the test of time.
+Well, it's - it is stood the test of time.
 
 [00:25:14] Adam:  
 Yeah.
