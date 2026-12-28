@@ -1595,7 +1595,7 @@ Yeah yeah we gotta go fast
 We’ve got about 10 15 minutes here.
 
 [00:37:47] Will:  
-We just did the second part in like two weeks. People love that. I mean, it all works on the end. Everything's happy at the end. Game over.
+We just did the second part in like two weeks. People love that. I mean, it all works out in the end. Everything's happy at the end. Game over.
 
 [00:37:53] Adam:  
 I want to talk about the hammer, but let's get to time travel first.

@@ -148,7 +148,7 @@ I had to bend this specific piece of aluminum. And I'd bought a specific piece o
 [00:05:53] Norm:  
 That's all right.
 
-[00:05:53] Adam:  
+[00:06:13] Adam:  
 Fits into what I'm building in a very specific way at three separate locations. So the size of this thing that I was bending had to be precise. So I test bent some aluminum that I had that was the same diameter in order to figure out my reference marks and my registration. That worked for me the first time I tried this build, but this time I had two different kinds of aluminum, and that meant that their bends behaved differently, even though I was using the same bender, because they had different types of ductility and springiness. And that meant that after I bent my hero piece of the only piece of aluminum I had, it was completely the wrong size. And then trying to fix it, I made it even worse.
 
 [00:06:55] Norm:  

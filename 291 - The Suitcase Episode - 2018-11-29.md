@@ -643,7 +643,7 @@ But we see all the engineers gathered around a single computer, and then we see 
 [00:18:07] Will:  
 So good.
 
-[00:18:07] Adam:  
+[00:18:22] Adam:  
 Mind blowing. We did that from billions of miles away.
 
 [00:18:27] Will:  

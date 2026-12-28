@@ -262,7 +262,7 @@ The Maker Faire. I keep wanting to say Comic Con because they feel quite similar
 [00:04:47] Unknown speaker:  
 Yeah.
 
-[00:04:47] Adam:  
+[00:05:01] Adam:  
 And that's something that I find really invigorating about moving around through Maker Faire and engaging with the fans.
 
 [00:05:07] Norm:  
@@ -787,7 +787,7 @@ And that's exactly it. Like like they're little kids and they see him and they'r
 [00:24:56] Adam:  
 Awesome.
 
-[00:24:56] Will:  
+[00:25:09] Will:  
 It is the best. And like those those people spend thousands of hours building these robots. They take them out. They drive them out into the crowd of people at Maker Faire, and it's got to be scary and exciting and all the all of the things. But it's one of my favorite things.
 
 [00:25:25] Adam:  

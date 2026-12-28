@@ -964,7 +964,7 @@ Yeah, you don't. You only need to tweak and tune, and that's part of the joy of 
 [00:24:07] Adam:  
 Right, right, right.
 
-[00:24:07] Norm:  
+[00:24:21] Norm:  
 So, but it's going through that AVS forum and saying, " Oh, am I going to turn setting to
 
 [00:24:25] Will:  

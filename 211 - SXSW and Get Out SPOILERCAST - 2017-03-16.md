@@ -55,7 +55,7 @@ I totally agree yeah and Austin man what so I stayed at the same hotel this time
 [00:03:30] Unknown speaker:  
 Yeah.
 
-[00:03:30] Adam:  
+[00:04:24] Adam:  
 Which I didn't get to see because I was too busy doing other stuff and I didn't know about it in time. But I'll see it soon, hopefully. Oh man, get to watch like original Muppeteers improvising and Jim Henson, those guys doing their incredible magic.
 
 [00:04:38] Will:  
