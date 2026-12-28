@@ -454,8 +454,8 @@ The Ok Go video is incredible. They shot it at half speed.
 [00:11:48] Adam:  
 Yes, I figured that out by myself.
 
-[00:11:48] Norm:  
-Really, and then yeah, and they rehearsed it. Guess how many times they had the rehearsal?
+[00:11:50] Norm:  
+Really, and then yeah, and they rehearsed it. Guess how many times they had to rehearse it?
 
 [00:11:54] Adam:  
 I'm going to guess 100 times.

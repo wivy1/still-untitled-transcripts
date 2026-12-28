@@ -16,7 +16,7 @@ I am Adam Savage,
 [00:00:09] Norm:  
 And I am just Norm.
 
-[00:00:09] Adam:  
+[00:00:12] Adam:  
 I’m the only one with a surname.
 
 [00:00:14] Will:  
@@ -358,8 +358,8 @@ I find among the things that I can't ever have too many of is you can't have too
 [00:11:01] Will:  
 And with lips and with -
 
-[00:11:01] Adam:  
-With lips. Not without. And you can't have too much parchment paper. Boy, that is one that like that changed our lives.
+[00:11:03] Adam:  
+With lips. And you can't have too much parchment paper. Boy, that is one that like that changed our lives.
 
 [00:11:09] Will:  
 Parchment and wax paper are both always haves.

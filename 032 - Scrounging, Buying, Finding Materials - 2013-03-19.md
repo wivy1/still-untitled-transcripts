@@ -847,7 +847,7 @@ Car parts and Graybar is fantastic. Fantastic source for weird stuff, especially
 [00:25:13] Will:  
 Oh yeah, that's a fantastic catalog.
 
-[00:25:13] Adam:  
+[00:25:14] Adam:  
 American Science and Surplus. Their mothership store is in Chicago. I have visited that store at least four separate times in my life. I love that place. I love their catalog. I've been buying from them for 25 years.
 
 [00:25:25] Will:  

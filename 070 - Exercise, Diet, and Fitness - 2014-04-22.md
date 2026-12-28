@@ -619,7 +619,7 @@ Yeah, it's just really it’s just a.
 [00:14:55] Norm:  
 Terrible truth. Eating healthy is expensive.
 
-[00:14:55] Will:  
+[00:14:56] Will:  
 Yeah, if you look in the cost per calorie, the outside edges of the grocery store are the most expensive places in the store.
 
 [00:15:02] Norm:  
