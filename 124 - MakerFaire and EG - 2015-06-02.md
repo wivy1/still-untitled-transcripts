@@ -527,7 +527,7 @@ A tooth belt. Yeah. So no grease on your pants. Like nothing to get hooked.
 I bought the very first bike with a belt, which is called the Ellsworth Ride. It was given to me as a birthday present, and then my current bike, the Trek District, actually has a belt. And the first bike I had, belt was terrible. I actually replace. I bought the chain kit and replaced it, but the Trek District. belt, fantastic.
 
 [00:16:55] Will:  
-Really? Yeah. And do do how do you handle gearing with that? Is there just internal gears in the hub?
+Really? Yeah. And how do you handle gearing with that? Is there just internal gears in the hub?
 
 [00:16:58] Adam:  
 I have a single speed.

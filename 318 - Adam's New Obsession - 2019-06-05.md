@@ -1115,13 +1115,7 @@ Tennant plays the demon. Probably. Yeah,
 Probably. David Tennant was the Doctor Who before the last one.
 
 [00:27:53] Adam:  
-Uh huh. And he was killed. He was Jessica Jones.
-
-[00:27:53] Unknown speaker:  
-Jessica Jones.
-
-[00:27:57] Adam:  
-Foil for a season.
+Uh huh. And he was killed. He was Jessica Jones' foil for a season.
 
 [00:28:00] Will:  
 Oh, right, right, right. The scary man at the second.

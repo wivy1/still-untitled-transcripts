@@ -38,7 +38,7 @@ What's going to happen? Where is the last day going to happen? Or can you say?
 No, it's going to happen here in San Francisco. It's not going to be. Yeah, this isn't like a big finish,
 
 [00:01:37] Will:  
-Unfortunately. not with a bang, but with a whimper.
+Unfortunately, not with a bang, but with a whimper.
 
 [00:01:40] Adam:  
 Yeah, it's lots of little details.

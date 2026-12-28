@@ -458,7 +458,7 @@ That's the thing about the interactive part that I think is very interesting.
 Oh no, go ahead.
 
 [00:10:39] Adam:  
-No, I just I feel like just given how much I love FaceTime and Skype, I feel like that interacting with other people in VR is more of a killer app to me than gaming.
+No, I feel like just given how much I love FaceTime and Skype, I feel like that interacting with other people in VR is more of a killer app to me than gaming.
 
 [00:10:52] Norm:  
 The social aspect.

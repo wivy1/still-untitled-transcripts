@@ -275,7 +275,7 @@ Oh, interesting.
 Okay.
 
 [00:05:53] Norm:  
-She starred in a movie on Netflix, that’s on Netflix called The Babysitter. where also a very tongue-in-cheek. Fun horror slasher movie.
+She starred in a movie on Netflix, that’s on Netflix called The Babysitter. where also a very tongue-in-cheek fun horror slasher movie.
 
 [00:06:02] Will:  
 Okay,

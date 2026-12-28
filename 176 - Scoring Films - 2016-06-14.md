@@ -773,7 +773,7 @@ We talked about Maskatron.
 We have talked about this, but yeah, I remember you could take the you could take like the covering off the arms and stuff and see the circuits inside the Six Million Dollar Man. Yeah, really cool.
 
 [00:19:50] Adam:  
-This is it's the tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon?
+This is it's the tested comments where I realized I was educated that it wasn't Michael Ironside who played Maskatron; it was John Saxon. Oh, who is an actor who you'd know from Enter the Dragon.
 
 [00:20:04] Will:  
 Oh right,

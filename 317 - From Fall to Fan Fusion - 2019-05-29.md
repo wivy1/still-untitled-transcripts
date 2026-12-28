@@ -626,10 +626,7 @@ I love.
 Tessa Thompson is so amazing in that film.
 
 [00:15:56] Will:  
-I love the Tessa Thompson scrapper Valkyrie when we first see her when she's. Obviously, hammered can't work her ship. Like it's so good.
-
-[00:16:00] Unknown speaker:  
-It's such a good moment.
+I love the Tessa Thompson scrapper Valkyrie when we first see her when she's obviously hammered, can't work her ship. Like it's so good.
 
 [00:16:07] Adam:  
 One of the problems that movies that try and play with that comedy, real stakes and comedy stakes, have is it's easy to lose track of what stakes I am supposed to care about. And amazingly, Ragnarok does never it never loses which stakes are important and which stakes are jokey. And yet Jeff Goldblum, while being ludicrous and ridiculous, is still a scary villain. He's still dangerous.
