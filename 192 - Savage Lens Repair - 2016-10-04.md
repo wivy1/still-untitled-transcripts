@@ -196,11 +196,11 @@ You used to be really, really bad about that when you were doing interviews. It 
 [00:06:23] Norm:  
 All the time, and there are words I know that
 
-[00:06:27] Unknown:  
-At the end of somebody interviewing someone from New Orleans, he'd be like, " Oh, Cher."
+[00:06:26] Adam:  
+At the end of somebody interviewing someone from New Orleans, he'd be like, "Oh, Cher."
 
-[00:06:29] Will:  
-[unclear: He’d say - / onset absent in Q/W]. He sounds like Gambit, basically.
+[00:06:31] Will:  
+He sounds like Gambit, basically.
 
 [00:06:33] Adam:  
 Zelig Zelig is a very powerful force.

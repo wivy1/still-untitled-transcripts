@@ -824,7 +824,7 @@ Because, like. It's like comfort of food is really important when you're. It's t
 Hmm. Yeah.
 
 [00:27:29] Adam:  
-But I'd love to hear. I'd love to hear stories in the comments of wind down techniques after long periods of travel and jet lag mitigation.
+But I'd love to hear stories in the comments of wind down techniques after long periods of travel and jet lag mitigation.
 
 [00:27:37] Norm:  
 And I gotta say, I know you're traveling a lot. We're all traveling a lot. Gotta find time to watch those shows. People are waiting for us to talk about Westworld.

@@ -857,7 +857,7 @@ Geek Chic,
 Geek Chic. Did do they make a Strider sword now?
 
 [00:21:24] Norm:  
-I'm not sure. They only bring the swords to conventions. They don't always sell them online.
+I'm not sure. They only bring the swords to conventions. They don't normally sell them online.
 
 [00:21:29] Adam:  
 So I meant to go over to their booth and then totally lost the plot because of all that. Oh, so the big EW party that happens at the end of every Comic Con.

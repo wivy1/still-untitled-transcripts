@@ -458,7 +458,7 @@ And have someone walk around behind us at conventions holding it up.
 Excellent.
 
 [00:16:11] Will:  
-All right. Anyway, so this is that was the worst segue ever. The. The unfolding of that story where like this was the part that grabbed me at first with this book. At first, I was going along. I was going along. Chinese Cultural Revolution is interesting. I'm learning stuff, but it's not. It's not. It's not gripped me. And then one of the main characters in the future timeline is exposed to this virtual reality game.
+All right. Anyway, so this is that was the worst segue ever. The unfolding of that story where like this was the part that grabbed me at first with this book. At first, I was going along. I was going along. Chinese Cultural Revolution is interesting. I'm learning stuff, but it's not. It's not. It's not gripped me. And then one of the main characters in the future timeline is exposed to this virtual reality game.
 
 [00:16:34] Adam:  
 Yeah.
@@ -737,7 +737,7 @@ And it didn't need to wrap it didn't have wrapped up nicely because
 no no
 
 [00:24:39] Norm:  
-and I'm happy that it didn't because the message at the end that the police chief and the the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
+and I'm happy that it didn't because the message at the end that the police chief and the professor Wang they talk about is that you know they may feel like bugs but guess what the bugs survive and so does a story of survival and human endurance
 
 [00:24:53] Adam:  
 I loved that take on it

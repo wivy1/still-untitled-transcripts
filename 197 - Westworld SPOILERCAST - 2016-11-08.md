@@ -1217,7 +1217,7 @@ Even though I still don't want this to be true, it would posit that his so Willi
 He's the troll. He’s the online troll.
 
 [00:33:59] Adam:  
-They describe to you. They describe to you the two the two polar ends of the visitor's morality. William is the one who has a moral compass and doesn't want to just. Rape or kill everything. Logan is the one who does and actively does kill lots and like screws every guy.
+They describe to you. They describe to you the two polar ends of the visitor's morality. William is the one who has a moral compass and doesn't want to just. Rape or kill everything. Logan is the one who does and actively does kill lots and like screws every guy.
 
 [00:34:15] Will:  
 He's the reason that team damage is not on by default in online shooters, and

@@ -278,10 +278,10 @@ It is theatrical in a way that is unexpected, and really really magnificent.
 Is it so? They took the motel and the structure is still the same, but all the rooms are now connected. And
 
 [00:06:56] Adam:  
-I'm not going to say anything. Just
+I'm not going to say anything about it.
 
 [00:06:57] Will:  
-You should just go.
+Just, you should just go.
 
 [00:06:57] Adam:  
 You should. It's really. It is literally worth a trip to Memphis to go.

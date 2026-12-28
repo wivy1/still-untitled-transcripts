@@ -140,16 +140,28 @@ Ate a lot of chicken wings.
 I'm going to do Rebecca's Quizotron.
 
 [00:04:10] Will:  
-Really? Yeah. For Sketchfest? Cool.
+Really?
+
+[00:04:11] Adam:  
+Yeah.
+
+[00:04:11] Will:  
+For Sketchfest? Cool.
 
 [00:04:13] Adam:  
 I'm doing lots of things for Sketchfest.
 
 [00:04:15] Will:  
-You're available.
+You're available, it turns out.
 
-[00:04:16] Adam:  
-It turns out. I'm doing. Yep. It turns out I am unemployed. Unemployment 2016. That's what we're doing here.
+[00:04:15] Adam:  
+I am. I'm doing - yep. It turns out I am unemployed. Unemployment 2016.
+
+[00:04:19] Will:  
+Hey, high five!
+
+[00:04:21] Adam:  
+That's what we're doing here.
 
 [00:04:22] Will:  
 Sorry, Norm.
@@ -1097,7 +1109,7 @@ We did. We did. And it's very entertaining how uncomfortable my crew was with ha
 It's good. It's good for them.
 
 [00:31:07] Adam:  
-Totally, totally. You know, it is. It's great to for me to kick off the season by by showing how the sausage gets made because we had such an incredible sausage factory there. You know, the crew. I said it on tour a million times, and it just bears repeating infinitely. MythBusters wasn't just Jamie and I; it was this cadre of 18 people in San Francisco. The crew, when we were running at full bore with Kari, Grant and Tory as well, was about 22 people. Still, an incredibly small crew by television standards, which means that everybody is a Swiss Army knife. Everybody is putting their all into what they're doing, and a good portion of the crew, like a farm team, started out as runners and interns and became producers and a camera people, b camera people, drone operators, and wonderful, wonderful. Experience to let them shine on the show.
+Totally, totally. You know, it is. It's great to for me to kick off the season by showing how the sausage gets made because we had such an incredible sausage factory there. You know, the crew. I said it on tour a million times, and it just bears repeating infinitely. MythBusters wasn't just Jamie and I; it was this cadre of 18 people in San Francisco. The crew, when we were running at full bore with Kari, Grant and Tory as well, was about 22 people. Still, an incredibly small crew by television standards, which means that everybody is a Swiss Army knife. Everybody is putting their all into what they're doing, and a good portion of the crew, like a farm team, started out as runners and interns and became producers and a camera people, b camera people, drone operators, and wonderful, wonderful. Experience to let them shine on the show.
 
 [00:32:04] Will:  
 That's all. I mean, it turns out the best way to make sure you get people who are reliable and awesome is to, you know, only hire people at the low level and train them into the awesome, amazing people that you want them to be.

@@ -161,10 +161,10 @@ Yeah. We live in a world of magic and wonder, Adam.
 So let's say not next week because you're on next week.
 
 [00:03:27] Will:  
-It's a pretty good book.
+It's a pretty good book. It's a pretty long book.
 
 [00:03:28] Norm:  
-It's a pretty long book. The week after is we'll do a book review, spoiler cast, book discussion on the three body problem.
+But the week after is, we'll do a book review, spoiler cast, book discussion on The Three-Body Problem.
 
 [00:03:35] Adam:  
 That's the 22nd, I believe.
@@ -245,7 +245,7 @@ Oh is there a signal signal
 We should really get a light starts flashing when it's time for Norm to segue
 
 [00:05:57] Norm:  
-It's the the sentiment that the Earth is flat, which apparently people still believe.
+It's the sentiment that the Earth is flat, which apparently people still believe.
 
 [00:06:03] Will:  
 Wait, what?

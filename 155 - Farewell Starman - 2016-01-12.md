@@ -662,7 +662,7 @@ Yeah. So edgy,
 Not edgy enough.
 
 [00:30:33] Adam:  
-I don't want to. I don't want to spoil. There's a couple of there's like a couple of amazing jaw dropping spit take jokes within this really poignant, beautiful coming of age. Pilot that I don't want to spoil, so I won't. But we'll include a link to that podcast on Tested, either with this or as soon as it's up.
+I don't want to spoil. There's a couple of there's like a couple of amazing jaw dropping spit take jokes within this really poignant, beautiful coming of age. Pilot that I don't want to spoil, so I won't. But we'll include a link to that podcast on Tested, either with this or as soon as it's up.
 
 [00:30:56] Norm:  
 What is name of the podcast?

@@ -1076,7 +1076,7 @@ It's not like the buildup of the old series of Roddenberry.
 Right.
 
 [00:29:37] Norm:  
-He did that to the Force, the use and and representation of Force powers when Kylo Ren holds the the blaster in the beginning in midair.
+He did that to the Force, the use and representation of Force powers when Kylo Ren holds the blaster in the beginning in midair.
 
 [00:30:04] Will:  
 You mean the bolt,
@@ -1517,19 +1517,19 @@ Flashback.
 That we're gonna see more about how Snoke Snoke lured Kylo Ren
 
 [00:40:33] Will:  
-Is Snoke enormous or was that just the Emperor's holo projection setting
+Is Snoke enormous or was that just the Emperor's holo projection setting?
 
 [00:40:36] Norm:  
-He's enormous
+I hope he's enormous.
 
-[00:40:36] Adam:  
-I hope he's enormous
+[00:40:37] Adam:  
+I hope he's enormous.
 
-[00:40:36] Norm:  
-That’s so cool.
+[00:40:38] Norm:  
+I hope he's enormous. That’s so cool.
 
 [00:40:39] Adam:  
-His face was one problem I had with the film
+His face was the one problem I had with the film.
 
 [00:40:41] Will:  
 Like all the jacked up scarring and stuff?

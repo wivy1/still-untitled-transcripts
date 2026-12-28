@@ -266,7 +266,7 @@ Poor confused Swede.
 Balls to the wall is an elevator governor.
 
 [00:08:02] Will:  
-Oh, I thought it was. I thought it was like the firewall on a throttle.
+Oh, I thought it was like the firewall on a throttle.
 
 [00:08:05] Simone:  
 We talked about this on the podcast before.

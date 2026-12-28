@@ -173,7 +173,7 @@ Right? The Internet of shit. There's a guy who's been tweeting. I follow it. I l
 It's a
 
 [00:04:02] Will:  
-Some of the most misguided. It's a high bar actually to get the worst stuff. Is you have to really work to find the. The terrible garbage.
+Some of the most misguided. It's a high bar actually to get the worst stuff. Is you have to really work to find the terrible garbage.
 
 [00:04:08] Norm:  
 The camera that's inside your fridge to look inside your fridge. Right.

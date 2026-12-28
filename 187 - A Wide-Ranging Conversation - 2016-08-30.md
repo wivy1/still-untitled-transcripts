@@ -79,10 +79,10 @@ Shitty robots. Not I. I Google translated a headline on a Spanish article, and i
 [00:05:39] Tom:  
 Well, make no mistake. My priority is making sculpture, and I will use whatever I have to get that job done. There's that. There's that line. You got to use what you got to get what you want. It's about shaking it, and I my the thing that saved sculpture saved my life. I was a I had a very troubled youth, and I discovered sculpture in my early 20s, and I had an instant success. I mean, it was a dozen years before I ever had an exhibition or my work left my studio, but I had an instant sense of self success.
 
-[00:05:39] Unknown speaker:  
-You knew this was what you were supposed to be doing.
+[00:06:21] Will:  
+Like, you knew that this was what you were supposed to be doing.
 
-[00:05:39] Tom:  
+[00:06:22] Tom:  
 I developed my own internal standards of excellence through sculpture instead of external ones, and so I will do whatever it takes. Now, all this storytelling about it is very important because it's a way of communicating the ideas behind the sculpture, and these are things that I'm thinking about as a person, as a sentient being, as someone who's witnessed the incredible racism in our country. I'm not going to use what I do. I'm not going to do what I do and not acknowledge the source. I'm not going to do what I do and not use it as an opportunity to talk about the larger problems that are bigger than the ones that I have. I I'm not African. I'm like an upper middle class Jew from Connecticut who went to college. But the art that inspires me. People ask, " Who are your favorite artists?" And they're all the artists of the diaspora. It's always James Brown or and Louis Armstrong in that tradition.
 
 [00:07:20] Will:  

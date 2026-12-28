@@ -670,11 +670,14 @@ In one.
 [00:24:45] Simone:  
 In one, he was one person, but he was a professional MMA fighter. So for one, like he had thighs of steel, and also. He would not show in any way that he was getting tired. Like I could see his neck starting to get really sweaty and him being like grunting, but he's like, " No, I got this. I got this." Yeah, it's just such a yeah. He had the spirit of a fighter.
 
-[00:25:09] [unclear speaker]:  
-You should have held a bell out in front of him.
+[00:25:07] Adam:  
+You should have held a bell out in front of him. You can ring the bell at any time.
 
-[00:25:09] Adam:  
-You can ring the bell at any time. No, I can't. You can ring out.
+[00:25:10] Norm:  
+Oh my God.
+
+[00:25:11] Adam:  
+You can ring out.
 
 [00:25:12] Simone:  
 But we were so we were riding down the harbor and I was like stop because the cast of Game of Thrones were getting off one of the boats and getting into a car their car and I was like stop turn around and I don't like I very rarely get starstruck and for one like I don't let myself get starstruck because I feel that it's a little bit I'm like a little bit too proud for it so I'm always playing it cool I was so not playing it cool like I ran up to Sir Davos and was like can I please please take a photo

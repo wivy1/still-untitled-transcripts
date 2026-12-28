@@ -1297,7 +1297,7 @@ Yeah.
 [00:25:29] Norm:  
 Here's what I recommend because not everyone's gonna be in San Francisco. Yeah, but go to conventions, go to cons. We were at a convention this past weekend, DesignerCon.
 
-[00:25:37] Unknown speaker:  
+[00:25:37] Adam:  
 Did you get my Christmas present there this weekend?
 
 [00:25:37] Norm:  
