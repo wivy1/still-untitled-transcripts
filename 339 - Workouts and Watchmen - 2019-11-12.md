@@ -473,7 +473,7 @@ Really,
 But Jamie is somebody who, when he talks to like people who study cognitive load and mental conditioning and stuff like that, I remember him 20 years ago saying, " I come up with all my best ideas during my workout, so I try to choose tedious, monotonous workouts that allow me to think about random shit." And studies totally bear this out that exercise is a fantastic way to let your brain kind of free fly.
 
 [00:11:30] Will:  
-Well, like I mean, it's the same as doing tedious work in the shop where you don't have to think about it; you just have to do it. Over mowing is great.
+Well, like I mean, it's the same as doing tedious work in the shop where you don't have to think about it; you just have to do it over. Mowing is great.
 
 [00:11:36] Adam:  
 Yeah,

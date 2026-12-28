@@ -923,7 +923,7 @@ We filmed a bunch of stuff. Yeah, we did. We're doing these short daily videos, 
 Did they like when you signed on for this trip? Did they have a like the contingency for if you get locked in the ice, or is that just a thing that couldn't have happened at this time of year with this kind of ship?
 
 [00:20:25] Norm:  
-Yeah, no, this ship would not get trapped. I mean, you could break a propeller, but then you have three massive propeller, or yeah, for three propellers. If you even broke one blade, they have replacement blades on board, and
+Yeah, no, this ship would not get trapped. I mean, you could break a propeller, but then you have three massive propeller, or yeah, four, three propellers. If you even broke one blade, they have replacement blades on board, and
 
 [00:20:36] Will:  
 So they'd have to like get down and scuba in and put a new blade on.
