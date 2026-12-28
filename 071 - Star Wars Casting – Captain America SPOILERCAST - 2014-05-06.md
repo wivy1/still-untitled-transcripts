@@ -17,7 +17,7 @@ Welcome to Still Untitled, the Adam Savage Project. I'm Will.
 I am Adam,
 
 [00:00:09] Norm:  
-and I'm Norm.
+And I'm Norm.
 
 [00:00:10] Will:  
 You did the contractions again. Like you guys leave me hanging with the contractions. I say I'm, and then you go with I am, and I am. And I'm just out here.
@@ -101,7 +101,7 @@ It wasn't as fast as typing with my thumbs now.
 No,
 
 [00:02:19] Will:  
-but I think I was probably more accurate overall.
+But I think I was probably more accurate overall.
 
 [00:02:21] Adam:  
 Right, because I actually - a was an upside down v.
@@ -113,7 +113,7 @@ Yeah, exactly.
 V was yeah. It
 
 [00:02:25] Will:  
-just removed ambiguity from basic characters.
+Just removed ambiguity from basic characters.
 
 [00:02:28] Adam:  
 Every letter was reduced to its critical line.
@@ -125,13 +125,13 @@ Yeah, and there was no uppercase lowercase distinction. You just swiped up befor
 It’s like pager code for nerds,
 
 [00:02:42] Will:  
-kind of, yeah. But then you also, I also had a hardware keyboard, so when I needed to write a real email or something, I would just plug in the real keyboard and jam it out.
+Kind of, yeah. But then you also, I also had a hardware keyboard, so when I needed to write a real email or something, I would just plug in the real keyboard and jam it out.
 
 [00:02:51] Adam:  
 Right, right,
 
 [00:02:51] Will:  
-and then they went to you know keyboards. The whole thing went to hell.
+And then they went to you know keyboards. The whole thing went to hell.
 
 [00:02:55] Norm:  
 Right, and then you had the PDAs that could recognize cursive writing, and now no one can even write cursive writing.
@@ -161,10 +161,10 @@ my dad actually - my dad had unbelievably beautiful handwriting. He was a real i
 Yeah, but there’s beauty in it.
 
 [00:03:16] Will:  
-there's - I could do that beautifully fast. And
+There's - I could do that beautifully fast. And
 
 [00:03:49] Norm:  
-don't you get frustrated? Like that's why people like you know writing within the lines and having really beautiful calligraphy. Yeah, it's really pretty.
+Don't you get frustrated? Like that's why people like you know writing within the lines and having really beautiful calligraphy. Yeah, it's really pretty.
 
 [00:03:58] Adam:  
 It is. It is absolutely gorgeous. And I'm a huge - you know - I respect greatly lovely handwriting. It's funny. Both my wife and I love each other's handwriting, but deride our own. Maybe that means we're meant for each other.
@@ -194,10 +194,10 @@ Okay,
 John Moe, who's the ethicist of the New York Times? John Moe, who's
 
 [00:04:25] Will:  
-well, he's the is he the ethicist or is he the
+Well, he's the is he the ethicist or is he the
 
 [00:04:28] Adam:  
-he's the new ethicist? Randy Cohen is no longer.
+He's the new ethicist? Randy Cohen is no longer.
 
 [00:04:30] Will:  
 Okay, I thought he used to be the ombudsman or something, right?
@@ -212,7 +212,7 @@ He's written a bunch of books. He's an interviewer.
 Yeah,
 
 [00:04:40] Will:  
-absolutely. A person of note.
+Absolutely. A person of note.
 
 [00:04:41] Adam:  
 A person of note. A wonderful, wonderful mind. John Moe, who is the host of the awesome NPR show Wits, on which I have appeared singing as Gollum on the phone when Neil Gaiman called me up and asked me to
@@ -362,7 +362,7 @@ Norm didn't. Norm grew up in well, he grew up in the Valley of the Nerds
 here, yes,
 
 [00:08:46] Will:  
-and it was a positive. Yeah,
+And it was a positive. Yeah,
 
 [00:08:49] Adam:  
 man, it sucked for us back in those days.
@@ -389,7 +389,7 @@ nobody's life is linear. It looks linear when you write it out as a story, like 
 Yeah, well, the first noble truth of the Buddha holds true: is everyone suffers, and no one's having an easier time of it, even if it appears to you from the outside. And
 
 [00:10:22] Norm:  
-it's just easier for those communities to find each other.
+It's just easier for those communities to find each other.
 
 [00:10:25] Adam:  
 And now with the internet, it is that is exactly right. That that's what has happened is those marginalized communities are not so marginalized when you go to Pinterest and find 55 other pre 1920s Zippo collectors.
@@ -416,10 +416,10 @@ Oh, reclaiming your childhood is a fun activity.
 I was actually the other night looking not only at Six Million Dollar Man to find that all of the roll-up arm flesh on the old Six Million Dollar Man - it's
 
 [00:11:09] Will:  
-all gone. Yeah,
+All gone. Yeah,
 
 [00:11:10] Adam:  
-but the one that I wanted was the Maskatron, which had Michael Ironside’s face, Oscar Madison’s, Oscar Goldman.
+But the one that I wanted was the Maskatron, which had Michael Ironside’s face, Oscar Madison’s, Oscar Goldman.
 
 [00:11:19] Will:  
 Oscar Goldman. I know that because of the 40-year-old virgin.
@@ -437,7 +437,7 @@ The Oscar Goldman Maskatron and the Steve Austin Maskatron.
 Yeah,
 
 [00:11:28] Adam:  
-that was really cool.
+That was really cool.
 
 [00:11:28] Will:  
 That’s amazing.
@@ -482,7 +482,7 @@ Oh, this first series of first -
 No,
 
 [00:12:44] Will:  
-all the way through?
+All the way through?
 
 [00:12:44] Adam:  
 everyone that's ever at least as of 10 years ago. The last time I was in his house at that point. He had every Star Wars figure ever made.
@@ -530,7 +530,7 @@ She's great.
 Yeah,
 
 [00:13:38] Will:  
-yeah.
+Yeah.
 
 [00:13:38] Adam:  
 We’ll see her at Comic Con.
@@ -548,7 +548,7 @@ You’ll be doing a w00tstock at Comic Con.
 Yes, yes,
 
 [00:13:44] Norm:  
-yes. And by the time people listen to this, if they're in the Bay Area, you'll also be at Maker Faire.
+Yes. And by the time people listen to this, if they're in the Bay Area, you'll also be at Maker Faire.
 
 [00:13:48] Adam:  
 I will also be at Maker Faire, speaking on Sunday in the middle of the day. I'm not sure exactly which time, but Sunday in the middle of the day.
@@ -638,7 +638,7 @@ So we talked about the new set of the new trilogy.
 Yes,
 
 [00:15:14] Will:  
-a few. I guess last year, maybe the year before. At this point,
+A few. I guess last year, maybe the year before. At this point,
 
 [00:15:14] Adam:  
 J. J. Abrams directing.
@@ -668,13 +668,13 @@ But they've announced the casting, and of
 course the casting and the big reveal that we were all, I think, fairly confident of is that Harrison Ford, Carrie Fisher, and Mark Hamill. Are making a return as well as Kenny Baker as R2-D2, Anthony Daniels as C-3PO, and I'm very pleased about this. Peter Mayhew as Chewbacca.
 
 [00:16:06] Norm:  
-who is at the reading.
+Who is at the reading.
 
 [00:16:08] Adam:  
 Yes,
 
 [00:16:08] Norm:  
-so they released
+So they released
 
 [00:16:09] Adam:  
 So there’s a picture of all of them plus the new cast, including Adam Driver from Girls. Yep. Is it Max von Sydow?
@@ -692,7 +692,7 @@ He’s not in the picture. He’s the only one that’s on the picture, but not 
 We presume -
 
 [00:16:21] Norm:  
-he is probably the villain.
+He is probably the villain.
 
 [00:16:23] Adam:  
 including R2-D2 in the crate, and I have personally packed R2-D2 into that crate.
@@ -701,7 +701,7 @@ including R2-D2 in the crate, and I have personally packed R2-D2 into that crate
 Wow.
 
 [00:16:23] Adam:  
-that is the -
+That is the -
 
 [00:16:29] Will:  
 Oh, that’s the R2-D2 box?
@@ -728,7 +728,7 @@ Andy Serkis.
 Andy Serkis.
 
 [00:16:41] Will:  
-in a role yet to be determined.
+In a role yet to be determined.
 
 [00:16:44] Adam:  
 I, you know, the thing that a lot of people fail to understand because Andy Serkis is so amazing as a physical performer, and there's only a few people like that, like Doug Jones, who has been in a million movies as characters you are very familiar with. Andy Serkis is, in addition to being an incredible physical performer, he played King Kong in King Kong. He played Gollum in the Lord of the Rings,
@@ -740,7 +740,7 @@ Caesar in Planet of the Apes.
 Caesar in Planet of the Apes, both the previous one and the one that's just coming out. He's a brilliant actor. So whether or not he is a virtual character or Andy Serkis himself, he's a phenomenal, amazing actor who I would see in a movie. I’d see him on stage. I’d see him -
 
 [00:17:24] Norm:  
-in anything. Oh, on stage for sure. He was in the Prestige. He played -
+In anything. Oh, on stage for sure. He was in the Prestige. He played -
 
 [00:17:28] Adam:  
 Really?
@@ -749,7 +749,7 @@ Really?
 David Bowie’s assistant, Tesla’s assistant. Huh. And so there’s been some analysis.
 
 [00:17:35] Adam:  
-he's in Inkheart with Brendan Fraser as the villain, and he's terrific in that. It’s not that awesome a movie, but -
+He's in Inkheart with Brendan Fraser as the villain, and he's terrific in that. It’s not that awesome a movie, but -
 
 [00:17:41] Norm:  
 But the performance. So these actors are all there, and there was a new cast of young actors.
@@ -758,7 +758,7 @@ But the performance. So these actors are all there, and there was a new cast of 
 Yes,
 
 [00:17:48] Norm:  
-you mentioned -
+You mentioned -
 
 [00:17:49] Adam:  
 Adam Driver,
@@ -797,7 +797,7 @@ Frances Ha is Noah Baumbach’s new film with Greta Gerwig. They wrote it togeth
 Wonderful. I mean, there's the speculation now is exactly who these people may be playing,
 
 [00:18:47] Adam:  
-right?
+Right?
 
 [00:18:48] Norm:  
 And there was some analysis and taking it. It's fun to ponder and. Analyze the one photo.
@@ -809,10 +809,10 @@ Yes.
 You see, there was that story looking, like picking out the seating arrangements and
 
 [00:19:01] Adam:  
-right. Is there something to it? Are these the Sith,
+Right. Is there something to it? Are these the Sith,
 
 [00:19:04] Will:  
-exactly? They have to be when they stage that photo. Somebody.
+Exactly? They have to be when they stage that photo. Somebody.
 
 [00:19:09] Norm:  
 Well, they said not staged.
@@ -824,7 +824,7 @@ Okay. When J. J. Abrams is looking at the way they're arrayed, he has to be thin
 io9 I think had this story, and it's true in past when you do these first reads, like script reads, you kind of pair the people who are going to be in conversation with one another close to each other,
 
 [00:19:35] Adam:  
-yeah,
+Yeah,
 
 [00:19:37] Norm:  
 and because you can have movies where two leads rarely encounter another, so there is an actress sitting between Harrison Ford and Carrie Fisher, and so the speculation is: is this young actress going to play their daughter?
@@ -833,7 +833,7 @@ and because you can have movies where two leads rarely encounter another, so the
 Right. Oh yeah,
 
 [00:19:52] Norm:  
-and just based on that assumption, then they propagate like how you could have all the other relationships in the movie
+And just based on that assumption, then they propagate like how you could have all the other relationships in the movie
 
 [00:19:58] Will:  
 Daisy Ridley, I think, right?
@@ -866,7 +866,7 @@ The question is whether that's going to be the same characterization that he has
 Well, I mean, obviously -
 
 [00:21:16] Norm:  
-he’s -
+He’s -
 
 [00:21:16] Adam:  
 30 years later.
@@ -890,7 +890,7 @@ Yeah. Well, who says? And you know, who Adam Driver could be Han Solo's kid too.
 Could be.
 
 [00:22:45] Will:  
-right.
+Right.
 
 [00:22:45] Adam:  
 Could be.
@@ -908,7 +908,7 @@ I mean - Just because he has dark hair and white light skin doesn't mean he's ki
 It's so funny when I read all that speculation. Personally, I understand the excitement and the desire to speculate. I look at that and I think, oh, cool. Eventually, I'll find out what those people are doing. I mean, then I literally move my brain to the next thing,
 
 [00:23:08] Will:  
-and that's where I like. I went through the. We've done this before. Yeah. We have walked this path before, and we all know how that ended up.
+And that's where I like. I went through the. We've done this before. Yeah. We have walked this path before, and we all know how that ended up.
 
 [00:23:16] Norm:  
 It's not going to be like that.
@@ -1001,13 +1001,13 @@ Yeah.
 But this Captain America film,
 
 [00:25:13] Will:  
-it’s great.
+It’s great.
 
 [00:25:15] Adam:  
 Chris Evans, is so good and so genuine. He and Scarlett Johansson have a bunch of some complicated things to act out -
 
 [00:25:27] Norm:  
-when they're driving in the car. Yeah, and they have a scene about you know his first kiss.
+When they're driving in the car. Yeah, and they have a scene about you know his first kiss.
 
 [00:25:27] Will:  
 Yeah,
@@ -1025,7 +1025,7 @@ That was so heart wrenching.
 Yeah,
 
 [00:25:46] Adam:  
-really, just every moment.
+Really, just every moment.
 
 [00:25:47] Norm:  
 And she like, recognizes him again.
@@ -1034,16 +1034,16 @@ And she like, recognizes him again.
 I could do. I could do without the. Without the actual Winter Soldier thing of like it's your best buddy, that whole bit struck me as like. eh.
 
 [00:26:00] Norm:  
-and did you know that going into the movie?
+And did you know that going into the movie?
 
 [00:26:02] Adam:  
 No,
 
 [00:26:03] Norm:  
-and a lot of people in both times I watched it, a lot of the people who don't read comics, it was a genuine surprise, and I thought they did a good job with the Smithsonian having the exhibit,
+And a lot of people in both times I watched it, a lot of the people who don't read comics, it was a genuine surprise, and I thought they did a good job with the Smithsonian having the exhibit,
 
 [00:26:03] Adam:  
-right?
+Right?
 
 [00:26:03] Norm:  
 Kind of remind people of that character.
@@ -1073,10 +1073,10 @@ But I like I thought that the villain was the I thought he was the worst part of
 Yeah,
 
 [00:26:42] Will:  
-he was just kind of a one note villain
+He was just kind of a one note villain
 
 [00:26:45] Adam:  
-exactly
+Exactly
 
 [00:26:45] Will:  
 without the Bucky Barnes connection.
@@ -1088,7 +1088,7 @@ Yeah, it wasn't that interesting.
 Yeah,
 
 [00:26:49] Adam:  
-a villainy.
+A villainy.
 
 [00:26:49] Will:  
 But the interesting thing was everything else that happened around that. The downfall of S.H.I.E.L.D., the commentary on our surveillance state.
@@ -1100,7 +1100,7 @@ When so big spoiler when Nick Fury dies, I turned to my friend and we both laugh
 Yeah, totally. Everybody knew. Everybody knew,
 
 [00:27:09] Norm:  
-or the Avengers two, right?
+Or the Avengers two, right?
 
 [00:27:09] Adam:  
 Right, right, exactly.
@@ -1121,7 +1121,7 @@ Yes, that was a great car chase scene.
 Really, really, really great. But -
 
 [00:27:21] Norm:  
-they got Robert Redford to say " Hail Hydra," which wow! Things you never thought that Robert Redford would ever say in a movie.
+They got Robert Redford to say " Hail Hydra," which wow! Things you never thought that Robert Redford would ever say in a movie.
 
 [00:27:27] Will:  
 Well, and they did like you watched that movie and you saw the narrative points in the future as you're watching. There were no surprises in the third act of that movie, right? When you saw those three helicarriers, you're like, " Well, that's going to be bad for somebody." This is clearly not the way for the future of humanity. But it was so it's so well put together. Well, and it's so it's such a it was I just it was a very pleasant movie for me.
@@ -1130,7 +1130,7 @@ Well, and they did like you watched that movie and you saw the narrative points 
 So I'm going to also go back to. A convention that I think about action movies, which is one of the things I didn't like about Thor, is Thor started out, the original Thor,
 
 [00:27:50] Will:  
-yeah,
+Yeah,
 
 [00:27:50] Adam:  
 with way too much ridiculous exposition, right? Literally oh, there's an anomaly. Quick, drive to it. I didn't give up four college credits. Sort of everyone, every character is literally like no dots on a line, explicating who they are and where, how they feel about the situation. It feels so formulaic, exhausted. Whereas Winter Soldier, first 20 lines, which carries you like probably 15 minutes into the movie, the first 20 lines, all of them are great. All of them.
@@ -1148,7 +1148,7 @@ He didn't jump. Did he have a parachute?
 Yeah,
 
 [00:28:38] Will:  
-yeah.
+Yeah.
 
 [00:28:40] Adam:  
 No, he didn't. What about that nurse and the thing? I don't know about that. You know, the dialogue between him and Scarlett Johansson, Black Widow. All of it. Pithy, sweet, funny.
@@ -1172,13 +1172,13 @@ Well, but so it sets that up really well. It wasn't so actiony as to be exhausti
 No,
 
 [00:29:19] Will:  
-like by the end of Iron Man three, I just wanted to take a nap because I'd seen like 65 robot suits beat the shit out of each other.
+Like by the end of Iron Man three, I just wanted to take a nap because I'd seen like 65 robot suits beat the shit out of each other.
 
 [00:29:25] Adam:  
 Well,
 
 [00:29:25] Will:  
-and I was good. Like I had all I needed.
+And I was good. Like I had all I needed.
 
 [00:29:27] Adam:  
 And Winter Soldier has a couple of really nice, graceful pauses in the film where things slow way down. And you know, my favorite example of that is a great movie, Midnight Run, with Charles Grodin and Robert De Niro, which, if you haven't seen it, one of the great road comedies of all time. And it includes in the middle. I won't spoil it. It includes in the middle a movie-stopping sequence. Of Robert De Niro's character confronting his past, that totally has nothing to do with the plot of the movie, and is magically, perfectly placed to kind of pull you out of the plot and then put you back.
@@ -1187,7 +1187,7 @@ And Winter Soldier has a couple of really nice, graceful pauses in the film wher
 It’s like a little one act play in the middle of the film. Yeah,
 
 [00:30:09] Adam:  
-yeah, and those moments of pause really allow you to again fall in love with the characters, so you're more invested to the end.
+Yeah, and those moments of pause really allow you to again fall in love with the characters, so you're more invested to the end.
 
 [00:30:16] Will:  
 I -
@@ -1217,7 +1217,7 @@ The second unit director was also the fight coordinator, which is I can't rememb
 Yeah,
 
 [00:30:48] Adam:  
-he was both directing them and choreographing them. They really had. I mean, I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
+He was both directing them and choreographing them. They really had. I mean, I like to. Point out Michael Bay is a classic director who you have no idea where you are in physical space through most of a Michael Bay film. Yeah, just cut, cut, cut, cut, cut, cut, cut.
 
 [00:31:01] Will:  
 It’s like MTV.
@@ -1250,28 +1250,28 @@ They didn’t kill that many people, Adam. It's okay.
 It was also really cool. The Winter Soldier, which is clearly a build up to the next one of the Avengers movies or the third Captain America movie,
 
 [00:31:41] Adam:  
-yeah.
+Yeah.
 
 [00:31:41] Norm:  
 Just his makeup on the arm, the bionic arm,
 
 [00:31:51] Adam:  
-yeah,
+Yeah,
 
 [00:31:51] Norm:  
-was really using new special effects. Techniques, also
+Was really using new special effects. Techniques, also
 
 [00:31:51] Adam:  
-was it? It wasn’t just CG.
+Was it? It wasn’t just CG.
 
 [00:31:57] Norm:  
 It wasn't. No, no, practical arm,
 
 [00:31:59] Adam:  
-really,
+Really,
 
 [00:31:59] Norm:  
-for many of the shots, and it was lightweight, and they, the way they chromed it, was all new.
+For many of the shots, and it was lightweight, and they, the way they chromed it, was all new.
 
 [00:32:03] Adam:  
 It's funny because I don't know if did Legacy Effects do it?
@@ -1292,7 +1292,7 @@ And I got a tour of the armor trailer. So this full trailer of like you know 75 
 It looks so
 
 [00:32:53] Adam:  
-it totally. I thought it was CG. I totally thought. It’s great.
+It totally. I thought it was CG. I totally thought. It’s great.
 
 [00:32:53] Norm:  
 It’s a prosthetic.
@@ -1301,7 +1301,7 @@ It’s a prosthetic.
 How did they get the actor to let him cut their cut his arm off? That's the question I had. So, I mean, here's to tie this all back to Star Wars. The Disney owns Marvel and has done a wonderful job with the bits of the franchise that they own,
 
 [00:33:15] Adam:  
-and letting great people helm the stuff, like letting Joss Whedon run the Marvel universe, and putting great directors in charge of the individual films.
+And letting great people helm the stuff, like letting Joss Whedon run the Marvel universe, and putting great directors in charge of the individual films.
 
 [00:33:24] Will:  
 Well, and but also very being. I mean, let's be clear. They are doing this so they make a shitload of money on it. There is no doubt, but they. It seems like someone at least appreciates that the best way to make a lot of money with that and make it last forever
@@ -1310,7 +1310,7 @@ Well, and but also very being. I mean, let's be clear. They are doing this so th
 Yes.
 
 [00:33:39] Will:  
-is to keep the quality level very high and keep you know keep producing stuff that people are excited about and want to see rather than just shoveling out the latest dreck. So I'm really optimistic that we see a Star Wars universe that is fleshed out in the same way where we see the you know I don't think they'll do exactly the same thing where we see constant, you know, a three-year cycle between main movies with some side projects on the side. But I wouldn't be averse to seeing interesting characters in Star Wars get their own movies and have the opportunity to tell their own stories.
+Is to keep the quality level very high and keep you know keep producing stuff that people are excited about and want to see rather than just shoveling out the latest dreck. So I'm really optimistic that we see a Star Wars universe that is fleshed out in the same way where we see the you know I don't think they'll do exactly the same thing where we see constant, you know, a three-year cycle between main movies with some side projects on the side. But I wouldn't be averse to seeing interesting characters in Star Wars get their own movies and have the opportunity to tell their own stories.
 
 [00:34:12] Adam:  
 Totally agree.

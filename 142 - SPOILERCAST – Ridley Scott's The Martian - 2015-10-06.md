@@ -50,7 +50,7 @@ I might put this actually. I might put that at the end actually because we have 
 That's what we all have. Our own different versions of it.
 
 [00:02:17] Will:  
-right. Every inching toward rage and serenity is where I go. Anyway, we saw The Martian last night.
+Right. Every inching toward rage and serenity is where I go. Anyway, we saw The Martian last night.
 
 [00:02:23] Adam:  
 Holy cow!
@@ -116,7 +116,7 @@ It was what I. It was what I. As somebody who was a fan of the book, it was exac
 Well, so let's start. This is a spoiler cast. Yeah,
 
 [00:03:47] Will:  
-yeah. We're just going to. I mean,
+Yeah. We're just going to. I mean,
 
 [00:03:49] Norm:  
 we liked the movie. Yeah, love the movie. We told you to watch it last week,
@@ -137,7 +137,7 @@ All right.
 So we're going to start out by doing some
 
 [00:04:01] Will:  
-yeah non spoilers,
+Yeah non spoilers,
 
 [00:04:02] Adam:  
 non spoilers, and then we'll get to spoilers.
@@ -158,7 +158,7 @@ Yeah.
 they really they got the right psi for the suits,
 
 [00:04:07] Adam:  
-yeah.
+Yeah.
 
 [00:04:07] Will:  
 Because the current suits that they use on the space station usually around four psi; it's real low
@@ -173,10 +173,10 @@ by our standards. That's all. I mean there is a lot of attention to detail. The 
 that Dava
 
 [00:04:07] Will:  
-yeah,
+Yeah,
 
 [00:04:07] Adam:  
-yeah,
+Yeah,
 
 [00:04:07] Will:  
 is working on,
@@ -188,7 +188,7 @@ which is a you know when you look at the screenshots and the photos, the product
 This is FBFX out of London,
 
 [00:04:42] Norm:  
-right? And so you have these the big dome, and so they look you know from one sense they look like very Hollywood science fiction space suits, not like at all the EM the EVA suits, EMUs.
+Right? And so you have these the big dome, and so they look you know from one sense they look like very Hollywood science fiction space suits, not like at all the EM the EVA suits, EMUs.
 
 [00:04:54] Adam:  
 although the EVA suits,
@@ -215,7 +215,7 @@ This film was clearly made in deep cooperation with NASA, and I believe I've bee
 I mean, if anything, the big leap is the thing that happens in the opening scene of the film, which is the windstorm, the atmospheric even. And Andy Weir admits this as well. The atmospheric pressure on Mars probably not high enough to have the kind of windstorm that's going to cause the kind of damage that caused the accident, left him stranded in the first place. After that, though,
 
 [00:06:32] Norm:  
-yeah, and you do something from a dramatic standpoint. You know, when you are reading the book, we love The Martian because it is an exercise in one solving one problem after another, and to get that type of thing across in under two hour film is difficult. And while there are montage sequences of problem solving, the Ridley and the writer does allow Matt Damon to verbalize and give you enough science. So even if you didn't read the book, you get the sense that he's doing the math, and it's not just spewing nonsense; it's real math, real problem solving.
+Yeah, and you do something from a dramatic standpoint. You know, when you are reading the book, we love The Martian because it is an exercise in one solving one problem after another, and to get that type of thing across in under two hour film is difficult. And while there are montage sequences of problem solving, the Ridley and the writer does allow Matt Damon to verbalize and give you enough science. So even if you didn't read the book, you get the sense that he's doing the math, and it's not just spewing nonsense; it's real math, real problem solving.
 
 [00:07:04] Will:  
 Yeah, but I hesitate. Like this isn't a science movie, right? I mean, it is a science movie, but it's a. It stands alone. The science is what makes it plausible and believable, and gives it weight that makes it feel like the greatest adventure story of mankind's ever had, rather than, you know, a science fiction like tale of survival, right? Like there's a difference between a movie like Wild, which is about a harrowing human story, and the pulpy kind of tales of survival from the '50s. You know what I mean. And this feels more like something that that is real that could happen to a real person.
@@ -233,7 +233,7 @@ in the fantasy sense.
 I mean, that was the appeal of the book to me.
 
 [00:07:52] Norm:  
-Yes, right, absolutely, right. It's the human. It the problem solving is a big part of it from an intellectual standpoint, and then from an emotional standpoint, one of the reasons you connect not only with. Mark Watney, but also the people of Earth, all of the people of Earth rallying behind him, is what connection means.
+Yes, right, absolutely, right. It's the human. It the problem solving is a big part of it from an intellectual standpoint, and then from an emotional standpoint, one of the reasons you connect not only with Mark Watney, but also the people of Earth, all of the people of Earth rallying behind him, is what connection means.
 
 [00:08:07] Adam:  
 It's also that there is the character. It's a terrific character, Watney. He's a specialist, but not a super specialist. He knows a little bit about a lot of things. He is, as Raymond Chandler would say, about the proper hero of a story. It wouldn't be an adventure if it did not happen to someone fit for adventure, and Watney is so ready for this challenge. Even he doesn't realize how ready he is. And I said this on the podcast before, but Chris Hadfield said there is no other fictional telling of space stuff that gets so perfectly the mind of an astronaut,
@@ -260,7 +260,7 @@ Now we're
 hearing things. We're hearing Lewis tell their situation. Okay, this makes a lot of sense in the books, but just show it.
 
 [00:09:49] Will:  
-The other thing that I thought was really interesting, just from a technical standpoint, is it seemed like they used diegetic cameras a lot. And I am not sure if that's the right term for this. That diegetic might only apply to audio, but the cameras that exist in the universe in the world, either as the things that he's using the console with the gimbal mounted shoulder camera on the spacesuit. Or presumably something facing the inside of. his suit.
+The other thing that I thought was really interesting, just from a technical standpoint, is it seemed like they used diegetic cameras a lot. And I am not sure if that's the right term for this. That diegetic might only apply to audio, but the cameras that exist in the universe in the world, either as the things that he's using the console with the gimbal mounted shoulder camera on the spacesuit. Or presumably something facing the inside of his suit.
 
 [00:10:10] Norm:  
 I was a little afraid because I don't know for people who like, man, it's a mass movie, mass market movie. The way they filmed it, because they use like the in situ cameras, it almost evoked it from filmmaking. Sounds like a horror movie,
@@ -269,7 +269,7 @@ I was a little afraid because I don't know for people who like, man, it's a mass
 and I was - there’s a little bit of that because that horror movies have made extensive use of that.
 
 [00:10:27] Norm:  
-exactly
+Exactly
 
 [00:10:27] Adam:  
 those kind of found footage type of assemblages,
@@ -278,7 +278,7 @@ those kind of found footage type of assemblages,
 The Blair Witch.
 
 [00:10:30] Norm:  
-right? And that like the scenes where he's just like hearing outside of Mars and the environment,
+Right? And that like the scenes where he's just like hearing outside of Mars and the environment,
 
 [00:10:36] Adam:  
 Right?
@@ -326,7 +326,7 @@ And they, and I think we're going to start to move into spoilers here.
 I think this is the time
 
 [00:11:13] Adam:  
-they have a tremendous amount of storytelling to do. And when you hire really great actors, they do a huge amount of your storytelling for you by imbuing their character with traits that make the script move much faster.
+They have a tremendous amount of storytelling to do. And when you hire really great actors, they do a huge amount of your storytelling for you by imbuing their character with traits that make the script move much faster.
 
 [00:11:28] Will:  
 So Donald Glover is the yeah the one I was going to say.
@@ -359,7 +359,7 @@ You're talking about Scott Pilgrim?
 No,
 
 [00:12:01] Will:  
-okay.
+Okay.
 
 [00:12:01] Adam:  
 But at the you know at the same time, I thought Don Glover's, which is so hard for me to say Don Glover without thinking Dong lover.
@@ -386,7 +386,7 @@ So, my wife didn't realize she didn't make the connection.
 What?
 
 [00:12:29] Will:  
-that was Donald Glover.
+That was Donald Glover.
 
 [00:12:29] Adam:  
 Oh,
@@ -398,13 +398,13 @@ and she was like, he's one of the coolest people on the planet.
 Yeah,
 
 [00:12:29] Will:  
-how can he not?
+How can he not?
 
 [00:12:35] Norm:  
 Okay, so
 
 [00:12:36] Will:  
-how does he play this?
+How does he play this?
 
 [00:12:37] Norm:  
 Yeah, maybe less so because the characterization.
@@ -428,7 +428,7 @@ I thought it was a fine 3D. I am not a fan of 3D films, yeah, and I agree with y
 Kind of. There was no steering wheel blasting.
 
 [00:13:07] Norm:  
-in 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of. the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
+in 3D, and the ways they use 3D, and we've talked about the things we like about when they how use 3D is the framing of the cinema you know using a UI as the thing that pops out or when you're filming a landscape the landscape goes inward as opposed to popping out so those are effective
 
 [00:13:24] Will:  
 some of the Martian landscapes were just absolutely gorgeous in 3D I don't think you're I think you're okay if you want to see this not in 3D
@@ -494,7 +494,7 @@ to give you just a difference in the environments.
 Yep.
 
 [00:16:06] Adam:  
-sort of a visceral feel for that.
+Sort of a visceral feel for that.
 
 [00:16:11] Norm:  
 Yeah, and you notice that especially in the sandstorms because there's not a lot of motion blur.
@@ -527,10 +527,10 @@ Yeah.
 human and visceral sense and then having the body transformation, which you never hear, you kind of get that he over time with the rationing gets weakened, but then getting a body double for Matt Damon,
 
 [00:17:28] Adam:  
-yeah, they did a beautiful job with that body double,
+Yeah, they did a beautiful job with that body double,
 
 [00:17:28] Norm:  
-yeah.
+Yeah.
 
 [00:17:28] Adam:  
 So if you have read the book, you should be aware that only about half of the things that happen in the book are in the movie, and they do some fairly impressive streamlining. Yes. That being said, the one thing that I thought about the movie in that was a little bit of a problem was there were times when people were just talking so fast to get through the storytelling, and I find myself looking forward to a DVD release where there's perhaps a longer cut that really has some breathing room because I think this movie could go to two and a half. Hours without much difficulty, and some of these scenes would have a little more space around them. And again, that being said, Ridley really does take time to give you these quiet moments of solitude and contemplation,
@@ -599,13 +599,13 @@ Oh, that's why I was laughing so hysterically.
 I just kept waiting for Sean Bean to get his head lopped off. Frankly,
 
 [00:20:31] Norm:  
-yeah. And Will points out that the point of that sequence,
+Yeah. And Will points out that the point of that sequence,
 
 [00:20:36] Adam:  
-sorry,
+Sorry,
 
 [00:20:36] Norm:  
-yeah in the book and essentially in the film is not for Sean Bean and for Jeff Daniels and Venkat Kapoor and those characters, but it's for the benefit of Kristen Wiig to show that how she is so. It's more - of a
+Yeah in the book and essentially in the film is not for Sean Bean and for Jeff Daniels and Venkat Kapoor and those characters, but it's for the benefit of Kristen Wiig to show that how she is so. It's more - of a
 
 [00:20:49] Will:  
 reflection
@@ -665,7 +665,7 @@ Or Is there anyone in astrodynamics who has a giant chalkboard in the room where
 Like, I'm actually. I'll bet that’s true.
 
 [00:21:55] Will:  
-probably yeah.
+Probably yeah.
 
 [00:21:56] Adam:  
 I'll bet that comes from actual research.
@@ -701,7 +701,7 @@ I will say that it’s true, for her job as a costume designer, great job making
 I
 
 [00:22:39] Norm:  
-those sweaters, and I said this when the first trailer came out. I want every one of those every piece of clothing.
+Those sweaters, and I said this when the first trailer came out. I want every one of those every piece of clothing.
 
 [00:22:44] Will:  
 That big neck sweater that that [unclear: every Voight/Void] is wearing on the spaceship.
@@ -710,7 +710,7 @@ That big neck sweater that that [unclear: every Voight/Void] is wearing on the s
 All [unclear: of them].
 
 [00:22:44] Will:  
-looks so good.
+Looks so good.
 
 [00:22:49] Adam:  
 Yeah, no
@@ -725,13 +725,13 @@ guys.
 Yeah,
 
 [00:22:52] Will:  
-also Johnson Space Center.
+Also Johnson Space Center.
 
 [00:22:53] Adam:  
 Johnson Space Center is gorgeous.
 
 [00:22:54] Will:  
-doesn't look anywhere near that cool in real life.
+Doesn't look anywhere near that cool in real life.
 
 [00:22:54] Norm:  
 I whistled when I saw it.
@@ -746,7 +746,7 @@ and I will say the one nod to science fiction movies is the Hermes, which is the
 We talked about this when we did the Hadfield videos,
 
 [00:23:19] Adam:  
-right? Right? Right? So it's the rooms on the Hermes.
+Right? Right? Right? So it's the rooms on the Hermes.
 
 [00:23:19] Norm:  
 So spacious.
@@ -818,7 +818,7 @@ You're grumpy, Norm.
 I definitely had some issues with the movie, and it's not beef with the movie. It's beef because we only get one movie, one adaptation, and you reading the book. You have the images in your head that you want, and so every decision made that's not the decision you had in your head is, in some sense, your is a disappointment,
 
 [00:25:58] Adam:  
-right? Right, right.
+Right? Right, right.
 
 [00:25:58] Norm:  
 Which isn't to say it's a bad movie; it's a great movie. So, if you listen to like the spoiler cast we did of the book and talking about how our hopes and dreams and fears for the adaptation of the movie, one of the hopes I had was that on their approach to Earth, they would for the crew of the Hermes show what it was they were giving up - the extra 500 days - and they tried to do that with the telecommunications, the voice chats with family back on Earth. But we never got that. We're approaching the Earth shot. This is our home, and what home is,
@@ -836,7 +836,7 @@ I mean, I thought that the overall the passage of time in the back half of the m
 I was waiting for some line about how much he hated potatoes,
 
 [00:27:27] Norm:  
-right? Or -
+Right? Or -
 
 [00:27:28] Will:  
 the ketchup line was pretty good.
@@ -860,13 +860,13 @@ and that phrase is too laborious for him to keep writing, so he just decides to 
 Yeah,
 
 [00:27:55] Norm:  
-you get space pirate, which is nice and great, and funny and also communicates how long he's been away from Earth.
+You get space pirate, which is nice and great, and funny and also communicates how long he's been away from Earth.
 
 [00:27:55] Will:  
 Yeah,
 
 [00:27:55] Norm:  
-it may be getting to him a little bit, even though that's also his personality. The biggest, I will actually call this real beef with the movie, in terms of changes and decisions made, was making Lewis the one to rescue him.
+It may be getting to him a little bit, even though that's also his personality. The biggest, I will actually call this real beef with the movie, in terms of changes and decisions made, was making Lewis the one to rescue him.
 
 [00:28:14] Will:  
 I found that I yeah.
@@ -878,7 +878,7 @@ Really, and I know they needed the connection of like oh, her guilt, and she was
 No, but let me
 
 [00:28:35] Norm:  
-yeah yeah
+Yeah yeah
 
 [00:28:35] Will:  
 go ahead.
@@ -890,16 +890,16 @@ Let me say this. Good Drew Goddard is one of the best screenwriters going right 
 Right.
 
 [00:28:36] Adam:  
-right? And in order to make that a real plot point, you need to also give it a resolution. Now, I think that it is a very reasonable plot choice to make, even though it is overwrought. Again, I remember we're sullied by having read and loved the book with all of its luxurious time for laying out a story.
+Right? And in order to make that a real plot point, you need to also give it a resolution. Now, I think that it is a very reasonable plot choice to make, even though it is overwrought. Again, I remember we're sullied by having read and loved the book with all of its luxurious time for laying out a story.
 
 [00:29:55] Will:  
-well and nuance, yeah,
+Well and nuance, yeah,
 
 [00:29:55] Adam:  
 Mm-hmm.
 
 [00:29:55] Will:  
-yeah.
+Yeah.
 
 [00:29:57] Adam:  
 And in the movie, they have a very short time to solve those problems. So I don't have any. I think that that's a very natural decision to make.
@@ -914,7 +914,7 @@ It's understandable.
 Gina and I talked about this last night too. The other thing is in the book, she's directly involved. Like it's really clear that everyone on the ship is involved with the rescue attempt,
 
 [00:30:07] Adam:  
-right?
+Right?
 
 [00:30:07] Will:  
 And that she's Helping, I can't remember who was out in the suit in the book, but helping with the feeding course corrections and all that kind of stuff to make the rescue happen, and you lose all of that because it's just math that's going to get cut from the film. So if you want her to be the driving force, she has to be in the suit.
@@ -935,7 +935,7 @@ Yep.
 Of Humanity coming together, and you had you know
 
 [00:31:15] Will:  
-they did that.
+They did that.
 
 [00:31:15] Norm:  
 There was Times Square and the cheering, but not like the looking up at the bars.
@@ -947,7 +947,7 @@ I actually, it's funny. It's funny that you say that. I also felt that they left
 I thought
 
 [00:31:37] Adam:  
-they didn’t quite make it clear that that was the first time he was hearing her. We were just hearing her, and then we cut to him, and to me, that's a moment to go to him of like switching a switch and hearing her voice and hearing the first human voice he's heard in 580 days.
+They didn’t quite make it clear that that was the first time he was hearing her. We were just hearing her, and then we cut to him, and to me, that's a moment to go to him of like switching a switch and hearing her voice and hearing the first human voice he's heard in 580 days.
 
 [00:31:52] Will:  
 He’s an astronaut, Adam.
@@ -989,7 +989,7 @@ The other thing is, is that now we're going to actually say some curses here. So
 You are going to talk about the fuck montage,
 
 [00:32:42] Adam:  
-yeah? So, the thing is, is that in a PG-13 movie, you are only allowed, apparently, by the MPAA, to say fuck once,
+Yeah? So, the thing is, is that in a PG-13 movie, you are only allowed, apparently, by the MPAA, to say fuck once,
 
 [00:32:50] Will:  
 allegedly.
@@ -1007,13 +1007,13 @@ It is, and it's the most important moment in the film, and it's a perfect use of
 Yeah,
 
 [00:33:11] Adam:  
-you're wondering how are they going to do this, and I posited with Andy that it was going to be the first line of the film, which it might have been in an early draft, but it turns out to be the first word you hear Watney actually say.
+You're wondering how are they going to do this, and I posited with Andy that it was going to be the first line of the film, which it might have been in an early draft, but it turns out to be the first word you hear Watney actually say.
 
 [00:33:40] Will:  
 No, no.
 
 [00:33:41] Norm:  
-he has a communication with
+He has a communication with
 
 [00:33:42] Will:  
 because he has all the chatter in that opening sequence when he's out doing those soil samples
@@ -1034,7 +1034,7 @@ which was also that was a great place to put the title card, The Martian.
 Yeah,
 
 [00:33:49] Norm:  
-when you showed him buried in the sand and everyone's gone, he's deserted.
+When you showed him buried in the sand and everyone's gone, he's deserted.
 
 [00:33:56] Will:  
 Is that where they put the title card?
@@ -1115,7 +1115,7 @@ wonderful.
 Oh my god,
 
 [00:36:34] Will:  
-so good.
+So good.
 
 [00:36:35] Norm:  
 Benedict Wong, which is he was also he's in like two other space movies. He was in Prometheus and he was in Sunshine.
@@ -1127,10 +1127,10 @@ Was he one of the botanists or something in Prometheus?
 In Prometheus, he was the pilot that with along with a Stringer Bell makes the bet, and or not maybe not Stringer Bell, but
 
 [00:36:42] Will:  
-oh,
+Oh,
 
 [00:36:42] Norm:  
-wow, he the one they decide to crash the ship,
+Wow, he the one they decide to crash the ship,
 
 [00:36:42] Adam:  
 right?
@@ -1184,7 +1184,7 @@ in almost every scene, ranging from exhaustion to frustration to anger to fear. 
 Yeah,
 
 [00:38:02] Will:  
-is unbelievable.
+Is unbelievable.
 
 [00:38:03] Adam:  
 Yeah,
@@ -1214,7 +1214,7 @@ Oh, I mean,
 I mean, one year. It was almost a year ago that I interviewed him
 
 [00:38:37] Will:  
-right now, yeah.
+Right now, yeah.
 
 [00:38:37] Adam:  
 on the Talking Room, and they had just started principal photography in Budapest, and now this movie is out. That seems like a crazy amount of time. I can't believe that it can be done.
@@ -1337,7 +1337,7 @@ In Inside Out.
 They think they do,
 
 [00:41:19] Will:  
-right?
+Right?
 
 [00:41:19] Norm:  
 But they are just manifestations of the human actor. I mean, you can think of it two different ways. You can think of it as the little girl has no agency.
@@ -1358,10 +1358,10 @@ So an intellectual part. You just came up the sequel to Inside Out. Where headqu
 That’s the thing I thought. That's what I thought would have been an amazing reveal in Inside Out. Would be the realization that there's this entire other landscape,
 
 [00:42:27] Norm:  
-right? So
+Right? So
 
 [00:42:28] Will:  
-you're talking about an 11 year old.
+You're talking about an 11 year old.
 
 [00:42:31] Adam:  
 No, I know, I realize that. But there's a there's an old Mel Brooks joke. Is Mel Brooks and Carl Reiner used to have a party joke that they would do called the 2000 year old man, where Carl Reiner would interview Mel Brooks. It became a couple of comedy albums that I grew up on. And at one point, Mel, but Carl Reiner says, " Did you always believe in God?" He goes, " No, no, no, no. What did you believe in before God? Well, we used to believe in Phil. What really? Yeah. Well, who was Phil? Phil was a very big man. Very big man. He would, he would beat you up, right? He says that one day, one day, Phil was out walking, and the clouds formed and lightning bolt came down and struck Phil, and we all looked up and we said. There's something bigger than Phil.
