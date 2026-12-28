@@ -881,10 +881,10 @@ Mm-hmm.
 using our animated characters and we put them in games using green screen technology and all sorts of interesting superimposition.
 
 [00:22:17] Norm:  
-I saw them on TV. I
+I saw them on TV.
 
 [00:22:18] Will:  
-haven't seen them on TV yet.
+I haven't seen them on TV yet.
 
 [00:22:19] Norm:  
 I saw it on television.
