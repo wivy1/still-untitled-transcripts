@@ -110,7 +110,7 @@ That's so nice.
 I'm like the most interesting thing in this room is behind you,
 
 [00:05:00] Unknown speaker:  
-right?
+Right?
 
 [00:05:19] Norm:  
 So they're doing the sky crane.
@@ -170,7 +170,7 @@ And I just remember thinking that that. The most amazing feat of engineering is 
 Right,
 
 [00:06:50] Unknown speaker:  
-right.
+Right.
 
 [00:06:50] Jeremy:  
 It's amazing
@@ -863,7 +863,7 @@ More adventures in the future.
 Love it,
 
 [00:37:25] Unknown speaker (Norm or Zach):  
-absolutely.
+Absolutely.
 
 [00:37:25] Norm:  
 I will tease one thing on the site this week. We have a video of an unboxing. I think we teased on Instagram of three big boxes that you were very very excited for.

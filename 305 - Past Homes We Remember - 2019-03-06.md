@@ -287,7 +287,7 @@ I think it does actually.
 The $50 million, $20 million movie,
 
 [00:08:02] Unknown speaker (Norm or Will):  
-right?
+Right?
 
 [00:08:02] Norm:  
 Everything is $100 million. Everything is the world at stake.
@@ -806,13 +806,13 @@ The NEX-6,
 Yes, seven, yeah, one of the high end one that was amazing. The very
 
 [00:23:11] Adam:  
-first one with configurable buttons with no labeling on them.
+First one with configurable buttons with no labeling on them.
 
 [00:23:11] Norm:  
 Yes, exactly.
 
 [00:23:14] Adam:  
-like that kind of first pro mirrorless. And I had the first Canon Prosumer, that very first like all plastic one, and then I bought the Mark One, bought the Mark Two, bought the Mark Three, trading up each time.
+Like that kind of first pro mirrorless. And I had the first Canon Prosumer, that very first like all plastic one, and then I bought the Mark One, bought the Mark Two, bought the Mark Three, trading up each time.
 
 [00:23:28] Norm:  
 And you have a great selection of lenses.

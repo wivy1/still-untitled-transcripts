@@ -89,16 +89,16 @@ we are running lean, but it is a phenomenal crew. We are getting tremendous amou
 I want to hear a little bit
 
 [00:02:12] Adam:  
-about the process. I mean, just so like all of this, all of these things we can't talk about. Yeah,
+About the process. I mean, just so like all of this, all of these things we can't talk about. Yeah,
 
 [00:02:15] Norm:  
-but the book, I guess you can talk a little bit more about because you know the title's out there, the cover's out there, people can pre order it. But that process of going through and publishing a book
+But the book, I guess you can talk a little bit more about because you know the title's out there, the cover's out there, people can pre order it. But that process of going through and publishing a book
 
 [00:02:25] Adam:  
 Oh my god,
 
 [00:02:26] Norm:  
-what is that like? Like,
+What is that like? Like,
 
 [00:02:26] Adam:  
 I think
@@ -734,7 +734,7 @@ Oh, that's fabulous. Jen, have you been watching any? Have you been imbibing any
 I just started reading the Kindle version of the right stuff, which I was talking about the other day. I hadn't had a chance to read it. A friend got it for me for Christmas, and it is like I can't put it down. It's riveting. Have you ever? Have you ever
 
 [00:26:13] Unknown speaker (Norm or Jen):  
-read it?
+Read it?
 
 [00:26:13] Adam:  
 I haven't read it. I'm ashamed to say I have not read it.

@@ -272,7 +272,7 @@ Oh yes, that is what the first helmet I've literally had to screw me into the he
 Yeah,
 
 [00:06:52] Unknown (Norm or Will):  
-wow,
+Wow,
 
 [00:06:52] Adam:  
 Two bolts.
@@ -368,7 +368,7 @@ Anything else?
 He was in that movie. He was a whole plot point in that movie with Paul Rudd
 
 [00:07:54] Adam:  
-and I Love You, man.
+And I Love You, man.
 
 [00:07:55] Norm:  
 I love you, man.
@@ -1169,7 +1169,7 @@ Gosh darn it, people like you.
 The big news from last week. Oh,
 
 [00:29:43] Adam:  
-do we have to talk about this?
+Do we have to talk about this?
 
 [00:29:44] Norm:  
 I mean, I think

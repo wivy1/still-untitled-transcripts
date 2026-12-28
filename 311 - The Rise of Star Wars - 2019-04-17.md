@@ -548,7 +548,7 @@ That’s true.
 That behind the scenes, making up, getting people excited. This
 
 [00:10:48] Will:  
-one was just for the fans.
+One was just for the fans.
 
 [00:10:49] Norm:  
 This is the first time, and people weren't even sure they're going to show any footage. I think people suspected that we were going to get a name.

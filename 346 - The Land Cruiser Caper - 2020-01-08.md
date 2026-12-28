@@ -122,7 +122,7 @@ That's a lot of people.
 It was fantastic. I mean, it was crazy. Staying
 
 [00:01:13] Norm:  
-there, not just for an evening.
+There, not just for an evening.
 
 [00:01:15] Adam:  
 No, no, we had nine people staying in the house. Yeah,
@@ -836,7 +836,7 @@ No, it’s not a flame.
 It looks. No, it's not a flame. But so I I have some of these. They're big, like three inch diameter candles. They're actually coated in real wax. They smell like candles, and the quote flame is a flame shaped piece of plastic with an LED pointed at it, and it's on a little little. Little electromagnetic mover that just makes it kind of do this, so that as you look over to it,
 
 [00:19:20] Unknown (Adam or Will):  
-incredibly convincing,
+Incredibly convincing,
 
 [00:19:21] Norm:  
 It feels
@@ -1892,7 +1892,7 @@ Yeah, awesome. Will, anything on your end?
 Tech pod. I mean, we're doing tech pod at techpod.content.town. This week's episode was a Q and A. We talked a little bit about our trip to Valve to see Alyx. And people have still, despite the 40 minute video that we posted, 30 minute video that we posted, have lots of questions about which VR headset you want to play Alyx on. And then we answered we answer reader questions once a month. So previous episode was ray tracing, I think. So if you're curious about real time ray tracing as used in video games to make things reflective and make lighting behave the way it works in the real world,
 
 [00:49:48] Unknown speaker:  
-so cool.
+So cool.
 
 [00:49:54] Will:  
 We talk about how that stuff works. It's fascinating.

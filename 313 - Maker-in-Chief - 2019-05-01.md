@@ -68,7 +68,7 @@ Answering any questions.
 Still a wanker.
 
 [00:00:31] Unknown speaker (Steph or Adam):  
-like the real deal. Okay.
+Like the real deal. Okay.
 
 [00:00:36] Norm:  
 This is the first time we've gotten together. We're actually doing some recording out of order.
@@ -116,7 +116,7 @@ Oh, yes, yes, yes. Savage builds.
 Yeah,
 
 [00:01:19] Unknown speaker (Adam or Norm):  
-that’s
+That’s
 
 [00:01:19] Adam:  
 Right.
@@ -248,7 +248,7 @@ Where one of the old like session musicians tells him, " Look, you got to kill t
 Oh,
 
 [00:05:49] Unknown speaker (Adam or Will):  
-interesting.
+Interesting.
 
 [00:05:49] Will:  
 And it's like it's kind of. I've been reading your book with a headlamp at night because we like we live in a Kindle household, so we don't have any lights in the bedroom anymore. And yeah, it's been yeah. I've enjoyed it. I've enjoyed what I've read from the galley so far. So I think. What where can people find out more?

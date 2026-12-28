@@ -53,7 +53,7 @@ Yeah,
 Because you can't have these like three to four day, you know, when things are normal, like ups and downs, where you know you're not talking to each other or you snap and let things build up. Like
 
 [00:03:22] Unknown speaker (Will or Adam):  
-yeah,
+Yeah,
 
 [00:03:22] Norm:  
 That that doesn't work as well. We have to shorten that cycle. And in fact, having a 17 month old, I feel like helps me with that because I I'm already, but before we had to go into lockdown, I've already had to remind myself he can't control what's going on in his world, and I got to be empathetic to that. And now that is manifest in the greater world also.

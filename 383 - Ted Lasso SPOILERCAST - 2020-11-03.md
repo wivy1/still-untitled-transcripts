@@ -80,7 +80,7 @@ I want to get into that when we get to the spoiler aspect because of how many wa
 Yeah, yeah. One of the things that someone recommended, and I think they tweeted, like, " Yeah, I only have two episodes of Ted Lasso left, and I'm I'm I'm going to be afraid when it's all over." That made me want to watch only one episode a night, and so we just did one episode a night for a week and a half, and it was
 
 [00:04:44] Joey, possibly Norm:  
-just a
+Just a
 
 [00:04:44] Norm:  
 Nice.
@@ -554,7 +554,7 @@ Yeah. The old the more. Yeah. Anyway. All right. Well, more to talk about then. 
 Vote vote vote vote vote vote vote
 
 [00:39:47] Adam, possibly Norm:  
-vote vote.
+Vote vote.
 
 [00:39:48] Joey:  
 Ditto.

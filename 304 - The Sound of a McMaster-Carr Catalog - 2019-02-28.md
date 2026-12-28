@@ -797,7 +797,7 @@ Thank you so much for joining us this week.
 Good seeing you
 
 [00:29:44] Unknown speaker (Adam or Joey):  
-guys.
+Guys.
 
 [00:29:51] Adam:  
 Safe travels. I trust there won't be any delays, and that you'll be home and in bed by 10:30 tonight.

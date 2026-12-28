@@ -131,7 +131,7 @@ Are there like satellite based spectrographs, or are you just looking?
 Or you can see that somebody brought stone from one place to another,
 
 [00:09:20] Unknown speaker:  
-right?
+Right?
 
 [00:09:20] Will:  
 And that, okay, that's fascinating.

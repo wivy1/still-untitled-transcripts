@@ -371,13 +371,13 @@ Right
 One participating in Star Wars to be a pilot in Star Wars. But he's trying to get out of it, and Favreau's like, " I'm never gonna let let you live it down if you don't do this." And so he realizes how painful it is for actors, for everyone, to wait on them after wardrobe after. Makeup,
 
 [00:10:57] Unknown speaker (Adam or Will):  
-right?
+Right?
 
 [00:10:57] Norm:  
 Walk into this room where it's like dozens of crew waiting for you. Spotlight's just on you, and then Jon Favreau's like feeding him lines while he's sitting in this X-wing pilot. And so, while it's supposed to be this glorious moment, it's just really awkward for him, and it gives him more empathy as a director to work with actors. And the cockpit, apparently, they took from the theme parks. They took the X-wing.
 
 [00:11:21] Unknown speaker (Adam or Will):  
-oh wow
+Oh wow
 
 [00:11:21] Norm:  
 Florida at Galaxy's Edge, brought it to where they were filming, and then dressed it to work as an actual cockpit.

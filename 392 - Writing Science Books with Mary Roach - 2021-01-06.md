@@ -323,7 +323,7 @@ Here's a really weird one I came across. The woman that plays her alcoholic moth
 And the Mister Rogers and
 
 [00:21:15] Unknown speaker, Adam or Norm:  
-right, Mister Rogers.
+Right, Mister Rogers.
 
 [00:21:16] Norm:  
 Wow. Yes.

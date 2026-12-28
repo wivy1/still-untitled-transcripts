@@ -917,7 +917,7 @@ It's like it's the dream.
 Yeah,
 
 [00:30:36] Unknown (Adam or Will):  
-that's amazing.
+That's amazing.
 
 [00:30:36] Norm:  
 So it's called Making Solo from ILM.

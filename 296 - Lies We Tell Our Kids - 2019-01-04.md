@@ -407,7 +407,7 @@ My Google alert for pig anus must not have popped up that day.
 Yeah,
 
 [00:10:54] Unknown (Adam or Norm):  
-wow.
+Wow.
 
 [00:10:54] Norm:  
 It's a whole thing. There's a counterfeit calamari, and it's just the like the sphincter of a.
@@ -1031,7 +1031,7 @@ I there's a specific showdown between two of the characters who have been secret
 It's a very Breaking Bad situation
 
 [00:31:02] Adam:  
-in a lot of ways. But there's so many ways in which the series tied itself up that I thought left way too much unsaid.
+In a lot of ways. But there's so many ways in which the series tied itself up that I thought left way too much unsaid.
 
 [00:31:11] Norm:  
 Ah, they probably left themselves an opening for just like Breaking Bad.
@@ -1100,7 +1100,7 @@ This might break her.
 I want to see who wins. It's like a movable object. Like no, no,
 
 [00:32:22] Unknown (Adam or Will):  
-no, no, no, no, no, no.
+No, no, no, no, no, no.
 
 [00:32:24] Norm:  
 I. The the thing is, it is like that that positive take the the queer eye meets hoarders, where the people change their lives,

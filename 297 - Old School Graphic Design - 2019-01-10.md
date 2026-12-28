@@ -119,7 +119,7 @@ That's John is totally awesome for that.
 So before we started recording,
 
 [00:02:58] Unknown speaker (Will or Norm):  
-yes,
+Yes,
 
 [00:02:58] Adam:  
 I was showing you guys my new drawing table, and it's a mechanical arm for maintaining. Straightness and horizontality and verticality,

@@ -449,7 +449,7 @@ So you tried it at like one of the great clubs in America?
 Yes, and
 
 [00:11:09] Adam, possibly Kishore:  
-okay, yes, but
+Okay, yes, but
 
 [00:11:11] Will:  
 Oh, no, it's yes and

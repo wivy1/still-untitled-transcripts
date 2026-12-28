@@ -419,7 +419,7 @@ And potentially come back in. And so, it totally paid off.
 I mean, after that, they were just making money rain on the screen with what they were showing. Oh, this looks
 
 [00:20:17] Joey or Norm (uncertain):  
-nice.
+Nice.
 
 [00:20:17] Joey:  
 It's very expensive looking.

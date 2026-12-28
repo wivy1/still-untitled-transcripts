@@ -239,7 +239,7 @@ You are. It's like Taika Taika showing this is how you do it. This is what it's.
 I also love that someone like Taika Waititi didn't need to immediately jump into the next Thor. Like he's directing Akira as his next movie, and what a wonderful decision to do that and not be locked into. Even though, of course, having huge ownership into the Thor that we now know in this version of Thor,
 
 [00:07:17] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:07:37] Norm:  
 He can still let that go.
@@ -1361,7 +1361,7 @@ Okay?
 All right,
 
 [00:36:06] Will:  
-thanks for coming by, everybody. See you all next week.
+Thanks for coming by, everybody. See you all next week.
 
 [00:36:09] Adam:  
 Yeah, we'll see you next week.

@@ -362,13 +362,13 @@ The definition definition you gave of imposter syndrome of being at a event or i
 I think that I mean I think that's a that's very apt. Yeah, I think that's absolutely 
 
 [00:12:48] Unknown speaker (Norm or Will):  
-right.
+Right.
 
 [00:12:52] Norm:  
 It’s not necessarily, I’m not
 
 [00:12:52] Unknown speaker (Adam or Norm):  
-like
+Like
 
 [00:12:53] Adam:  
 That's an extension of someone could be taking more advantage of this opportunity than what I can do with it.
@@ -947,7 +947,7 @@ And there's two new ones now. It is an interesting premise with some really. I h
 It’s not
 
 [00:33:31] Unknown speaker (Norm or Adam):  
-no,
+No,
 
 [00:33:32] Will:  
 Not great. It's not good.

@@ -989,10 +989,10 @@ Like I won't even. I mean, sometimes if it gets into it, I'll say it, but like i
 And there's a
 
 [00:30:37] Norm:  
-whole bunch of
+Whole bunch of
 
 [00:30:39] Adam:  
-conversational trees that grow out of just the admission.
+Conversational trees that grow out of just the admission.
 
 [00:30:41] Mark Rober:  
 Yeah, but that's actually come back to once I said that to a dude on a plane who's sitting next to me, and it's like I feel like they're obligated to ask me a follow up question if I say like oh I make YouTube videos, so I was like oh I just do like some science stuff and that was it, and then a couple of people came up and had seen me on the flight, are like hey, could I have a picture, and then after that he's like, uh, oh, hold up what do you do

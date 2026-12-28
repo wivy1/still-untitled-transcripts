@@ -563,7 +563,7 @@ Yeah. I haven't yet logged enough granularity to ascertain that, but that sounds
 You don't play
 
 [00:15:13] Will:  
-common rhythm games like Rock Band and Guitar Hero and all those old games. That was the structure that they used.
+Common rhythm games like Rock Band and Guitar Hero and all those old games. That was the structure that they used.
 
 [00:15:18] Adam:  
 Right.

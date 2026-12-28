@@ -995,7 +995,7 @@ I think
 That's a good place. There's so much we could
 
 [00:36:24] Unknown speaker:  
-go on for hours and
+Go on for hours and
 
 [00:36:25] Adam:  
 Hours. Crazy week, it was really amazing.
@@ -1019,7 +1019,7 @@ do you have it on?
 No, I was I had it hanging in the dressing room, and he said something about. I said, " Do you know what's in this chest, in this pocket, which is on the left thigh? Right, I have the checklist pocket that Anthony Kovacs built because I own a Apollo era real one,
 
 [00:36:49] Unknown speaker:  
-yeah,
+Yeah,
 
 [00:36:49] Adam:  
 And had it replicated, but I've never been able to discern what was in this left thigh pocket.

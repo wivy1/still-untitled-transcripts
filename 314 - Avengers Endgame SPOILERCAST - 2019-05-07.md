@@ -917,10 +917,10 @@ Yeah,
 Yeah, and it the way they laid it out too. There's a meta. There's a meta commentary going on when you do the jump to five years later because it cuts to black, and then the word five, and then the word years, and then the word later, and it's really slow. That is the Russos playing on your second guessing expectations,
 
 [00:22:21] Norm:  
-and they reconcile
+And they reconcile
 
 [00:22:22] Will:  
-the timeline. I didn't know there was a timeskip.
+The timeline. I didn't know there was a timeskip.
 
 [00:22:24] Adam:  
 I didn't know. I had no idea.

@@ -392,7 +392,7 @@ Well, I mean,
 From a pipeline perspective,
 
 [00:30:06] Unknown speaker:  
-yeah, from a creative, from a creators'
+Yeah, from a creative, from a creators'
 
 [00:30:08] Adam:  
 Perspective, I'm not sure how much would be added.

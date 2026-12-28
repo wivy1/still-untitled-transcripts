@@ -167,7 +167,7 @@ When it's done,
 I've done the blowtorch on the top before, which is the same effect. Yeah,
 
 [00:06:36] Unknown speaker (Adam, Norm or Will):  
-yeah.
+Yeah.
 
 [00:06:36] Adam:  
 Have you guys followed any of the waffle iron social media stuff that's been going on?
@@ -569,7 +569,7 @@ Can't have any sympathy for that character whatsoever. And the second season ser
 There's a moment in the first season when Anthony Hopkins is. I don't want to do spoilers, but there there's some. It when it becomes clear that something is happening in the park that no one is aware of outside of the people that outside of the hosts and Anthony Hopkins interacts with one of the other employees, and it's just an astounding scene because it could have been like a lot of people, it would be just an absolute throwaway,
 
 [00:28:57] Unknown speaker (Adam or Will):  
-yeah,
+Yeah,
 
 [00:28:57] Will:  
 And with him, you realize, you know, again it plays with that idea of free will versus happenstance and in a way that makes it abundantly clear what the premise of the first season was with like three episodes to go or four episodes or something like that, and it's just yeah, it's an incredible cast given that it's a TV show.

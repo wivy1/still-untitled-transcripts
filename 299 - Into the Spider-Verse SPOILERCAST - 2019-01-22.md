@@ -137,7 +137,7 @@ During, doing the March for Life, and then he cuts mid-speech to an ad for Quip 
 No
 
 [00:02:11] Unknown speaker:  
-on stage
+On stage
 
 [00:02:11] Will:  
 On stage
@@ -1307,7 +1307,7 @@ I follow her on Twitter, so you know we're friends.
 J Rowling,
 
 [00:29:19] Unknown speaker:  
-she tweeted,
+She tweeted,
 
 [00:29:19] Adam:  
 she tweeted back and forth with me once.
@@ -1439,7 +1439,7 @@ But well, I think you're talking about almost like a Kevin Smith, Joss Whedon, l
 Like just one
 
 [00:33:57] Norm:  
-up each other, and yeah,
+Up each other, and yeah,
 
 [00:33:58] Will:  
 Yeah, like the Thor scene, the hammer scene, and Age of Ultron is the one I'm thinking about specifically.
@@ -2090,7 +2090,7 @@ Have you seen Glass?
 By the way,
 
 [00:50:22] Unknown speaker:  
-no.
+No.
 
 [00:50:23] Will:  
 So I had multiple people tell me that the James McAvoy movie Split is spectacular.
@@ -2099,7 +2099,7 @@ So I had multiple people tell me that the James McAvoy movie Split is spectacula
 Yeah,
 
 [00:50:31] Unknown speaker:  
-and
+And
 
 [00:50:31] Adam:  
 It looks so. It looks upsetting, and I.
@@ -2123,7 +2123,7 @@ Right. Yeah. Weird superhero
 With Bruce Willis and Samuel Jackson.
 
 [00:50:49] Unknown speaker:  
-together again.
+Together again.
 
 [00:50:50] Will:  
 Tired Bruce Willis and Samuel Jackson. Yeah. I don't know. Okay.

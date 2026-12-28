@@ -1586,7 +1586,7 @@ Those those are no good because you're not thinking about it. You're not really 
 It's where they drop that End Game trailer in Super Bowl. It’s the very first one that came out.
 
 [00:41:28] Unknown speaker (Will or Adam):  
-what End Game trailer?
+What End Game trailer?
 
 [00:41:28] Norm:  
 Avengers Endgame..

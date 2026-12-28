@@ -302,7 +302,7 @@ Wonderful bread.
 Um, yeah,
 
 [00:12:06] Unknown speaker:  
-that sounds lovely.
+That sounds lovely.
 
 [00:12:06] Adam:  
 We bought all sorts of wonderful meat.

@@ -59,7 +59,7 @@ No,
 I don't know.
 
 [00:01:01] Unknown (Adam or Will):  
-if I've ever heard this one.
+If I've ever heard this one.
 
 [00:01:01] Adam:  
 Okay, so this is it's from a long, long, long time ago. I mean, like maybe the late '90s. And she has Ice T on, and she's talking to him, and he's super smart, right? He's, I mean, a brilliant creator, and also like really, really able to talk about the cultural impact and the reasons and the I love hearing Ice T talk about. this stuff.

@@ -434,7 +434,7 @@ So I just finished production on Savage Builds, this new show I'm doing for Scie
 Mummy Returns, Brendan Fraser 
 
 [00:19:06] Unknown speaker (Norm then Kevin or Norm):  
-running in the shit.
+Running in the shit.
 
 [00:19:08] Kevin:  
 It's a miracle.
@@ -767,7 +767,7 @@ Oh, fabulous!
 Making of a short film. Yeah,
 
 [00:32:39] Unknown speaker (Kevin or Adam):  
-excellent.
+Excellent.
 
 [00:32:39] Kevin:  
 So, it's a film based on your time at Weta.

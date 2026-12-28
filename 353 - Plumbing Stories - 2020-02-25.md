@@ -1001,7 +1001,7 @@ Oh yeah,
 And jammed the flange back in there, and then glued the gasket into place, and it's still not leaking. So,
 
 [00:22:39] Unknown speaker (Adam or Norm):  
-oh wow,
+Oh wow,
 
 [00:22:39] Will:  
 Yeah, that was two years ago. Now
@@ -1139,10 +1139,10 @@ Yeah, wow. And then you will be. We're not doing a like the most. Most of the te
 There will be something to reveal,
 
 [00:26:19] Norm:  
-and we'll have we have videos related to those. I mean, it's, I'm sorry for being so cryptic, but you will not be disappointed, and
+And we'll have we have videos related to those. I mean, it's, I'm sorry for being so cryptic, but you will not be disappointed, and
 
 [00:26:25] Adam:  
-you will not have to wait too long.
+You will not have to wait too long.
 
 [00:26:26] Norm:  
 And you won't have to wait too long. You will see some cool stuff.
