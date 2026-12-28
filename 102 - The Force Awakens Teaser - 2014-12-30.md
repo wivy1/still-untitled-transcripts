@@ -425,7 +425,7 @@ Well, but Luke's speeder was like a Pinto. Pinto chassis with a fiberglass top o
 No, no, no, no, no, no. The Land Speeder is totally a custom built job.
 
 [00:07:04] Will:  
-Okay, but I thought it was a I thought it was a, actual car chassis.
+Okay, but I thought it was a, actual car chassis.
 
 [00:07:07] Adam:  
 It might have been built on a car chassis a Pinto or a Volkswagen or something like that.

@@ -323,7 +323,7 @@ Are the forward actions the ones that like you hit with a hammer?
 No, no, no,
 
 [00:14:12] Adam:  
-it's a hammer.
+It's a hammer.
 
 [00:14:13] Kevin:  
 This is. Imagine a staple gun with the handle reversed.
@@ -422,7 +422,7 @@ Yeah,
 And so this is like if you're building anything that's small and you want to measure it. A tape measure is not going to work. You use a digital caliper.
 
 [00:18:57] Will:  
-Or even if you want to know if you want to know how thick a picture frame is going to be off the wall or something like that, it's they're great for that.
+Or even if you want to know how thick a picture frame is going to be off the wall or something like that, it's they're great for that.
 
 [00:19:03] Kevin:  
 Right. So there's tons and tons of uses for it. So imagine it's kind of like a another smaller version of a tape measure, but you're measuring small things. So that's something that would add to this box. Another one would be, I have, I don't even know how to say this because I only ever read it, but the Knipex
@@ -755,7 +755,7 @@ Right, and that's because you probably have a cordless drill.
 I do have a cordless driver, yeah.
 
 [00:29:38] Kevin:  
-And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you probably want to make some research about. Which brand you are going to commit to because everything else is going cordless. You're, you're,
+And that’s probably these days the most essential tool there is, and you can use them for everything. You can make them go slow. You can make them go fast. You can drill. You can screw. But the thing these days that I'm noticing is is that when you buy this, you probably want to make some research about which brand you are going to commit to because everything else is going cordless. You're, you're,
 
 [00:30:05] Adam:  
 Oh yeah,
@@ -803,7 +803,7 @@ My shop assistants were like, " Oh, we got this new system that's even much bett
 Yeah,
 
 [00:31:15] Adam:  
-yeah. I wanted to mention with it with the tape measure. Do you? I was just making a recommendation last night for a 12 year old's birthday, and I was suggesting a toolkit. And I was I wasn't even thinking that we were going to do this morning, but I was making what tools a 12 year old would have should have. And I included a cloth tape.
+Yeah. I wanted to mention with it with the tape measure. Do you? I was just making a recommendation last night for a 12 year old's birthday, and I was suggesting a toolkit. And I was I wasn't even thinking that we were going to do this morning, but I was making what tools a 12 year old would have should have. And I included a cloth tape.
 
 [00:31:33] Norm:  
 Oh,
@@ -1397,7 +1397,7 @@ Hmm.
 So if you're doing kind of taxidermy stuff with bones and skulls,
 
 [00:46:36] Will:  
-how concentrated is the hydrogen peroxide? Is it like rocket fuel hydrogen peroxide?
+How concentrated is the hydrogen peroxide? Is it like rocket fuel hydrogen peroxide?
 
 [00:46:39] Kevin:  
 Okay, 38% or something.

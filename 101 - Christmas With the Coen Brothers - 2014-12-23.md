@@ -1250,10 +1250,10 @@ There's my life hack for Christmas decoration.
 Whoa, Norm's microphone.
 
 [00:26:08] Adam:  
-What do you? This is why we
+What do you - this is why we can't have nice things.
 
 [00:26:09] Will:  
-can't have nice. This fish Has ruined the whole podcast. Christmas plans? Fam, spend time with family.
+This fish has ruined the whole podcast. Christmas plans? Spend time with family?
 
 [00:26:16] Adam:  
 Um, yeah, we don't have distinct Christmas plans yet. At as of this, we tend to play that stuff kind of late. Yeah. Well,
@@ -1433,7 +1433,13 @@ Yeah, do do the yes. Okay, I'll cut this bit out.
 What could be weirder than a Karl Urban Film Festival?
 
 [00:29:36] Will:  
-I would. I would go to a Karl Urban. I mean, somebody else has to go. I believe Karl Urban might go to a Karl Urban. We could probably get him. Yeah,
+I would go to a Karl Urban - I mean, somebody else has to go.
+
+[00:29:39] Adam:  
+I believe Karl Urban might go to a Karl Urban Film Festival.
+
+[00:29:41] Will:  
+We could probably get him. Yeah.
 
 [00:29:42] Norm:  
 Without his involvement, see if he shows up. Yeah,

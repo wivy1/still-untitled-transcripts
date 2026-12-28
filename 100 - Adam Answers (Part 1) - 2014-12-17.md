@@ -92,7 +92,7 @@ Their mom and I had an arrangement in which because the twins are just a nightma
 So you told me,
 
 [00:01:49] Adam:  
-yeah.
+Yeah.
 
 [00:01:49] Will:  
 When I said, " Hey, my wife's pregnant," you said, " Oh, it's one or two." I said, " We don't know yet," and you said, " Hope for twins. It's just as easy as one."
@@ -116,7 +116,7 @@ yeah, and also with your love and your empathy with them, right? But so I would 
 So
 
 [00:02:48] Adam:  
-that's so then I would do all the night feedings, night changings, and stuff like that. And there were a lot of nights when they were between, I think, three months and. Probably 14 months old when I would just take them out for a drive and drive around San Francisco for like three or four hours, which is a like a classic dad suburbia thing.
+that's so then I would do all the night feedings, night changings, and stuff like that. And there were a lot of nights when they were between, I think, three months and probably 14 months old when I would just take them out for a drive and drive around San Francisco for like three or four hours, which is a like a classic dad suburbia thing.
 
 [00:03:07] Will:  
 It’s a Mad About You episode.
@@ -347,7 +347,7 @@ what time it is?
 children and what time it is? Oh,
 
 [00:07:49] Adam:  
-okay.
+Okay.
 
 [00:07:49] Will:  
 We wanted to do Q and A today.
@@ -467,7 +467,7 @@ Frankly, those prototypes that I have of builds that I completed later are treas
 So so keep at it with cardboard until you get something that you're happy with.
 
 [00:12:54] Adam:  
-And cardboard box, cardboard, really, I it's there's no I. So my son ended up prototyping the Leatherman holder four times. Out of corrugated cardboard, he kept coming back, and he'd go, " Oh, but this one needs to go there." And I'm like, " Okay, you can tape it on both sides with Gorilla tape or masking tape here, and you can do this." Oh, but you need this piece to be bigger. So I, he learned very quickly, it's better to cut large and then trim down than to start trying to add on. And again, then he cut it out of leather. Learned that the leather was little, but he had a pattern. And again, four. I was right. It took him four tries to get the pattern right, but he only cut out the leather once. Now, as far as a cool project that you can build that's satisfying, one of the communities of prop builders out there who have been fantastic, and I think we've gone over this on podcasts in the past, but who've been fantastic about documenting and reference is the Ghostbusters prop builders.
+And cardboard box, cardboard, really, I it's there's no I. So my son ended up prototyping the Leatherman holder four times out of corrugated cardboard. He kept coming back, and he'd go, " Oh, but this one needs to go there." And I'm like, " Okay, you can tape it on both sides with Gorilla tape or masking tape here, and you can do this." Oh, but you need this piece to be bigger. So I, he learned very quickly, it's better to cut large and then trim down than to start trying to add on. And again, then he cut it out of leather. Learned that the leather was little, but he had a pattern. And again, four. I was right. It took him four tries to get the pattern right, but he only cut out the leather once. Now, as far as a cool project that you can build that's satisfying, one of the communities of prop builders out there who have been fantastic, and I think we've gone over this on podcasts in the past, but who've been fantastic about documenting and reference is the Ghostbusters prop builders.
 
 [00:12:54] Will:  
 Yeah,
@@ -791,7 +791,7 @@ Yeah,
 Oh, neat.
 
 [00:25:56] Adam:  
-it was brilliant, brilliant piece of engineering, and he's built everything. He I first met him as part of Robot Wars in the early '90s. Everyone was building robots, you know, what, flying wedges, and Jamie and I built. Blendo, which was the first centrifugal robot. Setrakian showed up with a goddamn snake. I mean, like a 12 foot long snake that could wrap around, and it had a drill in the middle of its three clawed mouth, and would like totally impractical, but beautiful, with sliding sections. And then the next year, independent six legged spider whose three sections could rotate 360 degrees independently of each other, so it could actually just roll itself sideways or walk forward. I mean, everything that he builds has this kind of moment about it. And like I said, he's a good friend and a bloody genius. So it's lovely to show him. He came to the party. He was at the party at Comic Con.
+It was brilliant, brilliant piece of engineering, and he's built everything. He I first met him as part of Robot Wars in the early '90s. Everyone was building robots, you know, what, flying wedges, and Jamie and I built. Blendo, which was the first centrifugal robot. Setrakian showed up with a goddamn snake. I mean, like a 12 foot long snake that could wrap around, and it had a drill in the middle of its three clawed mouth, and would like totally impractical, but beautiful, with sliding sections. And then the next year, independent six legged spider whose three sections could rotate 360 degrees independently of each other, so it could actually just roll itself sideways or walk forward. I mean, everything that he builds has this kind of moment about it. And like I said, he's a good friend and a bloody genius. So it's lovely to show him. He came to the party. He was at the party at Comic Con.
 
 [00:25:56] Will:  
 Oh, cool!
@@ -872,7 +872,7 @@ And there I basically had a set of tasks that ate up, let's say, three or four h
 right?
 
 [00:31:21] Will:  
-And then I had basically a pool of other things I could do with the rest of that time. I could give, if there were constituents in the office, I could give tours. I could go sit in committee meetings and take notes for the congressman, which was always kind of fascinating because you got to see actual government happening in the backroom committee meetings. And so we would do the same thing. So at the magazine you have to do the letters. You have to collect answers for this column or that column or whatever. You have to help carry stuff up and down to photography, and then. The rest of the time, you can do what you want. There, here's a stack of products that we have here that we don't have anybody assigned to review.
+And then I had basically a pool of other things I could do with the rest of that time. I could give, if there were constituents in the office, I could give tours. I could go sit in committee meetings and take notes for the congressman, which was always kind of fascinating because you got to see actual government happening in the backroom committee meetings. And so we would do the same thing. So at the magazine you have to do the letters. You have to collect answers for this column or that column or whatever. You have to help carry stuff up and down to photography, and then the rest of the time, you can do what you want. There, here's a stack of products that we have here that we don't have anybody assigned to review.
 
 [00:31:55] Adam:  
 Right.

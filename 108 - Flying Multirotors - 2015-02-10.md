@@ -614,7 +614,7 @@ So then yesterday afternoon, I was flying in a San Francisco park, and it was gr
 Oh right.
 
 [00:18:14] Adam:  
-And I I decided at the end of the at the end of the day, sorry, I decided at the end of the day to fly down this wooded path just to try a little bit of flying down a wooded path.
+And I decided at the end of the day - sorry, I decided at the end of the day to fly down this wooded path just to try a little bit of flying down a wooded path.
 
 [00:18:28] Will:  
 Endor.

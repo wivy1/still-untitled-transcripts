@@ -227,31 +227,43 @@ Which, okay,
 That that is a disclaimer that's been in everything I've ever read about Scientology. So I'm putting it in our podcast.
 
 [00:04:26] Will:  
-Okay, thanks, Adam. And we are relaying. Our legal team thanks you in advance.
+Okay, thanks, Adam.
+
+[00:04:26] Norm:  
+And we are relaying, you know -
+
+[00:04:27] Will:  
+Our legal team thanks you in advance.
 
 [00:04:29] Adam:  
-Any time.
+Hey, anytime. Anytime, lawyers.
 
 [00:04:29] Norm:  
-We’re only relaying to the best of our recollection what these people have said
+We’re only relaying to the best of our recollection what these people have said -
 
-[00:04:29] Adam:  
+[00:04:33] Adam:  
 Yes.
 
-[00:04:29] Norm:  
+[00:04:33] Norm:  
 In the documentary and in articles.
 
 [00:04:34] Adam:  
 This is hearsay, hearsay, hearsay.
 
 [00:04:35] Norm:  
-We're great, but
+You know, we're -
+
+[00:04:36] Will:  
+Great!
+
+[00:04:37] Norm:  
+But -
 
 [00:04:37] Will:  
 I'm going to run this by our lawyers, and we'll see if we can get 160 people on it.
 
 [00:04:40] Adam:  
-[unclear: They ate] dinosaurs. Yeah.
+Turns out they ate dinosaurs. Yeah.
 
 [00:04:43] Norm:  
 So we've all heard about, and maybe in your town you might have a institute, the local Scientology branch, or seen them in the subway. But it talks about what the e meters. Do and its branch.
